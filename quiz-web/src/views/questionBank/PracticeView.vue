@@ -73,6 +73,8 @@
           <div class="exam-panel__body">
             <QuestionCard
               show-favorite
+              show-language-switcher
+              v-model:language="questionLanguage"
               :key="currentQuestion.id"
               :question="currentQuestion"
               :index="currentIndex"
@@ -171,6 +173,7 @@ import { onBeforeRouteLeave, useRoute, useRouter } from 'vue-router'
 import { ElMessage } from 'element-plus'
 import { CircleCheckFilled, WarningFilled } from '@element-plus/icons-vue'
 import QuestionCard from '@/components/QuestionCard.vue'
+import { useQuestionLanguage } from '@/composables/useQuestionLanguage'
 import ExamVue from '@/components/ExamVue.vue'
 import ExamWatermark from '@/components/ExamWatermark.vue'
 import DiagnosticAnalysisDialog from '@/components/DiagnosticAnalysisDialog.vue'
@@ -334,6 +337,8 @@ const practiceResultMessage = computed(
 )
 const totalCount = computed(() => questions.value.length)
 const currentQuestion = computed(() => questions.value[currentIndex.value])
+// 新进入练习默认英文，当前页的手动语言选择按题目与答卷隔离。
+const questionLanguage = useQuestionLanguage(() => currentQuestion.value?.id, () => activeExamRecordId.value)
 const isLastQuestion = computed(
   () => totalCount.value > 0 && currentIndex.value === totalCount.value - 1,
 )

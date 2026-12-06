@@ -67,6 +67,8 @@
           >
             <QuestionCard
               show-favorite
+              show-language-switcher
+              v-model:language="questionLanguage"
               v-if="currentQuestion"
               :key="currentQuestion.id"
               :question="currentQuestion"
@@ -202,6 +204,7 @@ import ExamWatermark from '@/components/ExamWatermark.vue'
 import AppDialog from '@/components/AppDialog.vue'
 import ExamBreakDialog from '@/components/ExamBreakDialog.vue'
 import QuestionCard from '@/components/QuestionCard.vue'
+import { useQuestionLanguage } from '@/composables/useQuestionLanguage'
 import DiagnosticAnalysisDialog from '@/components/DiagnosticAnalysisDialog.vue'
 import {
   completeExamModule,
@@ -312,6 +315,8 @@ const isSingleMockExam = computed(
 )
 // 根据当前模块内的导航位置选择题目，保持题干与答题卡同步。
 const currentQuestion = computed(() => questions.value[currentIndex.value])
+// 每场答卷默认英文，当前页按题目保存手动切换，不影响计时或答案。
+const questionLanguage = useQuestionLanguage(() => currentQuestion.value?.id, () => session.value?.examRecordId)
 // 按当前题目 ID 读取标记状态，切题时不沿用上一题的标记。
 const currentQuestionMarked = computed(() =>
   Boolean(currentQuestion.value && markedQuestionIds.value.has(currentQuestion.value.id)),

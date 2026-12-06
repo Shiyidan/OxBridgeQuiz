@@ -44,6 +44,7 @@ import {
   normalizeSyllabusNodes,
   safeParseJson,
   parsePositiveInt,
+  attemptQuestionSelect,
   formatQuestionForAttempt,
   hasStudentPaperEntitlement,
   applySyllabusToTree,
@@ -309,7 +310,12 @@ paperCrudRouter.get("/:id", requireAuth, async (req, res) => {
     res.status(404).json(fail("试卷不存在"));
     return;
   }
-  const questions = await getPaperQuestions(paper.id);
+  // 学生读取双语题干时从查询层排除解析，管理员预览才读取完整题目。
+  const questions = req.user!.role === USER_ROLE.ADMIN
+    ? await getPaperQuestions(paper.id)
+    : await prisma.question.findMany({
+        where: { paperId: paper.id }, orderBy: { number: "asc" }, select: attemptQuestionSelect,
+      });
 
   if (req.user!.role !== USER_ROLE.ADMIN) {
     const activeAttempt = await prisma.examRecord.findFirst({
@@ -372,7 +378,7 @@ paperCrudRouter.get("/:id", requireAuth, async (req, res) => {
     success({
       ...paper,
       modules: parseJsonField(paper.moduleConfig, []),
-      questions: questions.map(formatQuestionRow),
+      questions: questions.map(question => formatQuestionRow(question)),
     }),
   );
 });

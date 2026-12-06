@@ -1,15 +1,15 @@
 <!-- 题目通用渲染卡：按内容块顺序安全展示文本、公式、题图与选项。 -->
 <template>
-  <article :class="['question-card', `question-card--${variant}`]">
+  <article :class="['question-card', `question-card--${variant}`]" :lang="resolvedLanguage === 'cn' ? 'zh-CN' : 'en'">
     <div
       v-if="
         showQuestionLabel ||
         (showFavorite && question.id) ||
         metaTags.length ||
-        $slots['header-actions']
+        $slots['header-actions'] || canSwitchLanguage
       "
       class="question-card__header"
-      :class="{ 'question-card__header--with-actions': $slots['header-actions'] }"
+      :class="{ 'question-card__header--with-actions': $slots['header-actions'] || canSwitchLanguage }"
     >
       <div v-if="showQuestionLabel || (showFavorite && question.id)" class="question-card__heading">
         <!-- 题号小标 -->
@@ -36,7 +36,12 @@
           {{ tag }}
         </span>
       </div>
-      <div v-if="$slots['header-actions']" class="question-card__actions">
+      <div v-if="$slots['header-actions'] || canSwitchLanguage" class="question-card__actions">
+        <QuestionLanguageSwitcher
+          v-if="canSwitchLanguage"
+          :model-value="resolvedLanguage"
+          @update:model-value="emit('update:language', $event)"
+        />
         <slot name="header-actions" />
       </div>
     </div>
@@ -136,10 +141,14 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import LatexText from './LatexText.vue'
 import QuestionFavoriteButton from '@/views/mistakeNotebook/QuestionFavoriteButton.vue'
-import type { Option, QuestionImage, RenderableQuestion, RichContentBlock } from '@/types'
+import QuestionLanguageSwitcher from '@/components/QuestionLanguageSwitcher.vue'
+import type { Option, QuestionImage, RenderableQuestion, RichContentBlock, QuestionLanguage } from '@/types'
+import { localizeQuestion } from '@/utils/questionLocalization'
 
 interface Props {
   question: RenderableQuestion
+  language?: QuestionLanguage
+  showLanguageSwitcher?: boolean
   index: number
   selectedAnswer?: string
   showAnswer?: boolean
@@ -161,13 +170,22 @@ const props = withDefaults(defineProps<Props>(), {
   metaTags: () => [],
   disabled: false,
   showMark: false,
+  showLanguageSwitcher: false,
   marked: false,
 })
 
 const emit = defineEmits<{
   (e: 'select', label: string): void
   (e: 'toggleMark'): void
+  (e: 'update:language', language: QuestionLanguage): void
 }>()
+
+// 题目默认英文，只有题目旁的手动切换覆盖默认语种，界面语言不参与派生。
+const resolvedLanguage = computed<QuestionLanguage>(() => props.language ?? 'en')
+// 只有提供中英两个版本的作答题卡才显示切换入口。
+const canSwitchLanguage = computed(() => props.showLanguageSwitcher && Boolean(props.question.localizations))
+// 内容切换与作答状态分开派生，不重建题目身份或触发选项提交。
+const question = computed(() => localizeQuestion(props.question, resolvedLanguage.value))
 
 const optionsContainer = ref<HTMLElement | null>(null)
 const useSingleColumnOptions = ref(false)
@@ -179,18 +197,18 @@ let observedOptionsWidth = 0
 // 相邻选项先按双列候选布局分组，再由整组选项的实际尺寸统一决定列数。
 const optionRows = computed<Option[][]>(() => {
   const rows: Option[][] = []
-  for (let index = 0; index < props.question.options.length; index += 2) {
-    rows.push(props.question.options.slice(index, index + 2))
+  for (let index = 0; index < question.value.options.length; index += 2) {
+    rows.push(question.value.options.slice(index, index + 2))
   }
   return rows
 })
 
 // 历史题缺少内容块时回退到 title，避免预览和报告出现空题干。
 const contentBlocks = computed<RichContentBlock[]>(() => {
-  if (Array.isArray(props.question.content_blocks) && props.question.content_blocks.length) {
-    return props.question.content_blocks
+  if (Array.isArray(question.value.content_blocks) && question.value.content_blocks.length) {
+    return question.value.content_blocks
   }
-  return [{ type: 'paragraph' as const, text: props.question.title || '' }]
+  return [{ type: 'paragraph' as const, text: question.value.title || '' }]
 })
 
 const hasInlineContent = computed(() =>
@@ -216,7 +234,7 @@ function inlineSeparator(index: number): string {
 // 根据 image_ref 的 image_id 匹配 images 数组中的图片
 function getImageById(imageId: string | undefined): QuestionImage | null {
   if (!imageId) return null
-  return (props.question.images || []).find((i) => i.id === imageId) || null
+  return (question.value.images || []).find((i) => i.id === imageId) || null
 }
 
 // 组件只上报选项标签，答案状态由考试页或预览页维护。
@@ -252,7 +270,7 @@ function getSvgImageSrc(imageId: string | undefined): string {
     : ''
 }
 
-const answerSet = computed<Set<string>>(() => new Set(props.question.answer || []))
+const answerSet = computed<Set<string>>(() => new Set(question.value.answer || []))
 
 function optionClass(label: string): Record<string, boolean> {
   return {
@@ -313,7 +331,7 @@ function scheduleOptionLayoutMeasure(): void {
 }
 
 watch(
-  () => [props.question.id, props.question.options, props.variant],
+  () => [question.value.id, question.value.options, props.variant],
   () => {
     observedOptionsWidth = 0
     useSingleColumnOptions.value = false

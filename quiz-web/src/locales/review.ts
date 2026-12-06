@@ -1,5 +1,8 @@
 // 模考中心与错题本的界面文案；题目正文和自定义分类名称保持原样。
 export const reviewEnglish: Record<string, string> = {
+  当前题目语言: 'Question language',
+  将当前题目切换为中文: 'Show this question in Chinese',
+  将当前题目切换为英文: 'Show this question in English',
   '已完成 {p0} 次': 'Completed: {p0}',
   '单项已完成 {p0} 次': 'Completed: {p0}',
   '未完成 {p0} 场': 'Unfinished: {p0}',

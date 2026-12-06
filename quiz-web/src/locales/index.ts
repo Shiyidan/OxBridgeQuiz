@@ -81,7 +81,7 @@ export const i18n = createI18n({
   },
 })
 
-// 路由和语言入口共用同一个状态；解析语言未来使用独立偏好，不读取此存储键。
+// 路由和导航栏共用界面偏好，题目语言独立于此状态并默认英文。
 export function setSiteLocale(locale: SiteLocale): void {
   i18n.global.locale.value = locale
   try {

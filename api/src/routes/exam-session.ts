@@ -307,7 +307,6 @@ examSessionRouter.post('/start', requireAuth, async (req, res) => {
       orderBy: [{ moduleOrder: 'asc' }, { moduleQuestionNumber: 'asc' }, { number: 'asc' }],
       select: {
         id: true,
-        solution: true,
         moduleCode: true,
         moduleOrder: true,
       },
@@ -321,10 +320,8 @@ examSessionRouter.post('/start', requireAuth, async (req, res) => {
       res.status(422).json(fail('考试题目不存在或不属于当前考试类型'))
       return
     }
-    const officialQuestions = questionRows.map((question) => ({
-      id: question.id,
-      answer: getQuestionAnswer(question),
-    }))
+    // 新答卷全部为未作答，只冻结题目身份；正式判分时再读取唯一答案。
+    const officialQuestions = questionRows.map((question) => ({ id: question.id }))
 
     const accessAllowed = await hasDiagnosticPaperAccess(req.user!.userId, targetPaper)
     if (!accessAllowed) {

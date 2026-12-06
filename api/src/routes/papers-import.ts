@@ -59,7 +59,7 @@ paperImportRouter.post('/import-json', requireAuth, requireAdmin, async (req, re
     res.json(
       success({
         ...paper,
-        questions: savedQuestions.map(formatQuestionRow),
+        questions: savedQuestions.map(question => formatQuestionRow(question)),
         modules,
         warnings: validated.warnings,
       }),

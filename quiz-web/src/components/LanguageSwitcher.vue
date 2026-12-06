@@ -1,14 +1,25 @@
-<!-- 公共语言入口：在首页切换对应 URL，其他页面保留当前业务路径。 -->
+<!-- 共用语言图标：导航栏切换界面语言，受控模式仅切换题目语言。 -->
 <script setup lang="ts">
+import { computed } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { localeForHomePath, setSiteLocale, useSiteLocale, type SiteLocale } from '@/locales'
+import type { QuestionLanguage } from '@/types'
+
+const props = defineProps<{ modelValue?: QuestionLanguage; label?: string }>()
+const emit = defineEmits<{ 'update:modelValue': [value: QuestionLanguage] }>()
 
 const route = useRoute()
 const router = useRouter()
 const { isEnglish } = useSiteLocale()
+// 题目控件使用传入语种；导航栏继续使用全站界面偏好。
+const currentIsEnglish = computed(() => props.modelValue === undefined ? isEnglish.value : props.modelValue === 'en')
 
 // 首页切换保留查询参数和锚点，购买回跳等意图不因语言切换丢失。
 async function switchLanguage(nextLocale: SiteLocale) {
+  if (props.modelValue !== undefined) {
+    emit('update:modelValue', nextLocale === 'en' ? 'en' : 'cn')
+    return
+  }
   if (nextLocale === (isEnglish.value ? 'en' : 'zh-CN')) return
   if (localeForHomePath(route.path)) {
     await router.push({
@@ -26,12 +37,12 @@ async function switchLanguage(nextLocale: SiteLocale) {
   <button
     class="language-switcher"
     type="button"
-    :lang="isEnglish ? 'zh-CN' : 'en'"
-    :aria-label="isEnglish ? '切换到中文' : 'Switch to English'"
-    :title="isEnglish ? '切换到中文' : 'Switch to English'"
-    @click="switchLanguage(isEnglish ? 'zh-CN' : 'en')"
+    :lang="currentIsEnglish ? 'zh-CN' : 'en'"
+    :aria-label="label || (currentIsEnglish ? '切换到中文' : 'Switch to English')"
+    :title="label || (currentIsEnglish ? '切换到中文' : 'Switch to English')"
+    @click="switchLanguage(currentIsEnglish ? 'zh-CN' : 'en')"
   >
-    <span>{{ isEnglish ? 'CN' : 'EN' }}</span>
+    <span>{{ currentIsEnglish ? 'CN' : 'EN' }}</span>
     <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
       <path d="M3 5h10m-3-3 3 3-3 3M13 11H3m3-3-3 3 3 3" />
     </svg>

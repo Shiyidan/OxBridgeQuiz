@@ -30,6 +30,7 @@
           <ExamQuestionAnalysis
             show-favorite
             :questions="questions"
+            :record-id="examId"
             :correct-count="correctCount"
             :initial-question-id="resolvedTargetQuestionId"
             :single-question-mode="singleQuestionMode"
@@ -573,6 +574,11 @@ async function redirectDiagnosticReport(examType: string, reportRecordId: string
 }
 
 @media (max-width: 860px) {
+  .report-main {
+    width: calc(100% - 32px);
+    padding-top: 24px;
+  }
+
   .analysis-page-content {
     --question-analysis-sticky-top: 12px;
   }

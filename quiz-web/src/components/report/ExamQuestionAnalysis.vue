@@ -75,6 +75,7 @@
       <QuestionCard
         :show-favorite="showFavorite"
         :question="currentQuestion"
+        :language="questionLanguage"
         :index="currentIndex"
         :question-label="t(displayQuestionLabel)"
         :selected-answer="currentQuestion.selectedAnswer || undefined"
@@ -82,8 +83,11 @@
         variant="exam"
         @select="noop"
       >
-        <template v-if="$slots['question-actions']" #header-actions>
-          <slot name="question-actions" :question="currentQuestion" />
+        <template #header-actions>
+          <div class="question-language-actions">
+            <QuestionLanguageSwitcher v-if="rawQuestion?.localizations" v-model="questionLanguage" />
+            <slot name="question-actions" :question="currentQuestion" />
+          </div>
         </template>
       </QuestionCard>
 
@@ -94,7 +98,7 @@
         <span>{{ t('正确答案：{p0}', { p0: t(answerText) }) }}</span>
       </div>
 
-      <OriginalContentNote :content="currentQuestion" kind="question" />
+      <OriginalContentNote v-if="!currentQuestion.localizations" :content="currentQuestion" kind="question" />
       <div class="analysis-stack">
         <section v-if="examFocusText" class="analysis-box">
           <h3>{{ t('考察点') }}</h3>
@@ -150,6 +154,9 @@
 <script setup lang="ts">
 import OriginalContentNote from '@/components/OriginalContentNote.vue'
 import { t } from '@/locales'
+import QuestionLanguageSwitcher from '@/components/QuestionLanguageSwitcher.vue'
+import { localizeQuestion } from '@/utils/questionLocalization'
+import { useQuestionLanguage } from '@/composables/useQuestionLanguage'
 
 // 公共逐题解析组件：诊断测试和试题库报告共用同一套题目解析展示。
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
@@ -195,6 +202,7 @@ const MODULE_ALIASES: Record<string, string[]> = {
 
 const props = defineProps<{
   questions: ReportQuestion[]
+  recordId?: string
   correctCount: number
   initialQuestionId?: string
   singleQuestionMode?: boolean
@@ -292,9 +300,12 @@ onBeforeUnmount(() => {
   navigationResizeObserver?.disconnect()
   window.cancelAnimationFrame(navigationLayoutFrame)
 })
-const currentQuestion = computed<ReportQuestion | undefined>(
-  () => props.questions[currentIndex.value],
-)
+// 题目导航和作答状态沿用原数据，语言投影只用于当前题目展示。
+const rawQuestion = computed(() => props.questions[currentIndex.value])
+// 每次进入解析默认英文，手动选择按本页题目隔离，旧会话和界面语言不影响默认展示。
+const questionLanguage = useQuestionLanguage(() => rawQuestion.value?.id, () => props.recordId)
+// 题干、选项、图形说明和解析使用同一个语言选择。
+const currentQuestion = computed<ReportQuestion | undefined>(() => rawQuestion.value ? localizeQuestion(rawQuestion.value, questionLanguage.value) : undefined)
 const skippedCount = computed(() => props.questions.filter((q) => !q.selectedAnswer).length)
 const wrongCount = computed(
   () => props.questions.filter((q) => q.selectedAnswer && !q.isCorrect).length,
@@ -474,6 +485,8 @@ function noop(): void {}
 </script>
 
 <style scoped lang="scss">
+.question-language-actions { display: flex; align-items: center; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+
 .question-analysis {
   display: grid;
   grid-template-columns: 280px minmax(0, 1fr);
@@ -746,6 +759,22 @@ function noop(): void {}
 }
 
 @media (max-width: 900px) {
+  .question-analysis {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .question-analysis .question-nav {
+    position: static;
+    max-height: 260px;
+    overflow-y: auto;
+  }
+
+  .question-nav,
+  .report-card {
+    padding: 16px;
+  }
+
   .question-analysis--independent-scroll {
     height: auto;
   }

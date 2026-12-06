@@ -93,13 +93,6 @@ function renderStaticContent(page: PrerenderPage, brandIcon: string): string {
     .map(({ path, heading }) => `<a href="${path}">${escapeHtml(heading)}</a>`)
     .join(' · ')
   if (page.path === '/' || page.path === '/en/') {
-    const resourceLinks = prerenderPages
-      .filter(({ path }) => path !== '/' && path !== '/en/')
-      .map(
-        ({ path, heading }) =>
-          `<a href="${path}">${escapeHtml(en ? (path === '/study-resources' ? 'Study resources (Chinese)' : `${path.split('/').at(-1)?.toUpperCase()} guide`) : heading)}<span aria-hidden="true">↗</span></a>`,
-      )
-      .join('')
     const loadingCards = (
       en
         ? ['Diagnostics', 'Topic practice', 'Mistake review']
@@ -124,10 +117,6 @@ function renderStaticContent(page: PrerenderPage, brandIcon: string): string {
           <div class="seo-loading" role="status"><span class="seo-loading-dot" aria-hidden="true"></span>${en ? 'Preparing your study homepage' : '正在准备你的备考首页'}</div>
           <div class="seo-cards" aria-label="${en ? 'Loading learning content' : '学习内容加载中'}" aria-busy="true">${loadingCards}</div>
           <p class="seo-summary">${escapeHtml(page.summary)}</p>
-        </section>
-        <section class="seo-resources" aria-labelledby="seo-resources-title">
-          <h2 id="seo-resources-title">${en ? 'Exam guides and study resources' : '了解考试与备考资料'}</h2><nav aria-label="${en ? 'Public pages' : '公开页面'}">${resourceLinks}</nav>
-          <noscript><p>${en ? 'Enable JavaScript to use diagnostics and learning features. You can still browse the public guides above.' : '完整诊断与学习功能需要启用 JavaScript；你仍可通过以上链接浏览公开介绍。'}</p></noscript>
         </section>
       </main>
     </div>`

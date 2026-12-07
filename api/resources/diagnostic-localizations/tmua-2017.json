@@ -322,7 +322,8 @@
       "cn": "1. 连接圆心与切点的半径垂直于切线；斜边长为 $20$、半径为 $12$，所以切线段长为 $16$。"
     },
     "2. The resulting right triangles are similar, giving $\\frac{k}{12}=\\frac{20}{16}$.": {
-      "cn": "2. 所得直角三角形相似，因此 $\\frac{k}{12}=\\frac{20}{16}$。"
+      "cn": "2. 设正的纵截距为 k。由所得直角三角形相似，得 $\\frac{k}{12}=\\frac{20}{16}$。",
+      "en": "2. Let k denote the positive y-intercept. The resulting right triangles are similar, giving $\\frac{k}{12}=\\frac{20}{16}$."
     },
     "3. Hence the positive y-intercept is $k=15$.": {
       "cn": "3. 所以正的纵截距为 $k=15$。"
@@ -385,7 +386,8 @@
       "cn": "- 求 $x$ 的所有取值，要求 $0\\le x\\le\\pi$，并满足 $(1-2\\sin x)\\cos x\\ge0$。"
     },
     "1. $1-2\\sin x=0$ at $x=\\frac\\pi6,\\frac{5\\pi}6$; it is non-negative outside these points' interval.": {
-      "cn": "1. $1-2\\sin x=0$ 成立于 $x=\\frac\\pi6,\\frac{5\\pi}6$；在这两点之间的区间以外，它非负。"
+      "cn": "1. $1-2\\sin x=0$ 成立于 $x=\\frac\\pi6,\\frac{5\\pi}6$；在这两点之间的区间以外，它非负。",
+      "en": "1. $1-2\\sin x=0$ at $x=\\frac\\pi6,\\frac{5\\pi}6$; it is non-negative outside the open interval between these two points."
     },
     "2. $\\cos x$ is non-negative on $[0,\\frac\\pi2]$ and non-positive on $[\\frac\\pi2,\\pi]$.": {
       "cn": "2. $\\cos x$ 在 $[0,\\frac\\pi2]$ 上非负，在 $[\\frac\\pi2,\\pi]$ 上非正。"
@@ -715,13 +717,14 @@
       "en": "Finding the monotonic intervals separately without combining opposite signs."
     },
     "二次导函数号表在两根之间写反。": {
-      "en": "Reversing the sign of the quadratic derivative between its roots."
+      "en": "Reversing the sign of the quadratic derivative between its roots.",
+      "cn": "把二次导函数在两根之间的符号写反。"
     },
     "The two functions $F(n)$ and $G(n)$ are defined as follows for positive integers $n$:": {
       "cn": "函数 $F(n)$ 和 $G(n)$ 对正整数 $n$ 定义如下："
     },
     "What is the smallest positive integer $n$ such that $G(n)>150$?": {
-      "cn": "最小正整数 $n$ 满足 $G(n)>150$，该整数是多少？"
+      "cn": "求最小的正整数 $n$，使 $G(n)>150$ 成立。"
     },
     "定积分化简、求和与严格不等式边界": {
       "en": "Simplifying definite integrals, summation and strict inequality boundaries"
@@ -733,7 +736,7 @@
       "cn": "- 对于正整数 $n$，有 $F(n)=\\dfrac1n\\int_0^n(n-x)\\,dx$ 和 $G(n)=\\sum_{r=1}^nF(r)$。"
     },
     "- What is the smallest positive integer $n$ such that $G(n)>150$?": {
-      "cn": "- 最小正整数 $n$ 满足 $G(n)>150$，该整数是多少？"
+      "cn": "- 求最小的正整数 $n$，使 $G(n)>150$ 成立。"
     },
     "1. $\\int_0^n(n-x)dx=\\frac{n^2}{2}$, so $F(n)=\\frac n2$.": {
       "cn": "1. $\\int_0^n(n-x)dx=\\frac{n^2}{2}$，所以 $F(n)=\\frac n2$。"
@@ -814,7 +817,7 @@
       "en": "Failing to reverse the inequalities and endpoint order when multiplying by the negative number $c$."
     },
     "The lengths of the sides $QR$, $RP$ and $PQ$ in triangle $PQR$ are $a$, $a+d$ and $a+2d$ respectively, where $a$ and $d$ are positive and such that $3d>2a$.": {
-      "cn": "三角形中各边 $QR$、$RP$ 和 $PQ$ 在三角形 $PQR$ 中的长度依次为 $a$、$a+d$ 和 $a+2d$，其中 $a$ 和 $d$ 为正数且满足 $3d>2a$。"
+      "cn": "边 $QR$、$RP$ 和 $PQ$ 在三角形 $PQR$ 中的长度依次为 $a$、$a+d$ 和 $a+2d$，其中 $a$ 和 $d$ 为正数且满足 $3d>2a$。"
     },
     "What is the full range, in degrees, of possible values for angle $PRQ$?": {
       "cn": "角 $PRQ$ 的所有可能取值范围是多少？以度为单位。"
@@ -904,7 +907,7 @@
       "cn": "2. 经过 $Q$ 的直线与 $y=0$ 相交时，水平坐标变化为 $16$，因此 $QR=\\sqrt{16^2+8^2}=8\\sqrt5$。"
     },
     "3. Area $=PQ\\cdot QR=\\sqrt5\\cdot8\\sqrt5=40$.": {
-      "cn": "3. 面积为 $=PQ\\cdot QR=\\sqrt5\\cdot8\\sqrt5=40$。"
+      "cn": "3. 面积 $=PQ\\cdot QR=\\sqrt5\\cdot8\\sqrt5=40$。"
     },
     "把坐标差直接相乘当面积。": {
       "en": "Multiplying coordinate differences directly to obtain the area."
@@ -961,16 +964,16 @@
       "cn": "$\\dfrac{\\sqrt3}{2}$ 是唯一可能值，且学生解答中的推理充分支持这一结论。"
     },
     "$\\dfrac{\\sqrt3}{2}$ is the only possible value, but the reasoning given should consider other possible values of $x$ for which $\\tan x=\\sqrt3$.": {
-      "cn": "$\\dfrac{\\sqrt3}{2}$ 是唯一可能值，但所给推理应考虑 $x$ 中满足 $\\tan x=\\sqrt3$ 的其他可能值。"
+      "cn": "$\\dfrac{\\sqrt3}{2}$ 是唯一可能值，但所给推理应考虑 $x$ 的其他可能值，它们同样满足 $\\tan x=\\sqrt3$。"
     },
     "$\\dfrac{\\sqrt3}{2}$ is the only possible value, but the reasoning given should consider other possible values of $x$ for which $\\sin 2x=\\dfrac{\\sqrt3}{2}$.": {
-      "cn": "$\\dfrac{\\sqrt3}{2}$ 是唯一可能值，但所给推理应考虑 $x$ 中满足 $\\sin 2x=\\dfrac{\\sqrt3}{2}$ 的其他可能值。"
+      "cn": "$\\dfrac{\\sqrt3}{2}$ 是唯一可能值，但所给推理应考虑 $x$ 的其他可能值，它们同样满足 $\\sin 2x=\\dfrac{\\sqrt3}{2}$。"
     },
     "$\\dfrac{\\sqrt3}{2}$ is not the only possible value because the reasoning given should have considered other possible values of $x$ for which $\\tan x=\\sqrt3$.": {
-      "cn": "$\\dfrac{\\sqrt3}{2}$ 并非唯一可能值，因为所给推理应考虑 $x$ 中满足 $\\tan x=\\sqrt3$ 的其他可能值。"
+      "cn": "$\\dfrac{\\sqrt3}{2}$ 并非唯一可能值，因为所给推理应考虑 $x$ 的其他可能值，它们同样满足 $\\tan x=\\sqrt3$。"
     },
     "$\\dfrac{\\sqrt3}{2}$ is not the only possible value because the reasoning given should have considered other possible values of $x$ for which $\\sin 2x=\\dfrac{\\sqrt3}{2}$.": {
-      "cn": "$\\dfrac{\\sqrt3}{2}$ 并非唯一可能值，因为所给推理应考虑 $x$ 中满足 $\\sin 2x=\\dfrac{\\sqrt3}{2}$ 的其他可能值。"
+      "cn": "$\\dfrac{\\sqrt3}{2}$ 并非唯一可能值，因为所给推理应考虑 $x$ 的其他可能值，它们同样满足 $\\sin 2x=\\dfrac{\\sqrt3}{2}$。"
     },
     "三角方程通解与论证完整性": {
       "en": "General solutions of trigonometric equations and completeness of reasoning"
@@ -1138,7 +1141,8 @@
       "en": "Exponential bases, scaling exponents and graph comparison"
     },
     "指数图像比较必须同时看零点两侧；再把指数倍乘改写为底数变化以统一判断。": {
-      "en": "Compare exponential graphs on both sides of zero; rewrite scaling of the exponent as a change of base to make a consistent comparison."
+      "en": "Compare exponential graphs on both sides of zero; rewrite scaling of the exponent as a change of base to make a consistent comparison.",
+      "cn": "比较指数函数图像时，必须同时考察横坐标为零的两侧；再把指数倍乘改写为底数变化，以统一判断。"
     },
     "- The graphs of two functions are shown: $y=a^x$ is the solid line, where $a>0$, and $y=f(x)$ is the dashed line.": {
       "cn": "- 图中给出了两个函数的图像：$y=a^x$ 为实线，其中 $a>0$；$y=f(x)$ 为虚线。"

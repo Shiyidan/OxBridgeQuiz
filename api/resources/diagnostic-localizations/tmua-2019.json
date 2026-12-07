@@ -247,7 +247,8 @@
       "en": "Taking the number of terms, 81, directly as the coefficient."
     },
     "求和时遗漏指数0或80，造成端点错误。": {
-      "en": "Omitting exponent 0 or 80 when summing."
+      "cn": "求和时遗漏指数80对应的项，造成端点错误。",
+      "en": "Omitting the term with exponent 80 when summing."
     },
     "The sequence $x_{n}$ is given by:": {
       "cn": "数列 $x_{n}$ 定义为："
@@ -307,7 +308,8 @@
       "cn": "1. 由 $S_6=9S_3$ 约去公因子，得 $r^6-1=9(r^3-1)$。"
     },
     "2. Let $R=r^3$; $(R-1)(R-8)=0$. The case $r=1$ cannot satisfy the original nonzero term condition, so $r=2$.": {
-      "cn": "2. 设 $R=r^3$；$(R-1)(R-8)=0$。情形 $r=1$ 无法满足原来的非零项条件，所以 $r=2$。"
+      "cn": "2. 设 $R=r^3$；$(R-1)(R-8)=0$。情形 $r=1$ 不满足原来的和式条件，所以 $r=2$。",
+      "en": "2. Let $R=r^3$; $(R-1)(R-8)=0$. The case $r=1$ does not satisfy the original sum condition, so $r=2$."
     },
     "3. Then $a\\,2^6=360$, giving $a=45/8$.": {
       "cn": "3. 于是 $a\\,2^6=360$，得 $a=45/8$。"
@@ -415,7 +417,8 @@
       "cn": "- 平移和竖直方向的正比例伸缩保留梯形误差的符号。"
     },
     "1. Adding 1, multiplying by 2, or translating/reflection in $x$ preserves an underestimate after the matching interval change.": {
-      "cn": "1. 加 1、乘 2，或关于 $x$ 进行平移或反射，并相应改变积分区间后，仍得到低估。"
+      "cn": "1. 加 1、乘 2、作水平平移，或将自变量 $x$ 反向，并相应改变积分区间后，仍得到低估。",
+      "en": "1. Adding 1, multiplying by 2, or applying a horizontal translation or reversing the independent variable $x$ preserves an underestimate after the matching interval change."
     },
     "2. Replacing $f$ by $-f$ reverses the sign of the approximation error.": {
       "cn": "2. 将 $f$ 替换为 $-f$ 会反转近似误差的符号。"
@@ -689,10 +692,10 @@
       "en": "Finding the two separate integrals but forgetting to add them for the whole interval."
     },
     "Find the fraction of the interval $0\\le\\theta\\le\\pi$ for which the inequality": {
-      "cn": "求区间 $0\\le\\theta\\le\\pi$ 中满足以下不等式的部分所占比例："
+      "cn": "求区间 $0\\le\\theta\\le\\pi$ 中使以下不等式"
     },
     "is satisfied.": {
-      "cn": "成立。"
+      "cn": "成立的部分所占比例。"
     },
     "三角乘积不等式的符号表": {
       "en": "Sign charts for products of trigonometric expressions"
@@ -1073,7 +1076,7 @@
       "cn": "事实 $12^2+16^2=20^2$ 可用于构造下列哪个陈述的反例？"
     },
     "If $a$, $b$ and $c$ are positive integers which satisfy the equation $a^2+b^2=c^2$, and the three numbers have no common divisor, then two of them are odd and the other is even.": {
-      "cn": "若 $a$、$b$ 和 $c$ 为满足方程 $a^2+b^2=c^2$ 的正整数，且三者没有公因子，则其中两个为奇数，另一个为偶数。"
+      "cn": "若 $a$、$b$ 和 $c$ 为满足方程 $a^2+b^2=c^2$ 的正整数，且三者没有大于 1 的公因子，则其中两个为奇数，另一个为偶数。"
     },
     "The equation $a^4+b^2=c^2$ has no solutions for which $a$, $b$ and $c$ are positive integers.": {
       "cn": "方程 $a^4+b^2=c^2$ 不存在使 $a$、$b$ 和 $c$ 均为正整数的解。"
@@ -1208,7 +1211,8 @@
       "cn": "1. A 结合了每个平行四边形都有的两个性质，因此为必要条件。"
     },
     "2. Those properties concern different opposite pairs; a non-parallelogram trapezoid can satisfy both, so A is not sufficient.": {
-      "cn": "2. 这些性质涉及不同的对边组；一个非平行四边形的梯形可同时满足两者，因此 A 并不充分。"
+      "cn": "2. 这些性质涉及不同的对边组；一个非平行四边形的等腰梯形可同时满足两者，因此 A 并不充分。",
+      "en": "2. Those properties concern different opposite pairs; an isosceles trapezium that is not a parallelogram can satisfy both, so A is not sufficient."
     },
     "3. B and C are sufficient, while C and D are not necessary for all parallelograms.": {
       "cn": "3. B 和 C 为充分条件，而 C 和 D 并非所有平行四边形都必需满足。"
@@ -1318,7 +1322,7 @@
       "cn": "II 若该学生用同样方式估算 $\\int_a^b\\cos^2x\\,dx$，结果将偏小。"
     },
     "neither of them": {
-      "cn": "两者均不成立"
+      "cn": "两者均不一定成立"
     },
     "I and II": {
       "cn": "I 和 II"
@@ -1657,6 +1661,33 @@
     },
     "左移时把自变量写成 $x-2$，方向相反。": {
       "en": "Using $x-2$ for a left shift and reversing the direction."
+    }
+  },
+  "questionOverrides": {
+    "23": {
+      "none of them": {
+        "cn": "均不一定成立"
+      }
+    },
+    "24": {
+      "none of them": {
+        "cn": "均不能构成反例"
+      }
+    },
+    "28": {
+      "none of them": {
+        "cn": "均不一定成立"
+      }
+    },
+    "31": {
+      "none of them": {
+        "cn": "均不一定成立"
+      }
+    },
+    "34": {
+      "none of them": {
+        "cn": "均不是必要条件"
+      }
     }
   }
 }

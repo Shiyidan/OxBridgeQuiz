@@ -27,6 +27,24 @@ const malformed = 'Let \\(c=\\cos(\\)theta); then \\(\\tan(\\)theta\\()\\sin(\\)
 const repaired = 'Let \\(c=\\cos\\theta\\); then \\(\\tan\\theta\\sin\\theta=(1-c^2)/c\\).'
 assert.equal(repairQuestionTranslationText(malformed), repaired)
 validateTranslationCopy({ correctSolution: malformed }, { correctSolution: repaired }, 'solution')
+const tmuaMalformed = '\\(p=2（\\) \\(rtheta=6\\) \\(x_(n+1)=(x_n+p)/(x_n+q)\\) \\(100-(1+2+\\cdot s+100)=100-100(101)/2=-4950\\) \\(\\sin(n\\pi+\\theta)=(-1)^n\\ sin\\theta\\) \\(XY:YZ=\\sqrt{3a}:a=\\sqrt{3}:1\\) \\(dx=4(16-9)=28\\) \\(0.overline{0011}_2\\) \\(u_(n+2)=u_n+u_(n+1)\\) \\(I_(p,q)\\) \\(I_(-1,1)=0\\)'
+const tmuaRepaired = '\\(p=2\\)（ \\(r\\theta=6\\) \\(x_{n+1}=(x_n+p)/(x_n+q)\\) \\(100-(1+2+\\cdots+100)=100-100(101)/2=-4950\\) \\(\\sin(n\\pi+\\theta)=(-1)^n\\sin\\theta\\) \\(XY:YZ=\\sqrt{3}a:a=\\sqrt{3}:1\\) \\(\\int_9^{16}4\\,dx=4(16-9)=28\\) \\(0.\\overline{0011}_2\\) \\(u_{n+2}=u_n+u_{n+1}\\) \\(I_{p,q}\\) \\(I_{-1,1}=0\\)'
+assert.equal(repairQuestionTranslationText(tmuaMalformed), tmuaRepaired)
+validateTranslationCopy({ correctSolution: tmuaMalformed }, { correctSolution: tmuaRepaired }, 'solution')
+assert.throws(() => validateTranslationCopy({ correctSolution: tmuaMalformed }, { correctSolution: tmuaRepaired.replace('4(16-9)=28', '4(16-9)=29') }, 'solution'), /公式/)
+const exponentBefore = '\\(2^(x/2)<2^x<2^(\\sqrt{x})\\); \\(x=z^(1/(xz))\\); \\(2^-3+2^-4=3/16\\); \\(bsin30^\\circ<a\\)'
+const exponentAfter = '\\(2^{x/2}<2^x<2^{\\sqrt{x}}\\); \\(x=z^{1/(xz)}\\); \\(2^{-3}+2^{-4}=3/16\\); \\(b\\sin30^\\circ<a\\)'
+assert.equal(repairQuestionTranslationText(exponentBefore), exponentAfter)
+validateTranslationCopy({ correctSolution: exponentBefore }, { correctSolution: exponentAfter }, 'solution')
+assert.throws(() => validateTranslationCopy({ correctSolution: exponentBefore }, { correctSolution: exponentAfter.replace('2^{x/2}', '2^{x/3}') }, 'solution'), /公式/)
+const splitExponentBefore = '\\(z=yˣ=(xᶻ)ˣ=x\\) 的 xz 次方；\\(aₙ\\le max\\ b+max\\) c；min \\(b+min\\) c'
+const splitExponentAfter = '\\(z=y^x=(x^z)^x=x^{xz}\\)；\\(a_n\\le\\max b+\\max c\\)；\\(\\min b+\\min c\\)'
+assert.equal(repairQuestionTranslationText(splitExponentBefore), splitExponentAfter)
+validateTranslationCopy({ reviewGuidance: splitExponentBefore }, { reviewGuidance: splitExponentAfter }, 'solution')
+const incorrectCounterexample = { correctSolution: 'At \\(k=3\\), \\(2k+1=7\\). Use \\(2k+1\\).' }
+const correctedCounterexample = { correctSolution: 'Compare the original implication and its converse. Use \\(2^k+1\\).' }
+validateTranslationCopy(incorrectCounterexample, correctedCounterexample, 'solution', '92c872dd-d310-4b12-bbe1-d93943ca36e2')
+assert.throws(() => validateTranslationCopy(incorrectCounterexample, correctedCounterexample, 'solution', 'another-question'), /公式/)
 const mathTable = '$\\begin{array}{cc}\\text{volume of gas}&x\\\\\\text{carbon dioxide concentration is}&4\\pi\\end{array}$'
 const cnMathTable = localizeQuestionMathText(mathTable, 'cn')
 assert.notEqual(cnMathTable, mathTable)

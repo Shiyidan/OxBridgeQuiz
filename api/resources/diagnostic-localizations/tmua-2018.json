@@ -318,7 +318,8 @@
       "cn": "2. 取 $a=1$ 和 $b=3$ 时达到最大，得 $19-5+3=17$。"
     },
     "错误地进行整式长除而增加计算量。": {
-      "en": "Using unnecessary polynomial long division and increasing the calculation."
+      "en": "Using unnecessary polynomial long division and increasing the calculation.",
+      "cn": "不必要地使用多项式长除法，增加计算量。"
     },
     "没有注意常数项在差中消去。": {
       "en": "Failing to notice that the constant terms cancel in the difference."
@@ -378,7 +379,8 @@
       "cn": "3. 与选项比较，选择 A。"
     },
     "把 $kx^2$ 的三次幂漏写成 $k^3x^6$。": {
-      "en": "Writing the cube of $kx^2$ incorrectly as $k^3x^6$."
+      "en": "Failing to calculate the cube of $kx^2$ correctly; the result should be $k^3x^6$.",
+      "cn": "没有正确计算 $kx^2$ 的三次幂；其结果应为 $k^3x^6$。"
     },
     "约去 $k^3$ 时忘记题设 \\(k\\ne0\\)。": {
       "en": "Cancelling $k^3$ without using the given condition \\(k\\ne0\\)."
@@ -819,7 +821,8 @@
       "cn": "忽略已知两边及其中一边的对角时可能形成两个三角形。"
     },
     "开平方后保留负值，未结合图中锐角。": {
-      "en": "Retaining a negative square root without using the acute angle shown in the diagram."
+      "en": "Retaining a negative square root without using the fact that the given side lengths force the angle at A to be acute.",
+      "cn": "开平方后保留负值，未结合两种三角形均存在时该角必须为锐角这一条件。"
     },
     "互余角与平方和恒等式": {
       "en": "Complementary angles and the sum-of-squares identity"
@@ -921,7 +924,8 @@
       "en": "Counterexamples and weighted average speeds"
     },
     "平均速度始终用总路程除以总时间；只有两段用时相等时才等于速度的算术平均。": {
-      "en": "Average speed is always total distance divided by total time; it equals the arithmetic mean of the two speeds only when the two durations are equal."
+      "en": "Average speed is always total distance divided by total time. When the two average speeds differ, the overall average equals their arithmetic mean only if the two durations are equal.",
+      "cn": "平均速度始终用总路程除以总时间；两段平均速度不同时，只有两段用时相等，全程平均速度才等于两段速度的算术平均。"
     },
     "- Consider the statement: a car journey has two parts with average speeds $u$ km/h and $v$ km/h, hence its overall average speed is $\\frac12(u+v)$ km/h.": {
       "cn": "- 考虑此陈述：汽车行程分为两部分，平均速度分别为 $u$ 千米/小时和 $v$ 千米/小时，因此全程平均速度为 $\\frac12(u+v)$ 千米/小时。"
@@ -1403,7 +1407,8 @@
       "en": "Work from the outside in: change universal to existential and existential to universal, then negate the predicate without changing the nesting order."
     },
     "- Consider: for every positive integer $N$ there is a positive integer $K$ such that $N(Km+1)-1$ is not prime for every positive integer $m$.": {
-      "cn": "- 考虑：对每个正整数 $N$，存在正整数 $K$，使 $N(Km+1)-1$ 对每个正整数 $m$ 均不是素数。"
+      "cn": "- 考虑：对每个正整数 $N$，存在正整数 $K$，使 $N(Km+1)-1$ 对每个正整数 $m$ 均不是素数。",
+      "en": "- Consider: for every positive integer $N$ there is a positive integer $K$ such that $N(Km+1)-1$ is not prime for any positive integer $m$."
     },
     "- Which option is its negation?": {
       "cn": "- 哪个选项是其否定？"
@@ -1578,7 +1583,8 @@
       "en": "Split median problems by whether the number of terms is odd or even; for an even count, track the parity of the two middle terms."
     },
     "- The integer sequence $x_1,x_2,x_3,\\ldots$ is an arithmetic progression. Let $n$ be positive.": {
-      "cn": "- 整数数列 $x_1,x_2,x_3,\\ldots$ 是等差数列。设 $n$ 为正数。"
+      "cn": "- 整数数列 $x_1,x_2,x_3,\\ldots$ 是等差数列。设 $n$ 为正整数。",
+      "en": "- The integer sequence $x_1,x_2,x_3,\\ldots$ is an arithmetic progression. Let $n$ be a positive integer."
     },
     "- If the median of the first $n$ terms is an integer, consider: I the median of the first $n+2$ terms; II the median of the first $2n$ terms; III the median of $x_2,x_4,\\ldots,x_{2n}$ is an integer.": {
       "cn": "- 若前 $n$ 项的中位数为整数，考虑：I 前 $n+2$ 项的中位数；II 前 $2n$ 项的中位数；III $x_2,x_4,\\ldots,x_{2n}$ 的中位数为整数。"
@@ -1596,7 +1602,8 @@
       "en": "Considering only odd n."
     },
     "认为整数项数列的偶数个中位数自动为整数。": {
-      "en": "Assuming that the median of an even number of integer terms is automatically an integer."
+      "en": "Assuming that the median of an even number of integer terms is automatically an integer.",
+      "cn": "认为整数数列取偶数项时，中位数必为整数。"
     },
     "A positive integer is called a squaresum if and only if it can be written as the sum of the squares of two integers. For example, 61 and 9 are both squaresums since $61=5^2+6^2$ and $9=3^2+0^2$.": {
       "cn": "一个正整数称为“平方和数”，当且仅当它能写成两个整数的平方和。例如 61 和 9 均为平方和数，因为 $61=5^2+6^2$ 和 $9=3^2+0^2$。"
@@ -1626,7 +1633,7 @@
       "cn": "若 $NM$ 为平方和数，则 $N$ 和 $M$ 也是平方和数。"
     },
     "If $N$ is not a squaresum, then $kN$ is a squaresum for some number $k$ which is a product of awkward primes.": {
-      "cn": "若 $N$ 不是平方和数，则 $kN$ 对某个 $k$ 为平方和数，其中该数为若干特殊素数的乘积。"
+      "cn": "若 $N$ 不是平方和数，则 $kN$ 可成为平方和数，其中 $k$ 为某个由特殊素数相乘得到的数。"
     },
     "定理应用、素因数指数奇偶与反例": {
       "en": "Applying a theorem, parity of prime exponents and counterexamples"
@@ -1656,10 +1663,10 @@
       "cn": "$f(x)$ 是对所有实数 $x$ 有定义的多项式函数。"
     },
     "Which of the following is a necessary condition for the inequality": {
-      "cn": "以下哪个是该不等式的必要条件："
+      "cn": "要使下列不等式"
     },
     "to be true for all real numbers $a$ and $b$ with $a<b$?": {
-      "cn": "对所有实数 $a$ 和 $b$ 且满足 $a<b$ 时成立？"
+      "cn": "对所有实数 $a$ 和 $b$（满足 $a<b$）均成立，下列哪个条件是必要的？"
     },
     "$f(x)\\ge0$ for all real $x$": {
       "cn": "$f(x)\\ge0$ 对所有实数 $x$ 成立"
@@ -1768,6 +1775,33 @@
     },
     "平方后未检查根式两边非负及原方程。": {
       "en": "Failing to check non-negativity on both sides and the original equation after squaring."
+    }
+  },
+  "questionOverrides": {
+    "25": {
+      "neither of them": {
+        "cn": "两者均不一定成立"
+      }
+    },
+    "28": {
+      "none of them": {
+        "cn": "以上均不成立"
+      }
+    },
+    "31": {
+      "none of them": {
+        "cn": "以上均不成立"
+      }
+    },
+    "35": {
+      "none of them": {
+        "cn": "以上均不一定成立"
+      }
+    },
+    "36": {
+      "none of them": {
+        "cn": "以上均不一定成立"
+      }
     }
   }
 }

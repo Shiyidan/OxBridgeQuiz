@@ -390,7 +390,7 @@
       "en": "Geometric-sum error: the denominator should be \\(1-r\\)."
     },
     "The following shape has two lines of reflectional symmetry.": {
-      "cn": "下图形有两条反射对称轴。"
+      "cn": "下图所示的图形有两条对称轴。"
     },
     "\\(MNOP\\) is a square of perimeter \\(40\\,\\mathrm{cm}\\).": {
       "cn": "\\(MNOP\\) 是周长为 \\(40\\,\\mathrm{cm}\\) 的正方形。"
@@ -502,7 +502,7 @@
       "cn": "4. 因此恰好 \\(k=1,2,\\ldots,11\\) 对应的项符合条件。"
     },
     "- E: Option E (\\(11\\)) is correct because the complete derivation gives 11 terms.": {
-      "cn": "- E：选项 E（\\(11\\)）正确，因为完整推导得 11 terms。"
+      "cn": "- E：选项 E（\\(11\\)）正确，因为完整推导得共有 11 项。"
     },
     "- A: 误选路径：把“系数能被 12 整除”误读为“系数等于 12”；在各项中寻找数值 12，发现没有任何系数恰等于 12，判断为 0 项。排除依据：题意是整除关系而非相等：\\(k=11\\) 项系数 \\(C(12,11)·2·3^11=24·3^11\\) 显然含因子 12，项数不可能为 0。": {
       "en": "- A: Error route: reads divisible by 12 as equal to 12, finds no coefficient exactly 12 and reports zero. Rejection: divisibility is not equality; term \\(k=11\\) has coefficient \\(C(12,11)·2·3^11=24·3^11\\) containing factor 12, so the count cannot be zero."
@@ -539,7 +539,7 @@
       "cn": "\\(P(x)\\) 和 \\(Q(x)\\) 定义如下："
     },
     "Find the largest value of \\(x\\) such that \\(P(x)\\) and \\(Q(x)\\) are in the ratio \\(4:1\\), respectively.": {
-      "cn": "求 \\(x\\) 的最大值，使 \\(P(x)\\) 与 \\(Q(x)\\) 之比依次为 \\(4:1\\)。"
+      "cn": "求 \\(x\\) 的最大值，使 \\(P(x)\\) 与 \\(Q(x)\\) 之比为 \\(4:1\\)。"
     },
     "考查把指数式代换为二次方程，并在两个对数解中选择较大的 x。": {
       "en": "Tests substituting an exponential to obtain a quadratic and selecting the larger logarithmic x solution."
@@ -669,10 +669,10 @@
       "en": "Ratio-simplification error: retaining an unnecessary factor \\(\\sqrt{3}\\) or \\(a^2\\)."
     },
     "How many solutions are there to": {
-      "cn": "以下方程有多少个解："
+      "cn": "下列方程"
     },
     "in the interval \\(0^\\circ\\le \\theta\\le 180^\\circ\\)?": {
-      "cn": "在区间 \\(0^\\circ\\le \\theta\\le 180^\\circ\\) 内？"
+      "cn": "在区间 \\(0^\\circ\\le \\theta\\le 180^\\circ\\) 内有多少个解？"
     },
     "考查三角方程平方后分支求解，以及把 \\(\\theta\\) 的区间正确放大到 \\(3\\theta\\) 的区间来计数。": {
       "en": "Tests both branches after squaring a trigonometric equation and correctly enlarging the interval of \\(\\theta\\) to that of \\(3\\theta\\)."
@@ -702,7 +702,7 @@
       "cn": "5. 两组没有重合，所以解的总数为 \\(3+2=5\\)。"
     },
     "- E: Option E (\\(5\\)) is correct because the complete derivation gives 5 solutions.": {
-      "cn": "- E：选项 E（\\(5\\)）正确，因为完整推导得 5 solutions。"
+      "cn": "- E：选项 E（\\(5\\)）正确，因为完整推导得共有 5 个解。"
     },
     "- A: 误选路径：开平方只取正根 \\(1+3\\cos3\\theta=2\\)，且未放大区间只求主值；\\(\\cos3\\theta=1/3\\) 只取 \\(3\\theta=arccos(1/3)\\)，得 \\(\\theta\\approx23.5^\\circ\\) 一个解。排除依据：还有负根分支，且正分支在 \\([0^\\circ,540^\\circ]\\) 内有 3 个解，总数为 5。": {
       "en": "- A: Error route: keeps positive branch \\(1+3\\cos3\\theta=2\\) only and takes a principal value without enlarging the interval; from \\(\\cos3\\theta=1/3\\), only \\(3\\theta=arccos(1/3)\\) is retained, giving one \\(\\theta\\approx23.5^\\circ\\). Rejection: the negative branch also exists, and the positive branch has three roots in \\([0^\\circ,540^\\circ]\\), giving five in total."
@@ -736,7 +736,7 @@
       "cn": "用 \\(4\\) 个梯形的梯形法则估算积分："
     },
     "What is the positive difference between the estimate and the exact value of the integral?": {
-      "cn": "估计值与积分精确值之间的正差是多少？"
+      "cn": "估计值与积分精确值之差的绝对值是多少？"
     },
     "考查梯形法则四等分估算定积分，并把半圆面积作为精确积分来比较误差。": {
       "en": "Tests four-strip trapezium integration and comparison with the exact semicircle area."
@@ -808,7 +808,8 @@
       "en": "Track when each function input equals original vertex abscissa 3. For extrema of \\(f(kx)\\) and \\(f(x-c)\\), complete the square first, then solve \\(kx=3\\) and \\(x-c=3\\). Horizontal scaling and shifts act on the input; do not directly multiply the vertex coordinate by k or subtract c."
     },
     "- \\(f(x)=x^2-6x\\) has minimum input 3.": {
-      "cn": "- \\(f(x)=x^2-6x\\) 在输入为 3 时取得最小值。"
+      "cn": "- \\(f(x)=x^2-6x\\) 在输入为 3 时取得最小值。",
+      "en": "- \\(f(x)=x^2-6x\\) attains its minimum when the input is 3."
     },
     "- \\(y=f(kx)\\) is minimized when \\(kx=3\\).": {
       "cn": "- \\(y=f(kx)\\) 在 \\(kx=3\\) 时取得最小值。"
@@ -817,7 +818,8 @@
       "cn": "- \\(y=f(x-c)\\) 在 \\(x-c=3\\) 时取得最小值。"
     },
     "1. Complete the square: \\(f(x)=(x-3)^2-9\\), so the minimum input is 3.": {
-      "cn": "1. 配方：\\(f(x)=(x-3)^2-9\\)，所以取得最小值的输入为 3。"
+      "cn": "1. 配方：\\(f(x)=(x-3)^2-9\\)，所以取得最小值的输入为 3。",
+      "en": "1. Complete the square: \\(f(x)=(x-3)^2-9\\), so the minimum occurs when the input is 3."
     },
     "2. For \\(y=f(kx)\\), \\(kx=3\\), hence \\(x=\\frac{3}{k}\\).": {
       "cn": "2. 对 \\(y=f(kx)\\)，有 \\(kx=3\\)，因此 \\(x=\\frac{3}{k}\\)。"
@@ -859,10 +861,10 @@
       "en": "Using minimum value \\(-9\\) as the vertex input."
     },
     "How many solutions are there to the equation": {
-      "cn": "以下方程有多少个解："
+      "cn": "下列方程"
     },
     "in the range \\(0\\le x\\le 2\\pi\\)?": {
-      "cn": "在范围 \\(0\\le x\\le 2\\pi\\) 内？"
+      "cn": "在范围 \\(0\\le x\\le 2\\pi\\) 内有多少个解？"
     },
     "三角指数方程的同底化简、分类讨论和闭区间端点计数。": {
       "en": "Simplify a trigonometric-exponential equation to a common base, split cases and count closed endpoints."
@@ -890,7 +892,7 @@
       "cn": "4. 否则约去 \\(\\sin^2x\\)，得 \\(\\cos^2x=\\frac12\\)，再给出 4 个解。"
     },
     "- F: Option F (7) is correct because the complete derivation gives 7 solutions.": {
-      "cn": "- F：选项 F（7）正确，因为完整推导得 7 solutions。"
+      "cn": "- F：选项 F（7）正确，因为完整推导得共有 7 个解。"
     },
     "- \\(A\\): 误选路径：两边直接约去 \\(\\sin^2 x\\) 而未讨论 \\(\\sin x=0\\) 的情形；由 \\(\\tan^2\\ x=2\\sin^2 x\\) 约成 \\(1=2\\cos^2 x\\) 后只在半个周期内数出 \\(\\pi/4,3\\pi/4\\) 两个解，误以为整区间也只有这两个。排除依据：\\(\\sin x=0\\) 本身给出 \\(0,\\pi,2\\pi\\) 三个合法解被全部丢失（\\(x=0\\) 代入原式 \\(2^0/4^0=1\\) 成立），且 \\(\\cos^2\\ x=1/2\\) 在 \\([0,2\\pi]\\) 有 \\(4\\) 解，总数应为 \\(7\\) 而非 \\(2\\)。": {
       "en": "- \\(A\\): Error route: cancels \\(\\sin^2 x\\) without checking \\(\\sin x=0\\); reducing \\(\\tan^2\\ x=2\\sin^2 x\\) to \\(1=2\\cos^2 x\\), it counts only \\(\\pi/4,3\\pi/4\\) in half a period and assumes these are all solutions. Rejection: \\(\\sin x=0\\) gives three omitted roots \\(0,\\pi,2\\pi\\), with \\(x=0\\) satisfying original relation \\(2^0/4^0=1\\); \\(\\cos^2\\ x=1/2\\) on \\([0,2\\pi]\\) has \\(4\\) solutions, so the total is \\(7\\), not \\(2\\)."
@@ -908,7 +910,8 @@
       "en": "- \\(E\\): Error route: merges the closed endpoints \\(x=0\\) and \\(x=2\\pi\\) as one angle, for \\(\\sin x=0\\), counts \\(2\\) roots, then adds branch \\(\\cos\\) with \\(4\\) and obtains \\(6\\). Rejection: \\(0\\le x\\le2\\pi\\) is closed; \\(0\\) and \\(2\\pi\\) are different values of \\(x\\), so both count. Branch \\(\\sin\\) has \\(3\\) roots, total \\(7\\)."
     },
     "- \\(G\\): 误选路径：解 \\(\\cos x=\\pm1/\\sqrt{2}\\) 时把通解中的负角与区间内等价角重复计数；列出 \\(x=\\pm\\pi/4+k\\pi\\) 后把 \\(-\\pi/4\\)、\\(-3\\pi/4\\) 等形式与 \\(7\\pi/4\\)、\\(5\\pi/4\\) 分别计数，\\(\\cos\\) 分支错数成 \\(5\\) 个，再加 \\(\\sin\\) 分支 \\(3\\) 个得 \\(8\\)。排除依据：在 \\([0,2\\pi]\\) 内满足 \\(\\cos^2\\ x=1/2\\) 的角度恰为 \\(\\pi/4,3\\pi/4,5\\pi/4,7\\pi/4\\) 四个，重复计数才会得到 \\(8\\)。": {
-      "en": "- \\(G\\): Error route: in solving \\(\\cos x=\\pm1/\\sqrt{2}\\), counts negative-angle forms and their equivalent in-range angles separately; after listing \\(x=\\pm\\pi/4+k\\pi\\), it counts \\(-\\pi/4\\) and \\(-3\\pi/4\\) separately from \\(7\\pi/4\\) and \\(5\\pi/4\\), assigning branch \\(\\cos\\) a count of \\(5\\), then adding branch \\(\\sin\\) with \\(3\\) to get \\(8\\). Rejection: on \\([0,2\\pi]\\), the roots of \\(\\cos^2\\ x=1/2\\) are exactly the four \\(\\pi/4,3\\pi/4,5\\pi/4,7\\pi/4\\); only duplication gives \\(8\\)."
+      "en": "- \\(G\\): Error route: in solving \\(\\cos x=\\pm1/\\sqrt{2}\\), counts negative-angle forms and their equivalent in-range angles separately; after listing \\(x=\\pm\\pi/4+k\\pi\\), it counts one of the negative-angle forms \\(-\\pi/4\\) and \\(-3\\pi/4\\) again, although they correspond respectively to \\(7\\pi/4\\) and \\(5\\pi/4\\), assigning branch \\(\\cos\\) a count of \\(5\\), then adding branch \\(\\sin\\) with \\(3\\) to get \\(8\\). Rejection: on \\([0,2\\pi]\\), the roots of \\(\\cos^2\\ x=1/2\\) are exactly the four \\(\\pi/4,3\\pi/4,5\\pi/4,7\\pi/4\\); only duplication gives \\(8\\).",
+      "cn": "- \\(G\\): 误选路径：解 \\(\\cos x=\\pm1/\\sqrt{2}\\) 时把通解中的负角与区间内等价角重复计数；列出 \\(x=\\pm\\pi/4+k\\pi\\) 后把 \\(-\\pi/4\\)、\\(-3\\pi/4\\) 这两个负角形式中的一个，又在与它们分别等价的 \\(7\\pi/4\\)、\\(5\\pi/4\\) 之外多算一次，\\(\\cos\\) 分支错数成 \\(5\\) 个，再加 \\(\\sin\\) 分支 \\(3\\) 个得 \\(8\\)。排除依据：在 \\([0,2\\pi]\\) 内满足 \\(\\cos^2\\ x=1/2\\) 的角度恰为 \\(\\pi/4,3\\pi/4,5\\pi/4,7\\pi/4\\) 四个，重复计数才会得到 \\(8\\)。"
     },
     "因此答案为 F，对应结果为 7 solutions。": {
       "en": "Therefore, the answer is F, corresponding to 7 solutions.",
@@ -984,7 +987,8 @@
       "en": "Therefore, the answer is F, corresponding to \\(8+2\\sqrt{10}\\)."
     },
     "把圆方程中的圆心符号读反。，从而改变了最终选项判断。": {
-      "en": "Reading the centre signs backwards from the circle equation and changing the selected answer."
+      "en": "Reading the centre signs backwards from the circle equation and changing the selected answer.",
+      "cn": "把圆方程中的圆心坐标符号读反，从而改变最终的选项判断。"
     },
     "只求圆心距离，忘记加上两个半径。": {
       "en": "Finding only the centre distance and forgetting both radii."
@@ -1337,10 +1341,12 @@
       "en": "- F: Error route: omits outcome \\(k=0\\), counts ten total integers and uses the correct five favourable values {−1,0,1,2,3}, giving \\(5/10=1/2\\). Rejection: −5 through 5 includes eleven integers, including 0; the probability is \\(5/11\\), not \\(1/2\\)."
     },
     "- G: 误选路径：漏掉收敛条件，只解 \\(S>3\\)；对全部 -5..5 解 \\(28/(7-2k)>3\\) 得 \\(k\\ge-1\\)，把 \\(k=4,5\\) 也算入，共 7 个，得 \\(7/11\\)。排除依据：\\(k=4,5\\) 时公比 \\(8/7\\)、\\(10/7\\) 的绝对值大于 1，级数发散，S 不是有限数，必须排除，正确为 \\(5/11\\)。": {
-      "en": "- G: Error route: omits convergence and solves only \\(S>3\\); over −5..5, \\(28/(7-2k)>3\\) gives \\(k\\ge-1\\), including \\(k=4,5\\), seven values and probability \\(7/11\\). Rejection: at \\(k=4,5\\), ratios \\(8/7\\) and \\(10/7\\) exceed 1 in magnitude, so the series diverges; exclude them for \\(5/11\\)."
+      "en": "- G: Error route: ignores convergence and the denominator sign, then incorrectly clears the denominator in \\(S>3\\); over −5..5, \\(28/(7-2k)>3\\) is incorrectly simplified to \\(k\\ge-1\\), including \\(k=4,5\\), seven values and probability \\(7/11\\). Rejection: at \\(k=4,5\\), ratios \\(8/7\\) and \\(10/7\\) exceed 1 in magnitude, so the series diverges; exclude them for \\(5/11\\).",
+      "cn": "- G: 误选路径：既漏掉收敛条件，又未检查分母符号，直接处理 \\(S>3\\)；对全部 -5..5 把 \\(28/(7-2k)>3\\) 错误化为 \\(k\\ge-1\\)，把 \\(k=4,5\\) 也算入，共 7 个，得 \\(7/11\\)。排除依据：\\(k=4,5\\) 时公比 \\(8/7\\)、\\(10/7\\) 的绝对值大于 1，级数发散，S 不是有限数，必须排除，正确为 \\(5/11\\)。"
     },
     "- H: 误选路径：漏掉收敛条件同 G，且样本空间漏数 \\(k=0\\)；分子取 {-1,...,5} 共 7 个，分母取 10，得 \\(7/10\\)。排除依据：\\(k=4,5\\) 使级数发散须排除，且取值共 11 个，正确为 \\(5/11\\)。": {
-      "en": "- H: Error route: omits convergence and sample value \\(k=0\\), using seven values {−1,...,5} over ten, giving \\(7/10\\). Rejection: \\(k=4,5\\) diverges and must be excluded, while eleven total outcomes give correct \\(5/11\\)."
+      "en": "- H: Error route: ignores convergence and the denominator sign, then removes sample value \\(k=0\\) only from the denominator while retaining it among the seven values {−1,...,5} over ten, giving \\(7/10\\). Rejection: \\(k=4,5\\) diverges and must be excluded, while eleven total outcomes give correct \\(5/11\\).",
+      "cn": "- H: 误选路径：与 G 一样忽略收敛和分母符号，并且只在概率分母的样本空间中漏数 \\(k=0\\)；分子却仍保留 {-1,...,5} 共 7 个，分母取 10，得 \\(7/10\\)。排除依据：\\(k=4,5\\) 使级数发散须排除，且取值共 11 个，正确为 \\(5/11\\)。"
     },
     "因此答案为 E，对应结果为 \\(\\frac{5}{11}\\)。": {
       "en": "Therefore, the answer is E, corresponding to \\(\\frac{5}{11}\\)."
@@ -1562,7 +1568,7 @@
       "en": "- F: Error route: counts only one 6 in the numerator, taking \\((\\sqrt{x}+6)−(\\sqrt{x}−6)\\) as 6; \\(6/(x−36)=3/11\\) gives \\(x−36=22\\), namely \\(x=58\\). Rejection: the numerator is 12; substituting \\(x=58\\) gives left side \\(=12/22=6/11\\), unequal to \\(3/11\\)."
     },
     "- G: 误选路径：把 \\(3(x−36)=132\\) 展开为 \\(3x−108=132\\) 后,移项时把 \\(132+108\\) 错算成 180；由 \\(3x=180\\) 解得 \\(x=60\\)。排除依据：\\(x=60\\) 时左边 \\(12/24=1/2\\ne3/11\\),移项加法错算使结果偏离正确值 80。": {
-      "en": "- G: Error route: expands \\(3(x−36)=132\\) to \\(3x−108=132\\), then misadds \\(132+108\\) as 180 when rearranging; \\(3x=180\\) gives \\(x=60\\). Rejection: \\(x=60\\) gives left side \\(12/24=1/2\\ne3/11\\); the addition error shifts the answer by 80."
+      "en": "- G: Error route: expands \\(3(x−36)=132\\) to \\(3x−108=132\\), then misadds \\(132+108\\) as 180 when rearranging; \\(3x=180\\) gives \\(x=60\\). Rejection: \\(x=60\\) gives left side \\(12/24=1/2\\ne3/11\\); the incorrect addition gives 60 instead of 80."
     },
     "因此答案为 H，对应结果为 \\(x=80\\)。": {
       "en": "Therefore, the answer is H, corresponding to \\(x=80\\)."
@@ -1589,7 +1595,7 @@
       "cn": "- 被积函数分别为 \\((1/\\sqrt{x}+\\sqrt{x})^2\\) 和 \\((1/\\sqrt{x}-\\sqrt{x})^2\\)。"
     },
     "1. Combine the integrals as ∫ from 9 to 16 of \\([(a+b)^2-(a-b)^2]\\) dx.": {
-      "cn": "1. 合并为 \\([(a+b)^2-(a-b)^2]\\) 从 9 到 16 的积分，微元为 dx。"
+      "cn": "1. 利用定积分的线性性质，将其合并为从 9 到 16 对 \\([(a+b)^2-(a-b)^2]\\) 的积分。"
     },
     "2. With \\(a=1/\\sqrt{x}\\) and \\(b=\\sqrt{x}\\), the product ab equals 1.": {
       "cn": "2. 令 \\(a=1/\\sqrt{x}\\) 和 \\(b=\\sqrt{x}\\)，则乘积 ab 为 1。"
@@ -1598,7 +1604,8 @@
       "cn": "3. 因此被积函数之差为常数 4。"
     },
     "4. The value is ∫ from 9 to 16 of 4 \\(dx=4(16-9)=28\\).": {
-      "cn": "4. 值为 4 从 9 到 16 的积分，\\(dx=4(16-9)=28\\)。"
+      "cn": "4. 对常数积分，得 \\(\\int_9^{16}4\\,dx=4(16-9)=28\\)。",
+      "en": "4. Integrating the constant gives \\(\\int_9^{16}4\\,dx=4(16-9)=28\\)."
     },
     "- F: Option F (28) is correct because the complete derivation gives 28.": {
       "cn": "- F：选项 F（28）正确，因为完整推导得 28。"
@@ -1673,7 +1680,7 @@
       "cn": "3. 对 III，\\(√(3^4)\\) 和 \\(3^2\\) 均为 9，所以 III 不是反例。"
     },
     "- C: Option C (II only) is correct because the complete derivation gives II only.": {
-      "cn": "- C：选项 C（II only）正确，因为完整推导得 II only。"
+      "cn": "- C：选项 C（仅 II）正确，因为只有第 II 组数值是该断言的反例。"
     },
     "- A: 误选路径：把 \\(√(x^y)=x^(\\sqrt{y})\\) 当成恒等式,误用幂的乘方法则认为根号在指数上可以随意挪动；未实际代入 II 检验就判定命题恒真,三组都不算反例。排除依据：代入 II:左边 \\(√(2⁸)=2^4=16\\),右边 \\(2^(2\\sqrt{2})\\approx7.10\\),两边明显不等,命题存在反例。": {
       "en": "- A: Error route: assumes \\(√(x^y)=x^(\\sqrt{y})\\) is an identity and misuses exponent laws to move radicals freely, judging all candidates non-counterexamples without testing II. Rejection: II gives left \\(√(2⁸)=2^4=16\\) and right \\(2^(2\\sqrt{2})\\approx7.10\\), explicitly unequal.",
@@ -1730,7 +1737,7 @@
       "cn": "I   存在两个连续奇整数均为素数（例如 17、19）。"
     },
     "II  Any three consecutive odd integers can be written in the form $n-2$, $n$, $n+2$ for some $n$.": {
-      "cn": "II  任意三个连续奇整数可写为 $n-2$、$n$、$n+2$，其中 $n$。"
+      "cn": "II  任意三个连续奇整数都可写为 $n-2$、$n$、$n+2$，其中 $n$ 为某个奇整数。"
     },
     "III If $n$ is one more than a multiple of 3, then $n+2$ is a multiple of 3.": {
       "cn": "III 若 $n$ 比 3 的某个倍数大 1，则 $n+2$ 是 3 的倍数。"
@@ -1799,7 +1806,7 @@
       "cn": "4. 3、5、7 是三个连续奇素数，说明第 VI 行遗漏了例外。"
     },
     "- G: Option G (It is incorrect, and the first error is on line VI.) is correct because the complete derivation gives first error on line VI.": {
-      "cn": "- G：选项 G（It is incorrect, and the first error is on line VI.）正确，因为完整推导得 first error on line VI。"
+      "cn": "- G：选项 G 正确，该论证的第一处错误出现在第 VI 行。"
     },
     "- A: 误选路径：默认 3 的倍数都不是素数,未想到 3 本身；认可 VI 的推断,从而接受整个证明,判定证明完全正确。排除依据：3,5,7 是三个连续奇整数且全为素数,VII 说最多两个,结论为假,证明不可能完全正确。": {
       "en": "- A: Error route: assumes every multiple of 3 is non-prime, accepts VI and the whole proof. Rejection: 3,5,7 are three consecutive odd primes, so VII's maximum two is false and the proof cannot be correct.",
@@ -1809,8 +1816,8 @@
       "en": "- B: Error route: says 17 and 19 are not consecutive odd integers because 18 lies between them, marking I first. Rejection: consecutive odd integers differ by 2; both are prime and I is correct."
     },
     "- C: 误选路径：认为连续奇整数应写成 \\(n−1,n,n+1\\),把相邻奇数的间隔误记为 1；据此把首个错误定位在 II 行。排除依据：相邻奇数相差 2,任意三个连续奇整数确可写成 \\(n−2,n,n+2(n\\) 为奇数),II 正确。": {
-      "en": "- C: Error route: writes consecutive odd integers as \\(n−1,n,n+1\\), incorrectly using gap 1 and marking II. Rejection: the gap is 2, and every triple has form \\(n−2,n,n+2(n\\) with n odd, so II is correct.",
-      "cn": "- C: 误选路径：认为连续奇整数应写成 \\(n−1,n,n+1\\),把相邻奇数的间隔误记为 1；据此把首个错误定位在 II 行。排除依据：相邻奇数相差 2,任意三个连续奇整数确可写成 \\(n−2,n,n+2(n\\) 为奇数),II 正确。"
+      "en": "- C: Error route: writes consecutive odd integers as \\(n−1,n,n+1\\), incorrectly using a gap of 1 and rejecting line II. Rejection: the gap is 2, so every triple has the form \\(n−2,n,n+2\\), where n is odd; line II is correct.",
+      "cn": "- C: 误选路径：把连续奇整数写成 \\(n−1,n,n+1\\)，将间隔误取为 1，因此认为第 II 行有误。排除依据：连续奇整数的间隔为 2，可写成 \\(n−2,n,n+2\\)，其中 n 为奇数，所以第 II 行正确。"
     },
     "- D: 误选路径：同余计算错误,认为 \\(n=3k+1\\) 时 \\(n+2=3k+3\\) 不是 3 的倍数；据此判定行 III 的推导错误,把首个错误定在 III。排除依据：\\(n+2=3k+3=3(k+1)\\) 显然是 3 的倍数,行 III 成立。": {
       "en": "- D: Error route: wrongly decides \\(n=3k+1\\) makes \\(n+2=3k+3\\) not divisible by 3 and marks III. Rejection: \\(n+2=3k+3=3(k+1)\\) is plainly a multiple of 3, so III is valid.",
@@ -1886,7 +1893,7 @@
       "cn": "4. 所以 R 与 S 互相推出，R 是 S 的充分必要条件。"
     },
     "- A: Option A (R is necessary and sufficient for S.) is correct because the complete derivation gives R is necessary and sufficient for S.": {
-      "cn": "- A：选项 A（R is necessary and sufficient for S.）正确，因为完整推导得 R is necessary and sufficient for S。"
+      "cn": "- A：选项 A 正确，R 是 S 的充要条件。"
     },
     "- \\(B\\): 误选路径：在 \\(k=n\\pi\\) 处把 \\(\\cos2k\\) 误算为 \\((−1)^n\\),套用了 \\(\\cos n\\pi\\) 的符号规律；得积分\\(=(1−(−1)^n)/2\\),认为 \\(k\\) 取 \\(\\pi\\) 的奇数倍时积分不为 \\(0\\),故 \\(R\\) 不充分;又认为 \\(S\\Rightarrow R\\) 成立。排除依据：\\(\\cos(2n\\pi)=1\\) 对任意整数 \\(n\\) 成立,\\(R\\) 成立时积分必为 \\(0\\),充分性成立,答案应为 \\(A\\)。": {
       "en": "- \\(B\\): Error route: at \\(k=n\\pi\\), evaluates \\(\\cos2k\\) as \\((−1)^n\\), borrowing sign pattern \\(\\cos n\\pi\\), giving integral \\(=(1−(−1)^n)/2\\). It concludes that \\(k\\), when taking odd multiples of \\(\\pi\\), gives a non-\\(0\\) integral and \\(R\\) is insufficient, while accepting \\(S\\Rightarrow R\\). Rejection: \\(\\cos(2n\\pi)=1\\) holds for every integer \\(n\\); whenever \\(R\\), the integral is \\(0\\), proving sufficiency and answer \\(A\\)."
@@ -1944,7 +1951,7 @@
       "cn": "4. 对方程 III，一一代换 \\(t=2x\\) 将 \\(a^(2x)=2x\\) 变为 \\(a^t=t\\)，并保留根的个数。"
     },
     "- F: Option F (I and III only) is correct because the complete derivation gives I and III only.": {
-      "cn": "- F：选项 F（I and III only）正确，因为完整推导得 I and III only。"
+      "cn": "- F：选项 F（仅 I 和 III）正确，只有方程 I 和 III 必定保持原方程的实根个数。"
     },
     "- A: 误选路径：认为取对数、平方、加倍三种变形都会改变解数；未检验定义域与换元结构就否定全部三个方程。排除依据：I 在 \\(x>0\\) 上与原方程等价、III 经 \\(u=2x\\) 与原方程同形，二者解数必相同，不可能全否定。": {
       "en": "- A: Error route: assumes logarithms, squaring and doubling all alter root counts, rejecting every equation without checking domains or substitutions. Rejection: I is equivalent on \\(x>0\\), and III has the same form after \\(u=2x\\), so both preserve the count.",
@@ -2030,7 +2037,7 @@
       "cn": "4. 仅凭 a、c 的符号不能确定 b 的符号，所以该条件必要但不充分。"
     },
     "- E: Option E (a and c have opposite signs) is correct because the complete derivation gives a and c have opposite signs.": {
-      "cn": "- E：选项 E（a and c have opposite signs）正确，因为完整推导得 a and c have opposite signs。"
+      "cn": "- E：选项 E 正确，a 和 c 异号是所求直线性质的必要但不充分条件。"
     },
     "- A: 误选路径：只验证条件的充分性,未注意题目要求条件不能充分；发现 \\(c/b>0\\) 且 \\(a/b<0\\) 正好推出目标,误选 A。排除依据：A 与目标完全等价(斜率 \\(−a/b>0\\) 即 \\(a/b<0\\),截距 \\(c/b>0)\\),是充要条件,不满足非充分的要求。": {
       "en": "- A: Error route: proves the condition sufficient but ignores the requirement that it not be sufficient, noticing \\(c/b>0\\) and \\(a/b<0\\) give the target. Rejection: A is equivalent to the target, with gradient \\(−a/b>0\\) meaning \\(a/b<0\\) and intercept \\(c/b>0)\\); it is necessary and sufficient."
@@ -2106,7 +2113,7 @@
       "cn": "5. 因此恰有一条或两条均不可能，恰有三条可以实现；只有陈述 III 正确。"
     },
     "- D: Option D (III only) is correct because the complete derivation gives III only.": {
-      "cn": "- D：选项 D（III only）正确，因为完整推导得 III only。"
+      "cn": "- D：选项 D（仅 III）正确，只有陈述 III 正确。"
     },
     "- A: 误选路径：认为非直角三角形不可能分出直角三角形,未想到作对边的高；断言 I、II、III 三个存在性断言都假。排除依据：锐角三角形任一顶点向对边作高,垂足落在线段上,分出的两个三角形在垂足处都是直角,合格线恰有 3 条,III 为真,A 错误。": {
       "en": "- A: Error route: assumes a non-right triangle cannot yield a right triangle, missing altitudes and rejecting all existence claims. Rejection: all three altitudes of an acute triangle meet opposite sides and form right triangles, giving exactly three valid cuts and true III.",
@@ -2136,7 +2143,7 @@
     },
     "因此答案为 D，对应结果为 III only。": {
       "en": "Therefore, the answer is D, corresponding to III only.",
-      "cn": "因此答案为 D，对应结果为 I仅 II。"
+      "cn": "因此答案为 D，只有陈述 III 正确。"
     },
     "把合法分割线全部等同于高，漏掉钝角顶点内分别垂直于两条邻边的两条线段。": {
       "en": "Equating all valid cuts with altitudes and missing the two internal perpendiculars at an obtuse vertex."
@@ -2281,7 +2288,8 @@
       "cn": "4. 剩余不等式为 \\(x^2<3\\)，因此 \\(-\\sqrt{3}<x<\\sqrt{3}\\)，所以论证正确。"
     },
     "- A: Option A (The argument is completely correct.) is correct because the complete derivation gives The argument is completely correct..": {
-      "cn": "- A：选项 A（The argument is completely correct.）正确，因为完整推导得 The argument is completely correct.。"
+      "cn": "- A：选项 A 正确，因为所列各步均为等价变形，整个论证完全正确。",
+      "en": "- A: Option A is correct because every displayed step is an equivalent transformation."
     },
     "- B: 误选路径：认为两边加 4 会改变不等号方向,或把 \\(−3+4\\) 算错；据此把首个错误定位在行 I。排除依据：两边同加 4 保持等价,左边 \\(−3+4=1\\),右边 \\(0+4=4\\),行 I 正确。": {
       "en": "- B: Error route: assumes adding 4 reverses the inequality or miscalculates \\(−3+4\\), marking I. Rejection: adding 4 to both sides preserves equivalence, giving left \\(−3+4=1\\) and right \\(0+4=4\\), so I is correct."
@@ -2412,23 +2420,23 @@
       "cn": "3. 陈述 III 说 P 是 Q 的充分条件，恰为 P \\(\\Rightarrow\\) Q。"
     },
     "- G: Option G (I: No; II: No; III: Yes) is correct because the complete derivation gives Only statement III is equivalent to the theorem.": {
-      "cn": "- G：选项 G（I: No; II: No; III: Yes）正确，因为完整推导得 Only statement III is equivalent to the theorem。"
+      "cn": "- G：选项 G（I：否；II：否；III：是）正确，只有陈述 III 与原定理等价。"
     },
     "- A: 误选路径：把 I 的逆命题 Q→P 当作与原命题等价的同义改写；同时把 II 的 ¬P→¬Q 误当成 P→Q 的逆否命题，于是三句全判 Yes。排除依据：\\(k=3\\) 时 \\(2k+1=7\\) 为素数而 3 不是 2 的幂，(*)假而 I 真，I 必为 No，故 A 不可能。": {
-      "en": "- A: Error route: treats converse Q→P as equivalent and mistakes ¬P→¬Q for the contrapositive of P→Q, marking all Yes. Rejection: at \\(k=3\\), \\(2k+1=7\\) is prime but 3 is not a power of 2; (*) is false while I is true, so I is No and A fails.",
-      "cn": "- A: 误选路径：把 I 的逆命题 Q→P 当作与原命题等价的同义改写；同时把 II 的 ¬P→¬Q 误当成 P→Q 的逆否命题，于是三句全判 是。排除依据：\\(k=3\\) 时 \\(2k+1=7\\) 为素数而 3 不是 2 的幂，(*)假而 I 真，I 必为 否，故 A 不可能。"
+      "en": "- A: Error route: treats the converse Q→P as equivalent to P→Q and mistakes ¬P→¬Q for its contrapositive, marking all three Yes. Rejection: the contrapositive is ¬Q→¬P; I and II have the converse direction and are not equivalent to the theorem.",
+      "cn": "- A: 误选路径：把逆命题 Q→P 当作与原命题 P→Q 等价，又把 ¬P→¬Q 误认成原命题的逆否命题，于是三项全判为“是”。排除依据：原命题的逆否命题是 ¬Q→¬P；I 与 II 都对应逆命题方向，并不与原命题等价，所以 A 不正确。"
     },
     "- B: 误选路径：把逆命题视为等价使 I 误判为 Yes；又把 III 中充分条件的主谓方向颠倒，读成'\\(2k+1\\) 为素数的充分条件是 k 为 2 的幂'即 Q→P。排除依据：III 原文主语是'k 是 2 的幂'的充分条件，即 P→Q，与(*)同形，III 应为 Yes，故 B 错。": {
-      "en": "- B: Error route: treats the converse as equivalent and reverses III's sufficient-condition wording to Q→P. Rejection: \\(2k+1\\) is prime is the sufficient condition for k being a power of 2, so III is P→Q, exactly (*), and must be Yes.",
-      "cn": "- B: 误选路径：把逆命题视为等价使 I 误判为 是；又把 III 中充分条件的主谓方向颠倒，读成'\\(2k+1\\) 为素数的充分条件是 k 为 2 的幂'即 Q→P。排除依据：III 原文主语是'k 是 2 的幂'的充分条件，即 P→Q，与(*)同形，III 应为 是，故 B 错。"
+      "en": "- B: Error route: treats the converse as equivalent and reverses III's sufficient-condition wording to Q→P. Rejection: \\(2^k+1\\) is prime is the sufficient condition for k being a power of 2, so III is P→Q, exactly (*), and must be Yes.",
+      "cn": "- B: 误选路径：把逆命题视为等价使 I 误判为 是；又把 III 中充分条件的主谓方向颠倒，读成'\\(2^k+1\\) 为素数的充分条件是 k 为 2 的幂'即 Q→P。排除依据：III 原文主语是'k 是 2 的幂'的充分条件，即 P→Q，与(*)同形，III 应为 是，故 B 错。"
     },
     "- C: 误选路径：把逆命题视为等价使 I 误判为 Yes；对 II 反而按'否定前后件即逆否'正确处理得到 No，形成 I 与 II 判定不一致。排除依据：II 的 ¬P→¬Q 与 I 的 Q→P 互为逆否必同真值，I 与 II 的判定必然相同，C 自相矛盾。": {
       "en": "- C: Error route: wrongly marks converse I Yes, but recognises II's negated direction as No, inconsistently. Rejection: II's ¬P→¬Q and I's Q→P are contrapositives and must have the same truth value and equivalence classification.",
-      "cn": "- C: 误选路径：把逆命题视为等价使 I 误判为 是；对 II 反而按'否定前后件即逆否'正确处理得到 否，形成 I 与 II 判定不一致。排除依据：II 的 ¬P→¬Q 与 I 的 Q→P 互为逆否必同真值，I 与 II 的判定必然相同，C 自相矛盾。"
+      "cn": "- C: 误选路径：把逆命题视为等价，将 I 误判为“是”；对 II 却正确识别为 ¬P→¬Q 而判为“否”，形成 I 与 II 的判定不一致。排除依据：II 的 ¬P→¬Q 与 I 的 Q→P 互为逆否命题，等价性判定应相同，因此 C 不正确。"
     },
     "- D: 误选路径：把逆命题视为等价使 I 误判为 Yes；再把 III 的充分条件方向颠倒读成 Q→P 而判 No。排除依据：I 实际为 No（\\(k=3\\) 反例），III 实际为 Yes（P→Q 同形），D 的两处判定都错。": {
-      "en": "- D: Error route: marks converse I Yes and reverses III to Q→P, marking it No. Rejection: I is No by counterexample \\(k=3\\), while III is Yes with the same P→Q form; both classifications fail.",
-      "cn": "- D: 误选路径：把逆命题视为等价使 I 误判为 是；再把 III 的充分条件方向颠倒读成 Q→P 而判 否。排除依据：I 实际为 否（\\(k=3\\) 反例），III 实际为 是（P→Q 同形），D 的两处判定都错。"
+      "en": "- D: Error route: accepts the converse as equivalent and reverses the sufficient-condition wording of III. Rejection: I has converse direction Q→P and is not equivalent; III has exactly the original direction P→Q and is equivalent. Both classifications in D are wrong.",
+      "cn": "- D: 误选路径：把逆命题 Q→P 误判为与原命题等价，又把 III 的充分条件方向颠倒为 Q→P，因此将 III 判为不等价。排除依据：I 是逆命题，不与原命题等价；III 恰为原命题 P→Q，与其等价，所以 I 应为“否”、III 应为“是”。"
     },
     "- E: 误选路径：正确识别 I 为逆命题判 No；但把 II 的 ¬P→¬Q 误认为就是 P→Q 的逆否命题而判 Yes。排除依据：P→Q 的逆否命题是 ¬Q→¬P；II 是 ¬P→¬Q，等价于 Q→P 而非 P→Q，故 II 为 No，E 错。": {
       "en": "- E: Error route: correctly marks converse I No but mistakes II's ¬P→¬Q for the original's contrapositive. Rejection: the true contrapositive is ¬Q→¬P; II is equivalent to Q→P, not P→Q, and must be No.",
@@ -2493,7 +2501,8 @@
       "cn": "2. 若 \\(0<|p|<1\\)，方程 \\(\\cos x=p\\) 和 \\(\\cos x=-p\\) 增加四个不同解，所以 \\(n=7\\)。"
     },
     "3. If \\(p=0, \\cos x=0\\) adds two solutions, so \\(n=5\\).": {
-      "cn": "3. 若 \\(p=0, \\cos x=0\\)，则增加两个解，所以 \\(n=5\\)。"
+      "cn": "3. 若 \\(p=0, \\cos x=0\\)，则增加两个解，所以 \\(n=5\\)。",
+      "en": "3. When \\(p=0, \\cos x=0\\) gives two additional solutions, so \\(n=5\\)."
     },
     "4. If \\(|p|\\ge1\\), no new distinct solutions are added beyond the three sine solutions; at \\(|p|=1\\) the cosine solutions coincide with \\(x=0\\), \\(\\pi\\), \\(2\\pi\\).": {
       "cn": "4. 若 \\(|p|\\ge1\\)，没有超出三个正弦解的新解；在 \\(|p|=1\\) 处，余弦解与 \\(x=0\\)、\\(\\pi\\)、\\(2\\pi\\) 重合。"
@@ -2502,7 +2511,7 @@
       "cn": "5. 因此 \\(n=3\\) 不推出 \\(p>1\\)，因为 \\(p=-2\\) 是反例；而 \\(n=7\\) 确实推出 \\(-1<p<1\\)。"
     },
     "- C: Option C (II only) is correct because the complete derivation gives Statement I is false and statement II is true.": {
-      "cn": "- C：选项 C（II only）正确，因为完整推导得 Statement I is false and statement II is true。"
+      "cn": "- C：选项 C（仅 II）正确，陈述 I 错误，陈述 II 正确。"
     },
     "- \\(A\\): 误选路径：两句都被判假：认为 \\(n=7\\) 时还可能 \\(p=\\pm1\\)；把 \\(|p|=1\\) 时 \\(\\cos^2x=1\\) 的解当作 \\(4\\) 个新解，得到 \\(n=7\\) ⟺ \\(|p|=1\\) 或 \\(0<|p|<1\\)，于是判 \\(II\\) 为假。排除依据：\\(p=\\pm1\\) 时 \\(\\cos^2x=1\\) 的解恰是 \\(0\\)、\\(\\pi\\)、\\(2\\pi\\)，全部与 \\(\\sin x=0\\) 的解重合，\\(n=3\\) 而非 \\(7\\)，故 \\(II\\) 为真，\\(A\\) 错。": {
       "en": "- \\(A\\): Error route: judges both claims false, imagining that when \\(n=7\\), \\(p=\\pm1\\) is possible; at \\(|p|=1\\), it counts \\(\\cos^2x=1\\) as \\(4\\) new roots, getting \\(n=7\\) iff \\(|p|=1\\) or \\(0<|p|<1\\) and marking \\(II\\) false. Rejection: at \\(p=\\pm1\\), roots of \\(\\cos^2x=1\\) are exactly \\(0\\), \\(\\pi\\) and \\(2\\pi\\), all shared with \\(\\sin x=0\\); the count is \\(n=3\\), not \\(7\\), making \\(II\\) true and \\(A\\) false."
@@ -2571,7 +2580,7 @@
       "cn": "4. 条件 D 和 E 分别推出零个和两个其他受限陈述，所以只有 C 恰好推出三个其他陈述。"
     },
     "- C: Option C (\\(x=0\\) or \\(x=1\\)) is correct because the complete derivation gives Option C implies exactly three of the other four statements.": {
-      "cn": "- C：选项 C（\\(x=0\\) or \\(x=1\\)）正确，因为完整推导得 Option C implies exactly three of the other four statements。"
+      "cn": "- C：选项 C（\\(x=0\\) 或 \\(x=1\\)）正确，它恰能推出其余四个陈述中的三个。"
     },
     "- A: 误选路径：把'是其余语句的充分条件'方向读反，改数'哪些语句能推出它'；B、C、E 都能推出 \\(x\\ge0\\)，反向计数恰为 3，于是误选 A。排除依据：\\(x\\ge0\\) 推不出 \\(x=0\\) 或 \\(x=1\\)（\\(x=2\\) 即反例），A 实际只推出 D 一句，计数为 1 而非 3。": {
       "en": "- A: Error route: reverses sufficiency and counts B, C and E implying \\(x\\ge0\\), obtaining three. Rejection: \\(x\\ge0\\) does not imply \\(x=0\\) or \\(x=1\\), with counterexample \\(x=2\\); A implies only D, count one, not three."
@@ -2580,7 +2589,8 @@
       "en": "- B: Error route: recognises strong condition \\(x=1\\) but misses an implication, assuming \\(x=1\\) fails to imply \\(x=0\\) or \\(x=1'\\) and counting three. Rejection: \\(x=1\\) satisfies all four A,C,D,E, giving four rather than the requested three."
     },
     "- D: 误选路径：把'\\(x\\ge0\\) 或 \\(x\\le1'\\)当成一个未化简的普通条件而未发现它恒真；进而认为它对 \\(x\\ge0\\)、\\(x=0\\)或\\(x=1\\)、\\(0\\le x\\le1\\) 三句都充分，计成 3。排除依据：\\(x=2\\) 使 D 成立而 A、C、E 均不成立，D 推不出其余任何一句，计数为 0。": {
-      "en": "- D: Error route: fails to simplify \\(x\\ge0\\) or \\(x\\le1'\\) as universally true, then claims it suffices for \\(x\\ge0\\), \\(x=0\\) or \\(x=1\\), and \\(0\\le x\\le1\\), count three. Rejection: \\(x=2\\) satisfies D but not A,C,E, so D implies none."
+      "en": "- D: Error route: fails to simplify \\(x\\ge0\\) or \\(x\\le1'\\) as universally true, then claims it suffices for \\(x\\ge0\\), \\(x=0\\) or \\(x=1\\), and \\(0\\le x\\le1\\), count three. Rejection: \\(x=2\\) satisfies D but not B, C or E; x=-1 also satisfies D but not A, so D implies none of the other statements.",
+      "cn": "- D: 误选路径：把'\\(x\\ge0\\) 或 \\(x\\le1'\\)当成一个未化简的普通条件而未发现它恒真；进而认为它对 \\(x\\ge0\\)、\\(x=0\\)或\\(x=1\\)、\\(0\\le x\\le1\\) 三句都充分，计成 3。排除依据：\\(x=2\\) 使 D 成立而 B、C、E 均不成立；另取 x=-1 时，D 成立而 A 不成立，D 推不出其余任何一句，计数为 0。"
     },
     "- E: 误选路径：把闭区间 \\([0,1]\\) 误当成只含端点的两点集；于是认为 \\(0\\le x\\le1\\) 能推出'\\(x=0\\) 或 \\(x=1'\\)，在 A、D 之外多计一句得 3。排除依据：\\(x=0.5\\) 满足 E 却不满足 C，E 只推出 A 与 D 两句，计数为 2。": {
       "en": "- E: Error route: reads closed interval \\([0,1]\\) as its two endpoints only, so claims \\(0\\le x\\le1\\) implies \\(x=0\\) or \\(x=1'\\), adding a third beyond A and D. Rejection: \\(x=0.5\\) satisfies E but not C; E implies only A and D, count two."
@@ -2656,7 +2666,7 @@
       "cn": "4. 所以任意两条直线垂直时，第三条平行于 \\(y=x\\)。"
     },
     "- F: Option F (If two of the lines are perpendicular, then the third is parallel to \\(y=x\\).) is correct because the complete derivation gives If two lines are perpendicular, the third is parallel to \\(y=x\\).": {
-      "cn": "- F：选项 F（If two of the lines are perpendicular, then the third is parallel to \\(y=x\\).）正确，因为完整推导得 If two lines are perpendicular, the third is parallel to \\(y=x\\)。"
+      "cn": "- F：选项 F（若两条直线垂直，则第三条平行于 \\(y=x\\)）正确；推导证明第三条直线平行于 \\(y=x\\)。"
     },
     "- A: 误选路径：由 \\(m1=m2\\) 得 \\(b^2=ac\\) 后默认 \\(a=b=c\\) 才能把第三线也算成平行；把 \\(b^2=ac\\) 错当成推出 \\(a=b\\) 的依据，从而 \\(m3=−c/a=−a/b\\) 被判相等。排除依据：\\(a=1,b=2,c=4\\) 满足 \\(m1=m2=−1/2\\)，但 \\(m3=−4\\ne−1/2\\)，两线平行时第三线可以不平行，A 错。": {
       "en": "- A: Error route: from \\(m1=m2\\) to \\(b^2=ac\\), assumes \\(a=b=c\\) to make the third parallel, treating \\(b^2=ac\\) as grounds for \\(a=b\\) and equating \\(m3=−c/a=−a/b\\). Rejection: \\(a=1,b=2,c=4\\) satisfies \\(m1=m2=−1/2\\), but \\(m3=−4\\ne−1/2\\); two parallel lines need not force the third parallel."
@@ -2720,7 +2730,7 @@
       "cn": "3. 该和为 \\((3/16)/(1-1/16)=3/15=1/5\\)。"
     },
     "- B: Option B (\\(\\frac{1}{5}\\)) is correct because the complete derivation gives The recurring binary fraction equals \\(\\frac{1}{5}\\).": {
-      "cn": "- B：选项 B（\\(\\frac{1}{5}\\)）正确，因为完整推导得 The recurring binary fraction equals \\(\\frac{1}{5}\\)。"
+      "cn": "- B：选项 B（\\(\\frac{1}{5}\\)）正确，该循环二进制小数的值为 \\(\\frac{1}{5}\\)。"
     },
     "- A: 误选路径：循环节各位的位权识别错位；把循环节 0011 的值算成 \\(5/16\\)（如把两个 1 读到 \\(2^{−2}\\) 与 \\(2^{−4}\\) 位），再除以 \\(15/16\\) 得 \\(5/15=1/3\\)。排除依据：0011 的两个 1 在第 3、4 位，值为 \\(2^{−3}+2^{−4}=3/16\\) 而非 \\(5/16\\)，正确结果为 \\(3/15=1/5\\)，A 错。": {
       "en": "- A: Error route: shifts the bit weights and assigns block 0011 value \\(5/16\\), perhaps reading the ones at \\(2^{−2}\\) and \\(2^{−4}\\); dividing by \\(15/16\\) gives \\(5/15=1/3\\). Rejection: the ones are in fractional positions 3 and 4, giving \\(2^{−3}+2^{−4}=3/16\\), not \\(5/16\\); the result is \\(3/15=1/5\\)."
@@ -2800,7 +2810,7 @@
       "cn": "3. 对陈述 III，\\(a=21\\) 和 \\(b=7\\) 给出 \\(u_5=63\\) 和 \\(hcf(u_1,u_5)=21\\)，并非 7。"
     },
     "- B: Option B (I only) is correct because the complete derivation gives Only statement I must be true.": {
-      "cn": "- B：选项 B（I only）正确，因为完整推导得 Only statement I must be true。"
+      "cn": "- B：选项 B（仅 I）正确，只有陈述 I 一定成立。"
     },
     "- A: 误选路径：认为 u₂₀₂₃ 的系数可能互相抵消因子 7；把线性组合误当作可能不含因子 7 的任意整数，判 I 不必然。排除依据：7|a 且 7|b 时 7 整除任意整数系数组合 \\(F_{n−2}a+F_{n−1}b\\)，I 必真，故 A 错。": {
       "en": "- A: Error route: assumes large-index coefficients can cancel divisibility by 7 and treats the linear combination as an arbitrary integer, rejecting I. Rejection: 7|a and 7|b make every integer combination \\(F_{n−2}a+F_{n−1}b\\) divisible by 7, so I is necessary."
@@ -2834,7 +2844,8 @@
       "cn": "因此答案为 B，对应结果为 只有陈述 I 必然正确。"
     },
     "把最高公因数是 7 误读为任意两项的最高公因数都恒为 7。": {
-      "en": "Reading highest common factor 7 as requiring the same hcf for every pair of terms."
+      "en": "Reading highest common factor 7 as requiring the same hcf for every pair of terms.",
+      "cn": "把最大公因数为 7 误读为任意两项的最大公因数都恒为 7。"
     },
     "检查命题 II 时只看前几项，忽略可以用 \\(a=14,b=7\\) 构造反例。": {
       "en": "Checking II only in early terms and overlooking counterexample construction \\(a=14,b=7\\).",
@@ -2854,7 +2865,8 @@
       "cn": "以下积分的值是多少？"
     },
     "考查阶梯函数积分，把天花板函数在单位区间上的常值转化为等比数列求和。": {
-      "en": "Tests step-function integration, turning constant ceiling values on unit intervals into a geometric sum."
+      "en": "Tests step-function integration, turning constant ceiling values on unit intervals into a geometric sum.",
+      "cn": "考查阶梯函数积分，把上取整函数在单位区间上的常值转化为等比数列求和。"
     },
     "核心是天花板函数在每个 (k-1,k] 上恒为 k，因此积分直接变成 2¹ 到 2⁹⁹ 的和。同类题阶梯函数积分先找跳点并按常值区间拆分；有限个端点不影响定积分。等比和的首项与末项指数要核对，避免差 1。": {
       "en": "The ceiling equals k on each (k−1,k], so the integral is the sum 2¹ through 2⁹⁹. For step functions, locate jumps and split into constant intervals; finitely many endpoints do not affect the integral. Check the first and last exponents to avoid an off-by-one error."
@@ -2929,7 +2941,7 @@
       "cn": "3. 合并 \\(b<0\\) 与 \\(b^2>4c\\)，得到 \\(b<-2\\sqrt{c}\\)，同时有 \\(c>0\\)。"
     },
     "- D: Option D (\\(c>0\\text{ and }b<-2\\sqrt{c}\\)) is correct because the complete derivation gives \\(c>0\\) and b \\(<\\ −2\\sqrt{c}\\).": {
-      "cn": "- D：选项 D（\\(c>0\\text{ and }b<-2\\sqrt{c}\\)）正确，因为完整推导得 \\(c>0\\) and b \\(<\\ −2\\sqrt{c}\\)。"
+      "cn": "- D：选项 D（\\(c>0\\text{ and }b<-2\\sqrt{c}\\)）正确，条件为 \\(c>0\\)，且 b \\(<\\ −2\\sqrt{c}\\)。"
     },
     "- A: 误选路径：只施加判别式条件，把 y 方程有互异实根当成终点；忘记两个 y 根都必须为正；\\(c<0\\) 时一正一负根，只产生两个实 x。排除依据：\\(b=0\\)，\\(c=−1\\) 满足 \\(b^2>4c\\)，但 \\(x⁴−1=0\\) 只有 \\(x=\\pm1\\) 两个实根，A 不充分，错。": {
       "en": "- A: Error route: checks only the discriminant and accepts distinct real y-roots without positivity; at \\(c<0\\), opposite-sign roots yield only two real x-roots. Rejection: \\(b=0\\) and \\(c=−1\\) satisfy \\(b^2>4c\\), but \\(x⁴−1=0\\) has only real roots \\(x=\\pm1\\), so A is insufficient."
@@ -2941,7 +2953,8 @@
       "en": "- C: Error route: reverses the root-sum sign, using \\(b>2\\sqrt{c}\\), equivalently \\(−b<−2\\sqrt{c}\\), instead of \\(b<−2\\sqrt{c}\\). Rejection: \\(b=3\\) and \\(c=1\\) satisfy C, but both roots of \\(y^2+3y+1=0\\) are negative, leaving no real x."
     },
     "- E: 误选路径：把'积为负'误当成两根皆正的途径；认为 \\(c<0\\) 配 \\(b<0\\) 能产生两个正 y 根。排除依据：\\(c<0\\) 时 y 方程一正一负根，只对应 \\(x=\\pm√(\\)正根) 两个实根，如 \\(b=−1\\)，\\(c=−2\\) 时 \\(x⁴−x^2−2=0\\) 只有 \\(\\pm\\sqrt{2}\\)，E 错。": {
-      "en": "- E: Error route: assumes negative product \\(c<0\\) together with \\(b<0\\) yields two positive y-roots. Rejection: \\(c<0\\) gives opposite-sign y-roots and only two x-roots from positive \\(x=\\pm√(\\); for example \\(b=−1\\) and \\(c=−2\\) make \\(x⁴−x^2−2=0\\) have only \\(\\pm\\sqrt{2}\\)."
+      "en": "- E: Error route: assumes a negative product \\(c<0\\) together with \\(b<0\\) gives two positive y-roots. Rejection: \\(c<0\\) gives opposite-sign y-roots, and only the positive y-root yields the two real roots \\(x=\\pm\\sqrt{y}\\); for example, \\(b=−1\\) and \\(c=−2\\) make \\(x⁴−x^2−2=0\\) have only \\(\\pm\\sqrt{2}\\).",
+      "cn": "- E: 误选路径：误认为根的积 \\(c<0\\) 加上 \\(b<0\\) 就能保证两个正的 y 根。排除依据：\\(c<0\\) 使两个 y 根异号，只有正的 y 根能给出 \\(x=\\pm\\sqrt{y}\\) 这两个实根；例如 \\(b=−1\\)、\\(c=−2\\) 时，\\(x⁴−x^2−2=0\\) 只有 \\(\\pm\\sqrt{2}\\) 两个实根。"
     },
     "- F: 误选路径：同样误用 \\(c<0\\) 情形，只是换成 \\(b>0\\)；把根之和、根之积的符号组合随机配对，未做正根计数。排除依据：\\(c<0\\) 恒只有一正一负 y 根，至多两个实 x，如 \\(b=1\\)，\\(c=−2\\) 时 \\(x⁴+x^2−2=0\\) 只有 \\(\\pm1\\)，F 错。": {
       "en": "- F: Error route: likewise uses case \\(c<0\\), now with \\(b>0\\), pairing signs without counting positive roots. Rejection: \\(c<0\\) always gives opposite-sign y-roots and at most two real x; for \\(b=1\\) and \\(c=−2\\), \\(x⁴+x^2−2=0\\) has only \\(\\pm1\\)."
@@ -3000,7 +3013,7 @@
       "cn": "3. 对 \\(f(x)=x^2-1\\)，有 \\(M=2\\)，而 \\(g(x)=2x^2\\) 满足 \\(N=1\\)，所以 \\(M>N\\) 可能成立。"
     },
     "- H: Option H (I, II and III) is correct because the complete derivation gives All three relations are possible.": {
-      "cn": "- H：选项 H（I, II and III）正确，因为完整推导得 All three relations are possible。"
+      "cn": "- H：选项 H（I、II 和 III）正确，三种根数关系都有可能出现。"
     },
     "- A: 误选路径：误以为罗尔定理强制了 M 与 N 的固定关系；由 f′ 至少 M−1 个根推出 \\(N\\ge M\\) 恒成立，又找不到反例，遂判三种都假。排除依据：\\(f=x^2+1\\) 使 \\(M=0\\)、\\(N=1\\)，I 已实现；'none of them' 的全假结论被该例直接排除，A 错。": {
       "en": "- A: Error route: assumes Rolle's theorem fixes the relation, deriving universal \\(N\\ge M\\) from at least M−1 derivative roots and rejecting all possibilities. Rejection: \\(f=x^2+1\\) gives \\(M=0\\) and \\(N=1\\), already realising I and refuting none of them.",
@@ -3105,17 +3118,19 @@
       "cn": "4. 因此 \\(I_(p,q)>0\\) 推出 \\(p<0\\)，所以只有陈述 3 必然正确。"
     },
     "- D: Option D (3 only) is correct because the complete derivation gives Only statement 3 must be true.": {
-      "cn": "- D：选项 D（3 only）正确，因为完整推导得 Only statement 3 must be true。"
+      "cn": "- D：选项 D（仅 3）正确，只有陈述 3 一定成立。"
     },
     "- A: 误选路径：未看出被积函数在非负半轴恒为零；三条语句都被判假，包括可由 \\(p\\ge0⟹I=0\\) 的逆否直接推出的语句 3。排除依据：\\(p\\ge0\\) 时 \\(f(|x|)=f(x)\\)，被积函数恒零故 \\(I=0\\)，逆否即 \\(I>0⟹p<0\\)，语句 3 必真，A 错。": {
-      "en": "- A: Error route: misses the zero integrand on the non-negative half-axis and rejects all claims, including 3's direct contrapositive from \\(p\\ge0⟹I=0\\). Rejection: when \\(p\\ge0\\), \\(f(|x|)=f(x)\\) and the integral is zero, giving \\(I=0\\); its contrapositive is \\(I>0⟹p<0\\), proving 3."
+      "en": "- A: Error route: misses the zero integrand on the non-negative half-axis and rejects all claims, including statement 3, which follows from \\(p\\ge0⟹I=0\\). Rejection: when \\(p\\ge0\\), \\(f(|x|)=f(x)\\) and the integral is zero, giving \\(I=0\\); the contrapositive requires p<0 whenever the integral is nonzero, so in particular \\(I>0⟹p<0\\), proving 3.",
+      "cn": "- A: 误选路径：未看出被积函数在非负半轴恒为零；三条语句都被判假，包括可由 \\(p\\ge0⟹I=0\\) 推出的语句 3。排除依据：\\(p\\ge0\\) 时 \\(f(|x|)=f(x)\\)，被积函数恒零故 \\(I=0\\)，由逆否可知，积分非零时必须有 p<0，因此也有 \\(I>0⟹p<0\\)，语句 3 必真，A 错。"
     },
     "- B: 误选路径：把语句 1 的 only if 方向读反，当成 '\\(0<p\\) 则 \\(I=0'\\)；方向反读后该命题为真，于是接受语句 1。排除依据：原命题是 \\(I=0\\) ⟹ \\(0<p\\)；f≡1 时 \\(p=−2<q=−1\\) 也有 \\(I=0\\)，前提真而 \\(0<p\\) 假，语句 1 为假，B 错。": {
       "en": "- B: Error route: reverses only if in statement 1, reading if \\(0<p\\) then \\(I=0'\\), which is true in that reversed direction. Rejection: the original is \\(I=0\\) implying \\(0<p\\); for f≡1, even \\(p=−2<q=−1\\) has \\(I=0\\), a true premise but false \\(0<p\\).",
       "cn": "- B: 误选路径：把语句 1 的 仅当 方向读反，当成 '\\(0<p\\) 则 \\(I=0'\\)；方向反读后该命题为真，于是接受语句 1。排除依据：原命题是 \\(I=0\\) ⟹ \\(0<p\\)；f≡1 时 \\(p=−2<q=−1\\) 也有 \\(I=0\\)，前提真而 \\(0<p\\) 假，语句 1 为假，B 错。"
     },
     "- C: 误选路径：由 f 递减直接断言 \\(f(x)>f(|x|)\\) 在 \\(x<0\\) 时成立且平方保持不等式；把 \\(f(x)>f(−x)\\) 误推为 \\((f(x))^2>(f(−x))^2\\)，接受语句 2。排除依据：\\(f(x)=−x\\) 严格递减，但 \\(x<0\\) 时 \\(f(x)=−x\\) 与 \\(f(|x|)=x\\) 互为相反数、平方相等，\\(I=0\\) 而非 \\(<0\\)，语句 2 假，C 错。": {
-      "en": "- C: Error route: assumes decreasing f makes \\(f(x)>f(|x|)\\) hold when \\(x<0\\) and that squaring preserves order, using \\(f(x)>f(−x)\\) to infer \\((f(x))^2>(f(−x))^2\\). Rejection: \\(f(x)=−x\\) decreases strictly, but at \\(x<0\\), \\(f(x)=−x\\) and \\(f(|x|)=x\\) are opposites with equal squares, giving \\(I=0\\), not \\(<0\\)."
+      "en": "- C: Error route: assumes decreasing f makes \\(f(x)>f(|x|)\\) hold when \\(x<0\\) and that squaring preserves order, using \\(f(x)>f(−x)\\) to infer \\((f(x))^2>(f(−x))^2\\), then reverses the subtraction order to claim the integral is negative and accept statement 2. Rejection: \\(f(x)=−x\\) decreases strictly, but at \\(x<0\\), \\(f(x)=−x\\) and \\(f(|x|)=x\\) are opposites with equal squares, giving \\(I=0\\), not \\(<0\\).",
+      "cn": "- C: 误选路径：由 f 递减直接断言 \\(f(x)>f(|x|)\\) 在 \\(x<0\\) 时成立且平方保持不等式；把 \\(f(x)>f(−x)\\) 误推为 \\((f(x))^2>(f(−x))^2\\)后，又把平方差的相减顺序弄反，错误接受语句 2。排除依据：\\(f(x)=−x\\) 严格递减，但 \\(x<0\\) 时 \\(f(x)=−x\\) 与 \\(f(|x|)=x\\) 互为相反数、平方相等，\\(I=0\\) 而非 \\(<0\\)，语句 2 假，C 错。"
     },
     "- E: 误选路径：同时犯 B 的方向反读与 C 的平方保序错误；接受语句 1 与 2，只对语句 3 持疑。排除依据：语句 1 被 f≡1 否定、语句 2 被 \\(f(x)=−x\\) 否定，E 接受的两条均为假命题，E 错。": {
       "en": "- E: Error route: combines B's reversed implication with C's invalid squared ordering, accepting 1 and 2 while doubting 3. Rejection: f≡1 refutes 1 and \\(f(x)=−x\\) refutes 2, so both included claims are false."
@@ -3142,6 +3157,48 @@
     "混淆 only if 的方向，把必要条件当成充分条件使用。": {
       "en": "Reversing only if and using a necessary condition as sufficient.",
       "cn": "混淆 仅当 的方向，把必要条件当成充分条件使用。"
+    }
+  },
+  "questionOverrides": {
+    "23": {
+      "none of them": {
+        "cn": "均不是该断言的反例"
+      }
+    },
+    "26": {
+      "none of them": {
+        "cn": "均不能保证实数解个数相同"
+      }
+    },
+    "28": {
+      "none of them": {
+        "cn": "均不正确"
+      }
+    },
+    "29": {
+      "none of them": {
+        "cn": "均不正确"
+      }
+    },
+    "32": {
+      "none of them": {
+        "cn": "均不正确"
+      }
+    },
+    "36": {
+      "none of them": {
+        "cn": "均不一定正确"
+      }
+    },
+    "39": {
+      "none of them": {
+        "cn": "三种情况均不可能"
+      }
+    },
+    "40": {
+      "none of them": {
+        "cn": "均不一定正确"
+      }
     }
   }
 }

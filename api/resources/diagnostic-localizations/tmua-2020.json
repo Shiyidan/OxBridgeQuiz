@@ -261,13 +261,15 @@
       "cn": "1. 由 $ar=a+3d$ 和 $ar^2=a+5d$ 消去 $d$，得 $3r^2-5r+2=0$。"
     },
     "2. The non-constant progression has $r=\\frac23$.": {
-      "cn": "2. 这个非常数数列满足 $r=\\frac23$。"
+      "cn": "2. 无穷项和为 12 排除了公比为 1 的情形，因此 $r=\\frac23$。",
+      "en": "2. A sum to infinity of 12 excludes ratio 1, so $r=\\frac23$."
     },
     "3. Using $\\frac{a}{1-r}=12$ gives $a=4$.": {
       "cn": "3. 利用 $\\frac{a}{1-r}=12$ 得 $a=4$。"
     },
     "保留 $r=1$ 而忽略题目所对应的非退化数列关系。": {
-      "en": "Retaining $r=1$ while ignoring the non-degenerate progression relation."
+      "cn": "保留 $r=1$，忽略其不可能具有有限且非零的无穷项和。",
+      "en": "Retaining $r=1$ despite the required finite, non-zero sum to infinity."
     },
     "无限和公式的分母误写成 $1+r$。": {
       "en": "Writing the denominator of the infinite-sum formula incorrectly as $1+r$."
@@ -366,6 +368,7 @@
       "cn": "3. 解得 $y=-13$、$x=-10$ 和 $x+y=-23$。"
     },
     "把分式中指数相除误处理为指数相加。": {
+      "cn": "处理同底幂的商时将指数相加，而不是相减。",
       "en": "Adding exponents instead of subtracting them in an exponential fraction."
     },
     "化为同底后没有完整展开括号内常数。": {
@@ -516,7 +519,8 @@
       "en": "Restrict the domain using the function ranges, then compare graphs period by period. For an individual hump, check whether its rising and falling parts each intersect once."
     },
     "- The square root requires $x\\ge0$ and $3\\cos x\\le3$.": {
-      "cn": "- 平方根要求 $x\\ge0$ 和 $3\\cos x\\le3$。"
+      "cn": "- 平方根要求 $x\\ge0$，且由余弦的值域可知 $3\\cos x\\le3$。",
+      "en": "- The square root requires $x\\ge0$, and the cosine range gives $3\\cos x\\le3$."
     },
     "- Solutions require positive cosine.": {
       "cn": "- 解要求余弦为正。"
@@ -598,7 +602,7 @@
       "en": "Omitting negative $-\\sqrt m$ when finding intersections and missing the symmetric region."
     },
     "Find the positive difference between the two real values of $x$ for which": {
-      "cn": "求 $x$ 的两个实数值的正差值，满足"
+      "cn": "求满足以下方程的两个实数 $x$ 之间的正差值："
     },
     "对数代换与双二次方程": {
       "en": "Logarithmic substitution and biquadratic equations"
@@ -643,7 +647,8 @@
       "en": "Common-tangent geometry of two circles"
     },
     "等半径两圆的斜公切线应先判断是内公切线还是外公切线。内公切线的垂直跨度是两半径之和，再用中心距构成直角三角形。": {
-      "en": "For equal-radius circles, identify whether the sloping common tangent is internal or external. For an internal tangent, use the sum of the radii as the perpendicular separation and form a right triangle with the centre distance."
+      "en": "For equal-radius circles, identify whether the sloping common tangent is internal or external. For an internal tangent, use the sum of the radii as the perpendicular separation and form a right triangle with the centre distance.",
+      "cn": "等半径两圆的斜公切线应先判断是内公切线还是外公切线。对内公切线，圆心连线在公切线法线方向上的分量等于两半径之和，再用圆心距构成直角三角形。"
     },
     "- The centres are 6 units apart and both radii are $\\sqrt3$.": {
       "cn": "- 两圆圆心相距 6 个单位，半径均为 $\\sqrt3$。"
@@ -652,7 +657,7 @@
       "cn": "- 具有正斜率的公切线是内公切线。"
     },
     "1. The perpendicular separation across the internal tangent is $2\\sqrt3$.": {
-      "cn": "1. 内公切线对应的垂直跨度为 $2\\sqrt3$。"
+      "cn": "1. 两圆圆心在公切线法线方向上的距离为 $2\\sqrt3$。"
     },
     "2. Hence $\\sin\\theta=\\frac{2\\sqrt3}{6}=\\frac1{\\sqrt3}$.": {
       "cn": "2. 所以 $\\sin\\theta=\\frac{2\\sqrt3}{6}=\\frac1{\\sqrt3}$。"
@@ -670,10 +675,12 @@
       "cn": "求 $m$ 的所有取值，用 $c$ 表示，使 $y=mx+c$ 和 $y=\\sqrt{x}$ 的图像有两个交点。"
     },
     "图像交点与正根条件": {
-      "en": "Graph intersections and positive-root conditions"
+      "cn": "图像交点与非负根条件",
+      "en": "Graph intersections and non-negative root conditions"
     },
     "根式图像交点可令 $t=\\sqrt{x}\\ge0$，转化为二次方程的正根问题。除判别式外，还要用根和、根积控制两个根的符号。": {
-      "en": "For radical intersections, substitute $t=\\sqrt{x}\\ge0$ and reduce to positive roots of a quadratic. Besides the discriminant, use the sum and product of roots to control both signs."
+      "cn": "根式图像交点可令 $t=\\sqrt{x}\\ge0$，转化为二次方程的非负根问题。除判别式外，还要用根和、根积判断两个根的符号；当 c=0 时，零根对应原点，须单独说明给定选项未覆盖的边界。",
+      "en": "For radical intersections, substitute $t=\\sqrt{x}\\ge0$ and consider non-negative roots of the quadratic. Check the discriminant and the signs of the root sum and product. When c=0, the zero root gives the origin, a boundary case omitted by the supplied options."
     },
     "- Intersections satisfy $mx+c=\\sqrt{x}$ with $x\\ge0$.": {
       "cn": "- 交点满足 $mx+c=\\sqrt{x}$，其中 $x\\ge0$。"
@@ -685,10 +692,12 @@
       "cn": "1. 令 $t=\\sqrt{x}\\ge0$，方程变为 $mt^2-t+c=0$。"
     },
     "2. Two distinct roots require $1-4mc>0$.": {
-      "cn": "2. 两个不同根要求 $1-4mc>0$。"
+      "cn": "2. 两个不同根要求 $1-4mc>0$。两个不同的非负根之和为正、积非负，因此还须有 m>0 和 c≥0。",
+      "en": "2. Two distinct roots require $1-4mc>0$. Two distinct non-negative roots have a positive sum and a non-negative product, so we also need m>0 and c≥0."
     },
     "3. Their sum $1/m$ and product $c/m$ must be positive, giving $m>0$ and therefore $0<m<\\frac1{4c}$.": {
-      "cn": "3. 两根之和 $1/m$ 与积 $c/m$ 必须为正，得 $m>0$，所以 $0<m<\\frac1{4c}$。"
+      "cn": "3. 在 c>0 的分支，两根之和 $1/m$ 与积 $c/m$ 均须为正，得 $m>0$，再结合判别式条件得 $0<m<\\frac1{4c}$。\n4. 若 c=0 且 m>0，两个交点对应 x=0 与 x=1/m²。选项 A 在 c=0 时无定义，未覆盖这一边界情形；原题的官方判分仍采用 A。",
+      "en": "3. In the c>0 case, the sum $1/m$ and product $c/m$ must be positive, giving $m>0$ and, with the discriminant condition, $0<m<\\frac1{4c}$.\n4. If c=0 and m>0, the two intersections occur at x=0 and x=1/m². Option A is undefined at c=0 and omits this boundary case; the official marking key for the original question remains A."
     },
     "只用判别式大于零，没有检查两个根对应 $t\\ge0$。": {
       "en": "Using only a positive discriminant without checking that both roots correspond to $t\\ge0$."
@@ -775,7 +784,7 @@
       "cn": "有多少个 $a$ 值，使方程"
     },
     "satisfied by exactly two distinct values of $x$?": {
-      "cn": "恰由两个不同的 $x$ 值满足？"
+      "cn": "恰有两个不同的 $x$ 值作为解？"
     },
     "more than 4": {
       "cn": "多于 4"
@@ -867,7 +876,8 @@
       "en": "Taking a positive value from the reference triangle and ignoring negative cosine in quadrant III."
     },
     "把正切的对边与斜边之比误作余弦。": {
-      "en": "Mistaking the opposite-to-hypotenuse ratio for cosine."
+      "en": "Mistaking the opposite-to-hypotenuse ratio for cosine.",
+      "cn": "把对边与斜边之比误作余弦。"
     },
     "A student makes the following claim:": {
       "cn": "一名学生提出以下断言："
@@ -945,7 +955,7 @@
       "cn": "2. 内部因子 2 消去分母时，第二个分子应作为整体相减。"
     },
     "3. Line II writes $-3n-1$ instead of $-(3n-1)=-3n+1$, so line II is the first error.": {
-      "cn": "3. 第 II 行将 $-3n-1$ 写成了 $-(3n-1)=-3n+1$，所以第一处错误在第 II 行。"
+      "cn": "3. 第 II 行错误地写成 $-3n-1$，正确展开应为 $-(3n-1)=-3n+1$，所以第一处错误在第 II 行。"
     },
     "只检查最后结论是否为 3 的倍数，没有逐行验证等价性。": {
       "en": "Checking only whether the final result is a multiple of 3 instead of verifying each equivalence."
@@ -1371,7 +1381,7 @@
       "cn": "1. $f''(x)>0$ 使图像为凸，因此梯形法则使用的每条弦都位于曲线上方。"
     },
     "2. Therefore the trapezium sum is an overestimate.": {
-      "cn": "2. 所以梯形近似和高估积分。"
+      "cn": "2. 因此，梯形法所得近似值大于实际积分值。"
     },
     "3. The additional condition $f'(x)<0$ is compatible and makes option D sufficient, but it is not necessary; hence 'only if' and 'if and only if' are too strong.": {
       "cn": "3. 附加条件 $f'(x)<0$ 与之相容，并使选项 D 充分，但并非必要；因此“仅当”和“当且仅当”过强。"
@@ -1476,10 +1486,10 @@
       "en": "Using the given even-common-difference example to infer that evenness is necessary."
     },
     "Which one of the following is a necessary and sufficient condition for": {
-      "cn": "以下哪个是下式成立的充分必要条件："
+      "cn": "以下哪个条件是下式"
     },
     "to be true?": {
-      "cn": "成立？"
+      "cn": "成立的充分必要条件？"
     },
     "$n$ is a multiple of 3": {
       "cn": "$n$ 是 3 的倍数"
@@ -1620,10 +1630,12 @@
       "cn": "1. 将第一组写为 $x,8,22-x$，其中 $x<8$；第二组写为 $u,9,27-u$，其中 $u<9$。"
     },
     "2. Distinctness prevents the tightest apparent choices from reusing 8 or 9 across the groups.": {
-      "cn": "2. 互异性要求排除看似最紧凑、却在两组间重复使用 8 或 9 的选择。"
+      "cn": "2. 由于六个整数互不相同，第二组的最小值不能为 8，因此至多为 7，第二组的最大值至少为 20。",
+      "en": "2. Since all six integers are distinct, the second group cannot have least value 8; its least value is at most 7 and its greatest value is at least 20."
     },
     "3. The groups $(6,8,16)$ and $(7,9,20)$ are valid and have range 14; systematic boundary checking shows no range 13 arrangement is possible.": {
-      "cn": "3. 两组 $(6,8,16)$ 和 $(7,9,20)$ 均有效，极差为 14；系统检查边界可知，极差为 13 的安排不可能存在。"
+      "cn": "3. 两组 $(6,8,16)$ 和 $(7,9,20)$ 均有效，极差为 14；若极差不超过 13，则两组的最小值都必须为 7，与互异性矛盾。",
+      "en": "3. The groups $(6,8,16)$ and $(7,9,20)$ are valid and have range 14; a range of at most 13 would force both groups to have least value 7, contradicting distinctness."
     },
     "分别最小化两组三元组，却没有检查六个整数互不相同。": {
       "en": "Minimising each triple separately without checking that all six integers are distinct."
@@ -1752,29 +1764,29 @@
       "cn": "已知以下陈述恰有一个为真，它是哪一个？"
     },
     "$x\\ge0$ only if $f(x)<0$": {
-      "cn": "$x\\ge0$，仅当 $f(x)<0$"
+      "cn": "$x\\ge0$ 成立的必要条件是 $f(x)<0$"
     },
     "$x<0$ if $f(x)\\ge0$": {
-      "cn": "$x<0$，若 $f(x)\\ge0$"
+      "cn": "$x<0$ 在 $f(x)\\ge0$ 时成立"
     },
     "$x\\ge0$ only if $f(x)\\ge0$": {
-      "cn": "$x\\ge0$，仅当 $f(x)\\ge0$"
+      "cn": "$x\\ge0$ 成立的必要条件是 $f(x)\\ge0$"
     },
     "$f(x)<0$ if $x<0$": {
-      "cn": "$f(x)<0$，若 $x<0$"
+      "cn": "$f(x)<0$ 在 $x<0$ 时成立"
     },
     "$f(x)\\ge0$ only if $x\\ge0$": {
-      "cn": "$f(x)\\ge0$，仅当 $x\\ge0$"
+      "cn": "$f(x)\\ge0$ 成立的必要条件是 $x\\ge0$"
     },
     "$f(x)\\ge0$ if and only if $x<0$": {
       "cn": "$f(x)\\ge0$，当且仅当 $x<0$"
     },
     "if与only if逻辑等价": {
-      "en": "Logical equivalence of if and only if forms",
+      "en": "Logical equivalence of “if” and “only if” statements",
       "cn": "“若”与“仅当”的逻辑等价关系"
     },
     "条件命题先统一记为 $P\\Rightarrow Q$，再写逆否命题；互为逆否的两个选项不可能在“恰一项为真”中单独出现。if 与 only if 的方向必须分别记忆。": {
-      "en": "Write each implication as $P\\Rightarrow Q$ and then its contrapositive. A contrapositive pair cannot supply one uniquely true option; learn the directions of if and only if separately.",
+      "en": "Write each implication as $P\\Rightarrow Q$ and then its contrapositive. A contrapositive pair cannot supply one uniquely true option; learn the directions of “if” and “only if” separately.",
       "cn": "条件命题先统一记为 $P\\Rightarrow Q$，再写逆否命题；互为逆否的两个选项不可能在“恰一项为真”中单独出现。“若”与“仅当”的方向必须分别记忆。"
     },
     "- Translate 'P if Q' as $Q\\Rightarrow P$ and 'P only if Q' as $P\\Rightarrow Q$.": {
@@ -1795,6 +1807,39 @@
     },
     "没有识别互为逆否命题的两个选项必然同真同假。": {
       "en": "Failing to recognise that contrapositives always share the same truth value."
+    }
+  },
+  "questionOverrides": {
+    "17": {
+      "因此答案为 A。": {
+        "cn": "按原卷给定选项及官方判分，仍选 A；以上说明补充了选项未覆盖的边界情形。",
+        "en": "Under the supplied options and the official marking key, the answer remains A; the explanation above also covers the boundary case omitted by the options."
+      }
+    },
+    "24": {
+      "none of them": {
+        "cn": "均不能构成反例"
+      }
+    },
+    "26": {
+      "none of them": {
+        "cn": "均不是必要条件"
+      }
+    },
+    "30": {
+      "none of them": {
+        "cn": "均不一定成立"
+      }
+    },
+    "33": {
+      "neither of them": {
+        "cn": "两者均不一定成立"
+      }
+    },
+    "38": {
+      "none of them": {
+        "cn": "均不一定成立"
+      }
     }
   }
 }

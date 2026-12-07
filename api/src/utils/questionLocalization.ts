@@ -8,6 +8,12 @@ type ObjectValue = Record<string, any>
 
 // 按原图和完整题干审定的解析修正限定题目身份及原公式，其他题目仍逐字核对。
 const reviewedSolutionFormulas: Record<string, Record<string, string | null>> = {
+  // TMUA 2023 Paper 2 第11题：移除旧解析误用的 k=3 反例，恢复原题的指数表达式。
+  '92c872dd-d310-4b12-bbe1-d93943ca36e2': {
+    '\\(k=3\\)': null,
+    '\\(2k+1=7\\)': null,
+    '\\(2k+1\\)': '\\(2^k+1\\)',
+  },
   '8d8b0369-83a2-42b7-b564-6d84b1f2a152': {
     '\\(λ=4.0\\)': '\\(λ=2.0\\)',
     '\\(T=4.0/500=0.0080\\ s=8.0\\)': '\\(T=2.0/500=0.0040\\ s=4.0\\)',
@@ -27,7 +33,7 @@ const reviewedSolutionFormulas: Record<string, Record<string, string | null>> = 
   },
 }
 
-// 仅修复已核实的旧导入定界符和排版瑕疵，数值、变量和运算关系不变，原文另行完整保留。
+// 仅还原已逐题核实的旧导入公式排版，完整原文保留在 original，判分答案不参与处理。
 export function repairQuestionTranslationText(text: string): string {
   const repairs: Array<[string, string]> = [
     ['\\(c=\\cos(\\)theta)', '\\(c=\\cos\\theta\\)'],
@@ -57,6 +63,53 @@ export function repairQuestionTranslationText(text: string): string {
     ['\\(a 1:2\\)', '\\(1:2\\)'],
     ['\\((A_r\\)', '\\(A_r\\)'],
     ['\\(H=1.0)\\)', '\\(H=1.0\\)'],
+    // TMUA 2022/2023 逐题核验确认的旧解析排版损坏，原始数据仍保留在 original。
+    ['\\(p=2（\\)', '\\(p=2\\)（'],
+    ['\\(rtheta=6\\)', '\\(r\\theta=6\\)'],
+    ['\\(x_(n+1)=(x_n+p)/(x_n+q)\\)', '\\(x_{n+1}=(x_n+p)/(x_n+q)\\)'],
+    ['\\(100-(1+2+\\cdot s+100)=100-100(101)/2=-4950\\)', '\\(100-(1+2+\\cdots+100)=100-100(101)/2=-4950\\)'],
+    ['\\(\\sin(n\\pi+\\theta)=(-1)^n\\ sin\\theta\\)', '\\(\\sin(n\\pi+\\theta)=(-1)^n\\sin\\theta\\)'],
+    ['\\(XY:YZ=\\sqrt{3a}:a=\\sqrt{3}:1\\)', '\\(XY:YZ=\\sqrt{3}a:a=\\sqrt{3}:1\\)'],
+    ['\\(dx=4(16-9)=28\\)', '\\(\\int_9^{16}4\\,dx=4(16-9)=28\\)'],
+    ['\\(0.overline{0011}_2\\)', '\\(0.\\overline{0011}_2\\)'],
+    ['\\(u_(n+2)=u_n+u_(n+1)\\)', '\\(u_{n+2}=u_n+u_{n+1}\\)'],
+    ['I_(p,q)', 'I_{p,q}'],
+    ['I_(-1,1)', 'I_{-1,1}'],
+    ['\\(bsin30^\\circ<a\\)', '\\(b\\sin30^\\circ<a\\)'],
+    ['3^(1-n)', '3^{1-n}'],
+    ['2^(\\sqrt{x})', '2^{\\sqrt{x}}'],
+    ['2^(x/2)', '2^{x/2}'],
+    ['x^(xz)', 'x^{xz}'],
+    ['z^(1/(xz))', 'z^{1/(xz)}'],
+    ['2^(12-k)', '2^{12-k}'],
+    ['2^(12−k)', '2^{12−k}'],
+    ['2^(2x)', '2^{2x}'],
+    ['x^(\\sqrt{y})', 'x^{\\sqrt{y}}'],
+    ['2^(\\sqrt{8})', '2^{\\sqrt{8}}'],
+    ['2^(2\\sqrt{2})', '2^{2\\sqrt{2}}'],
+    ['1^(\\sqrt{16})', '1^{\\sqrt{16}}'],
+    ['3^(\\sqrt{4})', '3^{\\sqrt{4}}'],
+    ['a^(2x)', 'a^{2x}'],
+    ['2^-3', '2^{-3}'],
+    ['2^-4', '2^{-4}'],
+    ['2^-8', '2^{-8}'],
+    ['\\(z=yˣ=(xᶻ)ˣ=x\\) 的 xz 次方', '\\(z=y^x=(x^z)^x=x^{xz}\\)'],
+    ['\\(z=yˣ=(xᶻ)ˣ=x\\) to the power xz', '\\(z=y^x=(x^z)^x=x^{xz}\\)'],
+    ['\\(z=x\\) 的 xz 次方', '\\(z=x^{xz}\\)'],
+    ['\\(z=x\\) to the power xz', '\\(z=x^{xz}\\)'],
+    ['\\(z=(xᶻ)ˣ=x\\) 的 xz 次方', '\\(z=(x^z)^x=x^{xz}\\)'],
+    ['\\(z=(xᶻ)ˣ=x\\) to the power xz', '\\(z=(x^z)^x=x^{xz}\\)'],
+    ['\\(aₙ\\le max\\ b+max\\) c', '\\(a_n\\le\\max b+\\max c\\)'],
+    ['\\(aₙ\\le bₙ+cₙ\\le max\\ b+max\\) c', '\\(a_n\\le b_n+c_n\\le\\max b+\\max c\\)'],
+    ['min \\(b+min\\) c', '\\(\\min b+\\min c\\)'],
+    ['min \\(a=100>0=min\\ b+min\\) c', '\\(\\min a=100>0=\\min b+\\min c\\)'],
+    ['min \\(a=0<2=min\\ b+min\\) c', '\\(\\min a=0<2=\\min b+\\min c\\)'],
+    ["\\(x=1'\\)", '\\(x=1\\)'],
+    ["\\(x\\le1'\\)", '\\(x\\le1\\)'],
+    ["\\(y=x'\\)", '\\(y=x\\)'],
+    ["\\(I=0'\\)", '\\(I=0\\)'],
+    ['\\(n−2,n,n+2(n\\)', '\\(n−2,n,n+2\\)'],
+    ['\\(x=\\pm√(\\)', '\\(x=\\pm\\sqrt{y}\\)'],
     ['\\(2 \\sin^3(\\)theta\\() = \\sin(\\)theta)', '\\(2 \\sin^3\\theta = \\sin\\theta\\)'],
     ['\\(\\sin^2(\\)theta\\() = 1/2\\)', '\\(\\sin^2\\theta = 1/2\\)'],
     ['\\(= -pi/4, pi/4\\)', '\\(= -\\pi/4, \\pi/4\\)'],

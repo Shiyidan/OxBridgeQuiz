@@ -248,23 +248,24 @@
       "cn": "3. 由于 \\(2p(p-4)>0\\)，完整解集为 \\(p<0\\) 或 \\(p>4\\)。"
     },
     "- D: Option D (\\(p<0\\text{ or }p>4\\)) matches the official answer and the derived result \\(p<0\\) or \\(p>4\\).": {
-      "cn": "- D：选项 D（\\(p<0\\text{ or }p>4\\)）与官方答案及推导结果 \\(p<0\\) or \\(p>4\\) 一致。"
+      "cn": "- D：选项 D（\\(p<0\\text{ 或 }p>4\\)）与官方答案及推导结果 \\(p<0\\) 或 \\(p>4\\) 一致。"
     },
     "- A: 这个区间漏掉了许多合法参数，例如 \\(p=-1\\) 时半径平方为 \\(2(-1)(-5)=10>0\\)，确实得到非退化圆，却不满足 \\(p<-9/4\\)。": {
       "en": "- A: This interval omits valid parameters: for example \\(p=-1\\) gives squared radius \\(2(-1)(-5)=10>0\\), a non-degenerate circle, but does not satisfy \\(p<-9/4\\)."
     },
     "- B: 这是把二次不等式的符号区间取反。对 \\(0<p<4\\)，有 \\(2p(p-4)<0\\)，配方后所谓半径平方为负，不可能表示实圆。": {
-      "en": "- B: Reverses the quadratic sign intervals. For \\(0<p<4\\), we have \\(2p(p-4)<0\\), so the completed-square radius is negative and no real circle exists."
+      "en": "- B: Reverses the quadratic sign intervals. For \\(0<p<4\\), we have \\(2p(p-4)<0\\), so the squared radius in the completed-square form is negative and no real circle exists."
     },
     "- C: 该区间包含反例 \\(p=2\\)；此时半径平方 \\(2p^2-8p=-8<0\\)。只由某个线性范围猜测参数而未检查半径平方，会误选这一项。": {
       "en": "- C: Includes counterexample \\(p=2\\), with squared radius \\(2p^2-8p=-8<0\\). Guessing from a linear interval without checking the squared radius leads to this error."
     },
     "- E: 它只是正确集合的一部分而不是完整集合。例如 \\(p=5\\) 给出半径平方 \\(10>0\\)，但不满足 \\(p>9\\)；题目要求 complete set，因此该项不充分。": {
       "en": "- E: Gives only part of the correct set. For example \\(p=5\\) gives squared radius \\(10>0\\) but does not satisfy \\(p>9\\); the question requires the complete set, so this is inadequate.",
-      "cn": "- E: 它只是正确集合的一部分而不是完整集合。例如 \\(p=5\\) 给出半径平方 \\(10>0\\)，但不满足 \\(p>9\\)；题目要求 完整集合，因此该项不充分。"
+      "cn": "- E: 它只是正确集合的一部分而不是完整集合。例如 \\(p=5\\) 给出半径平方 \\(10>0\\)，但不满足 \\(p>9\\)；题目要求完整集合，因此它不是所求的完整解集。"
     },
     "- F: 所有实数中包含 \\(p=2（\\)半径平方为负）以及 \\(p=0\\)、4（半径为零的退化情形），所以不可能全部描述圆。": {
-      "en": "- F: All real values include \\(p=2（\\) with negative squared radius and the zero-radius degenerate cases \\(p=0\\) and 4, so not all describe circles."
+      "en": "- F: All real values include \\(p=2\\) with negative squared radius and the zero-radius degenerate cases \\(p=0\\) and 4, so not all describe circles.",
+      "cn": "- F: 所有实数中包含 \\(p=2\\)（半径平方为负）以及 \\(p=0\\)、4（半径为零的退化情形），所以不可能全部描述圆。"
     },
     "因此答案为 D，对应结果为 \\(p<0\\) or \\(p>4\\)。": {
       "en": "Therefore, the answer is D, corresponding to \\(p<0\\) or \\(p>4\\).",
@@ -342,7 +343,7 @@
       "en": "Omitting the integral of c when evaluating ∫\\(_{0}^{1}f(x)dx\\), or failing to combine the function-value and integral conditions."
     },
     "These sectors of circles are similar.": {
-      "cn": "这些圆的扇形彼此相似。"
+      "cn": "图示的两个扇形相似。"
     },
     "The arc length of the smaller sector is 6.": {
       "cn": "较小扇形的弧长为 6。"
@@ -753,7 +754,7 @@
       "cn": "4. 因此只有 II 可能成立。"
     },
     "- C: Option C (II only) matches the official answer and the derived result II only.": {
-      "cn": "- C：选项 C（II only）与官方答案及推导结果 II only 一致。"
+      "cn": "- C：选项 C（仅 II）与官方答案及推导结果 仅 II 一致。"
     },
     "- A: II 可直接写成 \\((x-3)^3+24\\)，确实由 \\(y=x^3\\) 向右平移 3、向上平移 24 得到，因此“none of them”被明确反例否定。": {
       "en": "- A: II can be written as \\((x-3)^3+24\\), obtained from \\(y=x^3\\) by shifting right 3 and up 24, explicitly refuting “none of them”.",
@@ -861,7 +862,7 @@
       "cn": "其中 \\(k\\) 为任意实数，且 \\(y_k\\) 为 \\(x\\) 的函数。"
     },
     "All these curves are sketched, and the point with the lowest \\(y\\)-coordinate among all the curves \\(y_k\\) is \\((a,b)\\).": {
-      "cn": "画出所有这些曲线，在全部曲线中具有最低 \\(y\\) 坐标的点 \\(y_k\\) 为 \\((a,b)\\)。"
+      "cn": "画出所有这些曲线，其中 \\(y\\) 坐标在整个曲线族 \\(y_k\\) 中最小的点为 \\((a,b)\\)。"
     },
     "Find the value of \\(a+b\\).": {
       "cn": "求 \\(a+b\\) 的值。"
@@ -1008,7 +1009,8 @@
       "cn": "2. 因此 \\(PQ=2(6)\\sin(\\pi/3)=6\\sqrt{3}\\)，且 O 到弦 PQ 的距离为 \\(6\\cos(\\pi/3)=3\\)。"
     },
     "3. The greatest height from R to PQ is \\(6+3=9\\), attained on the opposite side of the chord.": {
-      "cn": "3. R 到 PQ 的最大高度为 \\(6+3=9\\)，在弦另一侧的最远点取得。"
+      "cn": "3. R 到 PQ 的最大高度为 \\(6+3=9\\)，在距弦最远的圆周点取得。",
+      "en": "3. The greatest height from R to PQ is \\(6+3=9\\), attained at the point on the circumference farthest from the chord."
     },
     "4. The greatest area is \\((1/2)(6\\sqrt{3})(9)=27\\sqrt{3}\\).": {
       "cn": "4. 最大面积为 \\((1/2)(6\\sqrt{3})(9)=27\\sqrt{3}\\)。"
@@ -1280,7 +1282,8 @@
       "cn": "5. 因此独立推导还允许 \\(r=2\\)，数学上完整的边界为 \\(q<1\\) 且 \\(1<r\\le2\\)。保留官方答案 B，并记录边界差异，不更改答案。"
     },
     "- B: Option B (\\(q<1\\text{ and }1<r<2\\)) matches the official answer and the derived result Official option B: \\(q<1\\) and \\(1<r<2\\); independent audit also admits \\(r=2\\).": {
-      "cn": "- B：选项 B（\\(q<1\\text{ and }1<r<2\\)）与官方答案及推导结果 Official option B: \\(q<1\\) and \\(1<r<2\\); independent audit also admits \\(r=2\\) 一致。"
+      "cn": "- B：官方选项 B 为 \\(q<1\\text{ and }1<r<2\\)，故按给定选项选 B。推导保证在 \\(q<1\\) 且 \\(1<r<2\\) 时有五个不同实根，并且边界 \\(r=2\\) 也成立。",
+      "en": "- B: Option B gives \\(q<1\\text{ and }1<r<2\\), which is correct among the listed options. The derivation guarantees five distinct real solutions for \\(q<1\\) and \\(1<r<2\\), and also permits the boundary \\(r=2\\)."
     },
     "- A: 当 \\(q<r<1\\) 时，\\(g\\) 的两个零点都落在 \\(f\\) 的同一负值区间 \\((0,1)\\)，无法在 \\((1,2)\\) 内形成第二组强制符号交替，因此不能对所有 \\(p\\) 保证五个不同交点。": {
       "en": "- A: When \\(q<r<1\\), both zeros of \\(g\\) lie within the same negative portion of \\(f\\), namely \\((0,1)\\); no second forced sign-alternating pair occurs in \\((1,2)\\), so five distinct roots cannot be guaranteed for every \\(p\\)."
@@ -1383,7 +1386,8 @@
       "cn": "图像交点与联立方程：按绝对值分段并考察参数变化下的交点拓扑，列出可实现的交点数"
     },
     "本题核心是按绝对值分段并考察参数变化下的交点拓扑，列出可实现的交点数。同类题中，分别作图或分段求解三种情形：\\(a=0\\) 得 \\(n=1\\)；\\(a=1\\) 由 \\(|x-1||x+1|=|x-1|\\) 得 \\(x=-2\\)、0、1；\\(a>1\\) 计得 \\(n=4\\)。自检时，把可实现的交点数按从小到大写成 1、3、4，逐个检查最小正整数，确认首个缺失值是 2，而不是把题意误读为最大交点数。": {
-      "en": "Split the absolute value and classify changes in intersection count. Practise three cases: \\(a=0\\) gives \\(n=1\\); \\(a=1\\), via \\(|x-1||x+1|=|x-1|\\), gives \\(x=-2\\), 0 and 1; \\(a>1\\) gives \\(n=4\\). List attainable counts 1, 3 and 4 in order, then check successive positive integers: 2 is the first missing value, not the maximum count."
+      "en": "Split the absolute value and classify changes in intersection count. Practise three cases: \\(a=0\\) gives \\(n=1\\); \\(a=1\\), via \\(|x-1||x+1|=|x-1|\\), gives \\(x=-2\\), 0 and 1; \\(a>1\\) gives \\(n=4\\). List attainable counts 1, 3 and 4 in order, then check successive positive integers: 2 is the first missing value, not the maximum count. The comparison here is restricted to the positive integers listed in the options; n=0 is also impossible but is not listed.",
+      "cn": "本题核心是按绝对值分段并考察参数变化下的交点拓扑，列出可实现的交点数。同类题中，分别作图或分段求解三种情形：\\(a=0\\) 得 \\(n=1\\)；\\(a=1\\) 由 \\(|x-1||x+1|=|x-1|\\) 得 \\(x=-2\\)、0、1；\\(a>1\\) 计得 \\(n=4\\)。自检时，把可实现的交点数按从小到大写成 1、3、4，逐个检查最小正整数，确认首个缺失值是 2，而不是把题意误读为最大交点数。本题按给定选项的正整数范围作答，n=0 虽也不可能，但不在选项中。"
     },
     "- The parameter occurs only through \\(t=a^2\\ge 0\\).": {
       "cn": "- 参数只通过 \\(t=a^2\\ge 0\\) 出现。"
@@ -1404,7 +1408,8 @@
       "cn": "4. 二次式的正根与 \\(x=t\\) 重合仅发生于 \\(t=1\\)。因此 \\(n=3\\)（当 \\(t=1\\) 时），而 \\(n=4\\)（对每个 \\(t>0\\)，其中 \\(t\\ne 1\\)）。"
     },
     "5. The possible counts are 1, 3 and 4, so the smallest impossible value is \\(n=2\\).": {
-      "cn": "5. 可实现的交点数为 1、3、4，所以最小的不可能值为 \\(n=2\\)。"
+      "cn": "5. 可实现的交点数为 1、3、4。按给定选项的正整数范围判断，最小的不可能值为 \\(n=2\\)；n=0 也不可能，但不在给定选项中。",
+      "en": "5. The attainable counts are 1, 3 and 4. Among the positive-integer values in the answer choices, the smallest impossible value is \\(n=2\\); n=0 is also impossible but is not among the choices."
     },
     "- B: Option B (\\(n=2\\)) matches the official answer and the derived result \\(n=2\\).": {
       "cn": "- B：选项 B（\\(n=2\\)）与官方答案及推导结果 \\(n=2\\) 一致。"
@@ -1422,7 +1427,8 @@
       "en": "- E: Even if \\(n=5\\) is also impossible, it is not the smallest; \\(n=2\\) is already smaller than 5 and unattainable. The question asks for the minimum, not any impossible value."
     },
     "因此答案为 B，对应结果为 \\(n=2\\)。": {
-      "en": "Therefore, the answer is B, corresponding to \\(n=2\\)."
+      "en": "Considering the positive integers listed in the answer choices, the answer is B, corresponding to \\(n=2\\).",
+      "cn": "按给定选项的正整数范围判断，答案为 B，对应结果为 \\(n=2\\)。"
     },
     "没有先利用方程只含 \\(a^2\\) 的对称性把参数化为 \\(a\\ge0\\)，并漏查退化边界 \\(a=0\\)。": {
       "en": "Failing to use dependence only on \\(a^2\\) to reduce the parameter to \\(a\\ge0\\), and omitting degenerate boundary \\(a=0\\)."
@@ -1639,7 +1645,7 @@
       "cn": "3. 只需 f、g、p 和 q；h 影响半径，不影响圆心到该点的距离。"
     },
     "- B: Option B (the values of f, g, p and q) matches the official answer and the derived result the values of f, g, p and q.": {
-      "cn": "- B：选项 B（the values of f, g, p and q）与官方答案及推导结果 the values of f, g, p and q 一致。"
+      "cn": "- B：选项 B（f、g、p 和 q 的值）与官方答案及推导结果 f、g、p 和 q 的值 一致。"
     },
     "- A: f、g、h 可以确定圆心及半径，但没有给出点 P 的坐标 p、q；移动 P 会改变它到圆心的距离 L，因此这些信息不足。": {
       "en": "- A: f, g and h determine the centre and radius but not P's coordinates p and q; moving P changes L, so they are insufficient."
@@ -1673,7 +1679,7 @@
       "cn": "设 \\(P\\) 表示以下陈述："
     },
     "if the \\(y\\)-intercept of \\(L\\) is negative, then the \\(x\\)-intercept of \\(L\\) is positive.": {
-      "cn": "若 \\(y\\) 截距在直线 \\(L\\) 上为负，则 \\(x\\) 截距在直线 \\(L\\) 上为正。"
+      "cn": "若 \\(y\\) 轴与直线 \\(L\\) 的交点纵坐标为负，则 \\(x\\) 轴与直线 \\(L\\) 的交点横坐标为正。"
     },
     "Which of the following statements must be true?": {
       "cn": "以下哪些陈述一定正确？"
@@ -1699,19 +1705,21 @@
       "cn": "- P 表示：纵截距为负，则横截距为正。"
     },
     "1. Write L as \\(y=mx+c\\). Passing through \\((1,2)\\)gives \\(m=2-c\\).": {
-      "cn": "1. 将 L 写为 \\(y=mx+c\\)。经过 \\((1,2)\\) 给出 \\(m=2-c\\)。"
+      "cn": "1. 将 L 写为 \\(y=mx+c\\)。经过 \\((1,2)\\) 给出 \\(m=2-c\\)。",
+      "en": "1. Write L as \\(y=mx+c\\). Passing through \\((1,2)\\) gives \\(m=2-c\\)."
     },
     "2. If \\(c<0\\), then \\(m>0\\) and the x-intercept \\(-c/m\\) is positive, so I is true.": {
       "cn": "2. 若 \\(c<0\\)，则 \\(m>0\\)，且横截距 \\(-c/m\\) 为正，所以 I 正确。"
     },
     "3. The line \\(x+y=3\\) passes through \\((1,2)\\)and has both intercepts positive, so the converse is false.": {
-      "cn": "3. 直线 \\(x+y=3\\) 经过 \\((1,2)\\)，且两个截距均为正，所以逆命题错误。"
+      "cn": "3. 直线 \\(x+y=3\\) 经过 \\((1,2)\\)，且两个截距均为正，所以逆命题错误。",
+      "en": "3. The line \\(x+y=3\\) passes through \\((1,2)\\) and has both intercepts positive, so the converse is false."
     },
     "4. The contrapositive is equivalent to P, so III is true. Hence I and III only.": {
       "cn": "4. 逆否命题与 P 等价，所以 III 正确。因此只有 I 和 III。"
     },
     "- F: Option F (I and III only) matches the official answer and the derived result I and III only.": {
-      "cn": "- F：选项 F（I and III only）与官方答案及推导结果 I and III only 一致。"
+      "cn": "- F：选项 F（仅 I 和 III）与官方答案及推导结果 仅 I 和 III 一致。"
     },
     "- A: 原命题 I 可由直线经过 \\((1,2)\\)证明，III 又是 I 的逆否命题，与 I 等价；因此不可能三个陈述都不成立。": {
       "en": "- A: I follows because the line passes through \\((1,2)\\), and III is its equivalent contrapositive; all three cannot be false.",
@@ -1743,7 +1751,7 @@
     },
     "因此答案为 F，对应结果为 I and III only。": {
       "en": "Therefore, the answer is F, corresponding to I and III only.",
-      "cn": "因此答案为 F，对应结果为 I 和 I仅 II。"
+      "cn": "因此答案为 F，对应结果为 仅 I 和 III。"
     },
     "把逆命题与逆否命题混为一谈，忘记只有逆否命题与原命题等价。": {
       "en": "Confusing the converse and contrapositive, forgetting that only the latter is equivalent to the original."
@@ -1801,7 +1809,7 @@
       "cn": "3. 因此 P 是 Q 的充分但不必要条件。"
     },
     "- C: Option C (P is sufficient but not necessary for Q.) matches the official answer and the derived result P is sufficient but not necessary for Q.": {
-      "cn": "- C：选项 C（P is sufficient but not necessary for Q.）与官方答案及推导结果 P is sufficient but not necessary for Q 一致。"
+      "cn": "- C：选项 C（P 是 Q 的充分但不必要条件）与官方答案及推导结果 P 是 Q 的充分但不必要条件 一致。"
     },
     "- A: P 对 Q 充分，但不是必要：偶数长度列表 1,2,2,3 的中位数为 2，仍在列表中，而 \\(n=4\\) 并非奇数。": {
       "en": "- A: P suffices for Q but is not necessary: even-length list 1,2,2,3 has median 2 in the list, although \\(n=4\\) is not odd."
@@ -1891,7 +1899,7 @@
       "cn": "3. 当 \\(x=5\\) 时，值为 \\(91=7(13)\\)，所以断言为假，第一处错误在第 IV 行。"
     },
     "- F: Option F (The proof is wrong, and the first error occurs on line IV.) matches the official answer and the derived result first error on line IV.": {
-      "cn": "- F：选项 F（The proof is wrong, and the first error occurs on line IV.）与官方答案及推导结果 first error on line IV 一致。"
+      "cn": "- F：选项 F（证明有误，第一处错误在第 IV 行）与官方答案及推导结果 第一处错误在第 IV 行 一致。"
     },
     "- A: 证明在 IV 已把“多项式不能分解为整数系数一次因子”错误推广成“每个整数值都不能分解”；取 \\(x=5\\) 得 \\(91=7\\times13\\)，故证明并非完全正确。": {
       "en": "- A: IV wrongly generalises inability to factor the polynomial into integer-coefficient linear factors to inability to factor each integer value; \\(x=5\\) gives \\(91=7\\times13\\), so the proof is not fully correct.",
@@ -1930,7 +1938,7 @@
       "en": "Failing to test a universal claim with small integers, such as \\(x=5\\), which gives 91."
     },
     "A selection, \\(S\\), of \\(n\\) terms is taken from the arithmetic sequence \\(1,4,7,10,\\ldots,70\\).": {
-      "cn": "选集 \\(S\\) 包含 \\(n\\) 项，取自等差数列 \\(1,4,7,10,\\ldots,70\\)。"
+      "cn": "选出的集合 \\(S\\) 含有 \\(n\\) 项，这些项取自等差数列 \\(1,4,7,10,\\ldots,70\\)。"
     },
     "Consider the following statement:": {
       "cn": "考虑以下陈述："
@@ -2003,7 +2011,7 @@
       "cn": "使 (*) 为真的 \\(k\\) 的完整取值集合是什么？"
     },
     "no real numbers": {
-      "cn": "没有实数"
+      "cn": "没有满足条件的实数"
     },
     "all real numbers": {
       "cn": "所有实数"
@@ -2029,7 +2037,7 @@
       "cn": "3. 每个实数 k 都有反例，所以没有有效的实数 k。"
     },
     "- A: Option A (no real numbers) matches the official answer and the derived result no real numbers.": {
-      "cn": "- A：选项 A（no real numbers）与官方答案及推导结果 no real numbers 一致。"
+      "cn": "- A：选项 A（没有满足条件的实数）与官方答案及推导结果 没有满足条件的实数 一致。"
     },
     "- B: 任取 \\(k>0\\)，令 \\(x=-\\sqrt{k}\\)，则 \\(x<k\\) 但 \\(x^2=k\\)，不满足严格不等式 \\(x^2<k\\)；所以正 k 也全部失败。": {
       "en": "- B: For arbitrary \\(k>0\\), take \\(x=-\\sqrt{k}\\); then \\(x<k\\) but \\(x^2=k\\), violating strict condition \\(x^2<k\\), so every positive k also fails."
@@ -2080,7 +2088,7 @@
     },
     "本题核心是逐项保留量词顺序，分别给反例或构造见证，并逐项复核题目条件与候选结论。同类题中，对全称命题优先找反例，对存在命题优先给见证：I 用 \\(x=2,n=1\\)，II 对给定 x 取足够大的正整数，III 取 \\(x=0\\)。自检时，把三项最终标成“假、真、真”，再匹配组合 II and III only，对应 G。": {
       "en": "Preserve quantifier order and give counterexamples for universal claims or witnesses for existential claims. Practise using \\(x=2,n=1\\) for I, choosing an integer larger than each given x for II, and taking \\(x=0\\) for III. Mark false, true, true and match II and III only, giving G.",
-      "cn": "本题核心是逐项保留量词顺序，分别给反例或构造见证，并逐项复核题目条件与候选结论。同类题中，对全称命题优先找反例，对存在命题优先给见证：I 用 \\(x=2,n=1\\)，II 对给定 x 取足够大的正整数，III 取 \\(x=0\\)。自检时，把三项最终标成“假、真、真”，再匹配组合 II 和 I仅 II，对应 G。"
+      "cn": "本题核心是逐项保留量词顺序，分别给反例或构造见证，并逐项复核题目条件与候选结论。同类题中，对全称命题优先找反例，对存在命题优先给见证：I 用 \\(x=2,n=1\\)，II 对给定 x 取足够大的正整数，III 取 \\(x=0\\)。自检时，把三项最终标成“假、真、真”，再匹配组合 仅 II 和 III，对应 G。"
     },
     "- The three statements differ only in the order of their universal and existential quantifiers.": {
       "cn": "- 这三个陈述仅在全称量词与存在量词的次序上不同。"
@@ -2098,7 +2106,7 @@
       "cn": "4. 所以只有 II 和 III。"
     },
     "- G: Option G (II and III only) matches the official answer and the derived result II and III only.": {
-      "cn": "- G：选项 G（II and III only）与官方答案及推导结果 II and III only 一致。"
+      "cn": "- G：选项 G（仅 II 和 III）与官方答案及推导结果 仅 II 和 III 一致。"
     },
     "- A: II 可为任意实数 x 选择一个更大的正整数，III 可取 \\(x=0\\)；两项都有明确见证，因此不可能三项全假。": {
       "en": "- A: II has a larger positive integer for every real x, and III has witness \\(x=0\\); both are explicit, so not all three are false.",
@@ -2129,7 +2137,7 @@
     },
     "因此答案为 G，对应结果为 II and III only。": {
       "en": "Therefore, the answer is G, corresponding to II and III only.",
-      "cn": "因此答案为 G，对应结果为 II 和 I仅 II。"
+      "cn": "因此答案为 G，对应结果为 仅 II 和 III。"
     },
     "交换“对所有 x”和“存在 n”的量词顺序，把 I 与 II 看成同一命题。": {
       "en": "Exchanging the order of for every x and there exists n, treating I and II as identical.",
@@ -2252,7 +2260,7 @@
       "en": "Reversing exponential monotonicity despite the base being greater than 1."
     },
     "Consider the statement \\((*)\\) about a real number \\(x\\):": {
-      "cn": "考虑陈述 \\((*)\\)，它讨论实数 \\(x\\)："
+      "cn": "考虑陈述 \\((*)\\)，其中 \\(x\\) 为实数："
     },
     "\\((*)\\quad\\) There exists a real number \\(y\\) such that \\(x-xy+y\\) is negative.": {
       "cn": "\\((*)\\quad\\) 存在实数 \\(y\\)，使 \\(x-xy+y\\) 为负。"
@@ -2298,7 +2306,7 @@
       "cn": "3. 该陈述对除恰好一个值外的所有实数 x 成立。"
     },
     "- E: Option E (all except exactly one value of \\(x\\)) matches the official answer and the derived result all except exactly one value of x.": {
-      "cn": "- E：选项 E（all except exactly one value of \\(x\\)）与官方答案及推导结果 all except exactly one value of x 一致。"
+      "cn": "- E：选项 E（除恰好一个值外的所有 \\(x\\) 值）与官方答案及推导结果 除恰好一个值外的所有 x 值 一致。"
     },
     "- A: 取 \\(x=0\\)、\\(y=-1\\) 时 \\(x-xy+y=-1<0\\)，已经说明至少有可行的 x，因此不可能没有任何取值。": {
       "en": "- A: Taking \\(x=0\\) and \\(y=-1\\) gives \\(x-xy+y=-1<0\\), proving at least one x works, so no values is impossible."
@@ -2375,7 +2383,7 @@
       "cn": "3. 交集为 (−8,−6)，长度为 2。"
     },
     "- D: Option D (The real numbers for which both inequalities are true form an interval of length 2.) matches the official answer and the derived result interval of length 2.": {
-      "cn": "- D：选项 D（The real numbers for which both inequalities are true form an interval of length 2.）与官方答案及推导结果 interval of length 2 一致。"
+      "cn": "- D：选项 D（同时满足两个不等式的实数构成长度为 2 的区间）与官方答案及推导结果 长度为 2 的区间 一致。"
     },
     "- A: \\(x=-7\\) 同时满足 \\(|x+5|=2<4=|x+11|\\) 和 \\(|x+11|=4<6=|x+1|\\)，所以两不等式并非没有公共解。": {
       "en": "- A: \\(x=-7\\) satisfies both \\(|x+5|=2<4=|x+11|\\) and \\(|x+11|=4<6=|x+1|\\), so common solutions do exist."
@@ -2438,7 +2446,7 @@
       "cn": "- F：选项 F（\\(\\log_z x=\\frac1{xz}\\)）与官方答案及推导结果 \\(1/(xz)\\) 一致。"
     },
     "- A: 由 \\(z=x\\) 的 xz 次方可知目标对数是指数关系的倒数 \\(1/(xz)\\)，不是变量 y；而且 \\(y>1\\)，目标值却小于 1。": {
-      "en": "- A: The xz power of \\(z=x\\) makes the target logarithm the reciprocal \\(1/(xz)\\), not y; also \\(y>1\\), whereas the target is below 1.",
+      "en": "- A: From the exponential relation \\(z=x\\) to the power xz, the target logarithm is the reciprocal \\(1/(xz)\\), not y; also \\(y>1\\), whereas the target is below 1.",
       "cn": "- A: 由 \\(z=x\\) 的 xz 次方可知目标对数是指数关系的倒数 \\(1/(xz)\\)，不是变量 y；而且 \\(y>1\\)，目标值却小于 1。"
     },
     "- B: \\(1/y\\) 没有从两次换底或指数代入中产生；把 \\(\\logₓy=z\\) 取倒数只能得到 \\(\\logᵧx=1/z\\)，不能得到目标 \\(\\log_z\\ x=1/y\\)。": {
@@ -2486,17 +2494,19 @@
       "cn": "推理演绎：对每个候选极值命题尝试反例，并对最大值命题建立统一上界"
     },
     "本题核心是对每个候选极值命题尝试反例，并对最大值命题建立统一上界。同类题中，用两项序列分别构造 I、II 的反例，再写出 \\(aₙ\\le max\\ b+max\\) c 对每个 n 都成立的证明。自检时，检查反例逐项仍满足 \\(aₙ\\le bₙ+cₙ\\)；随后把真假标成“假、假、真”，对应 D。": {
-      "en": "Test each extremum claim with a counterexample and prove a uniform upper bound for the maximum. Practise two-term counterexamples for I and II, then prove \\(aₙ\\le max\\ b+max\\) c for every n. Check each counterexample still satisfies \\(aₙ\\le bₙ+cₙ\\) pointwise; mark false, false, true, matching D.",
-      "cn": "本题核心是对每个候选极值命题尝试反例，并对最大值命题建立统一上界。同类题中，用两项序列分别构造 I、II 的反例，再写出 \\(aₙ\\le max\\ b+max\\) c 对每个 n 都成立的证明。自检时，检查反例逐项仍满足 \\(aₙ\\le bₙ+cₙ\\)；随后把真假标成“假、假、真”，对应 D。"
+      "en": "Test each extremum claim with a counterexample and prove a uniform upper bound for the maximum. Practise 100-term counterexamples for I and II by repeating each suitable two-term pattern 50 times, then prove \\(aₙ\\le max\\ b+max\\) c for every n. Check each counterexample still satisfies \\(aₙ\\le bₙ+cₙ\\) pointwise; mark false, false, true, matching D.",
+      "cn": "本题核心是对每个候选极值命题尝试反例，并对最大值命题建立统一上界。同类题中，将两项模式各重复 50 次，分别构造 I、II 的 100 项序列反例，再写出 \\(aₙ\\le max\\ b+max\\) c 对每个 n 都成立的证明。自检时，检查反例逐项仍满足 \\(aₙ\\le bₙ+cₙ\\)；随后把真假标成“假、假、真”，对应 D。"
     },
     "- For each n, \\(a_n\\le b_n+c_n\\); the statements compare separate minima or maxima.": {
       "cn": "- 对每个 n，\\(a_n\\le b_n+c_n\\)；各陈述比较分别取得的最小值或最大值。"
     },
     "1. I need not hold: take \\(b=(0,100)\\), \\(c=(100,0)\\) and \\(a=(100,100)\\). The pointwise condition holds, but \\(min(a)=100>min(b)+min(c)=0\\).": {
-      "cn": "1. I 未必成立：取 \\(b=(0,100)\\)、\\(c=(100,0)\\) 和 \\(a=(100,100)\\)。逐项条件满足，但 \\(min(a)=100>min(b)+min(c)=0\\)。"
+      "cn": "1. I 未必成立：取 \\(b=(0,100)\\)、\\(c=(100,0)\\) 和 \\(a=(100,100)\\)。逐项条件满足，但 \\(min(a)=100>min(b)+min(c)=0\\)。将所列两项模式各重复 50 次，即得到满足题设的 100 项序列。",
+      "en": "1. I need not hold: take \\(b=(0,100)\\), \\(c=(100,0)\\) and \\(a=(100,100)\\). The pointwise condition holds, but \\(min(a)=100>min(b)+min(c)=0\\). Repeat each displayed two-term pattern 50 times to obtain a 100-term sequence as required."
     },
     "2. II need not hold: take \\(b=c=(1,1)\\) and \\(a=(0,0)\\). Then \\(min(a)=0<2=min(b)+min(c)\\).": {
-      "cn": "2. II 未必成立：取 \\(b=c=(1,1)\\) 和 \\(a=(0,0)\\)。则 \\(min(a)=0<2=min(b)+min(c)\\)。"
+      "cn": "2. II 未必成立：取 \\(b=c=(1,1)\\) 和 \\(a=(0,0)\\)。则 \\(min(a)=0<2=min(b)+min(c)\\)。将所列两项模式各重复 50 次，即得到满足题设的 100 项序列。",
+      "en": "2. II need not hold: take \\(b=c=(1,1)\\) and \\(a=(0,0)\\). Then \\(min(a)=0<2=min(b)+min(c)\\). Repeat each displayed two-term pattern 50 times to obtain a 100-term sequence as required."
     },
     "3. For every n, \\(a_n\\le b_n+c_n\\le max(b)+max(c)\\). Taking the maximum over n gives \\(max(a)\\le max(b)+max(c)\\).": {
       "cn": "3. 对每个 n，\\(a_n\\le b_n+c_n\\le max(b)+max(c)\\)。对 n 取最大值得 \\(max(a)\\le max(b)+max(c)\\)。"
@@ -2505,7 +2515,7 @@
       "cn": "4. 因此只有 III 必然成立。"
     },
     "- D: Option D (III only) matches the official answer and the derived result III only.": {
-      "cn": "- D：选项 D（III only）与官方答案及推导结果 III only 一致。"
+      "cn": "- D：选项 D（仅 III）与官方答案及推导结果 仅 III 一致。"
     },
     "- A: III 必然成立：对每个 n 都有 \\(aₙ\\le bₙ+cₙ\\le max\\ b+max\\) c，再对左边取最大值即可；所以不能三项全不成立。": {
       "en": "- A: III always holds: for every n, \\(aₙ\\le bₙ+cₙ\\le max\\ b+max\\) c, then take the maximum on the left; not all three can fail.",
@@ -2537,7 +2547,7 @@
     },
     "因此答案为 D，对应结果为 III only。": {
       "en": "Therefore, the answer is D, corresponding to III only.",
-      "cn": "因此答案为 D，对应结果为 I仅 II。"
+      "cn": "因此答案为 D，对应结果为 仅 III。"
     },
     "默认 min b 与 min c 在同一个下标取得，把 \\(min(b+c)\\) 错写成 min \\(b+min\\) c。": {
       "en": "Assuming min b and min c occur at one index, rewriting \\(min(b+c)\\) incorrectly as min \\(b+min\\) c.",
@@ -2547,7 +2557,7 @@
       "en": "Changing directions arbitrarily or turning an inequality into equality when taking minima."
     },
     "没有区分反驳“必然成立”只需一个反例，而证明 III 需要对所有下标建立统一上界。": {
-      "en": "Failing to distinguish the one counterexample needed to disprove necessity from the uniform bound needed to prove III.",
+      "en": "Failing to distinguish the one counterexample needed to refute a universal claim from the uniform bound needed to prove III.",
       "cn": "没有区分反驳“必然成立”只需一个反例，而证明 III 需要对所有下标建立统一上界。"
     },
     "A student answered the following question:": {
@@ -2619,7 +2629,7 @@
       "cn": "4. 该逆命题并未被证明，所以解答存在选项 E 描述的缺陷。"
     },
     "- E: Option E (The solution is wrong, because the student should have shown the converse of the result in step III.) matches the official answer and the derived result the converse of the result in step III.": {
-      "cn": "- E：选项 E（The solution is wrong, because the student should have shown the converse of the result in step III.）与官方答案及推导结果 the converse of the result in step III 一致。"
+      "cn": "- E：选项 E（解答有误，需要证明步骤 III 中结果的逆命题）与官方答案及推导结果 步骤 III 中结果的逆命题 一致。"
     },
     "- A: 步骤 III 证明的是“三个不同实根推出两个驻点函数值异号”，步骤 IV 却反向使用它；未证明逆命题就得出结论，因此解答不完整。": {
       "en": "- A: III proves three distinct roots imply opposite stationary signs, but IV uses it backwards; without proving the converse, the solution is incomplete.",
@@ -2703,7 +2713,7 @@
       "cn": "4. 顺序为 R、S、P、Q，对应选项 E。"
     },
     "- E: Option E (R, S, P, Q) matches the official answer and the derived result R; S; P; Q.": {
-      "cn": "- E：选项 E（R, S, P, Q）与官方答案及推导结果 R; S; P; Q 一致。"
+      "cn": "- E：选项 E（R, S, P, Q）与官方答案及推导结果 R、S、P、Q 一致。"
     },
     "- A: 该行把前两个函数认成 P、Q；但 P 在 x 趋近 \\(\\pi/2\\) 时趋近 0，应对应 (\\(\\cos x\\)) 的 \\(\\sin x\\) 次方，而 Q 在 x 趋近 0 时趋近 0，应对应 (\\(\\sin x\\)) 的 \\(\\cos x\\) 次方。": {
       "en": "- A: Assigns P and Q to the first two functions, but P tends to 0 as x approaches \\(\\pi/2\\) and belongs to (\\(\\cos x\\)) raised to \\(\\sin x\\); Q tends to 0 as x approaches 0 and belongs to (\\(\\sin x\\)) raised to \\(\\cos x\\)."
@@ -2773,7 +2783,8 @@
       "cn": "复杂推理链：把等面积转为\\(\\sin\\theta\\)相等，分析锐角/钝角组合在角和\\(2\\pi\\)下的可能性"
     },
     "本题核心是把等面积转为\\(\\sin\\theta\\)相等，分析锐角/钝角组合在角和\\(2\\pi\\)下的可能性。同类题中，先证明 \\(n=3\\) 时角和条件排除混合的补角配置；再画一个非正方形圆内接矩形作为 \\(n=4\\) 反例。自检时，用四个 \\(\\pi/3\\) 加一个 \\(2\\pi/3\\) 检查 \\(n=5\\) 也有非正则配置，最终只保留 \\(n=3\\)，对应 B。": {
-      "en": "Turn equal areas into equal \\(\\sin\\theta\\), then analyse acute/obtuse combinations under total \\(2\\pi\\). Practise proving \\(n=3\\) rules out mixed supplementary angles, and draw a non-square cyclic rectangle as a counterexample for \\(n=4\\). Check four angles \\(\\pi/3\\) plus one \\(2\\pi/3\\) to show \\(n=5\\) also admits an irregular case; only \\(n=3\\) is forced, matching B."
+      "en": "Turn equal areas into equal \\(\\sin\\theta\\), then analyse acute/obtuse combinations under total \\(2\\pi\\). Practise proving \\(n=3\\) rules out mixed supplementary angles, and draw a non-square cyclic rectangle as a counterexample for \\(n=4\\). Check four angles \\(\\pi/3\\) plus one \\(2\\pi/3\\) to show \\(n=5\\) also admits an irregular case; only \\(n=3\\) is forced, matching B.",
+      "cn": "本题核心是把等面积转为\\(\\sin\\theta\\)相等，分析锐角/钝角组合在角和\\(2\\pi\\)下的可能性。同类题中，先证明 \\(n=3\\) 时角和条件排除混合的补角配置；再画一个非正方形圆内接矩形作为 \\(n=4\\) 反例。自检时，用四个 \\(\\pi/3\\) 加一个 \\(2\\pi/3\\) 检查 \\(n=5\\) 也有非正多边形构型，最终只保留 \\(n=3\\)，对应 B。"
     },
     "- All vertices lie on one circle, the centre is inside the polygon, and the n central triangles have equal area.": {
       "cn": "- 所有顶点共圆，圆心在多边形内部，且 n 个中心三角形面积相等。"
@@ -2794,32 +2805,36 @@
       "cn": "5. 所以只有 \\(n=3\\) 必定为正多边形。"
     },
     "- B: Option B (\\(n=3\\) only) matches the official answer and the derived result \\(n=3\\) only.": {
-      "cn": "- B：选项 B（\\(n=3\\) only）与官方答案及推导结果 \\(n=3\\) only 一致。"
+      "cn": "- B：选项 B（仅 \\(n=3\\)）与官方答案及推导结果 仅 \\(n=3\\) 一致。"
     },
     "- A: \\(n=3\\) 时三个中心角的正弦相等，且圆心在三角形内部、三角形面积相等会迫使三个中心角都为 \\(2\\pi/3\\)，因此三条弦相等，三角形必为正三角形。": {
       "en": "- A: At \\(n=3\\), equal central sines, an interior centre and equal triangle areas force all central angles to \\(2\\pi/3\\); equal chords then make an equilateral triangle."
     },
     "- C: \\(n=4\\) 并不被迫正则：任意非正方形的圆内接矩形都以圆心为内部点，四个中心三角形的角交替为 \\(\\alpha\\) 与 \\(\\pi-\\alpha\\)，面积因正弦相等而相等。": {
-      "en": "- C: \\(n=4\\) is not forced regular: a non-square cyclic rectangle has an interior centre and alternating central angles \\(\\alpha\\) and \\(\\pi-\\alpha\\), whose equal sines give equal areas."
+      "en": "- C: \\(n=4\\) is not forced regular: a non-square cyclic rectangle has an interior centre and alternating central angles \\(\\alpha\\) and \\(\\pi-\\alpha\\), whose equal sines give equal areas.",
+      "cn": "- C: \\(n=4\\) 并不一定构成正多边形：任意非正方形的圆内接矩形都以圆心为内部点，四个中心三角形的角交替为 \\(\\alpha\\) 与 \\(\\pi-\\alpha\\)，面积因正弦相等而相等。"
     },
     "- D: \\(n\\ge5\\) 也不都被迫正则；例如 \\(n=5\\) 可取四个中心角 \\(\\pi/3\\) 和一个 \\(2\\pi/3\\)，它们正弦相等、总和为 \\(2\\pi\\)，却显然不是等角的正五边形。": {
-      "en": "- D: Not every \\(n\\ge5\\) is forced regular; for example at \\(n=5\\), take four angles \\(\\pi/3\\) and one \\(2\\pi/3\\), with equal sines and total \\(2\\pi\\) but unequal angles, giving an irregular pentagon."
+      "en": "- D: Not every \\(n\\ge5\\) is forced regular; for example at \\(n=5\\), take four angles \\(\\pi/3\\) and one \\(2\\pi/3\\), with equal sines and total \\(2\\pi\\) but unequal angles, giving an irregular pentagon.",
+      "cn": "- D: \\(n\\ge5\\) 也不都必定构成正多边形；例如 \\(n=5\\) 可取四个中心角 \\(\\pi/3\\) 和一个 \\(2\\pi/3\\)，它们正弦相等、总和为 \\(2\\pi\\)，却显然不是等角的正五边形。"
     },
     "- E: “所有 n”已被 \\(n=4\\) 的非正方形圆内接矩形反驳；等面积只给出各中心角正弦相等，不保证中心角本身相等。": {
       "en": "- E: All n is already refuted by the non-square cyclic rectangle at \\(n=4\\); equal areas give equal sines, not necessarily equal angles."
     },
     "因此答案为 B，对应结果为 \\(n=3\\) only。": {
       "en": "Therefore, the answer is B, corresponding to \\(n=3\\) only.",
-      "cn": "因此答案为 B，对应结果为 \\(n=3\\) 仅。"
+      "cn": "因此答案为 B，对应结果为 仅 \\(n=3\\)。"
     },
     "由 \\(\\sin\\alpha=\\sin\\beta\\) 直接推出 \\(\\alpha =\\beta\\)，遗漏 \\(\\alpha\\) 与 \\(\\pi-\\alpha\\) 具有相同正弦。": {
       "en": "Starting from \\(\\sin\\alpha=\\sin\\beta\\) and directly inferring \\(\\alpha =\\beta\\), overlooking equal sine for \\(\\alpha\\) and \\(\\pi-\\alpha\\)."
     },
     "把圆内接且中心在内部误认为已经足以保证多边形正则。": {
-      "en": "Assuming cyclic vertices and an interior centre already force a regular polygon."
+      "en": "Assuming cyclic vertices and an interior centre already force a regular polygon.",
+      "cn": "把圆内接且中心在内部误认为已经足以保证多边形为正多边形。"
     },
     "只验证 \\(n=3\\) 的情形，没有为 \\(n=4\\) 或 \\(n=5\\) 主动构造非正则反例。": {
-      "en": "Checking only \\(n=3\\) without actively constructing irregular examples for \\(n=4\\) or \\(n=5\\)."
+      "en": "Checking only \\(n=3\\) without actively constructing irregular examples for \\(n=4\\) or \\(n=5\\).",
+      "cn": "只验证 \\(n=3\\) 的情形，没有为 \\(n=4\\) 或 \\(n=5\\) 主动构造非正多边形反例。"
     },
     "The functions \\(f_1\\) to \\(f_5\\) are defined on the real numbers by": {
       "cn": "函数 \\(f_1\\) 至 \\(f_5\\) 在实数上定义为"
@@ -2862,7 +2877,7 @@
       "cn": "5. 所以 \\(m_1=m_3=1\\)、\\(0<m_2=m_4<1\\) 且 \\(0<m_5<1\\)，对应选项 E。"
     },
     "- E: Option E (\\(m_1=m_3=1\\text{ and }0<m_2=m_4<1\\text{ and }0<m_5<1\\)) matches the official answer and the derived result \\(m_{1}=m_{3}=1\\), \\(m_{2}=m_{4}<1\\), and \\(0<m_{5}<1\\).": {
-      "cn": "- E：选项 E（\\(m_1=m_3=1\\text{ and }0<m_2=m_4<1\\text{ and }0<m_5<1\\)）与官方答案及推导结果 \\(m_{1}=m_{3}=1\\), \\(m_{2}=m_{4}<1\\), and \\(0<m_{5}<1\\) 一致。"
+      "cn": "- E：选项 E（\\(m_1=m_3=1\\text{ and }0<m_2=m_4<1\\text{ and }0<m_5<1\\)）与官方答案及推导结果 \\(m_{1}=m_{3}=1\\), \\(m_{2}=m_{4}<1\\), 且 \\(0<m_{5}<1\\) 一致。"
     },
     "- A: \\(f_{2}(x)=\\sin(\\cos x)\\) 的最大值是 \\(\\sin 1\\)，而 \\(\\sin 1<1\\)，所以 \\(m_{2}\\) 已经不是 1；所有最大值都等于 1 的说法立即失败。": {
       "en": "- A: The maximum of \\(f_{2}(x)=\\sin(\\cos x)\\) is \\(\\sin 1\\), while \\(\\sin 1<1\\), so \\(m_{2}\\) already differs from 1; equality of every maximum to 1 fails immediately."
@@ -2891,6 +2906,23 @@
     },
     "没有识别 \\(f_{2}\\) 与 \\(f_{4}\\) 虽输入范围不同，但最大输入都能达到 1，所以最大值同为 \\(\\sin 1\\)。": {
       "en": "Failing to recognise that \\(f_{2}\\) and \\(f_{4}\\) have different input ranges but both attain maximum input 1, so share maximum \\(\\sin 1\\)."
+    }
+  },
+  "questionOverrides": {
+    "25": {
+      "none of them": {
+        "cn": "均不一定成立"
+      }
+    },
+    "30": {
+      "none of them": {
+        "cn": "均不正确"
+      }
+    },
+    "36": {
+      "none of them": {
+        "cn": "均不一定成立"
+      }
     }
   }
 }

@@ -81,7 +81,7 @@ export const i18n = createI18n({
   },
 })
 
-// 路由和导航栏共用界面偏好，题目语言独立于此状态并默认英文。
+// 路由和导航栏共用界面偏好；题目默认英文，页面在语言切换后联动当前题目。
 export function setSiteLocale(locale: SiteLocale): void {
   i18n.global.locale.value = locale
   try {

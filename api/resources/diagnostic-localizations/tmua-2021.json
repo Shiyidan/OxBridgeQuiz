@@ -211,7 +211,7 @@
       "en": "Choosing by coefficient appearance alone without checking that the midpoint of the centres lies on the common chord."
     },
     "The curve \\(y=x^3-6x+3\\) has turning points at \\(x=\\alpha\\) and \\(x=\\beta\\), where \\(\\beta>\\alpha\\).": {
-      "cn": "曲线 \\(y=x^3-6x+3\\) 在 \\(x=\\alpha\\) 和 \\(x=\\beta\\) 处有转折点，其中 \\(\\beta>\\alpha\\)。"
+      "cn": "曲线 \\(y=x^3-6x+3\\) 在 \\(x=\\alpha\\) 和 \\(x=\\beta\\) 处有极值点，其中 \\(\\beta>\\alpha\\)。"
     },
     "Find": {
       "cn": "求"
@@ -220,7 +220,8 @@
       "en": "Tests the combination of using derivatives to find integration limits and parity to simplify an integral over a symmetric interval; the key is recognising that only the constant term remains."
     },
     "知识补强：复习转折点的导数条件，以及奇函数、偶函数在对称区间上的定积分性质。": {
-      "en": "Knowledge review: revise the derivative condition at a turning point and the definite-integral properties of odd and even functions on symmetric intervals."
+      "en": "Knowledge review: revise the derivative condition at a turning point and the definite-integral properties of odd and even functions on symmetric intervals.",
+      "cn": "知识补强：复习极值点的导数条件，以及奇函数、偶函数在对称区间上的定积分性质。"
     },
     "练习动作：对三道“奇函数加常数”的对称区间积分题，先不用原函数计算，再用原函数逐项验证。": {
       "en": "Practice: solve three symmetric-interval integrals of an odd function plus a constant without first finding an antiderivative, then verify term by term using one."
@@ -229,7 +230,8 @@
       "en": "Self-check: write the interval length and calculate the constant contribution separately; if it is absent from the result, revisit the parity argument."
     },
     "- 转折点满足 \\(3x^2-6=0\\)，且 \\(\\beta>\\alpha\\)。": {
-      "en": "- The turning points satisfy \\(3x^2-6=0\\), with \\(\\beta>\\alpha\\)."
+      "en": "- The turning points satisfy \\(3x^2-6=0\\), with \\(\\beta>\\alpha\\).",
+      "cn": "- 极值点满足 \\(3x^2-6=0\\)，且 \\(\\beta>\\alpha\\)。"
     },
     "- 计算 \\(\\int_{\\alpha}^{\\beta}(x^3-6x+3)\\,dx\\)。": {
       "en": "- Evaluate \\(\\int_{\\alpha}^{\\beta}(x^3-6x+3)\\,dx\\)."
@@ -1239,7 +1241,8 @@
       "en": "2. The centre is \\((-5,1)\\), the radius is 6 and the full circumference is \\(12\\pi\\)."
     },
     "3. 条件 \\(x>y,x<1,y>-5\\) 只保留由 \\((1,1)\\) 到 \\((-5,-5)\\) 的四分之一圆弧，长度为 \\(3\\pi\\)。": {
-      "en": "3. Condition \\(x>y,x<1,y>-5\\) retains only the quarter-circle arc from \\((1,1)\\) to \\((-5,-5)\\), with length \\(3\\pi\\)."
+      "en": "3. Condition \\(x>y,x<1,y>-5\\) retains only the open quarter-circle arc with endpoints \\((1,1)\\) and \\((-5,-5)\\), with length \\(3\\pi\\).",
+      "cn": "3. 条件 \\(x>y,x<1,y>-5\\) 只保留以 \\((1,1)\\) 和 \\((-5,-5)\\) 为端点且不含端点的四分之一圆弧，长度为 \\(3\\pi\\)。"
     },
     "- D 给出 \\(3\\pi\\)；F 忽略定义域，E 选择了互补长弧，A–C 不是圆弧长度。": {
       "en": "- D gives \\(3\\pi\\); F ignores the domain, E selects the complementary long arc, and A–C do not give the arc length."
@@ -1694,7 +1697,7 @@
       "cn": "一条直线同时平分该圆和该正方形的面积。"
     },
     "What is the \\(x\\)-coordinate of the point where this straight line meets the \\(x\\)-axis?": {
-      "cn": "求 \\(x\\) 坐标，该点是此直线与 \\(x\\) 轴的交点。"
+      "cn": "此直线与 \\(x\\) 轴交点的 \\(x\\) 坐标是多少？"
     },
     "The straight line is not uniquely determined by the information given, so there is more than one possible point of intersection.": {
       "cn": "所给信息不能唯一确定直线，因此有多个可能的交点。"
@@ -2619,7 +2622,8 @@
       "en": "- A: the threshold is not 0; the common value where the order changes is 1."
     },
     "- B：既用了错误阈值 0，也把交点两侧的函数次序写反。": {
-      "en": "- B: uses threshold 0 and reverses the order on both sides."
+      "en": "- B: the ordering matches the correct option, but threshold 0 fails to cover every permitted input.",
+      "cn": "- B：函数排序形式正确，但分界值误取 0，不能对所有允许输入成立。"
     },
     "- C：阈值 \\(1/2\\) 不是两直线交点的函数值，且一侧次序不符。": {
       "en": "- C: threshold \\(1/2\\) is not the intersection's function value, and one branch is incorrectly ordered."
@@ -2875,6 +2879,44 @@
     },
     "计算线性函数面积时漏掉三角形面积的 \\(1/2\\)，或漏算负半轴。": {
       "en": "Omitting the triangular factor \\(1/2\\) when integrating a linear function or omitting the negative half-axis."
+    },
+    "- \\(f(9)+f(16)-f(24)=0\\)。": {
+      "en": "- \\(f(9)+f(16)-f(24)=0\\)."
+    },
+    "1. \\(f'(x)=\\frac17x^{-6/7}(15x^2-8x+1)\\)。": {
+      "en": "1. \\(f'(x)=\\frac17x^{-6/7}(15x^2-8x+1)\\)."
+    },
+    "1. \\(\\int_0^r f=\\sum_{j=1}^{r}j=\\frac12r(r+1)\\)。": {
+      "en": "1. \\(\\int_0^r f=\\sum_{j=1}^{r}j=\\frac12r(r+1)\\)."
+    },
+    "1. \\(3\\sqrt{x}+\\frac{4}{x^2}=3x^{1/2}+4x^{-2}\\)。": {
+      "en": "1. \\(3\\sqrt{x}+\\frac{4}{x^2}=3x^{1/2}+4x^{-2}\\)."
+    },
+    "2. \\(\\int(3x^{1/2}+4x^{-2})\\,dx=2x^{3/2}-4x^{-1}+C\\)。": {
+      "en": "2. \\(\\int(3x^{1/2}+4x^{-2})\\,dx=2x^{3/2}-4x^{-1}+C\\)."
+    },
+    "3. \\(\\left[2x^{3/2}-4x^{-1}\\right]_1^4=(16-1)-(2-4)=17\\)。": {
+      "en": "3. \\(\\left[2x^{3/2}-4x^{-1}\\right]_1^4=(16-1)-(2-4)=17\\)."
+    },
+    "- \\(\\sqrt{1-\\sin^2\\theta}=|\\cos\\theta|\\)，\\(\\sqrt{1-\\cos^2\\theta}=|\\sin\\theta|\\)。": {
+      "en": "- \\(\\sqrt{1-\\sin^2\\theta}=|\\cos\\theta|\\), \\(\\sqrt{1-\\cos^2\\theta}=|\\sin\\theta|\\)."
+    }
+  },
+  "questionOverrides": {
+    "32": {
+      "none of them": {
+        "cn": "均不正确"
+      }
+    },
+    "33": {
+      "none of them": {
+        "cn": "均不一定成立"
+      }
+    },
+    "38": {
+      "none of them": {
+        "cn": "均不正确"
+      }
     }
   }
 }

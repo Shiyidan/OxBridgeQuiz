@@ -1,0 +1,779 @@
+{
+  "examType": "TMUA",
+  "subjectCode": "230000",
+  "questions": [
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-1B0FE8B76116",
+      "sourceHash": "4a3ba00228ac13fdf7866a1f893a2264ef0e26480870307f2bb29e4199c5bae3",
+      "cn": {
+        "content.title": "下列哪个论证能直接证明 $x+1/x\\ge2$ 对每个正实数 $x$ 都成立？",
+        "content.blocks.0.text": "下列哪个论证能直接证明 $x+1/x\\ge2$ 对每个正实数 $x$ 都成立？",
+        "content.options.0.text": "由 $(x-1)^2\\ge0$，两边除以 $x>0$，得到 $x+1/x\\ge2$。",
+        "content.options.1.text": "由 $x^2+1\\ge0$，两边除以 $x$，即得结论。",
+        "content.options.2.text": "由 $x-1\\ge0$，两边乘以 $x$。",
+        "content.options.3.text": "结论在 $x=1$ 时成立，所以对所有 $x$ 都成立。",
+        "content.options.4.text": "不检查符号，直接将两边平方。",
+        "solution.correctSolution": "已知条件:\n- 下列哪个论证能直接证明 $x+1/x\\ge2$ 对每个正实数 $x$ 都成立？\n\n解题步骤:\n1. 由 $(x-1)^2\\ge0$ 得到 $x^2-2x+1\\ge0$，再除以正数 $x$，即得 $x+x^{-1}\\ge2$。\n2. 推导与选项 A 一致。\n\n选项核对:\n- A：由 $(x-1)^2\\ge0$，除以 $x>0$ 后得到 $x+1/x\\ge2$，论证完整。\n- B：只能得到 $x+1/x\\ge0$；由 $x^2+1\\ge0$ 除以 $x$，无法得到所需的下界。\n- C：假设了 $x\\ge1$，但题目允许 $0<x<1$，因此不能直接使用 $x-1\\ge0$ 再乘以 $x$。\n- D：由 $x=1$ 时的一个例子，不能推出对所有 $x$ 都成立。\n- E：只说将两边平方，既未证明平方后的不等式，也未说明如何得到原结论，不是完整证明。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Choosing a valid proof method and preserving the direction of each deduction",
+        "solution.reviewGuidance": "State the implication to be proved before selecting a direct proof, contraposition or contradiction. In induction, reduce the $k+1$ case to the known $k$ structure. Finally check each equality is an identity.",
+        "solution.commonErrorCauses.0": "Proving only the converse does not establish the original statement. Use a valid proof of the original implication, its contrapositive, or a contradiction.",
+        "solution.commonErrorCauses.1": "In induction, retain the structure of the hypothesis, such as $8^k-1$, before arranging the remaining terms.",
+        "solution.correctSolution": "Given:\n- Which argument proves directly that $x+1/x\\ge2$ for every positive real $x$?\n\nSolution steps:\n1. From $(x-1)^2\\ge0$ obtain $x^2-2x+1\\ge0$; division by positive $x$ yields $x+x^{-1}\\ge2$.\n2. Match the derived result to option A.\n\nChecking the options:\n- A: Starting from $(x-1)^2\\ge0$ and dividing by $x>0$ proves $x+1/x\\ge2$.\n- B: This yields only $x+1/x\\ge0$: dividing $x^2+1\\ge0$ by $x$ does not establish the required lower bound.\n- C: This assumes $x\\ge1$, although $0<x<1$ is permitted, so the claimed inequality $x-1\\ge0$ cannot be used before multiplying by $x$.\n- D: Truth at the single value $x=1$ does not establish the statement for all values of $x$.\n- E: Merely saying to square both sides supplies neither a proof of the squared inequality nor an argument establishing the original conclusion.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-1D9113E68538",
+      "sourceHash": "982613a5d0a2574501dd82cb84c793508af8656e0ddb05852a09a4d3ee56cb8b",
+      "cn": {
+        "content.title": "整数 $n$ 能被 $10$ 整除，只有当它是偶数时才可能成立。已知 $n$ 不是偶数。对于结论“$n$ 不能被 $10$ 整除”，下列描述哪项正确？",
+        "content.blocks.0.text": "整数 $n$ 能被 $10$ 整除，只有当它是偶数时才可能成立。已知 $n$ 不是偶数。对于结论“$n$ 不能被 $10$ 整除”，下列描述哪项正确？",
+        "content.options.0.text": "该结论无效，因为它使用了逆命题。",
+        "content.options.1.text": "该结论可由逆否命题合法推出。",
+        "content.options.2.text": "该结论仅在 $n$ 为正数时成立。",
+        "content.options.3.text": "该结论无效，因为能被 $10$ 整除比是偶数的条件更强。",
+        "content.options.4.text": "无法判断其是否能被 $10$ 整除。",
+        "solution.correctSolution": "已知条件:\n- 整数 $n$ 能被 $10$ 整除，只有当它是偶数时才可能成立。已知 $n$ 不是偶数。对于结论“$n$ 不能被 $10$ 整除”，下列描述哪项正确？\n\n解题步骤:\n1. 第一句话可写为 $10\\mid n\\Rightarrow2\\mid n$。\n2. 其逆否命题为 $2\\nmid n\\Rightarrow10\\nmid n$，恰好给出题目中的结论。\n   ※ 蕴含箭头从充分条件指向必要条件；构造逆否命题时，将两端同时否定并交换位置。\n\n选项核对:\n- B：结论通过逆否命题合法推出。\n- A：这里使用的是逆否命题，而不是逆命题。\n- C：论证适用于所有整数 $n$，无须增加正数条件。\n- D：能被 $10$ 整除确实是更强的条件，但这并不妨碍通过逆否命题得到结论。\n- E：可以明确推出不能被 $10$ 整除，并非无法判断。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选 A 时将合法的逆否推理误认成逆命题推理。",
+        "solution.commonErrorCauses.1": "选 C 时增加了不必要的限制；推理对所有整数 $n$ 都成立。",
+        "solution.commonErrorCauses.2": "选 D 时虽注意到被 $10$ 整除的条件更强，却误认为这会否定逆否推理的有效性。",
+        "solution.commonErrorCauses.3": "选 E 时忽略了可明确推出不能被 $10$ 整除这一结论。",
+        "solution.reviewGuidance": "“$D$ only if $E$”表示 $D\\Rightarrow E$；已知 $\\neg E$ 时，合法结论来自逆否命题而非逆命题。题干出现 only if、necessary for 或 sufficient for 时，先固定箭头方向，再判断使用的是原命题、逆否命题还是无效逆命题。"
+      },
+      "en": {
+        "solution.examFocus": "Translating necessary-condition language into a contrapositive argument",
+        "solution.reviewGuidance": "“$D$ only if $E$” means $D\\Rightarrow E$. Given $\\neg E$, use the contrapositive, not the converse. Translate expressions such as “only if”, “necessary for” and “sufficient for” into arrows before evaluating the argument.",
+        "solution.commonErrorCauses.0": "Option A confuses the contrapositive, which is valid, with the converse.",
+        "solution.commonErrorCauses.1": "Option C adds an unnecessary positivity restriction on $n$; the argument holds for every integer.",
+        "solution.commonErrorCauses.2": "Option D notes that divisibility by $10$ is stronger, but this does not invalidate the contrapositive.",
+        "solution.commonErrorCauses.3": "Option E overlooks the definite conclusion that divisibility by $10$ fails.",
+        "solution.correctSolution": "Given:\n- An integer $n$ is divisible by $10$ only if it is even. It is known that $n$ is not even. Which description of the conclusion '$n$ is not divisible by $10$' is correct?\n\nSolution steps:\n1. Translate the first sentence as $10\\mid n\\Rightarrow2\\mid n$.\n2. Its contrapositive is $2\\nmid n\\Rightarrow10\\nmid n$, exactly the proposed conclusion.\n   ※ An implication points from a sufficient condition to a necessary condition; forming its contrapositive negates and interchanges both ends.\n\nChecking the options:\n- B: The conclusion follows validly by contraposition.\n- A: The argument uses the contrapositive, not the converse, so it is valid.\n- C: The reasoning applies to every integer $n$ and does not require positivity.\n- D: Divisibility by $10$ is the stronger condition, but its contrapositive remains valid.\n- E: A definite conclusion about divisibility by $10$ does follow: it is impossible.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-1F77B014A34F",
+      "sourceHash": "bcc577f9bd573564fe1be93250c0c5b66c93e48b7d156eda094422af836b2cf0",
+      "cn": {
+        "content.title": "要证明 $30\\mid(n^5-n)$ 对每个整数 $n$ 都成立，现已证明以下两个事实。",
+        "content.blocks.0.text": "要证明 $30\\mid(n^5-n)$ 对每个整数 $n$ 都成立，现已证明以下两个事实。",
+        "content.blocks.1.text": "（I）由于 $n^5-n=n(n-1)(n+1)(n^2+1)$，且 $n-1,n,n+1$ 中必有一个整数能被 $3$ 整除，并且至少一个为偶数，因此 $6\\mid(n^5-n)$。",
+        "content.blocks.2.text": "（II）检验模 $5$ 的五个剩余类，可得 $5\\mid(n^5-n)$。",
+        "content.blocks.3.text": "下列哪条陈述能完成证明？",
+        "content.options.0.text": "由于 $\\gcd(6,5)=1$，同时能被 $6$ 和 $5$ 整除，就能被 $30$ 整除。",
+        "content.options.1.text": "由于 $6+5=11$，同时能被 $6$ 和 $5$ 整除，就能被 $11$ 整除。",
+        "content.options.2.text": "由于 $n^5-n$ 是偶数，它自然就能被 $30$ 整除。",
+        "content.options.3.text": "由于 $30=6^2-6$，能被 $6$ 整除，就能被 $30$ 整除。",
+        "content.options.4.text": "既然 $5\\mid(n^5-n)$，就不需要进一步论证。",
+        "solution.correctSolution": "已知条件:\n- 已证明 $6\\mid(n^5-n)$ 和 $5\\mid(n^5-n)$ 对每个整数 $n$ 都成立。\n\n解题步骤:\n1. 将 $30$ 分解为 $30=6\\cdot5$。\n2. 由于 $\\gcd(6,5)=1$，任何同时能被 $6$ 和 $5$ 整除的整数，都能被它们的乘积 $30$ 整除。\n3. 将上述性质应用于 $n^5-n$，即证明 $30\\mid(n^5-n)$ 对每个整数 $n$ 都成立。\n\n选项核对:\n- A：$6$ 与 $5$ 互质，且都能整除 $n^5-n$，因此它们的乘积 $30$ 也能整除它，证明完成。\n- B：两个因数的和通常并不是该整数的因数。\n- C：偶性只保证有因子 2，不能保证有因子 3 和 5。\n- D：仅能被 $6$ 整除，并不保证能被 $30$ 整除；整数 $6$ 本身就是反例。\n- E：能被 $5$ 整除只提供了 $30$ 的部分因子，必须再结合能被 $6$ 整除这一结论。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Combining divisibility conclusions using coprime factors at the end of a proof",
+        "solution.reviewGuidance": "Factor the target modulus into coprime factors and state the theorem that combines the partial conclusions. Compare what $a\\mid N,b\\mid N$ imply when $\\gcd(a,b)=1$ and when the factors are not coprime, using their least common multiple.",
+        "solution.commonErrorCauses.0": "Adding divisors instead of multiplying them under the required coprimality condition.",
+        "solution.commonErrorCauses.1": "Jumping from evenness to divisibility by 30.",
+        "solution.commonErrorCauses.2": "Failing to state that 6 and 5 are coprime.",
+        "solution.commonErrorCauses.3": "Proving divisibility by the separate factors without explaining why those conclusions combine to give the target modulus.",
+        "solution.correctSolution": "Given:\n- It has already been proved that $6\\mid(n^5-n)$ and $5\\mid(n^5-n)$ for every integer $n$.\n\nSolution steps:\n1. Factor $30$ as $30=6\\cdot5$.\n2. Since $\\gcd(6,5)=1$, any integer divisible by both $6$ and $5$ is divisible by their product $30$.\n3. Applying this to $n^5-n$ proves $30\\mid(n^5-n)$ for every integer $n$.\n\nChecking the options:\n- A: Because $6$ and $5$ are coprime and both divide $n^5-n$, their product $30$ also divides it; this completes the proof.\n- B: Adding two divisors does not in general produce another divisor of the same integer.\n- C: Being even supplies only a factor of 2 and does not supply the required factors 3 and 5.\n- D: Divisibility by $6$ alone does not imply divisibility by $30$; the integer $6$ itself is a counterexample.\n- E: Divisibility by $5$ supplies only part of the factorisation of $30$ and must be combined with divisibility by $6$.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-1FA138B99BD9",
+      "sourceHash": "e9af252e2b7344f26b44cf6f158bfc66859db11403dda4b68d984a18dec34f00",
+      "cn": {
+        "content.title": "对于整数 $n$，令 A 表示 $4\\mid n$，B 表示 $2\\mid n$，C 表示 $8\\mid n^2$。考虑下列陈述：\nI  A 是 B 的充分条件。\nII  C 是 B 的充分条件。\nIII  B 是 C 的充分条件。\n哪一行正确给出了陈述 I、II、III 的真假？",
+        "content.blocks.0.text": "对于整数 $n$，令 A 表示 $4\\mid n$，B 表示 $2\\mid n$，C 表示 $8\\mid n^2$。考虑下列陈述：\nI  A 是 B 的充分条件。\nII  C 是 B 的充分条件。\nIII  B 是 C 的充分条件。\n哪一行正确给出了陈述 I、II、III 的真假？",
+        "content.options.0.text": "I：是；II：是；III：是",
+        "content.options.1.text": "I：是；II：是；III：否",
+        "content.options.2.text": "I：是；II：否；III：是",
+        "content.options.3.text": "I：是；II：否；III：否",
+        "content.options.4.text": "I：否；II：是；III：是",
+        "content.options.5.text": "I：否；II：是；III：否",
+        "content.options.6.text": "I：否；II：否；III：是",
+        "content.options.7.text": "I：否；II：否；III：否",
+        "content.blocks.1.alt": "A 至 H 各行给出了陈述 I、II、III 对应的是与否。",
+        "content.images.0.alt": "A 至 H 各行给出了陈述 I、II、III 对应的是与否。",
+        "content.images.0.svg.text.0": "各编号陈述的真假组合",
+        "content.images.0.svg.text.1": "A 至 H 各行列出了陈述 I、II、III 对应的是与否。",
+        "content.images.0.svg.text.6": "是",
+        "content.images.0.svg.text.7": "是",
+        "content.images.0.svg.text.8": "是",
+        "content.images.0.svg.text.10": "是",
+        "content.images.0.svg.text.11": "是",
+        "content.images.0.svg.text.12": "否",
+        "content.images.0.svg.text.14": "是",
+        "content.images.0.svg.text.15": "否",
+        "content.images.0.svg.text.16": "是",
+        "content.images.0.svg.text.18": "是",
+        "content.images.0.svg.text.19": "否",
+        "content.images.0.svg.text.20": "否",
+        "content.images.0.svg.text.22": "否",
+        "content.images.0.svg.text.23": "是",
+        "content.images.0.svg.text.24": "是",
+        "content.images.0.svg.text.26": "否",
+        "content.images.0.svg.text.27": "是",
+        "content.images.0.svg.text.28": "否",
+        "content.images.0.svg.text.30": "否",
+        "content.images.0.svg.text.31": "否",
+        "content.images.0.svg.text.32": "是",
+        "content.images.0.svg.text.34": "否",
+        "content.images.0.svg.text.35": "否",
+        "content.images.0.svg.text.36": "否",
+        "solution.correctSolution": "已知条件:\n- 对于整数 $n$，令 A 表示 $4\\mid n$，B 表示 $2\\mid n$，C 表示 $8\\mid n^2$。考虑下列陈述：\nI  A 是 B 的充分条件。\nII  C 是 B 的充分条件。\nIII  B 是 C 的充分条件。\n哪一行正确给出了陈述 I、II、III 的真假？\n\n解题步骤:\n1. 若 $4\\mid n$，则 $2\\mid n$，因此陈述 I 为真。\n2. 若 $8\\mid n^2$，零的情形直接满足偶性；对于非零情形，$2$ 在 $n^2$ 的质因数分解中的指数至少为 $3$，所以 $n$ 为偶数，陈述 II 为真。\n3. 陈述 III 为假：$n=2$ 是偶数，但 $8\\nmid n^2$。\n4. 恰好陈述 I 和 II 正确。\n5. 陈述 I、II、III 的真假依次为是、是、否。\n\n选项核对:\n- A（I：是；II：是；III：是）：陈述 III 的判断错误。\n- B（I：是；II：是；III：否）：与得到的真假结果一致。\n- C（I：是；II：否；III：是）：陈述 II、III 的判断错误。\n- D（I：是；II：否；III：否）：陈述 II 的判断错误。\n- E（I：否；II：是；III：是）：陈述 I、III 的判断错误。\n- F（I：否；II：是；III：否）：陈述 I 的判断错误。\n- G（I：否；II：否；III：是）：陈述 I、II、III 的判断均错误。\n- H（I：否；II：否；III：否）：陈述 I、II 的判断错误。\n\n结论:\n因此答案为 B。",
+        "content.images.0.svg.text.2": "I",
+        "content.images.0.svg.text.3": "II",
+        "content.images.0.svg.text.4": "III",
+        "content.images.0.svg.text.5": "A",
+        "content.images.0.svg.text.9": "B",
+        "content.images.0.svg.text.13": "C",
+        "content.images.0.svg.text.17": "D",
+        "content.images.0.svg.text.21": "E",
+        "content.images.0.svg.text.25": "F",
+        "content.images.0.svg.text.29": "G",
+        "content.images.0.svg.text.33": "H"
+      },
+      "en": {
+        "solution.examFocus": "Necessary and sufficient conditions: implications, contraposition, counterexamples and quantifier order",
+        "solution.reviewGuidance": "Translate each statement into an implication or quantified statement before testing it. Exclude any unsupported implication using a counterexample. Establish the complete truth table before selecting its corresponding row.",
+        "solution.commonErrorCauses.0": "Reversing necessary and sufficient conditions. Write the implication first, then distinguish its converse from its contrapositive.",
+        "solution.commonErrorCauses.1": "Choosing a combination before evaluating each statement. Complete the truth table before selecting a row.",
+        "solution.correctSolution": "Given:\n- For an integer $n$, let A mean $4\\mid n$, B mean $2\\mid n$, and C mean $8\\mid n^2$. Consider the statements:\nI  A is sufficient for B.\nII  C is sufficient for B.\nIII  B is sufficient for C.\nWhich row gives the correct truth values for statements I, II and III?\n\nSolution steps:\n1. If $4\\mid n$, then $2\\mid n$, so statement I is true.\n2. If $8\\mid n^2$, the zero case is immediately even. In the nonzero case, the exponent of $2$ in $n^2$ is at least $3$; hence $n$ is even, so statement II is true.\n3. Statement III is false: $n=2$ is even but $8\\nmid n^2$.\n4. Exactly statements I and II are correct.\n5. The truth values of statements I, II, III are therefore Yes, Yes, No.\n\nChecking the options:\n- A (I: Yes; II: Yes; III: Yes): disagrees with the established result for statement III.\n- B (I: Yes; II: Yes; III: No): matches the established truth values.\n- C (I: Yes; II: No; III: Yes): disagrees with the established result for statements II, III.\n- D (I: Yes; II: No; III: No): disagrees with the established result for statement II.\n- E (I: No; II: Yes; III: Yes): disagrees with the established result for statements I, III.\n- F (I: No; II: Yes; III: No): disagrees with the established result for statement I.\n- G (I: No; II: No; III: Yes): disagrees with the established result for statements I, II, III.\n- H (I: No; II: No; III: No): disagrees with the established result for statements I, II.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-1FA1BAE8E4A6",
+      "sourceHash": "2fbcd5a3686430818ea0dfc7fe9aba1079b6a09f4b3116bca45241fa8ee54652",
+      "cn": {
+        "content.title": "解方程 $(k-1)x=k+1$，其中未知量 $x$ 为实数，且需考虑 $k$ 的所有实数取值。\n下列哪个结果是完整的？",
+        "content.blocks.0.text": "解方程 $(k-1)x=k+1$，其中未知量 $x$ 为实数，且需考虑 $k$ 的所有实数取值。\n下列哪个结果是完整的？",
+        "content.options.0.text": "$x=1$ 对每个实数 $k$ 都成立。",
+        "content.options.1.text": "$x=(k+1)/(k-1)$ 对每个实数 $k$ 都成立。",
+        "content.options.2.text": "若 $k\\ne1$，则 $x=(k+1)/(k-1)$；若 $k=1$，则无解。",
+        "content.options.3.text": "若 $k=-1$，则无解。",
+        "content.options.4.text": "若 $k=1$，则每个实数 $x$ 都是解。",
+        "solution.examFocus": "含参数一次方程中零系数情形的分类讨论。",
+        "solution.reviewGuidance": "除以系数前，先确定它何时为零。系数非零时求解；对于例外参数值，代回原方程，区分矛盾式与恒等式。",
+        "solution.correctSolution": "已知条件:\n- 解方程 $(k-1)x=k+1$，其中未知量 $x$ 为实数，且需考虑 $k$ 的所有实数取值。\n下列哪个结果是完整的？\n\n解题步骤:\n1. 若 $k\\ne1$，两边相除得 $x=(k+1)/(k-1)$；若 $k=1$，方程变为 $0=2$，因此无解。\n2. 推导结果对应选项 C。\n\n选项核对:\n- A：$x=1$ 不能满足原方程，因此不能断言它对每个实数 $k$ 都是解。\n- B：系数可能为零，不能断言 $x=(k+1)/(k-1)$ 对每个实数 $k$ 都成立。\n- C：若 $k\\ne1$，则 $x=(k+1)/(k-1)$；若 $k=1$，则无解。\n- D：$k=-1$ 时系数非零，方程实际上有唯一解，并非无解。\n- E：将矛盾式 $0=2$ 误当成恒等式，错误声称 $k=1$ 时任意实数 $x$ 都是解。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "直接除以系数，未先区分系数是否为零。"
+      },
+      "en": {
+        "solution.examFocus": "Separating the zero-coefficient case when solving a parameter-dependent linear equation",
+        "solution.reviewGuidance": "Before dividing by the coefficient, determine when it vanishes. Solve the nonzero-coefficient case and substitute the exceptional parameter value into the original equation to distinguish a contradiction from an identity.",
+        "solution.commonErrorCauses.0": "Dividing by the coefficient without first separating the case in which it is zero.",
+        "solution.commonErrorCauses.1": "Reversing a logical implication without justification is invalid; only $P\\Rightarrow Q$ and $\\neg Q\\Rightarrow\\neg P$ are equivalent.",
+        "solution.correctSolution": "Given:\n- Solve $(k-1)x=k+1$ for real $x$, considering all real values of $k$.\nWhich result is complete?\n\nSolution steps:\n1. If $k\\ne1$, division gives $x=(k+1)/(k-1)$; if $k=1$, the equation becomes $0=2$ and has no solution.\n2. Match the derived result to option C.\n\nChecking the options:\n- A: The proposed value $x=1$ does not satisfy the original equation, so it cannot be a solution for every real $k$.\n- B: The formula $x=(k+1)/(k-1)$ cannot apply to every real $k$, because the coefficient may be zero.\n- C: If $k\\ne1$, division gives $x=(k+1)/(k-1)$; if $k=1$, there is no solution. This is the complete classification.\n- D: At $k=-1$, the coefficient is nonzero and there is a unique solution, contrary to the claim.\n- E: The contradiction $0=2$ means that, when $k=1$, no real $x$ is a solution, rather than every value being a solution.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-26837E55C633",
+      "sourceHash": "f5f8708326521927b92623d0cbb7dddbb3d8c289fa3dd19c1cb1a3c4c16cad59",
+      "cn": {
+        "content.title": "在实数范围内解方程 $\\log_2(x-1)+\\log_2(5-x)=1$。下列哪个选项给出了完整解集？",
+        "content.blocks.0.text": "在实数范围内解方程 $\\log_2(x-1)+\\log_2(5-x)=1$。下列哪个选项给出了完整解集？",
+        "content.options.0.text": "$x=3-\\sqrt2$ 或 $x=3+\\sqrt2$。",
+        "content.options.1.text": "仅有 $x=3$。",
+        "content.options.2.text": "$x=1$ 或 $x=5$。",
+        "content.options.3.text": "仅有 $x=3-\\sqrt2$。",
+        "content.options.4.text": "没有实数解。",
+        "solution.correctSolution": "已知条件:\n- 在实数范围内解方程 $\\log_2(x-1)+\\log_2(5-x)=1$。下列哪个选项给出了完整解集？\n\n解题步骤:\n1. 对数要求 $1<x<5$，合并后得到 $(x-1)(5-x)=2$。\n2. 化为 $x^2-6x+7=0$，得 $x=3\\pm\\sqrt2$，两个值都在定义域内。\n   ※ 最终解集只保留同时满足所有真数严格为正的根。\n\n选项核对:\n- A：$x=3-\\sqrt2$ 与 $x=3+\\sqrt2$ 都是解，解集完整。\n- B：$x=3$ 不满足合并后的方程。\n- C：$x=1$ 和 $x=5$ 均使某个对数的真数为零，不在定义域内。\n- D：$x=3-\\sqrt2$ 是解，但遗漏了另一个有效根。\n- E：存在两个实数解，因此无解的判断错误。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选 B 时未检验 $x=3$，它不满足合并后的方程。",
+        "solution.commonErrorCauses.1": "选 C 时忽略了 $x=1$ 与 $x=5$ 都使某个真数为零，因而不在定义域内。",
+        "solution.commonErrorCauses.2": "选 D 时得到的 $x=3-\\sqrt2$ 确实有效，但没有保留另一个有效根。",
+        "solution.commonErrorCauses.3": "选 E 时误判为没有实数解，实际上两个候选根都在定义域内。"
+      },
+      "en": {
+        "solution.examFocus": "Domain restrictions, logarithm laws and checking roots of a logarithmic equation",
+        "solution.reviewGuidance": "Establish the domain before doing algebra. Combine logarithms of the same base, solve the resulting quadratic, then check each root against strict positivity of every logarithm argument.",
+        "solution.commonErrorCauses.0": "Option B, $x=3$, does not satisfy the combined equation.",
+        "solution.commonErrorCauses.1": "Option C gives $x=1$ or $x=5$, at which a logarithm argument is zero. Both are outside the domain.",
+        "solution.commonErrorCauses.2": "Option D retains the valid root $x=3-\\sqrt2$ but omits the other valid root.",
+        "solution.commonErrorCauses.3": "Option E denies the two real roots that both satisfy the domain restrictions.",
+        "solution.correctSolution": "Given:\n- Solve $\\log_2(x-1)+\\log_2(5-x)=1$ over the real numbers. Which option gives the complete solution set?\n\nSolution steps:\n1. The logarithms require $1<x<5$ and combine to $(x-1)(5-x)=2$.\n2. This gives $x^2-6x+7=0$, so $x=3\\pm\\sqrt2$; both values lie in the domain.\n   ※ Retain only roots for which every logarithm argument is strictly positive.\n\nChecking the options:\n- A: Both $x=3-\\sqrt2$ and $x=3+\\sqrt2$ are valid, giving the complete solution set.\n- B: $x=3$ does not satisfy the combined equation.\n- C: $x=1$ and $x=5$ make a logarithm argument zero and are excluded.\n- D: $x=3-\\sqrt2$ is valid, but the other valid root is missing.\n- E: There are two real solutions, so the no-solution claim is false.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-27961A8F9AE4",
+      "sourceHash": "0fb0641dbc685326ccb38fff7410dc4fd46b532e00b2193555185be0ee523588",
+      "cn": {
+        "content.title": "“存在整数 $k$，使每个整数 $n$ 都满足 $n\\le k$”的否定是哪一个陈述？",
+        "content.blocks.0.text": "“存在整数 $k$，使每个整数 $n$ 都满足 $n\\le k$”的否定是哪一个陈述？",
+        "content.options.0.text": "存在一个比所有整数都大的整数。",
+        "content.options.1.text": "存在某个整数不大于 $k$。",
+        "content.options.2.text": "对于每个整数 $k$，都存在整数 $n$ 满足 $n>k$。",
+        "content.options.3.text": "对于每个整数 $n$，都存在整数 $k$ 满足 $n\\le k$。",
+        "content.options.4.text": "任意两个整数都无法比较大小。",
+        "solution.correctSolution": "已知条件:\n- “存在整数 $k$，使每个整数 $n$ 都满足 $n\\le k$”的否定是哪一个陈述？\n\n解题步骤:\n1. 将 $\\exists k\\;\\forall n$ 否定后得到 $\\forall k\\;\\exists n$。\n2. $n\\le k$ 的否定是 $n>k$。\n   ※ 否定式中的见证 $n$ 可以依赖于候选上界 $k$。\n\n选项核对:\n- C：对于每个整数 $k$，都存在整数 $n$ 使 $n>k$，与形式否定一致。\n- A：仍在断言存在一个大于所有整数的整数，没有正确否定量词。\n- B：只谈某个整数不大于 $k$，没有对每个候选上界作出要求，也没有正确否定比较关系。\n- D：对于每个整数 $n$，再选取整数 $k$ 使 $n\\le k$，量词的对象顺序与所需否定不同。\n- E：否定上界的存在并不意味着整数无法比较大小。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选 A 时仍声称存在一个比所有整数都大的整数，没有正确否定量词。",
+        "solution.commonErrorCauses.1": "选 B 时只谈某个整数不大于 $k$，没有正确否定原句的量词和比较关系。",
+        "solution.commonErrorCauses.2": "选 D 时写成了对每个整数 $n$ 再选整数 $k$ 满足 $n\\le k$，不是原命题的形式否定。",
+        "solution.commonErrorCauses.3": "选 E 时把“没有统一上界”误解成“整数无法比较大小”。"
+      },
+      "en": {
+        "solution.examFocus": "Formally negating the existence of a largest integer",
+        "solution.reviewGuidance": "Negating a common upper bound requires saying that every candidate bound has a larger element. Write “there exists one that works for all” as $\\exists\\forall$, then negate it to $\\forall\\exists$.",
+        "solution.commonErrorCauses.0": "Option A still asserts that an integer exceeds every integer, instead of negating the quantifiers.",
+        "solution.commonErrorCauses.1": "Option B concerns an integer not larger than $k$ and fails to negate the original quantifiers and inequality.",
+        "solution.commonErrorCauses.2": "Option D starts with each integer $n$ and then chooses an integer $k$ satisfying $n\\le k$; this has the wrong variable order for the formal negation.",
+        "solution.commonErrorCauses.3": "Option E confuses absence of a common upper bound with inability to compare integers.",
+        "solution.correctSolution": "Given:\n- Which statement is the negation of 'There is an integer $k$ such that every integer $n$ satisfies $n\\le k$'?\n\nSolution steps:\n1. Negate $\\exists k\\;\\forall n$ to obtain $\\forall k\\;\\exists n$.\n2. The negation of $n\\le k$ is $n>k$.\n   ※ The negation must allow the witness $n$ to depend on the candidate bound $k$.\n\nChecking the options:\n- C: For every integer $k$, there is an integer $n$ with $n>k$, exactly the formal negation.\n- A: This still asserts the existence of an integer exceeding every integer.\n- B: An integer not larger than $k$ does not give the required negated quantifiers or inequality.\n- D: For each integer $n$, choosing an integer $k$ with $n\\le k$ uses the wrong variable order for the formal negation.\n- E: Absence of a largest integer does not make integers incomparable.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-29ACCE775749",
+      "sourceHash": "764127915266ffa7efc2ab98995ec90e1d8eaa37ca47d00a1a3a4b9aa90fc34a",
+      "cn": {
+        "content.title": "考虑下面这个试图用数学归纳法证明所有马的颜色都相同的论证。",
+        "content.blocks.0.text": "考虑下面这个试图用数学归纳法证明所有马的颜色都相同的论证。",
+        "content.blocks.1.text": "（I）对于只含一匹马的集合，命题成立。",
+        "content.blocks.2.text": "（II）假设任意一个含 $k$ 匹马的集合中，所有马的颜色都相同。",
+        "content.blocks.3.text": "（III）在含 $k+1$ 匹马的集合中，前 $k$ 匹马的颜色相同，后 $k$ 匹马的颜色也相同。",
+        "content.blocks.4.text": "（IV）这两组马有重叠，因此两组的颜色相同，全部 $k+1$ 匹马的颜色都相同。",
+        "content.blocks.5.text": "下列哪项最恰当地描述了这份证明？",
+        "content.options.0.text": "这份证明完全正确。",
+        "content.options.1.text": "证明有误，首个错误出现在第（I）行。",
+        "content.options.2.text": "证明有误，首个错误出现在第（II）行。",
+        "content.options.3.text": "证明有误，首个错误出现在第（III）行。",
+        "content.options.4.text": "证明有误，首个错误出现在第（IV）行。",
+        "solution.correctSolution": "已知条件:\n- 对于从 $k$ 匹马到 $k+1$ 匹马的归纳步骤，需要逐行检查。\n\n解题步骤:\n1. 基例 $k=1$ 成立。\n2. 可以将归纳假设用于任何恰好含 $k$ 匹马的集合。\n3. 因此，分别对前 $k$ 匹马和后 $k$ 匹马使用归纳假设是合法的，它们都来自原来含 $k+1$ 匹马的集合。\n4. 但在 $k=1$ 时，这两个单匹马集合没有交集，因此第（IV）行声称两组有重叠，是首个错误。\n\n选项核对:\n- A：从 $k=1$ 到 $k=2$ 时，两组各含一匹马且互不相交，证明不能成立。\n- B：单元素集合中的所有成员颜色当然相同，基例合法。\n- C：第（II）行是标准的归纳假设，本身没有错误。\n- D：可将归纳假设分别用于两个含 $k$ 匹马的子集，第（III）行合法。\n- E：当 $k=1$ 时，两组没有共同的马，无法建立颜色之间的联系；首错在第（IV）行。\n\n结论:\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": "Checking the induction step at the smallest permitted $k$, especially overlap between substructures",
+        "solution.reviewGuidance": "Check the base case, the objects covered by the induction hypothesis, and the smallest $k$ in the inductive step. Whenever an argument requires overlapping subsets, calculate the intersection size and check it is positive at the smallest $k$.",
+        "solution.commonErrorCauses.0": "Checking only the general case $k\\ge2$ and overlooking that the induction step must include $k=1$.",
+        "solution.commonErrorCauses.1": "Mistakenly rejecting the one-element base case.",
+        "solution.commonErrorCauses.2": "Believing the induction hypothesis cannot be applied to two subsets of size $k$ within the same larger set.",
+        "solution.commonErrorCauses.3": "Rejecting induction itself because the conclusion is absurd, instead of identifying the first erroneous step.",
+        "solution.correctSolution": "Given:\n- The proposed induction step from a set of $k$ horses to a set of $k+1$ horses must be checked line by line.\n\nSolution steps:\n1. The base case $k=1$ is true.\n2. The induction hypothesis may be applied to any set of exactly $k$ horses.\n3. It is therefore valid to apply it separately to the first $k$ horses and the last $k$ horses in a set of $k+1$ horses.\n4. However, when $k=1$ those two one-horse sets are disjoint, so line (IV) first fails by claiming that the groups overlap.\n\nChecking the options:\n- A: The step from $k=1$ to $k=2$ uses two disjoint one-horse groups, so the proof is not complete.\n- B: Every member of a one-element set has the same colour, so the base case is valid.\n- C: Line (II) is the standard induction hypothesis and is not itself erroneous.\n- D: The hypothesis can be applied to each of the two subsets of size $k$, so line (III) is valid.\n- E: When $k=1$ the subsets have no common horse, so their colours cannot be linked; line (IV) is the first error.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-29F443EA087F",
+      "sourceHash": "acb460c7d76733b572bf9761b9156122df0d69cf066d76e0cfecd1c19dd1706f",
+      "cn": {
+        "content.title": "图中的二分图将左侧每个对象与右侧所有可以作为其见证的元素相连。考虑下列陈述。\n\nI  每个对象都至少有一个见证。\nII  存在一个能作为所有对象共同见证的元素。\n\n下列哪项正确？",
+        "content.blocks.0.text": "图中的二分图将左侧每个对象与右侧所有可以作为其见证的元素相连。考虑下列陈述。\n\nI  每个对象都至少有一个见证。\nII  存在一个能作为所有对象共同见证的元素。\n\n下列哪项正确？",
+        "content.options.0.text": "对于每个二分图，I 与 II 都等价。",
+        "content.options.1.text": "I 与 II 都为真。",
+        "content.options.2.text": "I 与 II 都为假。",
+        "content.options.3.text": "仅 II 为真。",
+        "content.options.4.text": "仅 I 为真。",
+        "content.blocks.1.alt": "u 与 1、2 相连；v 与 2 相连；w 与 2、3 相连。",
+        "content.images.0.alt": "u 与 1、2 相连；v 与 2 相连；w 与 2、3 相连。",
+        "content.images.0.svg.text.0": "u 与 1、2 相连；v 与 2 相连；w 与 2、3 相连。",
+        "solution.correctSolution": "已知条件:\n- 图中的二分图将左侧每个对象与右侧所有可以作为其见证的元素相连。考虑下列陈述。\n\nI  每个对象都至少有一个见证。\nII  存在一个能作为所有对象共同见证的元素。\n\n下列哪项正确？\n\n解题步骤:\n1. 左侧每个对象都至少有一个图中所示的见证，因此陈述 I 为真。\n2. 见证 2 与 $u$、$v$、$w$ 都相连，因此陈述 II 为真。\n3. 两个陈述均为真。\n\n选项核对:\n- A：不能由此图中两个陈述都为真，就断言它们在每个二分图中都等价。\n- B：I 与 II 都为真，与图中连线一致。\n- C：部分连线缺失，不意味着两个陈述都不成立。\n- D：若有共同见证，每个对象也自然有见证，因此不能仅 II 为真。\n- E：忽略了共同见证 $2$，不能判定仅 I 为真。\n\n结论:\n因此答案为 B。",
+        "content.images.0.svg.text.1": "u",
+        "content.images.0.svg.text.2": "v",
+        "content.images.0.svg.text.3": "w",
+        "content.images.0.svg.text.4": "1",
+        "content.images.0.svg.text.5": "2",
+        "content.images.0.svg.text.6": "3"
+      },
+      "en": {
+        "solution.examFocus": "Quantifier order: a witness for every object versus one common witness for all objects",
+        "solution.reviewGuidance": "Describe quantified statements in terms of which object is selected first. For $\\forall x\\exists y$ and $\\exists y\\forall x$, use a table or a connection diagram to check every object and witness.",
+        "solution.commonErrorCauses.0": "Interchanging $\\forall$ and $\\exists$. Different objects may have different witnesses without sharing a single common witness.",
+        "solution.commonErrorCauses.1": "Checking only one object or witness. A quantified statement must cover the entire set specified in the question.",
+        "solution.correctSolution": "Given:\n- The bipartite diagram joins each object on the left to all its possible witnesses on the right. Consider the following statements.\n\nI  Every object has at least one witness.\nII  There is a witness that serves every object.\n\nWhich one of the following is correct?\n\nSolution steps:\n1. Every left-hand object has at least one displayed witness, so statement I is true.\n2. Witness 2 is joined to each of $u$, $v$ and $w$, so statement II is true.\n3. Both statements are true.\n\nChecking the options:\n- A: Both statements being true in this diagram does not establish their equivalence for every bipartite diagram.\n- B: Both I and II are true, as the connections show.\n- C: Some missing connections do not make either statement false here.\n- D: A common witness also supplies a witness for every object, so II cannot be true while I is false.\n- E: The common witness $2$ makes II true as well as I.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-2C547DC0CD11",
+      "sourceHash": "8a9c84c29e79010dfc7a560e7b8516b09d4a910125b4956d9b44e9a9f87f1841",
+      "cn": {
+        "content.title": "对于整数 $n$，比较条件 $18\\mid n$ 与 $324\\mid n^2$。这两个条件有怎样的关系？",
+        "content.blocks.0.text": "对于整数 $n$，比较条件 $18\\mid n$ 与 $324\\mid n^2$。这两个条件有怎样的关系？",
+        "content.options.0.text": "前者是后者的充分但不必要条件。",
+        "content.options.1.text": "前者是后者的充分必要条件。",
+        "content.options.2.text": "前者是后者的必要但不充分条件。",
+        "content.options.3.text": "这两个条件没有关系。",
+        "content.options.4.text": "第二个条件不可能成立。",
+        "solution.correctSolution": "已知条件:\n- 对于整数 $n$，比较条件 $18\\mid n$ 与 $324\\mid n^2$。这两个条件有怎样的关系？\n\n解题步骤:\n1. 若 $18\\mid n$，则 $n=18k$，从而 $n^2=324k^2$。\n2. 反过来，若 $324=2^2\\cdot3^4$ 整除 $n^2$，则 $2\\cdot3^2=18$ 必须整除 $n$。\n   ※ 两个方向都必须逐个覆盖 $d$ 的全部素因数。\n\n选项核对:\n- B：前者是后者的充分必要条件，两向推导均成立。\n- A：不仅充分，必要性也已证明，因此“充分但不必要”错误。\n- C：不仅必要，充分性也已证明，因此“必要但不充分”错误。\n- D：两者实际上等价，并非没有关系。\n- E：第二个条件可以成立，并非不可能。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选 A 时漏掉了已经证明的必要性；两个条件实际等价。",
+        "solution.commonErrorCauses.1": "选 C 时漏掉了已经证明的充分性。",
+        "solution.commonErrorCauses.2": "选 D 时忽略了两个方向都成立，二者具有等价关系。",
+        "solution.commonErrorCauses.3": "选 E 时误认为第二个条件不可能成立，实际上存在满足条件的整数。"
+      },
+      "en": {
+        "solution.examFocus": "Comparing prime-factor exponents in divisibility conditions involving squares",
+        "solution.reviewGuidance": "Factor the divisors into primes. Squaring doubles the exponent of each prime factor of $n$, allowing both directions to be checked exactly. Compare $d\\mid n$ with $d^2\\mid n^2$ by testing the required exponent of every prime factor.",
+        "solution.commonErrorCauses.0": "Option A overlooks necessity, which has also been proved.",
+        "solution.commonErrorCauses.1": "Option C overlooks sufficiency, which has also been proved.",
+        "solution.commonErrorCauses.2": "Option D ignores that both implications hold and the conditions are equivalent.",
+        "solution.commonErrorCauses.3": "Option E incorrectly claims the second condition is impossible, although integers satisfying it exist.",
+        "solution.correctSolution": "Given:\n- For an integer $n$, compare the conditions $18\\mid n$ and $324\\mid n^2$. How are the two conditions related?\n\nSolution steps:\n1. If $18\\mid n$, then $n=18k$ and $n^2=324k^2$.\n2. Conversely, $324=2^2\\cdot3^4$ dividing $n^2$ forces $2\\cdot3^2=18$ to divide $n$.\n   ※ In both directions, account for every prime factor of $d$.\n\nChecking the options:\n- B: The first condition is necessary and sufficient for the second; both implications hold.\n- A: Necessity has also been proved, so “sufficient but not necessary” is false.\n- C: Sufficiency has also been proved, so “necessary but not sufficient” is false.\n- D: The conditions are equivalent, rather than unrelated.\n- E: The second condition is possible.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-2C93417334E6",
+      "sourceHash": "25dc23ed8d85a51442ac15e2b30d8eccd1121e7c4ee5fe944497f8184b28809b",
+      "cn": {
+        "content.title": "三角形 $ABC$ 与 $DEF$ 满足 $\\angle A=\\angle D$。\n下列哪个附加条件是两个三角形相似的充分但不必要条件？",
+        "content.blocks.0.text": "三角形 $ABC$ 与 $DEF$ 满足 $\\angle A=\\angle D$。\n下列哪个附加条件是两个三角形相似的充分但不必要条件？",
+        "content.options.2.text": "$AB=DE$ 且 $AC=DF$",
+        "solution.correctSolution": "已知条件:\n- 三角形 $ABC$ 与 $DEF$ 满足 $\\angle A=\\angle D$。\n下列哪个附加条件是两个三角形相似的充分但不必要条件？\n\n解题步骤:\n1. 按题目给定的顶点对应关系，两组对应边相等，且夹角相等，可由边角边判定三角形全等，进而相似；但对应边长相等并非相似所必需。\n2. 推导结果对应选项 C。\n\n选项核对:\n- A：$AB/DE=AC/DF$ 与已知夹角相等组成边角边相似条件；按给定对应关系，这也是必要条件，不符合“充分但不必要”。\n- B：$\\angle B=\\angle E$ 与已知角相等组成两角相似条件，按给定对应关系既充分又必要。\n- C：$AB=DE$ 且 $AC=DF$ 保证全等，因此足以保证相似；相似三角形的对应边长不必相等，所以此条件并非必要。\n- D：$AB/DE=BC/EF$ 中给定的相等角并非两边的夹角，不能一般地保证相似。\n- E：$\\angle C=\\angle F$ 同样组成两角相似条件，按给定对应关系既充分又必要。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Necessary and sufficient conditions: correct implication directions and counterexamples",
+        "solution.reviewGuidance": "Translate each condition into an implication before considering its converse. Use a counterexample to reject any direction that does not follow, then select the required classification.",
+        "solution.commonErrorCauses.0": "Reversing necessary and sufficient conditions. Write the implication before considering its converse or contrapositive.",
+        "solution.commonErrorCauses.1": "Choosing a combined option before judging each constituent statement. Establish the truth values before selecting the matching combination.",
+        "solution.correctSolution": "Given:\n- Triangles $ABC$ and $DEF$ satisfy $\\angle A=\\angle D$.\nWhich additional condition is sufficient but not necessary for the triangles to be similar?\n\nSolution steps:\n1. With the stated correspondence, equality of two corresponding sides and of their included angle establishes congruence, hence similarity. Equal corresponding lengths are not necessary for similarity.\n2. Match the derived result to option C.\n\nChecking the options:\n- A: The SAS condition $AB/DE=AC/DF$ guarantees similarity with the given included angle. Under the stated correspondence it is also necessary, so it does not meet the requested classification.\n- B: The condition $\\angle B=\\angle E$ gives AA similarity with the known angle equality. It is both necessary and sufficient under the stated correspondence.\n- C: The equalities $AB=DE$ and $AC=DF$ guarantee congruence and hence similarity, while similar triangles need not have equal corresponding side lengths.\n- D: In $AB/DE=BC/EF$, the given equal angle is not the included angle of these sides, so this does not generally guarantee similarity.\n- E: The condition $\\angle C=\\angle F$ also gives AA similarity and is necessary as well as sufficient under the stated correspondence.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-2FDDCEE8EDAA",
+      "sourceHash": "960a17cad75d2fbfdbc813aa73a8308d88ee93e717a02ded526fbf26377ca0c6",
+      "cn": {
+        "content.title": "某个数学归纳法证明使用归纳假设 $\\sum_{j=1}^{k}j2^j=(k-1)2^{k+1}+2$。加入下一项后，哪个恒等式能将所得表达式化为所需形式？",
+        "content.blocks.0.text": "某个数学归纳法证明使用归纳假设 $\\sum_{j=1}^{k}j2^j=(k-1)2^{k+1}+2$。加入下一项后，哪个恒等式能将所得表达式化为所需形式？",
+        "solution.correctSolution": "已知条件:\n- 某个数学归纳法证明使用归纳假设 $\\sum_{j=1}^{k}j2^j=(k-1)2^{k+1}+2$。加入下一项后，哪个恒等式能将所得表达式化为所需形式？\n\n解题步骤:\n1. 加上 $(k+1)2^{k+1}$ 后，合并两个 $2^{k+1}$ 的系数。\n2. 系数之和为 $2k$，因此合并后得到 $2k\\cdot2^{k+1}=k2^{k+2}$，从而得到 $k+1$ 时的情形。\n   ※ 常数项 $+2$、指数 $k+1$ 与系数 $2k$ 都必须在每行保持可追踪。\n\n选项核对:\n- B：$(k-1)2^{k+1}+(k+1)2^{k+1}=k2^{k+2}$ 是正确的合并恒等式。\n- A：$(k-1)2^{k+1}+(k+1)2^{k+1}=k2^{k+1}$ 在合并系数时少了一个因子 2。\n- C：$(k+1)2^{k+1}=2^{k+2}$ 不是对所有归纳指标成立的恒等式。\n- D：$k2^{k+2}=(k+1)2^{k+1}$ 不是对所有归纳指标成立的恒等式。\n- E：$(k-1)+(k+1)=k+1$ 未正确合并系数，并非恒等式。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选 A 时合并系数少了因子 2，误写为 $(k-1)2^{k+1}+(k+1)2^{k+1}=k2^{k+1}$。",
+        "solution.commonErrorCauses.1": "选 C 时把仅在特定指标值成立的 $(k+1)2^{k+1}=2^{k+2}$ 当成恒等式。",
+        "solution.commonErrorCauses.2": "选 D 时把仅在特定指标值成立的 $k2^{k+2}=(k+1)2^{k+1}$ 当成恒等式。",
+        "solution.commonErrorCauses.3": "选 E 时未正确相加系数；$(k-1)+(k+1)=k+1$ 不是恒等式。"
+      },
+      "en": {
+        "solution.examFocus": "Combining exponential factors in an inductive step",
+        "solution.reviewGuidance": "Retain the constant term and factor out the common power. The coefficient $2k$ supplies a factor of $2$ that can be absorbed into the power. After adding the next term, align powers, factor, and compare term by term with the target obtained by replacing $n$ with $k+1$.",
+        "solution.commonErrorCauses.0": "Option A omits a factor of 2 when combining coefficients, giving the false identity $(k-1)2^{k+1}+(k+1)2^{k+1}=k2^{k+1}$.",
+        "solution.commonErrorCauses.1": "Option C, $(k+1)2^{k+1}=2^{k+2}$, holds only at a particular index and is not an identity.",
+        "solution.commonErrorCauses.2": "Option D, $k2^{k+2}=(k+1)2^{k+1}$, holds only at a particular index and is not an identity.",
+        "solution.commonErrorCauses.3": "Option E adds the coefficients incorrectly: $(k-1)+(k+1)=k+1$ is not an identity.",
+        "solution.correctSolution": "Given:\n- An induction proof uses the hypothesis $\\sum_{j=1}^{k}j2^j=(k-1)2^{k+1}+2$. Which identity converts the expression after adding the next term into the required form?\n\nSolution steps:\n1. After adding $(k+1)2^{k+1}$, combine the two coefficients of $2^{k+1}$.\n2. Their sum is $2k$, so the combined term is $2k\\cdot2^{k+1}=k2^{k+2}$, giving the $k+1$ case.\n   ※ Keep track of the constant $+2$, exponent $k+1$ and coefficient $2k$ on every line.\n\nChecking the options:\n- B: $(k-1)2^{k+1}+(k+1)2^{k+1}=k2^{k+2}$ is the required identity.\n- A: $(k-1)2^{k+1}+(k+1)2^{k+1}=k2^{k+1}$ omits a factor of 2 when combining coefficients.\n- C: $(k+1)2^{k+1}=2^{k+2}$ is not an identity for all induction indices.\n- D: $k2^{k+2}=(k+1)2^{k+1}$ is not an identity for all induction indices.\n- E: $(k-1)+(k+1)=k+1$ does not correctly add the coefficients.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-323B009E7539",
+      "sourceHash": "3a94c8bbde3e22570289a173389344264bb1edb3137021b02ad0901da309bd9b",
+      "cn": {
+        "content.title": "图中给出了所有有效的蕴含关系 $P\\Rightarrow Q$、$R\\Rightarrow Q$ 和 $Q\\Rightarrow S$。考虑下列陈述。",
+        "content.blocks.0.text": "图中给出了所有有效的蕴含关系 $P\\Rightarrow Q$、$R\\Rightarrow Q$ 和 $Q\\Rightarrow S$。考虑下列陈述。",
+        "content.blocks.2.text": "I  $P\\lor R$ 是 $S$ 的充分条件。",
+        "content.blocks.3.text": "II  $S$ 是 $P\\land R$ 的必要条件。",
+        "content.blocks.4.text": "III  $Q$ 是 $S$ 的必要条件。",
+        "content.blocks.5.text": "哪些陈述为真？",
+        "content.options.0.text": "均不成立",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II、III 全部成立",
+        "content.blocks.1.alt": "有向蕴含关系图：P 与 R 均指向 Q，Q 指向 S。",
+        "content.images.0.alt": "有向蕴含关系图：P 与 R 均指向 Q，Q 指向 S。",
+        "content.images.0.svg.text.0": "有向蕴含关系图：P 与 R 均指向 Q，Q 指向 S。",
+        "solution.correctSolution": "已知条件:\n- 图中给出所有有效蕴含关系 $P\\Rightarrow Q$、$R\\Rightarrow Q$ 和 $Q\\Rightarrow S$。\n\n解题步骤:\n1. $P$ 或 $R$ 任一成立都可推出 $Q$，而 $Q$ 又推出 $S$，因此 $P\\lor R$ 是 $S$ 的充分条件，I 为真。\n2. $P\\land R$ 必然推出 $Q$，进而推出 $S$，因此 $S$ 是 $P\\land R$ 的必要条件，II 为真。\n3. 图中给出的是 $Q\\Rightarrow S$，而不是 $S\\Rightarrow Q$，不能据此将 $Q$ 视为 $S$ 的必要条件，III 为假。\n4. 仅 I 和 II 为真。\n\n选项核对:\n- A：表示全部为假，与仅 I、II 为真不符。\n- B：表示仅 I 为真，遗漏 II。\n- C：表示仅 II 为真，遗漏 I。\n- D：表示仅 III 为真，与结果不符。\n- E：恰好保留为真的 I 和 II。\n- F：表示仅 I、III 为真，错判 II、III。\n- G：表示仅 II、III 为真，错判 I、III。\n- H：表示三项均为真，错误包含 III。\n\n结论:\n因此答案为 E。",
+        "content.images.0.svg.text.1": "P",
+        "content.images.0.svg.text.2": "Q",
+        "content.images.0.svg.text.3": "R",
+        "content.images.0.svg.text.4": "S"
+      },
+      "en": {
+        "solution.examFocus": "Translating sufficient and necessary conditions into implications and composing paths through a network",
+        "solution.reviewGuidance": "Write “X is sufficient for Y” as $X\\Rightarrow Y$, and “X is necessary for Y” as $Y\\Rightarrow X$. Then look for paths following the arrows.",
+        "solution.commonErrorCauses.0": "Mistaking “$Q$ is sufficient for $S$” for “$Q$ is necessary for $S$”.",
+        "solution.commonErrorCauses.1": "Thinking that $P\\lor R$ requires both antecedents to hold.",
+        "solution.commonErrorCauses.2": "Failing to compose the implications into a path ending at $S$.",
+        "solution.commonErrorCauses.3": "Treating the displayed valid implications as equivalences.",
+        "solution.correctSolution": "Given:\n- The diagram gives all valid implications $P\\Rightarrow Q$, $R\\Rightarrow Q$ and $Q\\Rightarrow S$.\n\nSolution steps:\n1. Either $P$ or $R$ implies $Q$, and $Q$ implies $S$, so $P\\lor R$ is sufficient for $S$; I is true.\n2. The condition $P\\land R$ certainly implies $Q$ and hence $S$, so $S$ is necessary for $P\\land R$; II is true.\n3. The diagram gives $Q\\Rightarrow S$, not $S\\Rightarrow Q$, so it does not make $Q$ necessary for $S$; III is false.\n4. The true statements are I and II only.\n\nChecking the options:\n- A: This represents none of I, II and III, whereas the statement-by-statement test gives I and II only.\n- B: This represents I only, whereas the statement-by-statement test gives I and II only.\n- C: This represents II only, whereas the statement-by-statement test gives I and II only.\n- D: This represents III only, whereas the statement-by-statement test gives I and II only.\n- E: This retains exactly the true statements: I and II only.\n- F: This represents I and III only, whereas the statement-by-statement test gives I and II only.\n- G: This represents II and III only, whereas the statement-by-statement test gives I and II only.\n- H: This represents I, II and III, whereas the statement-by-statement test gives I and II only.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-39CC013AA686",
+      "sourceHash": "063e51e3400e026539943f2739b32893dbec8dfa01a41639877a296ab481988c",
+      "cn": {
+        "content.title": "有限集合 $A$ 与 $B$ 的元素个数相同。某函数将每个 $a\\in A$ 映射到唯一一个 $b\\in B$，且每个 $b\\in B$ 都至少有一个原像。考虑下列结论。",
+        "content.blocks.0.text": "有限集合 $A$ 与 $B$ 的元素个数相同。某函数将每个 $a\\in A$ 映射到唯一一个 $b\\in B$，且每个 $b\\in B$ 都至少有一个原像。考虑下列结论。",
+        "content.blocks.1.text": "I  每个 $b\\in B$ 在 $A$ 中都恰好有一个原像。",
+        "content.blocks.2.text": "II  某个 $b\\in B$ 在 $A$ 中有两个原像。",
+        "content.blocks.3.text": "III  $A$ 中不同的元素在 $B$ 中有不同的像。",
+        "content.blocks.4.text": "哪些陈述为真？",
+        "content.options.0.text": "均不成立",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II、III 全部成立",
+        "solution.correctSolution": "已知条件:\n- 有限集合 $A$ 与 $B$ 的基数相等，且从 $A$ 到 $B$ 的函数是满射。\n\n解题步骤:\n1. 对于两个元素个数相等的有限集合，若一个值域元素有不止一个原像，就会导致另一个没有原像，与满射矛盾，因此 I 为真。\n2. 同一计数论证说明函数为单射，不存在有两个原像的值域元素，因此 II 为假。\n3. 单射表示定义域中不同元素具有不同的像，因此 III 为真。\n4. 仅 I 和 III 为真。\n\n选项核对:\n- A：表示全部为假，与结果不符。\n- B：仅选 I，遗漏 III。\n- C：仅选 II，与结果不符。\n- D：仅选 III，遗漏 I。\n- E：选 I、II，错误包含 II，并遗漏 III。\n- F：恰好选出为真的 I、III。\n- G：选 II、III，错误包含 II，并遗漏 I。\n- H：三项全选，错误包含 II。\n\n结论:\n因此答案为 F。"
+      },
+      "en": {
+        "solution.examFocus": "Counting: a surjection between finite sets of equal cardinality is a bijection",
+        "solution.reviewGuidance": "Draw $|A|=|B|=n$ slots. Surjectivity requires each slot to contain at least one ball, but there are only $n$ balls, so each contains exactly one. Translate this count into injectivity and bijectivity.",
+        "solution.commonErrorCauses.0": "Assuming every surjection is injective, without the finite equal-cardinality hypothesis.",
+        "solution.commonErrorCauses.1": "Allowing one element to have two preimages without accounting for the resulting missing preimage elsewhere.",
+        "solution.commonErrorCauses.2": "Failing to use the pigeonhole principle to check the total number of preimages.",
+        "solution.commonErrorCauses.3": "Applying behaviour of infinite sets to finite sets of equal cardinality.",
+        "solution.correctSolution": "Given:\n- Finite sets $A$ and $B$ have equal cardinality, and a function from $A$ to $B$ is surjective.\n\nSolution steps:\n1. A surjection between finite sets of equal size cannot give one codomain element more than one preimage without leaving another with none, so I is true.\n2. The same counting argument makes the function injective, so no codomain element has two preimages and II is false.\n3. Injectivity means that distinct elements of the domain have distinct images, so III is true.\n4. The true statements are I and III only.\n\nChecking the options:\n- A: This represents none of I, II and III, whereas the statement-by-statement test gives I and III only.\n- B: This represents I only, whereas the statement-by-statement test gives I and III only.\n- C: This represents II only, whereas the statement-by-statement test gives I and III only.\n- D: This represents III only, whereas the statement-by-statement test gives I and III only.\n- E: This represents I and II only, whereas the statement-by-statement test gives I and III only.\n- F: This retains exactly the true statements: I and III only.\n- G: This represents II and III only, whereas the statement-by-statement test gives I and III only.\n- H: This represents I, II and III, whereas the statement-by-statement test gives I and III only.\n\nConclusion:\nTherefore the answer is F."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-3C9E0EDE9F04",
+      "sourceHash": "f76da96564f2122441631b2471b3e73f621286acc4b986c8290ea1b2ee1995c5",
+      "cn": {
+        "content.title": "对于整数 $n$，条件“$n$ 是奇数”是“$n^2$ 是奇数”的哪一种条件？",
+        "content.blocks.0.text": "对于整数 $n$，条件“$n$ 是奇数”是“$n^2$ 是奇数”的哪一种条件？",
+        "content.options.0.text": "充分但不必要。",
+        "content.options.1.text": "充分且必要。",
+        "content.options.2.text": "必要但不充分。",
+        "content.options.3.text": "既不必要也不充分。",
+        "content.options.4.text": "仅对正整数 $n$ 才是充分条件。",
+        "solution.correctSolution": "已知条件:\n- 对于整数 $n$，条件“$n$ 是奇数”是“$n^2$ 是奇数”的哪一种条件？\n\n解题步骤:\n1. 奇数的平方是奇数。\n2. 若 $n^2$ 是奇数，则 $n$ 不可能为偶数，因此 $n$ 为奇数。\n   ※ 正向和反向都必须分别给出证明。\n\n选项核对:\n- B：充分且必要，与两向推导一致。\n- A：必要性也成立，不能判定为“充分但不必要”。\n- C：充分性也成立，不能判定为“必要但不充分”。\n- D：两个方向都成立，不能说既不必要也不充分。\n- E：充分性对所有整数 $n$ 都成立，并非仅对正整数成立。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选 A 时遗漏了必要性；奇偶性关系在两个方向上均成立。",
+        "solution.commonErrorCauses.1": "选 C 时遗漏了充分性。",
+        "solution.commonErrorCauses.2": "选 D 时否定了两个已经成立的方向。",
+        "solution.commonErrorCauses.3": "选 E 时增加了无须限定的正数条件；充分性对所有整数 $n$ 成立。"
+      },
+      "en": {
+        "solution.examFocus": "Both directions of the equivalence between parity of an integer and its square",
+        "solution.reviewGuidance": "A necessary and sufficient condition requires both implications. For the reverse implication, use the contrapositive that an even integer has an even square. Prove the forward implication algebraically and check the reverse using a counterexample test or contraposition.",
+        "solution.commonErrorCauses.0": "Option A overlooks necessity; the parity relation holds in both directions.",
+        "solution.commonErrorCauses.1": "Option C overlooks sufficiency.",
+        "solution.commonErrorCauses.2": "Option D denies both established implications.",
+        "solution.commonErrorCauses.3": "Option E adds an unnecessary positivity restriction: sufficiency holds for all integers $n$.",
+        "solution.correctSolution": "Given:\n- For an integer $n$, the condition '$n$ is odd' is what kind of condition for '$n^2$ is odd'?\n\nSolution steps:\n1. An odd integer has an odd square.\n2. If $n^2$ is odd, then $n$ cannot be even, so $n$ is odd.\n   ※ Give a separate justification for each implication.\n\nChecking the options:\n- B: Both implications hold, so the condition is necessary and sufficient.\n- A: Necessity also holds, so “sufficient but not necessary” is false.\n- C: Sufficiency also holds, so “necessary but not sufficient” is false.\n- D: Both implications hold, rather than neither.\n- E: Sufficiency holds for every integer $n$, without a positivity restriction.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-3D34B33EA08B",
+      "sourceHash": "59a2d5edd0d9224a80373a8bcfdd434e0a3fa59fc8e42a98eda05ba199b2f514",
+      "cn": {
+        "content.title": "图中 A 与 B 之间有双向蕴含，B 蕴含 C，C 蕴含 D。若两个陈述可以相互推出，则称它们等价。\n哪一对陈述等价？",
+        "content.blocks.0.text": "图中 A 与 B 之间有双向蕴含，B 蕴含 C，C 蕴含 D。若两个陈述可以相互推出，则称它们等价。\n哪一对陈述等价？",
+        "content.options.0.text": "$A$ 与 $C$",
+        "content.options.1.text": "$C$ 与 $D$",
+        "content.options.2.text": "$A$ 与 $D$",
+        "content.options.3.text": "$A$ 与 $B$",
+        "content.options.4.text": "$B$ 与 $C$",
+        "content.blocks.1.alt": "A 与 B 之间有双向箭头；另有从 B 到 C、从 C 到 D 的箭头。",
+        "content.images.0.alt": "A 与 B 之间有双向箭头；另有从 B 到 C、从 C 到 D 的箭头。",
+        "content.images.0.svg.text.0": "A 与 B 相互蕴含；B 蕴含 C；C 蕴含 D。",
+        "solution.correctSolution": "已知条件:\n- 图中 A 与 B 之间有双向蕴含，B 蕴含 C，C 蕴含 D。若两个陈述可以相互推出，则称它们等价。\n哪一对陈述等价？\n\n解题步骤:\n1. 题干明确给出了 $A$ 与 $B$ 之间的双向蕴含。\n2. 其余箭头只从 $B$ 指向 $C$，再从 $C$ 指向 $D$，没有给出返回路径。\n3. 因此，只有 $A$ 与 $B$ 等价。\n\n选项核对:\n- A：路径 $A\\Rightarrow B\\Rightarrow C$ 只保证单向蕴含，不能说明 $A$ 与 $C$ 等价。\n- B：不能反向使用 $C\\Rightarrow D$ 来断言 $C$ 与 $D$ 等价。\n- C：将正向蕴含连接起来，并不意味着 $A$ 与 $D$ 可以相互推出。\n- D：$A$ 与 $B$ 确有双向蕴含，故等价。\n- E：$B$ 与 $C$ 之间只有一个方向的箭头，不能视为等价。\n\n结论:\n因此答案为 D。",
+        "content.images.0.svg.text.1": "A",
+        "content.images.0.svg.text.2": "B",
+        "content.images.0.svg.text.3": "C",
+        "content.images.0.svg.text.4": "D"
+      },
+      "en": {
+        "solution.examFocus": "Distinguishing one-way implications from logical equivalence",
+        "solution.reviewGuidance": "Write each condition as an implication before deciding whether it can be reversed. Use a counterexample to exclude unsupported directions, then select the pair for which both directions are provided.",
+        "solution.commonErrorCauses.0": "Reversing necessary and sufficient conditions. Write an implication before deciding whether its converse or contrapositive is available.",
+        "solution.commonErrorCauses.1": "Selecting a combination without checking each statement. Establish the complete truth values first.",
+        "solution.correctSolution": "Given:\n- The diagram shows implications in both directions between A and B, from B to C, and from C to D. Two statements are equivalent when each can be deduced from the other.\nWhich pair is equivalent?\n\nSolution steps:\n1. The stem states implications in both directions between $A$ and $B$.\n2. The remaining implications run only from $B$ to $C$ and from $C$ to $D$, so they provide no return path.\n3. Therefore only $A$ and $B$ are equivalent.\n\nChecking the options:\n- A: The path $A\\Rightarrow B\\Rightarrow C$ establishes only one direction, so it does not establish equivalence between $A$ and $C$.\n- B: The implication $C\\Rightarrow D$ cannot be reversed to establish equivalence between $C$ and $D$.\n- C: Chaining the forward implications does not show that $A$ and $D$ imply one another.\n- D: Both implications between $A$ and $B$ are given, so they are equivalent.\n- E: Only one implication between $B$ and $C$ is given, so equivalence does not follow.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-3F2D55D82008",
+      "sourceHash": "738bde48e4994f32cf74107fbc1015df52bc095bfb4a558bb3531f3f42d69b2d",
+      "cn": {
+        "content.title": "图中给出蕴含关系 $84\\mid n\\Rightarrow28\\mid n$、$84\\mid n\\Rightarrow21\\mid n$、$28\\mid n\\Rightarrow7\\mid n$ 和 $21\\mid n\\Rightarrow7\\mid n$。从 $84\\mid n$ 出发，沿两条不同的有向路径能到达哪个条件？",
+        "content.blocks.0.text": "图中给出蕴含关系 $84\\mid n\\Rightarrow28\\mid n$、$84\\mid n\\Rightarrow21\\mid n$、$28\\mid n\\Rightarrow7\\mid n$ 和 $21\\mid n\\Rightarrow7\\mid n$。从 $84\\mid n$ 出发，沿两条不同的有向路径能到达哪个条件？",
+        "content.blocks.1.alt": "整除关系图：84 整除 n 分别指向 28 整除 n 和 21 整除 n，后二者均指向 7 整除 n。",
+        "content.images.0.alt": "整除关系图：84 整除 n 分别指向 28 整除 n 和 21 整除 n，后二者均指向 7 整除 n。",
+        "content.images.0.svg.text.0": "整除关系图：84 整除 n 分别指向 28 整除 n 和 21 整除 n，后二者均指向 7 整除 n。",
+        "solution.correctSolution": "已知条件:\n- 图中给出蕴含关系 $84\\mid n\\Rightarrow28\\mid n$、$84\\mid n\\Rightarrow21\\mid n$、$28\\mid n\\Rightarrow7\\mid n$ 和 $21\\mid n\\Rightarrow7\\mid n$。从 $84\\mid n$ 出发，沿两条不同的有向路径能到达哪个条件？\n\n解题步骤:\n1. 一条路径为 $84\\mid n\\Rightarrow28\\mid n\\Rightarrow7\\mid n$。\n2. 另一条路径为 $84\\mid n\\Rightarrow21\\mid n\\Rightarrow7\\mid n$；其余所列节点均没有两条路径。\n   ※ 每条路径都要按箭头顺序写出完整节点序列。\n\n选项核对:\n- B：$7\\mid n$ 是两条不同路径的共同终点。\n- A：$84\\mid n$ 是起点，图中没有返回它的有向路径。\n- C：$28\\mid n$ 只有一条从起点到达它的路径。\n- D：$21\\mid n$ 也只有一条从起点到达它的路径。\n- E：$14\\mid n$ 并不是图中节点；即使整除条件本身可由起点推出，也不是图中两条路径的共同终点。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选 A 时误把起点 $84\\mid n$ 当成两条路径的共同终点；图中没有返回起点的箭头。",
+        "solution.commonErrorCauses.1": "选 C 时未数清路径；从起点到 $28\\mid n$ 只有一条路径。",
+        "solution.commonErrorCauses.2": "选 D 时未数清路径；从起点到 $21\\mid n$ 只有一条路径。",
+        "solution.commonErrorCauses.3": "选 E 时将图中不存在的节点 $14\\mid n$ 当成了两条所示路径的终点。",
+        "content.images.0.svg.text.1": "84 ∣ n",
+        "content.images.0.svg.text.2": "28 ∣ n",
+        "content.images.0.svg.text.3": "21 ∣ n",
+        "content.images.0.svg.text.4": "7 ∣ n"
+      },
+      "en": {
+        "solution.examFocus": "Counting distinct directed paths in an implication diagram",
+        "solution.reviewGuidance": "Distinct paths have different edge sequences but the same endpoint. List the directed paths from the starting node and record intermediate nodes instead of relying only on the number of incoming arrows.",
+        "solution.commonErrorCauses.0": "Option A is the starting node $84\\mid n$; the graph has no directed return path to it.",
+        "solution.commonErrorCauses.1": "Option C, $28\\mid n$, has only one path from the starting node.",
+        "solution.commonErrorCauses.2": "Option D, $21\\mid n$, also has only one path from the starting node.",
+        "solution.commonErrorCauses.3": "Option E, $14\\mid n$, is not a node in the displayed graph, so it cannot be the endpoint of its two paths.",
+        "solution.correctSolution": "Given:\n- The diagram shows implications $84\\mid n\\Rightarrow28\\mid n$, $84\\mid n\\Rightarrow21\\mid n$, $28\\mid n\\Rightarrow7\\mid n$, and $21\\mid n\\Rightarrow7\\mid n$. Which condition is reached from $84\\mid n$ by two distinct directed paths?\n\nSolution steps:\n1. One path is $84\\mid n\\Rightarrow28\\mid n\\Rightarrow7\\mid n$.\n2. The other is $84\\mid n\\Rightarrow21\\mid n\\Rightarrow7\\mid n$; no other listed node has two paths.\n   ※ Write the full sequence of nodes on each path in arrow order.\n\nChecking the options:\n- B: $7\\mid n$ is the endpoint of both distinct paths.\n- A: $84\\mid n$ is the starting node, with no directed return paths.\n- C: $28\\mid n$ is reached by only one path.\n- D: $21\\mid n$ is reached by only one path.\n- E: $14\\mid n$ is not a node in this graph; although the divisibility condition follows mathematically from the starting condition, it is not the endpoint of the two displayed paths.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-3F7E33C87CA9",
+      "sourceHash": "48793fd0da6f1aad44a140e7425aadeeb00696c69ecfabb2b19b9df680d56751",
+      "cn": {
+        "content.title": "对于正数 $x$、$y$，已知 $x+y=10$。下列哪个条件是 $xy=25$ 的充分必要条件？",
+        "content.blocks.0.text": "对于正数 $x$、$y$，已知 $x+y=10$。下列哪个条件是 $xy=25$ 的充分必要条件？",
+        "solution.correctSolution": "已知条件:\n- 对于正数 $x$、$y$，已知 $x+y=10$。下列哪个条件是 $xy=25$ 的充分必要条件？\n\n解题步骤:\n1. 对于正数 $x,y$，其和固定为 $10$，由算术—几何平均不等式有 $xy\\le25$，且等号成立当且仅当 $x=y$。\n2. 推导结果对应选项 B。\n\n选项核对:\n- A：$x\\ge y$ 只是宽泛的大小关系，不能保证乘积达到指定值。\n- B：$x=y$ 正是等号成立的充分必要条件。\n- C：$x,y\\ge1$ 虽增加了下界，仍不能保证二者相等。\n- D：$x-y=1$ 要求两数不相等，不可能是等号成立的条件。\n- E：$x=4$ 不是使乘积达到最大值的取值。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Recognising a necessary and sufficient equality condition",
+        "solution.reviewGuidance": "Translate the claimed equality condition into both implication directions. Use the equality case of the inequality to establish necessity as well as sufficiency.",
+        "solution.commonErrorCauses.0": "Reversing necessary and sufficient conditions. Write the implication before considering its converse or contrapositive.",
+        "solution.commonErrorCauses.1": "Selecting a combination without evaluating each constituent statement. Establish all truth values first.",
+        "solution.correctSolution": "Given:\n- For positive $x$ and $y$ with $x+y=10$, which condition is necessary and sufficient for $xy=25$?\n\nSolution steps:\n1. For positive $x,y$ with fixed sum $10$, AM–GM gives $xy\\le25$, with equality exactly when $x=y$.\n2. Match the derived result to option B.\n\nChecking the options:\n- A: The broad ordering condition $x\\ge y$ does not guarantee the required product.\n- B: The condition $x=y$ is exactly the necessary and sufficient equality condition.\n- C: The stronger lower bounds $x,y\\ge1$ still do not guarantee that the numbers are equal.\n- D: The condition $x-y=1$ makes the two numbers unequal, so equality cannot hold in AM–GM.\n- E: The value $x=4$ does not maximise the product.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-471900846CFC",
+      "sourceHash": "e52e04041996d3a983b416924bf42bed3e84e2655a76db23126c949dddb22f5c",
+      "cn": {
+        "content.title": "图中给出蕴含关系 $A\\Rightarrow B$ 与 $B\\Rightarrow C$。增加下列哪个蕴含关系后，可使 $A$ 与 $C$ 逻辑等价？",
+        "content.blocks.0.text": "图中给出蕴含关系 $A\\Rightarrow B$ 与 $B\\Rightarrow C$。增加下列哪个蕴含关系后，可使 $A$ 与 $C$ 逻辑等价？",
+        "content.blocks.1.alt": "有向蕴含链：A 指向 B，B 指向 C。",
+        "content.images.0.alt": "有向蕴含链：A 指向 B，B 指向 C。",
+        "content.images.0.svg.text.0": "有向蕴含链：A 指向 B，B 指向 C。",
+        "solution.correctSolution": "已知条件:\n- 图中给出蕴含关系 $A\\Rightarrow B$ 与 $B\\Rightarrow C$。增加下列哪个蕴含关系后，可使 $A$ 与 $C$ 逻辑等价？\n\n解题步骤:\n1. 已知链条已经给出 $A\\Rightarrow C$。\n2. 要逻辑等价，还需 $C\\Rightarrow A$，即选项 D。\n   ※ 必须写出两个端点之间的双向蕴含，而不是仅增加链条中已有的箭头。\n\n选项核对:\n- D：$C\\Rightarrow A$ 补上所缺的反向蕴含。\n- A：$A\\Rightarrow C$ 已经成立，未补上反向关系。\n- B：$B\\Rightarrow A$ 只使前两个节点互相可达，仍无法从末端返回起点。\n- C：$C\\Rightarrow B$ 只使后两个节点互相可达，仍无法返回起点。\n- E：$B\\Rightarrow C$ 是已有箭头，未增加所缺的反向路径。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选 A 时重复已有的 $A\\Rightarrow C$，没有补上反向蕴含。",
+        "solution.commonErrorCauses.1": "选 B 时只加入 $B\\Rightarrow A$，末端仍没有返回起点的路径。",
+        "solution.commonErrorCauses.2": "选 C 时只加入 $C\\Rightarrow B$，仍无法到达起点。",
+        "solution.commonErrorCauses.3": "选 E 时重复图中已有的 $B\\Rightarrow C$，没有增加所需的反向路径。",
+        "content.images.0.svg.text.1": "A",
+        "content.images.0.svg.text.2": "B",
+        "content.images.0.svg.text.3": "C"
+      },
+      "en": {
+        "solution.examFocus": "Completing an implication chain to obtain logical equivalence",
+        "solution.reviewGuidance": "Equivalence needs both directions. Transitivity already gives the forward direction along the chain, so add the missing reverse implication between its endpoints.",
+        "solution.commonErrorCauses.0": "Option A repeats the established implication $A\\Rightarrow C$ and does not supply the reverse direction.",
+        "solution.commonErrorCauses.1": "Option B adds only $B\\Rightarrow A$, leaving no path from the final node back to the starting node.",
+        "solution.commonErrorCauses.2": "Option C adds only $C\\Rightarrow B$, still leaving the starting node unreachable from the final node.",
+        "solution.commonErrorCauses.3": "Option E repeats the existing implication $B\\Rightarrow C$ and adds no reverse path.",
+        "solution.correctSolution": "Given:\n- The diagram shows the implications $A\\Rightarrow B$ and $B\\Rightarrow C$. Which additional implication makes $A$ and $C$ logically equivalent?\n\nSolution steps:\n1. The displayed chain already gives $A\\Rightarrow C$.\n2. Logical equivalence additionally requires $C\\Rightarrow A$, which is exactly option D.\n   ※ Establish both directions between the endpoints instead of adding an arrow already implied by the chain.\n\nChecking the options:\n- D: $C\\Rightarrow A$ supplies the missing reverse implication.\n- A: $A\\Rightarrow C$ already follows and does not supply the reverse direction.\n- B: $B\\Rightarrow A$ links the first two nodes both ways, but the final node still cannot reach the starting node.\n- C: $C\\Rightarrow B$ links the last two nodes both ways, but the starting node remains unreachable from them.\n- E: $B\\Rightarrow C$ is already present and supplies no new reverse path.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-4C6F15952557",
+      "sourceHash": "f09d28bbae4b9b824f74fedc0fadc5746fad24b2116d88d2c48cee4387b7a3a9",
+      "cn": {
+        "content.title": "表达式 $n^2+n+41$ 在整数 $n$ 从 $0$ 到 $39$ 时都为质数。下一个能推翻“它对所有非负整数都为质数”这一猜想的 $n$ 值是哪一个？",
+        "content.blocks.0.text": "表达式 $n^2+n+41$ 在整数 $n$ 从 $0$ 到 $39$ 时都为质数。下一个能推翻“它对所有非负整数都为质数”这一猜想的 $n$ 值是哪一个？",
+        "solution.correctSolution": "已知条件:\n- 表达式 $n^2+n+41$ 在整数 $n$ 从 $0$ 到 $39$ 时都为质数。下一个能推翻“它对所有非负整数都为质数”这一猜想的 $n$ 值是哪一个？\n\n解题步骤:\n1. 代入 $n=40$，得到 $40^2+40+41=1681$。\n2. 由于 $1681=41^2$，该数为合数，因此否定了这一全称猜想。\n   ※ 反例必须给出明确代入值，以及可核验的计算来说明结论不成立。\n\n选项核对:\n- D：$n=40$ 是已检验区间后的下一个整数，且给出合数。\n- A：$n=39$ 已属于题目声明成立的区间，不能作为反例。\n- B：$n=41$ 也可给出合数，但不是已检验区间后的下一个整数。\n- C：$n=42$ 不是该区间后的下一个整数。\n- E：$n=43$ 也不是该区间后的下一个整数。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选 A 时使用 $n=39$，但它已在题目给定的质数区间内。",
+        "solution.commonErrorCauses.1": "选 B 时得到的 $n=41$ 也能提供反例，但不是紧邻已检验区间的下一个整数。",
+        "solution.commonErrorCauses.2": "选 C 时跳到了 $n=42$，没有选取已检验区间后的下一个整数。",
+        "solution.commonErrorCauses.3": "选 E 时跳到了 $n=43$，没有选取已检验区间后的下一个整数。"
+      },
+      "en": {
+        "solution.examFocus": "Refuting a conjecture using the first value beyond a tested interval",
+        "solution.reviewGuidance": "One counterexample disproves a universal claim. Since the expression is prime through $39$, test $40$ next and look for the perfect square. Many supporting examples are not a proof; values that interact with the constant term can reveal a factorisation.",
+        "solution.commonErrorCauses.0": "Option A, $n=39$, is inside the interval already stated to give primes.",
+        "solution.commonErrorCauses.1": "Option B, $n=41$, also gives a counterexample, but it is not the next integer after the tested interval.",
+        "solution.commonErrorCauses.2": "Option C, $n=42$, is not the next integer after the tested interval.",
+        "solution.commonErrorCauses.3": "Option E, $n=43$, is not the next integer after the tested interval.",
+        "solution.correctSolution": "Given:\n- The expression $n^2+n+41$ is prime for every integer $n$ from $0$ to $39$. Which next value of $n$ disproves the conjecture that it is always prime for non-negative integers?\n\nSolution steps:\n1. Substitute $n=40$ to obtain $40^2+40+41=1681$.\n2. Since $1681=41^2$, the value is composite and refutes the universal conjecture.\n   ※ Give the explicit substituted value and a checkable calculation showing that the conclusion fails.\n\nChecking the options:\n- D: $n=40$ is the next integer after the tested interval and gives a composite value.\n- A: $n=39$ is already in the stated prime-producing interval.\n- B: $n=41$ also gives a composite value, but is not the next integer after the interval.\n- C: $n=42$ is not the next integer after the interval.\n- E: $n=43$ is not the next integer after the interval.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-50BEEC4F6B25",
+      "sourceHash": "f4c83679d57e8f0a0e986bc7759d62384c43f90b1bfafa59072707795d91e2ca",
+      "cn": {
+        "content.title": "某学生声称：“每个大于 $1$ 的整数都是质数。”下列哪项证据能推翻这个说法？",
+        "content.blocks.0.text": "某学生声称：“每个大于 $1$ 的整数都是质数。”下列哪项证据能推翻这个说法？",
+        "content.options.0.text": "存在大于 $1$ 的质数。",
+        "content.options.1.text": "没有任何大于 $1$ 的整数是质数。",
+        "content.options.2.text": "某个不大于 $1$ 的整数不是质数。",
+        "content.options.3.text": "每个质数都大于 $1$。",
+        "content.options.4.text": "存在整数 $n>1$，且它不是质数。",
+        "solution.examFocus": "用反例推翻全称命题。",
+        "solution.reviewGuidance": "先辨明题目要的是猜想、反例还是证明。反例必须满足前提并使结论不成立。一般而言，区分 $\\forall x\\exists y$ 与 $\\exists y\\forall x$ 时，应记录每个对象的选取顺序。",
+        "solution.correctSolution": "已知条件:\n- 某学生声称：“每个大于 $1$ 的整数都是质数。”下列哪项证据能推翻这个说法？\n\n解题步骤:\n1. 只需找到一个大于 $1$ 且不是质数的整数，即可推翻这个全称命题。\n2. 推导结果对应选项 E。\n\n选项核对:\n- A：存在大于 $1$ 的质数只是一个支持例，不能推翻原命题。\n- B：“没有任何大于 $1$ 的整数是质数”是更强的全称否定，而且该陈述本身不符合事实，不能作为有效证据。\n- C：某个不大于 $1$ 的整数不是质数，这个对象不满足原命题的前提。\n- D：每个质数都大于 $1$ 只是逆向的性质，没有提供原命题的反例。\n- E：存在一个非质数整数 $n>1$，正是所需反例。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "混淆 $\\forall$ 与 $\\exists$ 的作用：否定全称命题只需存在一个满足前提而不满足结论的对象。",
+        "solution.commonErrorCauses.1": "误以为推翻全称命题必须检查所有对象；实际只需一个反例，但它必须满足题干前提。"
+      },
+      "en": {
+        "solution.examFocus": "Disproving a universal claim with a counterexample",
+        "solution.reviewGuidance": "Identify whether the question asks for a conjecture, a counterexample or a proof. A counterexample needs a true premise and a false conclusion. More generally, distinguish quantifier orders such as $\\forall x\\exists y$ and $\\exists y\\forall x$ by recording which object is chosen first.",
+        "solution.commonErrorCauses.0": "Confusing $\\forall$ with $\\exists$: one object satisfying the premise but not the conclusion refutes a universal claim.",
+        "solution.commonErrorCauses.1": "Thinking that refutation requires checking every object. One counterexample is sufficient, provided it satisfies the premise.",
+        "solution.correctSolution": "Given:\n- A student claims, 'Every integer greater than $1$ is prime.' Which evidence disproves the claim?\n\nSolution steps:\n1. A universal claim is disproved by one integer greater than $1$ that is not prime.\n2. Match the derived result to option E.\n\nChecking the options:\n- A: A prime greater than $1$ is a supporting example, not a counterexample.\n- B: The assertion that no integer greater than $1$ is prime is stronger than the required negation and is itself false, so it is not valid evidence.\n- C: An integer not greater than $1$ lies outside the premise.\n- D: Every prime being greater than $1$ is a converse-like fact and supplies no counterexample.\n- E: A non-prime integer $n>1$ is exactly the required counterexample.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-50D37FB6947C",
+      "sourceHash": "bf5d843efb660048294f85bbc4739b655ba83a6da01ec879998509585808f8f0",
+      "cn": {
+        "content.title": "将两边非负的量平方来证明 $|x+y|\\le|x|+|y|$ 时，哪个引理能完成证明？",
+        "content.blocks.0.text": "将两边非负的量平方来证明 $|x+y|\\le|x|+|y|$ 时，哪个引理能完成证明？",
+        "solution.correctSolution": "已知条件:\n- 将两边非负的量平方来证明 $|x+y|\\le|x|+|y|$ 时，哪个引理能完成证明？\n\n解题步骤:\n1. 平方后，比较化为 $x^2+2xy+y^2\\le x^2+2|xy|+y^2$。\n2. 消去相同项后，恰好得到 $xy\\le|xy|$，这对每个实数 $xy$ 都成立。\n   ※ 平方前写明两边非负，化简后只保留真正需要证明的不等式。\n\n选项核对:\n- D：$xy\\le|xy|$ 正是所需引理。\n- A：$xy\\ge|xy|$ 不对所有实数乘积成立，且方向与所需不等式相反。\n- B：$x^2+y^2\\le0$ 一般不成立，两个平方之和实际非负。\n- C：$x+y\\ge0$ 不由原条件保证，也不是证明所需的附加假设。\n- E：$|x|+|y|=|x+y|$ 只在部分情形成立，不能预先把所要证明的不等式当成恒等式。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选 A 时使用了不对所有乘积成立的反向不等式 $xy\\ge|xy|$。",
+        "solution.commonErrorCauses.1": "选 B 时把平方和误判为非正；$x^2+y^2\\le0$ 一般不成立。",
+        "solution.commonErrorCauses.2": "选 C 时额外要求了题目不保证、证明也不需要的 $x+y\\ge0$。",
+        "solution.commonErrorCauses.3": "选 E 时把只在部分情形成立的 $|x|+|y|=|x+y|$ 当成恒等式，未证明一般不等式。"
+      },
+      "en": {
+        "solution.examFocus": "The key lemma in a proof of the triangle inequality by squaring",
+        "solution.reviewGuidance": "Nonnegativity permits comparison of squares. After expansion, use the fact that every real number is at most its absolute value. Confirm both sides are nonnegative, expand and cancel common terms, without imposing the extra assumption $x+y\\ge0$.",
+        "solution.commonErrorCauses.0": "Option A uses the reversed inequality $xy\\ge|xy|$, which fails for negative products.",
+        "solution.commonErrorCauses.1": "Option B incorrectly assumes $x^2+y^2\\le0$, whereas a sum of squares is nonnegative.",
+        "solution.commonErrorCauses.2": "Option C imposes $x+y\\ge0$, which is neither guaranteed nor needed.",
+        "solution.commonErrorCauses.3": "Option E assumes $|x|+|y|=|x+y|$, an equality holding only in some cases, rather than proving the inequality in general.",
+        "solution.correctSolution": "Given:\n- Which lemma completes the proof of $|x+y|\\le|x|+|y|$ obtained by squaring both non-negative sides?\n\nSolution steps:\n1. Squaring reduces the comparison to $x^2+2xy+y^2\\le x^2+2|xy|+y^2$.\n2. After cancellation this is exactly $xy\\le|xy|$, which is true for every real $xy$.\n   ※ State that both sides are nonnegative before squaring, then isolate the inequality that actually needs proving.\n\nChecking the options:\n- D: $xy\\le|xy|$ is exactly the required lemma.\n- A: $xy\\ge|xy|$ fails for negative products and has the wrong direction.\n- B: $x^2+y^2\\le0$ is not generally true; a sum of squares is nonnegative.\n- C: $x+y\\ge0$ is not guaranteed and is not needed in this proof.\n- E: $|x|+|y|=|x+y|$ holds only in some cases and cannot be assumed as an identity.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-51BCDE4F82FC",
+      "sourceHash": "1defe997509adb1f0cece4067a9087dfc6d0817c1011975ec9e9ea4dbcb3cabe",
+      "cn": {
+        "content.title": "非零实数 $a,b,c$ 满足 $ab>0$ 且 $bc<0$。下列哪项与这些条件不相容？",
+        "content.blocks.0.text": "非零实数 $a,b,c$ 满足 $ab>0$ 且 $bc<0$。下列哪项与这些条件不相容？",
+        "content.options.0.text": "$a>0$，$b>0$，$c<0$",
+        "content.options.1.text": "$a>0$，$c<0$",
+        "content.options.2.text": "$a<0$，$b<0$，$c>0$",
+        "content.options.3.text": "$a$ 与 $c$ 异号。",
+        "content.options.4.text": "$a<0$，$b>0$，$c<0$",
+        "solution.examFocus": "根据乘积的正负判断符号组合是否与已知条件相容。",
+        "solution.reviewGuidance": "先判断每个乘积要求同号还是异号，列出允许的符号组合，再逐项检查是否与这些组合相容。",
+        "solution.correctSolution": "已知条件:\n- 非零实数 $a,b,c$ 满足 $ab>0$ 且 $bc<0$。下列哪项与这些条件不相容？\n\n解题步骤:\n1. 由于 $ab>0$，$a$ 与 $b$ 同号。由于 $bc<0$，$b$ 与 $c$ 异号。\n2. 因此，a 与 c 异号。完全给出符号的选项中，唯一违反条件的是 $a<0,b>0,c<0$，因为此时 $ab<0$。\n3. 因此选项 E 不相容。\n\n选项核对:\n- A：相容，$a$ 与 $b$ 同号，而 $b$ 与 $c$ 异号。\n- B：相容，$a$ 为正、$c$ 为负是允许的一种情况，但不是所有情况下必然成立的符号选择。\n- C：相容，$a$ 与 $b$ 均为负，$c$ 为正。\n- D：正是两个乘积条件必然推出的符号关系。\n- E：不相容，$a<0$ 与 $b>0$ 导致 $ab<0$，故应选此项。\n\n结论:\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": "Deducing compatible and incompatible signs from products",
+        "solution.reviewGuidance": "Determine whether each product requires equal or opposite signs. List the compatible sign patterns, then check each proposed condition against them.",
+        "solution.commonErrorCauses.0": "Reversing necessary and sufficient conditions. Write an implication before considering its converse or contrapositive.",
+        "solution.commonErrorCauses.1": "Selecting a combination without evaluating every statement. Establish the truth values first.",
+        "solution.correctSolution": "Given:\n- Non-zero real numbers $a,b,c$ satisfy $ab>0$ and $bc<0$. Which one of the following is inconsistent with these conditions?\n\nSolution steps:\n1. Since $ab>0$, $a$ and $b$ have the same sign. Since $bc<0$, $b$ and $c$ have opposite signs.\n2. Therefore a and c have opposite signs. The only fully specified sign pattern contradicting the conditions is $a<0,b>0,c<0$, because then $ab<0$.\n3. Hence option E is inconsistent.\n\nChecking the options:\n- A: Compatible: $a$ and $b$ have the same sign, while $b$ and $c$ have opposite signs.\n- B: Compatible: $a$ positive and $c$ negative is one permitted pattern, but these individual signs are not necessary in every case.\n- C: Compatible: $a$ and $b$ are negative, and $c$ is positive.\n- D: Exactly the sign relation forced by the two products.\n- E: Inconsistent: $a<0$ and $b>0$ give $ab<0$, so this is the required option.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-630C6EF0D197",
+      "sourceHash": "f3af12a66020e4940618bcc72ee88cd55104cb03cefc91225e308123ae8c17b9",
+      "cn": {
+        "content.title": "设 $x$ 是无理数，$r$ 是非零有理数。考虑下列陈述。",
+        "content.blocks.0.text": "设 $x$ 是无理数，$r$ 是非零有理数。考虑下列陈述。",
+        "content.blocks.1.text": "I  $x+r$ 是无理数。",
+        "content.blocks.2.text": "II  $rx$ 是无理数。",
+        "content.blocks.3.text": "III  $x/r$ 是无理数。",
+        "content.blocks.4.text": "哪些陈述为真？",
+        "content.options.0.text": "均不成立",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II、III 全部成立",
+        "solution.reviewGuidance": "复习时将每个待证为无理数的表达式假设为有理数，再用有理数的封闭性推出 $x$ 为有理数的矛盾。特别标明乘除结论中 $r\\ne0$ 的作用。",
+        "solution.correctSolution": "已知条件:\n- 数 $x$ 是无理数，$r$ 是非零有理数。\n\n解题步骤:\n1. 若 $x+r$ 是有理数，减去有理数 $r$ 后，就会得到 $x$ 为有理数，与已知矛盾，因此 I 为真。\n2. 若 $rx$ 是有理数，除以非零有理数 $r$ 后，就会得到 $x$ 为有理数，与已知矛盾，因此 II 为真。\n3. 若 $x/r$ 是有理数，乘以 $r$ 后，就会得到 $x$ 为有理数，与已知矛盾，因此 III 为真。\n4. 三个陈述都为真。\n\n选项核对:\n- A：三项全不选，与结果不符。\n- B：仅选 I，遗漏 II、III。\n- C：仅选 II，遗漏 I、III。\n- D：仅选 III，遗漏 I、II。\n- E：仅选 I、II，遗漏 III。\n- F：仅选 I、III，遗漏 II。\n- G：仅选 II、III，遗漏 I。\n- H：恰好保留全部为真的 I、II、III。\n\n结论:\n因此答案为 H。",
+        "solution.commonErrorCauses.0": "未检查 $r\\ne0$，便机械地概括无理数与有理数运算的结果必为无理数。",
+        "solution.commonErrorCauses.1": "由 $rx$ 为有理数反推原数时，忘记除数不能为零。",
+        "solution.commonErrorCauses.2": "把两个无理数可能相互抵消的情形，误用于本题一个数有理、另一个数无理的情况。",
+        "solution.commonErrorCauses.3": "只检验了 $\\sqrt2$ 这一例子，没有给出一般性的反证。"
+      },
+      "en": {
+        "solution.examFocus": "Proof by contradiction using closure of rational numbers under arithmetic with nonzero divisors",
+        "solution.reviewGuidance": "Assume each proposed irrational expression is rational, then use closure of the rationals to deduce that $x$ is rational, a contradiction. Note where the multiplication and division conclusions use $r\\ne0$.",
+        "solution.commonErrorCauses.0": "Claiming arithmetic between irrational and rational numbers always gives an irrational number without checking $r\\ne0$.",
+        "solution.commonErrorCauses.1": "When reasoning back from rational $rx$, forgetting that division requires a nonzero divisor.",
+        "solution.commonErrorCauses.2": "Importing cancellation between two irrational numbers into a problem involving one rational and one irrational number.",
+        "solution.commonErrorCauses.3": "Checking only $\\sqrt2$ instead of giving a general contradiction argument.",
+        "solution.correctSolution": "Given:\n- The number $x$ is irrational and $r$ is a non-zero rational number.\n\nSolution steps:\n1. If $x+r$ were rational, subtracting the rational number $r$ would make $x$ rational; therefore I is true.\n2. If $rx$ were rational, division by the non-zero rational number $r$ would make $x$ rational; therefore II is true.\n3. If $x/r$ were rational, multiplication by $r$ would make $x$ rational; therefore III is true.\n4. All three statements are true.\n\nChecking the options:\n- A: This represents none of I, II and III, whereas the statement-by-statement test gives I, II and III.\n- B: This represents I only, whereas the statement-by-statement test gives I, II and III.\n- C: This represents II only, whereas the statement-by-statement test gives I, II and III.\n- D: This represents III only, whereas the statement-by-statement test gives I, II and III.\n- E: This represents I and II only, whereas the statement-by-statement test gives I, II and III.\n- F: This represents I and III only, whereas the statement-by-statement test gives I, II and III.\n- G: This represents II and III only, whereas the statement-by-statement test gives I, II and III.\n- H: This retains exactly the true statements: I, II and III.\n\nConclusion:\nTherefore the answer is H."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-64583852DEDF",
+      "sourceHash": "1646b5040be35249d553ab11536610520f46a2891cf9c1f264b700d712cb766e",
+      "cn": {
+        "content.title": "某学生尝试化简实数范围内的表达式 $\\dfrac{x^2-9}{x-3}$，其中 $x$ 为实数。",
+        "content.blocks.0.text": "某学生尝试化简实数范围内的表达式 $\\dfrac{x^2-9}{x-3}$，其中 $x$ 为实数。",
+        "content.blocks.1.text": "（I）$x^2-9=(x-3)(x+3)$",
+        "content.blocks.2.text": "（II）$\\dfrac{x^2-9}{x-3}=\\dfrac{(x-3)(x+3)}{x-3}$",
+        "content.blocks.3.text": "（III）$\\dfrac{x^2-9}{x-3}=x+3$ 对每个实数 $x$ 都成立。",
+        "content.blocks.4.text": "（IV）因此，化简后的表达式定义域为 $\\mathbb R$。",
+        "content.blocks.5.text": "下列哪项最恰当地描述了这位学生的做法？",
+        "content.options.0.text": "这份论证完全正确。",
+        "content.options.1.text": "论证有误，首个错误出现在第（I）行。",
+        "content.options.2.text": "论证有误，首个错误出现在第（II）行。",
+        "content.options.3.text": "论证有误，首个错误出现在第（III）行。",
+        "content.options.4.text": "论证有误，首个错误出现在第（IV）行。",
+        "solution.correctSolution": "已知条件:\n- 表达式为 $\\dfrac{x^2-9}{x-3}$，原定义域中不包括 $x=3$。\n\n解题步骤:\n1. 第（I）行的因式分解 $x^2-9=(x-3)(x+3)$ 正确。\n2. 当 $x\\ne3$ 时，代入因式分解并约去 $x-3$ 是合法的。\n3. 化简式为 $x+3$，但等式仍受 $x\\ne3$ 的限制。\n4. 第（III）行首次出错，因为它声称等式对每个实数 $x$ 都成立。\n\n选项核对:\n- A：原式在 $x=3$ 时无定义，第（III）行的说法使论证不能成立。\n- B：平方差因式分解正确，第（I）行不是首错。\n- C：第（II）行只是在原定义域内代入正确的因式分解，仍然合法。\n- D：约去 $x-3$ 后必须保留 $x\\ne3$；第（III）行首次错误地将等式扩展到 $x=3$。\n- E：第（IV）行也有误，但第（III）行更早出现错误。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Retaining the original domain after cancellation and identifying the first invalid enlargement of that domain",
+        "solution.reviewGuidance": "Record the conditions beside each cancellation, squaring or square-root step. After simplification, test each excluded value in both the original and simplified expressions to check their common domain.",
+        "solution.commonErrorCauses.0": "Cancelling $x-3$ without recording $x\\ne3$.",
+        "solution.commonErrorCauses.1": "Confusing identical algebraic formulas with identical function domains.",
+        "solution.commonErrorCauses.2": "Excluding $x=-3$ instead of the zero-denominator value $x=3$.",
+        "solution.commonErrorCauses.3": "Checking only the simplified formula without comparing the permitted inputs before and after simplification.",
+        "solution.correctSolution": "Given:\n- The expression is $\\dfrac{x^2-9}{x-3}$, whose original domain excludes $x=3$.\n\nSolution steps:\n1. The factorisation $x^2-9=(x-3)(x+3)$ on line (I) is correct.\n2. For $x\\ne3$, substituting the factorisation and cancelling $x-3$ is valid.\n3. The simplified expression is $x+3$, but the equality remains subject to $x\\ne3$.\n4. Line (III) is the first error because it claims that the equality holds for every real value of $x$.\n\nChecking the options:\n- A: The original expression is undefined at $x=3$, so the claim on line (III) makes the attempt incomplete.\n- B: The difference-of-squares factorisation is correct, so line (I) is not the first error.\n- C: Line (II) only substitutes the correct factorisation within the original domain and is still valid.\n- D: Cancelling $x-3$ requires retaining $x\\ne3$; line (III) first extends the equality incorrectly to $x=3$.\n- E: Line (IV) is also false, but line (III) is earlier.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-6574929AB58E",
+      "sourceHash": "2701aab90c927aa952e00e66720aeaaa8dd62674ae6ae0870299d5d306ca90b5",
+      "cn": {
+        "content.title": "哪一组整数 $(a,b)$ 是命题“若 $a>b$，则 $a^2>b^2$”的反例？",
+        "content.blocks.0.text": "哪一组整数 $(a,b)$ 是命题“若 $a>b$，则 $a^2>b^2$”的反例？",
+        "solution.correctSolution": "已知条件:\n- 哪一组整数 $(a,b)$ 是命题“若 $a>b$，则 $a^2>b^2$”的反例？\n\n解题步骤:\n1. 当 $a=-2$ 且 $b=-3$ 时，有 $a>b$，但 $a^2=4<9=b^2$。\n2. 推导结果对应选项 B。\n\n选项核对:\n- A：$(4,4)$ 不满足严格不等式前提。\n- B：$(-2,-3)$ 满足前提，但使结论为假，是反例。\n- C：$(3,2)$ 的两数为正，且结论成立。\n- D：$(2,-1)$ 同时满足前提与结论。\n- E：$(1,0)$ 也满足结论，不能作为反例。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Distinguishing supporting examples, counterexamples and complete proofs",
+        "solution.reviewGuidance": "Determine whether the question requests a conjecture, a counterexample or a proof. For a counterexample, verify both that the premise holds and that the conclusion fails.",
+        "solution.commonErrorCauses.0": "Treating a few supporting examples as a proof. Finitely many examples do not establish every case.",
+        "solution.commonErrorCauses.1": "Failing to check the premise of a proposed counterexample. A counterexample must satisfy the premise and falsify the conclusion.",
+        "solution.correctSolution": "Given:\n- Which integer pair $(a,b)$ is a counterexample to the claim 'If $a>b$, then $a^2>b^2$'?\n\nSolution steps:\n1. For $a=-2$ and $b=-3$, we have $a>b$ but $a^2=4<9=b^2$.\n2. Match the derived result to option B.\n\nChecking the options:\n- A: The pair $(4,4)$ does not satisfy the strict inequality in the premise.\n- B: The pair $(-2,-3)$ satisfies the premise and falsifies the conclusion.\n- C: For the positive pair $(3,2)$, the conclusion holds.\n- D: The pair $(2,-1)$ satisfies both the premise and the conclusion.\n- E: The pair $(1,0)$ also satisfies the conclusion, so it is not a counterexample.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-65992D896783",
+      "sourceHash": "993e889df7148e7159081d156fdecec9c98ae86536daaa64536a498065c6c570",
+      "cn": {
+        "content.title": "某数列的前四项为 $1,4,9,16$。下列哪个公式是与这四项都相符的最简单猜想？",
+        "content.blocks.0.text": "某数列的前四项为 $1,4,9,16$。下列哪个公式是与这四项都相符的最简单猜想？",
+        "solution.correctSolution": "已知条件:\n- 某数列的前四项为 $1,4,9,16$。下列哪个公式是与这四项都相符的最简单猜想？\n\n解题步骤:\n1. 这四项依次为 $1^2,2^2,3^2,4^2$。\n2. 因此，最简单且与数据相符的规律为 $a_n=n^2$。\n   ※ 所有已给项都必须匹配，不能将有限项的核对说成对所有项的证明。\n\n选项核对:\n- A：$a_n=n^2$ 与四项均相符。\n- B：$a_n=2n+1$ 的首项便不符合。\n- C：$a_n=n^2+1$ 每项都比所列平方数多 1。\n- D：$a_n=2^n$ 的首项便不符合，即便部分后续项相符也不够。\n- E：$a_n=n(n+1)$ 的首项便不符合。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选 B 时未核对所有数据；$a_n=2n+1$ 从首项就不相符。",
+        "solution.commonErrorCauses.1": "选 C 时多加了 1，$a_n=n^2+1$ 与给定各项均不符。",
+        "solution.commonErrorCauses.2": "选 D 时把部分项相符当成全部相符；$a_n=2^n$ 的首项就不符。",
+        "solution.commonErrorCauses.3": "选 E 时未检验首项；$a_n=n(n+1)$ 不能给出已知数列。"
+      },
+      "en": {
+        "solution.examFocus": "Forming the simplest conjecture from finitely many terms",
+        "solution.reviewGuidance": "Select the simplest formula among the given candidates that matches every displayed term. Finitely many checks do not prove a formula for all terms; a proof needs a recurrence or generation rule. Other more complicated formulas can also fit the same finite data.",
+        "solution.commonErrorCauses.0": "Option B, $a_n=2n+1$, fails at the first term.",
+        "solution.commonErrorCauses.1": "Option C, $a_n=n^2+1$, adds 1 to every required square.",
+        "solution.commonErrorCauses.2": "Option D, $a_n=2^n$, fails at the first term; matching some later terms is insufficient.",
+        "solution.commonErrorCauses.3": "Option E, $a_n=n(n+1)$, fails at the first term.",
+        "solution.correctSolution": "Given:\n- The first four terms of a sequence are $1,4,9,16$. Which formula is the simplest conjecture consistent with all four terms?\n\nSolution steps:\n1. The terms are $1^2,2^2,3^2,4^2$.\n2. Thus the simplest consistent rule is $a_n=n^2$.\n   ※ Match every displayed term, and do not describe finitely many checks as a universal proof.\n\nChecking the options:\n- A: $a_n=n^2$ matches all four terms.\n- B: $a_n=2n+1$ fails at the first term.\n- C: $a_n=n^2+1$ exceeds each displayed square by 1.\n- D: $a_n=2^n$ fails at the first term, even though some later terms match.\n- E: $a_n=n(n+1)$ fails at the first term.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-65AF891F2065",
+      "sourceHash": "e4911c57902e6882fe18c187df558f329bdfb45b57e2062aaec32768563dd010",
+      "cn": {
+        "content.title": "下列哪种图形能推翻命题“如果一个四边形的两条对角线相等，那么它就是矩形”？",
+        "content.blocks.0.text": "下列哪种图形能推翻命题“如果一个四边形的两条对角线相等，那么它就是矩形”？",
+        "content.options.0.text": "正方形。",
+        "content.options.1.text": "不是平行四边形的等腰梯形。",
+        "content.options.2.text": "不是正方形的矩形。",
+        "content.options.3.text": "两条对角线垂直的筝形。",
+        "content.options.4.text": "两条对角线不相等的菱形。",
+        "solution.correctSolution": "已知条件:\n- 下列哪种图形能推翻命题“如果一个四边形的两条对角线相等，那么它就是矩形”？\n\n解题步骤:\n1. 不是平行四边形的等腰梯形，其两条对角线相等，但它不是矩形。\n2. 推导结果对应选项 B。\n\n选项核对:\n- A：正方形本身就是矩形，是支持原命题的例子。\n- B：不是平行四边形的等腰梯形满足对角线相等，但不是矩形，是所需反例。\n- C：不是正方形的矩形仍满足结论，不能作为反例。\n- D：对角线垂直不能保证对角线相等，因此仅给出这样的筝形还不足以验证原命题前提。\n- E：两条对角线不相等的菱形不满足原命题前提。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Distinguishing supporting examples, counterexamples and complete proofs",
+        "solution.reviewGuidance": "Determine whether the question requires a conjecture, a counterexample or a proof. A counterexample must satisfy the premise and make the conclusion false.",
+        "solution.commonErrorCauses.0": "Treating finitely many supporting examples as a proof of every case.",
+        "solution.commonErrorCauses.1": "Failing to check that a counterexample satisfies the premise as well as falsifying the conclusion.",
+        "solution.correctSolution": "Given:\n- Which configuration disproves the claim 'If the diagonals of a quadrilateral are equal, then the quadrilateral is a rectangle'?\n\nSolution steps:\n1. A non-parallelogram isosceles trapezium has equal diagonals but is not a rectangle.\n2. Match the derived result to option B.\n\nChecking the options:\n- A: A square is a rectangle and supports the claim.\n- B: A non-parallelogram isosceles trapezium has equal diagonals but is not a rectangle.\n- C: A non-square rectangle still satisfies the conclusion.\n- D: Perpendicular diagonals do not guarantee equal diagonals, so this description alone does not establish the premise.\n- E: A rhombus with unequal diagonals fails the premise.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-681B8D477A7B",
+      "sourceHash": "c2a883fac0732a634924db450bf2016e8edd61ab20d501da04b04784e01f58c6",
+      "cn": {
+        "content.title": "集合 $A$ 的每个元素都属于集合 $B$。$B$ 中没有元素属于集合 $C$。元素 $z$ 属于 $A$。下列哪项必然为真？",
+        "content.blocks.0.text": "集合 $A$ 的每个元素都属于集合 $B$。$B$ 中没有元素属于集合 $C$。元素 $z$ 属于 $A$。下列哪项必然为真？",
+        "content.options.4.text": "无法确定是否有 $z\\in B$。",
+        "solution.correctSolution": "已知条件:\n- 集合 $A$ 的每个元素都属于集合 $B$。$B$ 中没有元素属于集合 $C$。元素 $z$ 属于 $A$。下列哪项必然为真？\n\n解题步骤:\n1. 由 $z\\in A$ 及 $A\\subseteq B$，推出 $z\\in B$。\n2. 由于 $B\\cap C=\\varnothing$，属于 $B$ 就必然有 $z\\notin C$。\n   ※ 推导中必须先出现 $z\\in B$，再出现 $z\\notin C$。\n\n选项核对:\n- C：$z\\notin C$ 与推导一致。\n- A：$z\\in C$ 与两个集合不交及元素的已知归属矛盾。\n- B：$z\\notin B$ 与集合包含关系推出的归属矛盾。\n- D：$z\\in B\\cap C$ 不可能，因为该交集为空。\n- E：是否有 $z\\in B$ 可以确定，并非无法判断。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选 A 时断言 $z\\in C$，与已推出的归属和不交条件矛盾。",
+        "solution.commonErrorCauses.1": "选 B 时断言 $z\\notin B$，与集合包含关系推出的结果相反。",
+        "solution.commonErrorCauses.2": "选 D 时断言 $z\\in B\\cap C$，但题目说明该交集为空。",
+        "solution.commonErrorCauses.3": "选 E 时认为是否有 $z\\in B$ 无法判断，忽略了包含关系已经确定其归属。",
+        "solution.reviewGuidance": "先沿 $A\\subseteq B$ 传递元素归属，再用 $B$ 与 $C$ 不交排除 $C$，两步缺一不可。看到“every member belongs to”与“no member belongs to”连续出现时，先把自然语言改写成集合包含与不交关系，再逐点传递元素。"
+      },
+      "en": {
+        "solution.examFocus": "Passing membership through set inclusion and excluding membership of a disjoint set",
+        "solution.reviewGuidance": "First pass membership through $A\\subseteq B$. Then use disjointness of $B$ and $C$ to exclude membership of $C$. Translate consecutive “every member belongs to” and “no member belongs to” statements into inclusion and disjointness before tracing the element.",
+        "solution.commonErrorCauses.0": "Option A asserts $z\\in C$, contrary to the membership and disjointness conditions.",
+        "solution.commonErrorCauses.1": "Option B asserts $z\\notin B$, contrary to the established inclusion argument.",
+        "solution.commonErrorCauses.2": "Option D asserts $z\\in B\\cap C$, although that intersection is empty.",
+        "solution.commonErrorCauses.3": "Option E says that $z\\in B$ cannot be determined, overlooking that inclusion determines it.",
+        "solution.correctSolution": "Given:\n- Every member of set $A$ belongs to set $B$. No member of $B$ belongs to set $C$. The element $z$ belongs to $A$. Which statement must be true?\n\nSolution steps:\n1. From $z\\in A$ and $A\\subseteq B$, deduce $z\\in B$.\n2. Since $B\\cap C=\\varnothing$, membership of $B$ forces $z\\notin C$.\n   ※ First establish $z\\in B$, then conclude $z\\notin C$.\n\nChecking the options:\n- C: $z\\notin C$ is exactly the derived conclusion.\n- A: $z\\in C$ contradicts the established membership and disjointness.\n- B: $z\\notin B$ contradicts the inclusion argument.\n- D: $z\\in B\\cap C$ is impossible because the intersection is empty.\n- E: Whether $z\\in B$ holds is determined, rather than unknown.\n\nConclusion:\nTherefore the answer is C."
+      }
+    }
+  ]
+}

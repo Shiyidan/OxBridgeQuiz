@@ -1,0 +1,874 @@
+{
+  "examType": "TMUA",
+  "subjectCode": "210000",
+  "questions": [
+    {
+      "code": "QB-TMUA-MATHEMATICS1-318AE46DA1D6",
+      "sourceHash": "9fc0672fd060b61027d9874b4593ccdbad5d7b32e819d09dcf0dd8a15ea85d57",
+      "cn": {
+        "content.title": "8 名工人以各自恒定的效率工作，可在 $15$ 天内完成一项工程。现由 20 名工人开工，但工作 $3$ 天后有 5 人离开。完成这项工程总共需要多少天？",
+        "content.blocks.0.text": "8 名工人以各自恒定的效率工作，可在 $15$ 天内完成一项工程。现由 20 名工人开工，但工作 $3$ 天后有 5 人离开。完成这项工程总共需要多少天？",
+        "solution.examFocus": "工作量守恒与复合正反比",
+        "solution.reviewGuidance": "工作量或比例常数在各阶段保持不变。人员、时间或多变量比例变化时，先找跨阶段不变量。不能用未按时长加权的平均人数替代分段计算。",
+        "solution.correctSolution": "已知条件:\n- 8 名工人以各自恒定的效率工作，可在 $15$ 天内完成一项工程。现由 20 名工人开工，但工作 $3$ 天后有 5 人离开。完成这项工程总共需要多少天？ 以上文字给出了全部题设条件及所求结论。\n\n解题步骤:\n1. 这项工程共需 $8\\times15=120$ 个工日。第一阶段完成了 $20\\times3=60$ 个工日，还剩 $60$ 个工日。剩余 $15$ 名工人需要 $60/15=4$ 天完成，因此总用时为 $3+4=7$ 天，选 B。\n   ※ 判断并计算“复合比例”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- B：与 $7$ 一致。\n- A：把剩余工作也全部按 $20$ 名工人计算。\n- C：候选总用时8天意味着后阶段用5天，工作量为60+15×5=135个工日，超过所需的120个工日。\n- D：总工作量为 $120$ 个工日，先扣除已经完成的60个工日，再由剩余 $15$ 人完成；总用时应为7天，而非9天。\n- E：候选总用时10天意味着后阶段用7天，工作量为60+15×7=165个工日，超过所需的120个工日。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A 时，\n在剩余阶段仍按 $20$ 名工人计算。",
+        "solution.commonErrorCauses.1": "选择C的8天意味着后阶段用 $5$ 天；离开 $5$ 名工人后，余下15人会再完成75个工日，使总工作量达到135，超过所需的120。",
+        "solution.commonErrorCauses.2": "选择D的9天意味着第一阶段3天后还要工作6天，剩余 $15$ 人会完成90个工日，使总工作量超过题设要求。",
+        "solution.commonErrorCauses.3": "选择E的10天意味着后阶段用7天，会得到165个总工日，与所需的120个工日不符。"
+      },
+      "en": {
+        "solution.examFocus": "Conservation of workload and compound direct and inverse proportion",
+        "solution.reviewGuidance": "The total workload or proportionality constant remains fixed across stages. When the number of workers, time or several proportional quantities change, identify the invariant linking the stages first. An average number of workers that is not weighted by time cannot replace a stage-by-stage calculation.",
+        "solution.commonErrorCauses.0": "When choosing A,\ncalculate the remaining stage as though $20$ workers were still present.",
+        "solution.commonErrorCauses.1": "Choosing C means $5$ days in the second stage. After $5$ workers leave, the remaining 15 would complete another 75 worker-days, bringing the total to 135 rather than the required 120.",
+        "solution.commonErrorCauses.2": "Choosing D means 6 further days after the initial 3 days. The remaining $15$ workers would complete 90 worker-days, exceeding the workload left.",
+        "solution.commonErrorCauses.3": "Choosing E gives 7 days in the second stage and 165 worker-days in total, inconsistent with the required 120.",
+        "solution.correctSolution": "Given:\n- Eight workers would complete a job in $15$ days at a constant individual rate. Twenty workers begin the job, but after $3$ days five leave. How many days does the job take in total? The preceding text is the complete visible condition set and requested conclusion.\n\nSolution steps:\n1. The job requires $8\\times15=120$ worker-days. The first stage completes $20\\times3=60$ worker-days, leaving $60$. With $15$ workers, this takes $60/15=4$ days. Total time is $3+4=7$ days, so B.\n   ※ Identify and calculate the key relationships in compound proportion, and distinguish the first specific error behind each incorrect option.\n\nChecking the options:\n- B: matches $7$.\n- A: Uses $20$ workers for all remaining work.\n- C: A total of 8 days would give 5 days in the second stage and a workload of 60+15×5=135 worker-days, exceeding the required 120.\n- D: From the total of $120$ worker-days, subtract the 60 already completed before dividing by the remaining $15$ workers. The total is 7 days, not 9.\n- E: A total of 10 days would give 7 days in the second stage and a workload of 60+15×7=165 worker-days, exceeding the required 120.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-347FF6913233",
+      "sourceHash": "1345740d756bcc4f0fcfc2e467293a5406cc41e697e97d7d056bd23467a93860",
+      "cn": {
+        "content.title": "设 $a,b>0$，且 $a:b=2:3$。陈述 I、II 和 III 中，哪些一定成立？",
+        "content.blocks.0.text": "设 $a,b>0$，且 $a:b=2:3$。陈述 I、II 和 III 中，哪些一定成立？",
+        "content.blocks.1.text": "I $\\frac{a+b}{b}=\\frac53$",
+        "content.blocks.2.text": "II 对任意 $t>0$，均有 $(a+t):(b+t)=2:3$。",
+        "content.blocks.3.text": "III $a^2:b^2=4:9$。",
+        "content.options.0.text": "以上陈述均不一定成立",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.examFocus": "比例在局部变化和不同变换下的行为",
+        "solution.reviewGuidance": "共同缩放保比，单侧变化必须作用于对应实际量。比中只有一项变化时，先写 $ak:bk$ 再修改目标项。共同相加一般不保持原比。",
+        "solution.correctSolution": "已知条件:\n- 设 $a,b>0$，且 $a:b=2:3$。陈述 I、II 和 III 中，哪些一定成立？ 以上文字给出了全部题设条件及所求结论。\n\n解题步骤:\n1. 设 $a=2k,b=3k$。则 $(a+b)/b=5k/3k=5/3$，故 I 成立；又有 $a^2:b^2=4k^2:9k^2=4:9$，故 III 成立。II 不成立：取 $a=2,b=3,t=1$，比值变为 $3:4$。\n   ※ 判断并计算“比的变换”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- F：与“仅 I 和 III”一致。\n- A：否定了利用共同倍数得到的两个正确结论。\n- B：忽略了将比的两项分别平方，会使比值也平方。\n- C：误认为比的两项加上相同的数后，比值保持不变。\n- D：漏掉了陈述 I 中正确的分式计算。\n- E：接受了错误的加法不变性，并否定 III。\n- G：接受 II，却否定 I。\n- H：错误地认为这些变换全都会保持比值不变。\n\n结论:\n因此答案为 F。",
+        "solution.commonErrorCauses.0": "选择 A 时，\n否定共同倍数推出的两个正确声明。",
+        "solution.commonErrorCauses.1": "选择 B 时，\n漏掉平方比例声明。",
+        "solution.commonErrorCauses.2": "选择 C 时，\n误认为两项同加常数保持比。",
+        "solution.commonErrorCauses.3": "选择 D 时，\n漏掉正确分数声明。",
+        "solution.commonErrorCauses.4": "选择 E 时，\n接受错误加法不变性并拒绝 III。",
+        "solution.commonErrorCauses.5": "选择 G 时，\n接受 II 并拒绝 I。",
+        "solution.commonErrorCauses.6": "选择 H 时，\n把三种变换全判为保比。"
+      },
+      "en": {
+        "solution.examFocus": "The behaviour of ratios under changes to one component and under different transformations",
+        "solution.reviewGuidance": "Scaling both components by the same factor preserves their ratio; a change to one side must be applied to the corresponding actual quantity. When only one component changes, first write $ak:bk$, then modify the relevant component. Adding the same amount to both components generally does not preserve their ratio.",
+        "solution.commonErrorCauses.0": "When choosing A,\nreject both correct statements obtained from a common scale factor.",
+        "solution.commonErrorCauses.1": "When choosing B,\noverlook the statement about the squared ratio.",
+        "solution.commonErrorCauses.2": "When choosing C,\nincorrectly assume that adding the same constant to both components preserves their ratio.",
+        "solution.commonErrorCauses.3": "When choosing D,\noverlook the correct fractional statement.",
+        "solution.commonErrorCauses.4": "When choosing E,\naccept the false claim of invariance under addition and reject III.",
+        "solution.commonErrorCauses.5": "When choosing G,\naccept II and reject I.",
+        "solution.commonErrorCauses.6": "When choosing H,\njudge all three transformations to preserve the ratio.",
+        "solution.correctSolution": "Given:\n- Let $a,b>0$ and $a:b=2:3$. Which of statements I, II and III must be true? The preceding text is the complete visible condition set and requested conclusion.\n\nSolution steps:\n1. Write $a=2k,b=3k$. Then $(a+b)/b=5k/3k=5/3$, so I is true, and $a^2:b^2=4k^2:9k^2=4:9$, so III is true. II is false: with $a=2,b=3,t=1$, the ratio becomes $3:4$.\n   ※ Identify and calculate the key relationships in ratio transformations, and distinguish the first specific error behind each incorrect option.\n\nChecking the options:\n- F: matches I and III only.\n- A: Rejects both valid consequences of a common multiplier.\n- B: Misses that squaring both ratio components squares the ratio.\n- C: Assumes adding equal amounts preserves a ratio.\n- D: Misses the valid fraction calculation in I.\n- E: Accepts the false additive invariance and rejects III.\n- G: Accepts II and rejects I.\n- H: Incorrectly treats all transformations as ratio-preserving.\n\nConclusion:\nTherefore the answer is F."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-36F83CB938AC",
+      "sourceHash": "ca555a87857dec9e5f4146f027ced624945104300953208a1cb5ea66daeae2a1",
+      "cn": {
+        "content.title": "图中的立体由一个圆锥连接在圆柱顶部构成，连接处的圆面位于立体内部。这个立体的外表面积是多少？",
+        "content.blocks.0.text": "图中的立体由一个圆锥连接在圆柱顶部构成，连接处的圆面位于立体内部。这个立体的外表面积是多少？",
+        "content.blocks.1.alt": "一个斜高为五的圆锥连接在高为八的圆柱上，两者的半径均为三。",
+        "content.images.0.alt": "一个斜高为五的圆锥连接在高为八的圆柱上，两者的半径均为三。",
+        "content.images.0.svg.text.0": "一个斜高为五的圆锥连接在高为八的圆柱上，两者的半径均为三。",
+        "solution.examFocus": "组合立体外露面的精确计数",
+        "solution.reviewGuidance": "组合体表面积只包含外露面；内部连接圆既不加一次，也不加两次。新题把立体沿整面连接时，先写“保留面、隐藏面”清单，再代入面积公式。圆锥侧面积使用斜高，不能用竖直高替代。",
+        "solution.correctSolution": "已知条件:\n- 图中的立体由一个圆锥连接在圆柱顶部构成，连接处的圆面位于立体内部。\n\n解题步骤:\n1. 圆柱的侧面积为 $2\\pi rh=2\\pi(3)(8)=48\\pi$。\n   ※ 执行“枚举组合立体外露面并选对面积公式”，并记录该步使用的条件与所得结论。\n2. 圆柱外露的下底面积为 $\\pi r^2=9\\pi$。\n   ※ 执行“枚举组合立体外露面并选对面积公式”，并记录该步使用的条件与所得结论。\n3. 圆锥的侧面积为 $\\pi rl=\\pi(3)(5)=15\\pi$。\n   ※ 执行“枚举组合立体外露面并选对面积公式”，并记录该步使用的条件与所得结论。\n4. 连接处的圆面位于内部，因此外表面积为 $48\\pi+9\\pi+15\\pi=72\\pi$。\n   ※ 执行“枚举组合立体外露面并选对面积公式”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- D：与 $72\\pi$ 一致。\n- A：漏算了圆锥的侧面。\n- B：漏算了圆柱的下底面。\n- C：给出的面积与三个外露面面积之和不符。\n- E：把内部连接圆面也作为一个外露底面计入。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "漏算圆锥侧面",
+        "solution.commonErrorCauses.1": "漏算圆柱外露下底",
+        "solution.commonErrorCauses.2": "没有正确求出圆锥侧面、圆柱侧面与外露下底的面积之和。",
+        "solution.commonErrorCauses.3": "把内部连接圆面也算作外露面"
+      },
+      "en": {
+        "solution.examFocus": "Accurately identifying the exposed surfaces of a composite solid",
+        "solution.reviewGuidance": "The surface area of a composite solid includes only exposed surfaces; an internal circular join is counted neither once nor twice. When solids are joined along an entire face, list the surfaces that remain exposed and those that become hidden before substituting into area formulae. Use the slant height in the cone's curved-surface-area formula, rather than its vertical height.",
+        "solution.commonErrorCauses.0": "Omit the cone's curved surface.",
+        "solution.commonErrorCauses.1": "Omit the cylinder's exposed lower base.",
+        "solution.commonErrorCauses.2": "Fail to add the cone's curved surface, the cylinder's curved surface and its exposed lower base correctly.",
+        "solution.commonErrorCauses.3": "Count the internal circular join as an exposed surface.",
+        "solution.correctSolution": "Given:\n- The solid in the diagram consists of a cone joined to the top of a cylinder. The circular join is internal.\n\nSolution steps:\n1. The cylinder's curved area is $2\\pi rh=2\\pi(3)(8)=48\\pi$.\n   ※ Identify the exposed surfaces of the composite solid and choose the appropriate area formulae, recording the conditions used and conclusions reached in this step.\n2. Its exposed lower base has area $\\pi r^2=9\\pi$.\n   ※ Identify the exposed surfaces of the composite solid and choose the appropriate area formulae, recording the conditions used and conclusions reached in this step.\n3. The cone's curved area is $\\pi rl=\\pi(3)(5)=15\\pi$.\n   ※ Identify the exposed surfaces of the composite solid and choose the appropriate area formulae, recording the conditions used and conclusions reached in this step.\n4. The joined circle is internal, so the total is $48\\pi+9\\pi+15\\pi=72\\pi$.\n   ※ Identify the exposed surfaces of the composite solid and choose the appropriate area formulae, recording the conditions used and conclusions reached in this step.\n\nChecking the options:\n- D: matches $72\\pi$.\n- A: Omits the cone's curved surface.\n- B: Omits the cylinder's lower base.\n- C: The proposed area does not equal the sum of the three exposed surfaces.\n- E: Counts the internal circular join as an additional exposed base.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-37320D5AB6B8",
+      "sourceHash": "812b7845897ae84342e3736e541846c3ff3d1dd4279d242bebc5b7a4a535354f",
+      "cn": {
+        "content.title": "图中是一次完整行程中离家距离随时间变化的图像。整个行程的平均速率是多少千米每小时？",
+        "content.blocks.0.text": "图中是一次完整行程中离家距离随时间变化的图像。整个行程的平均速率是多少千米每小时？",
+        "content.blocks.1.alt": "离家距离随时间变化的图像：先增至六千米，保持不变，随后在四十五分钟时回到零。",
+        "content.images.0.alt": "离家距离随时间变化的图像：先增至六千米，保持不变，随后在四十五分钟时回到零。",
+        "content.images.0.svg.text.0": "离家距离随时间变化的图像：先增至六千米，保持不变，随后在四十五分钟时回到零。",
+        "content.images.0.svg.text.11": "时间 / 分钟",
+        "content.images.0.svg.text.19": "离家距离 / 千米",
+        "solution.examFocus": "由离家距离与时间的图像计算全程平均速率",
+        "solution.reviewGuidance": "平均速率等于全程总路程除以总时间，返程和停留时间都必须纳入。离家距离从零上升后回到零表示往返，去程和返程的路程均需计入。平均速度则用总位移除以总时间；本题回到出发点，位移为零，但总路程不为零。",
+        "solution.correctSolution": "已知条件:\n- 离家距离图像显示，行程从 $0$ 增至 $6\\,\\mathrm{km}$ 后回到 $0$，共用 $45$ 分钟，其中包含一次停留。\n\n解题步骤:\n1. 旅行者先离家走了 $6$ 千米，再走 $6$ 千米返回，因此总路程为 $12$ 千米。\n2. 总用时为 $45$ 分钟，即 $3/4$ 小时。\n   ※ 停留阶段路程不增加，但其时间仍计入全程用时。\n3. 因此平均速率为 $12\\div(3/4)=16$ 千米/小时。\n\n选项核对:\n- C：与 $16$ 一致。\n- A：用最大离家距离 $6$ 千米除以总时间，忽略了返程。\n- B：把总路程直接当成速率。\n- D：该数值不等于总路程除以包含停留时间在内的全程总用时。\n- E：把 $45$ 分钟错误地换算为 $1/2$ 小时。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A 时，\n只用最大离家距离，漏算返程路程。",
+        "solution.commonErrorCauses.1": "选择 B 时，\n把总路程数值直接当作速率。",
+        "solution.commonErrorCauses.2": "选择 D 时，\n没有用全程总路程除以包含停留时间在内的总用时。",
+        "solution.commonErrorCauses.3": "选择 E 时，\n把 $45$ 分钟错误换算为半小时。"
+      },
+      "en": {
+        "solution.examFocus": "Calculating average speed for a whole journey from a distance-from-home graph",
+        "solution.reviewGuidance": "Average speed is total distance travelled divided by total elapsed time, including the return journey and any stops. A distance-from-home graph that rises from zero and returns to zero represents a round trip, so both outward and return distances count. Average velocity uses displacement divided by elapsed time; here the displacement is zero although the distance travelled is not.",
+        "solution.commonErrorCauses.0": "When choosing A,\nuse only the greatest distance from home and omit the return journey.",
+        "solution.commonErrorCauses.1": "When choosing B,\ntreat the numerical value of the total distance as a speed.",
+        "solution.commonErrorCauses.2": "When choosing D,\nfail to divide the total distance by the full elapsed time, including the stop.",
+        "solution.commonErrorCauses.3": "When choosing E,\nincorrectly convert $45$ minutes into half an hour.",
+        "solution.correctSolution": "Given:\n- The distance-from-home graph shows a journey from $0$ to $6\\,\\mathrm{km}$ and back to $0$ over $45$ minutes, including a stop.\n\nSolution steps:\n1. The traveller goes $6$ km away from home and then $6$ km back, so the total distance is $12$ km.\n2. The total time is $45$ minutes, or $3/4$ hour.\n   ※ No distance is added during the stop, but its duration still counts towards the total journey time.\n3. Hence the average speed is $12\\div(3/4)=16$ km/h.\n\nChecking the options:\n- C: matches $16$.\n- A: Divides the maximum distance $6$ km by the total time and ignores the return journey.\n- B: Uses the total distance as though it were already a speed.\n- D: The proposed value is not the total distance divided by the full journey time, including the stop.\n- E: Converts $45$ minutes incorrectly to $1/2$ hour.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-3ACA64D34275",
+      "sourceHash": "96859d826cdd0398392a5f6739f8d53bebaad20cfa709bb20f5f611b4b00cbcb",
+      "cn": {
+        "content.title": "设 $n$ 为正整数。下列哪个条件是 $\\sqrt n$ 为整数的充分但不必要条件？",
+        "content.blocks.0.text": "设 $n$ 为正整数。下列哪个条件是 $\\sqrt n$ 为整数的充分但不必要条件？",
+        "content.options.0.text": "$n$ 为偶数。",
+        "content.options.1.text": "$n$ 为 $4$ 的倍数。",
+        "content.options.2.text": "$n$ 是某个整数的平方。",
+        "content.options.3.text": "$n$ 是某个整数的四次幂。",
+        "content.options.4.text": "$n$ 不是质数。",
+        "solution.examFocus": "完全平方数条件的充分性、必要性与反例",
+        "solution.reviewGuidance": "四次幂一定是平方数，但平方数不一定是四次幂。看到“充分但不必要”时，先做一般证明，再构造一个较宽目标集合中的反例。单个满足条件的例子不能证明充分性；单个反例只用于否定全称或必要性。",
+        "solution.correctSolution": "已知条件:\n- $n$ 为正整数，所考察的性质是 $\\sqrt n$ 为整数。\n\n解题步骤:\n1. 若 $n=k^4$，则 $\\sqrt n=k^2$ 为整数，因此“是整数的四次幂”是充分条件。\n   ※ 判断并计算“整数平方根”中的关键关系，区分每个错误选项的首个具体偏差。\n2. 这一条件并非必要，因为 $n=9$ 的平方根 $3$ 为整数，但 9 不是整数的四次幂。\n   ※ 判断并计算“整数平方根”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- D：与“$n$ 是某个整数的四次幂”一致。\n- A：用“是偶数”作为条件，但 $n=2$ 就使这一判断失效。\n- B：把 $4$ 的每个倍数都当成平方数，而 $n=8$ 是反例。\n- C：选择了充要条件，而非充分但不必要条件。\n- E：用“不是质数”作为条件，但这并不能保证平方根为整数，例如 $n=6$。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "把偶数误当作必为完全平方数；$n=2$ 已构成反例。",
+        "solution.commonErrorCauses.1": "认为 $4$ 的倍数都具有整数平方根，\n但 $n=8$ 不成立。",
+        "solution.commonErrorCauses.2": "选择了“整数平方”这一充要条件，\n不符合“充分但不必要”的要求。",
+        "solution.commonErrorCauses.3": "误认为非质数必为完全平方数；$n=6$ 为合数但平方根非整数。"
+      },
+      "en": {
+        "solution.examFocus": "Sufficiency, necessity and counterexamples for conditions on perfect squares",
+        "solution.reviewGuidance": "Every fourth power is a square, but not every square is a fourth power. For a condition described as sufficient but not necessary, first give a general proof of sufficiency, then construct a counterexample within the broader target set to show that the condition is not necessary. One example satisfying a condition cannot prove sufficiency; a single counterexample can refute a universal claim or a claim of necessity.",
+        "solution.commonErrorCauses.0": "Mistake an even number for a number that must be a perfect square; $n=2$ is already a counterexample.",
+        "solution.commonErrorCauses.1": "Assume every multiple of $4$ has an integer square root,\nbut $n=8$ does not.",
+        "solution.commonErrorCauses.2": "Choose the necessary-and-sufficient condition “is the square of an integer”,\nwhich does not meet the requirement “sufficient but not necessary”.",
+        "solution.commonErrorCauses.3": "Assume that every non-prime number is a perfect square; $n=6$ is composite but its square root is not an integer.",
+        "solution.correctSolution": "Given:\n- $n$ is a positive integer, and the target property is that $\\sqrt n$ is an integer.\n\nSolution steps:\n1. If $n=k^4$, then $\\sqrt n=k^2$ is an integer, so being a fourth power is sufficient.\n   ※ Identify and calculate the key relationships concerning integer square roots, and distinguish the first specific error behind each incorrect option.\n2. The condition is not necessary because $n=9$ has integer square root $3$ but is not a fourth power.\n   ※ Identify and calculate the key relationships concerning integer square roots, and distinguish the first specific error behind each incorrect option.\n\nChecking the options:\n- D: matches $n$ is the fourth power of an integer.\n- A: uses an evenness condition that fails for $n=2$.\n- B: treats every multiple of $4$ as a square, contradicted by $n=8$.\n- C: selects a condition that is both necessary and sufficient rather than sufficient but not necessary.\n- E: uses the condition “not prime”, which does not guarantee an integer square root, as shown by $n=6$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-3D3E7CF2F58A",
+      "sourceHash": "1dc91159af38932687fe2ab2b40a356ca50c96f04a65140b16d056a4bc258324",
+      "cn": {
+        "content.title": "$x$ 与 $y$ 的相关系数为 $-0.7$。一名学生计算 $2-3x$ 与 $4+y$ 的相关系数。",
+        "content.blocks.0.text": "$x$ 与 $y$ 的相关系数为 $-0.7$。一名学生计算 $2-3x$ 与 $4+y$ 的相关系数。",
+        "content.blocks.1.text": "I  第一个变量加上 $2$ 不会影响相关系数。",
+        "content.blocks.2.text": "II  第二个变量加上 $4$ 不会影响相关系数。",
+        "content.blocks.3.text": "III  第一个变量乘以 $-3$ 不会影响相关系数。",
+        "content.blocks.4.text": "IV  因此，新的相关系数为 $-0.7$。",
+        "content.blocks.5.text": "V  这个值在允许的区间 $[-1,1]$ 内。",
+        "content.blocks.6.text": "下列哪个选项最恰当地描述了这一推理过程？",
+        "content.options.0.text": "推理正确。",
+        "content.options.1.text": "首次错误出现在第 I 行。",
+        "content.options.2.text": "首次错误出现在第 II 行。",
+        "content.options.3.text": "首次错误出现在第 III 行。",
+        "content.options.4.text": "首次错误出现在第 IV 行。",
+        "content.options.5.text": "首次错误出现在第 V 行。",
+        "solution.examFocus": "定位负数缩放对相关系数符号的影响",
+        "solution.reviewGuidance": "$2-3x$ 中的负系数使相关系数由 $-0.7$ 变为 $+0.7$。新题逐行处理相关系数变换时，分别检查平移、绝对尺度和缩放符号。最终数值落在 $[-1,1]$ 只能说明范围合法，不能证明前面的变换正确。",
+        "solution.correctSolution": "已知条件:\n- $x$ 与 $y$ 的相关系数为 $-0.7$。一名学生计算 $2-3x$ 与 $4+y$ 的相关系数。\n\nI  第一个变量加上 $2$ 不会影响相关系数。\n\nII  第二个变量加上 $4$ 不会影响相关系数。\n\nIII  第一个变量乘以 $-3$ 不会影响相关系数。\n\nIV  因此，新的相关系数为 $-0.7$。\n\nV  这个值在允许的区间 $[-1,1]$ 内。\n\n解题步骤:\n1. 平移不会改变相关系数，因此第 I 行和第 II 行均正确。\n   ※ 执行“区分平移与负缩放对相关系数的作用”，并记录该步使用的条件与所得结论。\n2. 把一个变量乘以负常数，会使相关系数的符号反转。\n   ※ 执行“区分平移与负缩放对相关系数的作用”，并记录该步使用的条件与所得结论。\n3. 因此，首次错误出现在第 III 行，正确的新相关系数为 $+0.7$。\n   ※ 执行“区分平移与负缩放对相关系数的作用”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- D：与“首次错误出现在第 III 行”一致。\n- A：把负数缩放与正数缩放视为相同。\n- B：错误地认为平移会改变标准化的相关关系。\n- C：对第二个变量犯了同样的平移判断错误。\n- E：指出了错误的数值结论，却没有定位首次失效的变换规则。\n- F：只检查了相关系数的范围，漏掉了更早发生的符号错误。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "把负缩放与正缩放视为相同",
+        "solution.commonErrorCauses.1": "误以为平移第一个变量会改变相关",
+        "solution.commonErrorCauses.2": "误以为平移第二个变量会改变相关",
+        "solution.commonErrorCauses.3": "指出了后续数值但未定位首个错误",
+        "solution.commonErrorCauses.4": "只检查范围而漏掉更早的符号错误"
+      },
+      "en": {
+        "solution.examFocus": "Locating the effect of negative scaling on the sign of a correlation coefficient",
+        "solution.reviewGuidance": "The negative coefficient in $2-3x$ changes the correlation coefficient from $-0.7$ to $+0.7$. When examining a correlation transformation line by line, check translations, the magnitude of the scale factor and its sign separately. A final value within $[-1,1]$ shows only that it lies in the permitted range; it does not validate the preceding transformation.",
+        "solution.commonErrorCauses.0": "Treat negative and positive scaling as identical.",
+        "solution.commonErrorCauses.1": "Incorrectly think that translating the first variable changes correlation.",
+        "solution.commonErrorCauses.2": "Incorrectly think that translating the second variable changes correlation.",
+        "solution.commonErrorCauses.3": "Identify a later numerical error without locating the first error.",
+        "solution.commonErrorCauses.4": "Check only the range and miss the earlier sign error.",
+        "solution.correctSolution": "Given:\n- The correlation coefficient between $x$ and $y$ is $-0.7$. A student finds the correlation coefficient between $2-3x$ and $4+y$.\n\nI  Adding $2$ to the first variable does not affect correlation.\n\nII  Adding $4$ to the second variable does not affect correlation.\n\nIII  Multiplying the first variable by $-3$ does not affect correlation.\n\nIV  Therefore the new correlation coefficient is $-0.7$.\n\nV  This is within the permitted interval $[-1,1]$.\n\nSolution steps:\n1. Translations do not change correlation, so lines I and II are correct.\n   ※ Distinguish the effects of translation and negative scaling on a correlation coefficient, recording the conditions used and conclusions reached in this step.\n2. Multiplication of one variable by a negative constant reverses the sign of the correlation coefficient.\n   ※ Distinguish the effects of translation and negative scaling on a correlation coefficient, recording the conditions used and conclusions reached in this step.\n3. Therefore line III is the first error, and the correct new coefficient is $+0.7$.\n   ※ Distinguish the effects of translation and negative scaling on a correlation coefficient, recording the conditions used and conclusions reached in this step.\n\nChecking the options:\n- D: correctly identifies line III as the first error.\n- A: Treats negative and positive rescaling as identical.\n- B: Incorrectly believes location shifts alter standardised association.\n- C: Makes the same location-shift error for the second variable.\n- E: Identifies the wrong numerical conclusion but not the first invalid transformation rule.\n- F: Checks only the range of the coefficient and misses the earlier sign error.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-3F97B4C0ADD3",
+      "sourceHash": "9b0581809ca01f6fafab629c2b695b17c0c58baa1240e884fd5bb688f35b05e5",
+      "cn": {
+        "content.title": "对于一个凸四边形，考虑条件 $C$：两条对角线互相垂直，以及性质 $P$：每对对角互补。下列哪个陈述正确？",
+        "content.blocks.0.text": "对于一个凸四边形，考虑条件 $C$：两条对角线互相垂直，以及性质 $P$：每对对角互补。下列哪个陈述正确？",
+        "content.options.0.text": "$C$ 是 $P$ 的充要条件。",
+        "content.options.1.text": "$C$ 是 $P$ 的充分但不必要条件。",
+        "content.options.2.text": "$C$ 是 $P$ 的必要但不充分条件。",
+        "content.options.3.text": "$C$ 既不是 $P$ 的必要条件，也不是其充分条件。",
+        "content.options.4.text": "每个凸四边形都同时满足 $C$ 和 $P$。",
+        "solution.examFocus": "用矩形与菱形反例判断四边形条件关系",
+        "solution.reviewGuidance": "非正方形菱形否定充分性，非正方形矩形否定必要性。新题比较两个几何性质的必要充分关系时，优先寻找分别只满足一侧的熟悉图形。正方形同时具备两个性质，只能说明有交集，不能证明等价。",
+        "solution.correctSolution": "已知条件:\n- 对于一个凸四边形，考虑条件 $C$：两条对角线互相垂直，以及性质 $P$：每对对角互补。\n\n解题步骤:\n1. 非正方形的菱形，其两条对角线互相垂直，但相等的对角并不互补，因此 $C$ 并非充分条件。\n   ※ 执行“用成对反例判定几何性质的逻辑关系”，并记录该步使用的条件与所得结论。\n2. 非正方形的矩形，其每对对角互补，但两条对角线并不垂直，因此 $C$ 并非必要条件。\n   ※ 执行“用成对反例判定几何性质的逻辑关系”，并记录该步使用的条件与所得结论。\n3. 因此，$C$ 既不是必要条件，也不是充分条件。\n   ※ 执行“用成对反例判定几何性质的逻辑关系”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- D：与“$C$ 既不是 $P$ 的必要条件，也不是其充分条件”一致。\n- A：误认为正方形同时具备的两个性质，对任意四边形也都等价。\n- B：把菱形当成必为圆内接四边形。\n- C：误认为所有矩形的两条对角线都互相垂直。\n- E：把正方形的特殊性质推广到任意凸四边形。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "由正方形特例误断两个性质等价",
+        "solution.commonErrorCauses.1": "误以为所有菱形都是圆内接四边形",
+        "solution.commonErrorCauses.2": "误以为所有矩形的对角线都垂直",
+        "solution.commonErrorCauses.3": "把正方形的特殊性质推广到任意四边形"
+      },
+      "en": {
+        "solution.examFocus": "Using rectangles and rhombi as counterexamples to determine relationships between quadrilateral conditions",
+        "solution.reviewGuidance": "A non-square rhombus disproves sufficiency, while a non-square rectangle disproves necessity. When comparing the necessary and sufficient relationships between two geometric properties, first look for familiar shapes satisfying just one of the properties. A square satisfies both, which shows only that the two classes overlap, not that the properties are equivalent.",
+        "solution.commonErrorCauses.0": "Infer that the two properties are equivalent from the special case of a square.",
+        "solution.commonErrorCauses.1": "Incorrectly assume that every rhombus is cyclic.",
+        "solution.commonErrorCauses.2": "Incorrectly assume that all rectangles have perpendicular diagonals.",
+        "solution.commonErrorCauses.3": "Generalise the special properties of squares to arbitrary quadrilaterals.",
+        "solution.correctSolution": "Given:\n- For a convex quadrilateral, consider the condition $C$: its diagonals are perpendicular, and the property $P$: each pair of opposite angles is supplementary.\n\nSolution steps:\n1. A non-square rhombus has perpendicular diagonals but its equal opposite angles are not supplementary, so $C$ is not sufficient.\n   ※ Use a pair of counterexamples to determine the logical relationship between geometric properties, recording the conditions used and conclusions reached in this step.\n2. A non-square rectangle has supplementary opposite angles but its diagonals are not perpendicular, so $C$ is not necessary.\n   ※ Use a pair of counterexamples to determine the logical relationship between geometric properties, recording the conditions used and conclusions reached in this step.\n3. Therefore $C$ is neither necessary nor sufficient.\n   ※ Use a pair of counterexamples to determine the logical relationship between geometric properties, recording the conditions used and conclusions reached in this step.\n\nChecking the options:\n- D: matches $C$ is neither necessary nor sufficient for $P$.\n- A: Assumes properties shared by a square remain equivalent for every quadrilateral.\n- B: Uses a rhombus as if all rhombi were cyclic.\n- C: Uses a rectangle as if all rectangles had perpendicular diagonals.\n- E: Generalises special properties of squares to arbitrary convex quadrilaterals.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-4151DDB2E2D3",
+      "sourceHash": "767fcb6f465fee15c64b1afced058e8f334f7ca48066fe9f416b12a43d9801b4",
+      "cn": {
+        "content.title": "一个正数先增加 $r\\%$，再在所得数值的基础上减少 $20\\%$，最终结果与原数相等。$r$ 的值是多少？",
+        "content.blocks.0.text": "一个正数先增加 $r\\%$，再在所得数值的基础上减少 $20\\%$，最终结果与原数相等。$r$ 的值是多少？",
+        "solution.examFocus": "恢复原值的逆向百分比",
+        "solution.reviewGuidance": "下降 $20\\%$ 的乘数为 $0.8$，其逆乘数为 $1.25$。题目出现“恢复原值”时，让全程乘数等于 $1$。该方法适用于连续按当前值计算的百分比变化。",
+        "solution.correctSolution": "已知条件:\n- 先增加 $r\\%$，再减少 $20\\%$，结果恢复为原值。\n\n解题步骤:\n1. $(1+\\frac r{100})\\times0.8=1$。\n   ※ 判断并计算“逆向百分比”中的关键关系，区分每个错误选项的首个具体偏差。\n2. $\\frac r{100}=0.25$，所以 $r=25$。\n   ※ 判断并计算“逆向百分比”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- D：与 $25\\%$ 一致。\n- A：把所需涨幅与 $20\\%$ 的降幅混淆，所得数值不能使总乘数等于一。\n- B：误认为相同百分比的增加和减少可以相互抵消。\n- C：将所需乘数转换为增加的百分比时出错。\n- E：把精确乘数 $1.25$ 近似取为 $1.3$。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "A 给出的涨幅不能使先增加、再减少后的数值恢复为原值。",
+        "solution.commonErrorCauses.1": "认为上涨 $20\\%$ 与下降 $20\\%$ 互为逆过程。",
+        "solution.commonErrorCauses.2": "从总乘数中错误读取百分比差。",
+        "solution.commonErrorCauses.3": "把精确乘数 $1.25$ 粗略取成 $1.3$。"
+      },
+      "en": {
+        "solution.examFocus": "Reverse percentage changes that restore the original value",
+        "solution.reviewGuidance": "A decrease of $20\\%$ has multiplier $0.8$, whose inverse is $1.25$. When a quantity returns to its original value, set the overall multiplier equal to $1$. This method applies to successive percentage changes calculated from the current value at each stage.",
+        "solution.commonErrorCauses.0": "The increase in A does not restore the original value after the subsequent decrease.",
+        "solution.commonErrorCauses.1": "Assume that an increase of $20\\%$ and a decrease of $20\\%$ are inverse processes.",
+        "solution.commonErrorCauses.2": "Read the percentage change incorrectly from the overall multiplier.",
+        "solution.commonErrorCauses.3": "Approximate the exact multiplier $1.25$ by $1.3$.",
+        "solution.correctSolution": "Given:\n- An increase of $r\\%$ followed by a $20\\%$ decrease restores the original value.\n\nSolution steps:\n1. $(1+\\frac r{100})\\times0.8=1$.\n   ※ Identify and calculate the key relationships in reverse percentage changes, and distinguish the first specific error behind each incorrect option.\n2. $\\frac r{100}=0.25$, so $r=25$.\n   ※ Identify and calculate the key relationships in reverse percentage changes, and distinguish the first specific error behind each incorrect option.\n\nChecking the options:\n- D: matches $25\\%$.\n- A: Confuses the required increase with the $20\\%$ decrease; its value does not make the overall multiplier one.\n- B: assumes equal percentage changes undo each other.\n- C: converts the required multiplier to a percentage increase incorrectly.\n- E: rounds the exact multiplier $1.25$ to $1.3$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-43A15FFCF5DD",
+      "sourceHash": "702f95271a2643ddc052c7ea19ee60a5c31b2d7440df7380d9f778ce4880c146",
+      "cn": {
+        "content.title": "从数字 $1$、$2$、$3$ 和 $4$ 中选出三个不同的数字组成三位数，其中能被 $3$ 整除的三位数有多少个？",
+        "content.blocks.0.text": "从数字 $1$、$2$、$3$ 和 $4$ 中选出三个不同的数字组成三位数，其中能被 $3$ 整除的三位数有多少个？",
+        "solution.examFocus": "用数位和模 $3$ 筛选排列",
+        "solution.reviewGuidance": "三位数被 $3$ 整除当且仅当所选数字和被 $3$ 整除；筛选集合后每组有 $3!$ 个排列。新题同时有整除限制和排列限制时，先筛选无序数字集合，再计算排列数。不要在排列阶段重复筛选同一数字集合，也不能漏掉多个合格的省略数字。",
+        "solution.correctSolution": "已知条件:\n- 从数字 $1$、$2$、$3$ 和 $4$ 中选出三个不同的数字组成三位数，求能被 $3$ 整除的三位数个数。\n\n解题步骤:\n1. 四个数字的和为 $10$。\n   ※ 执行“先用模条件筛选数字集合再计排列”，并记录该步使用的条件与所得结论。\n2. 选出的三个数字之和能被 $3$ 整除，当且仅当未选数字与 $1$ 模 $3$ 同余。\n   ※ 执行“先用模条件筛选数字集合再计排列”，并记录该步使用的条件与所得结论。\n3. 因此，未选数字可以是 $1$ 或 $4$，共有两组符合条件的数字集合。\n   ※ 执行“先用模条件筛选数字集合再计排列”，并记录该步使用的条件与所得结论。\n4. 每组数字都有 $3!=6$ 种排列，因此总数为 $12$。\n   ※ 执行“先用模条件筛选数字集合再计排列”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- D：与 $12$ 一致。\n- A：只找到一组合格的数字集合，漏掉了另一个与 $1$ 模 $3$ 同余的未选数字。\n- B：两组合格数字集合各有6种排列，共12个数；候选8漏掉了合格排列。\n- C：只进行了部分整除检查，就把数字总和 $10$ 当作答案。\n- E：把符合条件的数字集合误算成三组，而非两组。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "只找到一个合格数字集合",
+        "solution.commonErrorCauses.1": "没有对每个集合完成全部排列",
+        "solution.commonErrorCauses.2": "把总数位和 $10$ 当成答案",
+        "solution.commonErrorCauses.3": "误判三个集合而非两个集合合格"
+      },
+      "en": {
+        "solution.examFocus": "Using the digit sum modulo $3$ to select admissible permutations",
+        "solution.reviewGuidance": "A three-digit number is divisible by $3$ if and only if the sum of its digits is divisible by $3$. After identifying the valid digit sets, each has $3!$ permutations. When both divisibility and ordering restrictions are present, first select unordered digit sets, then count their permutations. Do not count the same digit set repeatedly during the permutation stage, or overlook multiple possible omitted digits.",
+        "solution.commonErrorCauses.0": "Find only one admissible digit set.",
+        "solution.commonErrorCauses.1": "Fail to count every permutation of each set.",
+        "solution.commonErrorCauses.2": "Treat the total digit sum $10$ as the answer.",
+        "solution.commonErrorCauses.3": "Incorrectly judge three digit sets to be admissible rather than two.",
+        "solution.correctSolution": "Given:\n- How many three-digit numbers can be formed using three different digits from $1$, $2$, $3$ and $4$ if the number must be divisible by $3$.\n\nSolution steps:\n1. The sum of all four digits is $10$.\n   ※ Use the modular condition to select digit sets before counting their permutations, recording the conditions used and conclusions reached in this step.\n2. A chosen triple has sum divisible by $3$ exactly when the omitted digit is congruent to $1$ modulo $3$.\n   ※ Use the modular condition to select digit sets before counting their permutations, recording the conditions used and conclusions reached in this step.\n3. The omitted digit can therefore be $1$ or $4$, giving two valid digit sets.\n   ※ Use the modular condition to select digit sets before counting their permutations, recording the conditions used and conclusions reached in this step.\n4. Each set has $3!=6$ orderings, so the total is $12$.\n   ※ Use the modular condition to select digit sets before counting their permutations, recording the conditions used and conclusions reached in this step.\n\nChecking the options:\n- D: matches $12$.\n- A: Finds one valid digit set but misses the second omitted digit congruent to $1$ modulo $3$.\n- B: Each of the two admissible digit sets has 6 permutations, giving 12 numbers; the candidate 8 omits valid arrangements.\n- C: Treats the total digit sum $10$ as the answer after a partial divisibility check.\n- E: Counts three digit sets as admissible instead of two.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-4D055084BFFD",
+      "sourceHash": "1c7035d30f3a688b59a99d3f6c638ecaf8de5de445262b9252963262934e3546",
+      "cn": {
+        "content.title": "某试验重复进行 $n$ 次后，某指定结果出现了 $k$ 次，其中 $n\\geq1$ 且 $0\\leq k\\leq n$。随后再进行 $t$ 次试验，该结果又出现 $j$ 次，其中 $t\\geq0$ 且 $0\\leq j\\leq t$。下列哪个选项恰好列出了所有正确陈述？",
+        "content.blocks.0.text": "某试验重复进行 $n$ 次后，某指定结果出现了 $k$ 次，其中 $n\\geq1$ 且 $0\\leq k\\leq n$。随后再进行 $t$ 次试验，该结果又出现 $j$ 次，其中 $t\\geq0$ 且 $0\\leq j\\leq t$。下列哪个选项恰好列出了所有正确陈述？",
+        "content.blocks.1.text": "I  对每一组符合条件的 $(n,k)$，都存在整数 $t\\geq0$ 和 $0\\leq j\\leq t$，使得 $2(k+j)=n+t$。",
+        "content.blocks.2.text": "II  存在一个整数 $t\\geq0$，使得对每一组符合条件的 $(n,k)$，都存在整数 $0\\leq j\\leq t$ 满足 $2(k+j)=n+t$。",
+        "content.blocks.3.text": "III  对每一组符合条件的 $(n,k)$ 和每一个整数 $t\\geq0$，都存在整数 $0\\leq j\\leq t$ 满足 $2(k+j)=n+t$。",
+        "content.options.0.text": "所有陈述均不成立",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.examFocus": "用构造与反例判断追加试验后的频率陈述",
+        "solution.reviewGuidance": "使总频率为 $1/2$ 等价于 $2(k+j)=n+t$；允许按初始偏差选择全失败或全成功的追加段。新题含“存在某个”与“对所有”时，先把文字改写为量词，再决定用构造还是反例。一个可行案例不能证明全称命题，一个反例却足以否定它。",
+        "solution.correctSolution": "已知条件:\n- 某试验重复进行 $n$ 次后，某指定结果出现了 $k$ 次，其中 $n\\geq1$ 且 $0\\leq k\\leq n$。随后再进行 $t$ 次试验。\n\n解题步骤:\n1. 陈述 I 成立。\n   ※ 执行“按量词类型使用分情况构造与反例”，并记录该步使用的条件与所得结论。\n2. 若 $2k\\geq n$，取 $t=2k-n$ 和 $j=0$；若 $2k<n$，取 $t=n-2k$ 和 $j=t$。\n   ※ 执行“按量词类型使用分情况构造与反例”，并记录该步使用的条件与所得结论。\n3. 两种情况下均满足 $t\\geq0$、$0\\leq j\\leq t$，且 $2(k+j)=n+t$。\n   ※ 执行“按量词类型使用分情况构造与反例”，并记录该步使用的条件与所得结论。\n4. 陈述 II 不成立：对任意给定的固定 $t$，取 $n=t+1$ 和 $k=n$。\n   ※ 执行“按量词类型使用分情况构造与反例”，并记录该步使用的条件与所得结论。\n5. 方程变为 $n+2j=t$，这要求 $2j=-1$。\n   ※ 执行“按量词类型使用分情况构造与反例”，并记录该步使用的条件与所得结论。\n6. 陈述 III 不成立，因为取 $n=1$、$k=0$ 和 $t=0$ 时，原等式要求 $0=1$。\n   ※ 执行“按量词类型使用分情况构造与反例”，并记录该步使用的条件与所得结论。\n7. 因此，仅陈述 I 成立。\n   ※ 执行“按量词类型使用分情况构造与反例”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- B：与“仅 I”一致。\n- A：漏掉了证明陈述 I 的两种情形构造。\n- C：认为仅 II 成立，但对每个固定的 t，$n=t+1$、$k=n$ 都能构成反例，而 I 成立。\n- D：认为仅 III 成立，但 $(n,k,t)=(1,0,0)$ 能否定 III，而 I 成立。\n- E：正确地包含了 I，却也包含了错误的“固定 t”陈述 II。\n- F：正确地包含了 I，却也包含了错误的“任意 t”陈述 III。\n- G：包含了两个错误陈述，却漏掉了正确的陈述 I。\n- H：包含 II 和 III，而这两个陈述各自都有明确反例。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "漏掉证明 I 的两种构造",
+        "solution.commonErrorCauses.1": "接受被 $n=t+1,k=n$ 反驳的 II 并漏 I",
+        "solution.commonErrorCauses.2": "接受被 $(n,k,t)=(1,0,0)$ 反驳的 III 并漏 I",
+        "solution.commonErrorCauses.3": "包含正确 I 但误加 II",
+        "solution.commonErrorCauses.4": "包含正确 I 但误加 III",
+        "solution.commonErrorCauses.5": "同时包含两个错误全称陈述并漏 I",
+        "solution.commonErrorCauses.6": "加入均有明确反例的 II、III"
+      },
+      "en": {
+        "solution.examFocus": "Using constructions and counterexamples to assess frequency statements after further trials",
+        "solution.reviewGuidance": "Requiring an overall frequency of $1/2$ is equivalent to $2(k+j)=n+t$. Depending on the initial imbalance, a continuation consisting entirely of failures or entirely of successes may be chosen. When a question uses “there exists” and “for every”, first express the statements with their quantifiers, then decide whether to use a construction or a counterexample. One feasible case does not prove a universal statement, whereas one counterexample suffices to refute it.",
+        "solution.commonErrorCauses.0": "Miss the two constructions proving I.",
+        "solution.commonErrorCauses.1": "Accept II, which is refuted by $n=t+1,k=n$, and omit I.",
+        "solution.commonErrorCauses.2": "Accept III, which is refuted by $(n,k,t)=(1,0,0)$, and omit I.",
+        "solution.commonErrorCauses.3": "Include the correct statement I but incorrectly add II.",
+        "solution.commonErrorCauses.4": "Include the correct statement I but incorrectly add III.",
+        "solution.commonErrorCauses.5": "Include both false universal statements and omit I.",
+        "solution.commonErrorCauses.6": "Include II and III, although both have explicit counterexamples.",
+        "solution.correctSolution": "Given:\n- After $n$ repetitions of an experiment, a specified outcome has occurred $k$ times, where $n\\geq1$ and $0\\leq k\\leq n$. The experiment is then continued for $t$ further repetitions.\n\nSolution steps:\n1. Statement I is true.\n   ※ Use case-by-case constructions and counterexamples according to the quantifiers, recording the conditions used and conclusions reached in this step.\n2. If $2k\\geq n$, take $t=2k-n$ and $j=0$; if $2k<n$, take $t=n-2k$ and $j=t$.\n   ※ Use case-by-case constructions and counterexamples according to the quantifiers, recording the conditions used and conclusions reached in this step.\n3. In each case $t\\geq0$, $0\\leq j\\leq t$, and $2(k+j)=n+t$.\n   ※ Use case-by-case constructions and counterexamples according to the quantifiers, recording the conditions used and conclusions reached in this step.\n4. Statement II is false: for any proposed fixed $t$, choose $n=t+1$ and $k=n$.\n   ※ Use case-by-case constructions and counterexamples according to the quantifiers, recording the conditions used and conclusions reached in this step.\n5. The equation becomes $n+2j=t$, which would require $2j=-1$.\n   ※ Use case-by-case constructions and counterexamples according to the quantifiers, recording the conditions used and conclusions reached in this step.\n6. Statement III is false, since $n=1$, $k=0$ and $t=0$ would require $0=1$.\n   ※ Use case-by-case constructions and counterexamples according to the quantifiers, recording the conditions used and conclusions reached in this step.\n7. Therefore I only is true.\n   ※ Use case-by-case constructions and counterexamples according to the quantifiers, recording the conditions used and conclusions reached in this step.\n\nChecking the options:\n- B: matches I only.\n- A: Misses the two-case construction proving statement I.\n- C: Claims II alone, but every fixed t is defeated by $n=t+1$, $k=n$, while I is true.\n- D: Claims III alone, but $(n,k,t)=(1,0,0)$ refutes III and I is true.\n- E: Correctly includes I but also includes the false fixed-t statement II.\n- F: Correctly includes I but also includes the false every-t statement III.\n- G: Includes two false statements and omits the true statement I.\n- H: Includes II and III, each of which has an explicit counterexample.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-4D2789F41C84",
+      "sourceHash": "cfabae4a123418c8ffe561e814f0725bf24aac71f625ee6bf43cce4f1597ff52",
+      "cn": {
+        "content.title": "设 $0\\leq k\\leq n$。从某个集合中选取含 $k$ 个元素的子集，其中原集合含 $n$ 个元素。下列哪个数量等于这种选法的数量？",
+        "content.blocks.0.text": "设 $0\\leq k\\leq n$。从某个集合中选取含 $k$ 个元素的子集，其中原集合含 $n$ 个元素。下列哪个数量等于这种选法的数量？",
+        "content.options.0.text": "长度为 $n$ 且恰含 $k$ 个 1 的二进制串个数",
+        "content.options.1.text": "长度为 $k$ 且恰含 $n$ 个 1 的二进制串个数",
+        "content.options.2.text": "从该集合中选取 $k$ 个不同元素组成的有序列表个数",
+        "content.options.3.text": "将该集合划分为 $k$ 个非空子集的方法数",
+        "content.options.4.text": "长度为 $n$ 且至多含 $k$ 个 1 的二进制串个数",
+        "solution.examFocus": "用二进制串建立子集计数双射",
+        "solution.reviewGuidance": "恰有 $k$ 个 $1$ 的长度 $n$ 二进制串与 $k$ 元子集一一对应。新题比较两类组合对象数量时，尝试构造能明确写出逆映射的编码。有序列表会把同一子集重复计算 $k!$ 次；“至多 $k$”又混合了多种大小。",
+        "solution.correctSolution": "已知条件:\n- 整数满足 $0\\leq k\\leq n$，所考察的集合含有 $n$ 个元素。\n\n解题步骤:\n1. 先固定这 $n$ 个元素的一个顺序。\n   ※ 执行“构造可逆编码证明两个组合集合等势”，并记录该步使用的条件与所得结论。\n2. 将每个含 $k$ 个元素的子集对应到一个长度为 $n$ 的二进制串，恰在所选元素对应的位置记为 $1$。\n   ※ 执行“构造可逆编码证明两个组合集合等势”，并记录该步使用的条件与所得结论。\n3. 这是一个双射，其逆映射是选出所有含 $1$ 的位置所对应的元素。\n   ※ 执行“构造可逆编码证明两个组合集合等势”，并记录该步使用的条件与所得结论。\n4. 因此，这两类对象的数量相等。\n   ※ 执行“构造可逆编码证明两个组合集合等势”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- A：与“长度为 $n$ 且恰含 $k$ 个 1 的二进制串个数”一致。\n- B：颠倒了 $n$ 与 $k$ 的作用，在 $k<n$ 时通常无法实现。\n- C：把每个子集内部的不同顺序也分别计数，使数量乘以了 $k!$。\n- D：统计的是集合划分，这是另一类组合对象。\n- E：把大小从 $0$ 到 $k$ 的子集混合计数，而非只统计大小恰为 $k$ 的子集。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "颠倒 $n,k$ 导致串长与一的个数错误",
+        "solution.commonErrorCauses.1": "计入每个子集内部的排列顺序",
+        "solution.commonErrorCauses.2": "数的是集合划分而非子集",
+        "solution.commonErrorCauses.3": "混合大小从 $0$ 到 $k$ 的所有子集"
+      },
+      "en": {
+        "solution.examFocus": "Constructing a bijection with binary strings to count subsets",
+        "solution.reviewGuidance": "Binary strings containing exactly $k$ occurrences of $1$ and having length $n$ correspond one-to-one to $k$-element subsets. When comparing the sizes of two classes of combinatorial objects, construct an encoding with an explicit inverse. Ordered lists count each subset $k!$ times, while “at most $k$” combines several different sizes.",
+        "solution.commonErrorCauses.0": "Reverse $n,k$, giving an incorrect string length and number of ones.",
+        "solution.commonErrorCauses.1": "Count the internal ordering of each subset.",
+        "solution.commonErrorCauses.2": "Count set partitions rather than subsets.",
+        "solution.commonErrorCauses.3": "Combine all subsets with sizes from $0$ to $k$.",
+        "solution.correctSolution": "Given:\n- The integers satisfy $0\\leq k\\leq n$ for an $n$-element set.\n\nSolution steps:\n1. Fix an ordering of the $n$ elements.\n   ※ Construct a reversible encoding to show that the two classes of combinatorial objects have the same size, recording the conditions used and conclusions reached in this step.\n2. Map each $k$-element subset to the length-$n$ binary string having a $1$ exactly in the positions of the selected elements.\n   ※ Construct a reversible encoding to show that the two classes of combinatorial objects have the same size, recording the conditions used and conclusions reached in this step.\n3. This is a bijection, and its inverse selects the positions containing $1$.\n   ※ Construct a reversible encoding to show that the two classes of combinatorial objects have the same size, recording the conditions used and conclusions reached in this step.\n4. Therefore the two sets have equal size.\n   ※ Construct a reversible encoding to show that the two classes of combinatorial objects have the same size, recording the conditions used and conclusions reached in this step.\n\nChecking the options:\n- A: counts the binary strings of length $n$ containing exactly $k$ ones.\n- B: Reverses the roles of $n$ and $k$ and is usually impossible when $k<n$.\n- C: Counts orderings of each subset separately, multiplying by $k!$.\n- D: Counts set partitions, a different combinatorial object.\n- E: Combines subsets of sizes $0$ through $k$ instead of exactly size $k$.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-4D386F891D45",
+      "sourceHash": "2ceeb68b92894f335f2703744508fb8de62dac133f9e5be2d84d9c87b89b76ad",
+      "cn": {
+        "content.title": "某个量 $k$ 满足 $E=kv^2$，其中 $E$ 以焦耳为单位，$v$ 以 $\\mathrm{m\\,s^{-1}}$ 为单位。关于 $k$ 的单位，下列哪个陈述与该等式量纲一致等价？",
+        "content.blocks.0.text": "某个量 $k$ 满足 $E=kv^2$，其中 $E$ 以焦耳为单位，$v$ 以 $\\mathrm{m\\,s^{-1}}$ 为单位。关于 $k$ 的单位，下列哪个陈述与该等式量纲一致等价？",
+        "content.options.0.text": "$k$ 的单位为 $\\mathrm{kg}$",
+        "content.options.1.text": "$k$ 的单位为 $\\mathrm{kg\\,m}$",
+        "content.options.2.text": "$k$ 的单位为 $\\mathrm{kg\\,m^{-1}}$",
+        "content.options.3.text": "$k$ 的单位为 $\\mathrm{kg\\,s^{-2}}$",
+        "content.options.4.text": "$k$ 的单位为 $\\mathrm{kg\\,m^2\\,s^{-2}}$",
+        "solution.examFocus": "用基本单位检验公式的量纲一致性",
+        "solution.reviewGuidance": "先将焦耳和速度平方展开，再由 $[k]=[E]/[v^2]$ 约分。遇到“公式是否量纲一致”或“常量单位”时，把所有导出单位改写成 $\\mathrm{kg}$、$\\mathrm{m}$、$\\mathrm{s}$。量纲分析能排除单位错误，但不能单独确定无量纲常数的数值。",
+        "solution.correctSolution": "已知条件:\n- $E=kv^2$，其中 $E$ 以焦耳为单位，$v$ 以 $\\mathrm{m\\,s^{-1}}$ 为单位。\n\n解题步骤:\n1. 写出 $[E]=\\mathrm{kg\\,m^2\\,s^{-2}}$ 和 $[v^2]=\\mathrm{m^2\\,s^{-2}}$。\n   ※ 判断并计算“量纲一致性”中的关键关系，区分每个错误选项的首个具体偏差。\n2. 因此，$[k]=[E]/[v^2]=\\mathrm{kg}$。\n   ※ 判断并计算“量纲一致性”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- A：与 $\\mathrm{kg}$ 一致。\n- B：约去了时间因子，却多保留了一个 $\\mathrm{m}$ 因子。\n- C：对长度指数多减了一次，产生了 $\\mathrm{m^{-1}}$。\n- D：没有约去相同的 $\\mathrm{s^{-2}}$ 因子。\n- E：直接把 $E$ 的单位赋给 $k$，没有除以 $v^2$ 的单位。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "约分时只消去一个米因子，\n错误保留了 $\\mathrm{m}$。",
+        "solution.commonErrorCauses.1": "对长度指数多减了一次，\n得到不应出现的 $\\mathrm{m^{-1}}$。",
+        "solution.commonErrorCauses.2": "没有消去分子、分母中相同的 $\\mathrm{s^{-2}}$。",
+        "solution.commonErrorCauses.3": "直接把能量单位赋给 $k$，\n忽略了等式中还要除以 $v^2$。"
+      },
+      "en": {
+        "solution.examFocus": "Checking the dimensional consistency of an equation using base units",
+        "solution.reviewGuidance": "First expand joules and the square of the speed in base units, then simplify $[k]=[E]/[v^2]$. For questions about dimensional consistency or the unit of a constant, express all derived units in terms of $\\mathrm{kg}$, $\\mathrm{m}$ and $\\mathrm{s}$. Dimensional analysis can rule out incorrect units, but cannot by itself determine the numerical value of a dimensionless constant.",
+        "solution.commonErrorCauses.0": "Cancel only one metre factor,\nincorrectly leaving $\\mathrm{m}$.",
+        "solution.commonErrorCauses.1": "Subtract one too many from the length exponent,\nproducing an unwarranted $\\mathrm{m^{-1}}$.",
+        "solution.commonErrorCauses.2": "Fail to cancel the identical $\\mathrm{s^{-2}}$ in the numerator and denominator.",
+        "solution.commonErrorCauses.3": "Assign the energy unit directly to $k$,\nforgetting to divide by $v^2$ in the equation.",
+        "solution.correctSolution": "Given:\n- $E=kv^2$, with $E$ measured in joules and $v$ in $\\mathrm{m\\,s^{-1}}$.\n\nSolution steps:\n1. Write $[E]=\\mathrm{kg\\,m^2\\,s^{-2}}$ and $[v^2]=\\mathrm{m^2\\,s^{-2}}$.\n   ※ Identify and calculate the key relationships in dimensional consistency, and distinguish the first specific error behind each incorrect option.\n2. Therefore $[k]=[E]/[v^2]=\\mathrm{kg}$.\n   ※ Identify and calculate the key relationships in dimensional consistency, and distinguish the first specific error behind each incorrect option.\n\nChecking the options:\n- A: matches $\\mathrm{kg}$.\n- B: cancels the time factors but leaves one unnecessary factor of $\\mathrm{m}$.\n- C: subtracts the length exponent too many times and creates $\\mathrm{m^{-1}}$.\n- D: fails to cancel the identical $\\mathrm{s^{-2}}$ factors.\n- E: assigns the unit of $E$ to $k$ without dividing by the unit of $v^2$.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-4F1C471BD47C",
+      "sourceHash": "0e95c2262517db7c2c5b1dd16e220964b072121aec19e72ce1196cfef0c8471f",
+      "cn": {
+        "content.title": "一个公平转盘标有 $1$、$2$、$3$ 和 $4$，连续转动两次，以两次所得数中较大的数作为得分。得分的期望是多少？",
+        "content.blocks.0.text": "一个公平转盘标有 $1$、$2$、$3$ 和 $4$，连续转动两次，以两次所得数中较大的数作为得分。得分的期望是多少？",
+        "solution.examFocus": "按最大值分类计算离散期望",
+        "solution.reviewGuidance": "最大值为 $k$ 的有序对数是 $k^2-(k-1)^2$，再以 $16$ 个等可能有序对加权。新题把多次试验的最大值或最小值作为得分时，先求累积分布再作相邻差。两次独立结果不能当成无序对等可能；最大值的分布也不是均匀的。",
+        "solution.correctSolution": "已知条件:\n- 一个公平转盘标有 $1$、$2$、$3$ 和 $4$，连续转动两次，以两次所得数中较大的数作为得分。\n\n解题步骤:\n1. 共有 $16$ 个等可能的有序数对。\n   ※ 执行“由累计计数推导最大值分布并计算期望”，并记录该步使用的条件与所得结论。\n2. 最大值分别为 $1,2,3,4$ 的有序数对数依次为 $1,3,5,7$，因为最大值不超过 $k$ 的有序数对共有 $k^2$ 个。\n   ※ 执行“由累计计数推导最大值分布并计算期望”，并记录该步使用的条件与所得结论。\n3. 因此，得分的期望为 $(1\\cdot1+2\\cdot3+3\\cdot5+4\\cdot7)/16=50/16=25/8$。\n   ※ 执行“由累计计数推导最大值分布并计算期望”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- D：与 $\\frac{25}{8}$ 一致。\n- A：使用单次转动结果的均值，忽略了取最大值会使均值增大。\n- B：给出的期望值与按最大值分布求出的加权平均不符。\n- C：将精确期望取整，或认为两个中间得分以相同权重占主要作用。\n- E：统计最大值的频数时，在分类边界处重复计数。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "用单次转盘均值代替两次最大值均值",
+        "solution.commonErrorCauses.1": "选择 B 时，没有使用十六个等可能有序对的正确最大值频数进行加权。",
+        "solution.commonErrorCauses.2": "把精确期望粗略取整",
+        "solution.commonErrorCauses.3": "在最大值频数分界处重复计数"
+      },
+      "en": {
+        "solution.examFocus": "Calculating a discrete expectation by classifying outcomes according to their maximum",
+        "solution.reviewGuidance": "The number of ordered pairs with maximum $k$ is $k^2-(k-1)^2$; use these frequencies as weights over the $16$ equally likely ordered pairs. When a score is the maximum or minimum of several trials, first find the cumulative distribution, then take differences of consecutive cumulative values. Two independent outcomes cannot be treated as equally likely unordered pairs, and the maximum is not uniformly distributed.",
+        "solution.commonErrorCauses.0": "Use the mean of one spin instead of the mean of the maximum of two spins.",
+        "solution.commonErrorCauses.1": "When choosing B, fail to use the correct maximum-value frequencies among the sixteen equally likely ordered pairs.",
+        "solution.commonErrorCauses.2": "Round the exact expectation to an integer.",
+        "solution.commonErrorCauses.3": "Double-count at the boundaries between maximum-value frequency classes.",
+        "solution.correctSolution": "Given:\n- A fair spinner numbered $1$, $2$, $3$ and $4$ is spun twice. The score is the larger of the two numbers obtained.\n\nSolution steps:\n1. There are $16$ equally likely ordered pairs.\n   ※ Derive the maximum's distribution from cumulative counts and calculate its expectation, recording the conditions used and conclusions reached in this step.\n2. The maximum is $1,2,3,4$ for respectively $1,3,5,7$ pairs, since the number with maximum at most $k$ is $k^2$.\n   ※ Derive the maximum's distribution from cumulative counts and calculate its expectation, recording the conditions used and conclusions reached in this step.\n3. Hence the expected score is $(1\\cdot1+2\\cdot3+3\\cdot5+4\\cdot7)/16=50/16=25/8$.\n   ※ Derive the maximum's distribution from cumulative counts and calculate its expectation, recording the conditions used and conclusions reached in this step.\n\nChecking the options:\n- D: matches $\\frac{25}{8}$.\n- A: Uses the mean of one spin, ignoring that the maximum is biased upward.\n- B: The proposed expectation does not match the weighted mean of the maximum's distribution.\n- C: Rounds the exact expectation or assumes the two middle scores dominate equally.\n- E: Counts one boundary class twice when forming the maximum frequencies.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-508B4F26E521",
+      "sourceHash": "64b662ca72ef9d204d9013ad2390414d19e143598b66d5fe90b9eb83a3ac690e",
+      "cn": {
+        "content.title": "$y$ 与 $x^2$ 成正比。当 $x=3$ 时，$y=18$。求 $y$ 在 $x=5$ 时的值。",
+        "content.blocks.0.text": "$y$ 与 $x^2$ 成正比。当 $x=3$ 时，$y=18$。求 $y$ 在 $x=5$ 时的值。",
+        "solution.examFocus": "与平方成正比的模型及比例常数",
+        "solution.reviewGuidance": "含幂正比例可写成 $y=kx^n$。本题先将已知输入及输出代入，求出比例常数，再把新输入的平方代入同一模型。也可按两个输入的平方比缩放输出，不能只用输入的一次方之比。",
+        "solution.correctSolution": "已知条件:\n- $y$ 与 $x^2$ 成正比。当 $x=3$ 时，$y=18$。求 $y$ 在 $x=5$ 时的值。 以上文字给出了全部题设条件及所求结论。\n\n解题步骤:\n1. 设 $y=kx^2$。由 $18=9k$ 得 $k=2$。当 $x=5$ 时，$y=2\\times25=50$，故选 D。\n   ※ 判断并计算“正比例模型”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- D：与 $50$ 一致。\n- A：把 $y$ 误认为与 $x$ 成正比。\n- B：B 的数值不满足正比模型，且 $x^2=18$ 不是题设给定的条件。\n- C：把 $18$ 乘以 $5/2$。\n- E：把比例常数取为 $k=3$，而非 $2$。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A 时，\n把平方正比误作线性正比。",
+        "solution.commonErrorCauses.1": "选择B的36时，没有满足由已知数值确定的比例模型；新输入5应代入固定比例常数2与输入平方的乘积。",
+        "solution.commonErrorCauses.2": "选择 C 时，\n使用了错误的输入比，没有按两个输入的平方比缩放。",
+        "solution.commonErrorCauses.3": "选择 E 时，\n把比例常数 $2$ 错算成 $3$。"
+      },
+      "en": {
+        "solution.examFocus": "Direct proportion to a square and the proportionality constant",
+        "solution.reviewGuidance": "A power-based direct proportion can be written as $y=kx^n$. Substitute the known input and output to find the proportionality constant, then use the square of the new input in the same model. Alternatively, scale the output by the ratio of the squared inputs, rather than by the input ratio itself.",
+        "solution.commonErrorCauses.0": "When choosing A,\nmistake direct proportion to a square for linear direct proportion.",
+        "solution.commonErrorCauses.1": "The value 36 in B does not satisfy the model fixed by the given values. At input 5, use the fixed proportionality constant 2 multiplied by the square of the input.",
+        "solution.commonErrorCauses.2": "When choosing C,\nuse an incorrect input ratio rather than scaling by the ratio of the squared inputs.",
+        "solution.commonErrorCauses.3": "When choosing E,\nincorrectly change the proportionality constant from $2$ to $3$.",
+        "solution.correctSolution": "Given:\n- $y$ is directly proportional to $x^2$. When $x=3$, $y=18$. What is $y$ when $x=5$? The preceding text is the complete visible condition set and requested conclusion.\n\nSolution steps:\n1. Write $y=kx^2$. From $18=9k$, $k=2$. At $x=5$, $y=2\\times25=50$, so D.\n   ※ Identify and calculate the key relationships in direct-proportion models, and distinguish the first specific error behind each incorrect option.\n\nChecking the options:\n- D: matches $50$.\n- A: Treats $y$ as directly proportional to $x$.\n- B: B does not satisfy the proportional model, and $x^2=18$ is not a given condition.\n- C: Multiplies $18$ by $5/2$.\n- E: Uses $k=3$ rather than $2$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-51051CD6C02A",
+      "sourceHash": "7e65a26d60ba8638812ca757296b65b98bec53021411c82ea6b94b30ae40a6d9",
+      "cn": {
+        "content.title": "$18-3\\{2+[5-2(3-1)]\\}$ 的值是多少？",
+        "content.blocks.0.text": "$18-3\\{2+[5-2(3-1)]\\}$ 的值是多少？",
+        "solution.examFocus": "多层括号中的运算顺序与乘法作用范围",
+        "solution.reviewGuidance": "从最内层括号开始，每得到一个数就替换原括号，再向外推进。表达式含圆括号、方括号和花括号时，按嵌套深度而非符号外观决定先后。去括号前必须确认前面的乘数是否作用于括号内全部项。",
+        "solution.correctSolution": "已知条件:\n- 计算 $18-3\\{2+[5-2(3-1)]\\}$。\n\n解题步骤:\n1. 先计算最内层括号：$3-1=2$，因此 $5-2(2)=1$。\n   ※ 判断并计算“运算顺序”中的关键关系，区分每个错误选项的首个具体偏差。\n2. 花括号内为 $2+1=3$，因此 $18-3(3)=9$。\n   ※ 判断并计算“运算顺序”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- C：与 $9$ 一致。\n- A：候选3不等于完整括号表达式的值；花括号内为3，还须计算外层的18−3×3。\n- B：内层乘积是 $2(3-1)$，而非 $2\\cdot3-1$；按完整表达式计算可排除 B。\n- D：候选12相当于把花括号的值错取为2；内层方括号为1，因此应把完整的花括号值乘以 $3$。\n- E：应从 $18$ 开始，按全部括号和乘法计算完整表达式，所得结果并非 E 的数值。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "只得到部分括号的值就停止，没有计算完整的外层结构；花括号为3后还须计算18−3×3。",
+        "solution.commonErrorCauses.1": "排除 B 时，应正确计算 $2(3-1)$；$2\\cdot3-1$ 并非其展开式，因为括号内的 $-1$ 也必须乘以二。",
+        "solution.commonErrorCauses.2": "把花括号的值误取为2，漏掉方括号贡献的1；外层的 $3$ 应乘完整花括号值。",
+        "solution.commonErrorCauses.3": "选择 E 时，没有正确处理从 $18$ 开始的外层结构；必须先算完括号，再执行外层乘法。"
+      },
+      "en": {
+        "solution.examFocus": "Order of operations and the scope of multiplication in nested brackets",
+        "solution.reviewGuidance": "Start with the innermost brackets, replace each evaluated bracketed expression by its value, and work outwards. When parentheses, square brackets and braces are nested, use their nesting depth rather than their appearance to decide the order. Before removing brackets, check whether the preceding multiplier applies to every term inside them.",
+        "solution.commonErrorCauses.0": "Stop after evaluating only part of the brackets instead of the complete outer expression; once the braces equal 3, 18−3×3 remains.",
+        "solution.commonErrorCauses.1": "To rule out B, evaluate $2(3-1)$ correctly: $2\\cdot3-1$ is not its expansion, because the $-1$ inside the brackets must also be multiplied by two.",
+        "solution.commonErrorCauses.2": "Use 2 instead of the complete value in braces, omitting the 1 contributed by the square brackets; the outer $3$ must multiply the entire brace value.",
+        "solution.commonErrorCauses.3": "When choosing E, fail to evaluate the outer structure beginning with $18$ correctly; finish the brackets before performing the outer multiplication.",
+        "solution.correctSolution": "Given:\n- Evaluate $18-3\\{2+[5-2(3-1)]\\}$.\n\nSolution steps:\n1. Evaluate the inner bracket: $3-1=2$, so $5-2(2)=1$.\n   ※ Identify and calculate the key relationships in the order of operations, and distinguish the first specific error behind each incorrect option.\n2. The braces contain $2+1=3$, so $18-3(3)=9$.\n   ※ Identify and calculate the key relationships in the order of operations, and distinguish the first specific error behind each incorrect option.\n\nChecking the options:\n- C: matches $9$.\n- A: The candidate 3 is not the value of the complete expression: the braces contain 3, after which the outer operation 18−3×3 must still be performed.\n- B: The inner product is $2(3-1)$, not $2\\cdot3-1$; evaluating the full expression rules out B.\n- D: The candidate 12 would use 2 as the value in braces. The square brackets equal 1, so the entire brace value must be multiplied by $3$.\n- E: Starting from $18$, evaluate the entire expression, including every bracket and multiplication; the result is not the value in E.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-54012ACA7CA6",
+      "sourceHash": "3df3f8332f36aeb332edb66808ec982e50669d1bbbc3e378d19a030acc155151",
+      "cn": {
+        "content.title": "设 $A$ 和 $B$ 都是锐角。考虑条件 $C$：$\\tan A\\tan B=1$，以及性质 $P$：$A+B=90^\\circ$。下列哪个陈述正确描述了 $C$ 与 $P$ 的关系？",
+        "content.blocks.0.text": "设 $A$ 和 $B$ 都是锐角。考虑条件 $C$：$\\tan A\\tan B=1$，以及性质 $P$：$A+B=90^\\circ$。下列哪个陈述正确描述了 $C$ 与 $P$ 的关系？",
+        "content.options.0.text": "$C$ 是 $P$ 的充要条件。",
+        "content.options.1.text": "$C$ 是 $P$ 的充分但不必要条件。",
+        "content.options.2.text": "$C$ 是 $P$ 的必要但不充分条件。",
+        "content.options.3.text": "$C$ 既不是 $P$ 的必要条件，也不是其充分条件。",
+        "content.options.4.text": "$C$ 对锐角 $A$ 和 $B$ 不可能成立。",
+        "solution.examFocus": "利用正切单调性证明互余条件的等价性",
+        "solution.reviewGuidance": "对锐角，$\\tan B=1/\\tan A=\\tan(90^\\circ-A)$ 可唯一推出 $B=90^\\circ-A$。新题把三角函数等式与角关系作充要比较时，检查函数在给定定义域是否单调或一一。没有锐角定义域时，正切的周期性会破坏反向唯一性。",
+        "solution.correctSolution": "已知条件:\n- 设 $A$ 和 $B$ 都是锐角。考虑条件 $C$：$\\tan A\\tan B=1$，以及性质 $P$：$A+B=90^\\circ$。\n\n解题步骤:\n1. 若 $A+B=90^\\circ$，则 $\\tan B=\\tan(90^\\circ-A)=1/\\tan A$，因此 $C$ 成立。\n   ※ 执行“结合恒等式与定义域证明充分性和必要性”，并记录该步使用的条件与所得结论。\n2. 反过来，由 $C$ 得 $\\tan B=1/\\tan A=\\tan(90^\\circ-A)$。\n   ※ 执行“结合恒等式与定义域证明充分性和必要性”，并记录该步使用的条件与所得结论。\n3. $B$ 与 $90^\\circ-A$ 都在 $(0,90^\\circ)$ 内，而正切函数在该区间上是一一对应的，因此 $B=90^\\circ-A$，故 $P$ 成立。\n   ※ 执行“结合恒等式与定义域证明充分性和必要性”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- A：与“$C$ 是 $P$ 的充要条件”一致。\n- B：只证明了条件能推出互余性质，却漏掉互余也能推出该条件的必要性。\n- C：只证明了必要性，却未利用锐角区间上正切函数的一一性证明充分性。\n- D：忽略了正切函数在锐角区间上是一一对应的。\n- E：忽略了 $A=30^\\circ$ 与 $B=60^\\circ$ 等例子。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "只证明条件推出互余，\n漏掉了互余也能推出该条件。",
+        "solution.commonErrorCauses.1": "只证明互余推出该条件，没有利用锐角区间上的一一性证明充分性。",
+        "solution.commonErrorCauses.2": "忽略正切在锐角区间的一一性",
+        "solution.commonErrorCauses.3": "漏看 $30^\\circ,60^\\circ$ 等可行例子"
+      },
+      "en": {
+        "solution.examFocus": "Using the monotonicity of tangent to prove an equivalent complementary-angle condition",
+        "solution.reviewGuidance": "For acute angles, $\\tan B=1/\\tan A=\\tan(90^\\circ-A)$ uniquely implies $B=90^\\circ-A$. When comparing a trigonometric equation with an angle relationship as necessary and sufficient conditions, check whether the function is monotonic or one-to-one on the specified domain. Without the acute-angle domain, the periodicity of tangent destroys uniqueness in the reverse direction.",
+        "solution.commonErrorCauses.0": "Prove only that the condition implies complementary angles,\nwithout showing that complementary angles also imply the condition.",
+        "solution.commonErrorCauses.1": "Prove only that complementary angles imply the condition, without using injectivity on the acute-angle interval to establish sufficiency.",
+        "solution.commonErrorCauses.2": "Ignore that tangent is one-to-one on the acute-angle interval.",
+        "solution.commonErrorCauses.3": "Overlook feasible examples such as $30^\\circ,60^\\circ$.",
+        "solution.correctSolution": "Given:\n- Let $A$ and $B$ be acute angles. Consider the condition $C$: $\\tan A\\tan B=1$, and the property $P$: $A+B=90^\\circ$.\n\nSolution steps:\n1. If $A+B=90^\\circ$, then $\\tan B=\\tan(90^\\circ-A)=1/\\tan A$, so $C$ holds.\n   ※ Combine identities with the domain restrictions to prove sufficiency and necessity, recording the conditions used and conclusions reached in this step.\n2. Conversely, $C$ gives $\\tan B=1/\\tan A=\\tan(90^\\circ-A)$.\n   ※ Combine identities with the domain restrictions to prove sufficiency and necessity, recording the conditions used and conclusions reached in this step.\n3. Both $B$ and $90^\\circ-A$ lie in $(0,90^\\circ)$, where tangent is one-to-one, so $B=90^\\circ-A$ and $P$ holds.\n   ※ Combine identities with the domain restrictions to prove sufficiency and necessity, recording the conditions used and conclusions reached in this step.\n\nChecking the options:\n- A: matches $C$ is necessary and sufficient for $P$.\n- B: Proves that the condition implies complementary angles, but overlooks the converse showing that the condition is necessary.\n- C: Proves necessity but fails to use injectivity of tangent on the acute-angle interval to establish sufficiency.\n- D: Ignores that tangent is one-to-one on the acute-angle interval.\n- E: Overlooks examples such as $A=30^\\circ$ and $B=60^\\circ$.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-59DB4A2F382D",
+      "sourceHash": "c55cd92e68758b49858a8794c5d6c5d4aa994e1aaf0a3ca8eb3e23df6e95c698",
+      "cn": {
+        "content.title": "一个空心圆柱形管道的高为 $1$，外半径为 $R$，内半径为 $r$，其中 $R$ 和 $r$ 是满足 $R>r$ 的正整数。管道材料的体积为 $15\\pi$。所有表面（包括两端的圆环面）均外露。下列哪些陈述一定成立？",
+        "content.blocks.0.text": "一个空心圆柱形管道的高为 $1$，外半径为 $R$，内半径为 $r$，其中 $R$ 和 $r$ 是满足 $R>r$ 的正整数。管道材料的体积为 $15\\pi$。所有表面（包括两端的圆环面）均外露。下列哪些陈述一定成立？",
+        "content.blocks.1.text": "I  有序数对 $(R,r)$ 只可能是 $(4,1)$ 和 $(8,7)$。",
+        "content.blocks.2.text": "II  外露表面积的最小可能值为 $40\\pi$。",
+        "content.blocks.3.text": "III  管壁厚度 $R-r$ 为奇数。",
+        "content.options.0.text": "以上陈述均不一定成立",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.examFocus": "由体积约束穷举整数半径并判断全部陈述",
+        "solution.reviewGuidance": "由 $(R-r)(R+r)=15$ 穷举同奇偶正因子对，得到两组且仅两组半径。新题以整数尺寸和平方差为条件时，先写因子对的正性、次序与奇偶约束，再声称穷尽。只找到一个可行半径对不能证明“必须”；结论必须基于完整枚举。",
+        "solution.correctSolution": "已知条件:\n- 一个空心圆柱形管道的高为 $1$，外半径为 $R$，内半径为 $r$，其中 $R$ 和 $r$ 是满足 $R>r$ 的正整数。管道材料的体积为 $15\\pi$。所有表面（包括两端的圆环面）均外露。\n\n解题步骤:\n1. 由体积条件得 $R^2-r^2=15$，因此 $(R-r)(R+r)=15$。\n   ※ 执行“通过平方差因式分解穷举整数半径”，并记录该步使用的条件与所得结论。\n2. 这两个因子都是正整数，且奇偶性相同。\n   ※ 执行“通过平方差因式分解穷举整数半径”，并记录该步使用的条件与所得结论。\n3. $15$ 的全部正因数对为 $(1,15)$ 和 $(3,5)$，两对中的数都是奇数，分别得到 $(R,r)=(8,7)$ 和 $(4,1)$。\n   ※ 执行“通过平方差因式分解穷举整数半径”，并记录该步使用的条件与所得结论。\n4. 因此 I 成立，且不存在其他整数半径组合。\n   ※ 执行“通过平方差因式分解穷举整数半径”，并记录该步使用的条件与所得结论。\n5. 外露表面积为 $2\\pi R+2\\pi r+2\\pi(R^2-r^2)=2\\pi(R+r+15)$。\n   ※ 执行“通过平方差因式分解穷举整数半径”，并记录该步使用的条件与所得结论。\n6. 面积为 $60\\pi$ 时对应 $(8,7)$，面积为 $40\\pi$ 时对应 $(4,1)$，故 II 成立。\n   ※ 执行“通过平方差因式分解穷举整数半径”，并记录该步使用的条件与所得结论。\n7. 完整枚举得到 $R-r\\in\\{1,3\\}$，故 III 成立。\n   ※ 执行“通过平方差因式分解穷举整数半径”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- H：与“I、II 和 III”一致。\n- A：尽管已经穷尽所有因数对，仍否定了三个结论。\n- B：接受了完整半径列表，却漏掉了由此得到的正确面积与奇偶性结论。\n- C：只接受最小面积结论，忽略了完整半径列表与奇数厚度。\n- D：只使用了奇偶性结论，漏掉了完整枚举及由此得到的最小面积结论。\n- E：两种穷尽情形下的管壁厚度均为奇数，却漏选 III。\n- F：计算两种穷尽情形便可得到所述最小值，却漏选 II。\n- G：已经穷尽了 $15$ 的同奇偶因数分解，却漏选 I。\n\n结论:\n因此答案为 H。",
+        "solution.commonErrorCauses.0": "忽略完整因子枚举推出的三项结论",
+        "solution.commonErrorCauses.1": "只接受半径列表而漏掉面积与奇偶后果",
+        "solution.commonErrorCauses.2": "只接受最小面积而忽略半径列表与厚度",
+        "solution.commonErrorCauses.3": "只接受厚度奇偶而漏掉枚举与面积",
+        "solution.commonErrorCauses.4": "漏掉两种情形厚度均为奇数",
+        "solution.commonErrorCauses.5": "漏掉两组半径计算出的最小面积",
+        "solution.commonErrorCauses.6": "忽略同奇偶因子分解给出的完整半径表"
+      },
+      "en": {
+        "solution.examFocus": "Exhaustively finding integer radii from a volume constraint and evaluating all the statements",
+        "solution.reviewGuidance": "Use $(R-r)(R+r)=15$ to enumerate all positive factor pairs with the same parity, giving exactly two pairs of radii. When integer dimensions and a difference of squares are given, state the positivity, order and parity restrictions on the factor pairs before claiming the enumeration is exhaustive. Finding one feasible radius pair cannot prove a statement that “must” hold; the conclusion must follow from the complete enumeration.",
+        "solution.commonErrorCauses.0": "Ignore all three conclusions obtained from the exhaustive factor enumeration.",
+        "solution.commonErrorCauses.1": "Accept only the radius list and omit its area and parity consequences.",
+        "solution.commonErrorCauses.2": "Accept only the minimum area and ignore the radius list and thicknesses.",
+        "solution.commonErrorCauses.3": "Accept only the thickness parity and omit the enumeration and area conclusions.",
+        "solution.commonErrorCauses.4": "Overlook that both possible cases have odd thickness.",
+        "solution.commonErrorCauses.5": "Overlook the minimum area obtained by evaluating both radius pairs.",
+        "solution.commonErrorCauses.6": "Ignore the complete radius list obtained from factor pairs of equal parity.",
+        "solution.correctSolution": "Given:\n- A hollow cylindrical pipe has height $1$, outer radius $R$ and inner radius $r$, where $R$ and $r$ are positive integers with $R>r$. Its material volume is $15\\pi$. All surfaces, including the two annular ends, are exposed.\n\nSolution steps:\n1. The volume condition gives $R^2-r^2=15$, so $(R-r)(R+r)=15$.\n   ※ Factor the difference of squares to enumerate all integer radii, recording the conditions used and conclusions reached in this step.\n2. Both factors are positive integers of the same parity.\n   ※ Factor the difference of squares to enumerate all integer radii, recording the conditions used and conclusions reached in this step.\n3. The complete positive factor pairs of $15$ are $(1,15)$ and $(3,5)$; both are odd, and they give $(R,r)=(8,7)$ and $(4,1)$.\n   ※ Factor the difference of squares to enumerate all integer radii, recording the conditions used and conclusions reached in this step.\n4. Hence I is true and no other integer radii are possible.\n   ※ Factor the difference of squares to enumerate all integer radii, recording the conditions used and conclusions reached in this step.\n5. The exposed area is $2\\pi R+2\\pi r+2\\pi(R^2-r^2)=2\\pi(R+r+15)$.\n   ※ Factor the difference of squares to enumerate all integer radii, recording the conditions used and conclusions reached in this step.\n6. It is $60\\pi$ for $(8,7)$ and $40\\pi$ for $(4,1)$, so II is true.\n   ※ Factor the difference of squares to enumerate all integer radii, recording the conditions used and conclusions reached in this step.\n7. The complete enumeration gives $R-r\\in\\{1,3\\}$, so III is true.\n   ※ Factor the difference of squares to enumerate all integer radii, recording the conditions used and conclusions reached in this step.\n\nChecking the options:\n- H: matches I, II and III.\n- A: Rejects all three conclusions despite the exhaustive factor-pair enumeration.\n- B: Accepts the complete radius list but omits its valid area and parity consequences.\n- C: Accepts only the minimum area while ignoring the complete radius list and odd thicknesses.\n- D: Uses the parity consequence but omits the exhaustive list and its minimum-area consequence.\n- E: Omits III even though both exhaustive cases have odd wall thickness.\n- F: Omits II even though evaluating both exhaustive cases gives the stated minimum.\n- G: Omits I despite the complete same-parity factorisation of $15$.\n\nConclusion:\nTherefore the answer is H."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-5A5FEFAD9B7E",
+      "sourceHash": "60920c55298aceae7ce1cfc31e9d1f00e29642abb00d14727aebd53f727ad1d3",
+      "cn": {
+        "content.title": "一台机器送出 $420\\,\\mathrm{cm}$ 长的带子需 $35\\,\\mathrm{s}$，且速率恒定。这个速率以 $\\mathrm{m\\,min^{-1}}$ 为单位时是多少？",
+        "content.blocks.0.text": "一台机器送出 $420\\,\\mathrm{cm}$ 长的带子需 $35\\,\\mathrm{s}$，且速率恒定。这个速率以 $\\mathrm{m\\,min^{-1}}$ 为单位时是多少？",
+        "solution.examFocus": "复合速率中长度单位与时间单位的双重换算",
+        "solution.reviewGuidance": "把速率拆为长度与时间的商，分别完成厘米到米、秒到分钟的换算。题目同时更换复合单位的分子和分母时，先写两个独立换算等式，再合并因子。巧解：从 $12\\,\\mathrm{cm\\,s^{-1}}$ 直接乘 $60/100$，即可得到 $7.2\\,\\mathrm{m\\,min^{-1}}$。换算因子必须依据单位方向确定，不能把所有转换都机械地乘或除。",
+        "solution.correctSolution": "已知条件:\n- 这台机器以恒定速率送出 $420\\,\\mathrm{cm}$ 长的带子，用时 $35\\,\\mathrm{s}$。\n\n解题步骤:\n1. 换算长度：$420\\,\\mathrm{cm}=4.2\\,\\mathrm{m}$。\n   ※ 判断并计算“复合单位换算”中的关键关系，区分每个错误选项的首个具体偏差。\n2. 速率为 $4.2/35=0.12\\,\\mathrm{m\\,s^{-1}}$。\n   ※ 判断并计算“复合单位换算”中的关键关系，区分每个错误选项的首个具体偏差。\n3. 乘以 $60$，得到 $7.2\\,\\mathrm{m\\,min^{-1}}$。\n   ※ 判断并计算“复合单位换算”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- C：与 $7.2\\,\\mathrm{m\\,min^{-1}}$ 一致。\n- A：算到 $0.12\\,\\mathrm{m\\,s^{-1}}$ 就停止，时间单位仍是秒。\n- B：换算分母中的时间单位时，错误地使用因子 $10$，而非 $60$。\n- D：移动小数点将 $0.12$ 变成 $12$，而没有乘以 $60$。\n- E：从 $12\\,\\mathrm{cm\\,s^{-1}}$ 出发，必须同时换算时间单位并将长度数值除以 $100$；E 未正确合并这两个换算。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "已把厘米换成米，\n却停在每秒速率，没有把分母中的秒换成分钟。",
+        "solution.commonErrorCauses.1": "把秒到分钟误当成十进制换算，\n只乘了错误的倍数。",
+        "solution.commonErrorCauses.2": "把 $0.12$ 的小数位误移成 $12$，\n没有执行正确的时间换算。",
+        "solution.commonErrorCauses.3": "先算出 $12\\,\\mathrm{cm\\,s^{-1}}$ 后，没有正确合并时间换算与除以 $100$ 的长度换算。"
+      },
+      "en": {
+        "solution.examFocus": "Converting both the length and time units in a compound rate",
+        "solution.reviewGuidance": "Treat a rate as length divided by time, and convert centimetres to metres and seconds to minutes separately. When both the numerator and denominator of a compound unit change, first write the two independent conversion equations, then combine the factors. A shortcut is to multiply $12\\,\\mathrm{cm\\,s^{-1}}$ directly by $60/100$ to obtain $7.2\\,\\mathrm{m\\,min^{-1}}$. Choose each conversion factor according to the direction of the unit change, rather than mechanically multiplying or dividing for every conversion.",
+        "solution.commonErrorCauses.0": "Convert centimetres to metres,\nbut stop at the per-second rate without changing the denominator from seconds to minutes.",
+        "solution.commonErrorCauses.1": "Treat the change from seconds to minutes as a decimal conversion,\nmultiplying by an incorrect factor.",
+        "solution.commonErrorCauses.2": "Move the decimal point incorrectly to change $0.12$ into $12$,\nwithout performing the correct time conversion.",
+        "solution.commonErrorCauses.3": "After obtaining $12\\,\\mathrm{cm\\,s^{-1}}$, fail to combine the time conversion correctly with the division by $100$ needed for the length conversion.",
+        "solution.correctSolution": "Given:\n- The machine feeds $420\\,\\mathrm{cm}$ in $35\\,\\mathrm{s}$ at a constant rate.\n\nSolution steps:\n1. Convert the distance: $420\\,\\mathrm{cm}=4.2\\,\\mathrm{m}$.\n   ※ Identify and calculate the key relationships in compound-unit conversion, and distinguish the first specific error behind each incorrect option.\n2. The rate is $4.2/35=0.12\\,\\mathrm{m\\,s^{-1}}$.\n   ※ Identify and calculate the key relationships in compound-unit conversion, and distinguish the first specific error behind each incorrect option.\n3. Multiply by $60$ to obtain $7.2\\,\\mathrm{m\\,min^{-1}}$.\n   ※ Identify and calculate the key relationships in compound-unit conversion, and distinguish the first specific error behind each incorrect option.\n\nChecking the options:\n- C: matches $7.2\\,\\mathrm{m\\,min^{-1}}$.\n- A: stops at $0.12\\,\\mathrm{m\\,s^{-1}}$ and leaves the time unit in seconds.\n- B: uses an incorrect factor of $10$ instead of $60$ when converting the time denominator.\n- D: moves the decimal point to turn $0.12$ into $12$ rather than multiplying by $60$.\n- E: Starting from $12\\,\\mathrm{cm\\,s^{-1}}$, both the time conversion and division by $100$ for the length conversion are required; E does not combine them correctly.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-5A92696DC981",
+      "sourceHash": "1d000786f5cd9d0343306d097a200a16ff78042c7a2de08acb7a5f0a78fe0903",
+      "cn": {
+        "content.title": "某有限试验有 $n$ 个可能结果，事件 $A$ 恰好包含其中的 $k$ 个结果，其中 $1\\leq k<n$。考虑条件 $C$：所有 $n$ 个结果等可能，以及性质 $P$：$P(A)=k/n$。下列哪个陈述正确？",
+        "content.blocks.0.text": "某有限试验有 $n$ 个可能结果，事件 $A$ 恰好包含其中的 $k$ 个结果，其中 $1\\leq k<n$。考虑条件 $C$：所有 $n$ 个结果等可能，以及性质 $P$：$P(A)=k/n$。下列哪个陈述正确？",
+        "content.options.0.text": "$C$ 是 $P$ 的充要条件。",
+        "content.options.1.text": "$C$ 是 $P$ 的充分但不必要条件。",
+        "content.options.2.text": "$C$ 是 $P$ 的必要但不充分条件。",
+        "content.options.3.text": "$C$ 既不是 $P$ 的必要条件，也不是其充分条件。",
+        "content.options.4.text": "$P$ 在 $k<n$ 时不可能成立。",
+        "solution.examFocus": "判断等可能性对古典概率公式的逻辑地位",
+        "solution.reviewGuidance": "等可能保证 $P(A)=k/n$，但单个事件碰巧取得该值不能反推所有结果等可能。新题比较全局分布条件与单个事件概率时，注意单个总和通常不足以确定每个原子概率。反例的所有概率必须非负且总和为一，同时事件所含结果数要恰为 $k$。",
+        "solution.correctSolution": "已知条件:\n- 某有限试验有 $n$ 个可能结果，事件 $A$ 恰好包含其中的 $k$ 个结果，其中 $1\\leq k<n$。考虑条件 $C$：所有 $n$ 个结果等可能，以及性质 $P$：$P(A)=k/n$。\n\n解题步骤:\n1. 在 $C$ 成立时，每个结果的概率都是 $1/n$，所以其中 $k$ 个属于事件 $A$ 的结果的概率之和为 $k/n$；因此 $C$ 是充分条件。\n   ※ 执行“证明等可能的充分性并用合法分布反驳必要性”，并记录该步使用的条件与所得结论。\n2. 这一条件并非必要。\n   ※ 执行“证明等可能的充分性并用合法分布反驳必要性”，并记录该步使用的条件与所得结论。\n3. 例如，取 $n=4$ 和 $k=2$，各结果的概率为 $0.1,0.4,0.2,0.3$，它们并不相等，但包含前两个结果的事件概率为 $0.5=k/n$。\n   ※ 执行“证明等可能的充分性并用合法分布反驳必要性”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- B：与“$C$ 是 $P$ 的充分但不必要条件”一致。\n- A：误认为一个事件的概率等于结果数之比，就能迫使所有单个结果等可能。\n- C：颠倒了两个蕴含方向。\n- D：忽略了等可能条件下可以直接将 $k$ 个 $1/n$ 相加。\n- E：把真子事件与零概率事件混淆。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "误以为一个事件的计数概率可确定所有原子概率",
+        "solution.commonErrorCauses.1": "颠倒充分和必要方向",
+        "solution.commonErrorCauses.2": "忽略等可能时 $k$ 个 $1/n$ 可直接相加",
+        "solution.commonErrorCauses.3": "把真子事件误认为零概率事件"
+      },
+      "en": {
+        "solution.examFocus": "Determining the logical role of equal likelihood in the classical probability formula",
+        "solution.reviewGuidance": "Equal likelihood guarantees $P(A)=k/n$, but one event happening to have that probability does not imply that all outcomes are equally likely. When comparing a condition on the whole distribution with the probability of a single event, remember that one sum generally does not determine every individual outcome probability. In a counterexample, all probabilities must be nonnegative and sum to one, and the event must contain exactly $k$ outcomes.",
+        "solution.commonErrorCauses.0": "Incorrectly assume that the counting probability of one event determines every individual outcome probability.",
+        "solution.commonErrorCauses.1": "Reverse the sufficient and necessary directions.",
+        "solution.commonErrorCauses.2": "Ignore that, under equal likelihood, $k$ copies of $1/n$ can be added directly.",
+        "solution.commonErrorCauses.3": "Mistake a proper event for a zero-probability event.",
+        "solution.correctSolution": "Given:\n- A finite experiment has $n$ possible outcomes, and an event $A$ contains exactly $k$ of them, where $1\\leq k<n$. Consider the condition $C$: all $n$ outcomes are equally likely, and the property $P$: $P(A)=k/n$.\n\nSolution steps:\n1. Under $C$, each outcome has probability $1/n$, so the $k$ outcomes in $A$ have total probability $k/n$; hence $C$ is sufficient.\n   ※ Prove the sufficiency of equal likelihood and use a valid probability distribution to refute necessity, recording the conditions used and conclusions reached in this step.\n2. It is not necessary.\n   ※ Prove the sufficiency of equal likelihood and use a valid probability distribution to refute necessity, recording the conditions used and conclusions reached in this step.\n3. For example, with $n=4$ and $k=2$, probabilities $0.1,0.4,0.2,0.3$ are unequal, but the event containing the first two outcomes has probability $0.5=k/n$.\n   ※ Prove the sufficiency of equal likelihood and use a valid probability distribution to refute necessity, recording the conditions used and conclusions reached in this step.\n\nChecking the options:\n- B: matches $C$ is sufficient but not necessary for $P$.\n- A: Assumes that one event having the counting ratio forces every individual outcome to have equal probability.\n- C: Reverses the two implication directions.\n- D: Ignores the direct sum of $k$ copies of $1/n$ under equal likelihood.\n- E: Confuses a proper event with a zero-probability event.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-5B1637725451",
+      "sourceHash": "8dcf7f9e97fe675d38eb4805b69d1b55e016b3e1e76feb0d09f2c9fd28036b94",
+      "cn": {
+        "content.title": "设 $x$ 和 $y$ 为正实数。下列哪个陈述与 $x<y$ 等价？",
+        "content.blocks.0.text": "设 $x$ 和 $y$ 为正实数。下列哪个陈述与 $x<y$ 等价？",
+        "solution.examFocus": "正数取倒数时的不等式等价变换",
+        "solution.reviewGuidance": "利用正数条件构造正乘数 $1/(xy)$，把 $x<y$ 等价地变成 $1/x>1/y$。出现平方、倒数、负号等多个变换选项时，逐一判断对应函数的单调性。若变量符号未知，取倒数前必须分类讨论，不能直接套用正数结论。",
+        "solution.correctSolution": "已知条件:\n- $x$ 和 $y$ 为正实数，且 $x<y$。\n\n解题步骤:\n1. 将 $x<y$ 两边乘以正数 $1/(xy)$，得到 $1/y<1/x$。\n   ※ 判断并计算“正数不等式”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- D：与 $1/x>1/y$ 一致。\n- A：两个变量均为正数，却误认为平方会反转大小关系。\n- B：对正数取倒数后仍保留原不等号方向。\n- C：两边乘以 $-1$ 后没有反转不等号方向。\n- E：陈述 $x-y>0$，而它等价于 $x>y$。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "误以为正数平方会反转大小关系。",
+        "solution.commonErrorCauses.1": "取正数倒数时没有反转不等号。",
+        "solution.commonErrorCauses.2": "两边乘以 $-1$ 时仍保留原不等号方向。",
+        "solution.commonErrorCauses.3": "把 $x<y$ 错写成 $x-y>0$。"
+      },
+      "en": {
+        "solution.examFocus": "Equivalent transformations of inequalities when taking reciprocals of positive numbers",
+        "solution.reviewGuidance": "Use positivity to form the positive multiplier $1/(xy)$ and transform $x<y$ equivalently into $1/x>1/y$. When the options involve squaring, reciprocals and negation, examine the monotonicity of each corresponding function. If the signs of the variables are unknown, separate the cases before taking reciprocals rather than directly applying the positive-number result.",
+        "solution.commonErrorCauses.0": "Incorrectly assume that squaring positive numbers reverses their order.",
+        "solution.commonErrorCauses.1": "Fail to reverse the inequality when taking positive reciprocals.",
+        "solution.commonErrorCauses.2": "Keep the original inequality direction after multiplying both sides by $-1$.",
+        "solution.commonErrorCauses.3": "Incorrectly rewrite $x<y$ as $x-y>0$.",
+        "solution.correctSolution": "Given:\n- $x$ and $y$ are positive real numbers and $x<y$.\n\nSolution steps:\n1. Multiply $x<y$ by the positive number $1/(xy)$ to obtain $1/y<1/x$.\n   ※ Identify and calculate the key relationships in inequalities involving positive numbers, and distinguish the first specific error behind each incorrect option.\n\nChecking the options:\n- D: matches $1/x>1/y$.\n- A: reverses the order under squaring even though both variables are positive.\n- B: keeps the inequality direction when taking positive reciprocals.\n- C: fails to reverse the inequality after multiplying both sides by $-1$.\n- E: states $x-y>0$, which is equivalent to $x>y$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-5BA60209D447",
+      "sourceHash": "273a247da77add6532da003b07cc6427a35373c2e67fcba55e3012d5fe70412a",
+      "cn": {
+        "content.title": "在三角形 $ABC$ 中，$AB=AC$，且 $D$ 是 $BC$ 的中点。下列哪个选项恰好列出了所有一定成立的陈述？",
+        "content.blocks.0.text": "在三角形 $ABC$ 中，$AB=AC$，且 $D$ 是 $BC$ 的中点。下列哪个选项恰好列出了所有一定成立的陈述？",
+        "content.options.0.text": "以上陈述均不一定成立",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.examFocus": "用全等证明等腰三角形中线兼具垂直性质",
+        "solution.reviewGuidance": "SSS 全等给出等角；等角又在直线上互补，所以均为 $90^\\circ$。新题要求选出所有必真陈述时，先证明正面结论，再为可疑结论构造反例。对称性保证中线、高线重合，但不保证高与半底相等。",
+        "solution.correctSolution": "已知条件:\n- 在三角形 $ABC$ 中，$AB=AC$，且 $D$ 是 $BC$ 的中点。\n\n解题步骤:\n1. 由于 $D$ 是 $BC$ 的中点，故 $BD=DC$，且 $B,D,C$ 三点共线。\n   ※ 执行“结合全等证明与反例判断必然结论”，并记录该步使用的条件与所得结论。\n2. 结合 $AB=AC$ 及公共边 $AD$，由三边对应相等（SSS）可得三角形 $ABD$ 与 $ACD$ 全等。\n   ※ 执行“结合全等证明与反例判断必然结论”，并记录该步使用的条件与所得结论。\n3. 因此，$\\angle BDA=\\angle ADC$，故 I 成立。\n   ※ 执行“结合全等证明与反例判断必然结论”，并记录该步使用的条件与所得结论。\n4. 这两个相等的邻角之和为 $180^\\circ$，因此每个角都为 $90^\\circ$，且 $AD\\perp BC$，故 II 成立。\n   ※ 执行“结合全等证明与反例判断必然结论”，并记录该步使用的条件与所得结论。\n5. 陈述 III 不一定成立：例如，取 $B=(-1,0)$、$C=(1,0)$、$D=(0,0)$ 和 $A=(0,2)$。\n   ※ 执行“结合全等证明与反例判断必然结论”，并记录该步使用的条件与所得结论。\n6. 此时所有已知条件均满足，但 $AD=2$，而 $BD=1$。\n   ※ 执行“结合全等证明与反例判断必然结论”，并记录该步使用的条件与所得结论。\n7. 因此，恰好只有 I 和 II 成立。\n   ※ 执行“结合全等证明与反例判断必然结论”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- E：与“仅 I 和 II”一致。\n- A：由三边对应相等的全等关系可推出 I，再由平角之和可推出 II，却否定了这两个陈述。\n- B：得到对应角相等后便停止，漏掉了等角又互补必然推出的垂直结论。\n- C：包含 II，却错误地漏掉 I；I 是由全等得到、用于证明 II 的结论。\n- D：把没有依据的等式 $AD=BD$ 当作唯一正确陈述。\n- F：包含不一定成立的等式 $AD=BD$，却漏掉必然成立的垂直结论。\n- G：包含不一定成立的等式 $AD=BD$，却漏掉 I 中必然成立的等角关系。\n- H：额外选入 III，而满足 $AD=2$、$BD=1$ 的坐标反例已经将其否定。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "否定了由全等必然推出的 I、II",
+        "solution.commonErrorCauses.1": "得到等角后没有继续用邻补角",
+        "solution.commonErrorCauses.2": "接受垂直结论却漏掉其前提等角",
+        "solution.commonErrorCauses.3": "把非必然的 $AD=BD$ 当作唯一真项",
+        "solution.commonErrorCauses.4": "加入非必然的 III 并漏掉 II",
+        "solution.commonErrorCauses.5": "加入非必然的 III 并漏掉 I",
+        "solution.commonErrorCauses.6": "把反例已否定的 III 也列为必真",
+        "content.blocks.2.text": "II  $AD\\perp BC$",
+        "content.blocks.3.text": "III  $AD=BD$"
+      },
+      "en": {
+        "solution.examFocus": "Using congruence to prove that the median of an isosceles triangle is also perpendicular to its base",
+        "solution.reviewGuidance": "SSS congruence gives equal angles; these angles are supplementary on a straight line, so each equals $90^\\circ$. When selecting all statements that must be true, first prove the positive results, then construct counterexamples to doubtful claims. Symmetry makes the median coincide with the altitude, but does not make the altitude equal to half the base.",
+        "solution.commonErrorCauses.0": "Reject I and II, which follow necessarily from congruence.",
+        "solution.commonErrorCauses.1": "Obtain equal angles but fail to continue using the supplementary-angle relationship.",
+        "solution.commonErrorCauses.2": "Accept perpendicularity but omit the equal-angle premise establishing it.",
+        "solution.commonErrorCauses.3": "Treat the non-necessary equality $AD=BD$ as the only true statement.",
+        "solution.commonErrorCauses.4": "Include the non-necessary statement III and omit II.",
+        "solution.commonErrorCauses.5": "Include the non-necessary statement III and omit I.",
+        "solution.commonErrorCauses.6": "List III as necessarily true despite its counterexample.",
+        "solution.correctSolution": "Given:\n- In triangle $ABC$, $AB=AC$ and $D$ is the midpoint of $BC$.\n\nSolution steps:\n1. Since $D$ is the midpoint of $BC$, $BD=DC$ and $B,D,C$ are collinear.\n   ※ Combine congruence proofs with counterexamples to determine necessary conclusions, recording the conditions used and conclusions reached in this step.\n2. Together with $AB=AC$ and the common side $AD$, this gives triangles $ABD$ and $ACD$ congruent by SSS.\n   ※ Combine congruence proofs with counterexamples to determine necessary conclusions, recording the conditions used and conclusions reached in this step.\n3. Hence $\\angle BDA=\\angle ADC$, so I is true.\n   ※ Combine congruence proofs with counterexamples to determine necessary conclusions, recording the conditions used and conclusions reached in this step.\n4. These equal adjacent angles sum to $180^\\circ$, so each is $90^\\circ$ and $AD\\perp BC$; therefore II is true.\n   ※ Combine congruence proofs with counterexamples to determine necessary conclusions, recording the conditions used and conclusions reached in this step.\n5. Statement III need not hold: for example, take $B=(-1,0)$, $C=(1,0)$, $D=(0,0)$ and $A=(0,2)$.\n   ※ Combine congruence proofs with counterexamples to determine necessary conclusions, recording the conditions used and conclusions reached in this step.\n6. Then all the givens hold, but $AD=2$ and $BD=1$.\n   ※ Combine congruence proofs with counterexamples to determine necessary conclusions, recording the conditions used and conclusions reached in this step.\n7. Thus exactly I and II are true.\n   ※ Combine congruence proofs with counterexamples to determine necessary conclusions, recording the conditions used and conclusions reached in this step.\n\nChecking the options:\n- E: matches I and II only.\n- A: Rejects I and II even though SSS congruence gives I and the straight-line angle sum then gives II.\n- B: Stops after the corresponding-angle deduction and omits the perpendicular conclusion forced by equal supplementary angles.\n- C: Includes II but incorrectly omits I, the congruence consequence used to establish II.\n- D: Treats the unsupported equality $AD=BD$ as the only true claim.\n- F: Includes the non-necessary equality $AD=BD$ and omits the necessary perpendicular conclusion.\n- G: Includes the non-necessary equality $AD=BD$ and omits the necessary angle equality in I.\n- H: Adds III, which is refuted by the coordinate example with $AD=2$ and $BD=1$.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-5F2138A0348E",
+      "sourceHash": "1bcf209c7315d42fd84b8544886d6a42b8a16a621ac3ed6ffad18471ff490fef",
+      "cn": {
+        "content.title": "一张地图的比例尺为 $1:2500$，图中表示一块矩形田地。这块田地的实际面积是多少？",
+        "content.blocks.0.text": "一张地图的比例尺为 $1:2500$，图中表示一块矩形田地。这块田地的实际面积是多少？",
+        "content.blocks.1.alt": "矩形比例图，水平边标注为 6 厘米，竖直边标注为 4 厘米。",
+        "content.images.0.alt": "矩形比例图，水平边标注为 6 厘米，竖直边标注为 4 厘米。",
+        "content.images.0.svg.text.0": "矩形比例图，水平边标注为 6 厘米，竖直边标注为 4 厘米。",
+        "content.images.0.svg.text.1": "6 厘米",
+        "content.images.0.svg.text.2": "4 厘米",
+        "solution.examFocus": "地图比例尺与实际面积",
+        "solution.reviewGuidance": "把 $6$ 厘米 与 $4$ 厘米 分别换成 $150$ 米 与 $100$ 米。图形题同时给比例尺和两个尺寸时，先完成线性单位换算。巧解：图上面积可直接乘以线性比例因子的平方。若图形不是矩形，仍需先确定其面积公式中各线性量的实际尺度。",
+        "solution.correctSolution": "已知条件:\n- 图中矩形在地图上的长、宽分别为 $6\\,\\mathrm{cm}$ 和 $4\\,\\mathrm{cm}$，地图比例尺为 $1:2500$。\n\n解题步骤:\n1. 图上的两个尺寸分别为 $6\\,\\mathrm{cm}$ 和 $4\\,\\mathrm{cm}$。\n   ※ 判断并计算“比例尺”中的关键关系，区分每个错误选项的首个具体偏差。\n2. $1\\,\\mathrm{cm}$ 表示 $2500\\,\\mathrm{cm}=25\\,\\mathrm m$，因此实际尺寸分别为 $150\\,\\mathrm m$ 和 $100\\,\\mathrm m$。\n   ※ 判断并计算“比例尺”中的关键关系，区分每个错误选项的首个具体偏差。\n3. $150\\times100=15000\\,\\mathrm{m^2}$。\n   ※ 判断并计算“比例尺”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- D：与 $15000\\,\\mathrm{m^2}$ 一致。\n- A：只将图上面积乘以一次线性比例因子。\n- B：给出的面积不等于两条正确换算后的实际边长之积。\n- C：将 $24$ 乘以 $250$，而没有同时按比例换算两条边长。\n- E：图上每厘米对应的实际长度并非 $250\\,\\mathrm m$，而是 $25\\,\\mathrm m$；正确换算后的两边长之积也排除了 E。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "用图上面积 $24$ 只乘了一次线性换算因子。",
+        "solution.commonErrorCauses.1": "B 的数值不等于正确换算后两条实际边长的乘积。",
+        "solution.commonErrorCauses.2": "把每厘米代表的实际长度误取为 $250$ 的面积乘数。",
+        "solution.commonErrorCauses.3": "排除 E 时需正确换算单位，不能把 $2500$ 厘米误当作 $250$ 米；应准确求出两条实际边长，再相乘。"
+      },
+      "en": {
+        "solution.examFocus": "Map scale and actual area",
+        "solution.reviewGuidance": "Convert $6$ cm and $4$ cm to $150$ m and $100$ m, respectively. When a diagram gives a scale and two dimensions, first convert the linear units. A shortcut is to multiply the map area directly by the square of the linear scale factor. For a shape other than a rectangle, first determine the actual scale of each linear quantity in its area formula.",
+        "solution.commonErrorCauses.0": "Multiply the map area $24$ by the linear conversion factor only once.",
+        "solution.commonErrorCauses.1": "The value in B is not the product of the two correctly scaled actual side lengths.",
+        "solution.commonErrorCauses.2": "Incorrectly use $250$ as an area multiplier for the actual length represented by one map centimetre.",
+        "solution.commonErrorCauses.3": "To rule out E, convert units correctly: $2500$ cm must not be treated as $250$ m; find both actual side lengths accurately before multiplying.",
+        "solution.correctSolution": "Given:\n- The diagram shows a $6\\,\\mathrm{cm}$ by $4\\,\\mathrm{cm}$ rectangle on a map with scale $1:2500$.\n\nSolution steps:\n1. The map dimensions are $6\\,\\mathrm{cm}$ and $4\\,\\mathrm{cm}$.\n   ※ Identify and calculate the key relationships in scale drawings, and distinguish the first specific error behind each incorrect option.\n2. $1\\,\\mathrm{cm}$ represents $2500\\,\\mathrm{cm}=25\\,\\mathrm m$, so the actual dimensions are $150\\,\\mathrm m$ and $100\\,\\mathrm m$.\n   ※ Identify and calculate the key relationships in scale drawings, and distinguish the first specific error behind each incorrect option.\n3. $150\\times100=15000\\,\\mathrm{m^2}$.\n   ※ Identify and calculate the key relationships in scale drawings, and distinguish the first specific error behind each incorrect option.\n\nChecking the options:\n- D: matches $15000\\,\\mathrm{m^2}$.\n- A: multiplies the map area by a linear scale factor only once.\n- B: The proposed area is not the product of the two correctly scaled actual lengths.\n- C: multiplies $24$ by $250$ instead of scaling both lengths.\n- E: The actual length per map centimetre is not $250\\,\\mathrm m$ but $25\\,\\mathrm m$; multiplying the two correctly scaled lengths rules out E.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-602A82C1E473",
+      "sourceHash": "a80d3bf5ba0ecfbcbedbe0ee92b077ff9ede2227fdaecd915f892f37c70ae463",
+      "cn": {
+        "content.title": "设 $m$ 和 $c$ 为非零实数。考虑条件 $C$：$m<0$ 且 $c>0$，以及性质 $P$：直线 $y=mx+c$ 的 $x$ 轴截距为正。下列哪个陈述正确描述了 $C$ 与 $P$ 的关系？",
+        "content.blocks.0.text": "设 $m$ 和 $c$ 为非零实数。考虑条件 $C$：$m<0$ 且 $c>0$，以及性质 $P$：直线 $y=mx+c$ 的 $x$ 轴截距为正。下列哪个陈述正确描述了 $C$ 与 $P$ 的关系？",
+        "content.options.0.text": "$C$ 是 $P$ 的充要条件。",
+        "content.options.1.text": "$C$ 是 $P$ 的充分但不必要条件。",
+        "content.options.2.text": "$C$ 是 $P$ 的必要但不充分条件。",
+        "content.options.3.text": "$C$ 既不是 $P$ 的必要条件，也不是其充分条件。",
+        "content.options.4.text": "$P$ 对于非零的 $m$ 和 $c$ 不可能成立。",
+        "solution.examFocus": "直线横轴截距的符号与条件强弱",
+        "solution.reviewGuidance": "横轴截距的正负由 $-c/m$ 决定，条件强弱必须分两个方向检验。题目把条件和性质分别命名时，先验证条件推出性质，再寻找性质成立而条件失败的反例。该判定依赖 $m\\ne0$；若直线水平，横轴截距公式不适用。",
+        "solution.correctSolution": "已知条件:\n- 设 $m$ 和 $c$ 为非零实数。考虑条件 $C$：$m<0$ 且 $c>0$，以及性质 $P$：直线 $y=mx+c$ 的 $x$ 轴截距为正。\n\n解题步骤:\n1. $x$ 轴截距为 $-c/m$。\n2. 在 $C$ 成立时，$c>0$ 且 $m<0$，所以 $-c/m>0$；因此 $C$ 是充分条件。\n   ※ 证明充分后仍需用另一种异号组合检验必要性。\n3. 这一条件并非必要：例如，$m=1$ 且 $c=-1$ 时，$x$ 轴截距为正数 $1$，但 $C$ 不成立。\n\n选项核对:\n- B：与“$C$ 是 $P$ 的充分但不必要条件”一致。\n- A：只检查了 $C\\Rightarrow P$，未检验符号相反的情形便接受逆命题。\n- C：颠倒了两个蕴含方向。\n- D：把否定必要性的反例误当成也能否定充分性。\n- E：忽略了 $m$ 与 $c$ 异号时，$-c/m$ 为正。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A 时，\n只验证了充分性便擅自接受逆命题。",
+        "solution.commonErrorCauses.1": "选择 C 时，\n颠倒必要性与充分性的两个蕴含方向。",
+        "solution.commonErrorCauses.2": "选择 D 时，\n把否定必要性的反例误当成也否定充分性。",
+        "solution.commonErrorCauses.3": "选择 E 时，\n漏掉 $m$ 与 $c$ 异号时 $-c/m$ 为正。"
+      },
+      "en": {
+        "solution.examFocus": "The sign of a line's x-intercept and the relative strength of conditions",
+        "solution.reviewGuidance": "The sign of the x-intercept is determined by $-c/m$, and the relative strength of conditions must be checked in both directions. When a condition and a property are named separately, first prove that the condition implies the property, then seek a counterexample where the property holds but the condition fails. This test depends on $m\\ne0$; for a horizontal line, the x-intercept formula does not apply.",
+        "solution.commonErrorCauses.0": "When choosing A,\nverify only sufficiency and then assume the converse.",
+        "solution.commonErrorCauses.1": "When choosing C,\nreverse the two implication directions for necessity and sufficiency.",
+        "solution.commonErrorCauses.2": "When choosing D,\nmistake a counterexample to necessity for one that also disproves sufficiency.",
+        "solution.commonErrorCauses.3": "When choosing E,\noverlook that opposite signs of $m$ and $c$ make $-c/m$ positive.",
+        "solution.correctSolution": "Given:\n- Let $m$ and $c$ be non-zero real numbers. Consider the condition $C$: $m<0$ and $c>0$, and the property $P$: the line $y=mx+c$ has a positive $x$-intercept.\n\nSolution steps:\n1. The $x$-intercept is $-c/m$.\n2. Under $C$, $c>0$ and $m<0$, so $-c/m>0$; thus $C$ is sufficient.\n   ※ After proving sufficiency, test necessity using the other combination of opposite signs.\n3. It is not necessary: for example, $m=1$ and $c=-1$ give the positive $x$-intercept $1$ while $C$ is false.\n\nChecking the options:\n- B: matches $C$ is sufficient but not necessary for $P$.\n- A: Checks $C\\Rightarrow P$ but assumes the converse without testing the sign-reversed case.\n- C: Reverses the two implication directions.\n- D: Uses the counterexample to necessity as if it also refuted sufficiency.\n- E: Misses that opposite signs of $m$ and $c$ make $-c/m$ positive.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-6175C1DD8AD6",
+      "sourceHash": "a51e9ea4f89968f62e2f3a285395aaf783ef0cacc9509a392485ad19109d0e01",
+      "cn": {
+        "content.title": "图中显示了三角形 $ABC$ 及其像 $A'B'C'$。下列哪个变换将 $ABC$ 映射为 $A'B'C'$？",
+        "content.blocks.0.text": "图中显示了三角形 $ABC$ 及其像 $A'B'C'$。下列哪个变换将 $ABC$ 映射为 $A'B'C'$？",
+        "content.options.0.text": "关于 $x$ 轴反射",
+        "content.options.1.text": "关于 $y$ 轴反射",
+        "content.options.2.text": "顺时针旋转 $90^\\circ$，旋转中心为 $(1,1)$",
+        "content.options.3.text": "逆时针旋转 $90^\\circ$，旋转中心为 $(1,1)$",
+        "content.options.4.text": "按向量 $(-1,-1)$ 平移",
+        "content.blocks.1.alt": "坐标图中显示了三角形 ABC 及其像 A′B′C′，所有顶点均已标注。",
+        "content.images.0.alt": "坐标图中显示了三角形 ABC 及其像 A′B′C′，所有顶点均已标注。",
+        "content.images.0.svg.text.0": "坐标图中显示了三角形 ABC 及其像 A′B′C′，所有顶点均已标注。",
+        "solution.examFocus": "利用相对旋转中心的向量判定旋转方向",
+        "solution.reviewGuidance": "相对中心的向量 $(x,y)$ 逆时针旋转 $90^\\circ$ 后变为 $(-y,x)$。新题给出图形及其像时，选一个顶点检验候选变换，再用第二个顶点排除巧合。单个顶点的位移不能代表整体平移；旋转必须围绕指定中心比较向量。",
+        "solution.correctSolution": "已知条件:\n- 图中给出了三角形 $ABC$ 与其像 $A'B'C'$ 的对应坐标，供相对于点 $(1,1)$ 进行比较。\n\n解题步骤:\n1. 相对于 $(1,1)$，指向 $A$ 的向量为 $(0,1)$，指向 $A'$ 的向量为 $(-1,0)$，这对应逆时针旋转 $90^\\circ$。\n   ※ 执行“以相对中心向量识别平面旋转”，并记录该步使用的条件与所得结论。\n2. 指向 $B$ 和 $C$ 的向量也分别由 $(2,1)$ 映射为 $(-1,2)$、由 $(0,4)$ 映射为 $(-4,0)$。\n   ※ 执行“以相对中心向量识别平面旋转”，并记录该步使用的条件与所得结论。\n3. 因此，选项 D 能将三个顶点全部映射到对应位置。\n   ※ 执行“以相对中心向量识别平面旋转”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- D：与“逆时针旋转 $90^\\circ$，旋转中心为 $(1,1)$”一致。\n- A：只改变 $y$ 的符号，不能将 $A$ 映射为 $A'$。\n- B：只改变 $x$ 的符号，并且使用原点而非 $(1,1)$ 作为参照。\n- C：旋转中心正确，但旋转方向相反。\n- E：把从 $A$ 到 $A'$ 的位移误当成所有顶点的共同位移。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "只改变纵坐标符号，\n不能映射对应点",
+        "solution.commonErrorCauses.1": "误选关于纵轴的反射，而该变换不能把三个顶点同时映射到对应位置。",
+        "solution.commonErrorCauses.2": "旋转方向与相对向量变化相反",
+        "solution.commonErrorCauses.3": "把一个顶点的位移误当作所有点的共同位移"
+      },
+      "en": {
+        "solution.examFocus": "Determining rotation direction using vectors relative to the centre of rotation",
+        "solution.reviewGuidance": "A vector $(x,y)$ relative to the centre, after an anticlockwise rotation of $90^\\circ$, becomes $(-y,x)$. When a shape and its image are given, test a candidate transformation on one vertex, then use a second vertex to rule out coincidence. One vertex's displacement does not establish a translation of the whole shape; a rotation must be checked using vectors relative to its specified centre.",
+        "solution.commonErrorCauses.0": "Change only the sign of the vertical coordinate,\nfailing to map corresponding points.",
+        "solution.commonErrorCauses.1": "Choose reflection in the vertical axis, which does not map all three vertices to their corresponding images.",
+        "solution.commonErrorCauses.2": "Use a rotation direction opposite to the change in the relative vectors.",
+        "solution.commonErrorCauses.3": "Mistake the displacement of one vertex for a common displacement of all vertices.",
+        "solution.correctSolution": "Given:\n- The diagram supplies corresponding coordinates for triangle $ABC$ and image $A'B'C'$ relative to the point $(1,1)$.\n\nSolution steps:\n1. Relative to $(1,1)$, the vector to $A$ is $(0,1)$ and the vector to $A'$ is $(-1,0)$, a $90^\\circ$ anticlockwise rotation.\n   ※ Identify the plane rotation using vectors relative to the centre, recording the conditions used and conclusions reached in this step.\n2. The vectors to $B$ and $C$ similarly map from $(2,1)$ to $(-1,2)$ and from $(0,4)$ to $(-4,0)$.\n   ※ Identify the plane rotation using vectors relative to the centre, recording the conditions used and conclusions reached in this step.\n3. Hence option D maps all three vertices.\n   ※ Identify the plane rotation using vectors relative to the centre, recording the conditions used and conclusions reached in this step.\n\nChecking the options:\n- D: correctly gives a rotation through $90^\\circ$ anticlockwise about $(1,1)$.\n- A: Changes only the sign of $y$ and does not map $A$ to $A'$.\n- B: Changes only the sign of $x$ and uses the origin rather than $(1,1)$.\n- C: Uses the correct centre but the opposite rotation direction.\n- E: Uses the displacement from $A$ to $A'$ as though it were common to all vertices.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-6241473621E1",
+      "sourceHash": "9e004b32b8b0507023d42d195aea2b28757081556c0a32eb79ea39d416d10be1",
+      "cn": {
+        "content.title": "数 $n$ 舍入后为 $370$（精确到最接近的 $10$ 的倍数），数 $m$ 舍入后为 $45$（精确到最接近的 $5$ 的倍数）。下列哪个关于 $n-m$ 的区间与这两条陈述等价？",
+        "content.blocks.0.text": "数 $n$ 舍入后为 $370$（精确到最接近的 $10$ 的倍数），数 $m$ 舍入后为 $45$（精确到最接近的 $5$ 的倍数）。下列哪个关于 $n-m$ 的区间与这两条陈述等价？",
+        "solution.examFocus": "舍入误差下差值的精确范围",
+        "solution.reviewGuidance": "先还原两个半开区间，再按差的单调方向组合端点。目标量含减法时，上下界往往需要一上一下地选择输入端点。数值端点相同不代表可取性相同，不等号必须从原区间继承。",
+        "solution.correctSolution": "已知条件:\n- $n$ 舍入后为 $370$（精确到最接近的 $10$ 的倍数），$m$ 舍入后为 $45$（精确到最接近的 $5$ 的倍数）。\n\n解题步骤:\n1. $365\\le n<375$，且 $42.5\\le m<47.5$。\n   ※ 判断并计算“舍入区间”中的关键关系，区分每个错误选项的首个具体偏差。\n2. $365-47.5<n-m<375-42.5$。\n   ※ 判断并计算“舍入区间”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- B：与 $317.5<n-m<332.5$ 一致。\n- A：把两个无法达到的极端差值都写成可以取到。\n- C：使用了小于 $5$ 和 $2.5$ 的半区间宽度。\n- D：先用中心值相减，再只考虑一个量的误差限。\n- E：该区间包含题设舍入条件下无法取得的差值，因此不是精确范围。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "把需要 $m=47.5$ 或 $n=375$ 才能达到的极值写成可取。",
+        "solution.commonErrorCauses.1": "把最近 $10$ 和最近 $5$ 的半宽取得过小。",
+        "solution.commonErrorCauses.2": "只从中心差 $370-45$ 调整了一个量的误差。",
+        "solution.commonErrorCauses.3": "把精确的可能差值范围放宽，纳入了原舍入条件下无法取得的差值。"
+      },
+      "en": {
+        "solution.examFocus": "Finding the exact range of a difference from rounding bounds",
+        "solution.reviewGuidance": "First recover the two half-open intervals, then combine their endpoints according to the direction in which each variable affects the difference. For a quantity involving subtraction, one bound usually requires an upper endpoint for one input and a lower endpoint for the other. Equal numerical endpoints do not imply equal attainability; the strict or non-strict inequalities must follow from the original intervals.",
+        "solution.commonErrorCauses.0": "Mark extreme values requiring $m=47.5$ or $n=375$ as attainable.",
+        "solution.commonErrorCauses.1": "Use half-widths that are too small for rounding to the nearest $10$ and nearest $5$.",
+        "solution.commonErrorCauses.2": "Adjust the central difference $370-45$ for the error in only one variable.",
+        "solution.commonErrorCauses.3": "Widen the exact range to include differences unattainable under the original rounding conditions.",
+        "solution.correctSolution": "Given:\n- $n$ rounds to $370$ to the nearest $10$, and $m$ rounds to $45$ to the nearest $5$.\n\nSolution steps:\n1. $365\\le n<375$ and $42.5\\le m<47.5$.\n   ※ Identify and calculate the key relationships in rounding intervals, and distinguish the first specific error behind each incorrect option.\n2. $365-47.5<n-m<375-42.5$.\n   ※ Identify and calculate the key relationships in rounding intervals, and distinguish the first specific error behind each incorrect option.\n\nChecking the options:\n- B: matches $317.5<n-m<332.5$.\n- A: treats both unattainable extreme differences as attained.\n- C: uses half-widths smaller than $5$ and $2.5$.\n- D: subtracts the central values and applies only one tolerance.\n- E: This interval includes differences that cannot occur under the stated rounding bounds, so it is not the exact range.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-68366BE2F568",
+      "sourceHash": "c3fa31399838cda5f001519198b61a66d6f70e21f3f4e344701c9ed7f4b622ff",
+      "cn": {
+        "content.title": "图中为直角三角形 $ABC$。点 $D$ 位于 $BC$ 上，各边长如图所示。$AD$ 的长度是多少？",
+        "content.blocks.0.text": "图中为直角三角形 $ABC$。点 $D$ 位于 $BC$ 上，各边长如图所示。$AD$ 的长度是多少？",
+        "content.blocks.1.alt": "直角三角形 ABC 中，点 D 位于 BC 上，图中标注了 AB 为九、AC 为四十一、DC 为二十八。",
+        "content.images.0.alt": "直角三角形 ABC 中，点 D 位于 BC 上，图中标注了 AB 为九、AC 为四十一、DC 为二十八。",
+        "content.images.0.svg.text.0": "直角三角形 ABC 中，点 D 位于 BC 上，图中标注了 AB 为九、AC 为四十一、DC 为二十八。",
+        "solution.examFocus": "两次使用勾股定理恢复未知边",
+        "solution.reviewGuidance": "先求 $BC$，再求 $BD$，最后求 $AD$；两次勾股定理所用三角形不同。新题含共享一条边的两个直角三角形时，先确定哪个未知量连接两次计算。每一步必须先确认斜边，不能把边长直接相加或随意套用勾股数组。",
+        "solution.correctSolution": "已知条件:\n- 图中为直角三角形 $ABC$。点 $D$ 位于 $BC$ 上，各边长已在图中标出。\n\n解题步骤:\n1. 在直角三角形 $ABC$ 中，$BC=\\sqrt{41^2-9^2}=\\sqrt{1600}=40$。\n   ※ 执行“识别斜边并分两阶段使用勾股定理”，并记录该步使用的条件与所得结论。\n2. 因此，$BD=40-28=12$。\n   ※ 执行“识别斜边并分两阶段使用勾股定理”，并记录该步使用的条件与所得结论。\n3. 三角形 $ABD$ 在 $B$ 处也为直角，因此 $AD=\\sqrt{9^2+12^2}=15$。\n   ※ 执行“识别斜边并分两阶段使用勾股定理”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- B：与 $15$ 一致。\n- A：套用了 $5$-$12$-$13$ 勾股数组，错误地把 $AB$ 当成 $5$。\n- C：候选17的平方为289，与直角边9和12的平方和225不符，因此不能作为斜边长度。\n- D：没有依据地取 $BC/2$。\n- E：把两条直角边 $9$ 与 $12$ 直接相加，而未使用斜边关系。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "把 $AB$ 误当成 $5$ 套用 $5$-$12$-$13$",
+        "solution.commonErrorCauses.1": "没有先求出大三角形的底边，再用线段差确定小三角形的底边；候选17也不满足小三角形的勾股关系。",
+        "solution.commonErrorCauses.2": "无依据地把 $BC$ 除以 $2$",
+        "solution.commonErrorCauses.3": "把直角三角形两直角边直接相加"
+      },
+      "en": {
+        "solution.examFocus": "Recovering an unknown length by applying Pythagoras' theorem twice",
+        "solution.reviewGuidance": "Find $BC$ first, then $BD$, and finally $AD$; the two applications of Pythagoras' theorem involve different triangles. When two right-angled triangles share a side, identify the unknown quantity linking the two calculations. Identify the hypotenuse at every step, rather than adding side lengths directly or applying a Pythagorean triple arbitrarily.",
+        "solution.commonErrorCauses.0": "Mistake $AB$ for $5$ and apply the $5$-$12$-$13$ triple.",
+        "solution.commonErrorCauses.1": "Fail to find the larger triangle’s base before using the segment difference to determine the smaller base; the candidate 17 also fails the smaller triangle’s Pythagorean relation.",
+        "solution.commonErrorCauses.2": "Divide $BC$ by $2$ without justification.",
+        "solution.commonErrorCauses.3": "Add the two perpendicular sides of a right-angled triangle directly.",
+        "solution.correctSolution": "Given:\n- The diagram shows a right-angled triangle $ABC$. Point $D$ lies on $BC$, and the labelled lengths are shown.\n\nSolution steps:\n1. In right triangle $ABC$, $BC=\\sqrt{41^2-9^2}=\\sqrt{1600}=40$.\n   ※ Identify the hypotenuse and apply Pythagoras' theorem in two stages, recording the conditions used and conclusions reached in this step.\n2. Hence $BD=40-28=12$.\n   ※ Identify the hypotenuse and apply Pythagoras' theorem in two stages, recording the conditions used and conclusions reached in this step.\n3. Triangle $ABD$ is also right-angled at $B$, so $AD=\\sqrt{9^2+12^2}=15$.\n   ※ Identify the hypotenuse and apply Pythagoras' theorem in two stages, recording the conditions used and conclusions reached in this step.\n\nChecking the options:\n- B: matches $15$.\n- A: Uses the $5$-$12$-$13$ triple with $AB$ incorrectly treated as $5$.\n- C: The candidate 17 has square 289, whereas the perpendicular sides 9 and 12 have squares summing to 225, so 17 cannot be the hypotenuse.\n- D: Uses $BC/2$ without justification.\n- E: Adds the legs $9$ and $12$ instead of using the hypotenuse relation.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-689993DDD971",
+      "sourceHash": "2823a3bc322d05571f00b216c89cb1575fba33aad44719a575834ff9565cc339",
+      "cn": {
+        "content.title": "已知 $P=\\frac{2a(b+c)}{d}$，其中 $a\\ne0$ 且 $d\\ne0$。下列哪个公式能表示 $c$？",
+        "content.blocks.0.text": "已知 $P=\\frac{2a(b+c)}{d}$，其中 $a\\ne0$ 且 $d\\ne0$。下列哪个公式能表示 $c$？",
+        "solution.examFocus": "逐层撤销运算以重排公式",
+        "solution.reviewGuidance": "公式重排是按相反顺序撤销运算。复杂分式先整体乘分母，再逐层解除乘法和加法。除以含变量因子前需确认非零。",
+        "solution.correctSolution": "已知条件:\n- 已知 $P=\\frac{2a(b+c)}{d}$，其中 $a\\ne0$ 且 $d\\ne0$。下列哪个公式能表示 $c$？ 以上文字给出了全部题设条件及所求结论。\n\n解题步骤:\n1. 两边乘以 $d$，得 $Pd=2a(b+c)$。再除以 $2a$，得 $Pd/(2a)=b+c$。最后减去 $b$，得到 $c=Pd/(2a)-b$，故选 A。\n   ※ 判断并计算“公式变形”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- A：与 $c=\\frac{Pd}{2a}-b$ 一致。\n- B：乘以 $2a/d$，而没有乘以其倒数。\n- C：先减去 $b$，却尚未解除因子 $2a$。\n- D：对乘积 $Pd$ 取倒数。\n- E：把加法项并入了作为乘法因子的分母。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B 时，\n把应除以的因子变成相乘。",
+        "solution.commonErrorCauses.1": "选择 C 时，\n未先解除整体因子就减去 $b$。",
+        "solution.commonErrorCauses.2": "选择 D 时，\n对乘积 $Pd$ 取倒数。",
+        "solution.commonErrorCauses.3": "选择 E 时，\n把加法项错误并入乘法分母。"
+      },
+      "en": {
+        "solution.examFocus": "Rearranging a formula by undoing operations step by step",
+        "solution.reviewGuidance": "Rearrange a formula by undoing its operations in reverse order. For a complex fraction, first multiply by the entire denominator, then undo multiplication and addition step by step. Before dividing by a factor involving a variable, confirm that it is non-zero.",
+        "solution.commonErrorCauses.0": "When choosing B,\nturn a factor that should be divided out into a multiplier.",
+        "solution.commonErrorCauses.1": "When choosing C,\nsubtract $b$ before undoing the overall factor.",
+        "solution.commonErrorCauses.2": "When choosing D,\ntake the reciprocal of the product $Pd$.",
+        "solution.commonErrorCauses.3": "When choosing E,\nincorrectly combine an additive term with the multiplicative denominator.",
+        "solution.correctSolution": "Given:\n- Given $P=\\frac{2a(b+c)}{d}$, where $a\\ne0$ and $d\\ne0$, which formula gives $c$? The preceding text is the complete visible condition set and requested conclusion.\n\nSolution steps:\n1. Multiply by $d$: $Pd=2a(b+c)$. Divide by $2a$: $Pd/(2a)=b+c$. Subtract $b$ to obtain $c=Pd/(2a)-b$, so A.\n   ※ Identify and calculate the key relationships in rearranging formulae, and distinguish the first specific error behind each incorrect option.\n\nChecking the options:\n- A: matches $c=\\frac{Pd}{2a}-b$.\n- B: Multiplies by $2a/d$ instead of its reciprocal.\n- C: Subtracts $b$ before undoing the factor $2a$.\n- D: Takes the reciprocal of the product $Pd$.\n- E: Combines an additive term with a multiplicative denominator.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-6A69ED8B3315",
+      "sourceHash": "b70ebb04500d30d088d2b61c523d9070d5ca066f9b00149aa91de16eac1f7b3a",
+      "cn": {
+        "content.title": "一条非负图像由依次连接 $(0,0)$、$(a,h)$ 和 $(6,0)$ 的直线段组成，其中 $0<a<6$ 且 $h>0$。设条件 $C$ 为第一条线段的斜率是第二条线段斜率绝对值的两倍。设性质 $P$ 为图像与 $x$ 轴之间的面积等于 $6$。下列哪个陈述正确？",
+        "content.blocks.0.text": "一条非负图像由依次连接 $(0,0)$、$(a,h)$ 和 $(6,0)$ 的直线段组成，其中 $0<a<6$ 且 $h>0$。设条件 $C$ 为第一条线段的斜率是第二条线段斜率绝对值的两倍。设性质 $P$ 为图像与 $x$ 轴之间的面积等于 $6$。下列哪个陈述正确？",
+        "content.options.0.text": "$C$ 是 $P$ 的充要条件。",
+        "content.options.1.text": "$C$ 是 $P$ 的充分但不必要条件。",
+        "content.options.2.text": "$C$ 是 $P$ 的必要但不充分条件。",
+        "content.options.3.text": "$C$ 和 $P$ 可以同时成立，但 $C$ 既不是 $P$ 的必要条件，也不是其充分条件。",
+        "content.options.4.text": "$C$ 和 $P$ 不可能同时成立。",
+        "solution.examFocus": "三角形图像的斜率条件与面积条件比较",
+        "solution.reviewGuidance": "斜率比只固定顶点横坐标，面积只固定高度；两个独立约束不能互相推出。条件题若涉及多个参数，先分别求每个条件约束了哪些参数，再检验集合包含。判断互斥还需检查两个参数约束能否同时满足，不能只看两个蕴含都失败。",
+        "solution.correctSolution": "已知条件:\n- 一条非负图像由依次连接 $(0,0)$、$(a,h)$ 和 $(6,0)$ 的直线段组成，其中 $0<a<6$ 且 $h>0$。设条件 $C$ 为第一条线段的斜率是第二条线段斜率绝对值的两倍。设性质 $P$ 为图像与 $x$ 轴之间的面积等于 $6$。\n\n解题步骤:\n1. 两条线段斜率的绝对值分别为 $h/a$ 和 $h/(6-a)$。\n2. 在 $C$ 成立时，$h/a=2h/(6-a)$，所以 $a=2$，但 $h$ 仍未受到额外限制。\n   ※ 两个条件分别约束不同参数，是构造双向反例的关键。\n3. 因此，$(a,h)=(2,1)$ 满足 $C$，但面积为 $3$，所以 $C\\nRightarrow P$。\n4. 面积为 $\\frac12\\cdot6h=3h$，因此 $P$ 等价于 $h=2$，并不能确定 $a$。\n5. 因此，$(a,h)=(3,2)$ 满足 $P$ 却不满足 $C$，所以 $P\\nRightarrow C$。\n6. 最后，$(a,h)=(2,2)$ 同时满足两个条件。\n7. 因此，这两个条件可以同时成立，却不能相互推出，故 D 正确。\n\n选项核对:\n- D：与“$C$ 和 $P$ 可以同时成立，但 $C$ 既不是 $P$ 的必要条件，也不是其充分条件”一致。\n- A：把独立的约束 $a=2$ 和 $h=2$ 当作等价条件；$(2,1)$ 与 $(3,2)$ 分别否定了两个方向。\n- B：声称充分性，但 $(a,h)=(2,1)$ 满足 $C$，面积却为 $3$，而非 $6$。\n- C：声称必要性，但 $(a,h)=(3,2)$ 的面积为 $6$，却不满足所要求的斜率比。\n- E：声称两者互斥，但 $(a,h)=(2,2)$ 同时满足 $C$ 与 $P$。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A 时，\n把分别约束 $a$ 与 $h$ 的条件误作等价。",
+        "solution.commonErrorCauses.1": "选择 B 时，\n声称充分性，却忽略满足斜率条件但面积错误的反例。",
+        "solution.commonErrorCauses.2": "选择 C 时，\n声称必要性，却忽略面积正确但斜率比错误的反例。",
+        "solution.commonErrorCauses.3": "选择 E 时，\n声称互斥，却忽略两个参数条件可同时满足。"
+      },
+      "en": {
+        "solution.examFocus": "Comparing a gradient condition with an area condition for a triangular graph",
+        "solution.reviewGuidance": "The gradient ratio fixes only the horizontal coordinate of the vertex, while the area fixes only its height; these independent restrictions do not imply each other. For conditions involving several parameters, first determine which parameters each condition restricts, then check set inclusion. To judge whether conditions are mutually exclusive, also check whether their parameter restrictions can be satisfied together; the failure of both implications alone is not enough.",
+        "solution.commonErrorCauses.0": "When choosing A,\nmistake conditions that separately constrain $a$ and $h$ for equivalent conditions.",
+        "solution.commonErrorCauses.1": "When choosing B,\nclaim sufficiency while overlooking a case with the required gradient ratio but the wrong area.",
+        "solution.commonErrorCauses.2": "When choosing C,\nclaim necessity while overlooking a case with the correct area but the wrong gradient ratio.",
+        "solution.commonErrorCauses.3": "When choosing E,\nclaim mutual exclusion while overlooking that the two parameter conditions can hold together.",
+        "solution.correctSolution": "Given:\n- A non-negative graph consists of straight-line segments joining $(0,0)$ to $(a,h)$ and then to $(6,0)$, where $0<a<6$ and $h>0$. Let $C$ be the condition that the gradient of the first segment is twice the magnitude of the gradient of the second segment. Let $P$ be the property that the area between the graph and the $x$-axis is $6$.\n\nSolution steps:\n1. The gradient magnitudes are $h/a$ and $h/(6-a)$.\n2. Under $C$, $h/a=2h/(6-a)$, so $a=2$, but $h$ remains unrestricted.\n   ※ The two conditions constrain different parameters, which is the key to constructing counterexamples in both directions.\n3. Thus $(a,h)=(2,1)$ satisfies $C$ and has area $3$, so $C\\nRightarrow P$.\n4. The area is $\\frac12\\cdot6h=3h$, so $P$ is equivalent to $h=2$ and does not determine $a$.\n5. Hence $(a,h)=(3,2)$ satisfies $P$ but not $C$, so $P\\nRightarrow C$.\n6. Finally, $(a,h)=(2,2)$ satisfies both conditions.\n7. Therefore the conditions are compatible but neither implies the other, so D is correct.\n\nChecking the options:\n- D: matches $C$ and $P$ can both hold, but $C$ is neither necessary nor sufficient for $P$.\n- A: Treats the independent constraints $a=2$ and $h=2$ as equivalent; $(2,1)$ and $(3,2)$ refute the two directions.\n- B: Claims sufficiency, but $(a,h)=(2,1)$ satisfies $C$ and has area $3$, not $6$.\n- C: Claims necessity, but $(a,h)=(3,2)$ has area $6$ and does not satisfy the required gradient ratio.\n- E: Claims mutual exclusion, but $(a,h)=(2,2)$ satisfies both $C$ and $P$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-6A8D58CBE913",
+      "sourceHash": "167efd1974eeea6d7a483a5035c31e22cce06fe74ac88a888a249f82e44a5732",
+      "cn": {
+        "content.title": "设 $p$ 为整数。关于 $p$ 的哪个条件，与 $x^2+px+12$ 有两个不同的正整数根等价？",
+        "content.blocks.0.text": "设 $p$ 为整数。关于 $p$ 的哪个条件，与 $x^2+px+12$ 有两个不同的正整数根等价？",
+        "solution.examFocus": "二次式因式分解与整数根参数",
+        "solution.reviewGuidance": "因式分解与韦达定理都把根的和、积连接到系数。要求整数根时，从常数项的有限因数对开始。需排除重复根和不满足正性的因数对。",
+        "solution.correctSolution": "已知条件:\n- 设 $p$ 为整数。关于 $p$ 的哪个条件，与 $x^2+px+12$ 有两个不同的正整数根等价？ 以上文字给出了全部题设条件及所求结论。\n\n解题步骤:\n1. 若两个正整数根为 $r,s$，则 $rs=12$ 且 $r+s=-p$。互不相等的正因数对为 $(1,12),(2,6),(3,4)$，因此 $p=-13,-8,-7$。每个参数值都能产生两个不同的正根，因此 A 与题设要求等价。\n   ※ 判断并计算“二次因式分解”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- A：与 $p\\in\\{-13,-8,-7\\}$ 一致。\n- B：使用根的和时漏掉了韦达定理中的负号。\n- C：包含了 $p=-9$ 等不能产生整数根的参数。\n- D：将所有较小的整数都纳入，而非只保留有效因数对所对应的根和。\n- E：使用 $12$ 的约数，而非因数对中两数之和的相反数。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B 时，\n在韦达定理中漏掉根和的负号。",
+        "solution.commonErrorCauses.1": "选择 C 时，\n加入不能产生整数根的参数。",
+        "solution.commonErrorCauses.2": "选择 D 时，\n把所有较小整数误作可行参数。",
+        "solution.commonErrorCauses.3": "选择 E 时，\n用 $12$ 的约数代替因数对负和。"
+      },
+      "en": {
+        "solution.examFocus": "Factoring quadratic expressions and finding parameters for integer roots",
+        "solution.reviewGuidance": "Both factorisation and Vieta's formulae relate the sum and product of the roots to the coefficients. When integer roots are required, start with the finite set of factor pairs of the constant term. Exclude repeated roots and factor pairs that fail the positivity requirement.",
+        "solution.commonErrorCauses.0": "When choosing B,\nomit the minus sign in the root-sum relation from Vieta's formulae.",
+        "solution.commonErrorCauses.1": "When choosing C,\ninclude parameter values that do not give integer roots.",
+        "solution.commonErrorCauses.2": "When choosing D,\nincorrectly allow all smaller integers.",
+        "solution.commonErrorCauses.3": "When choosing E,\nuse divisors of $12$ instead of the negatives of factor-pair sums.",
+        "solution.correctSolution": "Given:\n- Let $p$ be an integer. Which condition on $p$ is equivalent to $x^2+px+12$ having two distinct positive integer roots? The preceding text is the complete visible condition set and requested conclusion.\n\nSolution steps:\n1. If the positive integer roots are $r,s$, then $rs=12$ and $r+s=-p$. Distinct positive factor pairs are $(1,12),(2,6),(3,4)$, giving $p=-13,-8,-7$. Each produces two distinct positive roots, so A is equivalent.\n   ※ Identify and calculate the key relationships in quadratic factorisation, and distinguish the first specific error behind each incorrect option.\n\nChecking the options:\n- A: matches $p\\in\\{-13,-8,-7\\}$.\n- B: Uses the root sum without the sign from Vieta's formula.\n- C: Includes integers such as $p=-9$ that do not give integer roots.\n- D: Includes all smaller integers rather than only valid factor-pair sums.\n- E: Uses divisors of $12$ rather than negative sums of factor pairs.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-70A47644AA39",
+      "sourceHash": "ba298e679d5ee31611bd6c143d1332cc23251c258e86073e858b2e516f2e7607",
+      "cn": {
+        "content.title": "图中为 $y=x^2+px+q$ 的图像，两个 $x$ 轴交点均已标出。$y$ 的最小值是多少？",
+        "content.blocks.0.text": "图中为 $y=x^2+px+q$ 的图像，两个 $x$ 轴交点均已标出。$y$ 的最小值是多少？",
+        "content.blocks.1.alt": "一条开口向上的抛物线的坐标图，两个横轴交点分别标为负二和六。",
+        "content.images.0.alt": "一条开口向上的抛物线的坐标图，两个横轴交点分别标为负二和六。",
+        "content.images.0.svg.text.0": "一条开口向上的抛物线的坐标图，两个横轴交点分别标为负二和六。",
+        "solution.examFocus": "由二次图像的根确定顶点最小值",
+        "solution.reviewGuidance": "首一二次式由两个根唯一确定，根的中点给出对称轴，代回即可求极值。图上只给两个横轴交点且二次项系数已知时，优先写成因式形式。若二次项系数不是 $1$，还必须把该系数保留在因式形式中。",
+        "solution.correctSolution": "已知条件:\n- 图中是首项系数为一、开口向上的二次函数，其 $x$ 轴截距为 $-2$ 和 $6$。\n\n解题步骤:\n1. 两根为 $-2$ 和 $6$，因此二次式为 $(x+2)(x-6)=x^2-4x-12$。\n2. 配方得 $(x-2)^2-16$。\n   ※ 最小值是顶点的纵坐标，不是常数项或一次项系数。\n3. 因此，最小值为 $-16$。\n\n选项核对:\n- B：与 $-16$ 一致。\n- A：两根间距为 $8$，而顶点位于两根的中点；完整配方后的最小值为−16，候选−20低于函数能达到的下界。\n- C：选择了常数项 $q=-12$，而非顶点的纵坐标。\n- D：使用两根间距的一半时，平方调整出错。\n- E：把系数 $p=-4$ 当作最小值。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择A的−20低于配方形式给出的下界−16；应利用非负平方项确定真正的最小值。",
+        "solution.commonErrorCauses.1": "选择 C 时，\n把常数项当作顶点最小值。",
+        "solution.commonErrorCauses.2": "选择 D 时，\n使用半根距时平方或符号处理错误。",
+        "solution.commonErrorCauses.3": "选择 E 时，\n把一次项系数误当成最小值。"
+      },
+      "en": {
+        "solution.examFocus": "Finding a quadratic graph's minimum from its roots",
+        "solution.reviewGuidance": "A monic quadratic is uniquely determined by its two roots. Their midpoint gives the axis of symmetry, and substitution gives the extreme value. When a graph gives only the two x-intercepts and the quadratic coefficient is known, first write the factorised form. If that coefficient is not $1$, it must also be retained in the factorised form.",
+        "solution.commonErrorCauses.0": "The value −20 in A lies below the lower bound −16 from the completed-square form; use the nonnegative square term to identify the actual minimum.",
+        "solution.commonErrorCauses.1": "When choosing C,\ntreat the constant term as the minimum at the vertex.",
+        "solution.commonErrorCauses.2": "When choosing D,\nmake a squaring or sign error when using half the separation of the roots.",
+        "solution.commonErrorCauses.3": "When choosing E,\nmistake the linear coefficient for the minimum value.",
+        "solution.correctSolution": "Given:\n- The diagram shows a monic upward-opening quadratic with $x$-intercepts $-2$ and $6$.\n\nSolution steps:\n1. The roots are $-2$ and $6$, so the quadratic is $(x+2)(x-6)=x^2-4x-12$.\n2. Completing the square gives $(x-2)^2-16$.\n   ※ The minimum is the vertical coordinate of the vertex, rather than the constant term or the linear coefficient.\n3. Hence its minimum value is $-16$.\n\nChecking the options:\n- B: matches $-16$.\n- A: The roots are separated by $8$ and the vertex lies at their midpoint. Completing the square gives minimum −16, so the candidate −20 is below the function’s attainable lower bound.\n- C: Selects the constant term $q=-12$ rather than the turning-point value.\n- D: Uses half the root separation with the wrong square adjustment.\n- E: Selects the coefficient $p=-4$ as the minimum value.\n\nConclusion:\nTherefore the answer is B."
+      }
+    }
+  ]
+}

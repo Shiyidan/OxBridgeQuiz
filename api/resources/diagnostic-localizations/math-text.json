@@ -65,6 +65,50 @@
       "cn": "总路程",
       "en": "total distance"
     },
+    "total time": {
+      "cn": "总时间",
+      "en": "total time"
+    },
+    "same": {
+      "cn": "相同",
+      "en": "same"
+    },
+    "different": {
+      "cn": "不同",
+      "en": "different"
+    },
+    "does not occur": {
+      "cn": "不发生",
+      "en": "does not occur"
+    },
+    "Value": {
+      "cn": "数值",
+      "en": "Value"
+    },
+    "Frequency": {
+      "cn": "频数",
+      "en": "Frequency"
+    },
+    "by": {
+      "cn": "×",
+      "en": "by"
+    },
+    "degree": {
+      "cn": "度",
+      "en": "degree"
+    },
+    "no": {
+      "cn": "不出现",
+      "en": "no"
+    },
+    "at least one": {
+      "cn": "至少一次出现",
+      "en": "at least one"
+    },
+    "一次也没有": {
+      "cn": "一次也没有",
+      "en": "no occurrences"
+    },
     "travelled": {
       "cn": "已行驶",
       "en": "travelled"
@@ -441,6 +485,10 @@
       "cn": "不存在满足条件的取值：",
       "en": "There are no values of"
     },
+    "no conclusion is possible": {
+      "cn": "无法得出结论",
+      "en": "no conclusion is possible"
+    },
     "or": {
       "cn": "或",
       "en": "or",
@@ -654,6 +702,22 @@
     "no\\ reaction": {
       "cn": "无\\ 反应",
       "en": "no\\ reaction"
+    },
+    "is odd": {
+      "cn": "为奇数",
+      "en": "is odd"
+    },
+    "is even": {
+      "cn": "为偶数",
+      "en": "is even"
+    },
+    "true": {
+      "cn": "真",
+      "en": "true"
+    },
+    "false": {
+      "cn": "假",
+      "en": "false"
     }
   }
 }

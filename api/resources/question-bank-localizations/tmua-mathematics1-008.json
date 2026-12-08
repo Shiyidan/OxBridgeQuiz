@@ -1,0 +1,274 @@
+{
+  "examType": "TMUA",
+  "subjectCode": "210000",
+  "questions": [
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-F9BEEED42F19",
+      "sourceHash": "003469b248ea381cad4e7b45f830a58645114b5f2ec12d5976811aa3d6ccd722",
+      "cn": {
+        "content.title": "图中给出了正数$P$与$Q$，单位为$10^4$。",
+        "content.blocks.0.text": "图中给出了正数$P$与$Q$，单位为$10^4$。",
+        "solution.correctSolution": "已知条件：\n- 图中给出了正数$P$与$Q$，单位为$10^4$。正数$R$满足$P:R=R:Q$。\n- 所给图形也是已知条件的一部分；应根据图中实际绘制位置读取标注、坐标、长度或频数。\n\n解题步骤：\n1. 由$P:R=R:Q$得$R^2=PQ=(3\\times10^4)(12\\times10^4)=36\\times10^8$。\n2. 由于$R>0$，取正根得$R=6\\times10^4$。\n   ※ 由$P:R=R:Q$得$R^2=PQ$。\n\n选项核对：\n- C：与所求结果$6\\times10^4$一致。\n- A：应结合$P$与Q使用几何平均；候选$4\\times10^4$的平方为16×10⁸，不等于PQ=36×10⁸。\n- B：候选$5\\times10^4$的平方为25×10⁸，不等于PQ=36×10⁸。\n- D：使用$P$与$Q$的算术平均，得到$7.5\\times10^4$，而题设要求几何平均。\n- E：候选$9\\times10^4$的平方为81×10⁸，不等于PQ=36×10⁸。\n\n结论：\n因此答案为 C。",
+        "content.blocks.1.alt": "两根柱分别表示P为3×10⁴、Q为12×10⁴。",
+        "content.images.0.alt": "两根柱分别表示P为3×10⁴、Q为12×10⁴。",
+        "content.images.0.svg.text.0": "两根柱分别表示P为3×10⁴、Q为12×10⁴。",
+        "content.images.0.svg.text.8": "数量",
+        "content.images.0.svg.text.16": "数值（单位：10⁴）",
+        "content.images.0.svg.text.17": "",
+        "content.images.0.svg.text.18": "",
+        "content.images.0.svg.text.19": "",
+        "content.images.0.svg.text.20": "",
+        "content.images.0.svg.text.21": "",
+        "content.images.0.svg.text.22": "",
+        "content.images.0.svg.text.23": "",
+        "content.images.0.svg.text.24": "",
+        "content.images.0.svg.text.25": "",
+        "content.images.0.svg.text.26": "",
+        "content.images.0.svg.text.27": "",
+        "content.images.0.svg.text.28": "",
+        "content.images.0.svg.text.29": "",
+        "content.images.0.svg.text.30": "",
+        "content.images.0.svg.text.31": "",
+        "content.blocks.2.text": "正数$R$满足$P:R=R:Q$。求$R$。",
+        "solution.commonErrorCauses.0": "未检验以$P$与Q构成的几何平均关系；候选$4\\times10^4$的平方为16×10⁸，而PQ应为36×10⁸（选项 A）。",
+        "solution.commonErrorCauses.1": "没有代入验证候选$5\\times10^4$；其平方25×10⁸不等于所需的36×10⁸（选项 B）。",
+        "solution.commonErrorCauses.3": "没有代入验证候选$9\\times10^4$；其平方81×10⁸不等于所需的36×10⁸（选项 E）。",
+        "solution.examFocus": "把连比转换成几何平均关系并选择正根",
+        "solution.reviewGuidance": "核心是把连比转换成几何平均关系并选择正根。关键收束结果是：由于 $R>0$，$R=\\sqrt{36\\times10^8}=6\\times10^4$。同类题把比、比例与数量级与第二个条件、图表信息或逐行论证结合时，应先把连比转换成几何平均关系并选择正根，随后检查两个条件是否同时成立，不能在第一条局部结果处停止。该方法要求题干中的取值范围、严格或非严格边界以及图中可见信息全部参与；任一条件改变时都要重新求交或重新分类。",
+        "solution.commonErrorCauses.2": "用 $P,Q$ 的算术平均代替几何平均；该错误路径会得到 $7.5\\times10^4$（选项 D）。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The diagram gives the positive quantities $P$ and $Q$ in units of $10^4$.  A positive number $R$ satisfies $P:R=R:Q$.\n- The supplied diagram is part of the given data; its visible labels, coordinates, lengths or frequencies must be read at their plotted positions.\n\nSolution:\n1. $P:R=R:Q$ gives $R^2=PQ=(3\\times10^4)(12\\times10^4)=36\\times10^8$.\n2. Since $R>0$, $R=6\\times10^4$.\n   ※ The proportion $P:R=R:Q$ gives $R^2=PQ$.\n\nChecking the options:\n- C: gives the required result, $6\\times10^4$.\n- A: The geometric mean must use $P$ and Q; the square of the candidate $4\\times10^4$ is 16×10⁸, not PQ=36×10⁸.\n- B: The square of the candidate $5\\times10^4$ is 25×10⁸, not PQ=36×10⁸.\n- D: For option D, the method would use the arithmetic mean of $P$ and $Q$; this path produces $7.5\\times10^4$.\n- E: The square of the candidate $9\\times10^4$ is 81×10⁸, not PQ=36×10⁸.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Convert a proportion into a geometric-mean relation and choose the positive root",
+        "solution.reviewGuidance": "Convert the proportion into a geometric-mean relation and choose the positive root. The decisive result is that, since $R>0$, $R=\\sqrt{36\\times10^8}=6\\times10^4$. For similar questions combining ratios, proportions and orders of magnitude with another condition, a diagram or line-by-line reasoning, first establish the geometric-mean relation, then check that both conditions hold together rather than stopping at an intermediate result. Use every stated range, strict or non-strict boundary and visible diagram detail; reconsider the intersection or classification if a condition changes.",
+        "solution.commonErrorCauses.0": "Using a candidate without checking the geometric-mean relation involving $P$; the square of $4\\times10^4$ is 16×10⁸ rather than the required 36×10⁸ (option A).",
+        "solution.commonErrorCauses.1": "Accepting $5\\times10^4$ without checking that its square, 25×10⁸, differs from the required 36×10⁸ (option B).",
+        "solution.commonErrorCauses.2": "Using the arithmetic mean of $P,Q$ instead of their geometric mean gives $7.5\\times10^4$ (option D).",
+        "solution.commonErrorCauses.3": "Accepting $9\\times10^4$ without checking that its square, 81×10⁸, differs from the required 36×10⁸ (option E)."
+      }
+    },
+    {
+      "code": "TMUA-2025-P2-Q02-LR1",
+      "sourceHash": "ea37280ec3e3df303887d16948c717cc2cc3985c135110431836c6d7226b3169",
+      "cn": {
+        "content.title": "设$N$为正整数，且$1/N$的小数形式为无限循环小数。",
+        "content.blocks.0.text": "设$N$为正整数，且$1/N$的小数形式为无限循环小数。",
+        "solution.correctSolution": "已知条件：\n- 设$N$为正整数，$1/N$的小数形式为无限循环小数。I：$1/N+1/2$是无限循环小数。II：$1/N+1/3$是无限循环小数。III：$1/\\sqrt N$不可能是无限循环小数。哪些陈述一定成立？\n\n解题步骤：\n1. 一个有理数的小数形式为有限小数，当且仅当其最简分数的分母不含$2$、$5$以外的质因子。\n2. $1/N+1/2=(N+2)/(2N)$。$N$中除$5$以外的奇质因子均不能整除$N+2$，所以分母中仍保留非$2$、非$5$的质因子，陈述 I 必然成立。\n3. 取$N=6$，$1/N$为循环小数，但$1/N+1/3=1/2$为有限小数，因此陈述 II 不一定成立。\n4. 取$N=9$，$1/N=1/9$与$1/\\sqrt N=1/3$均为循环小数，因此陈述 III 不成立。\n5. 只有陈述 I 一定成立，故选 B。\n\n核验：\n- 对陈述 I，除$5$以外、使$1/N$成为循环小数的奇质因子，不能在$(N+2)/(2N)$中被约去；上述反例分别否定陈述 II、III 的必然性。\n\n选项核对：\n- B：正确，只有陈述 I 一定成立。\n- A：遗漏了正确的陈述 I：在$(N+2)/(2N)$中，$N$中使小数循环的奇质因子不可能同时整除分子。\n- C：遗漏了正确的陈述 I：在$(N+2)/(2N)$中，$N$中使小数循环的奇质因子不可能同时整除分子。又误选陈述 II：当$N=6$时，$1/6+1/3=1/2$为有限小数。\n- D：遗漏了正确的陈述 I：在$(N+2)/(2N)$中，$N$中使小数循环的奇质因子不可能同时整除分子。又误选陈述 III：当$N=9$时，$1/\\sqrt N=1/3$仍为无限循环小数。\n- E：误选陈述 II：当$N=6$时，$1/6+1/3=1/2$为有限小数。\n- F：误选陈述 III：当$N=9$时，$1/\\sqrt N=1/3$仍为无限循环小数。\n- G：遗漏了正确的陈述 I：在$(N+2)/(2N)$中，$N$中使小数循环的奇质因子不可能同时整除分子。又误选陈述 II：当$N=6$时，$1/6+1/3=1/2$为有限小数。还误选陈述 III：当$N=9$时，$1/\\sqrt N=1/3$仍为无限循环小数。\n- H：误选陈述 II：当$N=6$时，$1/6+1/3=1/2$为有限小数。又误选陈述 III：当$N=9$时，$1/\\sqrt N=1/3$仍为无限循环小数。\n\n结论：\n因此答案为 B。",
+        "content.blocks.1.text": "I　$1/N+1/2$是无限循环小数。",
+        "content.blocks.2.text": "II　$1/N+1/3$是无限循环小数。",
+        "content.blocks.3.text": "III　$1/\\sqrt N$不可能是无限循环小数。",
+        "content.blocks.4.text": "下列哪些陈述一定成立？",
+        "content.options.0.text": "以上陈述均不一定成立",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II、III 均成立",
+        "solution.commonErrorCauses.0": "选项 A：漏选 I：分母中导致循环的非 $2,5$ 素因子不可能同时整除 $N+2$，命题 I 必真。",
+        "solution.commonErrorCauses.1": "选项 C：漏选 I：分母中导致循环的非 $2,5$ 素因子不可能同时整除 $N+2$，命题 I 必真；误选 II：$N=6$ 时和为 $1/2$，构成命题 II 的反例。",
+        "solution.commonErrorCauses.2": "选项 D：漏选 I：分母中导致循环的非 $2,5$ 素因子不可能同时整除 $N+2$，命题 I 必真；误选 III：$N=9$ 时 $1/\\sqrt N=1/3$ 仍为循环小数，命题 III 不成立。",
+        "solution.commonErrorCauses.3": "选项 E：误选 II：$N=6$ 时和为 $1/2$，构成命题 II 的反例。",
+        "solution.commonErrorCauses.4": "选项 F：误选 III：$N=9$ 时 $1/\\sqrt N=1/3$ 仍为循环小数，命题 III 不成立。",
+        "solution.commonErrorCauses.5": "选项 G：漏选 I：分母中导致循环的非 $2,5$ 素因子不可能同时整除 $N+2$，命题 I 必真；误选 II：$N=6$ 时和为 $1/2$，构成命题 II 的反例；误选 III：$N=9$ 时 $1/\\sqrt N=1/3$ 仍为循环小数，命题 III 不成立。",
+        "solution.commonErrorCauses.6": "选项 H：误选 II：$N=6$ 时和为 $1/2$，构成命题 II 的反例；误选 III：$N=9$ 时 $1/\\sqrt N=1/3$ 仍为循环小数，命题 III 不成立。",
+        "solution.examFocus": "终止小数判据、全称证明与反例",
+        "solution.reviewGuidance": "既约分数的小数终止当且仅当分母只含质因数 2 和 5。对“必须成立”先作一般证明；对其余陈述给出满足题设的具体反例，不能用少数例子代替全称证明。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Let $N$ be a positive integer such that the decimal expansion of $1/N$ is non-terminating recurring. I $1/N+1/2$ is non-terminating recurring. II $1/N+1/3$ is non-terminating recurring. III $1/\\sqrt N$ cannot be non-terminating recurring. Which of the following statements must be true?\n\nSolution:\n1. A rational number has a terminating decimal exactly when its reduced denominator has no prime factors other than $2$ and $5$.\n2. $1/N+1/2=(N+2)/(2N)$. Any odd prime factor of $N$ other than $5$ cannot divide $N+2$, so a prime factor other than $2$ and $5$ remains in the denominator and I must hold.\n3. For $N=6$, $1/N$ recurs but $1/N+1/3=1/2$ terminates, so II is not necessary.\n4. For $N=9$, both $1/N=1/9$ and $1/\\sqrt N=1/3$ recur, so III is false.\n5. Only I must be true, selecting B.\n\nVerification:\n- For I, any odd prime divisor other than $5$ that makes $1/N$ recur cannot cancel from $(N+2)/(2N)$; the stated examples settle II and III.\n\nChecking the options:\n- B: correct — I only.\n- A: It omits true statement I: In $(N+2)/(2N)$, a recurring-causing odd prime factor of $N$ cannot divide the numerator as well.\n- C: It omits true statement I: In $(N+2)/(2N)$, a recurring-causing odd prime factor of $N$ cannot divide the numerator as well. It includes false statement II: $N=6$ gives $1/6+1/3=1/2$, a terminating decimal.\n- D: It omits true statement I: In $(N+2)/(2N)$, a recurring-causing odd prime factor of $N$ cannot divide the numerator as well. It includes false statement III: $N=9$ gives $1/\\sqrt N=1/3$, which is non-terminating recurring.\n- E: It includes false statement II: $N=6$ gives $1/6+1/3=1/2$, a terminating decimal.\n- F: It includes false statement III: $N=9$ gives $1/\\sqrt N=1/3$, which is non-terminating recurring.\n- G: It omits true statement I: In $(N+2)/(2N)$, a recurring-causing odd prime factor of $N$ cannot divide the numerator as well. It includes false statement II: $N=6$ gives $1/6+1/3=1/2$, a terminating decimal. It includes false statement III: $N=9$ gives $1/\\sqrt N=1/3$, which is non-terminating recurring.\n- H: It includes false statement II: $N=6$ gives $1/6+1/3=1/2$, a terminating decimal. It includes false statement III: $N=9$ gives $1/\\sqrt N=1/3$, which is non-terminating recurring.\n\nConclusion:\nTherefore the answer is B.",
+        "solution.examFocus": "Terminating-decimal criteria, universal proofs and counterexamples",
+        "solution.reviewGuidance": "A fraction in lowest terms has a terminating decimal exactly when its denominator has no prime factors other than 2 and 5. For a statement that must hold, give a general proof. For the remaining statements, provide specific counterexamples satisfying the assumptions; a few examples cannot replace a universal proof.",
+        "solution.commonErrorCauses.0": "Option A omits I: a denominator prime other than $2,5$ that causes recurrence cannot also divide $N+2$, so I must hold.",
+        "solution.commonErrorCauses.1": "Option C omits I: a denominator prime other than $2,5$ that causes recurrence cannot also divide $N+2$, so I must hold. It incorrectly includes II: $N=6$ gives sum $1/2$, a counterexample.",
+        "solution.commonErrorCauses.2": "Option D omits I: a denominator prime other than $2,5$ that causes recurrence cannot also divide $N+2$, so I must hold. It incorrectly includes III: for $N=9$, $1/\\sqrt N=1/3$ still recurs.",
+        "solution.commonErrorCauses.3": "Option E incorrectly includes II: $N=6$ gives sum $1/2$, a counterexample.",
+        "solution.commonErrorCauses.4": "Option F incorrectly includes III: for $N=9$, $1/\\sqrt N=1/3$ still recurs.",
+        "solution.commonErrorCauses.5": "Option G omits I: a denominator prime other than $2,5$ that causes recurrence cannot also divide $N+2$, so I must hold. It incorrectly includes II: $N=6$ gives sum $1/2$. It also incorrectly includes III: for $N=9$, $1/\\sqrt N=1/3$ still recurs.",
+        "solution.commonErrorCauses.6": "Option H incorrectly includes II: $N=6$ gives sum $1/2$. It also incorrectly includes III: for $N=9$, $1/\\sqrt N=1/3$ still recurs.",
+        "content.blocks.5.text": "(Source: 2025 recollection)"
+      }
+    },
+    {
+      "code": "TMUA-2025-P2-Q07-LR1",
+      "sourceHash": "ec0bfb9dc9ebc6f8bf1dda97b2b718f57ea4d21085009029e832cd679513604c",
+      "cn": {
+        "content.title": "二次式$16x^2+kx+9$可分解为$(ax+b)(cx+d)$，其中$a,c$为正整数，$b,d$为整数。",
+        "content.blocks.0.text": "二次式$16x^2+kx+9$可分解为$(ax+b)(cx+d)$，其中$a,c$为正整数，$b,d$为整数。",
+        "solution.correctSolution": "已知条件：\n- 二次式$16x^2+kx+9$可分解为$(ax+b)(cx+d)$，其中$a,c$为正整数，$b,d$为整数。$k$共有多少个不同的取值？\n\n解题步骤：\n1. 展开$(ax+b)(cx+d)$，得$ac=16$、$bd=9$及$k=ad+bc$。\n2. 当$b,d$均为正数时，枚举$(a,c)\\in\\{(1,16),(2,8),(4,4),(8,2),(16,1)\\}$与$(b,d)\\in\\{(1,9),(3,3),(9,1)\\}$。\n3. 去重后得到的正值为$24,25,26,30,40,51,74,145$，共有八个；不同因子组合可能给出相同的值。\n4. 因为$bd=9>0$，$b,d$也可以同时为负数，这会使每个$k$变为其相反数，从而再得到八个不同的值。\n5. 所以$8+8=16$个不同的$k$值均可取到，故选 C。\n\n核验：\n- 正值为$24,25,26,30,40,51,74,145$；同时改变$b,d$的符号，还可得到这八个值各自的相反数。\n\n选项核对：\n- C：正确，正值为$24,25,26,30,40,51,74,145$，其相反数也均可取到，共16个不同值。\n- A：只计算八个正值，遗漏了它们的相反数。\n- B：相对于完整的16个不同值，漏计了四个。\n- D：题目要求不同的k值，而该选项额外重复计入了两个。\n- E：候选24超过完整列表中的16个不同值；因子组合可能重复给出同一个k，不能重复计数。\n- F：重复计算了大量因子排列；明确列出的集合中只有16个不同值。\n\n结论：\n因此答案为 C。",
+        "content.blocks.1.text": "$k$共有多少个不同的取值？",
+        "solution.examFocus": "整系数因式分解的系统枚举与去重",
+        "solution.reviewGuidance": "由 $ac=16$、$bd=9$ 系统列出整数因子组合，再计算交叉项得到的 $k$。对称交换可能产生同一个 $k$，最终统计的是不同 $k$ 值而非排列数。",
+        "solution.commonErrorCauses.0": "只枚举 $bd=9$ 的正因子而遗漏同号负因子。",
+        "solution.commonErrorCauses.1": "交换两个一次因子后重复计算同一个 k。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The quadratic $16x^2+kx+9$ can be factorised as $(ax+b)(cx+d)$, where $a,c$ are positive integers and $b,d$ are integers. How many distinct values can $k$ take?\n\nSolution:\n1. Expanding $(ax+b)(cx+d)$ gives $ac=16$, $bd=9$ and $k=ad+bc$.\n2. For positive $b,d$, enumerate $(a,c)\\in\\{(1,16),(2,8),(4,4),(8,2),(16,1)\\}$ and $(b,d)\\in\\{(1,9),(3,3),(9,1)\\}$.\n3. The resulting distinct positive values are $24,25,26,30,40,51,74,145$, giving eight values after deduplication; different factor combinations may produce the same value.\n4. Because $bd=9>0$, $b,d$ may instead both be negative; this changes every $k$ to its negative and gives eight further distinct values.\n5. There are $8+8=16$ distinct values of $k$, selecting C.\n\nVerification:\n- The positive values are $24,25,26,30,40,51,74,145$; simultaneous sign reversal of $b,d$ gives their eight distinct negatives.\n\nChecking the options:\n- C: is correct: the positive values are $24,25,26,30,40,51,74,145$ and their negatives also occur, giving 16 values.\n- A: counts only the eight positive values and omits their negative counterparts.\n- B: omits four values from the complete displayed list of sixteen.\n- D: adds two duplicates even though the question asks for distinct k-values.\n- E: The candidate 24 exceeds the sixteen distinct values in the complete list; different factor arrangements may give the same k and must not be counted repeatedly.\n- F: substantially overcounts repeated arrangements; the explicit set contains only sixteen values.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Systematically enumerate and deduplicate integer-coefficient factorisations",
+        "solution.reviewGuidance": "Use $ac=16$ and $bd=9$ to list the integer factor combinations systematically, then calculate the cross terms giving $k$. Interchanging the factors may give the same $k$; count distinct values of $k$ rather than arrangements.",
+        "solution.commonErrorCauses.0": "Enumerating only positive factors in $bd=9$ and omitting the pair of negative factors.",
+        "solution.commonErrorCauses.1": "Counting the same value of k again after interchanging the two linear factors.",
+        "content.blocks.2.text": "(Source: 2025 recollection)"
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P2-Q003",
+      "sourceHash": "52568cb0b3da33a355a6ec0f28e60c4659762cf585b596991d2a34da3114f834",
+      "cn": {
+        "content.title": "有多少个整数数对\\((x,y)\\)满足\\((x^2-x-6)(y^2-5y+4)\\le0\\)，且\\(-2<x<4\\)、\\(0<y<5\\)？",
+        "content.blocks.0.text": "有多少个整数数对\\((x,y)\\)满足\\((x^2-x-6)(y^2-5y+4)\\le0\\)，且\\(-2<x<4\\)、\\(0<y<5\\)？",
+        "solution.correctSolution": "已知条件：\n- 严格区间内的整数为$x\\in\\{-1,0,1,2,3\\}$和$y\\in\\{1,2,3,4\\}$。\n- 所需满足的不等式为$(x^2-x-6)(y^2-5y+4)\\le0$。\n\n解题步骤：\n1. $x^2-x-6=(x-3)(x+2)$在$x=-1,0,1,2$时为负，在$x=3$时为零。\n2. $y^2-5y+4=(y-1)(y-4)$在$y=1,4$时为零，在$y=2,3$时为负。\n3. 对应$x$因式为负的四行中，只有$y$因式为零时乘积才非正，共$4\\times2=8$个数对。\n4. 当$x=3$时，任意四个允许的$y$值都使乘积为零，另有$4$个数对。\n   ※ 乘积等于零满足$\\le0$，所以因式为零的整行不能遗漏。\n5. 数对总数为$8+4=12$。\n\n核验：\n- 先统计来自第一因式严格为负的四行的$8$个数对，再统计第一因式为零的整行的$4$个数对，二者不重叠。\n\n选项核对：\n- C：正确，共12个整数数对。\n- A：只统计$x$因式为负的四行及其中使$y$因式为零的两个取值，遗漏了$x=3$这一整行。\n- B：只补计了$x=3$这一行四个零乘积数对中的两个。\n- D：$y$因式为负且$x$因式也为负时，乘积为正，不满足条件；16大于完整计数12。\n- E：没有检查乘积符号，直接统计了所有网格点。\n\n结论：\n因此答案为 C。",
+        "solution.commonErrorCauses.2": "候选$16$大于完整计数12；两个因子都为负的内部格点，其乘积为正，不应计入。",
+        "solution.examFocus": "整数点网格中的二次因式符号与零因子计数",
+        "solution.reviewGuidance": "先列出严格区间内的整数 x、y，再为两个因式分别制作符号表。乘积小于等于零包含异号和任一因式为零两类；若改为严格小于零，所有零因式格点都应删除。",
+        "solution.commonErrorCauses.0": "只数出$8$个，\n漏掉$x=3$时乘积恒为$0$的整行。",
+        "solution.commonErrorCauses.1": "算成$10$个，\n说明$x=3$这一行只补了两个点。",
+        "solution.commonErrorCauses.3": "把$5\\times4$个网格点全算入，\n得到$20$。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The integer bounds give $x\\in\\{-1,0,1,2,3\\}$ and $y\\in\\{1,2,3,4\\}$.\n- The inequality is $(x^2-x-6)(y^2-5y+4)\\le0$.\n\nSolution:\n1. $x^2-x-6=(x-3)(x+2)$ is negative for $x=-1,0,1,2$ and zero for $x=3$.\n2. $y^2-5y+4=(y-1)(y-4)$ is zero for $y=1,4$ and negative for $y=2,3$.\n3. For the four rows with a negative $x$-factor, the product is non-positive only when the $y$ factor is zero, giving $4\\times2=8$ pairs.\n4. For $x=3$, the product is zero for all four allowed $y$ values, giving $4$ more pairs.\n   ※ A zero product satisfies $\\le0$, so the entire zero-factor row must be included.\n5. The total number of pairs is $8+4=12$.\n\nVerification:\n- The count separates $8$ pairs from the negative-factor rows and $4$ pairs from the zero-factor row, so no grid row is counted twice.\n\nChecking the options:\n- C: correct — 12 integer pairs.\n- A: selects option A, which counts only the four rows with a negative $x$-factor with the two zero-$y$ choices and misses the zero row $x=3$.\n- B: selects option B, which adds only two of the four zero-factor pairs from the row $x=3$.\n- D: When the $y$-factor and the $x$-factor are both negative, their product is positive, so these interior points do not qualify; 16 exceeds the complete count of 12.\n- E: selects option E, which counts all grid points without enforcing the product sign.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Signs of quadratic factors and zero-factor counting on an integer grid",
+        "solution.reviewGuidance": "First list the integers x and y within the strict bounds, then make a sign table for each factor. A non-positive product allows opposite signs or at least one zero factor. If the condition becomes strictly negative, remove all points where either factor is zero.",
+        "solution.commonErrorCauses.0": "Counting only $8$ pairs and omitting the entire row $x=3$, where the product is always $0$.",
+        "solution.commonErrorCauses.1": "Obtaining $10$ after adding only two points from the row $x=3$.",
+        "solution.commonErrorCauses.2": "Accepting the excessive count $16$ without excluding interior points where both factors are negative and their product is positive.",
+        "solution.commonErrorCauses.3": "Counting all $5\\times4$ grid points without checking the inequality, giving $20$."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P2-Q005",
+      "sourceHash": "8aa389baef2c3fd30ca839d0a16e7e491dd3af81e9b8801ae1670419f2fdedac",
+      "cn": {
+        "content.title": "圆\\(x^2+y^2-6x+8y=0\\)是一个正六边形的外接圆。求该正六边形的面积。",
+        "content.blocks.0.text": "圆\\(x^2+y^2-6x+8y=0\\)是一个正六边形的外接圆。求该正六边形的面积。",
+        "solution.correctSolution": "已知条件：\n- 圆的方程为$x^2+y^2-6x+8y=0$。\n- 该圆是正六边形的外接圆，因此其半径就是正六边形的外接圆半径。\n\n解题步骤：\n1. 配方得$(x-3)^2+(y+4)^2=25$，所以圆的半径为$5$。\n2. 内接于半径为$5$的圆的正六边形，边长为$5$，可分成六个等边三角形。\n   ※ 正六边形的外接圆半径等于边长，不能把直径当成边长。\n3. 面积为$6\\cdot(\\sqrt3/4)\\cdot5^2=150\\sqrt3/4=75\\sqrt3/2$。\n\n核验：\n- 半径的平方为$25$，将边长$5$代入六个等边三角形的面积之和，可得到上述结果。\n\n选项核对：\n- C：正确，圆的半径为$5$，边长为$5$的正六边形面积为$6(\\sqrt3/4)5^2=75\\sqrt3/2$。\n- A：仅为六个等边三角形总面积的三分之一。\n- B：与六个边长为$5$的等边三角形的总面积不符。\n- D：给出了外接圆的面积$25\\pi$，而不是正六边形面积。\n- E：遗漏了等边三角形面积公式中的因子$\\sqrt3$。\n- F：面积系数不符合六个面积各为$25\\sqrt3/4$的三角形相加的结果。\n- G：正六边形面积公式中必须保留$\\sqrt3$；候选100不等于六个等边三角形的面积之和。\n- H：使用直径10作为边长也不会得到该选项；那样会算得$150\\sqrt3$。\n\n结论：\n因此答案为 C。",
+        "solution.examFocus": "配方求圆半径并转化为正六边形面积",
+        "solution.reviewGuidance": "配方求得外接圆半径 5；正六边形由六个边长等于半径的等边三角形组成，所以面积为 $6(\\sqrt3/4)r^2$。只有正六边形的外接圆才有“边长等于半径”。",
+        "solution.commonErrorCauses.0": "把外接圆半径误当成正六边形的直径或高。",
+        "solution.commonErrorCauses.1": "计算等边三角形面积时遗漏 $\\sqrt3/4$。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The circle is $x^2+y^2-6x+8y=0$.\n- The circle circumscribes a regular hexagon, so the radius is the hexagon's circumradius.\n\nSolution:\n1. Complete the square: $(x-3)^2+(y+4)^2=25$, so the circle has radius $5$.\n2. A regular hexagon inscribed in a circle of radius $5$ has side length $5$ and consists of six equilateral triangles.\n   ※ For a regular hexagon, the circumradius equals the side length; the diameter does not.\n3. The area is $6\\cdot(\\sqrt3/4)\\cdot5^2=150\\sqrt3/4=75\\sqrt3/2$.\n\nVerification:\n- The radius squared is $25$, and using side length $5$ in six equilateral triangles gives the stated area.\n\nChecking the options:\n- C: is correct: the circle has radius $5$, and a regular hexagon of side $5$ has area $6(\\sqrt3/4)5^2=75\\sqrt3/2$.\n- A: is only one third of the six-triangle area.\n- B: does not result from six equilateral triangles of side $5$.\n- D: is the area $25\\pi$ of the circumscribed circle, not the hexagon.\n- E: omits the factor $\\sqrt3$ from the equilateral-triangle formula.\n- F: uses an area factor incompatible with six triangles of area $25\\sqrt3/4$.\n- G: The hexagon area formula must retain $\\sqrt3$; the candidate 100 is not the sum of the six equilateral-triangle areas.\n- H: is not obtained by using diameter 10 either; that substitution would give $150\\sqrt3$.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Complete the square to find a circle’s radius, then calculate the area of an inscribed regular hexagon",
+        "solution.reviewGuidance": "Completing the square gives circumradius 5. The regular hexagon consists of six equilateral triangles whose side length equals the radius, so its area is $6(\\sqrt3/4)r^2$. Among regular polygons, equality of the side length and circumradius is specific to the regular hexagon.",
+        "solution.commonErrorCauses.0": "Confusing the circumradius with a diameter or an altitude of the regular hexagon.",
+        "solution.commonErrorCauses.1": "Omitting the factor $\\sqrt3/4$ when calculating the area of an equilateral triangle."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P2-Q015",
+      "sourceHash": "7c15ea06f91d89573c53450de8951d07d0f73d98be4bf9262e43aa84d1b49a2c",
+      "cn": {
+        "content.title": "设\\(F(n)\\)为\\(n\\)的十进制各位数字的平方和。求\\(\\sum_{r=1}^{60}F(r)\\)。",
+        "content.blocks.0.text": "设\\(F(n)\\)为\\(n\\)的十进制各位数字的平方和。求\\(\\sum_{r=1}^{60}F(r)\\)。",
+        "solution.correctSolution": "已知条件：\n- $F(n)$表示$n$的十进制各位数字的平方和。\n- 所求为$\\sum_{r=1}^{60}F(r)$。\n\n解题步骤：\n1. 从$1$到$9$的贡献为$1^2+2^2+\\cdots+9^2=285$。\n2. 从$10$到$59$，十位数字的平方共贡献$10(1^2+2^2+3^2+4^2+5^2)=550$，个位数字的平方共贡献$5(0^2+1^2+\\cdots+9^2)=1425$，因此这一段的贡献为$1975$。\n   ※ 从$10$到$59$有五个完整的十位数组，个位数字$0$到$9$各出现五次。\n3. 端点给出$F(60)=6^2+0^2=36$，所以$\\sum_{r=1}^{60}F(r)=285+1975+36=2296$。\n4. 数值$2296$对应选项 C。\n\n核验：\n- 不重叠的三段分别为$1$到$9$、$10$到$59$以及$60$，恰好将从$1$到$60$的每个整数统计一次。\n\n选项核对：\n- C：正确，结果为2296。\n- A：遗漏了$1$到$9$这一段，只计算$1975+36=2011$。\n- B：计算到$59$就停止，遗漏$F(60)=36$，得到$285+1975=2260$。\n- D：$50$已经在$10$到$59$这一段中统计过，又额外加上$F(50)=25$，得到$2321$。\n- E：将$1$到$9$的数字平方和重复计算，额外再加$285$到$2296$，得到$2581$。\n\n结论：\n因此答案为 C。",
+        "solution.examFocus": "用不重叠分块计算数字平方和，防止漏端点或重复计数。",
+        "solution.reviewGuidance": "这题的关键不是逐个算 60 项，而是把数字平方贡献按互不重叠的十进制块汇总。遇到较长区间内的数位和或数位平方和时，先分块列贡献表，再检查首尾端点。适用于按十进制位值的重复规律求和；若区间不是完整十位组，需要单独处理残段。",
+        "solution.commonErrorCauses.0": "漏掉 $1$ 到 $9$ 的单数字块，\n只算 $10$ 到 $59$ 再加 $60$，得到 $1975+36=2011$。",
+        "solution.commonErrorCauses.1": "算完 $1$ 到 $59$ 后停止，\n漏掉端点 $F(60)=36$，所以得到 $285+1975=2260$。",
+        "solution.commonErrorCauses.2": "$50$ 已在 $10$ 到 $59$ 中，\n之后又加一次 $F(50)=25$，得到 $2296+25=2321$。",
+        "solution.commonErrorCauses.3": "把 $1$ 到 $9$ 既作为单数字块计算，\n又当成前导零两位数再算一次，多加 $285$ 得到 $2581$。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- $F(n)$ is the sum of the squares of the decimal digits of $n$.\n- The target is $\\sum_{r=1}^{60}F(r)$.\n\nSolution:\n1. For $1$ to $9$, the contribution is $1^2+2^2+\\cdots+9^2=285$.\n2. For $10$ to $59$, the tens digits contribute $10(1^2+2^2+3^2+4^2+5^2)=550$, and the unit digits contribute $5(0^2+1^2+\\cdots+9^2)=1425$, so this block contributes $1975$.\n   ※ From $10$ to $59$ there are five complete blocks of ten, so each units digit from $0$ to $9$ occurs five times.\n3. The endpoint gives $F(60)=6^2+0^2=36$, hence $\\sum_{r=1}^{60}F(r)=285+1975+36=2296$.\n4. The value $2296$ is option C.\n\nVerification:\n- The disjoint blocks $1$ to $9$, $10$ to $59$, and $60$ cover every integer from $1$ to $60$ exactly once.\n\nChecking the options:\n- C: correct — 2296.\n- A: omits the $1$ to $9$ block, so it uses only $1975+36=2011$.\n- B: stops at $59$ and omits $F(60)=36$, giving $285+1975=2260$.\n- D: counts $50$ inside the $10$ to $59$ block and then adds $F(50)=25$ again, producing $2321$.\n- E: counts the $1$ to $9$ digit-square sum twice, adding another $285$ to $2296$ and giving $2581$.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Use disjoint blocks to sum squared digits without missing endpoints or counting twice",
+        "solution.reviewGuidance": "The key is to group digit-square contributions into disjoint decimal blocks rather than calculate all 60 terms separately. For digit sums or squared-digit sums over a long interval, first tabulate the contributions by block, then check the endpoints. This uses the repeating place-value pattern in base ten; if the interval contains an incomplete block of ten, handle that part separately.",
+        "solution.commonErrorCauses.0": "Omitting the single-digit block from $1$ to $9$ and counting only $10$ to $59$ plus $60$, giving $1975+36=2011$.",
+        "solution.commonErrorCauses.1": "Stopping after $1$ to $59$ and omitting the endpoint $F(60)=36$, giving $285+1975=2260$.",
+        "solution.commonErrorCauses.2": "Counting $50$ within the block from $10$ to $59$, then adding $F(50)=25$ again, giving $2296+25=2321$.",
+        "solution.commonErrorCauses.3": "Counting $1$ to $9$ both as single-digit numbers and as two-digit numbers with a leading zero, adding an extra $285$ and giving $2581$."
+      }
+    },
+    {
+      "code": "TMUA-REMAINING-R4-DIRECT-001",
+      "sourceHash": "7ff6736678cb22cbacc3ded5683e28f694c62201e00456f3901b49d3afa30714",
+      "cn": {
+        "content.title": "在三角形$ABC$中，点$D$与$F$位于$AB$上，且$AD=3$、$AF=6$、$AB=8$。点$E$与$G$位于$AC$上，$DE$与$FG$均平行于$BC$。四边形$DEGF$的面积为$81$。求四边形$DBCE$的面积。",
+        "content.blocks.0.text": "在三角形$ABC$中，点$D$与$F$位于$AB$上，且$AD=3$、$AF=6$、$AB=8$。点$E$与$G$位于$AC$上，$DE$与$FG$均平行于$BC$。四边形$DEGF$的面积为$81$。求四边形$DBCE$的面积。",
+        "solution.correctSolution": "已知条件：\n- 已知$AD=3$、$AF=6$、$AB=8$，均为三角形$ABC$中的线段长度。\n- $DE\\parallel BC$且$FG\\parallel BC$，四边形$DEGF$的面积为$81$。\n\n解题步骤：\n1. 三角形$ADE$、$AFG$和$ABC$相似，线性比分别为$3/8$和$6/8$，参照三角形为$ABC$。\n2. 若$ABC$的面积为$T$，则带状区域$DEGF$的面积为$[(6/8)^2-(3/8)^2]T=(27/64)T$。\n   ※ 两条平行截线对应两个相似三角形的面积，带状区域的面积应使用面积比之差。\n3. 由$(27/64)T=81$得$T=192$。$ADE$的面积为$(3/8)^2(192)=27$。\n4. 因此$DBCE$的面积为$192-27=165$。\n\n核验：\n- $AFG$的面积为$(6/8)^2(192)=108$，且$108-27=81$，与已知条件一致。\n\n选项核对：\n- D：正确，结果为$165$。\n- A：最小三角形的面积为$27$，但所求是下方四边形面积165，候选45不符。\n- B：已知带状区域的面积为$81$；所求区域还包括该带状区域以下的部分，面积为165，候选138不符。\n- C：$108$是三角形$AFG$的面积，并不是所求四边形；正确面积为165，候选150不符。\n- E：报告了整个三角形的面积$192$。\n- F：正确作差应为$192-27=165$，而不是候选219。\n\n结论：\n因此答案为 D。",
+        "solution.examFocus": "两层相似三角形的面积比例与区域作差",
+        "solution.reviewGuidance": "先由两条平行截线得到三个相似三角形。设大三角形面积为 $T$，带状区域 $DEGF$ 对应面积比之差 $(6/8)^2-(3/8)^2$；由此求出 $T$ 后，再减去最小三角形面积。不要把长度比直接当面积比。",
+        "solution.commonErrorCauses.0": "把 $3:8$、$6:8$ 直接当面积比，没有平方。",
+        "solution.commonErrorCauses.1": "把带状区域 $DEGF$ 当成其中一个完整三角形。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- $AD=3$, $AF=6$ and $AB=8$ in triangle $ABC$.\n- $DE\\parallel BC$ and $FG\\parallel BC$, and the area of quadrilateral $DEGF$ is $81$.\n\nSolution:\n1. Triangles $ADE$, $AFG$ and $ABC$ are similar, with linear scale factors $3/8$ and $6/8$ relative to $ABC$.\n2. If the area of $ABC$ is $T$, then the band $DEGF$ has area $[(6/8)^2-(3/8)^2]T=(27/64)T$.\n   ※ The two parallel cross-sections define two similar-triangle areas; use the difference between their area ratios for the band.\n3. Since $(27/64)T=81$, $T=192$. The area of $ADE$ is $(3/8)^2(192)=27$.\n4. Therefore the area of $DBCE$ is $192-27=165$.\n\nVerification:\n- The area of $AFG$ is $(6/8)^2(192)=108$, and $108-27=81$ as given.\n\nChecking the options:\n- D: correct — $165$.\n- A: The small triangle has area $27$, but the required lower quadrilateral has area 165, so the candidate 45 is incorrect.\n- B: The given band has area $81$; the required region also includes the portion below it and has area 165, not 138.\n- C: The area $108$ belongs to triangle $AFG$, not the required quadrilateral; the correct area is 165, not 150.\n- E: reports the whole triangle area $192$.\n- F: The correct subtraction gives $192-27=165$, rather than the candidate 219.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Area ratios at two levels of similar triangles and subtraction of regions",
+        "solution.reviewGuidance": "Use the two parallel cross-sections to establish three similar triangles. Let the area of the large triangle be $T$. The band $DEGF$ corresponds to the area-ratio difference $(6/8)^2-(3/8)^2$. Find $T$ from this relation, then subtract the smallest triangle’s area. Do not use a length ratio directly as an area ratio.",
+        "solution.commonErrorCauses.0": "Using $3:8$ and $6:8$ directly as area ratios without squaring them.",
+        "solution.commonErrorCauses.1": "Treating the band $DEGF$ as one complete triangle."
+      }
+    },
+    {
+      "code": "TMUA-REMAINING-R4-DIRECT-028",
+      "sourceHash": "c9ac389f23c95b7f288d1521e27ced81cd5c45365c2169ae0f325a22b96a4d4b",
+      "cn": {
+        "content.title": "六名不同工人的姓名首字母中，有一个B、三个A、两个N。将这些工人排成一列，使首字母依次拼成BANANA，共有多少种排法？",
+        "content.blocks.0.text": "六名不同工人的姓名首字母中，有一个B、三个A、两个N。将这些工人排成一列，使首字母依次拼成BANANA，共有多少种排法？",
+        "solution.correctSolution": "已知条件：\n- 六名不同工人的姓名首字母中，有一个B、三个A、两个N。将这些工人排成一列，使首字母依次拼成BANANA，共有多少种排法？\n\n解题步骤：\n1. 首字母为B的工人只能站在唯一的B位置。\n2. 三名不同的A工人可以按$3!$种方式分配到三个A位置。\n3. 两名不同的N工人可以按$2!$种方式分配到两个N位置。\n4. 两类安排互相独立，因此总排法数为$3!\\times2!=12$。\n\n核验：\n- 两类安排互相独立，因此总排法数为$3!\\times2!=12$。\n\n选项核对：\n- F：正确，共$12$种排法。\n- A：把首字母相同的工人当成无法区分的人。\n- B：只排列了两名N工人。\n- C：对两个重复字母组都使用$2!\\times2!$。\n- D：只排列了三名A工人。\n- E：错误地用二的幂计算重复字母组的安排数。\n- G：B位置只有一名工人可以站；两个重复字母组共有12种安排，候选16不符。\n- H：在正确结果上又乘了一个没有依据的二。\n\n结论：\n因此答案为 F。",
+        "solution.examFocus": "重复字母位置分配与乘法原理",
+        "solution.reviewGuidance": "目标首字母串已经固定了 B、A、N 的位置；真正可变的是同一首字母下不同工人的排列。三个 A 工人有 $3!$ 种、两个 N 工人有 $2!$ 种，二者相乘。",
+        "solution.commonErrorCauses.0": "只看首字母序列，\n忽略同一首字母对应的是不同人员。",
+        "solution.commonErrorCauses.1": "只计算 $2!$，\n漏掉三位 A 姓名人员的内部排列。",
+        "solution.commonErrorCauses.2": "把三位 A 人员误当成只有两位可交换。",
+        "solution.commonErrorCauses.3": "只计算 $3!$，\n漏掉两位 N 人员的交换。",
+        "solution.commonErrorCauses.4": "把重复位置当作独立二选一，\n未按不重复人员排列。",
+        "solution.commonErrorCauses.5": "B 位置只有一位对应人员，\n不产生额外选择。",
+        "solution.commonErrorCauses.6": "在正确的 $3!\\times2!$ 之外又重复计算一组交换。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Six distinct workers have initials consisting of one B, three As and two Ns. In how many ways can the workers be arranged so that their initials spell BANANA?\n\nSolution:\n1. The worker with initial B has the single B position fixed.\n2. The three distinct workers with initial A can be assigned to the three A positions in $3!$ ways.\n3. The two distinct workers with initial N can be assigned to the two N positions in $2!$ ways.\n4. The choices are independent, so the number of arrangements is $3!\\times2!=12$.\n\nVerification:\n- The choices are independent, so the number of arrangements is $3!\\times2!=12$.\n\nChecking the options:\n- F: correct — There are $12$ arrangements.\n- A: It treats workers with the same initial as indistinguishable.\n- B: It permutes only the two workers with initial N.\n- C: It uses $2!\\times2!$ for the repeated groups.\n- D: It permutes only the three workers with initial A.\n- E: It uses powers of two for repeated letters.\n- G: Only one worker can occupy the B position; the two repeated-letter groups give 12 arrangements, not 16.\n- H: It multiplies by an unjustified extra factor of two.\n\nConclusion:\nTherefore the answer is F.",
+        "solution.examFocus": "Assign distinct workers to repeated-letter positions using the multiplication principle",
+        "solution.reviewGuidance": "The target initial sequence fixes the positions of B, A and N; only the order of distinct workers sharing an initial can vary. The three A workers have $3!$ arrangements and the two N workers have $2!$ arrangements; multiply these counts.",
+        "solution.commonErrorCauses.0": "Looking only at the initial sequence and ignoring that workers sharing an initial are distinct.",
+        "solution.commonErrorCauses.1": "Calculating only $2!$ and omitting the arrangements of the three A workers.",
+        "solution.commonErrorCauses.2": "Treating the three A workers as though only two could be interchanged.",
+        "solution.commonErrorCauses.3": "Calculating only $3!$ and omitting the interchange of the two N workers.",
+        "solution.commonErrorCauses.4": "Treating repeated positions as independent binary choices rather than arranging distinct people without repetition.",
+        "solution.commonErrorCauses.5": "There is only one worker for the B position, so it creates no additional choice.",
+        "solution.commonErrorCauses.6": "Counting an extra interchange after the correct $3!\\times2!$ arrangements have already been counted."
+      }
+    },
+    {
+      "code": "TMUA-STARLIGHT-R4-DIRECT-012",
+      "sourceHash": "06bfd9462a3eaa28ec19a1714151a54e1a43d04ce0044c4f2acaa9a0c4971429",
+      "cn": {
+        "content.title": "两名玩家轮流掷一枚公平的八面骰，直到有人掷出八为止。先掷骰的玩家最先掷出八的概率是多少？",
+        "content.blocks.0.text": "两名玩家轮流掷一枚公平的八面骰，直到有人掷出八为止。先掷骰的玩家最先掷出八的概率是多少？",
+        "solution.correctSolution": "已知条件：\n- 两名玩家轮流掷一枚公平的八面骰，直到有人掷出八为止。先掷骰的玩家最先掷出八的概率是多少？\n\n解题步骤：\n1. 先手立即获胜的概率为$1/8$。\n2. 如果两人本轮都未掷出八，其概率为$(7/8)^2$，游戏就回到相同的初始状态。\n3. 因此$p=1/8+(7/8)^2p$，解得$p=(1/8)/(1-49/64)=8/15$。\n\n核验：\n- 因此$p=1/8+(7/8)^2p$，解得$p=(1/8)/(1-49/64)=8/15$。\n\n选项核对：\n- B：正确，由$p=1/8+(7/8)^2p$可得$p=8/15$。\n- A：是后手获胜的互补概率，并不是先手获胜的概率。\n- C：忽略了先手优势，错误地认为双方完全对称。\n- D：既不等于先手第一轮获胜的概率$1/8$，也不满足递归方程。\n- E：不满足$p=1/8+(49/64)p$。\n\n结论：\n因此答案为 B。",
+        "solution.reviewGuidance": "设先手最终获胜概率为$p$：先手本轮掷出8的概率为$1/8$；双方都失败后状态回到原点，此后获胜的概率贡献为$(7/8)^2p$。解递归方程即可，不能只计算第一轮。",
+        "solution.examFocus": "轮流重复试验与递归概率与等比级数",
+        "solution.commonErrorCauses.0": "只计算第一轮，没有把双方都失败后的状态递归回来。",
+        "solution.commonErrorCauses.1": "认为轮流进行仍然完全对称，忽略先手优势。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Two players take turns to roll a fair eight-sided die until one of them rolls an eight. What is the probability that the first player to roll is the first to roll an eight?\n\nSolution:\n1. The first player wins immediately with probability $1/8$.\n2. If both players fail, which has probability $(7/8)^2$, the game returns to the same state.\n3. Thus $p=1/8+(7/8)^2p$, so $p=(1/8)/(1-49/64)=8/15$.\n\nVerification:\n- Thus $p=1/8+(7/8)^2p$, so $p=(1/8)/(1-49/64)=8/15$.\n\nChecking the options:\n- B: is correct: $p=1/8+(7/8)^2p$ gives $p=8/15$.\n- A: is the second player's complementary probability, not the first player's.\n- C: incorrectly assumes symmetry despite the first-move advantage.\n- D: is not the first-round probability $1/8$ and does not solve the recurrence.\n- E: does not satisfy $p=1/8+(49/64)p$.\n\nConclusion:\nTherefore the answer is B.",
+        "solution.examFocus": "Alternating repeated trials, recursive probabilities and geometric series",
+        "solution.reviewGuidance": "Let the first player’s eventual winning probability be $p$. The probability of an immediate eight is $1/8$. If both players fail, the game returns to its initial state; this contributes $(7/8)^2p$ to the winning probability. Solve the recurrence instead of considering only the first round.",
+        "solution.commonErrorCauses.0": "Considering only the first round and failing to return recursively to the state reached after both players fail.",
+        "solution.commonErrorCauses.1": "Assuming alternating turns are fully symmetric and overlooking the first-player advantage."
+      }
+    },
+    {
+      "code": "TMUA-STARLIGHT-R4-DIRECT-016",
+      "sourceHash": "7155f0348ac38fb8f76631218694dbfcac386cc7f444020f5779b20aa9d8d23c",
+      "cn": {
+        "content.title": "一个四棱锥的底面为正方形$ABCD$，顶点为$T$，所有棱长均为$4$米。求沿其外表面从$AB$的中点到$CT$的中点的最短距离，单位为米。",
+        "content.blocks.0.text": "一个四棱锥的底面为正方形$ABCD$，顶点为$T$，所有棱长均为$4$米。求沿其外表面从$AB$的中点到$CT$的中点的最短距离，单位为米。",
+        "solution.correctSolution": "已知条件：\n- 一个四棱锥的底面为正方形$ABCD$，顶点为$T$，所有棱长均为$4$米。求沿其外表面从$AB$的中点到$CT$的中点的最短距离，单位为米。\n\n解题步骤：\n1. 取相邻的两个等边三角形侧面$ABT$和$BCT$，沿公共棱$BT$将它们展开到同一平面。\n2. 令$B=(0,0)$、$T=(4,0)$。在展开图中，另外两个顶点可取为$A=(2,2\\sqrt3)$和$C=(2,-2\\sqrt3)$。\n3. 此时$AB$的中点为$M=(1,\\sqrt3)$，$CT$的中点为$N=(3,-\\sqrt3)$。\n4. 因此$MN=\\sqrt{(3-1)^2+(-\\sqrt3-\\sqrt3)^2}=\\sqrt{4+12}=4$；在有效展开图中，连接两点的直线段是跨越这些面的最短路径。\n\n核验：\n- 因此$MN=\\sqrt{(3-1)^2+(-\\sqrt3-\\sqrt3)^2}=\\sqrt{4+12}=4$；在有效展开图中，连接两点的直线段是跨越这些面的最短路径。\n\n选项核对：\n- C：正确，展开两个相邻侧面得到的距离为$4$，小于经过底面再到BCT的路径长度$\\sqrt{16+4\\sqrt3}$，也小于经过三个侧面的路径长度$2\\sqrt7$。\n- A：小于每一种有效、无重复面的展开路径长度，不是合法外表面路径的长度。\n- B：不等于最短候选展开图中连接两点的直线距离。\n- D：该值小于$4$，但对相邻侧面及经过底面的各类展开进行比较后，长度均不小于$4$。\n- E：大于长度为$4$的有效双侧面路径。\n\n结论：\n因此答案为 C。",
+        "solution.examFocus": "多面体表面展开与展开图中的最短路径",
+        "solution.reviewGuidance": "把相邻三角侧面沿公共棱展开，曲面上的候选最短路变成平面直线。还要比较不同可行面序列；经底面或更多侧面的展开不会短于两相邻侧面得到的 $4$。",
+        "solution.commonErrorCauses.0": "只算三维直线距离，没有要求路径留在外表面。",
+        "solution.commonErrorCauses.1": "展开一组侧面后未与经过底面或另一侧面序列的路线比较。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- A square-based pyramid with base $ABCD$ and vertex $T$ has all edges of length $4$ metres. Find the shortest distance, in metres, along its outer surface from the midpoint of $AB$ to the midpoint of $CT$.\n\nSolution:\n1. Use the two adjacent equilateral faces $ABT$ and $BCT$ and unfold them into the same plane along their common edge $BT$.\n2. Take $B=(0,0)$ and $T=(4,0)$. In the unfolding, the third vertices may be placed at $A=(2,2\\sqrt3)$ and $C=(2,-2\\sqrt3)$.\n3. The midpoint of $AB$ is then $M=(1,\\sqrt3)$ and the midpoint of $CT$ is $N=(3,-\\sqrt3)$.\n4. Thus $MN=\\sqrt{(3-1)^2+(-\\sqrt3-\\sqrt3)^2}=\\sqrt{4+12}=4$; a straight segment in a valid unfolding is the shortest route across those faces.\n\nVerification:\n- Thus $MN=\\sqrt{(3-1)^2+(-\\sqrt3-\\sqrt3)^2}=\\sqrt{4+12}=4$; a straight segment in a valid unfolding is the shortest route across those faces.\n\nChecking the options:\n- C: is correct: unfolding the two adjacent side faces gives distance $4$, shorter than the base-to-BCT route $\\sqrt{16+4\\sqrt3}$ and the three-side-face route $2\\sqrt7$.\n- A: is below every valid simple face-sequence unfolding and is not a surface route length.\n- B: does not match the straight-line distance in any shortest candidate unfolding.\n- D: is less than $4$ but the exhaustive adjacent-face/base unfoldings have length at least $4$.\n- E: is longer than the valid two-face route of length $4$.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Unfold polyhedral surfaces to find shortest paths in the plane",
+        "solution.reviewGuidance": "Unfold adjacent triangular side faces along their common edge, turning a candidate surface path into a straight line in the plane. Compare the different admissible face sequences as well; paths via the base or more side faces are no shorter than the value $4$ obtained across two adjacent side faces.",
+        "solution.commonErrorCauses.0": "Calculating a straight-line distance in three dimensions without requiring the route to stay on the outer surface.",
+        "solution.commonErrorCauses.1": "Unfolding one group of side faces without comparing routes through the base or a different sequence of side faces."
+      }
+    }
+  ]
+}

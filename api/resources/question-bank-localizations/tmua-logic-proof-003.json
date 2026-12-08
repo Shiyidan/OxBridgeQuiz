@@ -1,0 +1,812 @@
+{
+  "examType": "TMUA",
+  "subjectCode": "230000",
+  "questions": [
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-6D7AD973AD1B",
+      "sourceHash": "284656fba394319f617b988f69e480a684bd4aa6199cc4993af616d313c07398",
+      "cn": {
+        "solution.examFocus": "证明方法：选择与目标命题等价或足以推出目标的证明方法，并保持每一步方向正确。",
+        "solution.reviewGuidance": "先写清要证明的箭头方向，再选择直接证明、逆否或反证。归纳题则把 $k+1$ 项拆回 $k$ 项的已知结构；最后检查每个等式是不是恒等式。",
+        "solution.correctSolution": "已知条件:\n- 要证明“若$n^2$为偶数，则$n$为偶数”（其中$n$为整数），下列哪个是正确的逆否命题？\n\n解题步骤:\n1. “$n^2$为偶数则$n$为偶数”的逆否命题是“$n$为奇数则$n^2$为奇数”。\n2. 对应选项A。\n\n选项核对:\n- A：若$n$为奇数，则$n^2$为奇数，符合逆否命题的形式。\n- B：用双重否定表述逆命题，即若$n$不是奇数，则$n^2$不是奇数。\n- C：使用了逆命题，即若$n$为偶数，则$n^2$为偶数。\n- D：重复原命题，即若$n^2$为偶数，则$n$为偶数。\n- E：这是原命题的否命题，即若$n^2$为奇数，则$n$为奇数。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "只证明了原命题的逆命题。\n逆命题成立也不能替代原命题；优先使用逆否或反证。",
+        "solution.commonErrorCauses.1": "归纳步骤没有把新一项写成“归纳假设的倍数加上已知倍数”。\n先保留 $8^k-1$ 这样的假设结构，再整理剩余项。",
+        "content.title": "要证明“若$n^2$为偶数，则$n$为偶数”（其中$n$为整数），下列哪个是正确的逆否命题？",
+        "content.blocks.0.text": "要证明“若$n^2$为偶数，则$n$为偶数”（其中$n$为整数），下列哪个是正确的逆否命题？",
+        "content.options.0.text": "若$n$为奇数，则$n^2$为奇数",
+        "content.options.1.text": "若$n$不是奇数，则$n^2$不是奇数",
+        "content.options.2.text": "若$n$为偶数，则$n^2$为偶数",
+        "content.options.3.text": "若$n^2$为偶数，则$n$为偶数",
+        "content.options.4.text": "若$n^2$为奇数，则$n$为奇数"
+      },
+      "en": {
+        "solution.examFocus": "Proof methods: choose a method equivalent to the target statement or sufficient to establish it, preserving the direction of every implication.",
+        "solution.reviewGuidance": "Write the implication to be proved before choosing a direct proof, a proof by contraposition or a proof by contradiction. For induction, relate the $k+1$ case to the structure of the $k$ case, and check that every equality used is an identity.",
+        "solution.commonErrorCauses.0": "Proving only the converse of the original statement. A proof of the converse does not establish the original statement; use contraposition or contradiction when appropriate.",
+        "solution.commonErrorCauses.1": "Failing to express the new induction case as a multiple of the induction hypothesis plus a known multiple. Retain the assumed structure, such as $8^k-1$, before rearranging the remaining terms.",
+        "solution.correctSolution": "Given:\n- To prove 'If $n^2$ is even, then $n$ is even' for an integer $n$, which is the correct contrapositive?\n\nSolution steps:\n1. The contrapositive of '$n^2$ even implies $n$ even' is '$n$ odd implies $n^2$ odd'.\n2. Match the derived result to option A.\n\nOption check:\n- A: If $n$ is odd, then $n^2$ is odd; this is the contrapositive.\n- B: rewrites the converse with double negatives, giving the statement: if $n$ is not odd, then $n^2$ is not odd.\n- C: uses the converse, giving the statement: if $n$ is even, then $n^2$ is even.\n- D: repeats the original statement, giving the statement: if $n^2$ is even, then $n$ is even.\n- E: uses the inverse of the original statement, giving the statement: if $n^2$ is odd, then $n$ is odd.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-6E773CC4E596",
+      "sourceHash": "731299c73a0383abbe7e57673cb560b9a9d4c1bef0f632e638d5889e1c743512",
+      "cn": {
+        "solution.examFocus": "量词：区分“对每个都存在”和“存在一个适用于所有”的量词顺序。",
+        "solution.reviewGuidance": "先把 I、II、III 分别写成真或假，并给每个判断留下一个定理、代数推导或反例。完成三个判断后再看组合选项，避免被选项顺序带着走。",
+        "solution.correctSolution": "已知条件:\n- 三个陈述中的量词均针对整数。\n\n解题步骤:\n1. 陈述I成立，因为$m=n+1$是大于$n$的整数。\n2. 陈述II不成立，因为不存在大于所有整数的整数。\n3. 陈述III成立，因为$m=n-1$是小于$n$的整数。\n\n选项核对:\n- A：遗漏了I和III。\n- B：遗漏了III。\n- C：错误纳入II，并遗漏I和III。\n- D：遗漏了I。\n- E：错误纳入II，并遗漏III。\n- F：与已确定的“仅I和III”一致。\n- G：错误纳入II，并遗漏I。\n- H：错误纳入II。\n\n结论:\n因此答案为 F。",
+        "solution.commonErrorCauses.0": "没有先逐条判断陈述，就直接在组合选项中排除。\n先写出每条陈述的真假，再寻找对应组合。",
+        "solution.commonErrorCauses.1": "把逆命题或量词交换后的命题当成原命题。\n对每个箭头方向或量词顺序分别检查。",
+        "content.title": "考虑下列关于整数的陈述：\nI 对每个整数$n$，都存在整数$m$使得$m>n$。\nII 存在一个整数$m$，使不等式$m>n$对每个整数$n$都成立。\nIII 对每个整数$n$，都存在整数$m$使得$m<n$。\n哪些陈述成立？",
+        "content.blocks.0.text": "考虑下列关于整数的陈述：\nI 对每个整数$n$，都存在整数$m$使得$m>n$。\nII 存在一个整数$m$，使不等式$m>n$对每个整数$n$都成立。\nIII 对每个整数$n$，都存在整数$m$使得$m<n$。\n哪些陈述成立？",
+        "content.options.0.text": "以上陈述均不成立",
+        "content.options.1.text": "仅I",
+        "content.options.2.text": "仅II",
+        "content.options.3.text": "仅III",
+        "content.options.4.text": "仅I和II",
+        "content.options.5.text": "仅I和III",
+        "content.options.6.text": "仅II和III",
+        "content.options.7.text": "I、II和III"
+      },
+      "en": {
+        "solution.examFocus": "Quantifiers: distinguish “for every object there exists a witness” from “there exists one witness that works for every object”.",
+        "solution.reviewGuidance": "Assess I, II and III separately, supporting each truth value with a theorem, an algebraic argument or a counterexample. Then select the corresponding combination, without letting the order of the options influence the assessment.",
+        "solution.commonErrorCauses.0": "Choosing a combination before assessing the individual statements. Establish the truth value of each statement first, then find the matching combination.",
+        "solution.commonErrorCauses.1": "Treating a converse or a statement with exchanged quantifiers as equivalent to the original. Check each implication direction or quantifier order separately.",
+        "solution.correctSolution": "Given:\n- The three statements quantify over the integers.\n\nSolution steps:\n1. Statement I is true because $m=n+1$ is an integer greater than $n$.\n2. Statement II is false because no integer is greater than every integer.\n3. Statement III is true because $m=n-1$ is an integer less than $n$.\n\nOption check:\n- A: omits I, III.\n- B: omits III.\n- C: incorrectly includes II and omits I, III.\n- D: omits I.\n- E: incorrectly includes II and omits III.\n- F: matches the established set I and III only.\n- G: incorrectly includes II and omits I.\n- H: incorrectly includes II.\n\nConclusion:\nTherefore the answer is F."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-6FBBCE811C46",
+      "sourceHash": "b67357cbc35f831fd3bc7def9d12e6024342769a69cac1c7358196767213ad4d",
+      "cn": {
+        "solution.examFocus": "用反证排除不可能的真值，再利用析取与蕴含传播约束，区分必然、可能和不可能的情形。",
+        "solution.reviewGuidance": "复习时先尝试每个可能触发多个结论的前件；若造成矛盾，就把该前件标为不可能。随后再用析取补全必须为真的命题，并最终写出一个满足全部条件的真值赋值作一致性检查。",
+        "solution.correctSolution": "已知条件:\n- 条件为$P\\Rightarrow(Q\\land R)$、$Q\\Rightarrow\\neg R$及$P\\lor Q$。\n\n解题步骤:\n1. 若$P$为真，则$Q$和$R$均为真。\n2. $Q$为真又推出$\\neg R$，与$R$矛盾，因此$P$必为假。\n3. 由于$P\\lor Q$为真且$P$为假，$Q$必为真。\n4. 最后，由$Q\\Rightarrow\\neg R$得$R$必为假。\n\n选项核对:\n- A：唯一相容的赋值是$P=\\mathrm F$、$Q=\\mathrm T$、$R=\\mathrm F$。\n- B：$P$不可能为真，否则同时推出$R$及$\\neg R$。\n- C：$P$为假后，析取条件强制$Q$为真，继而$R$为假，这些真值不能任意选取。\n- D：虽然$Q$必为真，但条件也唯一确定了$P$及$R$的真值。\n- E：赋值$P=\\mathrm F$、$Q=\\mathrm T$、$R=\\mathrm F$满足全部条件，因此条件组相容。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "把蕴含的后件矛盾忽略，允许 $P$ 为真。",
+        "solution.commonErrorCauses.1": "由 $P\\lor Q$ 误判两者都必须真。",
+        "solution.commonErrorCauses.2": "得到 $Q$ 真后没有继续推出 $R$ 假。",
+        "solution.commonErrorCauses.3": "看到局部矛盾就误判整个条件组无解，而没有检查 $P$ 可取假。",
+        "content.title": "命题$P,Q,R$满足$P\\Rightarrow(Q\\land R)$、$Q\\Rightarrow\\neg R$以及$P\\lor Q$。",
+        "content.blocks.0.text": "命题$P,Q,R$满足$P\\Rightarrow(Q\\land R)$、$Q\\Rightarrow\\neg R$以及$P\\lor Q$。",
+        "content.blocks.1.text": "下列哪个选项正确区分了哪些命题必然为真、可能为真或不可能为真？",
+        "content.options.0.text": "$P$必为假，$Q$必为真，$R$必为假",
+        "content.options.1.text": "$P$可能为真，而$Q$和$R$必为真",
+        "content.options.2.text": "$P$必为假，但$Q$和$R$各自均可能为真或假",
+        "content.options.3.text": "$Q$必为真，但$P$和$R$各自均可能为真或假",
+        "content.options.4.text": "不存在同时满足三个条件的真值赋值"
+      },
+      "en": {
+        "solution.examFocus": "Rule out impossible truth values by contradiction, then propagate disjunction and implication constraints to distinguish what must, could or cannot hold.",
+        "solution.reviewGuidance": "First test any antecedent that triggers several conclusions. If it creates a contradiction, mark it as impossible. Then use the disjunction to determine which propositions must be true. Finally, give one truth assignment satisfying every condition to check consistency.",
+        "solution.commonErrorCauses.0": "Ignoring the contradictory consequences of the implication and allowing $P$ to be true.",
+        "solution.commonErrorCauses.1": "Inferring from $P\\lor Q$ that both propositions must be true.",
+        "solution.commonErrorCauses.2": "Establishing that $Q$ is true without continuing to deduce that $R$ is false.",
+        "solution.commonErrorCauses.3": "Seeing a contradiction under one assumption and declaring the whole system inconsistent, without checking that $P$ can be false.",
+        "solution.correctSolution": "Given:\n- The conditions are $P\\Rightarrow(Q\\land R)$, $Q\\Rightarrow\\neg R$ and $P\\lor Q$.\n\nSolution steps:\n1. If $P$ were true, then both $Q$ and $R$ would be true.\n2. The truth of $Q$ would also imply $\\neg R$, contradicting $R$; hence $P$ must be false.\n3. Since $P\\lor Q$ is true and $P$ is false, $Q$ must be true.\n4. Finally, $Q\\Rightarrow\\neg R$ forces $R$ to be false.\n\nOption check:\n- A: The only consistent assignment is $P=\\mathrm F$, $Q=\\mathrm T$, $R=\\mathrm F$.\n- B: The proposition $P$ cannot be true because it would imply both $R$ and $\\neg R$.\n- C: Once $P$ is false, the disjunction forces $Q$ true and hence forces $R$ false; the values are not optional.\n- D: Although $Q$ must be true, the conditions also determine the values of $P$ and $R$ uniquely.\n- E: The assignment $P=\\mathrm F$, $Q=\\mathrm T$, $R=\\mathrm F$ satisfies every condition, so the system is consistent.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-7000FB7B81DF",
+      "sourceHash": "686952ba4809db6938b8ecd55ab695b91d8a944a12c8576b00d64f801499d83d",
+      "cn": {
+        "solution.examFocus": "推理演绎：沿给定条件逐步推出结论，并识别逆否、逆命题和中间结论是否有效。",
+        "solution.reviewGuidance": "把条件画成箭头链，从已知端逐步推进；需要反向时只使用逆否命题。每得到一个中间结论就写下来，再核对组合行。",
+        "solution.correctSolution": "已知条件:\n- 某证明要说明$n^2+n$对每个整数$n$均为偶数，并已写出$n^2+n=n(n+1)$。\n下列哪个引理能完成证明？\n\n解题步骤:\n1. 两个连续整数中必有一个是偶数，因此乘积$n(n+1)$为偶数。\n2. 对应选项B。\n\n选项核对:\n- A：这一全称陈述不成立，并非每个整数的后继均为偶数。\n- B：两个连续整数的乘积为偶数，正是所需的引理。\n- C：并非每个平方数均为偶数，因此不能使用这一错误陈述。\n- D：两个连续整数的和为奇数虽正确，但不是证明该乘积为偶数所需的直接引理。\n- E：弄反了奇偶性规则，两个奇数的乘积为奇数。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "在推理链中跳过了一个必要的中间结论。\n把每条箭头按顺序写出，再逐步传递。",
+        "solution.commonErrorCauses.1": "把箭头反向使用，却没有改成逆否命题。\n只有 $P\\Rightarrow Q$ 与 $\\neg Q\\Rightarrow\\neg P$ 等价。",
+        "content.title": "某证明要说明$n^2+n$对每个整数$n$均为偶数，并已写出$n^2+n=n(n+1)$。\n下列哪个引理能完成证明？",
+        "content.blocks.0.text": "某证明要说明$n^2+n$对每个整数$n$均为偶数，并已写出$n^2+n=n(n+1)$。\n下列哪个引理能完成证明？",
+        "content.options.0.text": "每个整数的后继整数均为偶数",
+        "content.options.1.text": "两个连续整数的乘积为偶数",
+        "content.options.2.text": "每个平方数均为偶数",
+        "content.options.3.text": "两个连续整数的和为奇数",
+        "content.options.4.text": "两个奇数的乘积为偶数"
+      },
+      "en": {
+        "solution.examFocus": "Deductive reasoning: follow the conditions step by step and check the validity of contrapositives, converses and intermediate conclusions.",
+        "solution.reviewGuidance": "Represent the conditions as an implication chain and proceed from the known premise. When reasoning backwards, use only the contrapositive. Record each intermediate conclusion before choosing the corresponding option.",
+        "solution.commonErrorCauses.0": "Skipping a necessary intermediate conclusion in the reasoning chain. Write each implication in order and propagate the consequences step by step.",
+        "solution.commonErrorCauses.1": "Using an implication backwards without taking its contrapositive. Only $P\\Rightarrow Q$ and $\\neg Q\\Rightarrow\\neg P$ are equivalent.",
+        "solution.correctSolution": "Given:\n- A proof aims to show that $n^2+n$ is even for every integer $n$ and notes that $n^2+n=n(n+1)$.\nWhich lemma completes the proof?\n\nSolution steps:\n1. Among two consecutive integers one is even, so their product $n(n+1)$ is even.\n2. Match the derived result to option B.\n\nOption check:\n- A: asserts a false universal statement, namely that every integer has an even successor.\n- B: The product of two consecutive integers is even; this is the required lemma.\n- C: invokes a false statement, namely that every square is even.\n- D: uses a true but irrelevant sum fact, namely that the sum of two consecutive integers is odd.\n- E: reverses the parity rule, incorrectly claiming that the product of two odd integers is even.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-7393FAA6A62E",
+      "sourceHash": "e724d1315a06ef1e1791ac8fd2213efb45f64eee94c3b740dc1a9d1585d62391",
+      "cn": {
+        "solution.examFocus": "严格单调函数的双向序关系",
+        "solution.reviewGuidance": "严格递减函数既保持严格可比较性，又反转大小顺序，因此两个严格不等式互为充要条件。遇到严格单调与输入输出顺序题时，分别写出定义方向，再利用实数三歧性完成反向。",
+        "solution.correctSolution": "已知条件:\n- 函数$f$在$\\mathbb R$上严格递减。对实数$a,b$，条件$a<b$与结论$f(a)>f(b)$之间是什么关系？\n\n解题步骤:\n1. 严格递减性给出$a<b\\Rightarrow f(a)>f(b)$。\n2. 若$f(a)>f(b)$且$a\\ge b$，由严格递减性或相等情形可得$f(a)\\le f(b)$，矛盾，因此$a<b$。\n   ※ 反向推理必须说明为什么等号和相反顺序都不可能。\n\n选项核对:\n- B：两个方向均成立，因此是充要条件。\n- A：只承认充分性，遗漏了由严格递减性和实数大小关系得到的必要性。\n- C：只承认必要性，忽略了严格递减的定义直接保证充分性。\n- D：两个方向都成立，不能判为既非必要也非充分。\n- E：严格递减性适用于全部实数，无须额外要求$a$和$b$为正。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "只验证由输入顺序推出输出顺序，没有继续证明反向也成立，因而误选“充分而非必要”。",
+        "solution.commonErrorCauses.1": "忽略严格递减的定义直接给出充分性，因而误选“必要而非充分”。",
+        "solution.commonErrorCauses.2": "没有分别检验两个方向；严格递减性实际使二者等价。",
+        "solution.commonErrorCauses.3": "擅自添加$a$和$b$必须为正的限制；题目已说明函数在整个实数集上严格递减。",
+        "content.title": "函数$f$在$\\mathbb R$上严格递减。对实数$a,b$，条件$a<b$与结论$f(a)>f(b)$之间是什么关系？",
+        "content.blocks.0.text": "函数$f$在$\\mathbb R$上严格递减。对实数$a,b$，条件$a<b$与结论$f(a)>f(b)$之间是什么关系？",
+        "content.options.0.text": "充分而非必要条件",
+        "content.options.1.text": "充要条件",
+        "content.options.2.text": "必要而非充分条件",
+        "content.options.3.text": "既非必要也非充分条件",
+        "content.options.4.text": "仅当$a$和$b$均为正数时才等价"
+      },
+      "en": {
+        "solution.examFocus": "Two-way order relations for a strictly monotonic function.",
+        "solution.reviewGuidance": "A strictly decreasing function reverses strict order, so the two strict inequalities are necessary and sufficient for each other. Prove the defining direction first, then use trichotomy of real numbers to establish the reverse direction.",
+        "solution.commonErrorCauses.0": "Checking that the input order implies the output order without proving the reverse implication, and therefore choosing “sufficient but not necessary”.",
+        "solution.commonErrorCauses.1": "Overlooking that the definition of strict decrease directly establishes sufficiency, and therefore choosing “necessary but not sufficient”.",
+        "solution.commonErrorCauses.2": "Failing to test both directions; strict decrease actually makes the conditions equivalent.",
+        "solution.commonErrorCauses.3": "Adding an unsupported restriction that $a$ and $b$ must be positive, although the function is strictly decreasing on all real numbers.",
+        "solution.correctSolution": "Given:\n- A function $f$ is strictly decreasing on $\\mathbb R$. For real $a,b$, how is $a<b$ related to $f(a)>f(b)$?\n\nSolution steps:\n1. Strict decrease gives $a<b\\Rightarrow f(a)>f(b)$.\n2. If $f(a)>f(b)$ and $a\\ge b$, strict decrease or equality would give $f(a)\\le f(b)$; hence $a<b$.\n   ※ The reverse implication must explain why equality and the opposite order are both impossible.\n\nOption check:\n- B: Both implications hold, so the condition is necessary and sufficient.\n- A: Recognises sufficiency but overlooks necessity, which follows from strict decrease and the ordering of real numbers.\n- C: Recognises necessity but overlooks the sufficiency guaranteed directly by the definition of strict decrease.\n- D: Both implications hold, so the condition cannot be classified as neither necessary nor sufficient.\n- E: Strict decrease applies to all real inputs; no positivity restriction on $a$ and $b$ is needed.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-75F5BAA42DA3",
+      "sourceHash": "f04709123992f6ce041fb2630722f5c6ba6f95300673be4ad1f00febf4816110",
+      "cn": {
+        "solution.examFocus": "从有限验证升级为全称因式分解证明",
+        "solution.reviewGuidance": "有限代入只能提供证据；因式分解把任意整数情形化为连续整数的整除结构，才覆盖全称命题。要证明多项式对所有整数可整除，优先寻找连续整数因子或模分类，而不是继续增加样例。",
+        "solution.correctSolution": "已知条件:\n- 某猜想声称$6\\mid(n^3-n)$对每个整数$n$都成立。下列哪个论证能证明它？\n\n解题步骤:\n1. 将$n^3-n$分解为三个连续整数的乘积。\n2. 该乘积含有因子$3$及因子$2$，因此能被$6$整除。\n   ※ 证明中必须出现代表任意整数的变量，而不是只列若干数值。\n\n选项核对:\n- C：$n^3-n=n(n-1)(n+1)$，三个连续整数中必有一个能被$3$整除，且至少有一个为偶数，故论证成立。\n- A：$n^3-n$并非恒为正数，例如取0时等于0；正负本身也不能证明整除性。\n- B：$n^3-n$并非恒为平方数，例如取2时等于6。\n- D：验证$n=1,2,3$只能覆盖有限个例子，不能证明所有整数的情形。\n- E：$n^3$与$n$的个位数字并非总相同，例如2的立方为8，因此不能以此证明结论。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "把$n^3-n$误认为恒正，并用正负性替代整除性证明；取0即否定该恒正陈述。",
+        "solution.commonErrorCauses.1": "把$n^3-n$误认为恒为平方数；取2时值为6，即可否定。",
+        "solution.commonErrorCauses.2": "只检验$n=1,2,3$就推广到全部整数，遗漏了任意整数的一般证明。",
+        "solution.commonErrorCauses.3": "误以为$n^3$与$n$的个位总相同，既未验证该陈述，也未建立所需的整除关系。",
+        "content.title": "某猜想声称$6\\mid(n^3-n)$对每个整数$n$都成立。下列哪个论证能证明它？",
+        "content.blocks.0.text": "某猜想声称$6\\mid(n^3-n)$对每个整数$n$都成立。下列哪个论证能证明它？",
+        "content.options.0.text": "$n^3-n$恒为正数。",
+        "content.options.1.text": "$n^3-n$是平方数。",
+        "content.options.2.text": "$n^3-n=n(n-1)(n+1)$，而三个连续整数中必有一个能被$3$整除，且至少有一个为偶数。",
+        "content.options.3.text": "结论对$n=1,2,3$成立。",
+        "content.options.4.text": "$n^3$与$n$的个位数字相同。"
+      },
+      "en": {
+        "solution.examFocus": "From finite verification to a universal proof by factorisation.",
+        "solution.reviewGuidance": "Substitution in finitely many cases supplies evidence, whereas factorisation into consecutive integers establishes the claim for an arbitrary integer. To prove universal divisibility of a polynomial, look for consecutive-integer factors or a complete modular classification.",
+        "solution.commonErrorCauses.0": "Assuming $n^3-n$ is always positive and substituting a sign claim for a divisibility proof; the value at 0 already refutes positivity.",
+        "solution.commonErrorCauses.1": "Assuming $n^3-n$ is always a square; at 2 its value is 6, a counterexample.",
+        "solution.commonErrorCauses.2": "Checking only $n=1,2,3$ and extending the result to all integers without a general proof.",
+        "solution.commonErrorCauses.3": "Assuming $n^3$ and $n$ always have the same last digit, without checking that claim or establishing the required divisibility.",
+        "solution.correctSolution": "Given:\n- A conjecture states that $6\\mid(n^3-n)$ for every integer $n$. Which argument proves it?\n\nSolution steps:\n1. Factor $n^3-n$ into three consecutive integers.\n2. Their product contains a factor $3$ and a factor $2$, so it is divisible by $6$.\n   ※ A universal proof must use a variable representing an arbitrary integer, rather than merely list numerical examples.\n\nOption check:\n- C: The factorisation $n^3-n=n(n-1)(n+1)$ exhibits three consecutive integers, one divisible by $3$ and at least one even, so it proves the claim.\n- A: The expression $n^3-n$ is not always positive: it is 0 at 0. Its sign would not establish divisibility in any case.\n- B: The expression $n^3-n$ is not always a square: it equals 6 at 2.\n- D: Checking $n=1,2,3$ covers only finitely many examples and does not prove the claim for all integers.\n- E: The last digits of $n^3$ and $n$ need not agree: the cube of 2 is 8. This assertion cannot prove the claim.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-779EA1A6F9A7",
+      "sourceHash": "83c50cf27742c0fd0d0130c9c888bde187033a5a5968becdbe2b55afbd7645c8",
+      "cn": {
+        "solution.examFocus": "必要条件与充分条件：把命题写成清楚的逻辑方向，并用逆否、反例或量词顺序判断结论。",
+        "solution.reviewGuidance": "先把每句话改写成箭头或量词，再逐条判断能否倒过来使用。遇到“必然成立”时，不能推出的方向用一个反例排除；最后再去选对应的行。",
+        "solution.correctSolution": "已知条件:\n- 对整数$n$，考虑条件$6\\mid n$。相对于结论$12\\mid n^2$，这一条件是\n\n解题步骤:\n1. $12\\mid n^2$当且仅当$n$同时能被$2$和$3$整除，也就是当且仅当$6\\mid n$。\n2. 对应选项D。\n\n选项核对:\n- A：忽略了将$n=6k$代入即可直接证明充分性。\n- B：通过质因数分析即可确定两个方向，无须判为无法判断。\n- C：遗漏了整除关系的两个有效方向。\n- D：必要性和充分性均成立，因此是充要条件。\n- E：误以为反方向存在反例，而平方数被12整除已经迫使原整数被6整除。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "把充分条件和必要条件的方向看反。\n先写成箭头，再决定能否使用逆命题或逆否命题。",
+        "solution.commonErrorCauses.1": "没有逐条判断各陈述的真假，直接在组合选项中排除。\n先得到完整真假表，再选择对应的行。",
+        "content.title": "对整数$n$，考虑条件$6\\mid n$。相对于结论$12\\mid n^2$，这一条件是",
+        "content.blocks.0.text": "对整数$n$，考虑条件$6\\mid n$。相对于结论$12\\mid n^2$，这一条件是",
+        "content.options.0.text": "必要而非充分条件",
+        "content.options.1.text": "无法判断",
+        "content.options.2.text": "既非必要也非充分条件",
+        "content.options.3.text": "充要条件",
+        "content.options.4.text": "充分而非必要条件"
+      },
+      "en": {
+        "solution.examFocus": "Necessary and sufficient conditions: express clear implication directions, then use contraposition, counterexamples or quantifier order to assess the conclusion.",
+        "solution.reviewGuidance": "Rewrite each condition as an implication or a quantified statement and check whether it can be reversed. For a claim that must hold, use a counterexample to rule out an unsupported direction before selecting the option.",
+        "solution.commonErrorCauses.0": "Confusing the directions of sufficiency and necessity. Write an implication first, then determine whether the converse or contrapositive is available.",
+        "solution.commonErrorCauses.1": "Choosing a combination without first assessing each statement. Complete the truth-value assessment before selecting the corresponding option.",
+        "solution.correctSolution": "Given:\n- For an integer $n$, consider the condition $6\\mid n$. For the conclusion $12\\mid n^2$, this condition is\n\nSolution steps:\n1. $12\\mid n^2$ holds exactly when $n$ is divisible by both $2$ and $3$, hence exactly when $6\\mid n$.\n2. Match the derived result to option D.\n\nOption check:\n- A: misses the direct factorisation from $n=6k$, giving necessary but not sufficient.\n- B: avoids a finite prime-factor argument, giving impossible to classify.\n- C: misses both divisibility directions, giving neither necessary nor sufficient.\n- D: matches necessary and sufficient.\n- E: assumes a counterexample to the converse exists, giving sufficient but not necessary.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-796CF4F469BF",
+      "sourceHash": "2fa70ed82d3658e96e61372b550854dce64a8d2675752a7b9d5e6e85ee85d6ac",
+      "cn": {
+        "solution.examFocus": "共享边界图形的递推计数",
+        "solution.reviewGuidance": "相邻图形共享一条边，新增单元的边际增量是 $3$ 而不是 $4$；初值加等差增量即可推广。图形成长题出现重复单元与共享边界时，先数初始量，再数每增加一个单元的净增量。",
+        "solution.correctSolution": "已知条件:\n- 图中各阶段由排成一行的相邻单位正方形组成，相邻正方形共用一条边。若第$n$阶段有$n$个正方形，下列哪个公式给出所用火柴棒的数量？\n\n解题步骤:\n1. 第一个正方形使用$4$根火柴棒。\n2. 每增加一个正方形就共用一条边，因此只增加$3$根，总数为$4+3(n-1)=3n+1$。\n   ※ 把图中的小阶段逐一代回公式，必须与直接计数一致。\n\n选项核对:\n- C：与$3n+1$一致。\n- A：候选$2n+2$在第2阶段给出6，而直接计数为7。\n- B：候选$4n$重复计入了相邻正方形的共用边。\n- D：候选$n^2+3$在第3阶段给出12，而直接计数为10。\n- E：候选$4n-1$在第1阶段就给出3，与实际4根不符。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "未核对每新增一个正方形的净增量；$2n+2$在第2阶段已与直接计数不符。",
+        "solution.commonErrorCauses.1": "将每个正方形的四条边全部独立计数，得到$4n$，重复计算了共用边。",
+        "solution.commonErrorCauses.2": "使用$n^2+3$而不检查第3阶段；该式给出12，而实际只有10根。",
+        "solution.commonErrorCauses.3": "使用$4n-1$而未检查初始阶段；代入1得到3，而实际需要4根。",
+        "content.title": "图中各阶段由排成一行的相邻单位正方形组成，相邻正方形共用一条边。若第$n$阶段有$n$个正方形，下列哪个公式给出所用火柴棒的数量？",
+        "content.blocks.0.text": "图中各阶段由排成一行的相邻单位正方形组成，相邻正方形共用一条边。若第$n$阶段有$n$个正方形，下列哪个公式给出所用火柴棒的数量？",
+        "content.blocks.1.alt": "三个阶段分别是一行相邻的1、2、3个单位正方形，相邻正方形共用一条边。",
+        "content.images.0.alt": "三个阶段分别是一行相邻的1、2、3个单位正方形，相邻正方形共用一条边。",
+        "content.images.0.svg.text.0": "三个阶段分别是一行相邻的1、2、3个单位正方形，相邻正方形共用一条边。",
+        "content.images.0.svg.text.1": "第1阶段",
+        "content.images.0.svg.text.2": "第2阶段",
+        "content.images.0.svg.text.3": "第3阶段"
+      },
+      "en": {
+        "solution.examFocus": "Counting a growing pattern with shared boundaries using a recurrence.",
+        "solution.reviewGuidance": "Adjacent shapes share an edge, so the net increment for each new unit is $3$, not $4$. Add the initial count to the constant increments. In a growing pattern with repeated units and shared boundaries, identify the initial count and then the net increase per unit.",
+        "solution.commonErrorCauses.0": "Failing to check the net increment per square; $2n+2$ already disagrees with direct counting at stage 2.",
+        "solution.commonErrorCauses.1": "Counting all four sides of every square separately to obtain $4n$, thereby counting shared edges twice.",
+        "solution.commonErrorCauses.2": "Using $n^2+3$ without checking stage 3: it gives 12 instead of the actual 10 matchsticks.",
+        "solution.commonErrorCauses.3": "Using $4n-1$ without checking the initial stage: at 1 it gives 3 instead of the required 4 matchsticks.",
+        "solution.correctSolution": "Given:\n- The diagram shows stages made from adjacent unit squares in a row; neighbouring squares share a side. If stage $n$ contains $n$ squares, which formula gives the number of matchsticks?\n\nSolution steps:\n1. The first square uses $4$ matchsticks.\n2. Each additional square shares one side and contributes $3$, so the total is $4+3(n-1)=3n+1$.\n   ※ Substitute each small stage shown into the formula and check it against a direct count.\n\nOption check:\n- C: matches $3n+1$.\n- A: The candidate $2n+2$ gives 6 at stage 2, whereas direct counting gives 7.\n- B: The candidate $4n$ counts shared edges between adjacent squares twice.\n- D: The candidate $n^2+3$ gives 12 at stage 3, whereas direct counting gives 10.\n- E: The candidate $4n-1$ already gives 3 at stage 1 instead of the actual 4 matchsticks.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-79A3C95BA499",
+      "sourceHash": "162481d64c42984023dd0e6ee465b8a2f20580158651837bff246df4595dc534",
+      "cn": {
+        "solution.examFocus": "由奇数定义完成偶性直接证明",
+        "solution.reviewGuidance": "直接证明偶数应把目标表达式化为 $2$ 乘整数；括号内是否为整数必须清楚。奇偶性证明出现“两个奇数的和/差/积”时，代入 $2k+1$ 后围绕目标标准形整理。",
+        "solution.correctSolution": "已知条件:\n- 下列哪一行能完成“两个奇数之和为偶数”的直接证明？将这两个整数分别写为$2r+1$和$2s+1$。\n\n解题步骤:\n1. 将两式相加：$(2r+1)+(2s+1)=2r+2s+2$。\n2. 提取因子$2$，得$2(r+s+1)$，因此和为偶数。\n   ※ 最后一行必须是 $2q$ 或 $2q+1$ 的标准形，并说明 $q$ 为整数。\n\n选项核对:\n- B：它们的和为$2(r+s+1)$，符合偶数的定义。\n- A：所写的和$2(r+s)+1$漏掉了一个常数1。\n- C：$2rs+1$既不是这两个奇数的正确乘积，也不能证明所问的和为偶数。\n- D：差不一定为正，例如前一个奇数小于后一个时差为负；这也不能证明和的奇偶性。\n- E：奇数不必是质数，例如9；是否为质数也不是此证明所需的条件。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "把两个常数1的和漏算一个，误写为$2(r+s)+1$。",
+        "solution.commonErrorCauses.1": "转而计算乘积，并误写为$2rs+1$；题目要求证明的是和为偶数。",
+        "solution.commonErrorCauses.2": "用差的正负替代和的奇偶性，而且两个奇数的差并不恒正。",
+        "solution.commonErrorCauses.3": "把奇数误认为必须是质数；直接证明只需使用奇数的标准表示。",
+        "content.title": "下列哪一行能完成“两个奇数之和为偶数”的直接证明？将这两个整数分别写为$2r+1$和$2s+1$。",
+        "content.blocks.0.text": "下列哪一行能完成“两个奇数之和为偶数”的直接证明？将这两个整数分别写为$2r+1$和$2s+1$。",
+        "content.options.0.text": "它们的和为$2(r+s)+1$。",
+        "content.options.1.text": "它们的和为$2(r+s+1)$。",
+        "content.options.2.text": "它们的积为$2rs+1$。",
+        "content.options.3.text": "它们的差恒为正数。",
+        "content.options.4.text": "这两个整数都必须是质数。"
+      },
+      "en": {
+        "solution.examFocus": "A direct proof of evenness using the definition of an odd integer.",
+        "solution.reviewGuidance": "To prove evenness directly, express the target as $2$ times an integer and identify why the remaining factor is an integer. For sums, differences or products of odd integers, substitute $2k+1$ and rearrange towards the required standard form.",
+        "solution.commonErrorCauses.0": "Missing one of the two constant terms and writing the sum incorrectly as $2(r+s)+1$.",
+        "solution.commonErrorCauses.1": "Switching to a product and writing it incorrectly as $2rs+1$, although the required claim concerns the sum.",
+        "solution.commonErrorCauses.2": "Replacing the parity of the sum with the sign of the difference; the difference of two odd integers is not always positive.",
+        "solution.commonErrorCauses.3": "Assuming an odd integer must be prime; the direct proof needs only the standard representation of an odd integer.",
+        "solution.correctSolution": "Given:\n- Which line completes a direct proof that the sum of two odd integers is even? Write the integers as $2r+1$ and $2s+1$.\n\nSolution steps:\n1. Add the representations: $(2r+1)+(2s+1)=2r+2s+2$.\n2. Factor $2$ to obtain $2(r+s+1)$, an even integer.\n   ※ The final expression must have the standard form $2q$ or $2q+1$, with $q$ explicitly identified as an integer.\n\nOption check:\n- B: The sum is $2(r+s+1)$, which has the required form for an even integer.\n- A: The proposed sum $2(r+s)+1$ omits one of the constant terms.\n- C: The expression $2rs+1$ is neither the correct product of the odd integers nor a proof about the parity of their sum.\n- D: The difference need not be positive: it is negative when the first odd integer is smaller. This does not establish the parity of the sum.\n- E: Odd integers need not be prime, as 9 shows, and primality is not needed in this proof.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-7AE28B985149",
+      "sourceHash": "10c98a54facbb6adc83f1f66be63240c7e9b5fd2103e48bd5bb0b1555d8cc171",
+      "cn": {
+        "solution.examFocus": "量词：区分“对每个都存在”和“存在一个适用于所有”的量词顺序。",
+        "solution.reviewGuidance": "把量词句子改写成“先选谁、再选谁”。判断 $\\forall x\\exists y$ 与 $\\exists y\\forall x$ 时，用一张对应表或连线图逐项核对。",
+        "solution.correctSolution": "已知条件:\n- 下列哪个陈述正确区分了$\\forall n\\in\\mathbb Z\\,\\exists m\\in\\mathbb Z:m>n$与$\\exists m\\in\\mathbb Z\\,\\forall n\\in\\mathbb Z:m>n$？\n\n解题步骤:\n1. 对每个整数$n$，取$m=n+1$即可得到整数$m$，并且$m>n$，因此第一个陈述为真。\n2. 不存在同一个整数$m$大于每个整数$n$，因为取$n=m$便与$m>n$矛盾。\n3. 因此第一个陈述为真，第二个为假，对应选项E。\n\n选项核对:\n- A：将两个陈述的真假颠倒。\n- B：忽略了可针对每个整数构造更大整数。\n- C：错误地交换交替量词的顺序，认为二者等价。\n- D：把看到$n$后才选择的见证整数当成适用于全部输入的同一个见证。\n- E：第一个为真，第二个为假，判断正确。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "交换了 $\\forall$ 与 $\\exists$ 的顺序。\n每个对象可以有不同见证，不等于存在同一个公共见证。",
+        "solution.commonErrorCauses.1": "只检查了一个对象或一个见证。\n量词命题必须覆盖题目声明的整个集合。",
+        "content.title": "下列哪个陈述正确区分了$\\forall n\\in\\mathbb Z\\,\\exists m\\in\\mathbb Z:m>n$与$\\exists m\\in\\mathbb Z\\,\\forall n\\in\\mathbb Z:m>n$？",
+        "content.blocks.0.text": "下列哪个陈述正确区分了$\\forall n\\in\\mathbb Z\\,\\exists m\\in\\mathbb Z:m>n$与$\\exists m\\in\\mathbb Z\\,\\forall n\\in\\mathbb Z:m>n$？",
+        "content.options.0.text": "第一个为假，第二个为真",
+        "content.options.1.text": "二者均为假",
+        "content.options.2.text": "二者等价",
+        "content.options.3.text": "二者均为真",
+        "content.options.4.text": "第一个为真，第二个为假"
+      },
+      "en": {
+        "solution.examFocus": "Quantifiers: distinguish “for every object there exists a witness” from “there exists one witness that works for every object”.",
+        "solution.reviewGuidance": "Rewrite a quantified statement in terms of which object is chosen first and which is chosen afterwards. To distinguish $\\forall x\\exists y$ from $\\exists y\\forall x$, check the assignments with a table or a correspondence diagram.",
+        "solution.commonErrorCauses.0": "Exchanging the order of $\\forall$ and $\\exists$. Different objects may have different witnesses; this does not provide one shared witness for every object.",
+        "solution.commonErrorCauses.1": "Checking only one object or one witness. A quantified claim must cover the entire stated set.",
+        "solution.correctSolution": "Given:\n- Which statement correctly distinguishes $\\forall n\\in\\mathbb Z\\,\\exists m\\in\\mathbb Z:m>n$ from $\\exists m\\in\\mathbb Z\\,\\forall n\\in\\mathbb Z:m>n$?\n\nSolution steps:\n1. For every integer $n$, choosing $m=n+1$ gives an integer $m$ with $m>n$, so the first statement is true.\n2. No single integer $m$ is greater than every integer $n$, because taking $n=m$ contradicts $m>n$.\n3. Thus the first statement is true and the second is false, which is option E.\n\nOption check:\n- A: Reverses the established truth values.\n- B: Overlooks that a larger integer can be constructed for each input.\n- C: Incorrectly treats the alternating quantifiers as interchangeable.\n- D: Treats a witness chosen after seeing $n$ as one witness that works for every input.\n- E: Correctly identifies the first statement as true and the second as false.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-7FEB467211D0",
+      "sourceHash": "991e37e1cf3184af7ee895e597835119b7f18eb8cb6186616f1ec7946c1b6e14",
+      "cn": {
+        "solution.examFocus": "数学逻辑基础：把命题写成清楚的逻辑方向，并用逆否、反例或量词顺序判断结论。",
+        "solution.reviewGuidance": "先把每句话改写成箭头或量词，再逐条判断能否倒过来使用。遇到“必然成立”时，不能推出的方向用一个反例排除；最后再去选对应的行。",
+        "solution.correctSolution": "已知条件:\n- 已知$-1\\le x\\le3$且$2\\le y\\le4$。\n下列哪个陈述必然成立？\n\n解题步骤:\n1. $y-x$的最小值在$y=2$、$x=3$时取得，等于$-1$；最大值在$y=4$、$x=-1$时取得，等于$5$。\n2. 因此准确范围为-1≤y-x≤5，由此能推出选项C中较弱的界-3≤y-x≤5。\n3. 选项D错误排除了可取端点-1和5；选项B把范围缩得过窄，其余选项也可用端点取值直接反驳。\n\n选项核对:\n- A：取$x=-1,y=2$时，和等于1，不满足$x+y\\ge2$。\n- B：只将对应端点相减，没有分别寻找差的最小值与最大值，误得$1\\le y-x\\le3$。\n- C：$-3\\le y-x\\le5$虽然不是准确范围，但对所有允许取值都成立。\n- D：$-1<y-x<5$错误排除了能够取到的两个端点。\n- E：$2\\le xy\\le12$的下界不成立，例如取x=-1、y=4时乘积为-4。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "把充分条件和必要条件的方向看反。\n先写成箭头，再决定能否使用逆命题或逆否命题。",
+        "solution.commonErrorCauses.1": "没有逐条判断各陈述的真假，直接在组合选项中排除。\n先得到完整真假表，再选择对应的行。",
+        "content.title": "已知$-1\\le x\\le3$且$2\\le y\\le4$。\n下列哪个陈述必然成立？",
+        "content.blocks.0.text": "已知$-1\\le x\\le3$且$2\\le y\\le4$。\n下列哪个陈述必然成立？"
+      },
+      "en": {
+        "solution.examFocus": "Basic mathematical logic: express implication directions clearly and use contraposition, counterexamples or quantifier order to assess a conclusion.",
+        "solution.reviewGuidance": "Rewrite each statement as an implication or quantified statement and check whether it may be reversed. For a claim that must hold, refute unsupported conclusions with a counterexample before selecting the option.",
+        "solution.commonErrorCauses.0": "Confusing the directions of sufficiency and necessity. Write the implication first, then check whether the converse or contrapositive can be used.",
+        "solution.commonErrorCauses.1": "Choosing a combination without first assessing the statements individually. Complete the truth-value assessment before selecting the matching row.",
+        "solution.correctSolution": "Given:\n- It is known that $-1\\le x\\le3$ and $2\\le y\\le4$.\nWhich statement must be true?\n\nSolution steps:\n1. The minimum possible value of $y-x$ is obtained from $y=2$ and $x=3$, giving $-1$. The maximum is obtained from $y=4$ and $x=-1$, giving $5$.\n2. Thus the exact range is -1<=y-x<=5. This implies the weaker statement -3<=y-x<=5 in option C.\n3. Option D incorrectly excludes the attainable endpoints -1 and 5, while B imposes too narrow an interval. The other statements also have direct endpoint counterexamples.\n\nOption check:\n- A: At $x=-1,y=2$, the sum is 1, contradicting $x+y\\ge2$.\n- B: subtracts corresponding endpoints only, giving $1\\le y-x\\le3$.\n- C: The bound $-3\\le y-x\\le5$ is weaker than the exact range but holds for every allowed pair.\n- D: The strict bound $-1<y-x<5$ excludes two attainable endpoints.\n- E: The lower bound in $2\\le xy\\le12$ fails: x=-1 and y=4 give product -4.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-837162E9565C",
+      "sourceHash": "4faeacc8baf815f0d30e7e039267045cd1e0342b41b1b3570167c36191820df2",
+      "cn": {
+        "solution.examFocus": "常二阶差分下的数列外推",
+        "solution.reviewGuidance": "常二阶差分意味着一阶差构成等差数列；先续差分，再把新差加到末项。数列题声明二阶差分恒定时，建立两层差分表，比直接猜二次公式更稳。",
+        "solution.correctSolution": "已知条件:\n- 某数列的前四项为$3,8,15,24$。按二阶差分恒定的最简单规律，第五项是什么？\n\n解题步骤:\n1. 一阶差分为$5,7,9$，相邻差之差恒为$2$。\n2. 下一个一阶差分为$11$，因此第五项为$24+11=35$。\n   ※ 差分表中每一层的相邻差都要对齐，最后用通项回验。\n\n选项核对:\n- E：与$35$一致。\n- A：候选$31$意味着下一次只增加7，而应增加11。\n- B：候选$32$意味着下一次只增加8，不符合二阶差分恒定。\n- C：候选$33$重复使用了一阶差分9，没有按规律增加到11。\n- D：候选$34$意味着下一次只增加10，而应增加11。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "未核对下一次应增加11，选择$31$相当于只增加7。",
+        "solution.commonErrorCauses.1": "没有延续恒定的二阶差分，选择$32$相当于只增加8。",
+        "solution.commonErrorCauses.2": "重复使用上一次的一阶差分9，误得$33$，没有将下一次增量增加到11。",
+        "solution.commonErrorCauses.3": "将下一次一阶差分误取为10，得到$34$；按规律应取11。",
+        "content.title": "某数列的前四项为$3,8,15,24$。按二阶差分恒定的最简单规律，第五项是什么？",
+        "content.blocks.0.text": "某数列的前四项为$3,8,15,24$。按二阶差分恒定的最简单规律，第五项是什么？"
+      },
+      "en": {
+        "solution.examFocus": "Extrapolating a sequence with constant second differences.",
+        "solution.reviewGuidance": "Constant second differences make the first differences an arithmetic sequence. Extend the differences first, then add the next difference to the final known term. When constant second differences are specified, a two-level difference table is more reliable than guessing a quadratic formula.",
+        "solution.commonErrorCauses.0": "Failing to check that the next increment is 11; choosing $31$ adds only 7.",
+        "solution.commonErrorCauses.1": "Not continuing the constant second differences; choosing $32$ adds only 8.",
+        "solution.commonErrorCauses.2": "Repeating the previous first difference of 9 to obtain $33$, rather than increasing the next increment to 11.",
+        "solution.commonErrorCauses.3": "Using a next increment of 10 to obtain $34$, although the required increment is 11.",
+        "solution.correctSolution": "Given:\n- A sequence begins $3,8,15,24$. Assuming the simplest rule with constant second differences, what is the fifth term?\n\nSolution steps:\n1. The first differences are $5,7,9$, whose differences are constantly $2$.\n2. The next first difference is $11$, giving the fifth term $24+11=35$.\n   ※ Align the entries in each row of the difference table, then check the result against the general term.\n\nOption check:\n- E: matches $35$.\n- A: The candidate $31$ uses a next increment of 7 instead of 11.\n- B: The candidate $32$ uses a next increment of 8, contrary to the constant second differences.\n- C: The candidate $33$ repeats the previous increment of 9 instead of increasing it to 11.\n- D: The candidate $34$ uses a next increment of 10 instead of 11.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-859962EC7E07",
+      "sourceHash": "e5f98f59d74b839a2b8db881fb1347fab844ea40d05257a7fa3dec4ea65ed1d9",
+      "cn": {
+        "solution.examFocus": "复杂推理链：沿给定条件逐步推出结论，并识别逆否、逆命题和中间结论是否有效。",
+        "solution.reviewGuidance": "把条件画成箭头链，从已知端逐步推进；需要反向时只使用逆否命题。每得到一个中间结论就写下来，再核对组合行。",
+        "solution.correctSolution": "已知条件:\n- 某证明已得到$0\\le x\\le1$，并希望推出$x^2\\le x$。\n下列哪个引理能完成证明？\n\n解题步骤:\n1. 由于$x\\ge0$，将$x\\le1$两边乘以$x$保持不等号方向，得到$x^2\\le x$。\n2. 对应选项C。\n\n选项核对:\n- A：对任意实数平方并不总保持大小顺序，因此该全称规则错误。\n- B：忽略了$x=0$时不能作除法，而且用错了所需运算；除以$x$并非始终保持不等号方向。\n- C：将$x\\le1$两边乘以非负数$x$，确实保持不等号方向。\n- D：错误判断了符号，$[0,1]$中的数均非负。\n- E：两边加上$x$不能直接得到$x^2\\le x$，所声称的代数变形不成立。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "在推理链中跳过了一个必要的中间结论。\n把每条箭头按顺序写出，再逐步传递。",
+        "solution.commonErrorCauses.1": "把箭头反向使用，却没有改成逆否命题。\n只有 $P\\Rightarrow Q$ 与 $\\neg Q\\Rightarrow\\neg P$ 等价。",
+        "content.title": "某证明已得到$0\\le x\\le1$，并希望推出$x^2\\le x$。\n下列哪个引理能完成证明？",
+        "content.blocks.0.text": "某证明已得到$0\\le x\\le1$，并希望推出$x^2\\le x$。\n下列哪个引理能完成证明？",
+        "content.options.0.text": "对实数平方始终保持大小顺序",
+        "content.options.1.text": "除以$x$始终保持不等号方向",
+        "content.options.2.text": "将$x\\le1$两边乘以非负数$x$，不等号方向保持不变",
+        "content.options.3.text": "$[0,1]$中的每个数均为负数",
+        "content.options.4.text": "两边加上$x$便得到$x^2\\le x$"
+      },
+      "en": {
+        "solution.examFocus": "Multi-step reasoning: deduce conclusions from the conditions and check the validity of contrapositives, converses and intermediate statements.",
+        "solution.reviewGuidance": "Represent the conditions as an implication chain and proceed from the known premise. Use a contrapositive when reasoning backwards. Record each intermediate conclusion before checking the matching option.",
+        "solution.commonErrorCauses.0": "Skipping a necessary intermediate conclusion. Write each implication in order, then propagate the consequences step by step.",
+        "solution.commonErrorCauses.1": "Using an implication backwards without taking its contrapositive. Only $P\\Rightarrow Q$ and $\\neg Q\\Rightarrow\\neg P$ are equivalent.",
+        "solution.correctSolution": "Given:\n- A proof has established $0\\le x\\le1$ and wants to conclude $x^2\\le x$.\nWhich lemma completes the proof?\n\nSolution steps:\n1. Because $x\\ge0$, multiplying $x\\le1$ by $x$ preserves the inequality and gives $x^2\\le x$.\n2. Match the derived result to option C.\n\nOption check:\n- A: Squaring does not preserve order for all real numbers, so the proposed general rule is false.\n- B: Ignores the possible value $x=0$ and proposes division by $x$, which is not the operation required.\n- C: Multiplying $x\\le1$ by the nonnegative number $x$ preserves the inequality and proves the result.\n- D: Every number in $[0,1]$ is nonnegative, contradicting the option.\n- E: Adding $x$ to both sides does not produce $x^2\\le x$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-86B5696F48DE",
+      "sourceHash": "53c2b4b3284ff3f0085bda8ca29b2db66633b17e36e6b29248a554fd07a5b6e9",
+      "cn": {
+        "solution.examFocus": "推理演绎：沿给定条件逐步推出结论，并识别逆否、逆命题和中间结论是否有效。",
+        "solution.reviewGuidance": "把条件画成箭头链，从已知端逐步推进；需要反向时只使用逆否命题。每得到一个中间结论就写下来，再核对组合行。",
+        "solution.correctSolution": "已知条件:\n- 某证明声称$x^2-1>0$能推出$x>1$，因为$(x-1)(x+1)>0$。\n它遗漏了哪种情形？\n\n解题步骤:\n1. 乘积$(x-1)(x+1)$为正时，两个因子可以同时为正，也可以同时为负；遗漏的后一种情形为$x<-1$。\n2. 对应选项D。\n\n选项核对:\n- A：$x>1$是原证明已经包含的分支。\n- B：$x=0$不满足前提。\n- C：$x=1$使乘积为零，不满足严格大于零的条件。\n- D：$x<-1$正是遗漏的分支。\n- E：$-1<x<1$使乘积为负，不满足前提。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "在推理链中跳过了一个必要的中间结论。\n把每条箭头按顺序写出，再逐步传递。",
+        "solution.commonErrorCauses.1": "把箭头反向使用，却没有改成逆否命题。\n只有 $P\\Rightarrow Q$ 与 $\\neg Q\\Rightarrow\\neg P$ 等价。",
+        "content.title": "某证明声称$x^2-1>0$能推出$x>1$，因为$(x-1)(x+1)>0$。\n它遗漏了哪种情形？",
+        "content.blocks.0.text": "某证明声称$x^2-1>0$能推出$x>1$，因为$(x-1)(x+1)>0$。\n它遗漏了哪种情形？"
+      },
+      "en": {
+        "solution.examFocus": "Deductive reasoning: follow the conditions step by step and check the validity of contrapositives, converses and intermediate conclusions.",
+        "solution.reviewGuidance": "Represent the conditions as an implication chain and proceed from the known premise. When reasoning backwards, use only the contrapositive. Record each intermediate conclusion before choosing the corresponding option.",
+        "solution.commonErrorCauses.0": "Skipping a necessary intermediate conclusion in the reasoning chain. Write each implication in order and propagate the consequences step by step.",
+        "solution.commonErrorCauses.1": "Using an implication backwards without taking its contrapositive. Only $P\\Rightarrow Q$ and $\\neg Q\\Rightarrow\\neg P$ are equivalent.",
+        "solution.correctSolution": "Given:\n- A proof claims that $x^2-1>0$ implies $x>1$ because $(x-1)(x+1)>0$.\nWhich case has been omitted?\n\nSolution steps:\n1. A positive product $(x-1)(x+1)$ occurs when both factors are positive or both are negative; the omitted latter case is $x<-1$.\n2. Match the derived result to option D.\n\nOption check:\n- A: repeats the included branch, giving $x>1$.\n- B: chooses a value that does not satisfy the premise, giving $x=0$.\n- C: includes a zero-product boundary under a strict inequality, giving $x=1$.\n- D: matches $x<-1$.\n- E: chooses the region where the product is negative, giving $-1<x<1$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-87D436F0E460",
+      "sourceHash": "e2c155a63fc42fba493e0977122512adacec94e271eb58eda440a3419bf60c5d",
+      "cn": {
+        "solution.examFocus": "证明方法：选择与目标命题等价或足以推出目标的证明方法，并保持每一步方向正确。",
+        "solution.reviewGuidance": "先写清要证明的箭头方向，再选择直接证明、逆否或反证。归纳题则把 $k+1$ 项拆回 $k$ 项的已知结构；最后检查每个等式是不是恒等式。",
+        "solution.correctSolution": "已知条件:\n- 要用数学归纳法证明$7\\mid(8^n-1)$对每个正整数$n$成立，下列哪一项能完成归纳步骤？\n\n解题步骤:\n1. 写成$8^{k+1}-1=8(8^k-1)+7$，即可把新一项表示为归纳假设所涉及表达式的倍数，再加上另一个$7$的倍数。\n2. 对应选项A。\n\n选项核对:\n- A：恒等式$8^{k+1}-1=8(8^k-1)+7$正确，并可直接使用归纳假设。\n- B：$8^{k+1}-1=(8^k-1)+8$是错误展开。\n- C：将归纳表达式平方而写成$8^{k+1}-1=(8^k-1)^2$，这一等式不成立。\n- D：虽然试图强行写成$7$的倍数，但$8^{k+1}-1=7(8^k-1)$并非恒等式。\n- E：将乘法错换成加法，误写为$8^{k+1}-1=8^k+7$。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "只证明了原命题的逆命题。\n逆命题成立也不能替代原命题；优先使用逆否或反证。",
+        "solution.commonErrorCauses.1": "归纳步骤没有把新一项写成“归纳假设的倍数加上已知倍数”。\n先保留 $8^k-1$ 这样的假设结构，再整理剩余项。",
+        "content.title": "要用数学归纳法证明$7\\mid(8^n-1)$对每个正整数$n$成立，下列哪一项能完成归纳步骤？",
+        "content.blocks.0.text": "要用数学归纳法证明$7\\mid(8^n-1)$对每个正整数$n$成立，下列哪一项能完成归纳步骤？"
+      },
+      "en": {
+        "solution.examFocus": "Proof methods: choose a method equivalent to the target statement or sufficient to establish it, preserving every implication direction.",
+        "solution.reviewGuidance": "Write the implication to be proved before choosing a direct proof, contraposition or contradiction. In induction, relate the $k+1$ case to the structure of the $k$ case and check every asserted identity.",
+        "solution.commonErrorCauses.0": "Proving only the converse. Establishing the converse does not prove the original statement; use contraposition or contradiction where appropriate.",
+        "solution.commonErrorCauses.1": "Failing to express the next induction case as a multiple of the induction hypothesis plus a known multiple. Retain the assumed structure, such as $8^k-1$, before rearranging the remaining terms.",
+        "solution.correctSolution": "Given:\n- To prove by induction that $7\\mid(8^n-1)$ for every positive integer $n$, which one of the following completes the induction step?\n\nSolution steps:\n1. Writing $8^{k+1}-1=8(8^k-1)+7$ expresses the new term as a multiple of the induction hypothesis plus another multiple of $7$.\n2. Match the derived result to option A.\n\nOption check:\n- A: matches $8^{k+1}-1=8(8^k-1)+7$.\n- B: uses a false expansion, giving $8^{k+1}-1=(8^k-1)+8$.\n- C: squares the induction expression, giving $8^{k+1}-1=(8^k-1)^2$.\n- D: forces a multiple of $7$ with a false identity, giving $8^{k+1}-1=7(8^k-1)$.\n- E: replaces multiplication by addition, giving $8^{k+1}-1=8^k+7$.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-87ED810B5C80",
+      "sourceHash": "445f304f79e4bbfbb4e783a0bd9dfe3522457ca953b823a211a4afca3b60938b",
+      "cn": {
+        "solution.examFocus": "绝对值方程的参数边界分类",
+        "solution.reviewGuidance": "参数 $b$ 与绝对值的非负范围比较，负、零、正三种情形分别对应零、一、二个实根。参数决定方程解数时，先找函数值域，再按参数与值域边界的相对位置分类。",
+        "solution.correctSolution": "已知条件:\n- 对实参数$a,b$，方程$|x-a|=b$有多少个实数解？哪个选项给出了完整分类？\n\n解题步骤:\n1. 绝对值不可能等于负数。\n2. $b=0$时唯一解为$x=a$；$b>0$时，两个解分别为$x=a-b$及$x=a+b$。\n   ※ 分类必须互斥、无遗漏，并在边界值单独计算重根或唯一解。\n\n选项核对:\n- D：$b<0$时无解，$b=0$时有一个解，$b>0$时有两个解，分类完整。\n- A：并非对每个$b$都有两个解；非正参数需要单独处理。\n- B：并非对每个$b$都有一个解；负参数无解，正参数有两个解。\n- C：$b=0$时实际有唯一解，而且负参数无解，不能把其余情形均判为两个解。\n- E：$b<0$时不可能有解，而非负参数均有解，因此该分类错误。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "把正参数时的两个解推广到全部$b$，忽略零和负参数情形。",
+        "solution.commonErrorCauses.1": "把零参数时的唯一解推广到全部$b$，忽略正负参数的不同情形。",
+        "solution.commonErrorCauses.2": "误判$b=0$时无解，并把负参数也归入有两个解的情形。",
+        "solution.commonErrorCauses.3": "误认为$b<0$时绝对值可以等于负数，同时又排除了有解的非负参数。",
+        "content.title": "对实参数$a,b$，方程$|x-a|=b$有多少个实数解？哪个选项给出了完整分类？",
+        "content.blocks.0.text": "对实参数$a,b$，方程$|x-a|=b$有多少个实数解？哪个选项给出了完整分类？",
+        "content.options.0.text": "对每个$b$都有两个",
+        "content.options.1.text": "对每个$b$都有一个",
+        "content.options.2.text": "$b=0$时无解，其余情形均有两个",
+        "content.options.3.text": "$b<0$时无解，$b=0$时有一个，$b>0$时有两个",
+        "content.options.4.text": "$b<0$时有一个，其余情形均无解"
+      },
+      "en": {
+        "solution.examFocus": "Classifying the number of solutions of an absolute-value equation at parameter boundaries.",
+        "solution.reviewGuidance": "Compare the parameter $b$ with the non-negative range of absolute value: negative, zero and positive values give zero, one and two real roots respectively. When a parameter controls the number of solutions, identify the function's range and classify the parameter relative to its boundary.",
+        "solution.commonErrorCauses.0": "Extending the two-root case for positive parameters to every $b$, ignoring zero and negative parameters.",
+        "solution.commonErrorCauses.1": "Extending the unique-root case at zero to every $b$, ignoring the different cases for positive and negative parameters.",
+        "solution.commonErrorCauses.2": "Claiming there is no root at $b=0$ and including negative parameters among the cases with two roots.",
+        "solution.commonErrorCauses.3": "Allowing an absolute value to equal a negative number when $b<0$, while incorrectly excluding the non-negative parameters that do give solutions.",
+        "solution.correctSolution": "Given:\n- For real parameters $a,b$, how many real solutions does $|x-a|=b$ have? Which option gives the complete classification?\n\nSolution steps:\n1. An absolute value cannot equal a negative number.\n2. At $b=0$ the only solution is $x=a$; for $b>0$, the two solutions are $x=a-b$ and $x=a+b$.\n   ※ The cases must be mutually exclusive and exhaustive; assess the boundary separately to determine whether roots coincide or a unique solution remains.\n\nOption check:\n- D: There are no roots for $b<0$, one for $b=0$ and two for $b>0$, giving the complete classification.\n- A: There are not two roots for every $b$; non-positive parameters must be treated separately.\n- B: There is not one root for every $b$; negative parameters give none and positive parameters give two.\n- C: At $b=0$ there is a unique root, while negative parameters give none, so the remaining cases cannot all have two roots.\n- E: There cannot be a root for $b<0$, whereas every non-negative parameter does give a solution.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-89BC7AB5AFBC",
+      "sourceHash": "ed9988baf6b3e1771cbbb38249c00581a67282753f144932b0d41e4488227901",
+      "cn": {
+        "solution.examFocus": "量词：区分“对每个都存在”和“存在一个适用于所有”的量词顺序。",
+        "solution.reviewGuidance": "把量词句子改写成“先选谁、再选谁”。判断 $\\forall x\\exists y$ 与 $\\exists y\\forall x$ 时，用一张对应表或连线图逐项核对。",
+        "solution.correctSolution": "已知条件:\n- 下列哪个陈述是“对每个实数$x$，都存在实数$y$使$y^2>x$”的否定？\n\n解题步骤:\n1. 对$\\forall x\\,\\exists y$取否定，得到$\\exists x\\,\\forall y$；对$y^2>x$取否定，得到$y^2\\le x$。\n2. 对应选项B。\n\n选项核对:\n- A：把否定后内层应有的全称量词误换成存在量词，写成存在实数$x,y$使$y^2\\le x$。\n- B：存在实数$x$，使得对每个实数$y$都有$y^2\\le x$，正是所需否定。\n- C：没有翻转第一个量词，误写成对每个实数$x$及每个实数$y$都有$y^2\\le x$。\n- D：颠倒了变量的依赖顺序，写成存在实数$y$，使得对每个实数$x$都有$y^2\\le x$。\n- E：只否定了不等式，却保留原来的量词，写成对每个实数$x$都存在实数$y$使$y^2\\le x$。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "交换了 $\\forall$ 与 $\\exists$ 的顺序。\n每个对象可以有不同见证，不等于存在同一个公共见证。",
+        "solution.commonErrorCauses.1": "只检查了一个对象或一个见证。\n量词命题必须覆盖题目声明的整个集合。",
+        "content.title": "下列哪个陈述是“对每个实数$x$，都存在实数$y$使$y^2>x$”的否定？",
+        "content.blocks.0.text": "下列哪个陈述是“对每个实数$x$，都存在实数$y$使$y^2>x$”的否定？",
+        "content.options.0.text": "存在实数$x,y$使$y^2\\le x$",
+        "content.options.1.text": "存在实数$x$，使得对每个实数$y$都有$y^2\\le x$",
+        "content.options.2.text": "对每个实数$x$及每个实数$y$，都有$y^2\\le x$",
+        "content.options.3.text": "存在实数$y$，使得对每个实数$x$都有$y^2\\le x$",
+        "content.options.4.text": "对每个实数$x$，都存在实数$y$使$y^2\\le x$"
+      },
+      "en": {
+        "solution.examFocus": "Quantifiers: distinguish “for every object there exists a witness” from “there exists one witness that works for every object”.",
+        "solution.reviewGuidance": "Rewrite quantified statements in terms of which object is chosen first and which is chosen afterwards. To distinguish $\\forall x\\exists y$ from $\\exists y\\forall x$, check each assignment with a table or a correspondence diagram.",
+        "solution.commonErrorCauses.0": "Exchanging the order of $\\forall$ and $\\exists$. Different objects may have different witnesses; this does not give one shared witness for every object.",
+        "solution.commonErrorCauses.1": "Checking only one object or one witness. A quantified claim must cover the entire stated set.",
+        "solution.correctSolution": "Given:\n- Which statement is the negation of 'For every real $x$, there exists a real $y$ such that $y^2>x$'?\n\nSolution steps:\n1. Negating $\\forall x\\,\\exists y$ gives $\\exists x\\,\\forall y$, and negating $y^2>x$ gives $y^2\\le x$.\n2. Match the derived result to option B.\n\nOption check:\n- A: switches the universal inner quantifier to existential, giving the statement: there exist real $x,y$ such that $y^2\\le x$.\n- B: The required negation states that there exists a real $x$ such that for every real $y$, $y^2\\le x$.\n- C: fails to switch the first quantifier, giving the statement: for every real $x$ and every real $y$, $y^2\\le x$.\n- D: reverses variable dependencies, giving the statement: there exists a real $y$ such that for every real $x$, $y^2\\le x$.\n- E: negates only the predicate, giving the statement: for every real $x$, there exists a real $y$ such that $y^2\\le x$.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-8ADD6DA59235",
+      "sourceHash": "bb15a75062a40e0fda8744886f5091a5020b4808f504898c407c3000cc66d136",
+      "cn": {
+        "solution.examFocus": "复杂推理链：沿给定条件逐步推出结论，并识别逆否、逆命题和中间结论是否有效。",
+        "solution.reviewGuidance": "把条件画成箭头链，从已知端逐步推进；需要反向时只使用逆否命题。每得到一个中间结论就写下来，再核对组合行。",
+        "solution.correctSolution": "已知条件:\n- 一名学生写出$\\log(x-1)+\\log(x+1)=\\log(x^2-1)$，并求解$\\log(x^2-1)=0$。\n原方程必须施加哪个定义域限制？\n\n解题步骤:\n1. 两个对数的真数都必须为正，即$x-1>0$且$x+1>0$，两条件的交集为$x>1$。\n2. 对应选项C。\n\n选项核对:\n- A：$x\\ne\\pm1$只排除了零真数，仍允许负真数。\n- B：只检查了$x+1$，得到$x>-1$，未检查另一个对数。\n- C：$x>1$是同时满足两个对数定义域的准确限制。\n- D：$|x|>1$只保证乘积为正，可能使两个因子都为负。\n- E：仅要求$x^2-1>0$，把两个因子各自为正错误替换为乘积为正。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "在推理链中跳过了一个必要的中间结论。\n把每条箭头按顺序写出，再逐步传递。",
+        "solution.commonErrorCauses.1": "把箭头反向使用，却没有改成逆否命题。\n只有 $P\\Rightarrow Q$ 与 $\\neg Q\\Rightarrow\\neg P$ 等价。",
+        "content.title": "一名学生写出$\\log(x-1)+\\log(x+1)=\\log(x^2-1)$，并求解$\\log(x^2-1)=0$。\n原方程必须施加哪个定义域限制？",
+        "content.blocks.0.text": "一名学生写出$\\log(x-1)+\\log(x+1)=\\log(x^2-1)$，并求解$\\log(x^2-1)=0$。\n原方程必须施加哪个定义域限制？",
+        "content.options.4.text": "仅要求$x^2-1>0$"
+      },
+      "en": {
+        "solution.examFocus": "Multi-step reasoning: deduce conclusions from the conditions and check the validity of contrapositives, converses and intermediate statements.",
+        "solution.reviewGuidance": "Represent the conditions as an implication chain and proceed from the known premise. Use a contrapositive when reasoning backwards. Record each intermediate conclusion before checking the matching option.",
+        "solution.commonErrorCauses.0": "Skipping a necessary intermediate conclusion. Write each implication in order and propagate the consequences step by step.",
+        "solution.commonErrorCauses.1": "Using an implication backwards without taking its contrapositive. Only $P\\Rightarrow Q$ and $\\neg Q\\Rightarrow\\neg P$ are equivalent.",
+        "solution.correctSolution": "Given:\n- A student writes $\\log(x-1)+\\log(x+1)=\\log(x^2-1)$ and solves $\\log(x^2-1)=0$.\nWhich domain restriction must be imposed on the original equation?\n\nSolution steps:\n1. Both logarithm arguments must be positive: $x-1>0$ and $x+1>0$, whose intersection is $x>1$.\n2. Match the derived result to option C.\n\nOption check:\n- A: excludes zeros but allows negative arguments, giving $x\\ne\\pm1$.\n- B: checks only $x+1$, giving $x>-1$.\n- C: matches $x>1$.\n- D: uses only positivity of the product, giving $|x|>1$.\n- E: replaces two positive factors by a positive product, giving $x^2-1>0$ only.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-8B3707BF5279",
+      "sourceHash": "d3f7017987012dcee2916a715d4e35112eb1b0402ddd854cf1ec256b9d074526",
+      "cn": {
+        "solution.examFocus": "数学逻辑基础：把命题写成清楚的逻辑方向，并用逆否、反例或量词顺序判断结论。",
+        "solution.reviewGuidance": "先把每句话改写成箭头或量词，再逐条判断能否倒过来使用。遇到“必然成立”时，不能推出的方向用一个反例排除；最后再去选对应的行。",
+        "solution.correctSolution": "已知条件:\n- 实数$x$满足$x^2<9$及$x^2\\ge1$。\n下列哪个是唯一必然成立的陈述？\n\n解题步骤:\n1. 不等式$x^2<9$等价于$|x|<3$。\n2. 不等式$x^2\\ge1$等价于$|x|\\ge1$。\n3. 合并得$1\\le|x|<3$，同时包含负数与正数两个分支。\n\n选项核对:\n- A：$-3<x\\le-1$遗漏了符合条件的正数分支，因而并非必然。\n- B：将第二个不等式的方向弄反，误得$-1\\le x\\le1$。\n- C：将第一个不等式的方向弄反，误得$|x|>3$。\n- D：$1\\le x<3$遗漏了符合条件的负数分支，因而并非必然。\n- E：$1\\le |x|<3$与两个条件的交集一致。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "把充分条件和必要条件的方向看反。\n先写成箭头，再决定能否使用逆命题或逆否命题。",
+        "solution.commonErrorCauses.1": "没有逐条判断各陈述的真假，直接在组合选项中排除。\n先得到完整真假表，再选择对应的行。",
+        "content.title": "实数$x$满足$x^2<9$及$x^2\\ge1$。\n下列哪个是唯一必然成立的陈述？",
+        "content.blocks.0.text": "实数$x$满足$x^2<9$及$x^2\\ge1$。\n下列哪个是唯一必然成立的陈述？"
+      },
+      "en": {
+        "solution.examFocus": "Basic mathematical logic: express implication directions clearly and assess the conclusion using contraposition, counterexamples or quantifier order.",
+        "solution.reviewGuidance": "Rewrite each statement as an implication or quantified statement and check whether it may be reversed. For a claim that must hold, use a counterexample to eliminate unsupported conclusions before selecting the option.",
+        "solution.commonErrorCauses.0": "Confusing the directions of sufficiency and necessity. Write an implication first, then determine whether the converse or contrapositive is available.",
+        "solution.commonErrorCauses.1": "Choosing a combination without assessing the statements individually. Establish the truth values before selecting the matching row.",
+        "solution.correctSolution": "Given:\n- A real number $x$ satisfies $x^2<9$ and $x^2\\ge1$.\nWhich statement is the only one that must be true?\n\nSolution steps:\n1. The inequality $x^2<9$ is equivalent to $|x|<3$.\n2. The inequality $x^2\\ge1$ is equivalent to $|x|\\ge1$.\n3. Combining them gives $1\\le|x|<3$, covering both the negative and positive branches.\n\nOption check:\n- A: discards the positive branch, giving $-3<x\\le-1$.\n- B: reverses the second inequality, giving $-1\\le x\\le1$.\n- C: reverses the first inequality, giving $|x|>3$.\n- D: discards the negative branch, giving $1\\le x<3$.\n- E: matches $1\\le |x|<3$.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-8E28EADC2AEC",
+      "sourceHash": "c3a4e3c590e5594a89c9512bb80c5f4457b24d8e32e82ec25e00ab4ab1d38454",
+      "cn": {
+        "solution.examFocus": "推理演绎：沿给定条件逐步推出结论，并识别逆否、逆命题和中间结论是否有效。",
+        "solution.reviewGuidance": "先把 I、II、III 分别写成真或假，并给每个判断留下一个定理、代数推导或反例。完成三个判断后再看组合选项，避免被选项顺序带着走。",
+        "solution.correctSolution": "已知条件:\n- 对每个整数$n$，$n^2$的余数为$0$或$1$（除以$4$时）。\n\n解题步骤:\n1. 平方数只可能同余于$0$或$1$（模$4$），因此陈述I及II成立。\n2. 陈述III不成立，例如$2$的余数为$2$（除以$4$时）。\n3. 因此只有陈述I和II成立。\n\n选项核对:\n- A：遗漏了I和II。\n- B：遗漏了II。\n- C：遗漏了I。\n- D：错误纳入III，并遗漏I和II。\n- E：与已确定的“仅I和II”一致。\n- F：错误纳入III，并遗漏II。\n- G：错误纳入III，并遗漏I。\n- H：错误纳入III。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "没有先逐条判断陈述，就直接在组合选项中排除。\n先写出每条陈述的真假，再寻找对应组合。",
+        "solution.commonErrorCauses.1": "把逆命题或量词交换后的命题当成原命题。\n对每个箭头方向或量词顺序分别检查。",
+        "content.title": "对每个整数$n$，$n^2$的余数为$0$或$1$（除以$4$时）。考虑下列陈述：\nI 完全平方数的余数不可能为$2$（除以$4$时）。\nII 完全平方数的余数不可能为$3$（除以$4$时）。\nIII 每个整数的余数均为$0$或$1$（除以$4$时）。\n哪些陈述成立？",
+        "content.blocks.0.text": "对每个整数$n$，$n^2$的余数为$0$或$1$（除以$4$时）。考虑下列陈述：\nI 平方整数的余数不可能为$2$（除以$4$时）。\nII 平方整数的余数不可能为$3$（除以$4$时）。\nIII 每个整数的余数均为$0$或$1$（除以$4$时）。\n哪些陈述成立？",
+        "content.options.0.text": "以上陈述均不成立",
+        "content.options.1.text": "仅I",
+        "content.options.2.text": "仅II",
+        "content.options.3.text": "仅III",
+        "content.options.4.text": "仅I和II",
+        "content.options.5.text": "仅I和III",
+        "content.options.6.text": "仅II和III",
+        "content.options.7.text": "I、II和III"
+      },
+      "en": {
+        "solution.examFocus": "Deductive reasoning: follow the conditions step by step and check the validity of contrapositives, converses and intermediate conclusions.",
+        "solution.reviewGuidance": "Assess I, II and III separately, supporting each truth value with a theorem, an algebraic argument or a counterexample. Then select the matching combination without letting the option order influence the assessment.",
+        "solution.commonErrorCauses.0": "Choosing a combination without first assessing the individual statements. Establish their truth values first, then locate the corresponding combination.",
+        "solution.commonErrorCauses.1": "Treating a converse or a statement with exchanged quantifiers as equivalent to the original. Check each implication direction or quantifier order separately.",
+        "solution.correctSolution": "Given:\n- For every integer $n$, $n^2$ leaves remainder $0$ or $1$ when divided by $4$.\n\nSolution steps:\n1. A square is congruent to either $0$ or $1$ modulo $4$, so statements I and II are true.\n2. Statement III is false: for example, $2$ leaves remainder $2$ when divided by $4$.\n3. The true statements are therefore I and II only.\n\nOption check:\n- A: omits I, II.\n- B: omits II.\n- C: omits I.\n- D: incorrectly includes III and omits I, II.\n- E: matches the established set I and II only.\n- F: incorrectly includes III and omits II.\n- G: incorrectly includes III and omits I.\n- H: incorrectly includes III.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-8EE6A5BA53BB",
+      "sourceHash": "7f292b74ef708dd9f74e429cb506adad049ac9735f7090801643c5cb8754881e",
+      "cn": {
+        "solution.examFocus": "必要条件与充分条件：把命题写成清楚的逻辑方向，并用逆否、反例或量词顺序判断结论。",
+        "solution.reviewGuidance": "四条陈述先独立判断，并为每条假陈述准备一个最小反例。最后只在八个候选组合中匹配，重点检查是否多选或漏选了一条。",
+        "solution.correctSolution": "已知条件:\n- 对实数$x$，A表示$x>1$，B表示$x^2>1$，C表示$x^3>1$。\n\n解题步骤:\n1. A能推出B，因此陈述I成立。\n2. B不能推出A，因为还可能有$x<-1$，因此陈述II不成立。\n3. 对实数$x$，A与C等价，因此陈述III及IV成立。\n4. 因此成立的陈述只有I、III和IV。\n\n选项核对:\n- A：遗漏了IV。\n- B：遗漏了III。\n- C：遗漏了I。\n- D：错误纳入II，并遗漏IV。\n- E：错误纳入II，并遗漏III。\n- F：与已确定的“仅I、III和IV”一致。\n- G：错误纳入II，并遗漏I。\n- H：错误纳入II。\n\n结论:\n因此答案为 F。",
+        "solution.commonErrorCauses.0": "由平方大于1只保留正数分支，遗漏小于-1的负数同样满足该条件。",
+        "solution.commonErrorCauses.1": "把充分条件和必要条件的箭头方向写反。\n先把每句话改写成明确的蕴含式，再判断正向和逆向。",
+        "content.title": "对实数$x$，令$A$表示$x>1$，$B$表示$x^2>1$，$C$表示$x^3>1$。考虑下列陈述：\nI $A$是$B$的充分条件。\nII $B$是$A$的充分条件。\nIII $C$是$A$的必要条件。\nIV $A$是$C$的必要条件。\n哪些陈述成立？",
+        "content.blocks.0.text": "对实数$x$，令$A$表示$x>1$，$B$表示$x^2>1$，$C$表示$x^3>1$。考虑下列陈述：\nI $A$是$B$的充分条件。\nII $B$是$A$的充分条件。\nIII $C$是$A$的必要条件。\nIV $A$是$C$的必要条件。\n哪些陈述成立？",
+        "content.options.0.text": "仅I和III",
+        "content.options.1.text": "仅I和IV",
+        "content.options.2.text": "仅III和IV",
+        "content.options.3.text": "仅I、II和III",
+        "content.options.4.text": "仅I、II和IV",
+        "content.options.5.text": "仅I、III和IV",
+        "content.options.6.text": "仅II、III和IV",
+        "content.options.7.text": "I、II、III和IV"
+      },
+      "en": {
+        "solution.examFocus": "Necessary and sufficient conditions: express implication directions clearly and use contraposition, counterexamples or quantifier order to assess each conclusion.",
+        "solution.reviewGuidance": "Assess the four statements independently and give a simple counterexample for each false statement. Then match the established set to the eight combinations, checking that none has been omitted or included incorrectly.",
+        "solution.commonErrorCauses.0": "Keeping only the positive branch when a square is greater than 1, overlooking negative inputs below -1.",
+        "solution.commonErrorCauses.1": "Reversing the directions of necessary and sufficient conditions. Rewrite each statement as an explicit implication before checking its forward and reverse directions.",
+        "solution.correctSolution": "Given:\n- For real $x$, A means $x>1$, B means $x^2>1$, and C means $x^3>1$.\n\nSolution steps:\n1. A implies B, so statement I is true.\n2. B does not imply A because $x<-1$ is possible, so statement II is false.\n3. A and C are equivalent for real $x$, so statements III and IV are true.\n4. The true statements are I, III and IV only.\n\nOption check:\n- A: omits IV.\n- B: omits III.\n- C: omits I.\n- D: incorrectly includes II and omits IV.\n- E: incorrectly includes II and omits III.\n- F: matches the established set I, III and IV only.\n- G: incorrectly includes II and omits I.\n- H: incorrectly includes II.\n\nConclusion:\nTherefore the answer is F."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-8F5040C91BC4",
+      "sourceHash": "a03117dec635ed0ff4e95b0028d02ca7b37d110e7bc18cdfdf1fae4f7d6d6ae8",
+      "cn": {
+        "solution.examFocus": "必要条件与充分条件：把命题写成清楚的逻辑方向，并用逆否、反例或量词顺序判断结论。",
+        "solution.reviewGuidance": "先把每句话改写成箭头或量词，再逐条判断能否倒过来使用。遇到“必然成立”时，不能推出的方向用一个反例排除；最后再去选对应的行。",
+        "solution.correctSolution": "已知条件:\n- 直线$y=mx+c$垂直于$y=2x-3$。\n下列哪个是充要条件？\n\n解题步骤:\n1. 两条非竖直的垂直直线，其斜率之积为$-1$，所以$2m=-1$，即$m=-\\tfrac12$。\n2. 对应选项D。\n\n选项核对:\n- A：遗漏负号，误得$m=1/2$。\n- B：比较了截距而非斜率，误选$c=3$。\n- C：把不相关的系数相乘，误选$mc=-1$。\n- D：$m=-1/2$正是所需充要条件。\n- E：只取相反数而没有取倒数，误得$m=-2$。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "把充分条件和必要条件的方向看反。\n先写成箭头，再决定能否使用逆命题或逆否命题。",
+        "solution.commonErrorCauses.1": "没有逐条判断各陈述的真假，直接在组合选项中排除。\n先得到完整真假表，再选择对应的行。",
+        "content.title": "直线$y=mx+c$垂直于$y=2x-3$。\n下列哪个是充要条件？",
+        "content.blocks.0.text": "直线$y=mx+c$垂直于$y=2x-3$。\n下列哪个是充要条件？"
+      },
+      "en": {
+        "solution.examFocus": "Necessary and sufficient conditions: express clear implication directions and assess them using contraposition, counterexamples or quantifier order.",
+        "solution.reviewGuidance": "Rewrite each condition as an implication or a quantified statement, then check whether it can be reversed. For a claim that must hold, rule out unsupported conclusions using a counterexample before choosing the option.",
+        "solution.commonErrorCauses.0": "Confusing the directions of sufficiency and necessity. Write an implication first, then determine whether its converse or contrapositive may be used.",
+        "solution.commonErrorCauses.1": "Choosing a combination without assessing each statement. Complete the truth-value assessment before selecting the matching row.",
+        "solution.correctSolution": "Given:\n- The line $y=mx+c$ is perpendicular to $y=2x-3$.\nWhich condition is necessary and sufficient?\n\nSolution steps:\n1. Perpendicular non-vertical lines have slopes with product $-1$, so $2m=-1$ and $m=-\\tfrac12$.\n2. Match the derived result to option D.\n\nOption check:\n- A: loses the negative sign, giving $m=1/2$.\n- B: compares intercepts rather than gradients, giving $c=3$.\n- C: multiplies unrelated coefficients, giving $mc=-1$.\n- D: matches $m=-1/2$.\n- E: negates without taking the reciprocal, giving $m=-2$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-9027FF616296",
+      "sourceHash": "245c375d502b5db919064bfb3b41f773549360b58c161ef262046213a9754903",
+      "cn": {
+        "solution.examFocus": "集合相等证明中的反向包含",
+        "solution.reviewGuidance": "证明两个集合相等必须得到双向包含；已有一向时，新增条件应直接建立缺失的反向包含。看到“哪项足以推出集合相等”时，先写出题干已经给出的包含，再只寻找缺失方向。",
+        "solution.correctSolution": "已知条件:\n- 集合$A$和$C$是集合$B$的两个不相交子集。增加下列哪个条件足以推出$B=A\\cup C$？\n\n解题步骤:\n1. 已知的包含关系给出$A\\cup C\\subseteq B$。\n2. 新增条件给出$B\\subseteq A\\cup C$，两向包含共同证明集合相等。\n   ※ 答案中应同时出现 $A\\cup C\\subseteq B$ 与 $B\\subseteq A\\cup C$。\n\n选项核对:\n- B：$B$的每个元素都属于$A$或$C$，正好补足反向包含。\n- A：$A$和$C$均非空也不能排除原集合还有别的元素，例如两个单元素子集之外还可有第三个元素。\n- C：$A$和$C$元素个数相同，并不能说明二者覆盖原集合。\n- D：$B$为有限集也不保证两个子集合起来覆盖它。\n- E：$A$是$B$的真子集，只说明有元素不在前者，不能保证这些元素都在另一个子集中。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "误以为$A$和$C$均非空就能覆盖原集合，未排除两个子集以外的元素。",
+        "solution.commonErrorCauses.1": "把$A$和$C$元素个数相同当作覆盖条件，忽略还可能存在二者以外的元素。",
+        "solution.commonErrorCauses.2": "把$B$有限误当成两个子集能够覆盖它；有限性并不建立反向包含。",
+        "solution.commonErrorCauses.3": "从$A$是$B$真子集便断定剩余元素都属于另一子集，缺少覆盖条件。",
+        "content.title": "集合$A$和$C$是集合$B$的两个不相交子集。增加下列哪个条件足以推出$B=A\\cup C$？",
+        "content.blocks.0.text": "集合$A$和$C$是集合$B$的两个不相交子集。增加下列哪个条件足以推出$B=A\\cup C$？",
+        "content.options.0.text": "$A$和$C$均非空。",
+        "content.options.1.text": "$B$的每个元素都属于$A$或$C$。",
+        "content.options.2.text": "$A$和$C$的元素个数相同。",
+        "content.options.3.text": "$B$是有限集。",
+        "content.options.4.text": "$A$是$B$的真子集。"
+      },
+      "en": {
+        "solution.examFocus": "Proving the reverse inclusion to establish equality of sets.",
+        "solution.reviewGuidance": "Equality of sets requires inclusion in both directions. When one inclusion is given, the extra condition should establish the missing reverse inclusion. Identify the inclusion already known before looking for a sufficient condition for equality.",
+        "solution.commonErrorCauses.0": "Assuming that non-empty $A$ and $C$ cover the original set, without ruling out elements outside both subsets.",
+        "solution.commonErrorCauses.1": "Treating equal cardinalities of $A$ and $C$ as a covering condition, although elements may lie outside both.",
+        "solution.commonErrorCauses.2": "Assuming that a finite $B$ is covered by the two subsets; finiteness does not establish the reverse inclusion.",
+        "solution.commonErrorCauses.3": "Inferring from $A$ being a proper subset of $B$ that every remaining element belongs to the other subset, without a covering condition.",
+        "solution.correctSolution": "Given:\n- Sets $A$ and $C$ are disjoint subsets of a set $B$. Which additional condition is sufficient to conclude that $B=A\\cup C$?\n\nSolution steps:\n1. The given inclusions yield $A\\cup C\\subseteq B$.\n2. The added condition gives $B\\subseteq A\\cup C$; the two inclusions establish equality.\n   ※ The proof must establish both $A\\cup C\\subseteq B$ and $B\\subseteq A\\cup C$.\n\nOption check:\n- B: Requiring every element of $B$ to belong to $A$ or $C$ supplies exactly the missing reverse inclusion.\n- A: Non-empty $A$ and $C$ do not rule out additional elements: two singleton subsets can leave a third element uncovered.\n- C: Equal cardinalities of $A$ and $C$ do not show that their union covers the original set.\n- D: A finite $B$ need not be covered by the two subsets.\n- E: A proper subset $A$ of $B$ leaves some elements outside it, but does not ensure that all of them lie in the other subset.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-93148F374D8B",
+      "sourceHash": "6165cce372f2b7637c5bae4cc9f1b78d099d838bdb1640d7c5c20844f18ef7e5",
+      "cn": {
+        "solution.examFocus": "唯一假命题约束下的分类排除",
+        "solution.reviewGuidance": "把“恰有一个为假”当作全局计数约束；逐个试放假命题，并沿蕴含链检查是否产生第二个假命题。题目给出真假数量和蕴含链时，可把每个候选假值作为分支入口，用逆否传播后核对总数。",
+        "solution.correctSolution": "已知条件:\n- 命题$P,Q,R$中恰有一个为假。又知$P\\Rightarrow Q$且$Q\\Rightarrow R$。哪个命题为假？\n\n解题步骤:\n1. 若$Q$为假，由$P\\Rightarrow Q$的逆否关系可得$P$也为假，从而至少有两个假命题。\n2. 若$R$为假，则$Q$继而$P$也均为假。\n3. 因此只有$P$能够为假，而$Q$及$R$均为真。\n   ※ 每个被排除分支都要写出至少两个被迫为假的命题。\n\n选项核对:\n- A：$P$为假与两个蕴含条件及恰有一个假命题的要求相容。\n- B：$Q$为假会迫使前一个命题也为假，违反恰有一个为假的条件。\n- C：$R$为假会迫使整条链上的命题均为假，违反计数条件。\n- D：$P$不可能为真，否则整条链都为真，不再有假命题。\n- E：信息足以唯一确定哪个命题为假，并非信息不足。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "令$Q$为假后没有沿逆否关系继续传播，漏掉另一个被迫为假的命题。",
+        "solution.commonErrorCauses.1": "令$R$为假后没有继续逆向传播，漏掉上游两个命题也为假。",
+        "solution.commonErrorCauses.2": "忽略$P$为真会沿蕴含链迫使其余命题也为真，与恰有一个为假矛盾。",
+        "solution.commonErrorCauses.3": "未将真假数量约束与蕴含链同时使用，误判为信息不足。",
+        "content.title": "命题$P,Q,R$中恰有一个为假。又知$P\\Rightarrow Q$且$Q\\Rightarrow R$。哪个命题为假？",
+        "content.blocks.0.text": "命题$P,Q,R$中恰有一个为假。又知$P\\Rightarrow Q$且$Q\\Rightarrow R$。哪个命题为假？",
+        "content.options.3.text": "$P$为真",
+        "content.options.4.text": "信息不足。"
+      },
+      "en": {
+        "solution.examFocus": "Case elimination under the constraint that exactly one proposition is false.",
+        "solution.reviewGuidance": "Treat “exactly one is false” as a global counting constraint. Test each possible false proposition and propagate implications to see whether a second false proposition is forced. Use contraposition to propagate a proposed false value backwards, then check the total.",
+        "solution.commonErrorCauses.0": "Setting $Q$ false without propagating the contrapositive, thereby missing another proposition that must also be false.",
+        "solution.commonErrorCauses.1": "Setting $R$ false without propagating backwards to the two earlier propositions.",
+        "solution.commonErrorCauses.2": "Overlooking that a true $P$ forces every proposition in the implication chain to be true, contradicting the requirement of exactly one false proposition.",
+        "solution.commonErrorCauses.3": "Failing to use the truth-count constraint together with the implication chain, and therefore declaring the information insufficient.",
+        "solution.correctSolution": "Given:\n- Exactly one of the propositions $P,Q,R$ is false. It is also known that $P\\Rightarrow Q$ and $Q\\Rightarrow R$. Which proposition is false?\n\nSolution steps:\n1. If $Q$ were false, contraposition of $P\\Rightarrow Q$ would make $P$ false as well, giving at least two false propositions.\n2. If $R$ were false, then $Q$ and then $P$ would also be false.\n3. Thus only $P$ can be false while $Q$ and $R$ remain true.\n   ※ For each rejected branch, identify at least two propositions forced to be false.\n\nOption check:\n- A: A false $P$ is compatible with both implications and the requirement of exactly one false proposition.\n- B: A false $Q$ forces the preceding proposition to be false as well, violating the count.\n- C: A false $R$ forces every proposition in the chain to be false, violating the count.\n- D: The proposition $P$ cannot be true, since it would force the whole chain true and leave no false proposition.\n- E: The conditions determine the false proposition uniquely, so the information is sufficient.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-9779CF3B6E32",
+      "sourceHash": "7cfcb995cfc15ef9a7751485717805a509461014bd7cadaebb98782cb4e956d6",
+      "cn": {
+        "solution.examFocus": "归纳猜想与证明：用小规模例子形成猜想，并区分支持例、反例与完整证明。",
+        "solution.reviewGuidance": "先用小例子观察规律，再决定题目要的是猜想、反例还是证明。找反例时同时核对前提和结论，二者缺一不可。",
+        "solution.correctSolution": "已知条件:\n- 图中展示了扩展为$(k+1)\\times(k+1)$正方形的归纳步骤，原正方形为$k\\times k$。\n要证明$1+3+\\cdots+(2n-1)=n^2$，需要使用哪个关于阴影边框的陈述？\n\n解题步骤:\n1. 扩展一个$k\\times k$正方形，需要新增含$k+1$个正方形的一行，再新增含$k$个其余正方形的一列。\n2. 因此阴影边框包含$(k+1)+k=2k+1$个单位正方形。\n3. 这正是下一个奇数。\n\n选项核对:\n- A：把扩大后的整个正方形都算作边框，误得边框包含$(k+1)^2$个单位正方形。\n- B：边框恰好包含$2k+1$个单位正方形，与所需陈述一致。\n- C：重复扣除了角上的单位正方形，误得边框只有$2k$个单位正方形。\n- D：只计算了新增的一行，误得边框包含$k+1$个单位正方形。\n- E：把原正方形的面积加上一个单位正方形，误得边框包含$k^2+1$个单位正方形。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "把几个支持猜想的例子当成了证明。\n有限个例子不能保证所有情况都成立。",
+        "solution.commonErrorCauses.1": "找到了反例，却没有先检查它是否满足题干前提。\n反例必须满足前提并否定结论。",
+        "content.title": "图中展示了构建$(k+1)\\times(k+1)$正方形的归纳步骤，起点为$k\\times k$正方形。\n要证明$1+3+\\cdots+(2n-1)=n^2$，需要使用哪个关于阴影边框的陈述？",
+        "content.blocks.0.text": "图中展示了构建$(k+1)\\times(k+1)$正方形的归纳步骤，起点为$k\\times k$正方形。\n要证明$1+3+\\cdots+(2n-1)=n^2$，需要使用哪个关于阴影边框的陈述？",
+        "content.blocks.1.alt": "将k×k正方形增加一行和一列，扩展为(k+1)×(k+1)正方形；新增的L形边框以阴影表示。",
+        "content.images.0.alt": "将k×k正方形增加一行和一列，扩展为(k+1)×(k+1)正方形；新增的L形边框以阴影表示。",
+        "content.images.0.svg.text.0": "将k×k正方形增加一行和一列，扩展为(k+1)×(k+1)正方形；新增的L形边框以阴影表示。",
+        "content.images.0.svg.text.1": "k × k",
+        "content.images.0.svg.text.2": "边长 k+1",
+        "content.options.0.text": "边框包含$(k+1)^2$个单位正方形",
+        "content.options.1.text": "边框恰好包含$2k+1$个单位正方形",
+        "content.options.2.text": "边框包含$2k$个单位正方形",
+        "content.options.3.text": "边框包含$k+1$个单位正方形",
+        "content.options.4.text": "边框包含$k^2+1$个单位正方形"
+      },
+      "en": {
+        "solution.examFocus": "Conjecture and proof: use small examples to identify a pattern and distinguish supporting examples, counterexamples and a complete proof.",
+        "solution.reviewGuidance": "Observe small cases first, then determine whether the task asks for a conjecture, a counterexample or a proof. A counterexample must satisfy the premise and refute the conclusion.",
+        "solution.commonErrorCauses.0": "Treating a few supporting examples as a proof. Finitely many examples cannot establish every case.",
+        "solution.commonErrorCauses.1": "Claiming a counterexample without checking the stated premise. A counterexample must satisfy the premise and make the conclusion false.",
+        "solution.correctSolution": "Given:\n- The diagram illustrates an induction step for building a $(k+1)\\times(k+1)$ square from a $k\\times k$ square.\nWhich statement about the shaded border is required to prove $1+3+\\cdots+(2n-1)=n^2$?\n\nSolution steps:\n1. Extending a $k\\times k$ square adds one new row of $k+1$ squares and one new column of $k$ further squares.\n2. The shaded border therefore contains $(k+1)+k=2k+1$ unit squares.\n3. This is the next odd number.\n\nOption check:\n- A: Counts the entire enlarged square, $(k+1)^2$ unit squares, rather than the border.\n- B: The border contains exactly $2k+1$ unit squares, as required.\n- C: Subtracts the shared corner twice rather than once, incorrectly leaving $2k$ unit squares.\n- D: Counts only the new row of $k+1$ unit squares.\n- E: Adds one unit square to the old area, incorrectly giving $k^2+1$ for the border.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-997B6AF5F4D2",
+      "sourceHash": "7e9a436bf3a753657625c14c59e3da853708ff61759b156d3ec38487deddc07f",
+      "cn": {
+        "solution.examFocus": "从双射复合分别推出左函数单射与右函数满射，并识别未被复合访问的中间集合元素。",
+        "solution.reviewGuidance": "复习时用三集合映射图标出 $f(A)$。复合函数只观察 $g$ 在 $f(A)$ 上的行为；对关于整个 $B$ 的主张，应尝试在 $B\\setminus f(A)$ 添加额外元素构造反例。",
+        "solution.correctSolution": "已知条件:\n- 函数$f:A\\to B$及$g:B\\to C$的复合$g\\circ f$为双射。\n\n解题步骤:\n1. $g\\circ f$为单射，意味着具有相同$f$像的输入必须相同，因此$f$为单射，I成立。\n2. $g\\circ f$为满射，意味着$C$中的每个元素都能通过$g$到达，因此$g$为满射，II成立。\n3. $g$可能把$B$中位于$f(A)$以外的元素映射到已有像上，因此复合为双射并不能保证$g$在整个$B$上为单射；III不一定成立。\n4. 因此只有I和II能由条件保证成立。\n\n选项核对:\n- A：未选中任何陈述，而逐条判断可知I和II成立。\n- B：只选I，遗漏II。\n- C：只选II，遗漏I。\n- D：错误地只选III，而能保证的陈述为I和II。\n- E：恰好选出能保证成立的I和II。\n- F：错误纳入III，并遗漏II。\n- G：错误纳入III，并遗漏I。\n- H：错误纳入不能由条件保证的III。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "把复合单射误推出 $g$ 在整个 $B$ 上单射。",
+        "solution.commonErrorCauses.1": "把复合满射误推出 $f$ 满射。",
+        "solution.commonErrorCauses.2": "忽略 $B\\setminus f(A)$ 上 $g$ 可以怎样取值。",
+        "solution.commonErrorCauses.3": "没有分别拆解双射的单射与满射两部分。",
+        "content.title": "函数$f:A\\to B$及$g:B\\to C$的复合$g\\circ f$为双射。考虑下列陈述。",
+        "content.blocks.0.text": "函数$f:A\\to B$及$g:B\\to C$的复合$g\\circ f$为双射。考虑下列陈述。",
+        "content.blocks.1.text": "I $f$为单射。",
+        "content.blocks.2.text": "II $g$为满射。",
+        "content.blocks.3.text": "III $g$为单射。",
+        "content.blocks.4.text": "哪些陈述成立？",
+        "content.options.0.text": "以上陈述均不一定成立",
+        "content.options.1.text": "仅I",
+        "content.options.2.text": "仅II",
+        "content.options.3.text": "仅III",
+        "content.options.4.text": "仅I和II",
+        "content.options.5.text": "仅I和III",
+        "content.options.6.text": "仅II和III",
+        "content.options.7.text": "I、II和III"
+      },
+      "en": {
+        "solution.examFocus": "Deduce injectivity of the first function and surjectivity of the second from a bijective composition, while accounting for unused elements of the intermediate set.",
+        "solution.reviewGuidance": "Mark $f(A)$ in a diagram of the three sets. The composition observes only the behaviour of $g$ on $f(A)$. To test a claim about all of $B$, try adding elements in $B\\setminus f(A)$ to construct a counterexample.",
+        "solution.commonErrorCauses.0": "Inferring from injectivity of the composition that $g$ is injective on all of $B$.",
+        "solution.commonErrorCauses.1": "Inferring from surjectivity of the composition that $f$ is surjective.",
+        "solution.commonErrorCauses.2": "Ignoring the choices available on $B\\setminus f(A)$ for $g$.",
+        "solution.commonErrorCauses.3": "Failing to separate the injective and surjective parts of bijectivity.",
+        "solution.correctSolution": "Given:\n- Functions $f:A\\to B$ and $g:B\\to C$ have a bijective composition $g\\circ f$.\n\nSolution steps:\n1. Injectivity of $g\\circ f$ forces equal $f$-images to come from equal inputs, so $f$ is injective and I is true.\n2. Surjectivity of $g\\circ f$ means every element of $C$ is reached through $g$, so $g$ is surjective and II is true.\n3. The function $g$ may identify elements of $B$ outside $f(A)$, so the composite need not force $g$ to be injective on all of $B$; III is not necessarily true.\n4. Only I and II are guaranteed by the conditions.\n\nOption check:\n- A: This represents none of I, II and III, whereas the statement-by-statement test gives I and II only.\n- B: This represents I only, whereas the statement-by-statement test gives I and II only.\n- C: This represents II only, whereas the statement-by-statement test gives I and II only.\n- D: This represents III only, whereas the statement-by-statement test gives I and II only.\n- E: This retains exactly the true statements: I and II only.\n- F: This represents I and III only, whereas the statement-by-statement test gives I and II only.\n- G: This represents II and III only, whereas the statement-by-statement test gives I and II only.\n- H: This represents I, II and III, whereas the statement-by-statement test gives I and II only.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-99B06C59E50D",
+      "sourceHash": "a33a371d00c2837fcad3d8a9e1add27810dc77b7626b398ed67a8b715328d3d5",
+      "cn": {
+        "solution.examFocus": "证明方法：选择与目标命题等价或足以推出目标的证明方法，并保持每一步方向正确。",
+        "solution.reviewGuidance": "先写清要证明的箭头方向，再选择直接证明、逆否或反证。归纳题则把 $k+1$ 项拆回 $k$ 项的已知结构；最后检查每个等式是不是恒等式。",
+        "solution.correctSolution": "已知条件:\n- 图中给出命题“若$3\\mid n^2$，则$3\\mid n$”（其中$n$为整数）的四条拟用证明路线。\n哪条路线在逻辑上有效？\n\n解题步骤:\n1. 检验有限多个例子，不能证明对每个整数均成立的命题。\n2. 逆否命题是“若$3\\nmid n$，则$3\\nmid n^2$”，可通过模3的非零余数验证。\n3. 因此路线B有效。\n\n选项核对:\n- A：把数值例子当作全称证明，误选路线A。\n- B：在循环论证中直接假设目标结论，误选路线D。\n- C：路线B通过逆否命题证明原命题，有效。\n- D：只证明逆命题而非目标命题，误选路线C。\n- E：忽视各条路线的不同逻辑缺陷，误判四条均有效。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "只证明了原命题的逆命题。\n逆命题成立也不能替代原命题；优先使用逆否或反证。",
+        "solution.commonErrorCauses.1": "归纳步骤没有把新一项写成“归纳假设的倍数加上已知倍数”。\n先保留 $8^k-1$ 这样的假设结构，再整理剩余项。",
+        "content.title": "图中给出命题“若$3\\mid n^2$，则$3\\mid n$”（其中$n$为整数）的四条拟用证明路线。\n哪条路线在逻辑上有效？",
+        "content.blocks.0.text": "图中给出命题“若$3\\mid n^2$，则$3\\mid n$”（其中$n$为整数）的四条拟用证明路线。\n哪条路线在逻辑上有效？",
+        "content.blocks.1.alt": "路线A检验例子；路线B证明逆否命题；路线C证明逆命题；路线D假设结论成立。",
+        "content.images.0.alt": "路线A检验例子；路线B证明逆否命题；路线C证明逆命题；路线D假设结论成立。",
+        "content.images.0.svg.text.0": "路线A检验例子；路线B证明逆否命题；路线C证明逆命题；路线D假设结论成立。",
+        "content.images.0.svg.text.1": "A",
+        "content.images.0.svg.text.2": "检验 n = 3, 6, 9。",
+        "content.images.0.svg.text.3": "B",
+        "content.images.0.svg.text.4": "证明逆否命题。",
+        "content.images.0.svg.text.5": "C",
+        "content.images.0.svg.text.6": "证明逆命题。",
+        "content.images.0.svg.text.7": "D",
+        "content.images.0.svg.text.8": "假设结论成立。",
+        "content.options.0.text": "路线A",
+        "content.options.1.text": "路线D",
+        "content.options.2.text": "路线B",
+        "content.options.3.text": "路线C",
+        "content.options.4.text": "全部四条路线"
+      },
+      "en": {
+        "solution.examFocus": "Proof methods: choose a method equivalent to the target statement or sufficient to establish it, preserving the direction of each implication.",
+        "solution.reviewGuidance": "Write the implication to be proved before choosing a direct proof, contraposition or contradiction. In induction, relate the $k+1$ case to the structure of the $k$ case, and check every asserted identity.",
+        "solution.commonErrorCauses.0": "Proving only the converse of the original statement. Establishing the converse does not prove the original; use contraposition or contradiction where appropriate.",
+        "solution.commonErrorCauses.1": "Failing to express the next induction case as a multiple of the induction hypothesis plus a known multiple. Retain the assumed structure, such as $8^k-1$, before rearranging the remaining terms.",
+        "solution.correctSolution": "Given:\n- The diagram gives four proposed proof routes for the statement: if $3\\mid n^2$, then $3\\mid n$, where $n$ is an integer.\nWhich route is logically valid?\n\nSolution steps:\n1. Checking finitely many examples cannot prove a claim for every integer.\n2. The contrapositive says that if $3\\nmid n$, then $3\\nmid n^2$, which follows from the non-zero residues modulo 3.\n3. Thus Route B is valid.\n\nOption check:\n- A: accepts numerical examples as a universal proof, giving Route A.\n- B: assumes the desired conclusion in a circular argument, giving Route D.\n- C: matches Route B.\n- D: proves the converse rather than the target, giving Route C.\n- E: ignores distinct logical defects, giving All four routes.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-9AD28187C658",
+      "sourceHash": "8be17c823a58bf316c4bbb8f49349664c76a7f7a28ff50dcd85867ba00119b66",
+      "cn": {
+        "solution.examFocus": "区分单调递增、严格递增与导数处处正，并用标准反例检验逆向主张。",
+        "solution.reviewGuidance": "复习时建立对应表：$f'>0$ 处处是严格递增的充分条件；严格递增只保证可导点的导数不为负。为逆命题准备 $x^3$ 和含平坦区间的可导函数反例。",
+        "solution.correctSolution": "已知条件:\n- 函数$f$在$\\mathbb R$上可导且严格递增。\n\n解题步骤:\n1. 可导递增函数的导数在任何点都不可能为负，因此陈述I成立。\n2. 严格递增的可导函数可以在孤立点处导数为零，例如$f(x)=x^3$在$x=0$处，因此II不成立。\n3. 导数非负只能保证函数非减；仅在一点导数为正，不能排除其他位置出现常值区间，因此III不成立。\n4. 因此只有陈述I成立。\n\n选项核对:\n- A：未选中任何陈述，遗漏了成立的I。\n- B：恰好选出成立的I。\n- C：只选II，而II并非正确的一般结论，且遗漏了I。\n- D：只选III，而III不成立，且遗漏了I。\n- E：错误纳入II。\n- F：错误纳入III。\n- G：错误纳入II和III，并遗漏I。\n- H：错误纳入II和III。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "由严格递增直接推出导数处处大于零，忽略 $x^3$。",
+        "solution.commonErrorCauses.1": "把非减函数与严格递增函数混为一谈。",
+        "solution.commonErrorCauses.2": "认为一个点导数为正可以控制整条实轴。",
+        "solution.commonErrorCauses.3": "只凭函数图像直觉，不检查导数条件的量词范围。",
+        "content.title": "设$f$在$\\mathbb R$上可导且严格递增。考虑下列陈述。",
+        "content.blocks.0.text": "设$f$在$\\mathbb R$上可导且严格递增。考虑下列陈述。",
+        "content.blocks.1.text": "I $f'(x)\\ge0$对每个实数$x$成立。",
+        "content.blocks.2.text": "II $f'(x)>0$对每个实数$x$成立。",
+        "content.blocks.3.text": "III 若可导函数$g$满足$g'(x)\\ge0$（对每个$x$），且$g'(0)>0$，则$g$在$\\mathbb R$上严格递增。",
+        "content.blocks.4.text": "哪些陈述成立？",
+        "content.options.0.text": "以上陈述均不成立",
+        "content.options.1.text": "仅I",
+        "content.options.2.text": "仅II",
+        "content.options.3.text": "仅III",
+        "content.options.4.text": "仅I和II",
+        "content.options.5.text": "仅I和III",
+        "content.options.6.text": "仅II和III",
+        "content.options.7.text": "I、II和III"
+      },
+      "en": {
+        "solution.examFocus": "Distinguish increasing, strictly increasing and having a strictly positive derivative everywhere, using standard counterexamples to test reverse claims.",
+        "solution.reviewGuidance": "Record the implications: $f'>0$ everywhere is sufficient for strict increase, whereas strict increase guarantees only a non-negative derivative wherever it exists. Use $x^3$ and differentiable functions with flat intervals to test converse claims.",
+        "solution.commonErrorCauses.0": "Inferring an everywhere positive derivative from strict increase, overlooking $x^3$.",
+        "solution.commonErrorCauses.1": "Confusing a non-decreasing function with a strictly increasing function.",
+        "solution.commonErrorCauses.2": "Assuming that positivity of the derivative at one point controls the whole real line.",
+        "solution.commonErrorCauses.3": "Relying on a graph impression without checking the quantifiers in the derivative conditions.",
+        "solution.correctSolution": "Given:\n- The function $f$ is differentiable and strictly increasing on $\\mathbb R$.\n\nSolution steps:\n1. The derivative of a differentiable increasing function cannot be negative at any point, so statement I is true.\n2. A strictly increasing differentiable function may have derivative zero at isolated points, as $f(x)=x^3$ does at $x=0$; II is false.\n3. A non-negative derivative makes a function non-decreasing, but positivity at one point does not prevent flat intervals elsewhere; III is false.\n4. The true statement is I only.\n\nOption check:\n- A: This represents none of I, II and III, whereas the statement-by-statement test gives I only.\n- B: This retains exactly the true statements: I only.\n- C: This represents II only, whereas the statement-by-statement test gives I only.\n- D: This represents III only, whereas the statement-by-statement test gives I only.\n- E: This represents I and II only, whereas the statement-by-statement test gives I only.\n- F: This represents I and III only, whereas the statement-by-statement test gives I only.\n- G: This represents II and III only, whereas the statement-by-statement test gives I only.\n- H: This represents I, II and III, whereas the statement-by-statement test gives I only.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-9C48E0AAF0DE",
+      "sourceHash": "f95bc3a139092b5e78112054c3d2e5f042645053b4b5e988663d119f35d29e1f",
+      "cn": {
+        "solution.examFocus": "用互斥且穷尽的奇偶分类建立矛盾证明，并确认每个分支都与常数的模性质冲突。",
+        "solution.reviewGuidance": "复习时先写案例覆盖表：同奇偶与异奇偶。每个分支分别记录平方差的模 $4$ 或奇偶性，最后明确写出“互斥且穷尽”，避免只完成局部排除。",
+        "solution.correctSolution": "已知条件:\n- 方程为$x^2-y^2=2026$，其中$x$和$y$均为整数。\n\n解题步骤:\n1. 若$x$和$y$同奇偶，则两者的平方模$4$同余，所以$x^2-y^2\\equiv0\\pmod4$，与$2026\\equiv2\\pmod4$矛盾。\n2. 若二者异奇偶，则平方也异奇偶，因此平方差为奇数，与2026为偶数矛盾。\n3. 同奇偶与异奇偶两种情形穷尽所有整数对，因此不存在整数解。\n\n选项核对:\n- A：两种奇偶情形穷尽所有整数对，并且均与2026的余数性质矛盾，因此证明正确。\n- B：同奇偶整数的平方模$4$同余，所以第(I)行正确。\n- C：异奇偶整数的平方差为奇数，所以第(II)行正确。\n- D：任意两个整数要么同奇偶，要么异奇偶，因此第(III)行的分类穷尽全部情形。\n- E：奇偶性论证没有使用正数限制，因此同样覆盖负整数和零。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "只排除同奇偶而漏掉异奇偶。",
+        "solution.commonErrorCauses.1": "只证明同奇偶整数的平方差能被 2 整除，却没有证明本题所需的被 4 整除。",
+        "solution.commonErrorCauses.2": "没有说明两个分支穷尽全部整数对。",
+        "solution.commonErrorCauses.3": "看到 $2026$ 为偶数就误以为可能来自异奇偶平方差。",
+        "content.title": "考虑下列关于方程$x^2-y^2=2026$的整数解的证明。",
+        "content.blocks.0.text": "考虑下列关于方程$x^2-y^2=2026$的整数解的证明。",
+        "content.blocks.1.text": "(I) 若$x$和$y$同奇偶，则$x^2-y^2$能被$4$整除，但$2026\\equiv2\\pmod4$。",
+        "content.blocks.2.text": "(II) 若$x$和$y$异奇偶，则$x^2-y^2$为奇数，但$2026$为偶数。",
+        "content.blocks.3.text": "(III) 两种情形穷尽所有整数对，因此方程没有整数解。",
+        "content.blocks.4.text": "下列哪个选项最准确地评价了这个证明？",
+        "content.options.0.text": "证明完全正确",
+        "content.options.1.text": "证明有误，首个错误出现在第(I)行",
+        "content.options.2.text": "证明有误，首个错误出现在第(II)行",
+        "content.options.3.text": "证明有误，首个错误出现在第(III)行",
+        "content.options.4.text": "该论证只排除了正整数解"
+      },
+      "en": {
+        "solution.examFocus": "A proof by contradiction using mutually exclusive and exhaustive parity cases, each conflicting with the residue properties of the constant.",
+        "solution.reviewGuidance": "List the same-parity and opposite-parity cases first. Record the difference of the squares modulo $4$ or its parity in each case, then explicitly state that the cases are mutually exclusive and exhaustive.",
+        "solution.commonErrorCauses.0": "Ruling out only equal parity and overlooking opposite parity.",
+        "solution.commonErrorCauses.1": "Claiming only divisibility by 2 for a difference of squares with equal parity, without establishing divisibility by 4.",
+        "solution.commonErrorCauses.2": "Failing to state why the two cases cover every pair of integers.",
+        "solution.commonErrorCauses.3": "Assuming that an even $2026$ could be a difference of squares of integers with opposite parity.",
+        "solution.correctSolution": "Given:\n- The equation is $x^2-y^2=2026$, where $x$ and $y$ are integers.\n\nSolution steps:\n1. If $x$ and $y$ have the same parity, their squares are congruent modulo $4$, so $x^2-y^2\\equiv0\\pmod4$, contradicting $2026\\equiv2\\pmod4$.\n2. If they have opposite parity, their squares have opposite parity, so their difference is odd, again contradicting the even number 2026.\n3. The same-parity and opposite-parity cases exhaust all integer pairs, so no integer solution exists.\n\nOption check:\n- A: The two parity cases exhaust all integer pairs and both contradict the residue properties of 2026, so the proof is correct.\n- B: Squares of integers with the same parity are congruent modulo $4$, so line (I) is correct.\n- C: Squares of integers with opposite parity have an odd difference, so line (II) is correct.\n- D: Every pair of integers has either the same parity or opposite parity, so line (III) is exhaustive.\n- E: The parity argument does not use positivity and therefore covers negative integers and zero as well.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-9CEA5A94EF71",
+      "sourceHash": "35c9899cc046174a366e818b2420ab20d78e35a249315819b5be079e4dca3e85",
+      "cn": {
+        "solution.examFocus": "必要条件与充分条件：把命题写成清楚的逻辑方向，并用逆否、反例或量词顺序判断结论。",
+        "solution.reviewGuidance": "先把每句话改写成箭头或量词，再逐条判断能否倒过来使用。遇到“必然成立”时，不能推出的方向用一个反例排除；最后再去选对应的行。",
+        "solution.correctSolution": "已知条件:\n- 一个首一实系数二次多项式有两个不同的正根。\n下列哪个条件是必要而非充分条件？\n\n解题步骤:\n1. 常数项是两个正根的乘积，因此必为正；但仅有常数项为正，并不能保证有两个不同的正根。\n2. 对应选项D。\n\n选项核对:\n- A：判别式为零意味着重根，而非两个不同的根。\n- B：忽略了一次项系数是两根之和的相反数，误以为$x$的系数为正。\n- C：两根之和为零与两个根均为正矛盾。\n- D：常数项为正是必要条件，但不充分。\n- E：常数项为负会使两根异号，与两个根均为正矛盾。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "把充分条件和必要条件的方向看反。\n先写成箭头，再决定能否使用逆命题或逆否命题。",
+        "solution.commonErrorCauses.1": "没有逐条判断各陈述的真假，直接在组合选项中排除。\n先得到完整真假表，再选择对应的行。",
+        "content.title": "一个首一实系数二次多项式有两个不同的正根。\n下列哪个条件是必要而非充分条件？",
+        "content.blocks.0.text": "一个首一实系数二次多项式有两个不同的正根。\n下列哪个条件是必要而非充分条件？",
+        "content.options.0.text": "判别式为零",
+        "content.options.1.text": "$x$的系数为正",
+        "content.options.2.text": "两根之和为零",
+        "content.options.3.text": "常数项为正",
+        "content.options.4.text": "常数项为负"
+      },
+      "en": {
+        "solution.examFocus": "Necessary and sufficient conditions: express clear implication directions and assess them using contraposition, counterexamples or quantifier order.",
+        "solution.reviewGuidance": "Rewrite each condition as an implication or quantified statement and check whether it may be reversed. For a claim that must hold, rule out unsupported conclusions with a counterexample before selecting the option.",
+        "solution.commonErrorCauses.0": "Confusing the directions of sufficiency and necessity. Write an implication first, then decide whether the converse or contrapositive is available.",
+        "solution.commonErrorCauses.1": "Choosing a combination without first assessing each statement. Complete the truth-value assessment before selecting the matching row.",
+        "solution.correctSolution": "Given:\n- A monic quadratic with real coefficients has two distinct positive roots.\nWhich condition is necessary but not sufficient?\n\nSolution steps:\n1. The constant term is the product of the two positive roots, so it is positive; positivity alone does not guarantee two distinct positive roots.\n2. Match the derived result to option D.\n\nOption check:\n- A: A zero discriminant gives repeated roots, contradicting the requirement of distinct roots.\n- B: The coefficient of $x$ is the negative of the root sum, so it is negative.\n- C: Two positive roots cannot have a zero sum.\n- D: A positive constant term is necessary but not sufficient.\n- E: A negative constant term gives roots of opposite signs.\n\nConclusion:\nTherefore the answer is D."
+      }
+    }
+  ]
+}

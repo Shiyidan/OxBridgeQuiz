@@ -1,0 +1,538 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "110000",
+  "questions": [
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E07-020",
+      "sourceHash": "8021a3683e2c41ce62566f5a0f8be03d5ad447d9eb4265dac3ac481f3e9c678e",
+      "cn": {
+        "content.title": "三角形 $ABC$ 在 $B$ 处为直角。图中给出 $AC=18$ 厘米，且 $\\angle ACB=30^\\circ$。",
+        "content.blocks.0.text": "三角形 $ABC$ 在 $B$ 处为直角。图中给出 $AC=18$ 厘米，且 $\\angle ACB=30^\\circ$。",
+        "content.blocks.1.text": "求 $AB$。",
+        "content.options.0.text": "$6$ 厘米",
+        "content.options.1.text": "$9$ 厘米",
+        "content.options.2.text": "$9\\sqrt2$ 厘米",
+        "content.options.3.text": "$9\\sqrt3$ 厘米",
+        "content.options.4.text": "$18\\sqrt3$ 厘米",
+        "content.blocks.2.alt": "题目示意图",
+        "content.images.0.alt": "题目示意图",
+        "content.images.0.svg.text.3": "18厘米",
+        "solution.reviewGuidance": "重做时写出 $AB=18\\sin30^\\circ=9$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 三角形 $ABC$ 在 $B$ 处为直角。图中给出 $AC=18$ 厘米，且 $\\angle ACB=30^\\circ$。 求 $AB$。\n\n解题步骤:\n1. AB 是30度角的对边，AC 是斜边。\n2. 因此，$AB=18\\sin30^\\circ=9$ 厘米。\n3. 对照原图或原始尺寸重新检查角度或长度关系以及所需单位；由此确认选项 B。\n\n选项核对:\n\n- A：$6$ 厘米——使用斜边的三分之一。\n- B：$9$ 厘米是完整计算得到的结果。\n- C：$9\\sqrt2$ 厘米——使用45度角的比值。\n- D：$9\\sqrt3$ 厘米——使用余弦而非正弦。\n- E：$18\\sqrt3$ 厘米——将斜边乘以正切值。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $AB=18\\sin30^\\circ=9$，完整计算后得到正确选项所对应的结果，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：角关系或所在象限判断错误。核对时应回到关键关系 $AB=18\\sin30^\\circ=9$，完整计算后得到正确选项所对应的结果，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $AB=18\\sin30^\\circ=9$，完整计算后得到正确选项所对应的结果，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $AB=18\\sin30^\\circ=9$，完整计算后得到正确选项所对应的结果，并用原条件排除该选项。",
+        "content.images.0.svg.text.0": "A",
+        "content.images.0.svg.text.1": "B",
+        "content.images.0.svg.text.2": "C",
+        "content.images.0.svg.text.4": "30°",
+        "content.images.0.svg.text.5": "AB = ?"
+      },
+      "en": {
+        "solution.examFocus": "Coordinate geometry problems: Identify graph invariants such as coordinates, gradients, intercepts, intersections or symmetry before calculating; the key relations in this problem are $AB=18\\sin30^\\circ=9$.",
+        "solution.reviewGuidance": "When reworking the problem, write $AB=18\\sin30^\\circ=9$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $AB=18\\sin30^\\circ=9$, and complete the calculation to obtain the result corresponding to the correct option, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: The angle relation or quadrant has been identified incorrectly. When checking, return to the key relation $AB=18\\sin30^\\circ=9$, and complete the calculation to obtain the result corresponding to the correct option, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $AB=18\\sin30^\\circ=9$, and complete the calculation to obtain the result corresponding to the correct option, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $AB=18\\sin30^\\circ=9$, and complete the calculation to obtain the result corresponding to the correct option, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Triangle $ABC$ is right-angled at $B$. The diagram shows $AC=18$ cm and $\\angle ACB=30^\\circ$.\n- Find $AB$.\n\nSolution steps:\n\n1. AB is opposite the 30-degree angle and AC is the hypotenuse.\n2. Therefore, $AB=18\\sin30^\\circ=9$ cm.\n3. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option B.\n\nChecking the options:\n\n- A: $6$ cm — Use one third of the hypotenuse.\n- B: $9$ cm is the result established by the completed calculation.\n- C: $9\\sqrt2$ cm — Use a 45-degree ratio.\n- D: $9\\sqrt3$ cm — Use cosine rather than sine.\n- E: $18\\sqrt3$ cm — Multiply by tangent with the hypotenuse.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E07-021",
+      "sourceHash": "d80d2f169aa40c74e2320381c783aa37138af822a51ce535617428d436fb2f2f",
+      "cn": {
+        "content.title": "一组人中，42人喜欢徒步，31人喜欢骑行，9人两者都喜欢，5人两者都不喜欢。",
+        "content.blocks.0.text": "一组人中，42人喜欢徒步，31人喜欢骑行，9人两者都喜欢，5人两者都不喜欢。",
+        "content.blocks.1.text": "这组人共有多少人？",
+        "solution.reviewGuidance": "重做时写出 $42+31-9=64$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 一组人中，42人喜欢徒步，31人喜欢骑行，9人两者都喜欢，5人两者都不喜欢。 这组人共有多少人？\n\n解题步骤:\n1. 因此，至少喜欢其中一项的人数为 $42+31-9=64$。\n2. 再加上两者都不喜欢的五人，总人数为69。\n3. 将 $69$ 代入原关系并验证每项限制条件；由此确认选项 C。\n\n选项核对:\n\n- A：$59$——遗漏两组都不属于的人。\n- B：$64$——将交集减去了两次。\n- C：$69$ 是完整计算得到的结果。\n- D：$73$——直接相加，未扣除重叠部分。\n- E：$78$——加上重叠部分与两者都不喜欢的人数。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A：漏掉题干中的一个条件、项或运算因子。核对时应回到关键关系 $42+31-9=64$，完整计算后得到$69$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $42+31-9=64$，完整计算后得到$69$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $42+31-9=64$，完整计算后得到$69$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $42+31-9=64$，完整计算后得到$69$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Systematic listing: Identify the sample space and the restrictions on the events, then apply counting, addition or multiplication rules to find the probability; the key relations in this problem are $42+31-9=64$.",
+        "solution.reviewGuidance": "When reworking the problem, write $42+31-9=64$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: A stated condition, term or multiplicative factor has been omitted. When checking, return to the key relation $42+31-9=64$, and complete the calculation to obtain $69$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $42+31-9=64$, and complete the calculation to obtain $69$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $42+31-9=64$, and complete the calculation to obtain $69$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $42+31-9=64$, and complete the calculation to obtain $69$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- In a group, 42 people enjoy hiking, 31 enjoy cycling, 9 enjoy both and 5 enjoy neither.\n- How many people are in the group?\n\nSolution steps:\n\n1. Therefore, the union contains $42+31-9=64$ people.\n2. Including the five who enjoy neither gives 69.\n3. Substitute $69$ into the original relation and verify every stated restriction; this confirms option C.\n\nChecking the options:\n\n- A: $59$— Omit those in neither group.\n- B: $64$— Subtract the intersection twice.\n- C: $69$ is the result established by the completed calculation.\n- D: $73$— Add without removing overlap.\n- E: $78$— Add overlap and neither.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E07-023",
+      "sourceHash": "a2d38fa19ff9b7ad8c86d23007d3292e41a5afde8c12bc4ddfd9b4146b39babe",
+      "cn": {
+        "content.title": "计算 $\\left(\\dfrac{\\sqrt7+\\sqrt3}{\\sqrt7-\\sqrt3}\\right)^2$。",
+        "content.blocks.0.text": "计算 $\\left(\\dfrac{\\sqrt7+\\sqrt3}{\\sqrt7-\\sqrt3}\\right)^2$。",
+        "solution.reviewGuidance": "重做时写出 $(5+\\sqrt{21})/2$、$(25+10\\sqrt{21}+21)/4=(23+5\\sqrt{21})/2$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、D 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 计算 $\\left(\\dfrac{\\sqrt7+\\sqrt3}{\\sqrt7-\\sqrt3}\\right)^2$。\n\n解题步骤:\n1. 将括号内的比值有理化，得到 $(5+\\sqrt{21})/2$。\n2. 平方后得到 $(25+10\\sqrt{21}+21)/4=(23+5\\sqrt{21})/2$。\n3. 将 $\\dfrac{23+5\\sqrt{21}}2$ 代入原关系并验证每项限制条件；由此确认选项 E。\n\n选项核对:\n\n- A：$\\dfrac{23-5\\sqrt{21}}2$——使用共轭的符号。\n- B：$46+10\\sqrt{21}$——将表达式加倍，而不是平方。\n- C：$10+2\\sqrt{21}$——未进行平方就停止。\n- D：$23+5\\sqrt{21}$——忘记除以二。\n- E：$\\dfrac{23+5\\sqrt{21}}2$ 是完整计算得到的结果。\n\n结论:\n\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A：顺序、方向或正负号处理反了。核对时应依次保留 $(5+\\sqrt{21})/2$、$(25+10\\sqrt{21}+21)/4=(23+5\\sqrt{21})/2$，再得到$\\dfrac{23+5\\sqrt{21}}2$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：代数展开、因式分解、幂或根式的处理不完整。核对时应依次保留 $(5+\\sqrt{21})/2$、$(25+10\\sqrt{21}+21)/4=(23+5\\sqrt{21})/2$，再得到$\\dfrac{23+5\\sqrt{21}}2$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：把中间量或尚未完成的结果当成最终答案。核对时应依次保留 $(5+\\sqrt{21})/2$、$(25+10\\sqrt{21}+21)/4=(23+5\\sqrt{21})/2$，再得到$\\dfrac{23+5\\sqrt{21}}2$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 D：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $(5+\\sqrt{21})/2$、$(25+10\\sqrt{21}+21)/4=(23+5\\sqrt{21})/2$，再得到$\\dfrac{23+5\\sqrt{21}}2$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Exact calculations with fractions, surds and pi: Retain exact values and the correct order of operations, and approximate or compare only at the end as required; the key relations in this problem are $(5+\\sqrt{21})/2$, $(25+10\\sqrt{21}+21)/4=(23+5\\sqrt{21})/2$.",
+        "solution.reviewGuidance": "When reworking the problem, write $(5+\\sqrt{21})/2$, $(25+10\\sqrt{21}+21)/4=(23+5\\sqrt{21})/2$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, C, D which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The order, direction or sign has been reversed. When checking, retain in order $(5+\\sqrt{21})/2$, $(25+10\\sqrt{21}+21)/4=(23+5\\sqrt{21})/2$, then obtain $\\dfrac{23+5\\sqrt{21}}2$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: Algebraic expansion, factorisation, powers or surds have not been handled completely. When checking, retain in order $(5+\\sqrt{21})/2$, $(25+10\\sqrt{21}+21)/4=(23+5\\sqrt{21})/2$, then obtain $\\dfrac{23+5\\sqrt{21}}2$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option C: An intermediate quantity or unfinished result has been treated as the final answer. When checking, retain in order $(5+\\sqrt{21})/2$, $(25+10\\sqrt{21}+21)/4=(23+5\\sqrt{21})/2$, then obtain $\\dfrac{23+5\\sqrt{21}}2$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option D: A stated condition, term or multiplicative factor has been omitted. When checking, retain in order $(5+\\sqrt{21})/2$, $(25+10\\sqrt{21}+21)/4=(23+5\\sqrt{21})/2$, then obtain $\\dfrac{23+5\\sqrt{21}}2$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Evaluate $\\left(\\dfrac{\\sqrt7+\\sqrt3}{\\sqrt7-\\sqrt3}\\right)^2$.\n\nSolution steps:\n\n1. Rationalising the inner ratio gives $(5+\\sqrt{21})/2$.\n2. Squaring gives $(25+10\\sqrt{21}+21)/4=(23+5\\sqrt{21})/2$.\n3. Substitute $\\dfrac{23+5\\sqrt{21}}2$ into the original relation and verify every stated restriction; this confirms option E.\n\nChecking the options:\n\n- A: $\\dfrac{23-5\\sqrt{21}}2$— Use the conjugate sign.\n- B: $46+10\\sqrt{21}$— Double rather than square the expression.\n- C: $10+2\\sqrt{21}$— Stop before squaring.\n- D: $23+5\\sqrt{21}$— Forget to divide by two.\n- E: $\\dfrac{23+5\\sqrt{21}}2$ is the result established by the completed calculation.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E07-024",
+      "sourceHash": "a3c61a56936a74c8fc381897fde93ea38d96cf3ee6bdb783b49ea7ba6ba573a3",
+      "cn": {
+        "content.title": "一组18名学生的平均分为27分。又有六名学生加入，使整体平均分提高到30分。",
+        "content.blocks.0.text": "一组18名学生的平均分为27分。又有六名学生加入，使整体平均分提高到30分。",
+        "content.blocks.1.text": "新加入的六名学生的平均分是多少？",
+        "solution.reviewGuidance": "重做时写出 $18\\times27=486$、$24\\times30=720$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 B、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 一组18名学生的平均分为27分。又有六名学生加入，使整体平均分提高到30分。 新加入的六名学生的平均分是多少？\n\n解题步骤:\n1. 原总分为 $18\\times27=486$，新的总分为 $24\\times30=720$。\n2. 因此，六名新同学的总分为234分。\n3. 因此，他们的平均分为39分。\n4. 检查有利结果数与总结果数是否采用相同的限制条件，并确认概率位于0与1之间；由此确认选项 A。\n\n选项核对:\n\n- A：$39$ 是完整计算得到的结果。\n- B：$36$——使用两个平均数之差乘以12。\n- C：$33$——将平均数的变化量加到30上。\n- D：$42$——将新的总分除以18。\n- E：$45$——将最终总分除以16。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：运算对象、条件或运算顺序处理错误。核对时应依次保留 $18\\times27=486$、$24\\times30=720$，再得到$39$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $18\\times27=486$、$24\\times30=720$，再得到$39$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应依次保留 $18\\times27=486$、$24\\times30=720$，再得到$39$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $18\\times27=486$、$24\\times30=720$，再得到$39$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Grouped-data charts and histograms: Translate the stated conditions into a mathematical relation that can be checked step by step, then complete the calculation; the key relations in this problem are $18\\times27=486$, $24\\times30=720$.",
+        "solution.reviewGuidance": "When reworking the problem, write $18\\times27=486$, $24\\times30=720$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options B, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option B: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $18\\times27=486$, $24\\times30=720$, then obtain $39$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $18\\times27=486$, $24\\times30=720$, then obtain $39$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $18\\times27=486$, $24\\times30=720$, then obtain $39$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $18\\times27=486$, $24\\times30=720$, then obtain $39$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- A group of 18 students has mean score 27. Six more students join, raising the overall mean to 30.\n- What is the mean score of the six new students?\n\nSolution steps:\n\n1. The original total is $18\\times27=486$ and the new total is $24\\times30=720$.\n2. Therefore, the six new scores total 234.\n3. Therefore, their mean is 39.\n4. Check that the favourable and total counts use the same restrictions and that the probability lies between 0 and 1; this confirms option A.\n\nChecking the options:\n\n- A: $39$ is the result established by the completed calculation.\n- B: $36$— Use the difference of the means times 12.\n- C: $33$— Add the change in mean to 30.\n- D: $42$— Divide the new total by 18.\n- E: $45$— Use the final total divided by 16.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E07-025",
+      "sourceHash": "731031f5c05244c1121bc4d2608dbd560a6d9041f85c6a8f1e89261f7292c585",
+      "cn": {
+        "content.title": "化简 $3\\sqrt{32}-2\\sqrt{50}+\\sqrt{72}-4\\sqrt{18}$。",
+        "content.blocks.0.text": "化简 $3\\sqrt{32}-2\\sqrt{50}+\\sqrt{72}-4\\sqrt{18}$。",
+        "solution.reviewGuidance": "重做时写出 $\\sqrt2$、$12\\sqrt2-10\\sqrt2+6\\sqrt2-12\\sqrt2$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 化简 $3\\sqrt{32}-2\\sqrt{50}+\\sqrt{72}-4\\sqrt{18}$。\n\n解题步骤:\n1. 将各项都化为 $\\sqrt2$ 的倍数：$12\\sqrt2-10\\sqrt2+6\\sqrt2-12\\sqrt2$。\n2. 结果为 $-4\\sqrt2$。\n3. 将 $-4\\sqrt2$ 代入原关系并验证每项限制条件；由此确认选项 B。\n\n选项核对:\n\n- A：$-6\\sqrt2$——将某个系数合并了两次。\n- B：$-4\\sqrt2$ 是完整计算得到的结果。\n- C：$-2\\sqrt2$——遗漏最后一项。\n- D：$2\\sqrt2$——丢失负号。\n- E：$4\\sqrt2$——只将前两项相减。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应依次保留 $\\sqrt2$、$12\\sqrt2-10\\sqrt2+6\\sqrt2-12\\sqrt2$，再得到$-4\\sqrt2$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $\\sqrt2$、$12\\sqrt2-10\\sqrt2+6\\sqrt2-12\\sqrt2$，再得到$-4\\sqrt2$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：顺序、方向或正负号处理反了。核对时应依次保留 $\\sqrt2$、$12\\sqrt2-10\\sqrt2+6\\sqrt2-12\\sqrt2$，再得到$-4\\sqrt2$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $\\sqrt2$、$12\\sqrt2-10\\sqrt2+6\\sqrt2-12\\sqrt2$，再得到$-4\\sqrt2$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Exact calculations with fractions, surds and pi: Retain exact values and the correct order of operations, and approximate or compare only at the end as required; the key relations in this problem are $\\sqrt2$, $12\\sqrt2-10\\sqrt2+6\\sqrt2-12\\sqrt2$.",
+        "solution.reviewGuidance": "When reworking the problem, write $\\sqrt2$, $12\\sqrt2-10\\sqrt2+6\\sqrt2-12\\sqrt2$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $\\sqrt2$, $12\\sqrt2-10\\sqrt2+6\\sqrt2-12\\sqrt2$, then obtain $-4\\sqrt2$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: A stated condition, term or multiplicative factor has been omitted. When checking, retain in order $\\sqrt2$, $12\\sqrt2-10\\sqrt2+6\\sqrt2-12\\sqrt2$, then obtain $-4\\sqrt2$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The order, direction or sign has been reversed. When checking, retain in order $\\sqrt2$, $12\\sqrt2-10\\sqrt2+6\\sqrt2-12\\sqrt2$, then obtain $-4\\sqrt2$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $\\sqrt2$, $12\\sqrt2-10\\sqrt2+6\\sqrt2-12\\sqrt2$, then obtain $-4\\sqrt2$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Simplify $3\\sqrt{32}-2\\sqrt{50}+\\sqrt{72}-4\\sqrt{18}$.\n\nSolution steps:\n\n1. Convert all terms to multiples of $\\sqrt2$: $12\\sqrt2-10\\sqrt2+6\\sqrt2-12\\sqrt2$.\n2. The result is $-4\\sqrt2$.\n3. Substitute $-4\\sqrt2$ into the original relation and verify every stated restriction; this confirms option B.\n\nChecking the options:\n\n- A: $-6\\sqrt2$— Combine one coefficient twice.\n- B: $-4\\sqrt2$ is the result established by the completed calculation.\n- C: $-2\\sqrt2$— Omit the last term.\n- D: $2\\sqrt2$— Lose the negative sign.\n- E: $4\\sqrt2$— Subtract only the first pair.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E07-026",
+      "sourceHash": "42087e18f0492e85a9729ab82a5fd221fa90f367a2d87ed0408639f9eee96e1e",
+      "cn": {
+        "content.title": "图中给出了一个正十五边形的外角 $\\theta$。",
+        "content.blocks.0.text": "图中给出了一个正十五边形的外角 $\\theta$。",
+        "content.blocks.1.text": "求 $\\theta$。",
+        "content.blocks.2.alt": "题目示意图",
+        "content.images.0.alt": "题目示意图",
+        "content.images.0.svg.text.1": "正十五边形",
+        "solution.reviewGuidance": "重做时写出 $\\theta=360^\\circ/15=24^\\circ$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 图中给出了一个正十五边形的外角 $\\theta$。 求 $\\theta$。\n\n解题步骤:\n1. 因此，多边形的外角和为360度。\n2. 计算得 $\\theta=360^\\circ/15=24^\\circ$。\n3. 对照原图或原始尺寸重新检查角度或长度关系以及所需单位；由此确认选项 C。\n\n选项核对:\n\n- A：$20^\\circ$——除以18。\n- B：$30^\\circ$——使用十二边形。\n- C：$24^\\circ$ 是完整计算得到的结果。\n- D：$36^\\circ$——使用余角。\n- E：$40^\\circ$——使用九边形。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $\\theta=360^\\circ/15=24^\\circ$，完整计算后得到$24^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $\\theta=360^\\circ/15=24^\\circ$，完整计算后得到$24^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：角关系或所在象限判断错误。核对时应回到关键关系 $\\theta=360^\\circ/15=24^\\circ$，完整计算后得到$24^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $\\theta=360^\\circ/15=24^\\circ$，完整计算后得到$24^\\circ$，并用原条件排除该选项。",
+        "content.images.0.svg.text.0": "θ"
+      },
+      "en": {
+        "solution.examFocus": "Properties of quadrilaterals and triangles: Mark the angles, lengths, and similarity or circle properties in the diagram, and establish a geometric relation that can be checked; the key relations in this problem are $\\theta=360^\\circ/15=24^\\circ$.",
+        "solution.reviewGuidance": "When reworking the problem, write $\\theta=360^\\circ/15=24^\\circ$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $\\theta=360^\\circ/15=24^\\circ$, and complete the calculation to obtain $24^\\circ$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $\\theta=360^\\circ/15=24^\\circ$, and complete the calculation to obtain $24^\\circ$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The angle relation or quadrant has been identified incorrectly. When checking, return to the key relation $\\theta=360^\\circ/15=24^\\circ$, and complete the calculation to obtain $24^\\circ$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $\\theta=360^\\circ/15=24^\\circ$, and complete the calculation to obtain $24^\\circ$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- The diagram shows one exterior angle $\\theta$ of a regular 15-sided polygon.\n- Find $\\theta$.\n\nSolution steps:\n\n1. Therefore, the exterior angles of a polygon sum to 360 degrees.\n2. Calculate to obtain $\\theta=360^\\circ/15=24^\\circ$.\n3. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option C.\n\nChecking the options:\n\n- A: $20^\\circ$— Divide by 18.\n- B: $30^\\circ$— Use a 12-sided polygon.\n- C: $24^\\circ$ is the result established by the completed calculation.\n- D: $36^\\circ$— Use the complementary angle.\n- E: $40^\\circ$— Use a 9-sided polygon.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-001",
+      "sourceHash": "a4658b8822a156ff94336e3b5b3e56c558589e985eddc7bb16a59b0170e8a9be",
+      "cn": {
+        "content.title": "方程 $3x-y=2$ 和 $xy-x^2=10$ 均成立。",
+        "content.blocks.0.text": "方程 $3x-y=2$ 和 $xy-x^2=10$ 均成立。",
+        "content.blocks.1.text": "$y$ 的所有可能值之和是多少？",
+        "solution.reviewGuidance": "重做时写出 $3x-y=2$、$y=3x-2$、$x^2-x-5=0$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 方程 $3x-y=2$ 和 $xy-x^2=10$ 均成立。 $y$ 的所有可能值之和是多少？\n\n解题步骤:\n1. 因此，由 $3x-y=2$，得 $y=3x-2$。\n2. 代入后得 $x^2-x-5=0$，其两根之和为1。\n3. 因此，对应的 y 值之和为 $3(1)-4=-1$。\n4. 在原不等式中检验边界值及各区间中的一个值，有效区间对应选项 D。\n\n选项核对:\n\n- A：$-5$——使用 x 的两根之积。\n- B：$-2$——仅使用一个常数项。\n- C：$1$——给出 x 的两根之和。\n- D：$-1$ 是完整计算得到的结果。\n- E：$5$——在韦达关系中丢失负号。\n\n结论:\n\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A：代数展开、因式分解、幂或根式的处理不完整。核对时应依次保留 $3x-y=2$、$y=3x-2$、$x^2-x-5=0$，再得到$-1$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：运算对象、条件或运算顺序处理错误。核对时应依次保留 $3x-y=2$、$y=3x-2$、$x^2-x-5=0$，再得到$-1$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：代数展开、因式分解、幂或根式的处理不完整。核对时应依次保留 $3x-y=2$、$y=3x-2$、$x^2-x-5=0$，再得到$-1$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：顺序、方向或正负号处理反了。核对时应依次保留 $3x-y=2$、$y=3x-2$、$x^2-x-5=0$，再得到$-1$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Equations and simultaneous equations: Establish the algebraic relation, preserve equivalence when transforming it, then substitute or solve; the key relations in this problem are $3x-y=2$, $y=3x-2$.",
+        "solution.reviewGuidance": "When reworking the problem, write $3x-y=2$, $y=3x-2$, $x^2-x-5=0$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, C, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: Algebraic expansion, factorisation, powers or surds have not been handled completely. When checking, retain in order $3x-y=2$, $y=3x-2$, $x^2-x-5=0$, then obtain $-1$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $3x-y=2$, $y=3x-2$, $x^2-x-5=0$, then obtain $-1$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option C: Algebraic expansion, factorisation, powers or surds have not been handled completely. When checking, retain in order $3x-y=2$, $y=3x-2$, $x^2-x-5=0$, then obtain $-1$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The order, direction or sign has been reversed. When checking, retain in order $3x-y=2$, $y=3x-2$, $x^2-x-5=0$, then obtain $-1$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- The equations $3x-y=2$ and $xy-x^2=10$ are satisfied.\n- What is the sum of the possible values of $y$?\n\nSolution steps:\n\n1. Therefore, from $3x-y=2$, $y=3x-2$.\n2. Substitution gives $x^2-x-5=0$, whose two roots have sum 1.\n3. Therefore, the corresponding y-values sum to $3(1)-4=-1$.\n4. Test the boundary values and one value from each interval in the original inequality; the valid interval corresponds to option D.\n\nChecking the options:\n\n- A: $-5$— Use the product of the x-roots.\n- B: $-2$— Use one constant term only.\n- C: $1$— Report the sum of the x-roots.\n- D: $-1$ is the result established by the completed calculation.\n- E: $5$— Drop the negative signs in Vieta relations.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-002",
+      "sourceHash": "93634825a5224ef0f7de0772bdf23ed76a19cb329e3f6aa705429082f422c160",
+      "cn": {
+        "content.title": "直线 $l$ 的方程为 $y=2x-6$。一条与其垂直的直线经过 $(9,0)$。",
+        "content.blocks.0.text": "直线 $l$ 的方程为 $y=2x-6$。一条与其垂直的直线经过 $(9,0)$。",
+        "content.blocks.1.text": "求两条直线与 x 轴围成的面积。",
+        "solution.reviewGuidance": "重做时写出 $(3,0)$、$y=-\\tfrac12(x-9)$、$(21/5,12/5)$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、D 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 直线 $l$ 的方程为 $y=2x-6$。一条与其垂直的直线经过 $(9,0)$。 求两条直线与 x 轴围成的面积。\n\n解题步骤:\n1. 因此，第一条直线与 x 轴相交于 $(3,0)$。\n2. 与其垂直的直线为 $y=-\\tfrac12(x-9)$。\n3. 因此，两条直线相交于 $(21/5,12/5)$。\n4. 所围三角形的底为 $9-3=6$，高为 $12/5$，所以面积为 $\\tfrac12\\times6\\times\\tfrac{12}{5}=7.2$。\n5. 对照原图或原始尺寸重新检查角度或长度关系以及所需单位；由此确认选项 E。\n\n选项核对:\n\n- A：$14.4$——将交点的高度加倍。\n- B：$18$——将整条底边作为高。\n- C：$10.8$——将错误的 x 坐标作为高。\n- D：$21.6$——使用先前错误的高度 $36/5$。\n- E：$7.2$ 是完整计算得到的结果。\n\n结论:\n\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应依次保留 $(3,0)$、$y=-\\tfrac12(x-9)$、$(21/5,12/5)$，再得到$7.2$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：运算对象、条件或运算顺序处理错误。核对时应依次保留 $(3,0)$、$y=-\\tfrac12(x-9)$、$(21/5,12/5)$，再得到$7.2$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $(3,0)$、$y=-\\tfrac12(x-9)$、$(21/5,12/5)$，再得到$7.2$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 D：运算对象、条件或运算顺序处理错误。核对时应依次保留 $(3,0)$、$y=-\\tfrac12(x-9)$、$(21/5,12/5)$，再得到$7.2$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Quadratic graphs, roots and turning points: Identify graph invariants such as coordinates, gradients, intercepts, intersections or symmetry before calculating; the key relations in this problem are $y=-\\tfrac12(x-9)$, $(21/5,12/5)$.",
+        "solution.reviewGuidance": "When reworking the problem, write $(3,0)$, $y=-\\tfrac12(x-9)$, $(21/5,12/5)$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, C, D which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $(3,0)$, $y=-\\tfrac12(x-9)$, $(21/5,12/5)$, then obtain $7.2$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $(3,0)$, $y=-\\tfrac12(x-9)$, $(21/5,12/5)$, then obtain $7.2$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $(3,0)$, $y=-\\tfrac12(x-9)$, $(21/5,12/5)$, then obtain $7.2$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option D: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $(3,0)$, $y=-\\tfrac12(x-9)$, $(21/5,12/5)$, then obtain $7.2$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- The line $l$ has equation $y=2x-6$. A perpendicular line passes through $(9,0)$.\n- Find the area enclosed by the two lines and the x-axis.\n\nSolution steps:\n\n1. Therefore, the first line meets the x-axis at $(3,0)$.\n2. The perpendicular line is $y=-\\tfrac12(x-9)$.\n3. Therefore, it meets the first line at $(21/5,12/5)$.\n4. The enclosed triangle has base $9-3=6$ and height $12/5$, so its area is $\\tfrac12\\times6\\times\\tfrac{12}{5}=7.2$.\n5. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option E.\n\nChecking the options:\n\n- A: $14.4$— Double the intersection height.\n- B: $18$— Use the full base as a height.\n- C: $10.8$— Use an incorrect x-coordinate as the height.\n- D: $21.6$— Use the earlier, incorrect height $36/5$.\n- E: $7.2$ is the result established by the completed calculation.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-003",
+      "sourceHash": "d452754fcb18761eb34bf7ca8e6aee05f6020c3e6ab6b94541716b9472c12d06",
+      "cn": {
+        "content.title": "P 船起初位于 Q 船以西12千米处。P 船按方位角 $060^\\circ$ 航行，Q 船以每小时 $24$ 千米的速度向正北航行。两船同时出发，经过 $t$ 小时相遇。",
+        "content.blocks.0.text": "P 船起初位于 Q 船以西12千米处。P 船按方位角 $060^\\circ$ 航行，Q 船以每小时 $24$ 千米的速度向正北航行。两船同时出发，经过 $t$ 小时相遇。",
+        "content.blocks.1.text": "求 $t$。",
+        "solution.reviewGuidance": "重做时写出 $v\\sin60^\\circ$、$v\\cos60^\\circ=24$、$v=48$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 B、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- P 船起初位于 Q 船以西12千米处。P 船按方位角 $060^\\circ$ 航行，Q 船以 $24$ $km/h$ 的速度向正北航行。两船同时出发，经过 $t$ 小时相遇。\n- 求 $t$。\n\n解题步骤:\n1. P 船必须驶过向东的12千米间距。\n2. 它的向东速度分量等于 $v\\sin60^\\circ$。\n3. 因此，到相遇时，P 船与 Q 船的向北位移相同，所以 $v\\cos60^\\circ=24$。\n4. 根据题设条件，得 $v=48$。\n5. 计算得 $t=12/(48\\sin60^\\circ)=\\sqrt3/6$。\n6. 将 $\\frac{\\sqrt3}{6}$ 代入原关系并验证每项限制条件；由此确认选项 A。\n\n选项核对:\n\n- A：$\\frac{\\sqrt3}{6}$ 是完整计算得到的结果。\n- B：$\\frac{\\sqrt3}{12}$——将总速度取为24。\n- C：$\\frac{\\sqrt3}{4}$——将时间加倍。\n- D：$\\frac12$——忽略方位角。\n- E：$\\frac{2\\sqrt3}{3}$——将正弦分量取倒数。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：运算对象、条件或运算顺序处理错误。核对时应依次保留 $v\\sin60^\\circ$、$v\\cos60^\\circ=24$、$v=48$，再得到$\\frac{\\sqrt3}{6}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $v\\sin60^\\circ$、$v\\cos60^\\circ=24$、$v=48$，再得到$\\frac{\\sqrt3}{6}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $v\\sin60^\\circ$、$v\\cos60^\\circ=24$、$v=48$，再得到$\\frac{\\sqrt3}{6}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：顺序、方向或正负号处理反了。核对时应依次保留 $v\\sin60^\\circ$、$v\\cos60^\\circ=24$、$v=48$，再得到$\\frac{\\sqrt3}{6}$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Circle theorems: Mark the angles, lengths, and similarity or circle properties in the diagram, and establish a geometric relation that can be checked; the key relations in this problem are $v\\cos60^\\circ=24$, $v=48$.",
+        "solution.reviewGuidance": "When reworking the problem, write $v\\sin60^\\circ$, $v\\cos60^\\circ=24$, $v=48$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options B, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option B: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $v\\sin60^\\circ$, $v\\cos60^\\circ=24$, $v=48$, then obtain $\\frac{\\sqrt3}{6}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $v\\sin60^\\circ$, $v\\cos60^\\circ=24$, $v=48$, then obtain $\\frac{\\sqrt3}{6}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: A stated condition, term or multiplicative factor has been omitted. When checking, retain in order $v\\sin60^\\circ$, $v\\cos60^\\circ=24$, $v=48$, then obtain $\\frac{\\sqrt3}{6}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The order, direction or sign has been reversed. When checking, retain in order $v\\sin60^\\circ$, $v\\cos60^\\circ=24$, $v=48$, then obtain $\\frac{\\sqrt3}{6}$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Ship P starts 12 km west of ship Q. P travels on a bearing of $060^\\circ$ and Q travels due north at $24$ $km/h$. They start together and meet after $t$ hours.\n- Find $t$.\n\nSolution steps:\n\n1. P must cover the 12 km eastward separation.\n2. Its east component equals $v\\sin60^\\circ$.\n3. Therefore, at the meeting point, P and Q have equal north displacement, so $v\\cos60^\\circ=24$.\n4. From the stated conditions, thus $v=48$.\n5. Calculate to obtain $t=12/(48\\sin60^\\circ)=\\sqrt3/6$.\n6. Substitute $\\frac{\\sqrt3}{6}$ into the original relation and verify every stated restriction; this confirms option A.\n\nChecking the options:\n\n- A: $\\frac{\\sqrt3}{6}$ is the result established by the completed calculation.\n- B: $\\frac{\\sqrt3}{12}$— Use total speed as 24.\n- C: $\\frac{\\sqrt3}{4}$— Double the time.\n- D: $\\frac12$— Ignore the bearing.\n- E: $\\frac{2\\sqrt3}{3}$— Invert the sine component.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-004",
+      "sourceHash": "f4f294591b03418cd328c4de7c6c7c5cbe7e3468ef9500f6b42c86779878e74e",
+      "cn": {
+        "content.title": "三个数之比为 $3:4:7$。最小的数为18。",
+        "content.blocks.0.text": "三个数之比为 $3:4:7$。最小的数为18。",
+        "content.blocks.1.text": "三个数之和是多少？",
+        "solution.reviewGuidance": "重做时写出 题干中的完整关系，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 三个数之比为 $3:4:7$。最小的数为18。 三个数之和是多少？\n\n解题步骤:\n1. 根据题设条件，每份为6。\n2. 总共为14份。\n3. 因此，总和为84。\n4. 将结果代回原来的比例关系，验证各部分能否还原题设总数；由此确认选项 B。\n\n选项核对:\n\n- A：$72$——使用12份。\n- B：$84$ 是完整计算得到的结果。\n- C：$78$——使用13份。\n- D：$90$——使用15份。\n- E：$96$——使用16份。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应逐条使用题干条件，直到得到$84$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应逐条使用题干条件，直到得到$84$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应逐条使用题干条件，直到得到$84$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应逐条使用题干条件，直到得到$84$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Dividing in a given ratio: Use consistent units for the ratio and write down the scale factor, then apply that factor to the corresponding quantity; the key relations in this problem are $18/3=6$, $3+4+7=14$.",
+        "solution.reviewGuidance": "When reworking the problem, write the complete relation stated in the problem, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, apply the stated conditions one by one until obtaining $84$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, apply the stated conditions one by one until obtaining $84$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The quantities, conditions or order of operations have been handled incorrectly. When checking, apply the stated conditions one by one until obtaining $84$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, apply the stated conditions one by one until obtaining $84$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Three numbers are in the ratio $3:4:7$. The smallest number is 18.\n- What is the sum of the three numbers?\n\nSolution steps:\n\n1. From the stated conditions, one part is 6.\n2. The total is 14 parts.\n3. Therefore, the sum is 84.\n4. Substitute the result into the original ratio and verify that all parts reproduce the stated total; this confirms option B.\n\nChecking the options:\n\n- A: $72$— Use 12 parts.\n- B: $84$ is the result established by the completed calculation.\n- C: $78$— Use 13 parts.\n- D: $90$— Use 15 parts.\n- E: $96$— Use 16 parts.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-005",
+      "sourceHash": "5ee2fccb7e6c964a568c6f72549a9f9a12eff4da170553fd0bc2c3f4e48b1dfe",
+      "cn": {
+        "content.title": "使用一枚均匀硬币和一颗标有1至8的均匀八面骰子。",
+        "content.blocks.0.text": "使用一枚均匀硬币和一颗标有1至8的均匀八面骰子。",
+        "content.blocks.1.text": "硬币反面朝上且骰子点数为质数的概率是多少？",
+        "solution.reviewGuidance": "重做时写出 $1/2$、$4/8$、$1/4$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 使用一枚均匀硬币和一颗标有1至8的均匀八面骰子。 硬币反面朝上且骰子点数为质数的概率是多少？\n\n解题步骤:\n1. 有四个质数点数：2、3、5、7。\n2. 将 $1/2$ 乘以 $4/8$，得到 $1/4$。\n3. 检查有利结果数与总结果数是否采用相同的限制条件，并确认概率位于0与1之间；由此确认选项 C。\n\n选项核对:\n\n- A：$\\frac18$——将质数点数的数量计为两个。\n- B：$\\frac38$——忽略硬币的结果。\n- C：$\\frac14$ 是完整计算得到的结果。\n- D：$\\frac12$——将两个事件视为二选一的事件。\n- E：$\\frac58$——将质数点数的数量计为五个。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A：样本范围或计数方式处理错误。核对时应依次保留 $1/2$、$4/8$、$1/4$，再得到$\\frac14$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：样本范围或计数方式处理错误。核对时应依次保留 $1/2$、$4/8$、$1/4$，再得到$\\frac14$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：把题目要求的对象或关系换成了另一个对象或关系。核对时应依次保留 $1/2$、$4/8$、$1/4$，再得到$\\frac14$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：样本范围或计数方式处理错误。核对时应依次保留 $1/2$、$4/8$、$1/4$，再得到$\\frac14$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Theoretical sample spaces: Identify the sample space and the restrictions on the events, then apply counting, addition or multiplication rules to find the probability; the key relations in this problem are $1/2$, $4/8$.",
+        "solution.reviewGuidance": "When reworking the problem, write $1/2$, $4/8$, $1/4$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The sample space or counting method has been handled incorrectly. When checking, retain in order $1/2$, $4/8$, $1/4$, then obtain $\\frac14$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The sample space or counting method has been handled incorrectly. When checking, retain in order $1/2$, $4/8$, $1/4$, then obtain $\\frac14$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The requested quantity or relation has been replaced with a different one. When checking, retain in order $1/2$, $4/8$, $1/4$, then obtain $\\frac14$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The sample space or counting method has been handled incorrectly. When checking, retain in order $1/2$, $4/8$, $1/4$, then obtain $\\frac14$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- A fair coin and a fair eight-sided die numbered 1 to 8 are used.\n- What is the probability of obtaining a tail and a prime number?\n\nSolution steps:\n\n1. There are four prime faces: 2,3,5,7.\n2. Multiply $1/2$ by $4/8$ to obtain $1/4$.\n3. Check that the favourable and total counts use the same restrictions and that the probability lies between 0 and 1; this confirms option C.\n\nChecking the options:\n\n- A: $\\frac18$— Count two prime faces.\n- B: $\\frac38$— Forget the coin outcome.\n- C: $\\frac14$ is the result established by the completed calculation.\n- D: $\\frac12$— Treat the events as alternatives.\n- E: $\\frac58$— Count five prime faces.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-006",
+      "sourceHash": "ad54f4531475e8d0d0f4e9e07e875bf30104a4a9b388870539f0dcd1d7c9e2f3",
+      "cn": {
+        "content.title": "一块地面用864块边长为10厘米的正方形地砖铺满。",
+        "content.blocks.0.text": "一块地面用864块边长为10厘米的正方形地砖铺满。",
+        "content.blocks.1.text": "用边长为24厘米的正方形地砖铺满相同面积，需要多少块？",
+        "solution.reviewGuidance": "重做时写出 $864\\times100=86400$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 一块地面用864块边长为10厘米的正方形地砖铺满。 用边长为24厘米的正方形地砖铺满相同面积，需要多少块？\n\n解题步骤:\n1. 因此，总面积为 $864\\times100=86400$ 平方厘米。\n2. 每块新地砖的面积为576。\n3. 因此，需要150块。\n4. 对照原图或原始尺寸重新检查角度或长度关系以及所需单位；由此确认选项 D。\n\n选项核对:\n\n- A：$120$——只对一个维度按比例缩放。\n- B：$135$——使用边长比的立方。\n- C：$144$——使用错误的平方因子。\n- D：$150$ 是完整计算得到的结果。\n- E：$180$——直接使用边长比。\n\n结论:\n\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A：没有分清长度、面积、体积或周长所使用的尺度关系。核对时应回到关键关系 $864\\times100=86400$，完整计算后得到$150$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $864\\times100=86400$，完整计算后得到$150$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：把题目要求的对象或关系换成了另一个对象或关系。核对时应回到关键关系 $864\\times100=86400$，完整计算后得到$150$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：没有分清长度、面积、体积或周长所使用的尺度关系。核对时应回到关键关系 $864\\times100=86400$，完整计算后得到$150$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Ratio notation: Use consistent units for the ratio and write down the scale factor, then apply that factor to the corresponding quantity; the key relations in this problem are $864\\times100=86400$.",
+        "solution.reviewGuidance": "When reworking the problem, write $864\\times100=86400$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, C, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The scale relationships for length, area, volume or perimeter have not been distinguished. When checking, return to the key relation $864\\times100=86400$, and complete the calculation to obtain $150$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $864\\times100=86400$, and complete the calculation to obtain $150$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option C: The requested quantity or relation has been replaced with a different one. When checking, return to the key relation $864\\times100=86400$, and complete the calculation to obtain $150$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The scale relationships for length, area, volume or perimeter have not been distinguished. When checking, return to the key relation $864\\times100=86400$, and complete the calculation to obtain $150$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- A floor is covered by 864 square tiles of side 10 cm.\n- How many square tiles of side 24 cm cover the same area?\n\nSolution steps:\n\n1. Therefore, total area is $864\\times100=86400$ square centimetres.\n2. Each new tile has area 576.\n3. Therefore, 150 are needed.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option D.\n\nChecking the options:\n\n- A: $120$— Scale only one dimension.\n- B: $135$— Use side ratio cubed.\n- C: $144$— Use a wrong square factor.\n- D: $150$ is the result established by the completed calculation.\n- E: $180$— Use the side-length ratio directly.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-007",
+      "sourceHash": "e1fae9c49f152b7bc498042e3e1abae88c1cc168995fa37513194fab5e9589b7",
+      "cn": {
+        "content.title": "某人群中，$2/5$ 属于 H 组，其余属于 O 组。H 组中出现某种情况的概率为 $1/10$，O 组中为 $1/4$。",
+        "content.blocks.0.text": "某人群中，$2/5$ 属于 H 组，其余属于 O 组。H 组中出现某种情况的概率为 $1/10$，O 组中为 $1/4$。",
+        "content.blocks.1.text": "随机选取一人，其出现该情况的概率是多少？",
+        "solution.reviewGuidance": "重做时写出 $(2/5)(1/10)+(3/5)(1/4)$、$1/25+3/20=19/100$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、D 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 某人群中，$2/5$ 属于 H 组，其余属于 O 组。H 组中出现某种情况的概率为 $1/10$，O 组中为 $1/4$。 随机选取一人，其出现该情况的概率是多少？\n\n解题步骤:\n1. 使用全概率公式：$(2/5)(1/10)+(3/5)(1/4)$。\n2. 其值为 $1/25+3/20=19/100$。\n3. 检查有利结果数与总结果数是否采用相同的限制条件，并确认概率位于0与1之间；由此确认选项 E。\n\n选项核对:\n\n- A：$\\frac7{50}$——对两个条件概率取等权平均。\n- B：$\\frac4{25}$——遗漏 H 组的贡献。\n- C：$\\frac14$——仅使用 O 组的概率。\n- D：$\\frac15$——将总概率近似为五分之一。\n- E：$\\frac{19}{100}$ 是完整计算得到的结果。\n\n结论:\n\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应依次保留 $(2/5)(1/10)+(3/5)(1/4)$、$1/25+3/20=19/100$，再得到$\\frac{19}{100}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $(2/5)(1/10)+(3/5)(1/4)$、$1/25+3/20=19/100$，再得到$\\frac{19}{100}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：样本范围或计数方式处理错误。核对时应依次保留 $(2/5)(1/10)+(3/5)(1/4)$、$1/25+3/20=19/100$，再得到$\\frac{19}{100}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 D：在得到最终结果前提前近似或错误取整。核对时应依次保留 $(2/5)(1/10)+(3/5)(1/4)$、$1/25+3/20=19/100$，再得到$\\frac{19}{100}$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Addition and multiplication of probabilities and conditional probability: Identify the sample space and the restrictions on the events, then apply counting, addition or multiplication rules to find the probability; the key relations in this problem are $(2/5)(1/10)+(3/5)(1/4)$, $1/25+3/20=19/100$.",
+        "solution.reviewGuidance": "When reworking the problem, write $(2/5)(1/10)+(3/5)(1/4)$, $1/25+3/20=19/100$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, C, D which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $(2/5)(1/10)+(3/5)(1/4)$, $1/25+3/20=19/100$, then obtain $\\frac{19}{100}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: A stated condition, term or multiplicative factor has been omitted. When checking, retain in order $(2/5)(1/10)+(3/5)(1/4)$, $1/25+3/20=19/100$, then obtain $\\frac{19}{100}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option C: The sample space or counting method has been handled incorrectly. When checking, retain in order $(2/5)(1/10)+(3/5)(1/4)$, $1/25+3/20=19/100$, then obtain $\\frac{19}{100}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option D: An approximation or incorrect rounding has been made before obtaining the final result. When checking, retain in order $(2/5)(1/10)+(3/5)(1/4)$, $1/25+3/20=19/100$, then obtain $\\frac{19}{100}$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- In a population, $2/5$ are in group H and the rest are in group O. The probability of a condition is $1/10$ in H and $1/4$ in O.\n- What is the probability that a randomly chosen person has the condition?\n\nSolution steps:\n\n1. Use the total probability: $(2/5)(1/10)+(3/5)(1/4)$.\n2. This is $1/25+3/20=19/100$.\n3. Check that the favourable and total counts use the same restrictions and that the probability lies between 0 and 1; this confirms option E.\n\nChecking the options:\n\n- A: $\\frac7{50}$— Average the two conditional probabilities equally.\n- B: $\\frac4{25}$— Omit the H contribution.\n- C: $\\frac14$— Use only group O probability.\n- D: $\\frac15$— Round the total to one fifth.\n- E: $\\frac{19}{100}$ is the result established by the completed calculation.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-008",
+      "sourceHash": "d2ad841ab82cdf935de8fa2bcd621d15c843008b38cb59fae6cc50187dd637e5",
+      "cn": {
+        "content.title": "点 $A(-2,7)$ 和 $B(4,-5)$ 位于一条直线上。",
+        "content.blocks.0.text": "点 $A(-2,7)$ 和 $B(4,-5)$ 位于一条直线上。",
+        "content.blocks.1.text": "该直线与 x 轴交于何处？",
+        "solution.reviewGuidance": "重做时写出 $y=-2x+3$、$y=0$、$x=3/2$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 B、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 点 $A(-2,7)$ 和 $B(4,-5)$ 位于一条直线上。 该直线与 x 轴交于何处？\n\n解题步骤:\n1. 根据题设条件，斜率为−2。\n2. 因此，直线为 $y=-2x+3$。\n3. 因此，令 $y=0$，得 $x=3/2$。\n4. 将 $(\\tfrac32,0)$ 代入原关系并验证每项限制条件；由此确认选项 A。\n\n选项核对:\n\n- A：$(\\tfrac32,0)$ 是完整计算得到的结果。\n- B：$(\\tfrac12,0)$——使用中点的 x 坐标。\n- C：$(0,\\tfrac32)$——交换两个坐标。\n- D：$(\\tfrac52,0)$——将 y 截距作为 x 坐标。\n- E：$(0,\\tfrac52)$——给出 y 截距。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：运算对象、条件或运算顺序处理错误。核对时应依次保留 $y=-2x+3$、$y=0$、$x=3/2$，再得到$(\\tfrac32,0)$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：把题目要求的对象或关系换成了另一个对象或关系。核对时应依次保留 $y=-2x+3$、$y=0$、$x=3/2$，再得到$(\\tfrac32,0)$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应依次保留 $y=-2x+3$、$y=0$、$x=3/2$，再得到$(\\tfrac32,0)$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：把中间量或尚未完成的结果当成最终答案。核对时应依次保留 $y=-2x+3$、$y=0$、$x=3/2$，再得到$(\\tfrac32,0)$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Linear functions, gradients and straight lines: Identify graph invariants such as coordinates, gradients, intercepts, intersections or symmetry before calculating; the key relations in this problem are $y=-2x+3$, $x=3/2$.",
+        "solution.reviewGuidance": "When reworking the problem, write $y=-2x+3$, $y=0$, $x=3/2$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options B, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option B: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $y=-2x+3$, $y=0$, $x=3/2$, then obtain $(\\tfrac32,0)$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: The requested quantity or relation has been replaced with a different one. When checking, retain in order $y=-2x+3$, $y=0$, $x=3/2$, then obtain $(\\tfrac32,0)$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $y=-2x+3$, $y=0$, $x=3/2$, then obtain $(\\tfrac32,0)$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: An intermediate quantity or unfinished result has been treated as the final answer. When checking, retain in order $y=-2x+3$, $y=0$, $x=3/2$, then obtain $(\\tfrac32,0)$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Points $A(-2,7)$ and $B(4,-5)$ lie on a straight line.\n- Where does the line meet the x-axis?\n\nSolution steps:\n\n1. From the stated conditions, the gradient is -2.\n2. Therefore, the line is $y=-2x+3$.\n3. Therefore, setting $y=0$ gives $x=3/2$.\n4. Substitute $(\\tfrac32,0)$ into the original relation and verify every stated restriction; this confirms option A.\n\nChecking the options:\n\n- A: $(\\tfrac32,0)$ is the result established by the completed calculation.\n- B: $(\\tfrac12,0)$— Use the midpoint x-coordinate.\n- C: $(0,\\tfrac32)$— Interchange the coordinates.\n- D: $(\\tfrac52,0)$— Use the y-intercept as x.\n- E: $(0,\\tfrac52)$— Report the y-intercept.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-009",
+      "sourceHash": "f72ffca6e090e09b7f20c67102970afa7371c85eb63197e98c7fd53c89eff3f6",
+      "cn": {
+        "content.title": "化简 $\\dfrac{16^{3n+2}\\cdot2^{4-2n}}{8^{2n}}$。",
+        "content.blocks.0.text": "化简 $\\dfrac{16^{3n+2}\\cdot2^{4-2n}}{8^{2n}}$。",
+        "solution.reviewGuidance": "重做时写出 $4(3n+2)+4-2n-3(2n)=4n+12$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 化简 $\\dfrac{16^{3n+2}\\cdot2^{4-2n}}{8^{2n}}$。\n\n解题步骤:\n1. 将各项都写成以2为底的幂。\n2. 指数为 $4(3n+2)+4-2n-3(2n)=4n+12$。\n3. 将 $2^{4n+12}$ 代入原关系并验证每项限制条件；由此确认选项 B。\n\n选项核对:\n\n- A：$2^{2n+12}$——仅减去一个分母指数。\n- B：$2^{4n+12}$ 是完整计算得到的结果。\n- C：$2^{6n+12}$——未减去 $2n$ 这一因子。\n- D：$4^{2n+12}$——底数的转换未保持一致。\n- E：$2^{12n+4}$——交换了常数项与 n 的系数。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：代数展开、因式分解、幂或根式的处理不完整。核对时应回到关键关系 $4(3n+2)+4-2n-3(2n)=4n+12$，完整计算后得到$2^{4n+12}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：代数展开、因式分解、幂或根式的处理不完整。核对时应回到关键关系 $4(3n+2)+4-2n-3(2n)=4n+12$，完整计算后得到$2^{4n+12}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $4(3n+2)+4-2n-3(2n)=4n+12$，完整计算后得到$2^{4n+12}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：把题目要求的对象或关系换成了另一个对象或关系。核对时应回到关键关系 $4(3n+2)+4-2n-3(2n)=4n+12$，完整计算后得到$2^{4n+12}$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Ratios of lengths, areas and volumes: Use consistent units for the ratio and write down the scale factor, then apply that factor to the corresponding quantity; the key relations in this problem are $4(3n+2)+4-2n-3(2n)=4n+12$.",
+        "solution.reviewGuidance": "When reworking the problem, write $4(3n+2)+4-2n-3(2n)=4n+12$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: Algebraic expansion, factorisation, powers or surds have not been handled completely. When checking, return to the key relation $4(3n+2)+4-2n-3(2n)=4n+12$, and complete the calculation to obtain $2^{4n+12}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: Algebraic expansion, factorisation, powers or surds have not been handled completely. When checking, return to the key relation $4(3n+2)+4-2n-3(2n)=4n+12$, and complete the calculation to obtain $2^{4n+12}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $4(3n+2)+4-2n-3(2n)=4n+12$, and complete the calculation to obtain $2^{4n+12}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The requested quantity or relation has been replaced with a different one. When checking, return to the key relation $4(3n+2)+4-2n-3(2n)=4n+12$, and complete the calculation to obtain $2^{4n+12}$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Simplify $\\dfrac{16^{3n+2}\\cdot2^{4-2n}}{8^{2n}}$.\n\nSolution steps:\n\n1. Write all terms with base 2.\n2. The exponent is $4(3n+2)+4-2n-3(2n)=4n+12$.\n3. Substitute $2^{4n+12}$ into the original relation and verify every stated restriction; this confirms option B.\n\nChecking the options:\n\n- A: $2^{2n+12}$— Subtract one denominator exponent only.\n- B: $2^{4n+12}$ is the result established by the completed calculation.\n- C: $2^{6n+12}$— Fail to subtract the $2n$ factor.\n- D: $4^{2n+12}$— Leave an inconsistent base conversion.\n- E: $2^{12n+4}$— Interchange the constant and n-coefficient.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-010",
+      "sourceHash": "7bbf4ee51a6c9ccb2029f836a91c669bcc33e6efca56568c2e29055419bf9932",
+      "cn": {
+        "content.title": "化简 $3\\sqrt{24}+2\\sqrt3(\\sqrt8-\\sqrt{18})$。",
+        "content.blocks.0.text": "化简 $3\\sqrt{24}+2\\sqrt3(\\sqrt8-\\sqrt{18})$。",
+        "solution.reviewGuidance": "重做时写出 $3\\sqrt{24}=6\\sqrt6$、$2\\sqrt3(2\\sqrt2-3\\sqrt2)=-2\\sqrt6$、$4\\sqrt6$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 化简 $3\\sqrt{24}+2\\sqrt3(\\sqrt8-\\sqrt{18})$。\n\n解题步骤:\n1. 计算得 $3\\sqrt{24}=6\\sqrt6$。\n2. 括号部分的贡献为 $2\\sqrt3(2\\sqrt2-3\\sqrt2)=-2\\sqrt6$。\n3. 结果为 $4\\sqrt6$。\n4. 根据题设条件，对应到答案。\n5. 将 $4\\sqrt6$ 代入原关系并验证每项限制条件；由此确认选项 C。\n\n选项核对:\n\n- A：$-2\\sqrt6$——将结果反号并减半。\n- B：$2\\sqrt6$——仅使用括号部分贡献的绝对值。\n- C：$4\\sqrt6$ 是完整计算得到的结果。\n- D：$6\\sqrt6$——忽略括号部分的贡献。\n- E：$8\\sqrt6$——将括号各项相加而不是相减。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A：顺序、方向或正负号处理反了。核对时应依次保留 $3\\sqrt{24}=6\\sqrt6$、$2\\sqrt3(2\\sqrt2-3\\sqrt2)=-2\\sqrt6$、$4\\sqrt6$，再得到$4\\sqrt6$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：运算对象、条件或运算顺序处理错误。核对时应依次保留 $3\\sqrt{24}=6\\sqrt6$、$2\\sqrt3(2\\sqrt2-3\\sqrt2)=-2\\sqrt6$、$4\\sqrt6$，再得到$4\\sqrt6$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $3\\sqrt{24}=6\\sqrt6$、$2\\sqrt3(2\\sqrt2-3\\sqrt2)=-2\\sqrt6$、$4\\sqrt6$，再得到$4\\sqrt6$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $3\\sqrt{24}=6\\sqrt6$、$2\\sqrt3(2\\sqrt2-3\\sqrt2)=-2\\sqrt6$、$4\\sqrt6$，再得到$4\\sqrt6$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Exact calculations with fractions, surds and pi: Retain exact values and the correct order of operations, and approximate or compare only at the end as required; the key relations in this problem are $3\\sqrt{24}=3(2\\sqrt6)=6\\sqrt6$, $2\\sqrt3(\\sqrt8-\\sqrt{18})=2\\sqrt3(2\\sqrt2-3\\sqrt2)=-2\\sqrt6$.",
+        "solution.reviewGuidance": "When reworking the problem, write $3\\sqrt{24}=6\\sqrt6$, $2\\sqrt3(2\\sqrt2-3\\sqrt2)=-2\\sqrt6$, $4\\sqrt6$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The order, direction or sign has been reversed. When checking, retain in order $3\\sqrt{24}=6\\sqrt6$, $2\\sqrt3(2\\sqrt2-3\\sqrt2)=-2\\sqrt6$, $4\\sqrt6$, then obtain $4\\sqrt6$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $3\\sqrt{24}=6\\sqrt6$, $2\\sqrt3(2\\sqrt2-3\\sqrt2)=-2\\sqrt6$, $4\\sqrt6$, then obtain $4\\sqrt6$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: A stated condition, term or multiplicative factor has been omitted. When checking, retain in order $3\\sqrt{24}=6\\sqrt6$, $2\\sqrt3(2\\sqrt2-3\\sqrt2)=-2\\sqrt6$, $4\\sqrt6$, then obtain $4\\sqrt6$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $3\\sqrt{24}=6\\sqrt6$, $2\\sqrt3(2\\sqrt2-3\\sqrt2)=-2\\sqrt6$, $4\\sqrt6$, then obtain $4\\sqrt6$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Simplify $3\\sqrt{24}+2\\sqrt3(\\sqrt8-\\sqrt{18})$.\n\nSolution steps:\n\n1. Calculate to obtain $3\\sqrt{24}=6\\sqrt6$.\n2. The bracket contribution is $2\\sqrt3(2\\sqrt2-3\\sqrt2)=-2\\sqrt6$.\n3. The result is $4\\sqrt6$.\n4. From the stated conditions, align answer.\n5. Substitute $4\\sqrt6$ into the original relation and verify every stated restriction; this confirms option C.\n\nChecking the options:\n\n- A: $-2\\sqrt6$— Reverse the sign and halve the result.\n- B: $2\\sqrt6$— Use only the bracket contribution in magnitude.\n- C: $4\\sqrt6$ is the result established by the completed calculation.\n- D: $6\\sqrt6$— Ignore the bracket contribution.\n- E: $8\\sqrt6$— Add rather than subtract the bracket terms.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-011",
+      "sourceHash": "e32c00d54f83050cdf2cc4b5d44f7fd84b561c3ebeb141067d9ac3789d765e3c",
+      "cn": {
+        "content.title": "一个等差数列的前几项为 $11,15,19,23,\\ldots$。",
+        "content.blocks.0.text": "一个等差数列的前几项为 $11,15,19,23,\\ldots$。",
+        "content.blocks.1.text": "它的第12项是多少？",
+        "solution.examFocus": "数列第 n 项：先建立代数关系并保持等价变形，再代入或求解；本题的关键关系是 $a_{12}=11+11(4)=55$。",
+        "solution.reviewGuidance": "重做时写出 $a_{12}=11+11(4)=55$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 一个等差数列的前几项为 $11,15,19,23,\\ldots$。 它的第12项是多少？\n\n解题步骤:\n1. 公差为4。\n2. 计算得 $a_{12}=11+11(4)=55$。\n3. 将结果代回题设通项或求和关系，并验证相邻项的差或比；由此确认选项 D。\n\n选项核对:\n\n- A：$47$——使用九个公差。\n- B：$51$——使用十个公差。\n- C：$59$——使用十二个公差。\n- D：$55$ 是完整计算得到的结果。\n- E：$63$——使用十三个公差。\n\n结论:\n\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $a_{12}=11+11(4)=55$，完整计算后得到$55$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $a_{12}=11+11(4)=55$，完整计算后得到$55$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $a_{12}=11+11(4)=55$，完整计算后得到$55$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $a_{12}=11+11(4)=55$，完整计算后得到$55$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "The nth term of a sequence: Establish the algebraic relation, preserve equivalence when transforming it, then substitute or solve; the key relations in this problem are $a_{12}=11+11(4)=55$.",
+        "solution.reviewGuidance": "When reworking the problem, write $a_{12}=11+11(4)=55$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, C, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $a_{12}=11+11(4)=55$, and complete the calculation to obtain $55$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $a_{12}=11+11(4)=55$, and complete the calculation to obtain $55$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $a_{12}=11+11(4)=55$, and complete the calculation to obtain $55$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $a_{12}=11+11(4)=55$, and complete the calculation to obtain $55$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- The arithmetic sequence begins $11,15,19,23,\\ldots$\n- What is its 12th term?\n\nSolution steps:\n\n1. The common difference is 4.\n2. Calculate to obtain $a_{12}=11+11(4)=55$.\n3. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio; this confirms option D.\n\nChecking the options:\n\n- A: $47$— Use nine differences.\n- B: $51$— Use ten differences.\n- C: $59$— Use twelve differences.\n- D: $55$ is the result established by the completed calculation.\n- E: $63$— Use thirteen differences.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-012",
+      "sourceHash": "db8c0c0eeeb2d8e59724c6a24c5e438977cecbdc732787e7d2babd6f9410eb29",
+      "cn": {
+        "content.title": "在12小时制时钟上，$4{:}40$ 时两根指针之间的钝角是多少？",
+        "content.blocks.0.text": "在12小时制时钟上，$4{:}40$ 时两根指针之间的钝角是多少？",
+        "solution.reviewGuidance": "重做时写出 $120+20=140$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、D 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 在12小时制时钟上，$4{:}40$ 时两根指针之间的钝角是多少？\n\n解题步骤:\n1. 分针的位置为240度。\n2. 时针的位置为 $120+20=140$ 度。\n3. 两根指针之间的钝角为100度。\n\n选项核对:\n\n- A：$80^\\circ$——忽略时针的部分移动。\n- B：$90^\\circ$——假设两根指针垂直。\n- C：$120^\\circ$——仅使用小时数乘以30。\n- D：$110^\\circ$——将时针只移动十度。\n- E：$100^\\circ$ 是完整计算得到的结果。\n\n结论:\n\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A：漏掉题干中的一个条件、项或运算因子。核对时应回到关键关系 $120+20=140$，完整计算后得到$100^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $120+20=140$，完整计算后得到$100^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $120+20=140$，完整计算后得到$100^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 D：角关系或所在象限判断错误。核对时应回到关键关系 $120+20=140$，完整计算后得到$100^\\circ$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Angle properties: Mark the angles, lengths, and similarity or circle properties in the diagram, and establish a geometric relation that can be checked; the key relations in this problem are $120+20=140$.",
+        "solution.reviewGuidance": "When reworking the problem, write $120+20=140$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, C, D which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: A stated condition, term or multiplicative factor has been omitted. When checking, return to the key relation $120+20=140$, and complete the calculation to obtain $100^\\circ$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $120+20=140$, and complete the calculation to obtain $100^\\circ$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $120+20=140$, and complete the calculation to obtain $100^\\circ$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option D: The angle relation or quadrant has been identified incorrectly. When checking, return to the key relation $120+20=140$, and complete the calculation to obtain $100^\\circ$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- At $4{:}40$ on a 12-hour clock, what is the obtuse angle between the hands?\n\nSolution steps:\n\n1. The minute hand is at 240 degrees.\n2. The hour hand is at $120+20=140$ degrees.\n3. The obtuse angle is 100 degrees.\n\nChecking the options:\n\n- A: $80^\\circ$— Ignore part of the hour-hand movement.\n- B: $90^\\circ$— Assume the hands are perpendicular.\n- C: $120^\\circ$— Use the hour number times 30 only.\n- D: $110^\\circ$— Move the hour hand by only ten degrees.\n- E: $100^\\circ$ is the result established by the completed calculation.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-013",
+      "sourceHash": "f212a0a9573b561ed99fdd1e57e48257adb559407e692c7c7446b504411adb7e",
+      "cn": {
+        "content.title": "满足 $n>2$ 的最小整数 n 是多少，使正 n 边形的每个内角至少为每个外角的七倍？",
+        "content.blocks.0.text": "满足 $n>2$ 的最小整数 n 是多少，使正 n 边形的每个内角至少为每个外角的七倍？",
+        "solution.reviewGuidance": "重做时写出 $360/n\\le22.5$、$n\\ge16$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 B、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 满足 $n>2$ 的最小整数 n 是多少，使正 n 边形的每个内角至少为每个外角的七倍？\n\n解题步骤:\n1. 内角与外角之和为180度。\n2. 题设条件给出外角至多为22.5度。\n3. 因此，$360/n\\le22.5$，所以 $n\\ge16$。\n4. 对照原图或原始尺寸重新检查角度或长度关系以及所需单位；由此确认选项 A。\n\n选项核对:\n\n- A：$16$ 是完整计算得到的结果。\n- B：$15$——将临界值向下取整。\n- C：$14$——使用严格不等式。\n- D：$17$——多取一条边。\n- E：$18$——将八边形的相等情形错误地加倍。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：在得到最终结果前提前近似或错误取整。核对时应依次保留 $360/n\\le22.5$、$n\\ge16$，再得到$16$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $360/n\\le22.5$、$n\\ge16$，再得到$16$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应依次保留 $360/n\\le22.5$、$n\\ge16$，再得到$16$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $360/n\\le22.5$、$n\\ge16$，再得到$16$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Properties of quadrilaterals and triangles: Mark the angles, lengths, and similarity or circle properties in the diagram, and establish a geometric relation that can be checked; the key relations in this problem are $360/n\\le22.5$, $n\\ge16$.",
+        "solution.reviewGuidance": "When reworking the problem, write $360/n\\le22.5$, $n\\ge16$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options B, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option B: An approximation or incorrect rounding has been made before obtaining the final result. When checking, retain in order $360/n\\le22.5$, $n\\ge16$, then obtain $16$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $360/n\\le22.5$, $n\\ge16$, then obtain $16$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $360/n\\le22.5$, $n\\ge16$, then obtain $16$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $360/n\\le22.5$, $n\\ge16$, then obtain $16$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- What is the smallest integer $n>2$ for which each interior angle of a regular n-sided polygon is at least seven times each exterior angle?\n\nSolution steps:\n\n1. Interior plus exterior is 180 degrees.\n2. The condition gives exterior at most 22.5 degrees.\n3. Therefore, $360/n\\le22.5$, so $n\\ge16$.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option A.\n\nChecking the options:\n\n- A: $16$ is the result established by the completed calculation.\n- B: $15$— Round the threshold down.\n- C: $14$— Use strict inequality.\n- D: $17$— Use one more side.\n- E: $18$— Use the equality for an octagon doubled incorrectly.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-014",
+      "sourceHash": "9bb2bdf78cbef51df87f529502bd202de93a79a5ef0d4773cffe1a3048575557",
+      "cn": {
+        "content.title": "设 $U$ 为小于20的正整数构成的集合，$P$ 为 U 中的质数构成的集合，$M$ 为 U 中3的倍数构成的集合。",
+        "content.blocks.0.text": "设 $U$ 为小于20的正整数构成的集合，$P$ 为 U 中的质数构成的集合，$M$ 为 U 中3的倍数构成的集合。",
+        "content.blocks.1.text": "$P\\cap M$ 是什么？",
+        "solution.reviewGuidance": "重做时写出 $\\{3\\}$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 设 $U$ 为小于20的正整数构成的集合，$P$ 为 U 中的质数构成的集合，$M$ 为 U 中3的倍数构成的集合。 $P\\cap M$ 是什么？\n\n解题步骤:\n1. 小于20且既是质数又能被三整除的数只有3。\n2. 所得结果为 $\\{3\\}$，对应选项 B。\n3. 将 $\\{3\\}$ 代入原关系并验证每项限制条件；由此确认选项 B。\n\n选项核对:\n\n- A：$\\{2,3\\}$——加入了另一个质数。\n- B：$\\{3\\}$ 是完整计算得到的结果。\n- C：$\\{3,6\\}$——加入下一个三的倍数。\n- D：$\\{3,9\\}$——加入两个奇数的三倍数。\n- E：$\\{6\\}$——遗漏了其中的质数。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：把题目要求的对象或关系换成了另一个对象或关系。核对时应回到关键关系 $\\{3\\}$，完整计算后得到$\\{3\\}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $\\{3\\}$，完整计算后得到$\\{3\\}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $\\{3\\}$，完整计算后得到$\\{3\\}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：漏掉题干中的一个条件、项或运算因子。核对时应回到关键关系 $\\{3\\}$，完整计算后得到$\\{3\\}$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Systematic listing: Identify the sample space and the restrictions on the events, then apply counting, addition or multiplication rules to find the probability; the key relations in this problem are $\\{3\\}$.",
+        "solution.reviewGuidance": "When reworking the problem, write $\\{3\\}$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The requested quantity or relation has been replaced with a different one. When checking, return to the key relation $\\{3\\}$, and complete the calculation to obtain $\\{3\\}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $\\{3\\}$, and complete the calculation to obtain $\\{3\\}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $\\{3\\}$, and complete the calculation to obtain $\\{3\\}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: A stated condition, term or multiplicative factor has been omitted. When checking, return to the key relation $\\{3\\}$, and complete the calculation to obtain $\\{3\\}$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Let $U$ be the positive integers less than 20, $P$ the primes in U, and $M$ the multiples of 3 in U.\n- What is $P\\cap M$?\n\nSolution steps:\n\n1. The only number less than 20 that is both prime and divisible by three is 3.\n2. The resulting value is $\\{3\\}$, which corresponds to option B.\n3. Substitute $\\{3\\}$ into the original relation and verify every stated restriction; this confirms option B.\n\nChecking the options:\n\n- A: $\\{2,3\\}$— Include another prime.\n- B: $\\{3\\}$ is the result established by the completed calculation.\n- C: $\\{3,6\\}$— Include the next multiple of three.\n- D: $\\{3,9\\}$— Include two odd multiples.\n- E: $\\{6\\}$— Omit the prime member.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-015",
+      "sourceHash": "2e822a356692221129a30a6c912110e6894a3a91526c765b88499e85b15daa98",
+      "cn": {
+        "content.title": "考虑下列三元数组。",
+        "content.blocks.0.text": "考虑下列三元数组。",
+        "content.blocks.1.text": "I  $9, 12, 15$",
+        "content.blocks.2.text": "II  $12, 35, 37$",
+        "content.blocks.3.text": "III  $10, 24, 27$",
+        "content.blocks.4.text": "哪些陈述给出了直角三角形的三边长？",
+        "content.options.0.text": "I、II、III 均不符合",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.correctSolution": "已知条件:\n- 考虑下列三元数组。\n- I. $9, 12, 15$\n- II. $12, 35, 37$\n- III. $10, 24, 27$\n\n解题步骤:\n1. 判断陈述 I。$9^2+12^2=225=15^2$，因此这组三边满足勾股定理。所以陈述 I 正确。\n2. 判断陈述 II。$12^2+35^2=1369=37^2$，因此这也是一个直角三角形。所以陈述 II 正确。\n3. 判断陈述 III。$10^2+24^2=676$，而 $27^2=729$，等式不成立。所以陈述 III 错误。\n4. 将所需的陈述组合与完整选项列表对应。所需组合为仅 I 和 II，即选项 E。\n\n选项核对:\n- A（I、II、III 均不符合）：漏选陈述 I。$9^2+12^2=225=15^2$，因此这组三边满足勾股定理。漏选陈述 II。$12^2+35^2=1369=37^2$，因此这也是一个直角三角形。\n- B（仅 I）：漏选陈述 II。$12^2+35^2=1369=37^2$，因此这也是一个直角三角形。\n- C（仅 II）：漏选陈述 I。$9^2+12^2=225=15^2$，因此这组三边满足勾股定理。\n- D（仅 III）：错误地选入陈述 III。$10^2+24^2=676$，而 $27^2=729$，等式不成立。漏选陈述 I。$9^2+12^2=225=15^2$，因此这组三边满足勾股定理。漏选陈述 II。$12^2+35^2=1369=37^2$，因此这也是一个直角三角形。\n- E（仅 I 和 II）：正确，与完整的判断结果组合一致。\n- F（仅 I 和 III）：错误地选入陈述 III。$10^2+24^2=676$，而 $27^2=729$，等式不成立。漏选陈述 II。$12^2+35^2=1369=37^2$，因此这也是一个直角三角形。\n- G（仅 II 和 III）：错误地选入陈述 III。$10^2+24^2=676$，而 $27^2=729$，等式不成立。漏选陈述 I。$9^2+12^2=225=15^2$，因此这组三边满足勾股定理。\n- H（I、II 和 III）：错误地选入陈述 III。$10^2+24^2=676$，而 $27^2=729$，等式不成立。\n\n结论:\n因此答案为 E（仅 I 和 II）。",
+        "solution.commonErrorCauses.0": "选择 A（I、II、III 均不符合）：该选项漏选了正确陈述 I，并漏选了正确陈述 II。\n- 陈述 I：该陈述实际正确。$9^2+12^2=15^2$，三边满足勾股定理。\n- 陈述 II：该陈述实际正确。$12^2+35^2=37^2$，这组三边也构成直角三角形。\n修正：把最大数作为斜边，分别计算两条较短边的平方和与最大数的平方；对第二组三边独立完成平方和，不能凭数值较大就排除。",
+        "solution.commonErrorCauses.1": "选择 B（仅 I）：该选项漏选了正确陈述 II。\n- 陈述 II：该陈述实际正确。$12^2+35^2=37^2$，这组三边也构成直角三角形。\n修正：对第二组三边独立完成平方和，不能凭数值较大就排除。",
+        "solution.commonErrorCauses.2": "选择 C（仅 II）：该选项漏选了正确陈述 I。\n- 陈述 I：该陈述实际正确。$9^2+12^2=15^2$，三边满足勾股定理。\n修正：把最大数作为斜边，分别计算两条较短边的平方和与最大数的平方。",
+        "solution.commonErrorCauses.3": "选择 D（仅 III）：该选项错误地保留了陈述 III，并漏选了正确陈述 I，并漏选了正确陈述 II。\n- 陈述 III：该陈述实际错误。$10^2+24^2=676\ne729=27^2$，不满足勾股定理。\n- 陈述 I：该陈述实际正确。$9^2+12^2=15^2$，三边满足勾股定理。\n- 陈述 II：该陈述实际正确。$12^2+35^2=37^2$，这组三边也构成直角三角形。\n修正：保留平方计算的完整结果，再比较等号两边是否真正相等；把最大数作为斜边，分别计算两条较短边的平方和与最大数的平方；对第二组三边独立完成平方和，不能凭数值较大就排除。",
+        "solution.commonErrorCauses.4": "选择 F（仅 I 和 III）：该选项错误地保留了陈述 III，并漏选了正确陈述 II。\n- 陈述 III：该陈述实际错误。$10^2+24^2=676\ne729=27^2$，不满足勾股定理。\n- 陈述 II：该陈述实际正确。$12^2+35^2=37^2$，这组三边也构成直角三角形。\n修正：保留平方计算的完整结果，再比较等号两边是否真正相等；对第二组三边独立完成平方和，不能凭数值较大就排除。",
+        "solution.commonErrorCauses.5": "选择 G（仅 II 和 III）：该选项错误地保留了陈述 III，并漏选了正确陈述 I。\n- 陈述 III：该陈述实际错误。$10^2+24^2=676\ne729=27^2$，不满足勾股定理。\n- 陈述 I：该陈述实际正确。$9^2+12^2=15^2$，三边满足勾股定理。\n修正：保留平方计算的完整结果，再比较等号两边是否真正相等；把最大数作为斜边，分别计算两条较短边的平方和与最大数的平方。",
+        "solution.commonErrorCauses.6": "选择 H（I、II 和 III）：该选项错误地保留了陈述 III。\n- 陈述 III：该陈述实际错误。$10^2+24^2=676\ne729=27^2$，不满足勾股定理。\n修正：保留平方计算的完整结果，再比较等号两边是否真正相等。"
+      },
+      "en": {
+        "solution.examFocus": "Apply Pythagoras' theorem to each triple to determine whether the three side lengths form a right-angled triangle.",
+        "solution.reviewGuidance": "For each triple, take the largest number as the hypotenuse and compare the sum of the squares of the two shorter sides with the square of the largest number. Success means writing an equality or inequality for all three triples, then selecting the complete response combination.",
+        "solution.commonErrorCauses.0": "Option A (None of I, II or III): This option omits the correct statements I and II.\n- Statement I: This statement is correct. $9^2+12^2=15^2$, so the sides satisfy Pythagoras' theorem.\n- Statement II: This statement is correct. $12^2+35^2=37^2$, so this triple also forms a right-angled triangle.\nCorrection: Take the largest number as the hypotenuse and calculate the sum of the squares of the two shorter sides and the square of the largest number separately; calculate the sum of squares for the second triple independently; do not reject it merely because the numbers are large.",
+        "solution.commonErrorCauses.1": "Option B (I only): This option omits the correct statement II.\n- Statement II: This statement is correct. $12^2+35^2=37^2$, so this triple also forms a right-angled triangle.\nCorrection: Calculate the sum of squares for the second triple independently; do not reject it merely because the numbers are large.",
+        "solution.commonErrorCauses.2": "Option C (II only): This option omits the correct statement I.\n- Statement I: This statement is correct. $9^2+12^2=15^2$, so the sides satisfy Pythagoras' theorem.\nCorrection: Take the largest number as the hypotenuse and calculate the sum of the squares of the two shorter sides and the square of the largest number separately.",
+        "solution.commonErrorCauses.3": "Option D (III only): This option incorrectly retains statement III and omits the correct statements I and II.\n- Statement III: This statement is incorrect. $10^2+24^2=676\ne729=27^2$, so Pythagoras' theorem is not satisfied.\n- Statement I: This statement is correct. $9^2+12^2=15^2$, so the sides satisfy Pythagoras' theorem.\n- Statement II: This statement is correct. $12^2+35^2=37^2$, so this triple also forms a right-angled triangle.\nCorrection: Retain the complete results of the squared calculations before checking whether the two sides of the equality are actually equal; take the largest number as the hypotenuse and calculate the sum of the squares of the two shorter sides and the square of the largest number separately; calculate the sum of squares for the second triple independently; do not reject it merely because the numbers are large.",
+        "solution.commonErrorCauses.4": "Option F (I and III only): This option incorrectly retains statement III and omits the correct statement II.\n- Statement III: This statement is incorrect. $10^2+24^2=676\ne729=27^2$, so Pythagoras' theorem is not satisfied.\n- Statement II: This statement is correct. $12^2+35^2=37^2$, so this triple also forms a right-angled triangle.\nCorrection: Retain the complete results of the squared calculations before checking whether the two sides of the equality are actually equal; calculate the sum of squares for the second triple independently; do not reject it merely because the numbers are large.",
+        "solution.commonErrorCauses.5": "Option G (II and III only): This option incorrectly retains statement III and omits the correct statement I.\n- Statement III: This statement is incorrect. $10^2+24^2=676\ne729=27^2$, so Pythagoras' theorem is not satisfied.\n- Statement I: This statement is correct. $9^2+12^2=15^2$, so the sides satisfy Pythagoras' theorem.\nCorrection: Retain the complete results of the squared calculations before checking whether the two sides of the equality are actually equal; take the largest number as the hypotenuse and calculate the sum of the squares of the two shorter sides and the square of the largest number separately.",
+        "solution.commonErrorCauses.6": "Option H (I, II and III): This option incorrectly retains statement III.\n- Statement III: This statement is incorrect. $10^2+24^2=676\ne729=27^2$, so Pythagoras' theorem is not satisfied.\nCorrection: Retain the complete results of the squared calculations before checking whether the two sides of the equality are actually equal.",
+        "solution.correctSolution": "Question analysis\nGiven:\n- Consider the following triples.\n- I. $9, 12, 15$\n- II. $12, 35, 37$\n- III. $10, 24, 27$\n\nSolution steps:\n1. Assess statement I. $9^2+12^2=225=15^2$, so the triple satisfies Pythagoras' theorem. Therefore statement I is correct.\n2. Assess statement II. $12^2+35^2=1369=37^2$, so this is also a right-angled triangle. Therefore statement II is correct.\n3. Assess statement III. $10^2+24^2=676$, whereas $27^2=729$, so the equality fails. Therefore statement III is incorrect.\n4. Match the required response set to the exhaustive option list. The required set is I and II only, which is option E.\n\nChecking the options:\n- A (None of I, II or III): It omits statement I. $9^2+12^2=225=15^2$, so the triple satisfies Pythagoras' theorem. It omits statement II. $12^2+35^2=1369=37^2$, so this is also a right-angled triangle.\n- B (I only): It omits statement II. $12^2+35^2=1369=37^2$, so this is also a right-angled triangle.\n- C (II only): It omits statement I. $9^2+12^2=225=15^2$, so the triple satisfies Pythagoras' theorem.\n- D (III only): It incorrectly includes statement III. $10^2+24^2=676$, whereas $27^2=729$, so the equality fails. It omits statement I. $9^2+12^2=225=15^2$, so the triple satisfies Pythagoras' theorem. It omits statement II. $12^2+35^2=1369=37^2$, so this is also a right-angled triangle.\n- E (I and II only): Correct. It matches the complete evaluated response set.\n- F (I and III only): It incorrectly includes statement III. $10^2+24^2=676$, whereas $27^2=729$, so the equality fails. It omits statement II. $12^2+35^2=1369=37^2$, so this is also a right-angled triangle.\n- G (II and III only): It incorrectly includes statement III. $10^2+24^2=676$, whereas $27^2=729$, so the equality fails. It omits statement I. $9^2+12^2=225=15^2$, so the triple satisfies Pythagoras' theorem.\n- H (I, II and III): It incorrectly includes statement III. $10^2+24^2=676$, whereas $27^2=729$, so the equality fails.\n\nConclusion:\nTherefore the answer is E (I and II only)."
+      }
+    }
+  ]
+}

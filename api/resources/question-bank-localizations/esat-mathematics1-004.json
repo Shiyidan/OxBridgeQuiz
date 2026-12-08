@@ -1,0 +1,578 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "110000",
+  "questions": [
+    {
+      "code": "ESAT-M1-AI-20260809-EABFD8BC2F30-R3",
+      "sourceHash": "a93514bfbbea45303f0b6c5a813d5ca8b36707066bc6f75e72546c117596e86e",
+      "cn": {
+        "content.title": "当用量为 $x > 10$ 个单位时，方案 A 的费用为 $12 + 2(x-10)$ 英镑，方案 B 的费用为 $20 + 1.4x$ 英镑。",
+        "content.blocks.0.text": "当用量为 $x > 10$ 个单位时，方案 A 的费用为 $12 + 2(x-10)$ 英镑，方案 B 的费用为 $20 + 1.4x$ 英镑。",
+        "content.blocks.1.text": "使方案 B 更便宜的最小整数 $x$ 是多少？",
+        "solution.examFocus": "分段费用的比较、严格不等式与最小整数。",
+        "solution.correctSolution": "已知条件:\n- 当用量为 $x > 10$ 个单位时，方案 A 的费用为 $12 + 2(x-10)$ 英镑，方案 B 的费用为 $20 + 1.4x$ 英镑。 使方案 B 更便宜的最小整数 $x$ 是多少？\n\n解题步骤:\n1. 方案 B 更便宜的条件为 $20+1.4x < 2x-8$。\n2. 因此 $28 < 0.6x$，即 $x > 46\\,2/3$。\n3. 满足条件的最小整数为 47。\n4. 代回原费用式，核对允许范围和所求量。最终所求值为 $47$，对应选项 C。\n\n选项核对:\n- A（$46$）：将严格不等式的临界值向下取整，此时方案 B 并不更便宜。\n- B（$48$）：虽超过临界值，但不是满足条件的最小整数。\n- C（$47$）：正确，与推导一致，且满足全部题设条件。\n- D（$50$）：满足不等式，但大于所求最小整数。\n- E（$49$）：满足不等式，但不是严格大于 $46 2/3$ 的第一个整数。\n\n结论:\n因此答案为 C（$47$）。",
+        "solution.commonErrorCauses.0": "选项 A（$46$）：将严格不等式的临界值向下取整，此时方案 B 并不更便宜。\n修正：先解严格不等式，再取严格大于临界值的最小整数。",
+        "solution.commonErrorCauses.1": "选项 B（$48$）：虽超过临界值，但不是满足条件的最小整数。\n修正：先解严格不等式，再取严格大于临界值的最小整数。",
+        "solution.commonErrorCauses.2": "选项 D（$50$）：满足不等式，但大于所求最小整数。\n修正：先解严格不等式，再取严格大于临界值的最小整数。",
+        "solution.commonErrorCauses.3": "选项 E（$49$）：满足不等式，但不是严格大于 $46 2/3$ 的第一个整数。\n修正：先解严格不等式，再取严格大于临界值的最小整数。"
+      },
+      "en": {
+        "solution.examFocus": "Comparing pricing plans using a strict inequality and selecting the least admissible integer.",
+        "solution.reviewGuidance": "Solve the strict inequality first, then take the least integer strictly greater than the threshold. Substitute it into the original expressions and check all stated conditions.",
+        "solution.commonErrorCauses.0": "Option A ($46$): Rounds the strict threshold down, so Plan B is not cheaper. Solve the strict inequality and choose the least integer strictly above the threshold.",
+        "solution.commonErrorCauses.1": "Option B ($48$): Lies above the threshold but is not the least integer that works. Solve the strict inequality and choose the least integer strictly above the threshold.",
+        "solution.commonErrorCauses.2": "Option D ($50$): Satisfies the inequality but exceeds the least required integer. Solve the strict inequality and choose the least integer strictly above the threshold.",
+        "solution.commonErrorCauses.3": "Option E ($49$): Satisfies the inequality but is not the first integer above $46 2/3$. Solve the strict inequality and choose the least integer strictly above the threshold.",
+        "solution.correctSolution": "Question analysis\nGiven:\n- For $x > 10$ units, Plan A costs $12 + 2(x-10)$ pounds and Plan B costs $20 + 1.4x$ pounds. What is the least integer $x$ for which Plan B is cheaper?\n\nSolution steps:\n1. Plan B is cheaper when $20+1.4x < 2x-8$.\n2. Therefore,$28 < 0.6x$, so $x > 46\\,2/3$.\n3. The least integer is 47.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $47$, which matches option C.\n\nChecking the options:\n- A ($46$): rounds the strict threshold down and therefore does not make Plan B cheaper.\n- B ($48$): is above the threshold but is not the least integer that works.\n- C ($47$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($50$): satisfies the inequality but is larger than the least required integer.\n- E ($49$): satisfies the inequality but is not the first integer above $46 2/3$.\n\nConclusion:\nTherefore the answer is C ($47$)."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-20260809-EBED379EBB55-R3",
+      "sourceHash": "e088eda04f9e7e54d511c0d257a8c669a37c574bbdc69ee3502e4a1b771811b8",
+      "cn": {
+        "content.title": "已知 $P=(a+bx)/(c-x)$。在相关分母均非零的条件下，哪个表达式给出了 $x$？",
+        "content.blocks.0.text": "已知 $P=(a+bx)/(c-x)$。在相关分母均非零的条件下，哪个表达式给出了 $x$？",
+        "solution.examFocus": "分式关系的等价变形与公式求解。",
+        "solution.reviewGuidance": "先乘去分母，再把所有含 x 的项移到同一侧并检查最终分母。 完成后把结果代回原式或原图全部条件，确认唯一选项。",
+        "solution.correctSolution": "已知条件:\n- 已知 $P=(a+bx)/(c-x)$。在相关分母均非零的条件下，哪个表达式给出了 $x$？\n\n解题步骤:\n1. 两边乘以 $c-x$：$P(c-x)=a+bx$。\n2. 将含 $x$ 的项合并：$Pc-a=(P+b)x$。\n3. 因此 $x=(Pc-a)/(P+b)$，并保留题设要求的分母非零条件。\n4. 核对变形后的等式、允许范围和所求量。最终表达式为 $(Pc-a)/(P+b)$，对应选项 E。\n\n选项核对:\n- A（$(Pc+a)/(P-b)$）：移项时常数项 a 的符号错误，并误用了 P-b 而不是 P+b。\n- B（$(P-a)/(c+b)$）：未正确将 P 乘入 c-x，也未合并全部含 x 的项。\n- C（$(a-Pc)/(P+b)$）：合并常数项后，颠倒了分子的符号。\n- D（$(Pc-a)/(P-b)$）：合并含 x 的项时，误将系数写为 P-b 而不是 P+b。\n- E（$(Pc-a)/(P+b)$）：正确，与推导一致，且满足题设条件。\n\n结论:\n因此答案为 E（$(Pc-a)/(P+b)$）。",
+        "solution.commonErrorCauses.0": "选项 A（$(Pc+a)/(P-b)$）：移项时 a 的符号错误，并将 P+b 误写为 P-b。\n修正：先乘去分母，再将所有含 x 的项移到同一侧，检查最终分母。",
+        "solution.commonErrorCauses.1": "选项 B（$(P-a)/(c+b)$）：没有正确将 P 乘入 c-x，也未合并所有含 x 的项。\n修正：先乘去分母，再将所有含 x 的项移到同一侧，检查最终分母。",
+        "solution.commonErrorCauses.2": "选项 C（$(a-Pc)/(P+b)$）：合并常数项后，颠倒了分子的符号。\n修正：先乘去分母，再将所有含 x 的项移到同一侧，检查最终分母。",
+        "solution.commonErrorCauses.3": "选项 D（$(Pc-a)/(P-b)$）：含 x 项的系数应为 P+b，而非 P-b。\n修正：先乘去分母，再将所有含 x 的项移到同一侧，检查最终分母。"
+      },
+      "en": {
+        "solution.examFocus": "Rearranging a rational relationship to make a variable the subject.",
+        "solution.reviewGuidance": "Multiply through by the denominator, collect every term containing x on one side, and check the final denominator. Substitute the result back into the original relationship and verify all conditions.",
+        "solution.commonErrorCauses.0": "Option A ($(Pc+a)/(P-b)$): Moves a across with the wrong sign and uses P-b instead of P+b. Multiply through by the denominator, collect all x terms, and check the final denominator.",
+        "solution.commonErrorCauses.1": "Option B ($(P-a)/(c+b)$): Does not distribute P over c-x or collect all x terms. Multiply through by the denominator, collect all x terms, and check the final denominator.",
+        "solution.commonErrorCauses.2": "Option C ($(a-Pc)/(P+b)$): Reverses the numerator after collecting constants. Multiply through by the denominator, collect all x terms, and check the final denominator.",
+        "solution.commonErrorCauses.3": "Option D ($(Pc-a)/(P-b)$): Uses P-b rather than P+b for the x coefficient. Multiply through by the denominator, collect all x terms, and check the final denominator.",
+        "solution.correctSolution": "Question analysis\nGiven:\n- $P=(a+bx)/(c-x)$. Which expression gives $x$, assuming the denominators involved are non-zero?\n\nSolution steps:\n1. Multiply by $c-x$:$P(c-x)=a+bx$.\n2. Collect the terms containing $x$:$Pc-a=(P+b)x$.\n3. Therefore,$x=(Pc-a)/(P+b)$, with the stated non-zero denominator condition.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $(Pc-a)/(P+b)$, which matches option E.\n\nChecking the options:\n- A ($(Pc+a)/(P-b)$): moves a across the equation with the wrong sign and uses P-b instead of P+b.\n- B ($(P-a)/(c+b)$): fails to distribute P across c-x and does not collect all x terms.\n- C ($(a-Pc)/(P+b)$): reverses the numerator after collecting the constant terms.\n- D ($(Pc-a)/(P-b)$): collects the x terms as P-b rather than P+b.\n- E ($(Pc-a)/(P+b)$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion:\nTherefore the answer is E ($(Pc-a)/(P+b)$)."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-20260809-EE09521E4085-R3",
+      "sourceHash": "2c7633e03815968d59cc0369e146566f51f96ab5fb5bcb1369fe8f6e9d4803f3",
+      "cn": {
+        "content.title": "图像 $y = x^{2}+ kx + 2k$ 完全位于直线 $y = -1$ 的上方。关于 $k$ 的哪个条件是充分必要条件？",
+        "content.blocks.0.text": "图像 $y = x^{2}+ kx + 2k$ 完全位于直线 $y = -1$ 的上方。关于 $k$ 的哪个条件是充分必要条件？",
+        "content.options.3.text": "$k \\le 4 - 2\\sqrt{5} \\text{ 或 } k \\ge 4 + 2\\sqrt{5}$",
+        "solution.correctSolution": "已知条件:\n- 图像 $y = x^{2}+ kx + 2k$ 完全位于直线 $y = -1$ 的上方。关于 $k$ 的哪个条件是充分必要条件？\n\n解题步骤:\n1. 抛物线顶点处的函数值为 $2k - k^{2}/4$。\n2. 因此要求 $2k - k^{2}/4 > -1$。\n3. 整理得 $k^{2} - 8k - 4 < 0$，所以 $4 - 2\\sqrt{5} < k < 4 + 2\\sqrt{5}$。\n4. 将顶点最小值的严格条件与各选项比较，只有选项 B 给出全部允许的参数值。\n\n选项核对:\n- A（$k < 4 - 2\\sqrt{5}$）：选择了较小根左侧的区域，并非使顶点位于直线上方的区间。\n- B（$4 - 2\\sqrt{5} < k < 4 + 2\\sqrt{5}$）：正确，与推导一致，且满足全部条件。\n- C（$k > 4 + 2\\sqrt{5}$）：选择了较大根右侧的区域，此处顶点条件不成立。\n- D（$k \\le 4 - 2\\sqrt{5} \\text{ 或 } k \\ge 4 + 2\\sqrt{5}$）：选择了所需区间的补集，并错误纳入相切的边界。\n- E（$k = 4$）：只给出一个允许值，不能涵盖满足条件的整个开区间。\n\n结论:\n因此答案为 B（$4 - 2\\sqrt{5} < k < 4 + 2\\sqrt{5}$）。",
+        "solution.commonErrorCauses.0": "选项 A（$k < 4 - 2\\sqrt{5}$）：选取较小根左侧的区域，而不是顶点位于直线上方的区间。\n修正：比较顶点最小值与直线高度，解严格二次不等式，保留两根之间的开区间。",
+        "solution.commonErrorCauses.1": "选项 C（$k > 4 + 2\\sqrt{5}$）：选取较大根右侧的区域，此处顶点条件不成立。\n修正：比较顶点最小值与直线高度，解严格二次不等式，保留两根之间的开区间。",
+        "solution.commonErrorCauses.2": "选项 D（$k \\le 4 - 2\\sqrt{5} \\text{ 或 } k \\ge 4 + 2\\sqrt{5}$）：选择所需区间的补集，并纳入不允许的等号边界。\n修正：比较顶点最小值与直线高度，解严格二次不等式，保留两根之间的开区间。",
+        "solution.commonErrorCauses.3": "选项 E（$k = 4$）：只选择一个值，但整个开区间都满足题设条件。\n修正：比较顶点最小值与直线高度，解严格二次不等式，保留两根之间的开区间。"
+      },
+      "en": {
+        "solution.examFocus": "Quadratic graphs, roots and turning points.",
+        "solution.reviewGuidance": "Compare the vertex minimum with the height of the line, solve the strict quadratic inequality, and retain the open interval between its roots. Check the result against all original conditions.",
+        "solution.commonErrorCauses.0": "Option A ($k < 4 - 2\\sqrt{5}$): Selects the region below the lower parameter root rather than the interval where the vertex is above the line. Compare the vertex minimum with the line and solve the strict quadratic inequality.",
+        "solution.commonErrorCauses.1": "Option C ($k > 4 + 2\\sqrt{5}$): Selects the region above the upper parameter root, where the vertex condition fails. Compare the vertex minimum with the line and solve the strict quadratic inequality.",
+        "solution.commonErrorCauses.2": "Option D ($k \\le 4 - 2\\sqrt{5} \\text{ or } k \\ge 4 + 2\\sqrt{5}$): Selects the complement of the required interval and includes the forbidden equality boundaries. Compare the vertex minimum with the line and solve the strict quadratic inequality.",
+        "solution.commonErrorCauses.3": "Option E ($k = 4$): Gives one valid value rather than the full open interval. Compare the vertex minimum with the line and solve the strict quadratic inequality.",
+        "solution.correctSolution": "Question analysis\nGiven:\n- The graph $y = x^{2}+ kx + 2k$ lies entirely above the line $y = -1$. Which condition on $k$ is necessary and sufficient?\n\nSolution steps:\n1. The vertex value is $2k - k^{2}/4$.\n2. Therefore, require $2k - k^{2}/4 > -1$.\n3. This gives $k^{2} - 8k - 4 < 0$, hence $4 - 2\\sqrt{5} < k < 4 + 2\\sqrt{5}$.\n4. Compare the strict vertex-minimum condition with each option; only option B gives the full set of admissible parameter values.\n\nChecking the options:\n- A ($k < 4 - 2\\sqrt{5}$): keeps only the lower one-sided region instead of the interval where the vertex is above the line.\n- B ($4 - 2\\sqrt{5} < k < 4 + 2\\sqrt{5}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C ($k > 4 + 2\\sqrt{5}$): keeps only the upper one-sided region, where the vertex condition fails.\n- D ($k \\le 4 - 2\\sqrt{5} \\text{ or } k \\ge 4 + 2\\sqrt{5}$): selects the complement of the required interval and also includes the equality boundaries.\n- E ($k = 4$): selects a single value even though every value in an open interval satisfies the condition.\n\nConclusion:\nTherefore the answer is B ($4 - 2\\sqrt{5} < k < 4 + 2\\sqrt{5}$)."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-20260809-EF9E3E74966D-R3",
+      "sourceHash": "466cdc0ed1dd0afbf4d0992924afe060e81d27622c6e415ab122dcabd166b0a2",
+      "cn": {
+        "content.title": "某等比数列的第 n 项为 $100(1/2)^{n-1}$。",
+        "content.blocks.0.text": "某等比数列的第 n 项为 $100(1/2)^{n-1}$。",
+        "content.blocks.1.text": "第 n 项小于 4，且前 $n$ 项的和大于 190，满足这两个条件的最小 $n$ 是多少？",
+        "solution.examFocus": "数列第n项",
+        "solution.correctSolution": "已知条件:\n- 某等比数列的第 n 项为 $100(1/2)^{n-1}$。 第 n 项小于 4，且前 $n$ 项的和大于 190，满足这两个条件的最小 $n$ 是多少？\n\n解题步骤:\n1. 当 $n=5$ 时，该项为 $6.25$，不满足项值小于 4 的条件。\n2. 当 $n=6$ 时，该项为 $3.125$，且 $S_6=200(1-1/64)=196.875$。\n3. 因此，$n=6$ 是同时满足两个条件的最小下标。\n4. 将结果代回数列的通项与求和关系，并核对前一个下标，以验证最小性。\n\n选项核对:\n- A（$6$）：正确，与推导一致，且满足全部条件。\n- B（$5$）：当 $n=5$ 时，该项仍为 6.25，不满足项值条件。\n- C（$7$）：满足条件，但 $n=6$ 已符合要求，所以不是首个下标。\n- D（$8$）：选择了更后面的允许下标，忽略了最小下标的要求。\n- E（$9$）：继续向后选择，没有找出第一个符合条件的下标。\n\n结论:\n因此答案为 A（$6$）。",
+        "solution.commonErrorCauses.0": "选项 B（$5$）：当 $n=5$ 时，该项仍为 6.25，不满足项值条件。\n修正：先检查 $n=5$ 仍失败，再检查 $n=6$ 同时满足项值与部分和条件。",
+        "solution.commonErrorCauses.1": "选项 C（$7$）：满足条件，但 $n=6$ 已符合要求，所以不是首个下标。\n修正：先检查 $n=5$ 仍失败，再检查 $n=6$ 同时满足项值与部分和条件。",
+        "solution.commonErrorCauses.2": "选项 D（$8$）：选择更后面的有效项，忽略了最小下标的要求。\n修正：先检查 $n=5$ 仍失败，再检查 $n=6$ 同时满足项值与部分和条件。",
+        "solution.commonErrorCauses.3": "选项 E（$9$）：继续向后选择，没有找出首个有效下标。\n修正：先检查 $n=5$ 仍失败，再检查 $n=6$ 同时满足项值与部分和条件。"
+      },
+      "en": {
+        "solution.examFocus": "The nth term and partial sum of a geometric sequence.",
+        "solution.reviewGuidance": "Check that $n=5$ still fails, then verify that $n=6$ satisfies both the term-size and partial-sum conditions. Substitute the result back into the original relations and check all conditions.",
+        "solution.commonErrorCauses.0": "Option B ($5$): Uses $n=5$, where the term is still 6.25 and fails the term-size condition. Check that $n=5$ fails and $n=6$ satisfies both requirements.",
+        "solution.commonErrorCauses.1": "Option C ($7$): Works, but is not the first index because $n=6$ already works. Check that $n=5$ fails and $n=6$ satisfies both requirements.",
+        "solution.commonErrorCauses.2": "Option D ($8$): Chooses a later valid term and ignores the least-index requirement. Check that $n=5$ fails and $n=6$ satisfies both requirements.",
+        "solution.commonErrorCauses.3": "Option E ($9$): Moves further along the sequence rather than identifying the first valid index. Check that $n=5$ fails and $n=6$ satisfies both requirements.",
+        "solution.correctSolution": "Question analysis\nGiven:\n- The geometric sequence has nth term $100(1/2)^{n-1}$. What is the first $n$ for which the nth term is below 4 and the sum of the first $n$ terms is above 190?\n\nSolution steps:\n1. At $n=5$, the term is $6.25$, so the term condition fails.\n2. At $n=6$, the term is $3.125$ and $S_6=200(1-1/64)=196.875$.\n3. Therefore,$n=6$ is the first value satisfying both conditions.\n4. Substitute the result into the term and sum relations and check the preceding index to verify minimality.\n\nChecking the options:\n- A ($6$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- B ($5$): uses $n=5$, where the term is still 6.25 and fails the term-size condition.\n- C ($7$): satisfies the conditions but is not the first index because $n=6$ already works.\n- D ($8$): checks a later valid term and ignores the minimum-index requirement.\n- E ($9$): moves still further along the sequence instead of identifying the first valid index.\n\nConclusion:\nTherefore the answer is A ($6$)."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-20260809-F011459C3897-R3",
+      "sourceHash": "0af4c8925e4357ab0362876ac8bba8f6f117336191c5ca5437923ee5970a7d9d",
+      "cn": {
+        "content.title": "一根长度固定为 $L$ 的金属丝，可弯成圆，也可弯成由两段长 $2r$ 的直线段和两个半径为 $r$ 的半圆构成的跑道形。",
+        "content.blocks.0.text": "一根长度固定为 $L$ 的金属丝，可弯成圆，也可弯成由两段长 $2r$ 的直线段和两个半径为 $r$ 的半圆构成的跑道形。",
+        "content.blocks.1.text": "哪种形状围成的面积更大？",
+        "content.options.0.text": "对每个 L，跑道形的面积都更大。",
+        "content.options.1.text": "两者面积相等。",
+        "content.options.2.text": "对每个 L，圆的面积都更大。",
+        "content.options.3.text": "取决于 L。",
+        "content.options.4.text": "仅当 $L=0$ 时两者面积相等。",
+        "solution.examFocus": "固定周长的圆与跑道形面积比较。",
+        "solution.correctSolution": "已知条件:\n- 一根长度固定为 $L$ 的金属丝，可弯成圆，也可弯成由两段长 $2r$ 的直线段和两个半径为 $r$ 的半圆构成的跑道形。 哪种形状围成的面积更大？\n\n解题步骤:\n1. 圆的面积为 $L^2/(4\\pi)$。\n2. 对跑道形，有 $L=(4+2\\pi)r$，其面积为 $(4+\\pi)r^2$。\n3. 因此，代入 $r$ 并比较面积系数，得 $L^2/(4\\pi)$ 更大。\n4. 核对题设及所求比较：对于每个允许的正长度 L，圆的面积均更大，对应选项 C。\n\n选项核对:\n- A（对每个 L，跑道形的面积都更大）：颠倒了固定周长下的面积比较；圆围成的面积最大。\n- B（两者面积相等）：忽略了两种面积的系数不同。\n- C（对每个 L，圆的面积都更大）：正确，与推导一致，并满足全部题设条件。\n- D（取决于 L）：两种面积均为长度平方乘以固定系数，其大小关系不依赖具体长度。\n- E（仅当 $L=0$ 时两者面积相等）：这描述的是退化情形，未回答题目所要求的正长度形状之间的面积大小比较。\n\n结论:\n因此答案为 C（对每个 L，圆的面积都更大）。",
+        "solution.commonErrorCauses.0": "选项 A（对每个 L，跑道形的面积都更大）：颠倒了固定周长下的面积比较，圆围成的面积最大。\n修正：将两种面积写为 $L^2$ 的倍数，直接比较系数，或使用固定周长下圆面积最大的结论。",
+        "solution.commonErrorCauses.1": "选项 B（两者面积相等）：忽略了两个面积系数不同。\n修正：将两种面积写为 $L^2$ 的倍数，直接比较系数，或使用固定周长下圆面积最大的结论。",
+        "solution.commonErrorCauses.2": "选项 D（取决于 L）：两种面积均为长度平方的固定倍数，大小关系不随长度改变。\n修正：将两种面积写为 $L^2$ 的倍数，直接比较系数，或使用固定周长下圆面积最大的结论。",
+        "solution.commonErrorCauses.3": "选项 E（仅当 $L=0$ 时两者面积相等）：仅描述退化的零长度情形，没有回答正长度下哪个面积更大。\n修正：将两种面积写为 $L^2$ 的倍数，直接比较系数，或使用固定周长下圆面积最大的结论。"
+      },
+      "en": {
+        "solution.examFocus": "Comparing the areas of a circle and a stadium with the same perimeter.",
+        "solution.reviewGuidance": "Express both areas as fixed multiples of $L^2$ and compare the coefficients, or use the fact that a circle maximises area for a fixed perimeter. Check the result against all original conditions.",
+        "solution.commonErrorCauses.0": "Option A (The stadium, for every L): Reverses the fixed-perimeter area comparison; the circle encloses the larger area. Express both areas as multiples of $L^2$ and compare coefficients, or use the fixed-perimeter maximal-area property of a circle.",
+        "solution.commonErrorCauses.1": "Option B (They have equal area): Ignores that their area coefficients differ. Express both areas as multiples of $L^2$ and compare coefficients, or use the fixed-perimeter maximal-area property of a circle.",
+        "solution.commonErrorCauses.2": "Option D (It depends on L): Both areas are fixed multiples of the squared length, so their ordering does not depend on that length. Express both areas as multiples of $L^2$ and compare coefficients, or use the fixed-perimeter maximal-area property of a circle.",
+        "solution.commonErrorCauses.3": "Option E (They are equal only when $L=0$): Describes a degenerate case rather than answering which positive-length shape has the larger area. Express both areas as multiples of $L^2$ and compare coefficients, or use the fixed-perimeter maximal-area property of a circle.",
+        "solution.correctSolution": "Question analysis\nGiven:\n- A wire of fixed length $L$ is made either into a circle or into a stadium shape consisting of two straight sections of length $2r$ and two semicircles of radius $r$. Which encloses the larger area?\n\nSolution steps:\n1. The circle has area $L^2/(4\\pi)$.\n2. For the stadium,$L=(4+2\\pi)r$ and the area is $(4+\\pi)r^2$.\n3. Therefore, substituting for $r$ and comparing the coefficients shows that $L^2/(4\\pi)$ is larger.\n4. Recheck the derived equation, admissible set and the quantity actually requested. For every admissible positive length L, the circle encloses the larger area, so option C is correct.\n\nChecking the options:\n- A (The stadium, for every L): reverses the fixed-perimeter area comparison; the circle maximises enclosed area.\n- B (They have equal area): assumes equal areas even though the two area coefficients are different.\n- C (The circle, for every L): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D (It depends on L): claims dependence on L after both areas have been reduced to fixed multiples of L squared.\n- E (They are equal only when $L=0$): restricts equality to a degenerate length instead of comparing the positive-length shapes requested.\n\nConclusion:\nTherefore the answer is C (The circle, for every L)."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-044B81DBBDCD",
+      "sourceHash": "a6745e4c82109a6c36112abeb29c697135f3be16c8c49e7155a90e4a272ac940",
+      "cn": {
+        "content.title": "半径为 $a$ 的圆内切于一个正方形，圆内又有一个内接正六边形。求正方形内、正六边形外的面积。",
+        "content.blocks.0.text": "半径为 $a$ 的圆内切于一个正方形，圆内又有一个内接正六边形。求正方形内、正六边形外的面积。",
+        "content.blocks.1.alt": "正六边形内接于圆，圆内切于正方形。",
+        "content.images.0.alt": "正六边形内接于圆，圆内切于正方形。",
+        "content.images.0.svg.text.0": "正六边形内接于圆，圆内切于正方形。",
+        "content.images.0.svg.text.2": "正六边形",
+        "content.images.0.svg.text.3": "圆与正方形相切",
+        "solution.examFocus": "由圆的直径确定外切正方形边长，分割内接正六边形后作面积差。",
+        "solution.reviewGuidance": "先由圆的直径确定正方形边长，写出 $2a$、$4a^2$，再用六个等边三角形求正六边形面积 $6\\times \\dfrac{\\sqrt{3}}{4}a^2=\\dfrac{3\\sqrt{3}}{2}a^2$。将两个面积相减，并逐项检查所减去的是圆还是六边形、面积系数是否正确。",
+        "solution.correctSolution": "已知条件:\n- 半径为 $a$ 的圆内切于一个正方形，圆内又有一个内接正六边形。求正方形内、正六边形外的面积。\n\n解题步骤:\n1. 正方形的边长为 $2a$，面积为 $4a^2$。\n2. 内接正六边形的边长为 $a$，可分成六个等边三角形。\n3. 其面积为 $6\\times \\dfrac{\\sqrt{3}}{4}a^2=\\dfrac{3\\sqrt{3}}{2}a^2$。\n4. 从正方形面积中减去正六边形面积。\n\n选项核对:\n- A：$\\left(4-\\pi\\right)a^2$，减去的是圆面积，而不是正六边形面积。\n- B：$\\left(2-\\dfrac{3\\sqrt{3}}{2}\\right)a^2$，把正方形面积误写为 $2a^2$。\n- C：$\\left(4-3\\sqrt{3}\\right)a^2$，将正六边形的面积扩大了一倍。\n- D：$\\left(\\pi-\\dfrac{3\\sqrt{3}}{2}\\right)a^2$，只求出了圆内、正六边形外的面积。\n- E：$\\left(4-\\dfrac{3\\sqrt{3}}{2}\\right)a^2$，与第 4 步的面积差一致。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $\\left(4-\\pi\\right)a^2$，实际减去的是圆而不是六边形。用边长 $2a$ 得到正方形面积 $4a^2$ 后，应减去六边形面积。",
+        "solution.commonErrorCauses.1": "选择 B 得到 $\\left(2-\\dfrac{3\\sqrt{3}}{2}\\right)a^2$，将正方形面积误用为 $2a^2$；其边长实际为 $2a$，必须平方后求面积。",
+        "solution.commonErrorCauses.2": "选择 C 得到 $\\left(4-3\\sqrt{3}\\right)a^2$，将六边形面积扩大了一倍。核对正方形边长 $2a$、面积 $4a^2$，并分别检查六个等边三角形的面积。",
+        "solution.commonErrorCauses.3": "选择 D 得到 $\\left(\\pi-\\dfrac{3\\sqrt{3}}{2}\\right)a^2$，求的是圆与六边形的面积差。题目要求从边长 $2a$、面积 $4a^2$ 的正方形中减去六边形。",
+        "content.images.0.svg.text.1": "a"
+      },
+      "en": {
+        "solution.examFocus": "Use the circle diameter for the surrounding square, partition the inscribed hexagon and subtract areas.",
+        "solution.reviewGuidance": "Use the circle diameter to obtain the square side $2a$ and area $4a^2$. Partition the hexagon into six equilateral triangles, with total area $6\\times \\dfrac{\\sqrt{3}}{4}a^2=\\dfrac{3\\sqrt{3}}{2}a^2$. Subtract the hexagon from the square and check the shape being subtracted and each area coefficient.",
+        "solution.commonErrorCauses.0": "Option A, $\\left(4-\\pi\\right)a^2$, subtracts the circle rather than the hexagon. The square side is $2a$ and its area is $4a^2$; subtract the hexagon area from it.",
+        "solution.commonErrorCauses.1": "Option B, $\\left(2-\\dfrac{3\\sqrt{3}}{2}\\right)a^2$, uses $2a^2$ for the square area. Its side is $2a$, so the side length must be squared.",
+        "solution.commonErrorCauses.2": "Option C, $\\left(4-3\\sqrt{3}\\right)a^2$, doubles the hexagon area. Check the square side $2a$, its area $4a^2$, and the six equilateral-triangle areas separately.",
+        "solution.commonErrorCauses.3": "Option D, $\\left(\\pi-\\dfrac{3\\sqrt{3}}{2}\\right)a^2$, subtracts the hexagon from the circle. Instead use the square of side $2a$ and area $4a^2$ as the outer shape.",
+        "solution.correctSolution": "Given:\n\n- A circle of radius $a$ is inscribed in a square. A regular hexagon is inscribed in the circle. What is the area inside the square but outside the hexagon?\n\nSolution steps:\n\n1. The square has side length $2a$, so its area is $4a^2$.\n2. The inscribed regular hexagon has side length $a$ and consists of six equilateral triangles.\n3. Its area is $6\\times \\dfrac{\\sqrt{3}}{4}a^2=\\dfrac{3\\sqrt{3}}{2}a^2$.\n4. Subtract the hexagon area from the square area.\n\nChecking the options:\n\n- A:$\\left(4-\\pi\\right)a^2$— subtracts the circle rather than the hexagon.\n- B:$\\left(2-\\dfrac{3\\sqrt{3}}{2}\\right)a^2$— uses $2a^2$ for the square area.\n- C:$\\left(4-3\\sqrt{3}\\right)a^2$— doubles the area of the hexagon.\n- D:$\\left(\\pi-\\dfrac{3\\sqrt{3}}{2}\\right)a^2$— finds the part of the circle outside the hexagon only.\n- E:$\\left(4-\\dfrac{3\\sqrt{3}}{2}\\right)a^2$— matches the final result established in step 4.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-10344CFD222A",
+      "sourceHash": "6574201a851fa089f9350b40eea26d73378e67c37014597bd9e23d5593175b97",
+      "cn": {
+        "content.title": "图中，$AP$ 与 $DB$ 平行。截线 $AB$ 分别在 $A$、$B$ 处与这两条平行线相交。射线 $BC$ 位于 $\\angle ABD$ 内部。已知 $\\angle PAB=58^\\circ$ 且 $\\angle ABC=23^\\circ$，求 $\\angle CBD$。",
+        "content.blocks.0.text": "图中，$AP$ 与 $DB$ 平行。截线 $AB$ 分别在 $A$、$B$ 处与这两条平行线相交。射线 $BC$ 位于 $\\angle ABD$ 内部。已知 $\\angle PAB=58^\\circ$ 且 $\\angle ABC=23^\\circ$，求 $\\angle CBD$。",
+        "content.blocks.1.alt": "两条水平平行线被截线 AB 所截，射线 BC 将 B 处的内错角分成两个角。",
+        "content.images.0.alt": "两条水平平行线被截线 AB 所截，射线 BC 将 B 处的内错角分成两个角。",
+        "content.images.0.svg.text.0": "两条水平平行线被截线 AB 所截，射线 BC 将 B 处的内错角分成两个角。",
+        "content.images.0.svg.text.9": "图形未按比例绘制",
+        "solution.reviewGuidance": "复习“用平行线角关系转移整个角，再从整个角中减去已知分角”时，先独立完成推导，完整写出 $AP \\parallel DB$、$\\angle ABD=58^\\circ$、$\\angle ABD$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- $AP \\parallel DB$。\n- $\\angle PAB=58^\\circ$ 且 $\\angle ABC=23^\\circ$。\n- 射线 $BC$ 位于 $\\angle ABD$ 内部。\n\n解题步骤:\n1. 由于 $AP \\parallel DB$，由内错角相等可得 $\\angle ABD=58^\\circ$。\n2. 射线 $BC$ 将 $\\angle ABD$ 分成 $\\angle ABC$ 和 $\\angle CBD$。\n3. 因此 $\\angle CBD=58^\\circ-23^\\circ=35^\\circ$。\n4. 对照原图，核对平行线角关系与角的单位，可确认选项 B。\n\n选项核对:\n- A：$23^\\circ$，重复使用了已知角 $\\angle ABC$。\n- B：$35^\\circ$，与第 3 步的结果一致。\n- C：$58^\\circ$，报告的是整个内错角 $\\angle ABD$。\n- D：$81^\\circ$，将两个已知角相加，而不是从整个角中减去已知部分。\n- E：$122^\\circ$，求了 $58^\\circ$ 的补角。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $23^\\circ$，重复报告了 $\\angle ABC$；应结合 $AP \\parallel DB$，先求整个角再减去已知分角。",
+        "solution.commonErrorCauses.1": "选择 C 得到 $58^\\circ$，只利用 $AP \\parallel DB$ 求出整个角 $\\angle ABD=58^\\circ$，却没有减去已知分角。",
+        "solution.commonErrorCauses.2": "选择 D 得到 $81^\\circ$，将两个已知角相加。应先用 $AP \\parallel DB$ 求出 $\\angle ABD=58^\\circ$，再减去已知部分。",
+        "solution.commonErrorCauses.3": "选择 E 得到 $122^\\circ$，计算了 $58^\\circ$ 的补角。根据 $AP \\parallel DB$ 转移整个角后，应减去已知分角，而非取补角。",
+        "content.images.0.svg.text.1": "A",
+        "content.images.0.svg.text.2": "P",
+        "content.images.0.svg.text.3": "B",
+        "content.images.0.svg.text.4": "C",
+        "content.images.0.svg.text.5": "D",
+        "content.images.0.svg.text.6": "58°",
+        "content.images.0.svg.text.7": "23°",
+        "content.images.0.svg.text.8": "x°"
+      },
+      "en": {
+        "solution.examFocus": "Use parallel-line angle relationships to identify the whole angle, then subtract the known part.",
+        "solution.reviewGuidance": "Derive the result independently, explicitly using $AP \\parallel DB$, $\\angle ABD=58^\\circ$ and the division of $\\angle ABD$. Then check which angle each option represents, whether the known part was added or subtracted, and whether a supplementary angle was used.",
+        "solution.commonErrorCauses.0": "Option A gives $23^\\circ$ by repeating $\\angle ABC$. Use $AP \\parallel DB$ to identify the whole angle before subtracting the known part.",
+        "solution.commonErrorCauses.1": "Option C gives $58^\\circ$: it uses $AP \\parallel DB$ to obtain $\\angle ABD=58^\\circ$ but does not subtract the known part.",
+        "solution.commonErrorCauses.2": "Option D gives $81^\\circ$ by adding the known angles. Use $AP \\parallel DB$ to find $\\angle ABD=58^\\circ$, then subtract the known part.",
+        "solution.commonErrorCauses.3": "Option E gives $122^\\circ$, the supplement of $58^\\circ$. Use $AP \\parallel DB$ to transfer the whole angle and subtract its known part instead.",
+        "solution.correctSolution": "Given:\n\n- $AP \\parallel DB$.\n- $\\angle PAB=58^\\circ$ and $\\angle ABC=23^\\circ$.\n- The ray $BC$ lies inside $\\angle ABD$.\n\nSolution steps:\n\n1. Since $AP \\parallel DB$, alternate interior angles give $\\angle ABD=58^\\circ$.\n2. Therefore, the ray $BC$ divides $\\angle ABD$ into $\\angle ABC$ and $\\angle CBD$.\n3. Therefore,$\\angle CBD=58^\\circ-23^\\circ=35^\\circ$.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option B.\n\nChecking the options:\n\n- A:$23^\\circ$— repeats the given angle $\\angle ABC$.\n- B:$35^\\circ$— matches the final result established in step 3.\n- C:$58^\\circ$— uses the whole transferred angle $\\angle ABD$.\n- D:$81^\\circ$— adds the two given angles instead of subtracting the known part.\n- E:$122^\\circ$— takes the supplement of $58^\\circ$.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-10FA4A7D2007",
+      "sourceHash": "59ba44cd5869f6e28de08a37bab0ceb3ec945d28cc2dbccd70787612d2824d95",
+      "cn": {
+        "content.title": "化简\n\n$$\\frac{x}{x-2}-\\frac{6}{x^2-x-2},$$\n\n并写出 $x$ 的所有取值限制。",
+        "content.blocks.0.text": "化简\n\n$$\\frac{x}{x-2}-\\frac{6}{x^2-x-2},$$\n\n并写出 $x$ 的所有取值限制。",
+        "content.options.0.text": "$\\dfrac{x+3}{x+1}$，其中 $x\\ne2,-1$。",
+        "content.options.1.text": "$\\dfrac{x+3}{x+1}$，其中 $x\\ne-1$。",
+        "content.options.2.text": "$\\dfrac{x-3}{x+1}$，其中 $x\\ne2,-1$。",
+        "content.options.3.text": "$\\dfrac{x+3}{x-2}$，其中 $x\\ne2,-1$。",
+        "content.options.4.text": "$x+3$，其中 $x\\ne2,-1$。",
+        "solution.reviewGuidance": "复习“因式分解并通分、约分代数分式，同时保留原式的取值限制”时，先独立完成推导，完整写出 $x^2-x-2=(x-2)(x+1)$、$x\\ne2,-1$、$(x-2)(x+1)$，再逐步算到最终结果。完成后分别说明选项 B、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 化简\n\n$$\\frac{x}{x-2}-\\frac{6}{x^2-x-2},$$\n\n并写出 $x$ 的所有取值限制。\n\n解题步骤:\n1. 因式分解得 $x^2-x-2=(x-2)(x+1)$，所以原式要求 $x\\ne2,-1$。\n2. 通分后的公分母为 $(x-2)(x+1)$。\n3. 分子为 $x(x+1)-6=x^2+x-6=(x+3)(x-2)$。\n4. 约去因子 $x-2$，但仍需保留原来的限制 $x\\ne2$。\n\n选项核对:\n- A：$\\dfrac{x+3}{x+1}$，其中 $x\\ne2,-1$，与第 4 步的结果一致。\n- B：$\\dfrac{x+3}{x+1}$，其中 $x\\ne-1$，在约分后丢失了一个原式限制。\n- C：$\\dfrac{x-3}{x+1}$，其中 $x\\ne2,-1$，分子的因式分解错误。\n- D：$\\dfrac{x+3}{x-2}$，其中 $x\\ne2,-1$，约去了错误的分母因子。\n- E：$x+3$，其中 $x\\ne2,-1$，无依据地约去了剩余因子 $x+1$。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B 时在约分后丢失了原式限制。应由 $x^2-x-2=(x-2)(x+1)$ 得到 $x\\ne2,-1$，并在化简后保留。",
+        "solution.commonErrorCauses.1": "选择 C 时分子的因式分解错误。先核对 $x^2-x-2=(x-2)(x+1)$ 与限制 $x\\ne2,-1$，再检查通分后分子的完整分解。",
+        "solution.commonErrorCauses.2": "选择 D 时约去了错误的分母因子。由 $x^2-x-2=(x-2)(x+1)$ 与 $x\\ne2,-1$ 出发，只约去分子、分母共有的因子。",
+        "solution.commonErrorCauses.3": "选择 E 时无依据地消去了因子 $x+1$。核对 $x^2-x-2=(x-2)(x+1)$，通分后仍有一个分母因子必须保留。"
+      },
+      "en": {
+        "solution.examFocus": "Factor, combine and cancel rational expressions while retaining the original domain restrictions.",
+        "solution.reviewGuidance": "Write $x^2-x-2=(x-2)(x+1)$ and the original restrictions $x\\ne2,-1$. Use the common denominator $(x-2)(x+1)$, factor the combined numerator, and cancel only common factors. Check each option for an algebra error or a lost restriction.",
+        "solution.commonErrorCauses.0": "Option B loses an original restriction after cancellation. From $x^2-x-2=(x-2)(x+1)$ obtain $x\\ne2,-1$ and retain both excluded values.",
+        "solution.commonErrorCauses.1": "Option C factors the numerator incorrectly. Check $x^2-x-2=(x-2)(x+1)$ and the restrictions $x\\ne2,-1$, then factor the full combined numerator.",
+        "solution.commonErrorCauses.2": "Option D cancels the wrong denominator factor. Starting from $x^2-x-2=(x-2)(x+1)$ and $x\\ne2,-1$, cancel only a factor shared by numerator and denominator.",
+        "solution.commonErrorCauses.3": "Option E cancels the remaining $x+1$ without justification. Check $x^2-x-2=(x-2)(x+1)$ and retain the uncancelled denominator factor.",
+        "solution.correctSolution": "Given:\n\n- Simplify\n$$\\frac{x}{x-2}-\\frac{6}{x^2-x-2},$$\nstating all restrictions on $x$.\n\nSolution steps:\n\n1. Factor $x^2-x-2=(x-2)(x+1)$, so the original restrictions are $x\\ne2,-1$.\n2. Use the common denominator $(x-2)(x+1)$.\n3. The numerator is $x(x+1)-6=x^2+x-6=(x+3)(x-2)$.\n4. Cancel the factor $x-2$ but retain the original restriction $x\\ne2$.\n\nChecking the options:\n\n- A:$\\dfrac{x+3}{x+1}$, where $x\\ne2,-1$— matches the final result established in step 4.\n- B:$\\dfrac{x+3}{x+1}$, where $x\\ne-1$— drops a restriction after cancellation.\n- C:$\\dfrac{x-3}{x+1}$, where $x\\ne2,-1$— factors the numerator incorrectly.\n- D:$\\dfrac{x+3}{x-2}$, where $x\\ne2,-1$— cancels the wrong denominator factor.\n- E:$x+3$, where $x\\ne2,-1$— cancels the remaining factor $x+1$ without justification.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-120CA5C381F3",
+      "sourceHash": "17f8299cbe3f460db1104b7a58877c792504f182d96de3588f97dbaa931816e7",
+      "cn": {
+        "content.title": "向量 $\\mathbf{u}$ 与 $\\mathbf{v}$ 不平行。若\n\n$$ (x+2)\\mathbf{u}-3\\mathbf{v}=5\\mathbf{u}+(2y-1)\\mathbf{v}, $$\n\n求 $x-y$ 的值。",
+        "content.blocks.0.text": "向量 $\\mathbf{u}$ 与 $\\mathbf{v}$ 不平行。若\n\n$$ (x+2)\\mathbf{u}-3\\mathbf{v}=5\\mathbf{u}+(2y-1)\\mathbf{v}, $$\n\n求 $x-y$ 的值。",
+        "solution.reviewGuidance": "复习“利用两个不平行向量表示的唯一性，比较对应系数”时，先独立完成推导，完整写出 $\\mathbf{u}$、$\\mathbf{v}$、$x+2=5$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 向量 $\\mathbf{u}$ 与 $\\mathbf{v}$ 不平行。若\n$$(x+2)\\mathbf{u}-3\\mathbf{v}=5\\mathbf{u}+(2y-1)\\mathbf{v},$$\n求 $x-y$ 的值。\n\n解题步骤:\n1. 因为 $\\mathbf{u}$ 与 $\\mathbf{v}$ 不平行，等式两边各向量的对应系数必须分别相等。\n2. 由 $x+2=5$，得 $x=3$。\n3. 再由 $-3=2y-1$，得 $y=-1$。\n4. 因此 $x-y=3-(-1)=4$。\n5. 将所求差值 $4$ 与两个系数方程核对，确认它对应选项 C。\n\n选项核对:\n- A：$2$，计算了 $x+y$，而非 $x-y$。\n- B：$3$，只求出了 $x$，没有与 $y$ 合并得到所求差值。\n- C：$4$，与第 4 步的结果一致。\n- D：$5$，不等于所求差值；将 $y=-1$ 与 x=3 合并得到4，若只丢失负号则得到2，而不是5。\n- E：$6$，不等于由分别比较两向量系数得到的所求差值。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $2$，计算了 $x+y$，而题目要求 $x-y$。必须区分所求的和与差。",
+        "solution.commonErrorCauses.1": "选择 B 得到 $3$，只报告了 $x$；还需结合 $y$ 求出所要求的差。",
+        "solution.commonErrorCauses.2": "选择 D 得到 $5$，与所求差值4不符。由 $y=-1$ 及 $\\mathbf{u}$ 的系数方程可得正确差值；单纯丢失负号只会得到2，并不能解释5。",
+        "solution.commonErrorCauses.3": "选择 E 得到 $6$，与正确差值不符。必须分别比较 $\\mathbf{u}$ 与 $\\mathbf{v}$ 的系数，再用求得的变量值计算所求差值。"
+      },
+      "en": {
+        "solution.examFocus": "Compare coefficients using uniqueness of representation in two nonparallel vectors.",
+        "solution.reviewGuidance": "Use the nonparallel vectors $\\mathbf{u}$ and $\\mathbf{v}$ to compare coefficients separately. Start with $x+2=5$, then solve the second coefficient equation and form the requested difference. Check that each option refers to the correct quantity.",
+        "solution.commonErrorCauses.0": "Option A gives $2$ by calculating $x+y$ instead of $x-y$. Distinguish the requested difference from the sum.",
+        "solution.commonErrorCauses.1": "Option B gives $3$ by reporting only $x$; combine it with $y$ to obtain the requested difference.",
+        "solution.commonErrorCauses.2": "Option D gives $5$, which is not the required difference 4. Use $y=-1$ with the coefficient equation for $\\mathbf{u}$. Simply losing the negative sign would give 2, not 5.",
+        "solution.commonErrorCauses.3": "Option E gives $6$, not the required difference. Compare the coefficients of $\\mathbf{u}$ and $\\mathbf{v}$ separately, then combine the resulting variable values.",
+        "solution.correctSolution": "Given:\n\n- The vectors $\\mathbf{u}$ and $\\mathbf{v}$ are non-parallel. If\n$$(x+2)\\mathbf{u}-3\\mathbf{v}=5\\mathbf{u}+(2y-1)\\mathbf{v},$$\nwhat is the value of $x-y$?\n\nSolution steps:\n\n1. Because $\\mathbf{u}$ and $\\mathbf{v}$ are non-parallel, their coefficients are equal separately.\n2. From the stated conditions, $x+2=5$, so $x=3$.\n3. Therefore, $-3=2y-1$, so $y=-1$.\n4. Therefore,$x-y=3-(-1)=4$.\n5. Check the requested difference $4$ against the two coefficient equations; this confirms option C.\n\nChecking the options:\n\n- A:$2$— uses $x+y$ instead of $x-y$.\n- B:$3$— finds $x$ but does not combine it with $y$.\n- C:$4$— matches the final result established in step 4.\n- D:$5$— does not equal the required difference: using $y=-1$ with x=3 gives 4, while losing the sign would give 2, not 5.\n- E:$6$— does not equal the difference obtained after comparing the two vector coefficients separately.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-181EB9BA684C",
+      "sourceHash": "71a123211c1a32404c48d13d974f24350d6aa72d476326f98dea7bfe02bea2c7",
+      "cn": {
+        "content.title": "三角形 $ABC$ 在 $C$ 处为直角。从 $C$ 向斜边 $AB$ 作垂线，垂足为 $D$。已知 $AD=9$ 厘米且 $DB=16$ 厘米，求 $CD$。",
+        "content.blocks.0.text": "三角形 $ABC$ 在 $C$ 处为直角。从 $C$ 向斜边 $AB$ 作垂线，垂足为 $D$。已知 $AD=9$ 厘米且 $DB=16$ 厘米，求 $CD$。",
+        "content.options.0.text": "$10$ 厘米",
+        "content.options.1.text": "$13$ 厘米",
+        "content.options.2.text": "$15$ 厘米",
+        "content.options.3.text": "$12$ 厘米",
+        "content.options.4.text": "$18$ 厘米",
+        "content.blocks.1.alt": "直角三角形 ABC 中，向斜边 AB 作高 CD，其中 AD 为9，DB 为16。",
+        "content.images.0.alt": "直角三角形 ABC 中，向斜边 AB 作高 CD，其中 AD 为9，DB 为16。",
+        "content.images.0.svg.text.0": "直角三角形 ABC 中，向斜边 AB 作高 CD，其中 AD 为9，DB 为16。",
+        "content.images.0.svg.text.7": "图形未按比例绘制",
+        "solution.examFocus": "利用直角三角形斜边上的高所形成的相似三角形求长度。",
+        "solution.reviewGuidance": "由斜边上的高形成的相似三角形，建立 $CD^2=AD\\times DB$，再算出 $CD=\\sqrt{9\\times16}=12$。逐一核对候选值是否满足这个乘积关系，不要用没有依据的平均数替代。",
+        "solution.correctSolution": "已知条件:\n- 三角形 $ABC$ 在 $C$ 处为直角。从 $C$ 向斜边 $AB$ 作垂线，垂足为 $D$。已知 $AD=9$ 厘米且 $DB=16$ 厘米，求 $CD$。\n\n解题步骤:\n1. 斜边上的高将原三角形分成两个较小的直角三角形，它们与原三角形相似，也彼此相似。\n2. 由相似关系得 $CD^2=AD\\times DB$。\n3. 因此 $CD=\\sqrt{9\\times16}=12$ 厘米。\n4. 对照原图的直角与长度条件，核对单位，可确认选项 D。\n\n选项核对:\n- A：$10$ 厘米，不等于由高的平方等于两段斜边乘积所得到的长度；两段斜边的算术平均为12.5，也不会得到10。\n- B：$13$ 厘米，不是所求高；整条斜边的一半为12.5，也不会得到13。\n- C：$15$ 厘米，原题给出了 $9$，并未给出 $21$；对这两个数取算术平均没有题设依据。\n- D：$12$ 厘米，与第 3 步的结果一致。\n- E：$18$ 厘米，将其中一段已知长度加倍，未使用相似关系。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A 时没有满足高的乘积关系。应核对 $CD^2=AD\\times DB$ 与 $CD=\\sqrt{9\\times16}=12$；两段斜边的算术平均为12.5，不能解释选项10。",
+        "solution.commonErrorCauses.1": "选择 B 时没有满足高的乘积关系。由 $CD^2=AD\\times DB$ 得 $CD=\\sqrt{9\\times16}=12$；整条斜边的一半为12.5，并非选项13。",
+        "solution.commonErrorCauses.2": "选择 C 所用的 $9$ 与 $21$ 中，后者并非题设长度；对它们求算术平均没有依据，应使用相似关系求高。",
+        "solution.commonErrorCauses.3": "选择 E 时将一段已知长度加倍，却未使用 $CD^2=AD\\times DB$，应由此得到 $CD=\\sqrt{9\\times16}=12$。",
+        "content.images.0.svg.text.1": "A",
+        "content.images.0.svg.text.2": "B",
+        "content.images.0.svg.text.3": "C",
+        "content.images.0.svg.text.4": "D",
+        "content.images.0.svg.text.5": "9",
+        "content.images.0.svg.text.6": "16"
+      },
+      "en": {
+        "solution.examFocus": "Use the similar triangles formed by the altitude to the hypotenuse to find a length.",
+        "solution.reviewGuidance": "Use the similar triangles to establish $CD^2=AD\\times DB$, then calculate $CD=\\sqrt{9\\times16}=12$. Test candidate lengths against this product relationship instead of replacing it with an unsupported average.",
+        "solution.commonErrorCauses.0": "Option A fails the altitude relation. Check $CD^2=AD\\times DB$ and $CD=\\sqrt{9\\times16}=12$. The arithmetic mean of the hypotenuse segments is 12.5, which does not explain the candidate 10.",
+        "solution.commonErrorCauses.1": "Option B fails the altitude relation. From $CD^2=AD\\times DB$, obtain $CD=\\sqrt{9\\times16}=12$. Half the whole hypotenuse is 12.5, not the candidate 13.",
+        "solution.commonErrorCauses.2": "Option C uses $9$ and $21$, but the latter is not a given length. Averaging them is unsupported; use similarity to find the altitude.",
+        "solution.commonErrorCauses.3": "Option E doubles a given segment without applying $CD^2=AD\\times DB$, which gives $CD=\\sqrt{9\\times16}=12$.",
+        "solution.correctSolution": "Given:\n\n- Triangle $ABC$ is right-angled at $C$. The perpendicular from $C$ meets the hypotenuse $AB$ at $D$. Given that $AD=9$ cm and $DB=16$ cm, find $CD$.\n\nSolution steps:\n\n1. The altitude to the hypotenuse forms two smaller triangles similar to the original triangle and to each other.\n2. The similarity relation gives $CD^2=AD\\times DB$.\n3. Therefore,$CD=\\sqrt{9\\times16}=12$ cm.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option D.\n\nChecking the options:\n\n- A:$10$ cm — does not satisfy the altitude product relation; the arithmetic mean of the two segments is 12.5, not this candidate.\n- B:$13$ cm — does not give the required altitude; half the whole hypotenuse is 12.5, not this candidate.\n- C:$15$ cm — takes an unsupported arithmetic mean of $9$ and $21$; the latter length is not given, and the altitude must satisfy the similarity relation.\n- D:$12$ cm — matches the final result established in step 3.\n- E:$18$ cm — doubles one of the given segments.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-1E5DA7A6B189",
+      "sourceHash": "827d6b65ee51b9e18231a5bc469dfce310d05e3b5baac2512f47ececa30e03dd",
+      "cn": {
+        "content.title": "将一个长 $12$ 厘米、宽 $6$ 厘米的矩形卷起，使两条长为 $6$ 厘米的边重合，形成圆柱的侧面。点 $A$ 位于接缝上，距下边缘 $1$ 厘米。点 $B$ 距接缝 $4$ 厘米，且位于上边缘下方 $1$ 厘米处。求沿圆柱侧面从 $A$ 到 $B$ 的最短距离。",
+        "content.blocks.0.text": "将一个长 $12$ 厘米、宽 $6$ 厘米的矩形卷起，使两条长为 $6$ 厘米的边重合，形成圆柱的侧面。点 $A$ 位于接缝上，距下边缘 $1$ 厘米。点 $B$ 距接缝 $4$ 厘米，且位于上边缘下方 $1$ 厘米处。求沿圆柱侧面从 $A$ 到 $B$ 的最短距离。",
+        "content.options.0.text": "$2\\sqrt{5}$ 厘米",
+        "content.options.1.text": "$2\\sqrt{13}$ 厘米",
+        "content.options.2.text": "$4\\sqrt{5}$ 厘米",
+        "content.options.3.text": "$8$ 厘米",
+        "content.options.4.text": "$4\\sqrt{2}$ 厘米",
+        "content.blocks.1.alt": "一个12厘米乘6厘米的矩形表示圆柱侧面，标出了点 A 和 B。",
+        "content.images.0.alt": "一个12厘米乘6厘米的矩形表示圆柱侧面，标出了点 A 和 B。",
+        "content.images.0.svg.text.0": "一个12厘米乘6厘米的矩形表示圆柱侧面，标出了点 A 和 B。",
+        "content.images.0.svg.text.3": "12 厘米",
+        "content.images.0.svg.text.4": "6 厘米",
+        "content.images.0.svg.text.5": "重合的边",
+        "solution.reviewGuidance": "复习“将圆柱侧面展开成平面，通过比较平面路径确定最短距离”时，先独立完成推导，完整写出 $6-1-1=4$、$\\min(4,12-4)=4$、$\\sqrt{4^2+4^2}=4\\sqrt{2}$，再逐步算到最终结果。完成后分别说明选项 A、B、C、D 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 将一个长 $12$ 厘米、宽 $6$ 厘米的矩形卷起，使两条长为 $6$ 厘米的边重合，形成圆柱的侧面。点 $A$ 位于接缝上，距下边缘 $1$ 厘米。点 $B$ 距接缝 $4$ 厘米，且位于上边缘下方 $1$ 厘米处。求沿圆柱侧面从 $A$ 到 $B$ 的最短距离。\n\n解题步骤:\n1. 将圆柱侧面展开为题给矩形。\n2. 两点的竖直距离为 $6-1-1=4$ 厘米。\n3. 沿圆周的较短水平距离为 $\\min(4,12-4)=4$ 厘米。\n4. 因此，展开后的直线距离为 $\\sqrt{4^2+4^2}=4\\sqrt{2}$ 厘米。\n5. 对照原图与尺寸，核对路径及单位，可确认选项 E。\n\n选项核对:\n- A：$2\\sqrt{5}$ 厘米，错误地使用了 $2$ 厘米的竖直距离。\n- B：$2\\sqrt{13}$ 厘米，使用了 $4$ 厘米与 $6$ 厘米两条直角边。\n- C：$4\\sqrt{5}$ 厘米，使用了较长的水平距离 $8$ 厘米，配合正确的竖直距离4厘米，得到的是一条较长的侧面路径。\n- D：$8$ 厘米，只报告了较长的水平距离，未计入竖直距离。\n- E：$4\\sqrt{2}$ 厘米，与第 4 步的最短距离一致。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A 时使用了 $2$ 厘米的竖直距离，而正确距离为 $6-1-1=4$，因此低估路径长度。",
+        "solution.commonErrorCauses.1": "选择 B 时使用 $4$ 厘米与 $6$ 厘米作为两条直角边，把圆柱的完整高度误当成两点的竖直距离。",
+        "solution.commonErrorCauses.2": "选择 C 时使用较长水平距离 $8$ 厘米；竖直距离 $6-1-1=4$ 本身是正确的，但该路径并非最短。",
+        "solution.commonErrorCauses.3": "选择 D 时只报告水平距离，遗漏竖直距离 $6-1-1=4$，也没有采用较短的水平间隔 $\\min(4,12-4)=4$。",
+        "content.images.0.svg.text.1": "A",
+        "content.images.0.svg.text.2": "B"
+      },
+      "en": {
+        "solution.examFocus": "Unroll a cylinder and compare straight-line paths in the plane to find the shortest surface distance.",
+        "solution.reviewGuidance": "Unroll the surface and find the vertical separation $6-1-1=4$, the shorter horizontal separation $\\min(4,12-4)=4$, and the straight-line distance $\\sqrt{4^2+4^2}=4\\sqrt{2}$. Check the alternative route around the cylinder and keep the correct distance units.",
+        "solution.commonErrorCauses.0": "Option A uses a vertical separation of $2$ cm rather than $6-1-1=4$, underestimating the path length.",
+        "solution.commonErrorCauses.1": "Option B combines $4$ cm and $6$ cm, treating the full cylinder height as the vertical separation of the points.",
+        "solution.commonErrorCauses.2": "Option C uses the longer horizontal separation $8$ cm. The vertical separation $6-1-1=4$ is correct, but this route is not the shortest.",
+        "solution.commonErrorCauses.3": "Option D reports only a horizontal separation, omitting the vertical difference $6-1-1=4$ and failing to use the shorter horizontal separation $\\min(4,12-4)=4$.",
+        "solution.correctSolution": "Given:\n\n- A rectangle measuring $12$ cm by $6$ cm is rolled by joining its two sides of length $6$ cm to form the curved surface of a cylinder. Point $A$ lies on the join,$1$ cm above the lower edge. Point $B$ lies $4$ cm from the join and $1$ cm below the upper edge. What is the shortest distance along the curved surface from $A$ to $B$?\n\nSolution steps:\n\n1. Unroll the cylinder to the given rectangle.\n2. The vertical separation is $6-1-1=4$ cm.\n3. Around the circumference, the shorter horizontal separation is $\\min(4,12-4)=4$ cm.\n4. Therefore, the straight-line distance is $\\sqrt{4^2+4^2}=4\\sqrt{2}$ cm.\n5. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option E.\n\nChecking the options:\n\n- A:$2\\sqrt{5}$ cm — uses a vertical separation of $2$ cm.\n- B:$2\\sqrt{13}$ cm — combines $4$ cm and $6$ cm.\n- C:$4\\sqrt{5}$ cm — uses the longer horizontal route of $8$ cm with the correct vertical separation of 4 cm, so this is a longer surface path rather than the shortest.\n- D:$8$ cm — reports only the longer horizontal separation.\n- E:$4\\sqrt{2}$ cm — matches the final result established in step 4.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-255277270E7C",
+      "sourceHash": "06f4f9a1ccbe173f7685ad7d658642289da2a2dc633881159d2b9fde4b520e89",
+      "cn": {
+        "content.title": "圆心为 $(-2,4)$ 的圆，半径为 $6$。下列哪个表达式将圆上点的 $x$ 坐标用 $y$ 表示？",
+        "content.blocks.0.text": "圆心为 $(-2,4)$ 的圆，半径为 $6$。下列哪个表达式将圆上点的 $x$ 坐标用 $y$ 表示？",
+        "solution.reviewGuidance": "复习“由圆方程整理出指定坐标，并保留平方根的正、负两个分支”时，先独立完成推导，完整写出 $(x+2)^2+(y-4)^2=36$、$(x+2)^2=36-(y-4)^2$、$x+2=\\pm\\sqrt{36-(y-4)^2}$，再逐步算到最终结果。完成后分别说明选项 A、B、C、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 圆心为 $(-2,4)$ 的圆，半径为 $6$。下列哪个表达式将圆上点的 $x$ 坐标用 $y$ 表示？\n\n解题步骤:\n1. 圆的方程为 $(x+2)^2+(y-4)^2=36$。\n2. 整理得 $(x+2)^2=36-(y-4)^2$。\n3. 开平方时保留两个分支：$x+2=\\pm\\sqrt{36-(y-4)^2}$。\n4. 因此 $x=-2\\pm\\sqrt{36-(y-4)^2}$。\n5. 将整理后的坐标表达式代回原圆方程，确认选项 D。\n\n选项核对:\n- A：$x=2\\pm\\sqrt{36-(y+4)^2}$，圆心两个坐标的符号均错误。\n- B：$x=-2\\pm\\sqrt{6-(y-4)^2}$，使用了半径，而不是半径的平方。\n- C：$x=-2+\\sqrt{36+(y-4)^2}$，将减法改为加法，并只保留一个平方根分支。\n- D：$x=-2\\pm\\sqrt{36-(y-4)^2}$，与第 4 步的结果一致。\n- E：$x=2\\pm\\sqrt{36-(y-4)^2}$，圆心横坐标的符号错误。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $x=2\\pm\\sqrt{36-(y+4)^2}$，两个圆心坐标符号均错。应从 $(x+2)^2+(y-4)^2=36$ 整理出 $(x+2)^2=36-(y-4)^2$，再开平方。",
+        "solution.commonErrorCauses.1": "选择 B 得到 $x=-2\\pm\\sqrt{6-(y-4)^2}$，误用半径代替半径平方。由 $(x+2)^2+(y-4)^2=36$ 应得到 $(x+2)^2=36-(y-4)^2$。",
+        "solution.commonErrorCauses.2": "选择 C 得到 $x=-2+\\sqrt{36+(y-4)^2}$，既误改运算符，又丢失负分支。应从 $(x+2)^2+(y-4)^2=36$ 得到 $(x+2)^2=36-(y-4)^2$，并保留两支。",
+        "solution.commonErrorCauses.3": "选择 E 得到 $x=2\\pm\\sqrt{36-(y-4)^2}$，圆心横坐标符号错误。应由 $(x+2)^2+(y-4)^2=36$ 整理为 $(x+2)^2=36-(y-4)^2$，再移项。"
+      },
+      "en": {
+        "solution.examFocus": "Rearrange a circle equation for one coordinate and retain both square-root branches.",
+        "solution.reviewGuidance": "Write $(x+2)^2+(y-4)^2=36$, rearrange to $(x+2)^2=36-(y-4)^2$, then take both branches $x+2=\\pm\\sqrt{36-(y-4)^2}$. Check centre-coordinate signs, the squared radius and whether either branch is missing.",
+        "solution.commonErrorCauses.0": "Option A, $x=2\\pm\\sqrt{36-(y+4)^2}$, has both centre-coordinate signs wrong. Start from $(x+2)^2+(y-4)^2=36$ and rearrange to $(x+2)^2=36-(y-4)^2$ before taking roots.",
+        "solution.commonErrorCauses.1": "Option B, $x=-2\\pm\\sqrt{6-(y-4)^2}$, uses the radius rather than its square. From $(x+2)^2+(y-4)^2=36$ obtain $(x+2)^2=36-(y-4)^2$.",
+        "solution.commonErrorCauses.2": "Option C, $x=-2+\\sqrt{36+(y-4)^2}$, changes subtraction to addition and loses the negative branch. Rearrange $(x+2)^2+(y-4)^2=36$ to $(x+2)^2=36-(y-4)^2$ and retain both roots.",
+        "solution.commonErrorCauses.3": "Option E, $x=2\\pm\\sqrt{36-(y-4)^2}$, has the wrong horizontal centre coordinate. Rearrange $(x+2)^2+(y-4)^2=36$ to $(x+2)^2=36-(y-4)^2$, then isolate the requested coordinate.",
+        "solution.correctSolution": "Given:\n\n- The circle with centre $(-2,4)$ has radius $6$. Which expression gives $x$ in terms of $y$ for points on the circle?\n\nSolution steps:\n\n1. Write the circle equation as $(x+2)^2+(y-4)^2=36$.\n2. Rearrange to $(x+2)^2=36-(y-4)^2$.\n3. Taking both square-root branches gives $x+2=\\pm\\sqrt{36-(y-4)^2}$.\n4. Therefore,$x=-2\\pm\\sqrt{36-(y-4)^2}$.\n5. Substitute the rearranged coordinate expression into the original circle equation to confirm option D.\n\nChecking the options:\n\n- A:$x=2\\pm\\sqrt{36-(y+4)^2}$— uses the wrong signs for both centre coordinates.\n- B:$x=-2\\pm\\sqrt{6-(y-4)^2}$— uses the radius rather than its square.\n- C:$x=-2+\\sqrt{36+(y-4)^2}$— changes subtraction to addition and keeps only one branch.\n- D:$x=-2\\pm\\sqrt{36-(y-4)^2}$— matches the final result established in step 4.\n- E:$x=2\\pm\\sqrt{36-(y-4)^2}$— uses the wrong horizontal centre coordinate.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-26DFDF930EA7",
+      "sourceHash": "3b2ddfca1e45af5648456d22eadd0b5b86f4f0c6c0427be2ae57269ee9041295",
+      "cn": {
+        "content.title": "化简\n\n$$\\sqrt{72}-\\sqrt{48}+\\sqrt{18}-\\sqrt{12}. $$",
+        "content.blocks.0.text": "化简\n\n$$\\sqrt{72}-\\sqrt{48}+\\sqrt{18}-\\sqrt{12}. $$",
+        "solution.reviewGuidance": "复习“提取根号内的平方因子，并正确合并同类根式”时，先独立完成推导，完整写出 $\\sqrt{72}=6\\sqrt2$、$\\sqrt{48}=4\\sqrt3$、$\\sqrt{18}=3\\sqrt2$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 化简\n$$\\sqrt{72}-\\sqrt{48}+\\sqrt{18}-\\sqrt{12}.$$\n\n解题步骤:\n1. 逐项化简：$\\sqrt{72}=6\\sqrt2$、$\\sqrt{48}=4\\sqrt3$、$\\sqrt{18}=3\\sqrt2$、$\\sqrt{12}=2\\sqrt3$。\n2. 合并同类根式：$(6+3)\\sqrt2-(4+2)\\sqrt3$。\n3. 结果为 $9\\sqrt2-6\\sqrt3$。\n\n选项核对:\n- A：$3\\sqrt2-2\\sqrt3$，两个系数均只有正确系数的三分之一，与逐项化简后的和不符。\n- B：$9\\sqrt2-6\\sqrt3$，与第 3 步的结果一致。\n- C：$9\\sqrt2+6\\sqrt3$，丢失了减号。\n- D：$6\\sqrt2-4\\sqrt3$，漏掉了原式最后两项。\n- E：$3\\sqrt6$，错误地将不同类的根式合并。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $3\\sqrt2-2\\sqrt3$，系数只有正确结果的三分之一。应由 $\\sqrt{72}=6\\sqrt2$、$\\sqrt{48}=4\\sqrt3$ 逐项继续化简并合并。",
+        "solution.commonErrorCauses.1": "选择 C 得到 $9\\sqrt2+6\\sqrt3$，将减号误作加号。应从 $\\sqrt{72}=6\\sqrt2$、$\\sqrt{48}=4\\sqrt3$ 开始，保留每一项的原始符号。",
+        "solution.commonErrorCauses.2": "选择 D 得到 $6\\sqrt2-4\\sqrt3$，只保留由 $\\sqrt{72}=6\\sqrt2$、$\\sqrt{48}=4\\sqrt3$ 得到的前两项，漏掉其余项。",
+        "solution.commonErrorCauses.3": "选择 E 得到 $3\\sqrt6$，错误合并不同类根式。应先由 $\\sqrt{72}=6\\sqrt2$、$\\sqrt{48}=4\\sqrt3$ 等逐项化简，再仅合并同类项。"
+      },
+      "en": {
+        "solution.examFocus": "Extract square factors and combine like surds correctly.",
+        "solution.reviewGuidance": "Simplify each radical separately, beginning with $\\sqrt{72}=6\\sqrt2$, $\\sqrt{48}=4\\sqrt3$ and $\\sqrt{18}=3\\sqrt2$. Retain the original signs, then combine only like surds. Check each incorrect option for omitted terms, sign changes or invalid radical operations.",
+        "solution.commonErrorCauses.0": "Option A gives $3\\sqrt2-2\\sqrt3$, whose coefficients are only one third of the correct ones. Start with $\\sqrt{72}=6\\sqrt2$ and $\\sqrt{48}=4\\sqrt3$, simplify every term, then combine.",
+        "solution.commonErrorCauses.1": "Option C gives $9\\sqrt2+6\\sqrt3$ by losing the subtraction signs. Starting with $\\sqrt{72}=6\\sqrt2$ and $\\sqrt{48}=4\\sqrt3$, retain the original sign of every term.",
+        "solution.commonErrorCauses.2": "Option D gives $6\\sqrt2-4\\sqrt3$ by retaining only the first two terms, from $\\sqrt{72}=6\\sqrt2$ and $\\sqrt{48}=4\\sqrt3$, and omitting the others.",
+        "solution.commonErrorCauses.3": "Option E gives $3\\sqrt6$ by combining unlike surds. Simplify each term, including $\\sqrt{72}=6\\sqrt2$ and $\\sqrt{48}=4\\sqrt3$, and combine only like radicals.",
+        "solution.correctSolution": "Given:\n\n- Simplify\n$$\\sqrt{72}-\\sqrt{48}+\\sqrt{18}-\\sqrt{12}.$$\n\nSolution steps:\n\n1. Write $\\sqrt{72}=6\\sqrt2$,$\\sqrt{48}=4\\sqrt3$,$\\sqrt{18}=3\\sqrt2$ and $\\sqrt{12}=2\\sqrt3$.\n2. Collect like surds:$(6+3)\\sqrt2-(4+2)\\sqrt3$.\n3. The result is $9\\sqrt2-6\\sqrt3$.\n\nChecking the options:\n\n- A:$3\\sqrt2-2\\sqrt3$— has coefficients only one third of the correct ones and does not equal the fully simplified sum.\n- B:$9\\sqrt2-6\\sqrt3$— matches the final result established in step 3.\n- C:$9\\sqrt2+6\\sqrt3$— loses the subtraction signs.\n- D:$6\\sqrt2-4\\sqrt3$— omits the final two terms.\n- E:$3\\sqrt6$— incorrectly combines unlike radicals.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-2D8801485C07",
+      "sourceHash": "7da84cfd9ae49af8470816d29fb13b366f03f0c555c0b8720b8f8af73fa58523",
+      "cn": {
+        "content.title": "对于正数 $a$ 和 $b$，化简\n\n$$\\left(\\frac{81a^{-4}b^6}{a^2b^{-2}}\\right)^{-1/2}. $$",
+        "content.blocks.0.text": "对于正数 $a$ 和 $b$，化简\n\n$$\\left(\\frac{81a^{-4}b^6}{a^2b^{-2}}\\right)^{-1/2}. $$",
+        "solution.reviewGuidance": "复习“处理外层负指数，化简含多个字母的指数式商”时，先独立完成推导，完整写出 $81a^{-6}b^8$、$-\\tfrac12$、$9a^{-3}b^4$，再逐步算到最终结果。完成后分别说明选项 B、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 对于正数 $a$ 和 $b$，化简\n$$\\left(\\frac{81a^{-4}b^6}{a^2b^{-2}}\\right)^{-1/2}.$$\n\n解题步骤:\n1. 在括号内合并幂，得 $81a^{-6}b^8$。\n2. 指数 $-\\tfrac12$ 表示先取正平方根，再取倒数。\n3. 平方根为 $9a^{-3}b^4$，所以其倒数为 $\\dfrac{a^3}{9b^4}$。\n\n选项核对:\n- A：$\\dfrac{a^3}{9b^4}$，与第 3 步的结果一致。\n- B：$\\dfrac{9a^3}{b^4}$，没有对数值因子取倒数。\n- C：$\\dfrac{b^4}{9a^3}$，字母因子取倒数的方向错误。\n- D：$\\dfrac{a^6}{81b^8}$，只使用了指数 $-1$，未开平方。\n- E：$\\dfrac{9b^4}{a^3}$，只开了平方，未取倒数。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B 得到 $\\dfrac{9a^3}{b^4}$，没有将数值因子取倒数。应先化为 $81a^{-6}b^8$，再正确应用指数 $-\\tfrac12$。",
+        "solution.commonErrorCauses.1": "选择 C 得到 $\\dfrac{b^4}{9a^3}$，字母幂取倒数方向错误。对 $81a^{-6}b^8$ 使用指数 $-\\tfrac12$ 时，所有幂指数都要乘该数。",
+        "solution.commonErrorCauses.2": "选择 D 得到 $\\dfrac{a^6}{81b^8}$，仅使用指数 $-1$，只对 $81a^{-6}b^8$ 取了倒数，未开平方。",
+        "solution.commonErrorCauses.3": "选择 E 得到 $\\dfrac{9b^4}{a^3}$，只取了 $81a^{-6}b^8$ 的平方根，漏掉指数 $-\\tfrac12$ 中的负号。"
+      },
+      "en": {
+        "solution.examFocus": "Simplify a quotient of powers with a negative outer exponent.",
+        "solution.reviewGuidance": "First combine powers inside the brackets to obtain $81a^{-6}b^8$. Interpret the exponent $-\\tfrac12$ as the reciprocal of the positive square root, which is $9a^{-3}b^4$. Check the numerical factor and every variable power before taking the reciprocal.",
+        "solution.commonErrorCauses.0": "Option B, $\\dfrac{9a^3}{b^4}$, fails to invert the numerical factor. First simplify to $81a^{-6}b^8$, then apply the exponent $-\\tfrac12$ to every factor.",
+        "solution.commonErrorCauses.1": "Option C, $\\dfrac{b^4}{9a^3}$, reverses the variable powers incorrectly. For $81a^{-6}b^8$, multiply every exponent by $-\\tfrac12$.",
+        "solution.commonErrorCauses.2": "Option D, $\\dfrac{a^6}{81b^8}$, applies only $-1$, taking the reciprocal of $81a^{-6}b^8$ without its square root.",
+        "solution.commonErrorCauses.3": "Option E, $\\dfrac{9b^4}{a^3}$, takes only the square root of $81a^{-6}b^8$ and ignores the negative sign in $-\\tfrac12$.",
+        "solution.correctSolution": "Given:\n\n- For positive $a$ and $b$, simplify\n$$\\left(\\frac{81a^{-4}b^6}{a^2b^{-2}}\\right)^{-1/2}.$$\n\nSolution steps:\n\n1. Inside the brackets, combine powers to obtain $81a^{-6}b^8$.\n2. The power $-\\tfrac12$ means take the reciprocal of the positive square root.\n3. The square root is $9a^{-3}b^4$, so the reciprocal is $\\dfrac{a^3}{9b^4}$.\n\nChecking the options:\n\n- A:$\\dfrac{a^3}{9b^4}$— matches the final result established in step 3.\n- B:$\\dfrac{9a^3}{b^4}$— does not invert the numerical factor.\n- C:$\\dfrac{b^4}{9a^3}$— inverts the variable factor in the wrong direction.\n- D:$\\dfrac{a^6}{81b^8}$— applies the power $-1$ but not the square root.\n- E:$\\dfrac{9b^4}{a^3}$— takes the square root but not the reciprocal.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-46450E3506A2",
+      "sourceHash": "7bcf7835ff396d001f0f794bbe294dc1072811c337b2c27382c459822741c71e",
+      "cn": {
+        "content.title": "一列火车以 $72$ 千米/小时行驶，位于一名同向骑行者后方 $700$ 米处；骑行者的速度为 $6$ 米/秒。假定两者速度保持不变，火车需要多少秒才能追上骑行者？",
+        "content.blocks.0.text": "一列火车以 $72$ 千米/小时行驶，位于一名同向骑行者后方 $700$ 米处；骑行者的速度为 $6$ 米/秒。假定两者速度保持不变，火车需要多少秒才能追上骑行者？",
+        "solution.reviewGuidance": "复习“合并相对速度，并统一距离与时间单位”时，先独立完成推导，完整写出 $72$、$=20$、$20-6=14$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 一列火车以 $72$ 千米/小时行驶，位于一名同向骑行者后方 $700$ 米处；骑行者的速度为 $6$ 米/秒。假定两者速度保持不变，火车需要多少秒才能追上骑行者？\n\n解题步骤:\n1. 换算火车速度：$72$ 千米/小时 $=20$ $m$/$s$。\n2. 接近速度为 $20-6=14$ $m$/$s$。\n3. 因此，追及时间为 $700/14=50$ 秒。\n4. 将时间 $50$ 代回距离与相对速度的关系，可确认选项 B。\n\n选项核对:\n- A：$35$，除以了火车速度，而不是接近速度。\n- B：$50$，与第 3 步的结果一致。\n- C：$70$，相当于使用了 $10$ $m$/$s$ 的错误接近速度。\n- D：$100$，在求得时间后又无依据地乘以额外因子。\n- E：$140$，与正确接近速度14米/秒所确定的时间不符；在换算前直接相减两种不同单位的速度，也不能得到这个值。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $35$，使用了火车速度，而不是两者的接近速度。先统一速度单位：$72$ 千米/小时 $=20$ 米/秒，再减去骑行者速度。",
+        "solution.commonErrorCauses.1": "选择 C 得到 $70$，相当于错误使用接近速度 $10$ $m$ 每秒。应先统一单位，再正确相减。",
+        "solution.commonErrorCauses.2": "选择 D 得到 $100$，无依据地把正确时间加倍。应核对火车速度 $72$ 千米/小时 $=20$ 米/秒，并使用两者速度差。",
+        "solution.commonErrorCauses.3": "选择 E 得到 $140$，不满足追及条件。先换算 $72$ 千米/小时 $=20$ 米/秒，接近速度为14米/秒，因此不能得到该候选时间。"
+      },
+      "en": {
+        "solution.examFocus": "Use relative speed after converting all distances and times to consistent units.",
+        "solution.reviewGuidance": "Use the conversion $72$ km/h $=20$ m/s, then calculate the closing speed $20-6=14$ m/s. Divide the initial separation by that closing speed and check the original units.",
+        "solution.commonErrorCauses.0": "Option A gives $35$ by using the train speed instead of the closing speed. Use the conversion $72$ km/h $=20$ m/s before subtracting the cyclist speed.",
+        "solution.commonErrorCauses.1": "Option C gives $70$ by using a closing speed of $10$ $m$ per second. Convert units before subtracting speeds.",
+        "solution.commonErrorCauses.2": "Option D gives $100$ by doubling the correct time without justification. Check the conversion $72$ km/h $=20$ m/s and use the speed difference.",
+        "solution.commonErrorCauses.3": "Option E gives $140$, which does not satisfy the catch-up condition. Use $72$ km/h $=20$ m/s; the closing speed is 14 m/s and does not give this candidate.",
+        "solution.correctSolution": "Given:\n\n- A train travels at $72$ km/h and is $700$ m behind a cyclist travelling in the same direction at $6$ m/s. Assuming both speeds remain constant, how many seconds will the train take to catch the cyclist?\n\nSolution steps:\n\n1. Convert the train speed:$72$ km/h $=20$$m$/$s$.\n2. The closing speed is $20-6=14$$m$/$s$.\n3. Therefore, the catch-up time is $700/14=50$ seconds.\n4. Substitute $50$ into the original relation and verify every stated restriction; this confirms option B.\n\nChecking the options:\n\n- A:$35$— divides by the train speed rather than the closing speed.\n- B:$50$— matches the final result established in step 3.\n- C:$70$— uses a closing speed of $10$$m$/$s$.\n- D:$100$— adds an unnecessary factor after finding the time.\n- E:$140$— does not match the time from the correct closing speed of 14 m/s; directly subtracting the unconverted speeds with different units does not produce this candidate either.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-6A944324D044",
+      "sourceHash": "4cf36ae83093119f2f4011413476cb7054ce9f6acd3d9fae619316f1fdcbed50",
+      "cn": {
+        "content.title": "下列哪个方程表示图示函数？",
+        "content.blocks.0.text": "下列哪个方程表示图示函数？",
+        "content.blocks.1.alt": "开口向上的抛物线，顶点为(1,-8)，两个零点为-1和3，纵截距为-6。",
+        "content.images.0.alt": "开口向上的抛物线，顶点为(1,-8)，两个零点为-1和3，纵截距为-6。",
+        "content.images.0.svg.text.0": "开口向上的抛物线，顶点为(1,-8)，两个零点为-1和3，纵截距为-6。",
+        "solution.reviewGuidance": "复习“综合开口方向、对称轴、顶点和截距信息，从图像判断二次函数表达式”时，先独立完成推导，完整写出 $-1$、$3$、$y=k(x+1)(x-3)$，再逐步算到最终结果。完成后分别说明选项 B、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 下列哪个方程表示图示函数？\n\n解题步骤:\n1. 两个零点为 $-1$ 和 $3$，因此设 $y=k(x+1)(x-3)$。\n2. 图像与 $y$ 轴交于 $-6$，所以 $-3k=-6$，得 $k=2$。\n3. 展开得 $y=2x^2-4x-6$。\n4. 对照图示的截距、开口方向和关键点，只有选项 A 全部符合。\n\n选项核对:\n- A：$y=2x^2-4x-6$，与第 3 步的结果一致。\n- B：$y=2x^2+4x-6$，对称轴位于 $y$ 轴的另一侧。\n- C：$y=-2x^2+4x+6$，开口向下。\n- D：$y=x^2-2x-8$，其零点为-2和4，并不符合图示零点，顶点高度也不同。\n- E：$y=2x^2-4x+6$，$y$ 轴截距错误，而且没有图中所示的实零点。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B 得到 $y=2x^2+4x-6$，其对称轴位于 $y$ 轴另一侧。应结合图中零点 $-1$ 检查位置。",
+        "solution.commonErrorCauses.1": "选择 C 得到 $y=-2x^2+4x+6$，开口向下；图示开口向上，且零点为 $-1$ 和 $3$。",
+        "solution.commonErrorCauses.2": "选择 D 得到 $y=x^2-2x-8$，实际零点是-2和4，而非 $-1$ 和 $3$，所以并非仅有竖直尺度不同。",
+        "solution.commonErrorCauses.3": "选择 E 得到 $y=2x^2-4x+6$，$y$ 轴截距和实零点均不符合图示；例如 $-1$ 不是它的根。"
+      },
+      "en": {
+        "solution.examFocus": "Combine the opening direction, symmetry axis, vertex and intercepts to identify a quadratic graph.",
+        "solution.reviewGuidance": "Read the roots $-1$ and $3$, write $y=k(x+1)(x-3)$, and use another plotted intercept to determine the coefficient. Check the opening direction, both roots and the vertex, rather than matching just one feature.",
+        "solution.commonErrorCauses.0": "Option B, $y=2x^2+4x-6$, has its symmetry axis on the other side of the $y$-axis. Check it against the plotted root $-1$.",
+        "solution.commonErrorCauses.1": "Option C, $y=-2x^2+4x+6$, opens downwards, whereas the graph opens upwards and has roots $-1$ and $3$.",
+        "solution.commonErrorCauses.2": "Option D, $y=x^2-2x-8$, has roots -2 and 4, not $-1$ and $3$. Its mismatch is not merely a different vertical scale.",
+        "solution.commonErrorCauses.3": "Option E, $y=2x^2-4x+6$, has the wrong $y$-intercept and no plotted real roots; for example, $-1$ is not a root.",
+        "solution.correctSolution": "Given:\n\n- Which of the following is the equation of the graph shown?\n\nSolution steps:\n\n1. The roots are $-1$ and $3$, so write $y=k(x+1)(x-3)$.\n2. Therefore, the graph crosses the $y$-axis at $-6$, giving $-3k=-6$ and hence $k=2$.\n3. Expanding gives $y=2x^2-4x-6$.\n4. Check the derived intercepts, signs and transformation against each option; only option A has every required feature.\n\nChecking the options:\n\n- A:$y=2x^2-4x-6$— matches the final result established in step 3.\n- B:$y=2x^2+4x-6$— has the axis of symmetry on the wrong side of the $y$-axis.\n- C:$y=-2x^2+4x+6$— opens downwards.\n- D:$y=x^2-2x-8$— has roots -2 and 4, not the plotted roots, and also has a different vertex height.\n- E:$y=2x^2-4x+6$— has the wrong $y$-intercept and no shown real roots.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-8511F6422231",
+      "sourceHash": "deb8d5af0bfa91a858a88f137c4c49d688087d6d57c39c752a345a7edcad0f73",
+      "cn": {
+        "content.title": "三角形 $ABC$ 在 $C$ 处为直角，且 $AC=BC$。若 $AB=12$ 厘米，求 $AC$ 的长度。",
+        "content.blocks.0.text": "三角形 $ABC$ 在 $C$ 处为直角，且 $AC=BC$。若 $AB=12$ 厘米，求 $AC$ 的长度。",
+        "content.options.0.text": "$3\\sqrt2$ 厘米",
+        "content.options.1.text": "$6$ 厘米",
+        "content.options.2.text": "$6\\sqrt2$ 厘米",
+        "content.options.3.text": "$12\\sqrt2$ 厘米",
+        "content.options.4.text": "$24$ 厘米",
+        "content.blocks.1.alt": "等腰直角三角形 ABC 在 C 处为直角，斜边 AB 标为12厘米。",
+        "content.images.0.alt": "等腰直角三角形 ABC 在 C 处为直角，斜边 AB 标为12厘米。",
+        "content.images.0.svg.text.0": "等腰直角三角形 ABC 在 C 处为直角，斜边 AB 标为12厘米。",
+        "content.images.0.svg.text.4": "12 厘米",
+        "solution.examFocus": "利用等腰直角三角形两条直角边相等的条件，结合勾股定理求边长。",
+        "solution.reviewGuidance": "先设 $AC=BC=x$，由勾股定理得到 $x^2+x^2=12^2$，整理为 $2x^2=144$。取正平方根，并检查是否把斜边与直角边弄反、误用乘除方向或将长度加倍。",
+        "solution.correctSolution": "已知条件:\n- 三角形 $ABC$ 在 $C$ 处为直角，且 $AC=BC$。若 $AB=12$ 厘米，求 $AC$ 的长度。\n\n解题步骤:\n1. 由题设，令 $AC=BC=x$。\n2. 根据勾股定理，$x^2+x^2=12^2$。\n3. 因此 $2x^2=144$，得 $x=6\\sqrt2$ 厘米。\n4. 对照原图核对直角、等边条件及长度单位，确认选项 C。\n\n选项核对:\n- A：$3\\sqrt2$ 厘米，将正确的直角边长减半。\n- B：$6$ 厘米，将斜边长度除以 $2$。\n- C：$6\\sqrt2$ 厘米，与第 3 步的结果一致。\n- D：$12\\sqrt2$ 厘米，将斜边长度乘以 $\\sqrt2$，而不是除以它。\n- E：$24$ 厘米，将已知斜边长度加倍，并未求出一条直角边的长度。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A 时将正确的直角边长减半。应从 $AC=BC=x$ 与 $x^2+x^2=12^2$ 求出一条完整的直角边。",
+        "solution.commonErrorCauses.1": "选择 B 时把斜边除以 $2$；设 $AC=BC=x$ 后，应对两条边的平方求和，而不是把长度直接平分。",
+        "solution.commonErrorCauses.2": "选择 D 时将斜边乘以 $\\sqrt2$。由 $AC=BC=x$ 可知斜边大于每条直角边，所需运算方向相反。",
+        "solution.commonErrorCauses.3": "选择 E 时把已知斜边加倍，没有求出直角边。由 $AC=BC=x$ 与 $x^2+x^2=12^2$ 可知，直角边应小于斜边。",
+        "content.images.0.svg.text.1": "A",
+        "content.images.0.svg.text.2": "B",
+        "content.images.0.svg.text.3": "C",
+        "content.images.0.svg.text.5": "90°"
+      },
+      "en": {
+        "solution.examFocus": "Use equal legs and Pythagoras in an isosceles right triangle.",
+        "solution.reviewGuidance": "Set $AC=BC=x$ and use Pythagoras to obtain $x^2+x^2=12^2$, then $2x^2=144$. Take the positive square root. Check that the hypotenuse and leg have not been interchanged and that the scale factor is used in the correct direction.",
+        "solution.commonErrorCauses.0": "Option A halves the correct leg. Use $AC=BC=x$ and $x^2+x^2=12^2$ to obtain the full leg length.",
+        "solution.commonErrorCauses.1": "Option B divides the hypotenuse by $2$. With $AC=BC=x$, add the squares of the two legs rather than splitting the hypotenuse length equally.",
+        "solution.commonErrorCauses.2": "Option D multiplies the hypotenuse by $\\sqrt2$. Since $AC=BC=x$, each leg is shorter than the hypotenuse, so the scaling direction must be reversed.",
+        "solution.commonErrorCauses.3": "Option E doubles the given hypotenuse instead of finding a leg. From $AC=BC=x$ and $x^2+x^2=12^2$, each leg must be shorter than the hypotenuse.",
+        "solution.correctSolution": "Given:\n\n- Triangle $ABC$ is right-angled at $C$ and $AC=BC$. If $AB=12$ cm, what is the length of $AC$?\n\nSolution steps:\n\n1. From the stated conditions, let $AC=BC=x$.\n2. By Pythagoras,$x^2+x^2=12^2$.\n3. Therefore,$2x^2=144$, so $x=6\\sqrt2$ cm.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option C.\n\nChecking the options:\n\n- A:$3\\sqrt2$ cm — halves the correct leg.\n- B:$6$ cm — divides the hypotenuse by $2$.\n- C:$6\\sqrt2$ cm — matches the final result established in step 3.\n- D:$12\\sqrt2$ cm — multiplies the hypotenuse by $\\sqrt2$.\n- E:$24$ cm — doubles the given hypotenuse instead of finding the length of one leg.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-85A1349C71C6",
+      "sourceHash": "12aa405b4c6fdf64b4c3c098412cd46882c971eddefacf7d5841671a21f7ec2c",
+      "cn": {
+        "content.title": "某二次函数图像的顶点为 $(2,-3)$，且经过点 $(4,5)$。下列哪个方程表示该图像？",
+        "content.blocks.0.text": "某二次函数图像的顶点为 $(2,-3)$，且经过点 $(4,5)$。下列哪个方程表示该图像？",
+        "content.blocks.1.alt": "开口向上的抛物线，顶点为(2,-3)，并标出了点(4,5)。",
+        "content.images.0.alt": "开口向上的抛物线，顶点为(2,-3)，并标出了点(4,5)。",
+        "content.images.0.svg.text.0": "开口向上的抛物线，顶点为(2,-3)，并标出了点(4,5)。",
+        "solution.reviewGuidance": "复习“根据顶点、对称轴和图像上的另一点还原二次函数表达式”时，先独立完成推导，完整写出 $y=a(x-2)^2-3$、$(4,5)$、$5=4a-3$，再逐步算到最终结果。完成后分别说明选项 B、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 某二次函数图像的顶点为 $(2,-3)$，且经过点 $(4,5)$。下列哪个方程表示该图像？\n\n解题步骤:\n1. 使用顶点式 $y=a(x-2)^2-3$。\n2. 代入 $(4,5)$：$5=4a-3$。\n3. 因此 $a=2$，得 $y=2(x-2)^2-3$。\n4. 将顶点及所给点与各选项比较，只有选项 A 满足全部条件。\n\n选项核对:\n- A：$y=2(x-2)^2-3$，与第 3 步结果一致。\n- B：$y=(x-2)^2-3$，顶点正确，但竖直伸缩系数错误，不经过所给点。\n- C：$y=2(x+2)^2-3$，顶点为 $(-2,-3)$。\n- D：$y=2(x-2)^2+3$，顶点为 $(2,3)$。\n- E：$y=(x-4)^2+5$，把所给的另一个点误当成顶点。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B 得到 $y=(x-2)^2-3$，竖直伸缩系数错误。应在 $y=a(x-2)^2-3$ 中代入 $(4,5)$ 求出系数。",
+        "solution.commonErrorCauses.1": "选择 C 得到 $y=2(x+2)^2-3$，顶点被移到 $(-2,-3)$。应从正确的顶点式 $y=a(x-2)^2-3$ 出发。",
+        "solution.commonErrorCauses.2": "选择 D 得到 $y=2(x-2)^2+3$，顶点为 $(2,3)$，不符合题设；正确顶点式应为 $y=a(x-2)^2-3$。",
+        "solution.commonErrorCauses.3": "选择 E 得到 $y=(x-4)^2+5$，把另一点当成顶点。应使用 $y=a(x-2)^2-3$，再将 $(4,5)$ 代入确定系数。"
+      },
+      "en": {
+        "solution.examFocus": "Recover a quadratic from its vertex, symmetry axis and another point.",
+        "solution.reviewGuidance": "Write the vertex form $y=a(x-2)^2-3$, substitute $(4,5)$ and solve $5=4a-3$. Then check both the vertex and the given point in each candidate rather than matching only the vertex.",
+        "solution.commonErrorCauses.0": "Option B, $y=(x-2)^2-3$, has the wrong vertical scale. Start with the vertex form $y=a(x-2)^2-3$ and substitute $(4,5)$ to determine the coefficient.",
+        "solution.commonErrorCauses.1": "Option C, $y=2(x+2)^2-3$, places the vertex at $(-2,-3)$. Use the correct vertex form $y=a(x-2)^2-3$.",
+        "solution.commonErrorCauses.2": "Option D, $y=2(x-2)^2+3$, has vertex $(2,3)$ instead of the stated vertex. Use $y=a(x-2)^2-3$.",
+        "solution.commonErrorCauses.3": "Option E, $y=(x-4)^2+5$, mistakes the additional point for the vertex. Start with $y=a(x-2)^2-3$ and substitute $(4,5)$ to find its coefficient.",
+        "solution.correctSolution": "Given:\n\n- The graph of a quadratic has vertex $(2,-3)$ and passes through $(4,5)$. Which equation represents the graph?\n\nSolution steps:\n\n1. Use vertex form $y=a(x-2)^2-3$.\n2. Substitute $(4,5)$:$5=4a-3$.\n3. Therefore,$a=2$, giving $y=2(x-2)^2-3$.\n4. Check the stated vertex and additional point against each option; only option A satisfies both.\n\nChecking the options:\n\n- A:$y=2(x-2)^2-3$— matches the final result established in step 3.\n- B:$y=(x-2)^2-3$— has the right vertex but the wrong vertical scale.\n- C:$y=2(x+2)^2-3$— places the vertex at $(-2,-3)$.\n- D:$y=2(x-2)^2+3$— places the vertex at $(2,3)$.\n- E:$y=(x-4)^2+5$— mistakes the given point for the vertex.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-86C8EA5D831A",
+      "sourceHash": "aa8e1135e1b236be254f0699da7c5554bb3eeb126b665c0bfa1031da58e2f7b3",
+      "cn": {
+        "content.title": "$a$、$b$、$c$、$d$ 的平均数为 $25$。求 $2a+3$、$2b-1$、$2c+5$、$2d+1$ 的平均数。",
+        "content.blocks.0.text": "$a$、$b$、$c$、$d$ 的平均数为 $25$。求 $2a+3$、$2b-1$、$2c+5$、$2d+1$ 的平均数。",
+        "solution.reviewGuidance": "复习“在所有数据分别经过不同的一次变换后，求新数据的平均数”时，先独立完成推导，完整写出 $25$、$a+b+c+d=100$、$2(a+b+c+d)+(3-1+5+1)=208$，再逐步算到最终结果。完成后分别说明选项 A、B、C、D 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- $a$、$b$、$c$、$d$ 的平均数为 $25$。求 $2a+3$、$2b-1$、$2c+5$、$2d+1$ 的平均数。\n\n解题步骤:\n1. 原平均数为 $25$，因此 $a+b+c+d=100$。\n2. 变换后的四个数之和为 $2(a+b+c+d)+(3-1+5+1)=208$。\n3. 它们的平均数为 $208/4=52$。\n\n选项核对:\n- A：$50$，只把原平均数加倍，漏掉了常数项的净增加。\n- B：$51$，只保留了常数项对平均数净增加量的一半。\n- C：$54$，比正确平均数大2；把净常数8直接加到加倍后的平均数会得到58，并不是该选项。\n- D：$58$，把全部常数项的净和直接加到加倍后的平均数，没有再除以数据个数。\n- E：$52$，与第 3 步的结果一致。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $50$，只将平均数 $25$ 加倍；由 $a+b+c+d=100$ 求新总和时，还必须计入常数项。",
+        "solution.commonErrorCauses.1": "选择 B 得到 $51$，只计入了常数对平均数净增量的一半。应从平均数 $25$ 和总和 $a+b+c+d=100$ 出发，先算新总和再除以4。",
+        "solution.commonErrorCauses.2": "选择 C 得到 $54$，不等于正确平均数。由 $25$ 和 $a+b+c+d=100$ 可求得新平均数52；直接加净常数8会得到58，不能解释54。",
+        "solution.commonErrorCauses.3": "选择 D 得到 $58$，在将平均数 $25$ 加倍后又直接加上净常数8。由 $a+b+c+d=100$ 得到的新总和应除以4，常数对平均数的贡献也必须如此。"
+      },
+      "en": {
+        "solution.examFocus": "Find a new mean after the data undergo different affine transformations.",
+        "solution.reviewGuidance": "Use the original mean $25$ to obtain $a+b+c+d=100$. Sum the transformed values as $2(a+b+c+d)+(3-1+5+1)=208$, then divide by the number of data values. Distinguish a change in the total from a change in the mean.",
+        "solution.commonErrorCauses.0": "Option A gives $50$ by doubling the original mean $25$ and ignoring the constants. Starting with $a+b+c+d=100$, include them in the transformed sum.",
+        "solution.commonErrorCauses.1": "Option B gives $51$ by retaining only half the constants’ net contribution to the mean. Use the original mean $25$ and sum $a+b+c+d=100$, then calculate the full new sum and divide by four.",
+        "solution.commonErrorCauses.2": "Option C gives $54$, not the correct mean. From $25$ and $a+b+c+d=100$, the new mean is 52. Adding the net constant 8 directly would give 58, not 54.",
+        "solution.commonErrorCauses.3": "Option D gives $58$ by doubling $25$ and adding the net constant 8 directly. From $a+b+c+d=100$, form the new total and divide by four; the constants’ contribution must also be averaged.",
+        "solution.correctSolution": "Given:\n\n- The mean of $a$,$b$,$c$ and $d$ is $25$. What is the mean of $2a+3$,$2b-1$,$2c+5$ and $2d+1$?\n\nSolution steps:\n\n1. Since the original mean is $25$,$a+b+c+d=100$.\n2. The sum of the transformed values is $2(a+b+c+d)+(3-1+5+1)=208$.\n3. Their mean is $208/4=52$.\n\nChecking the options:\n\n- A:$50$— doubles the mean but ignores all added constants.\n- B:$51$— uses only half of the net constant increase.\n- C:$54$— is two above the correct mean. Adding the net constant 8 directly to the doubled mean would give 58, not this candidate.\n- D:$58$— adds every constant after doubling the mean.\n- E:$52$— matches the final result established in step 3.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-8ED1B0314D11",
+      "sourceHash": "d1398f71cf96357c3e60f98487a716393891f3f2d9af963ea38ec147abe03df7",
+      "cn": {
+        "content.title": "化简\n\n$$\\left(\\frac{\\sqrt5+2}{\\sqrt5-2}\\right)^2. $$",
+        "content.blocks.0.text": "化简\n\n$$\\left(\\frac{\\sqrt5+2}{\\sqrt5-2}\\right)^2. $$",
+        "solution.reviewGuidance": "复习“利用共轭结构，精确展开含根式和与差的平方之商”时，先独立完成推导，完整写出 $\\sqrt5+2$、$(\\sqrt5-2)(\\sqrt5+2)=1$、$(\\sqrt5+2)^2=9+4\\sqrt5$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 化简\n$$\\left(\\frac{\\sqrt5+2}{\\sqrt5-2}\\right)^2.$$\n\n解题步骤:\n1. 利用共轭式 $\\sqrt5+2$ 将分母有理化。\n2. 因为 $(\\sqrt5-2)(\\sqrt5+2)=1$，原商为 $(\\sqrt5+2)^2=9+4\\sqrt5$。\n3. 再平方：$(9+4\\sqrt5)^2=81+72\\sqrt5+80=161+72\\sqrt5$。\n4. 核对共轭化简与外层平方展开中的常数项及根式系数，可确认选项 B。\n\n选项核对:\n- A：$81+36\\sqrt5$，不仅漏掉了 $80$ 这一平方项，也将交叉项系数减半。\n- B：$161+72\\sqrt5$，与第 3 步结果一致。\n- C：$161-72\\sqrt5$，最终根式项的符号取反。\n- D：$9+4\\sqrt5$，在计算外层平方前就停止了。\n- E：$89+40\\sqrt5$，常数项和根式项的系数都不符合正确展开。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $81+36\\sqrt5$，不仅漏掉平方项 $80$，还将交叉项减半。先用 $\\sqrt5+2$ 有理化，再完整展开外层平方。",
+        "solution.commonErrorCauses.1": "选择 C 得到 $161-72\\sqrt5$，最终根式项符号错误。应使用共轭式 $\\sqrt5+2$，由 $(\\sqrt5-2)(\\sqrt5+2)=1$ 确定正确的商。",
+        "solution.commonErrorCauses.2": "选择 D 得到 $9+4\\sqrt5$，只是商，尚未完成外层平方。先用 $\\sqrt5+2$ 及 $(\\sqrt5-2)(\\sqrt5+2)=1$ 化简，再平方一次。",
+        "solution.commonErrorCauses.3": "选择 E 得到 $89+40\\sqrt5$，常数项与根式项均错。用 $\\sqrt5+2$ 及 $(\\sqrt5-2)(\\sqrt5+2)=1$ 得到正确商后，必须完整保留三个平方展开项。"
+      },
+      "en": {
+        "solution.examFocus": "Use a conjugate to simplify a surd quotient, then expand its outer square exactly.",
+        "solution.reviewGuidance": "Rationalise with $\\sqrt5+2$. Use $(\\sqrt5-2)(\\sqrt5+2)=1$ to obtain the quotient $(\\sqrt5+2)^2=9+4\\sqrt5$, then apply the outer square. Check both the constant term and the cross term in the final expansion.",
+        "solution.commonErrorCauses.0": "Option A gives $81+36\\sqrt5$ by omitting the square term $80$ and also halving the cross term. Rationalise with $\\sqrt5+2$, then expand the outer square completely.",
+        "solution.commonErrorCauses.1": "Option C gives $161-72\\sqrt5$ with the wrong sign on the surd term. Use the conjugate $\\sqrt5+2$ and $(\\sqrt5-2)(\\sqrt5+2)=1$ to obtain the correct quotient.",
+        "solution.commonErrorCauses.2": "Option D gives $9+4\\sqrt5$, only the quotient before the outer square. Simplify using $\\sqrt5+2$ and $(\\sqrt5-2)(\\sqrt5+2)=1$, then square once more.",
+        "solution.commonErrorCauses.3": "Option E gives $89+40\\sqrt5$, with both constant and surd coefficients incorrect. Use $\\sqrt5+2$ and $(\\sqrt5-2)(\\sqrt5+2)=1$ to obtain the quotient, then retain all three terms in its square.",
+        "solution.correctSolution": "Given:\n\n- Simplify\n$$\\left(\\frac{\\sqrt5+2}{\\sqrt5-2}\\right)^2.$$\n\nSolution steps:\n\n1. Rationalise the quotient using the conjugate $\\sqrt5+2$.\n2. Since $(\\sqrt5-2)(\\sqrt5+2)=1$, the quotient is $(\\sqrt5+2)^2=9+4\\sqrt5$.\n3. Square again:$(9+4\\sqrt5)^2=81+72\\sqrt5+80=161+72\\sqrt5$.\n4. Check the conjugate simplification and both coefficients in the outer square; this confirms option B.\n\nChecking the options:\n\n- A:$81+36\\sqrt5$— omits the $80$ term from the second square and also halves the cross-term coefficient.\n- B:$161+72\\sqrt5$— matches the final result established in step 3.\n- C:$161-72\\sqrt5$— uses the conjugate sign in the final answer.\n- D:$9+4\\sqrt5$— stops before applying the outer square.\n- E:$89+40\\sqrt5$— has both constant and surd coefficients inconsistent with the full square expansion.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-900090CF6198",
+      "sourceHash": "943b511e01ea3a1bb4992a3400394e9bc38cde57f452ef40ecb71933ace7f047",
+      "cn": {
+        "content.title": "正方形的周长为 $48$ 厘米。某圆的直径是正方形对角线长度的三分之一。求圆的面积。",
+        "content.blocks.0.text": "正方形的周长为 $48$ 厘米。某圆的直径是正方形对角线长度的三分之一。求圆的面积。",
+        "content.blocks.1.alt": "一个正方形和一个圆，标出了圆直径与正方形对角线之间的关系。",
+        "content.images.0.alt": "一个正方形和一个圆，标出了圆直径与正方形对角线之间的关系。",
+        "content.images.0.svg.text.0": "一个正方形和一个圆，标出了圆直径与正方形对角线之间的关系。",
+        "content.images.0.svg.text.1": "周长48厘米",
+        "content.images.0.svg.text.2": "对角线",
+        "content.images.0.svg.text.3": "直径",
+        "content.images.0.svg.text.4": "圆直径 = 正方形对角线的1/3",
+        "solution.reviewGuidance": "复习“先沿相连图形传递长度比，再据此计算目标面积”时，先独立完成推导，完整写出 $48/4=12$、$12\\sqrt{2}$、$4\\sqrt{2}$，再逐步算到最终结果。完成后分别说明选项 A、B、C、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 正方形的周长为 $48$ 厘米。某圆的直径是正方形对角线长度的三分之一。求圆的面积。\n\n解题步骤:\n1. 正方形边长为 $48/4=12$ 厘米。\n2. 因此，对角线长为 $12\\sqrt{2}$ 厘米，圆直径为 $4\\sqrt{2}$ 厘米。\n3. 圆半径为 $2\\sqrt{2}$ 厘米，所以面积为 $\\pi(2\\sqrt{2})^2=8\\pi$ 厘米$^2$。\n4. 对照题设检查对角线、直径与半径的比例，以及面积单位，可确认选项 D。\n\n选项核对:\n- A：$4\\pi\\text{ cm}^2$，把半径用为 $2$，而不是 $2\\sqrt{2}$。\n- B：$16\\pi\\text{ cm}^2$，既误把直径当作半径，又丢失了根式因子。\n- C：$24\\pi\\text{ cm}^2$，为正确圆面积的三倍；正方形面积的三分之一为48，也不会得到该选项。\n- D：$8\\pi\\text{ cm}^2$，与第 3 步结果一致。\n- E：$32\\pi\\text{ cm}^2$，将 $4\\sqrt{2}$ 误当成半径。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $4\\pi\\text{ cm}^2$，将半径误用为 $2$，而不是 $2\\sqrt{2}$；应保留由对角线带来的根式。",
+        "solution.commonErrorCauses.1": "选择 B 得到 $16\\pi\\text{ cm}^2$，把直径当成半径又丢掉根式。应从边长 $48/4=12$ 和对角线 $12\\sqrt{2}$ 逐步求直径与半径。",
+        "solution.commonErrorCauses.2": "选择 C 得到 $24\\pi\\text{ cm}^2$，为正确圆面积的三倍，并不是正方形面积的三分之一。先求边长 $48/4=12$、对角线 $12\\sqrt{2}$，再按直径比例计算圆面积。",
+        "solution.commonErrorCauses.3": "选择 E 得到 $32\\pi\\text{ cm}^2$，把直径当成了半径。应由边长 $48/4=12$ 和对角线 $12\\sqrt{2}$ 求直径，再除以2求半径。"
+      },
+      "en": {
+        "solution.examFocus": "Pass a length ratio through related shapes, then calculate the required area.",
+        "solution.reviewGuidance": "Find the square side $48/4=12$, its diagonal $12\\sqrt{2}$ and the circle diameter $4\\sqrt{2}$. Halve the diameter before calculating the circle area, and keep length ratios distinct from area ratios.",
+        "solution.commonErrorCauses.0": "Option A gives $4\\pi\\text{ cm}^2$ by using radius $2$ rather than $2\\sqrt{2}$. Retain the surd factor from the diagonal.",
+        "solution.commonErrorCauses.1": "Option B gives $16\\pi\\text{ cm}^2$ by using the diameter as the radius and dropping the surd factor. From side $48/4=12$ and diagonal $12\\sqrt{2}$, find the diameter and then the radius.",
+        "solution.commonErrorCauses.2": "Option C gives $24\\pi\\text{ cm}^2$, three times the correct circle area, not one third of the square area. Use side $48/4=12$ and diagonal $12\\sqrt{2}$, then apply the stated diameter ratio.",
+        "solution.commonErrorCauses.3": "Option E gives $32\\pi\\text{ cm}^2$ by using the diameter as the radius. Starting with side $48/4=12$ and diagonal $12\\sqrt{2}$, find the diameter and halve it.",
+        "solution.correctSolution": "Given:\n\n- A square has perimeter $48$ cm. The diameter of a circle is one third of the diagonal of the square. What is the area of the circle?\n\nSolution steps:\n\n1. The side length of the square is $48/4=12$ cm.\n2. Therefore, its diagonal is $12\\sqrt{2}$ cm, so the circle diameter is $4\\sqrt{2}$ cm.\n3. Therefore, the radius is $2\\sqrt{2}$ cm, and the area is $\\pi(2\\sqrt{2})^2=8\\pi$ cm $^2$.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option D.\n\nChecking the options:\n\n- A:$4\\pi\\text{ cm}^2$— uses $2$ rather than $2\\sqrt{2}$ as the radius.\n- B:$16\\pi\\text{ cm}^2$— uses the diameter as though it were the radius without preserving the radical.\n- C:$24\\pi\\text{ cm}^2$— is three times the correct circle area. One third of the square area is 48 and does not give this candidate.\n- D:$8\\pi\\text{ cm}^2$— matches the final result established in step 3.\n- E:$32\\pi\\text{ cm}^2$— uses $4\\sqrt{2}$ as the radius.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    }
+  ]
+}

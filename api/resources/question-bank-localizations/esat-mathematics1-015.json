@@ -1,0 +1,554 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "110000",
+  "questions": [
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-016",
+      "sourceHash": "6fcf7f318b6287d0c8389fa6cd04bce833ee7352010c60dac5c4e922dc1f08c7",
+      "cn": {
+        "content.title": "正数 $a,b,c$ 满足 $a^{5/2}=b^{-5/2}c^{5/4}$。",
+        "content.blocks.0.text": "正数 $a,b,c$ 满足 $a^{5/2}=b^{-5/2}c^{5/4}$。",
+        "content.blocks.1.text": "将 $c$ 表示为 $a$ 和 $b$ 的式子。",
+        "solution.reviewGuidance": "重做时写出 $4/5$、$a^2=b^{-2}c$、$c=a^2b^2$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 正数 $a,b,c$ 满足 $a^{5/2}=b^{-5/2}c^{5/4}$。 将 $c$ 表示为 $a$ 和 $b$ 的式子。\n\n解题步骤:\n1. 因此，将等式两边取 $4/5$ 次幂。\n2. 因此，$a^2=b^{-2}c$，所以 $c=a^2b^2$。\n3. 将 $a^2b^2$ 代入原关系并验证每项限制条件；由此确认选项 D。\n\n选项核对:\n\n- A：$a^2b$——仅使用 b 的一次幂。\n- B：$a^2/b^2$——将 b 保留在分母中。\n- C：$a^{1/2}b^2$——使用 a 原来的指数。\n- D：$a^2b^2$ 是完整计算得到的结果。\n- E：$a^5b^5$——未使用倒数指数。\n\n结论:\n\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A：代数展开、因式分解、幂或根式的处理不完整。核对时应依次保留 $4/5$、$a^2=b^{-2}c$、$c=a^2b^2$，再得到$a^2b^2$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：把中间量或尚未完成的结果当成最终答案。核对时应依次保留 $4/5$、$a^2=b^{-2}c$、$c=a^2b^2$，再得到$a^2b^2$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：代数展开、因式分解、幂或根式的处理不完整。核对时应依次保留 $4/5$、$a^2=b^{-2}c$、$c=a^2b^2$，再得到$a^2b^2$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：代数展开、因式分解、幂或根式的处理不完整。核对时应依次保留 $4/5$、$a^2=b^{-2}c$、$c=a^2b^2$，再得到$a^2b^2$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Rearranging formulae: Establish the algebraic relation, preserve equivalence when transforming it, then substitute or solve; the key relations in this problem are $4/5$, $a^2=b^{-2}c$.",
+        "solution.reviewGuidance": "When reworking the problem, write $4/5$, $a^2=b^{-2}c$, $c=a^2b^2$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, C, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: Algebraic expansion, factorisation, powers or surds have not been handled completely. When checking, retain in order $4/5$, $a^2=b^{-2}c$, $c=a^2b^2$, then obtain $a^2b^2$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: An intermediate quantity or unfinished result has been treated as the final answer. When checking, retain in order $4/5$, $a^2=b^{-2}c$, $c=a^2b^2$, then obtain $a^2b^2$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option C: Algebraic expansion, factorisation, powers or surds have not been handled completely. When checking, retain in order $4/5$, $a^2=b^{-2}c$, $c=a^2b^2$, then obtain $a^2b^2$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: Algebraic expansion, factorisation, powers or surds have not been handled completely. When checking, retain in order $4/5$, $a^2=b^{-2}c$, $c=a^2b^2$, then obtain $a^2b^2$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Positive $a,b,c$ satisfy $a^{5/2}=b^{-5/2}c^{5/4}$.\n- Express $c$ in terms of $a$ and $b$.\n\nSolution steps:\n\n1. Therefore, raise both sides to the power $4/5$.\n2. Therefore, $a^2=b^{-2}c$, so $c=a^2b^2$.\n3. Substitute $a^2b^2$ into the original relation and verify every stated restriction; this confirms option D.\n\nChecking the options:\n\n- A: $a^2b$— Use only one power of b.\n- B: $a^2/b^2$— Keep b in the denominator.\n- C: $a^{1/2}b^2$— Use the original exponent of a.\n- D: $a^2b^2$ is the result established by the completed calculation.\n- E: $a^5b^5$— Fail to apply the reciprocal exponent.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-018",
+      "sourceHash": "b0d78a2007e7225dd9dd8c5e6cdb69b32e3599a4f599e6fa5aed2c389a34410d",
+      "cn": {
+        "content.title": "袋中有8枚黑色和4枚黄色筹码。不放回地抽取两枚。",
+        "content.blocks.0.text": "袋中有8枚黑色和4枚黄色筹码。不放回地抽取两枚。",
+        "content.blocks.1.text": "两枚筹码颜色不同的概率是多少？",
+        "solution.reviewGuidance": "重做时写出 $8\\times4=32$、$\\binom{12}{2}=66$、$16/33$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 B、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 袋中有8枚黑色和4枚黄色筹码。不放回地抽取两枚。 两枚筹码颜色不同的概率是多少？\n\n解题步骤:\n1. 因此，有利的不计顺序的组合数为 $8\\times4=32$。\n2. 因此，全部组合数为 $\\binom{12}{2}=66$。\n3. 因此，概率为 $16/33$。\n4. 检查有利结果数与总结果数是否采用相同的限制条件，并确认概率位于0与1之间；由此确认选项 A。\n\n选项核对:\n\n- A：$\\frac{16}{33}$ 是完整计算得到的结果。\n- B：$\\frac8{33}$——仅计入一种抽取顺序。\n- C：$\\frac{14}{33}$——使用错误的组合总数。\n- D：$\\frac23$——将抽取视为有放回的独立抽取。\n- E：$\\frac8{11}$——使用至少抽到一枚黑色筹码的概率。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：样本范围或计数方式处理错误。核对时应依次保留 $8\\times4=32$、$\\binom{12}{2}=66$、$16/33$，再得到$\\frac{16}{33}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：样本范围或计数方式处理错误。核对时应依次保留 $8\\times4=32$、$\\binom{12}{2}=66$、$16/33$，再得到$\\frac{16}{33}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：样本范围或计数方式处理错误。核对时应依次保留 $8\\times4=32$、$\\binom{12}{2}=66$、$16/33$，再得到$\\frac{16}{33}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：样本范围或计数方式处理错误。核对时应依次保留 $8\\times4=32$、$\\binom{12}{2}=66$、$16/33$，再得到$\\frac{16}{33}$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Addition and multiplication of probabilities and conditional probability: Identify the sample space and the restrictions on the events, then apply counting, addition or multiplication rules to find the probability; the key relations in this problem are $8\\times4=32$, $\\binom{12}{2}=66$.",
+        "solution.reviewGuidance": "When reworking the problem, write $8\\times4=32$, $\\binom{12}{2}=66$, $16/33$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options B, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option B: The sample space or counting method has been handled incorrectly. When checking, retain in order $8\\times4=32$, $\\binom{12}{2}=66$, $16/33$, then obtain $\\frac{16}{33}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: The sample space or counting method has been handled incorrectly. When checking, retain in order $8\\times4=32$, $\\binom{12}{2}=66$, $16/33$, then obtain $\\frac{16}{33}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The sample space or counting method has been handled incorrectly. When checking, retain in order $8\\times4=32$, $\\binom{12}{2}=66$, $16/33$, then obtain $\\frac{16}{33}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The sample space or counting method has been handled incorrectly. When checking, retain in order $8\\times4=32$, $\\binom{12}{2}=66$, $16/33$, then obtain $\\frac{16}{33}$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- A bag contains 8 black and 4 yellow counters. Two are selected without replacement.\n- What is the probability that they are different colours?\n\nSolution steps:\n\n1. Therefore, favourable unordered pairs: $8\\times4=32$.\n2. Therefore, all pairs: $\\binom{12}{2}=66$.\n3. Therefore, probability $16/33$.\n4. Check that the favourable and total counts use the same restrictions and that the probability lies between 0 and 1; this confirms option A.\n\nChecking the options:\n\n- A: $\\frac{16}{33}$ is the result established by the completed calculation.\n- B: $\\frac8{33}$— Count one order only.\n- C: $\\frac{14}{33}$— Use an incorrect total pair count.\n- D: $\\frac23$— Treat draws as independent with replacement.\n- E: $\\frac8{11}$— Use the probability of drawing black at least once.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-019",
+      "sourceHash": "51d0a7fc670183463162c79ac6533c718f1aa551a1baf845ce76eb53db962369",
+      "cn": {
+        "content.title": "一根空心钢管长2米，外半径为5厘米，内半径为4厘米。钢的密度为 $7800\\text{ kg m}^{-3}$。",
+        "content.blocks.0.text": "一根空心钢管长2米，外半径为5厘米，内半径为4厘米。钢的密度为 $7800\\text{ kg m}^{-3}$。",
+        "content.blocks.1.text": "钢管的质量是多少？",
+        "content.options.0.text": "$28.08\\pi$ 千克",
+        "content.options.1.text": "$14.04\\pi$ 千克",
+        "content.options.2.text": "$70.2\\pi$ 千克",
+        "content.options.3.text": "$140.4\\pi$ 千克",
+        "content.options.4.text": "$280.8\\pi$ 千克",
+        "solution.reviewGuidance": "重做时写出 $\\pi(0.05^2-0.04^2)=0.0009\\pi$、$0.0018\\pi$、$14.04\\pi$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 一根空心钢管长2米，外半径为5厘米，内半径为4厘米。钢的密度为 $7800\\text{ kg m}^{-3}$。 钢管的质量是多少？\n\n解题步骤:\n1. 因此，横截面积为 $\\pi(0.05^2-0.04^2)=0.0009\\pi$ 平方米。\n2. 因此，体积为 $0.0018\\pi$ 立方米，所以质量为 $14.04\\pi$ 千克。\n3. 根据题设条件，对应到答案。\n4. 对照原图或原始尺寸重新检查角度或长度关系以及所需单位；由此确认选项 B。\n\n选项核对:\n\n- A：$28.08\\pi$ 千克——将长度的贡献加倍。\n- B：$14.04\\pi$ 千克是完整计算得到的结果。\n- C：$70.2\\pi$ 千克——厘米的换算有误。\n- D：$140.4\\pi$ 千克——换算后又乘以十。\n- E：$280.8\\pi$ 千克——使用外部圆柱体并采用错误的比例。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：没有分清长度、面积、体积或周长所使用的尺度关系。核对时应依次保留 $\\pi(0.05^2-0.04^2)=0.0009\\pi$、$0.0018\\pi$、$14.04\\pi$，再得到正确选项所对应的结果，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $\\pi(0.05^2-0.04^2)=0.0009\\pi$、$0.0018\\pi$、$14.04\\pi$，再得到正确选项所对应的结果，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应依次保留 $\\pi(0.05^2-0.04^2)=0.0009\\pi$、$0.0018\\pi$、$14.04\\pi$，再得到正确选项所对应的结果，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：把题目要求的对象或关系换成了另一个对象或关系。核对时应依次保留 $\\pi(0.05^2-0.04^2)=0.0009\\pi$、$0.0018\\pi$、$14.04\\pi$，再得到正确选项所对应的结果，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Areas and volumes of basic shapes: Mark the angles, lengths, and similarity or circle properties in the diagram, and establish a geometric relation that can be checked; the key relations in this problem are $\\pi(0.05^2-0.04^2)=0.0009\\pi$.",
+        "solution.reviewGuidance": "When reworking the problem, write $\\pi(0.05^2-0.04^2)=0.0009\\pi$, $0.0018\\pi$, $14.04\\pi$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The scale relationships for length, area, volume or perimeter have not been distinguished. When checking, retain in order $\\pi(0.05^2-0.04^2)=0.0009\\pi$, $0.0018\\pi$, $14.04\\pi$, then obtain the result corresponding to the correct option, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $\\pi(0.05^2-0.04^2)=0.0009\\pi$, $0.0018\\pi$, $14.04\\pi$, then obtain the result corresponding to the correct option, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $\\pi(0.05^2-0.04^2)=0.0009\\pi$, $0.0018\\pi$, $14.04\\pi$, then obtain the result corresponding to the correct option, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The requested quantity or relation has been replaced with a different one. When checking, retain in order $\\pi(0.05^2-0.04^2)=0.0009\\pi$, $0.0018\\pi$, $14.04\\pi$, then obtain the result corresponding to the correct option, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- A hollow steel pipe is 2 m long, with external radius 5 cm and internal radius 4 cm. Steel has density $7800\\text{ kg m}^{-3}$.\n- What is the mass of the pipe?\n\nSolution steps:\n\n1. Therefore, the cross-sectional area is $\\pi(0.05^2-0.04^2)=0.0009\\pi$ square metres.\n2. Therefore, volume is $0.0018\\pi$ cubic metres, so mass is $14.04\\pi$ kg.\n3. From the stated conditions, align answer.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option B.\n\nChecking the options:\n\n- A: $28.08\\pi$ kg — Double the length contribution.\n- B: $14.04\\pi$ kg is the result established by the completed calculation.\n- C: $70.2\\pi$ kg — Use an incorrect centimetre conversion.\n- D: $140.4\\pi$ kg — Multiply by ten after conversion.\n- E: $280.8\\pi$ kg — Use the outer cylinder and wrong scale.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-020-V2",
+      "sourceHash": "d9bfde6116644f73b85a67cfb9bc6355c3e9e0e2ace389b9df01b7a0ceacb5cf",
+      "cn": {
+        "content.title": "一个半径为 $r$ 的实心球恰好放入边长为 $2r$ 的立方体内。",
+        "content.blocks.0.text": "一个半径为 $r$ 的实心球恰好放入边长为 $2r$ 的立方体内。",
+        "content.blocks.1.text": "半径为 $r$ 的球，其体积为 $V=\\dfrac{4}{3}\\pi r^3$。",
+        "content.blocks.2.text": "球占立方体体积的几分之几？",
+        "solution.correctSolution": "已知条件:\n- 球的半径为 $r$，容纳它的立方体边长为 $2r$。\n- 给定的球体积公式为 $V=\\dfrac{4}{3}\\pi r^3$。\n\n解题步骤:\n1. 球的体积为 $\\dfrac{4}{3}\\pi r^3$。\n2. 立方体的体积为 $(2r)^3=8r^3$。\n3. 所占体积分数为 $\\dfrac{(4/3)\\pi r^3}{8r^3}=\\dfrac{\\pi}{6}$。\n\n验证:\n- 由于 $\\pi/6<1$，该结果可以作为球在立方体内所占的体积分数。\n\n选项核对:\n- C：正确地用球的体积除以立方体的体积。\n- A：仅使用立方体边长中的因子 $2$，而没有将完整的比例因子取三次方。\n- B：从 $1$ 中相减，因此给出的是未占据的体积分数。\n- D：计算立方体体积时，将比例因子 $2$ 平方，而不是取三次方。\n- E：给出球体积公式中的系数，没有除以立方体体积。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：计算立方体体积时，边长因子 $2$ 没有取三次方。\n修正：立方体体积为 $(2r)^3$，不是 $2r^3$。",
+        "solution.commonErrorCauses.1": "选项 B：求出的是补集对应的体积分数 $1-\\pi/6$，而不是球所占的体积分数。\n修正：先确认题目问的是已占据还是未占据的体积分数。",
+        "solution.commonErrorCauses.2": "选项 D：将因子 $2$ 平方，而没有取三次方。\n修正：体积按长度比例的三次方变化。",
+        "solution.commonErrorCauses.3": "选项 E：将球体积公式中的系数误认为球占立方体体积的比例。\n修正：必须再除以立方体体积 $8r^3$。"
+      },
+      "en": {
+        "solution.examFocus": "The volume fraction of a sphere within its circumscribing cube; three-dimensional scale factors and volume formulae.",
+        "solution.reviewGuidance": "Write both the sphere's volume and the cube's volume as multiples of $r^3$, then divide; finally check that the resulting fraction lies between $0$ and $1$.",
+        "solution.commonErrorCauses.0": "Option A: the side-length factor $2$ is not cubed when forming the cube volume.\nCorrection: The cube volume is $(2r)^3$, not $2r^3$.",
+        "solution.commonErrorCauses.1": "Option B: the complement $1-\\pi/6$ is found instead of the occupied fraction.\nCorrection: First identify whether the question asks for the occupied or unoccupied fraction.",
+        "solution.commonErrorCauses.2": "Option D: the factor $2$ is squared rather than cubed.\nCorrection: Volume changes with the cube of the length scale factor.",
+        "solution.commonErrorCauses.3": "Option E: the sphere coefficient is mistaken for a fraction of the cube.\nCorrection: The result must also be divided by the cube volume $8r^3$.",
+        "solution.correctSolution": "Given:\n- The sphere has radius $r$, and the containing cube has side $2r$.\n- The supplied sphere formula is $V=\\dfrac{4}{3}\\pi r^3$.\n\nSolution steps:\n1. The sphere volume is $\\dfrac{4}{3}\\pi r^3$.\n2. The cube volume is $(2r)^3=8r^3$.\n3. The occupied fraction is $\\dfrac{(4/3)\\pi r^3}{8r^3}=\\dfrac{\\pi}{6}$.\n\nVerification:\n- Since $\\pi/6<1$, the result is a possible occupied fraction for a sphere inside a cube.\n\nChecking the options:\n- C: correctly divides the sphere volume by the cube volume.\n- A: uses only the factor $2$ from the cube side instead of cubing the full scale factor.\n- B: subtracts from $1$ and therefore gives the unoccupied fraction.\n- D: squares, rather than cubes, the scale factor $2$ in the cube volume.\n- E: reports the coefficient in the sphere-volume formula without dividing by the cube volume.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-021",
+      "sourceHash": "076398347fbdfbe8c9e760b6e0b9cf6298520d430b62d2bd0f16b24ca0c23f24",
+      "cn": {
+        "content.title": "将 $x^2+x-56$ 因式分解。",
+        "content.blocks.0.text": "将 $x^2+x-56$ 因式分解。",
+        "solution.reviewGuidance": "重做时写出 $(x+8)(x-7)$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 将 $x^2+x-56$ 因式分解。\n\n解题步骤:\n1. 乘积为−56且和为1的两个数是8和−7。\n2. 因此，因式分解结果为 $(x+8)(x-7)$。\n3. 展开各因式，并将得到的根代入原方程；由此确认选项 D。\n\n选项核对:\n\n- A：$(x-8)(x-7)$——使用两个负的常数。\n- B：$(x+4)(x-14)$——使用和为−10的一对数。\n- C：$(x-8)(x+7)$——将符号反向。\n- D：$(x+8)(x-7)$ 是完整计算得到的结果。\n- E：$(x+2)(x-28)$——使用和为−26的一对数。\n\n结论:\n\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A：顺序、方向或正负号处理反了。核对时应回到关键关系 $(x+8)(x-7)$，完整计算后得到$(x+8)(x-7)$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $(x+8)(x-7)$，完整计算后得到$(x+8)(x-7)$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：顺序、方向或正负号处理反了。核对时应回到关键关系 $(x+8)(x-7)$，完整计算后得到$(x+8)(x-7)$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $(x+8)(x-7)$，完整计算后得到$(x+8)(x-7)$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Equations, identities and proofs of equivalence: Establish the algebraic relation, preserve equivalence when transforming it, then substitute or solve; the key relations in this problem are $(x+8)(x-7)$.",
+        "solution.reviewGuidance": "When reworking the problem, write $(x+8)(x-7)$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, C, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The order, direction or sign has been reversed. When checking, return to the key relation $(x+8)(x-7)$, and complete the calculation to obtain $(x+8)(x-7)$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $(x+8)(x-7)$, and complete the calculation to obtain $(x+8)(x-7)$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option C: The order, direction or sign has been reversed. When checking, return to the key relation $(x+8)(x-7)$, and complete the calculation to obtain $(x+8)(x-7)$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $(x+8)(x-7)$, and complete the calculation to obtain $(x+8)(x-7)$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Factorise $x^2+x-56$.\n\nSolution steps:\n\n1. Numbers with product -56 and sum 1 are 8 and -7.\n2. Thus the factorisation is $(x+8)(x-7)$.\n3. Expand the factors and substitute the resulting root values into the original equation; this confirms option D.\n\nChecking the options:\n\n- A: $(x-8)(x-7)$— Use two negative constants.\n- B: $(x+4)(x-14)$— Use a pair with sum -10.\n- C: $(x-8)(x+7)$— Reverse the signs.\n- D: $(x+8)(x-7)$ is the result established by the completed calculation.\n- E: $(x+2)(x-28)$— Use a pair with sum -26.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-022",
+      "sourceHash": "0727213e26f7b8936cac04266b87b9a367a0174188679074b6a389b806abd10c",
+      "cn": {
+        "content.title": "一个无盖盒子的底面为正方形，边长为 $x$ 厘米，体积为 $72\\text{ cm}^3$。图中给出了它的展开图。",
+        "content.blocks.0.text": "一个无盖盒子的底面为正方形，边长为 $x$ 厘米，体积为 $72\\text{ cm}^3$。图中给出了它的展开图。",
+        "content.blocks.1.text": "若材料没有浪费，哪个表达式给出所用片材的总面积 $S$？",
+        "content.blocks.2.alt": "题目示意图",
+        "content.images.0.alt": "题目示意图",
+        "content.images.0.svg.text.0": "无盖盒子",
+        "content.images.0.svg.text.2": "高 = 72/x²",
+        "content.images.0.svg.text.3": "展开图（未按比例绘制）",
+        "solution.reviewGuidance": "重做时写出 $72/x^2$、$4x(72/x^2)=288/x$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、D 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 一个无盖盒子的底面为正方形，边长为 $x$ 厘米，体积为 $72\\text{ cm}^3$。图中给出了它的展开图。 若材料没有浪费，哪个表达式给出所用片材的总面积 $S$？\n\n解题步骤:\n1. 高为 $72/x^2$。\n2. 因此，四个侧面矩形的总面积为 $4x(72/x^2)=288/x$。\n3. 再加上正方形底面。\n4. 对照原图或原始尺寸重新检查角度或长度关系以及所需单位；由此确认选项 E。\n\n选项核对:\n\n- A：$S=x^2+\\dfrac{144}{x}$——仅使用两个侧面。\n- B：$S=x^2+288x$——乘以 x，而不是除以 x。\n- C：$S=x^2+\\dfrac{72}{x^2}$——使用高，而不是侧面积。\n- D：$S=4x+\\dfrac{288}{x}$——使用周长，没有乘以高。\n- E：$S=x^2+\\dfrac{288}{x}$ 是完整计算得到的结果。\n\n结论:\n\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应依次保留 $72/x^2$、$4x(72/x^2)=288/x$，再得到$S=x^2+\\dfrac{288}{x}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：把题目要求的对象或关系换成了另一个对象或关系。核对时应依次保留 $72/x^2$、$4x(72/x^2)=288/x$，再得到$S=x^2+\\dfrac{288}{x}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：没有分清长度、面积、体积或周长所使用的尺度关系。核对时应依次保留 $72/x^2$、$4x(72/x^2)=288/x$，再得到$S=x^2+\\dfrac{288}{x}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 D：没有分清长度、面积、体积或周长所使用的尺度关系。核对时应依次保留 $72/x^2$、$4x(72/x^2)=288/x$，再得到$S=x^2+\\dfrac{288}{x}$，并用原条件排除该选项。",
+        "content.images.0.svg.text.1": "x"
+      },
+      "en": {
+        "solution.examFocus": "Areas and volumes of basic shapes: Mark the angles, lengths, and similarity or circle properties in the diagram, and establish a geometric relation that can be checked; the key relations in this problem are $72/x^2$, $4x(72/x^2)=288/x$.",
+        "solution.reviewGuidance": "When reworking the problem, write $72/x^2$, $4x(72/x^2)=288/x$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, C, D which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $72/x^2$, $4x(72/x^2)=288/x$, then obtain $S=x^2+\\dfrac{288}{x}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The requested quantity or relation has been replaced with a different one. When checking, retain in order $72/x^2$, $4x(72/x^2)=288/x$, then obtain $S=x^2+\\dfrac{288}{x}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option C: The scale relationships for length, area, volume or perimeter have not been distinguished. When checking, retain in order $72/x^2$, $4x(72/x^2)=288/x$, then obtain $S=x^2+\\dfrac{288}{x}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option D: The scale relationships for length, area, volume or perimeter have not been distinguished. When checking, retain in order $72/x^2$, $4x(72/x^2)=288/x$, then obtain $S=x^2+\\dfrac{288}{x}$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- An open box has square base side $x$ cm and volume $72\\text{ cm}^3$. The diagram shows its net.\n- Which expression gives the total sheet area $S$ if no material is wasted?\n\nSolution steps:\n\n1. The height is $72/x^2$.\n2. Therefore, four side rectangles have total area $4x(72/x^2)=288/x$.\n3. Add the square base.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option E.\n\nChecking the options:\n\n- A: $S=x^2+\\dfrac{144}{x}$— Use only two side faces.\n- B: $S=x^2+288x$— Multiply instead of divide by x.\n- C: $S=x^2+\\dfrac{72}{x^2}$— Use height rather than side area.\n- D: $S=4x+\\dfrac{288}{x}$— Use perimeter without height.\n- E: $S=x^2+\\dfrac{288}{x}$ is the result established by the completed calculation.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-023",
+      "sourceHash": "ef210d05ea09748324ad66cb5476a59e1ca5f54e3a51c5c0515a1d012ed80515",
+      "cn": {
+        "content.title": "已知 $y=\\dfrac{5x-2}{3x+4}$，将 $x$ 表示为 $y$ 的式子。",
+        "content.blocks.0.text": "已知 $y=\\dfrac{5x-2}{3x+4}$，将 $x$ 表示为 $y$ 的式子。",
+        "solution.reviewGuidance": "重做时写出 $3xy+4y=5x-2$、$x(5-3y)=2+4y$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 B、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 已知 $y=\\dfrac{5x-2}{3x+4}$，将 $x$ 表示为 $y$ 的式子。\n\n解题步骤:\n1. 计算得 $3xy+4y=5x-2$。\n2. 下一步关系化简为 $x(5-3y)=2+4y$。\n3. 由此得到所述表达式。\n4. 将 $\\dfrac{2+4y}{5-3y}$ 代入原关系并验证每项限制条件；由此确认选项 A。\n\n选项核对:\n\n- A：$\\dfrac{2+4y}{5-3y}$ 是完整计算得到的结果。\n- B：$\\dfrac{2-4y}{5-3y}$——移动 4y 时符号处理错误。\n- C：$\\dfrac{4y-2}{5+3y}$——两个变量项的移项均有误。\n- D：$\\dfrac{2+3y}{5-4y}$——交换了系数3和4。\n- E：$\\dfrac{2+4y}{5+3y}$——加上 3y，而不是减去 3y。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：顺序、方向或正负号处理反了。核对时应依次保留 $3xy+4y=5x-2$、$x(5-3y)=2+4y$，再得到$\\dfrac{2+4y}{5-3y}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $3xy+4y=5x-2$、$x(5-3y)=2+4y$，再得到$\\dfrac{2+4y}{5-3y}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：把题目要求的对象或关系换成了另一个对象或关系。核对时应依次保留 $3xy+4y=5x-2$、$x(5-3y)=2+4y$，再得到$\\dfrac{2+4y}{5-3y}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $3xy+4y=5x-2$、$x(5-3y)=2+4y$，再得到$\\dfrac{2+4y}{5-3y}$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Rearranging formulae: Establish the algebraic relation, preserve equivalence when transforming it, then substitute or solve; the key relations in this problem are $3xy+4y=5x-2$, $x(5-3y)=2+4y$.",
+        "solution.reviewGuidance": "When reworking the problem, write $3xy+4y=5x-2$, $x(5-3y)=2+4y$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options B, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option B: The order, direction or sign has been reversed. When checking, retain in order $3xy+4y=5x-2$, $x(5-3y)=2+4y$, then obtain $\\dfrac{2+4y}{5-3y}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $3xy+4y=5x-2$, $x(5-3y)=2+4y$, then obtain $\\dfrac{2+4y}{5-3y}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The requested quantity or relation has been replaced with a different one. When checking, retain in order $3xy+4y=5x-2$, $x(5-3y)=2+4y$, then obtain $\\dfrac{2+4y}{5-3y}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $3xy+4y=5x-2$, $x(5-3y)=2+4y$, then obtain $\\dfrac{2+4y}{5-3y}$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Given $y=\\dfrac{5x-2}{3x+4}$, express $x$ in terms of $y$.\n\nSolution steps:\n\n1. Calculate to obtain $3xy+4y=5x-2$.\n2. The next relation simplifies to $x(5-3y)=2+4y$.\n3. This gives the stated expression.\n4. Substitute $\\dfrac{2+4y}{5-3y}$ into the original relation and verify every stated restriction; this confirms option A.\n\nChecking the options:\n\n- A: $\\dfrac{2+4y}{5-3y}$ is the result established by the completed calculation.\n- B: $\\dfrac{2-4y}{5-3y}$— Move 4y with the wrong sign.\n- C: $\\dfrac{4y-2}{5+3y}$— Move both variable terms incorrectly.\n- D: $\\dfrac{2+3y}{5-4y}$— Interchange coefficients 3 and 4.\n- E: $\\dfrac{2+4y}{5+3y}$— Add rather than subtract 3y.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-024",
+      "sourceHash": "84ff017d7013d5e6ad657558e3379907153d492b09d120db9c710a3a74a578af",
+      "cn": {
+        "content.title": "一所学校有84名学生，女生与男生之比为 $3:4$。",
+        "content.blocks.0.text": "一所学校有84名学生，女生与男生之比为 $3:4$。",
+        "content.blocks.1.text": "女生有多少人？",
+        "solution.reviewGuidance": "重做时写出 题干中的完整关系，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 一所学校有84名学生，女生与男生之比为 $3:4$。 女生有多少人？\n\n解题步骤:\n1. 比例共有七份，每份为12人。\n2. 因此，女生占三份。\n3. 因此，女生有36人。\n4. 将结果代回原来的比例关系，验证各部分能否还原题设总数；由此确认选项 B。\n\n选项核对:\n\n- A：$28$——使用比例份数之差。\n- B：$36$ 是完整计算得到的结果。\n- C：$32$——使用错误的每份人数。\n- D：$42$——平均分配。\n- E：$48$——使用四份。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应逐条使用题干条件，直到得到$36$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应逐条使用题干条件，直到得到$36$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应逐条使用题干条件，直到得到$36$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应逐条使用题干条件，直到得到$36$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Dividing in a given ratio: Use consistent units for the ratio and write down the scale factor, then apply that factor to the corresponding quantity; the key relations in this problem are $36$.",
+        "solution.reviewGuidance": "When reworking the problem, write the complete relation stated in the problem, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, apply the stated conditions one by one until obtaining $36$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, apply the stated conditions one by one until obtaining $36$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The quantities, conditions or order of operations have been handled incorrectly. When checking, apply the stated conditions one by one until obtaining $36$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, apply the stated conditions one by one until obtaining $36$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- A school has 84 students and the ratio of girls to boys is $3:4$.\n- How many girls are there?\n\nSolution steps:\n\n1. There are seven ratio parts, each worth 12.\n2. Therefore, girls occupy three parts.\n3. Therefore, there are 36.\n4. Substitute the result into the original ratio and verify that all parts reproduce the stated total; this confirms option B.\n\nChecking the options:\n\n- A: $28$— Use the difference in parts.\n- B: $36$ is the result established by the completed calculation.\n- C: $32$— Use an incorrect part size.\n- D: $42$— Split equally.\n- E: $48$— Use four parts.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-025",
+      "sourceHash": "fb38b2615c592f4bbe6a7d2716aba8f36bea2cccaa44071a48bc8a598580ecf2",
+      "cn": {
+        "content.title": "化简 $\\dfrac{x^2-25}{\\sqrt{x-5}}$，其中 $x>5$。",
+        "content.blocks.0.text": "化简 $\\dfrac{x^2-25}{\\sqrt{x-5}}$，其中 $x>5$。",
+        "solution.reviewGuidance": "重做时写出 $(x-5)(x+5)$、$x>5$、$(x-5)/\\sqrt{x-5}=\\sqrt{x-5}$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 化简 $\\dfrac{x^2-25}{\\sqrt{x-5}}$，其中 $x>5$。\n\n解题步骤:\n1. 将分子因式分解为 $(x-5)(x+5)$。\n2. 由于 $x>5$，有 $(x-5)/\\sqrt{x-5}=\\sqrt{x-5}$。\n3. 将 $(x+5)\\sqrt{x-5}$ 代入原关系并验证每项限制条件；由此确认选项 C。\n\n选项核对:\n\n- A：$\\sqrt{x+5}$——将两个因子都约去。\n- B：$(x-5)\\sqrt{x+5}$——将各因子与错误的根式配对。\n- C：$(x+5)\\sqrt{x-5}$ 是完整计算得到的结果。\n- D：$(x+5)\\sqrt{x+5}$——约分后使用了错误的被开方数。\n- E：$x\\sqrt{x-5}$——遗漏常数项。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A：代数展开、因式分解、幂或根式的处理不完整。核对时应依次保留 $(x-5)(x+5)$、$x>5$、$(x-5)/\\sqrt{x-5}=\\sqrt{x-5}$，再得到$(x+5)\\sqrt{x-5}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：把题目要求的对象或关系换成了另一个对象或关系。核对时应依次保留 $(x-5)(x+5)$、$x>5$、$(x-5)/\\sqrt{x-5}=\\sqrt{x-5}$，再得到$(x+5)\\sqrt{x-5}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：把题目要求的对象或关系换成了另一个对象或关系。核对时应依次保留 $(x-5)(x+5)$、$x>5$、$(x-5)/\\sqrt{x-5}=\\sqrt{x-5}$，再得到$(x+5)\\sqrt{x-5}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $(x-5)(x+5)$、$x>5$、$(x-5)/\\sqrt{x-5}=\\sqrt{x-5}$，再得到$(x+5)\\sqrt{x-5}$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Simplifying expressions and algebraic fractions: Establish the algebraic relation, preserve equivalence when transforming it, then substitute or solve; the key relations in this problem are $(x-5)(x+5)$, $(x-5)/\\sqrt{x-5}=\\sqrt{x-5}$.",
+        "solution.reviewGuidance": "When reworking the problem, write $(x-5)(x+5)$, $x>5$, $(x-5)/\\sqrt{x-5}=\\sqrt{x-5}$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: Algebraic expansion, factorisation, powers or surds have not been handled completely. When checking, retain in order $(x-5)(x+5)$, $x>5$, $(x-5)/\\sqrt{x-5}=\\sqrt{x-5}$, then obtain $(x+5)\\sqrt{x-5}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The requested quantity or relation has been replaced with a different one. When checking, retain in order $(x-5)(x+5)$, $x>5$, $(x-5)/\\sqrt{x-5}=\\sqrt{x-5}$, then obtain $(x+5)\\sqrt{x-5}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The requested quantity or relation has been replaced with a different one. When checking, retain in order $(x-5)(x+5)$, $x>5$, $(x-5)/\\sqrt{x-5}=\\sqrt{x-5}$, then obtain $(x+5)\\sqrt{x-5}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: A stated condition, term or multiplicative factor has been omitted. When checking, retain in order $(x-5)(x+5)$, $x>5$, $(x-5)/\\sqrt{x-5}=\\sqrt{x-5}$, then obtain $(x+5)\\sqrt{x-5}$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Simplify $\\dfrac{x^2-25}{\\sqrt{x-5}}$ for $x>5$.\n\nSolution steps:\n\n1. Factor the numerator as $(x-5)(x+5)$.\n2. Since $x>5$, $(x-5)/\\sqrt{x-5}=\\sqrt{x-5}$.\n3. Substitute $(x+5)\\sqrt{x-5}$ into the original relation and verify every stated restriction; this confirms option C.\n\nChecking the options:\n\n- A: $\\sqrt{x+5}$— Cancel both factors.\n- B: $(x-5)\\sqrt{x+5}$— Pair each factor with the wrong radical.\n- C: $(x+5)\\sqrt{x-5}$ is the result established by the completed calculation.\n- D: $(x+5)\\sqrt{x+5}$— Use the wrong radicand after cancellation.\n- E: $x\\sqrt{x-5}$— Drop the constant term.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E08-027",
+      "sourceHash": "7e605377c05986965195ec2f083f48a663d3212e83fcb73b0a9f493df31f1cc5",
+      "cn": {
+        "content.title": "正数 $a$ 与正数 $b$ 的立方根成正比。当 $a=6$ 时，$b=27/8$。",
+        "content.blocks.0.text": "正数 $a$ 与正数 $b$ 的立方根成正比。当 $a=6$ 时，$b=27/8$。",
+        "content.blocks.1.text": "求 $b$ 在 $a=24$ 时的值。",
+        "solution.reviewGuidance": "重做时写出 $4^3=64$、$(27/8)64=216$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、D 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 正数 $a$ 与正数 $b$ 的立方根成正比。当 $a=6$ 时，$b=27/8$。 求 $b$ 在 $a=24$ 时的值。\n\n解题步骤:\n1. 因此，将 a 乘以四，就将 b 的立方根乘以四。\n2. 因此，b 乘以 $4^3=64$，得 $(27/8)64=216$。\n3. 将结果代回原来的比例关系，验证各部分能否还原题设总数；由此确认选项 E。\n\n选项核对:\n\n- A：$27$——将 b 乘以八。\n- B：$54$——乘以16。\n- C：$108$——乘以32。\n- D：$144$——使用平方关系，而不是立方关系。\n- E：$216$ 是完整计算得到的结果。\n\n结论:\n\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应依次保留 $4^3=64$、$(27/8)64=216$，再得到$216$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：运算对象、条件或运算顺序处理错误。核对时应依次保留 $4^3=64$、$(27/8)64=216$，再得到$216$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $4^3=64$、$(27/8)64=216$，再得到$216$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 D：代数展开、因式分解、幂或根式的处理不完整。核对时应依次保留 $4^3=64$、$(27/8)64=216$，再得到$216$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Direct and inverse proportion: Use consistent units for the ratio and write down the scale factor, then apply that factor to the corresponding quantity; the key relations in this problem are $4^3=64$, $(27/8)64=216$.",
+        "solution.reviewGuidance": "When reworking the problem, write $4^3=64$, $(27/8)64=216$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, C, D which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $4^3=64$, $(27/8)64=216$, then obtain $216$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $4^3=64$, $(27/8)64=216$, then obtain $216$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $4^3=64$, $(27/8)64=216$, then obtain $216$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option D: Algebraic expansion, factorisation, powers or surds have not been handled completely. When checking, retain in order $4^3=64$, $(27/8)64=216$, then obtain $216$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Positive $a$ is proportional to the cube root of positive $b$. When $a=6$, $b=27/8$.\n- Find $b$ when $a=24$.\n\nSolution steps:\n\n1. Therefore, multiplying a by four multiplies the cube root of b by four.\n2. Therefore b is multiplied by $4^3=64$: $(27/8)64=216$.\n3. Substitute the result into the original ratio and verify that all parts reproduce the stated total; this confirms option E.\n\nChecking the options:\n\n- A: $27$— Multiply b by eight.\n- B: $54$— Multiply by 16.\n- C: $108$— Multiply by 32.\n- D: $144$— Use a square rather than cube relation.\n- E: $216$ is the result established by the completed calculation.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E09-002",
+      "sourceHash": "0515480b8c093a8860139c8ec32a46b35dcd24bdf890eeefb6ee283734d1a495",
+      "cn": {
+        "content.title": "一架20米长的梯子靠到离水平地面16米高的窗户。梯子上有一个安全标记，沿梯身距离下端10米。",
+        "content.blocks.0.text": "一架20米长的梯子靠到离水平地面16米高的窗户。梯子上有一个安全标记，沿梯身距离下端10米。",
+        "content.blocks.1.text": "安全标记离地面多高？",
+        "content.options.0.text": "$6$ 米",
+        "content.options.1.text": "$8$ 米",
+        "content.options.2.text": "$10$ 米",
+        "content.options.3.text": "$12$ 米",
+        "content.options.4.text": "$14$ 米",
+        "solution.reviewGuidance": "重做时写出 $16/2=8$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 一架20米长的梯子靠到离水平地面16米高的窗户。梯子上有一个安全标记，沿梯身距离下端10米。 安全标记离地面多高？\n\n解题步骤:\n1. 因此，沿笔直梯子的所有距离均按相同比例缩放。\n2. 标记位于梯身中点。\n3. 因此，它的竖直高度为 $16/2=8$ 米。\n4. 将 $8$ 米代入原关系并验证每项限制条件；由此确认选项 B。\n\n选项核对:\n\n- A：$6$ 米——使用水平方向的尺度。\n- B：$8$ 米是完整计算得到的结果。\n- C：$10$ 米——使用沿梯身的距离。\n- D：$12$ 米——使用窗户高度的四分之三。\n- E：$14$ 米——从梯子长度中减去标记距离。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：没有分清长度、面积、体积或周长所使用的尺度关系。核对时应回到关键关系 $16/2=8$，完整计算后得到$8$ 米，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $16/2=8$，完整计算后得到$8$ 米，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $16/2=8$，完整计算后得到$8$ 米，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $16/2=8$，完整计算后得到$8$ 米，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Circle terminology: Mark the angles, lengths, and similarity or circle properties in the diagram, and establish a geometric relation that can be checked; the key relations in this problem are $16/2=8$.",
+        "solution.reviewGuidance": "When reworking the problem, write $16/2=8$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The scale relationships for length, area, volume or perimeter have not been distinguished. When checking, return to the key relation $16/2=8$, and complete the calculation to obtain $8$ m, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $16/2=8$, and complete the calculation to obtain $8$ m, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $16/2=8$, and complete the calculation to obtain $8$ m, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $16/2=8$, and complete the calculation to obtain $8$ m, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- A 20 m ladder reaches a window 16 m above level ground. A safety mark is 10 m along the ladder from its lower end.\n- How high above the ground is the safety mark?\n\nSolution steps:\n\n1. Therefore, all distances along the straight ladder scale equally.\n2. The mark is halfway along.\n3. Therefore, its vertical height is $16/2=8$ m.\n4. Substitute $8$ m into the original relation and verify every stated restriction; this confirms option B.\n\nChecking the options:\n\n- A: $6$ m — Use the horizontal scale.\n- B: $8$ m is the result established by the completed calculation.\n- C: $10$ m — Use its distance along the ladder.\n- D: $12$ m — Use three quarters of the window height.\n- E: $14$ m — Subtract the mark distance from the ladder.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E09-003",
+      "sourceHash": "411c08574088677535573f00331c20859cb313629b503e8c0d8570894c6cbddf",
+      "cn": {
+        "content.title": "从一副标准的52张扑克牌中不放回地抽取两张。",
+        "content.blocks.0.text": "从一副标准的52张扑克牌中不放回地抽取两张。",
+        "content.blocks.1.text": "两张牌都是 A 的概率是多少？",
+        "solution.reviewGuidance": "重做时写出 $(4/52)(3/51)=1/221$、$\\frac1{221}$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 从一副标准的52张扑克牌中不放回地抽取两张。 两张牌都是 A 的概率是多少？\n\n解题步骤:\n1. 概率为 $(4/52)(3/51)=1/221$。\n2. 所得值为 $\\frac1{221}$，对应选项 C。\n3. 检查有利结果数与总结果数是否采用相同的限制条件，并确认概率位于0与1之间；由此确认选项 C。\n\n选项核对:\n\n- A：$\\frac2{221}$——将有利的抽取序列计数加倍。\n- B：$\\frac1{169}$——将两次抽取视为有放回的独立抽取。\n- C：$\\frac1{221}$ 是完整计算得到的结果。\n- D：$\\frac1{52}$——使用某一张特定的 A。\n- E：$\\frac1{13}$——只考虑第一次抽取。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应依次保留 $(4/52)(3/51)=1/221$、$\\frac1{221}$，再得到$\\frac1{221}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：样本范围或计数方式处理错误。核对时应依次保留 $(4/52)(3/51)=1/221$、$\\frac1{221}$，再得到$\\frac1{221}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应依次保留 $(4/52)(3/51)=1/221$、$\\frac1{221}$，再得到$\\frac1{221}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：样本范围或计数方式处理错误。核对时应依次保留 $(4/52)(3/51)=1/221$、$\\frac1{221}$，再得到$\\frac1{221}$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Addition and multiplication of probabilities and conditional probability: Identify the sample space and the restrictions on the events, then apply counting, addition or multiplication rules to find the probability; the key relations in this problem are $(4/52)(3/51)=1/221$.",
+        "solution.reviewGuidance": "When reworking the problem, write $(4/52)(3/51)=1/221$, $\\frac1{221}$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $(4/52)(3/51)=1/221$, $\\frac1{221}$, then obtain $\\frac1{221}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The sample space or counting method has been handled incorrectly. When checking, retain in order $(4/52)(3/51)=1/221$, $\\frac1{221}$, then obtain $\\frac1{221}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $(4/52)(3/51)=1/221$, $\\frac1{221}$, then obtain $\\frac1{221}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The sample space or counting method has been handled incorrectly. When checking, retain in order $(4/52)(3/51)=1/221$, $\\frac1{221}$, then obtain $\\frac1{221}$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Two cards are drawn without replacement from a standard 52-card pack.\n- What is the probability that both cards are aces?\n\nSolution steps:\n\n1. The probability is $(4/52)(3/51)=1/221$.\n2. The resulting value is $\\frac1{221}$, which corresponds to option C.\n3. Check that the favourable and total counts use the same restrictions and that the probability lies between 0 and 1; this confirms option C.\n\nChecking the options:\n\n- A: $\\frac2{221}$— Double the favourable sequence.\n- B: $\\frac1{169}$— Treat the draws as independent with replacement.\n- C: $\\frac1{221}$ is the result established by the completed calculation.\n- D: $\\frac1{52}$— Use one specific ace.\n- E: $\\frac1{13}$— Use only the first draw.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E09-004",
+      "sourceHash": "393828e1c239d042b2373d7247fa2dc81dd0230ffb84af6790d2f1cbb21e3221",
+      "cn": {
+        "content.title": "将循环小数 $0.272727\\ldots$ 写成最简分数。",
+        "content.blocks.0.text": "将循环小数 $0.272727\\ldots$ 写成最简分数。",
+        "content.blocks.1.text": "该分数是什么？",
+        "solution.reviewGuidance": "重做时写出 $N=0.272727\\ldots$、$100N-N=27$、$N=27/99=3/11$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 将循环小数 $0.272727\\ldots$ 写成最简分数。 该分数是什么？\n\n解题步骤:\n1. 设 $N=0.272727\\ldots$。\n2. 根据题设条件，得 $100N-N=27$。\n3. 计算得 $N=27/99=3/11$。\n4. 将 $\\frac3{11}$ 代入原关系并验证每项限制条件；由此确认选项 D。\n\n选项核对:\n\n- A：$\\frac{30}{11}$——将结果取倒数。\n- B：$\\frac{27}{100}$——使用未经化简的有限小数近似值。\n- C：$\\frac{27}{99}$——未化为最简分数就停止。\n- D：$\\frac3{11}$ 是完整计算得到的结果。\n- E：$\\frac{11}{27}$——交换分子与分母。\n\n结论:\n\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A：顺序、方向或正负号处理反了。核对时应依次保留 $N=0.272727\\ldots$、$100N-N=27$、$N=27/99=3/11$，再得到$\\frac3{11}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：在得到最终结果前提前近似或错误取整。核对时应依次保留 $N=0.272727\\ldots$、$100N-N=27$、$N=27/99=3/11$，再得到$\\frac3{11}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：把中间量或尚未完成的结果当成最终答案。核对时应依次保留 $N=0.272727\\ldots$、$100N-N=27$、$N=27/99=3/11$，再得到$\\frac3{11}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：把题目要求的对象或关系换成了另一个对象或关系。核对时应依次保留 $N=0.272727\\ldots$、$100N-N=27$、$N=27/99=3/11$，再得到$\\frac3{11}$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Upper and lower bounds: Retain exact values and the correct order of operations, and approximate or compare only at the end as required; the key relations in this problem are $N=0.272727\\ldots$, $100N-N=27$.",
+        "solution.reviewGuidance": "When reworking the problem, write $N=0.272727\\ldots$, $100N-N=27$, $N=27/99=3/11$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, C, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The order, direction or sign has been reversed. When checking, retain in order $N=0.272727\\ldots$, $100N-N=27$, $N=27/99=3/11$, then obtain $\\frac3{11}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: An approximation or incorrect rounding has been made before obtaining the final result. When checking, retain in order $N=0.272727\\ldots$, $100N-N=27$, $N=27/99=3/11$, then obtain $\\frac3{11}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option C: An intermediate quantity or unfinished result has been treated as the final answer. When checking, retain in order $N=0.272727\\ldots$, $100N-N=27$, $N=27/99=3/11$, then obtain $\\frac3{11}$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The requested quantity or relation has been replaced with a different one. When checking, retain in order $N=0.272727\\ldots$, $100N-N=27$, $N=27/99=3/11$, then obtain $\\frac3{11}$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- The recurring decimal $0.272727\\ldots$ is written as a fraction in simplest form.\n- What is the fraction?\n\nSolution steps:\n\n1. Let $N=0.272727\\ldots$.\n2. From the stated conditions, then $100N-N=27$.\n3. Calculate to obtain $N=27/99=3/11$.\n4. Substitute $\\frac3{11}$ into the original relation and verify every stated restriction; this confirms option D.\n\nChecking the options:\n\n- A: $\\frac{30}{11}$— Invert the result.\n- B: $\\frac{27}{100}$— Use the unsimplified terminating approximation.\n- C: $\\frac{27}{99}$— Stop before simplifying.\n- D: $\\frac3{11}$ is the result established by the completed calculation.\n- E: $\\frac{11}{27}$— Interchange numerator and denominator.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E09-005",
+      "sourceHash": "b69ac1a5e4fa52695327245a140cabe44cbb1f589f1ebc17594bd788973bad95",
+      "cn": {
+        "content.title": "从9名男生和8名女生中，选出2名男生和3名女生组成委员会。",
+        "content.blocks.0.text": "从9名男生和8名女生中，选出2名男生和3名女生组成委员会。",
+        "content.blocks.1.text": "可以组成多少个不同的委员会？",
+        "solution.reviewGuidance": "重做时写出 $\\binom92\\binom83=36\\times56=2016$、$2016$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、D 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 从9名男生和8名女生中，选出2名男生和3名女生组成委员会。 可以组成多少个不同的委员会？\n\n解题步骤:\n1. 因此，分别独立选择：$\\binom92\\binom83=36\\times56=2016$。\n2. 所得值为 $2016$，对应选项 E。\n3. 将 $2016$ 代入原关系并验证每项限制条件；由此确认选项 E。\n\n选项核对:\n\n- A：$1008$——对其中一组按顺序选择。\n- B：$1680$——使用错误的女生人数。\n- C：$4032$——对两组都按顺序选择。\n- D：$2520$——由于委员会成员顺序而重复计数。\n- E：$2016$ 是完整计算得到的结果。\n\n结论:\n\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应依次保留 $\\binom92\\binom83=36\\times56=2016$、$2016$，再得到$2016$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：把题目要求的对象或关系换成了另一个对象或关系。核对时应依次保留 $\\binom92\\binom83=36\\times56=2016$、$2016$，再得到$2016$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $\\binom92\\binom83=36\\times56=2016$、$2016$，再得到$2016$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 D：样本范围或计数方式处理错误。核对时应依次保留 $\\binom92\\binom83=36\\times56=2016$、$2016$，再得到$2016$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Exhaustive and mutually exclusive events: Identify the sample space and the restrictions on the events, then apply counting, addition or multiplication rules to find the probability; the key relations in this problem are $\\binom92\\binom83=36\\times56=2016$.",
+        "solution.reviewGuidance": "When reworking the problem, write $\\binom92\\binom83=36\\times56=2016$, $2016$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, C, D which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $\\binom92\\binom83=36\\times56=2016$, $2016$, then obtain $2016$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The requested quantity or relation has been replaced with a different one. When checking, retain in order $\\binom92\\binom83=36\\times56=2016$, $2016$, then obtain $2016$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $\\binom92\\binom83=36\\times56=2016$, $2016$, then obtain $2016$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option D: The sample space or counting method has been handled incorrectly. When checking, retain in order $\\binom92\\binom83=36\\times56=2016$, $2016$, then obtain $2016$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- From 9 boys and 8 girls, a committee of 2 boys and 3 girls is selected.\n- How many different committees are possible?\n\nSolution steps:\n\n1. Therefore, choose independently: $\\binom92\\binom83=36\\times56=2016$.\n2. The resulting value is $2016$, which corresponds to option E.\n3. Substitute $2016$ into the original relation and verify every stated restriction; this confirms option E.\n\nChecking the options:\n\n- A: $1008$— Use ordered choices for one group.\n- B: $1680$— Use the wrong number of girls.\n- C: $4032$— Use ordered choices for both groups.\n- D: $2520$— Double-count committee order.\n- E: $2016$ is the result established by the completed calculation.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E09-006",
+      "sourceHash": "691c68f9ad880e60fd1d3eb730e9472e22073105e14ed45eb3c37b1d5a22bc53",
+      "cn": {
+        "content.title": "某年年初，一个俱乐部有24名会员，平均年龄为45岁。八名新会员加入后，平均年龄变为42岁。",
+        "content.blocks.0.text": "某年年初，一个俱乐部有24名会员，平均年龄为45岁。八名新会员加入后，平均年龄变为42岁。",
+        "content.blocks.1.text": "新会员的平均年龄是多少？",
+        "solution.reviewGuidance": "重做时写出 $32\\times42=1344$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 B、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 某年年初，一个俱乐部有24名会员，平均年龄为45岁。八名新会员加入后，平均年龄变为42岁。 新会员的平均年龄是多少？\n\n解题步骤:\n1. 原会员的年龄总和为1080岁。\n2. 新的年龄总和为 $32\\times42=1344$。\n3. 八名新会员的年龄总和为264岁，因此其平均年龄为33岁。\n\n选项核对:\n\n- A：$33$ 是完整计算得到的结果。\n- B：$32$——除以错误的新会员人数。\n- C：$30$——使用平均年龄的下降量乘以十。\n- D：$34$——用最终平均年龄减去八。\n- E：$36$——对两个平均年龄求平均。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：样本范围或计数方式处理错误。核对时应回到关键关系 $32\\times42=1344$，完整计算后得到$33$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $32\\times42=1344$，完整计算后得到$33$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $32\\times42=1344$，完整计算后得到$33$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $32\\times42=1344$，完整计算后得到$33$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Grouped-data charts and histograms: Translate the stated conditions into a mathematical relation that can be checked step by step, then complete the calculation; the key relations in this problem are $32\\times42=1344$.",
+        "solution.reviewGuidance": "When reworking the problem, write $32\\times42=1344$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options B, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option B: The sample space or counting method has been handled incorrectly. When checking, return to the key relation $32\\times42=1344$, and complete the calculation to obtain $33$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $32\\times42=1344$, and complete the calculation to obtain $33$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $32\\times42=1344$, and complete the calculation to obtain $33$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $32\\times42=1344$, and complete the calculation to obtain $33$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- At the start of a year, a club has 24 members with mean age 45. Eight new members join and the mean becomes 42.\n- What is the mean age of the new members?\n\nSolution steps:\n\n1. Old total age is 1080.\n2. new total is $32\\times42=1344$.\n3. The eight new members total 264, so their mean is 33.\n\nChecking the options:\n\n- A: $33$ is the result established by the completed calculation.\n- B: $32$— Divide by the wrong new count.\n- C: $30$— Use the fall in mean times ten.\n- D: $34$— Use the final mean minus eight.\n- E: $36$— Average the two means.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E09-007",
+      "sourceHash": "cb8a54ecdde3aea9eba8c638b7048aeaeca5b5fb77f7ba354be8db7587e8f10b",
+      "cn": {
+        "content.title": "一个等差数列的前几项为 $14,9,4,-1,\\ldots$。",
+        "content.blocks.0.text": "一个等差数列的前几项为 $14,9,4,-1,\\ldots$。",
+        "content.blocks.1.text": "它的第18项是多少？",
+        "solution.examFocus": "数列第 n 项：先建立代数关系并保持等价变形，再代入或求解；本题的关键关系是 $a_{18}=14+17(-5)=-71$。",
+        "solution.reviewGuidance": "重做时写出 $a_{18}=14+17(-5)=-71$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 一个等差数列的前几项为 $14,9,4,-1,\\ldots$。 它的第18项是多少？\n\n解题步骤:\n1. 公差为−5。\n2. 计算得 $a_{18}=14+17(-5)=-71$。\n3. 将结果代回题设通项或求和关系，并验证相邻项的差或比；由此确认选项 B。\n\n选项核对:\n\n- A：$-66$——使用16个公差。\n- B：$-71$ 是完整计算得到的结果。\n- C：$-76$——使用18个公差。\n- D：$-81$——从九开始。\n- E：$-86$——额外减去一个公差。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $a_{18}=14+17(-5)=-71$，完整计算后得到$-71$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $a_{18}=14+17(-5)=-71$，完整计算后得到$-71$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $a_{18}=14+17(-5)=-71$，完整计算后得到$-71$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $a_{18}=14+17(-5)=-71$，完整计算后得到$-71$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "The nth term of a sequence: Establish the algebraic relation, preserve equivalence when transforming it, then substitute or solve; the key relations in this problem are $a_{18}=14+17(-5)=-71$.",
+        "solution.reviewGuidance": "When reworking the problem, write $a_{18}=14+17(-5)=-71$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $a_{18}=14+17(-5)=-71$, and complete the calculation to obtain $-71$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $a_{18}=14+17(-5)=-71$, and complete the calculation to obtain $-71$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $a_{18}=14+17(-5)=-71$, and complete the calculation to obtain $-71$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, return to the key relation $a_{18}=14+17(-5)=-71$, and complete the calculation to obtain $-71$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- An arithmetic sequence begins $14,9,4,-1,\\ldots$\n- What is its 18th term?\n\nSolution steps:\n\n1. The common difference is -5.\n2. Calculate to obtain $a_{18}=14+17(-5)=-71$.\n3. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio; this confirms option B.\n\nChecking the options:\n\n- A: $-66$— Use 16 differences.\n- B: $-71$ is the result established by the completed calculation.\n- C: $-76$— Use 18 differences.\n- D: $-81$— Start from nine.\n- E: $-86$— Subtract one extra difference.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E09-008",
+      "sourceHash": "a5a1d56b815b1ffab19b61b4f229ef383375d7b4a5456ab9816ec1a047dd8752",
+      "cn": {
+        "content.title": "一个立方体的边长为 $s$。图中将一个顶点与对面中心连接，该线段长为 $3\\sqrt6$ 厘米。",
+        "content.blocks.0.text": "一个立方体的边长为 $s$。图中将一个顶点与对面中心连接，该线段长为 $3\\sqrt6$ 厘米。",
+        "content.blocks.1.text": "立方体的体积是多少？",
+        "content.blocks.2.alt": "题目示意图",
+        "content.images.0.alt": "题目示意图",
+        "content.images.0.svg.text.0": "3√6厘米",
+        "solution.reviewGuidance": "重做时写出 $s^2+(s/2)^2+(s/2)^2=3s^2/2$、$54=3s^2/2$、$s=6$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 一个立方体的边长为 $s$。图中将一个顶点与对面中心连接，该线段长为 $3\\sqrt6$ 厘米。 立方体的体积是多少？\n\n解题步骤:\n1. 该线段长度的平方为 $s^2+(s/2)^2+(s/2)^2=3s^2/2$。\n2. 由 $54=3s^2/2$，得 $s=6$，体积为216。\n3. 对照原图或原始尺寸重新检查角度或长度关系以及所需单位；由此确认选项 C。\n\n选项核对:\n\n- A：$72$——将面对角线作为该线段。\n- B：$144$——将边长平方，而未取三次方。\n- C：$216$ 是完整计算得到的结果。\n- D：$432$——将体积加倍。\n- E：$648$——将线段的系数取三次方。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应依次保留 $s^2+(s/2)^2+(s/2)^2=3s^2/2$、$54=3s^2/2$、$s=6$，再得到$216$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：代数展开、因式分解、幂或根式的处理不完整。核对时应依次保留 $s^2+(s/2)^2+(s/2)^2=3s^2/2$、$54=3s^2/2$、$s=6$，再得到$216$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：没有分清长度、面积、体积或周长所使用的尺度关系。核对时应依次保留 $s^2+(s/2)^2+(s/2)^2=3s^2/2$、$54=3s^2/2$、$s=6$，再得到$216$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $s^2+(s/2)^2+(s/2)^2=3s^2/2$、$54=3s^2/2$、$s=6$，再得到$216$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Pythagoras' theorem: Mark the angles, lengths, and similarity or circle properties in the diagram, and establish a geometric relation that can be checked; the key relations in this problem are $s^2+(s/2)^2+(s/2)^2=3s^2/2$, $54=3s^2/2$.",
+        "solution.reviewGuidance": "When reworking the problem, write $s^2+(s/2)^2+(s/2)^2=3s^2/2$, $54=3s^2/2$, $s=6$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $s^2+(s/2)^2+(s/2)^2=3s^2/2$, $54=3s^2/2$, $s=6$, then obtain $216$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: Algebraic expansion, factorisation, powers or surds have not been handled completely. When checking, retain in order $s^2+(s/2)^2+(s/2)^2=3s^2/2$, $54=3s^2/2$, $s=6$, then obtain $216$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The scale relationships for length, area, volume or perimeter have not been distinguished. When checking, retain in order $s^2+(s/2)^2+(s/2)^2=3s^2/2$, $54=3s^2/2$, $s=6$, then obtain $216$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $s^2+(s/2)^2+(s/2)^2=3s^2/2$, $54=3s^2/2$, $s=6$, then obtain $216$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- A cube has side length $s$. The diagram joins one vertex to the centre of the opposite face. This segment has length $3\\sqrt6$ cm.\n- What is the volume of the cube?\n\nSolution steps:\n\n1. The segment squared is $s^2+(s/2)^2+(s/2)^2=3s^2/2$.\n2. $54=3s^2/2$, so $s=6$ and the volume is 216.\n3. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option C.\n\nChecking the options:\n\n- A: $72$— Use the face diagonal as the segment.\n- B: $144$— Square but do not cube the side.\n- C: $216$ is the result established by the completed calculation.\n- D: $432$— Double the volume.\n- E: $648$— Cube the segment coefficient.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E09-009",
+      "sourceHash": "2785e1c538adf0d548d3ba92a97ac079e48e02d4d4572c3a29468a73ed48ded4",
+      "cn": {
+        "content.title": "一台机器的购入价为32000英镑，每年贬值15%。",
+        "content.blocks.0.text": "一台机器的购入价为32000英镑，每年贬值15%。",
+        "content.blocks.1.text": "两年后它的价值是多少？",
+        "solution.reviewGuidance": "重做时写出 $32000(0.85)^2=23120$、$23120$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 一台机器的购入价为32000英镑，每年贬值15%。 两年后它的价值是多少？\n\n解题步骤:\n1. 价值为 $32000(0.85)^2=23120$。\n2. 所得值为 $23120$，对应选项 D。\n3. 将 $23120$ 代入原关系并验证每项限制条件；由此确认选项 D。\n\n选项核对:\n\n- A：$21760$——分别将原值的百分之十五扣除两次。\n- B：$22950$——将乘数取近似值。\n- C：$24000$——使用单利式折旧。\n- D：$23120$ 是完整计算得到的结果。\n- E：$27200$——只计算一年。\n\n结论:\n\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应依次保留 $32000(0.85)^2=23120$、$23120$，再得到$23120$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：在得到最终结果前提前近似或错误取整。核对时应依次保留 $32000(0.85)^2=23120$、$23120$，再得到$23120$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $32000(0.85)^2=23120$、$23120$，再得到$23120$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $32000(0.85)^2=23120$、$23120$，再得到$23120$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Growth, decay and iteration: Express percentage changes as multipliers and distinguish the original value, the amount of change and the new value carefully; the key relations in this problem are $32000(0.85)^2=23120$.",
+        "solution.reviewGuidance": "When reworking the problem, write $32000(0.85)^2=23120$, $23120$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, C, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $32000(0.85)^2=23120$, $23120$, then obtain $23120$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: An approximation or incorrect rounding has been made before obtaining the final result. When checking, retain in order $32000(0.85)^2=23120$, $23120$, then obtain $23120$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $32000(0.85)^2=23120$, $23120$, then obtain $23120$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $32000(0.85)^2=23120$, $23120$, then obtain $23120$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- A machine bought for 32000 pounds loses 15% of its value each year.\n- What is its value after two years?\n\nSolution steps:\n\n1. Value is $32000(0.85)^2=23120$.\n2. The resulting value is $23120$, which corresponds to option D.\n3. Substitute $23120$ into the original relation and verify every stated restriction; this confirms option D.\n\nChecking the options:\n\n- A: $21760$— Apply 15 percent twice to the original separately.\n- B: $22950$— Round the multiplier.\n- C: $24000$— Use simple depreciation.\n- D: $23120$ is the result established by the completed calculation.\n- E: $27200$— Apply one year only.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E09-010",
+      "sourceHash": "7e9fa53456c266b6c88d2e7a6b57dbef5e11d80a35642b70a22f66048230473d",
+      "cn": {
+        "content.title": "当 $x=9$ 且 $y=4$ 时，计算 $x^{3/2}-2y^{3/2}$。",
+        "content.blocks.0.text": "当 $x=9$ 且 $y=4$ 时，计算 $x^{3/2}-2y^{3/2}$。",
+        "solution.reviewGuidance": "重做时写出 $9^{3/2}=27$、$4^{3/2}=8$、$27-16=11$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、D 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 当 $x=9$ 且 $y=4$ 时，计算 $x^{3/2}-2y^{3/2}$。\n\n解题步骤:\n1. 因此，$9^{3/2}=27$ 且 $4^{3/2}=8$。\n2. 计算得 $27-16=11$。\n3. 将 $11$ 代入原关系并验证每项限制条件；由此确认选项 E。\n\n选项核对:\n\n- A：$3$——仅使用平方根。\n- B：$7$——减去20。\n- C：$35$——将各项相加。\n- D：$19$——只减去一个 y 项。\n- E：$11$ 是完整计算得到的结果。\n\n结论:\n\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A：代数展开、因式分解、幂或根式的处理不完整。核对时应依次保留 $9^{3/2}=27$、$4^{3/2}=8$、$27-16=11$，再得到$11$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：运算对象、条件或运算顺序处理错误。核对时应依次保留 $9^{3/2}=27$、$4^{3/2}=8$、$27-16=11$，再得到$11$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $9^{3/2}=27$、$4^{3/2}=8$、$27-16=11$，再得到$11$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 D：运算对象、条件或运算顺序处理错误。核对时应依次保留 $9^{3/2}=27$、$4^{3/2}=8$、$27-16=11$，再得到$11$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Calculations with fractions, decimals and percentages: Retain exact values and the correct order of operations, and approximate or compare only at the end as required; the key relations in this problem are $9^{3/2}=27$, $4^{3/2}=8$.",
+        "solution.reviewGuidance": "When reworking the problem, write $9^{3/2}=27$, $4^{3/2}=8$, $27-16=11$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, C, D which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: Algebraic expansion, factorisation, powers or surds have not been handled completely. When checking, retain in order $9^{3/2}=27$, $4^{3/2}=8$, $27-16=11$, then obtain $11$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $9^{3/2}=27$, $4^{3/2}=8$, $27-16=11$, then obtain $11$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option C: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $9^{3/2}=27$, $4^{3/2}=8$, $27-16=11$, then obtain $11$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option D: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $9^{3/2}=27$, $4^{3/2}=8$, $27-16=11$, then obtain $11$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- For $x=9$ and $y=4$, evaluate $x^{3/2}-2y^{3/2}$.\n\nSolution steps:\n\n1. Therefore, $9^{3/2}=27$ and $4^{3/2}=8$.\n2. Calculate to obtain $27-16=11$.\n3. Substitute $11$ into the original relation and verify every stated restriction; this confirms option E.\n\nChecking the options:\n\n- A: $3$— Use square roots only.\n- B: $7$— Subtract 20.\n- C: $35$— Add the terms.\n- D: $19$— Subtract only one y term.\n- E: $11$ is the result established by the completed calculation.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E09-011",
+      "sourceHash": "49b56b450d3e771188d6755b49ca98c0aa479b5fd86fbccbee5871c986e104eb",
+      "cn": {
+        "content.title": "求 $x$ 的实数值，使 $\\sqrt{x+5}=x-1$。",
+        "content.blocks.0.text": "求 $x$ 的实数值，使 $\\sqrt{x+5}=x-1$。",
+        "solution.reviewGuidance": "重做时写出 $x\\ge1$、$x+5=(x-1)^2$、$x^2-3x-4=0$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 B、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 求 $x$ 的实数值，使 $\\sqrt{x+5}=x-1$。\n\n解题步骤:\n1. 因此，右边要求 $x\\ge1$。\n2. 平方得 $x+5=(x-1)^2$，即 $x^2-3x-4=0$。\n3. 候选值为4和−1。\n4. 因此，只有4满足定义域要求及原方程。\n5. 将 $4$ 代入原关系并验证每项限制条件；由此确认选项 A。\n\n选项核对:\n\n- A：$4$ 是完整计算得到的结果。\n- B：$2$——保留了代数运算中的中间量。\n- C：$3$——取另一个看起来为正的因子。\n- D：$1$——仅使用边界值。\n- E：$5$——将增根的绝对值纳入。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：把中间量或尚未完成的结果当成最终答案。核对时应依次保留 $x\\ge1$、$x+5=(x-1)^2$、$x^2-3x-4=0$，再得到$4$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：顺序、方向或正负号处理反了。核对时应依次保留 $x\\ge1$、$x+5=(x-1)^2$、$x^2-3x-4=0$，再得到$4$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：阴影方向、边界位置或实虚线含义处理错误。核对时应依次保留 $x\\ge1$、$x+5=(x-1)^2$、$x^2-3x-4=0$，再得到$4$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $x\\ge1$、$x+5=(x-1)^2$、$x^2-3x-4=0$，再得到$4$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Quadratic equations: Establish the algebraic relation, preserve equivalence when transforming it, then substitute or solve; the key relations in this problem are $x\\ge1$, $x+5=(x-1)^2$.",
+        "solution.reviewGuidance": "When reworking the problem, write $x\\ge1$, $x+5=(x-1)^2$, $x^2-3x-4=0$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options B, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option B: An intermediate quantity or unfinished result has been treated as the final answer. When checking, retain in order $x\\ge1$, $x+5=(x-1)^2$, $x^2-3x-4=0$, then obtain $4$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: The order, direction or sign has been reversed. When checking, retain in order $x\\ge1$, $x+5=(x-1)^2$, $x^2-3x-4=0$, then obtain $4$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: The direction of shading, boundary position or meaning of solid and dashed lines has been handled incorrectly. When checking, retain in order $x\\ge1$, $x+5=(x-1)^2$, $x^2-3x-4=0$, then obtain $4$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $x\\ge1$, $x+5=(x-1)^2$, $x^2-3x-4=0$, then obtain $4$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Find the real value of $x$ satisfying $\\sqrt{x+5}=x-1$.\n\nSolution steps:\n\n1. Therefore, the right side requires $x\\ge1$.\n2. Squaring gives $x+5=(x-1)^2$, or $x^2-3x-4=0$.\n3. Candidates are 4 and -1.\n4. Therefore, only 4 satisfies the domain and original equation.\n5. Substitute $4$ into the original relation and verify every stated restriction; this confirms option A.\n\nChecking the options:\n\n- A: $4$ is the result established by the completed calculation.\n- B: $2$— Retain an algebraic intermediate.\n- C: $3$— Take the other positive-looking factor.\n- D: $1$— Use the boundary only.\n- E: $5$— Include the extraneous magnitude.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E09-012",
+      "sourceHash": "890357bfe6f25c06ca796b590e322057a8b7c654983d32c134e942dc127cbde9",
+      "cn": {
+        "content.title": "一名驾驶员行驶60千米。将平均速度提高每小时5千米，可使行程时间减少一小时。",
+        "content.blocks.0.text": "一名驾驶员行驶60千米。将平均速度提高每小时5千米，可使行程时间减少一小时。",
+        "content.blocks.1.text": "原来的速度是多少？",
+        "content.options.0.text": "$10$ 千米/小时",
+        "content.options.1.text": "$15$ 千米/小时",
+        "content.options.2.text": "$12$ 千米/小时",
+        "content.options.3.text": "$20$ 千米/小时",
+        "content.options.4.text": "$25$ 千米/小时",
+        "solution.reviewGuidance": "重做时写出 $60/v-60/(v+5)=1$、$v(v+5)=300$、$v=15$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 一名驾驶员行驶60千米。将平均速度提高5 $km/h$，可使行程时间减少一小时。\n- 原来的速度是多少？\n\n解题步骤:\n1. 根据题设条件，设速度为 v。\n2. 因此，$60/v-60/(v+5)=1$。\n3. 因此，$v(v+5)=300$，其正数解为 $v=15$。\n4. 将 $15$ 千米/小时代入原关系并验证每项限制条件；由此确认选项 B。\n\n选项核对:\n\n- A：$10$ 千米/小时——将速度增量使用两次。\n- B：$15$ 千米/小时是完整计算得到的结果。\n- C：$12$ 千米/小时——错误地使用负根的绝对值。\n- D：$20$ 千米/小时——忽略一小时的时间差。\n- E：$25$ 千米/小时——将路程与速度相加。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应依次保留 $60/v-60/(v+5)=1$、$v(v+5)=300$、$v=15$，再得到正确选项所对应的结果，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：顺序、方向或正负号处理反了。核对时应依次保留 $60/v-60/(v+5)=1$、$v(v+5)=300$、$v=15$，再得到正确选项所对应的结果，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $60/v-60/(v+5)=1$、$v(v+5)=300$、$v=15$，再得到正确选项所对应的结果，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $60/v-60/(v+5)=1$、$v(v+5)=300$、$v=15$，再得到正确选项所对应的结果，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Ratio notation: Use consistent units for the ratio and write down the scale factor, then apply that factor to the corresponding quantity; the key relations in this problem are $60/v-60/(v+5)=1$, $v(v+5)=300$.",
+        "solution.reviewGuidance": "When reworking the problem, write $60/v-60/(v+5)=1$, $v(v+5)=300$, $v=15$, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, C, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $60/v-60/(v+5)=1$, $v(v+5)=300$, $v=15$, then obtain the result corresponding to the correct option, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option C: The order, direction or sign has been reversed. When checking, retain in order $60/v-60/(v+5)=1$, $v(v+5)=300$, $v=15$, then obtain the result corresponding to the correct option, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: A stated condition, term or multiplicative factor has been omitted. When checking, retain in order $60/v-60/(v+5)=1$, $v(v+5)=300$, $v=15$, then obtain the result corresponding to the correct option, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, retain in order $60/v-60/(v+5)=1$, $v(v+5)=300$, $v=15$, then obtain the result corresponding to the correct option, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- A driver travels 60 km. Increasing the average speed by 5 $km/h$ reduces the journey time by one hour.\n- What was the original speed?\n\nSolution steps:\n\n1. From the stated conditions, let speed be v.\n2. Therefore, $60/v-60/(v+5)=1$.\n3. Therefore, $v(v+5)=300$, giving $v=15$ as the positive solution.\n4. Substitute $15$ km/h into the original relation and verify every stated restriction; this confirms option B.\n\nChecking the options:\n\n- A: $10$ km/h — Use the speed increase twice.\n- B: $15$ km/h is the result established by the completed calculation.\n- C: $12$ km/h — Use the negative root magnitude incorrectly.\n- D: $20$ km/h — Ignore the one-hour difference.\n- E: $25$ km/h — Add the distance and speed.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E09-013",
+      "sourceHash": "6af3faa600322bb6b48dac844ba8a6aec2c229651c3143ee0af3018ffe09ca6f",
+      "cn": {
+        "content.title": "米娜有2700英镑。她将35%用于生活必需品，然后将剩余金额的三分之一用于旅行，最后借给朋友120英镑。",
+        "content.blocks.0.text": "米娜有2700英镑。她将35%用于生活必需品，然后将剩余金额的三分之一用于旅行，最后借给朋友120英镑。",
+        "content.blocks.1.text": "还剩多少钱？",
+        "solution.reviewGuidance": "重做时写出 题干中的完整关系，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n- 米娜有2700英镑。她将35%用于生活必需品，然后将剩余金额的三分之一用于旅行，最后借给朋友120英镑。 还剩多少钱？\n\n解题步骤:\n1. 因此，购买生活必需品后剩余1755英镑。\n2. 因此，再花去三分之一后剩余1170英镑。\n3. 因此，借出款项后剩余1050英镑。\n4. 将 $1050$ 代入原关系并验证每项限制条件；由此确认选项 C。\n\n选项核对:\n\n- A：$930$——过早减去借出的款项。\n- B：$990$——使用30%，而不是三分之一。\n- C：$1050$ 是完整计算得到的结果。\n- D：$1110$——在借钱之前就停止计算。\n- E：$1170$——使用原金额的三分之一。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应逐条使用题干条件，直到得到$1050$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：运算对象、条件或运算顺序处理错误。核对时应逐条使用题干条件，直到得到$1050$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：把中间量或尚未完成的结果当成最终答案。核对时应逐条使用题干条件，直到得到$1050$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应逐条使用题干条件，直到得到$1050$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.examFocus": "Dividing in a given ratio: Use consistent units for the ratio and write down the scale factor, then apply that factor to the corresponding quantity; the key relations in this problem are $1050$.",
+        "solution.reviewGuidance": "When reworking the problem, write the complete relation stated in the problem, and explain the quantities, symbols and applicable conditions at each step. After completing the calculation, explain for each of options A, B, D, E which step changes a condition, quantity or operation. Success criteria: solve similar problems independently, verify the result using the original conditions, and identify the erroneous step corresponding to each incorrect option.",
+        "solution.commonErrorCauses.0": "Option A: The quantities, conditions or order of operations have been handled incorrectly. When checking, apply the stated conditions one by one until obtaining $1050$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.1": "Option B: The quantities, conditions or order of operations have been handled incorrectly. When checking, apply the stated conditions one by one until obtaining $1050$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.2": "Option D: An intermediate quantity or unfinished result has been treated as the final answer. When checking, apply the stated conditions one by one until obtaining $1050$, and rule out this option using the original conditions.",
+        "solution.commonErrorCauses.3": "Option E: The quantities, conditions or order of operations have been handled incorrectly. When checking, apply the stated conditions one by one until obtaining $1050$, and rule out this option using the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Mina has 2700 pounds. She spends 35% on essentials, then one third of the remainder on travel, and finally lends 120 pounds to a friend.\n- How much remains?\n\nSolution steps:\n\n1. Therefore, after essentials, 1755 remains.\n2. Therefore, after spending one third, 1170 remains.\n3. Therefore, after the loan, 1050 remains.\n4. Substitute $1050$ into the original relation and verify every stated restriction; this confirms option C.\n\nChecking the options:\n\n- A: $930$— Subtract the loan too early.\n- B: $990$— Use 30% rather than one third.\n- C: $1050$ is the result established by the completed calculation.\n- D: $1110$— Stop before the loan.\n- E: $1170$— Use one third of the original amount.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    }
+  ]
+}

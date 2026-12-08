@@ -1,0 +1,31 @@
+{
+  "examType": "TMUA",
+  "subjectCode": "230000",
+  "questions": [
+    {
+      "code": "TMUA-STARLIGHT-R4-DIRECT-040",
+      "sourceHash": "8cf5859d834376e61cb362ae1a6c6d4b429c6e9abd71b0bf3472ba308da96977",
+      "cn": {
+        "content.title": "设 $g$ 是一个实值函数，$u,v$ 为实数。以下陈述中恰有一个为真，它是哪一个？",
+        "content.blocks.0.text": "设 $g$ 是一个实值函数，$u,v$ 为实数。以下陈述中恰有一个为真，它是哪一个？",
+        "content.options.0.text": "$g(u)\\ge g(v)$ 成立的必要条件是 $u<v$。",
+        "content.options.1.text": "若 $u\\ge v$，则 $g(u)<g(v)$。",
+        "content.options.2.text": "$g(u)<g(v)$ 在 $u\\ge v$ 时成立。",
+        "content.options.3.text": "$u>v$ 成立的一个充分条件是 $g(u)\\ge g(v)$。",
+        "content.options.4.text": "$u<v$ 成立的必要条件是 $g(u)\\ge g(v)$。",
+        "content.options.5.text": "$u\\le v$ 成立的必要条件是 $g(u)<g(v)$。",
+        "solution.correctSolution": "已知条件:\n- 设 $g$ 是一个实值函数，$u,v$ 为实数。以下陈述中恰有一个为真，判断它是哪一个。\n\n解题步骤:\n1. 陈述 A、B、C 表达同一个蕴含关系；陈述 D 与 F 互为逆否命题，因此也等价。\n2. 若任一等价组成立，则至少有两个所列陈述同时为真，与题设矛盾。\n3. 因此，这两个等价组中的陈述都必须为假，只剩下陈述 E 是唯一为真的陈述。\n\n复核:\n- “恰有一个为真”排除了两个等价组，因而唯一的真陈述是 E。\n\n选项核对:\n- E：正确，是唯一为真的陈述。\n- A：与 B、C 构成三个陈述的等价组，不可能独自为真。\n- B：与 A、C 逻辑等价，不可能是唯一为真的陈述。\n- C：用“若……则……”改写后就是 B，因此也与 A 等价。\n- D：与 F 互为逆否命题，两者必然同真同假。\n- F：与 D 互为逆否命题，不可能独自为真。\n\n结论:\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": "Interpret the direction of 'only if', use contrapositives, and group logically equivalent statements.",
+        "solution.reviewGuidance": "Rewrite each 'only if' statement in the correct implication direction, then group statements with their contrapositives. If two statements in a group must always have the same truth value, the condition that exactly one statement is true forces the sole unpaired statement to be true.",
+        "solution.commonErrorCauses.0": "A expresses the same implication as B and C, using its contrapositive form. If A were true, at least three statements would be true.",
+        "solution.commonErrorCauses.1": "B is equivalent to A and C, so it cannot be the sole true statement.",
+        "solution.commonErrorCauses.2": "C restates B using 'if ... then ...' and is equivalent to the contrapositive of A.",
+        "solution.commonErrorCauses.3": "D and F are contrapositively equivalent, so D cannot be true on its own.",
+        "solution.commonErrorCauses.4": "F is equivalent to D, so if F were true, D would also be true.",
+        "solution.correctSolution": "Given:\n- Let $g$ be a real-valued function and let $u,v$ be real numbers. Given that exactly one of the following statements is true, which one is it?\n\nSolution steps:\n1. Statements A, B and C express the same implication, while statements D and F are contrapositively equivalent.\n2. If either equivalent group were true, at least two listed statements would be true, contradicting the premise.\n3. The exactly-one condition therefore forces those two groups to be false, leaving statement E as the unique true statement.\n\nVerification:\n- The exactly-one condition therefore forces those two groups to be false, leaving statement E as the unique true statement.\n\nChecking the options:\n- E: correct — Statement E is the unique true statement.\n- A: It belongs to a three-statement equivalence class with B and C, so it cannot be the sole true statement.\n- B: It is logically equivalent to A and C and therefore cannot be uniquely true.\n- C: It restates B using 'if' and is also equivalent to A.\n- D: It is contrapositively equivalent to F, so the two would be true together.\n- F: It is contrapositively equivalent to D, so it cannot be the unique true statement.\n\nConclusion:\nTherefore the answer is E."
+      }
+    }
+  ]
+}

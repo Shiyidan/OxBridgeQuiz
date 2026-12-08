@@ -1,0 +1,515 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "110000",
+  "questions": [
+    {
+      "code": "ESAT-M1-DIRECT-013-LR3",
+      "sourceHash": "e3dea2c689b28743c6bc941ba231ac1fddffd7ad07071c625bbc3ea1c3a77841",
+      "cn": {
+        "content.title": "将点 $(3,-4)$ 关于 $y$ 轴反射，再按向量 $\\begin{pmatrix}2\\\\5\\end{pmatrix}$ 平移。",
+        "content.blocks.0.text": "将点 $(3,-4)$ 关于 $y$ 轴反射，再按向量 $\\begin{pmatrix}2\\\\5\\end{pmatrix}$ 平移。",
+        "content.blocks.1.text": "求变换后的最终坐标。",
+        "solution.correctSolution": "已知条件:\n- 将点 $(3,-4)$ 关于 $y$ 轴反射，再按向量 $\\begin{pmatrix}2\\\\5\\end{pmatrix}$ 平移。 求变换后的最终坐标。\n\n解题步骤:\n1. 按题设顺序完成反射与平移，并保留反射后的中间坐标。\n2. 将 $(3,-4)$ 关于 $y$ 轴反射，只改变 $x$ 坐标的符号，得到 $(-3,-4)$。\n3. 将平移向量逐分量相加：$(-3+2,-4+5)$。\n4. 最终点为 $(-1,1)$。\n\n验证:\n- 对 $(-1,1)$ 作逆平移得到 $(-3,-4)$，再反射可还原原始点 $(3,-4)$。\n\n选项核对:\n- B：与 $(-1,1)$ 一致。\n- A：从 $(-5,1)$ 减去平移向量，得到假定的反射点 $(-7,-4)$，而正确反射点应为 $(-3,-4)$。\n- C：将 $(1,-1)$ 逆平移得到 $(-1,-6)$，并非 $(3,-4)$ 关于 $y$ 轴的反射点。\n- D：逆平移得到 $(3,-4)$，表明完全漏掉了反射步骤。\n- E：逆平移得到 $(-3,4)$，错误地将 $y$ 坐标也与 $x$ 坐标一起反射。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选项 A：倒推平移后得到 $(-7,-4)$，\n说明把横向平移方向或大小处理错了。",
+        "solution.commonErrorCauses.1": "选项 C：倒推后为 $(-1,-6)$，\n横纵坐标都不符合关于 $y$ 轴反射的结果。",
+        "solution.commonErrorCauses.2": "选项 D：该选项只是把原始点直接平移；逆平移后仍为 $(3,-4)$，漏做了反射。",
+        "solution.commonErrorCauses.3": "选项 E：关于 $y$ 轴反射不应改变纵坐标；该选项相当于把 $-4$ 也变成了 $4$。"
+      },
+      "en": {
+        "solution.examFocus": "Compose a coordinate reflection and a vector translation in the stated order.",
+        "solution.reviewGuidance": "Retain the transformation order and write the intermediate point. Reflection in the $y$-axis changes only the sign of $x$. First reflect in the $y$-axis, then add the column vector’s components to the respective coordinates.",
+        "solution.commonErrorCauses.0": "Option A: Reversing the translation gives $(-7,-4)$, indicating an incorrect horizontal translation direction or magnitude.",
+        "solution.commonErrorCauses.1": "Option C: Reversing gives $(-1,-6)$, neither coordinate matching the required reflection in the $y$-axis.",
+        "solution.commonErrorCauses.2": "Option D simply translates the original point: reversing gives $(3,-4)$, showing that reflection was omitted.",
+        "solution.commonErrorCauses.3": "Option E: Reflection in the $y$-axis must not change the vertical coordinate; this option changes $-4$ to $4$ as well.",
+        "solution.correctSolution": "Given:\n- The point $(3,-4)$ is reflected in the $y$-axis and then translated by $\\begin{pmatrix}2\\\\5\\end{pmatrix}$. What are its final coordinates?\n\nSolution steps:\n1. Apply the reflection and translation in the stated order, retaining the intermediate coordinate after reflection.\n2. Reflecting $(3,-4)$ in the $y$-axis changes only the $x$-coordinate, giving $(-3,-4)$.\n3. Add the translation vector componentwise: $(-3+2,-4+5)$.\n4. The final point is $(-1,1)$.\n\nVerification:\n- Reversing the translation from $(-1,1)$ gives $(-3,-4)$, whose reflection is the original point $(3,-4)$.\n\nChecking the options:\n- B: matches $(-1,1)$.\n- A: Subtracting the translation vector from $(-5,1)$ gives the alleged reflected point $(-7,-4)$, but the reflection should be $(-3,-4)$.\n- C: The reverse translation sends $(1,-1)$ to $(-1,-6)$, which is not the reflection of $(3,-4)$ in the $y$-axis.\n- D: Reverse translation gives $(3,-4)$, showing that the reflection step was omitted entirely.\n- E: Reverse translation gives $(-3,4)$; the $y$-coordinate was incorrectly reflected as well as the $x$-coordinate.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-014-LR3",
+      "sourceHash": "9e29b466947c9de2d0ffaf4c25391699dd7b7805e2032111fa28956ceb0ba3b4",
+      "cn": {
+        "content.title": "长度 $L$ 记录为 $4.8\\text{ cm}$，精确到最接近的 $0.1\\text{ cm}$。",
+        "content.blocks.0.text": "长度 $L$ 记录为 $4.8\\text{ cm}$，精确到最接近的 $0.1\\text{ cm}$。",
+        "content.blocks.1.text": "求 $1/L$ 可能取得的最大值，结果保留 $3$ 位有效数字。",
+        "solution.correctSolution": "已知条件:\n- 长度 $L$ 记录为 $4.8\\text{ cm}$，精确到最接近的 $0.1\\text{ cm}$。求 $1/L$ 的最大可能值，保留 $3$ 位有效数字。\n\n解题步骤:\n1. 先写出测量区间，再根据 $1/L$ 在正值范围内递减，选取正确端点。\n2. 按最接近的 $0.1$ 厘米取整，得到 $4.75\\leq L<4.85$。\n3. 对正数 $L$，$1/L$ 随 $L$ 增加而减小，因此最大值在 $L=4.75$ 处取得。\n   ※ 求 $1/L$ 的最大值，要代入 $L$ 的最小值。\n4. $1/4.75=0.210526\\ldots$\n5. 保留 $3$ 位有效数字，最大值为 $0.211$。\n\n验证:\n- $0.211$ 略大于 $1/4.75$，只是因为结果按三位有效数字作了舍入。\n\n选项核对:\n- D：与 $0.211$ 一致。\n- A：$0.208$ 约等于 $1/4.8$，使用了记录值，而不是使倒数最大的下界 $4.75$。\n- B：$0.209$ 小于 $1/4.75=0.210526\\ldots$，也不是它保留三位有效数字的舍入结果。\n- C：$0.210$ 是对 $0.210526\\ldots$ 的截断，而非正确舍入；下一位为 $5$，第三位有效数字需进位。\n- E：$0.212$ 超过允许的倒数上界 $1/4.75$，不存在允许的 $L$ 使倒数达到该值。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选项 A：直接使用记录值 $4.8$ 求倒数，\n忽略了最大值应取长度下界 $4.75$。",
+        "solution.commonErrorCauses.1": "选项 B：数值低于真实上界 $0.210526\\ldots$，\n也不是三位有效数字的正确舍入。",
+        "solution.commonErrorCauses.2": "选项 C：把 $0.210526\\ldots$ 截断成 $0.210$，\n没有按下一位数字 $5$ 进位。",
+        "solution.commonErrorCauses.3": "选项 E：超过了允许的倒数上界 $1/4.75$；任何合法长度都不能使 $1/L$ 达到 $0.212$。"
+      },
+      "en": {
+        "solution.examFocus": "Use measurement bounds, monotonicity of the reciprocal and significant figures.",
+        "solution.reviewGuidance": "A decreasing transformation exchanges the roles of upper and lower bounds. First write the half-open interval for $L$, then use that the reciprocal decreases on the positive interval and substitute the lower bound $4.75$ to obtain the maximum. Round only at the end.",
+        "solution.commonErrorCauses.0": "Option A uses the recorded length $4.8$ directly, instead of the lower bound $4.75$ needed to maximise its reciprocal.",
+        "solution.commonErrorCauses.1": "Option B lies below the true upper bound $0.210526\\ldots$ and is not its correct rounding to three significant figures.",
+        "solution.commonErrorCauses.2": "Option C truncates $0.210526\\ldots$ to $0.210$ rather than rounding up using the following digit $5$.",
+        "solution.commonErrorCauses.3": "Option E exceeds the allowed reciprocal upper bound $1/4.75$; no permissible length makes $1/L$ reach $0.212$.",
+        "solution.correctSolution": "Given:\n- A length $L$ is recorded as $4.8\\text{ cm}$ to the nearest $0.1\\text{ cm}$. What is the maximum possible value of $1/L$, to $3$ significant figures?\n\nSolution steps:\n1. Write the measurement interval first and use the decreasing behaviour of $1/L$ on positive values to select the correct endpoint.\n2. Rounding to the nearest $0.1$ cm gives $4.75\\leq L<4.85$.\n3. For positive $L$, the reciprocal $1/L$ decreases as $L$ increases, so its maximum occurs at $L=4.75$.\n   ※ To maximise $1/L$, substitute the minimum permitted $L$.\n4. $1/4.75=0.210526\\ldots$\n5. To $3$ significant figures, the maximum is $0.211$.\n\nVerification:\n- $0.211$ is slightly above $1/4.75$ only because of rounding to three significant figures.\n\nChecking the options:\n- D: matches $0.211$.\n- A: $0.208$ is approximately $1/4.8$, so it uses the recorded value rather than the lower bound $4.75$ that maximises the reciprocal.\n- B: $0.209$ is below $1/4.75=0.210526\\ldots$ and is not its three-significant-figure rounding.\n- C: $0.210$ truncates $0.210526\\ldots$ instead of rounding it; the next digit is $5$, so the third significant digit increases.\n- E: $0.212$ is greater than the reciprocal upper bound $1/4.75$, so no permitted value of $L$ can produce it.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-015-LR3",
+      "sourceHash": "2f302dbd1ad6446776d77654d3750f6a6947e2854d261d86e79ffca037c899d9",
+      "cn": {
+        "content.title": "某个量先增加 $25\\%$，再减少 $p\\%$，回到原值。",
+        "content.blocks.0.text": "某个量先增加 $25\\%$，再减少 $p\\%$，回到原值。",
+        "content.blocks.1.text": "求 $p$。",
+        "solution.correctSolution": "已知条件:\n- 某个量先增加 $25\\%$，再减少 $p\\%$，回到原值。 求 $p$。\n\n解题步骤:\n1. 用乘数表示每次百分比变化；回到原值意味着两次变化的总乘数为 $1$。\n2. 用乘数 $1$ 表示原值。\n3. 增加 $25\\%$ 后，乘数变为 $1.25$。\n4. 随后减少 $p\\%$，需满足 $1.25(1-p/100)=1$。\n5. 得 $1-p/100=0.8$，所以 $p/100=0.2$，即 $p=20$。\n\n验证:\n- $1.25\\times0.80=1.00$，因此减少 $20\\%$ 恰好抵消先前的增加。\n\n选项核对:\n- C：与 $20\\%$ 一致。\n- A：减少 $16\\%$ 后，总乘数为 $1.25\\times0.84=1.05$，仍比原值高 $5\\%$。\n- B：减少 $18\\%$ 后，$1.25\\times0.82=1.025$，仍比原值高 $2.5\\%$。\n- D：减少 $22\\%$ 后，$1.25\\times0.78=0.975$，比原值低 $2.5\\%$。\n- E：同样减少 $25\\%$，得到 $1.25\\times0.75=0.9375$，而不是 $1$；两次百分比使用的基数不同。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：降 $16\\%$ 后总乘数为 $1.05$，\n仍比原值高 $5\\%$。",
+        "solution.commonErrorCauses.1": "选项 B：降 $18\\%$ 后总乘数为 $1.025$，\n没有回到 $1$。",
+        "solution.commonErrorCauses.2": "选项 D：降 $22\\%$ 会使结果降到原值的 $97.5\\%$，\n已经降过头。",
+        "solution.commonErrorCauses.3": "选项 E：把增加和减少的百分数直接对消；$1.25\\times0.75=0.9375$，\n基数不同不能相抵。"
+      },
+      "en": {
+        "solution.examFocus": "Use multiplicative factors for successive percentage changes and their inverse.",
+        "solution.reviewGuidance": "Represent each percentage change by a multiplier. Returning to the original value means their combined multiplier is exactly $1$. Set the product to $1$ rather than adding and subtracting percentages with different bases.",
+        "solution.commonErrorCauses.0": "Option A: A decrease of $16\\%$ leaves total multiplier $1.05$, still $5\\%$ above the original.",
+        "solution.commonErrorCauses.1": "Option B: A decrease of $18\\%$ leaves multiplier $1.025$, not $1$.",
+        "solution.commonErrorCauses.2": "Option D: A decrease of $22\\%$ leaves $97.5\\%$ of the original value, so the decrease is too large.",
+        "solution.commonErrorCauses.3": "Option E cancels percentages arithmetically, but $1.25\\times0.75=0.9375$. Percentages using different bases do not cancel.",
+        "solution.correctSolution": "Given:\n- A quantity is increased by $25\\%$ and then decreased by $p\\%$ to return to its original value. Find $p$.\n\nSolution steps:\n1. Model each percentage change by a multiplier; returning to the original value means the two multipliers have product $1$.\n2. Represent the original quantity by multiplier $1$.\n3. A $25\\%$ increase changes it to multiplier $1.25$.\n4. A subsequent decrease of $p\\%$ must satisfy $1.25(1-p/100)=1$.\n5. $1-p/100=0.8$, so $p/100=0.2$ and $p=20$.\n\nVerification:\n- $1.25\\times0.80=1.00$, so a $20\\%$ decrease exactly reverses the increase.\n\nChecking the options:\n- C: matches $20\\%$.\n- A: A $16\\%$ decrease leaves multiplier $1.25\\times0.84=1.05$, so the result is still $5\\%$ above the original.\n- B: A $18\\%$ decrease gives $1.25\\times0.82=1.025$, leaving a $2.5\\%$ increase.\n- D: A $22\\%$ decrease gives $1.25\\times0.78=0.975$, which is $2.5\\%$ below the original.\n- E: Subtracting the same $25\\%$ gives $1.25\\times0.75=0.9375$, not $1$; the two percentages use different bases.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-016-LR3",
+      "sourceHash": "24b66683b1a7062c9b8b734e58eda5839b460dddbc8b2a855fc260c05f63a4c3",
+      "cn": {
+        "content.title": "若 $x+y=15$ 且 $x^2+y^2=113$，求 $x$、$y$ 中较大的数。",
+        "content.blocks.0.text": "若 $x+y=15$ 且 $x^2+y^2=113$，求 $x$、$y$ 中较大的数。",
+        "solution.correctSolution": "已知条件:\n- 若 $x+y=15$ 且 $x^2+y^2=113$，求 $x$、$y$ 中较大的数。\n\n解题步骤:\n1. 先由 $xy$ 与恒等式 $(x+y)^2=x^2+y^2+2xy$ 的关系求积，再利用根和、根积求出两数。\n2. 使用 $(x+y)^2=x^2+y^2+2xy$。\n3. 有 $15^2=113+2xy$，因此 $xy=56$。\n4. $x$ 与 $y$ 是 $t^2-15t+56=0$ 的两根。\n5. 因式分解得 $(t-7)(t-8)=0$。\n6. 两数为 $7$ 与 $8$，所以较大数为 $8$。\n\n验证:\n- $7+8=15$ 且 $7^2+8^2=49+64=113$，满足题设。\n\n选项核对:\n- C：与 $8$ 一致。\n- A：若一个数为 $6$，另一个数为 $9$，则 $6^2+9^2=117$，而非 $113$；$6$ 也不是较大数。\n- B：$7$、$8$ 的配对符合两个方程，但题目要求较大数 $8$，而不是 $7$。\n- D：若较大数为 $9$，另一数为 $6$，平方和为 $117$。\n- E：若较大数为 $10$，另一数为 $5$，平方和为 $100+25=125$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：取 $6$ 时另一数为 $9$，\n平方和为 $117$，且 $6$ 不是较大数。",
+        "solution.commonErrorCauses.1": "选项 B：虽然 $7,8$ 是正确配对，\n但题目问较大数；选择 $7$ 回答了较小数。",
+        "solution.commonErrorCauses.2": "选项 D：较大数取 $9$ 时另一数为 $6$，\n平方和 $117\\ne113$。",
+        "solution.commonErrorCauses.3": "选项 E：较大数取 $10$ 时另一数为 $5$，\n平方和达到 $125$。"
+      },
+      "en": {
+        "solution.examFocus": "Recover the product and then both numbers from their sum and sum of squares.",
+        "solution.reviewGuidance": "Given $x+y$ and $x^2+y^2$, first use the square identity to recover $xy$. This reduces the problem to known root sum and product. Form and solve the quadratic, then select the larger root.",
+        "solution.commonErrorCauses.0": "Option A: Choosing $6$ makes the other number $9$, giving square sum $117$; $6$ is not the greater number either.",
+        "solution.commonErrorCauses.1": "Option B: Although $7,8$ is the correct pair, the question asks for the greater value; $7$ is the smaller.",
+        "solution.commonErrorCauses.2": "Option D: Choosing greater number $9$ makes the other $6$, with square sum $117\\ne113$.",
+        "solution.commonErrorCauses.3": "Option E: Choosing greater number $10$ makes the other $5$, with square sum $125$.",
+        "solution.correctSolution": "Given:\n- If $x+y=15$ and $x^2+y^2=113$, what is the larger of $x$ and $y$?\n\nSolution steps:\n1. Recover $xy$ from $(x+y)^2=x^2+y^2+2xy$, then use the resulting sum and product to determine the two numbers.\n2. Use $(x+y)^2=x^2+y^2+2xy$.\n3. $15^2=113+2xy$, so $xy=56$.\n4. $x$ and $y$ are roots of $t^2-15t+56=0$.\n5. Factor: $(t-7)(t-8)=0$.\n6. The numbers are $7$ and $8$, so the larger is $8$.\n\nVerification:\n- $7+8=15$ and $7^2+8^2=49+64=113$.\n\nChecking the options:\n- C: matches $8$.\n- A: If one number were $6$, the other would be $9$ and $6^2+9^2=117$, not $113$; $6$ is not the larger number either.\n- B: The pair $7$ and $8$ does satisfy both equations, but the question asks for the larger value, which is $8$, not $7$.\n- D: The partner of $9$ would be $6$, and their square sum is $117$.\n- E: The partner of $10$ would be $5$, giving square sum $100+25=125$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-017-LR3",
+      "sourceHash": "d2fa0bb6114ec9ce69bc8b39516a5d2f65d1d6c7c9cf01793cf9296e61a2710c",
+      "cn": {
+        "content.title": "在速率—时间图上，速率由 $0$ 线性增加到 $10\\text{ m/s}$，历时 $4\\text{ s}$；随后线性下降到 $6\\text{ m/s}$，此时 $t=9\\text{ s}$。",
+        "content.blocks.0.text": "在速率—时间图上，速率由 $0$ 线性增加到 $10\\text{ m/s}$，历时 $4\\text{ s}$；随后线性下降到 $6\\text{ m/s}$，此时 $t=9\\text{ s}$。",
+        "content.blocks.1.text": "求这 $9\\text{ s}$ 内行驶的路程。",
+        "solution.correctSolution": "已知条件:\n- 在速率—时间图上，速率由 $0$ 线性增加到 $10\\text{ m/s}$，历时 $4\\text{ s}$；随后线性下降，到达 $6\\text{ m/s}$ 时为 $t=9\\text{ s}$。求这 $9\\text{ s}$ 内的路程。\n\n解题步骤:\n1. 路程等于速率—时间图下的总面积，在 $t=4$ 秒处分成两部分。\n2. 速率—时间图下的面积表示路程。\n3. 从 $0$ 到 $4$ 秒，三角形面积为 $\\tfrac12\\times4\\times10=20$ 米。\n4. 从 $4$ 到 $9$ 秒，梯形面积为 $\\tfrac12(10+6)\\times5=40$ 米。\n5. 总路程为 $20+40=60$ 米。\n\n验证:\n- 两个面积的单位都化为米，且 $20+40=60$。\n\n选项核对:\n- C：与 $60\\text{ m}$ 一致。\n- A：$50$ 米是将第二段按 $6\\times5=30$ 米计算得到的；这把整个降速过程都当成了末速不变。\n- B：$55$ 米要求第二段面积为 $35$ 米，即平均速率 $7$ 米/秒；而两个端点的平均为 $(10+6)/2=8$ 米/秒。\n- D：$65$ 米相当于把第二段计为 $45$ 米，即平均速率 $9$ 米/秒，而不是 $8$ 米/秒。\n- E：$70$ 米是把末段全部按初始速率 $10$ 米/秒计算，历时 $5$ 秒，忽略下降到 $6$ 米/秒的过程。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：第二段只按末速度 $6\\text{ m/s}$ 乘 $5$ 秒，\n漏掉了速度从 $10$ 线性下降的梯形上部。",
+        "solution.commonErrorCauses.1": "选项 B：把第二段平均速度错算为 $7\\text{ m/s}$；线性变化应取端点平均值 $8\\text{ m/s}$。",
+        "solution.commonErrorCauses.2": "选项 D：把第二段平均速度高估为 $9\\text{ m/s}$，\n因此多算了 $5$ 米。",
+        "solution.commonErrorCauses.3": "选项 E：把后 $5$ 秒都按 $10\\text{ m/s}$ 计算，\n完全忽略了下降过程。"
+      },
+      "en": {
+        "solution.examFocus": "Interpret area under a speed–time graph as distance.",
+        "solution.reviewGuidance": "Split a speed–time graph into simple shapes at each change of slope. Every area has units $(\\text{m/s})\\times\\text{s}=\\text{m}$. Calculate the triangle and trapezium areas separately and add them.",
+        "solution.commonErrorCauses.0": "Option A uses the final speed $6\\text{ m/s}$ for all $5$ seconds of the second interval, omitting the upper part of the trapezium as speed falls linearly from $10$.",
+        "solution.commonErrorCauses.1": "Option B incorrectly uses average speed $7\\text{ m/s}$ in the second interval; linear change requires the endpoint average $8\\text{ m/s}$.",
+        "solution.commonErrorCauses.2": "Option D overestimates the second interval’s average as $9\\text{ m/s}$, adding an extra $5$ metres.",
+        "solution.commonErrorCauses.3": "Option E treats the final $5$ seconds as if the speed stayed at $10\\text{ m/s}$, ignoring the decrease.",
+        "solution.correctSolution": "Given:\n- On a speed-time graph, speed rises linearly from $0$ to $10\\text{ m/s}$ in the first $4\\text{ s}$ and then falls linearly to $6\\text{ m/s}$ at $t=9\\text{ s}$. What distance is travelled in the $9\\text{ s}$?\n\nSolution steps:\n1. Interpret distance as the full area under the speed-time graph and split that area at $t=4$ seconds.\n2. Distance is the area under the speed-time graph.\n3. From $0$ to $4$ s, the triangle area is $\\tfrac12\\times4\\times10=20$ m.\n4. From $4$ to $9$ s, the trapezium area is $\\tfrac12(10+6)\\times5=40$ m.\n5. Total distance is $20+40=60$ m.\n\nVerification:\n- The two area units reduce to metres and $20+40=60$.\n\nChecking the options:\n- C: matches $60\\text{ m}$.\n- A: $50$ m results from using $6\\times5=30$ m for the second interval; that treats the entire falling-speed interval as if the speed were always its final value.\n- B: $55$ m would require a second-interval area of $35$ m, corresponding to average speed $7$ m/s; the endpoint average is $(10+6)/2=8$ m/s.\n- D: $65$ m assigns $45$ m to the second interval, as if its average speed were $9$ m/s rather than $8$ m/s.\n- E: $70$ m uses the initial $10$ m/s across all of the final $5$ seconds, ignoring the decrease to $6$ m/s.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-018-LR3",
+      "sourceHash": "b1d2acb84afcff8f56cbd22bf8c14e18e982976f28e65172afcd54e9fe1ee181",
+      "cn": {
+        "content.title": "一个矩形的长测得为 $7.4\\text{ cm}$，宽测得为 $2.6\\text{ cm}$，两者均精确到最接近的 $0.1\\text{ cm}$。",
+        "content.blocks.0.text": "一个矩形的长测得为 $7.4\\text{ cm}$，宽测得为 $2.6\\text{ cm}$，两者均精确到最接近的 $0.1\\text{ cm}$。",
+        "content.blocks.1.text": "面积的最大可能值保留 $3$ 位有效数字后是多少？",
+        "solution.reviewGuidance": "正长度相乘时，面积上界由两个长度上界相乘得到。分别写出长、宽的测量区间，利用面积随两个正长度增加而增加的性质求上界；最后才按所需有效数字舍入，避免中途近似改变结果。",
+        "solution.correctSolution": "已知条件:\n- 一个矩形的长测得为 $7.4\\text{ cm}$，宽测得为 $2.6\\text{ cm}$，两者均精确到最接近的 $0.1\\text{ cm}$。 面积的最大可能值保留 $3$ 位有效数字后是多少？\n\n解题步骤:\n1. 先求两个正长度的上界；当长与宽都趋近各自上界时，面积趋近它的上界。\n2. 实际尺寸满足 $7.35\\leq L<7.45$ 与 $2.55\\leq W<2.65$。\n3. 长、宽均为正，因此面积上界由两个尺寸上界的乘积给出。\n4. 极限乘积为 $7.45\\times2.65=19.7425\\text{ cm}^2$。\n5. 保留 $3$ 位有效数字，结果为 $19.7\\text{ cm}^2$。\n\n验证:\n- $19.7425$ 按三位有效数字舍入为 $19.7$，因为下一位数字为 $4$。\n\n选项核对:\n- C：与 $19.7\\text{ cm}^2$ 一致。\n- A：上界乘积为 $19.7425$，因此 $19.5$ 在舍入前已比上界少 $0.2425\\text{ cm}^2$。\n- B：$19.6$ 比 $19.7425$ 小 $0.1425$，不是正确的三位有效数字舍入值。\n- D：$19.8$ 错误进位；$19.7425$ 的第四位有效数字为 $4$，所以应保留 $19.7$。\n- E：$19.9$ 超过极限上界乘积 $0.1575\\text{ cm}^2$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：与上界乘积 $19.7425$ 相差 $0.2425$，\n不是舍入误差。",
+        "solution.commonErrorCauses.1": "选项 B：把最大面积低估为 $19.6$；真实上界按三位有效数字应为 $19.7$。",
+        "solution.commonErrorCauses.2": "选项 D：看错舍入位；$19.7425$ 的下一位是 $4$，\n不能进位到 $19.8$。",
+        "solution.commonErrorCauses.3": "选项 E：超过尺寸上界乘积，\n任何允许的长和宽都不能得到 $19.9\\text{ cm}^2$。"
+      },
+      "en": {
+        "solution.examFocus": "Combine upper bounds of two measurements and round to significant figures.",
+        "solution.reviewGuidance": "For positive dimensions, multiply their upper bounds to bound the area. Write both measurement intervals, use the increase of area with each positive dimension, and round only the final product. Intermediate rounding can change the requested significant figures.",
+        "solution.commonErrorCauses.0": "Option A differs from the upper-bound product $19.7425$ by $0.2425$, which cannot be explained as its rounding error.",
+        "solution.commonErrorCauses.1": "Option B underestimates the bound as $19.6$; to three significant figures the upper bound rounds to $19.7$.",
+        "solution.commonErrorCauses.2": "Option D rounds incorrectly: the next digit of $19.7425$ is $4$, so it must not round up to $19.8$.",
+        "solution.commonErrorCauses.3": "Option E exceeds the product of the dimensional upper bounds; no allowed dimensions can give $19.9\\text{ cm}^2$.",
+        "solution.correctSolution": "Given:\n- A rectangle has measured length $7.4\\text{ cm}$ and width $2.6\\text{ cm}$, each to the nearest $0.1\\text{ cm}$. What is its greatest possible area, to $3$ significant figures?\n\nSolution steps:\n1. Form upper bounds for both positive dimensions; the area approaches its limiting upper bound as both dimensions approach their upper bounds.\n2. The true dimensions satisfy $7.35\\leq L<7.45$ and $2.55\\leq W<2.65$.\n3. For positive dimensions, the product of both upper bounds gives the area’s upper bound.\n4. The limiting product is $7.45\\times2.65=19.7425\\text{ cm}^2$.\n5. To $3$ significant figures, this is $19.7\\text{ cm}^2$.\n\nVerification:\n- $19.7425$ rounds to $19.7$ to three significant figures because the next digit is $4$.\n\nChecking the options:\n- C: matches $19.7\\text{ cm}^2$.\n- A: The upper-bound product is $19.7425$, so $19.5$ is $0.2425\\text{ cm}^2$ too low before rounding.\n- B: $19.6$ is below $19.7425$ by $0.1425$ and cannot be the three-significant-figure rounding.\n- D: $19.8$ rounds upward, but the fourth significant digit of $19.7425$ is $4$, so $19.7$ must be retained.\n- E: $19.9$ exceeds the limiting upper-bound product by $0.1575\\text{ cm}^2$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-019-LR3",
+      "sourceHash": "5a8c4474f7484ab281824de5c95ab684da4c88d3c469c965f24b40ce71be3f0f",
+      "cn": {
+        "content.title": "将一个立体在各个方向按相同倍率放大。",
+        "content.blocks.0.text": "将一个立体在各个方向按相同倍率放大。",
+        "content.blocks.1.text": "其体积增加了 $75\\%$。各个长度大约增加了百分之几？",
+        "solution.correctSolution": "已知条件:\n- 将一个立体在各个方向按相同倍率放大。 其体积增加了 $75\\%$。各个长度大约增加了百分之几？\n\n解题步骤:\n1. 体积增加 $75\\%$，对应体积倍率 $1.75$；共同的长度倍率为这个数的立方根。\n2. 增加 $75\\%$，意味着新旧体积比为 $1.75$。\n3. 若各长度均乘以 $k$，体积就乘以 $k^3$。\n4. 因此 $k^3=1.75$，所以 $k=\\sqrt[3]{1.75}$。\n   ※ 开立方得到的是新旧长度倍率，不是百分数本身。\n5. 有 $k\\approx1.205$，因此长度约增加 $(1.205-1)\\times100\\%=20.5\\%$。\n\n验证:\n- $1.205^3\\approx1.75$，验证了相应的近似百分比。\n\n选项核对:\n- C：与 $20.5\\%$ 一致。\n- A：长度增加 $15\\%$ 会使体积乘以 $1.15^3=1.520875$，即仅增加约 $52.1\\%$。\n- B：长度增加 $17.5\\%$，体积倍率为 $1.175^3\\approx1.622$，而不是 $1.75$。\n- D：长度增加 $25\\%$，体积倍率为 $1.25^3=1.953125$，即增加约 $95.3\\%$。\n- E：直接将体积增加的 $75\\%$ 用作长度增加百分比，会使体积乘以 $1.75^3\\approx5.36$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：长度增 $15\\%$ 只会使体积增加约 $52.1\\%$，\n不足题设的 $75\\%$。",
+        "solution.commonErrorCauses.1": "选项 B：长度增 $17.5\\%$ 时体积只约增 $62.2\\%$。",
+        "solution.commonErrorCauses.2": "选项 D：把线性增长取成 $25\\%$ 会使体积增幅约 $95.3\\%$，\n过大。",
+        "solution.commonErrorCauses.3": "选项 E：把体积百分比直接当长度百分比；三次方后体积会变为约 $5.36$ 倍。"
+      },
+      "en": {
+        "solution.examFocus": "Convert a volume multiplier into a percentage change in linear dimensions under uniform enlargement.",
+        "solution.reviewGuidance": "Identify the dimension before scaling: a three-dimensional volume multiplier needs a cube root to obtain the one-dimensional length multiplier. Convert the volume increase to $1.75$, take its cube root, then subtract $1$ and express the change as a percentage.",
+        "solution.commonErrorCauses.0": "Option A: A length increase of $15\\%$ gives a volume increase of only about $52.1\\%$, below the required $75\\%$.",
+        "solution.commonErrorCauses.1": "Option B: A length increase of $17.5\\%$ gives a volume increase of only about $62.2\\%$.",
+        "solution.commonErrorCauses.2": "Option D: A length increase of $25\\%$ gives a volume increase of about $95.3\\%$, too large.",
+        "solution.commonErrorCauses.3": "Option E uses the volume percentage as a length percentage; cubing then gives a volume multiplier of about $5.36$.",
+        "solution.correctSolution": "Given:\n- A solid is enlarged by the same scale factor in every direction. Its volume increases by $75\\%$. What is the approximate percentage increase in each length?\n\nSolution steps:\n1. A $75\\%$ volume increase gives volume multiplier $1.75$; the common length multiplier is its cube root.\n2. A $75\\%$ volume increase means the new-to-old volume ratio is $1.75$.\n3. If each length is multiplied by $k$, volume is multiplied by $k^3$.\n4. Thus $k^3=1.75$, so $k=\\sqrt[3]{1.75}$.\n   ※ The cube root gives the new-to-old length multiplier, not the percentage change itself.\n5. $k\\approx1.205$, giving a length increase of about $(1.205-1)\\times100\\%=20.5\\%$.\n\nVerification:\n- $1.205^3\\approx1.75$, which confirms the approximate percentage increase.\n\nChecking the options:\n- C: matches $20.5\\%$.\n- A: A $15\\%$ length increase would multiply volume by $1.15^3=1.520875$, only about a $52.1\\%$ increase.\n- B: A $17.5\\%$ length increase gives volume multiplier $1.175^3\\approx1.622$, not $1.75$.\n- D: A $25\\%$ length increase gives $1.25^3=1.953125$, about a $95.3\\%$ volume increase.\n- E: Using the $75\\%$ volume increase directly as a length increase gives volume multiplier $1.75^3\\approx5.36$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-020-LR3",
+      "sourceHash": "c53c199a19daadee19a423925aa6a693cd570da74906ef5858005957bd3fd1bf",
+      "cn": {
+        "content.title": "化简 $(\\sqrt7+2)^2-(\\sqrt7-2)^2$。",
+        "content.blocks.0.text": "化简 $(\\sqrt7+2)^2-(\\sqrt7-2)^2$。",
+        "solution.correctSolution": "已知条件:\n- 化简 $(\\sqrt7+2)^2-(\\sqrt7-2)^2$。\n\n解题步骤:\n1. 可令 $A=\\sqrt7+2$、$B=\\sqrt7-2$ 使用平方差公式，也可完整展开两个平方后逐项相减。\n2. 使用恒等式 $(a+b)^2-(a-b)^2=4ab$。\n3. 此处 $a=\\sqrt7$、$b=2$，因此差为 $4(\\sqrt7)(2)$。\n4. 化简得 $8\\sqrt7$。\n\n验证:\n- 完整展开得 $(11+4\\sqrt7)-(11-4\\sqrt7)=8\\sqrt7$。\n\n选项核对:\n- C：与 $8\\sqrt7$ 一致。\n- A：每个平方的交叉项绝对值为 $4\\sqrt7$；将 $+4\\sqrt7$ 减去 $-4\\sqrt7$，得 $8\\sqrt7$，而不是 $4\\sqrt7$。\n- B：根式系数 $6$ 不可能由 $(11+4\\sqrt7)-(11-4\\sqrt7)$ 得到，其中的有理数部分完全相消。\n- D：系数 $10$ 多算了交叉项；二者的差恰为 $8\\sqrt7$。\n- E：结果不能是有理数 $11$，因为相同的有理数部分相消，根式交叉项保留下来。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：只保留了一个平方的交叉项；两项相减时两个 $4\\sqrt7$ 应相加。",
+        "solution.commonErrorCauses.1": "选项 B：交叉项系数算错；完整展开后只能得到 $(4-(-4))\\sqrt7=8\\sqrt7$。",
+        "solution.commonErrorCauses.2": "选项 D：把两个交叉项合并成了系数 $10$，\n没有依据。",
+        "solution.commonErrorCauses.3": "选项 E：误把根式项消去、保留了常数；实际恰好相反，\n常数部分相消。"
+      },
+      "en": {
+        "solution.examFocus": "Isolate the cross terms in the difference of conjugate squares.",
+        "solution.reviewGuidance": "For $(a+b)^2-(a-b)^2$, use $4ab$ directly. If expanding, check the sign of each cross term and mark the terms that cancel.",
+        "solution.commonErrorCauses.0": "Option A retains only one square’s cross term; subtraction makes the two contributions of $4\\sqrt7$ add.",
+        "solution.commonErrorCauses.1": "Option B has the wrong cross-term coefficient; full expansion gives only $(4-(-4))\\sqrt7=8\\sqrt7$.",
+        "solution.commonErrorCauses.2": "Option D uses coefficient $10$ for the combined cross terms without justification.",
+        "solution.commonErrorCauses.3": "Option E cancels the radical terms and retains a constant, whereas the constant parts actually cancel.",
+        "solution.correctSolution": "Given:\n- Simplify $(\\sqrt7+2)^2-(\\sqrt7-2)^2$.\n\nSolution steps:\n1. Use the difference-of-squares identity with $A=\\sqrt7+2$ and $B=\\sqrt7-2$, or expand both squares and subtract term by term.\n2. Use $(a+b)^2-(a-b)^2=4ab$.\n3. Here $a=\\sqrt7$ and $b=2$, so the difference is $4(\\sqrt7)(2)$.\n4. Therefore the expression simplifies to $8\\sqrt7$.\n\nVerification:\n- Expanding gives $(11+4\\sqrt7)-(11-4\\sqrt7)=8\\sqrt7$.\n\nChecking the options:\n- C: matches $8\\sqrt7$.\n- A: Each square has a cross term of magnitude $4\\sqrt7$; taking $+4\\sqrt7$ minus $-4\\sqrt7$ gives $8\\sqrt7$, not $4\\sqrt7$.\n- B: The radical coefficient $6$ cannot arise from $(11+4\\sqrt7)-(11-4\\sqrt7)$, whose rational parts cancel completely.\n- D: A coefficient of $10$ overcounts the two cross terms; their difference is exactly $8\\sqrt7$.\n- E: The result cannot be the rational number $11$ because the equal rational parts cancel and the radical cross terms remain.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-021-LR3",
+      "sourceHash": "682591b476e2111422885c98995b763d47fa1f77ff967ec4dada737a936e43d3",
+      "cn": {
+        "content.title": "一台平板电脑降价 $15\\%$ 后，售价为 $\\pounds255$。",
+        "content.blocks.0.text": "一台平板电脑降价 $15\\%$ 后，售价为 $\\pounds255$。",
+        "content.blocks.1.text": "其原价是多少？",
+        "solution.correctSolution": "已知条件:\n- 一台平板电脑降价 $15\\%$ 后，售价为 $\\pounds255$。 其原价是多少？\n\n解题步骤:\n1. 设原价为 $P$，降价 $15\\%$ 对应的价格倍率为 $0.85$。\n2. 降价 $15\\%$ 后，售价是原价的 $85\\%$。\n3. 若原价为 $P$，则 $0.85P=255$。\n4. 因此 $P=255/0.85=300$。\n5. 原价为 $\\pounds300$。\n\n验证:\n- $0.85\\times\\pounds300=\\pounds255$。\n\n选项核对:\n- C：与 $\\pounds300$ 一致。\n- A：原价 $\\pounds280$ 降低 $15\\%$ 后为 $0.85\\times280=\\pounds238$，不是 $\\pounds255$。\n- B：$0.85\\times\\pounds285=\\pounds242.25$，说明该原价偏低。\n- D：$0.85\\times\\pounds315=\\pounds267.75$，高于题设的折后价。\n- E：$0.85\\times\\pounds325=\\pounds276.25$，不可能降价至 $\\pounds255$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：把原价取为 $\\pounds280$ 时，\n八五折只有 $\\pounds238$。",
+        "solution.commonErrorCauses.1": "选项 B：$\\pounds285$ 的八五折为 $\\pounds242.25$，\n没有达到现价。",
+        "solution.commonErrorCauses.2": "选项 D：$\\pounds315$ 打八五折得到 $\\pounds267.75$，\n高于题设。",
+        "solution.commonErrorCauses.3": "选项 E：原价 $\\pounds325$ 会得到折后价 $\\pounds276.25$。"
+      },
+      "en": {
+        "solution.examFocus": "Reverse percentage calculation after a discount.",
+        "solution.reviewGuidance": "To reverse a percentage reduction, identify what percentage of the original price the current price represents, then divide. Write the reduced price as the original price multiplied by $0.85$, and use division to recover the original price.",
+        "solution.commonErrorCauses.0": "Option A: An original price of $\\pounds280$ would give a reduced price of only $\\pounds238$.",
+        "solution.commonErrorCauses.1": "Option B: Reducing $\\pounds285$ by fifteen per cent gives $\\pounds242.25$, below the stated sale price.",
+        "solution.commonErrorCauses.2": "Option D: Reducing $\\pounds315$ by fifteen per cent gives $\\pounds267.75$, above the stated price.",
+        "solution.commonErrorCauses.3": "Option E: An original price of $\\pounds325$ would give a reduced price of $\\pounds276.25$.",
+        "solution.correctSolution": "Given:\n- After a $15\\%$ reduction, a tablet costs $\\pounds255$. What was its original price?\n\nSolution steps:\n1. Let the original price be $P$ and translate the $15\\%$ reduction into the multiplier $0.85$.\n2. After a $15\\%$ reduction, the sale price is $85\\%$ of the original.\n3. If the original price is $P$, then $0.85P=255$.\n4. $P=255/0.85=300$.\n5. The original price was $\\pounds300$.\n\nVerification:\n- $0.85\\times\\pounds300=\\pounds255$.\n\nChecking the options:\n- C: matches $\\pounds300$.\n- A: Reducing $\\pounds280$ by $15\\%$ gives $0.85\\times280=\\pounds238$, not $\\pounds255$.\n- B: $0.85\\times\\pounds285=\\pounds242.25$, so this original price is too low.\n- D: $0.85\\times\\pounds315=\\pounds267.75$, which is above the stated reduced price.\n- E: $0.85\\times\\pounds325=\\pounds276.25$, so this cannot reduce to $\\pounds255$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-022-LR3",
+      "sourceHash": "7e9ecdd8a9063ed4654be88cbc5f207c6c96d3f2a88c44fed4727943a752eb4a",
+      "cn": {
+        "content.title": "六个数的平均数是 $14$。",
+        "content.blocks.0.text": "六个数的平均数是 $14$。",
+        "content.blocks.1.text": "其中五个数为 $9$、$11$、$14$、$16$ 和 $18$。这六个数的中位数是多少？",
+        "solution.correctSolution": "已知条件:\n- 六个数的平均数是 $14$。 其中五个数为 $9$、$11$、$14$、$16$ 和 $18$。这六个数的中位数是多少？\n\n解题步骤:\n1. 先由平均数求总和，求出缺失的第六个数，再将六个数排序求中位数。\n2. 六个数的总和为 $6\\times14=84$。\n3. 已知五个数的总和为 $9+11+14+16+18=68$，所以缺失的数是 $16$。\n4. 排序后的六个数为 $9,11,14,16,16,18$。\n5. 中位数为第三、第四个数的平均值：$(14+16)/2=15$。\n\n验证:\n- 排序后的中间两项为 $14$ 和 $16$，其平均值为 $15$。\n\n选项核对:\n- C：与 $15$ 一致。\n- A：求出第六个数 $16$ 后，中间两项为 $14$ 和 $16$；取 $14$ 只使用了较小的中间项。\n- B：中位数为 $14.5$ 要求中间两项之和为 $29$，但实际中间两项 $14$ 和 $16$ 的和为 $30$。\n- D：$15.5$ 要求中间两项之和为 $31$，而排序后的数据给出 $14+16=30$。\n- E：$16$ 是较大的中间项，六个数据的中位数应为中间两项的平均值。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：六个数的中间两项是 $14$ 与 $16$；只取较小的中间项，\n漏做平均。",
+        "solution.commonErrorCauses.1": "选项 B：把中间两项的和误算为 $29$；实际为 $14+16=30$。",
+        "solution.commonErrorCauses.2": "选项 D：中位数取 $15.5$ 等于把中间两项总和多算为 $31$。",
+        "solution.commonErrorCauses.3": "选项 E：只取了较大的中间项 $16$，\n没有对偶数个数据的中间两项求平均。"
+      },
+      "en": {
+        "solution.examFocus": "Use the mean to find a missing value, then calculate the median of an even number of observations.",
+        "solution.reviewGuidance": "Convert the mean to a total first. Find the missing value and order the complete data set before finding the median; for an even number of observations, average the two middle values. Here, average the observations in positions $3$ and $4$.",
+        "solution.commonErrorCauses.0": "Option A: The middle two values are $14$ and $16$; using only the lower value omits the averaging step.",
+        "solution.commonErrorCauses.1": "Option B would require the middle values to sum to $29$, whereas their actual sum is $14+16=30$.",
+        "solution.commonErrorCauses.2": "Option D: A median of $15.5$ would require the middle values to sum to $31$.",
+        "solution.commonErrorCauses.3": "Option E uses only the upper middle value, $16$, rather than averaging the two middle observations.",
+        "solution.correctSolution": "Given:\n- The mean of six numbers is $14$. Five of the numbers are $9$, $11$, $14$, $16$ and $18$. What is the median of all six numbers?\n\nSolution steps:\n1. Convert the mean into a total first, recover the missing sixth value, then order all six values before taking the median.\n2. The total of all six numbers is $6\\times14=84$.\n3. The five known numbers total $9+11+14+16+18=68$, so the missing number is $16$.\n4. In order, the six numbers are $9,11,14,16,16,18$.\n5. The median is the mean of the third and fourth values: $(14+16)/2=15$.\n\nVerification:\n- The ordered list has middle entries $14$ and $16$, whose average is $15$.\n\nChecking the options:\n- C: matches $15$.\n- A: After the sixth value $16$ is found, the middle entries are $14$ and $16$; choosing $14$ uses only the lower middle value.\n- B: A median of $14.5$ would require middle values summing to $29$, but the actual middle pair $14$ and $16$ sums to $30$.\n- D: $15.5$ would correspond to middle entries summing to $31$, whereas the ordered data give $14+16=30$.\n- E: $16$ is the upper middle observation, not the average of the two middle observations required for six data values.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-023-LR3",
+      "sourceHash": "0da2b4feafe9d1202e12093ef2b4b48cc4dbcf1aaacf14a112113b3e40ff5a2b",
+      "cn": {
+        "content.title": "$y$ 与 $x$ 成反比。",
+        "content.blocks.0.text": "$y$ 与 $x$ 成反比。",
+        "content.blocks.1.text": "已知 $y=12$ 时 $x=5$，求 $x$ 在 $y=8$ 时的值。",
+        "solution.correctSolution": "已知条件:\n- $y$ 与 $x$ 成反比。已知 $y=12$ 时 $x=5$，求 $x$ 在 $y=8$ 时的值。\n\n解题步骤:\n1. 反比例关系中的乘积 $xy$ 不变，因此先由第一组数值求常数，再将它用于第二组数值。\n2. 由反比例关系，$y=k/x$，等价地，$xy=k$。\n3. 代入 $x=5,y=12$，得到 $k=5\\times12=60$。\n4. 当 $y=8$ 时，$8x=60$。\n5. 因此 $x=60/8=7.5$。\n\n验证:\n- 代入得 $8\\times7.5=60=12\\times5$，反比例常数保持不变。\n\n选项核对:\n- C：与 $7.5$ 一致。\n- A：当 $x=6$、$y=8$ 时，乘积为 $48$，但反比例关系要求乘积为 $xy=12\\times5=60$。\n- B：当 $x=7$ 时，$xy=56$，仍小于所需的常数 $60$。\n- D：当 $x=8$ 时，乘积为 $64$，因此这组数值不在同一条反比例曲线上。\n- E：当 $x=9$ 时，$xy=72$，不满足 $xy=60$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：取 $x=6$ 时 $xy=48$，没有保持反比例常数 $60$。",
+        "solution.commonErrorCauses.1": "选项 B：取 $x=7$ 得乘积 $56$，小于所需的常数。",
+        "solution.commonErrorCauses.2": "选项 D：取 $x=8$ 时乘积为 $64$，已超过常数 $60$。",
+        "solution.commonErrorCauses.3": "选项 E：取 $x=9$ 时 $xy=72$，不满足同一反比例关系。"
+      },
+      "en": {
+        "solution.examFocus": "Find and reuse the constant of inverse proportionality.",
+        "solution.reviewGuidance": "For inverse proportion, the product $xy$ stays constant: when one quantity decreases, the other must increase accordingly. Find $k=xy$ from the known pair, then preserve that product under the new condition.",
+        "solution.commonErrorCauses.0": "Option A: When $x=6$, the product is $xy=48$, which does not preserve the constant $60$.",
+        "solution.commonErrorCauses.1": "Option B: When $x=7$, the product is $56$, below the required constant.",
+        "solution.commonErrorCauses.2": "Option D: When $x=8$, the product is $64$, above the constant $60$.",
+        "solution.commonErrorCauses.3": "Option E: When $x=9$, $xy=72$, so the pair does not satisfy the same inverse proportion.",
+        "solution.correctSolution": "Given:\n- $y$ is inversely proportional to $x$. If $y=12$ when $x=5$, find $x$ when $y=8$.\n\nSolution steps:\n1. Inverse proportion fixes the product $xy$, so determine the constant from the first pair and reuse it for the second pair.\n2. Inverse proportionality gives $y=k/x$, or equivalently $xy=k$.\n3. Using $x=5,y=12$ gives $k=5\\times12=60$.\n4. When $y=8$, $8x=60$.\n5. Thus $x=60/8=7.5$.\n\nVerification:\n- Substitution gives $8\\times7.5=60=12\\times5$, so the inverse-proportion constant is preserved.\n\nChecking the options:\n- C: matches $7.5$.\n- A: At $x=6$ and $y=8$, the product is $48$, but inverse proportion requires the fixed product $xy=12\\times5=60$.\n- B: At $x=7$, $xy=56$, still below the required constant $60$.\n- D: At $x=8$, the product is $64$, so this pair is not on the same inverse-proportion curve.\n- E: At $x=9$, $xy=72$, which violates $xy=60$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-024-LR3",
+      "sourceHash": "d45034fbb295b75bcd1be2ef7099d995c9841f4c8326d39b467acb068c5eb81b",
+      "cn": {
+        "content.title": "在速度—时间图上，速度恒为 $6\\text{ m/s}$，持续最初 $10\\text{ s}$，随后线性下降，到 $t=16\\text{ s}$ 时降为零。",
+        "content.blocks.0.text": "在速度—时间图上，速度恒为 $6\\text{ m/s}$，持续最初 $10\\text{ s}$，随后线性下降，到 $t=16\\text{ s}$ 时降为零。",
+        "content.blocks.1.text": "总路程是多少？",
+        "solution.reviewGuidance": "图像面积题要先分块并在每块旁写形状；这样能避免把线性减速区误算成矩形。按 $t=10$ s 分区，把匀速段视为矩形、线性减速段视为三角形，再相加。",
+        "solution.correctSolution": "已知条件:\n- 在速度—时间图上，速度恒为 $6\\text{ m/s}$，持续最初 $10\\text{ s}$，随后线性下降，到 $t=16\\text{ s}$ 时降为零。总路程是多少？\n\n解题步骤:\n1. 分别计算速度—时间图下的矩形面积和三角形面积，再相加。\n2. 路程等于速度—时间图下的面积。\n3. 最初 $10$ 秒对应矩形，面积为 $10\\times6=60$ 米。\n4. 最后 $6$ 秒对应三角形，面积为 $\\tfrac12\\times6\\times6=18$ 米。\n5. 总路程为 $60+18=78$ 米。\n\n验证:\n- $60\\text{ m}+18\\text{ m}=78\\text{ m}$，速度乘时间的单位也正确化为路程单位。\n\n选项核对:\n- C：与 $78\\text{ m}$ 一致。\n- A：减去矩形对应的 $60$ 米后，三角形部分仅剩 $6$ 米，相当于错误地将底边取为 $2$ 秒。\n- B：$72$ 米对应最后三角形面积为 $12$ 米，但其面积实际为 $\\frac12\\times6\\times6=18$ 米。\n- D：$84$ 米对应三角形部分为 $24$ 米，比实际面积多算 $6$ 米。\n- E：$96$ 米等于 $6\\times16$，将速度当作全程均为每秒 $6$ 米，持续 $16$ 秒，忽略了线性减速。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：后半段三角形只算了 $6$ 米，\n相当于把 $6$ 秒底边错成 $2$ 秒。",
+        "solution.commonErrorCauses.1": "选项 B：把减速三角形面积算成 $12$ 米；正确底和高都为 $6$。",
+        "solution.commonErrorCauses.2": "选项 D：将后段面积高估为 $24$ 米，没有正确按三角形面积公式计算。",
+        "solution.commonErrorCauses.3": "选项 E：把全程都按恒速 $6\\text{ m/s}$ 计算，\n忽略最后 $6$ 秒速度下降。"
+      },
+      "en": {
+        "solution.examFocus": "Add the areas under successive sections of a velocity–time graph.",
+        "solution.reviewGuidance": "Split an area problem into sections and identify each shape to avoid treating linear deceleration as constant speed. Split at $t=10$ s, treat the constant-velocity section as a rectangle and the deceleration section as a triangle, then add their areas.",
+        "solution.commonErrorCauses.0": "Option A assigns only $6$ metres to the final triangle, equivalent to replacing its $6$-second base with $2$ seconds.",
+        "solution.commonErrorCauses.1": "Option B gives the deceleration triangle an area of $12$ metres, although its base and height are both $6$.",
+        "solution.commonErrorCauses.2": "Option D assigns $24$ metres to the final section, overestimating its area.",
+        "solution.commonErrorCauses.3": "Option E treats the speed as a constant $6\\text{ m/s}$ throughout, ignoring the decrease over the final $6$ seconds.",
+        "solution.correctSolution": "Given:\n- A velocity-time graph has constant velocity $6\\text{ m/s}$ for the first $10\\text{ s}$ and then decreases linearly to zero at $t=16\\text{ s}$. What is the total distance travelled?\n\nSolution steps:\n1. Calculate the rectangular and triangular areas under the velocity-time graph separately, then add them.\n2. Distance is the area under the velocity-time graph.\n3. The first $10$ s form a rectangle of area $10\\times6=60$ m.\n4. The final $6$ s form a triangle of area $\\tfrac12\\times6\\times6=18$ m.\n5. Total distance is $60+18=78$ m.\n\nVerification:\n- $60\\text{ m}+18\\text{ m}=78\\text{ m}$ and the units reduce correctly from velocity times time.\n\nChecking the options:\n- C: matches $78\\text{ m}$.\n- A: After the $60$ m rectangle, this leaves only $6$ m for the triangular tail, equivalent to using an incorrect base of $2$ s.\n- B: $72$ m assigns $12$ m to the final triangle, but its area is $\\frac12\\times6\\times6=18$ m.\n- D: $84$ m assigns $24$ m to the triangular tail, overcounting its true area by $6$ m.\n- E: $96$ m is $6\\times16$, treating the velocity as a constant $6$ m/s for all $16$ seconds and ignoring the linear fall.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-025-LR3",
+      "sourceHash": "e2f91a7d0fbe79d592539c6adb339f32871b1406973d70edf21c62ee69ee8eaf",
+      "cn": {
+        "content.title": "将 $2+(2\\sqrt3+1)^2+(4-\\sqrt3)^2$ 完全化简。",
+        "content.blocks.0.text": "将 $2+(2\\sqrt3+1)^2+(4-\\sqrt3)^2$ 完全化简。",
+        "solution.correctSolution": "已知条件:\n- 将 $2+(2\\sqrt3+1)^2+(4-\\sqrt3)^2$ 完全化简。\n\n解题步骤:\n1. 分别展开两个平方，暂不合并有理项与根式项；展开后再合并常数项和 $\\sqrt3$ 项。\n2. 展开第一个平方：$(2\\sqrt3+1)^2=12+4\\sqrt3+1=13+4\\sqrt3$。\n3. 展开第二个平方：$(4-\\sqrt3)^2=16-8\\sqrt3+3=19-8\\sqrt3$。\n4. 将各部分相加：$2+(13+4\\sqrt3)+(19-8\\sqrt3)$。\n5. 合并有理项与根式项，得到 $34-4\\sqrt3$。\n\n验证:\n- 数值上，$34-4\\sqrt3\\approx27.07$，与原式一致。\n\n选项核对:\n- C：与 $34-4\\sqrt3$ 一致。\n- A：根式系数 $-4$ 正确，但常数项应为 $2+13+19=34$，不是 $30$。\n- B：常数总和少算了 $2$，且将交叉项合并为 $-2\\sqrt3$，正确应为 $4\\sqrt3-8\\sqrt3=-4\\sqrt3$。\n- D：根式部分应为负：第一个平方中的 $+4\\sqrt3$ 与第二个平方中的 $-8\\sqrt3$ 合并为 $-4\\sqrt3$。\n- E：两个部分均不正确：常数项总和为 $34$，根式项总和为 $-4\\sqrt3$。\n- F：根式项不能相消：$4\\sqrt3-8\\sqrt3=-4\\sqrt3$；常数项总和为 $34$，不是 $36$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：根式项正确，\n但把两个平方的常数部分合计少算了 $4$。",
+        "solution.commonErrorCauses.1": "选项 B：常数项与根式交叉项都漏算：应为 $34$ 和 $-4\\sqrt3$。",
+        "solution.commonErrorCauses.2": "选项 D：根式项合并后的符号错误；第二个平方的负交叉项绝对值更大，所以总和应为负。",
+        "solution.commonErrorCauses.3": "选项 E：把常数算成 $36$、根式系数算成 $-8$，\n两部分均重复或漏项。",
+        "solution.commonErrorCauses.4": "选项 F：误认为根式项相消，\n同时常数也多算了 $2$。"
+      },
+      "en": {
+        "solution.examFocus": "Expand squared surd expressions and collect like terms.",
+        "solution.reviewGuidance": "Keep rational terms and surd terms in separate totals. The cross term in $(a-b)^2$ is $-2ab$. Expand both squares, collect constants separately from $\\sqrt3$ terms, and retain the negative sign in the second cross term.",
+        "solution.commonErrorCauses.0": "Option A has the correct surd part but undercounts the constant total by $4$.",
+        "solution.commonErrorCauses.1": "Option B has incorrect constant and cross-term totals; they should be $34$ and $-4\\sqrt3$.",
+        "solution.commonErrorCauses.2": "Option D gives the surd part the wrong sign; the negative cross term in the second square outweighs the positive one in the first.",
+        "solution.commonErrorCauses.3": "Option E has an incorrect constant total of $36$ and an incorrect surd coefficient of $-8$.",
+        "solution.commonErrorCauses.4": "Option F incorrectly cancels the surd terms and overcounts the constant total by $2$.",
+        "solution.correctSolution": "Given:\n- Simplify $2+(2\\sqrt3+1)^2+(4-\\sqrt3)^2$ fully.\n\nSolution steps:\n1. Expand both squares without combining unlike radical and rational terms; only then collect constants and $\\sqrt3$ terms.\n2. Expand the first square: $(2\\sqrt3+1)^2=12+4\\sqrt3+1=13+4\\sqrt3$.\n3. Expand the second square: $(4-\\sqrt3)^2=16-8\\sqrt3+3=19-8\\sqrt3$.\n4. Add all terms: $2+(13+4\\sqrt3)+(19-8\\sqrt3)$.\n5. Collect rational and surd parts to obtain $34-4\\sqrt3$.\n\nVerification:\n- Numerically, $34-4\\sqrt3\\approx27.07$, matching the original expression.\n\nChecking the options:\n- C: matches $34-4\\sqrt3$.\n- A: The radical coefficient $-4$ is correct, but the constants are $2+13+19=34$, not $30$.\n- B: This loses $2$ from the constant total and combines the cross terms as $-2\\sqrt3$ instead of $4\\sqrt3-8\\sqrt3=-4\\sqrt3$.\n- D: The radical part must be negative: $+4\\sqrt3$ from the first square and $-8\\sqrt3$ from the second combine to $-4\\sqrt3$.\n- E: Both components are incorrect: the constants total $34$, while the radical terms total only $-4\\sqrt3$.\n- F: The radical terms do not cancel: $4\\sqrt3-8\\sqrt3=-4\\sqrt3$, and the constant total is $34$, not $36$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-026-LR3",
+      "sourceHash": "1881b4302c63a8fec6f1c0acdb87533dec84ed155453fcff8c5142df67cba8da",
+      "cn": {
+        "content.title": "一个球的表面积等于其体积的两倍。",
+        "content.blocks.0.text": "一个球的表面积等于其体积的两倍。",
+        "content.blocks.1.text": "半径为 $r$ 的球，其表面积为 $4\\pi r^2$，体积为 $\\dfrac{4}{3}\\pi r^3$。",
+        "content.blocks.2.text": "该球的半径是多少？",
+        "content.options.5.text": "还需要更多信息",
+        "solution.correctSolution": "已知条件:\n- 该球的表面积等于体积的两倍。\n- 半径为 $r$ 时，给定公式为 $S=4\\pi r^2$ 和 $V=\\dfrac{4}{3}\\pi r^3$。\n\n解题步骤:\n1. 将给定公式代入 $S=2V$：$4\\pi r^2=2\\left(\\dfrac{4}{3}\\pi r^3\\right)$。\n2. 球的半径满足 $r>0$，因此两边同除以 $4\\pi r^2$，得到 $1=\\dfrac{2r}{3}$。\n   ※ 约去 $r^2$ 前要使用半径为正这一几何条件。\n3. 因此 $r=\\dfrac{3}{2}=1.5$。\n\n验证:\n- 当 $r=\\dfrac{3}{2}$ 时，表面积与体积的两倍均为 $9\\pi$。\n\n选项核对:\n- C：与 $r=1.5$ 一致。\n- A：当 $r=0.5$ 时，表面积为 $\\pi$，而体积的两倍为 $\\pi/3$。\n- B：当 $r=1$ 时，表面积为 $4\\pi$，而体积的两倍为 $8\\pi/3$。\n- D：当 $r=2$ 时，表面积为 $16\\pi$，而体积的两倍为 $64\\pi/3$。\n- E：当 $r=3$ 时，表面积为 $36\\pi$，而体积的两倍为 $72\\pi$。\n- F：给定公式与条件 $r>0$ 已能确定唯一半径。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：半径 $0.5$ 时表面积为 $\\pi$，\n体积两倍只有 $\\pi/3$。",
+        "solution.commonErrorCauses.1": "选项 B：半径 $1$ 时两边分别为 $4\\pi$ 与 $8\\pi/3$，\n并不相等。",
+        "solution.commonErrorCauses.2": "选项 D：半径 $2$ 时体积两倍为 $64\\pi/3$，\n超过表面积 $16\\pi$。",
+        "solution.commonErrorCauses.3": "选项 E：半径 $3$ 时体积两倍恰为表面积的两倍，\n显然不满足。",
+        "solution.commonErrorCauses.4": "选项 F：球体公式与正半径条件已足以唯一确定 $r=3/2$，\n并不缺信息。"
+      },
+      "en": {
+        "solution.examFocus": "Use the supplied sphere formulae to form an equation and find the radius.",
+        "solution.reviewGuidance": "Substitute the supplied formulae into the stated relation, retaining the factor of two. First write $S=2V$, then use $r>0$ to cancel $r^2$ and obtain the unique radius.",
+        "solution.commonErrorCauses.0": "Option A: For radius $0.5$, the surface area is $\\pi$, but twice the volume is only $\\pi/3$.",
+        "solution.commonErrorCauses.1": "Option B: For radius $1$, the two sides are $4\\pi$ and $8\\pi/3$, which are unequal.",
+        "solution.commonErrorCauses.2": "Option D: For radius $2$, twice the volume is $64\\pi/3$, greater than the surface area $16\\pi$.",
+        "solution.commonErrorCauses.3": "Option E: For radius $3$, twice the volume is twice the surface area, so the stated equality does not hold.",
+        "solution.commonErrorCauses.4": "Option F: The sphere formulae and the positive-radius condition already determine the unique value $r=3/2$; no information is missing.",
+        "solution.correctSolution": "Given:\n- The sphere's surface area is twice its volume.\n- For radius $r$, the supplied formulae are $S=4\\pi r^2$ and $V=\\dfrac{4}{3}\\pi r^3$.\n\nSolution steps:\n1. Substitute the supplied formulae into $S=2V$: $4\\pi r^2=2\\left(\\dfrac{4}{3}\\pi r^3\\right)$.\n2. A sphere has $r>0$, so divide by $4\\pi r^2$ to obtain $1=\\dfrac{2r}{3}$.\n   ※ Use the geometric condition that the radius is positive before cancelling $r^2$.\n3. Hence $r=\\dfrac{3}{2}=1.5$.\n\nVerification:\n- At $r=\\dfrac{3}{2}$, the surface area and twice the volume are both $9\\pi$.\n\nChecking the options:\n- C: matches $r=1.5$.\n- A: At $r=0.5$, the surface area is $\\pi$ while twice the volume is $\\pi/3$.\n- B: At $r=1$, the surface area is $4\\pi$ while twice the volume is $8\\pi/3$.\n- D: At $r=2$, the surface area is $16\\pi$ while twice the volume is $64\\pi/3$.\n- E: At $r=3$, the surface area is $36\\pi$ while twice the volume is $72\\pi$.\n- F: The supplied formulae and the condition $r>0$ determine a unique radius.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-027-LR3",
+      "sourceHash": "b63c3b1433e5cc216441064dcbb7d8586fc7289faddbc307218036a669552284",
+      "cn": {
+        "content.title": "共有 $750$ 个监测站，每个监测站每小时记录 $6$ 次测量结果。",
+        "content.blocks.0.text": "共有 $750$ 个监测站，每个监测站每小时记录 $6$ 次测量结果。",
+        "content.blocks.1.text": "平年全年共记录多少次测量结果？结果精确到最接近的一百万次。",
+        "content.options.0.text": "$36$ 百万次",
+        "content.options.1.text": "$38$ 百万次",
+        "content.options.2.text": "$39$ 百万次",
+        "content.options.3.text": "$40$ 百万次",
+        "content.options.4.text": "$42$ 百万次",
+        "content.options.5.text": "$45$ 百万次",
+        "solution.correctSolution": "已知条件:\n- 共有 $750$ 个监测站，每个监测站每小时记录 $6$ 次测量结果。 平年全年共记录多少次测量结果？结果精确到最接近的一百万次。\n\n解题步骤:\n1. 按监测站数、每小时测量次数、每天小时数和平年天数建立全年总次数，最后再舍入。\n2. 每个监测站每天记录 $6\\times24=144$ 次测量结果。\n3. 在 $365$ 天内，每个监测站记录 $144\\times365=52{,}560$ 次测量结果。\n4. 所有监测站共记录 $52{,}560\\times750=39{,}420{,}000$ 次测量结果。\n5. 精确到最接近的一百万次，结果为 $39$ 百万次。\n\n验证:\n- $39{,}420{,}000$ 位于 $38.5$ 百万和 $39.5$ 百万之间，因此舍入为 $39$ 百万次。\n\n选项核对:\n- C：与 $39$ 百万次一致。\n- A：$36$ 百万比全年精确总数少 $3.42$ 百万，精确总数为 $39.42$ 百万。\n- B：$38$ 百万比精确总数少 $1.42$ 百万，不是按百万舍入的最近值。\n- D：$40$ 百万与精确值相差 $0.58$ 百万；精确值为 $39.42$ 百万，而 $39$ 百万只相差 $0.42$ 百万。\n- E：$42$ 百万比精确总数多 $2.58$ 百万。\n- F：$45$ 百万高出 $5.58$ 百万，不可能是精确到最接近的一百万次的结果。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：全年精确值为 $39.42$ 百万；$36$ 百万低估了 $3.42$ 百万。",
+        "solution.commonErrorCauses.1": "选项 B：$38$ 百万与精确值相差 $1.42$ 百万，不是按百万舍入的最近值。",
+        "solution.commonErrorCauses.2": "选项 D：不应向上舍入；小数部分 $0.42<0.5$，应舍到 $39$ 百万。",
+        "solution.commonErrorCauses.3": "选项 E：$42$ 百万比逐项相乘所得精确值多 $2.58$ 百万。",
+        "solution.commonErrorCauses.4": "选项 F：$45$ 百万高估 $5.58$ 百万，并非正确的舍入结果。"
+      },
+      "en": {
+        "solution.examFocus": "Combine unit rates to obtain an annual total and round to the nearest million.",
+        "solution.reviewGuidance": "Build a multiplication chain through the time units and keep track of each factor's units, avoiding early rounding. Multiply from hourly to daily to annual measurements and then across all stations, rounding to the nearest million only at the end.",
+        "solution.commonErrorCauses.0": "Option A: The exact annual total is $39.42$ million; $36$ million is an underestimate of $3.42$ million.",
+        "solution.commonErrorCauses.1": "Option B: $38$ million is $1.42$ million away from the exact total, so it is not the nearest whole million.",
+        "solution.commonErrorCauses.2": "Option D incorrectly rounds upward: the fractional part $0.42<0.5$ requires rounding to $39$ million.",
+        "solution.commonErrorCauses.3": "Option E: $42$ million exceeds the exact multiplication result by $2.58$ million.",
+        "solution.commonErrorCauses.4": "Option F: $45$ million is an overestimate of $5.58$ million, rather than the correct rounded result.",
+        "solution.correctSolution": "Given:\n- There are $750$ monitoring stations. Each records $6$ measurements every hour. How many measurements are recorded in a non-leap year, to the nearest million?\n\nSolution steps:\n1. Build the annual total from stations, measurements per hour, hours per day and days per non-leap year before rounding.\n2. Each station records $6\\times24=144$ measurements per day.\n3. In $365$ days, each station records $144\\times365=52{,}560$ measurements.\n4. All stations record $52{,}560\\times750=39{,}420{,}000$ measurements.\n5. To the nearest million, this is $39$ million.\n\nVerification:\n- $39{,}420{,}000$ lies between $38.5$ and $39.5$ million, so it rounds to $39$ million.\n\nChecking the options:\n- C: matches $39$ million.\n- A: $36$ million is $3.42$ million below the exact annual total $39.42$ million.\n- B: $38$ million is $1.42$ million below the exact total, so it is not the nearest million.\n- D: $40$ million is $0.58$ million from $39.42$ million, while $39$ million is only $0.42$ million away.\n- E: $42$ million exceeds the exact total by $2.58$ million.\n- F: $45$ million is $5.58$ million too high and cannot result from nearest-million rounding.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-028-LR3",
+      "sourceHash": "d425fa87b2bc1a526ff91f8a9aae0948bd7b0ffaabf8cbc70391a05eb93d8e29",
+      "cn": {
+        "content.title": "已知 $A+B+C=4$、$A+B-C=6$ 和 $A-B-C=2$，求 $ABC$。",
+        "content.blocks.0.text": "已知 $A+B+C=4$、$A+B-C=6$ 和 $A-B-C=2$，求 $ABC$。",
+        "solution.correctSolution": "已知条件:\n- 已知 $A+B+C=4$、$A+B-C=6$ 和 $A-B-C=2$，求 $ABC$。\n\n解题步骤:\n1. 将方程成对相减，分别求出 $B$ 和 $C$，再代回求 $A$，最后求乘积。\n2. 将 $A+B-C=6$ 从 $A+B+C=4$ 中减去，得到 $2C=-2$，所以 $C=-1$。\n3. 将 $A-B-C=2$ 从 $A+B-C=6$ 中减去，得到 $2B=4$，所以 $B=2$。\n4. 代入 $A+B-C=6$：$A+2+1=6$，因此 $A=3$。\n5. 所以 $ABC=3\\times2\\times(-1)=-6$。\n\n验证:\n- 代入得 $3+2-1=4$、$3+2+1=6$ 和 $3-2+1=2$。\n\n选项核对:\n- C：与 $-6$ 一致。\n- A：方程要求 $B=2$ 且 $C=-1$；若乘积为 $-12$，则需 $A=6$，此时 $A+B+C$ 为 $7$，不是 $4$。\n- B：乘积为 $-8$ 且 $B=2,C=-1$ 时，需要 $A=4$，但此时 $A+B+C=5$。\n- D：乘积为零要求 $A,B,C$ 中至少一个为零，但方程组给出的值为 $3,2,-1$。\n- E：正乘积 $6$ 对应将 $C$ 的符号写反；前两式相减给出 $2C=-2$，因此 $C=-1$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：在 $B=2,C=-1$ 下，乘积 $-12$ 会要求 $A=6$，\n从而第一式变成 $7$。",
+        "solution.commonErrorCauses.1": "选项 B：选择 $-8$ 相当于取 $A=4$，\n代回第一式得到 $5$。",
+        "solution.commonErrorCauses.2": "选项 D：误判某个未知数为零；三元方程唯一给出 $A=3,B=2,C=-1$。",
+        "solution.commonErrorCauses.3": "选项 E：把 $C$ 的符号写反；前两式相减明确得到 $C=-1$。"
+      },
+      "en": {
+        "solution.examFocus": "Eliminate variables in three simultaneous linear equations and calculate their product.",
+        "solution.reviewGuidance": "When coefficients are mainly $\\pm1$, look for subtractions that eliminate two variables at once, and use brackets when subtracting. Subtract pairs of equations to find $B,C$, substitute back to find $A$, then check all three original equations.",
+        "solution.commonErrorCauses.0": "Option A: With $B=2,C=-1$, a product of $-12$ would require $A=6$, making the first left-hand side $7$.",
+        "solution.commonErrorCauses.1": "Option B: Choosing $-8$ would require $A=4$, making the first left-hand side $5$.",
+        "solution.commonErrorCauses.2": "Option D requires a zero variable, but the simultaneous equations uniquely give $A=3,B=2,C=-1$.",
+        "solution.commonErrorCauses.3": "Option E reverses the sign of $C$; subtracting the first two equations gives $C=-1$.",
+        "solution.correctSolution": "Given:\n- Given $A+B+C=4$, $A+B-C=6$ and $A-B-C=2$, calculate $ABC$.\n\nSolution steps:\n1. Subtract pairs of equations to isolate $B$ and $C$, then substitute back to find $A$ before multiplying.\n2. Subtract $A+B-C=6$ from $A+B+C=4$: $2C=-2$, so $C=-1$.\n3. Subtract $A-B-C=2$ from $A+B-C=6$: $2B=4$, so $B=2$.\n4. Use $A+B-C=6$: $A+2+1=6$, hence $A=3$.\n5. Therefore $ABC=3\\times2\\times(-1)=-6$.\n\nVerification:\n- Substitution gives $3+2-1=4$, $3+2+1=6$, and $3-2+1=2$.\n\nChecking the options:\n- C: matches $-6$.\n- A: The equations force $B=2$ and $C=-1$; a product of $-12$ would then require $A=6$, but $A+B+C$ would be $7$, not $4$.\n- B: A product of $-8$ with $B=2,C=-1$ would require $A=4$, giving $A+B+C=5$.\n- D: A zero product would require at least one of $A,B,C$ to be zero, but the simultaneous equations give $3,2,-1$.\n- E: The positive product $6$ reverses the sign of $C$; subtracting the first two equations gives $2C=-2$, so $C=-1$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-029-LR3",
+      "sourceHash": "ee8238eda368a65988906449d33339afdac3dd1019d415e12f0ab0c244ede4d0",
+      "cn": {
+        "content.title": "$6$ 周共有多少秒？这里 $n!=1\\times2\\times\\cdots\\times n$。",
+        "content.blocks.0.text": "$6$ 周共有多少秒？这里 $n!=1\\times2\\times\\cdots\\times n$。",
+        "solution.correctSolution": "已知条件:\n- $6$ 周共有多少秒？这里 $n!=1\\times2\\times\\cdots\\times n$。\n\n解题步骤:\n1. 将六周换算成秒，再将所得整数与相邻阶乘的值比较。\n2. 六周共有 $6\\times7=42$ 天。\n3. 对应 $42\\times24=1008$ 小时。\n4. 秒数为 $1008\\times60\\times60=3{,}628{,}800$。\n5. 而 $10!=1\\times2\\times\\cdots\\times10=3{,}628{,}800$。\n\n验证:\n- $10!=3{,}628{,}800$，恰好等于换算得到的秒数。\n\n选项核对:\n- C：与 $10!$ 一致。\n- A：$8!=40{,}320$，仅为所需 $3{,}628{,}800$ 秒的九十分之一。\n- B：$9!=362{,}880$，恰好为所需秒数的十分之一。\n- D：$11!=11\\times10!=39{,}916{,}800$，是正确值的十一倍。\n- E：$12!=12\\times11\\times10!$，是所需值的 $132$ 倍。\n- F：$13!=13\\times12\\times11\\times10!$，是正确值的 $1716$ 倍。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：$8!=40{,}320$，仅为六周秒数除以 $90$ 的结果。",
+        "solution.commonErrorCauses.1": "选项 B：$9!$ 只等于精确秒数的十分之一，\n漏乘了 $10$。",
+        "solution.commonErrorCauses.2": "选项 D：$11!$ 是 $10!$ 的 $11$ 倍，\n远大于六周秒数。",
+        "solution.commonErrorCauses.3": "选项 E：$12!$ 比 $10!$ 多乘 $11\\times12=132$。",
+        "solution.commonErrorCauses.4": "选项 F：$13!$ 在正确的 $10!$ 上又多乘 $11\\times12\\times13$。"
+      },
+      "en": {
+        "solution.examFocus": "Convert time units and identify the resulting integer as a factorial.",
+        "solution.reviewGuidance": "For factorial options, first calculate the exact target integer, then use $(n+1)!=(n+1)n!$ to locate it among consecutive factorials. Convert fully to seconds before comparing; do not guess a factorial from its order of magnitude.",
+        "solution.commonErrorCauses.0": "Option A: $8!=40{,}320$ is the required count divided by $90$.",
+        "solution.commonErrorCauses.1": "Option B: $9!$ is only one tenth of the required number of seconds; a factor of $10$ is missing.",
+        "solution.commonErrorCauses.2": "Option D: $11!$ compared with $10!$ has an extra factor of $11$, so it is far greater than the required number of seconds.",
+        "solution.commonErrorCauses.3": "Option E: $12!$ exceeds $10!$ by the extra factor $11\\times12=132$.",
+        "solution.commonErrorCauses.4": "Option F: $13!$ contains, beyond the correct value $10!$, the extra factor $11\\times12\\times13$.",
+        "solution.correctSolution": "Given:\n- How many seconds are there in $6$ weeks? Here $n!=1\\times2\\times\\cdots\\times n$.\n\nSolution steps:\n1. Convert six weeks to seconds and compare the exact integer with successive factorials.\n2. Six weeks contain $6\\times7=42$ days.\n3. This is $42\\times24=1008$ hours.\n4. The number of seconds is $1008\\times60\\times60=3{,}628{,}800$.\n5. $10!=1\\times2\\times\\cdots\\times10=3{,}628{,}800$.\n\nVerification:\n- $10!=3{,}628{,}800$, exactly matching the converted number of seconds.\n\nChecking the options:\n- C: matches $10!$.\n- A: $8!=40{,}320$, only one ninetieth of $3{,}628{,}800$ seconds.\n- B: $9!=362{,}880$, exactly one tenth of the required number of seconds.\n- D: $11!=11\\times10!=39{,}916{,}800$, eleven times too large.\n- E: $12!=12\\times11\\times10!$, so it is $132$ times the required value.\n- F: $13!=13\\times12\\times11\\times10!$, which is $1716$ times too large.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-030-LR3",
+      "sourceHash": "5ad4f841ce3e26877a3ec29b71b1542514fb713fb5a41cbe900010662d65d9bd",
+      "cn": {
+        "content.title": "两个正八边形的内角在同一点相接，且互不重叠。",
+        "content.blocks.0.text": "两个正八边形的内角在同一点相接，且互不重叠。",
+        "content.blocks.1.text": "设 $a$ 为其中一个正八边形的内角，$b$ 为该点周围剩余的角。求 $ab$。",
+        "solution.correctSolution": "已知条件:\n- 两个正八边形的内角在同一点相接，且互不重叠。 设 $a$ 为其中一个正八边形的内角，$b$ 为该点周围剩余的角。求 $ab$。\n\n解题步骤:\n1. 求正八边形的内角，用 $360^\\circ$ 减去两个这样的内角，再将题目所求的两个角相乘。\n2. 正八边形的内角为 $a=(8-2)180^\\circ/8=135^\\circ$。\n3. 两个这样的内角在该点相接，共占 $2a=270^\\circ$。\n4. 一点周围的角之和为 $360^\\circ$，所以 $b=360^\\circ-270^\\circ=90^\\circ$。\n5. 因而 $ab=135\\times90=12{,}150\\text{ degree}^2$。\n\n验证:\n- $2(135^\\circ)+90^\\circ=360^\\circ$，验证了这些角构成一个周角。\n\n选项核对:\n- C：与 $12,150\\text{ degree}^2$ 一致。\n- A：用 $9720$ 除以正确的 $a=135^\\circ$，隐含 $b=72^\\circ$，但剩余的角应为 $360^\\circ-270^\\circ=90^\\circ$。\n- B：$10800/135=80^\\circ$，该选项将剩余的角取为 $80^\\circ$，而不是 $90^\\circ$。\n- D：$13500/135=100^\\circ$，比实际剩余的角多十度。\n- E：$16200/135=120^\\circ$，但两个八边形内角已占 $270^\\circ$，只剩 $90^\\circ$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：该乘积隐含剩余角 $72^\\circ$，\n而两内角后实际剩余 $90^\\circ$。",
+        "solution.commonErrorCauses.1": "选项 B：反推得到 $b=80^\\circ$，\n说明绕点总角或八边形内角计算错误。",
+        "solution.commonErrorCauses.2": "选项 D：该选项相当于取 $b=100^\\circ$，\n超过实际剩余角 $10^\\circ$。",
+        "solution.commonErrorCauses.3": "选项 E：把剩余角取成 $120^\\circ$；两个 $135^\\circ$ 已占去 $270^\\circ$。"
+      },
+      "en": {
+        "solution.examFocus": "Combine regular-polygon interior angles with angles around a point.",
+        "solution.reviewGuidance": "Count how many polygon interior angles occupy the full turn, then subtract their total from $360^\\circ$. Find one octagon's interior angle, subtract two such angles from a full turn, and calculate the product only at the end.",
+        "solution.commonErrorCauses.0": "Option A implies a remaining angle of $72^\\circ$, but the actual remainder after two interior angles is $90^\\circ$.",
+        "solution.commonErrorCauses.1": "Option B implies $b=80^\\circ$, which does not agree with the regular-octagon angles and the full turn.",
+        "solution.commonErrorCauses.2": "Option D corresponds to $b=100^\\circ$, exceeding the actual remaining angle by $10^\\circ$.",
+        "solution.commonErrorCauses.3": "Option E uses a remaining angle of $120^\\circ$, although two angles of $135^\\circ$ already occupy $270^\\circ$.",
+        "solution.correctSolution": "Given:\n- At a point, two interior angles of regular octagons meet without overlapping. Let $a$ be one octagon's interior angle and $b$ the remaining angle around the point. What is $ab$?\n\nSolution steps:\n1. Find the interior angle of a regular octagon, subtract two such angles from $360^\\circ$, and multiply the two required angles.\n2. A regular octagon has interior angle $a=(8-2)180^\\circ/8=135^\\circ$.\n3. Two such angles meet at the point, occupying $2a=270^\\circ$.\n4. Angles around a point sum to $360^\\circ$, so $b=360^\\circ-270^\\circ=90^\\circ$.\n5. $ab=135\\times90=12{,}150\\text{ degree}^2$.\n\nVerification:\n- $2(135^\\circ)+90^\\circ=360^\\circ$, confirming the angle partition.\n\nChecking the options:\n- C: matches $12,150\\text{ degree}^2$.\n- A: Dividing $9720$ by the correct $a=135^\\circ$ implies $b=72^\\circ$, but the remaining angle is $360^\\circ-270^\\circ=90^\\circ$.\n- B: $10800/135=80^\\circ$, so this option uses an $80^\\circ$ remainder rather than $90^\\circ$.\n- D: $13500/135=100^\\circ$, ten degrees more than the available angle around the point.\n- E: $16200/135=120^\\circ$, but two octagon angles already occupy $270^\\circ$, leaving only $90^\\circ$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-031-LR3",
+      "sourceHash": "ce50e1eddee82bac5fb3ed36d2ec1cf8c69be0a6769e0e1a098f0ed2ea059ea3",
+      "cn": {
+        "content.title": "三项相互独立的测试中，表现出某一特性的样本数分别为 $100$ 个（共 $10^6$ 个）、$100$ 个（共 $10^5$ 个）和 $10$ 个（共 $10^4$ 个）。",
+        "content.blocks.0.text": "三项相互独立的测试中，表现出某一特性的样本数分别为 $100$ 个（共 $10^6$ 个）、$100$ 个（共 $10^5$ 个）和 $10$ 个（共 $10^4$ 个）。",
+        "content.blocks.1.text": "一个新样本在全部三项测试中都表现出该特性的概率大约是多少？",
+        "content.options.0.text": "$1$／$10^6$",
+        "content.options.1.text": "$1$／$10^8$",
+        "content.options.2.text": "$1$／$10^{10}$",
+        "content.options.3.text": "$1$／$10^{12}$",
+        "content.options.4.text": "$1$／$10^{14}$",
+        "content.options.5.text": "$1$／$10^{16}$",
+        "solution.reviewGuidance": "多个独立事件同时发生时，概率相乘、指数相加；“$N$ 个中有一个”对应概率 $1/N$。先把每个样本比例化为 $10$ 的幂，求同时发生的概率时用乘法，最后转换成倒数形式。",
+        "solution.correctSolution": "已知条件:\n- 三项相互独立的测试中，表现出某一特性的样本数分别为 $100$ 个（共 $10^6$ 个）、$100$ 个（共 $10^5$ 个）和 $10$ 个（共 $10^4$ 个）。一个新样本在全部三项测试中都表现出该特性的概率大约是多少？\n\n解题步骤:\n1. 将每项测试的观测频率转换为概率；由于测试相互独立，将三个概率相乘。\n2. 三项测试各自的概率为 $100/10^6=10^{-4}$、$100/10^5=10^{-3}$ 和 $10/10^4=10^{-3}$。\n3. 测试相互独立，因此全部三项均表现出该特性的概率等于各概率的乘积。\n4. $10^{-4}\\times10^{-3}\\times10^{-3}=10^{-10}$。\n5. 概率 $10^{-10}$ 可表述为 $1$ 除以 $10^{10}$。\n\n验证:\n- $10^{-10}=1/10^{10}$，与倒数形式的概率表述一致。\n\n选项核对:\n- C：与 $1$ 除以 $10^{10}$ 一致。\n- A：$10^{-6}$ 比正确值大 $10^4$ 倍；正确值为 $10^{-10}$，该选项并非三个观测概率 $10^{-4},10^{-3},10^{-3}$ 的乘积。\n- B：$10^{-8}$ 比正确值大 $100$ 倍；指数应相加得到 $-4-3-3=-10$。\n- D：$10^{-12}$ 比正确值小 $100$ 倍，相当于多减了两个十的指数。\n- E：$10^{-14}$ 比三个测试概率的乘积小 $10^4$ 倍。\n- F：$10^{-16}$ 比正确值小 $10^6$ 倍；题目中没有其他需要相乘的独立概率因子。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：未得到三个独立概率的正确乘积，结果比正确概率大 $10^4$ 倍。",
+        "solution.commonErrorCauses.1": "选项 B：指数漏减了 $2$，得到的概率大了 $100$ 倍。",
+        "solution.commonErrorCauses.2": "选项 D：指数多减了 $2$，使概率只有正确值的百分之一。",
+        "solution.commonErrorCauses.3": "选项 E：指数多减了 $4$，结果比正确概率小 $10^4$ 倍。",
+        "solution.commonErrorCauses.4": "选项 F：结果比正确概率小 $10^6$ 倍，未得到三项独立概率的正确乘积。"
+      },
+      "en": {
+        "solution.examFocus": "Multiply independent-event probabilities and express the result as a reciprocal frequency.",
+        "solution.reviewGuidance": "For independent events occurring together, multiply probabilities and add exponents. A frequency of “1 in $N$” corresponds to probability $1/N$. Express each sample proportion as a power of $10$, multiply for all three tests, then express the result as “1 in”.",
+        "solution.commonErrorCauses.0": "Option A does not give the correct product of all three independent probabilities; the result is $10^4$ times too large.",
+        "solution.commonErrorCauses.1": "Option B omits a subtraction of $2$ in the exponent, making the probability $100$ times too large.",
+        "solution.commonErrorCauses.2": "Option D subtracts an extra $2$ from the exponent, making the probability one hundredth of the correct value.",
+        "solution.commonErrorCauses.3": "Option E subtracts an extra $4$ from the exponent, making the probability $10^4$ times too small.",
+        "solution.commonErrorCauses.4": "Option F gives a probability $10^6$ times too small, rather than the product of the three independent probabilities.",
+        "solution.correctSolution": "Given:\n- In three independent tests, $100$ of $10^6$, $100$ of $10^5$ and $10$ of $10^4$ samples show a particular property. Approximately what is the probability that a new sample shows the property in all three tests.\n\nSolution steps:\n1. Turn each observed frequency into a probability and multiply the three probabilities because the tests are independent.\n2. The three single-test probabilities are $100/10^6=10^{-4}$, $100/10^5=10^{-3}$, and $10/10^4=10^{-3}$.\n3. The tests are independent, so multiply the probabilities for all three properties.\n4. $10^{-4}\\times10^{-3}\\times10^{-3}=10^{-10}$.\n5. A probability of $10^{-10}$ is $1$ in $10^{10}$.\n\nVerification:\n- $10^{-10}=1/10^{10}$, so the reciprocal-frequency wording is consistent.\n\nChecking the options:\n- C: matches $1$ in $10^{10}$.\n- A: $10^{-6}$ is $10^4$ times larger than $10^{-10}$ and does not equal the product of all three observed rates $10^{-4},10^{-3},10^{-3}$.\n- B: $10^{-8}$ is $100$ times too large; the exponents must add to $-4-3-3=-10$.\n- D: $10^{-12}$ is $100$ times too small, corresponding to two extra negative powers of ten.\n- E: $10^{-14}$ is $10^4$ times smaller than the product of the three test probabilities.\n- F: $10^{-16}$ is $10^6$ times too small; no additional independent factors are present.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-032-LR3",
+      "sourceHash": "252aec960e775122678fc9ea80c6dba7a8661a6f2270a901f754b3aa65891ac5",
+      "cn": {
+        "content.title": "计算 $\\dfrac{2.8\\times10^9+2.8\\times10^8}{5.6\\times10^{10}}$。",
+        "content.blocks.0.text": "计算 $\\dfrac{2.8\\times10^9+2.8\\times10^8}{5.6\\times10^{10}}$。",
+        "solution.correctSolution": "已知条件:\n- 计算 $\\dfrac{2.8\\times10^9+2.8\\times10^8}{5.6\\times10^{10}}$。\n\n解题步骤:\n1. 从分子中提取公因数 $2.8\\times10^8$，便于分别处理系数与十的幂的除法。\n2. 分子可写为 $2.8\\times10^9+2.8\\times10^8=2.8\\times10^8(10+1)$。\n3. 因此分子为 $3.08\\times10^9$。\n4. 相除得 $(3.08/5.6)\\times10^{9-10}=0.55\\times10^{-1}$。\n5. 化为标准科学记数法，得到 $5.5\\times10^{-2}$。\n\n验证:\n- $5.5\\times10^{-2}=0.055$，且 $0.055(5.6\\times10^{10})=3.08\\times10^9$。\n\n选项核对:\n- C：与 $5.5\\times10^{-2}$ 一致。\n- A：$5.5\\times10^{-4}$ 仅为准确商 $5.5\\times10^{-2}$ 的百分之一，指数小了二。\n- B：$5.5\\times10^{-3}$ 比正确值小十倍，除法时多减了一个十的指数。\n- D：$5.5\\times10^{-1}$ 是准确值的十倍，指数大了一。\n- E：$5.5\\times10^{1}$ 是正确值的 $10^3$ 倍，且与分子小于分母这一大小关系矛盾。\n- F：$5.5\\times10^{2}$ 是正确值的 $10^4$ 倍，同样违反分子 $<$ 分母这一基本大小检验。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：指数少了两位，\n结果只有正确值的 $1/100$。",
+        "solution.commonErrorCauses.1": "选项 B：除法时多减了一个指数，\n结果缩小 $10$ 倍。",
+        "solution.commonErrorCauses.2": "选项 D：指数大 $1$，\n使结果放大十倍。",
+        "solution.commonErrorCauses.3": "选项 E：结果大了 $1000$ 倍；分子本来小于分母，\n商不可能大于 $1$。",
+        "solution.commonErrorCauses.4": "选项 F：结果大了 $10^4$ 倍，\n同时违反分子小于分母时商小于 $1$ 的数量级判断。"
+      },
+      "en": {
+        "solution.examFocus": "Calculate with scientific notation when the numerator contains addition, and check the order of magnitude.",
+        "solution.reviewGuidance": "For addition in scientific notation, first express both terms with the same power of ten. Use the decimal value $0.055$ as a magnitude check. Add the numerator terms only after aligning their exponents, then divide and write the result in standard form.",
+        "solution.commonErrorCauses.0": "Option A has an exponent two too small, giving only $1/100$ of the correct result.",
+        "solution.commonErrorCauses.1": "Option B subtracts one extra power of ten during division, making the result $10$ times too small.",
+        "solution.commonErrorCauses.2": "Option D has an exponent $1$ too large, making the result ten times too large.",
+        "solution.commonErrorCauses.3": "Option E is $1000$ times too large; since the numerator is smaller than the denominator, the quotient cannot exceed $1$.",
+        "solution.commonErrorCauses.4": "Option F is $10^4$ times too large and also contradicts the size check that a smaller numerator than denominator gives a quotient below $1$.",
+        "solution.correctSolution": "Given:\n- Evaluate $\\dfrac{2.8\\times10^9+2.8\\times10^8}{5.6\\times10^{10}}$.\n\nSolution steps:\n1. Factor $2.8\\times10^8$ from the numerator so that the coefficient and power-of-ten division are both visible.\n2. Factor the numerator: $2.8\\times10^9+2.8\\times10^8=2.8\\times10^8(10+1)$.\n3. Thus the numerator is $3.08\\times10^9$.\n4. Divide: $(3.08/5.6)\\times10^{9-10}=0.55\\times10^{-1}$.\n5. Normalize to $5.5\\times10^{-2}$.\n\nVerification:\n- $5.5\\times10^{-2}=0.055$, and $0.055(5.6\\times10^{10})=3.08\\times10^9$.\n\nChecking the options:\n- C: matches $5.5\\times10^{-2}$.\n- A: $5.5\\times10^{-4}$ is one hundredth of the exact quotient $5.5\\times10^{-2}$, so the exponent is two too small.\n- B: $5.5\\times10^{-3}$ is ten times too small; one power of ten was lost in the division.\n- D: $5.5\\times10^{-1}$ is ten times the exact value, so the exponent is one too large.\n- E: $5.5\\times10^{1}$ is $10^3$ times too large and is incompatible with a numerator smaller than the denominator.\n- F: $5.5\\times10^{2}$ is $10^4$ times too large and also violates the basic size check numerator $<$ denominator.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-034-LR3",
+      "sourceHash": "397373411c765530819aafe33d505e731c6e749412710ea9af5982f05700526d",
+      "cn": {
+        "content.title": "一个正多边形的内角为 $144^\\circ$，边长为 $9\\text{ cm}$。",
+        "content.blocks.0.text": "一个正多边形的内角为 $144^\\circ$，边长为 $9\\text{ cm}$。",
+        "content.blocks.1.text": "其周长是多少？",
+        "content.options.5.text": "还需要更多信息",
+        "solution.correctSolution": "已知条件:\n- 一个正多边形的内角为 $144^\\circ$，边长为 $9\\text{ cm}$。 其周长是多少？\n\n解题步骤:\n1. 用外角 $=180^\\circ-144^\\circ$ 求出边数，再乘边长。\n2. 外角为 $180^\\circ-144^\\circ=36^\\circ$。\n3. 正多边形的外角和为 $360^\\circ$。\n4. 边数为 $n=360/36=10$。\n5. 周长为 $10\\times9=90\\text{ cm}$。\n\n验证:\n- $10$ 个内角的和为 $10\\times144^\\circ=1440^\\circ=(10-2)180^\\circ$。\n\n选项核对:\n- C：与 $90\\text{ cm}$ 一致。\n- A：周长 $72$ 厘米对应 $8$ 条边，内角为 $135^\\circ$，不是 $144^\\circ$。\n- B：$81/9=9$ 条边，但正九边形的内角为 $140^\\circ$。\n- D：$99/9=11$ 条边；正十一边形的外角并非 $36^\\circ$。\n- E：$108/9=12$ 条边，对应内角 $150^\\circ$。\n- F：内角可确定外角，进而确定边数，因此已知信息充分。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：$72/9=8$ 边，\n对应内角 $135^\\circ$，不是题设多边形。",
+        "solution.commonErrorCauses.1": "选项 B：该周长对应九边形，\n其内角为 $140^\\circ$。",
+        "solution.commonErrorCauses.2": "选项 D：该选项隐含 $11$ 边，\n与外角 $36^\\circ$ 要求的 $10$ 边不符。",
+        "solution.commonErrorCauses.3": "选项 E：该周长对应十二边形，\n内角应为 $150^\\circ$。",
+        "solution.commonErrorCauses.4": "选项 F：内角已唯一确定外角 $36^\\circ$ 和边数 $10$，\n不需要更多信息。"
+      },
+      "en": {
+        "solution.examFocus": "Use a regular polygon's interior angle to find its exterior angle, number of sides and perimeter.",
+        "solution.reviewGuidance": "When a regular polygon's interior angle is given, first calculate the exterior angle $180^\\circ-I$. The exterior angles sum to $360^\\circ$. Use this to find the number of sides, then multiply by the side length.",
+        "solution.commonErrorCauses.0": "Option A: $72/9=8$ sides would give an interior angle of $135^\\circ$, so it is a different polygon.",
+        "solution.commonErrorCauses.1": "Option B corresponds to a regular nonagon, whose interior angle is $140^\\circ$.",
+        "solution.commonErrorCauses.2": "Option D implies $11$ sides, whereas an exterior angle of $36^\\circ$ requires $10$ sides.",
+        "solution.commonErrorCauses.3": "Option E corresponds to a regular dodecagon, whose interior angle is $150^\\circ$.",
+        "solution.commonErrorCauses.4": "Option F: The interior angle uniquely determines the exterior angle $36^\\circ$ and the number of sides $10$, so no further information is needed.",
+        "solution.correctSolution": "Given:\n- A regular polygon has interior angle $144^\\circ$ and side length $9\\text{ cm}$. What is its perimeter?\n\nSolution steps:\n1. Use exterior angle $=180^\\circ-144^\\circ$ to find the number of sides, then multiply by the side length.\n2. The exterior angle is $180^\\circ-144^\\circ=36^\\circ$.\n3. For a regular polygon, the exterior angles sum to $360^\\circ$.\n4. The number of sides is $n=360/36=10$.\n5. The perimeter is $10\\times9=90\\text{ cm}$.\n\nVerification:\n- $10$ interior angles have sum $10\\times144^\\circ=1440^\\circ=(10-2)180^\\circ$.\n\nChecking the options:\n- C: matches $90\\text{ cm}$.\n- A: A perimeter of $72$ cm would mean only $8$ sides, whose interior angle is $135^\\circ$, not $144^\\circ$.\n- B: $81/9=9$ sides, but a regular nonagon has interior angle $140^\\circ$.\n- D: $99/9=11$ sides; a regular hendecagon does not have exterior angle $36^\\circ$.\n- E: $108/9=12$ sides, which would give interior angle $150^\\circ$.\n- F: The interior angle determines the exterior angle and hence the side count, so the given information is sufficient.\n\nConclusion:\nTherefore the answer is C."
+      }
+    }
+  ]
+}

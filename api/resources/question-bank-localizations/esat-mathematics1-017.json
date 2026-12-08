@@ -1,0 +1,527 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "110000",
+  "questions": [
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E10-015",
+      "sourceHash": "d39ef89bad7bfae3d31c481e6e13aa3886a893ce6b0cae8068274a731a744e0b",
+      "cn": {
+        "solution.examFocus": "表达式与代数分式化简：先建立代数关系并保持等价变形，再代入或求解；本题的关键关系是 $\\frac{2m^3}{3p^5}$。",
+        "solution.reviewGuidance": "重做时写出 $2/3$、$\\frac{2m^3}{3p^5}$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、D 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 化简 $\\dfrac{84m^6p^2}{126m^3p^7}$。\n\n解题步骤:\n\n1. 将系数约分为 $2/3$，并将指数相减。\n2. 所得值为 $\\frac{2m^3}{3p^5}$，对应选项 E。\n3. 将 $\\frac{2m^3}{3p^5}$ 代入原关系并核对各项限制，确认选项 E。\n\n选项核对:\n\n- A:$\\frac{2p^5}{3m^3}$——将变量的分子、分母位置颠倒。\n- B:$\\frac{3m^3}{2p^5}$——将系数取倒数。\n- C:$\\frac{2m^2}{3p^5}$——少了一个 m 的幂次。\n- D:$\\frac{2m^3}{3p^9}$——将 p 的指数相加。\n- E:$\\frac{2m^3}{3p^5}$，是完整计算得到的结果。\n\n结论:\n\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A：顺序、方向或正负号处理反了。核对时应依次保留 $2/3$、$\\frac{2m^3}{3p^5}$，再得到$\\frac{2m^3}{3p^5}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：顺序、方向或正负号处理反了。核对时应依次保留 $2/3$、$\\frac{2m^3}{3p^5}$，再得到$\\frac{2m^3}{3p^5}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $2/3$、$\\frac{2m^3}{3p^5}$，再得到$\\frac{2m^3}{3p^5}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 D：代数展开、因式分解、幂或根式的处理不完整。核对时应依次保留 $2/3$、$\\frac{2m^3}{3p^5}$，再得到$\\frac{2m^3}{3p^5}$，并用原条件排除该选项。",
+        "content.title": "化简 $\\dfrac{84m^6p^2}{126m^3p^7}$。",
+        "content.blocks.0.text": "化简 $\\dfrac{84m^6p^2}{126m^3p^7}$。"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $2/3$, $\\frac{2m^3}{3p^5}$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, B, C, D alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Reversing an order, direction or sign. To check, retain the relationships $2/3$, $\\frac{2m^3}{3p^5}$ to obtain $\\frac{2m^3}{3p^5}$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing B: Reversing an order, direction or sign. To check, retain the relationships $2/3$, $\\frac{2m^3}{3p^5}$ to obtain $\\frac{2m^3}{3p^5}$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing C: Omitting a condition, term or factor. To check, retain the relationships $2/3$, $\\frac{2m^3}{3p^5}$ to obtain $\\frac{2m^3}{3p^5}$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing D: Mishandling expansion, factorisation, powers or radicals. To check, retain the relationships $2/3$, $\\frac{2m^3}{3p^5}$ to obtain $\\frac{2m^3}{3p^5}$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Simplifying expressions and algebraic fractions: establish an algebraic relationship and retain equivalent transformations before substituting or solving; the key relationship here is $\\frac{2m^3}{3p^5}$.",
+        "solution.correctSolution": "Given:\n\n- Simplify $\\dfrac{84m^6p^2}{126m^3p^7}$.\n\nSolution steps:\n\n1. Reduce coefficient to $2/3$ and subtract exponents.\n2. The resulting value is $\\frac{2m^3}{3p^5}$, which corresponds to option E.\n3. Substitute $\\frac{2m^3}{3p^5}$ into the original relation and verify every stated restriction; this confirms option E.\n\nOption check:\n\n- A:$\\frac{2p^5}{3m^3}$— Invert variables.\n- B:$\\frac{3m^3}{2p^5}$— Invert coefficient.\n- C:$\\frac{2m^2}{3p^5}$— Lose an m power.\n- D:$\\frac{2m^3}{3p^9}$— Add p exponents.\n- E:$\\frac{2m^3}{3p^5}$ is the result established by the completed calculation.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E10-016",
+      "sourceHash": "cc76756752206b6750bf4692d17de7c6b8cfb057c00777ca994e8de49512fac9",
+      "cn": {
+        "solution.examFocus": "基础图形面积与体积：标出图形中的角、边长与相似或圆性质，建立一条可检验的几何关系；本题的关键关系是 $y=2x+4$、$y=0$。",
+        "solution.reviewGuidance": "重做时写出 $y=0$、$2x-y=-4$、$x=-2$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 B、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 两条坐标轴与直线 $y=3$、$2x-y=-4$ 围成一个梯形，求其面积。\n\n解题步骤:\n\n1. 当 $y=0$ 时，直线 $2x-y=-4$ 给出 $x=-2$。\n2. 当 $y=3$ 时，同一直线给出 $x=-\\dfrac12$。\n3. 两条平行水平边的长度分别为 $2$ 和 $\\dfrac12$，高为 $3$。\n4. 因而面积为 $\\dfrac12\\left(2+\\dfrac12\\right)3=\\dfrac{15}{4}$。\n5. 根据原图或尺寸重新检查角度或长度关系及所需单位，确认选项 A。\n\n选项核对:\n\n- A:$\\frac{15}{4}$，是完整计算得到的结果。\n- B:$3$——只使用较小三角形。\n- C:$\\frac92$——对宽度求平均时出错。\n- D:$6$——使用宽度为二的长方形。\n- E:$\\frac{15}{2}$——遗漏因子二分之一。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：角关系或所在象限判断错误。核对时应依次保留 $y=0$、$2x-y=-4$、$x=-2$，再得到$\\frac{15}{4}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $y=0$、$2x-y=-4$、$x=-2$，再得到$\\frac{15}{4}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：角关系或所在象限判断错误。核对时应依次保留 $y=0$、$2x-y=-4$、$x=-2$，再得到$\\frac{15}{4}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $y=0$、$2x-y=-4$、$x=-2$，再得到$\\frac{15}{4}$，并用原条件排除该选项。",
+        "content.title": "两条坐标轴与直线 $y=3$、$2x-y=-4$ 围成一个梯形。它的面积是多少？",
+        "content.blocks.0.text": "两条坐标轴与直线 $y=3$、$2x-y=-4$ 围成一个梯形。它的面积是多少？"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $y=0$, $2x-y=-4$, $x=-2$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options B, C, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing B: Misidentifying an angle relationship or quadrant. To check, retain the relationships $y=0$, $2x-y=-4$, $x=-2$ to obtain $\\frac{15}{4}$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing C: Mishandling a quantity, condition or order of operations. To check, retain the relationships $y=0$, $2x-y=-4$, $x=-2$ to obtain $\\frac{15}{4}$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: Misidentifying an angle relationship or quadrant. To check, retain the relationships $y=0$, $2x-y=-4$, $x=-2$ to obtain $\\frac{15}{4}$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Omitting a condition, term or factor. To check, retain the relationships $y=0$, $2x-y=-4$, $x=-2$ to obtain $\\frac{15}{4}$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Areas and volumes of basic shapes: label angles and lengths and identify similarity or circle properties to establish a testable geometric relationship; the key relationships here are $y=2x+4$, $y=0$.",
+        "solution.correctSolution": "Given:\n\n- The axes and lines $y=3$ and $2x-y=-4$ enclose a trapezium. What is its area?\n\nSolution steps:\n\n1. Therefore, at $y=0$, the line $2x-y=-4$ gives $x=-2$.\n2. At $y=3$, the same line gives $x=-\\dfrac12$.\n3. The parallel horizontal sides have lengths $2$ and $\\dfrac12$, and the height is $3$.\n4. Hence the area is $\\dfrac12\\left(2+\\dfrac12\\right)3=\\dfrac{15}{4}$.\n5. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option A.\n\nOption check:\n\n- A:$\\frac{15}{4}$ is the result established by the completed calculation.\n- B:$3$— Use only the smaller triangle.\n- C:$\\frac92$— Average widths incorrectly.\n- D:$6$— Use a rectangle of width two.\n- E:$\\frac{15}{2}$— Omit the factor one half.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E10-017",
+      "sourceHash": "f2f7e89f361fc6277018eecad4f127cfc3c10cd850b71a37a83fad09402b9168",
+      "cn": {
+        "solution.examFocus": "圆、圆柱与复合立体：标出图形中的角、边长与相似或圆性质，建立一条可检验的几何关系；本题的关键关系是 $6(64)=384$。",
+        "solution.reviewGuidance": "重做时写出 $6(64)=384$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 一个正方体的体积为 $512\\text{ cm}^3$，求其总表面积。\n\n解题步骤:\n\n1. 根据题设，棱长为8。\n2. 表面积为 $6(64)=384$。\n3. 根据原图或尺寸重新检查角度或长度关系及所需单位，确认选项 B。\n\n选项核对:\n\n- A:$256$——只使用四个面。\n- B:$384$，是完整计算得到的结果。\n- C:$320$——只使用五个面。\n- D:$448$——使用七个面。\n- E:$512$——给出了体积。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $6(64)=384$，完整计算后得到$384$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $6(64)=384$，完整计算后得到$384$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $6(64)=384$，完整计算后得到$384$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：没有分清长度、面积、体积或周长所使用的尺度关系。核对时应回到关键关系 $6(64)=384$，完整计算后得到$384$，并用原条件排除该选项。",
+        "content.title": "一个正方体的体积为 $512\\text{ cm}^3$。它的总表面积是多少？",
+        "content.blocks.0.text": "一个正方体的体积为 $512\\text{ cm}^3$。它的总表面积是多少？"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $6(64)=384$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, C, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Mishandling a quantity, condition or order of operations. To check, return to the key relationship $6(64)=384$ and complete the calculation to obtain $384$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing C: Mishandling a quantity, condition or order of operations. To check, return to the key relationship $6(64)=384$ and complete the calculation to obtain $384$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: Mishandling a quantity, condition or order of operations. To check, return to the key relationship $6(64)=384$ and complete the calculation to obtain $384$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Confusing the scale relationships for length, area, volume or perimeter. To check, return to the key relationship $6(64)=384$ and complete the calculation to obtain $384$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Circles, cylinders and composite solids: label angles and lengths and identify similarity or circle properties to establish a testable geometric relationship; the key relationship here is $6(64)=384$.",
+        "solution.correctSolution": "Given:\n\n- A cube has volume $512\\text{ cm}^3$. What is its total surface area?\n\nSolution steps:\n\n1. From the stated conditions, side is 8.\n2. surface area is $6(64)=384$.\n3. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option B.\n\nOption check:\n\n- A:$256$— Use four faces.\n- B:$384$ is the result established by the completed calculation.\n- C:$320$— Use five faces.\n- D:$448$— Use seven faces.\n- E:$512$— Report volume.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E10-022",
+      "sourceHash": "bcd554eccca578863c6b66f64cab949fcfeef6f7a9b40182674e961cb5c2e425",
+      "cn": {
+        "solution.examFocus": "方程与联立方程：先建立代数关系并保持等价变形，再代入或求解；本题的关键关系是 $a/6+b/4=90$、$a/4+b/6=85$。",
+        "solution.reviewGuidance": "重做时写出 $a/6+b/4=90$、$a/4+b/6=85$、$12$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 行程的两部分长度为 $a$ 和 $b$。第一段速度为6米/秒，第二段为4米/秒，共需90秒；交换两段速度后共需85秒。求 $a+b$。\n\n解题步骤:\n\n1. 两次行驶时间给出 $a/6+b/4=90$ 和 $a/4+b/6=85$。\n2. 两式乘以 $12$，得 $2a+3b=1080$ 和 $3a+2b=1020$。\n3. 解得 $a=180$ 和 $b=240$，所以 $a+b=420$ 米。\n4. 根据原图或尺寸重新检查角度或长度关系及所需单位，确认选项 C。\n\n选项核对:\n\n- A:$400$ 米——总长400与 $b-a=60$ 联立给出 $a=170,b=230$；这些值使第一次行驶用时为 $515/6$ 秒，而非90秒。\n- B:$440$ 米——总长440与 $b-a=60$ 联立给出 $a=190,b=250$；这些值使第一次行驶用时为 $565/6$ 秒，而非90秒。\n- C:$420$ 米，是完整计算得到的结果。\n- D:$460$ 米——总长460与 $b-a=60$ 联立给出 $a=200,b=260$；这些值使第一次行驶用时为 $295/3$ 秒，而非90秒。\n- E:$480$ 米——总长480与 $b-a=60$ 联立给出 $a=210,b=270$；这些值使第一次行驶用时为 $205/2$ 秒，而非90秒。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应依次保留 $a/6+b/4=90$、$a/4+b/6=85$、$12$，再得到$420$ m，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：运算对象、条件或运算顺序处理错误。核对时应依次保留 $a/6+b/4=90$、$a/4+b/6=85$、$12$，再得到$420$ m，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应依次保留 $a/6+b/4=90$、$a/4+b/6=85$、$12$，再得到$420$ m，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $a/6+b/4=90$、$a/4+b/6=85$、$12$，再得到$420$ m，并用原条件排除该选项。",
+        "content.title": "一段行程分为长度为 $a$ 和 $b$ 的两部分。第一部分以6米/秒、第二部分以4米/秒行驶，共需90秒；交换两段速度后共需85秒。求 $a+b$。",
+        "content.blocks.0.text": "一段行程分为长度为 $a$ 和 $b$ 的两部分。第一部分以6米/秒、第二部分以4米/秒行驶，共需90秒；交换两段速度后共需85秒。求 $a+b$。",
+        "content.options.0.text": "$400$ 米",
+        "content.options.1.text": "$440$ 米",
+        "content.options.2.text": "$420$ 米",
+        "content.options.3.text": "$460$ 米",
+        "content.options.4.text": "$480$ 米"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $a/6+b/4=90$, $a/4+b/6=85$, $12$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, B, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Mishandling a quantity, condition or order of operations. To check, retain the relationships $a/6+b/4=90$, $a/4+b/6=85$, $12$ to obtain $420$ m; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing B: Mishandling a quantity, condition or order of operations. To check, retain the relationships $a/6+b/4=90$, $a/4+b/6=85$, $12$ to obtain $420$ m; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: Mishandling a quantity, condition or order of operations. To check, retain the relationships $a/6+b/4=90$, $a/4+b/6=85$, $12$ to obtain $420$ m; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Mishandling a quantity, condition or order of operations. To check, retain the relationships $a/6+b/4=90$, $a/4+b/6=85$, $12$ to obtain $420$ m; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Equations and simultaneous equations: establish an algebraic relationship and retain equivalent transformations before substituting or solving; the key relationships here are $a/6+b/4=90$, $a/4+b/6=85$.",
+        "solution.correctSolution": "Given:\n\n- A journey has parts of lengths $a$ and $b$. Travelling the first at 6 m/s and second at 4 m/s takes 90 s; reversing the speeds takes 85 s. Find $a+b$.\n\nSolution steps:\n\n1. Therefore, the two journey times give $a/6+b/4=90$ and $a/4+b/6=85$.\n2. Therefore, multiplying by $12$ gives $2a+3b=1080$ and $3a+2b=1020$.\n3. Therefore, solving gives $a=180$ and $b=240$, so $a+b=420$ m.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option C.\n\nOption check:\n\n- A:$400$ m — The total 400 together with $b-a=60$ gives $a=170,b=230$; these values make the first journey $515/6$ s, not 90 s.\n- B:$440$ m — The total 440 together with $b-a=60$ gives $a=190,b=250$; these values make the first journey $565/6$ s, not 90 s.\n- C:$420$ m is the result established by the completed calculation.\n- D:$460$ m — The total 460 together with $b-a=60$ gives $a=200,b=260$; these values make the first journey $295/3$ s, not 90 s.\n- E:$480$ m — The total 480 together with $b-a=60$ gives $a=210,b=270$; these values make the first journey $205/2$ s, not 90 s.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E10-023",
+      "sourceHash": "a69470dc7894f4f2fcfcba35e524ddbc1ca8da7eb26442ab757a0eeb94f05356",
+      "cn": {
+        "solution.examFocus": "四边形与三角形性质：标出图形中的角、边长与相似或圆性质，建立一条可检验的几何关系；本题的关键关系是 $30^\\circ$。",
+        "solution.reviewGuidance": "重做时写出 $360/12=30$、$30^\\circ$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 图中是一个正十二边形，求其中一个外角。\n\n解题步骤:\n\n1. 外角为 $360/12=30$ 度。\n2. 所得值为 $30^\\circ$，对应选项 C。\n3. 根据原图或尺寸重新检查角度或长度关系及所需单位，确认选项 C。\n\n选项核对:\n\n- A:$24^\\circ$——使用15条边。\n- B:$36^\\circ$——使用10条边。\n- C:$30^\\circ$，是完整计算得到的结果。\n- D:$45^\\circ$——使用8条边。\n- E:$60^\\circ$——使用6条边。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应依次保留 $360/12=30$、$30^\\circ$，再得到$30^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：运算对象、条件或运算顺序处理错误。核对时应依次保留 $360/12=30$、$30^\\circ$，再得到$30^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应依次保留 $360/12=30$、$30^\\circ$，再得到$30^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $360/12=30$、$30^\\circ$，再得到$30^\\circ$，并用原条件排除该选项。",
+        "content.title": "图中是一个正十二边形。求其中一个外角。",
+        "content.blocks.0.text": "图中是一个正十二边形。求其中一个外角。",
+        "content.blocks.1.alt": "题目示意图",
+        "content.images.0.alt": "题目示意图",
+        "content.images.0.svg.text.0": "正12边形"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $360/12=30$, $30^\\circ$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, B, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Mishandling a quantity, condition or order of operations. To check, retain the relationships $360/12=30$, $30^\\circ$ to obtain $30^\\circ$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing B: Mishandling a quantity, condition or order of operations. To check, retain the relationships $360/12=30$, $30^\\circ$ to obtain $30^\\circ$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: Mishandling a quantity, condition or order of operations. To check, retain the relationships $360/12=30$, $30^\\circ$ to obtain $30^\\circ$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Mishandling a quantity, condition or order of operations. To check, retain the relationships $360/12=30$, $30^\\circ$ to obtain $30^\\circ$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Properties of quadrilaterals and triangles: label angles and lengths and identify similarity or circle properties to establish a testable geometric relationship; the key relationship here is $30^\\circ$.",
+        "solution.correctSolution": "Given:\n\n- The diagram is a regular 12-sided polygon. Find one exterior angle.\n\nSolution steps:\n\n1. Therefore, exterior angle is $360/12=30$ degrees.\n2. The resulting value is $30^\\circ$, which corresponds to option C.\n3. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option C.\n\nOption check:\n\n- A:$24^\\circ$— Use 15 sides.\n- B:$36^\\circ$— Use 10 sides.\n- C:$30^\\circ$ is the result established by the completed calculation.\n- D:$45^\\circ$— Use 8 sides.\n- E:$60^\\circ$— Use 6 sides.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E10-024",
+      "sourceHash": "202fd4c621d87577654fc6257474f15eb9f3b80967ca413bbe41815509537913",
+      "cn": {
+        "solution.examFocus": "角度性质：标出图形中的角、边长与相似或圆性质，建立一条可检验的几何关系；本题的关键关系是 $40^\\circ$。",
+        "solution.reviewGuidance": "重做时写出 $x=8.$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 两条平行线被一条截线所截，标出的 $(4x+8)^\\circ$ 和 $(6x-8)^\\circ$ 为同位角，求该角大小。\n\n解题步骤:\n\n1. 令两个同位角的表达式相等，得 $x=8$。\n2. 该角为40度。\n3. 根据原图或尺寸重新检查角度或长度关系及所需单位，确认选项 D。\n\n选项核对:\n\n- A:$32^\\circ$——用 x 代替角的大小。\n- B:$36^\\circ$——漏掉相加的八。\n- C:$44^\\circ$——求解后又加了四度。\n- D:$40^\\circ$，是完整计算得到的结果。\n- E:$48^\\circ$——使用另一个表达式，但代入了错误的 x。\n\n结论:\n\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A：角关系或所在象限判断错误。核对时应回到关键关系 $x=8.$，完整计算后得到$40^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：漏掉题干中的一个条件、项或运算因子。核对时应回到关键关系 $x=8.$，完整计算后得到$40^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：角关系或所在象限判断错误。核对时应回到关键关系 $x=8.$，完整计算后得到$40^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：把题目要求的对象或关系换成了另一个对象或关系。核对时应回到关键关系 $x=8.$，完整计算后得到$40^\\circ$，并用原条件排除该选项。",
+        "content.title": "两条平行直线被一条截线所截。标出的角为 $(4x+8)^\\circ$ 和 $(6x-8)^\\circ$，它们是同位角。求该角的大小。",
+        "content.blocks.0.text": "两条平行直线被一条截线所截。标出的角为 $(4x+8)^\\circ$ 和 $(6x-8)^\\circ$，它们是同位角。求该角的大小。",
+        "content.blocks.1.alt": "题目示意图",
+        "content.images.0.alt": "题目示意图"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $x=8.$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, B, C, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Misidentifying an angle relationship or quadrant. To check, return to the key relationship $x=8.$ and complete the calculation to obtain $40^\\circ$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing B: Omitting a condition, term or factor. To check, return to the key relationship $x=8.$ and complete the calculation to obtain $40^\\circ$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing C: Misidentifying an angle relationship or quadrant. To check, return to the key relationship $x=8.$ and complete the calculation to obtain $40^\\circ$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Substituting a different quantity or relationship for the one required. To check, return to the key relationship $x=8.$ and complete the calculation to obtain $40^\\circ$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Angle properties: label angles and lengths and identify similarity or circle properties to establish a testable geometric relationship; the key relationship here is $40^\\circ$.",
+        "solution.correctSolution": "Given:\n\n- Two parallel lines are cut by a transversal. The labelled angles are $(4x+8)^\\circ$ and $(6x-8)^\\circ$ and are corresponding. Find the angle.\n\nSolution steps:\n\n1. Therefore, equate the corresponding-angle expressions to get $x=8$.\n2. The angle is 40 degrees.\n3. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option D.\n\nOption check:\n\n- A:$32^\\circ$— Use x in place of the angle.\n- B:$36^\\circ$— Omit the additive eight.\n- C:$44^\\circ$— Add four degrees after solving.\n- D:$40^\\circ$ is the result established by the completed calculation.\n- E:$48^\\circ$— Use the other expression with wrong x.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E10-025",
+      "sourceHash": "cef04feef601c042a5dea8905b6cb29730fb60773682666be116b6a1fdb73631",
+      "cn": {
+        "solution.examFocus": "方程与联立方程：先建立代数关系并保持等价变形，再代入或求解；本题的关键关系是 $12$。",
+        "solution.reviewGuidance": "重做时写出 $x=3$、$y=4$、$12$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、D 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 方程为 $x+2y=11$ 和 $3x-y=5$，求 $xy$。\n\n解题步骤:\n\n1. 解得 $x=3$ 和 $y=4$。\n2. 因此乘积为12。\n3. 所得值为 $12$，对应选项 E。\n4. 将 $12$ 代入原关系并核对各项限制，确认选项 E。\n\n选项核对:\n\n- A:$6$——使用两数之和。\n- B:$8$——使用两数之差。\n- C:$10$——对 x 加两倍 y 的计算有误。\n- D:$15$——使用系数的乘积。\n- E:$12$，是完整计算得到的结果。\n\n结论:\n\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应依次保留 $x=3$、$y=4$、$12$，再得到$12$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：运算对象、条件或运算顺序处理错误。核对时应依次保留 $x=3$、$y=4$、$12$，再得到$12$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $x=3$、$y=4$、$12$，再得到$12$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 D：运算对象、条件或运算顺序处理错误。核对时应依次保留 $x=3$、$y=4$、$12$，再得到$12$，并用原条件排除该选项。",
+        "content.title": "方程为 $x+2y=11$ 和 $3x-y=5$。求 $xy$。",
+        "content.blocks.0.text": "方程为 $x+2y=11$ 和 $3x-y=5$。求 $xy$。"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $x=3$, $y=4$, $12$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, B, C, D alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Mishandling a quantity, condition or order of operations. To check, retain the relationships $x=3$, $y=4$, $12$ to obtain $12$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing B: Mishandling a quantity, condition or order of operations. To check, retain the relationships $x=3$, $y=4$, $12$ to obtain $12$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing C: Mishandling a quantity, condition or order of operations. To check, retain the relationships $x=3$, $y=4$, $12$ to obtain $12$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing D: Mishandling a quantity, condition or order of operations. To check, retain the relationships $x=3$, $y=4$, $12$ to obtain $12$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Equations and simultaneous equations: establish an algebraic relationship and retain equivalent transformations before substituting or solving; the key relationship here is $12$.",
+        "solution.correctSolution": "Given:\n\n- The equations are $x+2y=11$ and $3x-y=5$. Find $xy$.\n\nSolution steps:\n\n1. Solve to get $x=3$ and $y=4$.\n2. Therefore, product 12.\n3. The resulting value is $12$, which corresponds to option E.\n4. Substitute $12$ into the original relation and verify every stated restriction; this confirms option E.\n\nOption check:\n\n- A:$6$— Use sum.\n- B:$8$— Use difference.\n- C:$10$— Use x plus twice y incorrectly.\n- D:$15$— Use a coefficient product.\n- E:$12$ is the result established by the completed calculation.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E10-026",
+      "sourceHash": "ebb22bbe5cecbbcfd7abe687aa7681d074541a64ba270452b1c5b1cbd98563d8",
+      "cn": {
+        "solution.examFocus": "方程与联立方程：先建立代数关系并保持等价变形，再代入或求解；本题的关键关系是 $P-6=4(C-6)$、$P+6=2(C+6)$。",
+        "solution.reviewGuidance": "重做时写出 $P-6=4(C-6)$、$P+6=2(C+6)$、$P=4C-18$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 六年前家长的年龄是孩子的四倍，六年后将是孩子的两倍，求孩子现在的年龄。\n\n解题步骤:\n\n1. 设家长和孩子现在的年龄分别为 $P$ 和 $C$。\n2. 则 $P-6=4(C-6)$，$P+6=2(C+6)$。\n3. 因此 $P=4C-18$，$P=2C+6$。\n4. 令两式相等，得 $2C=24$，所以 $C=12$。\n5. 将 $12$ 代入原关系并核对各项限制，确认选项 B。\n\n选项核对:\n\n- A:$18$——代入 $C=18$ 后，过去条件给出的家长年龄为 $P=54$，未来条件给出 $P=42$，两者不一致。\n- B:$12$，是完整计算得到的结果。\n- C:$14$——代入 $C=14$ 后，家长年龄分别为 $P=38$ 和 $P=34$，不一致。\n- D:$16$——代入 $C=16$ 后，家长年龄分别为 $P=46$ 和 $P=38$，不一致。\n- E:$10$——代入 $C=10$ 后，家长年龄分别为 $P=22$ 和 $P=26$，不一致。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应依次保留 $P-6=4(C-6)$、$P+6=2(C+6)$、$P=4C-18$，再得到$12$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $P-6=4(C-6)$、$P+6=2(C+6)$、$P=4C-18$，再得到$12$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应依次保留 $P-6=4(C-6)$、$P+6=2(C+6)$、$P=4C-18$，再得到$12$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $P-6=4(C-6)$、$P+6=2(C+6)$、$P=4C-18$，再得到$12$，并用原条件排除该选项。",
+        "content.title": "六年前，一位家长的年龄是孩子的四倍。六年后，这位家长的年龄将是孩子的两倍。求孩子现在的年龄。",
+        "content.blocks.0.text": "六年前，一位家长的年龄是孩子的四倍。六年后，这位家长的年龄将是孩子的两倍。求孩子现在的年龄。"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $P-6=4(C-6)$, $P+6=2(C+6)$, $P=4C-18$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, C, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Mishandling a quantity, condition or order of operations. To check, retain the relationships $P-6=4(C-6)$, $P+6=2(C+6)$, $P=4C-18$ to obtain $12$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing C: Mishandling a quantity, condition or order of operations. To check, retain the relationships $P-6=4(C-6)$, $P+6=2(C+6)$, $P=4C-18$ to obtain $12$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: Mishandling a quantity, condition or order of operations. To check, retain the relationships $P-6=4(C-6)$, $P+6=2(C+6)$, $P=4C-18$ to obtain $12$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Mishandling a quantity, condition or order of operations. To check, retain the relationships $P-6=4(C-6)$, $P+6=2(C+6)$, $P=4C-18$ to obtain $12$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Equations and simultaneous equations: establish an algebraic relationship and retain equivalent transformations before substituting or solving; the key relationships here are $P-6=4(C-6)$, $P+6=2(C+6)$.",
+        "solution.correctSolution": "Given:\n\n- Six years ago, a parent was four times a child’s age. Six years from now, the parent will be twice the child’s age. Find the child’s current age.\n\nSolution steps:\n\n1. Let the current parent and child ages be $P$ and $C$.\n2. Therefore, $P-6=4(C-6)$ and $P+6=2(C+6)$.\n3. Therefore, $P=4C-18$ and $P=2C+6$.\n4. Equating these gives $2C=24$, so $C=12$.\n5. Substitute $12$ into the original relation and verify every stated restriction; this confirms option B.\n\nOption check:\n\n- A:$18$— Substituting $C=18$ gives incompatible parent ages $P=54$ from the past condition and $P=42$ from the future condition.\n- B:$12$ is the result established by the completed calculation.\n- C:$14$— Substituting $C=14$ gives incompatible parent ages $P=38$ and $P=34$.\n- D:$16$— Substituting $C=16$ gives incompatible parent ages $P=46$ and $P=38$.\n- E:$10$— Substituting $C=10$ gives incompatible parent ages $P=22$ and $P=26$.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E10-027",
+      "sourceHash": "bd9d32219398bcc69fd89d961a40653a8fc2b5d0afab8bfded0549aeb9f588c6",
+      "cn": {
+        "solution.examFocus": "角度性质：标出图形中的角、边长与相似或圆性质，建立一条可检验的几何关系；本题的关键关系是 $58^\\circ$。",
+        "solution.reviewGuidance": "重做时写出 $58^\\circ$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 圆心为 O，弦 AB 所对的圆心角为 $116^\\circ$，求 AB 在优弧上一点所对的角。\n\n解题步骤:\n\n1. 圆周角为圆心角的一半，即58度。\n2. 所得值为 $58^\\circ$，对应选项 B。\n3. 根据原图或尺寸重新检查角度或长度关系及所需单位，确认选项 B。\n\n选项核对:\n\n- A:$29^\\circ$——取圆心角的四分之一。\n- B:$58^\\circ$，是完整计算得到的结果。\n- C:$48^\\circ$——使用余角。\n- D:$64^\\circ$——使用补角关系。\n- E:$116^\\circ$——直接使用圆心角。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：角关系或所在象限判断错误。核对时应回到关键关系 $58^\\circ$，完整计算后得到$58^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $58^\\circ$，完整计算后得到$58^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $58^\\circ$，完整计算后得到$58^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：角关系或所在象限判断错误。核对时应回到关键关系 $58^\\circ$，完整计算后得到$58^\\circ$，并用原条件排除该选项。",
+        "content.title": "在圆的示意图中，O 为圆心。弦 AB 所对的圆心角为 $116^\\circ$。求 AB 在优弧上一点所对的角。",
+        "content.blocks.0.text": "在圆的示意图中，O 为圆心。弦 AB 所对的圆心角为 $116^\\circ$。求 AB 在优弧上一点所对的角。",
+        "content.blocks.1.alt": "题目示意图",
+        "content.images.0.alt": "题目示意图"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $58^\\circ$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, C, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Misidentifying an angle relationship or quadrant. To check, return to the key relationship $58^\\circ$ and complete the calculation to obtain $58^\\circ$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing C: Mishandling a quantity, condition or order of operations. To check, return to the key relationship $58^\\circ$ and complete the calculation to obtain $58^\\circ$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: Mishandling a quantity, condition or order of operations. To check, return to the key relationship $58^\\circ$ and complete the calculation to obtain $58^\\circ$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Misidentifying an angle relationship or quadrant. To check, return to the key relationship $58^\\circ$ and complete the calculation to obtain $58^\\circ$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Angle properties: label angles and lengths and identify similarity or circle properties to establish a testable geometric relationship; the key relationship here is $58^\\circ$.",
+        "solution.correctSolution": "Given:\n\n- In the circle diagram, O is the centre. The central angle subtending chord AB is $116^\\circ$. Find the angle subtended by AB at a point on the major arc.\n\nSolution steps:\n\n1. Angle at circumference is half central angle, 58 degrees.\n2. The resulting value is $58^\\circ$, which corresponds to option B.\n3. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option B.\n\nOption check:\n\n- A:$29^\\circ$— Quarter central angle.\n- B:$58^\\circ$ is the result established by the completed calculation.\n- C:$48^\\circ$— Use complement.\n- D:$64^\\circ$— Use supplement relation.\n- E:$116^\\circ$— Use central angle.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E11-001",
+      "sourceHash": "12dae603afb6e58e736f69744ed361489078fcd9909673969d554102087f89b8",
+      "cn": {
+        "solution.examFocus": "正比例与反比例：先统一比例单位并写出缩放因子，再把同一因子作用到对应量；本题的关键关系是 $f^{-3}=f^{1/2+n}$。",
+        "solution.reviewGuidance": "重做时写出 $f^{-3}=f^{1/2+n}$、$n=-\\dfrac72$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 正量满足 $c\\propto f^{-3}$、$d\\propto f^{1/2}$ 和 $c=df^n$，求 $n$。\n\n解题步骤:\n\n1. 比较 $f$ 的指数：$f^{-3}=f^{1/2+n}$。\n2. 令指数相等，得 $-3=\\dfrac12+n$，所以 $n=-\\dfrac72$。\n3. 将 $-\\frac72$ 代入原关系并核对各项限制，确认选项 C。\n\n选项核对:\n\n- A:$-4$——相减顺序错误。\n- B:$-3$——忽略 d。\n- C:$-\\frac72$，是完整计算得到的结果。\n- D:$\\frac52$——指数相加时忽略符号。\n- E:$\\frac72$——取正的差。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A：把题目要求的对象或关系换成了另一个对象或关系。核对时应依次保留 $f^{-3}=f^{1/2+n}$、$n=-\\dfrac72$，再得到$-\\frac72$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $f^{-3}=f^{1/2+n}$、$n=-\\dfrac72$，再得到$-\\frac72$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：顺序、方向或正负号处理反了。核对时应依次保留 $f^{-3}=f^{1/2+n}$、$n=-\\dfrac72$，再得到$-\\frac72$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：顺序、方向或正负号处理反了。核对时应依次保留 $f^{-3}=f^{1/2+n}$、$n=-\\dfrac72$，再得到$-\\frac72$，并用原条件排除该选项。",
+        "content.title": "正量满足 $c\\propto f^{-3}$、$d\\propto f^{1/2}$ 和 $c=df^n$。求 $n$。",
+        "content.blocks.0.text": "正量满足 $c\\propto f^{-3}$、$d\\propto f^{1/2}$ 和 $c=df^n$。求 $n$。"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $f^{-3}=f^{1/2+n}$, $n=-\\dfrac72$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, B, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Substituting a different quantity or relationship for the one required. To check, retain the relationships $f^{-3}=f^{1/2+n}$, $n=-\\dfrac72$ to obtain $-\\frac72$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing B: Omitting a condition, term or factor. To check, retain the relationships $f^{-3}=f^{1/2+n}$, $n=-\\dfrac72$ to obtain $-\\frac72$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: Reversing an order, direction or sign. To check, retain the relationships $f^{-3}=f^{1/2+n}$, $n=-\\dfrac72$ to obtain $-\\frac72$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Reversing an order, direction or sign. To check, retain the relationships $f^{-3}=f^{1/2+n}$, $n=-\\dfrac72$ to obtain $-\\frac72$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Direct and inverse proportion: use consistent ratio units and write the scale factor, then apply the same factor to corresponding quantities; the key relationship here is $f^{-3}=f^{1/2+n}$.",
+        "solution.correctSolution": "Given:\n\n- Positive quantities satisfy $c\\propto f^{-3}$, $d\\propto f^{1/2}$ and $c=df^n$. Find $n$.\n\nSolution steps:\n\n1. Compare powers of $f$: $f^{-3}=f^{1/2+n}$.\n2. Equating the exponents gives $-3=\\dfrac12+n$, so $n=-\\dfrac72$.\n3. Substitute $-\\frac72$ into the original relation and verify every stated restriction; this confirms option C.\n\nOption check:\n\n- A:$-4$— Subtract in wrong order.\n- B:$-3$— Ignore d.\n- C:$-\\frac72$ is the result established by the completed calculation.\n- D:$\\frac52$— Add exponents without sign.\n- E:$\\frac72$— Use positive difference.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E11-002",
+      "sourceHash": "358904207192da7deeabae580b7d0977050fa19dbf5f0b8155103ebd7fef8a22",
+      "cn": {
+        "solution.examFocus": "分数、根式与圆周率的精确计算：保持精确值与正确运算顺序，最后才按题意近似或比较；本题的关键关系是 $5\\sqrt3-4\\sqrt3+3\\sqrt3=4\\sqrt3$。",
+        "solution.reviewGuidance": "重做时写出 $5\\sqrt3-4\\sqrt3+3\\sqrt3=4\\sqrt3$、$4\\sqrt3$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 化简 $\\sqrt{75}-2\\sqrt{12}+\\sqrt{27}$。\n\n解题步骤:\n\n1. 化为 $5\\sqrt3-4\\sqrt3+3\\sqrt3=4\\sqrt3$。\n2. 所得值为 $4\\sqrt3$，对应选项 D。\n3. 将 $4\\sqrt3$ 代入原关系并核对各项限制，确认选项 D。\n\n选项核对:\n\n- A:$2\\sqrt3$——漏掉一项。\n- B:$3\\sqrt3$——将各项都相减。\n- C:$5\\sqrt3$——只使用第一项。\n- D:$4\\sqrt3$，是完整计算得到的结果。\n- E:$6\\sqrt3$——系数相加有误。\n\n结论:\n\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $5\\sqrt3-4\\sqrt3+3\\sqrt3=4\\sqrt3$、$4\\sqrt3$，再得到$4\\sqrt3$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：运算对象、条件或运算顺序处理错误。核对时应依次保留 $5\\sqrt3-4\\sqrt3+3\\sqrt3=4\\sqrt3$、$4\\sqrt3$，再得到$4\\sqrt3$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $5\\sqrt3-4\\sqrt3+3\\sqrt3=4\\sqrt3$、$4\\sqrt3$，再得到$4\\sqrt3$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $5\\sqrt3-4\\sqrt3+3\\sqrt3=4\\sqrt3$、$4\\sqrt3$，再得到$4\\sqrt3$，并用原条件排除该选项。",
+        "content.title": "化简 $\\sqrt{75}-2\\sqrt{12}+\\sqrt{27}$。",
+        "content.blocks.0.text": "化简 $\\sqrt{75}-2\\sqrt{12}+\\sqrt{27}$。"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $5\\sqrt3-4\\sqrt3+3\\sqrt3=4\\sqrt3$, $4\\sqrt3$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, B, C, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Omitting a condition, term or factor. To check, retain the relationships $5\\sqrt3-4\\sqrt3+3\\sqrt3=4\\sqrt3$, $4\\sqrt3$ to obtain $4\\sqrt3$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing B: Mishandling a quantity, condition or order of operations. To check, retain the relationships $5\\sqrt3-4\\sqrt3+3\\sqrt3=4\\sqrt3$, $4\\sqrt3$ to obtain $4\\sqrt3$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing C: Mishandling a quantity, condition or order of operations. To check, retain the relationships $5\\sqrt3-4\\sqrt3+3\\sqrt3=4\\sqrt3$, $4\\sqrt3$ to obtain $4\\sqrt3$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Mishandling a quantity, condition or order of operations. To check, retain the relationships $5\\sqrt3-4\\sqrt3+3\\sqrt3=4\\sqrt3$, $4\\sqrt3$ to obtain $4\\sqrt3$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Exact calculations with fractions, surds and pi: retain exact values and the correct order of operations, approximating or comparing only at the end as required; the key relationship here is $5\\sqrt3-4\\sqrt3+3\\sqrt3=4\\sqrt3$.",
+        "solution.correctSolution": "Given:\n\n- Simplify $\\sqrt{75}-2\\sqrt{12}+\\sqrt{27}$.\n\nSolution steps:\n\n1. Convert to $5\\sqrt3-4\\sqrt3+3\\sqrt3=4\\sqrt3$.\n2. The resulting value is $4\\sqrt3$, which corresponds to option D.\n3. Substitute $4\\sqrt3$ into the original relation and verify every stated restriction; this confirms option D.\n\nOption check:\n\n- A:$2\\sqrt3$— Lose one term.\n- B:$3\\sqrt3$— Subtract all terms.\n- C:$5\\sqrt3$— Use first term only.\n- D:$4\\sqrt3$ is the result established by the completed calculation.\n- E:$6\\sqrt3$— Add coefficients incorrectly.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E11-003",
+      "sourceHash": "578a7d72789ff91dcd67c4b4aac56ef3e2eaf83b608f99ea596987f6c6a79d38",
+      "cn": {
+        "solution.examFocus": "数的大小与不等号：保持精确值与正确运算顺序，最后才按题意近似或比较；本题的关键关系是 $360$。",
+        "solution.reviewGuidance": "重做时写出 $1/20$、$360$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、D 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 一个数的四分之三的三分之一的五分之一为18，求这个数。\n\n解题步骤:\n\n1. 对应的分数为 $1/20$。\n2. 因此这个数为360。\n3. 所得值为 $360$，对应选项 E。\n\n选项核对:\n\n- A:$240$——只对一部分取倒数。\n- B:$300$——使用因子15。\n- C:$480$——使用因子27。\n- D:$420$——使用因子23。\n- E:$360$，是完整计算得到的结果。\n\n结论:\n\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A：顺序、方向或正负号处理反了。核对时应依次保留 $1/20$、$360$，再得到$360$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：代数展开、因式分解、幂或根式的处理不完整。核对时应依次保留 $1/20$、$360$，再得到$360$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：代数展开、因式分解、幂或根式的处理不完整。核对时应依次保留 $1/20$、$360$，再得到$360$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 D：代数展开、因式分解、幂或根式的处理不完整。核对时应依次保留 $1/20$、$360$，再得到$360$，并用原条件排除该选项。",
+        "content.title": "一个数的四分之三的三分之一的五分之一为18。求这个数。",
+        "content.blocks.0.text": "一个数的四分之三的三分之一的五分之一为18。求这个数。"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $1/20$, $360$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, B, C, D alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Reversing an order, direction or sign. To check, retain the relationships $1/20$, $360$ to obtain $360$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing B: Mishandling expansion, factorisation, powers or radicals. To check, retain the relationships $1/20$, $360$ to obtain $360$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing C: Mishandling expansion, factorisation, powers or radicals. To check, retain the relationships $1/20$, $360$ to obtain $360$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing D: Mishandling expansion, factorisation, powers or radicals. To check, retain the relationships $1/20$, $360$ to obtain $360$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Number size and inequality signs: retain exact values and the correct order of operations, approximating or comparing only at the end as required; the key relationship here is $360$.",
+        "solution.correctSolution": "Given:\n\n- One fifth of one third of three quarters of a number is 18. Find the number.\n\nSolution steps:\n\n1. The fraction is $1/20$.\n2. Therefore, the number is 360.\n3. The resulting value is $360$, which corresponds to option E.\n\nOption check:\n\n- A:$240$— Invert only part.\n- B:$300$— Use factor 15.\n- C:$480$— Use factor 27.\n- D:$420$— Use factor 23.\n- E:$360$ is the result established by the completed calculation.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E11-004",
+      "sourceHash": "3ce5112a633c451bee7fcb0a588312d49eff69c6b0214d5c949174b7f5399670",
+      "cn": {
+        "solution.examFocus": "方程与联立方程：先建立代数关系并保持等价变形，再代入或求解；本题的关键关系是 $3a-2-7=0$、$a=3$。",
+        "solution.reviewGuidance": "重做时写出 $3a-2-7=0$、$a=3.$、$9+b-11=0$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 B、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 直线 $ax+2y-7=0$ 和 $3x-by-11=0$ 相交于 $(3,-1)$，求 $a+b$。\n\n解题步骤:\n\n1. 第一个方程给出 $3a-2-7=0$，$a=3.$ 第二个方程给出 $9+b-11=0$，$b=2.$ 和为5。\n2. 计算可得。\n3. 将 $5$ 代入原关系并核对各项限制，确认选项 A。\n\n选项核对:\n\n- A:$5$，是完整计算得到的结果。\n- B:$2$——只给出 b。\n- C:$3$——只给出 a。\n- D:$4$——b 的符号处理错误。\n- E:$1$——将两个系数各减了两次。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：把中间量或尚未完成的结果当成最终答案。核对时应依次保留 $3a-2-7=0$、$a=3.$、$9+b-11=0$，再得到$5$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：把中间量或尚未完成的结果当成最终答案。核对时应依次保留 $3a-2-7=0$、$a=3.$、$9+b-11=0$，再得到$5$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：顺序、方向或正负号处理反了。核对时应依次保留 $3a-2-7=0$、$a=3.$、$9+b-11=0$，再得到$5$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $3a-2-7=0$、$a=3.$、$9+b-11=0$，再得到$5$，并用原条件排除该选项。",
+        "content.title": "直线 $ax+2y-7=0$ 和 $3x-by-11=0$ 相交于 $(3,-1)$。求 $a+b$。",
+        "content.blocks.0.text": "直线 $ax+2y-7=0$ 和 $3x-by-11=0$ 相交于 $(3,-1)$。求 $a+b$。"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $3a-2-7=0$, $a=3.$, $9+b-11=0$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options B, C, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing B: Treating an intermediate or incomplete result as the final answer. To check, retain the relationships $3a-2-7=0$, $a=3.$, $9+b-11=0$ to obtain $5$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing C: Treating an intermediate or incomplete result as the final answer. To check, retain the relationships $3a-2-7=0$, $a=3.$, $9+b-11=0$ to obtain $5$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: Reversing an order, direction or sign. To check, retain the relationships $3a-2-7=0$, $a=3.$, $9+b-11=0$ to obtain $5$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Mishandling a quantity, condition or order of operations. To check, retain the relationships $3a-2-7=0$, $a=3.$, $9+b-11=0$ to obtain $5$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Equations and simultaneous equations: establish an algebraic relationship and retain equivalent transformations before substituting or solving; the key relationships here are $3a-2-7=0$, $a=3$.",
+        "solution.correctSolution": "Given:\n\n- The lines $ax+2y-7=0$ and $3x-by-11=0$ meet at $(3,-1)$. Find $a+b$.\n\nSolution steps:\n\n1. First equation gives $3a-2-7=0$, $a=3.$ Second gives $9+b-11=0$, $b=2.$ Sum 5.\n2. Calculate to obtain .\n3. Substitute $5$ into the original relation and verify every stated restriction; this confirms option A.\n\nOption check:\n\n- A:$5$ is the result established by the completed calculation.\n- B:$2$— Report b.\n- C:$3$— Report a.\n- D:$4$— Use a sign error in b.\n- E:$1$— Subtract both coefficients twice.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E11-005",
+      "sourceHash": "6c2b2f32907b62adea8d77aaeeb37ba4f496daae0cdae923485a05bbee6a6f01",
+      "cn": {
+        "solution.examFocus": "分组数据图与直方图：把题面条件转化为一条可逐步核验的数学关系，再完成计算；本题的关键关系是 $68.8$。",
+        "solution.reviewGuidance": "重做时写出 $68.8$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 三个班的平均分分别为62、68和74，人数分别为20、25和30，求总平均分。\n\n解题步骤:\n\n1. 加权总分为5160，总人数为75。\n2. 根据题设，得到68.8。\n3. 所得值为 $68.8$，对应选项 B。\n\n选项核对:\n\n- A:$67.2$——对各班平均分进行等权平均。\n- B:$68.8$，是完整计算得到的结果。\n- C:$68.0$——使用中间的平均分。\n- D:$69.6$——将权重顺序颠倒。\n- E:$70.4$——取整过度。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $68.8$，完整计算后得到$68.8$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $68.8$，完整计算后得到$68.8$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：顺序、方向或正负号处理反了。核对时应回到关键关系 $68.8$，完整计算后得到$68.8$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：在得到最终结果前提前近似或错误取整。核对时应回到关键关系 $68.8$，完整计算后得到$68.8$，并用原条件排除该选项。",
+        "content.title": "三个班的平均分分别为62、68和74，对应人数分别为20、25和30。求所有学生的总平均分。",
+        "content.blocks.0.text": "三个班的平均分分别为62、68和74，对应人数分别为20、25和30。求所有学生的总平均分。"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $68.8$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, C, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Mishandling a quantity, condition or order of operations. To check, return to the key relationship $68.8$ and complete the calculation to obtain $68.8$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing C: Mishandling a quantity, condition or order of operations. To check, return to the key relationship $68.8$ and complete the calculation to obtain $68.8$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: Reversing an order, direction or sign. To check, return to the key relationship $68.8$ and complete the calculation to obtain $68.8$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Approximating too early or rounding incorrectly. To check, return to the key relationship $68.8$ and complete the calculation to obtain $68.8$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Grouped-data graphs and histograms: translate the given conditions into a mathematical relationship that can be checked step by step, then calculate; the key relationship here is $68.8$.",
+        "solution.correctSolution": "Given:\n\n- Three classes have mean scores 62, 68 and 74 with 20, 25 and 30 students respectively. Find the overall mean.\n\nSolution steps:\n\n1. Weighted total is 5160 over 75.\n2. From the stated conditions, this gives 68.8.\n3. The resulting value is $68.8$, which corresponds to option B.\n\nOption check:\n\n- A:$67.2$— Average class means equally.\n- B:$68.8$ is the result established by the completed calculation.\n- C:$68.0$— Use middle mean.\n- D:$69.6$— Weight in reverse.\n- E:$70.4$— Round too far.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E11-006",
+      "sourceHash": "1802b453b7cef1fcd733fa40eec78d4b12d06186ea6928a206bbf0900ca2641c",
+      "cn": {
+        "solution.examFocus": "按比例分配：先统一比例单位并写出缩放因子，再把同一因子作用到对应量；本题的关键关系是 $15:8$。",
+        "solution.reviewGuidance": "重做时写出 $E=18$、$C=15$、$D=8.$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 已知比例 $C:E=5:6$ 和 $D:E=4:9$，求 $C:D$。\n\n解题步骤:\n\n1. 统一为 $E=18$，则 $C=15$，$D=8$。\n2. 所得值为 $15:8$，对应选项 C。\n3. 将结果代入原比例，核对各部分能否还原给定总量，确认选项 C。\n\n选项核对:\n\n- A:$5:4$——只比较比例中的前项。\n- B:$10:9$——只缩放一个比例。\n- C:$15:8$，是完整计算得到的结果。\n- D:$15:16$——对 D 取倒数。\n- E:$20:27$——组合两个后项。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应依次保留 $E=18$、$C=15$、$D=8.$，再得到$15:8$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：没有分清长度、面积、体积或周长所使用的尺度关系。核对时应依次保留 $E=18$、$C=15$、$D=8.$，再得到$15:8$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：顺序、方向或正负号处理反了。核对时应依次保留 $E=18$、$C=15$、$D=8.$，再得到$15:8$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $E=18$、$C=15$、$D=8.$，再得到$15:8$，并用原条件排除该选项。",
+        "content.title": "已知比例 $C:E=5:6$ 和 $D:E=4:9$。求 $C:D$。",
+        "content.blocks.0.text": "已知比例 $C:E=5:6$ 和 $D:E=4:9$。求 $C:D$。"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $E=18$, $C=15$, $D=8.$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, B, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Mishandling a quantity, condition or order of operations. To check, retain the relationships $E=18$, $C=15$, $D=8.$ to obtain $15:8$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing B: Confusing the scale relationships for length, area, volume or perimeter. To check, retain the relationships $E=18$, $C=15$, $D=8.$ to obtain $15:8$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: Reversing an order, direction or sign. To check, retain the relationships $E=18$, $C=15$, $D=8.$ to obtain $15:8$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Mishandling a quantity, condition or order of operations. To check, retain the relationships $E=18$, $C=15$, $D=8.$ to obtain $15:8$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Sharing in a ratio: use consistent ratio units and write the scale factor, then apply the same factor to corresponding quantities; the key relationship here is $15:8$.",
+        "solution.correctSolution": "Given:\n\n- The ratios are $C:E=5:6$ and $D:E=4:9$. Find $C:D$.\n\nSolution steps:\n\n1. Use common $E=18$: $C=15$, $D=8$.\n2. The resulting value is $15:8$, which corresponds to option C.\n3. Substitute the result into the original ratio and verify that all parts reproduce the stated total; this confirms option C.\n\nOption check:\n\n- A:$5:4$— Compare numerators only.\n- B:$10:9$— Scale one ratio only.\n- C:$15:8$ is the result established by the completed calculation.\n- D:$15:16$— Invert D.\n- E:$20:27$— Combine denominators.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E11-009",
+      "sourceHash": "b70bf2361cf5bda6f24f4fd9ff1db3d06cc95c9ab7aebb019146319c6dd536d0",
+      "cn": {
+        "solution.examFocus": "公式变形：先建立代数关系并保持等价变形，再代入或求解；本题的关键关系是 $xz+3=(2x+4)w^3$。",
+        "solution.reviewGuidance": "重做时写出 $xz+3=(2x+4)w^3$、$\\sqrt[3]{\\frac{xz+3}{2x+4}}$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 B、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 用其他变量表示 $w$，已知 $x=\\dfrac{4w^3-3}{z-2w^3}$。\n\n解题步骤:\n\n1. 交叉相乘并合并 w 的立方项：$xz+3=(2x+4)w^3$。\n2. 所得值为 $\\sqrt[3]{\\frac{xz+3}{2x+4}}$，对应选项 A。\n3. 将 $\\sqrt[3]{\\frac{xz+3}{2x+4}}$ 代入原关系并核对各项限制，确认选项 A。\n\n选项核对:\n\n- A:$\\sqrt[3]{\\frac{xz+3}{2x+4}}$，是完整计算得到的结果。\n- B:$\\sqrt[3]{\\frac{xz-3}{2x+4}}$——常数项移项错误。\n- C:$\\sqrt[3]{\\frac{xz+3}{4-2x}}$——将系数的符号写反。\n- D:$\\frac{xz+3}{2x+4}$——遗漏立方根。\n- E:$\\sqrt{\\frac{xz+3}{2x+4}}$——取了平方根。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：把题目要求的对象或关系换成了另一个对象或关系。核对时应依次保留 $xz+3=(2x+4)w^3$、$\\sqrt[3]{\\frac{xz+3}{2x+4}}$，再得到$\\sqrt[3]{\\frac{xz+3}{2x+4}}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：顺序、方向或正负号处理反了。核对时应依次保留 $xz+3=(2x+4)w^3$、$\\sqrt[3]{\\frac{xz+3}{2x+4}}$，再得到$\\sqrt[3]{\\frac{xz+3}{2x+4}}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $xz+3=(2x+4)w^3$、$\\sqrt[3]{\\frac{xz+3}{2x+4}}$，再得到$\\sqrt[3]{\\frac{xz+3}{2x+4}}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：代数展开、因式分解、幂或根式的处理不完整。核对时应依次保留 $xz+3=(2x+4)w^3$、$\\sqrt[3]{\\frac{xz+3}{2x+4}}$，再得到$\\sqrt[3]{\\frac{xz+3}{2x+4}}$，并用原条件排除该选项。",
+        "content.title": "用其他变量表示 $w$，已知 $x=\\dfrac{4w^3-3}{z-2w^3}$。",
+        "content.blocks.0.text": "用其他变量表示 $w$，已知 $x=\\dfrac{4w^3-3}{z-2w^3}$。"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $xz+3=(2x+4)w^3$, $\\sqrt[3]{\\frac{xz+3}{2x+4}}$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options B, C, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing B: Substituting a different quantity or relationship for the one required. To check, retain the relationships $xz+3=(2x+4)w^3$, $\\sqrt[3]{\\frac{xz+3}{2x+4}}$ to obtain $\\sqrt[3]{\\frac{xz+3}{2x+4}}$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing C: Reversing an order, direction or sign. To check, retain the relationships $xz+3=(2x+4)w^3$, $\\sqrt[3]{\\frac{xz+3}{2x+4}}$ to obtain $\\sqrt[3]{\\frac{xz+3}{2x+4}}$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: Omitting a condition, term or factor. To check, retain the relationships $xz+3=(2x+4)w^3$, $\\sqrt[3]{\\frac{xz+3}{2x+4}}$ to obtain $\\sqrt[3]{\\frac{xz+3}{2x+4}}$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Mishandling expansion, factorisation, powers or radicals. To check, retain the relationships $xz+3=(2x+4)w^3$, $\\sqrt[3]{\\frac{xz+3}{2x+4}}$ to obtain $\\sqrt[3]{\\frac{xz+3}{2x+4}}$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Rearranging formulae: establish an algebraic relationship and retain equivalent transformations before substituting or solving; the key relationship here is $xz+3=(2x+4)w^3$.",
+        "solution.correctSolution": "Given:\n\n- Make $w$ the subject of $x=\\dfrac{4w^3-3}{z-2w^3}$.\n\nSolution steps:\n\n1. Cross multiply and collect w-cubed: $xz+3=(2x+4)w^3$.\n2. The resulting value is $\\sqrt[3]{\\frac{xz+3}{2x+4}}$, which corresponds to option A.\n3. Substitute $\\sqrt[3]{\\frac{xz+3}{2x+4}}$ into the original relation and verify every stated restriction; this confirms option A.\n\nOption check:\n\n- A:$\\sqrt[3]{\\frac{xz+3}{2x+4}}$ is the result established by the completed calculation.\n- B:$\\sqrt[3]{\\frac{xz-3}{2x+4}}$— Move constant wrongly.\n- C:$\\sqrt[3]{\\frac{xz+3}{4-2x}}$— Reverse coefficient sign.\n- D:$\\frac{xz+3}{2x+4}$— Omit cube root.\n- E:$\\sqrt{\\frac{xz+3}{2x+4}}$— Take square root.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E11-010",
+      "sourceHash": "dc1b63e558552f7403f41ddcee247eb3cc71a7ac5fd9c045528d24d7a1572ea9",
+      "cn": {
+        "solution.examFocus": "逆运算与运算顺序：保持精确值与正确运算顺序，最后才按题意近似或比较；本题的关键关系是 $117\\times10$、$117=3^2\\times13$。",
+        "solution.reviewGuidance": "重做时写出 $1170=117*10$、$3^2$、$2\\cdot3^2\\cdot5\\cdot13$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 将1170写成素数幂的乘积。\n\n解题步骤:\n\n1. 计算得 $1170=117*10$=$3^2$*13*2*5。\n2. 所得值为 $2\\cdot3^2\\cdot5\\cdot13$，对应选项 B。\n3. 将 $2\\cdot3^2\\cdot5\\cdot13$ 代入原关系并核对各项限制，确认选项 B。\n\n选项核对:\n\n- A:$2\\cdot3\\cdot5\\cdot13$——漏掉一个因子3。\n- B:$2\\cdot3^2\\cdot5\\cdot13$，是完整计算得到的结果。\n- C:$2\\cdot3^2\\cdot5^2$——将13替换掉。\n- D:$2^2\\cdot3^2\\cdot5\\cdot13$——多加一个因子2。\n- E:$3^2\\cdot5\\cdot13$——漏掉因子2。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $1170=117*10$、$3^2$、$2\\cdot3^2\\cdot5\\cdot13$，再得到$2\\cdot3^2\\cdot5\\cdot13$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $1170=117*10$、$3^2$、$2\\cdot3^2\\cdot5\\cdot13$，再得到$2\\cdot3^2\\cdot5\\cdot13$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：代数展开、因式分解、幂或根式的处理不完整。核对时应依次保留 $1170=117*10$、$3^2$、$2\\cdot3^2\\cdot5\\cdot13$，再得到$2\\cdot3^2\\cdot5\\cdot13$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $1170=117*10$、$3^2$、$2\\cdot3^2\\cdot5\\cdot13$，再得到$2\\cdot3^2\\cdot5\\cdot13$，并用原条件排除该选项。",
+        "content.title": "将1170写成素数幂的乘积。",
+        "content.blocks.0.text": "将1170写成素数幂的乘积。"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $1170=117*10$, $3^2$, $2\\cdot3^2\\cdot5\\cdot13$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, C, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Omitting a condition, term or factor. To check, retain the relationships $1170=117*10$, $3^2$, $2\\cdot3^2\\cdot5\\cdot13$ to obtain $2\\cdot3^2\\cdot5\\cdot13$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing C: Mishandling a quantity, condition or order of operations. To check, retain the relationships $1170=117*10$, $3^2$, $2\\cdot3^2\\cdot5\\cdot13$ to obtain $2\\cdot3^2\\cdot5\\cdot13$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: Mishandling expansion, factorisation, powers or radicals. To check, retain the relationships $1170=117*10$, $3^2$, $2\\cdot3^2\\cdot5\\cdot13$ to obtain $2\\cdot3^2\\cdot5\\cdot13$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Omitting a condition, term or factor. To check, retain the relationships $1170=117*10$, $3^2$, $2\\cdot3^2\\cdot5\\cdot13$ to obtain $2\\cdot3^2\\cdot5\\cdot13$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Inverse operations and order of operations: retain exact values and the correct order of operations, approximating or comparing only at the end as required; the key relationships here are $117\\times10$, $117=3^2\\times13$.",
+        "solution.correctSolution": "Given:\n\n- Write 1170 as a product of prime powers.\n\nSolution steps:\n\n1. Calculate to obtain $1170=117*10$=$3^2$*13*2*5.\n2. The resulting value is $2\\cdot3^2\\cdot5\\cdot13$, which corresponds to option B.\n3. Substitute $2\\cdot3^2\\cdot5\\cdot13$ into the original relation and verify every stated restriction; this confirms option B.\n\nOption check:\n\n- A:$2\\cdot3\\cdot5\\cdot13$— Lose a factor 3.\n- B:$2\\cdot3^2\\cdot5\\cdot13$ is the result established by the completed calculation.\n- C:$2\\cdot3^2\\cdot5^2$— Replace 13.\n- D:$2^2\\cdot3^2\\cdot5\\cdot13$— Add factor 2.\n- E:$3^2\\cdot5\\cdot13$— Omit factor 2.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E11-011",
+      "sourceHash": "fe415618d42760dbe3a7d63125beaf50f4df754e1f5b24bf373ec8d9ed7a6c7e",
+      "cn": {
+        "solution.examFocus": "百分比与百分比变化：把百分比变化写成乘数，并严格区分原值、变化量与新值；本题的关键关系是 $0.70\\times1.30=0.91$。",
+        "solution.reviewGuidance": "重做时写出 $0.7*1.3=0.91.$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 价格先降低30%，再上涨30%，求总体百分比变化。\n\n解题步骤:\n\n1. 变化乘数为 $0.7*1.3=0.91$。\n2. 所得结果为降低9%，对应选项 C。\n3. 将结果代入原比例，核对各部分能否还原给定总量，确认选项 C。\n\n选项核对:\n\n- A:上涨9%——将损失的方向写反。\n- B:没有变化——假定两次变化相互抵消。\n- C:降低9%，是完整计算得到的结果。\n- D:降低30%——只考虑第一次变化。\n- E:上涨60%——直接将百分比相加。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A：顺序、方向或正负号处理反了。核对时应回到关键关系 $0.7*1.3=0.91.$，完整计算后得到正确选项所对应的结果，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：代数展开、因式分解、幂或根式的处理不完整。核对时应回到关键关系 $0.7*1.3=0.91.$，完整计算后得到正确选项所对应的结果，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $0.7*1.3=0.91.$，完整计算后得到正确选项所对应的结果，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应回到关键关系 $0.7*1.3=0.91.$，完整计算后得到正确选项所对应的结果，并用原条件排除该选项。",
+        "content.title": "价格先降低30%，再上涨30%。总体百分比变化是多少？",
+        "content.blocks.0.text": "价格先降低30%，再上涨30%。总体百分比变化是多少？",
+        "content.options.0.text": "上涨9%",
+        "content.options.1.text": "没有变化",
+        "content.options.2.text": "降低9%",
+        "content.options.3.text": "降低30%",
+        "content.options.4.text": "上涨60%"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $0.7*1.3=0.91.$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, B, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Reversing an order, direction or sign. To check, return to the key relationship $0.7*1.3=0.91.$ and complete the calculation to obtain the result corresponding to the correct option; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing B: Mishandling expansion, factorisation, powers or radicals. To check, return to the key relationship $0.7*1.3=0.91.$ and complete the calculation to obtain the result corresponding to the correct option; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: Mishandling a quantity, condition or order of operations. To check, return to the key relationship $0.7*1.3=0.91.$ and complete the calculation to obtain the result corresponding to the correct option; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Mishandling a quantity, condition or order of operations. To check, return to the key relationship $0.7*1.3=0.91.$ and complete the calculation to obtain the result corresponding to the correct option; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Percentages and percentage changes: express each change as a multiplier and distinguish the original value, the change and the new value; the key relationship here is $0.70\\times1.30=0.91$.",
+        "solution.correctSolution": "Given:\n\n- A price is reduced by 30% then increased by 30%. What is the overall percentage change?\n\nSolution steps:\n\n1. Multiplier is $0.7*1.3=0.91$.\n2. The resulting value is 9% decrease, which corresponds to option C.\n3. Substitute the result into the original ratio and verify that all parts reproduce the stated total; this confirms option C.\n\nOption check:\n\n- A: 9% increase — Reverse loss.\n- B: No change — Assume changes cancel.\n- C: 9% decrease is the result established by the completed calculation.\n- D: 30% decrease — Use first change only.\n- E: 60% increase — Add percentages.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E11-012",
+      "sourceHash": "45c9238a2f1f4ec1289e4b123f10e0742e30d0a7081a3f11b2442fab08d220b5",
+      "cn": {
+        "solution.examFocus": "圆定理：标出图形中的角、边长与相似或圆性质，建立一条可检验的几何关系；本题的关键关系是 $y=x$、$x^2+y^2=50$。",
+        "solution.reviewGuidance": "重做时写出 $y=x$、$2x^2=50$、$10\\sqrt2$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 求 $x^2+y^2=50$ 与 $y=x$ 的两个交点之间的距离。\n\n解题步骤:\n\n1. 代入 $y=x$，得 $2x^2=50$，交点为(5,5)、(−5,−5)。\n2. 因此距离为 $10\\sqrt2$。\n3. 将 $10\\sqrt2$ 代入原关系并核对各项限制，确认选项 D。\n\n选项核对:\n\n- A:$5$——使用一个坐标的绝对值。\n- B:$5\\sqrt2$——使用半径。\n- C:$10$——只使用水平方向的跨度。\n- D:$10\\sqrt2$，是完整计算得到的结果。\n- E:$20$——将水平与竖直跨度直接按线性方式加倍。\n\n结论:\n\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A：运算对象、条件或运算顺序处理错误。核对时应依次保留 $y=x$、$2x^2=50$、$10\\sqrt2$，再得到$10\\sqrt2$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：没有分清长度、面积、体积或周长所使用的尺度关系。核对时应依次保留 $y=x$、$2x^2=50$、$10\\sqrt2$，再得到$10\\sqrt2$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $y=x$、$2x^2=50$、$10\\sqrt2$，再得到$10\\sqrt2$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $y=x$、$2x^2=50$、$10\\sqrt2$，再得到$10\\sqrt2$，并用原条件排除该选项。",
+        "content.title": "求 $x^2+y^2=50$ 与 $y=x$ 的两个交点之间的距离。",
+        "content.blocks.0.text": "求 $x^2+y^2=50$ 与 $y=x$ 的两个交点之间的距离。"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $y=x$, $2x^2=50$, $10\\sqrt2$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, B, C, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Mishandling a quantity, condition or order of operations. To check, retain the relationships $y=x$, $2x^2=50$, $10\\sqrt2$ to obtain $10\\sqrt2$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing B: Confusing the scale relationships for length, area, volume or perimeter. To check, retain the relationships $y=x$, $2x^2=50$, $10\\sqrt2$ to obtain $10\\sqrt2$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing C: Mishandling a quantity, condition or order of operations. To check, retain the relationships $y=x$, $2x^2=50$, $10\\sqrt2$ to obtain $10\\sqrt2$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Mishandling a quantity, condition or order of operations. To check, retain the relationships $y=x$, $2x^2=50$, $10\\sqrt2$ to obtain $10\\sqrt2$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Circle theorems: label angles and lengths and identify similarity or circle properties to establish a testable geometric relationship; the key relationships here are $y=x$, $x^2+y^2=50$.",
+        "solution.correctSolution": "Given:\n\n- Find the distance between the intersection points of $x^2+y^2=50$ and $y=x$.\n\nSolution steps:\n\n1. Therefore, substitute $y=x$ to get $2x^2=50$, points (5,5),(-5,-5).\n2. Therefore, distance $10\\sqrt2$.\n3. Substitute $10\\sqrt2$ into the original relation and verify every stated restriction; this confirms option D.\n\nOption check:\n\n- A:$5$— Use one coordinate magnitude.\n- B:$5\\sqrt2$— Use radius.\n- C:$10$— Use horizontal span only.\n- D:$10\\sqrt2$ is the result established by the completed calculation.\n- E:$20$— Double horizontal and vertical spans linearly.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E11-013",
+      "sourceHash": "b7ff641ec88bc75d2c76635e63d070431fb4229ca262967bcf941dda6e60e033",
+      "cn": {
+        "solution.examFocus": "分数、小数与百分数计算：保持精确值与正确运算顺序，最后才按题意近似或比较；本题的关键关系是 $\\frac72$。",
+        "solution.reviewGuidance": "重做时写出 $1/2$、$7/2$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、D 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 设 $a=2$、$b=1/2$、$c=-1$，求 $a^{-1}+b^{-1}+c^2$ 的值。\n\n解题步骤:\n\n1. 各项的值分别为 $1/2$、2、1。\n2. 根据题设，总和为 $7/2$。\n3. 将 $\\frac72$ 代入原关系并核对各项限制，确认选项 E。\n\n选项核对:\n\n- A:$2$——漏掉 c。\n- B:$\\frac52$——漏掉 a。\n- C:$3$——向下取整。\n- D:$4$——向上取整。\n- E:$\\frac72$，是完整计算得到的结果。\n\n结论:\n\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $1/2$、$7/2$，再得到$\\frac72$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 B：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $1/2$、$7/2$，再得到$\\frac72$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 C：在得到最终结果前提前近似或错误取整。核对时应依次保留 $1/2$、$7/2$，再得到$\\frac72$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 D：在得到最终结果前提前近似或错误取整。核对时应依次保留 $1/2$、$7/2$，再得到$\\frac72$，并用原条件排除该选项。",
+        "content.title": "设 $a=2$、$b=1/2$、$c=-1$。求 $a^{-1}+b^{-1}+c^2$ 的值。",
+        "content.blocks.0.text": "设 $a=2$、$b=1/2$、$c=-1$。求 $a^{-1}+b^{-1}+c^2$ 的值。"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $1/2$, $7/2$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, B, C, D alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing A: Omitting a condition, term or factor. To check, retain the relationships $1/2$, $7/2$ to obtain $\\frac72$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing B: Omitting a condition, term or factor. To check, retain the relationships $1/2$, $7/2$ to obtain $\\frac72$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing C: Approximating too early or rounding incorrectly. To check, retain the relationships $1/2$, $7/2$ to obtain $\\frac72$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing D: Approximating too early or rounding incorrectly. To check, retain the relationships $1/2$, $7/2$ to obtain $\\frac72$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Calculating with fractions, decimals and percentages: retain exact values and the correct order of operations, approximating or comparing only at the end as required; the key relationship here is $\\frac72$.",
+        "solution.correctSolution": "Given:\n\n- Let $a=2$, $b=1/2$, $c=-1$. Evaluate $a^{-1}+b^{-1}+c^2$.\n\nSolution steps:\n\n1. Values are $1/2$, 2, 1.\n2. From the stated conditions, total $7/2$.\n3. Substitute $\\frac72$ into the original relation and verify every stated restriction; this confirms option E.\n\nOption check:\n\n- A:$2$— Omit c.\n- B:$\\frac52$— Omit a.\n- C:$3$— Round down.\n- D:$4$— Round up.\n- E:$\\frac72$ is the result established by the completed calculation.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E11-014",
+      "sourceHash": "53720519f2f8152c52b0bb5ce8d0213fea83cbaed212921c66d2639dbe224b4d",
+      "cn": {
+        "solution.examFocus": "加乘概率与条件概率：先明确样本空间和事件限制，再用计数、加法或乘法规则求概率；本题的关键关系是 $7/12$、$6/11$。",
+        "solution.reviewGuidance": "重做时写出 $(7/12)(6/11)(5/10)=7/44$、$\\frac7{44}$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 B、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 袋中有5枚红色和7枚黄色计数片，不放回地抽取三枚，求均为黄色的概率。\n\n解题步骤:\n\n1. 计算得 $(7/12)(6/11)(5/10)=7/44$。\n2. 所得值为 $\\frac7{44}$，对应选项 A。\n3. 核对有利结果与总结果采用相同限制，且概率在0与1之间，确认选项 A。\n\n选项核对:\n\n- A:$\\frac7{44}$，是完整计算得到的结果。\n- B:$\\frac7{33}$——漏掉一次抽取。\n- C:$\\frac{35}{132}$——按放回抽取处理。\n- D:$\\frac{49}{132}$——分子相乘有误。\n- E:$\\frac7{12}$——只考虑第一次抽取。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：样本范围或计数方式处理错误。核对时应依次保留 $(7/12)(6/11)(5/10)=7/44$、$\\frac7{44}$，再得到$\\frac7{44}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $(7/12)(6/11)(5/10)=7/44$、$\\frac7{44}$，再得到$\\frac7{44}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：把题目要求的对象或关系换成了另一个对象或关系。核对时应依次保留 $(7/12)(6/11)(5/10)=7/44$、$\\frac7{44}$，再得到$\\frac7{44}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：样本范围或计数方式处理错误。核对时应依次保留 $(7/12)(6/11)(5/10)=7/44$、$\\frac7{44}$，再得到$\\frac7{44}$，并用原条件排除该选项。",
+        "content.title": "袋中有5枚红色和7枚黄色计数片。不放回地抽取三枚，求三枚均为黄色的概率。",
+        "content.blocks.0.text": "袋中有5枚红色和7枚黄色计数片。不放回地抽取三枚，求三枚均为黄色的概率。"
+      },
+      "en": {
+        "solution.reviewGuidance": "When reworking this question, write $(7/12)(6/11)(5/10)=7/44$, $\\frac7{44}$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options B, C, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing B: Mishandling the sample space or counting method. To check, retain the relationships $(7/12)(6/11)(5/10)=7/44$, $\\frac7{44}$ to obtain $\\frac7{44}$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing C: Mishandling a quantity, condition or order of operations. To check, retain the relationships $(7/12)(6/11)(5/10)=7/44$, $\\frac7{44}$ to obtain $\\frac7{44}$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: Substituting a different quantity or relationship for the one required. To check, retain the relationships $(7/12)(6/11)(5/10)=7/44$, $\\frac7{44}$ to obtain $\\frac7{44}$; then use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: Mishandling the sample space or counting method. To check, retain the relationships $(7/12)(6/11)(5/10)=7/44$, $\\frac7{44}$ to obtain $\\frac7{44}$; then use the original conditions to rule out this option.",
+        "solution.examFocus": "Addition, multiplication and conditional probability: identify the sample space and event restrictions, then calculate probability using counting, addition or multiplication rules; the key relationships here are $7/12$, $6/11$.",
+        "solution.correctSolution": "Given:\n\n- A bag contains 5 red and 7 yellow counters. Three are drawn without replacement. Find the probability all are yellow.\n\nSolution steps:\n\n1. Calculate to obtain $(7/12)(6/11)(5/10)=7/44$.\n2. The resulting value is $\\frac7{44}$, which corresponds to option A.\n3. Check that the favourable and total counts use the same restrictions and that the probability lies between 0 and 1; this confirms option A.\n\nOption check:\n\n- A:$\\frac7{44}$ is the result established by the completed calculation.\n- B:$\\frac7{33}$— Omit one draw.\n- C:$\\frac{35}{132}$— Use replacement.\n- D:$\\frac{49}{132}$— Multiply wrong numerators.\n- E:$\\frac7{12}$— Use first draw only.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    }
+  ]
+}

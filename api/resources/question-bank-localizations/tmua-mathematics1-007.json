@@ -1,0 +1,846 @@
+{
+  "examType": "TMUA",
+  "subjectCode": "210000",
+  "questions": [
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-A74DAB763E1F",
+      "sourceHash": "e57d56e061efdad6e078158c666318f12c88036c6ab2077cb277c532947982f1",
+      "cn": {
+        "content.title": "一名学生求解 $\\sqrt{x+5}=x-1$，过程如下：\nI  $x+5=(x-1)^2$\nII  $x^2-3x-4=0$\nIII  $x=4$ 或 $x=-1$\nIV  这两个值都满足原方程。\n\n下列哪项最准确地评价了这名学生的解题过程？",
+        "content.blocks.0.text": "一名学生求解 $\\sqrt{x+5}=x-1$，过程如下：\nI  $x+5=(x-1)^2$\nII  $x^2-3x-4=0$\nIII  $x=4$ 或 $x=-1$\nIV  这两个值都满足原方程。\n\n下列哪项最准确地评价了这名学生的解题过程？",
+        "content.options.0.text": "解题过程完全正确。",
+        "content.options.1.text": "第一处错误出现在第 I 行。",
+        "content.options.2.text": "第一处错误出现在第 II 行。",
+        "content.options.3.text": "第一处错误出现在第 III 行。",
+        "content.options.4.text": "第一处错误出现在第 IV 行。",
+        "solution.correctSolution": "已知条件:\n- 学生正在求解 $\\sqrt{x+5}=x-1$。\n\n解题步骤:\n1. 将原方程两边平方得到第 I 行，这是原方程成立的必要条件，因此该步有效。\n2. 第 II 行正确展开并整理，得到 $x^2-3x-4=0$。\n3. 第 III 行正确给出了这个二次方程的两个根 $4$ 和 $-1$。\n4. 第一处错误出现在第 IV 行：$x=-1$ 不满足原方程，因此不能说这两个值都是原方程的解。\n\n选项核对:\n- A：没有发现上述无效步骤。\n- B：所指的步骤位于第一处错误之前，仍然有效。\n- C：所指的步骤位于第一处错误之前，仍然有效。\n- D：所指的步骤位于第一处错误之前，仍然有效。\n- E：与“第一处错误出现在第 IV 行”一致。\n\n结论:\n因此答案为 E。",
+        "solution.examFocus": "沿着连续计算逐行核对等价性，并定位第一个不能由上一行推出的步骤。",
+        "solution.reviewGuidance": "把每个箭头理解成一次需要证明的转换：检查运算是否合法、条件是否保留、是否引入增根或漏解。找到第一处失败后即可停止，后面的错误不再改变答案。",
+        "solution.commonErrorCauses.0": "只检查最后答案，没有寻找最早失效的等价变形。\n从第一行开始逐行核对，每次只比较相邻两步。",
+        "solution.commonErrorCauses.1": "发现后面的结果错误后，直接把最后一行当作第一处错误。\n后续错误可能只是前面错误的结果，必须向前追溯。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The student is solving $\\sqrt{x+5}=x-1$.\n\nSolution:\n1. Line I is a valid necessary step obtained by squaring the original equation.\n2. Line II expands and rearranges correctly to $x^2-3x-4=0$.\n3. Line III gives the two roots of that quadratic, $4$ and $-1$.\n4. Line IV is the first error: $x=-1$ does not satisfy the original equation, so it is false that both values solve the original equation.\n\nChecking the options:\n- A: misses the invalid step identified above.\n- B: identifies a line that is still valid before the first error.\n- C: identifies a line that is still valid before the first error.\n- D: identifies a line that is still valid before the first error.\n- E: the first error occurs on line IV.\n\nConclusion:\nTherefore the answer is E.",
+        "solution.examFocus": "Check the validity of each successive calculation and locate the first step that does not follow from the preceding line.",
+        "solution.reviewGuidance": "Treat each arrow as a transition that needs justification: check whether the operation is valid, whether the conditions are retained, and whether extraneous roots are introduced or valid roots lost. Stop once the first invalid step is found; later errors do not change the answer.",
+        "solution.commonErrorCauses.0": "Checking only the final answer instead of finding the earliest invalid transformation.\nStart at the first line and check each pair of consecutive steps.",
+        "solution.commonErrorCauses.1": "After finding an incorrect result later in the calculation, assuming the final line is the first error.\nLater errors may be consequences of an earlier mistake, so trace the reasoning backwards."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-B777DE98468A",
+      "sourceHash": "4ac987fb5122d22eaefe00e5f7bf806e631a0d3d7ac87b6b4a3f2c21fb2c6db9",
+      "cn": {
+        "content.title": "某商品的价格先上涨 $p\\%$，再下降 $10\\%$，最终价格是原价的 $108\\%$。求 $p$ 的值。",
+        "content.blocks.0.text": "某商品的价格先上涨 $p\\%$，再下降 $10\\%$，最终价格是原价的 $108\\%$。求 $p$ 的值。",
+        "content.options.0.text": "$25$",
+        "content.options.1.text": "$20$",
+        "content.options.2.text": "$15$",
+        "content.options.3.text": "$30$",
+        "content.options.4.text": "$10$",
+        "solution.correctSolution": "已知条件:\n- 某商品的价格先上涨 $p\\%$，再下降 $10\\%$，最终价格是原价的 $108\\%$。求 $p$ 的值。\n\n解题步骤:\n1. 根据价格变化的倍数关系，列出方程 $(1+p/100)(0.90)=1.08$。\n2. 因此 $1+p/100=1.20$，得到 $p=20$，故选项 B 正确。\n\n选项核对:\n- A：将 $25$ 作为上涨百分比，不满足所要求的价格倍数关系。\n- B：与 $20$ 一致。\n- C：将 $15$ 作为上涨百分比，不满足所要求的价格倍数关系。\n- D：将 $30$ 作为上涨百分比，不满足所要求的价格倍数关系。\n- E：不能直接令上涨率等于随后下降的百分比；取 $10$ 不满足最终价格条件。\n\n结论:\n因此答案为 B。",
+        "solution.examFocus": "百分比与百分比变化：使用合适精度估算数值，并核对百分比变化与数量级。",
+        "solution.reviewGuidance": "先把数值改写成便于心算且数量级不变的近似，再进行运算。百分比题额外写出基准量，结果用原数据粗算一次检查。",
+        "solution.commonErrorCauses.0": "各个数采用了不一致的精度，导致估算偏差被放大。\n先选择统一且便于心算的有效数字。",
+        "solution.commonErrorCauses.1": "百分比变化的分母用了变化后的量。\n变化率应以题目指定的原量为基准。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- A price is increased by $p\\%$ and then reduced by $10\\%$. The final price is $108\\%$ of the original price. What is $p$?\n\nSolution:\n1. The multiplier equation is $(1+p/100)(0.90)=1.08$.\n2. Hence $1+p/100=1.20$ and $p=20$, so option B is correct.\n\nChecking the options:\n- A: The proposed percentage increase of $25$ does not satisfy the required price multiplier equation.\n- B: matches $20$.\n- C: The proposed percentage increase of $15$ does not satisfy the required price multiplier equation.\n- D: The proposed percentage increase of $30$ does not satisfy the required price multiplier equation.\n- E: The increase cannot simply be equated to the later percentage decrease; $10$ does not satisfy the final price condition.\n\nConclusion:\nTherefore the answer is B.",
+        "solution.examFocus": "Percentages and percentage changes: estimate numerical values to an appropriate precision, and check percentage changes and orders of magnitude.",
+        "solution.reviewGuidance": "First replace the numbers with approximations that are easy to calculate mentally while preserving their orders of magnitude. For percentage questions, state the reference quantity explicitly, then make a rough calculation with the original data to check the result.",
+        "solution.commonErrorCauses.0": "Using inconsistent precision for different numbers, which magnifies the error in the estimate.\nChoose a consistent number of significant figures that makes mental calculation straightforward.",
+        "solution.commonErrorCauses.1": "Using the quantity after the change as the denominator of a percentage change.\nThe rate of change must use the original reference quantity specified in the question."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-BC4E7B0CE6EE",
+      "sourceHash": "e232e1548589421b4976d7efacbc4f655be345edf8b0ba6963ec88615da768a1",
+      "cn": {
+        "content.title": "考虑下列两个论证。\n\nI  两个三角形有两组对应角分别相等，因此这两个三角形相似。\nII  两个三角形的三组对应边长之比分别为 $2:3$、$4:6$ 和 $5:8$，因此这两个三角形相似。\n\n下列哪项正确？",
+        "content.blocks.0.text": "考虑下列两个论证。\n\nI  两个三角形有两组对应角分别相等，因此这两个三角形相似。\nII  两个三角形的三组对应边长之比分别为 $2:3$、$4:6$ 和 $5:8$，因此这两个三角形相似。\n\n下列哪项正确？",
+        "content.options.0.text": "两个论证都成立",
+        "content.options.1.text": "只有论证 I 成立",
+        "content.options.2.text": "论证 II 证明了两个三角形全等",
+        "content.options.3.text": "只有论证 II 成立",
+        "content.options.4.text": "两个论证都不成立",
+        "solution.correctSolution": "已知条件:\n- 考虑下列两个论证。\n\nI  两个三角形有两组对应角分别相等，因此这两个三角形相似。\nII  两个三角形的三组对应边长之比分别为 $2:3$、$4:6$ 和 $5:8$，因此这两个三角形相似。\n\n下列哪项正确？\n\n解题步骤:\n1. 论证 I 成立，因为两组对应角分别相等满足三角形相似的 AA 判定条件。\n2. 论证 II 不成立：虽然 $2/3=4/6$，但 $5/8$ 与它们不同，因此三组对应边长之比并不相等。故只有论证 I 成立。\n\n选项核对:\n- A：只检查了三组边比中的两组，就判断两个论证都成立。\n- B：与“只有论证 I 成立”一致。\n- C：把对应边成比例当作对应边相等，进而认为论证 II 证明了全等。\n- D：否定了 AA 判定，却接受了没有核对完整的边长比例关系，进而认为只有论证 II 成立。\n- E：误认为两组角相等之外还必须有边长条件，进而判断两个论证都不成立。\n\n结论:\n因此答案为 B。",
+        "solution.examFocus": "角、全等与相似推理：按正确的对应顺序使用全等、相似或比例判据。",
+        "solution.reviewGuidance": "先固定对应顶点，再把角或边按同一顺序排列。逐项核对判据的全部条件，不能只凭图形外观或两组比例下结论。",
+        "solution.commonErrorCauses.0": "只比较了两组边比，就使用了 SSS 相似。\n三组对应边比必须全部相等。",
+        "solution.commonErrorCauses.1": "把两个角相等、边成比例与边相等混为一谈。\n先确定使用的是 AA、SAS、SSS 还是全等判据。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Consider the following two arguments.\n\nI  Two triangles have two equal corresponding angles, so they are similar.\nII  Two triangles have corresponding side lengths in the ratios $2:3$, $4:6$ and $5:8$, so they are similar.\n\nWhich one of the following is correct?\n\nSolution:\n1. Argument I is valid because equality of two pairs of corresponding angles is the AA criterion for triangle similarity.\n2. Argument II is invalid: $2/3=4/6$, but $5/8$ is different, so the three corresponding side ratios are not equal. Therefore only Argument I is valid.\n\nChecking the options:\n- A: checks only two of the three side ratios, leading to the claim that both arguments are valid.\n- B: correctly states that only Argument I is valid.\n- C: treats proportional side lengths as equal side lengths, leading to the claim that Argument II proves congruence.\n- D: rejects AA while accepting incomplete proportionality, leading to the claim that only Argument II is valid.\n- E: requires side data in addition to two angles, leading to the claim that neither argument is valid.\n\nConclusion:\nTherefore the answer is B.",
+        "solution.examFocus": "Reasoning about angles, congruence and similarity: apply congruence, similarity or proportion criteria using the correct correspondence.",
+        "solution.reviewGuidance": "Fix the correspondence between vertices first, then list the angles or sides in that same order. Check every condition of the relevant criterion; the appearance of the diagram or agreement between only two ratios is not enough.",
+        "solution.commonErrorCauses.0": "Comparing only two pairs of side ratios before applying SSS similarity.\nAll three corresponding side ratios must be equal.",
+        "solution.commonErrorCauses.1": "Confusing equality of two angles, proportional sides and equal sides.\nFirst identify whether the argument uses AA, SAS, SSS or a congruence criterion."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-BC5C35FC6842",
+      "sourceHash": "5b8efa15e66b9f7cc85f0ad34397fd8334d7fb6371024d26024bb52cc235ae81",
+      "cn": {
+        "content.title": "从数字 $1,2,3,4$ 中选取数字，组成各位数字不重复的三位数密码。该密码必须能被 $3$ 整除。共有多少个符合条件的密码？",
+        "content.blocks.0.text": "从数字 $1,2,3,4$ 中选取数字，组成各位数字不重复的三位数密码。该密码必须能被 $3$ 整除。共有多少个符合条件的密码？",
+        "content.options.0.text": "$6$",
+        "content.options.1.text": "$18$",
+        "content.options.2.text": "$12$",
+        "content.options.3.text": "$8$",
+        "content.options.4.text": "$10$",
+        "solution.correctSolution": "已知条件:\n- 从数字 $1,2,3,4$ 中选取数字，组成各位数字不重复的三位数密码。该密码必须能被 $3$ 整除。共有多少个符合条件的密码？\n\n解题步骤:\n1. 一个三位数能被3整除，当且仅当它的各位数字之和能被3整除。\n2. 符合条件的数字集合为 {1,2,3}，其和为6，以及 {2,3,4}，其和为9。每组数字有3! = 6种排列，因此共有12个密码。\n\n选项核对:\n- A：只找出了一组符合条件的数字，得到 $6$。\n- B：计入了一组数字和不能被 $3$ 整除的数字，得到 $18$。\n- C：与 $12$ 一致。\n- D：将各位置的选择独立计数，同时添加了不必要的末位数字限制，得到 $8$。\n- E：从已经排除重复数字的计数中再次扣除重复数字的情况，得到 $10$。\n\n结论:\n因此答案为 C。",
+        "solution.examFocus": "系统列举策略：按固定顺序完整列举可能情况，避免重复和遗漏。",
+        "solution.reviewGuidance": "先确定分类顺序，再用表格、树状图或分情况列表逐项展开。每一类写出数量并在末尾求和，最后与一个独立计数方法核对。",
+        "solution.commonErrorCauses.0": "列举顺序不固定，导致重复计数或漏掉一种情况。\n先固定第一项，再依次变化后续位置。",
+        "solution.commonErrorCauses.1": "没有剔除不满足题干限制的排列。\n每生成一种情况就立即核对限制。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- A three-digit code is formed without repetition from $1,2,3,4$. The code must be divisible by $3$. How many codes are possible?\n\nSolution:\n1. A three-digit number is divisible by 3 exactly when its digit sum is divisible by 3.\n2. The admissible digit sets are {1,2,3}, with sum 6, and {2,3,4}, with sum 9. Each set has 3! = 6 orders, giving 12 codes.\n\nChecking the options:\n- A: identifies only one valid digit set, giving $6$.\n- B: includes a digit set whose sum is not divisible by $3$, giving $18$.\n- C: matches $12$.\n- D: counts choices independently while imposing an unnecessary final-digit restriction, giving $8$.\n- E: subtracts repeated-digit cases from an already repetition-free count, giving $10$.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Systematic enumeration: list all possible cases in a fixed order to avoid repetition and omissions.",
+        "solution.reviewGuidance": "Decide on an order of classification first, then expand each case using a table, tree diagram or case list. Record the number in each category and add them at the end, then check the total using an independent counting method.",
+        "solution.commonErrorCauses.0": "Enumerating cases without a fixed order, leading to double counting or omissions.\nFix the first entry, then vary the remaining positions in sequence.",
+        "solution.commonErrorCauses.1": "Failing to remove arrangements that do not satisfy the restrictions.\nCheck the restrictions as soon as each case is generated."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-C0B8C54E9B1C",
+      "sourceHash": "fd9ad417d9f41e7874dba3c31a1d8f121a96497df328d6f17687f0b368e22383",
+      "cn": {
+        "content.title": "图中比较了两段长度，分别为 $84$ cm 和 $126$ cm。",
+        "content.blocks.0.text": "图中比较了两段长度，分别为 $84$ cm 和 $126$ cm。",
+        "content.blocks.1.alt": "两根条形的长度分别与84厘米和126厘米成正比。",
+        "content.blocks.2.text": "使用边长相同、且边长为尽可能大的整数的正方形瓷砖，在不切割瓷砖的情况下，分别拼成具有这两种长度的矩形。每块正方形瓷砖的边长是多少？",
+        "content.options.0.text": "$14$ cm",
+        "content.options.1.text": "$21$ cm",
+        "content.options.2.text": "$28$ cm",
+        "content.options.3.text": "$42$ cm",
+        "content.options.4.text": "$63$ cm",
+        "content.images.0.alt": "两根条形的长度分别与84厘米和126厘米成正比。",
+        "content.images.0.svg.text.0": "两根条形的长度分别与84厘米和126厘米成正比。",
+        "content.images.0.svg.text.8": "矩形",
+        "content.images.0.svg.text.16": "长度 / cm",
+        "solution.correctSolution": "已知条件:\n- 图中比较了两段长度，分别为 $84$ cm 和 $126$ cm。使用边长相同、且边长为尽可能大的整数的正方形瓷砖，在不切割瓷砖的情况下，分别拼成具有这两种长度的矩形。每块正方形瓷砖的边长是多少？\n- 所给图形也是已知信息的一部分；应按图中实际位置读取可见标注、坐标、长度或频数。\n\n解题步骤:\n1. 瓷砖边长必须同时整除 $84$ 和 $126$，并且取尽可能大的值。\n2. 这两个数的最大公因数为 $42$，所以每块正方形瓷砖的边长为 $42$ cm。\n   ※ $84=2^2\\times3\\times7$，$126=2\\times3^2\\times7$，故最大公因数为 $2\\times3\\times7=42$。\n\n选项核对:\n- D：与正确结论“边长为 $42$ cm”一致。\n- A：该方法找到了一个公因数，却不是最大公因数；这一路径得到 $14$ cm。\n- B：该方法取了正确公因数的一半；这一路径得到 $21$ cm。\n- C：该方法选取了一个能整除 $84$、却不能整除 $126$ 的因数；这一路径得到 $28$ cm。\n- E：该方法只取 $126$ 的一半，没有检验它能否整除 $84$；这一路径得到 $63$ cm。\n\n结论:\n因此答案为 D。",
+        "solution.examFocus": "把最大且无切割的公共边长识别为两长度的最大公因数",
+        "solution.reviewGuidance": "核心是把最大且无切割的公共边长识别为两长度的最大公因数。关键收束结果是：$84=2^2\\times3\\times7$，$126=2\\times3^2\\times7$，故最大公因数为 $2\\times3\\times7=42$。同类题出现整数、因数与最大公因数的直接计算或单一判定时，先把最大且无切割的公共边长识别为两长度的最大公因数，再用一个独立的数值或定义检查端点与选项。",
+        "solution.commonErrorCauses.0": "找到公共因数 $14$ 后未继续寻找最大值；该错误路径会误选选项 A。",
+        "solution.commonErrorCauses.1": "只取正确最大公因数的一半 $21$；该错误路径会误选选项 B。",
+        "solution.commonErrorCauses.2": "选择了只整除 $84$、不能整除 $126$ 的 $28$；该错误路径会误选选项 C。",
+        "solution.commonErrorCauses.3": "只取 $126$ 的一半 $63$，\n没有检验能否整除 $84$；该错误路径会误选选项 E。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The diagram compares two lengths, $84$ cm and $126$ cm.  Identical square tiles of greatest possible integer side length are used without cutting to make rectangles of these two lengths.\n- The supplied diagram is part of the given data; its visible labels, coordinates, lengths or frequencies must be read at their plotted positions.\n\nSolution:\n1. The side length must divide both $84$ and $126$, and it must be greatest.\n2. Their highest common factor is $42$, so each square has side $42$ cm.\n   ※ $84=2^2\\times3\\times7$, $126=2\\times3^2\\times7$, so the highest common factor is $2\\times3\\times7=42$.\n\nChecking the options:\n- D: gives the correct statement: $42$ cm.\n- A: For option A, the method would use a common factor but not the greatest one; this path produces $14$ cm.\n- B: For option B, the method would use half the correct common factor; this path produces $21$ cm.\n- C: For option C, the method would use a factor of $84$ that does not divide $126$; this path produces $28$ cm.\n- E: For option E, the method would use half of $126$ without testing $84$; this path produces $63$ cm.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Recognise that the greatest common side length that requires no cutting is the highest common factor of the two lengths.",
+        "solution.reviewGuidance": "The key is to recognise that the greatest common side length requiring no cutting is the highest common factor of the two lengths. The decisive calculation is: $84=2^2\\times3\\times7$, $126=2\\times3^2\\times7$, so the highest common factor is $2\\times3\\times7=42$. For similar questions involving direct calculations or a single decision about integers, factors and highest common factors, identify this greatest shared side length first, then use an independent numerical calculation or definition to check the boundary values and options.",
+        "solution.commonErrorCauses.0": "Finding the common factor $14$ and stopping before finding the greatest one leads to option A.",
+        "solution.commonErrorCauses.1": "Taking half of the correct highest common factor, $21$, leads to option B.",
+        "solution.commonErrorCauses.2": "Choosing a factor that divides $84$ but not $126$, namely $28$, leads to option C.",
+        "solution.commonErrorCauses.3": "Taking half of $126$, namely $63$,\nwithout checking whether it divides $84$ leads to option E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-C4CE006A6AA4",
+      "sourceHash": "2c7b043cead701a05b52826494d5900a2ff189eb85054068bebd3ac52c6f2bdc",
+      "cn": {
+        "content.title": "图中给出了一个频数分布。",
+        "content.blocks.0.text": "图中给出了一个频数分布。",
+        "content.blocks.1.alt": "取值2、5、8、11对应的频数依次为3、5、4、1。",
+        "content.blocks.2.text": "可以删去取值为 $2$ 的数据。若要求均值大于 $6$，且中位数仍为 $5$，至少需要删去多少个数据？",
+        "content.options.0.text": "$0$",
+        "content.options.1.text": "$1$",
+        "content.options.2.text": "$2$",
+        "content.options.3.text": "$3$",
+        "content.options.4.text": "$4$",
+        "content.images.0.alt": "取值2、5、8、11对应的频数依次为3、5、4、1。",
+        "content.images.0.svg.text.0": "取值2、5、8、11对应的频数依次为3、5、4、1。",
+        "content.images.0.svg.text.8": "取值",
+        "content.images.0.svg.text.15": "频数",
+        "solution.correctSolution": "已知条件:\n- 图中给出了一个频数分布。可以删去取值为 $2$ 的数据。\n- 所给图形也是已知信息的一部分；应按图中实际位置读取可见标注、坐标、长度或频数。\n\n解题步骤:\n1. 原始数据的总和为 $2(3)+5(5)+8(4)+11=74$，数据总数为 $13$。\n2. 删去 $k$ 个2后，均值为 $(74-2k)/(13-k)$。\n3. 要求均值大于 $6$，解得 $k>1$。\n4. 当 $k=2$ 时，余下 $11$ 个数据排序后的第六项仍为 $5$，因此最少删去 $2$ 个。\n   ※ 删除两个 $2$ 后共有 $11$ 个数据，排序后为一个 $2$、五个 $5$、四个 $8$、一个 $11$；第 $6$ 个数据为 $5$，所以中位数仍为 $5$。\n\n选项核对:\n- C：与所求结果 $2$ 一致。\n- A：不删数据时均值仍小于 $6$，所以 $0$ 不满足要求。\n- B：把严格不等式的边界当作允许值，会误选 $1$。\n- D：删去全部取值为 $2$ 的数据，即删去 $3$ 个后，余下10个数据的中间两项为5和8，中位数为6.5，不再保持为5；且删去两个已满足要求，因此也不是所求最小值。\n- E：删去取值为 $5$ 的数据不符合题意；题目只允许删去取值为 $2$ 的数据，而 $4$ 也超过了可删数据的个数。\n\n结论:\n因此答案为 C。",
+        "solution.examFocus": "从频数图重建总频数与总和，解严格均值不等式后复核中位数",
+        "solution.reviewGuidance": "核心是从频数图重建总频数与总和，解严格均值不等式后复核中位数。关键收束结果是：删除两个 $2$ 后共有 $11$ 个数据，排序后为一个 $2$、五个 $5$、四个 $8$、一个 $11$；第 $6$ 个数据为 $5$，所以中位数仍为 $5$。同类题把统计量与数据变换与第二个条件、图表信息或逐行论证结合时，应先从频数图重建总频数与总和，解严格均值不等式后复核中位数，随后检查两个条件是否同时成立，不能在第一条局部结果处停止。该方法要求题干中的取值范围、严格或非严格边界以及图中可见信息全部参与；任一条件改变时都要重新求交或重新分类。",
+        "solution.commonErrorCauses.0": "未删除任何数值就判断均值已超过 $6$；该错误路径会得到 $0$（选项 A）。",
+        "solution.commonErrorCauses.1": "把严格不等式错误改成等式，\n因而只删除一个 $2$；该错误路径会得到 $1$（选项 B）。",
+        "solution.commonErrorCauses.2": "删去全部取值为 $2$ 的数据会删除 $3$ 个，使中位数变为6.5而非5；没有同时核验中位数条件和最小性。",
+        "solution.commonErrorCauses.3": "删去取值为 $5$ 的数据不符合题意；\n题目只允许删去取值为 $2$ 的数据，且不能删去 $4$ 个，因为这样的数据不够。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The diagram shows a frequency distribution.  Observations of value $2$ may be removed.\n- The supplied diagram is part of the given data; its visible labels, coordinates, lengths or frequencies must be read at their plotted positions.\n\nSolution:\n1. The original total is $2(3)+5(5)+8(4)+11=74$ from $13$ observations.\n2. Removing $k$ twos gives mean $(74-2k)/(13-k)$.\n3. Requiring this to exceed $6$ gives $k>1$.\n4. For $k=2$, the remaining $11$ observations still have sixth value $5$, so the minimum is $2$.\n   ※ After removing two $2$ values, $11$ observations remain: one $2$, five $5$s, four $8$s and one $11$ in ascending order. The $6$th value is $5$, so the median remains $5$.\n\nChecking the options:\n- C: gives the required result, $2$.\n- A: For option A, the method would make no removal although the mean is below $6$; this path produces $0$.\n- B: For option B, the method would replace a strict inequality by equality; this path produces $1$.\n- D: Removing every observation of value $2$, a total of $3$, leaves 10 observations with central values 5 and 8, giving median 6.5 rather than 5. Two removals already suffice, so this is also not the required minimum.\n- E: Removing a value $5$ is not allowed: only values $2$ may be removed, and $4$ exceeds the number available.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Reconstruct the total frequency and sum from a frequency diagram, solve the strict inequality for the mean, and then check the median.",
+        "solution.reviewGuidance": "Reconstruct the total frequency and sum from the frequency diagram, solve the strict inequality for the mean, and then check the median. The decisive check is: after removing two $2$ values, $11$ observations remain, consisting in ascending order of one $2$, five $5$s, four $8$s and one $11$; the $6$th value is $5$, so the median remains $5$. For similar questions combining statistics and data transformations with another condition, a diagram or a line-by-line argument, establish the totals and solve the mean inequality first, then check that both conditions hold together. Do not stop at the first intermediate result. Use all stated ranges, strict or non-strict boundaries and visible diagram information; if a condition changes, reconsider the intersection of conditions or the case classification.",
+        "solution.commonErrorCauses.0": "Assuming that the mean already exceeds $6$ without removing any data leads to $0$ (option A).",
+        "solution.commonErrorCauses.1": "Replacing the strict inequality by equality,\nand therefore removing just one $2$, leads to $1$ (option B).",
+        "solution.commonErrorCauses.2": "Removing all observations of value $2$ removes $3$ observations and changes the median to 6.5 rather than 5; both the median condition and minimality must be checked.",
+        "solution.commonErrorCauses.3": "Removing an observation of value $5$ is not allowed.\nOnly observations of value $2$ may be removed, and there are not enough of them to remove $4$."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-C586F4763387",
+      "sourceHash": "5f1f29d0c9472a29d90a8c2fb4a6e319afacf8b60457ef10d7c07435aa9423aa",
+      "cn": {
+        "content.title": "设 $x$ 为实数，下列哪个不等式与 $3(2x-1)\\le5x+4$ 等价？",
+        "content.blocks.0.text": "设 $x$ 为实数，下列哪个不等式与 $3(2x-1)\\le5x+4$ 等价？",
+        "content.options.0.text": "$x\\le1$",
+        "content.options.1.text": "$x\\le-7$",
+        "content.options.2.text": "$x\\le7$",
+        "content.options.3.text": "$x\\ge7$",
+        "content.options.4.text": "$x<7$",
+        "solution.correctSolution": "已知条件:\n- 设 $x$ 为实数，下列哪个不等式与 $3(2x-1)\\le5x+4$ 等价？\n\n解题步骤:\n1. 展开得 $6x-3\\le5x+4$。\n2. 移项并合并同类项，得 $x\\le7$，故选项 C 正确。\n\n选项核对:\n- A：$x\\le1$ 的范围过窄，会排除一些满足原不等式的值。\n- B：错误地改变了最后常数项的符号，得到 $x\\le-7$。\n- C：与 $x\\le7$ 一致。\n- D：没有乘除负数就改变了不等号方向，得到 $x\\ge7$。\n- E：把非严格不等式改成严格不等式，得到 $x<7$。\n\n结论:\n因此答案为 C。",
+        "solution.examFocus": "一次不等式：把题干条件转成方程或不等式，并检查符号、范围与增根。",
+        "solution.reviewGuidance": "先列出原方程或不等式，再逐步变形；平方、约分或乘除未知式后，要回到原式检查增根、漏根、符号和定义域。",
+        "solution.commonErrorCauses.0": "在平方、约分或乘除含未知数的式子后，忘记检查原方程。\n这些变形可能引入增根或漏掉被排除的值。",
+        "solution.commonErrorCauses.1": "展开、移项或处理负号时改变了原式。\n每一步只做一种变形，并用代回检查最终候选值。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- For real $x$, which inequality is equivalent to $3(2x-1)\\le5x+4$?\n\nSolution:\n1. Expanding gives $6x-3\\le5x+4$.\n2. Collecting terms gives $x\\le7$, so option C is correct.\n\nChecking the options:\n- A: The range $x\\le1$ is too restrictive and excludes some values satisfying the original inequality.\n- B: reverses the sign of the final constant, giving $x\\le-7$.\n- C: matches $x\\le7$.\n- D: reverses the inequality without multiplying by a negative number, giving $x\\ge7$.\n- E: replaces a non-strict inequality by a strict one, giving $x<7$.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Linear inequalities: translate the stated conditions into equations or inequalities, checking signs, ranges and extraneous roots.",
+        "solution.reviewGuidance": "Write down the original equation or inequality, then transform it step by step. After squaring, cancelling or multiplying or dividing by an expression involving an unknown, return to the original statement to check for extraneous or lost solutions, signs and domain restrictions.",
+        "solution.commonErrorCauses.0": "Forgetting to check the original equation after squaring, cancelling, or multiplying or dividing by an expression involving an unknown.\nThese transformations can introduce extraneous roots or lose excluded values.",
+        "solution.commonErrorCauses.1": "Changing the original expression when expanding, rearranging or handling negative signs.\nMake one transformation at a time and substitute the final candidate values back into the original statement."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-CA14E9ACA884",
+      "sourceHash": "0a8960e06777eac852ff3fe9553dafe36a25b0e22246a6c69ce4dbdcbb1bc57c",
+      "cn": {
+        "content.title": "将一组数据中的每个数值按 $y=2x+5$ 进行变换。\n下列哪项一定正确？",
+        "content.blocks.0.text": "将一组数据中的每个数值按 $y=2x+5$ 进行变换。\n下列哪项一定正确？",
+        "content.options.0.text": "方差变为原来的两倍",
+        "content.options.1.text": "中位数仅增加 $5$",
+        "content.options.2.text": "极差增加 $5$",
+        "content.options.3.text": "标准差变为原来的两倍",
+        "content.options.4.text": "均值变为原来的两倍",
+        "solution.correctSolution": "已知条件:\n- 将一组数据中的每个数值按 $y=2x+5$ 进行变换。\n下列哪项一定正确？\n\n解题步骤:\n1. 在变换 $y=2x+5$ 下，加上5会使全部数据整体平移，不改变离散程度；乘以2则使每个数据与均值的偏差变为原来的两倍。\n2. 因此标准差乘以2。方差和极差分别乘以4和2，而描述中心位置的统计量按2t + 5变换。\n\n选项核对:\n- A：把标准差的变化倍数用于方差，误认为方差变为原来的两倍。\n- B：对中心位置的统计量忽略乘法部分，误认为中位数仅增加 $5$。\n- C：把整体平移当成离散程度的变化，误认为极差增加 $5$。\n- D：与“标准差变为原来的两倍”一致。\n- E：忽略变换中的加法部分，误认为均值变为原来的两倍。\n\n结论:\n因此答案为 D。",
+        "solution.examFocus": "统计量与比较：选择合适统计量比较数据，并理解极端值对均值和离散程度的影响。",
+        "solution.reviewGuidance": "先排序并写出样本量，再计算题目要求的中心和离散统计量。比较两组数据时分别说清“典型水平”和“波动大小”。",
+        "solution.commonErrorCauses.0": "只比较均值，没有同时查看数据的离散程度。\n中心位置相同不代表两组数据分布相同。",
+        "solution.commonErrorCauses.1": "把中位数或四分位数的位置算错。\n先排序，再按样本量确定位置。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Every value in a dataset is transformed by $y=2x+5$.\nWhich statement is always correct?\n\nSolution:\n1. Under $y=2x+5$, adding 5 shifts all data without changing spread, while multiplying by 2 doubles every deviation from the mean.\n2. Therefore the standard deviation is multiplied by 2. The variance and range are instead multiplied by 4 and 2 respectively, and location measures are transformed by 2t + 5.\n\nChecking the options:\n- A: uses the standard-deviation scale factor for variance, leading to the claim that the variance is doubled.\n- B: ignores the multiplicative part for location statistics, leading to the claim that the median increases by $5$ only.\n- C: treats a common translation as changing spread, leading to the claim that the range increases by $5$.\n- D: correctly states that the standard deviation is doubled.\n- E: ignores the additive part of the transformation, leading to the claim that the mean is doubled.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Statistics and comparison: choose suitable statistics to compare data, and understand how extreme values affect the mean and the spread.",
+        "solution.reviewGuidance": "First order the data and record the sample size, then calculate the measures of centre and spread requested. When comparing two datasets, describe their typical values and their variability separately.",
+        "solution.commonErrorCauses.0": "Comparing only the means without considering the spread.\nDatasets with the same centre need not have the same distribution.",
+        "solution.commonErrorCauses.1": "Calculating the position of the median or quartiles incorrectly.\nOrder the data first, then determine the positions from the sample size."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-CDDC759BB9D4",
+      "sourceHash": "1f8df27385d380b4216ba9fb5bf3ed0a98975570af79cb42040121893f0a6653",
+      "cn": {
+        "content.title": "表格给出了两组数据，它们的均值相等，中位数不相等。",
+        "content.blocks.0.text": "表格给出了两组数据，它们的均值相等，中位数不相等。",
+        "content.blocks.1.alt": "数据集A的取值为1、4、7，对应频数为2、n、4。数据集B的取值为2、5、8，对应频数为3、4、1。",
+        "content.blocks.2.text": "求 $n$ 的值。",
+        "content.options.0.text": "$12$",
+        "content.options.1.text": "$14$",
+        "content.options.2.text": "$20$",
+        "content.options.3.text": "$18$",
+        "content.options.4.text": "$16$",
+        "content.images.0.alt": "数据集A的取值为1、4、7，对应频数为2、n、4。数据集B的取值为2、5、8，对应频数为3、4、1。",
+        "content.images.0.svg.text.0": "数据集A的取值为1、4、7，对应频数为2、n、4。数据集B的取值为2、5、8，对应频数为3、4、1。",
+        "content.images.0.svg.text.1": "数据集 A",
+        "content.images.0.svg.text.2": "取值",
+        "content.images.0.svg.text.3": "频数",
+        "content.images.0.svg.text.10": "数据集 B",
+        "content.images.0.svg.text.11": "取值",
+        "content.images.0.svg.text.12": "频数",
+        "solution.correctSolution": "已知条件:\n- 表格给出了两组数据，它们的均值相等，中位数不相等。\n\n解题步骤:\n1. 由图表可知，数据集 B 的总频数为 $3+4+1=8$，数值总和为 $2\\times3+5\\times4+8\\times1=34$，故均值为 $34/8=17/4$。\n2. 数据集 A 的总频数为 n+6，数值总和为 1×2+4×n+7×4=4n+30。由均值相等，得 (4n+30)/(n+6)=17/4。\n3. 解方程 $16n+120=17n+102$，得 $n=18$。\n4. 当 $n=18$ 时，数据集 A 的中位数为4，数据集 B 的中位数为5，满足中位数不相等的条件。因此答案为 D。\n\n选项核对:\n- A：将 $12$ 代入，两组数据的均值不相等。\n- B：将 $14$ 代入，两组数据的均值不相等。\n- C：计算加权总和时必须计入四个取值为 $7$ 的数据；将 $20$ 代入也不能使两组均值相等。\n- D：与 $18$ 一致。\n- E：将 $16$ 代入，两组均值不相等；仅调整中位数位置无法满足均值条件。\n\n结论:\n因此答案为 D。",
+        "solution.examFocus": "统计量与比较：选择合适统计量比较数据，并理解极端值对均值和离散程度的影响。",
+        "solution.reviewGuidance": "先排序并写出样本量，再计算题目要求的中心和离散统计量。比较两组数据时分别说清“典型水平”和“波动大小”。",
+        "solution.commonErrorCauses.0": "只比较均值，没有同时查看数据的离散程度。\n中心位置相同不代表两组数据分布相同。",
+        "solution.commonErrorCauses.1": "把中位数或四分位数的位置算错。\n先排序，再按样本量确定位置。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The tables show two datasets. They have equal means but unequal medians.\n\nSolution:\n1. From the table, dataset B has total frequency $3+4+1=8$ and total value $2\\times3+5\\times4+8\\times1=34$, so its mean is $34/8=17/4$.\n2. Dataset A has total frequency n+6 and total value 1×2+4×n+7×4=4n+30. Equal means give (4n+30)/(n+6)=17/4.\n3. Solving $16n+120=17n+102$ gives $n=18$.\n4. At $n=18$, dataset A has median 4 while dataset B has median 5, consistent with the stated unequal medians. Thus the answer is option D.\n\nChecking the options:\n- A: Substituting $12$ does not give equal means for the two datasets.\n- B: Substituting $14$ does not give equal means for the two datasets.\n- C: The weighted total must include the four observations equal to $7$; substituting $20$ does not give equal means.\n- D: matches $18$.\n- E: Substituting $16$ does not give equal means; changing the position used for the median cannot satisfy the mean condition.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Statistics and comparison: choose suitable statistics to compare data, and understand how extreme values affect the mean and the spread.",
+        "solution.reviewGuidance": "First order the data and record the sample size, then calculate the measures of centre and spread requested. When comparing two datasets, describe their typical values and their variability separately.",
+        "solution.commonErrorCauses.0": "Comparing only the means without considering the spread.\nDatasets with the same centre need not have the same distribution.",
+        "solution.commonErrorCauses.1": "Calculating the position of the median or quartiles incorrectly.\nOrder the data first, then determine the positions from the sample size."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-CFB8EDBE9DD5",
+      "sourceHash": "0bf7e0bdc5d92d82cc65bd6d1e70b7898df39a6e4415d6a1b043cdfe9c07b1e8",
+      "cn": {
+        "content.title": "考虑联立方程 $(k+1)x+3y=5$ 和 $3x+(k+1)y=5$。下列哪项正确？",
+        "content.blocks.0.text": "考虑联立方程 $(k+1)x+3y=5$ 和 $3x+(k+1)y=5$。下列哪项正确？",
+        "content.options.0.text": "对每个实数 $k$，方程组都有唯一解。",
+        "content.options.1.text": "当 $k=2$ 时无解，当 $k=-4$ 时有无穷多解。",
+        "content.options.2.text": "当 $k=2$ 时有无穷多解，当 $k=-4$ 时无解。",
+        "content.options.3.text": "当 $k=2$ 或 $k=-4$ 时有无穷多解。",
+        "content.options.4.text": "当 $k=2$ 或 $k=-4$ 时无解。",
+        "solution.correctSolution": "已知条件:\n- 考虑联立方程 $(k+1)x+3y=5$ 和 $3x+(k+1)y=5$。下列哪项正确？\n\n解题步骤:\n1. 系数行列式为 $(k+1)^2-9$，因此只有在 $k=2$ 或 $k=-4$ 时，方程组才不具有唯一解。\n2. 当 $k=2$ 时，两个方程完全相同，因此有无穷多解。\n3. 当 $k=-4$ 时，两方程的左端互为相反数，右端却相同，因此方程组不相容。\n4. 所以上述分类结论唯一成立。\n\n选项核对:\n- A：没有找出使行列式为零的两个参数值。\n- B：仅根据左端系数成比例就判断退化情形，没有检查常数项。\n- C：正确给出 $k=2$ 时有无穷多解、$k=-4$ 时无解。\n- D：当 $k=-4$ 时，忽略右端常数并没有随左端系数一起变号。\n- E：把两个特殊参数值都当成无解，没有分别判断这两种情况。\n\n结论:\n因此答案为 C。",
+        "solution.examFocus": "先用行列式找退化参数，再逐个比较系数与常数项来区分无解和无穷多解。",
+        "solution.reviewGuidance": "核心是先用行列式找退化参数，再逐个比较系数与常数项来区分无解和无穷多解。先把题干中的全部约束转写成可核对的关系式，再检查边界、唯一性和选项之间的差异。复习时应重新完成一次不看选项的推导，并逐项说明每个错项在哪一步偏离；若改变数值或严格/非严格边界，也要重新判断，不能套用原结论。",
+        "solution.commonErrorCauses.0": "只求出行列式为零的参数，却没有分类退化后的方程组。",
+        "solution.commonErrorCauses.1": "把左端系数成比例直接判成无穷多解，未检查常数项。",
+        "solution.commonErrorCauses.2": "在 $k=-4$ 时忽略右端常数没有同时变号。",
+        "solution.commonErrorCauses.3": "把两个异常参数的结论对调。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Consider the simultaneous equations $(k+1)x+3y=5$ and $3x+(k+1)y=5$. Which statement is correct?\n\nSolution:\n1. The determinant is $(k+1)^2-9$, so uniqueness fails only when $k=2$ or $k=-4$.\n2. At $k=2$ the two equations are identical, giving infinitely many solutions.\n3. At $k=-4$ their left sides are negatives but their right sides are equal, so the equations are inconsistent.\n4. Therefore the stated classification is unique.\n\nChecking the options:\n- A: This fails to identify the two values at which the determinant is zero.\n- B: This decides the degenerate cases from proportional left-hand coefficients without checking the constants.\n- C: This correctly gives infinitely many solutions at $k=2$ and no solution at $k=-4$.\n- D: At $k=-4$, this ignores that the right-hand constants do not change sign with the left-hand coefficients.\n- E: This treats both exceptional values as inconsistent instead of distinguishing the two cases.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Use the determinant to identify exceptional parameter values, then compare the coefficients and constants in each case to distinguish no solutions from infinitely many solutions.",
+        "solution.reviewGuidance": "Use the determinant to identify exceptional parameter values, then compare coefficients and constants case by case to distinguish no solutions from infinitely many solutions. Translate all stated constraints into relations that can be checked, then examine boundaries, uniqueness and the differences between the options. When revising, derive the result again without looking at the options and explain where each distractor departs from the argument. If numerical values or strict or non-strict boundaries change, reconsider the result instead of applying the original conclusion.",
+        "solution.commonErrorCauses.0": "Finding the parameter values for which the determinant is zero but failing to classify the resulting systems.",
+        "solution.commonErrorCauses.1": "Concluding that there are infinitely many solutions solely from proportional left-hand coefficients without checking the constants.",
+        "solution.commonErrorCauses.2": "At $k=-4$, overlooking that the constants on the right do not change sign as well.",
+        "solution.commonErrorCauses.3": "Interchanging the conclusions for the two exceptional parameter values."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-D1751A6CD0DD",
+      "sourceHash": "1d5c66df0eac14615a80f359828ae93d6221d0e8137910065621644cb132a906",
+      "cn": {
+        "content.title": "一个数 $x$ 四舍五入保留两位小数后为 $3.14$。一名学生写出：\nI  $3.135\\le x<3.145$\nII  $9.828225\\le x^2<9.891025$\nIII  $x^2$ 四舍五入保留两位小数后为 $9.86$。\n\n哪一行最先出现了缺乏依据的推断？",
+        "content.blocks.0.text": "一个数 $x$ 四舍五入保留两位小数后为 $3.14$。一名学生写出：\nI  $3.135\\le x<3.145$\nII  $9.828225\\le x^2<9.891025$\nIII  $x^2$ 四舍五入保留两位小数后为 $9.86$。\n\n哪一行最先出现了缺乏依据的推断？",
+        "content.options.0.text": "解题过程完全正确。",
+        "content.options.1.text": "第一处错误出现在第 I 行。",
+        "content.options.2.text": "第一处错误出现在第 II 行。",
+        "content.options.3.text": "第一处错误出现在第 III 行。",
+        "solution.correctSolution": "已知条件:\n- 数 $x$ 四舍五入保留两位小数后为 $3.14$。\n\n解题步骤:\n1. 第 I 行给出了正确的左闭右开舍入区间 $3.135\\le x<3.145$。\n2. 由于整个区间为正数，对两个端点平方可得到第 II 行所示区间。\n3. 第 III 行是第一处缺乏依据的推断：平方后的区间内，不同数值保留两位小数会得到不同结果，因此 $x^2$ 不一定四舍五入为 $9.86$。\n\n选项核对:\n- A：没有发现上述无效步骤。\n- B：所指的步骤位于第一处错误之前，仍然有效。\n- C：所指的步骤位于第一处错误之前，仍然有效。\n- D：与“第一处错误出现在第 III 行”一致。\n\n结论:\n因此答案为 D。",
+        "solution.examFocus": "沿着连续计算逐行核对等价性，并定位第一个不能由上一行推出的步骤。",
+        "solution.reviewGuidance": "把每个箭头理解成一次需要证明的转换：检查运算是否合法、条件是否保留、是否引入增根或漏解。找到第一处失败后即可停止，后面的错误不再改变答案。",
+        "solution.commonErrorCauses.0": "只检查最后答案，没有寻找最早失效的等价变形。\n从第一行开始逐行核对，每次只比较相邻两步。",
+        "solution.commonErrorCauses.1": "发现后面的结果错误后，直接把最后一行当作第一处错误。\n后续错误可能只是前面错误的结果，必须向前追溯。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The number $x$ rounds to $3.14$ to two decimal places.\n\nSolution:\n1. Line I gives the correct half-open rounding interval $3.135\\le x<3.145$.\n2. Because the interval is positive, squaring both endpoints gives the interval in line II.\n3. Line III is the first unjustified line: the squared interval spans values that round to different hundredths, so $x^2$ need not round to $9.86$.\n\nChecking the options:\n- A: misses the invalid step identified above.\n- B: identifies a line that is still valid before the first error.\n- C: identifies a line that is still valid before the first error.\n- D: the first error occurs on line III.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Check the validity of each successive calculation and locate the first step that does not follow from the preceding line.",
+        "solution.reviewGuidance": "Treat each arrow as a transition that needs justification: check whether the operation is valid, whether the conditions are retained, and whether extraneous roots are introduced or valid roots lost. Stop once the first invalid step is found; later errors do not change the answer.",
+        "solution.commonErrorCauses.0": "Checking only the final answer instead of finding the earliest invalid transformation.\nStart at the first line and check each pair of consecutive steps.",
+        "solution.commonErrorCauses.1": "After finding an incorrect result later in the calculation, assuming the final line is the first error.\nLater errors may be consequences of an earlier mistake, so trace the reasoning backwards."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-D2D5930F57D4",
+      "sourceHash": "6472b4e56cc1858122e96ba7aab7c99f5a9ed87598dfdbc830da4e872cd23995",
+      "cn": {
+        "content.title": "某项服务的月订阅费原为 $\\pounds 240$，现上涨至 $\\pounds 276$。价格上涨了百分之几？",
+        "content.blocks.0.text": "某项服务的月订阅费原为 $\\pounds 240$，现上涨至 $\\pounds 276$。价格上涨了百分之几？",
+        "content.options.0.text": "$12\\%$",
+        "content.options.1.text": "$14\\%$",
+        "content.options.2.text": "$15\\%$",
+        "content.options.3.text": "$16\\%$",
+        "content.options.4.text": "$18\\%$",
+        "solution.correctSolution": "已知条件:\n- 某项服务的月订阅费原为 $\\pounds 240$，现上涨至 $\\pounds 276$。\n\n解题步骤:\n1. 上涨金额为 $276-240=36$。\n2. 以原价为基准，上涨百分比为 $36/240\\times100\\%=15\\%$。\n   ※ 百分比增加为 $\\dfrac{36}{240}\\times100\\%=15\\%$。\n\n选项核对:\n- C：与所求结果 $15\\%$ 一致。\n- A：$12\\%$ 不等于上涨金额与原价的比值。\n- B：应先精确求出上涨金额与原价的比值，再乘以 $100$ 写成百分数；$14\\%$ 不符合本题数值。\n- D：$16\\%$ 不等于按原价计算出的上涨百分比。\n- E：$18\\%$ 不等于按原价计算出的上涨百分比。\n\n结论:\n因此答案为 C。",
+        "solution.examFocus": "以原价为基准建立百分比增长率并保持精确计算",
+        "solution.reviewGuidance": "核心是以原价为基准建立百分比增长率并保持精确计算。关键收束结果是：百分比增加为 $\\dfrac{36}{240}\\times100\\%=15\\%$。同类题出现百分比变化的直接计算或单一判定时，先以原价为基准建立百分比增长率并保持精确计算，再用一个独立的数值或定义检查端点与选项。",
+        "solution.commonErrorCauses.0": "选项 $12\\%$ 不等于上涨金额与原价的比值；\n应检查比较基准和百分比换算。",
+        "solution.commonErrorCauses.1": "求上涨比率时应保持精确值；选项 $14\\%$ 并非所求的增长率。",
+        "solution.commonErrorCauses.2": "选项 $16\\%$ 不等于上涨金额与原价的比值；\n不能直接把上涨金额当成百分数。",
+        "solution.commonErrorCauses.3": "选项 $18\\%$ 不等于上涨金额与原价的比值；应使用原价作为计算基准。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- A monthly subscription costs $\\pounds 240$ and is then increased to $\\pounds 276$.\n\nSolution:\n1. The increase is $276-240=36$.\n2. As a percentage of the original price, this is $36/240\\times100\\%=15\\%$.\n   ※ The percentage increase is $\\dfrac{36}{240}\\times100\\%=15\\%$.\n\nChecking the options:\n- C: gives the required result, $15\\%$.\n- A: The proposed rate $12\\%$ does not equal the increase divided by the original price.\n- B: Calculate the ratio to the original price exactly before expressing it per $100$; $14\\%$ is not the required increase.\n- D: The proposed rate $16\\%$ does not equal the percentage increase calculated from the original price.\n- E: The proposed rate $18\\%$ does not equal the percentage increase calculated from the original price.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Use the original price as the reference quantity for percentage increase and keep the calculation exact.",
+        "solution.reviewGuidance": "Use the original price as the reference quantity and calculate the percentage increase exactly. The decisive calculation is $\\dfrac{36}{240}\\times100\\%=15\\%$. For similar questions involving a direct calculation or a single decision about percentage change, establish the original reference quantity first, then use an independent numerical calculation or definition to check boundary values and options.",
+        "solution.commonErrorCauses.0": "The proposed rate $12\\%$ is not the increase divided by the original price.\nCheck the reference quantity and percentage conversion.",
+        "solution.commonErrorCauses.1": "Keep the increase ratio exact; $14\\%$ is not the required percentage increase.",
+        "solution.commonErrorCauses.2": "The proposed rate $16\\%$ is not the increase divided by the original price.\nThe increase itself cannot simply be treated as a percentage.",
+        "solution.commonErrorCauses.3": "The proposed rate $18\\%$ is not the increase divided by the original price; use the original price as the reference quantity."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-D3B002B31D31",
+      "sourceHash": "95a7e7fda3413c9347a217f085c3cd5db23e137a0583c1908280ca681ee8b573",
+      "cn": {
+        "content.title": "已知 $x<0$，且 $\\sqrt{-x}=3$。求 $x$ 的值。",
+        "content.blocks.0.text": "已知 $x<0$，且 $\\sqrt{-x}=3$。求 $x$ 的值。",
+        "content.options.0.text": "$3$",
+        "content.options.1.text": "$-3$",
+        "content.options.2.text": "$-9$",
+        "content.options.3.text": "$9$",
+        "content.options.4.text": "$0$",
+        "solution.correctSolution": "已知条件:\n- 已知 $x<0$，且 $\\sqrt{-x}=3$。求 $x$ 的值。\n\n解题步骤:\n1. 对 $\\sqrt{-x}=3$ 两边平方，得 $-x=9$。\n2. 因此 $x=-9$，且满足 $x<0$，故选项 C 正确。\n\n选项核对:\n- A：正数 $3$ 不满足题设要求的负数范围。\n- B：遗漏平方这一步，得到 $-3$。\n- C：与 $-9$ 一致。\n- D：平方计算正确，却漏掉了外面的负号，得到 $9$。\n- E：将被开方数直接取为边界值，得到 $0$。\n\n结论:\n因此答案为 C。",
+        "solution.examFocus": "方程与联立方程：把题干条件转成方程或不等式，并检查符号、范围与增根。",
+        "solution.reviewGuidance": "先列出原方程或不等式，再逐步变形；平方、约分或乘除未知式后，要回到原式检查增根、漏根、符号和定义域。",
+        "solution.commonErrorCauses.0": "在平方、约分或乘除含未知数的式子后，忘记检查原方程。\n这些变形可能引入增根或漏掉被排除的值。",
+        "solution.commonErrorCauses.1": "展开、移项或处理负号时改变了原式。\n每一步只做一种变形，并用代回检查最终候选值。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- For $x<0$, $\\sqrt{-x}=3$. What is $x$?\n\nSolution:\n1. Squaring $\\sqrt{-x}=3$ gives $-x=9$.\n2. Therefore $x=-9$, which satisfies $x<0$, so option C is correct.\n\nChecking the options:\n- A: The positive value $3$ does not satisfy the required negative domain.\n- B: omits the squaring step, giving $-3$.\n- C: matches $-9$.\n- D: squares correctly but loses the outer negative sign, giving $9$.\n- E: replaces the radicand by the boundary value, giving $0$.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Equations and simultaneous equations: translate the stated conditions into equations or inequalities, checking signs, ranges and extraneous roots.",
+        "solution.reviewGuidance": "Write down the original equation or inequality, then transform it step by step. After squaring, cancelling or multiplying or dividing by an expression involving an unknown, return to the original statement to check for extraneous or lost solutions, signs and domain restrictions.",
+        "solution.commonErrorCauses.0": "Forgetting to check the original equation after squaring, cancelling, or multiplying or dividing by an expression involving an unknown.\nThese transformations can introduce extraneous roots or lose excluded values.",
+        "solution.commonErrorCauses.1": "Changing the original expression when expanding, rearranging or handling negative signs.\nMake one transformation at a time and substitute the final candidate values back into the original statement."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-D58068A7C895",
+      "sourceHash": "8f59ea18b56153f8871a76afdfb1580b158137ce8c54d28a34805d50e351c120",
+      "cn": {
+        "content.title": "在三角形 $ABC$ 中，$DE\\parallel BC$，点 $D$ 在 $AB$ 上，点 $E$ 在 $AC$ 上，且 $AD/AB=2/3$。若 $DE=10$，求 $BC$ 的长。",
+        "content.blocks.0.text": "在三角形 $ABC$ 中，$DE\\parallel BC$，点 $D$ 在 $AB$ 上，点 $E$ 在 $AC$ 上，且 $AD/AB=2/3$。若 $DE=10$，求 $BC$ 的长。",
+        "content.options.0.text": "$20$",
+        "content.options.1.text": "$10$",
+        "content.options.2.text": "$20/3$",
+        "content.options.3.text": "$15$",
+        "content.options.4.text": "$12$",
+        "solution.correctSolution": "已知条件:\n- 在三角形 $ABC$ 中，$DE\\parallel BC$，点 $D$ 在 $AB$ 上，点 $E$ 在 $AC$ 上，且 $AD/AB=2/3$。若 $DE=10$，求 $BC$ 的长。\n\n解题步骤:\n1. 由于 DE 平行于 BC，三角形 ADE 与三角形 ABC 相似。\n2. 对应边长之比为 $AD/AB=2/3$，因此 $DE/BC=2/3$。\n3. 所以 $BC=10\\times3/2=15$，选择 D。\n\n选项核对:\n- A：应乘以比例 $3/2$，直接加倍会误得 $20$。\n- B：忽略边长比例，得到 $10$。\n- C：把比例关系用反，得到 $20/3$。\n- D：与 $15$ 一致。\n- E：候选长度 $12$ 不满足对应边的比例关系。\n\n结论:\n因此答案为 D。",
+        "solution.examFocus": "全等、相似与比例关系：按正确的对应顺序使用全等、相似或比例判据。",
+        "solution.reviewGuidance": "先固定对应顶点，再把角或边按同一顺序排列。逐项核对判据的全部条件，不能只凭图形外观或两组比例下结论。",
+        "solution.commonErrorCauses.0": "只比较了两组边比，就使用了 SSS 相似。\n三组对应边比必须全部相等。",
+        "solution.commonErrorCauses.1": "把两个角相等、边成比例与边相等混为一谈。\n先确定使用的是 AA、SAS、SSS 还是全等判据。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- In triangle $ABC$, $DE\\parallel BC$, with $D$ on $AB$, $E$ on $AC$, and $AD/AB=2/3$. If $DE=10$, what is $BC$?\n\nSolution:\n1. Since DE is parallel to BC, triangles ADE and ABC are similar.\n2. Their length scale is $AD/AB=2/3$, so $DE/BC=2/3$.\n3. Thus $BC=10\\times3/2=15$, so choose D.\n\nChecking the options:\n- A: doubles rather than multiplying by the scale factor $3/2$, giving $20$.\n- B: ignores the scale factor, giving $10$.\n- C: applies the ratio in the wrong direction, giving $20/3$.\n- D: matches $15$.\n- E: The proposed length $12$ does not satisfy the ratio between corresponding sides.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Congruence, similarity and proportional relationships: apply congruence, similarity or proportion criteria using the correct correspondence.",
+        "solution.reviewGuidance": "Fix the correspondence between vertices first, then list the angles or sides in that same order. Check every condition of the relevant criterion; the appearance of the diagram or agreement between only two ratios is not enough.",
+        "solution.commonErrorCauses.0": "Comparing only two pairs of side ratios before applying SSS similarity.\nAll three corresponding side ratios must be equal.",
+        "solution.commonErrorCauses.1": "Confusing equality of two angles, proportional sides and equal sides.\nFirst identify whether the argument uses AA, SAS, SSS or a congruence criterion."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-D679DFF3DE8B",
+      "sourceHash": "2493785d07d13cfab6106ade46dc74b7d481c39d104effd64b8878b013217de6",
+      "cn": {
+        "content.title": "两个三角形的三个内角分别都是 $40^\\circ$、$60^\\circ$ 和 $80^\\circ$。下列哪项一定成立？",
+        "content.blocks.0.text": "两个三角形的三个内角分别都是 $40^\\circ$、$60^\\circ$ 和 $80^\\circ$。下列哪项一定成立？",
+        "content.options.0.text": "两个三角形全等",
+        "content.options.1.text": "两个三角形相似，但不一定全等",
+        "content.options.2.text": "两个三角形面积相等",
+        "content.options.3.text": "两个三角形的最长边相等",
+        "content.options.4.text": "无法比较这两个三角形",
+        "solution.correctSolution": "已知条件:\n- 两个三角形的三个内角分别都是 $40^\\circ$、$60^\\circ$ 和 $80^\\circ$。\n\n解题步骤:\n1. 三组对应角分别相等，满足 AAA 相似判定。\n2. 题目没有给出任何边长或尺度信息，相似比不一定为 $1$，因此不能断定全等、面积相等或最长边相等。\n   ※ 角度不能确定整体尺度，所以它们不一定全等，面积和对应边也不一定相等。\n\n选项核对:\n- B：与正确结论“两个三角形相似，但不一定全等”一致。\n- A：把 AAA 相似直接当成全等，误判两个三角形全等。\n- C：误认为相似三角形面积相等，进而断定这两个三角形面积相等。\n- D：误认为一组对应边长度不变，进而断定这两个三角形的最长边相等。\n- E：忽略三组对应角完全相等，误以为无法比较这两个三角形。\n\n结论:\n因此答案为 B。",
+        "solution.examFocus": "由 AAA 判定相似，并区分形状确定与尺度未定",
+        "solution.reviewGuidance": "核心是由 AAA 判定相似，并区分形状确定与尺度未定。关键收束结果是：角度不能确定整体尺度，所以它们不一定全等，面积和对应边也不一定相等。同类题出现三角形相似的直接计算或单一判定时，先由 AAA 判定相似，并区分形状确定与尺度未定，再用一个独立的数值或定义检查端点与选项。",
+        "solution.commonErrorCauses.0": "把 AAA 相似直接提升为全等；该错误路径会误选选项 A。",
+        "solution.commonErrorCauses.1": "误认相似三角形面积必然相等；该错误路径会误选选项 C。",
+        "solution.commonErrorCauses.2": "误认相似三角形的最长对应边长度不变；该错误路径会误选选项 D。",
+        "solution.commonErrorCauses.3": "忽略三个对应角完全相等所保证的相似关系；该错误路径会误选选项 E。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Two triangles each have angles $40^\\circ$, $60^\\circ$ and $80^\\circ$.\n\nSolution:\n1. Equal corresponding angles give AAA similarity.\n2. Without any side length or scale information, the scale factor need not be $1$, so congruence, equal areas and equal longest sides are not forced.\n   ※ Angles do not determine the overall scale, so the triangles need not be congruent or have equal areas or equal corresponding sides.\n\nChecking the options:\n- B: gives the correct statement: The triangles are similar but need not be congruent.\n- A: For option A, the method would promote AAA similarity to congruence; this path incorrectly concludes that the triangles are congruent.\n- C: For option C, the method would assume similar triangles have equal areas; this path incorrectly concludes that the triangles have equal areas.\n- D: For option D, the method would assume a corresponding side is unchanged; this path incorrectly concludes that their longest sides are equal.\n- E: For option E, the method would ignore the complete angle match; this path incorrectly concludes that no comparison is possible.\n\nConclusion:\nTherefore the answer is B.",
+        "solution.examFocus": "Use AAA to establish similarity and distinguish a fixed shape from an undetermined scale.",
+        "solution.reviewGuidance": "Use AAA to establish similarity and distinguish a fixed shape from an undetermined scale. The decisive point is that angles do not determine the overall scale, so congruence, equal areas and equal corresponding side lengths are not guaranteed. For similar questions requiring a direct calculation or a single decision about triangle similarity, establish similarity first, then use an independent numerical calculation or definition to check boundary values and options.",
+        "solution.commonErrorCauses.0": "Treating AAA similarity as congruence leads to option A.",
+        "solution.commonErrorCauses.1": "Assuming that similar triangles must have equal areas leads to option C.",
+        "solution.commonErrorCauses.2": "Assuming that the longest corresponding side stays the same length leads to option D.",
+        "solution.commonErrorCauses.3": "Ignoring the similarity guaranteed by all three corresponding angle matches leads to option E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-D7057A910D30",
+      "sourceHash": "fc1e04e0768450ce6b58dc60c342eec80ac47d8040411b7bcd456d3159fbbddb",
+      "cn": {
+        "content.title": "设 $x=\\sqrt3+\\sqrt2$。求 $x^6+x^{-6}$ 的值。",
+        "content.blocks.0.text": "设 $x=\\sqrt3+\\sqrt2$。求 $x^6+x^{-6}$ 的值。",
+        "content.options.0.text": "$322$",
+        "content.options.1.text": "$482$",
+        "content.options.2.text": "$578$",
+        "content.options.3.text": "$970$",
+        "content.options.4.text": "$1154$",
+        "solution.correctSolution": "已知条件:\n- 设 $x=\\sqrt3+\\sqrt2$。求 $x^6+x^{-6}$ 的值。\n\n解题步骤:\n1. 由于 $(\\sqrt3+\\sqrt2)(\\sqrt3-\\sqrt2)=1$，可知 $x^{-1}=\\sqrt3-\\sqrt2$。\n2. 因此 $x+x^{-1}=2\\sqrt3$。\n3. $x^3+x^{-3}=(x+x^{-1})^3-3(x+x^{-1})=18\\sqrt3$。\n4. 所以 $x^6+x^{-6}=(18\\sqrt3)^2-2=970$。\n\n选项核对:\n- A：没有正确利用共轭关系得到 $x^{-1}=\\sqrt3-\\sqrt2$。\n- B：立方恒等式必须包含 $3(x+x^{-1})$ 这一项；该选项不符合完整恒等式的结果。\n- C：平方时交叉项 $2$ 不能遗漏；该选项不符合 $x^3+x^{-3}$ 与六次幂之间的关系。\n- D：正确应用倒数恒等式，得到 $970$。\n- E：直接展开六次幂时在合并根式项的过程中丢项。\n\n结论:\n因此答案为 D。",
+        "solution.examFocus": "利用共轭关系构造 $x+x^{-1}$，再用递推恒等式避免直接展开六次幂。",
+        "solution.reviewGuidance": "核心是利用共轭关系构造 $x+x^{-1}$，再用递推恒等式避免直接展开六次幂。先把题干中的全部约束转写成可核对的关系式，再检查边界、唯一性和选项之间的差异。复习时应重新完成一次不看选项的推导，并逐项说明每个错项在哪一步偏离；若改变数值或严格/非严格边界，也要重新判断，不能套用原结论。",
+        "solution.commonErrorCauses.0": "把 $x^{-1}$ 错写成 $1/(\\sqrt3-\\sqrt2)$ 而未利用共轭。",
+        "solution.commonErrorCauses.1": "展开 $(x+x^{-1})^3$ 时漏掉 $3(x+x^{-1})$。",
+        "solution.commonErrorCauses.2": "由 $x^3+x^{-3}$ 平方时忘记交叉项 $2$。",
+        "solution.commonErrorCauses.3": "直接作六次展开并在根式合并中丢项。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Let $x=\\sqrt3+\\sqrt2$. What is the value of $x^6+x^{-6}$?\n\nSolution:\n1. Since $(\\sqrt3+\\sqrt2)(\\sqrt3-\\sqrt2)=1$, we have $x^{-1}=\\sqrt3-\\sqrt2$.\n2. Therefore $x+x^{-1}=2\\sqrt3$.\n3. $x^3+x^{-3}=(x+x^{-1})^3-3(x+x^{-1})=18\\sqrt3$.\n4. Hence $x^6+x^{-6}=(18\\sqrt3)^2-2=970$.\n\nChecking the options:\n- A: This mishandles the conjugate relation used to obtain $x^{-1}=\\sqrt3-\\sqrt2$.\n- B: The cubic identity must include $3(x+x^{-1})$; this option is inconsistent with the complete identity.\n- C: The cross term $2$ cannot be omitted; this option is inconsistent with the relation involving $x^3+x^{-3}$.\n- D: This correctly applies the reciprocal identities and obtains $970$.\n- E: This expands the sixth power directly and loses terms while combining radicals.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Use the conjugate relation to obtain $x+x^{-1}$, then use recurrence identities instead of expanding the sixth powers directly.",
+        "solution.reviewGuidance": "Use the conjugate relation to obtain $x+x^{-1}$, then apply recurrence identities to avoid a direct sixth-power expansion. Translate all constraints into relations that can be checked, then examine boundaries, uniqueness and the differences between the options. Derive the answer again without the options and explain where each distractor departs from the argument. Reconsider the result if values or strict or non-strict boundaries change.",
+        "solution.commonErrorCauses.0": "Writing $x^{-1}$ as $1/(\\sqrt3-\\sqrt2)$ instead of using the conjugate relation.",
+        "solution.commonErrorCauses.1": "When expanding $(x+x^{-1})^3$, omitting the term $3(x+x^{-1})$.",
+        "solution.commonErrorCauses.2": "Squaring $x^3+x^{-3}$ but forgetting the cross term $2$.",
+        "solution.commonErrorCauses.3": "Losing terms when combining radicals in a direct sixth-power expansion."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-D7ECA9D97724",
+      "sourceHash": "7ebaf7e4bc216755fb6f165a176b1cef17d51df5dde2bca615e884803e65bc5e",
+      "cn": {
+        "content.title": "$x=2.0$，$y=5.0$，两者均为四舍五入精确到最接近的 $0.1$ 所得的数值。下列哪个区间恰好表示 $y/x$ 的所有可能取值？",
+        "content.blocks.0.text": "$x=2.0$，$y=5.0$，两者均为四舍五入精确到最接近的 $0.1$ 所得的数值。下列哪个区间恰好表示 $y/x$ 的所有可能取值？",
+        "content.options.0.text": "$\\dfrac{99}{41}<\\dfrac yx<\\dfrac{101}{39}$",
+        "content.options.1.text": "$\\dfrac{99}{39}\\le\\dfrac yx<\\dfrac{101}{41}$",
+        "content.options.2.text": "$2.4\\le\\dfrac yx\\le2.6$",
+        "content.options.3.text": "$\\dfrac{49}{21}<\\dfrac yx<\\dfrac{51}{19}$",
+        "content.options.4.text": "$2.45\\le\\dfrac yx<2.55$",
+        "solution.correctSolution": "已知条件:\n- $x=2.0$，$y=5.0$，两者均为四舍五入精确到最接近的 $0.1$ 所得的数值。\n\n解题步骤:\n1. $1.95\\le x<2.05$，且 $4.95\\le y<5.05$。\n2. 两者均为正数，因此取 $y=4.95$ 并令 $x\\to2.05$ 时比值趋近下确界；但由于 $x<2.05$，该值不能取到。\n3. 令 $y\\to5.05$ 并取 $x=1.95$ 时比值趋近上确界；但由于 $y<5.05$，该值不能取到。\n4. 因此 $99/41<y/x<101/39$。\n   ※ 上确界为 $\\dfrac{5.05}{1.95}=\\dfrac{101}{39}$；因 $y=5.05$ 不可取，上端也严格。\n\n选项核对:\n- A：与所求区间 $\\dfrac{99}{41}<\\dfrac yx<\\dfrac{101}{39}$ 一致。\n- B：把两个下界配对、两个上界配对，误得 $\\dfrac{99}{39}\\le\\dfrac yx<\\dfrac{101}{41}$。\n- C：过早将精确比值的端点舍入，得到 $2.4\\le\\dfrac yx\\le2.6$。\n- D：误把完整的最小舍入单位作为误差幅度，而不是使用其一半，得到 $\\dfrac{49}{21}<\\dfrac yx<\\dfrac{51}{19}$。\n- E：把原测量精度直接套用到商，得到 $2.45\\le\\dfrac yx<2.55$。\n\n结论:\n因此答案为 A。",
+        "solution.examFocus": "利用正比值的单调性选择分子分母端点，并判断端点是否可取",
+        "solution.reviewGuidance": "核心是利用正比值的单调性选择分子分母端点，并判断端点是否可取。关键收束结果是：上确界为 $\\dfrac{5.05}{1.95}=\\dfrac{101}{39}$；因 $y=5.05$ 不可取，上端也严格。同类题把测量边界与误差区间与第二个条件、图表信息或逐行论证结合时，应先利用正比值的单调性选择分子分母端点，并判断端点是否可取，随后检查两个条件是否同时成立，不能在第一条局部结果处停止。该方法要求题干中的取值范围、严格或非严格边界以及图中可见信息全部参与；任一条件改变时都要重新求交或重新分类。",
+        "solution.commonErrorCauses.0": "把两个下界配对、两个上界配对，\n违反比值对分母的单调性；该错误路径会得到 $\\dfrac{99}{39}\\le\\dfrac yx<\\dfrac{101}{41}$（选项 B）。",
+        "solution.commonErrorCauses.1": "过早把精确比值端点舍入为 $2.4$ 与 $2.6$；该错误路径会得到 $2.4\\le\\dfrac yx\\le2.6$（选项 C）。",
+        "solution.commonErrorCauses.2": "把完整的最小舍入单位当作误差幅度，\n没有使用其一半；该错误路径会得到 $\\dfrac{49}{21}<\\dfrac yx<\\dfrac{51}{19}$（选项 D）。",
+        "solution.commonErrorCauses.3": "把原测量精度直接套到商上，\n得到 $2.45$ 到 $2.55$；该错误路径会得到 $2.45\\le\\dfrac yx<2.55$（选项 E）。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- $x=2.0$ and $y=5.0$, each correct to the nearest $0.1$.\n\nSolution:\n1. $1.95\\le x<2.05$ and $4.95\\le y<5.05$.\n2. As both are positive, the infimum is approached at $y=4.95$ and $x\\to2.05$, but is not attained because $x<2.05$.\n3. The supremum is approached as $y\\to5.05$ with $x=1.95$, but is not attained because $y<5.05$.\n4. Thus $99/41<y/x<101/39$.\n   ※ The supremum is $\\dfrac{5.05}{1.95}=\\dfrac{101}{39}$; since $y=5.05$ is excluded, the upper inequality is strict too.\n\nChecking the options:\n- A: gives the required result, $\\dfrac{99}{41}<\\dfrac yx<\\dfrac{101}{39}$.\n- B: For option B, the method would pair both lower bounds and both upper bounds; this path produces $\\dfrac{99}{39}\\le\\dfrac yx<\\dfrac{101}{41}$.\n- C: For option C, the method would round the exact ratio endpoints prematurely; this path produces $2.4\\le\\dfrac yx\\le2.6$.\n- D: Using a full rounding unit rather than half a unit as the error bound produces $\\dfrac{49}{21}<\\dfrac yx<\\dfrac{51}{19}$.\n- E: For option E, the method would apply the original decimal precision directly to the quotient; this path produces $2.45\\le\\dfrac yx<2.55$.\n\nConclusion:\nTherefore the answer is A.",
+        "solution.examFocus": "Use the monotonicity of a positive ratio to choose numerator and denominator endpoints, then determine whether those endpoints are attained.",
+        "solution.reviewGuidance": "Use the monotonicity of a positive ratio to select the numerator and denominator endpoints, then check whether they are attained. The decisive upper-bound calculation is $\\dfrac{5.05}{1.95}=\\dfrac{101}{39}$; since $y=5.05$ is excluded, the upper inequality is strict too. When measurement bounds are combined with another condition, a diagram or a line-by-line argument, find the ratio bounds first and then check the conditions together. Use every stated range, strict or non-strict boundary and visible diagram detail; reconsider the intersection or classification if a condition changes.",
+        "solution.commonErrorCauses.0": "Pairing both lower bounds and both upper bounds ignores how the ratio varies with its denominator.\nThis produces $\\dfrac{99}{39}\\le\\dfrac yx<\\dfrac{101}{41}$ (option B).",
+        "solution.commonErrorCauses.1": "Rounding the exact ratio bounds prematurely to $2.4$ and $2.6$ produces $2.4\\le\\dfrac yx\\le2.6$ (option C).",
+        "solution.commonErrorCauses.2": "Using a full rounding unit as the error bound,\nrather than half a unit, produces $\\dfrac{49}{21}<\\dfrac yx<\\dfrac{51}{19}$ (option D).",
+        "solution.commonErrorCauses.3": "Applying the original measurement precision directly to the quotient\ngives $2.45$ to $2.55$, producing $2.45\\le\\dfrac yx<2.55$ (option E)."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-DBA9CD7401A5",
+      "sourceHash": "4e35086323374659510958816a59f3d1c568737a6735d7228c903658bc1d9121",
+      "cn": {
+        "content.title": "多项式 $P(x)=x^3+ax^2+bx+6$ 满足 $P(1)=P(-2)=0$。求 $a-b$ 的值。",
+        "content.blocks.0.text": "多项式 $P(x)=x^3+ax^2+bx+6$ 满足 $P(1)=P(-2)=0$。求 $a-b$ 的值。",
+        "content.options.0.text": "$-3$",
+        "content.options.1.text": "$-7$",
+        "content.options.2.text": "$1$",
+        "content.options.3.text": "$7$",
+        "content.options.4.text": "$3$",
+        "solution.correctSolution": "已知条件:\n- 多项式 $P(x)=x^3+ax^2+bx+6$ 满足 $P(1)=P(-2)=0$。求 $a-b$ 的值。\n\n解题步骤:\n1. 代入两个已知根，得 $a+b=-7$ 和 $2a-b=1$。\n2. 解得 $a=-2$、$b=-5$，所以 $a-b=3$。\n\n选项核对:\n- A：把最后的相减顺序颠倒，会误得 $-3$。\n- B：直接报告第一个方程中的常数 $-7$。\n- C：直接报告第二个方程中的常数 $1$。\n- D：候选值 $7$ 不等于所求的系数差。\n- E：与 $3$ 一致。\n\n结论:\n因此答案为 E。",
+        "solution.examFocus": "方程与联立方程：把题干条件转成方程或不等式，并检查符号、范围与增根。",
+        "solution.reviewGuidance": "先列出原方程或不等式，再逐步变形；平方、约分或乘除未知式后，要回到原式检查增根、漏根、符号和定义域。",
+        "solution.commonErrorCauses.0": "在平方、约分或乘除含未知数的式子后，忘记检查原方程。\n这些变形可能引入增根或漏掉被排除的值。",
+        "solution.commonErrorCauses.1": "展开、移项或处理负号时改变了原式。\n每一步只做一种变形，并用代回检查最终候选值。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The polynomial $P(x)=x^3+ax^2+bx+6$ satisfies $P(1)=P(-2)=0$. What is the value of $a-b$?\n\nSolution:\n1. Substitution gives $a+b=-7$ and $2a-b=1$.\n2. Solving gives $a=-2$ and $b=-5$, so $a-b=3$.\n\nChecking the options:\n- A: Reversing the final subtraction gives $-3$.\n- B: reports the first equation's constant, giving $-7$.\n- C: reports the second equation's constant, giving $1$.\n- D: The proposed value $7$ is not the required difference between the coefficients.\n- E: matches $3$.\n\nConclusion:\nTherefore the answer is E.",
+        "solution.examFocus": "Equations and simultaneous equations: translate the stated conditions into equations or inequalities, checking signs, ranges and extraneous roots.",
+        "solution.reviewGuidance": "Write down the original equation or inequality, then transform it step by step. After squaring, cancelling or multiplying or dividing by an expression involving an unknown, return to the original statement to check for extraneous or lost solutions, signs and domain restrictions.",
+        "solution.commonErrorCauses.0": "Forgetting to check the original equation after squaring, cancelling, or multiplying or dividing by an expression involving an unknown.\nThese transformations can introduce extraneous roots or lose excluded values.",
+        "solution.commonErrorCauses.1": "Changing the original expression when expanding, rearranging or handling negative signs.\nMake one transformation at a time and substitute the final candidate values back into the original statement."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-E054F1DB9E5C",
+      "sourceHash": "02914d22a182099271dc1847518b9deece7165e0445b61164c90038c86ee9f30",
+      "cn": {
+        "content.title": "在三角形 $ABC$ 中，点 $M$ 在 $AB$ 上，且 $AM:MB=2:1$；点 $N$ 在 $AC$ 上，且 $AN:NC=3:1$。直线 $CM$ 与 $BN$ 相交于点 $X$。若 $\\overrightarrow{AB}=\\mathbf b$、$\\overrightarrow{AC}=\\mathbf c$，下列哪个式子等于 $\\overrightarrow{AX}$？",
+        "content.blocks.0.text": "在三角形 $ABC$ 中，点 $M$ 在 $AB$ 上，且 $AM:MB=2:1$；点 $N$ 在 $AC$ 上，且 $AN:NC=3:1$。直线 $CM$ 与 $BN$ 相交于点 $X$。若 $\\overrightarrow{AB}=\\mathbf b$、$\\overrightarrow{AC}=\\mathbf c$，下列哪个式子等于 $\\overrightarrow{AX}$？",
+        "content.options.0.text": "$\\dfrac12\\mathbf b+\\dfrac13\\mathbf c$",
+        "content.options.1.text": "$\\dfrac23\\mathbf b+\\dfrac14\\mathbf c$",
+        "content.options.2.text": "$\\dfrac13\\mathbf b+\\dfrac12\\mathbf c$",
+        "content.options.3.text": "$\\dfrac23\\mathbf b+\\dfrac34\\mathbf c$",
+        "content.options.4.text": "$\\dfrac12\\mathbf b+\\dfrac23\\mathbf c$",
+        "solution.correctSolution": "已知条件:\n- 在三角形 $ABC$ 中，点 $M$ 在 $AB$ 上，且 $AM:MB=2:1$；点 $N$ 在 $AC$ 上，且 $AN:NC=3:1$。直线 $CM$ 与 $BN$ 相交于点 $X$。若 $\\overrightarrow{AB}=\\mathbf b$、$\\overrightarrow{AC}=\\mathbf c$，下列哪个式子等于 $\\overrightarrow{AX}$？\n\n解题步骤:\n1. $\\overrightarrow{AM}=\\dfrac23\\mathbf b$，且 $\\overrightarrow{AN}=\\dfrac34\\mathbf c$。\n2. 直线 $CM$ 上的点可表示为 $\\dfrac{2t}{3}\\mathbf b+(1-t)\\mathbf c$。\n3. 直线 $BN$ 上的点可表示为 $(1-s)\\mathbf b+\\dfrac{3s}{4}\\mathbf c$。\n4. 比较对应系数，得 $t=\\dfrac12$、$s=\\dfrac23$，因此 $\\overrightarrow{AX}=\\dfrac13\\mathbf b+\\dfrac12\\mathbf c$。\n\n选项核对:\n- A：比例 $AM:MB=2:1$ 不能推出 $\\overrightarrow{AM}=\\dfrac12\\mathbf b$；该选项也不满足两条直线的交点条件。\n- B：从 $CM$ 列参数式时，不能漏掉 $(1-t)\\mathbf c$ 项；该选项不满足完整的交点条件。\n- C：正确比较了两组向量系数，得到 $\\overrightarrow{AX}=\\dfrac13\\mathbf b+\\dfrac12\\mathbf c$。\n- D：不能把 $s$ 用在本应为 $1-s$ 的系数位置；从 $B$ 沿 $BN$ 列式时应检查这个系数，而该选项不满足交点条件。\n- E：只比较一组向量系数不能保证点同时位于两条直线上，该选项不成立。\n\n结论:\n因此答案为 C。",
+        "solution.examFocus": "分别参数化两条截线，并用独立向量 $\\mathbf b,\\mathbf c$ 的系数相等求交点。",
+        "solution.reviewGuidance": "核心是分别参数化两条截线，并用独立向量 $\\mathbf b,\\mathbf c$ 的系数相等求交点。先把题干中的全部约束转写成可核对的关系式，再检查边界、唯一性和选项之间的差异。复习时应重新完成一次不看选项的推导，并逐项说明每个错项在哪一步偏离；若改变数值或严格/非严格边界，也要重新判断，不能套用原结论。",
+        "solution.commonErrorCauses.0": "把分点比 $2:1$ 错写成 $\\overrightarrow{AM}=\\dfrac12\\mathbf b$。",
+        "solution.commonErrorCauses.1": "从 $C$ 参数化 $CM$ 时漏掉 $(1-t)\\mathbf c$。",
+        "solution.commonErrorCauses.2": "从 $B$ 参数化 $BN$ 时把 $1-s$ 写成 $s$。",
+        "solution.commonErrorCauses.3": "只比较一个向量系数，未同时满足两条直线。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- In triangle $ABC$, point $M$ lies on $AB$ with $AM:MB=2:1$, and point $N$ lies on $AC$ with $AN:NC=3:1$. The lines $CM$ and $BN$ meet at $X$. If $\\overrightarrow{AB}=\\mathbf b$ and $\\overrightarrow{AC}=\\mathbf c$, which expression equals $\\overrightarrow{AX}$?\n\nSolution:\n1. $\\overrightarrow{AM}=\\dfrac23\\mathbf b$ and $\\overrightarrow{AN}=\\dfrac34\\mathbf c$.\n2. A point on $CM$ is $\\dfrac{2t}{3}\\mathbf b+(1-t)\\mathbf c$.\n3. A point on $BN$ is $(1-s)\\mathbf b+\\dfrac{3s}{4}\\mathbf c$.\n4. Equating coefficients gives $t=\\dfrac12$ and $s=\\dfrac23$, hence $\\overrightarrow{AX}=\\dfrac13\\mathbf b+\\dfrac12\\mathbf c$.\n\nChecking the options:\n- A: The ratio $AM:MB=2:1$ does not imply $\\overrightarrow{AM}=\\dfrac12\\mathbf b$; this option also fails the intersection conditions.\n- B: Parameterising $CM$ requires the term $(1-t)\\mathbf c$; this option does not satisfy the complete intersection conditions.\n- C: This correctly equates both vector coefficients and obtains $\\overrightarrow{AX}=\\dfrac13\\mathbf b+\\dfrac12\\mathbf c$.\n- D: The coefficient cannot be $s$ where $1-s$ is required when parameterising from $B$ along $BN$; this option does not satisfy the intersection conditions.\n- E: This compares only one vector coefficient and therefore does not place the point on both lines.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Parameterise the two intersecting lines separately and equate coefficients of the independent vectors $\\mathbf b,\\mathbf c$ to find their intersection.",
+        "solution.reviewGuidance": "Parameterise both lines and equate coefficients of the independent vectors $\\mathbf b,\\mathbf c$ to locate their intersection. Translate every stated constraint into a relation that can be checked, then examine boundaries, uniqueness and the differences between the options. Derive the result again without looking at the options and explain where each distractor departs from the argument. Reconsider the conclusion whenever values or strict or non-strict boundaries change.",
+        "solution.commonErrorCauses.0": "Misreading the division ratio $2:1$ as $\\overrightarrow{AM}=\\dfrac12\\mathbf b$.",
+        "solution.commonErrorCauses.1": "Parameterising from $C$ along $CM$ but omitting $(1-t)\\mathbf c$.",
+        "solution.commonErrorCauses.2": "When parameterising from $B$ along $BN$, replacing $1-s$ by $s$.",
+        "solution.commonErrorCauses.3": "Comparing only one vector coefficient and failing to satisfy both line equations."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-E1099C79FDD9",
+      "sourceHash": "3a227b2329d30d0ec25464ffce129b5dc33df2eb1d2134554b3a52510e6b8e01",
+      "cn": {
+        "content.title": "数据集 $A$ 的均值为 $12$，标准差为 $3$。数据集 $B$ 由如下变换得到：将每个数值 $x$ 替换为 $2x-5$。下列哪项正确？",
+        "content.blocks.0.text": "数据集 $A$ 的均值为 $12$，标准差为 $3$。数据集 $B$ 由如下变换得到：将每个数值 $x$ 替换为 $2x-5$。下列哪项正确？",
+        "content.options.0.text": "均值为 $19$，标准差为 $1$",
+        "content.options.1.text": "均值为 $19$，标准差为 $6$",
+        "content.options.2.text": "均值为 $24$，标准差为 $6$",
+        "content.options.3.text": "均值为 $7$，标准差为 $6$",
+        "content.options.4.text": "均值和标准差均不变",
+        "solution.correctSolution": "已知条件:\n- 数据集 $A$ 的均值为 $12$，标准差为 $3$。数据集 $B$ 由如下变换得到：将每个数值 $x$ 替换为 $2x-5$。\n\n解题步骤:\n1. 均值变为 $2(12)-5=19$。\n2. 减去 $5$ 不改变离散程度，而乘以 $2$ 使标准差变为原来的两倍，即 $6$。\n   ※ 标准差只受伸缩因子绝对值影响，变为 $|2|\\times3=6$。\n\n选项核对:\n- B：与正确结论“均值为 $19$、标准差为 $6$”一致。\n- A：错误地从伸缩后的标准差中减去平移量，得到均值 $19$、标准差 $1$。\n- C：计算均值时漏掉平移，得到均值 $24$、标准差 $6$。\n- D：计算均值时只平移、不伸缩，得到均值 $7$、标准差 $6$。\n- E：误认为仿射变换会使两个统计量都不变，进而断定均值和标准差均保持原值。\n\n结论:\n因此答案为 B。",
+        "solution.examFocus": "区分平移与伸缩对均值和标准差的不同作用",
+        "solution.reviewGuidance": "核心是区分平移与伸缩对均值和标准差的不同作用。关键收束结果是：标准差只受伸缩因子绝对值影响，变为 $|2|\\times3=6$。同类题出现统计量与数据变换的直接计算或单一判定时，先区分平移与伸缩对均值和标准差的不同作用，再用一个独立的数值或定义检查端点与选项。",
+        "solution.commonErrorCauses.0": "把平移量从伸缩后的标准差中相减，\n误得标准差 $1$；该错误路径会误选选项 A。",
+        "solution.commonErrorCauses.1": "均值只乘二而漏掉减五，\n得到 $24$；该错误路径会误选选项 C。",
+        "solution.commonErrorCauses.2": "均值只做平移而漏掉伸缩，\n得到 $7$；该错误路径会误选选项 D。",
+        "solution.commonErrorCauses.3": "误认仿射变换会同时保持均值和标准差；该错误路径会误选选项 E。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Dataset $A$ has mean $12$ and standard deviation $3$. Dataset $B$ is obtained by replacing every value $x$ by $2x-5$.\n\nSolution:\n1. The mean transforms to $2(12)-5=19$.\n2. Subtracting $5$ does not change spread, while multiplication by $2$ doubles the standard deviation to $6$.\n   ※ Only the absolute scale factor affects the standard deviation, which becomes $|2|\\times3=6$.\n\nChecking the options:\n- B: gives the correct statement: The mean is $19$ and the standard deviation is $6$.\n- A: Subtracting the translation from the scaled standard deviation gives a mean of $19$ and a standard deviation of $1$.\n- C: For option C, the method would omit the translation from the mean; this path incorrectly concludes that the mean is $24$ and the standard deviation is $6$.\n- D: For option D, the method would apply the translation but not the scaling to the mean; this path incorrectly concludes that the mean is $7$ and the standard deviation is $6$.\n- E: For option E, the method would assume affine transformations preserve both summaries; this path incorrectly concludes that both the mean and standard deviation are unchanged.\n\nConclusion:\nTherefore the answer is B.",
+        "solution.examFocus": "Distinguish how shifts and scalings affect the mean and the standard deviation.",
+        "solution.reviewGuidance": "Distinguish the effects of shifts and scalings on the mean and standard deviation. The decisive fact is that the standard deviation is affected only by the absolute value of the scale factor, becoming $|2|\\times3=6$. For similar direct calculations or single decisions about transformed statistics, separate these two effects first, then use an independent numerical calculation or definition to check boundary values and options.",
+        "solution.commonErrorCauses.0": "Subtracting the translation from the scaled standard deviation\ngives $1$, leading to option A.",
+        "solution.commonErrorCauses.1": "Doubling the mean but omitting the subtraction\ngives $24$, leading to option C.",
+        "solution.commonErrorCauses.2": "Shifting the mean without scaling it\ngives $7$, leading to option D.",
+        "solution.commonErrorCauses.3": "Assuming that affine transformations preserve both the mean and standard deviation leads to option E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-E9F8E15CABF8",
+      "sourceHash": "64bc8b973b25894a3c8087f2881705c1be0faddda97f9975dd30051aab1425cf",
+      "cn": {
+        "content.title": "在三角形 $ABC$ 和 $DEF$ 中，$AB=DE$、$AC=DF$，且 $\\angle BAC=\\angle EDF$。\n下列哪个结论一定成立？",
+        "content.blocks.0.text": "在三角形 $ABC$ 和 $DEF$ 中，$AB=DE$、$AC=DF$，且 $\\angle BAC=\\angle EDF$。\n下列哪个结论一定成立？",
+        "content.options.0.text": "根据 SSA，两个三角形全等",
+        "content.options.1.text": "无法得出结论",
+        "content.options.2.text": "根据 SAS，两个三角形全等",
+        "content.options.3.text": "根据 RHS，两个三角形全等",
+        "content.options.4.text": "两个三角形相似，但不一定全等",
+        "solution.correctSolution": "已知条件:\n- 在三角形 $ABC$ 和 $DEF$ 中，$AB=DE$、$AC=DF$，且 $\\angle BAC=\\angle EDF$。\n下列哪个结论一定成立？\n\n解题步骤:\n1. $AB=DE$ 和 $AC=DF$ 给出了两组对应边分别相等。\n2. 相等的角 BAC 和 EDF 分别是这两组边的夹角，因此根据 SAS 可判定两个三角形全等。\n\n选项核对:\n- A：把夹角误认为非夹角，因而误用 SSA 判定全等。\n- B：把 SSA 的不确定性套在有效的全等条件上，误认为无法得出结论。\n- C：与“根据 SAS，两个三角形全等”一致。\n- D：擅自假定所给的角是直角，因而误用 RHS 判定全等。\n- E：忽略对应边的长度相等，误以为只能判定相似、不能保证全等。\n\n结论:\n因此答案为 C。",
+        "solution.examFocus": "三角形全等：按正确的对应顺序使用全等、相似或比例判据。",
+        "solution.reviewGuidance": "先固定对应顶点，再把角或边按同一顺序排列。逐项核对判据的全部条件，不能只凭图形外观或两组比例下结论。",
+        "solution.commonErrorCauses.0": "只比较了两组边比，就使用了 SSS 相似。\n三组对应边比必须全部相等。",
+        "solution.commonErrorCauses.1": "把两个角相等、边成比例与边相等混为一谈。\n先确定使用的是 AA、SAS、SSS 还是全等判据。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- For triangles $ABC$ and $DEF$, $AB=DE$, $AC=DF$ and $\\angle BAC=\\angle EDF$.\nWhich conclusion is guaranteed?\n\nSolution:\n1. $AB=DE$ and $AC=DF$ give two corresponding side equalities.\n2. The equal angles BAC and EDF are the included angles between those side pairs, so the triangles are congruent by SAS.\n\nChecking the options:\n- A: misidentifies the included angle as a non-included angle, leading to the claim that the triangles are congruent by SSA.\n- B: rejects a valid congruence condition because of the SSA ambiguity, leading to the claim that no conclusion is possible.\n- C: correctly states that the triangles are congruent by SAS.\n- D: assumes the stated angle is a right angle, leading to the claim that the triangles are congruent by RHS.\n- E: ignores equality of the corresponding side scale, leading to the claim that the triangles are similar but not necessarily congruent.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Triangle congruence: apply congruence, similarity or proportion criteria using the correct correspondence.",
+        "solution.reviewGuidance": "Fix the correspondence between vertices first, then list the angles or sides in that same order. Check every condition of the relevant criterion; the appearance of the diagram or agreement between only two ratios is not enough.",
+        "solution.commonErrorCauses.0": "Comparing only two pairs of side ratios before applying SSS similarity.\nAll three corresponding side ratios must be equal.",
+        "solution.commonErrorCauses.1": "Confusing equality of two angles, proportional sides and equal sides.\nFirst identify whether the argument uses AA, SAS, SSS or a congruence criterion."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-EB4D95B17ADB",
+      "sourceHash": "40e729703dda73d27cdcd0a1a56b31c234a4a5b44d836afe8e6edccb20610095",
+      "cn": {
+        "content.title": "求最小正整数 $n$，使 $84n$ 为完全平方数，且 $90n$ 为完全立方数。",
+        "content.blocks.0.text": "求最小正整数 $n$，使 $84n$ 为完全平方数，且 $90n$ 为完全立方数。",
+        "content.options.0.text": "$14700$",
+        "content.options.1.text": "$34300$",
+        "content.options.2.text": "$102900$",
+        "content.options.3.text": "$205800$",
+        "content.options.4.text": "$308700$",
+        "solution.correctSolution": "已知条件:\n- 求最小正整数 $n$，使 $84n$ 为完全平方数，且 $90n$ 为完全立方数。\n\n解题步骤:\n1. 分解质因数：$84=2^2\\cdot3\\cdot7$，$90=2\\cdot3^2\\cdot5$。\n2. 对每个质数，$84n$ 中的指数必须为偶数，$90n$ 中的指数必须能被 $3$ 整除。\n3. 因此 $n$ 中各质因子的最小指数依次为 $2,1,2,3$，分别对应 $2,3,5,7$。\n4. 故 $n=2^2\\cdot3\\cdot5^2\\cdot7^3=102900$。\n\n选项核对:\n- A：该候选值并不能使 $84n$ 成为平方数；还必须检查 $90n$ 中每个质因子的指数是否为 $3$ 的倍数。\n- B：34300不含质因子3，因此84n中3的指数为1、90n中3的指数为2，分别不满足平方数和立方数的指数条件。\n- C：正确选取了最小指数，得到 $n=102900$。\n- D：质数 $5$ 出现在 $90$ 中，不能遗漏其指数条件；而该候选值也不满足其他质数的指数条件。\n- E：该候选值不能同时满足平方数和立方数的指数要求，因而不是可行的最小正整数。\n\n结论:\n因此答案为 C。",
+        "solution.examFocus": "把平方数的模 $2$ 指数条件与立方数的模 $3$ 指数条件逐质数联立。",
+        "solution.reviewGuidance": "核心是把平方数的模 $2$ 指数条件与立方数的模 $3$ 指数条件逐质数联立。先把题干中的全部约束转写成可核对的关系式，再检查边界、唯一性和选项之间的差异。复习时应重新完成一次不看选项的推导，并逐项说明每个错项在哪一步偏离；若改变数值或严格/非严格边界，也要重新判断，不能套用原结论。",
+        "solution.commonErrorCauses.0": "没有逐质数同时核验 $84n$ 的平方指数条件与 $90n$ 的立方指数条件。",
+        "solution.commonErrorCauses.1": "对同一质数分别求补指数后直接相加，而没有求最小共同同余解。",
+        "solution.commonErrorCauses.2": "即使检查了 $90$ 中质数 $5$ 的指数要求，也仍须核验所有其他质数的同余条件。",
+        "solution.commonErrorCauses.3": "得到候选倍数后，没有先核验它是否同时满足平方数和立方数的条件，就判断最小性。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- What is the least positive integer $n$ for which $84n$ is a perfect square and $90n$ is a perfect cube?\n\nSolution:\n1. Write $84=2^2\\cdot3\\cdot7$ and $90=2\\cdot3^2\\cdot5$.\n2. For each prime, the exponent in $84n$ must be even and the exponent in $90n$ must be divisible by $3$.\n3. The least exponents in $n$ are $2,1,2,3$ for $2,3,5,7$, respectively.\n4. Thus $n=2^2\\cdot3\\cdot5^2\\cdot7^3=102900$.\n\nChecking the options:\n- A: This value does not make $84n$ a square; the exponents in $90n$ must also all be divisible by $3$.\n- B: 34300 has no factor of 3, so the exponent of 3 is 1 in 84n and 2 in 90n, failing the square and cube conditions respectively.\n- C: This correctly chooses the least exponents and obtains $n=102900$.\n- D: The prime $5$ occurs in $90$ and its exponent must be included; this candidate also fails the conditions for another prime.\n- E: This candidate does not satisfy both the square and cube exponent conditions, so it is not a feasible least positive solution.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "For each prime, solve simultaneously the exponent condition modulo $2$ for a square and modulo $3$ for a cube.",
+        "solution.reviewGuidance": "For each prime, solve the exponent conditions modulo $2$ and modulo $3$ together. Translate all constraints into relations that can be checked, then examine boundaries, uniqueness and the differences between the options. Derive the result again without the options and explain where each distractor departs from the argument. If values or strict or non-strict boundaries change, reconsider the result instead of applying the original conclusion.",
+        "solution.commonErrorCauses.0": "Failing to check, prime by prime, both the square-exponent conditions for $84n$ and the cube-exponent conditions for $90n$.",
+        "solution.commonErrorCauses.1": "Adding the separately calculated exponent corrections for a prime instead of finding the least simultaneous congruence solution.",
+        "solution.commonErrorCauses.2": "Checking the exponent conditions from $90$, including the prime $5$, does not replace checking the simultaneous conditions for every other prime.",
+        "solution.commonErrorCauses.3": "Considering minimality before verifying that the candidate multiple actually satisfies both the square and cube conditions."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-F00811AC8D7C",
+      "sourceHash": "eee3b0c9faca60bd537d9c116b4ae125c31e6a037cc67444e62883cac4199f34",
+      "cn": {
+        "content.title": "图中给出了三角形 $ABC$ 和 $PQR$，其中 $AB=PQ$、$AC=PR$。",
+        "content.blocks.0.text": "图中给出了三角形 $ABC$ 和 $PQR$，其中 $AB=PQ$、$AC=PR$。",
+        "content.blocks.1.alt": "图中并排给出两个带标注的三角形，便于比较夹角与非夹角的位置。",
+        "content.blocks.2.text": "情形 I 还给出 $\\angle BAC=\\angle QPR$；情形 II 则给出 $\\angle ABC=\\angle PQR$。下列哪项正确？",
+        "content.options.0.text": "两种情形都能保证全等",
+        "content.options.1.text": "两种情形都不能保证全等",
+        "content.options.2.text": "情形 I 能保证全等，但情形 II 不一定能",
+        "content.options.3.text": "情形 II 能保证全等，但情形 I 不一定能",
+        "content.options.4.text": "两种情形都只能保证相似",
+        "content.images.0.alt": "图中并排给出两个带标注的三角形，便于比较夹角与非夹角的位置。",
+        "content.images.0.svg.text.0": "图中并排给出两个带标注的三角形，便于比较夹角与非夹角的位置。",
+        "content.images.0.svg.text.6": "水平位置",
+        "content.images.0.svg.text.16": "竖直位置",
+        "content.images.0.svg.text.17": "ABC",
+        "content.images.0.svg.text.18": "PQR",
+        "solution.correctSolution": "已知条件:\n- 图中给出了三角形 $ABC$ 和 $PQR$，其中 $AB=PQ$、$AC=PR$。情形 I 还给出 $\\angle BAC=\\angle QPR$；情形 II 则给出 $\\angle ABC=\\angle PQR$。\n- 所给图形也是已知信息的一部分；应按图中实际位置读取可见标注、坐标、长度或频数。\n\n解题步骤:\n1. 在情形 I 中，相等的角是两组相等对应边的夹角，因此 SAS 能保证全等。\n2. 情形 II 给出的是 SSA 条件，能够对应两个不全等的三角形，因此条件不充分。\n   ※ 情形 II 给出两边及非夹角，属于 SSA；相同数据可能构成两个不同三角形，所以不保证全等。\n\n选项核对:\n- C：与正确结论“情形 I 能保证全等，但情形 II 不一定能”一致。\n- A：把任意两边一角都当成 SAS，进而误认为两种情形都能保证全等。\n- B：错误地否定有效的夹角判据，进而误认为两种情形都不能保证全等。\n- D：把夹角与非夹角的作用颠倒，误认为情形 II 能保证全等、情形 I 不一定能。\n- E：在对应边已相等时仍混淆全等与相似，误认为两种情形都只能保证相似。\n\n结论:\n因此答案为 C。",
+        "solution.examFocus": "区分两边夹角的 SAS 与两边非夹角的 SSA，判断条件是否充分",
+        "solution.reviewGuidance": "核心是区分两边夹角的 SAS 与两边非夹角的 SSA，判断条件是否充分。关键收束结果是：情形 II 给出两边及非夹角，属于 SSA；相同数据可能构成两个不同三角形，所以不保证全等。同类题把三角形全等判据与第二个条件、图表信息或逐行论证结合时，应先区分两边夹角的 SAS 与两边非夹角的 SSA，判断条件是否充分，随后检查两个条件是否同时成立，不能在第一条局部结果处停止。该方法要求题干中的取值范围、严格或非严格边界以及图中可见信息全部参与；任一条件改变时都要重新求交或重新分类。",
+        "solution.commonErrorCauses.0": "把任意两边一角都误当成 SAS，\n因而认为两种情形都充分；该错误路径会误选选项 A。",
+        "solution.commonErrorCauses.1": "连夹角已知的有效 SAS 条件也错误否定；该错误路径会误选选项 B。",
+        "solution.commonErrorCauses.2": "把夹角与非夹角的作用完全对调；该错误路径会误选选项 D。",
+        "solution.commonErrorCauses.3": "对应边已经相等时仍只判断相似而不判断全等；该错误路径会误选选项 E。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The diagram shows triangles $ABC$ and $PQR$, with $AB=PQ$ and $AC=PR$.  Case I also gives $\\angle BAC=\\angle QPR$. Case II instead gives $\\angle ABC=\\angle PQR$.\n- The supplied diagram is part of the given data; its visible labels, coordinates, lengths or frequencies must be read at their plotted positions.\n\nSolution:\n1. In Case I the equal angle is included between the two equal side pairs, so SAS guarantees congruence.\n2. Case II is an SSA condition and can produce two non-congruent triangles, so it is not sufficient.\n   ※ Case II gives two sides and a non-included angle, an SSA condition; the same data may yield two different triangles, so congruence is not guaranteed.\n\nChecking the options:\n- C: gives the correct statement: Case I guarantees congruence but Case II need not.\n- A: For option A, the method would treat every two-side-one-angle condition as SAS; this path incorrectly concludes that both cases guarantee congruence.\n- B: For option B, the method would reject the valid included-angle criterion; this path incorrectly concludes that neither case guarantees congruence.\n- D: For option D, the method would reverse the roles of the included and non-included angles; this path incorrectly concludes that Case II guarantees congruence but Case I need not.\n- E: For option E, the method would confuse congruence with similarity despite equal corresponding sides; this path incorrectly concludes that both cases guarantee only similarity.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Distinguish SAS, with two sides and the included angle, from SSA, with two sides and a non-included angle, to judge sufficiency.",
+        "solution.reviewGuidance": "Distinguish SAS from SSA when assessing whether the conditions are sufficient. The decisive point is that Case II gives two sides and a non-included angle: the same data can yield two different triangles, so congruence is not guaranteed. When congruence criteria are combined with another condition, a diagram or a line-by-line argument, identify the criterion first and then check the conditions together. Use all ranges, strict or non-strict boundaries and visible diagram details; reconsider the intersection of conditions or case classification if anything changes.",
+        "solution.commonErrorCauses.0": "Treating every two-side-one-angle condition as SAS leads to assuming both cases are sufficient and selecting option A.",
+        "solution.commonErrorCauses.1": "Rejecting the valid SAS condition even when the included angle is known leads to option B.",
+        "solution.commonErrorCauses.2": "Reversing the roles of the included and non-included angles leads to option D.",
+        "solution.commonErrorCauses.3": "Claiming only similarity rather than congruence despite equal corresponding sides leads to option E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-F0697F398259",
+      "sourceHash": "14d917202ce173737314c38f4a6539562e66025f0c66251d87ffb3cf917dcb03",
+      "cn": {
+        "content.title": "一名学生估算 $\\dfrac{19.7\\times0.51}{0.098}$，过程如下。",
+        "content.blocks.0.text": "一名学生估算 $\\dfrac{19.7\\times0.51}{0.098}$，过程如下。",
+        "content.blocks.1.text": "(I)  $19.7\\approx20$",
+        "content.blocks.2.text": "(II)  $0.51\\approx0.5$，且 $0.098\\approx0.1$",
+        "content.blocks.3.text": "(III)  $\\dfrac{19.7\\times0.51}{0.098}\\approx\\dfrac{20\\times0.5}{0.1}$",
+        "content.blocks.4.text": "(IV)  $\\dfrac{20\\times0.5}{0.1}=10$",
+        "content.blocks.5.text": "下列哪项最准确地评价了这名学生的解题过程？",
+        "content.options.0.text": "解题过程完全正确",
+        "content.options.1.text": "解题过程有误，第一处错误出现在第 (I) 行",
+        "content.options.2.text": "解题过程有误，第一处错误出现在第 (II) 行",
+        "content.options.3.text": "解题过程有误，第一处错误出现在第 (III) 行",
+        "content.options.4.text": "解题过程有误，第一处错误出现在第 (IV) 行",
+        "solution.correctSolution": "已知条件:\n- 学生在第 (I) 至 (IV) 行对 $\\dfrac{19.7\\times0.51}{0.098}$ 进行估算。\n\n解题步骤:\n1. 先检查近似值：$19.7\\approx20$、$0.51\\approx0.5$ 和 $0.098\\approx0.1$ 都合理。\n2. 代入这些近似值，得到 $\\dfrac{20\\times0.5}{0.1}$，所以第 (III) 行仍正确。\n3. $20\\times0.5=10$，但 $10\\div0.1=100$，而不是 $10$。\n4. 因此第一处错误出现在第 (IV) 行。\n\n选项核对:\n- A：第 (IV) 行错误地处理了除以 $0.1$ 的运算，因此解题过程并非完全正确。\n- B：将 $19.7$ 保留一位有效数字可得 $20$，所以第 (I) 行有效。\n- C：$0.51\\approx0.5$ 和 $0.098\\approx0.1$ 的数量级均正确，所以第 (II) 行有效。\n- D：第 (III) 行只代入了三个近似值，运算关系保持原样，因此有效。\n- E：由于 $20\\times0.5=10$ 且 $10\\div0.1=100$，第 (IV) 行是第一处错误。\n\n结论:\n因此答案为 E。",
+        "solution.examFocus": "在逐行估算中区分“近似是否合理”和“近似后的运算是否正确”，尤其核对除数小于 1 时的数量级。",
+        "solution.reviewGuidance": "复习时先在每个近似数上标出数量级，再单独完成 $20\\times0.5$ 与 $10\\div0.1$。对“乘以/除以小于 $1$ 的数”各做一组估算题，要求写出结果应增大还是减小后再计算。",
+        "solution.commonErrorCauses.0": "把除以 $0.1$ 误当成除以 $1$，导致结果少一个数量级。",
+        "solution.commonErrorCauses.1": "看到近似值变化较大就误判第 (I) 或第 (II) 行，而没有按一位有效数字规则核对。",
+        "solution.commonErrorCauses.2": "只估计分子而保留原分母，无法判断学生给出的每一行是否成立。",
+        "solution.commonErrorCauses.3": "先算精确值再凭接近程度猜首错，没有逐行检查等式与近似符号。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The expression $\\dfrac{19.7\\times0.51}{0.098}$ is estimated in lines (I)–(IV).\n\nSolution:\n1. Check the approximations: $19.7\\approx20$, $0.51\\approx0.5$ and $0.098\\approx0.1$ are all reasonable.\n2. Substituting them gives $\\dfrac{20\\times0.5}{0.1}$, so line (III) is still correct.\n3. Now $20\\times0.5=10$, but $10\\div0.1=100$, not $10$.\n4. Therefore the first error occurs on line (IV).\n\nChecking the options:\n- A: Line (IV) mishandles division by $0.1$, so the attempt is not completely correct.\n- B: Rounding $19.7$ to one significant figure gives $20$, so line (I) is valid.\n- C: Both $0.51\\approx0.5$ and $0.098\\approx0.1$ have the correct order of magnitude, so line (II) is valid.\n- D: Line (III) merely substitutes the three estimates while preserving the operations, so it is valid.\n- E: Since $20\\times0.5=10$ and $10\\div0.1=100$, line (IV) is the first error.\n\nConclusion:\nTherefore the answer is E.",
+        "solution.examFocus": "In a line-by-line estimate, distinguish reasonable approximations from correct arithmetic after approximation, especially checking the order of magnitude when the divisor is less than 1.",
+        "solution.reviewGuidance": "Mark the order of magnitude of each approximate value, then calculate $20\\times0.5$ and $10\\div0.1$ separately. Practise estimating products and quotients involving numbers smaller than $1$, stating whether the result should increase or decrease before calculating.",
+        "solution.commonErrorCauses.0": "Treating division by $0.1$ as division by $1$, losing an order of magnitude.",
+        "solution.commonErrorCauses.1": "Rejecting line (I) or (II) because a rounded value seems to change substantially, instead of checking the one-significant-figure rule.",
+        "solution.commonErrorCauses.2": "Estimating only the numerator while retaining the original denominator, which does not assess each line of the student's work.",
+        "solution.commonErrorCauses.3": "Calculating an exact value and guessing the first error from numerical closeness instead of checking the equalities and approximation signs line by line."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-F08EBC740DA5",
+      "sourceHash": "34a59a9edf5c7987b6832272e5e218b7d15d631f56a927a91fb661ae15e8aa30",
+      "cn": {
+        "content.title": "将数 $x$ 先四舍五入保留一位小数，再将该结果四舍五入取整，得到 $4$。下列哪个区间恰好表示 $x$ 的所有可能取值？",
+        "content.blocks.0.text": "将数 $x$ 先四舍五入保留一位小数，再将该结果四舍五入取整，得到 $4$。下列哪个区间恰好表示 $x$ 的所有可能取值？",
+        "content.options.0.text": "$3.55\\le x<4.55$",
+        "content.options.1.text": "$3.45\\le x<4.45$",
+        "content.options.2.text": "$3.4\\le x<4.4$",
+        "content.options.3.text": "$3.5\\le x<4.5$",
+        "content.options.4.text": "$3.45<x\\le4.45$",
+        "solution.correctSolution": "已知条件:\n- 将数 $x$ 先四舍五入保留一位小数，再将该结果四舍五入取整，得到 $4$。下列哪个区间恰好表示 $x$ 的所有可能取值？\n\n解题步骤:\n1. 能四舍五入取整为4的一位小数为3.5、3.6、……、4.4。\n2. 能舍入为这些连续一位小数的原数区间，是从 $[3.45,3.55)$ 至 $[4.35,4.45)$ 的各区间的并集，即 $3.45\\le x<4.45$。\n\n选项核对:\n- A：把两个精确边界均向上移 $0.10$，得到 $3.55\\le x<4.55$。\n- B：与 $3.45\\le x<4.45$ 一致。\n- C：把两个精确边界均向下移 $0.05$，得到 $3.4\\le x<4.4$。\n- D：直接把中间舍入值的范围当作原数边界，得到 $3.5\\le x<4.5$。\n- E：把左闭右开的端点处理颠倒，得到 $3.45<x\\le4.45$。\n\n结论:\n因此答案为 B。",
+        "solution.examFocus": "按两次舍入的顺序反推原数区间，并正确处理左闭右开的端点。",
+        "solution.reviewGuidance": "先找出最后能舍入到目标整数的所有一位小数，再求这些一位小数各自对应的原数区间，并取并集。必须区分包含端点与不包含端点，不能直接把中间舍入值的范围当成原数范围。",
+        "solution.commonErrorCauses.0": "把中间一位小数的取值范围直接当作原数区间。\n应继续反推每个一位小数对应的原数范围。",
+        "solution.commonErrorCauses.1": "反推舍入边界时把端点全部包含、全部排除或左右颠倒。\n逐个检查恰好落在半单位边界上的数应舍入到哪一侧。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- A number $x$ is first rounded to the nearest tenth and the result is then rounded to the nearest integer, giving $4$. What is the exact interval of possible values of $x$?\n\nSolution:\n1. The one-decimal results that round to the integer 4 are 3.5, 3.6, ..., 4.4.\n2. The original values that round to any of these consecutive tenths form the union $[3.45,3.55)$ through $[4.35,4.45)$, namely $3.45\\le x<4.45$.\n\nChecking the options:\n- A: shifts both exact bounds up by $0.10$, giving $3.55\\le x<4.55$.\n- B: matches $3.45\\le x<4.45$.\n- C: shifts both exact bounds down by $0.05$, giving $3.4\\le x<4.4$.\n- D: uses the intermediate rounded values as bounds for the original number, giving $3.5\\le x<4.5$.\n- E: reverses the half-open rounding endpoints, giving $3.45<x\\le4.45$.\n\nConclusion:\nTherefore the answer is B.",
+        "solution.examFocus": "Work backwards through the two rounding stages to find the original interval, retaining the correct half-open endpoints.",
+        "solution.reviewGuidance": "First identify all one-decimal values that round to the required integer. Then find the original interval for each of those values and take their union. Distinguish included and excluded endpoints; the range of the intermediate rounded values is not the range of the original number.",
+        "solution.commonErrorCauses.0": "Using the range of intermediate one-decimal values as the original interval.\nContinue backwards to the original values that round to each of those tenths.",
+        "solution.commonErrorCauses.1": "Including both endpoints, excluding both endpoints, or reversing the endpoint directions.\nCheck which way a value exactly at each half-unit boundary rounds."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-F22365B45D37",
+      "sourceHash": "5401d20a3db001653e670cb4a5812b311cbea124d07528e986dad689f6f4e1d4",
+      "cn": {
+        "content.title": "正整数 $r<s$ 满足 $rs=6$ 和 $s-r=1$。求 $r+s$ 的值。",
+        "content.blocks.0.text": "正整数 $r<s$ 满足 $rs=6$ 和 $s-r=1$。求 $r+s$ 的值。",
+        "content.options.0.text": "$6$",
+        "content.options.1.text": "$7$",
+        "content.options.2.text": "$3$",
+        "content.options.3.text": "$4$",
+        "content.options.4.text": "$5$",
+        "solution.correctSolution": "已知条件:\n- 正整数 $r<s$ 满足 $rs=6$ 和 $s-r=1$。求 $r+s$ 的值。\n\n解题步骤:\n1. $6$ 的正因数对为 $(1,6)$ 和 $(2,3)$。\n2. 只有 $(2,3)$ 中的两个数相差 $1$，因此所求和为 $5$，选择 E。\n\n选项核对:\n- A：把积当作和，报告 $6$。\n- B：忽略差的限制，使用因数对1和6，得到 $7$。\n- C：只报告较大因数 $3$，没有求两数之和。\n- D：候选和 $4$ 不能同时满足给定的积与差条件。\n- E：与 $5$ 一致。\n\n结论:\n因此答案为 E。",
+        "solution.examFocus": "结合积与差的限制列举正因数对，核对全部条件后求和。",
+        "solution.reviewGuidance": "先完整列出已知乘积的正因数对，再用两数之差筛选。最后按题目要求求和，不能把乘积、差或其中一个因数当作答案。",
+        "solution.commonErrorCauses.0": "只满足乘积条件就选定因数对，没有核对两数之差。\n每一对候选因数都要同时检验题设限制。",
+        "solution.commonErrorCauses.1": "找到正确因数对后，直接报告乘积或某个因数。\n最后应重新核对题目要求的是哪一个量。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Positive integers $r<s$ satisfy $rs=6$ and $s-r=1$. What is $r+s$?\n\nSolution:\n1. The positive factor pairs of $6$ are $(1,6)$ and $(2,3)$.\n2. Only $(2,3)$ differs by $1$, so the required sum is $5$, option E.\n\nChecking the options:\n- A: reports the product instead of the sum, giving $6$.\n- B: uses the factor pair 1 and 6 despite the difference condition, giving $7$.\n- C: reports the larger factor, $3$, instead of the sum.\n- D: The proposed sum $4$ cannot satisfy the given product and difference conditions together.\n- E: matches $5$.\n\nConclusion:\nTherefore the answer is E.",
+        "solution.examFocus": "List the positive factor pairs using the product and difference constraints, then find the sum after checking all conditions.",
+        "solution.reviewGuidance": "List all positive factor pairs of the given product, then use the difference to select the valid pair. Finally calculate the sum requested, rather than reporting the product, difference or one of the factors.",
+        "solution.commonErrorCauses.0": "Selecting a factor pair from the product alone without checking the difference.\nTest every candidate pair against all the conditions.",
+        "solution.commonErrorCauses.1": "Reporting the product or one factor after finding the correct pair.\nCheck which quantity the question asks for before giving the answer."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-F25E87A3105B",
+      "sourceHash": "31cec173b51a64c13fe4ffc22567e9634445fb64f292efb552e63708d6cec595",
+      "cn": {
+        "content.title": "容器内有 $40$ 升混合均匀的酸溶液。先取出 $8$ 升，再加入等体积的水。搅拌均匀后，取出 $10$ 升混合液，再加入等体积的纯酸。最终混合液中酸的体积分数为 $50\\%$。原混合液中酸占几分之几？",
+        "content.blocks.0.text": "容器内有 $40$ 升混合均匀的酸溶液。先取出 $8$ 升，再加入等体积的水。搅拌均匀后，取出 $10$ 升混合液，再加入等体积的纯酸。最终混合液中酸的体积分数为 $50\\%$。原混合液中酸占几分之几？",
+        "content.options.0.text": "$\\dfrac13$",
+        "content.options.1.text": "$\\dfrac38$",
+        "content.options.2.text": "$\\dfrac5{12}$",
+        "content.options.3.text": "$\\dfrac12$",
+        "content.options.4.text": "$\\dfrac7{12}$",
+        "solution.correctSolution": "已知条件:\n- 容器内有 $40$ 升混合均匀的酸溶液。先取出 $8$ 升，再加入等体积的水。搅拌均匀后，取出 $10$ 升混合液，再加入等体积的纯酸。最终混合液中酸的体积分数为 $50\\%$。原混合液中酸占几分之几？\n\n解题步骤:\n1. 设原溶液中酸的体积分数为 $x$，则初始酸体积为 $40x$ 升。\n2. 取出 $8$ 升并补水后，酸体积为 $32x$ 升。\n3. 第二次取出 $10$ 升新混合液，会取走 $8x$ 升酸，余下 $24x$ 升。\n4. 再加入 $10$ 升纯酸后，有 $24x+10=20$，解得 $x=\\dfrac5{12}$。\n\n选项核对:\n- A：第一次稀释后，第二次取液必须使用更新后的浓度；该选项不满足酸体积平衡。\n- B：补入的 $10$ 升为纯酸，不能当作 $10x$ 升酸；该选项不满足体积平衡。\n- C：正确追踪了两次换液过程中的酸体积，得到 $x=\\dfrac5{12}$。\n- D：把最终浓度50%直接当作原浓度，忽略了两次换液导致的浓度变化。\n- E：方程 $24x+10=0.5$ 把浓度当成了酸体积，遗漏最终总容积 $40$ 升；该选项不满足正确的体积平衡。\n\n结论:\n因此答案为 C。",
+        "solution.examFocus": "每次抽取都使用抽取当时的浓度，逆向建立两阶段混合方程。",
+        "solution.reviewGuidance": "核心是每次抽取都使用抽取当时的浓度，逆向建立两阶段混合方程。先把题干中的全部约束转写成可核对的关系式，再检查边界、唯一性和选项之间的差异。复习时应重新完成一次不看选项的推导，并逐项说明每个错项在哪一步偏离；若改变数值或严格/非严格边界，也要重新判断，不能套用原结论。",
+        "solution.commonErrorCauses.0": "第二次抽取仍沿用原始浓度 $x$，忽略第一次稀释。",
+        "solution.commonErrorCauses.1": "把补入的 $10$ 升纯酸当成 $10x$ 升酸。",
+        "solution.commonErrorCauses.2": "把最终浓度直接当作原浓度，没有计入两次换液的影响。",
+        "solution.commonErrorCauses.3": "将最终 $50\\%$ 错写成 $24x+10=0.5$，遗漏总容积 $40$。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- A tank contains $40$ litres of a well-mixed acid solution. First, $8$ litres are removed and replaced by water. The mixture is stirred, then $10$ litres are removed and replaced by pure acid. The final mixture is $50\\%$ acid. What fraction of the original mixture was acid?\n\nSolution:\n1. Let the original acid fraction be $x$, so the tank initially contains $40x$ litres of acid.\n2. After removing $8$ litres and adding water, the tank contains $32x$ litres of acid.\n3. Removing $10$ litres of the new mixture removes $8x$ litres of acid, leaving $24x$ litres.\n4. After adding $10$ litres of acid, $24x+10=20$, so $x=\\dfrac5{12}$.\n\nChecking the options:\n- A: The second withdrawal must use the updated concentration after dilution; this option does not satisfy the acid-volume balance.\n- B: The added $10$ litres are pure acid, not $10x$ litres of acid; this option fails the volume balance.\n- C: This correctly tracks acid volume through both replacements and obtains $x=\\dfrac5{12}$.\n- D: Treats the final concentration of 50% as the original concentration, ignoring the changes caused by both replacements.\n- E: The equation $24x+10=0.5$ confuses concentration with acid volume and omits the final total volume of $40$ litres; the option fails the correct balance.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Use the concentration at the time of each withdrawal and work backwards through the two-stage mixture balance.",
+        "solution.reviewGuidance": "Use the current concentration at each withdrawal and set up the two-stage mixture equation. Translate every constraint into a relation that can be checked, then examine boundaries, uniqueness and differences between the options. Derive the answer again without the options and explain where each distractor departs from the reasoning. If values or strict or non-strict boundaries change, reconsider the conclusion.",
+        "solution.commonErrorCauses.0": "Using the original concentration $x$ again in the second withdrawal, ignoring the first dilution.",
+        "solution.commonErrorCauses.1": "Treating the added $10$ litres of pure acid as $10x$ litres of acid.",
+        "solution.commonErrorCauses.2": "Treating the final concentration as the original concentration without accounting for both replacements.",
+        "solution.commonErrorCauses.3": "Misreading the final $50\\%$ as $24x+10=0.5$, omitting the total volume of $40$."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-F43019A85A47",
+      "sourceHash": "3c04686f1739ee7ca185224f2e789c870d0761d2038149cf889a230e011488e6",
+      "cn": {
+        "content.title": "过程 A 从 $3\\times10^5$ 开始，连续三次变为原来的两倍。过程 B 从 $2\\times10^4$ 开始，连续三次变为原来的三倍。A 的最终数值与 B 的最终数值之比是多少？",
+        "content.blocks.0.text": "过程 A 从 $3\\times10^5$ 开始，连续三次变为原来的两倍。过程 B 从 $2\\times10^4$ 开始，连续三次变为原来的三倍。A 的最终数值与 B 的最终数值之比是多少？",
+        "content.options.0.text": "$\\frac{80}{9}$",
+        "content.options.1.text": "$\\frac{20}{9}$",
+        "content.options.2.text": "$\\frac{8}{3}$",
+        "content.options.3.text": "$\\frac{40}{9}$",
+        "content.options.4.text": "$\\frac{20}{3}$",
+        "solution.correctSolution": "已知条件:\n- 过程 A 从 $3\\times10^5$ 开始，连续三次变为原来的两倍。过程 B 从 $2\\times10^4$ 开始，连续三次变为原来的三倍。A 的最终数值与 B 的最终数值之比是多少？\n\n解题步骤:\n1. 最终数值分别为 $A=3\\times10^5\\times2^3$ 和 $B=2\\times10^4\\times3^3$。\n2. 所求比值为 $\\dfrac{3\\times10^5\\times8}{2\\times10^4\\times27}=\\dfrac{40}{9}$。\n\n选项核对:\n- A：误把三次翻倍算成四次，得到 $\\frac{80}{9}$。\n- B：过程 A 只翻倍两次，得到 $\\frac{20}{9}$。\n- C：不能忽略初始数值的数量级差异；$\\frac{8}{3}$ 不等于两过程的最终比值。\n- D：与 $\\frac{40}{9}$ 一致。\n- E：过程 B 中使用 $3^2$ 代替 $3^3$ 是错误的；本选项给出的 $\\frac{20}{3}$ 也不满足完整的过程计算。\n\n结论:\n因此答案为 D。",
+        "solution.examFocus": "科学计数法：在科学计数法中同时处理有效数字和 $10$ 的指数。",
+        "solution.reviewGuidance": "把首因数和 $10$ 的幂分开运算，再把结果规范到 $1\\le a<10$。最后用数量级估计检查指数是否合理。",
+        "solution.commonErrorCauses.0": "只运算了前面的数，没有同步处理 $10$ 的幂。\n乘法指数相加，除法指数相减。",
+        "solution.commonErrorCauses.1": "结果的首因数不在 $1\\le a<10$。\n移动小数点后要反向调整指数。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Process A starts at $3\\times10^5$ and doubles three times. Process B starts at $2\\times10^4$ and triples three times. What is the ratio of the final value of A to that of B?\n\nSolution:\n1. The final values are $A=3\\times10^5\\times2^3$ and $B=2\\times10^4\\times3^3$.\n2. Their ratio is $\\dfrac{3\\times10^5\\times8}{2\\times10^4\\times27}=\\dfrac{40}{9}$.\n\nChecking the options:\n- A: applies four rather than three doublings, giving $\\frac{80}{9}$.\n- B: applies only two doublings to process A, giving $\\frac{20}{9}$.\n- C: The different initial orders of magnitude must be included; $\\frac{8}{3}$ is not the final ratio.\n- D: matches $\\frac{40}{9}$.\n- E: Using $3^2$ instead of $3^3$ for process B is incorrect; the proposed ratio $\\frac{20}{3}$ also fails the complete process calculation.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Scientific notation: handle both the leading coefficient and the power of $10$.",
+        "solution.reviewGuidance": "Calculate the leading coefficients and powers of $10$ separately, then normalise the result so that $1\\le a<10$. Finally estimate the order of magnitude to check the exponent.",
+        "solution.commonErrorCauses.0": "Calculating only the leading coefficients and neglecting the powers of $10$.\nAdd exponents for multiplication and subtract them for division.",
+        "solution.commonErrorCauses.1": "Leaving the leading coefficient outside the range $1\\le a<10$.\nAdjust the exponent in the opposite direction when moving the decimal point."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-F512615D52A9",
+      "sourceHash": "836e44960c4adf05650ba1a1fc91af318d4118c36a760779cb014f7d524ece07",
+      "cn": {
+        "content.title": "下列哪个方程表示经过点 $(3,4)$ 且垂直于直线 $3x-2y=7$ 的直线？",
+        "content.blocks.0.text": "下列哪个方程表示经过点 $(3,4)$ 且垂直于直线 $3x-2y=7$ 的直线？",
+        "content.options.0.text": "$2x+3y=18$",
+        "content.options.1.text": "$2x-3y=-6$",
+        "content.options.2.text": "$3x+2y=17$",
+        "content.options.3.text": "$3x-2y=1$",
+        "content.options.4.text": "$x+y=7$",
+        "solution.correctSolution": "已知条件:\n- 下列哪个方程表示经过点 $(3,4)$ 且垂直于直线 $3x-2y=7$ 的直线？\n\n解题步骤:\n1. 已知直线的斜率为 $3/2$，因此垂线的斜率为 $-2/3$。\n2. 经过点 $(3,4)$ 的垂线为 $y-4=-\\frac23(x-3)$，化简为 $2x+3y=18$。\n   ※ 过 $(3,4)$ 的垂线为 $y-4=-\\dfrac23(x-3)$，化简为 $2x+3y=18$。\n\n选项核对:\n- A：与所求方程 $2x+3y=18$ 一致。\n- B：直线 $2x-3y=-6$ 的斜率为2/3，不是原直线斜率的负倒数。\n- C：只把斜率变号，没有取倒数，得到 $3x+2y=17$。\n- D：直线 $3x-2y=1$ 虽然经过给定点，却与原直线平行而非垂直。\n- E：任意选取斜率为 $-1$ 的过点直线，得到 $x+y=7$。\n\n结论:\n因此答案为 A。",
+        "solution.examFocus": "从一般式读出斜率，取负倒数并用给定点写出垂线",
+        "solution.reviewGuidance": "核心是从一般式读出斜率，取负倒数并用给定点写出垂线。关键收束结果是：过 $(3,4)$ 的垂线为 $y-4=-\\dfrac23(x-3)$，化简为 $2x+3y=18$。同类题出现坐标几何的直接计算或单一判定时，先从一般式读出斜率，取负倒数并用给定点写出垂线，再用一个独立的数值或定义检查端点与选项。",
+        "solution.commonErrorCauses.0": "候选直线 $2x-3y=-6$ 的斜率为2/3，而非原斜率3/2的负倒数。",
+        "solution.commonErrorCauses.1": "只改变斜率符号却没有取倒数；该错误路径会得到 $3x+2y=17$（选项 C）。",
+        "solution.commonErrorCauses.2": "只调整截距使直线通过给定点，却没有改成垂线斜率；\n$3x-2y=1$ 仍与原直线平行。",
+        "solution.commonErrorCauses.3": "任意使用斜率 $-1$ 的过点直线；该错误路径会得到 $x+y=7$（选项 E）。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Which equation represents the line through $(3,4)$ perpendicular to $3x-2y=7$?\n\nSolution:\n1. The given line has gradient $3/2$, so a perpendicular line has gradient $-2/3$.\n2. Through $(3,4)$ it is $y-4=-\\frac23(x-3)$, which simplifies to $2x+3y=18$.\n   ※ The perpendicular line through $(3,4)$ is $y-4=-\\dfrac23(x-3)$, which simplifies to $2x+3y=18$.\n\nChecking the options:\n- A: gives the required result, $2x+3y=18$.\n- B: The line $2x-3y=-6$ has gradient 2/3, not the required negative reciprocal.\n- C: For option C, the method would negate the gradient without taking its reciprocal; this path produces $3x+2y=17$.\n- D: The line $3x-2y=1$ passes through the point but is parallel, not perpendicular, to the original line.\n- E: For option E, the method would use the line through the point with gradient $-1$; this path produces $x+y=7$.\n\nConclusion:\nTherefore the answer is A.",
+        "solution.examFocus": "Read the gradient from the general equation, take its negative reciprocal, and use the given point to form the perpendicular line.",
+        "solution.reviewGuidance": "Read the gradient from the general equation, take its negative reciprocal and use the given point. The decisive equation through $(3,4)$ is $y-4=-\\dfrac23(x-3)$, which simplifies to $2x+3y=18$. For similar direct calculations or single decisions in coordinate geometry, find the required perpendicular gradient first, then use an independent numerical calculation or definition to check boundary values and options.",
+        "solution.commonErrorCauses.0": "The line $2x-3y=-6$ has gradient 2/3, not the negative reciprocal of 3/2.",
+        "solution.commonErrorCauses.1": "Negating the gradient without taking its reciprocal gives $3x+2y=17$ (option C).",
+        "solution.commonErrorCauses.2": "Changing only the intercept to pass through the point does not make a line perpendicular.\nThe line $3x-2y=1$ remains parallel to the original line.",
+        "solution.commonErrorCauses.3": "Arbitrarily using gradient $-1$ through the point gives $x+y=7$ (option E)."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-F8EBC4E5DD9E",
+      "sourceHash": "4ef0e640b93817a831c255bf13bd91735a15e4f291e5ae295aeab071b7c51a7e",
+      "cn": {
+        "content.title": "已知 $P(A)=0.4$、$P(B\\mid A)=0.75$，且 $P(B\\mid A^c)=0.25$。求 $P(A\\mid B)$。",
+        "content.blocks.0.text": "已知 $P(A)=0.4$、$P(B\\mid A)=0.75$，且 $P(B\\mid A^c)=0.25$。求 $P(A\\mid B)$。",
+        "content.options.0.text": "$\\frac23$",
+        "content.options.1.text": "$\\frac25$",
+        "content.options.2.text": "$\\frac14$",
+        "content.options.3.text": "$\\frac34$",
+        "content.options.4.text": "$\\frac12$",
+        "solution.correctSolution": "已知条件:\n- 已知 $P(A)=0.4$、$P(B\\mid A)=0.75$，且 $P(B\\mid A^c)=0.25$。求 $P(A\\mid B)$。\n\n解题步骤:\n1. $P(A\\cap B)=P(A)P(B\\mid A)=0.4\\times0.75=0.30$。\n2. 根据全概率公式，$P(B)=0.30+0.6\\times0.25=0.45$。因此 $P(A\\mid B)=0.30/0.45=2/3$。\n\n选项核对:\n- A：与 $\\frac23$ 一致。\n- B：把先验概率当成所求条件概率，得到 $\\frac25$。\n- C：把 A 不发生时 B 发生的条件概率当成所求概率，得到 $\\frac14$。\n- D：没有按贝叶斯公式计算就交换条件概率的方向，得到 $\\frac34$。\n- E：对两个条件概率直接取不加权平均，得到 $\\frac12$，这并不是所求的条件概率。\n\n结论:\n因此答案为 A。",
+        "solution.examFocus": "加乘概率与条件概率：区分互斥、独立和条件概率，并使用正确的样本空间。",
+        "solution.reviewGuidance": "先写事件关系和新的样本空间，再决定使用加法还是乘法。计算后检查概率是否在 $0$ 与 $1$ 之间，并用总概率核对。",
+        "solution.commonErrorCauses.0": "把互斥事件当成独立事件，直接相乘概率。\n先判断两个事件能否同时发生。",
+        "solution.commonErrorCauses.1": "条件发生后仍使用原来的样本总数作分母。\n条件概率的样本空间必须缩小。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- $P(A)=0.4$, $P(B\\mid A)=0.75$ and $P(B\\mid A^c)=0.25$. What is $P(A\\mid B)$?\n\nSolution:\n1. $P(A\\cap B)=P(A)P(B\\mid A)=0.4\\times0.75=0.30$.\n2. By total probability, $P(B)=0.30+0.6\\times0.25=0.45$. Hence $P(A\\mid B)=0.30/0.45=2/3$.\n\nChecking the options:\n- A: matches $\\frac23$.\n- B: uses the prior probability as the posterior, giving $\\frac25$.\n- C: selects the conditional probability of B given that A does not occur, giving $\\frac14$ instead of the required conditional probability.\n- D: reverses the conditional probability without Bayes' calculation, giving $\\frac34$.\n- E: Taking an unweighted average of the two conditional probabilities gives $\\frac12$, not the required conditional probability.\n\nConclusion:\nTherefore the answer is A.",
+        "solution.examFocus": "Addition, multiplication and conditional probability: distinguish mutually exclusive events, independent events and conditional probabilities, using the correct sample space.",
+        "solution.reviewGuidance": "State the event relationships and the relevant sample space before deciding whether to add or multiply. Check that the result lies between $0$ and $1$, and verify it using total probability.",
+        "solution.commonErrorCauses.0": "Multiplying probabilities as though mutually exclusive events were independent.\nFirst determine whether the events can occur together.",
+        "solution.commonErrorCauses.1": "Using the original total sample size as the denominator after conditioning.\nRestrict the sample space to the conditioning event."
+      }
+    }
+  ]
+}

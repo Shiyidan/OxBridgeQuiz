@@ -1,0 +1,801 @@
+{
+  "examType": "TMUA",
+  "subjectCode": "230000",
+  "questions": [
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-9D03F852D7C8",
+      "sourceHash": "e3016ff26f8087d9fdb83f4fdd1f6f12c4b7b554e2b1cd25979e02f492330c11",
+      "cn": {
+        "solution.examFocus": "欧几里得素数无穷证明中的构造性矛盾",
+        "solution.reviewGuidance": "构造 $N=p_1\\cdots p_k+1$ 的目的不是保证 $N$ 本身为素数，而是保证其任一素因子不在原列表。反证法构造“乘积加一”时，关键检查是旧因子都不能整除新数，再调用存在素因子的基本事实。",
+        "solution.correctSolution": "已知条件:\n- 在欧几里得证明素数有无穷多个的论证中，假设$p_1,\\ldots,p_k$被声称是全部素数，并令$N=p_1p_2\\cdots p_k+1$。下列哪个陈述能完成矛盾论证？\n\n解题步骤:\n1. 对每个列出的素数$p_i$，余数均为$1$（用它去除$N$时），因此没有一个能整除$N$。\n2. 但$N>1$必有素因子，该因子不在原列表中，与列表完整的假设矛盾。\n   ※ 必须区分“$N$ 是素数”和“$N$ 有一个新的素因子”。\n\n选项核对:\n- D：$N$的任意素因子都不同于每个$p_i$，却又必须在假设完整的列表中，矛盾由此成立。\n- A：$N$未必本身为素数；所需的是它至少有一个不在列表中的素因子。\n- B：$N$除以每个$p_i$余1，因此恰好没有一个能整除它。\n- C：$N-1$是列表中素数的乘积，并非没有素因子。\n- E：$N$是所有列出素数的乘积再加1，因此大于$p_k$，而非更小。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "误以为$N$本身必须是素数；构造只保证它存在新的素因子。",
+        "solution.commonErrorCauses.1": "忽略乘积加1后的余数，误以为$N$仍能被每个$p_i$整除。",
+        "solution.commonErrorCauses.2": "忘记$N-1$正是原列表中素数的乘积，误说它没有素因子。",
+        "solution.commonErrorCauses.3": "错误比较大小，忽略$N$为正素数的乘积再加1，必大于$p_k$。",
+        "content.title": "在欧几里得证明素数有无穷多个的论证中，假设$p_1,\\ldots,p_k$被声称是全部素数，并令$N=p_1p_2\\cdots p_k+1$。下列哪个陈述能完成矛盾论证？",
+        "content.blocks.0.text": "在欧几里得证明素数有无穷多个的论证中，假设$p_1,\\ldots,p_k$被声称是全部素数，并令$N=p_1p_2\\cdots p_k+1$。下列哪个陈述能完成矛盾论证？",
+        "content.options.0.text": "$N$本身必为素数。",
+        "content.options.1.text": "$N$能被每个$p_i$整除。",
+        "content.options.2.text": "$N-1$没有素因子。",
+        "content.options.3.text": "$N$的任意素因子都不同于每个$p_i$，但它又必须出现在被声称完整的列表中。",
+        "content.options.4.text": "$N$小于$p_k$。"
+      },
+      "en": {
+        "solution.examFocus": "The constructive contradiction in Euclid's proof that there are infinitely many primes.",
+        "solution.reviewGuidance": "Constructing $N=p_1\\cdots p_k+1$ does not guarantee that $N$ itself is prime; it guarantees that any prime divisor is absent from the original list. Check that no listed prime divides the new number, then use the existence of a prime divisor.",
+        "solution.commonErrorCauses.0": "Assuming $N$ itself must be prime, although the construction requires only a new prime divisor.",
+        "solution.commonErrorCauses.1": "Ignoring the remainder after adding 1 and assuming $N$ is still divisible by every $p_i$.",
+        "solution.commonErrorCauses.2": "Forgetting that $N-1$ is the product of the listed primes and claiming it has no prime divisors.",
+        "solution.commonErrorCauses.3": "Misjudging the size of $N$, which is a product of positive primes plus 1 and must exceed $p_k$.",
+        "solution.correctSolution": "Given:\n- In Euclid's proof of the infinitude of primes, suppose $p_1,\\ldots,p_k$ are claimed to be all the primes and let $N=p_1p_2\\cdots p_k+1$. Which statement completes the contradiction?\n\nSolution steps:\n1. For each listed prime $p_i$, the remainder is $1$ when $N$ is divided by it, so none divides $N$.\n2. Nevertheless $N>1$ has a prime divisor; that divisor is new, contradicting completeness of the list.\n   ※ Distinguish “$N$ is prime” from “$N$ has a new prime divisor”.\n\nOption check:\n- D: Any prime divisor of $N$ differs from every $p_i$ but must be in the supposedly complete list, producing the contradiction.\n- A: The number $N$ need not itself be prime; it only needs a prime divisor absent from the list.\n- B: The remainder when $N$ is divided by any $p_i$ is 1, so none of them divides it.\n- C: The number $N-1$ is the product of the listed primes and therefore has prime divisors.\n- E: The number $N$ is the product of all listed primes plus 1, so it exceeds $p_k$ rather than being smaller.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-9E61D0164EBD",
+      "sourceHash": "1b01c16af92c9fadf14daed677b0f91a4dd90ffa2ba5db74c9e0415f8a41b495",
+      "cn": {
+        "solution.examFocus": "数学逻辑基础：把命题写成清楚的逻辑方向，并用逆否、反例或量词顺序判断结论。",
+        "solution.reviewGuidance": "四条陈述先独立判断，并为每条假陈述准备一个最小反例。最后只在八个候选组合中匹配，重点检查是否多选或漏选了一条。",
+        "solution.correctSolution": "已知条件:\n- 两个函数为$f:X\\to Y$及$g:Y\\to Z$。\n\n解题步骤:\n1. 若$g\\circ f$为单射，则在$f$下像相同的输入在复合函数下像也相同，故这些输入必须相等，因此$f$为单射。陈述I成立。\n2. 即使$g$在$f$的像集以外并非单射，复合函数仍可能为单射，因此陈述II不成立。\n3. 若$g\\circ f$满射到$Z$，则$Z$的每个元素都能由$g$取得，因此陈述III成立。\n4. 即使$f$未覆盖整个$Y$，复合函数仍可能为满射，因此陈述IV不成立。\n\n选项核对:\n- A：遗漏了III。\n- B：遗漏了I。\n- C：错误纳入II，并遗漏III。\n- D：与已确定的“仅I和III”一致。\n- E：错误纳入IV，并遗漏III。\n- F：错误纳入II，并遗漏I。\n- G：错误纳入IV，并遗漏I。\n- H：错误纳入II和IV。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "把复合关系中只在像集上成立的性质扩大到整个中间集合。\n分别检查函数本身和它在像集上的行为。",
+        "solution.commonErrorCauses.1": "把充分条件和必要条件的箭头方向写反。\n先把每句话改写成明确的蕴含式，再判断正向和逆向。",
+        "content.title": "设$f:X\\to Y$且$g:Y\\to Z$。考虑下列陈述：\nI 若$g\\circ f$为单射，则$f$为单射。\nII 若$g\\circ f$为单射，则$g$为单射。\nIII 若$g\\circ f$为满射，则$g$为满射。\nIV 若$g\\circ f$为满射，则$f$为满射。\n哪些陈述成立？",
+        "content.blocks.0.text": "设$f:X\\to Y$且$g:Y\\to Z$。考虑下列陈述：\nI 若$g\\circ f$为单射，则$f$为单射。\nII 若$g\\circ f$为单射，则$g$为单射。\nIII 若$g\\circ f$为满射，则$g$为满射。\nIV 若$g\\circ f$为满射，则$f$为满射。\n哪些陈述成立？",
+        "content.options.0.text": "仅I",
+        "content.options.1.text": "仅III",
+        "content.options.2.text": "仅I和II",
+        "content.options.3.text": "仅I和III",
+        "content.options.4.text": "仅I和IV",
+        "content.options.5.text": "仅II和III",
+        "content.options.6.text": "仅III和IV",
+        "content.options.7.text": "I、II、III和IV"
+      },
+      "en": {
+        "solution.examFocus": "Basic mathematical logic: express clear implication directions and assess a conclusion using contraposition, counterexamples or quantifier order.",
+        "solution.reviewGuidance": "Assess the four statements independently and prepare a simple counterexample for each false one. Then match the established set to the eight combinations, checking for extra or missing statements.",
+        "solution.commonErrorCauses.0": "Extending a property that holds only on the image to the entire intermediate set. Check the function itself separately from its restriction to the image.",
+        "solution.commonErrorCauses.1": "Reversing the direction of sufficient or necessary conditions. Rewrite each claim as an explicit implication, then test both directions.",
+        "solution.correctSolution": "Given:\n- The functions are $f:X\\to Y$ and $g:Y\\to Z$.\n\nSolution steps:\n1. If $g\\circ f$ is injective, then equal outputs under $f$ would give equal outputs under the composition, so $f$ is injective. Statement I is true.\n2. The composition can be injective even if $g$ fails to be injective outside the image of $f$, so statement II is false.\n3. If $g\\circ f$ is surjective onto $Z$, every element of $Z$ is attained by $g$, so statement III is true.\n4. The composition can be surjective even if $f$ does not cover all of $Y$, so statement IV is false.\n\nOption check:\n- A: omits III.\n- B: omits I.\n- C: incorrectly includes II and omits III.\n- D: matches the established set I and III only.\n- E: incorrectly includes IV and omits III.\n- F: incorrectly includes II and omits I.\n- G: incorrectly includes IV and omits I.\n- H: incorrectly includes II, IV.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-A2E97EFC56C3",
+      "sourceHash": "5b7f5e589a03b378f68bfc03945a6371571e0fae3d1778f79e800dbb07bfbed4",
+      "cn": {
+        "solution.examFocus": "数学逻辑基础：把命题写成清楚的逻辑方向，并用逆否、反例或量词顺序判断结论。",
+        "solution.reviewGuidance": "先把每句话改写成箭头或量词，再逐条判断能否倒过来使用。遇到“必然成立”时，不能推出的方向用一个反例排除；最后再去选对应的行。",
+        "solution.correctSolution": "已知条件:\n- 可导函数$f$满足$f(-x)=-f(x)$（对每个实数$x$），并且$f(2)=0$。\n下列哪个陈述必然成立？\n\n解题步骤:\n1. 将$x=2$代入奇函数关系$f(-x)=-f(x)$，得到$f(-2)=-f(2)$。\n2. 因为f(2)=0，所以f(-2)=0，选项A必然成立。\n3. 奇函数性质和可导性不能保证其他选项所声称的导数、单调性、局部极值或完整零点集合。\n\n选项核对:\n- A：$f(-2)=0$必然成立。\n- B：把已知零点当成全部零点，误称$f(x)=0$仅当$x\\in\\{-2,0,2\\}$。\n- C：由奇函数性质误推单调性，认为$f$在$\\mathbb R$上递增。\n- D：只凭函数值便断定局部图像形状，误称$x=2$是局部极大值点。\n- E：把函数零点误当成驻点，误称$f'(2)=0$。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "把充分条件和必要条件的方向看反。\n先写成箭头，再决定能否使用逆命题或逆否命题。",
+        "solution.commonErrorCauses.1": "没有逐条判断各陈述的真假，直接在组合选项中排除。\n先得到完整真假表，再选择对应的行。",
+        "content.title": "可导函数$f$满足$f(-x)=-f(x)$（对每个实数$x$），并且$f(2)=0$。\n下列哪个陈述必然成立？",
+        "content.blocks.0.text": "可导函数$f$满足$f(-x)=-f(x)$（对每个实数$x$），并且$f(2)=0$。\n下列哪个陈述必然成立？",
+        "content.options.1.text": "$f(x)=0$仅当$x\\in\\{-2,0,2\\}$",
+        "content.options.2.text": "$f$在$\\mathbb R$上递增",
+        "content.options.3.text": "$x=2$是一个局部极大值点"
+      },
+      "en": {
+        "solution.examFocus": "Basic mathematical logic: express clear implication directions and assess a conclusion using contraposition, counterexamples or quantifier order.",
+        "solution.reviewGuidance": "Rewrite each condition as an implication or quantified statement and check whether it can be reversed. For a conclusion that must hold, use a counterexample to eliminate unsupported directions before choosing the option.",
+        "solution.commonErrorCauses.0": "Confusing the directions of sufficiency and necessity. Write the implication first, then decide whether a converse or contrapositive is available.",
+        "solution.commonErrorCauses.1": "Choosing a combination without assessing the individual statements. Establish the truth values before selecting the matching row.",
+        "solution.correctSolution": "Given:\n- A differentiable function $f$ satisfies $f(-x)=-f(x)$ for every real $x$, and $f(2)=0$.\nWhich statement must be true?\n\nSolution steps:\n1. Substitute $x=2$ into the odd-function relation $f(-x)=-f(x)$. This gives $f(-2)=-f(2)$.\n2. Since f(2)=0, it follows that f(-2)=0, so option A must be true.\n3. Oddness and differentiability do not force the derivative, monotonicity, local-extremum claim or the complete set of zeros stated in the other options.\n\nOption check:\n- A: matches $f(-2)=0$.\n- B: turns known zeros into an exhaustive list, giving $f(x)=0$ only when $x\\in\\{-2,0,2\\}$.\n- C: infers monotonicity from oddness, giving $f$ is increasing on $\\mathbb R$.\n- D: infers local shape from a function value, giving $x=2$ is a local maximum.\n- E: treats a zero of a function as a stationary point, giving $f'(2)=0$.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-B1F3A94AB6B3",
+      "sourceHash": "00fc084f0d1373d6a08cf2a6d2cf6b3a819ddd9a47154a00a1c1dab5719eded5",
+      "cn": {
+        "solution.examFocus": "证明依赖图中的合取前提",
+        "solution.reviewGuidance": "目标节点由两条引理共同支持时，充分的中间结果集合必须同时包含两者，单条路径不够。依赖图中若规则的前提是合取，读取入边时要把它们视为同时需求，而不是任选其一。",
+        "solution.correctSolution": "已知条件:\n- 证明图显示，假设$A$及$B$共同建立引理$L_1$，假设$B$及$C$共同建立引理$L_2$，只有两个引理均可用时才能得到目标$G$。下列哪个中间结果集合足以完成$G$的证明？\n\n解题步骤:\n1. 图中的最后一条推理规则同时以$L_1$及$L_2$为前提。\n2. 任一引理单独都不足以启用该规则，而二者一起即可。\n   ※ 到达目标前要检查每条必需入边是否都有已建立的来源。\n\n选项核对:\n- C：同时具有$L_1$和$L_2$，能够应用最后一条规则。\n- A：只有$L_1$，缺少另一个必需引理。\n- B：只有$L_2$，缺少另一个必需引理。\n- D：只有$A$和$C$，既未建立两个引理，也缺少它们共同需要的另一假设。\n- E：只有$B$，不能单独建立任一必需引理。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "只建立$L_1$就试图应用需要两个引理共同成立的最终规则。",
+        "solution.commonErrorCauses.1": "把单个必要前提$L_2$当成完整的充分前提集合，遗漏另一个引理。",
+        "solution.commonErrorCauses.2": "只保留$A$和$C$，没有建立两个引理，且遗漏它们共同依赖的另一假设。",
+        "solution.commonErrorCauses.3": "只使用$B$，没有结合其他假设建立最终规则所需的两个引理。",
+        "content.title": "证明图显示，假设$A$及$B$共同建立引理$L_1$，假设$B$及$C$共同建立引理$L_2$，只有两个引理均可用时才能得到目标$G$。下列哪个中间结果集合足以完成$G$的证明？",
+        "content.blocks.0.text": "证明图显示，假设$A$及$B$共同建立引理$L_1$，假设$B$及$C$共同建立引理$L_2$，只有两个引理均可用时才能得到目标$G$。下列哪个中间结果集合足以完成$G$的证明？",
+        "content.blocks.1.alt": "证明依赖图：A与B共同推出L1，B与C共同推出L2，L1与L2共同推出G。",
+        "content.images.0.alt": "证明依赖图：A与B共同推出L1，B与C共同推出L2，L1与L2共同推出G。",
+        "content.images.0.svg.text.0": "证明依赖图：A与B共同推出L1，B与C共同推出L2，L1与L2共同推出G。",
+        "content.images.0.svg.text.1": "A",
+        "content.images.0.svg.text.2": "B",
+        "content.images.0.svg.text.3": "C",
+        "content.images.0.svg.text.4": "L1",
+        "content.images.0.svg.text.5": "L2",
+        "content.images.0.svg.text.6": "G",
+        "content.options.0.text": "仅$L_1$",
+        "content.options.1.text": "仅$L_2$",
+        "content.options.2.text": "$L_1$和$L_2$",
+        "content.options.3.text": "只有$A$和$C$，没有任何一个引理",
+        "content.options.4.text": "仅$B$"
+      },
+      "en": {
+        "solution.examFocus": "Conjunctive premises in a proof dependency graph.",
+        "solution.reviewGuidance": "When the goal requires two lemmas together, a sufficient set of intermediate results must contain both; a single route is insufficient. Read the incoming edges of a conjunctive rule as simultaneous requirements, rather than alternatives.",
+        "solution.commonErrorCauses.0": "Establishing only $L_1$ before applying the final rule, which requires both lemmas.",
+        "solution.commonErrorCauses.1": "Treating the single necessary premise $L_2$ as the full sufficient set and omitting the other lemma.",
+        "solution.commonErrorCauses.2": "Keeping only $A$ and $C$, without proving either lemma and without the other assumption they both require.",
+        "solution.commonErrorCauses.3": "Using only $B$ without combining it with the other assumptions needed to prove both lemmas.",
+        "solution.correctSolution": "Given:\n- The proof diagram shows that assumptions $A$ and $B$ establish lemma $L_1$, assumptions $B$ and $C$ establish lemma $L_2$, and the goal $G$ follows only when both lemmas are available. Which intermediate result set is sufficient to complete the proof of $G$?\n\nSolution steps:\n1. The final rule shown in the diagram has both $L_1$ and $L_2$ as premises.\n2. Neither lemma alone activates that rule, while the pair does.\n   ※ Before reaching the goal, check that every required incoming edge has an established source.\n\nOption check:\n- C: Having both $L_1$ and $L_2$ permits the final rule to be applied.\n- A: Having only $L_1$ leaves another required lemma missing.\n- B: Having only $L_2$ leaves another required lemma missing.\n- D: Having only $A$ and $C$ does not establish either lemma and omits the other assumption both require.\n- E: The assumption $B$ alone establishes neither required lemma.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-B561EB164404",
+      "sourceHash": "4ff036ee1b949dd79e2018e1089de5486e64e324122caead4991730e2e26b5f4",
+      "cn": {
+        "solution.examFocus": "全称量词下依赖见证的准确翻译",
+        "solution.reviewGuidance": "量词顺序说明每个整数 $n$ 都可有自己的整数见证 $m$，并不是一个统一的 $m$ 服务所有 $n$。翻译 $\\forall x\\exists y$ 时，要明确 $y$ 可以依赖 $x$；翻译 $\\exists y\\forall x$ 时才是统一见证。",
+        "solution.correctSolution": "已知条件:\n- 下列哪个句子准确表达了$\\forall n\\in\\mathbb Z\\;\\exists m\\in\\mathbb Z\\;(m=n+1)$的含义？\n\n解题步骤:\n1. 全称量词先选取任意整数$n$。\n2. 后面的存在量词所选整数可以依赖$n$，而$m=n+1$为每次选取都提供一个整数后继。\n   ※ 译文中要出现“对每一个”与“存在一个可依赖于它的”这两层含义。\n\n选项核对:\n- A：每个整数都有一个整数后继，准确表达了原式。\n- B：把可随输入变化的后继误当成适用于所有整数的同一个后继。\n- C：后继比原整数大1，并非整数自身。\n- D：否认某个整数有后继，与原式对每个整数的存在保证相反。\n- E：每个整数各有后继，并不表示整个整数集合只有一个元素。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "将每个输入各自的见证误当成所有输入共享的同一个见证，交换了量词顺序。",
+        "solution.commonErrorCauses.1": "忽略后继比原整数大1，错误地把后继当成原整数自身。",
+        "solution.commonErrorCauses.2": "没有保留“对每个整数均存在”的全称范围，错误允许某个整数没有后继。",
+        "solution.commonErrorCauses.3": "混淆“为每个输入选择一个整数”与“总共只有一个整数”。",
+        "content.title": "下列哪个句子准确表达了$\\forall n\\in\\mathbb Z\\;\\exists m\\in\\mathbb Z\\;(m=n+1)$的含义？",
+        "content.blocks.0.text": "下列哪个句子准确表达了$\\forall n\\in\\mathbb Z\\;\\exists m\\in\\mathbb Z\\;(m=n+1)$的含义？",
+        "content.options.0.text": "每个整数都有一个整数后继。",
+        "content.options.1.text": "存在同一个整数，它是每个整数的后继。",
+        "content.options.2.text": "每个整数都是它自身的后继。",
+        "content.options.3.text": "有某个整数没有后继。",
+        "content.options.4.text": "整数恰好只有一个。"
+      },
+      "en": {
+        "solution.examFocus": "Interpreting witnesses that depend on an object selected by a universal quantifier.",
+        "solution.reviewGuidance": "The quantifier order lets each integer $n$ have its own integer witness $m$, rather than requiring one $m$ to serve every $n$. In $\\forall x\\exists y$, the witness $y$ may depend on $x$; $\\exists y\\forall x$ requires a shared witness.",
+        "solution.commonErrorCauses.0": "Treating a separate witness for each input as a single witness shared by all inputs, thereby exchanging the quantifier order.",
+        "solution.commonErrorCauses.1": "Ignoring that the successor is larger by 1 and identifying it with the original integer.",
+        "solution.commonErrorCauses.2": "Failing to preserve the universal existence claim and incorrectly allowing an integer without a successor.",
+        "solution.commonErrorCauses.3": "Confusing “choose an integer for every input” with “there is only one integer in total”.",
+        "solution.correctSolution": "Given:\n- Which sentence is an exact interpretation of $\\forall n\\in\\mathbb Z\\;\\exists m\\in\\mathbb Z\\;(m=n+1)$?\n\nSolution steps:\n1. The universal quantifier selects an arbitrary integer $n$.\n2. The existential integer may depend on $n$, and $m=n+1$ supplies a successor for each choice.\n   ※ The interpretation must express both “for each object” and “there exists a witness that may depend on it”.\n\nOption check:\n- A: Every integer has an integer successor, exactly as the quantified formula states.\n- B: Replaces the successor that may depend on the input by a single successor shared by all integers.\n- C: A successor is larger by 1 and is not the integer itself.\n- D: Denies that some integer has a successor, contrary to the universal existence claim.\n- E: Having a successor for each integer does not mean that the integer set contains only one element.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-B58A23997100",
+      "sourceHash": "1961caa78aa531c82dbc0d914937393f5da8ed1c69980e93b51993b2c3cb4c9b",
+      "cn": {
+        "solution.examFocus": "两条汇合蕴含造成的矛盾",
+        "solution.reviewGuidance": "合取前提同时激活两条蕴含；若它们分别导向命题与其否定，该合取假设不可同时成立。蕴含网络出现汇合到相反结论时，测试共同前件能否同时成立并显式写出矛盾对。",
+        "solution.correctSolution": "已知条件:\n- 已知$P\\Rightarrow Q$且$R\\Rightarrow\\neg Q$。若假设$P\\land R$，会得到什么？\n\n解题步骤:\n1. 由$P$推出$Q$。\n2. 由$R$推出$\\neg Q$；因此合取假设同时推出$Q$及$\\neg Q$。\n   ※ 必须指出矛盾来自同一组假设，而非简单选择其中一个结论。\n\n选项核对:\n- D：同一组假设同时推出互相否定的结论，因而导致矛盾。\n- A：只保留$Q$为假这一侧，遗漏了另一条蕴含给出的相反结论。\n- B：矛盾说明两个前件不能同时成立，并不能单独判定$P$必须为假。\n- C：矛盾说明两个前件不能同时成立，并不能单独判定$R$必须为假。\n- E：$Q$被同时推出为真与假，无法得到“无矛盾”的真值选择。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "只保留$Q$为假的一条推论，没有合并另一条蕴含给出的相反结论。",
+        "solution.commonErrorCauses.1": "由合取假设不可成立便单独否定$P$，没有区分“二者不能同时成立”与“指定其中某一个必为假”。",
+        "solution.commonErrorCauses.2": "由合取假设不可成立便单独否定$R$，没有区分“二者不能同时成立”与“指定其中某一个必为假”。",
+        "solution.commonErrorCauses.3": "误以为可以任选$Q$的真值而无矛盾，忽略两条蕴含同时被激活。",
+        "content.title": "已知$P\\Rightarrow Q$且$R\\Rightarrow\\neg Q$。若假设$P\\land R$，会得到什么？",
+        "content.blocks.0.text": "已知$P\\Rightarrow Q$且$R\\Rightarrow\\neg Q$。若假设$P\\land R$，会得到什么？",
+        "content.options.0.text": "$Q$必为假。",
+        "content.options.1.text": "$P$必为假。",
+        "content.options.2.text": "$R$必为假。",
+        "content.options.3.text": "该假设导致矛盾。",
+        "content.options.4.text": "$Q$可以为真或假，均不导致矛盾。"
+      },
+      "en": {
+        "solution.examFocus": "Contradictory conclusions from two converging implications.",
+        "solution.reviewGuidance": "A conjunction activates both implications. If they lead to a proposition and its negation, the two antecedents cannot both hold. In an implication network, test joint antecedents and state the contradictory pair explicitly.",
+        "solution.commonErrorCauses.0": "Keeping only the conclusion that $Q$ is false without combining it with the opposite conclusion from the other implication.",
+        "solution.commonErrorCauses.1": "Rejecting $P$ alone because the conjunction is impossible, rather than distinguishing joint impossibility from an individually forced false value.",
+        "solution.commonErrorCauses.2": "Rejecting $R$ alone because the conjunction is impossible, rather than distinguishing joint impossibility from an individually forced false value.",
+        "solution.commonErrorCauses.3": "Assuming that either truth value of $Q$ can be chosen consistently, although both implications are activated together.",
+        "solution.correctSolution": "Given:\n- It is known that $P\\Rightarrow Q$ and $R\\Rightarrow\\neg Q$. What follows if $P\\land R$ is assumed?\n\nSolution steps:\n1. From $P$ obtain $Q$.\n2. From $R$ obtain $\\neg Q$; the conjunction therefore yields both $Q$ and $\\neg Q$.\n   ※ Identify the contradictory pair as consequences of the same assumptions, rather than selecting only one consequence.\n\nOption check:\n- D: The same assumptions produce a proposition and its negation, giving a contradiction.\n- A: Keeps only the conclusion that $Q$ is false and ignores the opposite conclusion from the other implication.\n- B: The contradiction rules out the two antecedents holding together; it does not identify $P$ alone as necessarily false.\n- C: The contradiction rules out the two antecedents holding together; it does not identify $R$ alone as necessarily false.\n- E: The assumptions force both truth values of $Q$, so there is no consistent choice under the conjunction.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-B5E2CA28B8B3",
+      "sourceHash": "0e147bd4effaad990901c2351cc698cdddb9dc2b4e8e32c661c3b89ac5d27dcc",
+      "cn": {
+        "solution.examFocus": "数学逻辑基础：把命题写成清楚的逻辑方向，并用逆否、反例或量词顺序判断结论。",
+        "solution.reviewGuidance": "先把每句话改写成箭头或量词，再逐条判断能否倒过来使用。遇到“必然成立”时，不能推出的方向用一个反例排除；最后再去选对应的行。",
+        "solution.correctSolution": "已知条件:\n- 四边形$ABCD$满足$AB\\parallel CD$且$AB=CD$。\n下列哪个陈述必然成立？\n\n解题步骤:\n1. 四边形ABCD的一组对边AB及CD既平行又相等。\n2. 由平行四边形的判定定理，ABCD必为平行四边形。\n3. 题目未给出直角或四边相等的条件，因此更强的矩形、菱形及相应对角线性质并非必然。答案为D。\n\n选项核对:\n- A：擅自推断四边均相等，误判$ABCD$为菱形。\n- B：擅自使用矩形中特有的对角线相等性质，误得$AC=BD$。\n- C：擅自使用菱形的对角线垂直性质，误得$AC\\perp BD$。\n- D：$ABCD$必为平行四边形。\n- E：添加题目未给出的直角条件，误判$ABCD$为矩形。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "把充分条件和必要条件的方向看反。\n先写成箭头，再决定能否使用逆命题或逆否命题。",
+        "solution.commonErrorCauses.1": "没有逐条判断各陈述的真假，直接在组合选项中排除。\n先得到完整真假表，再选择对应的行。",
+        "content.title": "四边形$ABCD$满足$AB\\parallel CD$且$AB=CD$。\n下列哪个陈述必然成立？",
+        "content.blocks.0.text": "四边形$ABCD$满足$AB\\parallel CD$且$AB=CD$。\n下列哪个陈述必然成立？",
+        "content.options.0.text": "$ABCD$是菱形",
+        "content.options.3.text": "$ABCD$是平行四边形",
+        "content.options.4.text": "$ABCD$是矩形"
+      },
+      "en": {
+        "solution.examFocus": "Basic mathematical logic: express clear implication directions and use contraposition, counterexamples or quantifier order to assess a conclusion.",
+        "solution.reviewGuidance": "Rewrite each condition as an implication or quantified statement and check whether it can be reversed. For a conclusion that must hold, use a counterexample to eliminate unsupported claims before selecting the option.",
+        "solution.commonErrorCauses.0": "Confusing the directions of sufficiency and necessity. Write an implication first, then decide whether the converse or contrapositive is available.",
+        "solution.commonErrorCauses.1": "Choosing a combination before assessing each statement. Establish the truth values first, then select the corresponding row.",
+        "solution.correctSolution": "Given:\n- A quadrilateral $ABCD$ has $AB\\parallel CD$ and $AB=CD$.\nWhich statement must be true?\n\nSolution steps:\n1. One pair of opposite sides of quadrilateral ABCD, namely AB and CD, is both parallel and equal in length.\n2. The converse parallelogram criterion therefore shows that ABCD must be a parallelogram.\n3. No right-angle or all-sides-equal condition is given, so the stronger rectangle, rhombus and diagonal claims need not hold. The answer is option D.\n\nOption check:\n- A: infers all four sides are equal, giving $ABCD$ is a rhombus.\n- B: assumes a property special to rectangles, giving $AC=BD$.\n- C: assumes the perpendicular-diagonal property of a rhombus, giving $AC\\perp BD$.\n- D: matches $ABCD$ is a parallelogram.\n- E: adds right angles that are not given, giving $ABCD$ is a rectangle.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-B63408DEA7E8",
+      "sourceHash": "f55b9cf16b4c85ace24156f043e8b17bb4c47585d2dd22370cc2fb8f52bb39e4",
+      "cn": {
+        "solution.examFocus": "合取规则下的最短推导层数",
+        "solution.reviewGuidance": "按规则依赖逐层计数；事实不算规则应用，合取前提必须全部具备后才可触发规则。问最少推导步数时，从已知事实层开始做分层遍历，并在每个规则节点核对全部前提。",
+        "solution.correctSolution": "已知条件:\n- 图中给出唯一允许使用的推理规则。事实$F_1,F_2,F_3$为真。规则1由$F_1,F_2$推出$L$；规则2由$L,F_3$推出$G$；规则3由$F_2,F_3$推出$H$。哪个结论恰好需要应用两次规则？\n\n解题步骤:\n1. 应用一次规则1即可得到$L$。\n2. 再应用一次规则2，将$L$与$F_3$结合得到$G$；而$H$只需应用规则3。\n   ※ 每个结论旁标记首次可得到的层数，不把已知事实计作一步。\n\n选项核对:\n- C：$G$需要先后应用规则1和规则2，共两次。\n- A：$F_1$是已知事实，不需应用规则。\n- B：$L$只需应用规则1一次。\n- D：$H$只需应用规则3一次。\n- E：$F_3$是已知事实，不需应用规则。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "把已知事实$F_1$误当成需要推导的结论；事实的规则应用次数为零。",
+        "solution.commonErrorCauses.1": "没有区分引理与最终结论的推导步数；$L$只需应用一次规则。",
+        "solution.commonErrorCauses.2": "将$H$误判为需要两步，忽略它可由两个已知事实直接通过规则3得到。",
+        "solution.commonErrorCauses.3": "把已知事实$F_3$也计作推导步骤；它不需要应用任何规则。",
+        "content.title": "图中给出唯一允许使用的推理规则。事实$F_1,F_2,F_3$为真。规则1由$F_1,F_2$推出$L$；规则2由$L,F_3$推出$G$；规则3由$F_2,F_3$推出$H$。哪个结论恰好需要应用两次规则？",
+        "content.blocks.0.text": "图中给出唯一允许使用的推理规则。事实$F_1,F_2,F_3$为真。规则1由$F_1,F_2$推出$L$；规则2由$L,F_3$推出$G$；规则3由$F_2,F_3$推出$H$。哪个结论恰好需要应用两次规则？",
+        "content.blocks.1.alt": "推理网络：F1与F2共同推出L，L与F3共同推出G，F2与F3共同推出H。",
+        "content.images.0.alt": "推理网络：F1与F2共同推出L，L与F3共同推出G，F2与F3共同推出H。",
+        "content.images.0.svg.text.0": "推理网络：F1与F2共同推出L，L与F3共同推出G，F2与F3共同推出H。",
+        "content.images.0.svg.text.1": "F1",
+        "content.images.0.svg.text.2": "F2",
+        "content.images.0.svg.text.3": "F3",
+        "content.images.0.svg.text.4": "L",
+        "content.images.0.svg.text.5": "G",
+        "content.images.0.svg.text.6": "H"
+      },
+      "en": {
+        "solution.examFocus": "The shortest derivation depth under conjunctive rules.",
+        "solution.reviewGuidance": "Count rule applications along the dependency chain. Given facts require no rule application, and a conjunctive rule is available only when every premise has been established. Start from the given-fact layer and check all premises at each rule.",
+        "solution.commonErrorCauses.0": "Treating the given fact $F_1$ as a conclusion requiring derivation; a given fact needs zero rule applications.",
+        "solution.commonErrorCauses.1": "Failing to distinguish an intermediate lemma from the final goal: $L$ needs only one rule application.",
+        "solution.commonErrorCauses.2": "Assigning two steps to $H$ although Rule 3 obtains it directly from two given facts.",
+        "solution.commonErrorCauses.3": "Counting the given fact $F_3$ as a derivation step, although it needs no rule application.",
+        "solution.correctSolution": "Given:\n- The diagram gives the only permitted deduction rules. Facts $F_1,F_2,F_3$ are true. Rule 1 uses $F_1,F_2$ to obtain $L$; Rule 2 uses $L,F_3$ to obtain $G$; Rule 3 uses $F_2,F_3$ to obtain $H$. Which conclusion requires exactly two rule applications?\n\nSolution steps:\n1. One application of Rule 1 produces $L$.\n2. The second rule application uses Rule 2 to combine $L$ with $F_3$ and produce $G$; $H$ needs only Rule 3.\n   ※ Mark the first derivation level of each conclusion and do not count given facts as a rule application.\n\nOption check:\n- C: The conclusion $G$ needs Rule 1 followed by Rule 2, totalling two applications.\n- A: The proposition $F_1$ is a given fact and needs no rule application.\n- B: The conclusion $L$ needs only one application of Rule 1.\n- D: The conclusion $H$ needs only one application of Rule 3.\n- E: The proposition $F_3$ is a given fact and needs no rule application.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-B8475B9942E5",
+      "sourceHash": "d8ede41018bce086e484a0726a3d8454f60ecd01f6869ab5058afa70b78410aa",
+      "cn": {
+        "solution.examFocus": "复合函数单射性对首个函数的约束",
+        "solution.reviewGuidance": "若首个函数合并了两个输入，任何后续函数都无法把它们重新分开，因此整个复合不可能单射。复合映射性质题中，从定义出发追踪一对输入；整体单射通常强制首函数单射，但不强制后续函数在整个余域上单射。",
+        "solution.correctSolution": "已知条件:\n- 函数$f:A\\to B$、$g:B\\to C$及$h:C\\to D$满足复合$h\\circ g\\circ f$为单射。下列哪个陈述必然成立？\n\n解题步骤:\n1. 若$f(a_1)=f(a_2)$，先作用$g$再作用$h$，则两个输入在单射复合函数下的像相同。\n2. 由复合函数的单射性，必有$a_1=a_2$，因此$f$为单射；但不能推断$g$或$h$在相关像集以外的全局性质。\n   ※ 证明必须从 $f(a_1)=f(a_2)$ 出发并最终得到 $a_1=a_2$。\n\n选项核对:\n- A：$f$必为单射。\n- B：$g$只需在实际收到的像集上不合并不同输入，不能保证它在整个$B$上为单射。\n- C：$h$只需在实际收到的像集上不合并不同输入，不能保证它在整个$C$上为单射。\n- D：$f$可以只覆盖中间集合的一部分，复合函数的单射性不保证其为满射。\n- E：$h$无须覆盖最终目标集合，复合函数的单射性不保证其为满射。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "把像集上的限制推广到整个中间集合，误认为$g$在整个$B$上单射。",
+        "solution.commonErrorCauses.1": "把复合实际访问部分的单射性推广到全部输入，误认为$h$在整个$C$上单射。",
+        "solution.commonErrorCauses.2": "混淆单射与满射，误认为整体不合并输入就迫使$f$覆盖整个中间集合。",
+        "solution.commonErrorCauses.3": "混淆单射与满射，误认为整体单射就迫使$h$覆盖全部目标集合。",
+        "content.title": "函数$f:A\\to B$、$g:B\\to C$及$h:C\\to D$满足复合$h\\circ g\\circ f$为单射。下列哪个陈述必然成立？",
+        "content.blocks.0.text": "函数$f:A\\to B$、$g:B\\to C$及$h:C\\to D$满足复合$h\\circ g\\circ f$为单射。下列哪个陈述必然成立？",
+        "content.options.0.text": "$f$为单射。",
+        "content.options.1.text": "$g$在整个$B$上为单射。",
+        "content.options.2.text": "$h$在整个$C$上为单射。",
+        "content.options.3.text": "$f$为满射。",
+        "content.options.4.text": "$h$为满射。"
+      },
+      "en": {
+        "solution.examFocus": "The constraint that injectivity of a composition places on its first function.",
+        "solution.reviewGuidance": "If the first function identifies two inputs, no later function can separate them again, so the composition cannot be injective. Track a pair of inputs through the definitions: injectivity of the composition forces injectivity of the first function, but not global injectivity of the later functions.",
+        "solution.commonErrorCauses.0": "Extending an image-restricted property to the whole intermediate set and claiming that $g$ is injective on all of $B$.",
+        "solution.commonErrorCauses.1": "Extending injectivity on the part reached by the composition to the full domain and claiming that $h$ is injective on all of $C$.",
+        "solution.commonErrorCauses.2": "Confusing injectivity with surjectivity and assuming that distinct composite outputs force $f$ to cover the entire intermediate set.",
+        "solution.commonErrorCauses.3": "Confusing injectivity with surjectivity and assuming that the injective composition forces $h$ to cover its whole codomain.",
+        "solution.correctSolution": "Given:\n- Functions $f:A\\to B$, $g:B\\to C$, and $h:C\\to D$ satisfy that $h\\circ g\\circ f$ is injective. Which statement must be true?\n\nSolution steps:\n1. If $f(a_1)=f(a_2)$, applying $g$ and then $h$ gives equal values of the injective composition.\n2. Injectivity of the composition forces $a_1=a_2$, so $f$ is injective; no global conclusion about $g$ or $h$ follows outside the relevant images.\n   ※ Begin with $f(a_1)=f(a_2)$ and finish by deriving $a_1=a_2$.\n\nOption check:\n- A: The function $f$ must be injective.\n- B: The function $g$ need only avoid identifying inputs in the relevant image, rather than being injective on all of $B$.\n- C: The function $h$ need only avoid identifying inputs in the relevant image, rather than being injective on all of $C$.\n- D: The function $f$ may cover only part of the intermediate set; injectivity of the composition does not force surjectivity.\n- E: The function $h$ need not cover the final codomain; injectivity of the composition does not force surjectivity.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-BDB21B72AE4A",
+      "sourceHash": "67a797a23c835b8db2624257e7369ca00155604b0abc780cf02fa6165498689a",
+      "cn": {
+        "solution.examFocus": "绝对值恒等式的边界解释与约束传播",
+        "solution.reviewGuidance": "形如 $|u|=u$ 等价于 $u\\ge0$；将这个边界条件代入另一关系即可传播不等式。看到 $|u|=u$ 或 $|u|=-u$ 时，先翻译成符号区间，再与其余方程联立。",
+        "solution.correctSolution": "已知条件:\n- 实数$x,y$满足$|x-2|=x-2$及$x+y=5$。下列哪个陈述必然成立？\n\n解题步骤:\n1. 等式$|x-2|=x-2$成立当且仅当$x\\ge2$。\n2. 因此$y=5-x\\le3$，且$x=2$时可以取等号。\n   ※ 不等式必须包含使绝对值内部为零的边界点。\n\n选项核对:\n- B：$y\\le3$必然成立。\n- A：把绝对值等于原式的符号条件写反，误得$x\\le2$。\n- C：$y=3$只对应边界取等，不能代表全部允许情形。\n- D：$x=y$并非由和固定推出，例如x=2、y=3就满足题设但二者不等。\n- E：$x<0$与绝对值条件推出的下界矛盾。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "将绝对值等于原式的条件反向写成$x\\le2$，而非要求内部表达式非负。",
+        "solution.commonErrorCauses.1": "把边界时可取得的$y=3$当作所有允许取值都必须满足的等式。",
+        "solution.commonErrorCauses.2": "由两数之和固定误推$x=y$；没有代入不同的允许取值核验。",
+        "solution.commonErrorCauses.3": "忽略绝对值条件给出的下界，错误选择不可能的$x<0$。",
+        "content.title": "实数$x,y$满足$|x-2|=x-2$及$x+y=5$。下列哪个陈述必然成立？",
+        "content.blocks.0.text": "实数$x,y$满足$|x-2|=x-2$及$x+y=5$。下列哪个陈述必然成立？"
+      },
+      "en": {
+        "solution.examFocus": "Interpreting the boundary in an absolute-value identity and propagating constraints.",
+        "solution.reviewGuidance": "The identity $|u|=u$ is equivalent to $u\\ge0$. Substitute that boundary condition into the other relation to propagate an inequality. For $|u|=u$ or $|u|=-u$, first identify the sign interval and then combine it with the remaining equations.",
+        "solution.commonErrorCauses.0": "Reversing the sign condition for an absolute value to equal its argument, incorrectly obtaining $x\\le2$ instead of requiring a non-negative argument.",
+        "solution.commonErrorCauses.1": "Treating the attainable boundary equality $y=3$ as an equality required for all allowed values.",
+        "solution.commonErrorCauses.2": "Inferring $x=y$ from a fixed sum without checking other allowed values.",
+        "solution.commonErrorCauses.3": "Ignoring the lower bound implied by the absolute-value identity and choosing the impossible condition $x<0$.",
+        "solution.correctSolution": "Given:\n- Real numbers $x,y$ satisfy $|x-2|=x-2$ and $x+y=5$. Which statement must be true?\n\nSolution steps:\n1. The equality $|x-2|=x-2$ holds exactly when $x\\ge2$.\n2. Then $y=5-x\\le3$, with equality allowed at $x=2$.\n   ※ Include the boundary where the expression inside the absolute value is zero.\n\nOption check:\n- B: The inequality $y\\le3$ must hold.\n- A: Reverses the sign condition for the absolute-value identity and incorrectly obtains $x\\le2$.\n- C: The equality $y=3$ describes only the boundary case, rather than all allowed values.\n- D: The equality $x=y$ does not follow from the fixed sum: x=2 and y=3 satisfy the conditions but are unequal.\n- E: The condition $x<0$ contradicts the lower bound imposed by the absolute-value identity.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-BE1905D30BCA",
+      "sourceHash": "2a75847a1bd470f97325a0d688912d3ae8fb0f29312a943103e17db10c8b9181",
+      "cn": {
+        "solution.examFocus": "推理演绎：沿给定条件逐步推出结论，并识别逆否、逆命题和中间结论是否有效。",
+        "solution.reviewGuidance": "把条件画成箭头链，从已知端逐步推进；需要反向时只使用逆否命题。每得到一个中间结论就写下来，再核对组合行。",
+        "solution.correctSolution": "已知条件:\n- 实数$x,y$满足$(x-2)(y+1)=0$及$x>2$。什么结论必然成立？\n\n解题步骤:\n1. 由于$x>2$，因子$x-2$不为零，所以$(x-2)(y+1)=0$迫使$y=-1$。\n2. 对应选项E。\n\n选项核对:\n- A：把乘积为零错误替换为因子之和为零，误得$x+y=1$。\n- B：忽略严格不等式，误选$x=2$。\n- C：解$y+1=0$时弄错符号，误得$y=1$。\n- D：在写乘积为零的两个分支时弄错符号，又未使用$x>2$，误得$x=2$或$y=1$。\n- E：$y=-1$必然成立。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "在推理链中跳过了一个必要的中间结论。\n把每条箭头按顺序写出，再逐步传递。",
+        "solution.commonErrorCauses.1": "把箭头反向使用，却没有改成逆否命题。\n只有 $P\\Rightarrow Q$ 与 $\\neg Q\\Rightarrow\\neg P$ 等价。",
+        "content.title": "实数$x,y$满足$(x-2)(y+1)=0$及$x>2$。什么结论必然成立？",
+        "content.blocks.0.text": "实数$x,y$满足$(x-2)(y+1)=0$及$x>2$。什么结论必然成立？",
+        "content.options.3.text": "$x=2$或$y=1$"
+      },
+      "en": {
+        "solution.examFocus": "Deductive reasoning: follow the conditions step by step and check the validity of contrapositives, converses and intermediate conclusions.",
+        "solution.reviewGuidance": "Represent the conditions as an implication chain and proceed from the known premise. Use only a contrapositive when reasoning backwards. Record each intermediate result before selecting the matching option.",
+        "solution.commonErrorCauses.0": "Skipping a necessary intermediate conclusion. Write each implication in order, then propagate the consequences.",
+        "solution.commonErrorCauses.1": "Using an implication backwards without taking its contrapositive. Only $P\\Rightarrow Q$ and $\\neg Q\\Rightarrow\\neg P$ are equivalent.",
+        "solution.correctSolution": "Given:\n- Real numbers $x,y$ satisfy $(x-2)(y+1)=0$ and $x>2$. What must be true?\n\nSolution steps:\n1. Since $x>2$, the factor $x-2$ is non-zero, so $(x-2)(y+1)=0$ forces $y=-1$.\n2. Match the derived result to option E.\n\nOption check:\n- A: combines factors as a sum, giving $x+y=1$.\n- B: ignores the strict inequality, giving $x=2$.\n- C: loses the sign when solving $y+1=0$, giving $y=1$.\n- D: states the zero-product alternatives with a sign error and without using $x>2$, giving $x=2$ or $y=1$.\n- E: matches $y=-1$.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-BE957D4CF4B6",
+      "sourceHash": "61418d09ca47a4222c566a0d8cf970a08badc81782f61f5ac8b412cf612127dd",
+      "cn": {
+        "solution.examFocus": "归纳猜想与证明：用小规模例子形成猜想，并区分支持例、反例与完整证明。",
+        "solution.reviewGuidance": "先用小例子观察规律，再决定题目要的是猜想、反例还是证明。找反例时同时核对前提和结论，二者缺一不可。",
+        "solution.correctSolution": "已知条件:\n- 两台机器按流程图生成数列，均从$1$开始。它们的输出首次在第几项不同？\n\n解题步骤:\n1. 两台机器的前三项均依次为$1$、$3$、$5$。\n2. 机器A下一项为$7$，机器B则进入另一个分支，下一项为$9$。\n3. 因此输出首次在第四项不同。\n\n选项核对:\n- A：把共同的加法规则多延续了一步，误选第五项。\n- B：当前值为$3$时就切换分支，误选第三项。\n- C：过早使用机器B的大值分支，误选第二项。\n- D：第四项是首次不同的项。\n- E：忽略两台机器相同的初始值，误选第一项。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "把几个支持猜想的例子当成了证明。\n有限个例子不能保证所有情况都成立。",
+        "solution.commonErrorCauses.1": "找到了反例，却没有先检查它是否满足题干前提。\n反例必须满足前提并否定结论。",
+        "content.title": "两台机器按流程图生成数列，均从$1$开始。它们的输出首次在第几项不同？",
+        "content.blocks.0.text": "两台机器按流程图生成数列，均从$1$开始。它们的输出首次在第几项不同？",
+        "content.blocks.1.alt": "机器A始终加2。机器B在当前值小于5时加2，否则加4。两台机器均从1开始。",
+        "content.images.0.alt": "机器A始终加2。机器B在当前值小于5时加2，否则加4。两台机器均从1开始。",
+        "content.images.0.svg.text.0": "机器A加2。机器B在当前值小于5时加2，否则加4。",
+        "content.images.0.svg.text.1": "机器A",
+        "content.images.0.svg.text.2": "机器B",
+        "content.images.0.svg.text.3": "起始：1",
+        "content.images.0.svg.text.4": "加2",
+        "content.images.0.svg.text.5": "起始：1",
+        "content.images.0.svg.text.6": "当前值 &lt; 5？",
+        "content.images.0.svg.text.7": "加2",
+        "content.images.0.svg.text.8": "加4",
+        "content.images.0.svg.text.9": "是",
+        "content.images.0.svg.text.10": "否",
+        "content.options.0.text": "第五项",
+        "content.options.1.text": "第三项",
+        "content.options.2.text": "第二项",
+        "content.options.3.text": "第四项",
+        "content.options.4.text": "第一项"
+      },
+      "en": {
+        "solution.examFocus": "Conjecture and proof: use small cases to identify a pattern and distinguish supporting examples, counterexamples and a complete proof.",
+        "solution.reviewGuidance": "Observe small examples first, then decide whether the task asks for a conjecture, counterexample or proof. A counterexample must satisfy the premise and refute the conclusion.",
+        "solution.commonErrorCauses.0": "Treating a few supporting cases as a proof. Finitely many examples cannot establish every case.",
+        "solution.commonErrorCauses.1": "Giving a counterexample without first checking the premise. A counterexample must satisfy the premise and make the conclusion false.",
+        "solution.correctSolution": "Given:\n- Two machines generate sequences according to the flow diagrams. Both start with $1$. At which term do their outputs first differ?\n\nSolution steps:\n1. Both machines output $1$, then $3$, then $5$ for the first three terms.\n2. Machine A next outputs $7$, whereas Machine B uses its other branch and outputs $9$.\n3. Their outputs first differ at the fourth term.\n\nOption check:\n- A: continues the common rule one step too far, giving the fifth term.\n- B: switches branches when the current value is $3$, giving the third term.\n- C: applies Machine B's upper branch too early, giving the second term.\n- D: matches the fourth term.\n- E: ignores the common initial value, giving the first term.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-C22035BA63E1",
+      "sourceHash": "20391a514d941afceab1e5f4aa06c230d171f218ff963fe15a60ccfbf9745ba0",
+      "cn": {
+        "solution.examFocus": "量词：区分“对每个都存在”和“存在一个适用于所有”的量词顺序。",
+        "solution.reviewGuidance": "把量词句子改写成“先选谁、再选谁”。判断 $\\forall x\\exists y$ 与 $\\exists y\\forall x$ 时，用一张对应表或连线图逐项核对。",
+        "solution.correctSolution": "已知条件:\n- 设$X=\\{1,2\\}$且$Y=\\{1,2\\}$。\n下列哪个陈述成立？\n\n解题步骤:\n1. 对每个$x\\in\\{1,2\\}$，取$y=3-x$；所得$y$仍属于$\\{1,2\\}$，因此选项A成立。\n2. 不存在同一个y同时适用于$x=1$及$x=2$，所以D不成立；B要求每一对都成立，也不正确。\n3. 任何固定的$x$都不能使$x+y=3$对两个$y$值均成立，所以E不成立；A是唯一成立的选项。\n\n选项核对:\n- A：$\\forall x\\in X\\,\\exists y\\in Y:x+y=3$成立。\n- B：把存在量词换成全称量词，误称$\\forall y\\in Y\\,\\forall x\\in X:x+y=3$。\n- C：遗漏了分别适用于两个输入的不同见证，误称所列陈述均不成立。\n- D：把一个见证用于两个不同方程，误称$\\exists y\\in Y\\,\\forall x\\in X:x+y=3$。\n- E：交换变量角色后，$\\exists x\\in X\\,\\forall y\\in Y:x+y=3$同样不成立。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "交换了 $\\forall$ 与 $\\exists$ 的顺序。\n每个对象可以有不同见证，不等于存在同一个公共见证。",
+        "solution.commonErrorCauses.1": "只检查了一个对象或一个见证。\n量词命题必须覆盖题目声明的整个集合。",
+        "content.title": "设$X=\\{1,2\\}$且$Y=\\{1,2\\}$。\n下列哪个陈述成立？",
+        "content.blocks.0.text": "设$X=\\{1,2\\}$且$Y=\\{1,2\\}$。\n下列哪个陈述成立？",
+        "content.options.2.text": "所列陈述均不成立"
+      },
+      "en": {
+        "solution.examFocus": "Quantifiers: distinguish a separate witness for each object from one witness shared by every object.",
+        "solution.reviewGuidance": "Rewrite quantified statements in terms of which object is chosen first and which is chosen afterwards. To distinguish $\\forall x\\exists y$ from $\\exists y\\forall x$, check each assignment with a table or a correspondence diagram.",
+        "solution.commonErrorCauses.0": "Exchanging the order of $\\forall$ and $\\exists$. Different objects may have different witnesses; this does not give one shared witness for all objects.",
+        "solution.commonErrorCauses.1": "Checking only one object or one witness. A quantified claim must cover the entire stated set.",
+        "solution.correctSolution": "Given:\n- Let $X=\\{1,2\\}$ and $Y=\\{1,2\\}$.\nWhich statement is true?\n\nSolution steps:\n1. For each $x\\in\\{1,2\\}$, choose $y=3-x$; this $y$ is also in $\\{1,2\\}$, so statement A is true.\n2. No single y works for both $x=1$ and $x=2$, so D is false; requiring all pairs as in B is also false.\n3. Neither fixed choice of $x$ makes $x+y=3$ for both $y$ values, so E is false and A is the unique true option.\n\nOption check:\n- A: matches $\\forall x\\in X\\,\\exists y\\in Y:x+y=3$.\n- B: replaces existence by universality, giving $\\forall y\\in Y\\,\\forall x\\in X:x+y=3$.\n- C: misses the two separate witnesses, giving No listed statement is true.\n- D: uses one witness for two different equations, giving $\\exists y\\in Y\\,\\forall x\\in X:x+y=3$.\n- E: swaps the variable roles, giving $\\exists x\\in X\\,\\forall y\\in Y:x+y=3$.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-C520AB119D99",
+      "sourceHash": "b28b16d9509852ca6661c2f77afb8124dffe9907d7c19b731f6de44e4d8178ee",
+      "cn": {
+        "solution.examFocus": "量词：区分“对每个都存在”和“存在一个适用于所有”的量词顺序。",
+        "solution.reviewGuidance": "把量词句子改写成“先选谁、再选谁”。判断 $\\forall x\\exists y$ 与 $\\exists y\\forall x$ 时，用一张对应表或连线图逐项核对。",
+        "solution.correctSolution": "已知条件:\n- 下列哪个陈述是“每个连续函数$f:[0,1]\\to[0,1]$都有不动点”的否定？\n\n解题步骤:\n1. 否定后的命题断言：存在一个连续自映射，在区间内的任何一点都没有不动点。\n2. 对应选项A。\n\n选项核对:\n- A：存在连续函数$f:[0,1]\\to[0,1]$，使$f(x)\\ne x$对每个$x\\in[0,1]$成立，正是原命题的否定。\n- B：把讨论对象换成不连续函数，没有正确否定原命题。\n- C：只要求存在一个不是不动点的输入，未要求不存在任何不动点；所述为存在这样的函数及某个$x$使$f(x)\\ne x$。\n- D：保留函数层面的全称量词，只对某个点否定等式；所述为对每个这样的函数都存在$x$使$f(x)\\ne x$。\n- E：把否定扩大为所有函数均无不动点，而非声称存在一个没有不动点的反例；所述为没有从$[0,1]$到$[0,1]$的连续函数具有不动点。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "交换了 $\\forall$ 与 $\\exists$ 的顺序。\n每个对象可以有不同见证，不等于存在同一个公共见证。",
+        "solution.commonErrorCauses.1": "只检查了一个对象或一个见证。\n量词命题必须覆盖题目声明的整个集合。",
+        "content.title": "下列哪个陈述是“每个连续函数$f:[0,1]\\to[0,1]$都有不动点”的否定？",
+        "content.blocks.0.text": "下列哪个陈述是“每个连续函数$f:[0,1]\\to[0,1]$都有不动点”的否定？",
+        "content.options.0.text": "存在连续函数$f:[0,1]\\to[0,1]$，使$f(x)\\ne x$对每个$x\\in[0,1]$成立",
+        "content.options.1.text": "每个不连续函数都没有不动点",
+        "content.options.2.text": "存在这样的函数以及某个$x$使$f(x)\\ne x$",
+        "content.options.3.text": "对每个这样的函数，都存在$x$使$f(x)\\ne x$",
+        "content.options.4.text": "不存在从$[0,1]$到$[0,1]$的连续函数具有不动点"
+      },
+      "en": {
+        "solution.examFocus": "Quantifiers: distinguish a witness for each object from one witness that works for every object.",
+        "solution.reviewGuidance": "Rewrite a quantified statement in terms of the order of choices. To distinguish $\\forall x\\exists y$ from $\\exists y\\forall x$, check the correspondence with a table or diagram.",
+        "solution.commonErrorCauses.0": "Exchanging the order of $\\forall$ and $\\exists$. Separate witnesses for different objects do not imply a common witness.",
+        "solution.commonErrorCauses.1": "Checking only one object or one witness. The claim must cover the entire stated set.",
+        "solution.correctSolution": "Given:\n- Which statement is the negation of 'Every continuous function $f:[0,1]\\to[0,1]$ has a fixed point'?\n\nSolution steps:\n1. The negation asserts the existence of one continuous self-map with no fixed point at any point of the interval.\n2. Match the derived result to option A.\n\nOption check:\n- A: The negation is that there exists a continuous function $f:[0,1]\\to[0,1]$ such that $f(x)\\ne x$ for every $x\\in[0,1]$.\n- B: Changes the domain of discourse by making a claim about discontinuous functions.\n- C: Requires only a single non-fixed point: there is such a function and some $x$ with $f(x)\\ne x$, which does not exclude other fixed points.\n- D: Keeps the universal quantifier over functions and claims only that there exists $x$ with $f(x)\\ne x$ for each function.\n- E: Asserts that no continuous function from $[0,1]$ to $[0,1]$ has a fixed point, instead of asserting the existence of one counterexample.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-C55EB74C4492",
+      "sourceHash": "8fb0256fbf14cd5dff1d43ed33188bdab686bbde2f3996157e368f24d0b7f417",
+      "cn": {
+        "solution.examFocus": "肯定后件谬误与反例构造",
+        "solution.reviewGuidance": "严格递增是原命题的后件，不能由后件成立反推出导数处处为正；一个满足后件却否定前件的反例即可完成诊断。遇到“若 $A$ 则 $B$，现有 $B$，所以 $A$”时，先标记肯定后件，再寻找 $B$ 成立而 $A$ 不成立的例子。",
+        "solution.correctSolution": "已知条件:\n- 一名学生论证：“若可导函数的导数处处为正，则函数严格递增。函数$g$严格递增。因此$g'(x)>0$对每个实数$x$成立。”其确切错误是什么？\n\n解题步骤:\n1. 有效的蕴含方向是：导数处处为正，推出函数严格递增。\n2. 该论证反向使用了这一蕴含；例如严格递增的可导函数可以在某个孤立点处导数为$0$。\n   ※ 反例必须同时验证后件成立，并指出前件在哪一点或哪一条件失败。\n\n选项核对:\n- B：这是肯定后件的错误；严格递增不能保证$g'(x)>0$在每一点都成立。\n- A：第一个蕴含正确，问题在于反向使用它，而非原蕴含不成立。\n- C：严格递增函数可以可导，立方函数就是例子。\n- D：即使是多项式，严格递增也不保证导数处处为正，立方函数在原点即为反例。\n- E：严格递增的可导函数导数非负，不可能改为处处为负。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "把原蕴含误判为错误，没有区分一个命题与它的逆命题。",
+        "solution.commonErrorCauses.1": "误以为严格递增与可导互不相容；简单多项式即可提供反例。",
+        "solution.commonErrorCauses.2": "误以为限制为多项式就能保证逆命题成立，忽略立方函数在原点的零导数。",
+        "solution.commonErrorCauses.3": "把递增函数的导数符号反过来，误称导数应处处为负。",
+        "content.title": "一名学生论证：“若可导函数的导数处处为正，则函数严格递增。函数$g$严格递增。因此$g'(x)>0$对每个实数$x$成立。”其确切错误是什么？",
+        "content.blocks.0.text": "一名学生论证：“若可导函数的导数处处为正，则函数严格递增。函数$g$严格递增。因此$g'(x)>0$对每个实数$x$成立。”其确切错误是什么？",
+        "content.options.0.text": "第一个蕴含命题不成立。",
+        "content.options.1.text": "论证犯了肯定后件的错误；严格递增不能保证$g'(x)>0$在每一点都成立。",
+        "content.options.2.text": "严格递增函数不可能可导。",
+        "content.options.3.text": "该结论仅对多项式函数成立。",
+        "content.options.4.text": "导数实际上必须处处为负。"
+      },
+      "en": {
+        "solution.examFocus": "Affirming the consequent and constructing a counterexample.",
+        "solution.reviewGuidance": "Strict increase is the consequent of the implication and does not imply an everywhere positive derivative. A counterexample satisfying the consequent but failing the antecedent diagnoses the error. For “if $A$ then $B$; $B$; therefore $A$”, identify affirmation of the consequent and seek a case where $B$ holds but $A$ does not.",
+        "solution.commonErrorCauses.0": "Rejecting the original implication instead of distinguishing it from its converse.",
+        "solution.commonErrorCauses.1": "Assuming strict increase is incompatible with differentiability, although simple polynomials provide counterexamples.",
+        "solution.commonErrorCauses.2": "Assuming a polynomial restriction makes the converse valid, overlooking the cubing function with zero derivative at the origin.",
+        "solution.commonErrorCauses.3": "Reversing the derivative sign for an increasing function and claiming that the derivative must be negative everywhere.",
+        "solution.correctSolution": "Given:\n- A student argues: 'If a differentiable function has positive derivative everywhere, then it is strictly increasing. The function $g$ is strictly increasing. Therefore $g'(x)>0$ for every real $x$.' What is the precise error?\n\nSolution steps:\n1. The valid implication runs from an everywhere-positive derivative to strict increase.\n2. The argument reverses that implication; for example, a strictly increasing differentiable function may have derivative $0$ at an isolated point.\n   ※ A counterexample must satisfy the consequent and identify a point or condition where the antecedent fails.\n\nOption check:\n- B: The argument affirms the consequent: strict increase does not force $g'(x)>0$ at every point.\n- A: The first implication is correct; the error is using it backwards.\n- C: A strictly increasing function can be differentiable, as the cubing function shows.\n- D: Even a strictly increasing polynomial need not have positive derivative everywhere: the cubing function has zero derivative at the origin.\n- E: A differentiable strictly increasing function has non-negative derivative, rather than negative derivative everywhere.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-CBCBB5A8F7A3",
+      "sourceHash": "4b617c4e5b2d29f584c241f775c598ed818c2c01c84f8fa6bb69a0b9412b1cd6",
+      "cn": {
+        "solution.examFocus": "分别证明奇数平方的模 8 性质及其逆向的奇偶结论，完成必要且充分判断。",
+        "solution.reviewGuidance": "复习时用 $n=2k+1$ 完成正向证明，用奇偶性完成逆向证明。必要且充分题必须在草稿上明确写出两支箭头及各自理由。",
+        "solution.correctSolution": "已知条件:\n- 对整数$n$，令$P$表示$n$为奇数，令$Q$表示$n^2\\equiv1\\pmod8$。\n\n解题步骤:\n1. 若$n=2k+1$，则$n^2=4k(k+1)+1$；由于$k(k+1)$为偶数，得$n^2\\equiv1\\pmod8$。\n2. 反之，若$n^2\\equiv1\\pmod8$，则$n^2$为奇数，从而$n$为奇数。\n3. 两个方向均成立，因此$P\\Leftrightarrow Q$。\n\n选项核对:\n- A：若$Q$成立，则$n^2$为奇数，继而$n$为奇数，因此$P$也是必要条件。\n- B：每个奇数的平方均与$1$同余（模$8$），因此$P$也是充分条件。\n- C：把奇数写成$2k+1$可证明$P\\Rightarrow Q$，由奇偶性可证明$Q\\Rightarrow P$；两条件等价。\n- D：两个蕴含方向均成立，不能判为既非必要也非充分。\n- E：等价关系对每个整数都成立，不取决于未指定的某个具体值。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "只代入几个奇数样例，没有一般证明。",
+        "solution.commonErrorCauses.1": "由平方为奇数反推原数奇数时犹豫，混淆整数与实数。",
+        "solution.commonErrorCauses.2": "只证明一个方向就选择充分但不必要。",
+        "solution.commonErrorCauses.3": "把模 8 余 1 与模 4 余 1 的结论混用。",
+        "content.title": "对整数$n$，令$P$表示$n$为奇数，令$Q$表示条件$n^2\\equiv1\\pmod8$。",
+        "content.blocks.0.text": "对整数$n$，令$P$表示$n$为奇数，令$Q$表示条件$n^2\\equiv1\\pmod8$。",
+        "content.blocks.1.text": "哪个选项正确描述了$P$和$Q$之间的关系？",
+        "content.options.0.text": "$P$是$Q$的充分而非必要条件",
+        "content.options.1.text": "$P$是$Q$的必要而非充分条件",
+        "content.options.2.text": "$P$是$Q$的充要条件",
+        "content.options.3.text": "$P$既不是$Q$的必要条件，也不是充分条件",
+        "content.options.4.text": "关系取决于整数$n$的具体值"
+      },
+      "en": {
+        "solution.examFocus": "Prove both the modulo-8 property of odd squares and the reverse parity implication to establish necessity and sufficiency.",
+        "solution.reviewGuidance": "Use $n=2k+1$ for the forward proof and parity for the reverse proof. In a necessary-and-sufficient question, write both arrows and a justification for each.",
+        "solution.commonErrorCauses.0": "Checking a few odd examples without giving a general proof.",
+        "solution.commonErrorCauses.1": "Hesitating to infer an odd integer from an odd square because integers and real numbers are being confused.",
+        "solution.commonErrorCauses.2": "Proving only one direction before choosing “sufficient but not necessary”.",
+        "solution.commonErrorCauses.3": "Confusing remainder 1 modulo 8 with remainder 1 modulo 4.",
+        "solution.correctSolution": "Given:\n- For an integer $n$, let $P$ mean that $n$ is odd and let $Q$ mean that $n^2\\equiv1\\pmod8$.\n\nSolution steps:\n1. If $n=2k+1$, then $n^2=4k(k+1)+1$; since $k(k+1)$ is even, $n^2\\equiv1\\pmod8$.\n2. Conversely, if $n^2\\equiv1\\pmod8$, then $n^2$ is odd and hence $n$ is odd.\n3. Both implications hold, so $P\\Leftrightarrow Q$.\n\nOption check:\n- A: If $Q$ holds, then $n^2$ and hence $n$ are odd, so $P$ is also necessary.\n- B: Every odd square is congruent to $1$ modulo $8$, so $P$ is also sufficient.\n- C: Writing an odd integer as $2k+1$ proves $P\\Rightarrow Q$, and parity proves $Q\\Rightarrow P$; the conditions are equivalent.\n- D: Both implications hold, so it is wrong to say that neither relationship holds.\n- E: The equivalence holds for every integer and does not depend on an unspecified value of the variable.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-D08935917064",
+      "sourceHash": "2e96afb033e3bd55fdc0fb5559f692a9f46b636c0ae14db069e041a2d3990920",
+      "cn": {
+        "solution.examFocus": "数学逻辑基础：把命题写成清楚的逻辑方向，并用逆否、反例或量词顺序判断结论。",
+        "solution.reviewGuidance": "先把 I、II、III 分别写成真或假，并给每个判断留下一个定理、代数推导或反例。完成三个判断后再看组合选项，避免被选项顺序带着走。",
+        "solution.correctSolution": "已知条件:\n- 对实数$x$，P表示$x>2$，Q表示$x^2>4$，R表示$x^3>8$。\n\n解题步骤:\n1. 若$x>2$，则$x^2>4$，因此陈述I成立。\n2. 陈述II不成立，因为$x<-2$可以使$x^2>4$成立，却不满足$x>2$。\n3. 立方函数递增，因此$x^3>8$推出$x>2$，陈述III成立。\n\n选项核对:\n- A：遗漏了I和III。\n- B：遗漏了III。\n- C：错误纳入II，并遗漏I和III。\n- D：遗漏了I。\n- E：错误纳入II，并遗漏III。\n- F：与已确定的“仅I和III”一致。\n- G：错误纳入II，并遗漏I。\n- H：错误纳入II。\n\n结论:\n因此答案为 F。",
+        "solution.commonErrorCauses.0": "没有先逐条判断陈述，就直接在组合选项中排除。\n先写出每条陈述的真假，再寻找对应组合。",
+        "solution.commonErrorCauses.1": "把逆命题或量词交换后的命题当成原命题。\n对每个箭头方向或量词顺序分别检查。",
+        "content.title": "对实数$x$，令P表示$x>2$，Q表示$x^2>4$，R表示$x^3>8$。考虑下列陈述：\nI P推出Q。\nII Q推出P。\nIII R推出P。\n哪些陈述成立？",
+        "content.blocks.0.text": "对实数$x$，令P表示$x>2$，Q表示$x^2>4$，R表示$x^3>8$。考虑下列陈述：\nI P推出Q。\nII Q推出P。\nIII R推出P。\n哪些陈述成立？",
+        "content.options.0.text": "以上陈述均不成立",
+        "content.options.1.text": "仅I",
+        "content.options.2.text": "仅II",
+        "content.options.3.text": "仅III",
+        "content.options.4.text": "仅I和II",
+        "content.options.5.text": "仅I和III",
+        "content.options.6.text": "仅II和III",
+        "content.options.7.text": "I、II和III"
+      },
+      "en": {
+        "solution.examFocus": "Basic mathematical logic: express clear implication directions and assess conclusions using contraposition, counterexamples or quantifier order.",
+        "solution.reviewGuidance": "Assess I, II and III separately, giving a theorem, algebraic argument or counterexample for each truth value. Then select the matching combination without being influenced by its position.",
+        "solution.commonErrorCauses.0": "Choosing a combination without first assessing the statements. Establish the truth value of each one before locating the matching combination.",
+        "solution.commonErrorCauses.1": "Treating a converse or a claim with exchanged quantifiers as equivalent to the original. Check each implication direction or quantifier order separately.",
+        "solution.correctSolution": "Given:\n- For real $x$, P means $x>2$, Q means $x^2>4$, and R means $x^3>8$.\n\nSolution steps:\n1. If $x>2$, then $x^2>4$, so statement I is true.\n2. Statement II is false because $x<-2$ gives $x^2>4$ without $x>2$.\n3. Since the cube function is increasing, $x^3>8$ implies $x>2$, so statement III is true.\n\nOption check:\n- A: omits I, III.\n- B: omits III.\n- C: incorrectly includes II and omits I, III.\n- D: omits I.\n- E: incorrectly includes II and omits III.\n- F: matches the established set I and III only.\n- G: incorrectly includes II and omits I.\n- H: incorrectly includes II.\n\nConclusion:\nTherefore the answer is F."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-D5273285146E",
+      "sourceHash": "d5ae86f0273305fca89b5b48c8b128e192db773fa72a318ea1ace73126d449bf",
+      "cn": {
+        "solution.examFocus": "量词：区分“对每个都存在”和“存在一个适用于所有”的量词顺序。",
+        "solution.reviewGuidance": "把量词句子改写成“先选谁、再选谁”。判断 $\\forall x\\exists y$ 与 $\\exists y\\forall x$ 时，用一张对应表或连线图逐项核对。",
+        "solution.correctSolution": "已知条件:\n- 下列哪个陈述是“对每个实数$x$，若$x>0$，则存在实数$y$满足$y^2=x$”的否定？\n\n解题步骤:\n1. 对全称量词下的蕴含取否定，得到：存在一个正实数$x$，使任何实数$y$都不满足$y^2=x$。\n2. 对应选项A。\n\n选项核对:\n- A：存在实数$x>0$，使$y^2\\ne x$对每个实数$y$成立，正是所需否定。\n- B：错误否定前件，而非要求前件成立，所述为存在实数$x\\le0$有平方根。\n- C：只找到了一个不满足等式的见证，而非全部见证都失败，所述为存在实数$x>0,y$使$y^2\\ne x$。\n- D：保留了原来的外层全称量词，所述为对每个实数$x$，若$x>0$，则每个实数$y$均满足$y^2\\ne x$。\n- E：把存在一个反例错误扩大为对所有正数都失败，所述为对每个实数$x>0$，$y^2\\ne x$对每个实数$y$成立。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "交换了 $\\forall$ 与 $\\exists$ 的顺序。\n每个对象可以有不同见证，不等于存在同一个公共见证。",
+        "solution.commonErrorCauses.1": "只检查了一个对象或一个见证。\n量词命题必须覆盖题目声明的整个集合。",
+        "content.title": "下列哪个陈述是“对每个实数$x$，若$x>0$，则存在实数$y$满足$y^2=x$”的否定？",
+        "content.blocks.0.text": "下列哪个陈述是“对每个实数$x$，若$x>0$，则存在实数$y$满足$y^2=x$”的否定？",
+        "content.options.0.text": "存在实数$x>0$，使$y^2\\ne x$对每个实数$y$成立",
+        "content.options.1.text": "存在实数$x\\le0$有实数平方根",
+        "content.options.2.text": "存在实数$x>0,y$满足$y^2\\ne x$",
+        "content.options.3.text": "对每个实数$x$，若$x>0$，则每个实数$y$都满足$y^2\\ne x$",
+        "content.options.4.text": "对每个实数$x>0$，$y^2\\ne x$对每个实数$y$成立"
+      },
+      "en": {
+        "solution.examFocus": "Quantifiers: distinguish a witness for each object from one shared witness for every object.",
+        "solution.reviewGuidance": "Rewrite quantified statements in terms of the order of choices. To distinguish $\\forall x\\exists y$ from $\\exists y\\forall x$, check the correspondence with a table or diagram.",
+        "solution.commonErrorCauses.0": "Exchanging the order of $\\forall$ and $\\exists$. Separate witnesses for different objects do not imply a common witness.",
+        "solution.commonErrorCauses.1": "Checking only one object or one witness. A quantified statement must cover the entire stated set.",
+        "solution.correctSolution": "Given:\n- Which statement is the negation of 'For every real $x$, if $x>0$ then there exists a real $y$ with $y^2=x$'?\n\nSolution steps:\n1. Negating the implication under the universal quantifier gives one positive $x$ for which no real $y$ satisfies $y^2=x$.\n2. Match the derived result to option A.\n\nOption check:\n- A: The negation is that there exists a real $x>0$ such that $y^2\\ne x$ for every real $y$.\n- B: negates the antecedent instead of satisfying it, giving the statement: there exists a real $x\\le0$ with a square root.\n- C: uses one failing witness rather than failure of every witness, giving the statement: there exist real $x>0,y$ with $y^2\\ne x$.\n- D: retains the original outer universal, giving the statement: for every real $x$, if $x>0$ then every real $y$ satisfies $y^2\\ne x$.\n- E: uses a universal rather than existential counterexample, giving the statement: for every real $x>0$, $y^2\\ne x$ for every real $y$.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-D5B6B9A47A74",
+      "sourceHash": "28098f034dd63e33f87a13ec5da3d3562dc2d5b6b65833682d155428e6d691d2",
+      "cn": {
+        "solution.examFocus": "从映射图逐个检查存在量词与唯一存在量词，区分满射和一一对应。",
+        "solution.reviewGuidance": "复习时在陪域每个元素旁写原像个数。至少一个对应存在量词，恰好一个对应唯一存在量词；两者不能互换。",
+        "solution.correctSolution": "已知条件:\n- 图中表示从$\\{a,b,c,d\\}$到$\\{1,2,3\\}$的函数。\n\n解题步骤:\n1. 箭头到达1、2和3，因此每个陪域元素都有原像，陈述I成立。\n2. 元素$1$有两个原像$a$和$b$，不满足唯一性，因此陈述II不成立。\n3. 这两条箭头也说明陪域中存在有两个原像的元素，因此陈述III成立。\n4. 因此成立的陈述只有I和III。\n\n选项核对:\n- A：未选择任何陈述，而逐条检查可得I和III成立。\n- B：只选I，遗漏III。\n- C：错误地只选II，并遗漏I和III。\n- D：只选III，遗漏I。\n- E：错误纳入II，并遗漏III。\n- F：恰好选出成立的I和III。\n- G：错误纳入II，并遗漏I。\n- H：错误纳入II。\n\n结论:\n因此答案为 F。",
+        "solution.commonErrorCauses.0": "看到每个陪域元素被命中就误判为一一映射。",
+        "solution.commonErrorCauses.1": "忽略 1 有两个原像。",
+        "solution.commonErrorCauses.2": "把“存在某个元素”误读成“每个元素”。",
+        "solution.commonErrorCauses.3": "只数箭头总数，不逐个检查陪域元素。",
+        "content.title": "图中表示函数$f$，它从$\\{a,b,c,d\\}$映射到$\\{1,2,3\\}$。考虑下列陈述。",
+        "content.blocks.0.text": "图中表示函数$f$，它从$\\{a,b,c,d\\}$映射到$\\{1,2,3\\}$。考虑下列陈述。",
+        "content.blocks.1.alt": "映射图中a和b均指向1，c指向2，d指向3。",
+        "content.blocks.2.text": "I 陪域中每个元素都有原像。",
+        "content.blocks.3.text": "II 陪域中每个元素都恰好有一个原像。",
+        "content.blocks.4.text": "III 陪域中存在某个元素有两个原像。",
+        "content.blocks.5.text": "哪些陈述成立？",
+        "content.images.0.alt": "映射图中a和b均指向1，c指向2，d指向3。",
+        "content.images.0.svg.text.0": "映射图中a和b均指向1，c指向2，d指向3。",
+        "content.images.0.svg.text.1": "a",
+        "content.images.0.svg.text.2": "b",
+        "content.images.0.svg.text.3": "c",
+        "content.images.0.svg.text.4": "d",
+        "content.images.0.svg.text.5": "1",
+        "content.images.0.svg.text.6": "2",
+        "content.images.0.svg.text.7": "3",
+        "content.options.0.text": "以上陈述均不成立",
+        "content.options.1.text": "仅I",
+        "content.options.2.text": "仅II",
+        "content.options.3.text": "仅III",
+        "content.options.4.text": "仅I和II",
+        "content.options.5.text": "仅I和III",
+        "content.options.6.text": "仅II和III",
+        "content.options.7.text": "I、II和III"
+      },
+      "en": {
+        "solution.examFocus": "Check existence and unique existence at each codomain element in a mapping diagram, distinguishing surjectivity from a one-to-one correspondence.",
+        "solution.reviewGuidance": "Write the number of preimages beside each codomain element. At least one corresponds to existence, while exactly one corresponds to unique existence; these conditions are not interchangeable.",
+        "solution.commonErrorCauses.0": "Mistaking the fact that every codomain element is reached for a one-to-one correspondence.",
+        "solution.commonErrorCauses.1": "Overlooking that 1 has two preimages.",
+        "solution.commonErrorCauses.2": "Reading “some” as “every”.",
+        "solution.commonErrorCauses.3": "Counting all arrows without checking each codomain element individually.",
+        "solution.correctSolution": "Given:\n- The diagram represents a function from $\\{a,b,c,d\\}$ to $\\{1,2,3\\}$.\n\nSolution steps:\n1. The arrows reach 1, 2 and 3, so every codomain element has a preimage and statement I is true.\n2. The element $1$ has the two preimages $a$ and $b$, so uniqueness fails and statement II is false.\n3. Those two arrows also prove that some codomain element has two preimages, so statement III is true.\n4. The true statements are I and III only.\n\nOption check:\n- A: This represents none of I, II and III, whereas the statement-by-statement test gives I and III only.\n- B: This represents I only, whereas the statement-by-statement test gives I and III only.\n- C: This represents II only, whereas the statement-by-statement test gives I and III only.\n- D: This represents III only, whereas the statement-by-statement test gives I and III only.\n- E: This represents I and II only, whereas the statement-by-statement test gives I and III only.\n- F: This retains exactly the true statements: I and III only.\n- G: This represents II and III only, whereas the statement-by-statement test gives I and III only.\n- H: This represents I, II and III, whereas the statement-by-statement test gives I and III only.\n\nConclusion:\nTherefore the answer is F."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-D61FE4B686B4",
+      "sourceHash": "039ecf0643ec8f4096ac39e691bac3aa3786279760e4271e1be8f8ef6a66b0db",
+      "cn": {
+        "solution.examFocus": "量词：区分“对每个都存在”和“存在一个适用于所有”的量词顺序。",
+        "solution.reviewGuidance": "把量词句子改写成“先选谁、再选谁”。判断 $\\forall x\\exists y$ 与 $\\exists y\\forall x$ 时，用一张对应表或连线图逐项核对。",
+        "solution.correctSolution": "已知条件:\n- 下列哪个陈述是“方程$f(x)=0$恰好有一个实数解”的否定？\n\n解题步骤:\n1. 并非恰有一个解，意味着没有实数解，或者至少有两个不同的实数解。\n2. 对应选项E。\n\n选项核对:\n- A：把方程解的个数与多项式根的重数混淆。\n- B：遗漏了没有实数解的情形。\n- C：包含了原命题中恰有一个解的情形，因此不是其否定。\n- D：每个实数都是解只是一个过强的特殊情形，不能覆盖全部否定情形。\n- E：没有实数解，或至少有两个不同的实数解，正是所需否定。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "交换了 $\\forall$ 与 $\\exists$ 的顺序。\n每个对象可以有不同见证，不等于存在同一个公共见证。",
+        "solution.commonErrorCauses.1": "只检查了一个对象或一个见证。\n量词命题必须覆盖题目声明的整个集合。",
+        "content.title": "下列哪个陈述是“方程$f(x)=0$恰好有一个实数解”的否定？",
+        "content.blocks.0.text": "下列哪个陈述是“方程$f(x)=0$恰好有一个实数解”的否定？",
+        "content.options.0.text": "有一个解，被重复计算两次",
+        "content.options.1.text": "至少有两个实数解",
+        "content.options.2.text": "至多有一个实数解",
+        "content.options.3.text": "每个实数都是解",
+        "content.options.4.text": "没有实数解，或者至少有两个不同的实数解"
+      },
+      "en": {
+        "solution.examFocus": "Quantifiers: distinguish a witness for each object from one shared witness for every object.",
+        "solution.reviewGuidance": "Rewrite quantified statements in terms of the order of choices. To distinguish $\\forall x\\exists y$ from $\\exists y\\forall x$, check each correspondence with a table or diagram.",
+        "solution.commonErrorCauses.0": "Exchanging the order of $\\forall$ and $\\exists$. Separate witnesses for different objects do not provide a common witness.",
+        "solution.commonErrorCauses.1": "Checking only one object or one witness. A quantified claim must cover the whole stated set.",
+        "solution.correctSolution": "Given:\n- Which statement is the negation of 'There is exactly one real solution to $f(x)=0$'?\n\nSolution steps:\n1. Not exactly one solution means either no real solution or at least two distinct real solutions.\n2. Match the derived result to option E.\n\nOption check:\n- A: Confuses the number of equation solutions with polynomial root multiplicity.\n- B: Omits the possibility of no real solutions.\n- C: Includes the original case of exactly one real solution, so it is not the negation.\n- D: Requiring every real number to be a solution is only one special case and does not cover the entire negation.\n- E: There are no real solutions, or there are at least two distinct real solutions, exactly as required.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-D8406978B0C0",
+      "sourceHash": "177548c09acfb06dcff3b3121a6340b4704a515d67b054144edb8135edd9a324",
+      "cn": {
+        "solution.examFocus": "必要条件与充分条件：把命题写成清楚的逻辑方向，并用逆否、反例或量词顺序判断结论。",
+        "solution.reviewGuidance": "先把每句话改写成箭头或量词，再逐条判断能否倒过来使用。遇到“必然成立”时，不能推出的方向用一个反例排除；最后再去选对应的行。",
+        "solution.correctSolution": "已知条件:\n- 二次方程$x^2-sx+p=0$有两个不同的正根。\n下列哪个条件必然成立，但并不充分？\n\n解题步骤:\n1. 有两个不同的正根时，必有$s>0$、$p>0$及$s^2>4p$。选项E为必要而非充分条件；选项B要求$s<0$，因此不成立，而选项D为充分条件。\n2. 对应选项E。\n\n选项核对:\n- A：$s^2=4p$迫使方程有重根，与两个不同根不符。\n- B：$p>0,\\ s<0$使两根之和为负，与两个根均为正矛盾。\n- C：$p<0$使两根异号。\n- D：$s>0,\\ p>0,\\ s^2>4p$实际上是两个不同正根的完整充要条件，不能作为“必要而非充分”的答案。\n- E：$s>0$为必要条件，但仅有正的根和不能保证两个不同正根。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "把充分条件和必要条件的方向看反。\n先写成箭头，再决定能否使用逆命题或逆否命题。",
+        "solution.commonErrorCauses.1": "没有逐条判断各陈述的真假，直接在组合选项中排除。\n先得到完整真假表，再选择对应的行。",
+        "content.title": "二次方程$x^2-sx+p=0$有两个不同的正根。\n下列哪个条件必然成立，但并不充分？",
+        "content.blocks.0.text": "二次方程$x^2-sx+p=0$有两个不同的正根。\n下列哪个条件必然成立，但并不充分？"
+      },
+      "en": {
+        "solution.examFocus": "Necessary and sufficient conditions: express implication directions clearly and assess conclusions using contraposition, counterexamples or quantifier order.",
+        "solution.reviewGuidance": "Rewrite conditions as implications or quantified statements and check whether they may be reversed. For a conclusion that must hold, eliminate unsupported claims using a counterexample before selecting the option.",
+        "solution.commonErrorCauses.0": "Confusing the directions of sufficiency and necessity. Write an implication first, then decide whether the converse or contrapositive is available.",
+        "solution.commonErrorCauses.1": "Choosing a combination without assessing the statements individually. Establish the truth values before selecting the matching row.",
+        "solution.correctSolution": "Given:\n- The quadratic $x^2-sx+p=0$ has two distinct positive roots.\nWhich statement is necessarily true but not sufficient?\n\nSolution steps:\n1. For two distinct positive roots, $s>0$, $p>0$ and $s^2>4p$. Option E is necessary but not sufficient; option B is false because it requires $s<0$, while option D is sufficient.\n2. Match the derived result to option E.\n\nOption check:\n- A: forces a repeated root, giving $s^2=4p$.\n- B: The conditions $p>0,\\ s<0$ give a negative root sum, contradicting two positive roots.\n- C: gives opposite-sign roots, giving $p<0$.\n- D: The conditions $s>0,\\ p>0,\\ s^2>4p$ are necessary and sufficient for two distinct positive roots, so they do not meet the requirement of necessity without sufficiency.\n- E: The condition $s>0$ is necessary, but a positive root sum alone does not guarantee two distinct positive roots.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-DAC8523E1B57",
+      "sourceHash": "fc2ad791222271b4f82a56f0a77096b8129a774483749461cfb54667f243e0d2",
+      "cn": {
+        "solution.examFocus": "推理演绎：沿给定条件逐步推出结论，并识别逆否、逆命题和中间结论是否有效。",
+        "solution.reviewGuidance": "把条件画成箭头链，从已知端逐步推进；需要反向时只使用逆否命题。每得到一个中间结论就写下来，再核对组合行。",
+        "solution.correctSolution": "已知条件:\n- 图中每条箭头所表示的蕴含，都被声称对每个正整数$n$成立。\n首个无效箭头是哪一个？\n\n解题步骤:\n1. 若$12\\mid n$，则$6\\mid n$，因此箭头1有效。\n2. 若$6\\mid n$，则$36\\mid n^2$，因此箭头2有效。\n3. 但取$n=6$时，$36\\mid n^2$成立，而$72\\nmid n^2$，因此箭头3是首个无效箭头，选B。\n\n选项核对:\n- A：忽略了$6$的倍数平方后必为$36$的倍数，误选箭头2。\n- B：箭头3是首个无效箭头。\n- C：未检验最后加强后的整除关系，误认为所有箭头均有效。\n- D：又对箭头1提出了错误的质疑，误选箭头1及箭头3。\n- E：未正确识别有效的整除蕴含，误选箭头1。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "在推理链中跳过了一个必要的中间结论。\n把每条箭头按顺序写出，再逐步传递。",
+        "solution.commonErrorCauses.1": "把箭头反向使用，却没有改成逆否命题。\n只有 $P\\Rightarrow Q$ 与 $\\neg Q\\Rightarrow\\neg P$ 等价。",
+        "content.title": "图中每条箭头所表示的蕴含，都被声称对每个正整数$n$成立。\n首个无效箭头是哪一个？",
+        "content.blocks.0.text": "图中每条箭头所表示的蕴含，都被声称对每个正整数$n$成立。\n首个无效箭头是哪一个？",
+        "content.blocks.1.alt": "箭头1从“12整除n”指向“6整除n”；箭头2指向“36整除n的平方”；箭头3指向“72整除n的平方”。",
+        "content.images.0.alt": "箭头1从“12整除n”指向“6整除n”；箭头2指向“36整除n的平方”；箭头3指向“72整除n的平方”。",
+        "content.images.0.svg.text.0": "箭头1从“12整除n”指向“6整除n”；箭头2指向“36整除n的平方”；箭头3指向“72整除n的平方”。",
+        "content.images.0.svg.text.1": "1",
+        "content.images.0.svg.text.2": "2",
+        "content.images.0.svg.text.3": "3",
+        "content.images.0.svg.text.4": "12| n",
+        "content.images.0.svg.text.5": "6| n",
+        "content.images.0.svg.text.6": "36| n²",
+        "content.images.0.svg.text.7": "72| n²",
+        "content.options.0.text": "箭头2",
+        "content.options.1.text": "箭头3",
+        "content.options.2.text": "所有箭头均有效",
+        "content.options.3.text": "箭头1及箭头3",
+        "content.options.4.text": "箭头1"
+      },
+      "en": {
+        "solution.examFocus": "Deductive reasoning: follow the conditions step by step and check the validity of contrapositives, converses and intermediate conclusions.",
+        "solution.reviewGuidance": "Represent the conditions as an implication chain and proceed from the known premise. Use only a contrapositive when reasoning backwards. Record each intermediate conclusion before selecting the matching option.",
+        "solution.commonErrorCauses.0": "Skipping a necessary intermediate conclusion. Write each implication in order, then propagate the consequences.",
+        "solution.commonErrorCauses.1": "Using an implication backwards without taking its contrapositive. Only $P\\Rightarrow Q$ and $\\neg Q\\Rightarrow\\neg P$ are equivalent.",
+        "solution.correctSolution": "Given:\n- Each arrow in the diagram is claimed to be a valid implication for every positive integer $n$.\nWhich is the first invalid arrow?\n\nSolution steps:\n1. If $12\\mid n$, then $6\\mid n$, so arrow 1 is valid.\n2. If $6\\mid n$, then $36\\mid n^2$, so arrow 2 is valid.\n3. But $n=6$ gives $36\\mid n^2$ and $72\\nmid n^2$, so arrow 3 is the first invalid arrow and the answer is B.\n\nOption check:\n- A: misses that squaring a multiple of $6$ gives a multiple of $36$, giving Arrow 2.\n- B: matches Arrow 3.\n- C: fails to test the strengthened final divisibility, giving All arrows are valid.\n- D: adds a false objection to Arrow 1, giving Arrow 1 and Arrow 3.\n- E: reverses a valid divisibility implication, giving Arrow 1.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-E8D6CF4B55C9",
+      "sourceHash": "3782fdcd2436efb8e9e0ddcf3e1ff12ff9aaaae13bea4a1a718af648ef410051",
+      "cn": {
+        "solution.examFocus": "负乘积的完整符号分类",
+        "solution.reviewGuidance": "未知符号因子的负乘积必须分成“正负”与“负正”两种完整情况，不能先除以某因子。含未知符号乘积或商的不等式时，先做符号表，再在每个分支中处理不等号方向。",
+        "solution.correctSolution": "已知条件:\n- 实数$a,b,c,d$满足$a\\ne b$及$(a-b)(c-d)<0$。哪个结论给出了完整的分类？\n\n解题步骤:\n1. 乘积为负，意味着两个非零因子异号。\n2. 因此，或者$a-b>0$且$c-d<0$，或者$a-b<0$且$c-d>0$。\n   ※ 两个分支必须互斥且并集覆盖全部负乘积情形。\n\n选项核对:\n- C：要么$a>b$且$c<d$，要么$a<b$且$c>d$，恰好覆盖两个异号分支。\n- A：$a>b$且$c>d$使两个因子均为正，乘积反而为正。\n- B：$a<b$且$c<d$使两个因子均为负，乘积反而为正。\n- D：$c=d$会使乘积为零，不符合严格为负的条件。\n- E：$a-b$与$c-d$同号时乘积为正，与题设矛盾。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "误选$a>b$且$c>d$，没有核对两个正因子的乘积为正。",
+        "solution.commonErrorCauses.1": "误选$a<b$且$c<d$，没有核对两个负因子的乘积也为正。",
+        "solution.commonErrorCauses.2": "把$c=d$的零乘积边界纳入严格负乘积情形。",
+        "solution.commonErrorCauses.3": "误判负乘积对应同号因子；实际上$a-b$与$c-d$必须异号。",
+        "content.title": "实数$a,b,c,d$满足$a\\ne b$及$(a-b)(c-d)<0$。哪个结论给出了完整的分类？",
+        "content.blocks.0.text": "实数$a,b,c,d$满足$a\\ne b$及$(a-b)(c-d)<0$。哪个结论给出了完整的分类？",
+        "content.options.0.text": "$a>b$且$c>d$",
+        "content.options.1.text": "$a<b$且$c<d$",
+        "content.options.2.text": "要么$a>b$且$c<d$，要么$a<b$且$c>d$",
+        "content.options.4.text": "$a-b$与$c-d$同号"
+      },
+      "en": {
+        "solution.examFocus": "The complete sign classification of a negative product.",
+        "solution.reviewGuidance": "A negative product of factors with unknown signs has two cases: positive times negative, and negative times positive. Do not divide by a factor before determining its sign. Use a sign table and preserve the correct inequality direction in each branch.",
+        "solution.commonErrorCauses.0": "Choosing $a>b$ and $c>d$ without checking that two positive factors give a positive product.",
+        "solution.commonErrorCauses.1": "Choosing $a<b$ and $c<d$ without checking that two negative factors also give a positive product.",
+        "solution.commonErrorCauses.2": "Including the zero-product boundary $c=d$ under a strict negative-product condition.",
+        "solution.commonErrorCauses.3": "Associating a negative product with equal signs, although $a-b$ and $c-d$ must have opposite signs.",
+        "solution.correctSolution": "Given:\n- Real numbers $a,b,c,d$ satisfy $a\\ne b$ and $(a-b)(c-d)<0$. Which conclusion gives the complete case split?\n\nSolution steps:\n1. A negative product means the two non-zero factors have opposite signs.\n2. Thus $a-b>0$ pairs with $c-d<0$, or $a-b<0$ pairs with $c-d>0$.\n   ※ The two branches must be mutually exclusive and cover every case with a negative product.\n\nOption check:\n- C: Either $a>b$ and $c<d$, or $a<b$ and $c>d$: these are exactly the two opposite-sign cases.\n- A: The conditions $a>b$ and $c>d$ make both factors positive, so the product is positive.\n- B: The conditions $a<b$ and $c<d$ make both factors negative, so the product is positive.\n- D: The equality $c=d$ makes the product zero, contrary to strict negativity.\n- E: Equal signs for $a-b$ and $c-d$ give a positive product, contradicting the premise.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-E97CF0495466",
+      "sourceHash": "cdd4630a2245af3f2766f6de55883c1afbfc62df899337e8c3a97bba9cd153c0",
+      "cn": {
+        "solution.examFocus": "数学逻辑基础：把命题写成清楚的逻辑方向，并用逆否、反例或量词顺序判断结论。",
+        "solution.reviewGuidance": "先把每句话改写成箭头或量词，再逐条判断能否倒过来使用。遇到“必然成立”时，不能推出的方向用一个反例排除；最后再去选对应的行。",
+        "solution.correctSolution": "已知条件:\n- 图中有四个命题，箭头表示R推出P、P推出Q及S推出Q。命题$Q$为假。考虑下列结论：\nI $P$为假。\nII $R$为假。\nIII $S$为假。\n哪一行给出了陈述I、II、III的正确真假值？\n\n解题步骤:\n1. 题干给出从$R$到$P$、从$P$到$Q$以及从$S$到$Q$的蕴含。\n2. 由于$Q$为假，对$P\\Rightarrow Q$及$S\\Rightarrow Q$取逆否，可得$P$及$S$为假。\n3. 由于$P$为假，对$R\\Rightarrow P$取逆否，可得$R$为假。因此结论I、II及III均成立。\n4. 所以陈述I、II、III的判断依次为是、是、是。\n\n选项核对:\n- A（I：是；II：是；III：是）：与已确定的判断一致。\n- B（I：是；II：是；III：否）：对陈述III的判断错误。\n- C（I：是；II：否；III：是）：对陈述II的判断错误。\n- D（I：是；II：否；III：否）：对陈述II及III的判断错误。\n- E（I：否；II：是；III：是）：对陈述I的判断错误。\n- F（I：否；II：是；III：否）：对陈述I及III的判断错误。\n- G（I：否；II：否；III：是）：对陈述I及II的判断错误。\n- H（I：否；II：否；III：否）：对陈述I、II及III的判断均错误。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "把充分条件和必要条件的方向看反。\n先写成箭头，再决定能否使用逆命题或逆否命题。",
+        "solution.commonErrorCauses.1": "没有逐条判断各陈述的真假，直接在组合选项中排除。\n先得到完整真假表，再选择对应的行。",
+        "content.title": "图中有四个命题，箭头表示R推出P、P推出Q及S推出Q。已知命题$Q$为假。考虑下列结论：\nI $P$为假。\nII $R$为假。\nIII $S$为假。\n哪一行给出了陈述I、II、III的正确真假值？",
+        "content.blocks.0.text": "图中有四个命题，箭头表示R推出P、P推出Q及S推出Q。已知命题$Q$为假。考虑下列结论：\nI $P$为假。\nII $R$为假。\nIII $S$为假。\n哪一行给出了陈述I、II、III的正确真假值？",
+        "content.blocks.1.alt": "箭头从R指向P、从P指向Q、从S指向Q，且Q为假。",
+        "content.blocks.2.alt": "A至H行列出了陈述I、II、III的是与否组合。",
+        "content.images.0.alt": "箭头从R指向P、从P指向Q、从S指向Q，且Q为假。",
+        "content.images.0.svg.text.0": "R推出P，P推出Q，S推出Q；Q为假。",
+        "content.images.0.svg.text.1": "R",
+        "content.images.0.svg.text.2": "P",
+        "content.images.0.svg.text.3": "Q",
+        "content.images.0.svg.text.4": "S",
+        "content.images.0.svg.text.5": "Q为假",
+        "content.images.1.alt": "A至H行列出了陈述I、II、III的是与否组合。",
+        "content.options.0.text": "I：是；II：是；III：是",
+        "content.options.1.text": "I：是；II：是；III：否",
+        "content.options.2.text": "I：是；II：否；III：是",
+        "content.options.3.text": "I：是；II：否；III：否",
+        "content.options.4.text": "I：否；II：是；III：是",
+        "content.options.5.text": "I：否；II：是；III：否",
+        "content.options.6.text": "I：否；II：否；III：是",
+        "content.options.7.text": "I：否；II：否；III：否",
+        "content.images.1.svg.text.0": "各编号陈述的真假组合",
+        "content.images.1.svg.text.1": "A至H行列出了陈述I、II、III的是与否组合。",
+        "content.images.1.svg.text.2": "I",
+        "content.images.1.svg.text.3": "II",
+        "content.images.1.svg.text.4": "III",
+        "content.images.1.svg.text.5": "A",
+        "content.images.1.svg.text.6": "是",
+        "content.images.1.svg.text.7": "是",
+        "content.images.1.svg.text.8": "是",
+        "content.images.1.svg.text.9": "B",
+        "content.images.1.svg.text.10": "是",
+        "content.images.1.svg.text.11": "是",
+        "content.images.1.svg.text.12": "否",
+        "content.images.1.svg.text.13": "C",
+        "content.images.1.svg.text.14": "是",
+        "content.images.1.svg.text.15": "否",
+        "content.images.1.svg.text.16": "是",
+        "content.images.1.svg.text.17": "D",
+        "content.images.1.svg.text.18": "是",
+        "content.images.1.svg.text.19": "否",
+        "content.images.1.svg.text.20": "否",
+        "content.images.1.svg.text.21": "E",
+        "content.images.1.svg.text.22": "否",
+        "content.images.1.svg.text.23": "是",
+        "content.images.1.svg.text.24": "是",
+        "content.images.1.svg.text.25": "F",
+        "content.images.1.svg.text.26": "否",
+        "content.images.1.svg.text.27": "是",
+        "content.images.1.svg.text.28": "否",
+        "content.images.1.svg.text.29": "G",
+        "content.images.1.svg.text.30": "否",
+        "content.images.1.svg.text.31": "否",
+        "content.images.1.svg.text.32": "是",
+        "content.images.1.svg.text.33": "H",
+        "content.images.1.svg.text.34": "否",
+        "content.images.1.svg.text.35": "否",
+        "content.images.1.svg.text.36": "否"
+      },
+      "en": {
+        "solution.examFocus": "Basic mathematical logic: express clear implication directions and assess conclusions using contraposition, counterexamples or quantifier order.",
+        "solution.reviewGuidance": "Rewrite each condition as an implication or quantified statement and check whether it can be reversed. For a conclusion that must hold, use a counterexample to reject unsupported claims before selecting the option.",
+        "solution.commonErrorCauses.0": "Confusing the directions of sufficiency and necessity. Write the implication first, then decide whether a converse or contrapositive is available.",
+        "solution.commonErrorCauses.1": "Choosing a combination without first assessing each statement. Establish the truth values before selecting the corresponding row.",
+        "solution.correctSolution": "Given:\n- The diagram shows four statements. The displayed implications run from R to P, from P to Q and from S to Q. Statement $Q$ is false. Consider the conclusions:\nI  $P$ is false.\nII  $R$ is false.\nIII  $S$ is false.\nWhich row gives the correct truth values for statements I, II and III?\n\nSolution steps:\n1. The stem states the implications from $R$ to $P$, from $P$ to $Q$, and from $S$ to $Q$.\n2. Since $Q$ is false, contraposition of $P\\Rightarrow Q$ and $S\\Rightarrow Q$ gives that $P$ and $S$ are false.\n3. Since $P$ is false, contraposition of $R\\Rightarrow P$ gives that $R$ is false. Thus conclusions I, II and III all follow.\n4. The truth values of statements I, II, III are therefore Yes, Yes, Yes.\n\nOption check:\n- A (I: Yes; II: Yes; III: Yes): matches the established truth values.\n- B (I: Yes; II: Yes; III: No): disagrees with the established result for statement III.\n- C (I: Yes; II: No; III: Yes): disagrees with the established result for statement II.\n- D (I: Yes; II: No; III: No): disagrees with the established result for statements II, III.\n- E (I: No; II: Yes; III: Yes): disagrees with the established result for statement I.\n- F (I: No; II: Yes; III: No): disagrees with the established result for statements I, III.\n- G (I: No; II: No; III: Yes): disagrees with the established result for statements I, II.\n- H (I: No; II: No; III: No): disagrees with the established result for statements I, II, III.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-EB3EB9E643AD",
+      "sourceHash": "0128183f0ace2a287013902c4508ec52a0356bc7165639f1fc3831880a5b8453",
+      "cn": {
+        "solution.examFocus": "推理演绎：沿给定条件逐步推出结论，并识别逆否、逆命题和中间结论是否有效。",
+        "solution.reviewGuidance": "把条件画成箭头链，从已知端逐步推进；需要反向时只使用逆否命题。每得到一个中间结论就写下来，再核对组合行。",
+        "solution.correctSolution": "已知条件:\n- 某论证声称：“$ab>0$，因此$a>0$，进而$a+b>0$。”增加哪个前提能使整个论证有效？\n\n解题步骤:\n1. 若$b>0$且$ab>0$，则$a>0$，进而$a+b>0$。\n2. 对应选项C。\n\n选项核对:\n- A：反而迫使$a<0$，不能选$b<0$。\n- B：$a<b$仍允许两个数均为负数，不能保证所需结论。\n- C：$b>0$能补足整个推理链。\n- D：$a\\ne0$仍允许两个因子均为负数。\n- E：$a+b\\ne0$只要求最终和非零，没有保证它为正。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "在推理链中跳过了一个必要的中间结论。\n把每条箭头按顺序写出，再逐步传递。",
+        "solution.commonErrorCauses.1": "把箭头反向使用，却没有改成逆否命题。\n只有 $P\\Rightarrow Q$ 与 $\\neg Q\\Rightarrow\\neg P$ 等价。",
+        "content.title": "某论证声称：“$ab>0$，因此$a>0$，进而$a+b>0$。”增加哪个前提能使整个论证有效？",
+        "content.blocks.0.text": "某论证声称：“$ab>0$，因此$a>0$，进而$a+b>0$。”增加哪个前提能使整个论证有效？"
+      },
+      "en": {
+        "solution.examFocus": "Deductive reasoning: follow the conditions step by step and check the validity of contrapositives, converses and intermediate conclusions.",
+        "solution.reviewGuidance": "Represent the conditions as an implication chain and proceed from the known premise. Use only a contrapositive when reasoning backwards. Record each intermediate result before selecting the corresponding option.",
+        "solution.commonErrorCauses.0": "Skipping a necessary intermediate conclusion. Write each implication in order, then propagate the consequences.",
+        "solution.commonErrorCauses.1": "Using an implication backwards without taking its contrapositive. Only $P\\Rightarrow Q$ and $\\neg Q\\Rightarrow\\neg P$ are equivalent.",
+        "solution.correctSolution": "Given:\n- An argument says: '$ab>0$. Therefore $a>0$. Therefore $a+b>0$.' Which additional premise makes the entire argument valid?\n\nSolution steps:\n1. If $b>0$ and $ab>0$, then $a>0$; consequently $a+b>0$.\n2. Match the derived result to option C.\n\nOption check:\n- A: forces $a<0$ instead, giving $b<0$.\n- B: gives an ordering compatible with two negative values, giving $a<b$.\n- C: matches $b>0$.\n- D: retains the possibility that both factors are negative, giving $a\\ne0$.\n- E: assumes only the final sum is non-zero, giving $a+b\\ne0$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-F33689EC7369",
+      "sourceHash": "64e558228feccb5888943032e2d35445e9686c2d656ede917d2b123d4adc5d55",
+      "cn": {
+        "solution.examFocus": "归纳猜想与证明：用小规模例子形成猜想，并区分支持例、反例与完整证明。",
+        "solution.reviewGuidance": "先用小例子观察规律，再决定题目要的是猜想、反例还是证明。找反例时同时核对前提和结论，二者缺一不可。",
+        "solution.correctSolution": "已知条件:\n- 哪个函数是命题“若$f(0)=0$，则$f$为奇函数”的反例？\n\n解题步骤:\n1. 函数$f(x)=x^2$满足$f(0)=0$，但它是偶函数而不是奇函数。\n2. 对应选项A。\n\n选项核对:\n- A：$f(x)=x^2$满足前提，却不满足结论，构成反例。\n- B：$f(x)=x^5-x$是两个奇函数之差，仍为奇函数，不能构成反例。\n- C：$f(x)=x^3$是奇函数，不能构成反例。\n- D：$f(x)=\\sin x$是奇三角函数，不能构成反例。\n- E：$f(x)=x$是满足结论的奇函数，只能作为支持例而非反例。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "把几个支持猜想的例子当成了证明。\n有限个例子不能保证所有情况都成立。",
+        "solution.commonErrorCauses.1": "找到了反例，却没有先检查它是否满足题干前提。\n反例必须满足前提并否定结论。",
+        "content.title": "哪个函数是命题“若$f(0)=0$，则$f$为奇函数”的反例？",
+        "content.blocks.0.text": "哪个函数是命题“若$f(0)=0$，则$f$为奇函数”的反例？"
+      },
+      "en": {
+        "solution.examFocus": "Conjecture and proof: use small cases to identify a pattern and distinguish supporting examples, counterexamples and a complete proof.",
+        "solution.reviewGuidance": "Observe small examples first, then determine whether the task asks for a conjecture, counterexample or proof. A counterexample must satisfy the premise and refute the conclusion.",
+        "solution.commonErrorCauses.0": "Treating a few supporting examples as a proof. Finitely many examples cannot establish every case.",
+        "solution.commonErrorCauses.1": "Giving a counterexample without checking the premise. A counterexample must satisfy the premise and make the conclusion false.",
+        "solution.correctSolution": "Given:\n- Which function is a counterexample to the claim 'If $f(0)=0$, then $f$ is an odd function'?\n\nSolution steps:\n1. The function $f(x)=x^2$ has $f(0)=0$ but is even rather than odd.\n2. Match the derived result to option A.\n\nOption check:\n- A: matches $f(x)=x^2$.\n- B: chooses a difference of odd functions, giving $f(x)=x^5-x$.\n- C: chooses another odd function, giving $f(x)=x^3$.\n- D: chooses an odd trigonometric function, giving $f(x)=\\sin x$.\n- E: chooses an odd function that supports the claim, giving $f(x)=x$.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-F75862FC4605",
+      "sourceHash": "e1777c4ad3a29423f7fc52828ecf56c047fdf745f398cc4a5b25394404ef2523",
+      "cn": {
+        "solution.examFocus": "三层量词命题的逐层否定",
+        "solution.reviewGuidance": "否定嵌套量词要从外到内交换每一个量词，并在最后否定谓词；漏换任何一层都会改变语义。看到极限定义或多层量词时，先只写量词骨架的否定，再处理最后的不等式。",
+        "solution.correctSolution": "已知条件:\n- 下列哪个陈述是$\\forall\\varepsilon>0\\;\\exists N\\;\\forall n\\ge N\\;( |a_n-L|<\\varepsilon )$的否定？\n\n解题步骤:\n1. 对三层量词取否定，将$\\forall\\exists\\forall$逐层变为$\\exists\\forall\\exists$。\n2. 对$|a_n-L|<\\varepsilon$取否定，得到$|a_n-L|\\ge\\varepsilon$；限制$n\\ge N$仍附属于存在量词选取的见证。\n   ※ 量词个数、顺序和末端不等号必须与原式逐一对应。\n\n选项核对:\n- A：$\\exists\\varepsilon>0\\;\\forall N\\;\\exists n\\ge N\\;( |a_n-L|\\ge\\varepsilon )$正是逐层否定后的结果。\n- B：$\\forall\\varepsilon>0\\;\\forall N\\;\\exists n\\ge N\\;( |a_n-L|\\ge\\varepsilon )$错误保留了最外层全称量词。\n- C：$\\exists N\\;\\forall\\varepsilon>0\\;\\forall n\\ge N\\;( |a_n-L|\\ge\\varepsilon )$改变了量词顺序，并未将最内层量词改为存在量词。\n- D：$\\exists\\varepsilon>0\\;\\exists N\\;\\forall n\\ge N\\;( |a_n-L|<\\varepsilon )$只修改最外层量词，其余量词及最终不等式均未正确否定。\n- E：$\\forall N\\;\\exists n<N\\;( |a_n-L|\\ge0 )$丢失误差阈值并改变下标限制，不是原命题的否定。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "没有翻转最外层量词，错误保留为$\\forall\\varepsilon>0\\;\\forall N\\;\\exists n\\ge N\\;( |a_n-L|\\ge\\varepsilon )$。",
+        "solution.commonErrorCauses.1": "改变了量词的依赖顺序，且没有否定最内层量词，误得$\\exists N\\;\\forall\\varepsilon>0\\;\\forall n\\ge N\\;( |a_n-L|\\ge\\varepsilon )$。",
+        "solution.commonErrorCauses.2": "只翻转最外层量词，保留其余结构和严格不等式，误得$\\exists\\varepsilon>0\\;\\exists N\\;\\forall n\\ge N\\;( |a_n-L|<\\varepsilon )$。",
+        "solution.commonErrorCauses.3": "忽略误差阈值并改变下标限制，误得$\\forall N\\;\\exists n<N\\;( |a_n-L|\\ge0 )$。",
+        "content.title": "下列哪个陈述是$\\forall\\varepsilon>0\\;\\exists N\\;\\forall n\\ge N\\;( |a_n-L|<\\varepsilon )$的否定？",
+        "content.blocks.0.text": "下列哪个陈述是$\\forall\\varepsilon>0\\;\\exists N\\;\\forall n\\ge N\\;( |a_n-L|<\\varepsilon )$的否定？"
+      },
+      "en": {
+        "solution.examFocus": "Negating a statement with three nested quantifiers.",
+        "solution.reviewGuidance": "Negate nested quantifiers from the outside in, changing every quantifier and finally negating the predicate. Missing even one level changes the meaning. For a limit definition or another nested statement, negate the quantifier structure before handling the final inequality.",
+        "solution.commonErrorCauses.0": "Failing to switch the outermost quantifier and incorrectly retaining $\\forall\\varepsilon>0\\;\\forall N\\;\\exists n\\ge N\\;( |a_n-L|\\ge\\varepsilon )$.",
+        "solution.commonErrorCauses.1": "Changing the dependency order and failing to negate the innermost quantifier, incorrectly obtaining $\\exists N\\;\\forall\\varepsilon>0\\;\\forall n\\ge N\\;( |a_n-L|\\ge\\varepsilon )$.",
+        "solution.commonErrorCauses.2": "Switching only the outermost quantifier while retaining the other quantifiers and strict inequality, incorrectly obtaining $\\exists\\varepsilon>0\\;\\exists N\\;\\forall n\\ge N\\;( |a_n-L|<\\varepsilon )$.",
+        "solution.commonErrorCauses.3": "Discarding the error threshold and changing the index restriction, incorrectly obtaining $\\forall N\\;\\exists n<N\\;( |a_n-L|\\ge0 )$.",
+        "solution.correctSolution": "Given:\n- Which statement is the negation of $\\forall\\varepsilon>0\\;\\exists N\\;\\forall n\\ge N\\;( |a_n-L|<\\varepsilon )$?\n\nSolution steps:\n1. Negating the three quantifiers reverses $\\forall\\exists\\forall$ to $\\exists\\forall\\exists$.\n2. Negating $|a_n-L|<\\varepsilon$ gives $|a_n-L|\\ge\\varepsilon$, while the restriction $n\\ge N$ remains attached to the existential witness.\n   ※ Match every quantifier, its order and the final inequality against the original statement.\n\nOption check:\n- A: The statement $\\exists\\varepsilon>0\\;\\forall N\\;\\exists n\\ge N\\;( |a_n-L|\\ge\\varepsilon )$ is exactly the result of negating every level.\n- B: The statement $\\forall\\varepsilon>0\\;\\forall N\\;\\exists n\\ge N\\;( |a_n-L|\\ge\\varepsilon )$ incorrectly retains the outer universal quantifier.\n- C: The statement $\\exists N\\;\\forall\\varepsilon>0\\;\\forall n\\ge N\\;( |a_n-L|\\ge\\varepsilon )$ changes the quantifier order and fails to switch the innermost quantifier.\n- D: The statement $\\exists\\varepsilon>0\\;\\exists N\\;\\forall n\\ge N\\;( |a_n-L|<\\varepsilon )$ changes only the outer quantifier, leaving the remaining quantifiers and final inequality unnegated.\n- E: The statement $\\forall N\\;\\exists n<N\\;( |a_n-L|\\ge0 )$ loses the error threshold and changes the index restriction, so it is not the negation.\n\nConclusion:\nTherefore the answer is A."
+      }
+    }
+  ]
+}

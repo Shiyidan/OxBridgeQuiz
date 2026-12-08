@@ -1,0 +1,603 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "120000",
+  "questions": [
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q01",
+      "sourceHash": "de910349c168347bf7148050efae9ea21eb236221eb67110bf541a63e59c4adb",
+      "cn": {
+        "content.title": "已知 $2.3^5=64.4$，精确到三位有效数字。",
+        "content.blocks.0.text": "已知 $2.3^5=64.4$，精确到三位有效数字。",
+        "content.blocks.1.text": "考虑下列陈述。",
+        "content.blocks.2.text": "I $2.3^{-5}=-64.4$",
+        "content.blocks.3.text": "II $23^5=6.44\\times10^6$，精确到三位有效数字。",
+        "content.blocks.4.text": "III $0.23^5=6.44\\times10^{-4}$，精确到三位有效数字。",
+        "content.blocks.5.text": "哪些陈述正确？",
+        "content.options.0.text": "均不正确",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 III",
+        "content.options.5.text": "仅 II 和 III",
+        "solution.correctSolution": "已知条件\n- $23=10(2.3)$，$0.23=0.1(2.3)$。\n- 负指数表示取倒数，而非变为负值。\n\n方法\n对缩放因子 $10$ 和 $0.1$ 运用指数律，检验各陈述。\n\n解题步骤\n1. I 错误，因为 $2.3^{-5}=1/2.3^5$，其值为正。\n※ 负指数表示倒数，不表示原结果取负。移动底数小数点后，十的倍数也要取五次方。\n2. II 正确：$23^5=10^5(2.3^5)\\approx6.44\\times10^6$。\n3. III 正确：$0.23^5=10^{-5}(2.3^5)\\approx6.44\\times10^{-4}$。\n\n复核\nII 与 III 的十的幂恰好相差十个数量级，符合 $23/0.23=100$ 的五次方这一关系。\n\n选项核对\n- A：否定了两个正确的缩放陈述 II 和 III。\n- B：将负指数理解为负号，并遗漏两个小数缩放结果。\n- C：接受 II，但忽略 III 中的类似计算。\n- D：接受 III，但忽略 II 中的类似计算。\n- E：保留错误的倒数符号陈述 I，同时遗漏 II。\n- F：负指数给出倒数，而底数小数点移动一位使五次方按 $10^5$ 缩放；因此仅 II 和 III 正确。\n\n结论\n因此答案为 F。"
+      },
+      "en": {
+        "solution.examFocus": "Tests index laws, decimal scaling and significant-figure notation.",
+        "solution.reviewGuidance": "Write the base as $10^r\\times2.3$, then combine the factor $10^r$ with the exponent $5$.",
+        "solution.commonErrorCauses.0": "Writing $a^{-n}$ incorrectly as $-a^n$.",
+        "solution.commonErrorCauses.1": "After moving the base's decimal point by one place, moving the fifth power's decimal point by only one place rather than five.",
+        "solution.correctSolution": "Given\n- $23=10(2.3)$ and $0.23=0.1(2.3)$.\n- A negative index produces a reciprocal, not a negative value.\n\nMethod\nApply power laws to the scale factors $10$ and $0.1$, and test each statement.\n\nWorking\n1. I is false because $2.3^{-5}=1/2.3^5$, which is positive.\n※ A negative exponent gives a reciprocal, not the negative of the original result. After moving the base's decimal point, the power-of-ten factor must also be raised to the fifth power.\n2. II is true: $23^5=10^5(2.3^5)\\approx6.44\\times10^6$.\n3. III is true: $0.23^5=10^{-5}(2.3^5)\\approx6.44\\times10^{-4}$.\n\nVerification\nThe powers of ten differ by exactly ten orders between II and III, as expected from $23/0.23=100$ raised to the fifth power.\n\nChecking the options\n- A: This rejects the two correct scale-factor statements II and III.\n- B: This interprets a negative exponent as a negative sign and misses both decimal scalings.\n- C: This accepts II but overlooks the parallel calculation for III.\n- D: This accepts III but overlooks the parallel calculation for II.\n- E: This retains the false reciprocal-sign statement I and omits II.\n- F: A negative exponent gives a reciprocal, whereas moving the base decimal point scales its fifth power by $10^5$; therefore only II and III hold.\n\nConclusion\nTherefore the answer is F.",
+        "content.blocks.6.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q02",
+      "sourceHash": "f63fccd170909529b1ce3a8e7153f72a673295b7c2b0d520cdb32cd780d70ebd",
+      "cn": {
+        "content.title": "设 $P=(\\frac13)^{-2}$、$Q=(-\\frac19)^{-1}$ 及 $R=(-3)^2$。",
+        "content.blocks.0.text": "设 $P=(\\frac13)^{-2}$、$Q=(-\\frac19)^{-1}$ 及 $R=(-3)^2$。",
+        "content.blocks.1.text": "哪个陈述正确？",
+        "content.options.0.text": "$P$ 最小",
+        "content.options.1.text": "$Q$ 最大",
+        "content.options.2.text": "$P=R$，且 $Q$ 更小",
+        "content.options.4.text": "$R$ 最小",
+        "solution.correctSolution": "已知条件\n- 负指数表示取倒数；偶次幂消去负号。\n\n方法\n先精确计算三个量，再比较大小。\n\n解题步骤\n1. $P=3^2=9$。\n※ 负号是否在括号内决定它是否参与乘方；先分别判断符号，再处理倒数。\n2. $Q=-9$，因为 $-1/9$ 的倒数为 $-9$。\n3. $R=9$，所以 $P=R>Q$。\n\n复核\n仅由符号便知 $Q$ 比两个正值小，直接计算可得 $P=R$。\n\n选项核对\n- A：$P=9$ 并不小于负值 $Q=-9$。\n- B：$Q$ 为负数，不可能最大。\n- C：$P=9$、$Q=-9$、$R=9$，故 $Q<P=R$。\n- D：这遗漏了 $Q$ 的负号。\n- E：$R=9$ 等于 $P$，且大于 $Q$。\n\n结论\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Tests negative indices, negative bases and even powers.",
+        "solution.reviewGuidance": "Calculate each value and its sign before comparing; a negative sign inside brackets must be treated as part of the base.",
+        "solution.commonErrorCauses.0": "Dropping the negative sign in $(-1/9)^{-1}$.",
+        "solution.commonErrorCauses.1": "Confusing a negative exponent and a negative base as the same rule.",
+        "solution.correctSolution": "Given\n- A negative index takes the reciprocal; an even power removes a negative sign.\n\nMethod\nEvaluate the three quantities exactly before comparing them.\n\nWorking\n1. $P=3^2=9$.\n※ Whether the negative sign is inside the brackets determines whether it is raised to the power; establish each sign before taking reciprocals.\n2. $Q=-9$ because the reciprocal of $-1/9$ is $-9$.\n3. $R=9$, so $P=R>Q$.\n\nVerification\nThe signs alone show $Q$ is smaller than the two positive values, and direct calculation shows $P=R$.\n\nChecking the options\n- A: $P=9$ is not smaller than the negative value $Q=-9$.\n- B: $Q$ is negative, so it cannot be the largest.\n- C: $P=9$, $Q=-9$ and $R=9$, so $Q<P=R$.\n- D: This loses the negative sign in $Q$.\n- E: $R=9$ equals $P$ and exceeds $Q$.\n\nConclusion\nTherefore the answer is C.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q03",
+      "sourceHash": "13dbcc66b6bf9836456c8183ccd82c7c86dbcc209d77a29c781e1f91ecc0599b",
+      "cn": {
+        "content.title": "角 $\\theta$ 满足 $0^\\circ\\le\\theta\\le360^\\circ$。级数 $S=\\sin\\theta+\\sin^3\\theta+\\sin^5\\theta+\\cdots$ 对于此 $\\theta$ 收敛。",
+        "content.blocks.0.text": "角 $\\theta$ 满足 $0^\\circ\\le\\theta\\le360^\\circ$。级数 $S=\\sin\\theta+\\sin^3\\theta+\\sin^5\\theta+\\cdots$ 对于此 $\\theta$ 收敛。",
+        "content.blocks.1.text": "求 $\\theta$ 的所有取值，使 $S=-\\frac23$ 成立。",
+        "content.options.1.text": "$30^\\circ$ 和 $150^\\circ$",
+        "content.options.2.text": "$150^\\circ$ 和 $210^\\circ$",
+        "content.options.3.text": "$210^\\circ$ 和 $330^\\circ$",
+        "content.options.4.text": "$240^\\circ$ 和 $300^\\circ$",
+        "solution.correctSolution": "已知条件\n- 该级数为等比级数，首项为 $s=\\sin\\theta$，公比为 $s^2$。\n- 收敛要求 $|s|<1$。\n\n方法\n求等比级数的和，解出 $s$，再在所给区间内解三角方程。\n\n解题步骤\n1. 设 $s=\\sin\\theta$。首项为 $s$，公比为 $s^2$；收敛要求 $|s|<1$。\n2. 使用收敛等比级数求和式，$s/(1-s^2)=-2/3$。分母非零，故相乘得到 $3s=-2+2s^2$。\n3. 分解 $2s^2-3s-2=(2s+1)(s-2)=0$，得 $s=-1/2$ 或 $s=2$。\n4. 排除 $s=2$，因为正弦值位于 $[-1,1]$。$s=-1/2$ 满足 $|s|<1$。\n※ 代数方程给出的根不一定是合法正弦值；还要同时满足三角函数范围与级数收敛条件。\n5. 参考角为 $30^\\circ$，正弦在第三、第四象限为负，因此完整角度对为 $210^\\circ,330^\\circ$。\n\n复核\n$s=2$ 不可能为正弦值，且也违反收敛条件；列出的两个角均给出正弦值 $-1/2$。\n\n选项核对\n- A：仅找出第三象限的解，遗漏第四象限。\n- B：这些角的正弦值为 $+1/2$，不是 $-1/2$。\n- C：将一个正弦为正的解与一个正弦为负的解混在一起。\n- D：解收敛等比级数求和式得到 $\\sin\\theta=-1/2$；$210^\\circ$ 和 $330^\\circ$ 均在允许范围内。\n- E：这些角的正弦值为 $-\\sqrt3/2$，不满足所推得的二次方程。\n\n结论\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Tests infinite geometric series, convergence conditions and trigonometric equations.",
+        "solution.reviewGuidance": "Check the convergence range of the common ratio $\\sin^2\\theta$ before solving for the algebraic roots. Filter roots using both the sine range and the requirement that the common ratio have absolute value less than $1$. Finally, list both negative-sine quadrants completely and substitute into the series sum rather than only the factorised equation.",
+        "solution.commonErrorCauses.0": "Retaining the impossible root $\\sin\\theta=2$ after summing.",
+        "solution.commonErrorCauses.1": "Giving only one of the angles with the required negative sine.",
+        "solution.correctSolution": "Given\n- The series is geometric with first term $s=\\sin\\theta$ and ratio $s^2$.\n- Convergence requires $|s|<1$.\n\nMethod\nSum the geometric series, solve for $s$, then solve the trigonometric equation in the stated interval.\n\nWorking\n1. Write $s=\\sin\\theta$. The first term is $s$ and the common ratio is $s^2$; convergence requires $|s|<1$.\n2. Using the convergent geometric sum, $s/(1-s^2)=-2/3$. The denominator is non-zero, so multiplication gives $3s=-2+2s^2$.\n3. Factor $2s^2-3s-2=(2s+1)(s-2)=0$, giving $s=-1/2$ or $s=2$.\n4. Reject $s=2$ because a sine value lies in $[-1,1]$. The value $s=-1/2$ satisfies $|s|<1$.\n※ An algebraic root is not necessarily a valid sine value; it must satisfy both the trigonometric range and the series convergence condition.\n5. The reference angle is $30^\\circ$ and sine is negative in quadrants III and IV, so the complete pair is $210^\\circ,330^\\circ$.\n\nVerification\n$s=2$ is impossible for a sine value and would also violate convergence; both listed angles give sine $-1/2$.\n\nChecking the options\n- A: This finds only the quadrant III solution and omits quadrant IV.\n- B: These angles have sine $+1/2$, not $-1/2$.\n- C: This mixes one positive-sine and one negative-sine solution.\n- D: Solving the convergent geometric sum gives $\\sin\\theta=-1/2$; both $210^\\circ$ and $330^\\circ$ lie in the allowed range.\n- E: These angles have sine $-\\sqrt3/2$, which does not satisfy the derived quadratic.\n\nConclusion\nTherefore the answer is D.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q04",
+      "sourceHash": "7afe2e955527eabfe6e45932d88f0562b8f7f331938f8c3999d6a642e9e5aa76",
+      "cn": {
+        "content.title": "一个三角形的边长分别为 $5$、$6$ 和 $7$。",
+        "content.blocks.0.text": "一个三角形的边长分别为 $5$、$6$ 和 $7$。",
+        "content.blocks.1.text": "长度为 $5$ 和 $6$ 的两边夹角为 $\\theta$。$\\sin\\theta$ 是多少？",
+        "solution.correctSolution": "已知条件\n- $\\theta$ 所对的边长为 $7$。\n\n方法\n利用余弦定理求 $\\cos\\theta$，再求内角的正弦正值。\n\n解题步骤\n1. $7^2=5^2+6^2-2(5)(6)\\cos\\theta$。\n※ 余弦定理中的“减去的那条边”必须是所求角的对边，不能按数字大小随意排入。\n2. $49=61-60\\cos\\theta$，故 $\\cos\\theta=1/5$。\n3. $\\sin\\theta=\\sqrt{1-1/25}=\\sqrt{24/25}=2\\sqrt6/5$。\n\n复核\n正弦和余弦均为正，平方和为 $1$。\n\n选项核对\n- A：这报告的是 $\\cos\\theta$，而不是 $\\sin\\theta$。\n- B：余弦定理得 $\\cos\\theta=1/5$；正弦正值为 $\\sqrt{1-1/25}=2\\sqrt6/5$。\n- C：将 $\\sqrt{24}$ 当作 $\\sqrt6$，遗漏因子 $2$。\n- D：使用与该三角形无关的 $3$-$4$-$5$ 比例。\n- E：将对边 $7$ 保留为分母，而不是使用恒等式中的分母 $5$。\n\n结论\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Tests the cosine rule and $\\sin^2\\theta+\\cos^2\\theta=1$.",
+        "solution.reviewGuidance": "Identify the side opposite the included angle first, then use the identity to find the positive sine.",
+        "solution.commonErrorCauses.0": "Choosing the wrong opposite side in the cosine rule.",
+        "solution.commonErrorCauses.1": "When simplifying $\\sqrt{24}$, omitting the factor $2$.",
+        "solution.correctSolution": "Given\n- The side opposite $\\theta$ has length $7$.\n\nMethod\nUse the cosine rule to find $\\cos\\theta$, then the positive sine of an interior angle.\n\nWorking\n1. $7^2=5^2+6^2-2(5)(6)\\cos\\theta$.\n※ In the cosine-rule rearrangement, the side whose square is subtracted must be opposite the required angle; do not assign sides arbitrarily by numerical size.\n2. $49=61-60\\cos\\theta$, so $\\cos\\theta=1/5$.\n3. $\\sin\\theta=\\sqrt{1-1/25}=\\sqrt{24/25}=2\\sqrt6/5$.\n\nVerification\nBoth sine and cosine are positive and their squares sum to $1$.\n\nChecking the options\n- A: This reports $\\cos\\theta$ instead of $\\sin\\theta$.\n- B: The cosine rule gives $\\cos\\theta=1/5$; the positive sine is $\\sqrt{1-1/25}=2\\sqrt6/5$.\n- C: This takes $\\sqrt{24}$ as $\\sqrt6$ and loses the factor $2$.\n- D: This uses a $3$-$4$-$5$ ratio unrelated to the given triangle.\n- E: This keeps the opposite side $7$ as the denominator instead of using the identity denominator $5$.\n\nConclusion\nTherefore the answer is B.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q05",
+      "sourceHash": "fd3b073f282e623b1263297f05dae00150c928cc7e33b7322baf5d6763ef108b",
+      "cn": {
+        "content.title": "正数 $a$、$b$ 和 $c$ 满足 $c=\\sqrt[3]{a\\sqrt{b\\sqrt[3]c}}$。",
+        "content.blocks.0.text": "正数 $a$、$b$ 和 $c$ 满足 $c=\\sqrt[3]{a\\sqrt{b\\sqrt[3]c}}$。",
+        "content.blocks.1.text": "将 $c$ 表示为 $a^m b^n$ 的形式。",
+        "solution.correctSolution": "已知条件\n- 所有量均为正，因此有理数幂的含义明确。\n\n方法\n将嵌套根式改写为幂，合并 $c$ 的幂并将其单独列出。\n\n解题步骤\n1. 右端为 $[a(bc^{1/3})^{1/2}]^{1/3}=a^{1/3}b^{1/6}c^{1/18}$。\n2. 因此 $c^{17/18}=a^{1/3}b^{1/6}$。\n※ 最内层的 $c$ 连续经历立方根、平方根、外层立方根，所以最终指数是 $1/18$。\n3. 两边取 $18/17$ 次方：$c=a^{6/17}b^{3/17}$。\n\n复核\n将最终的幂代回右端，重新得到指数 $6/17$，对应 $a$，以及 $3/17$，对应 $b$。\n\n选项核对\n- A：未处理嵌套出现的 $c$ 便停止。\n- B：将该候选式取 $17$ 次方，得到 $a^6b$，但方程要求 $c^{17}=a^6b^3$。\n- C：依次立方、平方得 $c^{17}=a^6b^3$；由正数条件取 $c=a^{6/17}b^{3/17}$。\n- D：其十七次方为 $a^{18}b^9$，是所需 $a^6b^3$ 的三次方。\n- E：其十七次方的指数为 $289/18$ 和 $289/36$，不是所需的 $6$ 和 $3$。\n\n结论\n因此答案为 C。",
+        "solution.commonErrorCauses.2": "B：把候选式取 $17$ 次方核对，$b$ 的次数为 $1$ 而不是应有的 $3$。",
+        "solution.commonErrorCauses.3": "D：外层立方根必须作用于整个乘积；用 $17$ 次方反查，两个指数均多了三倍。",
+        "solution.commonErrorCauses.4": "E：由 $c^{17/18}=K$ 应取 $18/17$ 次方，并乘入 $K$ 中每个因子的指数。"
+      },
+      "en": {
+        "solution.examFocus": "Tests nested radicals, fractional indices and rearrangement with the unknown on both sides.",
+        "solution.reviewGuidance": "Multiply indices layer by layer from the innermost root outwards; collect all powers of $c$ on one side before raising to the reciprocal exponent.",
+        "solution.commonErrorCauses.0": "Overlooking that $c^{1/3}$ must also pass through a square root and a cube root.",
+        "solution.commonErrorCauses.1": "Using the wrong reciprocal exponent when solving $c^{17/18}=K$ for $c$.",
+        "solution.commonErrorCauses.2": "B: Raise the candidate to the power $17$ to check it: the exponent of $b$ is $1$ rather than the required $3$.",
+        "solution.commonErrorCauses.3": "D: The outer cube root must apply to the entire product; checking by raising to the power $17$ shows both exponents are three times too large.",
+        "solution.commonErrorCauses.4": "E: From $c^{17/18}=K$, raise to the power $18/17$ and multiply it by the exponent of each factor in $K$.",
+        "solution.correctSolution": "Given\n- All quantities are positive, so rational powers are unambiguous.\n\nMethod\nRewrite nested roots as powers, collect the power of $c$, and isolate it.\n\nWorking\n1. The right side is $[a(bc^{1/3})^{1/2}]^{1/3}=a^{1/3}b^{1/6}c^{1/18}$.\n2. Thus $c^{17/18}=a^{1/3}b^{1/6}$.\n※ The innermost $c$ passes through a cube root, a square root and an outer cube root, so its final exponent is $1/18$.\n3. Raise both sides to $18/17$: $c=a^{6/17}b^{3/17}$.\n\nVerification\nSubstituting the final powers into the right side reproduces exponents $6/17$ for $a$ and $3/17$ for $b$.\n\nChecking the options\n- A: This stops before accounting for the nested occurrence of $c$.\n- B: Raising this candidate to power $17$ gives $a^6b$, but the equation requires $c^{17}=a^6b^3$.\n- C: Successive cubing and squaring gives $c^{17}=a^6b^3$; positivity selects $c=a^{6/17}b^{3/17}$.\n- D: Its seventeenth power is $a^{18}b^9$, the cube of the required $a^6b^3$.\n- E: Its seventeenth power has exponents $289/18$ and $289/36$, not the required $6$ and $3$.\n\nConclusion\nTherefore the answer is C.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q06",
+      "sourceHash": "89672283f83ca6805f41cadbbce82c8b23eaceeff3ddeedfb975c18b57ba0673",
+      "cn": {
+        "content.title": "从 $60$ 到 $80$，包含两端，共有多少个素数？",
+        "content.blocks.0.text": "从 $60$ 到 $80$，包含两端，共有多少个素数？",
+        "solution.correctSolution": "已知条件\n- 小于 $81$ 的合数有不大于 $7$ 的素因数。\n\n方法\n排除 $2$、$3$、$5$ 和 $7$ 的倍数，再数出剩余数字。\n\n解题步骤\n1. 区间内所有整数均大于 $2$，故排除偶数。奇数候选为 $61,63,65,67,69,71,73,75,77,79$。\n2. 排除 $63,69,75$，它们是 $3$ 的倍数；排除 $65$，它是 $5$ 的倍数；还要排除 $77=7\\times11$。\n3. 剩余数字 $61,67,71,73,79$ 均没有属于 $2,3,5,7$ 的素因数。这已足够，因为其平方根小于 $9$。\n※ 检验素数不必除遍所有整数，只需试除不超过平方根的素数；这里到 $7$ 为止。\n4. 恰好剩五个候选数。\n\n复核\n区间内其余每个整数均为偶数，或有因数 $3$、$5$ 或 $7$。\n\n选项核对\n- A：已有五个经核验的素数 $61,67,71,73,79$，因此计数为三会遗漏其中两个。\n- B：遗漏 $61,67,71,73,79$ 中的一个。\n- C：完整素数清单为 $61,67,71,73,79$，共五个。\n- D：计入一个合数，通常为 $77=7\\times11$。\n- E：七个素数要求再增加两个候选，但 $63,65,69,75,77$ 均为合数，且所有偶数候选均大于 $2$。\n\n结论\n因此答案为 C。",
+        "solution.commonErrorCauses.2": "A：逐个列出五个素数后再计数，不能只检查部分奇数。",
+        "solution.commonErrorCauses.3": "E：剩余奇数分别有因子 $3,5,3,3,7$，没有可补入的素数。"
+      },
+      "en": {
+        "solution.examFocus": "Tests primality and systematic sieving.",
+        "solution.reviewGuidance": "Eliminate even numbers first, then test divisibility by primes no greater than the candidate's square root. Here only $2,3,5,7$ are needed; handle composites such as $77$ that are not divisible by $3$ or $5$, then count the retained list.",
+        "solution.commonErrorCauses.0": "Misclassifying $1$ or the composite $77$ as prime.",
+        "solution.commonErrorCauses.1": "Checking only parity without testing factors $3,5,7$.",
+        "solution.commonErrorCauses.2": "A: List all five primes before counting; do not check only some of the odd numbers.",
+        "solution.commonErrorCauses.3": "E: The remaining odd numbers have factors $3,5,3,3,7$ respectively, leaving no additional primes.",
+        "solution.correctSolution": "Given\n- A composite number below $81$ has a prime factor no greater than $7$.\n\nMethod\nEliminate multiples of $2$, $3$, $5$ and $7$, then count the survivors.\n\nWorking\n1. All integers in the interval exceed $2$, so discard the even numbers. The odd candidates are $61,63,65,67,69,71,73,75,77,79$.\n2. Remove $63,69,75$ as multiples of $3$, $65$ as a multiple of $5$, and $77=7\\times11$.\n3. The remaining numbers $61,67,71,73,79$ have no prime divisor among $2,3,5,7$. This is sufficient because their square roots are less than $9$.\n※ Testing primality does not require division by every integer, only primes up to the square root; here the tests end at $7$.\n4. Exactly five candidates remain.\n\nVerification\nEvery other integer in the interval is even or has a factor $3$, $5$ or $7$.\n\nChecking the options\n- A: There are already five verified primes, $61,67,71,73,79$, so a count of three omits two of them.\n- B: This omits one of $61,67,71,73,79$.\n- C: The complete prime list is $61,67,71,73,79$, containing five numbers.\n- D: This includes one composite, commonly $77=7\\times11$.\n- E: Seven primes would require two additional candidates, but $63,65,69,75,77$ are composite and every even candidate exceeds $2$.\n\nConclusion\nTherefore the answer is C.",
+        "content.blocks.1.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q07",
+      "sourceHash": "285cfb0eb6f45a07780426df3802c00431fa155bc9a9448f3ed2d7ada09e4e1c",
+      "cn": {
+        "content.title": "用一个平行于底面的平面截圆锥，截面位于从顶点起量的高度的四分之一处。",
+        "content.blocks.0.text": "用一个平行于底面的平面截圆锥，截面位于从顶点起量的高度的四分之一处。",
+        "content.blocks.1.text": "截下的小圆锥体积为 $5\\pi$。剩余圆台的体积是多少？",
+        "solution.correctSolution": "已知条件\n- 小圆锥与原圆锥相似，长度比为 $1:4$。\n\n方法\n将长度比立方得到体积比，再减去小圆锥。\n\n解题步骤\n1. 小圆锥与原圆锥的体积比 $=(1/4)^3=1/64$。\n※ 相似的是小圆锥和完整圆锥，不是小圆锥与圆台；先立方长度比，再做体积差。\n2. 原圆锥体积 $=64(5\\pi)=320\\pi$。\n3. 圆台体积 $=320\\pi-5\\pi=315\\pi$。\n\n复核\n将小圆锥加回 $315\\pi$，得到原体积 $320\\pi$，其比为 $5:320=1:64$。\n\n选项核对\n- A：$(4-1)5\\pi=15\\pi$ 将长度倍数用于体积；原圆锥体积是小圆锥的 $4^3$ 倍，而非 $4$ 倍。\n- B：圆台为 $45\\pi$ 则整锥体积为 $50\\pi$，仅是小圆锥的十倍，而非 $64$ 倍。\n- C：这使用 $4^2=16$，然后减去 $5\\pi$。\n- D：整锥体积是小圆锥的 $64$ 倍；移除小圆锥后剩 $(64-1)5\\pi=315\\pi$。\n- E：这报告整锥体积，而非圆台体积。\n- F：使用 $3^3$，仿佛剩余高度本身即可确定相似圆锥的比例。\n\n结论\n因此答案为 D。",
+        "solution.commonErrorCauses.2": "A：$15\\pi$ 来自长度倍数直接用于体积，应先把 $4$ 立方。",
+        "solution.commonErrorCauses.3": "B：把切下的小锥加回去，体积比仅为 $10$，不符合长度比 $4$ 的立方。"
+      },
+      "en": {
+        "solution.examFocus": "Tests volume ratios of similar solids and the volume of a frustum.",
+        "solution.reviewGuidance": "Identify the small cone and whole cone as the similar solids; cube their length ratio before subtracting volumes.",
+        "solution.commonErrorCauses.0": "Applying the linear ratio directly to volume.",
+        "solution.commonErrorCauses.1": "Finding the whole cone's volume but forgetting to subtract the small cone.",
+        "solution.commonErrorCauses.2": "A: $15\\pi$ comes from applying the length factor directly to volume; cube $4$ first.",
+        "solution.commonErrorCauses.3": "B: Adding the removed small cone back gives a volume ratio of only $10$, inconsistent with the cube of the length factor $4$.",
+        "solution.correctSolution": "Given\n- The small cone and original cone are similar with length scale $1:4$.\n\nMethod\nCube the linear scale to obtain the volume scale, then subtract the small cone.\n\nWorking\n1. Small:original volume $=(1/4)^3=1/64$.\n※ The small cone and whole cone are similar, not the small cone and frustum; cube the length ratio before subtracting volumes.\n2. Original volume $=64(5\\pi)=320\\pi$.\n3. Frustum volume $=320\\pi-5\\pi=315\\pi$.\n\nVerification\nAdding the small cone back to $315\\pi$ gives the original $320\\pi$ and the ratio $5:320=1:64$.\n\nChecking the options\n- A: $(4-1)5\\pi=15\\pi$ uses the length factor as a volume factor; the original cone is $4^3$, not $4$, times the small one.\n- B: A frustum of $45\\pi$ would give whole-cone volume $50\\pi$, only ten times the small cone rather than $64$ times.\n- C: This uses $4^2=16$ but then subtracts $5\\pi$.\n- D: The whole cone has $64$ times the small cone's volume; removing the small cone leaves $(64-1)5\\pi=315\\pi$.\n- E: This reports the whole cone volume, not the frustum.\n- F: This uses $3^3$ as though the remaining height alone set a similar cone scale.\n\nConclusion\nTherefore the answer is D.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q08",
+      "sourceHash": "672e801963da2532da3be72c5f37a131ced53cefd8e112b969c9b739fb0cde1e",
+      "cn": {
+        "content.title": "一个立体由圆锥、圆柱和半球组成，它们的半径均为 $5$。",
+        "content.blocks.0.text": "一个立体由圆锥、圆柱和半球组成，它们的半径均为 $5$。",
+        "content.blocks.1.text": "圆锥的母线长为 $13$，圆柱的高为 $8$。总体积是多少？",
+        "solution.correctSolution": "已知条件\n- 三个立体的半径均为 $5$；圆锥母线长为 $13$，圆柱高为 $8$。\n\n方法\n求圆锥的垂直高，再将三个标准体积相加。\n\n解题步骤\n1. 圆锥的半径、垂直高和母线构成直角三角形。因此 $h=\\sqrt{13^2-5^2}=12$。\n※ 斜高不是体积公式中的高，必须先用勾股定理求垂直高。\n2. 圆锥体积为 $(1/3)\\pi(5^2)(12)=100\\pi$。\n3. 圆柱体积为 $\\pi(5^2)(8)=200\\pi$；半球体积为 $(4/3)\\pi5^3$ 的一半，即 $250\\pi/3$。\n4. 三个组成部分的体积互不重叠。其和为 $100\\pi+200\\pi+250\\pi/3=(300+600+250)\\pi/3=1150\\pi/3$。\n\n复核\n三个组成部分使用相同半径；总体积比圆柱与圆锥体积之和 $300\\pi$ 恰好多出半球体积。\n\n选项核对\n- A：三个体积为 $100\\pi$、$200\\pi$ 和 $250\\pi/3$；相加得到 $1150\\pi/3$。\n- B：减去圆锥和圆柱的体积之和 $300\\pi$，剩 $100\\pi$ 作为半球体积；其公式给出 $250\\pi/3$。\n- C：将半球换为整球：$300\\pi+500\\pi/3=1400\\pi/3$。\n- D：减去圆锥与圆柱后仅剩 $50\\pi$，小于半球体积 $250\\pi/3$。\n- E：减去 $300\\pi$ 后剩 $100\\pi/3$，但半球本身贡献 $250\\pi/3$。\n\n结论\n因此答案为 A。",
+        "solution.commonErrorCauses.2": "B：先减去圆锥、圆柱已知体积，剩下的半球项必须是 $250\\pi/3$。",
+        "solution.commonErrorCauses.3": "C：球体项多算一倍，应使用半球体积 $2\\pi r^3/3$。",
+        "solution.commonErrorCauses.4": "D：$350\\pi-300\\pi=50\\pi$，不等于半球体积；用半球公式 $2\\pi r^3/3$ 核对剩余项。",
+        "solution.commonErrorCauses.5": "E：统一分母后半球项应为 $250\\pi/3$，不能少计为 $100\\pi/3$。"
+      },
+      "en": {
+        "solution.examFocus": "Tests volumes of composite solids and finding a cone's height from its slant height.",
+        "solution.reviewGuidance": "The cone volume uses perpendicular height; find it first from the right triangle formed by radius and slant height. List the three solids separately, use half a sphere for the hemisphere, then add with a common denominator; subtract the two known contributions to check candidate totals component by component.",
+        "solution.commonErrorCauses.0": "Substituting the slant height $13$ directly into the cone-volume formula.",
+        "solution.commonErrorCauses.1": "Using the whole-sphere formula for a hemisphere.",
+        "solution.commonErrorCauses.2": "B: Subtract the known cone and cylinder volumes first; the remaining hemisphere term must be $250\\pi/3$.",
+        "solution.commonErrorCauses.3": "C: The spherical contribution is counted twice; use the hemisphere volume $2\\pi r^3/3$.",
+        "solution.commonErrorCauses.4": "D: $350\\pi-300\\pi=50\\pi$ is not the hemisphere volume; check the remaining term using $2\\pi r^3/3$.",
+        "solution.commonErrorCauses.5": "E: After using a common denominator, the hemisphere term should be $250\\pi/3$, not the undercounted $100\\pi/3$.",
+        "solution.correctSolution": "Given\n- All three solids have radius $5$; the cone slant height is $13$ and the cylinder height is $8$.\n\nMethod\nFind the cone's perpendicular height, then add the three standard volumes.\n\nWorking\n1. The cone's radius, perpendicular height and slant height form a right triangle. Hence $h=\\sqrt{13^2-5^2}=12$.\n※ The slant height is not the height in the volume formula; first find the perpendicular height using Pythagoras.\n2. The cone volume is $(1/3)\\pi(5^2)(12)=100\\pi$.\n3. The cylinder volume is $\\pi(5^2)(8)=200\\pi$, and the hemisphere volume is half of $(4/3)\\pi5^3$, namely $250\\pi/3$.\n4. The components do not overlap in volume. Their sum is $100\\pi+200\\pi+250\\pi/3=(300+600+250)\\pi/3=1150\\pi/3$.\n\nVerification\nAll three components use the same radius; the total exceeds the cylinder-plus-cone volume $300\\pi$ by exactly the hemisphere volume.\n\nChecking the options\n- A: The three volumes are $100\\pi$, $200\\pi$ and $250\\pi/3$; adding gives $1150\\pi/3$.\n- B: After subtracting the cone and cylinder contributions $300\\pi$, this leaves $100\\pi$ for the hemisphere; its formula gives $250\\pi/3$.\n- C: This replaces the hemisphere by a full sphere: $300\\pi+500\\pi/3=1400\\pi/3$.\n- D: This leaves only $50\\pi$ after the cone and cylinder, less than the hemisphere volume $250\\pi/3$.\n- E: Subtracting $300\\pi$ leaves $100\\pi/3$, whereas the hemisphere alone contributes $250\\pi/3$.\n\nConclusion\nTherefore the answer is A.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q09",
+      "sourceHash": "1d3e5645c4baf878e1d98a89b57e2b2ff27f6517a33350fbc20a1997c31ae18d",
+      "cn": {
+        "content.title": "在三角形 $PQR$ 中，点 $S$ 位于 $PR$ 上，且 $QS$ 垂直于 $PR$。",
+        "content.blocks.0.text": "在三角形 $PQR$ 中，点 $S$ 位于 $PR$ 上，且 $QS$ 垂直于 $PR$。",
+        "content.blocks.1.text": "已知 $QS=\\frac12QR$、$\\angle PQS=45^\\circ$ 且 $PS=6$，三角形 $PQR$ 的面积是多少？",
+        "solution.correctSolution": "已知条件\n- $S$ 位于 $PR$ 上，且 $QS\\perp PR$。\n- $QS=\\frac12QR$、$\\angle PQS=45^\\circ$ 且 $PS=6$。\n\n方法\n利用共享垂直高 $QS$ 的两个直角三角形，再以 $PR$ 为底计算面积。\n\n解题步骤\n1. 三角形 $PQS$ 为 $45^\\circ$-$45^\\circ$-$90^\\circ$ 三角形，故 $QS=PS=6$。\n2. 由于 $QR=2QS=12$，直角三角形 $QSR$ 给出 $SR=\\sqrt{12^2-6^2}=6\\sqrt3$。\n※ 两块直角三角形共享同一条高；$QR$ 是斜边，不能直接当作第二块的底。\n3. $PR=PS+SR=6+6\\sqrt3$，因此面积 $=\\frac12(PR)(QS)=\\frac12(6+6\\sqrt3)(6)=18+18\\sqrt3$。\n\n复核\n两个子面积为 $18$ 和 $18\\sqrt3$，其和与使用整条底边的计算一致。\n\n选项核对\n- A：将第一个直角三角形面积加倍。\n- B：底边为 $6+6\\sqrt3$，垂直高为 $6$，面积为 $18+18\\sqrt3$。\n- C：将第二个子三角形中的 $\\sqrt3$ 部分加倍。\n- D：使用垂直高的一半，或将两个子面积再次减半。\n- E：$36\\sqrt3$ 是三角形 $QSR$ 面积的两倍，并遗漏另一个面积 $18$；不只是遗漏子三角形所得的结果。\n\n结论\n因此答案为 B。",
+        "solution.commonErrorCauses.2": "E：两块面积是 $18$ 与 $18\\sqrt3$；该选项既少了前者，又把后者加倍。"
+      },
+      "en": {
+        "solution.examFocus": "Tests recovering side lengths in right triangles and adding areas of sub-triangles.",
+        "solution.reviewGuidance": "Find $QS$ and $SR$ separately, calculate both areas with the shared height, then add them as a check.",
+        "solution.commonErrorCauses.0": "Calculating only one sub-triangle.",
+        "solution.commonErrorCauses.1": "Applying the total-area factor $1/2$ twice.",
+        "solution.commonErrorCauses.2": "E: The two areas are $18$ and $18\\sqrt3$; this option both omits the former and doubles the latter.",
+        "solution.correctSolution": "Given\n- $S$ lies on $PR$ and $QS\\perp PR$.\n- $QS=\\frac12QR$, $\\angle PQS=45^\\circ$ and $PS=6$.\n\nMethod\nUse the two right triangles sharing perpendicular height $QS$, then calculate the area with base $PR$.\n\nWorking\n1. Triangle $PQS$ is a $45^\\circ$-$45^\\circ$-$90^\\circ$ triangle, so $QS=PS=6$.\n2. Since $QR=2QS=12$, right triangle $QSR$ gives $SR=\\sqrt{12^2-6^2}=6\\sqrt3$.\n※ The two right triangles share the same height; $QR$ is a hypotenuse and cannot be used directly as the second triangle's base.\n3. $PR=PS+SR=6+6\\sqrt3$, so area $=\\frac12(PR)(QS)=\\frac12(6+6\\sqrt3)(6)=18+18\\sqrt3$.\n\nVerification\nThe two sub-areas are $18$ and $18\\sqrt3$, so their sum matches the full-base calculation.\n\nChecking the options\n- A: This doubles the first right-triangle area.\n- B: The base is $6+6\\sqrt3$ and the perpendicular height is $6$, giving area $18+18\\sqrt3$.\n- C: This doubles the $\\sqrt3$ contribution from the second sub-triangle.\n- D: This uses half the perpendicular height or halves both sub-areas again.\n- E: $36\\sqrt3$ is twice the area of triangle $QSR$ and omits the other area $18$; it is not just an omitted-subtriangle result.\n\nConclusion\nTherefore the answer is B.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q10",
+      "sourceHash": "cee8b7300fe14ecae8e138e0465e6f3c5198fb35f88494823a051723c4a409da",
+      "cn": {
+        "content.title": "一个直角三角形棱柱的截面三边长为 $2x$、$4x-1$ 和 $4x+1$，其中 $4x+1$ 是斜边。",
+        "content.blocks.0.text": "一个直角三角形棱柱的截面三边长为 $2x$、$4x-1$ 和 $4x+1$，其中 $4x+1$ 是斜边。",
+        "content.blocks.1.text": "棱柱长为 $y$，体积为 $900$。$y$ 是多少？",
+        "solution.correctSolution": "已知条件\n- 三角形截面为直角三角形。\n\n方法\n利用勾股定理求 $x$，计算截面积，再使用体积 $=$ 面积 $\\times$ 长度。\n\n解题步骤\n1. 将两条垂直边代入勾股定理：$(2x)^2+(4x-1)^2=(4x+1)^2$。\n2. 展开并消去公共项得 $4x^2-16x=4x(x-4)=0$。\n3. 根为 $x=0,4$。排除 $x=0$，它会给出一条零长度边和一条负长度边；$x=4$ 给出三边 $8,15,17$。\n※ 参数方程可能产生代数上成立、几何上无效的根。边长为零或负数必须排除。\n4. 三角形截面积为 $(1/2)(8)(15)=60$。\n5. 体积等于截面积乘棱柱长：$60y=900$，故 $y=15$。\n\n复核\n$8^2+15^2=17^2$，且 $60\\times15=900$。\n\n选项核对\n- A：长为 $10$ 时，正确截面积 $60$ 给出体积 $600$，不是 $900$。\n- B：长为 $12$ 时，体积为 $60\\times12=720$，不是 $900$。\n- C：合法截面为 $8$-$15$-$17$ 三角形，面积为 $60$；长度 $15$ 给出体积 $900$。\n- D：长度 $18$ 给出体积 $1080$；不能以 $8$-$15$ 截面满足题设体积。\n- E：长度 $20$ 给出体积 $1200$，不是 $900$。\n- F：长度 $30$ 给出体积 $60\\times30=1800$，为题设值的两倍。\n\n结论\n因此答案为 C。",
+        "solution.commonErrorCauses.2": "A：先独立确定截面积 $60$，候选长度 $10$ 只给出体积 $600$。",
+        "solution.commonErrorCauses.3": "B：候选长度 $12$ 的反算体积为 $720$，用体积关系排除。",
+        "solution.commonErrorCauses.4": "D：直角边为 $8,15$，截面积固定；长度 $18$ 会使体积过大。",
+        "solution.commonErrorCauses.5": "E：以正确截面积反算候选值，$60\\times20=1200$。",
+        "solution.commonErrorCauses.6": "F：候选 $30$ 使体积加倍；先确定截面积 $60$，再用 $900/60$ 求长度，不能额外乘 $2$。"
+      },
+      "en": {
+        "solution.examFocus": "Tests a Pythagorean equation, triangular cross-sectional area and prism volume.",
+        "solution.reviewGuidance": "Find the parameter using Pythagoras first, then filter every algebraic root using the side-length conditions. The triangle's area is half the product of the perpendicular sides; divide volume by cross-sectional area to find the prism length. Multiplying a candidate length by $60$ checks it.",
+        "solution.commonErrorCauses.0": "Treating all three sides as dimensions of a rectangle.",
+        "solution.commonErrorCauses.1": "Omitting $1/2$ from the triangle's area.",
+        "solution.commonErrorCauses.2": "A: Determine the cross-sectional area $60$ independently first; candidate length $10$ gives only volume $600$.",
+        "solution.commonErrorCauses.3": "B: Candidate length $12$ gives volume $720$ when worked backwards; exclude it using the volume relation.",
+        "solution.commonErrorCauses.4": "D: The perpendicular sides are $8,15$, fixing the cross-sectional area; length $18$ gives too large a volume.",
+        "solution.commonErrorCauses.5": "E: Checking the candidate using the correct cross-sectional area gives $60\\times20=1200$.",
+        "solution.commonErrorCauses.6": "F: Candidate $30$ doubles the volume; determine the cross-sectional area $60$, then find the length using $900/60$ without multiplying by an extra $2$.",
+        "solution.correctSolution": "Given\n- The triangular cross-section is right-angled.\n\nMethod\nUse Pythagoras to find $x$, calculate the cross-sectional area, then use volume $=$ area $\\times$ length.\n\nWorking\n1. Use the perpendicular sides in Pythagoras: $(2x)^2+(4x-1)^2=(4x+1)^2$.\n2. Expand and cancel common terms to obtain $4x^2-16x=4x(x-4)=0$.\n3. The roots are $x=0,4$. Reject $x=0$, which gives a zero side and a negative side; $x=4$ gives sides $8,15,17$.\n※ The parameter equation can have algebraically valid but geometrically invalid roots. Exclude zero or negative side lengths.\n4. The triangular cross-sectional area is $(1/2)(8)(15)=60$.\n5. Volume equals cross-sectional area times prism length: $60y=900$, hence $y=15$.\n\nVerification\n$8^2+15^2=17^2$ and $60\\times15=900$.\n\nChecking the options\n- A: At length $10$, the correct cross-sectional area $60$ gives volume $600$, not $900$.\n- B: At length $12$, the volume would be $60\\times12=720$, not $900$.\n- C: The valid cross-section is an $8$-$15$-$17$ triangle with area $60$; length $15$ then gives volume $900$.\n- D: Length $18$ would give volume $1080$; it cannot satisfy the stated volume with the $8$-$15$ cross-section.\n- E: Length $20$ would give volume $1200$, not $900$.\n- F: Length $30$ would give volume $60\\times30=1800$, twice the stated value.\n\nConclusion\nTherefore the answer is C.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q11",
+      "sourceHash": "d92d91f7d0848ec4f895bb87639c02ae00ad0bc283c638cc6a7070d5f63dba79",
+      "cn": {
+        "content.title": "一个圆的半径为 $10$。",
+        "content.blocks.0.text": "一个圆的半径为 $10$。",
+        "content.blocks.1.text": "一个 $27^\\circ$ 的圆周角所对的小弧为 $AB$。弧 $AB$ 的长度是多少？",
+        "solution.correctSolution": "已知条件\n- 同弧所对圆心角为圆周角的两倍。\n\n方法\n求圆心角，再用弧度制的弧长公式 $r\\theta$。\n\n解题步骤\n1. 圆心角 $=54^\\circ=3\\pi/10$ 弧度。\n※ 圆周角先加倍成为同弧圆心角，之后才能用于弧长公式。\n2. 弧长 $=10(3\\pi/10)=3\\pi$。\n\n复核\n该弧占周长的 $54/360$，圆周长为 $20\\pi$，再次得到 $3\\pi$。\n\n选项核对\n- A：直接使用圆周角 $27^\\circ$，没有加倍。\n- B：该弧对应圆心角 $54^\\circ$，所以长度为 $(54/360)(20\\pi)=3\\pi$。\n- C：再次将圆心角加倍。\n- D：既未加倍，又将半径的贡献减半。\n- E：弧长 $9\\pi/2$ 对应半径为 $10$ 的圆中圆心角 $81^\\circ$，但题设圆周角要求圆心角 $54^\\circ$。\n\n结论\n因此答案为 B。",
+        "solution.commonErrorCauses.2": "E：用弧长反算圆心角得 $81^\\circ$，而圆周角的两倍应为 $54^\\circ$。"
+      },
+      "en": {
+        "solution.examFocus": "Tests the inscribed-angle theorem, radians and arc length.",
+        "solution.reviewGuidance": "Convert the inscribed angle to the central angle first, then use either radians or a fraction of the circumference and cross-check.",
+        "solution.commonErrorCauses.0": "Using the inscribed angle directly to calculate arc length.",
+        "solution.commonErrorCauses.1": "Substituting degrees into $r\\theta$ without converting to radians.",
+        "solution.commonErrorCauses.2": "E: Working backwards from the arc length gives central angle $81^\\circ$, whereas twice the inscribed angle should be $54^\\circ$.",
+        "solution.correctSolution": "Given\n- The angle at the centre subtending the same arc is twice the angle at the circumference.\n\nMethod\nFind the central angle and use arc length $r\\theta$ in radians.\n\nWorking\n1. Central angle $=54^\\circ=3\\pi/10$ radians.\n※ Double the inscribed angle to obtain the central angle subtending the same arc before using the arc-length formula.\n2. Arc length $=10(3\\pi/10)=3\\pi$.\n\nVerification\nThe arc is $54/360$ of circumference $20\\pi$, again giving $3\\pi$.\n\nChecking the options\n- A: This uses the circumference angle $27^\\circ$ directly without doubling it.\n- B: The arc subtends $54^\\circ$ at the centre, so its length is $(54/360)(20\\pi)=3\\pi$.\n- C: This doubles the central angle a second time.\n- D: This both fails to double and halves the radius contribution.\n- E: An arc length $9\\pi/2$ on a radius-$10$ circle subtends $81^\\circ$, but the given inscribed angle requires $54^\\circ$ at the centre.\n\nConclusion\nTherefore the answer is B.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q12",
+      "sourceHash": "cb4ff67a6ab6cc40e4e6122fb407385e8d7fcaeb000f7d2fea2867c01cddb6ad",
+      "cn": {
+        "content.title": "矩形 $ABCD$ 位于 $x$ 轴上方，$A$ 和 $B$ 在 $x$ 轴上，$C$ 和 $D$ 在曲线 $y=9-x^2$ 上。",
+        "content.blocks.0.text": "矩形 $ABCD$ 位于 $x$ 轴上方，$A$ 和 $B$ 在 $x$ 轴上，$C$ 和 $D$ 在曲线 $y=9-x^2$ 上。",
+        "content.blocks.1.text": "该矩形的最大可能周长是多少？",
+        "solution.correctSolution": "已知条件\n- 非退化矩形位于 $x$ 轴上方，上顶点在 $y=9-x^2$ 上。\n\n方法\n将周长表示为 $x$ 的函数，求导，并将驻点与端点比较。\n\n解题步骤\n1. 两个上顶点等高，因此坐标为 $(-x,9-x^2)$ 和 $(x,9-x^2)$，其中 $0<x<3$。\n※ 两上顶点等高使它们关于纵轴对称，因此整宽是 $2x$，不是单侧坐标 $x$。\n2. 宽为 $2x$，高为 $9-x^2$。因此 $P=2(2x+9-x^2)=18+4x-2x^2$。\n3. 求导：$P'=4-4x=0$ 得 $x=1$，位于允许区间内。\n4. 由于 $P''=-4<0$，此处为最大值。等价地，有 $P=20-2(x-1)^2\\le20$，对所有允许的 $x$ 均成立。\n5. 当 $x=1$ 时，宽为 $2$，高为 $8$，故周长 $2(2+8)=20$ 可以取到。\n\n复核\n配方得 $P=20-2(x-1)^2\\le20$。\n\n选项核对\n- A：周长 $18$ 在 $x=2$ 时可以取到，但 $x=1$ 给出更大的值 $20$，故 $18$ 不是最大值。\n- B：当 $0<x<3$ 时，周长为 $20-2(x-1)^2$；可取到的最大值为 $20$，此时 $x=1$。\n- C：$P=22$ 要求 $(x-1)^2=-1$，对实数 $x$ 不可能。\n- D：$P=24$ 要求 $(x-1)^2=-2$，不存在满足条件的矩形具有该周长。\n- E：$P=36$ 要求 $(x-1)^2=-8$，没有实坐标可以满足。\n\n结论\n因此答案为 B。",
+        "solution.commonErrorCauses.2": "A：某个可达到的周长不等于最大值；$x=2$ 时为 $18$，$x=1$ 时可达 $20$。",
+        "solution.commonErrorCauses.3": "C：用配方式反查，周长 $22$ 会要求实数平方为负。",
+        "solution.commonErrorCauses.4": "D：最大周长受 $20-2(x-1)^2\\le20$ 限制，$24$ 无法达到。",
+        "solution.commonErrorCauses.5": "E：候选 $36$ 超过配方上界；令周长等于此值会得到负的平方值，可直接排除。"
+      },
+      "en": {
+        "solution.examFocus": "Tests constructing a function from geometric constraints and finding its maximum using differentiation.",
+        "solution.reviewGuidance": "Translate the geometric position into a domain, then use symmetry of the equal-height vertices to obtain the full width $2x$. After differentiating, confirm the maximum and that it is attained; completing the square gives the bound directly here. Without restricting the rectangle to above the $x$-axis, rectangles below it could have arbitrarily large perimeter, so the position condition cannot be omitted.",
+        "solution.commonErrorCauses.0": "Treating the half-width $x$ as the full width.",
+        "solution.commonErrorCauses.1": "Finding a stationary point without confirming a maximum or checking the domain.",
+        "solution.commonErrorCauses.2": "A: An attainable perimeter need not be maximal; $x=2$ gives $18$, while $x=1$ attains $20$.",
+        "solution.commonErrorCauses.3": "C: Checking the completed-square form shows perimeter $22$ would require a real square to be negative.",
+        "solution.commonErrorCauses.4": "D: The maximum perimeter is bounded by $20-2(x-1)^2\\le20$, so $24$ is unattainable.",
+        "solution.commonErrorCauses.5": "E: Candidate $36$ exceeds the completed-square bound; equating the perimeter to it gives a negative square and excludes it directly.",
+        "solution.correctSolution": "Given\n- The non-degenerate rectangle is above the $x$-axis, with its upper vertices on $y=9-x^2$.\n\nMethod\nExpress the perimeter as a function of $x$, differentiate, and test the stationary point against the endpoints.\n\nWorking\n1. The two upper vertices have equal heights, so their coordinates are $(-x,9-x^2)$ and $(x,9-x^2)$ for $0<x<3$.\n※ The equal-height upper vertices are symmetric about the vertical axis, so the full width is $2x$, not the one-sided coordinate $x$.\n2. The width is $2x$ and the height is $9-x^2$. Thus $P=2(2x+9-x^2)=18+4x-2x^2$.\n3. Differentiate: $P'=4-4x=0$ gives $x=1$, which lies in the allowed interval.\n4. Since $P''=-4<0$, this is a maximum. Equivalently $P=20-2(x-1)^2\\le20$ for every permitted $x$.\n5. At $x=1$, the width is $2$ and the height is $8$, so the perimeter $2(2+8)=20$ is attained.\n\nVerification\nCompleting the square gives $P=20-2(x-1)^2\\le20$.\n\nChecking the options\n- A: Perimeter $18$ is attainable at $x=2$, but $x=1$ gives the larger value $20$, so $18$ is not the maximum.\n- B: For $0<x<3$, the perimeter is $20-2(x-1)^2$; its attainable maximum is $20$ at $x=1$.\n- C: $P=22$ would require $(x-1)^2=-1$, impossible for real $x$.\n- D: $P=24$ would require $(x-1)^2=-2$, so no admissible rectangle has this perimeter.\n- E: $P=36$ would require $(x-1)^2=-8$, which no real coordinate can satisfy.\n\nConclusion\nTherefore the answer is B.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q13",
+      "sourceHash": "7e7f0536fd10cbcd094a44fd971a1f9d75ec5b89e8905b7c00b718baa205c49c",
+      "cn": {
+        "content.title": "一个圆与一个正方形的周长相等。",
+        "content.blocks.0.text": "一个圆与一个正方形的周长相等。",
+        "content.blocks.1.text": "圆的面积与正方形面积之比是多少？",
+        "solution.correctSolution": "已知条件\n- 设圆半径为 $r$；则正方形边长为 $\\pi r/2$。\n\n方法\n利用相同周长将两个面积用一个变量表示，再按所求顺序相除。\n\n解题步骤\n1. $4s=2\\pi r$，故 $s=\\pi r/2$。\n2. 圆面积为 $\\pi r^2$，正方形面积为 $s^2=\\pi^2r^2/4$。\n※ 周长相同只给出边长关系；比较面积时必须再平方，不能直接沿用长度比。\n3. 比值为 $\\pi r^2/(\\pi^2r^2/4)=4/\\pi$。\n\n复核\n由于 $4/\\pi>1$，结果符合固定周长下圆所围面积更大的性质。\n\n选项核对\n- A：这是倒比，即正方形面积与圆面积之比。\n- B：$2/\\sqrt\\pi$ 为所求面积比 $4/\\pi$ 的平方根；两面积相除不需要开平方。\n- C：周长相等得到正方形边长 $\\pi r/2$；将圆面积除以正方形面积，得 $4/\\pi$。\n- D：$\\sqrt\\pi/2$ 是面积倒比的平方根，既颠倒比较顺序，又多做开方。\n- E：周长相等不表示面积相等。\n\n结论\n因此答案为 C。",
+        "solution.commonErrorCauses.2": "B：该数是正确面积比的平方根；题目并未要求面积比开方。",
+        "solution.commonErrorCauses.3": "D：先确认圆面积除以正方形面积的顺序，再避免多做一次开方。"
+      },
+      "en": {
+        "solution.examFocus": "Tests an area ratio under equal-perimeter conditions.",
+        "solution.reviewGuidance": "Express both areas using one common variable, cancel it, then check whether the ratio's size agrees with geometric intuition.",
+        "solution.commonErrorCauses.0": "Mistaking equal perimeters for equal side lengths.",
+        "solution.commonErrorCauses.1": "Reversing the direction of the ratio.",
+        "solution.commonErrorCauses.2": "B: This number is the square root of the correct area ratio; the question does not ask for that square root.",
+        "solution.commonErrorCauses.3": "D: Establish the order as circle area divided by square area, then avoid an extra square root.",
+        "solution.correctSolution": "Given\n- Let the circle radius be $r$; then the square side is $\\pi r/2$.\n\nMethod\nUse the common perimeter to express both areas in one variable, then divide in the requested order.\n\nWorking\n1. $4s=2\\pi r$, so $s=\\pi r/2$.\n2. Circle area is $\\pi r^2$ and square area is $s^2=\\pi^2r^2/4$.\n※ Equal perimeters establish only a length relation; area comparison requires squaring and cannot directly reuse the length ratio.\n3. The ratio is $\\pi r^2/(\\pi^2r^2/4)=4/\\pi$.\n\nVerification\nSince $4/\\pi>1$, the result agrees with the circle enclosing more area for a fixed perimeter.\n\nChecking the options\n- A: This is the reciprocal ratio, square area to circle area.\n- B: $2/\\sqrt\\pi$ is the square root of the required area ratio $4/\\pi$; no square root is needed when dividing the two areas.\n- C: Equal perimeters give square side $\\pi r/2$; dividing the circle area by the square area yields $4/\\pi$.\n- D: $\\sqrt\\pi/2$ is the square root of the inverse area ratio, so it both reverses the comparison and takes an unnecessary root.\n- E: Equal perimeters do not imply equal areas.\n\nConclusion\nTherefore the answer is C.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q14",
+      "sourceHash": "0958d7b3a0d4af345d25725dbc13893d125d96bf0da5181abc94c483d6cd1900",
+      "cn": {
+        "content.title": "曲线 $y=p(x)$ 与 $y=q(x)$ 相交于 $x=s$，其中 $0<s<u$。",
+        "content.blocks.0.text": "曲线 $y=p(x)$ 与 $y=q(x)$ 相交于 $x=s$，其中 $0<s<u$。",
+        "content.blocks.1.text": "当 $0\\le x<s$ 时，$q(x)>p(x)$。当 $s<x\\le u$ 时，$p(x)>q(x)$。哪个表达式给出从 $x=0$ 到 $x=u$ 两曲线之间的总面积？",
+        "solution.correctSolution": "已知条件\n- 每个区间的面积均使用上方曲线减下方曲线。\n\n方法\n在交点处分段，因为曲线的上下顺序在此改变。\n\n解题步骤\n1. 在 $[0,s]$ 上，竖直间距为 $q-p$。\n2. 在 $[s,u]$ 上，竖直间距为 $p-q$。\n※ 过交点后上下曲线交换，差式也必须交换；否则一块面积会被减掉。\n3. 将两个非负积分相加，得到总面积。\n\n复核\n各被积函数在其对应区间内均非负，因此该表达式不会使两个区域相互抵消。\n\n选项核对\n- A：曲线交换顺序后仍保留 $q-p$，使第二个区域被减去。\n- B：两个区间的差均颠倒，得到面积的负值。\n- C：函数值相加不表示两曲线的竖直间距。\n- D：按上减下，差为 $q-p$，适用于 $s$ 之前；差为 $p-q$，适用于 $s$ 之后，因此两个区域均作正贡献。\n\n结论\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Tests piecewise definite integration and the upper-minus-lower interpretation of area.",
+        "solution.reviewGuidance": "Split at every intersection and write upper function minus lower function on each interval so the integrand is non-negative.",
+        "solution.commonErrorCauses.0": "Keeping the original function order after the intersection.",
+        "solution.commonErrorCauses.1": "Writing area as the sum of the two functions.",
+        "solution.correctSolution": "Given\n- Area uses upper curve minus lower curve on each interval.\n\nMethod\nSplit at the intersection because the ordering of the curves changes there.\n\nWorking\n1. On $[0,s]$, the vertical gap is $q-p$.\n2. On $[s,u]$, the vertical gap is $p-q$.\n※ The upper and lower curves swap after the intersection, so the subtraction order must also swap; otherwise one region's area is subtracted.\n3. Adding the two non-negative integrals gives the total area.\n\nVerification\nEach integrand is non-negative on its own interval, so the expression cannot cancel one region against the other.\n\nChecking the options\n- A: This keeps $q-p$ after the curves swap order, so the second region is subtracted.\n- B: Both interval differences are reversed, producing the negative of the area.\n- C: Adding the function values does not represent the vertical separation between curves.\n- D: The upper-minus-lower difference is $q-p$ before $s$ and $p-q$ after $s$, so both regions contribute positively.\n\nConclusion\nTherefore the answer is D.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q15",
+      "sourceHash": "62bffad1c77262ad0b601d1fc5329013308913a04a7e35f75950e01ce0a34adf",
+      "cn": {
+        "content.title": "半径为 $6$ 的竖直圆柱容器中，水深为 $H$。",
+        "content.blocks.0.text": "半径为 $6$ 的竖直圆柱容器中，水深为 $H$。",
+        "content.blocks.1.text": "将全部水倒入一个正方形底边长为 $k$ 的长方体容器中。水深占容器高度的 $25\\%$，容器高为 $d$。将 $k$ 用 $H$ 和 $d$ 表示。",
+        "solution.correctSolution": "已知条件\n- 圆柱中的水体积为 $36\\pi H$。\n- 新水深为 $d/4$。\n\n方法\n令守恒的水体积相等，解出正长度 $k$。\n\n解题步骤\n1. $36\\pi H=k^2(d/4)$。\n※ 四分之一高度是实际水深 $d/4$；先用它乘底面积，解出平方后再取正根。\n2. 因此 $k^2=144\\pi H/d$。\n3. 因为 $k>0$，$k=\\sqrt{144\\pi H/d}$。\n\n复核\n将答案平方后乘以 $d/4$，恢复为 $36\\pi H$。\n\n选项核对\n- A：使用长方体完整高度 $d$，而非水深 $d/4$。\n- B：体积守恒给出 $k^2(d/4)=36\\pi H$；取正平方根得所述边长。\n- C：解出了 $k^2$，却没有开平方。\n- D：在错误方向使用 $1/4$ 因子。\n- E：将 $d$ 放在平方根之外，改变了量纲单位。\n\n结论\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Tests conservation of volume, percentage water depth and rearranging a formula.",
+        "solution.reviewGuidance": "Write the actual water depth as $d/4$ before equating volumes; use dimensional analysis to check that $k$ is a length.",
+        "solution.commonErrorCauses.0": "Mistaking 'occupies $25\\%$ of the height' for an additional volume multiplier.",
+        "solution.commonErrorCauses.1": "Forgetting to take a square root after finding $k^2$.",
+        "solution.correctSolution": "Given\n- The cylinder water volume is $36\\pi H$.\n- The new water depth is $d/4$.\n\nMethod\nEquate the conserved water volumes and solve for the positive length $k$.\n\nWorking\n1. $36\\pi H=k^2(d/4)$.\n※ The actual water depth is one quarter of the height, $d/4$; multiply it by the base area first, solve for the square, then take the positive root.\n2. Hence $k^2=144\\pi H/d$.\n3. Because $k>0$, $k=\\sqrt{144\\pi H/d}$.\n\nVerification\nSquaring the answer and multiplying by $d/4$ returns $36\\pi H$.\n\nChecking the options\n- A: This uses the full cuboid height $d$ instead of the filled depth $d/4$.\n- B: Volume conservation gives $k^2(d/4)=36\\pi H$; taking the positive square root gives the stated side length.\n- C: This solves for $k^2$ but does not take the square root.\n- D: This applies the $1/4$ factor in the wrong direction.\n- E: This places $d$ outside the square root, changing the dimensional units.\n\nConclusion\nTherefore the answer is B.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q16",
+      "sourceHash": "cc5589f4f4fe69bef6ea6dfc699eee861f97c01bac9eaf832453d71523205bb5",
+      "cn": {
+        "content.title": "实数 $x$ 和 $y$ 满足 $3^{x^2}\\cdot3^{y^2}\\cdot9^y=27^{2x+1}$。",
+        "content.blocks.0.text": "实数 $x$ 和 $y$ 满足 $3^{x^2}\\cdot3^{y^2}\\cdot9^y=27^{2x+1}$。",
+        "content.blocks.1.text": "该方程在 $(x,y)$ 平面内表示哪个圆？",
+        "content.options.0.text": "圆心 $(3,-1)$，半径 $\\sqrt{13}$",
+        "content.options.1.text": "圆心 $(-3,1)$，半径 $\\sqrt{13}$",
+        "content.options.2.text": "圆心 $(3,-1)$，半径 $13$",
+        "content.options.3.text": "圆心 $(3,1)$，半径 $\\sqrt{13}$",
+        "content.options.4.text": "圆心 $(-3,-1)$，半径 $3$",
+        "solution.correctSolution": "已知条件\n- $9^y=3^{2y}$ 且 $27^{2x+1}=3^{6x+3}$。\n\n方法\n令指数相等，整理各项，再对两个变量分别配方。\n\n解题步骤\n1. 改写 $9^y=3^{2y}$ 和 $27^{2x+1}=3^{6x+3}$，左端因此为 $3^{x^2+y^2+2y}$。\n2. 底数为 $3$ 的指数函数为单射，故 $x^2+y^2+2y=6x+3$。\n3. 整理并分别配方：$(x-3)^2-9+(y+1)^2-1=3$。\n※ 配方补了 $9$ 和 $1$，右侧也必须增加同样的总量，圆的半径平方才是 $13$。\n4. 因此 $(x-3)^2+(y+1)^2=13$。与 $(x-h)^2+(y-k)^2=r^2$ 比较得圆心 $(3,-1)$，半径 $\\sqrt{13}$。\n\n复核\n展开配方形式即可精确恢复指数方程。\n\n选项核对\n- A：配方得 $(x-3)^2+(y+1)^2=13$，因此圆心为 $(3,-1)$，半径为 $\\sqrt{13}$。\n- B：将两个圆心符号都颠倒，而不是在读取配方形式时取反号。\n- C：将 $r^2=13$ 报告为半径。\n- D：将 $(y+1)^2$ 读作圆心坐标 $+1$，而不是 $-1$。\n- E：误读两个配方以及半径。\n\n结论\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Tests an exponential equation with a common base and completing the square for a circle.",
+        "solution.reviewGuidance": "Convert to a common base before comparing exponents. Compensate on the other side for every constant added when completing the square; reverse the signs in the brackets when reading the centre and take the square root of the right-hand constant for the radius.",
+        "solution.commonErrorCauses.0": "When converting the base to $3$, expanding the exponent in $27^{2x+1}$ incorrectly.",
+        "solution.commonErrorCauses.1": "Taking the right-hand side of the circle equation as the radius rather than its square.",
+        "solution.correctSolution": "Given\n- $9^y=3^{2y}$ and $27^{2x+1}=3^{6x+3}$.\n\nMethod\nEquate exponents, gather terms, and complete the square in both variables.\n\nWorking\n1. Rewrite $9^y=3^{2y}$ and $27^{2x+1}=3^{6x+3}$, so the left side is $3^{x^2+y^2+2y}$.\n2. The exponential with base $3$ is one-to-one; hence $x^2+y^2+2y=6x+3$.\n3. Rearrange and complete both squares: $(x-3)^2-9+(y+1)^2-1=3$.\n※ Completing the squares adds $9$ and $1$, so add the same total to the right-hand side to obtain the squared radius $13$.\n4. Thus $(x-3)^2+(y+1)^2=13$. Comparing with $(x-h)^2+(y-k)^2=r^2$ gives centre $(3,-1)$ and radius $\\sqrt{13}$.\n\nVerification\nExpanding the completed-square form recovers the exponent equation exactly.\n\nChecking the options\n- A: Completing the squares gives $(x-3)^2+(y+1)^2=13$, hence centre $(3,-1)$ and radius $\\sqrt{13}$.\n- B: This reverses both centre signs instead of changing signs when reading completed squares.\n- C: This reports $r^2=13$ as the radius.\n- D: This reads $(y+1)^2$ as centre coordinate $+1$ rather than $-1$.\n- E: This misreads both completed squares and the radius.\n\nConclusion\nTherefore the answer is A.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q17",
+      "sourceHash": "e564f1a89e3438bdc67ce74ab91412d420acbbb51ad8a6fd551ea83593c6a699",
+      "cn": {
+        "content.title": "正数 $x$ 保留一位小数后为 $3.4$，而 $2x$ 保留一位小数后为 $6.7$。",
+        "content.blocks.0.text": "正数 $x$ 保留一位小数后为 $3.4$，而 $2x$ 保留一位小数后为 $6.7$。",
+        "content.blocks.1.text": "哪个区间恰好是 $x$ 所有可能值的集合？采用通常的中点向上舍入规则。",
+        "solution.correctSolution": "已知条件\n- $x$ 保留一位小数得 $3.4$，$2x$ 舍入得 $6.7$；中点向上舍入。\n\n方法\n将两个舍入条件都转为半开误差区间，再取交集。\n\n解题步骤\n1. 第一个条件等价于 $3.35\\le x<3.45$。\n2. 第二个条件给出 $6.65\\le2x<6.75$。每部分均除以 $2$，得 $3.325\\le x<3.375$。\n3. 两者必须同时成立，因此取较大下界 $3.35$ 和较小上界 $3.375$。\n※ 两条舍入条件要同时成立，因此取交集：下界取较大者，上界取较小者。\n4. 精确集合为 $[3.35,3.375)$。下端点舍入为 $3.4$，但上端点使 $2x=6.75$ 舍入为 $6.8$，故排除。\n\n复核\n当 $x=3.35$ 时，按通常学校采用的中点向上舍入规则，两项舍入均满足；$x=3.375$ 会使 $2x=6.75$ 舍入为 $6.8$，故排除上端点。\n\n选项核对\n- A：仅使用关于 $2x$ 的条件，忽略 $x$ 必须舍入为 $3.4$。\n- B：仅使用关于 $x$ 的条件，忽略来自 $2x$ 的更严格上界。\n- C：$[3.35,3.45)$ 与 $[3.325,3.375)$ 的交集恰为 $[3.35,3.375)$。\n- D：取两个区间的并集，而非交集。\n- E：保留第一个区间中不重叠的上部。\n\n结论\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Tests rounding error intervals and interval intersection.",
+        "solution.reviewGuidance": "Convert each rounding condition to an error interval, then take their intersection rather than the union or just one condition. Under the stated midpoint-upwards convention for positive numbers, include the lower endpoint and exclude the upper; test each boundary in both original roundings.",
+        "solution.commonErrorCauses.0": "Taking the union of the two conditions.",
+        "solution.commonErrorCauses.1": "Dividing only one endpoint when scaling the $2x$ interval.",
+        "solution.correctSolution": "Given\n- Rounding $x$ to one decimal place gives $3.4$, and rounding $2x$ gives $6.7$; midpoint ties round upwards.\n\nMethod\nConvert both rounding statements to half-open error intervals and intersect them.\n\nWorking\n1. The first statement is equivalent to $3.35\\le x<3.45$.\n2. The second gives $6.65\\le2x<6.75$. Dividing every part by $2$ gives $3.325\\le x<3.375$.\n3. Both must hold, so take the larger lower bound $3.35$ and the smaller upper bound $3.375$.\n※ Both rounding conditions must hold, so take the intersection: the larger lower bound and the smaller upper bound.\n4. The exact set is $[3.35,3.375)$. The lower endpoint rounds to $3.4$, but the upper endpoint would make $2x=6.75$ round to $6.8$, so it is excluded.\n\nVerification\nAt $x=3.35$, the stated roundings hold under the usual half-up school convention; $x=3.375$ would make $2x=6.75$, which rounds to $6.8$, so the upper end is excluded.\n\nChecking the options\n- A: This uses only the condition on $2x$ and ignores that $x$ must round to $3.4$.\n- B: This uses only the condition on $x$ and ignores the tighter upper bound from $2x$.\n- C: The intersection of $[3.35,3.45)$ and $[3.325,3.375)$ is exactly $[3.35,3.375)$.\n- D: This takes the union of the two intervals rather than their intersection.\n- E: This keeps the non-overlapping upper portion of the first interval.\n\nConclusion\nTherefore the answer is C.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q18",
+      "sourceHash": "bdd4e6908c2a32bf4aa1046ee09d869e1870bbcc79c167c5ab56d767a342d6c4",
+      "cn": {
+        "content.title": "一个圆与两条坐标轴都相切，经过 $(2,4)$，且点 $(12,3)$ 位于其内部。",
+        "content.blocks.0.text": "一个圆与两条坐标轴都相切，经过 $(2,4)$，且点 $(12,3)$ 位于其内部。",
+        "content.blocks.1.text": "哪个方程表示该圆？",
+        "content.options.2.text": "A 或 B 均可",
+        "solution.correctSolution": "已知条件\n- 该圆与两轴相切，经过 $(2,4)$，并包含内部点 $(12,3)$。\n\n方法\n用圆上的点求可能的半径，再用内部点选择正确的圆。\n\n解题步骤\n1. 与两轴均相切的圆，除切点外完全位于一个象限。由于包含 $(12,3)$，圆位于第一象限，圆心为 $(r,r)$，半径为 $r>0$。\n2. 代入边界点：$(2-r)^2+(4-r)^2=r^2$，得 $r^2-12r+20=0$。\n3. 分解 $(r-2)(r-10)=0$，故 $r=2$ 和 $r=10$ 均须检验。\n※ 相切加过定点仍可能得到两个圆；题目给的内部点正是用来选择半径的附加条件。\n4. 当 $r=2$ 时，$(12,3)$ 到 $(2,2)$ 的距离平方为 $101>4$，故该点在圆外。\n5. 当 $r=10$ 时，到 $(10,10)$ 的距离平方为 $53<100$，故该点在圆内。圆为 $(x-10)^2+(y-10)^2=100$。\n\n复核\n点 $(2,4)$ 精确满足选项 A：$(-8)^2+(-6)^2=100$。\n\n选项核对\n- A：半径 $10$ 满足相切与过边界点条件，距离平方为 $53$，对应 $(12,3)$ 到圆心的距离平方，小于 $100$。\n- B：这是经过 $(2,4)$ 的另一个圆，但不包含 $(12,3)$。\n- C：内部点条件区分了两个可能的相切圆。\n- D：将半径平方使用为 $10$，而不是 $100$，圆半径为 $10$。\n- E：该圆不经过 $(2,4)$，因为 $(-2)^2+0^2\\ne16$。\n\n结论\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Tests coordinate circles, tangency to the coordinate axes and checking whether points are inside or outside.",
+        "solution.reviewGuidance": "Tangency gives the distance of the centre from each axis; use the circle's quadrant to determine the centre signs. Keep both radii produced by a boundary point, then use squared distance strictly less than squared radius for the interior point; do not treat 'inside' as 'on the circle'.",
+        "solution.commonErrorCauses.0": "Using only the boundary-point condition without the interior point to eliminate the second solution.",
+        "solution.commonErrorCauses.1": "Confusing radius and radius squared.",
+        "solution.correctSolution": "Given\n- The circle touches both axes, passes through $(2,4)$ and contains $(12,3)$ in its interior.\n\nMethod\nUse the point on the circle to find possible radii, then use the interior point to select the correct circle.\n\nWorking\n1. A circle tangent to both axes lies wholly within one quadrant apart from its tangency points. Since it contains $(12,3)$, it lies in the first quadrant and has centre $(r,r)$, radius $r>0$.\n2. Substitute the boundary point: $(2-r)^2+(4-r)^2=r^2$, giving $r^2-12r+20=0$.\n3. Factor $(r-2)(r-10)=0$, so both $r=2$ and $r=10$ must be checked.\n※ Tangency and a fixed boundary point can still give two circles; the interior point supplies the extra condition that selects the radius.\n4. For $r=2$, the squared distance of $(12,3)$ from $(2,2)$ is $101>4$, so this point is outside.\n5. For $r=10$, the squared distance from $(10,10)$ is $53<100$, so it is inside. The circle is $(x-10)^2+(y-10)^2=100$.\n\nVerification\nPoint $(2,4)$ satisfies option A exactly: $(-8)^2+(-6)^2=100$.\n\nChecking the options\n- A: Radius $10$ satisfies the tangency and boundary-point conditions, and the squared distance $53$ of $(12,3)$ from the centre is less than $100$.\n- B: This is the other circle through $(2,4)$ but it does not contain $(12,3)$.\n- C: The interior-point condition distinguishes the two possible tangent circles.\n- D: This uses radius squared $10$ instead of $100$ for a radius-$10$ circle.\n- E: This circle does not pass through $(2,4)$ because $(-2)^2+0^2\\ne16$.\n\nConclusion\nTherefore the answer is A.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q19",
+      "sourceHash": "a087cd4b9322f672d553e1df5f464bbaf3af2682ae450ece11c6b0c4bf63fbfc",
+      "cn": {
+        "content.title": "圆 $(x+3)^2+(y-3)^2=36$ 与 $x$ 轴相交。",
+        "content.blocks.0.text": "圆 $(x+3)^2+(y-3)^2=36$ 与 $x$ 轴相交。",
+        "content.blocks.1.text": "该圆位于 $x$ 轴下方部分的面积是多少？",
+        "solution.correctSolution": "已知条件\n- 圆半径为 $6$，圆心到横轴的距离为 $3$ 个单位，位于 $x$ 轴上方。\n\n方法\n将下部区域视为小弓形：扇形减等腰三角形。\n\n解题步骤\n1. 圆心到弦的垂直距离为 $3$，故半角满足 $\\cos\\alpha=3/6=1/2$，因此扇形角为 $2\\alpha=2\\pi/3$。\n※ 圆心到弦的垂线平分圆心角。先求出的 $60^\\circ$ 是半角，扇形应使用 $120^\\circ$。\n2. 扇形面积 $=\\frac12(6^2)(2\\pi/3)=12\\pi$。\n3. 三角形面积 $=\\frac12(6^2)\\sin(2\\pi/3)=9\\sqrt3$，故弓形面积 $=12\\pi-9\\sqrt3$。\n\n复核\n结果为正，且小于半圆面积 $18\\pi$，符合下部小弓形的性质。\n\n选项核对\n- A：下部弓形为 $120^\\circ$ 扇形，面积 $12\\pi$，减去面积为 $9\\sqrt3$ 的三角形。\n- B：将扇形角或扇形面积减半，但保留完整的三角形减项。\n- C：将三角形面积加倍。\n- D：将三角形相加而非相减，且使用过大的扇形。\n- E：将三角形加到扇形上，而非减去。\n\n结论\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Tests circular-segment area, distance from the centre to a chord, and sector minus triangle.",
+        "solution.reviewGuidance": "Draw the perpendicular from the centre to the chord, find the half-angle first, then use the full central angle to calculate the sector and triangle.",
+        "solution.commonErrorCauses.0": "Writing the segment as sector plus triangle.",
+        "solution.commonErrorCauses.1": "Finding only half the central angle without doubling it.",
+        "solution.correctSolution": "Given\n- The circle has radius $6$ and its centre is $3$ units above the $x$-axis.\n\nMethod\nTreat the lower region as a minor circular segment: sector minus isosceles triangle.\n\nWorking\n1. The perpendicular distance from centre to chord is $3$, so the half-angle satisfies $\\cos\\alpha=3/6=1/2$, hence the sector angle is $2\\alpha=2\\pi/3$.\n※ The perpendicular from the centre to the chord bisects the central angle. The initial $60^\\circ$ is a half-angle; use $120^\\circ$ for the sector.\n2. Sector area $=\\frac12(6^2)(2\\pi/3)=12\\pi$.\n3. Triangle area $=\\frac12(6^2)\\sin(2\\pi/3)=9\\sqrt3$, so segment area $=12\\pi-9\\sqrt3$.\n\nVerification\nThe result is positive and less than the semicircle area $18\\pi$, as a lower minor segment should be.\n\nChecking the options\n- A: The lower segment is a $120^\\circ$ sector of area $12\\pi$ minus a triangle of area $9\\sqrt3$.\n- B: This halves the sector angle or sector area but keeps the full triangle subtraction.\n- C: This doubles the triangle area.\n- D: This adds rather than subtracts the triangle and uses an excessive sector.\n- E: This adds the triangle to the sector instead of subtracting it.\n\nConclusion\nTherefore the answer is A.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q20",
+      "sourceHash": "a7a36878155a4866752b54df0506dd3013c40fc7285b51617f78c4cb6c016577",
+      "cn": {
+        "content.title": "直线 $y=p^2$（其中 $p>0$）与曲线 $y=x^2$ 相交于点 $A$ 和 $B$。",
+        "content.blocks.0.text": "直线 $y=p^2$（其中 $p>0$）与曲线 $y=x^2$ 相交于点 $A$ 和 $B$。",
+        "content.blocks.1.text": "曲线在 $A$ 和 $B$ 处的切线交于 $T$。若三角形 $ABT$ 的面积为 $54$，$p$ 是多少？",
+        "solution.correctSolution": "已知条件\n- $A=(-p,p^2)$，$B=(p,p^2)$。\n- $y=x^2$ 的导数为 $2x$。\n\n方法\n求切线交点，并将三角形面积表示为 $p$ 的式子。\n\n解题步骤\n1. 对 $y=x^2$，斜率为 $2x$。在 $A=(-p,p^2)$ 处，切线斜率为 $-2p$；在 $B=(p,p^2)$ 处，斜率为 $2p$。\n2. 点斜式给出 $y-p^2=-2p(x+p)$ 和 $y-p^2=2p(x-p)$，因此 $y=-2px-p^2$ 和 $y=2px-p^2$。\n3. 令两切线方程相等，得 $x=0$ 和 $y=-p^2$，故交点为 $T=(0,-p^2)$。\n4. 水平底边 $AB$ 的长为 $2p$；从 $T$ 到底边的垂直高为 $p^2-(-p^2)=2p^2$。\n※ 底线在 $y=p^2$，交点在 $y=-p^2$，所以高是两者之差 $2p^2$，不是 $p^2$。\n5. 因此 $(1/2)(2p)(2p^2)=54$，得 $p^3=27$ 和 $p=3$。\n\n复核\n当 $p=3$ 时，底为 $6$，高为 $18$，面积为 $54$。\n\n选项核对\n- A：切线交点为 $(0,-p^2)$；底 $2p$、高 $2p^2$ 给出 $2p^3=54$，故 $p=3$。\n- B：$p=2$ 给出三角形面积 $2(2^3)=16$，不是 $54$。\n- C：遗漏面积方程中的因子 $2$，解 $p^3=54$。\n- D：此值为 $\\sqrt[3]{81}$，来自将 $54$ 乘以 $3/2$，而非除以 $2$，所用方程为 $2p^3=54$。\n- E：报告的是 $p^2$，而非 $p$。\n\n结论\n因此答案为 A。",
+        "solution.commonErrorCauses.2": "B：用面积公式 $2p^3$ 反查，$p=2$ 只给出 $16$。"
+      },
+      "en": {
+        "solution.examFocus": "Tests parabola tangents, symmetry and modelling a triangle's area.",
+        "solution.reviewGuidance": "Use symmetry to predict that the tangent intersection is on the vertical axis, then verify with point-gradient equations. The triangle's height is the difference between the horizontal base line and the intersection's vertical coordinate, not just $p^2$. Substitute a candidate parameter into $2p^3$ to check directly whether the area is $54$.",
+        "solution.commonErrorCauses.0": "Using $p$ as the slope in the tangent equation.",
+        "solution.commonErrorCauses.1": "Taking only $p^2$ as the height instead of calculating from $-p^2$ to $p^2$.",
+        "solution.commonErrorCauses.2": "B: Check using the area formula $2p^3$; $p=2$ gives only $16$.",
+        "solution.correctSolution": "Given\n- $A=(-p,p^2)$ and $B=(p,p^2)$.\n- The derivative of $y=x^2$ is $2x$.\n\nMethod\nFind the tangent intersection and express the triangle area in terms of $p$.\n\nWorking\n1. For $y=x^2$, the gradient is $2x$. At $A=(-p,p^2)$ the tangent has gradient $-2p$, and at $B=(p,p^2)$ it has gradient $2p$.\n2. Point-gradient form gives $y-p^2=-2p(x+p)$ and $y-p^2=2p(x-p)$, hence $y=-2px-p^2$ and $y=2px-p^2$.\n3. Equating the tangent equations gives $x=0$ and $y=-p^2$, so their intersection is $T=(0,-p^2)$.\n4. The horizontal base $AB$ has length $2p$; the vertical height from $T$ is $p^2-(-p^2)=2p^2$.\n※ The base line is at $y=p^2$ and the intersection at $y=-p^2$, so the height is their difference $2p^2$, not $p^2$.\n5. Thus $(1/2)(2p)(2p^2)=54$, giving $p^3=27$ and $p=3$.\n\nVerification\nWith $p=3$, base $6$ and height $18$ give area $54$.\n\nChecking the options\n- A: The tangent intersection is $(0,-p^2)$; base $2p$ and height $2p^2$ give $2p^3=54$, hence $p=3$.\n- B: $p=2$ gives triangle area $2(2^3)=16$, not $54$.\n- C: This omits the factor $2$ in the area equation and solves $p^3=54$.\n- D: This is $\\sqrt[3]{81}$ and results from multiplying $54$ by $3/2$ instead of dividing by $2$ in $2p^3=54$.\n- E: This reports $p^2$ instead of $p$.\n\nConclusion\nTherefore the answer is A.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q21",
+      "sourceHash": "7bc2aad7781538e77dd5f616bbb85b04574e395013233f58c10031cf89842af2",
+      "cn": {
+        "content.title": "一堆计数片可按每组 $8$、$10$、$12$、$14$ 或 $15$ 个分组，均无剩余。",
+        "content.blocks.0.text": "一堆计数片可按每组 $8$、$10$、$12$、$14$ 或 $15$ 个分组，均无剩余。",
+        "content.blocks.1.text": "这堆计数片的数量为可能的最小正整数。这个数各位数字的平方和是多少？",
+        "solution.reviewGuidance": "用质因数最高次幂组成 LCM，再单独执行数位任务。",
+        "solution.correctSolution": "已知条件\n- 最小堆数为五种分组数量的最小公倍数。\n\n方法\n利用质因数分解构造最小公倍数，再完成所要求的数位运算。\n\n解题步骤\n1. $8=2^3$、$10=2\\cdot5$、$12=2^2\\cdot3$、$14=2\\cdot7$、$15=3\\cdot5$。\n2. 最小公倍数 $=2^3\\cdot3\\cdot5\\cdot7=840$。\n※ 最小公倍数按每个质因数的最高次幂选取；题目最后还要求数位平方和，不能停在 $840$。\n3. 各位数字的平方和为 $8^2+4^2+0^2=64+16=80$。\n\n复核\n$840$ 能被 $8,10,12,14,15$ 中的每个数整除。\n\n选项核对\n- A：所需数量 $840$ 的数位给出 $64+16+0=80$；$65$ 并不是其数位平方和。\n- B：最小公倍数为 $840$，其各位数字平方和为 $64+16+0=80$。\n- C：额外加了 $9$，加在 $64+16$ 上，仿佛存在数位 $3$；$840$ 的末位是 $0$。\n- D：数字和的平方为 $(8+4+0)^2=144$，不是 $104$；所求各数位分别平方再相加为 $80$。\n- E：$116$ 比 $8^2+4^2+0^2$ 多 $36$；最小堆数为 $840$，没有数位 $6$ 提供这一项。\n\n结论\n因此答案为 B。",
+        "solution.commonErrorCauses.2": "A：最小堆数确定后，仅对数位 $8,4,0$ 平方再相加，不能混入别的数位。",
+        "solution.commonErrorCauses.3": "C：$840$ 中没有数位 $3$，第三项应是 $0^2$ 而非 $3^2$。",
+        "solution.commonErrorCauses.4": "D：平方和与和的平方均需实际计算；后者为 $144$，不能用它解释 $104$。",
+        "solution.commonErrorCauses.5": "E：在 $64+16$ 后误添 $6^2$ 会得到 $116$；应逐位核对最小公倍数 $840$。"
+      },
+      "en": {
+        "solution.examFocus": "Tests least common multiples and digit operations.",
+        "solution.reviewGuidance": "Form the LCM using the highest power of each prime factor, then carry out the digit task separately.",
+        "solution.commonErrorCauses.0": "Multiplying all the numbers directly without selecting the highest prime-factor powers.",
+        "solution.commonErrorCauses.1": "Squaring the integer $840$ when asked for the sum of squared digits.",
+        "solution.commonErrorCauses.2": "A: Once the least pile size is fixed, square and add only its digits $8,4,0$ without introducing other digits.",
+        "solution.commonErrorCauses.3": "C: $840$ has no digit $3$; the third term should be $0^2$ rather than $3^2$.",
+        "solution.commonErrorCauses.4": "D: Calculate both the sum of squares and the square of the sum; the latter is $144$ and cannot explain $104$.",
+        "solution.commonErrorCauses.5": "E: After $64+16$, incorrectly adding $6^2$ gives $116$; check each digit against the LCM $840$.",
+        "solution.correctSolution": "Given\n- The least pile size is the least common multiple of the five group sizes.\n\nMethod\nUse prime factorisation to form the LCM, then apply the requested digit operation.\n\nWorking\n1. $8=2^3$, $10=2\\cdot5$, $12=2^2\\cdot3$, $14=2\\cdot7$, $15=3\\cdot5$.\n2. LCM $=2^3\\cdot3\\cdot5\\cdot7=840$.\n※ Select the highest power of each prime factor for the LCM; the question also asks for the sum of squared digits, so do not stop at $840$.\n3. The sum of squared digits is $8^2+4^2+0^2=64+16=80$.\n\nVerification\n$840$ is exactly divisible by each of $8,10,12,14,15$.\n\nChecking the options\n- A: The digits of the required $840$ give $64+16+0=80$; $65$ is not their squared-digit sum.\n- B: The least common multiple is $840$ and its squared digits sum to $64+16+0=80$.\n- C: This adds an extra $9$ to $64+16$, as though a digit $3$ were present; $840$ has last digit $0$.\n- D: Squaring the digit sum would give $(8+4+0)^2=144$, not $104$; the requested separate squares sum to $80$.\n- E: $116$ exceeds $8^2+4^2+0^2$ by $36$; the least pile size is $840$, so there is no digit $6$ to supply that term.\n\nConclusion\nTherefore the answer is B.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-M2-Q22",
+      "sourceHash": "93cdb7d57fdf67bc7c542177abadd668c0ccdff0c004d8fefe4ae16ecbb533c2",
+      "cn": {
+        "content.title": "一个半径为 $5$ 的扇形被半径为 $1$、$2$、$3$ 和 $4$ 的同心圆弧分割。",
+        "content.blocks.0.text": "一个半径为 $5$ 的扇形被半径为 $1$、$2$、$3$ 和 $4$ 的同心圆弧分割。",
+        "content.blocks.1.text": "半径从 $0$ 到 $1$、从 $2$ 到 $3$、从 $4$ 到 $5$ 的区域涂有阴影。阴影占扇形的几分之几？",
+        "solution.correctSolution": "已知条件\n- 所有区域具有相同扇形角，因此面积与半径平方之差成正比。\n\n方法\n相加各阴影带的半径平方之差，再除以总体半径平方。\n\n解题步骤\n1. 阴影权重为 $1^2-0^2=1$、$3^2-2^2=5$ 和 $5^2-4^2=9$。\n※ 等宽的环带不等面积，面积随半径平方变化；各带应算外半径平方减内半径平方。\n2. 总阴影权重 $=1+5+9=15$。\n3. 整个扇形的权重 $=5^2=25$，故比例为 $15/25=3/5$。\n\n复核\n非阴影权重为 $2^2-1^2=3$ 和 $4^2-3^2=7$，总计 $10$；$15+10=25$。\n\n选项核对\n- A：给出非阴影比例 $10/25$。\n- B：三个阴影带的面积权重为 $1,5,9$，共 $15$，全部权重为 $25$。\n- C：将面积一半分配给阴影，但其精确半径平方权重为 $15$，非阴影权重为 $10$。\n- D：三个阴影权重分别为 $1,5,9$；其和为 $15$，不是 $13$。\n- E：只保留最外层阴影环带，其权重为 $9$。\n\n结论\n因此答案为 B。",
+        "solution.commonErrorCauses.2": "C：不能由交替着色推断各占一半；等宽环带的面积随半径增大。",
+        "solution.commonErrorCauses.3": "D：每条环带都算外半径平方减内半径平方，再加 $1+5+9$。"
+      },
+      "en": {
+        "solution.examFocus": "Tests areas of annular sectors and differences of squared radii.",
+        "solution.reviewGuidance": "The common sector coefficient cancels, so calculate only $R^2-r^2$ for each band.",
+        "solution.commonErrorCauses.0": "Assuming equal-width annular bands have equal areas.",
+        "solution.commonErrorCauses.1": "Using radius differences instead of squared-radius differences.",
+        "solution.commonErrorCauses.2": "C: Alternating shading does not imply equal areas; equal-width annular bands increase in area with radius.",
+        "solution.commonErrorCauses.3": "D: For each band subtract the squared inner radius from the squared outer radius, then add $1+5+9$.",
+        "solution.correctSolution": "Given\n- All regions have the same sector angle, so their areas are proportional to differences of squared radii.\n\nMethod\nAdd the squared-radius differences for shaded bands and divide by the total squared radius.\n\nWorking\n1. Shaded weights are $1^2-0^2=1$, $3^2-2^2=5$, and $5^2-4^2=9$.\n※ Equal-width annular bands have unequal areas, since area varies with squared radius; use squared outer radius minus squared inner radius for each band.\n2. Total shaded weight $=1+5+9=15$.\n3. Total sector weight $=5^2=25$, so the fraction is $15/25=3/5$.\n\nVerification\nThe unshaded weights are $2^2-1^2=3$ and $4^2-3^2=7$, totalling $10$; $15+10=25$.\n\nChecking the options\n- A: This gives the unshaded fraction $10/25$.\n- B: The three shaded bands have area weights $1,5,9$, totalling $15$ of the full weight $25$.\n- C: This assigns half the area to the shaded bands, but their exact squared-radius weight is $15$, compared with unshaded weight $10$.\n- D: The three shaded weights are individually $1,5,9$; their sum is $15$, not $13$.\n- E: This keeps only the outer shaded annulus, whose weight is $9$.\n\nConclusion\nTherefore the answer is B.",
+        "content.blocks.2.text": "(Source: 2025 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-2026-CN-RECALL-M2-Q24",
+      "sourceHash": "4d7202447eca9abce120838d1e0d701e00f3802cb2ba762a57e5f4e717488302",
+      "cn": {
+        "content.title": "计算 $\\left(2^{1/2}+2^{3/2}+2^{1/2}\\right)^3$。",
+        "content.blocks.0.text": "计算 $\\left(2^{1/2}+2^{3/2}+2^{1/2}\\right)^3$。",
+        "solution.correctSolution": "已知条件\n- $2^{3/2}=2\\sqrt2$ 且 $2^{1/2}=\\sqrt2$。\n\n方法\n先合并括号中的同类根式，再立方。\n\n解题步骤\n1. 括号内等于 $\\sqrt2+2\\sqrt2+\\sqrt2=4\\sqrt2$。\n2. $(4\\sqrt2)^3=4^3(\\sqrt2)^3=64(2\\sqrt2)$。\n※ 括号立方时系数和根式都要立方，$(\\sqrt2)^3=2\\sqrt2$，这个额外的 $2$ 不能漏掉。\n3. 因此值为 $128\\sqrt2$。\n\n复核\n先平方再相乘，得 $(4\\sqrt2)^2(4\\sqrt2)=32(4\\sqrt2)=128\\sqrt2$。\n\n选项核对\n- A：将此候选值除以括号值 $4\\sqrt2$ 得 $4$，但括号的平方为 $32$。\n- B：括号的平方为 $32$，不含因子 $\\sqrt2$；完成立方还需再乘 $4\\sqrt2$。\n- C：对 $4$ 立方，却将 $(\\sqrt2)^3$ 当作 $\\sqrt2$。\n- D：括号化简为 $4\\sqrt2$；其立方为 $64(2\\sqrt2)=128\\sqrt2$。\n- E：额外引入因子 $2$，在已经正确得到 $128\\sqrt2$ 之后。\n\n结论\n因此答案为 D。",
+        "solution.commonErrorCauses.2": "A：立方除以原底数应回到平方 $32$；此候选反查只得到 $4$。",
+        "solution.commonErrorCauses.3": "B：$32\\sqrt2$ 既不是括号的平方，也不是立方；先写出 $32\\times4\\sqrt2$。"
+      },
+      "en": {
+        "solution.examFocus": "Tests fractional indices, combining like surds and cubing an entire expression.",
+        "solution.reviewGuidance": "Write every bracketed term as a multiple of $\\sqrt2$ first, then cube the whole expression.",
+        "solution.commonErrorCauses.0": "Cubing terms separately without first simplifying $2^{3/2}$.",
+        "solution.commonErrorCauses.1": "Writing $(\\sqrt2)^3$ incorrectly as $\\sqrt2$.",
+        "solution.commonErrorCauses.2": "A: Dividing the cube by its original base should give the square $32$; checking this candidate gives only $4$.",
+        "solution.commonErrorCauses.3": "B: $32\\sqrt2$ is neither the square nor the cube of the bracket; first write $32\\times4\\sqrt2$.",
+        "solution.correctSolution": "Given\n- $2^{3/2}=2\\sqrt2$ and $2^{1/2}=\\sqrt2$.\n\nMethod\nCombine like surd terms inside the bracket before cubing.\n\nWorking\n1. The bracket equals $\\sqrt2+2\\sqrt2+\\sqrt2=4\\sqrt2$.\n2. $(4\\sqrt2)^3=4^3(\\sqrt2)^3=64(2\\sqrt2)$.\n※ When cubing the bracket, cube both the coefficient and the radical: $(\\sqrt2)^3=2\\sqrt2$, so the extra factor $2$ must not be omitted.\n3. Therefore the value is $128\\sqrt2$.\n\nVerification\nSquaring then multiplying gives $(4\\sqrt2)^2(4\\sqrt2)=32(4\\sqrt2)=128\\sqrt2$.\n\nChecking the options\n- A: Dividing this candidate by the bracket $4\\sqrt2$ gives $4$, whereas the bracket squared is $32$.\n- B: The bracket squared is $32$, without a factor $\\sqrt2$; completing the cube requires multiplying by another $4\\sqrt2$.\n- C: This cubes $4$ but treats $(\\sqrt2)^3$ as $\\sqrt2$.\n- D: The bracket simplifies to $4\\sqrt2$; its cube is $64(2\\sqrt2)=128\\sqrt2$.\n- E: This introduces an extra factor $2$ after correctly obtaining $128\\sqrt2$.\n\nConclusion\nTherefore the answer is D.",
+        "content.blocks.1.text": "(Source: 2026 recalled question)"
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q001-20260825-V11",
+      "sourceHash": "cf3c25af24702cb680bd197ac35be528305d7105b113c18033b225f1ac015f3e",
+      "cn": {
+        "content.title": "曲线 $C$ 的方程为 $y=18-x^2$。",
+        "content.blocks.0.text": "曲线 $C$ 的方程为 $y=18-x^2$。",
+        "content.blocks.1.text": "直线 $L$ 的方程为 $y=9$。",
+        "content.blocks.2.text": "$C$ 与 $L$ 之间所围成的面积是多少？",
+        "content.options.0.text": "$24$ 平方单位",
+        "content.options.1.text": "$30$ 平方单位",
+        "content.options.2.text": "$36$ 平方单位",
+        "content.options.3.text": "$42$ 平方单位",
+        "content.options.4.text": "$48$ 平方单位",
+        "solution.correctSolution": "已知条件:\n- 曲线 $C$ 的方程为 $y=18-x^2$。\n- 直线 $L$ 的方程为 $y=9$。\n- 所求面积由两个图像围成。\n\n解题步骤:\n1. 由 $18-x^2=9$ 求交点。得 $x^2=9$，因此 $x=-3$ 和 $x=3$。\n2. 在两值之间，曲线位于直线上方，竖直间距为 $(18-x^2)-9=9-x^2$。故\n   $A=\\int_{-3}^{3}(9-x^2)\\,dx$。\n   ※ 面积上下限来自交点，被积函数必须写成上方曲线减下方直线。\n3. 利用对称性计算：\n   $A=2\\int_0^3(9-x^2)\\,dx=2[9x-x^3/3]_0^3=2(27-9)=36$。\n\n验证:\n- 间距在 $[-3,3]$ 上非负，两端均为零，最大高度为9；因此结果36为正，且低于外接矩形面积 $6\\times9=54$。\n\n选项核对:\n- C：与 $36$ 平方单位一致。\n- A 和 B：来自将外接矩形面积54减去 $30$ 或 $24$，而非正确的 $\\int_{-3}^{3}x^2\\,dx=18$。\n- D 和 E：来自只减去 $12$ 或 $6$，使外接矩形被移除的部分太少。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "把 $\\int_{-3}^{3}x^2\\,dx$ 高估为 30 或 24，\n会从外接矩形 54 中扣除过多，分别误选 A 或 B。",
+        "solution.commonErrorCauses.1": "只计算了部分区间而把 $\\int_{-3}^{3}x^2\\,dx$ 低估为 12 或 6，\n会分别得到 42 或 48，误选 D 或 E。"
+      },
+      "en": {
+        "solution.examFocus": "Determine the integration interval from the intersections, then integrate the upper-minus-lower gap using symmetry.",
+        "solution.reviewGuidance": "When redoing the question, write the intersections $x=\\pm3$, the height $9-x^2$ and the integral $2\\int_0^3(9-x^2)\\,dx$ in order. Check the size using the bounding rectangle of area 54; if the result is not between 0 and 54 or the height is negative within the interval, recheck the function order and integration limits.",
+        "solution.commonErrorCauses.0": "Overestimating $\\int_{-3}^{3}x^2\\,dx$ as 30 or 24 subtracts too much from the bounding rectangle of area 54, incorrectly giving A or B respectively.",
+        "solution.commonErrorCauses.1": "Calculating only part of the interval and underestimating $\\int_{-3}^{3}x^2\\,dx$ as 12 or 6 gives 42 or 48, incorrectly giving D or E respectively.",
+        "solution.correctSolution": "Given:\n- Curve $C$ has equation $y=18-x^2$.\n- Line $L$ has equation $y=9$.\n- The required area is enclosed by the two graphs.\n\nSolution steps:\n1. Find the intersections from $18-x^2=9$. This gives $x^2=9$, so $x=-3$ and $x=3$.\n2. Between these values, the curve lies above the line and the vertical gap is $(18-x^2)-9=9-x^2$. Hence\n   $A=\\int_{-3}^{3}(9-x^2)\\,dx$.\n   ※ The area limits come from the intersections, and the integrand must be upper curve minus lower line.\n3. Use symmetry and evaluate:\n   $A=2\\int_0^3(9-x^2)\\,dx=2[9x-x^3/3]_0^3=2(27-9)=36$.\n\nVerification:\n- The gap is non-negative on $[-3,3]$, vanishes at both endpoints and has maximum height 9; the result 36 is therefore positive and below the bounding rectangle area $6\\times9=54$.\n\nChecking the options:\n- C: matches $36$ square units.\n- A and B: arise from subtracting $30$ or $24$ rather than the correct $\\int_{-3}^{3}x^2\\,dx=18$ from the bounding rectangle area 54.\n- D and E: arise from subtracting only $12$ or $6$, so too little of the bounding rectangle is removed.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q002-20260825-V11",
+      "sourceHash": "31c2d5977996ea6173a0cd1ebd321df025290dc6405233f3ebbff5b5ac7e7005",
+      "cn": {
+        "content.title": "方程 $3\\cos3\\theta=\\cos\\theta$ 在 $-\\pi\\leq\\theta\\leq\\pi/2$ 内有多少个解？",
+        "content.blocks.0.text": "方程 $3\\cos3\\theta=\\cos\\theta$ 在 $-\\pi\\leq\\theta\\leq\\pi/2$ 内有多少个解？",
+        "content.options.0.text": "2个解",
+        "content.options.1.text": "3个解",
+        "content.options.2.text": "4个解",
+        "content.options.3.text": "5个解",
+        "content.options.4.text": "6个解",
+        "content.options.5.text": "7个解",
+        "solution.correctSolution": "已知条件:\n- 方程为 $3\\cos3\\theta=\\cos\\theta$。\n- 解限制在闭区间 $[-\\pi,\\pi/2]$ 内。\n\n解题步骤:\n1. 代入 $\\cos3\\theta=4\\cos^3\\theta-3\\cos\\theta$：\n   $12\\cos^3\\theta-10\\cos\\theta=0$。\n2. 分解得 $2\\cos\\theta(6\\cos^2\\theta-5)=0$。因此 $\\cos\\theta=0$ 或 $\\cos\\theta=\\pm\\sqrt{5/6}$。\n3. 设 $\\alpha=\\arccos\\sqrt{5/6}$，其中 $0<\\alpha<\\pi/2$。分支 $\\cos\\theta=0$ 给出 $\\theta=-\\pi/2$ 和 $\\theta=\\pi/2$。\n4. 分支 $\\cos\\theta=\\sqrt{5/6}$ 给出 $\\theta=-\\alpha$ 和 $\\theta=\\alpha$。\n5. 分支 $\\cos\\theta=-\\sqrt{5/6}$ 在所给区间内仅有 $\\theta=-\\pi+\\alpha$；$\\pi-\\alpha$ 大于 $\\pi/2$。\n   ※ 非对称区间使最后一个分支只贡献一个根，不能把正负两侧机械配对。\n6. 因此五个不同的解为 $-\\pi/2$、$\\pi/2$、$-\\alpha$、$\\alpha$ 和 $-\\pi+\\alpha$。\n\n验证:\n- 每个列出的值均位于 $[-\\pi,\\pi/2]$ 内，且满足因式分解后的三个分支之一；排除的值 $\\pi-\\alpha$ 位于区间外。\n\n选项核对:\n- D：与完整计数 $5$ 个解一致。\n- A：仅计入来自 $\\cos\\theta=0$ 的两个根。\n- B：计入两个余弦为零的根及一个余弦为负的根，却遗漏 $\\cos\\theta=\\sqrt{5/6}$ 的两个根。\n- C：计入余弦为零和为正的分支，却遗漏 $\\theta=-\\pi+\\alpha$。\n- E：每个分支均分配两个根，错误计入 $\\pi-\\alpha$。\n- F：列出全部五个根后，又将 $\\cos\\theta=0$ 的两个值重复计数。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "因式分解后只处理 $\\cos\\theta=0$，\n会漏掉 $\\cos\\theta=\\pm\\sqrt{5/6}$ 的三个合法根而选 A。",
+        "solution.commonErrorCauses.1": "把 $\\cos\\theta=\\sqrt{5/6}$ 的两个根漏掉，\n只保留零分支与负值分支，得到 3 个根而选 B。",
+        "solution.commonErrorCauses.2": "认为负余弦在该区间没有解，\n会漏掉 $\\theta=-\\pi+\\alpha$，得到 4 个根而选 C。",
+        "solution.commonErrorCauses.3": "把 $\\pi-\\alpha$ 也列入区间，\n等于把三个分支都按两个根计数，得到 6 个根而选 E。",
+        "solution.commonErrorCauses.4": "列根时把 $\\theta=-\\pi/2$ 和 $\\theta=\\pi/2$ 各重复一次，\n会在正确的 5 个根上多算 2 个而选 F。"
+      },
+      "en": {
+        "solution.examFocus": "Factor a triple-angle equation into several cosine branches and count all solutions in an asymmetric closed interval.",
+        "solution.reviewGuidance": "When reviewing, write all three branches and mark $-\\pi/2,\\pi/2,-\\alpha,\\alpha,-\\pi+\\alpha$ separately on a number line. Check that you can explain why $\\pi-\\alpha>\\pi/2$; without this step, the negative-cosine branch cannot yet be declared to have only one root.",
+        "solution.commonErrorCauses.0": "After factorising, handling only $\\cos\\theta=0$ omits the three valid roots of $\\cos\\theta=\\pm\\sqrt{5/6}$ and gives A.",
+        "solution.commonErrorCauses.1": "Omitting both roots of $\\cos\\theta=\\sqrt{5/6}$ and retaining only the zero and negative branches gives 3 roots and B.",
+        "solution.commonErrorCauses.2": "Assuming the negative-cosine branch has no solution in this interval omits $\\theta=-\\pi+\\alpha$, giving 4 roots and C.",
+        "solution.commonErrorCauses.3": "Including $\\pi-\\alpha$ assigns two roots to all three branches, giving 6 roots and E.",
+        "solution.commonErrorCauses.4": "Repeating $\\theta=-\\pi/2$ and $\\theta=\\pi/2$ once each adds 2 to the correct 5 roots and gives F.",
+        "solution.correctSolution": "Given:\n- The equation is $3\\cos3\\theta=\\cos\\theta$.\n- Solutions are restricted to the closed interval $[-\\pi,\\pi/2]$.\n\nSolution steps:\n1. Substitute $\\cos3\\theta=4\\cos^3\\theta-3\\cos\\theta$:\n   $12\\cos^3\\theta-10\\cos\\theta=0$.\n2. Factorise to obtain $2\\cos\\theta(6\\cos^2\\theta-5)=0$. Hence $\\cos\\theta=0$ or $\\cos\\theta=\\pm\\sqrt{5/6}$.\n3. Let $\\alpha=\\arccos\\sqrt{5/6}$, where $0<\\alpha<\\pi/2$. The branch $\\cos\\theta=0$ gives $\\theta=-\\pi/2$ and $\\theta=\\pi/2$.\n4. The branch $\\cos\\theta=\\sqrt{5/6}$ gives $\\theta=-\\alpha$ and $\\theta=\\alpha$.\n5. The branch $\\cos\\theta=-\\sqrt{5/6}$ gives only $\\theta=-\\pi+\\alpha$ in the stated interval; $\\pi-\\alpha$ is greater than $\\pi/2$.\n   ※ The asymmetric interval gives only one root from the last branch; do not mechanically pair roots on the positive and negative sides.\n6. The five distinct solutions are therefore $-\\pi/2$, $\\pi/2$, $-\\alpha$, $\\alpha$ and $-\\pi+\\alpha$.\n\nVerification:\n- Each listed value lies in $[-\\pi,\\pi/2]$ and satisfies one of the three factored branches; the excluded value $\\pi-\\alpha$ lies outside the interval.\n\nChecking the options:\n- D: matches the complete count of $5$ solutions.\n- A: counts only the two roots from $\\cos\\theta=0$.\n- B: counts the two zero-cosine roots and the single negative-cosine root, but omits both roots from $\\cos\\theta=\\sqrt{5/6}$.\n- C: counts the zero-cosine and positive-cosine branches, but omits $\\theta=-\\pi+\\alpha$.\n- E: assigns two roots to every branch, incorrectly including $\\pi-\\alpha$.\n- F: counts all five roots but double-counts both values from $\\cos\\theta=0$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q003-20260825-V11",
+      "sourceHash": "25eab93ad7464e3cec0d4c06d5d39a65522c5ab28c539481e263a61fc6e789ae",
+      "cn": {
+        "content.title": "直线 $y=2x+k$ 与曲线 $y=3x^2-2x+5$ 相切。",
+        "content.blocks.0.text": "直线 $y=2x+k$ 与曲线 $y=3x^2-2x+5$ 相切。",
+        "content.blocks.1.text": "$k$ 是多少？",
+        "solution.correctSolution": "已知条件:\n- 直线为 $y=2x+k$。\n- 它与曲线 $y=3x^2-2x+5$ 相切。\n\n解题步骤:\n1. 交点处 $2x+k=3x^2-2x+5$，故 $3x^2-4x+5-k=0$。\n2. 相切要求该二次方程具有一个实重根。因此判别式为零：\n   $(-4)^2-4(3)(5-k)=0$。\n   ※ “相切”不是仅有交点，而是交点方程有重根。\n3. 化简 $16-60+12k=0$，得 $12k=44$ 和 $k=11/3$。\n\n验证:\n- 当 $k=11/3$ 时，二次方程为 $3x^2-4x+4/3=0$，乘以3后为 $(3x-2)^2=0$，重合交点明确可见。\n\n选项核对:\n- G：与 $k=\\frac{11}{3}$ 一致。\n- A、B、C、D、E 和 F：分别给出判别式 $-68,-56,-32,-20,-8$ 和 $-4$，对应各直线均不与抛物线相交。\n- H：给出判别式 $4>0$，直线与抛物线相交于两个不同点，而非相切。\n\n结论:\n因此答案为 G。",
+        "solution.commonErrorCauses.0": "只把直线与抛物线联立，却没有施加重根条件，\n会把 A–F 这些判别式为负的参数误当成可行值；它们对应没有实交点。",
+        "solution.commonErrorCauses.1": "把“有实交点”误当成“相切”，\n会选判别式为 $4$ 的 H；两个不同实根表示相交两次，必须改用 $\\Delta=0$。"
+      },
+      "en": {
+        "solution.examFocus": "Convert tangency into a zero-discriminant condition for the quadratic intersection equation.",
+        "solution.reviewGuidance": "When redoing the question, retain two checkable equations: the intersection equation $3x^2-4x+5-k=0$ and the tangency condition $\\Delta=0$. Finally substitute the obtained $k$ and rewrite as the square $(3x-2)^2=0$; the check is complete only when an explicit repeated root is obtained.",
+        "solution.commonErrorCauses.0": "Equating the line and parabola without imposing a repeated-root condition incorrectly treats the negative-discriminant parameters A–F as feasible; they have no real intersections.",
+        "solution.commonErrorCauses.1": "Mistaking 'has a real intersection' for 'is tangent' selects H with discriminant $4$; two distinct real roots mean two intersections, so use $\\Delta=0$.",
+        "solution.correctSolution": "Given:\n- The line is $y=2x+k$.\n- It is tangent to the curve $y=3x^2-2x+5$.\n\nSolution steps:\n1. At an intersection, $2x+k=3x^2-2x+5$, so $3x^2-4x+5-k=0$.\n2. Tangency requires this quadratic to have one repeated real root. Therefore its discriminant is zero:\n   $(-4)^2-4(3)(5-k)=0$.\n   ※ Tangency requires a repeated root of the intersection equation, rather than just an intersection.\n3. Simplify $16-60+12k=0$ to obtain $12k=44$ and $k=11/3$.\n\nVerification:\n- For $k=11/3$, the quadratic is $3x^2-4x+4/3=0$, or $(3x-2)^2=0$ after multiplying by 3, so the repeated intersection is explicit.\n\nChecking the options:\n- G: matches $k=\\frac{11}{3}$.\n- A, B, C, D, E and F: give discriminants $-68,-56,-32,-20,-8$ and $-4$ respectively, so each corresponding line misses the parabola.\n- H: gives discriminant $4>0$, so the line cuts the parabola at two distinct points rather than touching it.\n\nConclusion:\nTherefore the answer is G."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q004-20260825-V11",
+      "sourceHash": "6f20cf8a019e850f7131042e299b2722db150afdfb29161329c000db341282f2",
+      "cn": {
+        "content.title": "一个等差数列的第9项是第1项的三倍。",
+        "content.blocks.0.text": "一个等差数列的第9项是第1项的三倍。",
+        "content.blocks.1.text": "第7项比第3项的两倍小6。",
+        "content.blocks.2.text": "第5项是多少？",
+        "solution.correctSolution": "已知条件:\n- 对于该等差数列，$T_9=3T_1$。\n- 此外，$T_7=2T_3-6$。\n- 所求项为 $T_5$。\n\n解题步骤:\n1. 设首项为 $a$，公差为 $d$，则 $T_n=a+(n-1)d$。\n2. 由 $T_9=3T_1$，得 $a+8d=3a$，因此 $a=4d$。\n3. 由 $T_7=2T_3-6$，得 $a+6d=2(a+2d)-6$，因此 $a=2d+6$。\n4. 令 $a$ 的两个表达式相等：$4d=2d+6$。于是 $d=3$ 和 $a=12$。\n5. 因此 $T_5=a+4d=12+12=24$。\n   ※ 先求出 $a,d$，再回到题目指定的第五项。\n\n验证:\n- 当 $a=12$、$d=3$ 时，$T_9=36=3T_1$ 且 $T_7=30=2T_3-6$。\n\n选项核对:\n- D：与 $T_5=24$ 一致。\n- A、B 和 C：分别为 $T_1,T_2$ 和 $T_3$，停在了所求项之前。\n- E 和 F：分别为 $T_6$ 和 $T_7$，超过了所求项。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "联立得到 $a=12,d=3$ 后停在前几项，\n会把 $T_1,T_2,T_3$ 误报为 A、B、C；应继续代入 $n=5$。",
+        "solution.commonErrorCauses.1": "把目标下标 5 错读成 6 或 7，\n会分别得到 27 或 30，误选 E 或 F。"
+      },
+      "en": {
+        "solution.examFocus": "Use the general term to form simultaneous equations from two arithmetic-progression conditions, then find the specified term.",
+        "solution.reviewGuidance": "Write the two verbal conditions as equations involving only $a,d$, noting which term each comes from. A self-check should give $a=12,d=3$ and allow you to list $T_1,T_2,T_3,T_5,T_6,T_7$ in order, confirming that neighbouring terms in the options are not the target.",
+        "solution.commonErrorCauses.0": "After obtaining $a=12,d=3$, stopping at earlier terms reports $T_1,T_2,T_3$ as A, B and C; continue by substituting $n=5$.",
+        "solution.commonErrorCauses.1": "Misreading target index 5 as 6 or 7 gives 27 or 30 and incorrectly selects E or F respectively.",
+        "solution.correctSolution": "Given:\n- For the arithmetic progression, $T_9=3T_1$.\n- Also, $T_7=2T_3-6$.\n- The required term is $T_5$.\n\nSolution steps:\n1. Let the first term be $a$ and the common difference be $d$, so $T_n=a+(n-1)d$.\n2. From $T_9=3T_1$, obtain $a+8d=3a$, hence $a=4d$.\n3. From $T_7=2T_3-6$, obtain $a+6d=2(a+2d)-6$, hence $a=2d+6$.\n4. Equate the two expressions for $a$: $4d=2d+6$. Thus $d=3$ and $a=12$.\n5. Therefore $T_5=a+4d=12+12=24$.\n   ※ Find $a,d$ first, then return to the fifth term specified in the question.\n\nVerification:\n- With $a=12$ and $d=3$, $T_9=36=3T_1$ and $T_7=30=2T_3-6$.\n\nChecking the options:\n- D: matches $T_5=24$.\n- A, B and C: are $T_1,T_2$ and $T_3$ respectively, so they stop before the requested term.\n- E and F: are $T_6$ and $T_7$ respectively, so they move past the requested term.\n\nConclusion:\nTherefore the answer is D."
+      }
+    }
+  ]
+}

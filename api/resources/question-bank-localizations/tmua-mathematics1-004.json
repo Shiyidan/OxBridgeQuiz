@@ -1,0 +1,887 @@
+{
+  "examType": "TMUA",
+  "subjectCode": "210000",
+  "questions": [
+    {
+      "code": "QB-TMUA-MATHEMATICS1-D4E57257E5CB",
+      "sourceHash": "b882bcd18f349b4ef190f50eb2e22fb8afa08fa01659a243e4fcb66c7a8d047c",
+      "cn": {
+        "content.title": "数列由$a_1=1$和$a_{n+1}=2a_n+n$定义，其中$n\\geq1$。求$a_5$。",
+        "content.blocks.0.text": "数列由$a_1=1$和$a_{n+1}=2a_n+n$定义，其中$n\\geq1$。求$a_5$。",
+        "content.options.0.text": "$36$",
+        "content.options.1.text": "$38$",
+        "content.options.2.text": "$40$",
+        "content.options.3.text": "$42$",
+        "content.options.4.text": "$44$",
+        "solution.examFocus": "递推式中下标与当前项的同步更新",
+        "solution.reviewGuidance": "每次先确认当前的 $n$，再由 $a_n$ 计算 $a_{n+1}$。新题给出递推初值并询问较后项时，先列出每次更新所用的下标。递推式中的 $n$ 随步骤变化，不能在相邻两步重复使用。",
+        "solution.commonErrorCauses.0": "接受 36 为第五项，却没有逐项核对递推计算所得的 42。",
+        "solution.commonErrorCauses.1": "接受 38 为第五项，却没有逐项核对递推计算所得的 42。",
+        "solution.commonErrorCauses.2": "接受 40 为第五项，却没有逐项核对递推计算所得的 42。",
+        "solution.commonErrorCauses.3": "接受 44 为第五项，却没有逐项核对递推计算所得的 42。",
+        "solution.correctSolution": "已知条件:\n- 数列由$a_1=1$和$a_{n+1}=2a_n+n$定义，其中$n\\geq1$。\n\n解题步骤:\n1. 每次均使用当前下标代入递推式：$a_2=2(1)+1=3$、$a_3=2(3)+2=8$、$a_4=2(8)+3=19$，以及$a_5=2(19)+4=42$。\n   ※ 执行“逐项执行递推并同步更新下标”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- D：对应$42$。\n- A：36 小于逐项递推得到的 42，不满足第五项的计算结果。\n- B：38 不等于最后一步计算所得的 42。\n- C：40 不等于最后一步计算所得的 42。\n- E：44 大于逐项递推得到的 42。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Updating the index and current term together in a recurrence",
+        "solution.reviewGuidance": "At each step, first identify the current $n$, then use $a_n$ to calculate $a_{n+1}$. When an initial value and a recurrence are given and a later term is required, list the index used in every update. The $n$ in the recurrence changes at each step and must not be reused in two successive updates.",
+        "solution.commonErrorCauses.0": "Accepting 36 as the fifth term without checking the recurrence term by term, which gives 42.",
+        "solution.commonErrorCauses.1": "Accepting 38 as the fifth term without checking the recurrence term by term, which gives 42.",
+        "solution.commonErrorCauses.2": "Accepting 40 as the fifth term without checking the recurrence term by term, which gives 42.",
+        "solution.commonErrorCauses.3": "Accepting 44 as the fifth term without checking the recurrence term by term, which gives 42.",
+        "solution.correctSolution": "Given information:\n- A sequence is defined by $a_1=1$ and $a_{n+1}=2a_n+n$ for $n\\geq1$.\n\nSolution steps:\n1. Apply the recurrence with the current index each time: $a_2=2(1)+1=3$, $a_3=2(3)+2=8$, $a_4=2(8)+3=19$, and $a_5=2(19)+4=42$.\n   ※ Apply the method of applying the recurrence term by term while updating the index, recording the conditions used and the conclusion reached at this step.\n\nChecking the options:\n- D: matches $42$.\n- A: 36 is below the fifth term, 42, obtained by applying the recurrence.\n- B: 38 differs from the result of the final update, 42.\n- C: 40 differs from the result of the final update, 42.\n- E: 44 is above the fifth term, 42, obtained by applying the recurrence.\n\nConclusion:\nTherefore, the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-D6C4E3135032",
+      "sourceHash": "86f46f070af0a2c83330701800bcba6e66ab8fc6638e41c1fda66c9fae5312f6",
+      "cn": {
+        "content.title": "事件$A$和$B$满足$P(A)=0.35$及$P(B)=0.60$。哪个区间包含$P(A\\cap B)$的所有可能值，且不存在更小的这样的区间？",
+        "content.blocks.0.text": "事件$A$和$B$满足$P(A)=0.35$及$P(B)=0.60$。哪个区间包含$P(A\\cap B)$的所有可能值，且不存在更小的这样的区间？",
+        "content.options.0.text": "$[0,0.21]$",
+        "content.options.1.text": "$[0,0.35]$",
+        "content.options.2.text": "$[0.05,0.35]$",
+        "content.options.3.text": "$[0.21,0.35]$",
+        "content.options.4.text": "$[0.35,0.60]$",
+        "solution.examFocus": "求两个事件交概率的最紧区间",
+        "solution.reviewGuidance": "交集概率的最紧通用界为 $\\max(0,P(A)+P(B)-1)\\le P(A\\cap B)\\le\\min(P(A),P(B))$。新题只给边际概率而未说明独立时，先写交集的通用上下界。乘积 $P(A)P(B)$ 只有在独立时才是交概率，不能当界限。",
+        "solution.commonErrorCauses.0": "假设独立并把乘积当成上界",
+        "solution.commonErrorCauses.1": "误把 0.05 当作下界，没有检查两事件互斥时交集概率可为零。",
+        "solution.commonErrorCauses.2": "再次把独立乘积当作下端点",
+        "solution.commonErrorCauses.3": "误以为交集至少等于较小事件",
+        "solution.correctSolution": "已知条件:\n- 事件满足$P(A)=0.35$及$P(B)=0.60$。\n\n解题步骤:\n1. 交集概率不能大于较小事件的概率，因此$P(A\\cap B)\\leq0.35$。\n   ※ 执行“应用交集通用界并验证端点可达”，并记录该步使用的条件与所得结论。\n2. 又有$P(A\\cap B)\\geq P(A)+P(B)-1=-0.05$，且概率非负，所以下界为$0$。\n   ※ 执行“应用交集通用界并验证端点可达”，并记录该步使用的条件与所得结论。\n3. $0$与$0.35$均可达到，因此精确区间为$[0,0.35]$。\n   ※ 执行“应用交集通用界并验证端点可达”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- B：对应$[0,0.35]$。\n- A：假设事件独立，将$0.35\\cdot0.60=0.21$作为上界。\n- C：把 0.05 当作下界，排除了两事件互斥时可达到的零交集概率。\n- D：同样假设事件独立，并据此取下端点。\n- E：认为交集概率至少与较小事件的概率一样大。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Finding the tightest interval for the probability of an intersection",
+        "solution.reviewGuidance": "The tightest general bounds for the probability of an intersection are $\\max(0,P(A)+P(B)-1)\\le P(A\\cap B)\\le\\min(P(A),P(B))$. When only marginal probabilities are given and independence is not stated, first write down the general lower and upper bounds. The product $P(A)P(B)$ equals the intersection probability only under independence; it is not a general bound.",
+        "solution.commonErrorCauses.0": "Assuming independence and treating the product as an upper bound.",
+        "solution.commonErrorCauses.1": "Taking 0.05 as a lower bound without checking that disjoint events can have intersection probability zero.",
+        "solution.commonErrorCauses.2": "Again using the independence product as the lower endpoint.",
+        "solution.commonErrorCauses.3": "Incorrectly assuming that the intersection is at least as large as the smaller event.",
+        "solution.correctSolution": "Given information:\n- The events satisfy $P(A)=0.35$ and $P(B)=0.60$.\n\nSolution steps:\n1. The intersection cannot exceed the smaller event probability, so $P(A\\cap B)\\leq0.35$.\n   ※ Apply the method of applying the general intersection bounds and verifying that the endpoints are attainable, recording the conditions used and the conclusion reached at this step.\n2. Also $P(A\\cap B)\\geq P(A)+P(B)-1=-0.05$, and probabilities are non-negative, so the lower bound is $0$.\n   ※ Apply the method of applying the general intersection bounds and verifying that the endpoints are attainable, recording the conditions used and the conclusion reached at this step.\n3. Both $0$ and $0.35$ are attainable, giving the exact interval $[0,0.35]$.\n   ※ Apply the method of applying the general intersection bounds and verifying that the endpoints are attainable, recording the conditions used and the conclusion reached at this step.\n\nChecking the options:\n- B: matches $[0,0.35]$.\n- A: Assumes independence and uses $0.35\\cdot0.60=0.21$ as an upper bound.\n- C: Taking 0.05 as the lower bound excludes zero, which is attainable when the events are disjoint.\n- D: Again assumes independence for the lower endpoint.\n- E: Treats the intersection as at least as large as the smaller event.\n\nConclusion:\nTherefore, the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-D9047D8605A7",
+      "sourceHash": "d7a4577e218ffeaac25afb69cb373fecaca3f07ccef9306bbe333b2b8a4e7b97",
+      "cn": {
+        "content.title": "设$f(x)=x^2+px+q$，其中$p$和$q$为实数。已知$f(-1)>0$、$f(0)<0$和$f(2)>0$。下列哪些陈述一定成立？",
+        "content.blocks.0.text": "设$f(x)=x^2+px+q$，其中$p$和$q$为实数。已知$f(-1)>0$、$f(0)<0$和$f(2)>0$。下列哪些陈述一定成立？",
+        "content.blocks.1.text": "I $f(x)=0$有两个不同的实根。",
+        "content.blocks.2.text": "II  $q<0$.",
+        "content.blocks.3.text": "III  $p<0$.",
+        "content.options.0.text": "均不一定成立",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II、III 均成立",
+        "solution.examFocus": "由函数值符号判断二次根与系数陈述",
+        "solution.reviewGuidance": "符号跨越给出不同区间内的根，而 $f(0)$ 直接给出常数项；其余系数需用反例检验。声明题同时给函数值与系数时，先提取直接等式，再用连续性处理根的存在性。符号变化能保证区间内至少一根；本题还利用二次函数最多有两个实根。",
+        "solution.commonErrorCauses.0": "选择 A 时，\n同时忽略两侧符号变化和 $q=f(0)$。",
+        "solution.commonErrorCauses.1": "选择 B 时，\n只使用连续性而漏掉 $f(0)=q$。",
+        "solution.commonErrorCauses.2": "选择 C 时，\n只读出 $q<0$，没有利用零点两侧的符号变化。",
+        "solution.commonErrorCauses.3": "选择 D 时，\n无依据认定 $p$ 的符号并舍弃两个必然结论。",
+        "solution.commonErrorCauses.4": "选择 F 时，\n由根的位置错误推出 $p<0$。",
+        "solution.commonErrorCauses.5": "选择 G 时，\n保留非必然陈述 III 却漏掉二根结论。",
+        "solution.commonErrorCauses.6": "选择 H 时，\n没有用允许的二次函数反例检验陈述 III。",
+        "solution.correctSolution": "已知条件:\n- 设$f(x)=x^2+px+q$，其中$p$和$q$为实数。已知$f(-1)>0$、$f(0)<0$和$f(2)>0$。\n\n解题步骤:\n1. 由连续性，在$(-1,0)$和$(0,2)$中各有一个根，所以 I 成立，且两根不同。\n2. 又有$q=f(0)<0$，所以 II 成立。\n   ※ 两个不相交区间中的符号变化保证得到两个不同的根。\n3. III 不一定成立：$f(x)=x^2+x-1$满足三个不等式，但有$p=1>0$。\n\n选项核对:\n- E：对应仅 I 和 II 成立。\n- A：既忽略了介值论证，也忽略了直接恒等式$q=f(0)$。\n- B：使用了连续性，却忽略了$f(0)=q$。\n- C：只看出$q<0$，没有利用零点两侧的符号变化。\n- D：无依据地推断$p$的符号，并否定两个必然结论。\n- F：认为根的位置必然推出$p<0$。\n- G：保留了没有依据的陈述 III，却遗漏了有两个根的结论。\n- H：未经反例检验便接受 III，例如没有检验$x^2+x-1$。\n\n结论:\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": "Using signs of function values to determine quadratic roots and statements about coefficients",
+        "solution.reviewGuidance": "Sign changes locate roots in different intervals, while $f(0)$ directly identifies the constant term; claims about the other coefficients must be tested with counterexamples. When statement questions give both function values and coefficients, first extract direct equalities, then use continuity to establish roots. A sign change guarantees at least one root in an interval; this problem also uses the fact that a quadratic has at most two real roots.",
+        "solution.commonErrorCauses.0": "Choosing A:\nignoring both the sign changes on either side and $q=f(0)$.",
+        "solution.commonErrorCauses.1": "Choosing B:\nusing continuity but overlooking $f(0)=q$.",
+        "solution.commonErrorCauses.2": "Choosing C:\nreading only $q<0$ and not using the sign changes on either side of zero.",
+        "solution.commonErrorCauses.3": "Choosing D:\nasserting an unsupported sign for $p$ and discarding two necessary conclusions.",
+        "solution.commonErrorCauses.4": "Choosing F:\nincorrectly inferring $p<0$ from the positions of the roots.",
+        "solution.commonErrorCauses.5": "Choosing G:\nretaining the non-guaranteed statement III while omitting the two-root conclusion.",
+        "solution.commonErrorCauses.6": "Choosing H:\nfailing to test statement III using an admissible quadratic counterexample.",
+        "solution.correctSolution": "Given information:\n- Let $f(x)=x^2+px+q$, where $p$ and $q$ are real. It is known that $f(-1)>0$, $f(0)<0$ and $f(2)>0$.\n\nSolution steps:\n1. Continuity gives one root in $(-1,0)$ and another in $(0,2)$, so I is true and the roots are distinct.\n2. Also $q=f(0)<0$, so II is true.\n   ※ Sign changes in two disjoint intervals guarantee two distinct roots.\n3. III need not hold: $f(x)=x^2+x-1$ satisfies all three inequalities but has $p=1>0$.\n\nChecking the options:\n- E: matches I and II only.\n- A: Ignores both the intermediate value argument and the direct identity $q=f(0)$.\n- B: Uses continuity but overlooks that $f(0)=q$.\n- C: Reads $q<0$ but does not use the sign changes on both sides of zero.\n- D: Infers an unsupported sign for $p$ and rejects the two forced conclusions.\n- F: Treats the position of the roots as forcing $p<0$.\n- G: Keeps the unsupported statement III while omitting the two-root conclusion.\n- H: Assumes III without testing a counterexample such as $x^2+x-1$.\n\nConclusion:\nTherefore, the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-DA35DE8463B8",
+      "sourceHash": "b7320b636f8350ea3be8e5d178ee9f33c5f36c3a5fdf8d3db0536caf17385e7c",
+      "cn": {
+        "content.title": "图中给出了$y=f(x)$的图像。下列哪个式子是$f(x)$？",
+        "content.blocks.0.text": "图中给出了$y=f(x)$的图像。下列哪个式子是$f(x)$？",
+        "content.blocks.1.alt": "开口向上的抛物线坐标图，顶点为 (2, -3)，y 轴截距为 1。",
+        "content.options.0.text": "$(x+2)^2-3$",
+        "content.options.1.text": "$(x-2)^2-3$",
+        "content.options.2.text": "$(x-2)^2+3$",
+        "content.options.3.text": "$-(x-2)^2-3$",
+        "content.options.4.text": "$x^2-2x-3$",
+        "content.images.0.alt": "开口向上的抛物线坐标图，顶点为 (2, -3)，y 轴截距为 1。",
+        "content.images.0.svg.text.0": "开口向上的抛物线坐标图，顶点为 (2, -3)，y 轴截距为 1。",
+        "solution.examFocus": "由顶点与开口方向识别抛物线解析式",
+        "solution.reviewGuidance": "顶点式直接编码水平、竖直平移和开口方向，再用图上一点确认伸缩系数。看到抛物线图和顶点坐标时，优先与 $a(x-h)^2+k$ 对照。仅凭顶点不能确定伸缩系数，仍需另一个点或其他尺度信息。",
+        "solution.commonErrorCauses.0": "选择 A 时，\n把水平平移方向反转，使顶点落在错误横坐标。",
+        "solution.commonErrorCauses.1": "选择 C 时，\n把竖直平移由向下改成向上。",
+        "solution.commonErrorCauses.2": "选择 D 时，\n顶点正确但把抛物线开口方向反转。",
+        "solution.commonErrorCauses.3": "选择 E 时，\n展开或配方错误，所得顶点与图示不符。",
+        "solution.correctSolution": "已知条件:\n- 图中是一条开口向上的抛物线，顶点为$(2,-3)$，且经过点$(0,1)$。\n\n解题步骤:\n1. 图像开口向上，顶点为$(2,-3)$，因此顶点式为$(x-2)^2-3$。\n2. 该式还给出$f(0)=1$，与图中标注的截距相符。\n   ※ 括号内符号与顶点横坐标方向相反。\n\n选项核对:\n- B：对应$(x-2)^2-3$。\n- A：把水平平移方向反转，使顶点变为$(-2,-3)$。\n- C：把图像向上平移，而不是向下平移。\n- D：顶点正确，但开口方向相反。\n- E：展开错误，其顶点为$(1,-4)$，而非$(2,-3)$。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Identifying a parabola from its vertex and opening direction",
+        "solution.reviewGuidance": "Vertex form directly expresses horizontal and vertical translations and the opening direction; use another point to confirm the scale factor. When the vertex of a parabola is given on a graph, compare it first with $a(x-h)^2+k$. The vertex alone does not determine the scale factor, so another point or other scale information is still needed.",
+        "solution.commonErrorCauses.0": "Choosing A:\nreversing the direction of horizontal translation and placing the vertex at the wrong horizontal coordinate.",
+        "solution.commonErrorCauses.1": "Choosing C:\nchanging the vertical translation from downwards to upwards.",
+        "solution.commonErrorCauses.2": "Choosing D:\nusing the correct vertex but reversing the opening direction.",
+        "solution.commonErrorCauses.3": "Choosing E:\nexpanding or completing the square incorrectly, so the resulting vertex does not match the diagram.",
+        "solution.correctSolution": "Given information:\n- The diagram shows an upward-opening parabola with vertex $(2,-3)$ and the point $(0,1)$.\n\nSolution steps:\n1. The graph opens upwards and has vertex $(2,-3)$, so its vertex form is $(x-2)^2-3$.\n2. This also gives $f(0)=1$, matching the labelled intercept.\n   ※ The sign inside the brackets is opposite to the sign of the vertex horizontal coordinate.\n\nChecking the options:\n- B: matches $(x-2)^2-3$.\n- A: Reflects the horizontal translation and places the vertex at $(-2,-3)$.\n- C: Moves the graph up rather than down.\n- D: Uses the correct vertex but reverses the opening direction.\n- E: Expands incorrectly: it has vertex $(1,-4)$, not $(2,-3)$.\n\nConclusion:\nTherefore, the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-DADC8B5A9940",
+      "sourceHash": "a0d2d4d5d6e3cbe981d6894b8d02d1aab1465d363d5a715a3f264cff45065fe4",
+      "cn": {
+        "content.title": "哪个方程是关于$x$的恒等式？",
+        "content.blocks.0.text": "哪个方程是关于$x$的恒等式？",
+        "content.options.0.text": "$(x+2)^2-(x-2)^2=8x$",
+        "content.options.1.text": "$(x+2)^2=x^2+4$",
+        "content.options.2.text": "$x(x+1)=x^2+1$",
+        "content.options.3.text": "$(x-3)(x+3)=x^2+9$",
+        "content.options.4.text": "$2(x+1)=2x+1$",
+        "solution.examFocus": "恒等式判定与代数解答首错",
+        "solution.reviewGuidance": "代数变形可产生候选；最终解必须满足原定义域。解含分母方程时首行记录排除值，末步核验候选。得到被排除候选不一定是该行代数错误，接受它才是逻辑错误。",
+        "solution.commonErrorCauses.0": "选择 B 时，\n展开平方时漏掉中间项。",
+        "solution.commonErrorCauses.1": "选择 C 时，\n把乘积项 $x$ 换成常数 $1$。",
+        "solution.commonErrorCauses.2": "选择 D 时，\n平方差中把 $-9$ 写成 $+9$。",
+        "solution.commonErrorCauses.3": "选择 E 时，\n没有把系数 $2$ 分配给常数。",
+        "solution.correctSolution": "已知条件:\n- 哪个方程是关于$x$的恒等式？以上内容给出了全部可见条件及所求结论。\n\n解题步骤:\n1. 展开 A 得$(x^2+4x+4)-(x^2-4x+4)=8x$，它对每个实数$x$均成立。对一般的$x$，其他选项的等式两边均相差一个非零项。\n   ※ 判断并计算“恒等式”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- A：对应$(x+2)^2-(x-2)^2=8x$。\n- B：遗漏了中间项$4x$。\n- C：把乘积项$x$替换为$1$。\n- D：在平方差中使用$+9$，而不是$-9$。\n- E：没有把$2$分配给常数项。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Checking identities and locating the first error in an algebraic solution",
+        "solution.reviewGuidance": "Algebraic transformations can produce candidates, but a final solution must belong to the original domain. For an equation with denominators, record excluded values at the start and check the candidates at the end. Obtaining an excluded candidate need not be an algebraic error on that line; accepting it as a solution is the logical error.",
+        "solution.commonErrorCauses.0": "Choosing B:\nomitting the middle term when expanding a square.",
+        "solution.commonErrorCauses.1": "Choosing C:\nreplacing the product term $x$ with the constant $1$.",
+        "solution.commonErrorCauses.2": "Choosing D:\nreplacing $-9$ with $+9$ in a difference of squares.",
+        "solution.commonErrorCauses.3": "Choosing E:\nfailing to distribute the coefficient $2$ to the constant.",
+        "solution.correctSolution": "Given information:\n- Which equation is an identity in $x$? The preceding text is the complete visible condition set and requested conclusion.\n\nSolution steps:\n1. Expanding A gives $(x^2+4x+4)-(x^2-4x+4)=8x$, true for every real $x$. Each other option differs by a nonzero term for general $x$.\n   ※ Identify and calculate the key relationships for identities, distinguishing the first specific error behind each distractor.\n\nChecking the options:\n- A: matches $(x+2)^2-(x-2)^2=8x$.\n- B: Omits the middle term $4x$.\n- C: Replaces the product term $x$ by $1$.\n- D: Uses $+9$ instead of $-9$ in a difference of squares.\n- E: Fails to distribute $2$ to the constant.\n\nConclusion:\nTherefore, the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-DD9920DB9C79",
+      "sourceHash": "7f4b8770362cae7aee1866791db8c7aa102745ccf76575e22deddb071a98113b",
+      "cn": {
+        "content.title": "示意图未按比例绘制。已知$AD=AE$，求$\\angle BAC$的大小。",
+        "content.blocks.0.text": "示意图未按比例绘制。已知$AD=AE$，求$\\angle BAC$的大小。",
+        "content.blocks.1.alt": "三角形 ABC 中，D 在 AB 上，E 在 AC 上。通过 F、B、C 的直线与 DE 平行。角 BDE 和 DBF 分别标为 (3x+60)° 和 (5x+30)°。",
+        "content.options.0.text": "$15^\\circ$",
+        "content.options.1.text": "$30^\\circ$",
+        "content.options.2.text": "$75^\\circ$",
+        "content.options.3.text": "$105^\\circ$",
+        "content.options.4.text": "$150^\\circ$",
+        "content.images.0.alt": "三角形 ABC 中，D 在 AB 上，E 在 AC 上。通过 F、B、C 的直线与 DE 平行。角 BDE 和 DBF 分别标为 (3x+60)° 和 (5x+30)°。",
+        "content.images.0.svg.text.0": "三角形 ABC 中，D 在 AB 上，E 在 AC 上。通过 F、B、C 的直线与 DE 平行。角 BDE 和 DBF 分别标为 (3x+60)° 和 (5x+30)°。",
+        "solution.examFocus": "平行线、邻补角与等腰三角形角追踪",
+        "solution.reviewGuidance": "解出标注角后先取邻补角，再利用等腰三角形两底角相等完成角和。新题同时含平行线和等腰条件时，先标明每个角属于外角还是内角。解得的 $x$ 不是所求角；标注钝角也不能直接当作三角形内角。",
+        "solution.commonErrorCauses.0": "把中间变量 $x=15$ 当作所求角",
+        "solution.commonErrorCauses.1": "停在 $\\angle ADE=75^\\circ$ 而未完成角和",
+        "solution.commonErrorCauses.2": "把外侧钝角 $105^\\circ$ 当作内角",
+        "solution.commonErrorCauses.3": "把 $x=15$ 误当作等腰三角形底角",
+        "solution.correctSolution": "已知条件:\n- 图中给出$DE\\parallel FC$、$AD=AE$，以及共线点$A,D,B$和共线点$A,E,C$，两个标注角分别为$(3x+60)^\\circ$和$(5x+30)^\\circ$。\n\n解题步骤:\n1. 由$DE\\parallel FC$，可知图中标注的内错角相等。\n   ※ 执行“按角的身份顺序完成平行线与等腰角追踪”，并记录该步使用的条件与所得结论。\n2. 因此$3x+60=5x+30$，得$x=15$，两个标注钝角均为$105^\\circ$。\n   ※ 执行“按角的身份顺序完成平行线与等腰角追踪”，并记录该步使用的条件与所得结论。\n3. 由于$A,D,B$共线，所以$\\angle ADE=180^\\circ-105^\\circ=75^\\circ$。\n   ※ 执行“按角的身份顺序完成平行线与等腰角追踪”，并记录该步使用的条件与所得结论。\n4. 已知$AD=AE$，故三角形$ADE$为等腰三角形，因此$\\angle AED=75^\\circ$。\n   ※ 执行“按角的身份顺序完成平行线与等腰角追踪”，并记录该步使用的条件与所得结论。\n5. 所以$\\angle DAE=180^\\circ-75^\\circ-75^\\circ=30^\\circ$。\n   ※ 执行“按角的身份顺序完成平行线与等腰角追踪”，并记录该步使用的条件与所得结论。\n6. 由于$D$在$AB$上，且$E$在$AC$上，因此$\\angle DAE=\\angle BAC$。\n   ※ 执行“按角的身份顺序完成平行线与等腰角追踪”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- B：对应$30^\\circ$。\n- A：解出$3x+60=5x+30$后即停止，把$x=15$作为答案，而没有求题目所问的角。\n- C：只报告$\\angle ADE=180^\\circ-105^\\circ=75^\\circ$，没有继续利用等腰三角形$ADE$的内角和。\n- D：报告了图中标注的钝角$3x+60=105^\\circ$，没有先求出 D 点处它的补角。\n- E：把求得的$x=15$当作三角形$ADE$的两个相等底角，得到$180^\\circ-2(15^\\circ)=150^\\circ$。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Angle chasing with parallel lines, supplementary angles and isosceles triangles",
+        "solution.reviewGuidance": "After finding the marked angle, take its supplement, then use the equal base angles of an isosceles triangle and the angle sum. When a problem combines parallel lines and equal sides, first identify which angles are exterior and which are interior. The solved value of $x$ is not the requested angle, and the marked obtuse angle is not directly an interior angle of the triangle.",
+        "solution.commonErrorCauses.0": "Reporting the intermediate variable $x=15$ as the required angle.",
+        "solution.commonErrorCauses.1": "Stopping at $\\angle ADE=75^\\circ$ without completing the angle sum.",
+        "solution.commonErrorCauses.2": "Treating the exterior obtuse angle $105^\\circ$ as an interior angle.",
+        "solution.commonErrorCauses.3": "Mistaking $x=15$ for a base angle of the isosceles triangle.",
+        "solution.correctSolution": "Given information:\n- The diagram gives $DE\\parallel FC$, $AD=AE$, collinear points $A,D,B$ and $A,E,C$, and marked angles $(3x+60)^\\circ$ and $(5x+30)^\\circ$.\n\nSolution steps:\n1. Since $DE\\parallel FC$, the marked alternate interior angles are equal.\n   ※ Apply the method of tracking the relevant angles in order using parallel lines and an isosceles triangle, recording the conditions used and the conclusion reached at this step.\n2. Hence $3x+60=5x+30$, so $x=15$ and each marked obtuse angle is $105^\\circ$.\n   ※ Apply the method of tracking the relevant angles in order using parallel lines and an isosceles triangle, recording the conditions used and the conclusion reached at this step.\n3. As $A,D,B$ are collinear, $\\angle ADE=180^\\circ-105^\\circ=75^\\circ$.\n   ※ Apply the method of tracking the relevant angles in order using parallel lines and an isosceles triangle, recording the conditions used and the conclusion reached at this step.\n4. The given $AD=AE$ makes triangle $ADE$ isosceles, so $\\angle AED=75^\\circ$.\n   ※ Apply the method of tracking the relevant angles in order using parallel lines and an isosceles triangle, recording the conditions used and the conclusion reached at this step.\n5. Therefore $\\angle DAE=180^\\circ-75^\\circ-75^\\circ=30^\\circ$.\n   ※ Apply the method of tracking the relevant angles in order using parallel lines and an isosceles triangle, recording the conditions used and the conclusion reached at this step.\n6. Since $D$ lies on $AB$ and $E$ lies on $AC$, $\\angle DAE=\\angle BAC$.\n   ※ Apply the method of tracking the relevant angles in order using parallel lines and an isosceles triangle, recording the conditions used and the conclusion reached at this step.\n\nChecking the options:\n- B: matches $30^\\circ$.\n- A: Stops after solving $3x+60=5x+30$ and reports $x=15$ instead of the requested angle.\n- C: Reports $\\angle ADE=180^\\circ-105^\\circ=75^\\circ$ without completing the angle sum in isosceles triangle $ADE$.\n- D: Reports the marked obtuse angle $3x+60=105^\\circ$ instead of first taking its supplement at D.\n- E: Uses the solved value $x=15$ as each equal base angle of triangle $ADE$, giving $180^\\circ-2(15^\\circ)=150^\\circ$.\n\nConclusion:\nTherefore, the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-DEF9B97588C5",
+      "sourceHash": "264f47860f5b9ae75757cfc2f36ed459a12cdaab14b88c41a7fcb346bf3c171d",
+      "cn": {
+        "content.title": "对非零的$x$和$y$，化简$\\frac{(x^3y^{-2})^2}{x^{-1}y}$。",
+        "content.blocks.0.text": "对非零的$x$和$y$，化简$\\frac{(x^3y^{-2})^2}{x^{-1}y}$。",
+        "content.options.0.text": "$\\frac{x^5}{y^3}$",
+        "content.options.1.text": "$\\frac{x^5}{y^5}$",
+        "content.options.2.text": "$\\frac{x^7}{y^3}$",
+        "content.options.3.text": "$\\frac{x^7}{y^5}$",
+        "content.options.4.text": "$x^7y^5$",
+        "solution.examFocus": "多变量幂的乘方、相除与负指数",
+        "solution.reviewGuidance": "乘方时将每个因子的指数都乘以外层指数；同底幂相除时，用分子指数减去分母指数。逐个变量核对最终指数，再将负指数改写为分母中的正指数。",
+        "solution.commonErrorCauses.0": "选择 A 时，未逐个核对平方及相除后 x、y 的最终指数。",
+        "solution.commonErrorCauses.1": "选择 B 时，\n处理 $x^{-1}$ 的除法时指数符号错误。",
+        "solution.commonErrorCauses.2": "选择 C 时，\n处理 $y$ 的除法时指数符号错误。",
+        "solution.commonErrorCauses.3": "选择 E 时，\n把 $y^{-5}$ 改成正指数后仍留在分子。",
+        "solution.correctSolution": "已知条件:\n- 对非零的$x$和$y$，化简$\\frac{(x^3y^{-2})^2}{x^{-1}y}$。以上内容给出了全部可见条件及所求结论。\n\n解题步骤:\n1. 分子为$x^6y^{-4}$。除以$x^{-1}y$时指数相减，得到$x^{6-(-1)}y^{-4-1}=x^7y^{-5}=x^7/y^5$。\n   ※ 判断并计算“指数运算”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- D：对应$\\frac{x^7}{y^5}$。\n- A：该选项中 x、y 的指数分别为 5 和 −3，与计算得到的 7 和 −5 不符。\n- B：正确处理了$y$的指数，但没有正确处理除以$x^{-1}$。\n- C：正确处理了$x$，但减去分母中$y$的指数时符号有误。\n- E：把 $y^{-5}$ 的指数改成正数，却仍将该因子留在分子。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Powers and quotients of expressions with several variables and negative indices",
+        "solution.reviewGuidance": "When raising a product to a power, multiply the exponent of each factor by the outer exponent. When dividing powers with the same base, subtract the denominator exponent from the numerator exponent. Check each variable separately, then rewrite negative powers as positive powers in the denominator.",
+        "solution.commonErrorCauses.0": "Choosing A without checking the final exponents of x and y after squaring and division.",
+        "solution.commonErrorCauses.1": "Choosing B:\nusing the wrong exponent sign when dividing by $x^{-1}$.",
+        "solution.commonErrorCauses.2": "Choosing C:\nusing the wrong exponent sign when dividing by $y$.",
+        "solution.commonErrorCauses.3": "Choosing E:\nchanging $y^{-5}$ to a positive exponent while leaving it in the numerator.",
+        "solution.correctSolution": "Given information:\n- For non-zero $x$ and $y$, simplify $\\frac{(x^3y^{-2})^2}{x^{-1}y}$. The preceding text is the complete visible condition set and requested conclusion.\n\nSolution steps:\n1. The numerator is $x^6y^{-4}$. Dividing by $x^{-1}y$ subtracts exponents, giving $x^{6-(-1)}y^{-4-1}=x^7y^{-5}=x^7/y^5$.\n   ※ Identify and calculate the key relationships for operations on powers, distinguishing the first specific error behind each distractor.\n\nChecking the options:\n- D: matches $\\frac{x^7}{y^5}$.\n- A: The exponents of x and y are 5 and −3, whereas the calculation gives 7 and −5.\n- B: Handles the $y$ exponent correctly but not division by $x^{-1}$.\n- C: Handles $x$ correctly but subtracts the $y$ denominator exponent with the wrong sign.\n- E: Changes the exponent in $y^{-5}$ to a positive value but still leaves the factor in the numerator.\n\nConclusion:\nTherefore, the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-DF2DADE708AF",
+      "sourceHash": "9b1a94813019bab23c866527e1dadf76835cc7c87af780585c5ec539bf27c502",
+      "cn": {
+        "content.title": "三个量之比为$3:5:7$，总和为$90$。求中间的那个量。",
+        "content.blocks.0.text": "三个量之比为$3:5:7$，总和为$90$。求中间的那个量。",
+        "content.options.0.text": "$18$",
+        "content.options.1.text": "$24$",
+        "content.options.2.text": "$30$",
+        "content.options.3.text": "$36$",
+        "content.options.4.text": "$42$",
+        "solution.examFocus": "比例的等价形式与分配",
+        "solution.reviewGuidance": "比例表示共享倍数，而不是固定的绝对数量。比例声明题优先写成 $ak:bk$ 的参数形式。不同的比例组可以使用不同缩放参数。",
+        "solution.commonErrorCauses.0": "选择 A 时，\n取第一项而非中间项的份数。",
+        "solution.commonErrorCauses.1": "选择 B 时，\n把中间项误作四份。",
+        "solution.commonErrorCauses.2": "选择 D 时，\n把中间项误作六份。",
+        "solution.commonErrorCauses.3": "选择 E 时，\n取最大项而非中间项。",
+        "solution.correctSolution": "已知条件:\n- 三个量之比为$3:5:7$，总和为$90$。求中间的那个量。以上内容给出了全部可见条件及所求结论。\n\n解题步骤:\n1. 比例份数共为$3+5+7=15$，所以每份为$90/15=6$。中间的量为$5\\times6=30$，因此选 C。\n   ※ 判断并计算“比例表示”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- C：对应$30$。\n- A：使用第一个比例项，而不是中间项。\n- B：使用四份，而非五份。\n- D：把中间项当作六份。\n- E：使用最大的比例项。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Equivalent forms of ratios and proportional allocation",
+        "solution.reviewGuidance": "A ratio represents a common multiplier rather than fixed absolute quantities. For ratio statements, first write a parameter form such as $ak:bk$. Different sets of proportional quantities can have different scale parameters.",
+        "solution.commonErrorCauses.0": "Choosing A:\nusing the first share instead of the middle share.",
+        "solution.commonErrorCauses.1": "Choosing B:\nincorrectly using four parts for the middle share.",
+        "solution.commonErrorCauses.2": "Choosing D:\nincorrectly using six parts for the middle share.",
+        "solution.commonErrorCauses.3": "Choosing E:\nusing the largest share instead of the middle share.",
+        "solution.correctSolution": "Given information:\n- Three quantities are in the ratio $3:5:7$ and have total $90$. What is the middle quantity? The preceding text is the complete visible condition set and requested conclusion.\n\nSolution steps:\n1. There are $3+5+7=15$ ratio parts, so each part is $90/15=6$. The middle quantity is $5\\times6=30$, so C.\n   ※ Identify and calculate the key relationships for representing proportions, distinguishing the first specific error behind each distractor.\n\nChecking the options:\n- C: matches $30$.\n- A: Uses the first ratio part instead of the middle one.\n- B: Uses four parts rather than five.\n- D: Uses six parts for the middle term.\n- E: Uses the largest ratio part.\n\nConclusion:\nTherefore, the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-DF63D15E069F",
+      "sourceHash": "0f80786730bd464eff1d18cf521935c9edde5a6dfb8e2df316dc59f100800703",
+      "cn": {
+        "content.title": "图中点$A$和$B$位于直线$p$上。直线$q$经过$B$，与$p$垂直，且与$x$轴相交于$C$。求$x$轴上该交点$C$的横坐标。",
+        "content.blocks.0.text": "图中点$A$和$B$位于直线$p$上。直线$q$经过$B$，与$p$垂直，且与$x$轴相交于$C$。求$x$轴上该交点$C$的横坐标。",
+        "content.blocks.1.alt": "两条垂直直线及标注点 A、B、C 的坐标图。",
+        "content.options.0.text": "$3$",
+        "content.options.1.text": "$4$",
+        "content.options.2.text": "$5$",
+        "content.options.3.text": "$6$",
+        "content.options.4.text": "$7$",
+        "content.images.0.alt": "两条垂直直线及标注点 A、B、C 的坐标图。",
+        "content.images.0.svg.text.0": "两条垂直直线及标注点 A、B、C 的坐标图。",
+        "solution.examFocus": "坐标图中垂线斜率与横轴截距",
+        "solution.reviewGuidance": "先从图中两点求原直线斜率，再取负倒数得到垂线斜率并用已知点求截距。图中出现相交直线、直角标记和坐标点时，统一按“读点、求斜率、取负倒数、代点”处理。负倒数规则适用于两条非水平且非竖直的垂直直线；水平或竖直情形要单独判断。",
+        "solution.commonErrorCauses.0": "选择 A 时，\n把点 $B$ 的纵坐标当作错误方向的位移。",
+        "solution.commonErrorCauses.1": "选择 B 时，\n停在点 $B$ 的横坐标，没有沿垂线求横轴交点。",
+        "solution.commonErrorCauses.2": "选择 D 时，没有把横坐标 6 代回垂线方程检验纵坐标是否为零。",
+        "solution.commonErrorCauses.3": "选择 E 时，没有把横坐标 7 代回垂线方程检验纵坐标是否为零。",
+        "solution.correctSolution": "已知条件:\n- 图中$A=(-2,5)$和$B=(4,-1)$在直线$p$上；直线$q$经过$B$，垂直于$p$，并与$x$轴相交于$C$。\n\n解题步骤:\n1. 由标注坐标，直线$p$的斜率为$(-1-5)/(4-(-2))=-1$。\n2. 因此直线$q$的斜率为$1$。\n   ※ 垂线斜率是原斜率的负倒数，不能原样沿用。\n3. 由于$q$经过$B(4,-1)$，其方程为$y+1=x-4$。\n4. 在$x$轴上，$y=0$，所以$x=5$。\n\n选项核对:\n- C：对应$5$。\n- A：将$B$的$y$坐标当作反方向的位移，得到$4-1=3$。\n- B：选取图示的$x$坐标（对应点$B$），而没有沿$q$求出与坐标轴的交点。\n- D：若横坐标取 6，直线 q 上对应的纵坐标为 1，并不在横轴上。\n- E：若横坐标取 7，直线 q 上对应的纵坐标为 2，并不在横轴上。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "The gradient of a perpendicular line and its horizontal intercept in a coordinate diagram",
+        "solution.reviewGuidance": "Find the original line's gradient from two labelled points, take its negative reciprocal to obtain the perpendicular gradient, then use a known point to find the intercept. For intersecting lines with a right-angle marker and labelled coordinates, follow the sequence: read the points, calculate the gradient, take the negative reciprocal and substitute a point. The negative-reciprocal rule applies when neither perpendicular line is horizontal or vertical; those cases must be treated separately.",
+        "solution.commonErrorCauses.0": "Choosing A:\nusing the vertical coordinate of point $B$ as a displacement in the wrong direction.",
+        "solution.commonErrorCauses.1": "Choosing B:\nstopping at the horizontal coordinate of $B$ instead of following the perpendicular line to its horizontal-axis intercept.",
+        "solution.commonErrorCauses.2": "Choosing D without substituting horizontal coordinate 6 into the perpendicular line equation to check that the vertical coordinate is zero.",
+        "solution.commonErrorCauses.3": "Choosing E without substituting horizontal coordinate 7 into the perpendicular line equation to check that the vertical coordinate is zero.",
+        "solution.correctSolution": "Given information:\n- The diagram gives $A=(-2,5)$ and $B=(4,-1)$ on line $p$; line $q$ passes through $B$, is perpendicular to $p$, and meets the $x$-axis at $C$.\n\nSolution steps:\n1. From the labelled coordinates, the gradient of $p$ is $(-1-5)/(4-(-2))=-1$.\n2. Hence the gradient of $q$ is $1$.\n   ※ The perpendicular gradient is the negative reciprocal of the original gradient, not the same gradient.\n3. Since $q$ passes through $B(4,-1)$, its equation is $y+1=x-4$.\n4. On the $x$-axis, $y=0$, so $x=5$.\n\nChecking the options:\n- C: matches $5$.\n- A: Uses $B$'s $y$-coordinate as a displacement in the wrong direction and obtains $4-1=3$.\n- B: Selects the displayed $x$-coordinate of $B$ without following $q$ to the axis.\n- D: At horizontal coordinate 6, line q has vertical coordinate 1, so this point is not on the horizontal axis.\n- E: At horizontal coordinate 7, line q has vertical coordinate 2, so this point is not on the horizontal axis.\n\nConclusion:\nTherefore, the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-DFB516773187",
+      "sourceHash": "b107083c2ba72dcdb6cf192486780e8a76875f8e15321bcbff3c87d3c8416de6",
+      "cn": {
+        "content.title": "设正整数$a$、$b$和$c$满足$a^2+b^2=c^2$。下列哪些陈述一定成立？",
+        "content.blocks.0.text": "设正整数$a$、$b$和$c$满足$a^2+b^2=c^2$。下列哪些陈述一定成立？",
+        "content.blocks.1.text": "I $a$和$b$中至少有一个是偶数。",
+        "content.blocks.2.text": "II $c$是奇数。",
+        "content.blocks.3.text": "III 两条直角边分别为$a$和$b$的直角三角形的面积是整数。",
+        "content.options.0.text": "均不一定成立",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II、III 均成立",
+        "solution.examFocus": "用模 $4$ 与反例筛选整数直角三角形陈述",
+        "solution.reviewGuidance": "平方模 $4$ 只可能为 $0$ 或 $1$，所以两直角边不能同时为奇；这保证 $ab/2$ 为整数。新题询问整系数方程的必真性质时，先检查小模数，再用非本原例子测试过强陈述。本原勾股数组的奇偶性质不能直接推广到其所有整数倍。",
+        "solution.commonErrorCauses.0": "忽略两条奇数直角边在模 $4$ 下矛盾",
+        "solution.commonErrorCauses.1": "得到奇偶限制后漏推面积为整数",
+        "solution.commonErrorCauses.2": "把本原勾股数组性质推广到所有倍数",
+        "solution.commonErrorCauses.3": "给出面积结论却漏掉保证它的奇偶事实",
+        "solution.commonErrorCauses.4": "保留错误的斜边必奇并漏掉 III",
+        "solution.commonErrorCauses.5": "保留错误 II 且漏掉 I",
+        "solution.commonErrorCauses.6": "没有用缩放勾股数组检验 II",
+        "solution.correctSolution": "已知条件:\n- 设正整数$a$、$b$和$c$满足$a^2+b^2=c^2$。下列哪些陈述一定成立？\n\nI $a$和$b$中至少有一个是偶数。\n\nII $c$是奇数。\n\nIII 两条直角边分别为$a$和$b$的直角三角形的面积是整数。\n\n解题步骤:\n1. 如果$a$和$b$都是奇数，那么$a^2+b^2\\equiv2\\pmod4$，不可能是平方数，因此 I 成立。\n   ※ 执行“结合模运算与反例判断整数几何陈述”，并记录该步使用的条件与所得结论。\n2. 勾股数组$(6,8,10)$表明$c$不一定是奇数，所以 II 不成立。\n   ※ 执行“结合模运算与反例判断整数几何陈述”，并记录该步使用的条件与所得结论。\n3. 由 I 可知，$ab$为偶数，所以面积$ab/2$为整数，III 成立。\n   ※ 执行“结合模运算与反例判断整数几何陈述”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- F：对应仅 I 和 III 成立。\n- A：忽略了模$4$对两条奇数直角边的限制。\n- B：发现了奇偶限制，却没有推出它对$ab/2$的结论。\n- C：假设所有整数边长的直角三角形都对应本原勾股数组。\n- D：给出面积为整数的结论，却没有认识到保证它成立的奇偶事实。\n- E：保留了错误的“斜边必为奇数”，并遗漏 III。\n- G：再次认为$c$必为奇数，同时遗漏 I。\n- H：没有用缩放后的勾股数组检验 II。\n\n结论:\n因此答案为 F。"
+      },
+      "en": {
+        "solution.examFocus": "Using arithmetic modulo $4$ and counterexamples to test statements about integer right triangles",
+        "solution.reviewGuidance": "A square modulo $4$ is either $0$ or $1$, so the two legs cannot both be odd; this guarantees that $ab/2$ is an integer. For universally true properties of equations with integer coefficients, first examine small moduli, then use non-primitive examples to test overly strong statements. The parity properties of primitive Pythagorean triples do not automatically extend to all their integer multiples.",
+        "solution.commonErrorCauses.0": "Ignoring the contradiction modulo $4$ when both legs are odd.",
+        "solution.commonErrorCauses.1": "Finding the parity restriction but not deriving the integer-area conclusion.",
+        "solution.commonErrorCauses.2": "Extending properties of primitive Pythagorean triples to all multiples.",
+        "solution.commonErrorCauses.3": "Stating the area conclusion but omitting the parity fact that guarantees it.",
+        "solution.commonErrorCauses.4": "Keeping the false claim that the hypotenuse must be odd and omitting III.",
+        "solution.commonErrorCauses.5": "Keeping the false II and omitting I.",
+        "solution.commonErrorCauses.6": "Failing to test II using a scaled Pythagorean triple.",
+        "solution.correctSolution": "Given information:\n- Let $a$, $b$ and $c$ be positive integers satisfying $a^2+b^2=c^2$. Which of the following statements must be true?\n\nI  At least one of $a$ and $b$ is even.\n\nII  $c$ is odd.\n\nIII  The area of a right triangle with legs $a$ and $b$ is an integer.\n\nSolution steps:\n1. If $a$ and $b$ were both odd, then $a^2+b^2\\equiv2\\pmod4$, which cannot be a square, so I is true.\n   ※ Apply the method of using modular arithmetic and counterexamples to assess integer-geometry statements, recording the conditions used and the conclusion reached at this step.\n2. The triple $(6,8,10)$ shows that $c$ need not be odd, so II is false.\n   ※ Apply the method of using modular arithmetic and counterexamples to assess integer-geometry statements, recording the conditions used and the conclusion reached at this step.\n3. By I, $ab$ is even, hence the area $ab/2$ is an integer, so III is true.\n   ※ Apply the method of using modular arithmetic and counterexamples to assess integer-geometry statements, recording the conditions used and the conclusion reached at this step.\n\nChecking the options:\n- F: matches I and III only.\n- A: Ignores the modulo-$4$ restriction on two odd legs.\n- B: Finds the parity condition but does not derive its consequence for $ab/2$.\n- C: Assumes all integer right triangles are primitive.\n- D: States the integer-area consequence without recognising the parity fact that guarantees it.\n- E: Keeps the false odd-hypotenuse claim and omits III.\n- G: Again treats $c$ as necessarily odd while missing I.\n- H: Fails to test II on a scaled Pythagorean triple.\n\nConclusion:\nTherefore, the answer is F."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-E04EFBE54F99",
+      "sourceHash": "e6bc5f7faba4294e2b4f14c767e95b8a99fbc532eddac69ff9343ae1c42059cd",
+      "cn": {
+        "content.title": "一个总量按$2:3:5$的比例分成三份，最大份比最小份多$42$。求这个总量。",
+        "content.blocks.0.text": "一个总量按$2:3:5$的比例分成三份，最大份比最小份多$42$。求这个总量。",
+        "content.options.0.text": "$84$",
+        "content.options.1.text": "$112$",
+        "content.options.2.text": "$126$",
+        "content.options.3.text": "$140$",
+        "content.options.4.text": "$210$",
+        "solution.examFocus": "比例分配及首错定位",
+        "solution.reviewGuidance": "实际量等于比例份数乘每份量。比例解答中出现份数与每份量相加时检查量纲。后续错误不能替代更早的首错。",
+        "solution.commonErrorCauses.0": "选择 A 时，把相当于 6 份的 84 误当成 10 份的总量。",
+        "solution.commonErrorCauses.1": "选择 B 时，把相当于 8 份的 112 误当成 10 份的总量。",
+        "solution.commonErrorCauses.2": "选择 C 时，\n把已知差直接乘中间比例项。",
+        "solution.commonErrorCauses.3": "选择 E 时，把已知差 42 直接乘最大比例项 5，没有先求每份量再计算总份数。",
+        "solution.correctSolution": "已知条件:\n- 一个总量按$2:3:5$的比例分成三份，最大份比最小份多$42$。求这个总量。以上内容给出了全部可见条件及所求结论。\n\n解题步骤:\n1. 两者之差为$5-2=3$份，因此每份为$42/3=14$。总量为$2+3+5=10$份，即$140$。\n   ※ 判断并计算“比例份数”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- D：对应$140$。\n- A：84 只相当于 6 份，不是总量所需的 10 份。\n- B：112 只相当于 8 份，不是总量所需的 10 份。\n- C：把差直接乘以中间的比例项。\n- E：把$42$乘以$5$，没有先将它由三份换算为每份。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Proportional allocation and locating the first error",
+        "solution.reviewGuidance": "An actual amount equals the number of ratio parts multiplied by the value of one part. If a ratio solution adds the number of parts to the value of one part, check the units. A later error cannot replace an earlier first error.",
+        "solution.commonErrorCauses.0": "Choosing A and treating 84, which represents 6 parts, as the total of 10 parts.",
+        "solution.commonErrorCauses.1": "Choosing B and treating 112, which represents 8 parts, as the total of 10 parts.",
+        "solution.commonErrorCauses.2": "Choosing C:\nmultiplying the given difference directly by the middle ratio term.",
+        "solution.commonErrorCauses.3": "Choosing E by multiplying the given difference, 42, directly by the largest ratio term, 5, without finding the value of one part and then the total number of parts.",
+        "solution.correctSolution": "Given information:\n- A sum is divided in the ratio $2:3:5$. The largest share exceeds the smallest share by $42$. What is the sum? The preceding text is the complete visible condition set and requested conclusion.\n\nSolution steps:\n1. The difference is $5-2=3$ parts, so one part is $42/3=14$. The total is $2+3+5=10$ parts, hence $140$.\n   ※ Identify and calculate the key relationships for ratio parts, distinguishing the first specific error behind each distractor.\n\nChecking the options:\n- D: matches $140$.\n- A: 84 represents only 6 parts, rather than the 10 parts required for the total.\n- B: 112 represents only 8 parts, rather than the 10 parts required for the total.\n- C: Multiplies the difference by the middle ratio part.\n- E: Multiplies $42$ by $5$ rather than converting it from three parts.\n\nConclusion:\nTherefore, the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-E10CECDA1B20",
+      "sourceHash": "d2ccf4e4206da625b5a5a68b23a51c699258b268383ea14f87f44ac7491ca77a",
+      "cn": {
+        "content.title": "设$P(x)=2x^2-3x+1$。陈述 I、II、III 中哪些成立？",
+        "content.blocks.0.text": "设$P(x)=2x^2-3x+1$。陈述 I、II、III 中哪些成立？",
+        "content.blocks.1.text": "I $P(1)=0$",
+        "content.blocks.2.text": "II $P$是三次多项式。",
+        "content.blocks.3.text": "III $x^2$的系数是$2$。",
+        "content.options.0.text": "均不成立",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II、III 均成立",
+        "solution.examFocus": "函数差与多项式性质判定",
+        "solution.reviewGuidance": "函数代入必须替换所有自变量出现位置。看到 $f(a+h)-f(a)$ 时先分别求两式再整体相减。多项式次数由最高非零次幂决定。",
+        "solution.commonErrorCauses.0": "选择 A 时，\n否定代入与系数两个正确陈述。",
+        "solution.commonErrorCauses.1": "选择 B 时，\n漏掉正确的系数陈述 III。",
+        "solution.commonErrorCauses.2": "选择 C 时，\n误判次数且漏掉两个真陈述。",
+        "solution.commonErrorCauses.3": "选择 D 时，\n漏掉 $P(1)=0$。",
+        "solution.commonErrorCauses.4": "选择 E 时，\n接受错误次数陈述并拒绝 III。",
+        "solution.commonErrorCauses.5": "选择 G 时，\n接受 II 并拒绝 I。",
+        "solution.commonErrorCauses.6": "选择 H 时，\n把二次多项式误称三次。",
+        "solution.correctSolution": "已知条件:\n- 设$P(x)=2x^2-3x+1$。陈述 I、II、III 中哪些成立？以上内容给出了全部可见条件及所求结论。\n\n解题步骤:\n1. $P(1)=2-3+1=0$，因此 I 成立。最高次数为$2$，所以$P$是二次多项式，II 不成立。它的$x^2$项系数是$2$，所以 III 成立。因此选 F。\n   ※ 判断并计算“函数代入”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- F：对应仅 I 和 III 成立。\n- A：否定了正确的代入结果和系数陈述。\n- B：遗漏了系数陈述 III。\n- C：认错了次数，并否定两个正确陈述。\n- D：遗漏了$P(1)=0$。\n- E：认可了错误的次数陈述，却否定 III。\n- G：认可 II，却否定 I。\n- H：把$2$次多项式称为三次多项式。\n\n结论:\n因此答案为 F。"
+      },
+      "en": {
+        "solution.examFocus": "Substituting into functions and examining polynomial properties",
+        "solution.reviewGuidance": "Substituting into a function requires replacing every occurrence of its argument. For $f(a+h)-f(a)$, evaluate the two expressions separately before subtracting the entire second expression. The degree of a polynomial is determined by its highest power with a non-zero coefficient.",
+        "solution.commonErrorCauses.0": "Choosing A:\nrejecting both the correct substitution statement and the correct coefficient statement.",
+        "solution.commonErrorCauses.1": "Choosing B:\nomitting the true coefficient statement III.",
+        "solution.commonErrorCauses.2": "Choosing C:\nmisidentifying the degree and omitting both true statements.",
+        "solution.commonErrorCauses.3": "Choosing D:\nomitting $P(1)=0$.",
+        "solution.commonErrorCauses.4": "Choosing E:\naccepting the false degree statement and rejecting III.",
+        "solution.commonErrorCauses.5": "Choosing G:\naccepting II and rejecting I.",
+        "solution.commonErrorCauses.6": "Choosing H:\ncalling a quadratic polynomial cubic.",
+        "solution.correctSolution": "Given information:\n- Let $P(x)=2x^2-3x+1$. Which of statements I, II and III are true? The preceding text is the complete visible condition set and requested conclusion.\n\nSolution steps:\n1. $P(1)=2-3+1=0$, so I is true. The highest power is $2$, so $P$ is quadratic, making II false. Its $x^2$ coefficient is $2$, so III is true. Therefore F.\n   ※ Identify and calculate the key relationships for function substitution, distinguishing the first specific error behind each distractor.\n\nChecking the options:\n- F: matches I and III only.\n- A: Rejects the correct substitution and coefficient statements.\n- B: Misses the coefficient statement III.\n- C: Misidentifies the degree and rejects both true claims.\n- D: Misses $P(1)=0$.\n- E: Accepts the false degree statement and rejects III.\n- G: Accepts II and rejects I.\n- H: Calls a degree-$2$ polynomial cubic.\n\nConclusion:\nTherefore, the answer is F."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-E286737A2DD8",
+      "sourceHash": "be87220c2956652ad9855e4f97a45190ef44e67ce3e8fd4c92ce052258d6408c",
+      "cn": {
+        "content.title": "哪个表达式连同其取值限制，与$\\frac{x^2-9}{x^2-3x}$等价？",
+        "content.blocks.0.text": "哪个表达式连同其取值限制，与$\\frac{x^2-9}{x^2-3x}$等价？",
+        "content.options.0.text": "$\\frac{x+3}{x}$, $x\\ne0,3$",
+        "content.options.1.text": "$\\frac{x+3}{x}$, $x\\ne0$",
+        "content.options.2.text": "$\\frac{x-3}{x}$, $x\\ne0,3$",
+        "content.options.3.text": "$\\frac{x+3}{x-3}$, $x\\ne0,3$",
+        "content.options.4.text": "$\\frac{x+3}{x}$, $x\\ne-3,0$",
+        "solution.examFocus": "约分与原式定义域",
+        "solution.reviewGuidance": "约分改变表达式外观，但不能补回原本未定义的点。动笔约分前先列分母等于零的解。分子零点通常不需排除。",
+        "solution.commonErrorCauses.0": "选择 B 时，\n约分后忘记原式排除了 $x=3$。",
+        "solution.commonErrorCauses.1": "选择 C 时，\n约去了错误的因式。",
+        "solution.commonErrorCauses.2": "选择 D 时，\n未正确约去公因式。",
+        "solution.commonErrorCauses.3": "选择 E 时，\n排除分子零点 $-3$ 而漏掉分母零点 $3$。",
+        "solution.correctSolution": "已知条件:\n- 哪个表达式连同其取值限制，与$\\frac{x^2-9}{x^2-3x}$等价？以上内容给出了全部可见条件及所求结论。\n\n解题步骤:\n1. 因式分解得$(x-3)(x+3)/[x(x-3)]$。原分母要求$x\\ne0,3$。在此定义域内约去$x-3$，得到$(x+3)/x$，所以选 A。\n   ※ 判断并计算“代数分式”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- A：对应$\\frac{x+3}{x}$，且$x\\ne0,3$。\n- B：约分后丢失了排除值$x=3$。\n- C：约去了分子中错误的因式。\n- D：没有正确约去公因式。\n- E：排除了分子零点$x=-3$，却没有排除被约去的分母零点$x=3$。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Cancelling factors while retaining the original domain",
+        "solution.reviewGuidance": "Cancellation changes the form of an expression but does not restore points where the original expression was undefined. Before cancelling, list the solutions of the equation obtained by setting the denominator to zero. Zeros of the numerator normally need not be excluded.",
+        "solution.commonErrorCauses.0": "Choosing B:\nforgetting that $x=3$ is excluded from the original domain after cancellation.",
+        "solution.commonErrorCauses.1": "Choosing C:\ncancelling the wrong factor.",
+        "solution.commonErrorCauses.2": "Choosing D:\nfailing to cancel the common factor correctly.",
+        "solution.commonErrorCauses.3": "Choosing E:\nexcluding the numerator zero $-3$ while overlooking the denominator zero $3$.",
+        "solution.correctSolution": "Given information:\n- Which expression, including its restrictions, is equivalent to $\\frac{x^2-9}{x^2-3x}$? The preceding text is the complete visible condition set and requested conclusion.\n\nSolution steps:\n1. Factorising gives $(x-3)(x+3)/[x(x-3)]$. The original denominator requires $x\\ne0,3$. Cancelling $x-3$ on that domain gives $(x+3)/x$, so A.\n   ※ Identify and calculate the key relationships for algebraic fractions, distinguishing the first specific error behind each distractor.\n\nChecking the options:\n- A: matches $\\frac{x+3}{x}$, $x\\ne0,3$.\n- B: Loses the excluded value $x=3$ after cancellation.\n- C: Cancels the wrong factor from the numerator.\n- D: Fails to cancel the common factor correctly.\n- E: Excludes the numerator zero $x=-3$ instead of the cancelled denominator zero $x=3$.\n\nConclusion:\nTherefore, the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-E5AC42DCBB3A",
+      "sourceHash": "058daeb6e2d5f8b3c0e8fdfed34f7144003f8c99de9fe305badb6885a77c1ebd",
+      "cn": {
+        "content.title": "一名学生尝试将$6x^2-15x$因式分解。哪个选项正确评价了这份解答？",
+        "content.blocks.0.text": "一名学生尝试将$6x^2-15x$因式分解。哪个选项正确评价了这份解答？",
+        "content.blocks.1.text": "I 两项都含有公因式$3x$。",
+        "content.blocks.2.text": "II $6x^2-15x=3x(2x-5)$.",
+        "content.blocks.3.text": "III 展开右边得到$6x^2-5x$。",
+        "content.blocks.4.text": "IV 这等于原式。",
+        "content.blocks.5.text": "V 因此$3x(2x-5)$得到验证。",
+        "content.options.0.text": "解答正确。",
+        "content.options.1.text": "首个错误出现在第 I 行。",
+        "content.options.2.text": "首个错误出现在第 II 行。",
+        "content.options.3.text": "首个错误出现在第 III 行。",
+        "content.options.4.text": "首个错误出现在第 IV 行。",
+        "content.options.5.text": "首个错误出现在第 V 行。",
+        "solution.examFocus": "代数展开及首错诊断",
+        "solution.reviewGuidance": "括号前的减号与外部因子必须作用于每一项。展开题先写中间式，避免直接心算跨越符号。后续错误不是题目所问首错的答案。",
+        "solution.commonErrorCauses.0": "选择 A 时，\n接受未把 $3x$ 分配给 $-5$ 的展开。",
+        "solution.commonErrorCauses.1": "选择 B 时，\n把正确公因式判错。",
+        "solution.commonErrorCauses.2": "选择 C 时，\n把正确因式分解判错。",
+        "solution.commonErrorCauses.3": "选择 E 时，\n定位到第 IV 行的后续错误。",
+        "solution.commonErrorCauses.4": "选择 F 时，\n只看到最终验证错误而非首错。",
+        "solution.correctSolution": "已知条件:\n- 一名学生尝试将$6x^2-15x$因式分解。哪个选项正确评价了这份解答？以上内容给出了全部可见条件及所求结论。\n\n解题步骤:\n1. 第 I 行和第 II 行正确。展开$3x(2x-5)$得$6x^2-15x$，而非$6x^2-5x$。因此首错在第 III 行，选 D。\n   ※ 判断并计算“展开与因式分解”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- D：对应首个错误出现在第 III 行。\n- A：接受了没有将$3x$分配给$-5$的展开。\n- B：否定了确实存在的公因式。\n- C：否定了正确的因式分解。\n- E：由于前面的展开错误，第 IV 行不成立。\n- F：最终验证无效，但它并非首错。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Algebraic expansion and diagnosing the first error",
+        "solution.reviewGuidance": "A minus sign or factor outside brackets must be applied to every term. In expansion questions, write an intermediate line instead of carrying out several sign changes mentally. A later error is not the answer when the first error is requested.",
+        "solution.commonErrorCauses.0": "Choosing A:\naccepting an expansion that does not distribute $3x$ to $-5$.",
+        "solution.commonErrorCauses.1": "Choosing B:\nrejecting a genuine common factor.",
+        "solution.commonErrorCauses.2": "Choosing C:\nrejecting the correct factorisation.",
+        "solution.commonErrorCauses.3": "Choosing E:\nlocating the later error on line IV.",
+        "solution.commonErrorCauses.4": "Choosing F:\nnoticing only the invalid final verification rather than the first error.",
+        "solution.correctSolution": "Given information:\n- A student attempts to factorise $6x^2-15x$. Which option correctly assesses the attempt? The preceding text is the complete visible condition set and requested conclusion.\n\nSolution steps:\n1. Lines I and II are correct. Expanding $3x(2x-5)$ gives $6x^2-15x$, not $6x^2-5x$. Thus the first error is line III, so D.\n   ※ Identify and calculate the key relationships for expansion and factorisation, distinguishing the first specific error behind each distractor.\n\nChecking the options:\n- D: the first error occurs on line III.\n- A: Accepts an expansion that fails to distribute $3x$ to $-5$.\n- B: Rejects a genuine common factor.\n- C: Rejects the correct factorisation.\n- E: Line IV is false because of the earlier expansion error.\n- F: The final verification is invalid, but not the first error.\n\nConclusion:\nTherefore, the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-EC768B637DA0",
+      "sourceHash": "dbf652baf08014150947f1860433f2443cf019fef0f446101b698895d07385f3",
+      "cn": {
+        "content.title": "两个相似平面图形，从第一个到第二个的正长度缩放因子为$k$。哪个陈述与第二个图形的面积是第一个的九倍等价？",
+        "content.blocks.0.text": "两个相似平面图形，从第一个到第二个的正长度缩放因子为$k$。哪个陈述与第二个图形的面积是第一个的九倍等价？",
+        "content.options.0.text": "$k=\\frac19$",
+        "content.options.1.text": "$k=\\frac13$",
+        "content.options.2.text": "$k=3$",
+        "content.options.3.text": "$k=9$",
+        "content.options.4.text": "$k=81$",
+        "solution.examFocus": "相似图形的线性因子与面积因子",
+        "solution.reviewGuidance": "由 $k^2=9$ 并结合 $k>0$ 得 $k=3$。看到相似图形的面积或体积比例时，先判断要取几次方根。比例方向若反转，线性因子也需取倒数；长度因子通常取正值。",
+        "solution.commonErrorCauses.0": "把面积因子直接取倒数作为线性因子。",
+        "solution.commonErrorCauses.1": "正确开方后又无依据取倒数。",
+        "solution.commonErrorCauses.2": "把面积因子 $9$ 直接当成线性因子。",
+        "solution.commonErrorCauses.3": "把面积因子再次平方。",
+        "solution.correctSolution": "已知条件:\n- 两个相似图形的正长度缩放因子为$k$，面积缩放因子为$9$。\n\n解题步骤:\n1. $k^2=9$。\n   ※ 判断并计算“相似图形”中的关键关系，区分每个错误选项的首个具体偏差。\n2. 由于$k>0$，得$k=3$；反过来，$k=3$给出面积缩放因子$9$。\n   ※ 判断并计算“相似图形”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- C：对应$k=3$。\n- A：将面积缩放因子的倒数作为长度缩放因子。\n- B：正确开平方后又取了倒数。\n- D：直接把面积缩放因子作为长度缩放因子。\n- E：对面积缩放因子平方，而不是开平方。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Linear and area scale factors of similar figures",
+        "solution.reviewGuidance": "From $k^2=9$ together with $k>0$, obtain $k=3$. For area or volume ratios of similar figures, first determine which root to take. Reversing the direction of the ratio also reciprocates the linear scale factor; a length scale factor is normally positive.",
+        "solution.commonErrorCauses.0": "Taking the reciprocal of the area factor directly as the linear factor.",
+        "solution.commonErrorCauses.1": "Taking a reciprocal without justification after taking the correct square root.",
+        "solution.commonErrorCauses.2": "Using the area factor $9$ directly as the linear factor.",
+        "solution.commonErrorCauses.3": "Squaring the area factor again.",
+        "solution.correctSolution": "Given information:\n- Two similar shapes have positive linear scale factor $k$ and area scale factor $9$.\n\nSolution steps:\n1. $k^2=9$.\n   ※ Identify and calculate the key relationships for similar figures, distinguishing the first specific error behind each distractor.\n2. Since $k>0$, $k=3$; conversely $k=3$ gives area factor $9$.\n   ※ Identify and calculate the key relationships for similar figures, distinguishing the first specific error behind each distractor.\n\nChecking the options:\n- C: matches $k=3$.\n- A: takes the reciprocal of the area factor as a linear factor.\n- B: takes the reciprocal after correctly square-rooting.\n- D: uses the area factor directly as the linear factor.\n- E: squares rather than square-roots the area factor.\n\nConclusion:\nTherefore, the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-EF966B644376",
+      "sourceHash": "eba9add824b259e94dcaee86dc3f6e1157b00d060888fb148c8a48af4999ae4d",
+      "cn": {
+        "content.title": "红珠和蓝珠的数量比为$3:5$。移除四分之一的蓝珠，红珠数量不变。此后红珠与蓝珠的数量比是多少？",
+        "content.blocks.0.text": "红珠和蓝珠的数量比为$3:5$。移除四分之一的蓝珠，红珠数量不变。此后红珠与蓝珠的数量比是多少？",
+        "content.options.0.text": "$3:4$",
+        "content.options.1.text": "$4:5$",
+        "content.options.2.text": "$9:20$",
+        "content.options.3.text": "$12:25$",
+        "content.options.4.text": "$5:4$",
+        "solution.examFocus": "比例在局部变化和不同变换下的行为",
+        "solution.reviewGuidance": "共同缩放保比，单侧变化必须作用于对应实际量。比中只有一项变化时，先写 $ak:bk$ 再修改目标项。共同相加一般不保持原比。",
+        "solution.commonErrorCauses.0": "选择 A 时，\n把移除四分之一误作比例项减一。",
+        "solution.commonErrorCauses.1": "选择 C 时，没有核对 9:20 与剩余红、蓝珠的数量比是否一致。",
+        "solution.commonErrorCauses.2": "选择 D 时，没有核对 12:25 与剩余红、蓝珠的数量比是否一致。",
+        "solution.commonErrorCauses.3": "选择 E 时，\n颠倒新比的顺序。",
+        "solution.correctSolution": "已知条件:\n- 红珠和蓝珠的数量比为$3:5$。移除四分之一的蓝珠，红珠数量不变。此后红珠与蓝珠的数量比是多少？以上内容给出了全部可见条件及所求结论。\n\n解题步骤:\n1. 将初始数量记为$3k$和$5k$，蓝珠剩余$(3/4)(5k)=15k/4$。因此新的比为$3k:15k/4=12:15=4:5$，选 B。\n   ※ 判断并计算“比的变换”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- B：对应$4:5$。\n- A：从蓝珠对应的比例项中减去一份。\n- C：9:20 与按蓝珠剩余四分之三所得的 4:5 不等价。\n- D：12:25 与按蓝珠剩余四分之三所得的 4:5 不等价。\n- E：把所得比的顺序颠倒。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "How ratios behave under partial changes and different transformations",
+        "solution.reviewGuidance": "Scaling both quantities by the same factor preserves a ratio, while a change to only one side must act on the corresponding actual quantity. When only one term changes, first write $ak:bk$, then modify the relevant quantity. Adding the same amount generally does not preserve the original ratio.",
+        "solution.commonErrorCauses.0": "Choosing A:\ninterpreting removal of one quarter as subtracting one from the ratio term.",
+        "solution.commonErrorCauses.1": "Choosing C without checking that 9:20 agrees with the remaining numbers of red and blue beads.",
+        "solution.commonErrorCauses.2": "Choosing D without checking that 12:25 agrees with the remaining numbers of red and blue beads.",
+        "solution.commonErrorCauses.3": "Choosing E:\nreversing the order of the new ratio.",
+        "solution.correctSolution": "Given information:\n- Red and blue beads are in the ratio $3:5$. One quarter of the blue beads are removed, while no red beads are removed. What is the new ratio of red to blue beads? The preceding text is the complete visible condition set and requested conclusion.\n\nSolution steps:\n1. Write the initial numbers as $3k$ and $5k$. The blue remainder is $(3/4)(5k)=15k/4$. Thus the new ratio is $3k:15k/4=12:15=4:5$, so B.\n   ※ Identify and calculate the key relationships for transforming ratios, distinguishing the first specific error behind each distractor.\n\nChecking the options:\n- B: matches $4:5$.\n- A: Subtracts one ratio part from the blue entry.\n- C: 9:20 is not equivalent to 4:5, the ratio obtained when three quarters of the blue beads remain.\n- D: 12:25 is not equivalent to 4:5, the ratio obtained when three quarters of the blue beads remain.\n- E: Reverses the resulting ratio.\n\nConclusion:\nTherefore, the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-F4C02FA1D33C",
+      "sourceHash": "64f1420c6107aed6a34b21c7a8b752a159f02f93e9f54d7ad1ec4a4828de89ca",
+      "cn": {
+        "content.title": "图中水平地面上有两个观测点$A$和$B$，其中$B$位于$A$与竖直塔的底端$T$之间。图中标出了对塔顶$P$的仰角，且$AB=20$米。求塔高$PT$。",
+        "content.blocks.0.text": "图中水平地面上有两个观测点$A$和$B$，其中$B$位于$A$与竖直塔的底端$T$之间。图中标出了对塔顶$P$的仰角，且$AB=20$米。求塔高$PT$。",
+        "content.blocks.1.alt": "从共线的地面点 A、B 观测竖直塔 PT，仰角分别为三十度和六十度。",
+        "content.options.0.text": "$10$米",
+        "content.options.1.text": "$10\\sqrt3$米",
+        "content.options.2.text": "$20$米",
+        "content.options.3.text": "$20\\sqrt3$米",
+        "content.options.4.text": "$30$米",
+        "content.images.0.alt": "从共线的地面点 A、B 观测竖直塔 PT，仰角分别为三十度和六十度。",
+        "content.images.0.svg.text.0": "从共线的地面点 A、B 观测竖直塔 PT，仰角分别为三十度和六十度。",
+        "solution.examFocus": "由两处仰角联立求塔高",
+        "solution.reviewGuidance": "同一高度分别满足 $h=x\\tan60^\\circ$ 与 $h=(x+20)\\tan30^\\circ$。新题从两处观测同一竖直物体时，先标出两段水平距离的和差，再写两条正切式。远近观测点对应的水平距离不同，不能把已知间距直接当作某一条底边。",
+        "solution.commonErrorCauses.0": "求得 $BT=10$ 后误报为塔高",
+        "solution.commonErrorCauses.1": "把观测点间距 $AB$ 直接当高度",
+        "solution.commonErrorCauses.2": "漏掉 $BT$ 而误取 $AT=20$，导致所用距离不满足原图关系。",
+        "solution.commonErrorCauses.3": "把远处观测点至塔底的水平距离 30 米误当作塔高。",
+        "solution.correctSolution": "已知条件:\n- 图中水平地面上有两个观测点$A$和$B$，其中$B$位于$A$与竖直塔的底端$T$之间。图中标出了对塔顶$P$的仰角，且$AB=20$米。\n\n解题步骤:\n1. 设$BT=x$及$PT=h$。\n   ※ 执行“用共享高度联立两处仰角的正切关系”，并记录该步使用的条件与所得结论。\n2. 从$B$处观测，由$\\tan60^\\circ=h/x$得$h=x\\sqrt3$。\n   ※ 执行“用共享高度联立两处仰角的正切关系”，并记录该步使用的条件与所得结论。\n3. 从$A$处观测，有$AT=x+20$及$\\tan30^\\circ=h/(x+20)$，所以$h=(x+20)/\\sqrt3$。\n   ※ 执行“用共享高度联立两处仰角的正切关系”，并记录该步使用的条件与所得结论。\n4. 联立得$3x=x+20$，所以$x=10$，且$h=10\\sqrt3$米。\n   ※ 执行“用共享高度联立两处仰角的正切关系”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- B：对应$10\\sqrt3$米。\n- A：求出了$BT=10$，却将它当作塔高。\n- C：直接把$AB$当作塔高。\n- D：不能令$AT=20$，因为这样会漏掉$BT$；选项 D 也不满足两处仰角的关系。\n- E：把远处观测点到塔底的水平距离 30 米误当作塔高。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Finding a tower's height using simultaneous equations from two elevation angles",
+        "solution.reviewGuidance": "The same height satisfies both $h=x\\tan60^\\circ$ and $h=(x+20)\\tan30^\\circ$. For observations of one vertical object from two points, first label the sum or difference of the horizontal distances, then write both tangent equations. The nearer and farther observation points have different horizontal distances; their given separation is not itself either triangle's base.",
+        "solution.commonErrorCauses.0": "Finding $BT=10$ but reporting it as the tower height.",
+        "solution.commonErrorCauses.1": "Using the separation $AB$ between observation points directly as the height.",
+        "solution.commonErrorCauses.2": "Omitting $BT$ and incorrectly using $AT=20$, which fails to match the distances in the diagram.",
+        "solution.commonErrorCauses.3": "Mistaking the horizontal distance of 30 m from the farther observation point to the tower base for the tower height.",
+        "solution.correctSolution": "Given information:\n- The diagram shows two observation points $A$ and $B$ on horizontal ground, with $B$ between $A$ and the foot $T$ of a vertical tower. The angles of elevation of the top $P$ are shown, and $AB=20$ m.\n\nSolution steps:\n1. Let $BT=x$ and $PT=h$.\n   ※ Apply the method of equating tangent relationships for two elevation angles with the same height, recording the conditions used and the conclusion reached at this step.\n2. From $B$, $\\tan60^\\circ=h/x$, so $h=x\\sqrt3$.\n   ※ Apply the method of equating tangent relationships for two elevation angles with the same height, recording the conditions used and the conclusion reached at this step.\n3. From $A$, $AT=x+20$ and $\\tan30^\\circ=h/(x+20)$, so $h=(x+20)/\\sqrt3$.\n   ※ Apply the method of equating tangent relationships for two elevation angles with the same height, recording the conditions used and the conclusion reached at this step.\n4. Equating gives $3x=x+20$, hence $x=10$ and $h=10\\sqrt3$ m.\n   ※ Apply the method of equating tangent relationships for two elevation angles with the same height, recording the conditions used and the conclusion reached at this step.\n\nChecking the options:\n- B: matches $10\\sqrt3$ m.\n- A: Finds $BT=10$ but reports it as the tower height.\n- C: Uses $AB$ directly as the height.\n- D: Setting $AT=20$ would omit $BT$; option D does not satisfy both elevation-angle relationships.\n- E: Mistakes the horizontal distance of 30 m from the farther observation point to the tower base for the tower height.\n\nConclusion:\nTherefore, the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-F56F1F56532D",
+      "sourceHash": "b0fe71f537e447686838c401e62aeb5e2146daf74cf4e1b752b59e5ddde349f6",
+      "cn": {
+        "content.title": "随机变量$X$等可能地取实数值$x_1,x_2,\\ldots,x_n$之一，其中$n\\geq2$。设条件$C$为$x_i=c$对每个$i$均成立，性质$P$为$\\mathbb{E}(X)=c$。哪个陈述正确？",
+        "content.blocks.0.text": "随机变量$X$等可能地取实数值$x_1,x_2,\\ldots,x_n$之一，其中$n\\geq2$。设条件$C$为$x_i=c$对每个$i$均成立，性质$P$为$\\mathbb{E}(X)=c$。哪个陈述正确？",
+        "content.options.0.text": "$C$是$P$的充要条件。",
+        "content.options.1.text": "$C$是$P$的充分但不必要条件。",
+        "content.options.2.text": "$C$是$P$的必要但不充分条件。",
+        "content.options.3.text": "$C$既不是$P$的必要条件，也不是充分条件。",
+        "content.options.4.text": "$P$在各个$x_i$不全相等时不可能成立。",
+        "solution.examFocus": "用对称反例判断常值条件对期望的必要性",
+        "solution.reviewGuidance": "所有结果等于 $c$ 时均值必为 $c$，但偏差可以正负相消。新题比较分布条件与期望性质时，先证容易方向，再构造均值不变的非平凡分布。期望只约束加权总和，不要求每个可能值都等于期望。",
+        "solution.commonErrorCauses.0": "误以为均值等于 $c$ 要求每个值都等于 $c$",
+        "solution.commonErrorCauses.1": "错误否定常值条件的充分性",
+        "solution.commonErrorCauses.2": "忽略常值条件直接保证均值",
+        "solution.commonErrorCauses.3": "忽略关于 $c$ 对称的偏差可以抵消",
+        "solution.correctSolution": "已知条件:\n- 随机变量$X$等可能地取实数值$x_1,x_2,\\ldots,x_n$之一，其中$n\\geq2$。设条件$C$为每个取值满足$x_i=c$（对所有$i$成立），性质$P$为$\\mathbb{E}(X)=c$。\n\n解题步骤:\n1. 若每个值均满足$x_i=c$，则等权平均数为$c$，所以$C$是$P$的充分条件。\n   ※ 执行“用均值定义证明充分性并构造反例否定必要性”，并记录该步使用的条件与所得结论。\n2. 必要性不成立：当$n=2$时，等可能的两个值$c-1$和$c+1$的期望为$c$，却不都等于$c$。\n   ※ 执行“用均值定义证明充分性并构造反例否定必要性”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- B：对应$C$是$P$的充分但不必要条件。\n- A：错误地认为平均数等于$c$时，每个结果都必须等于$c$。\n- C：错误地否定了所有结果恒定这一条件的充分性。\n- D：错误地否定了充分性。\n- E：忽略了不相等的取值相对于$c$的偏差可以在期望中相互抵消。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Testing necessity of a constant-outcome condition for an expectation using a symmetric counterexample",
+        "solution.reviewGuidance": "If all outcomes equal $c$, their mean must be $c$, but positive and negative deviations can cancel. When comparing a distributional condition with an expectation property, prove the easy direction first, then construct a non-constant distribution with the same mean. An expectation constrains only the weighted sum; it does not require every possible value to equal it.",
+        "solution.commonErrorCauses.0": "Incorrectly assuming that a mean of $c$ requires every value to equal $c$.",
+        "solution.commonErrorCauses.1": "Incorrectly denying sufficiency of the constant-outcome condition.",
+        "solution.commonErrorCauses.2": "Overlooking that constant outcomes directly guarantee the mean.",
+        "solution.commonErrorCauses.3": "Overlooking cancellation of deviations symmetric about $c$.",
+        "solution.correctSolution": "Given information:\n- A random variable $X$ takes one of the equally likely real values $x_1,x_2,\\ldots,x_n$, where $n\\geq2$. Let $C$ be the condition that $x_i=c$ for every $i$, and let $P$ be the property that $\\mathbb{E}(X)=c$.\n\nSolution steps:\n1. If every $x_i=c$, then their equally weighted mean is $c$, so $C$ is sufficient for $P$.\n   ※ Apply the method of using the definition of the mean to prove sufficiency and constructing a counterexample to necessity, recording the conditions used and the conclusion reached at this step.\n2. It is not necessary: with $n=2$, the equally likely values $c-1$ and $c+1$ have expectation $c$ but are not both equal to $c$.\n   ※ Apply the method of using the definition of the mean to prove sufficiency and constructing a counterexample to necessity, recording the conditions used and the conclusion reached at this step.\n\nChecking the options:\n- B: matches $C$ is sufficient but not necessary for $P$.\n- A: Incorrectly assumes an average can equal $c$ only when every outcome equals $c$.\n- C: Incorrectly denies sufficiency of the constant-outcome condition.\n- D: Incorrectly denies sufficiency.\n- E: Ignores unequal outcome values whose deviations from $c$ cancel in the expectation.\n\nConclusion:\nTherefore, the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-FA4DB0EEC24C",
+      "sourceHash": "9073f53c4c34fb862d729a945a35e4ee3a7e05ba54a77561ea14baaac091a8c8",
+      "cn": {
+        "content.title": "化简$(x-2)(x+5)-x(x+1)$。",
+        "content.blocks.0.text": "化简$(x-2)(x+5)-x(x+1)$。",
+        "content.options.0.text": "$2x-10$",
+        "content.options.1.text": "$4x-10$",
+        "content.options.2.text": "$x^2+2x-10$",
+        "content.options.3.text": "$2x+10$",
+        "content.options.4.text": "$-2x-10$",
+        "solution.examFocus": "代数展开及首错诊断",
+        "solution.reviewGuidance": "括号前的减号与外部因子必须作用于每一项。展开题先写中间式，避免直接心算跨越符号。后续错误不是题目所问首错的答案。",
+        "solution.commonErrorCauses.0": "选择 B 时，\n减第二个乘积时把 $x$ 项相加。",
+        "solution.commonErrorCauses.1": "选择 C 时，\n未消去两个 $x^2$ 项。",
+        "solution.commonErrorCauses.2": "选择 D 时，\n展开时改变常数符号。",
+        "solution.commonErrorCauses.3": "选择 E 时，\n以错误顺序相减一次项。",
+        "solution.correctSolution": "已知条件:\n- 化简$(x-2)(x+5)-x(x+1)$。以上内容给出了全部可见条件及所求结论。\n\n解题步骤:\n1. $(x-2)(x+5)=x^2+3x-10$，且$x(x+1)=x^2+x$。相减得$x^2+3x-10-x^2-x=2x-10$，所以选 A。\n   ※ 判断并计算“展开与因式分解”中的关键关系，区分每个错误选项的首个具体偏差。\n\n选项核对:\n- A：对应$2x-10$。\n- B：将第二个乘积中的$x$项相加，而不是减去它。\n- C：没有消去两个$x^2$项。\n- D：展开时改变了常数项的符号。\n- E：错误地将$3x$项从$x$中减去，颠倒了相减顺序。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Algebraic expansion and diagnosing the first error",
+        "solution.reviewGuidance": "A minus sign or factor outside brackets must be applied to every term. In expansion questions, write an intermediate line instead of carrying out several sign changes mentally. A later error is not the answer when the first error is requested.",
+        "solution.commonErrorCauses.0": "Choosing B:\nadding the $x$ term when subtracting the second product.",
+        "solution.commonErrorCauses.1": "Choosing C:\nfailing to cancel the two $x^2$ terms.",
+        "solution.commonErrorCauses.2": "Choosing D:\nchanging the sign of the constant during expansion.",
+        "solution.commonErrorCauses.3": "Choosing E:\nsubtracting the linear terms in the wrong order.",
+        "solution.correctSolution": "Given information:\n- Simplify $(x-2)(x+5)-x(x+1)$. The preceding text is the complete visible condition set and requested conclusion.\n\nSolution steps:\n1. $(x-2)(x+5)=x^2+3x-10$ and $x(x+1)=x^2+x$. Subtracting gives $x^2+3x-10-x^2-x=2x-10$, so A.\n   ※ Identify and calculate the key relationships for expansion and factorisation, distinguishing the first specific error behind each distractor.\n\nChecking the options:\n- A: matches $2x-10$.\n- B: Adds the $x$ term from the second product instead of subtracting it.\n- C: Fails to cancel both $x^2$ terms.\n- D: Changes the constant sign during expansion.\n- E: Subtracts the $3x$ term from $x$ in the wrong order.\n\nConclusion:\nTherefore, the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-MATHEMATICS1-FFBB8834E822",
+      "sourceHash": "4aa4a9cb4e3cd970bd02594208391245504f19f062b7ff2353d1c02ae079782e",
+      "cn": {
+        "content.title": "哪个陈述给出了非退化三角形外心的完整定义？",
+        "content.blocks.0.text": "哪个陈述给出了非退化三角形外心的完整定义？",
+        "content.options.0.text": "三条中线的交点",
+        "content.options.1.text": "三条角平分线的交点",
+        "content.options.2.text": "各边垂直平分线的交点",
+        "content.options.3.text": "最长边的中点",
+        "content.options.4.text": "三条高的交点",
+        "solution.examFocus": "三角形外心的完整定义与等距性质",
+        "solution.reviewGuidance": "边的垂直平分线交点到三个顶点等距，因此是外心。新题要求辨认三角形特殊中心时，先把名称对应到其定义线。中线、角平分线、高线分别对应其他三角形中心，不能混用。",
+        "solution.commonErrorCauses.0": "把外心误认成中线交点重心",
+        "solution.commonErrorCauses.1": "把外心误认成角平分线交点内心",
+        "solution.commonErrorCauses.2": "把直角三角形的特殊结论当成一般定义",
+        "solution.commonErrorCauses.3": "把外心误认成高线交点垂心",
+        "solution.correctSolution": "已知条件:\n- 题目要求给出非退化三角形外心的完整定义。\n\n解题步骤:\n1. 一条边的垂直平分线上的点，到该边两个端点的距离相等。\n   ※ 执行“依据定义区分三角形特殊中心”，并记录该步使用的条件与所得结论。\n2. 因此，两条边的垂直平分线的交点到三个顶点等距，是经过三个顶点的唯一圆的圆心；第三条垂直平分线也经过该点。\n   ※ 执行“依据定义区分三角形特殊中心”，并记录该步使用的条件与所得结论。\n\n选项核对:\n- C：对应各边垂直平分线的交点。\n- A：描述的是重心，即三条中线的交点，但它未必到各顶点等距。\n- B：描述的是内心，它到各边等距。\n- D：只有在直角三角形这一特殊情形中，它才是外心。\n- E：描述的是垂心，即三条高的交点。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "The complete definition of a triangle's circumcentre and its equidistance property",
+        "solution.reviewGuidance": "The intersection of the perpendicular bisectors of the sides is equidistant from all three vertices and is therefore the circumcentre. To identify a special triangle centre, first connect its name with the defining lines. Medians, angle bisectors and altitudes define other centres and must not be confused.",
+        "solution.commonErrorCauses.0": "Mistaking the circumcentre for the centroid, the intersection of the medians.",
+        "solution.commonErrorCauses.1": "Mistaking the circumcentre for the incentre, the intersection of the angle bisectors.",
+        "solution.commonErrorCauses.2": "Using a special result for right triangles as a general definition.",
+        "solution.commonErrorCauses.3": "Mistaking the circumcentre for the orthocentre, the intersection of the altitudes.",
+        "solution.correctSolution": "Given information:\n- The task concerns the complete definition of the circumcentre of a non-degenerate triangle.\n\nSolution steps:\n1. A point on the perpendicular bisector of a side is equidistant from that side's endpoints.\n   ※ Apply the method of using definitions to distinguish special centres of a triangle, recording the conditions used and the conclusion reached at this step.\n2. Therefore the intersection of two side perpendicular bisectors is equidistant from all three vertices and is the centre of the unique circle through them; the third perpendicular bisector passes through the same point.\n   ※ Apply the method of using definitions to distinguish special centres of a triangle, recording the conditions used and the conclusion reached at this step.\n\nChecking the options:\n- C: gives the intersection of the perpendicular bisectors of the sides.\n- A: Names the centroid, the intersection of the medians, which need not be equidistant from the vertices.\n- B: Names the incentre, which is equidistant from the sides.\n- D: Is the circumcentre only in the special case of a right triangle.\n- E: Names the orthocentre, the intersection of the altitudes.\n\nConclusion:\nTherefore, the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-04A956493CB1",
+      "sourceHash": "341cdaae1c3e38d953ded12c201122fd63e0274d269c0206fe99f0af71dfcaf2",
+      "cn": {
+        "content.title": "一个长方体的各边长均为正整数。它的体积为$72\\text{ cm}^3$，体对角线长为$\\sqrt{61}\\text{ cm}$。求总表面积。",
+        "content.blocks.0.text": "一个长方体的各边长均为正整数。它的体积为$72\\text{ cm}^3$，体对角线长为$\\sqrt{61}\\text{ cm}$。求总表面积。",
+        "content.options.0.text": "$96\\text{ cm}^2$",
+        "content.options.1.text": "$102\\text{ cm}^2$",
+        "content.options.2.text": "$104\\text{ cm}^2$",
+        "content.options.3.text": "$108\\text{ cm}^2$",
+        "content.options.4.text": "$112\\text{ cm}^2$",
+        "solution.examFocus": "用体积限制整数因子三元组，再以空间对角线筛选并计算表面积。",
+        "solution.reviewGuidance": "核心是用体积限制整数因子三元组，再以空间对角线筛选并计算表面积。先把题干中的全部约束转写成可核对的关系式，再检查边界、唯一性和选项之间的差异。复习时应重新完成一次不看选项的推导，并逐项说明每个错项在哪一步偏离；若改变数值或严格/非严格边界，也要重新判断，不能套用原结论。",
+        "solution.commonErrorCauses.0": "只用体积猜测边长，没有检查空间对角线。",
+        "solution.commonErrorCauses.1": "把空间对角线写成 $a+b+c=\\sqrt{61}$。",
+        "solution.commonErrorCauses.2": "求得 $(3,4,6)$ 后仍接受 104；应先算出 $ab+bc+ca$ 为 54，再计入相对的各个面，得到总面积 108。",
+        "solution.commonErrorCauses.3": "把表面积与体积公式混用。",
+        "solution.correctSolution": "已知条件:\n- 一个长方体的各边长均为正整数。体积为$72\\text{ cm}^3$，体对角线长为$\\sqrt{61}\\text{ cm}$。求总表面积。\n\n解题步骤:\n1. 设整数边长为$a,b,c$，则$abc=72$，且$a^2+b^2+c^2=61$。\n2. 检查$72$的因子三元组，只有$(3,4,6)$满足平方和$9+16+36=61$。\n3. 总表面积为$2(ab+bc+ca)$。\n4. 因此面积为$2(12+24+18)=108\\text{ cm}^2$。\n\n选项核对:\n- A：96 不等于同时满足体积和体对角线条件的边长所给出的总表面积 108。\n- B：102 不是所求表面积；体对角线必须满足 $a^2+b^2+c^2=61$，不能改成 $a+b+c=\\sqrt{61}$。\n- C：对边长 $(3,4,6)$，单独计算 $ab+bc+ca$ 得到 54，并非 104；计入相对的各个面后总面积为 108。\n- D：对应完整计算$2(ab+bc+ca)=108\\text{ cm}^2$。\n- E：112 不等于按总表面积公式计算得到的 108。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Use the volume to restrict integer factor triples, then use the space diagonal to select the sides and calculate the surface area.",
+        "solution.reviewGuidance": "The central method is to use the volume to restrict integer factor triples, then use the space diagonal to select the sides and calculate the surface area. First express all the conditions in the question as verifiable relationships, then check boundaries, uniqueness and the differences between the options. When revising, repeat the derivation without looking at the options and explain exactly where each distractor departs from it. If the numbers or strictness of a boundary change, reassess the argument rather than reusing the original conclusion.",
+        "solution.commonErrorCauses.0": "Guessing side lengths from the volume alone without checking the space diagonal.",
+        "solution.commonErrorCauses.1": "Writing the space diagonal as $a+b+c=\\sqrt{61}$.",
+        "solution.commonErrorCauses.2": "Accepting 104 after obtaining $(3,4,6)$; first calculate $ab+bc+ca$ as 54, then include the opposite faces to obtain total area 108.",
+        "solution.commonErrorCauses.3": "Confusing the surface-area and volume formulas.",
+        "solution.correctSolution": "Given information:\n- A cuboid has positive integer side lengths. Its volume is $72\\text{ cm}^3$ and its space diagonal has length $\\sqrt{61}\\text{ cm}$. What is its total surface area?\n\nSolution steps:\n1. Let the integer side lengths be $a,b,c$. Then $abc=72$ and $a^2+b^2+c^2=61$.\n2. Checking factor triples of $72$ shows that only $(3,4,6)$ has square sum $9+16+36=61$.\n3. The total surface area is $2(ab+bc+ca)$.\n4. Thus the area is $2(12+24+18)=108\\text{ cm}^2$.\n\nChecking the options:\n- A: 96 is not the total surface area, 108, given by the side lengths satisfying both the volume and space-diagonal conditions.\n- B: 102 is not the required surface area; the space diagonal must satisfy $a^2+b^2+c^2=61$, rather than $a+b+c=\\sqrt{61}$.\n- C: For side lengths $(3,4,6)$, calculating only $ab+bc+ca$ gives 54, not 104; including the opposite faces gives total area 108.\n- D: This matches the complete calculation $2(ab+bc+ca)=108\\text{ cm}^2$.\n- E: 112 differs from 108, the result obtained from the total surface-area formula.\n\nConclusion:\nTherefore, the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-091105E3A522",
+      "sourceHash": "5d6fb69db49c29283827e7f8d299f5ebe187de2e0f23aaa95321b6ff6e5d9cff",
+      "cn": {
+        "content.title": "一个空心棱柱的长度为$10$厘米，外横截面是$8$厘米乘$6$厘米的矩形，内横截面是$4$厘米乘$2$厘米的矩形。一名学生写道：\nI 外部面积$=48$\nII 内部面积$=8$\nIII 材料的横截面积$=48+8=56$\nIV 体积$=560$。\n\n下列哪个选项最恰当地评价了这份解答？",
+        "content.blocks.0.text": "一个空心棱柱的长度为$10$厘米，外横截面是$8$厘米乘$6$厘米的矩形，内横截面是$4$厘米乘$2$厘米的矩形。一名学生写道：\nI 外部面积$=48$\nII 内部面积$=8$\nIII 材料的横截面积$=48+8=56$\nIV 体积$=560$。\n\n下列哪个选项最恰当地评价了这份解答？",
+        "content.options.0.text": "解答完全正确。",
+        "content.options.1.text": "首个错误出现在第 I 行。",
+        "content.options.2.text": "首个错误出现在第 II 行。",
+        "content.options.3.text": "首个错误出现在第 III 行。",
+        "content.options.4.text": "首个错误出现在第 IV 行。",
+        "solution.examFocus": "沿着连续计算逐行核对等价性，并定位第一个不能由上一行推出的步骤。",
+        "solution.reviewGuidance": "把每个箭头理解成一次需要证明的转换：检查运算是否合法、条件是否保留、是否引入增根或漏解。找到第一处失败后即可停止，后面的错误不再改变答案。",
+        "solution.commonErrorCauses.0": "只检查最后答案，没有寻找最早失效的等价变形。\n从第一行开始逐行核对，每次只比较相邻两步。",
+        "solution.commonErrorCauses.1": "发现后面的结果错误后，直接把最后一行当作第一处错误。\n后续错误可能只是前面错误的结果，必须向前追溯。",
+        "solution.correctSolution": "已知条件:\n- 棱柱的外横截面积为$8\\times6$，内横截面积为$4\\times2$。\n\n解题步骤:\n1. 第 I 行正确得到外部面积$48$。\n2. 第 II 行正确得到内部面积$8$。\n3. 第 III 行首次出错：必须减去中空部分的面积，所以材料的横截面积为$48-8=40$。\n4. 第 IV 行因而使用了错误面积；正确体积为$40\\times10=400$。\n\n选项核对:\n- A：未发现上面指出的无效步骤。\n- B：选择了首错之前仍有效的一行。\n- C：选择了首错之前仍有效的一行。\n- D：对应首个错误出现在第 III 行。\n- E：第 IV 行的错误是第 III 行错误的后果；首个错误已经出现在第 III 行。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Check equivalence line by line through a calculation and locate the first step that does not follow from the preceding line.",
+        "solution.reviewGuidance": "Treat each arrow as a transformation requiring justification: check that the operation is valid, that all conditions are retained and that no extra solutions or lost solutions are introduced. Stop once the first failure is found; later errors do not change the answer.",
+        "solution.commonErrorCauses.0": "Checking only the final answer without locating the earliest invalid equivalent transformation.\nStart from the first line and check only two adjacent steps at a time.",
+        "solution.commonErrorCauses.1": "After noticing an incorrect later result, immediately identifying the last line as the first error.\nA later error may simply be a consequence of an earlier one, so trace it backwards.",
+        "solution.correctSolution": "Given information:\n- The prism has outer cross-sectional area $8\\times6$ and inner cross-sectional area $4\\times2$.\n\nSolution steps:\n1. Line I correctly gives the outer area as $48$.\n2. Line II correctly gives the inner area as $8$.\n3. Line III is the first error: the hollow area must be subtracted, so the material area is $48-8=40$.\n4. Line IV consequently uses the wrong area; the correct volume is $40\\times10=400$.\n\nChecking the options:\n- A: misses the invalid step identified above.\n- B: identifies a line that is still valid before the first error.\n- C: identifies a line that is still valid before the first error.\n- D: the first error occurs on line III.\n- E: The error on line IV follows from the error on line III; the first error has already occurred on line III.\n\nConclusion:\nTherefore, the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-0ACD56933BFC",
+      "sourceHash": "055d6fcac8c3712b5cc5a0310e2e4deca31e1670730aba35904a5c1c2dc19e1e",
+      "cn": {
+        "content.title": "一个立方体展开图中，四个正方形竖直排成一列，自下至上标记为$F,A,D,E$；正方形$B$和$C$分别接在$A$的右侧和左侧。\n折叠后哪一对面相对？",
+        "content.blocks.0.text": "一个立方体展开图中，四个正方形竖直排成一列，自下至上标记为$F,A,D,E$；正方形$B$和$C$分别接在$A$的右侧和左侧。\n折叠后哪一对面相对？",
+        "content.blocks.1.alt": "立方体展开图中，F、A、D、E 竖直排列，C 位于 A 左侧，B 位于 A 右侧。",
+        "content.options.0.text": "$C$和$F$",
+        "content.options.1.text": "$A$和$E$",
+        "content.options.2.text": "$B$和$D$",
+        "content.options.3.text": "$A$和$D$",
+        "content.options.4.text": "$A$和$F$",
+        "content.images.0.alt": "立方体展开图中，F、A、D、E 竖直排列，C 位于 A 左侧，B 位于 A 右侧。",
+        "content.images.0.svg.text.0": "立方体展开图中，F、A、D、E 竖直排列，C 位于 A 左侧，B 位于 A 右侧。",
+        "solution.examFocus": "三维图形术语：沿公共边逐面折叠立方体展开图，判断相邻面与相对面。",
+        "solution.reviewGuidance": "固定面 $A$，先折起与它共边的四个面；剩余面只能闭合到 $A$ 的对面。再检查每对候选面折叠后是否共享一条棱。",
+        "solution.commonErrorCauses.0": "把展开图上没有公共边的两个面直接判为相对面。\n平面距离不能代替折叠后的空间位置。",
+        "solution.commonErrorCauses.1": "折到第二个面时没有同步旋转朝向。\n固定一个基准面，为四条边标出折叠方向后再继续。",
+        "solution.correctSolution": "已知条件:\n- 一个立方体展开图中，四个正方形竖直排成一列，自下至上标记为$F,A,D,E$；正方形$B$和$C$分别接在$A$的右侧和左侧。\n折叠后哪一对面相对？\n\n解题步骤:\n1. 固定面 A。展开图中与它相邻的 F、D、B、C 四个面，折叠后分别成为 A 的四个相邻面。\n2. 正方形 E 接在 D 的外侧。D 从 A 向上折起后，E 折到 A 的对面。\n3. 因此 A 与 E 相对，对应选项 B。\n\n选项核对:\n- A：折叠后 $C$ 和 $F$ 共享一条棱，是相邻面。\n- B：对应$A$和$E$。\n- C：折叠后 $B$ 和 $D$ 共享一条棱，是相邻面。\n- D：展开图中 $A$ 和 $D$ 具有公共边，折叠后仍是相邻面。\n- E：展开图中 $A$ 和 $F$ 具有公共边，折叠后仍是相邻面。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Three-dimensional terminology: folding a cube net face by face along shared edges to identify adjacent and opposite faces.",
+        "solution.reviewGuidance": "Fix face $A$ and fold up the four faces sharing an edge with it; the remaining face can only close opposite $A$. Then check whether each candidate pair shares an edge after folding.",
+        "solution.commonErrorCauses.0": "Immediately treating two faces with no shared edge in the net as opposite.\nDistances in the plane cannot replace the positions after folding in space.",
+        "solution.commonErrorCauses.1": "Failing to rotate the orientation when folding the second face.\nFix a reference face, label the folding directions at all four edges, then continue.",
+        "solution.correctSolution": "Given information:\n- A cube net consists of four squares in a vertical strip labelled, from bottom to top, $F,A,D,E$, with squares $B$ and $C$ attached to the right and left of $A$ respectively.\nWhich pair of faces is opposite after folding?\n\nSolution steps:\n1. Take A as a fixed cube face. Its four net neighbours F, D, B and C fold onto the four faces adjacent to A.\n2. The square E is attached beyond D. After D folds up from A, E folds over to the face opposite A.\n3. Thus A and E are opposite faces, which is option B.\n\nChecking the options:\n- A: After folding, $C$ and $F$ share an edge and are adjacent faces.\n- B: matches $A$ and $E$.\n- C: After folding, $B$ and $D$ share an edge and are adjacent faces.\n- D: The faces $A$ and $D$ share an edge in the net and remain adjacent after folding.\n- E: The faces $A$ and $F$ share an edge in the net and remain adjacent after folding.\n\nConclusion:\nTherefore, the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-0D6ECBDEC656",
+      "sourceHash": "2b2f245aa0d60d523d0377e04b34f41cefd39996c3a093ace88e91ea5d90ea05",
+      "cn": {
+        "content.title": "图中在对数刻度上标出了点$Q$。",
+        "content.blocks.0.text": "图中在对数刻度上标出了点$Q$。",
+        "content.blocks.1.alt": "对数刻度上的 Q 恰好位于二乘十的负五次方与八乘十的负五次方之间的中点。",
+        "content.blocks.2.text": "$Q$表示什么数值？",
+        "content.options.0.text": "$5\\times10^{-5}$",
+        "content.options.1.text": "$4\\times10^{-6}$",
+        "content.options.2.text": "$4\\times10^{-5}$",
+        "content.options.3.text": "$2\\times10^{-5}$",
+        "content.options.4.text": "$4\\times10^{-4}$",
+        "content.images.0.alt": "对数刻度上的 Q 恰好位于二乘十的负五次方与八乘十的负五次方之间的中点。",
+        "content.images.0.svg.text.0": "对数刻度上的 Q 恰好位于二乘十的负五次方与八乘十的负五次方之间的中点。",
+        "content.images.0.svg.text.4": "对数刻度",
+        "solution.examFocus": "对数刻度上的中点与几何平均数",
+        "solution.reviewGuidance": "对数刻度上的等距位置对应相等的倍数关系。两正数之间的刻度中点是它们的几何平均数，不能用算术平均数；用科学记数法计算时还要核对指数。",
+        "solution.commonErrorCauses.0": "把对数刻度的中点当作两个端点的算术平均数。",
+        "solution.commonErrorCauses.1": "求几何平均数时没有正确处理十的幂，导致结果相差一个数量级。",
+        "solution.correctSolution": "已知条件:\n- 图中在对数刻度上标出了点$Q$。\n\n解题步骤:\n1. 图中$Q$位于对数刻度上$2\\times10^{-5}$与$8\\times10^{-5}$之间的中点。\n2. 对数刻度上的中点是几何平均数，因此$Q=\\sqrt{(2\\times10^{-5})(8\\times10^{-5})}=4\\times10^{-5}$。\n\n选项核对:\n- A：在对数刻度上取算术平均数，得到$5\\times10^{-5}$。\n- B：将指数错误地降低一个数量级，得到$4\\times10^{-6}$。\n- C：对应$4\\times10^{-5}$。\n- D：选取下端点，而不是中点，得到$2\\times10^{-5}$。\n- E：将指数错误地提高一个数量级，得到$4\\times10^{-4}$。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Midpoints on logarithmic scales and the geometric mean",
+        "solution.reviewGuidance": "Equal distances on a logarithmic scale correspond to equal multiplicative factors. The midpoint between two positive values is their geometric mean, rather than their arithmetic mean. When calculating in standard form, also check the exponent.",
+        "solution.commonErrorCauses.0": "Treating the midpoint on a logarithmic scale as the arithmetic mean of the endpoint values.",
+        "solution.commonErrorCauses.1": "Handling the powers of ten incorrectly when taking the geometric mean, giving a result one order of magnitude too high or too low.",
+        "solution.correctSolution": "Given information:\n- The marker $Q$ is shown on a logarithmic scale.\n\nSolution steps:\n1. The diagram places $Q$ halfway between $2\\times10^{-5}$ and $8\\times10^{-5}$ on a logarithmic scale.\n2. A logarithmic midpoint is the geometric mean, so $Q=\\sqrt{(2\\times10^{-5})(8\\times10^{-5})}=4\\times10^{-5}$.\n\nChecking the options:\n- A: takes the arithmetic mean on a logarithmic scale, giving $5\\times10^{-5}$.\n- B: moves the exponent one decade too low, giving $4\\times10^{-6}$.\n- C: matches $4\\times10^{-5}$.\n- D: chooses the lower endpoint instead of the midpoint, giving $2\\times10^{-5}$.\n- E: moves the exponent one decade too high, giving $4\\times10^{-4}$.\n\nConclusion:\nTherefore, the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-11261D07C7C2",
+      "sourceHash": "f498feead0a98e5277a0465f16017c4860e1a86b82948d9eae5f9edd3afadd0f",
+      "cn": {
+        "content.title": "点$A=(-1,4)$和$B=(7,2)$固定。点$C=(t,0)$满足$\\angle ACB=90^\\circ$。点$C$的两个可能位置之间相距多少？",
+        "content.blocks.0.text": "点$A=(-1,4)$和$B=(7,2)$固定。点$C=(t,0)$满足$\\angle ACB=90^\\circ$。点$C$的两个可能位置之间相距多少？",
+        "content.options.0.text": "$2\\sqrt2$",
+        "content.options.1.text": "$3\\sqrt2$",
+        "content.options.2.text": "$4$",
+        "content.options.3.text": "$4\\sqrt2$",
+        "content.options.4.text": "$6$",
+        "solution.examFocus": "把直角条件转成向量点积为零，并把二次方程两根之差解释为坐标距离。",
+        "solution.reviewGuidance": "核心是把直角条件转成向量点积为零，并把二次方程两根之差解释为坐标距离。先把题干中的全部约束转写成可核对的关系式，再检查边界、唯一性和选项之间的差异。复习时应重新完成一次不看选项的推导，并逐项说明每个错项在哪一步偏离；若改变数值或严格/非严格边界，也要重新判断，不能套用原结论。",
+        "solution.commonErrorCauses.0": "使用 $AB$ 的斜率代替所求间距；应利用 $CA$ 与 $CB$ 垂直求出两个位置，再取坐标差的绝对值。",
+        "solution.commonErrorCauses.1": "接受 3√2，却没有用完整点积方程求出两根并核对它们之差。",
+        "solution.commonErrorCauses.2": "求得两个 $t$ 后，没有核对两者差的绝对值，却接受了 4。",
+        "solution.commonErrorCauses.3": "把两根之和 6 当作间距，而正确间距是根差 $4\\sqrt2$。",
+        "solution.correctSolution": "已知条件:\n- 点$A=(-1,4)$和$B=(7,2)$固定。点$C=(t,0)$满足$\\angle ACB=90^\\circ$。点$C$的两个可能位置之间相距多少？\n\n解题步骤:\n1. 由垂直关系得$\\overrightarrow{CA}\\cdot\\overrightarrow{CB}=0$。\n2. 将$(-1-t,4)\\cdot(7-t,2)=0$化简得$t^2-6t+1=0$。\n3. 两根为$t=3\\pm2\\sqrt2$。\n4. 两点均在 x 轴上，因此距离为$4\\sqrt2$。\n\n选项核对:\n- A：$AB$ 的斜率不能给出两个可能位置的间距；需要利用 $CA$ 与 $CB$ 的垂直条件求出两根，再取根差。\n- B：3√2 不是两根之差；由完整点积方程求得的间距为 4√2。\n- C：4 不等于两根之差；两点间距为 4√2。\n- D：对应根差$4\\sqrt2$，正确。\n- E：两根之和为 6，但所求是两根之差 $4\\sqrt2$。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Translate the right-angle condition into a zero vector dot product, then interpret the difference between the quadratic roots as a coordinate distance.",
+        "solution.reviewGuidance": "The central method is to translate the right-angle condition into a zero vector dot product, then interpret the difference between the quadratic roots as a coordinate distance. First express all the conditions in the question as verifiable relationships, then check boundaries, uniqueness and the differences between the options. When revising, repeat the derivation without looking at the options and explain exactly where each distractor departs from it. If the numbers or strictness of a boundary change, reassess the argument rather than reusing the original conclusion.",
+        "solution.commonErrorCauses.0": "Using the gradient of $AB$ in place of the required distance; use perpendicularity of $CA$ and $CB$ to determine both positions, then take the absolute coordinate difference.",
+        "solution.commonErrorCauses.1": "Accepting 3√2 without finding both roots of the complete dot-product equation and checking their difference.",
+        "solution.commonErrorCauses.2": "Accepting 4 without checking the absolute difference between the two values of $t$.",
+        "solution.commonErrorCauses.3": "Treating the root sum, 6, as the distance instead of using the root difference $4\\sqrt2$.",
+        "solution.correctSolution": "Given information:\n- The points $A=(-1,4)$ and $B=(7,2)$ are fixed. A point $C=(t,0)$ is such that $\\angle ACB=90^\\circ$. What is the distance between the two possible positions of $C$?\n\nSolution steps:\n1. Perpendicularity gives $\\overrightarrow{CA}\\cdot\\overrightarrow{CB}=0$.\n2. $(-1-t,4)\\cdot(7-t,2)=0$ simplifies to $t^2-6t+1=0$.\n3. The two roots are $t=3\\pm2\\sqrt2$.\n4. Both points lie on the x-axis, so their distance is $4\\sqrt2$.\n\nChecking the options:\n- A: The gradient of $AB$ does not give the distance between the two possible positions; use perpendicularity of $CA$ and $CB$ to find the two roots, then take their difference.\n- B: 3√2 is not the difference between the roots; the complete dot-product equation gives distance 4√2.\n- C: 4 differs from the root difference; the distance is 4√2.\n- D: This matches the root difference $4\\sqrt2$ and is correct.\n- E: The root sum is 6, but the required quantity is the root difference $4\\sqrt2$.\n\nConclusion:\nTherefore, the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-1157EBE39A53",
+      "sourceHash": "f9b485669f78bde62b2af379ea3592b3c00db8d32cae16b7165c9d74cc335850",
+      "cn": {
+        "content.title": "直线$kx+y=1$和$x+ky=1$不重合。取哪些$k$的值时，它们平行？",
+        "content.blocks.0.text": "直线$kx+y=1$和$x+ky=1$不重合。取哪些$k$的值时，它们平行？",
+        "content.options.0.text": "$k$没有符合条件的实数取值。",
+        "content.options.1.text": "$k=\\pm1$",
+        "content.options.2.text": "$k=0$",
+        "content.options.3.text": "$k=1$",
+        "content.options.4.text": "$k=-1$",
+        "solution.examFocus": "坐标几何问题：把坐标条件转成斜率、距离、直线或圆的方程。",
+        "solution.reviewGuidance": "先选择斜率、距离或圆方程中的一个稳定关系，再代入坐标。求解后把点代回原关系，并检查象限、交点和图形位置。",
+        "solution.commonErrorCauses.0": "代入坐标时把横纵坐标或符号写反。\n先写通式，再逐个代入点。",
+        "solution.commonErrorCauses.1": "求出代数解后没有检查它在图形中的位置。\n用象限、距离或交点关系排除不合图意的值。",
+        "solution.correctSolution": "已知条件:\n- 直线$kx+y=1$和$x+ky=1$不重合。取哪些$k$的值时，它们平行？\n\n解题步骤:\n1. 两个系数对$(k,1)$和$(1,k)$成比例，当且仅当其行列式$k^2-1$为零，所以平行要求$k=1$或$k=-1$。\n2. 当$k=1$时，两方程重合，与题设不重合矛盾。当$k=-1$时，它们变为$-x+y=1$和$-x+y=-1$，两直线不重合且平行。因此$k=-1$。\n\n选项核对:\n- A：舍去了$k^2=1$的负解，得到$k$不存在符合条件的实数取值。\n- B：解出了斜率相等的条件，却遗漏不重合的限制，得到$k=\\pm1$。\n- C：把水平线与竖直线当作平行线，得到$k=0$。\n- D：把重合直线的情形当成不重合的平行线，得到$k=1$。\n- E：对应$k=-1$。\n\n结论:\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": "Coordinate geometry: translating coordinate conditions into gradients, distances and equations of lines or circles.",
+        "solution.reviewGuidance": "First choose a reliable relationship involving a gradient, distance or circle equation, then substitute the coordinates. Substitute the resulting points back into the original relation and check the quadrants, intersections and positions in the diagram.",
+        "solution.commonErrorCauses.0": "Reversing coordinates or signs during substitution.\nWrite the general form first, then substitute each point individually.",
+        "solution.commonErrorCauses.1": "Failing to check the geometric position of an algebraic solution.\nUse quadrants, distances or intersections to exclude values inconsistent with the diagram.",
+        "solution.correctSolution": "Given information:\n- The lines $kx+y=1$ and $x+ky=1$ are distinct. For which values of $k$ are they parallel?\n\nSolution steps:\n1. The coefficient pairs $(k,1)$ and $(1,k)$ are proportional exactly when their determinant $k^2-1$ is zero, so parallelism requires $k=1$ or $k=-1$.\n2. When $k=1$ the two equations coincide, contradicting the stated distinctness. When $k=-1$ they become $-x+y=1$ and $-x+y=-1$, which are distinct and parallel. Thus $k=-1$.\n\nChecking the options:\n- A: discards the negative solution of $k^2=1$, giving No real value of $k$.\n- B: solves the equal-gradient condition but omits distinctness, giving $k=\\pm1$.\n- C: treats horizontal and vertical lines as parallel, giving $k=0$.\n- D: chooses the coincident-line case as parallel distinct lines, giving $k=1$.\n- E: matches $k=-1$.\n\nConclusion:\nTherefore, the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-132DCB831305",
+      "sourceHash": "16116c158a148870f937020e695965de09a3a38f562c84ad88243d62e4a275f1",
+      "cn": {
+        "content.title": "四边形$ABCD$的顶点依次为$A(0,0)$、$B(4,1)$、$C(5,5)$和$D(1,4)$。\n哪个陈述正确？",
+        "content.blocks.0.text": "四边形$ABCD$的顶点依次为$A(0,0)$、$B(4,1)$、$C(5,5)$和$D(1,4)$。\n哪个陈述正确？",
+        "content.options.0.text": "$ABCD$是正方形",
+        "content.options.1.text": "$ABCD$是长方形，但不是正方形",
+        "content.options.2.text": "$ABCD$是菱形，但不是正方形",
+        "content.options.3.text": "$ABCD$恰有一组对边平行",
+        "content.options.4.text": "$ABCD$是筝形，但不是平行四边形",
+        "solution.examFocus": "坐标几何问题：把坐标条件转成斜率、距离、直线或圆的方程。",
+        "solution.reviewGuidance": "先选择斜率、距离或圆方程中的一个稳定关系，再代入坐标。求解后把点代回原关系，并检查象限、交点和图形位置。",
+        "solution.commonErrorCauses.0": "代入坐标时把横纵坐标或符号写反。\n先写通式，再逐个代入点。",
+        "solution.commonErrorCauses.1": "求出代数解后没有检查它在图形中的位置。\n用象限、距离或交点关系排除不合图意的值。",
+        "solution.correctSolution": "已知条件:\n- 四边形$ABCD$的顶点依次为$A(0,0)$、$B(4,1)$、$C(5,5)$和$D(1,4)$。\n哪个陈述正确？\n\n解题步骤:\n1. 各边向量为 AB=(4,1)、BC=(1,4)、CD=(-4,-1)、DA=(-1,-4)。因此两组对边分别平行且相等。\n2. 每边长度的平方均为 17，所以此平行四边形是菱形。\n3. 然而$\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=4\\times1+1\\times4=8\\ne0$，所以相邻边不垂直，图形不是正方形。因此选项 C 正确。\n\n选项核对:\n- A：把等边长当作正方形的充分条件，得到$ABCD$是正方形。\n- B：只注意到对角线互相平分，却未核对两条对角线并不相等、邻边也不垂直，误判$ABCD$为长方形但不是正方形。\n- C：对应$ABCD$是菱形，但不是正方形。\n- D：只验证一组对边，得到$ABCD$恰有一组对边平行。\n- E：比较坐标差时没有保留向量方向，得到$ABCD$是筝形但不是平行四边形。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Coordinate geometry: translating coordinate conditions into gradients, distances and equations of lines or circles.",
+        "solution.reviewGuidance": "First choose a reliable relationship involving a gradient, distance or circle equation, then substitute the coordinates. Substitute the resulting points back into the original relation and check the quadrants, intersections and positions in the diagram.",
+        "solution.commonErrorCauses.0": "Reversing coordinates or signs during substitution.\nWrite the general form first, then substitute each point individually.",
+        "solution.commonErrorCauses.1": "Failing to check the geometric position of an algebraic solution.\nUse quadrants, distances or intersections to exclude values inconsistent with the diagram.",
+        "solution.correctSolution": "Given information:\n- The vertices of quadrilateral $ABCD$ are $A(0,0)$, $B(4,1)$, $C(5,5)$ and $D(1,4)$ in order.\nWhich statement is correct?\n\nSolution steps:\n1. The side vectors are AB=(4,1), BC=(1,4), CD=(-4,-1) and DA=(-1,-4). Thus opposite sides are parallel and equal.\n2. Each side has squared length 17, so the parallelogram is a rhombus.\n3. However $\\overrightarrow{AB}\\cdot\\overrightarrow{BC}=4\\times1+1\\times4=8\\ne0$, so adjacent sides are not perpendicular and the shape is not a square. Therefore option C is correct.\n\nChecking the options:\n- A: uses equal side lengths as a sufficient condition for a square, giving $ABCD$ is a square.\n- B: notes that the diagonals bisect each other but overlooks their unequal lengths and the non-perpendicular adjacent sides, incorrectly classifying $ABCD$ as a rectangle but not a square.\n- C: matches $ABCD$ is a rhombus but not a square.\n- D: verifies only one pair of opposite sides, giving $ABCD$ has exactly one pair of parallel sides.\n- E: compares coordinate differences without preserving vector direction, giving $ABCD$ is a kite but not a parallelogram.\n\nConclusion:\nTherefore, the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-1602D9C933E7",
+      "sourceHash": "37eef13a75a3ef1bbfff482c09380c1df52b088c7122731e06511cdc539d089f",
+      "cn": {
+        "content.title": "用$1,2,3,4$组成数字不重复的两位数。哪个列表恰好列出了所有大于$20$的偶数？",
+        "content.blocks.0.text": "用$1,2,3,4$组成数字不重复的两位数。哪个列表恰好列出了所有大于$20$的偶数？",
+        "content.options.0.text": "$24,32,34,42$",
+        "content.options.1.text": "$12,14,24,32,34,42$",
+        "content.options.2.text": "$24,32,34$",
+        "content.options.3.text": "$22,24,32,34,42,44$",
+        "content.options.4.text": "$24,32,34,42,43$",
+        "solution.examFocus": "同时施加偶数、不重复和大于给定界三项约束完成无遗漏枚举",
+        "solution.reviewGuidance": "核心是同时施加偶数、不重复和大于给定界三项约束完成无遗漏枚举。关键收束结果是：按十位枚举得到 $24$；$32,34$；$42$，完整列表是 $24,32,34,42$。同类题出现计数原理与受限枚举的直接计算或单一判定时，先同时施加偶数、不重复和大于给定界三项约束完成无遗漏枚举，再用一个独立的数值或定义检查端点与选项。",
+        "solution.commonErrorCauses.0": "把低于 $20$ 的 $12,14$ 也列入；该错误路径会得到 $12,14,24,32,34,42$（选项 B）。",
+        "solution.commonErrorCauses.1": "遗漏合法偶数 $42$；该错误路径会得到 $24,32,34$（选项 C）。",
+        "solution.commonErrorCauses.2": "允许重复数字，\n错误加入 $22,44$；该错误路径会得到 $22,24,32,34,42,44$（选项 D）。",
+        "solution.commonErrorCauses.3": "把奇数 $43$ 混入偶数列表；该错误路径会得到 $24,32,34,42,43$（选项 E）。",
+        "solution.correctSolution": "已知条件:\n- 用$1,2,3,4$组成数字不重复的两位数。哪个列表恰好列出了所有大于$20$的偶数？\n\n解题步骤:\n1. 十位数字必须为$2,3$或$4$，个位数字必须为$2$或$4$，且不能重复。\n2. 由此得到$24,32,34,42$，没有其他符合条件的数。\n   ※ 按十位枚举得到 $24$；$32,34$；$42$，完整列表是 $24,32,34,42$。\n\n选项核对:\n- A：对应所求结果$24,32,34,42$。\n- B：选项 B 的方法会包含小于$20$的数；该错误路径得到$12,14,24,32,34,42$。\n- C：选项 C 的方法会遗漏符合条件的$42$；该错误路径得到$24,32,34$。\n- D：选项 D 的方法允许数字重复；该错误路径得到$22,24,32,34,42,44$。\n- E：选项 E 的方法把奇数也列入；该错误路径得到$24,32,34,42,43$。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Enumerating without omissions by imposing evenness, no repeated digits and the lower bound simultaneously",
+        "solution.reviewGuidance": "The central method is to impose all three constraints at once: the number must be even, have no repeated digits and exceed the given bound. The key result is: enumeration by the tens digit gives $24$; $32,34$; $42$, so the complete list is $24,32,34,42$. For a direct calculation or single judgement involving counting and restricted enumeration, first enumerate under all three constraints without omissions, then use an independent numerical check or definition to verify the boundary and the options.",
+        "solution.commonErrorCauses.0": "Failing to require values greater than $20$ and including $12,14$; this erroneous route gives $12,14,24,32,34,42$ (option B).",
+        "solution.commonErrorCauses.1": "Omitting the valid even number $42$; this erroneous route gives $24,32,34$ (option C).",
+        "solution.commonErrorCauses.2": "Allowing repeated digits,\nand incorrectly including $22,44$; this erroneous route gives $22,24,32,34,42,44$ (option D).",
+        "solution.commonErrorCauses.3": "Including the odd number $43$ in the even-number list; this erroneous route gives $24,32,34,42,43$ (option E).",
+        "solution.correctSolution": "Given information:\n- Two-digit numbers are formed from $1,2,3,4$ without repetition. Which list contains exactly all numbers that are even and greater than $20$?\n\nSolution steps:\n1. The tens digit must be $2,3$ or $4$, and the units digit must be $2$ or $4$ without repetition.\n2. This gives $24,32,34,42$ and no others.\n   ※ Enumerating by the tens digit gives $24$; $32,34$; $42$. The complete list is $24,32,34,42$.\n\nChecking the options:\n- A: gives the required result, $24,32,34,42$.\n- B: For option B, the method would include values below $20$; this path produces $12,14,24,32,34,42$.\n- C: For option C, the method would omit the valid number $42$; this path produces $24,32,34$.\n- D: For option D, the method would allow repeated digits; this path produces $22,24,32,34,42,44$.\n- E: For option E, the method would include an odd number; this path produces $24,32,34,42,43$.\n\nConclusion:\nTherefore, the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-16C4D1B41635",
+      "sourceHash": "7ad6d8ffbeb881bf3ca14b2c28480ac4de8ccf8e4b45868e6a1f9556cc499e6d",
+      "cn": {
+        "content.title": "三位数$4a7$能被$9$整除。求数字$a$。",
+        "content.blocks.0.text": "三位数$4a7$能被$9$整除。求数字$a$。",
+        "content.options.0.text": "$8$",
+        "content.options.1.text": "$5$",
+        "content.options.2.text": "$3$",
+        "content.options.3.text": "$7$",
+        "content.options.4.text": "$6$",
+        "solution.examFocus": "用十进制数字和判定能否被 9 整除",
+        "solution.reviewGuidance": "整数能被 9 整除，当且仅当其十进制各位数字之和能被 9 整除。先根据未知数字在 0 至 9 之间确定数字和的范围，再寻找该范围内的 9 的倍数。最后把候选数字代回核对。",
+        "solution.commonErrorCauses.0": "没有将所有数字相加，或没有检查数字和是否为 9 的倍数。",
+        "solution.commonErrorCauses.1": "求得候选数字后未代回原数核对数字和。",
+        "solution.correctSolution": "已知条件:\n- 三位数$4a7$能被$9$整除。求数字$a$。\n\n解题步骤:\n1. 能被 9 整除的整数，其十进制各位数字之和也能被 9 整除，所以$4+a+7=11+a$必须是 9 的倍数。\n2. 由于 a 是一位数字，$11+a$介于$11$与$20$之间，其中唯一的 9 的倍数是 18，因此$a=7$。\n3. 检查所列数值，只有选项 D 使数字和为 18；其余选项 A、B、C、E 的数字和依次为 19、16、14、17。\n\n选项核对:\n- A：取 $8$ 时数字和为 19，不是 9 的倍数。\n- B：所需数字和为 $18$；取 $5$ 时数字和只有 16，不是 9 的倍数。\n- C：取 $3$ 时数字和为 14，不能被 $9$ 整除，因此 $3$ 不合条件。\n- D：对应$7$。\n- E：数字和 $17$ 不能被 $9$ 整除，因此取 $6$ 不合条件。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Using the sum of decimal digits to test divisibility by 9",
+        "solution.reviewGuidance": "An integer is divisible by 9 if and only if the sum of its decimal digits is divisible by 9. Use the fact that the unknown digit lies from 0 to 9 to bound the digit sum, then find the multiples of 9 in that range. Substitute the candidate digit to check the result.",
+        "solution.commonErrorCauses.0": "Failing to add all the digits or to check that the digit sum is a multiple of 9.",
+        "solution.commonErrorCauses.1": "Failing to substitute the candidate digit back into the number and verify its digit sum.",
+        "solution.correctSolution": "Given information:\n- The three-digit number $4a7$ is divisible by $9$. What is the digit $a$?\n\nSolution steps:\n1. For divisibility by 9, the sum of the decimal digits must be divisible by 9, so $4+a+7=11+a$ must be a multiple of 9.\n2. Because a is a digit, $11+a$ lies from $11$ to $20$. The only multiple of 9 in this interval is 18, giving $a=7$.\n3. Checking the listed values, only option D makes the digit sum 18; options A, B, C and E give 19, 16, 14 and 17 respectively.\n\nChecking the options:\n- A: Taking $8$ gives digit sum 19, which is not a multiple of 9.\n- B: The required digit sum is $18$; taking $5$ gives only 16, which is not a multiple of 9.\n- C: Taking $3$ gives digit sum 14, which is not divisible by $9$, so $3$ does not satisfy the condition.\n- D: matches $7$.\n- E: The digit sum $17$ is not divisible by $9$, so taking $6$ does not satisfy the condition.\n\nConclusion:\nTherefore, the answer is D."
+      }
+    }
+  ]
+}

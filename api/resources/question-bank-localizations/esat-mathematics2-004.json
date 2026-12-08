@@ -1,0 +1,612 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "120000",
+  "questions": [
+    {
+      "code": "ESAT-M2-AI-V3-9CCE989BF97E",
+      "sourceHash": "143e07792ab2535c3929067888d13eb932e94193c2db3992e7bf0b000f436a1f",
+      "cn": {
+        "solution.examFocus": "多项式因式形式与未知根",
+        "solution.reviewGuidance": "已知根和首项系数时，优先写成因式形式。用一个函数值确定剩余因子后，再代入目标点，通常比展开系数更短。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 写出 $P(x)=2(x-1)(x+1)(x-r)$。\n- 函数值 $P(2)=21$ 确定第三个根 $r$。\n\n解题步骤:\n1. 因此，由 $P(2)=2(1)(3)(2-r)=21$，得 $2-r=\\frac72$，所以 $r=-\\frac32$。关键检查：因式分解式前必须保留首项系数 $2$。\n2. 因此，$P(3)=2(2)(4)\\left(3+\\frac32\\right)$。\n3. 得到 $P(3)=72$。\n4. 展开因式，并将所得根代回原方程。\n\n选项核对:\n- A（$54$）：漏掉首项系数或某个因子。\n- B（$63$）：从 $P(2)=21$ 作线性外推，忽略三次多项式的因式结构。\n- C（$72$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- D（$81$）：第三个因子的符号取错，使乘积过大。\n- E（$84$）：第三个根的符号取错。\n\n结论:\n因此答案为 C（$72$）。",
+        "solution.commonErrorCauses.0": "选项 A（$54$）：漏掉首项系数或某个因子。\n修正：已知根和首项系数时，优先写成因式形式。用一个函数值确定剩余因子后，再代入目标点，通常比展开系数更短。",
+        "solution.commonErrorCauses.1": "选项 B（$63$）：从 $P(2)=21$ 作线性外推，忽略三次多项式的因式结构。\n修正：已知根和首项系数时，优先写成因式形式。用一个函数值确定剩余因子后，再代入目标点，通常比展开系数更短。",
+        "solution.commonErrorCauses.2": "选项 D（$81$）：第三个因子的符号取错，使乘积过大。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.3": "选项 E（$84$）：第三个根的符号取错。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "content.title": "三次多项式 \\(P\\) 的首项系数为 \\(2\\)，且有因式 \\(x-1\\) 和 \\(x+1\\)。已知 \\(P(2)=21\\)，求 \\(P(3)\\)。",
+        "content.blocks.0.text": "三次多项式 \\(P\\) 的首项系数为 \\(2\\)，且有因式 \\(x-1\\) 和 \\(x+1\\)。已知 \\(P(2)=21\\)，求 \\(P(3)\\)。"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- Write $P(x)=2(x-1)(x+1)(x-r)$.\n- The value $P(2)=21$ determines the third root $r$.\n\nSolution steps:\n1. Therefore, from $P(2)=2(1)(3)(2-r)=21$, obtain $2-r=\\frac72$ and hence $r=-\\frac32$. Key check: Retain the leading coefficient $2$ in front of the factorised expression.\n2. Therefore, $P(3)=2(2)(4)\\left(3+\\frac32\\right)$.\n3. This gives $P(3)=72$.\n4. Expand the factors and substitute the resulting root values into the original equation\n\nChecking the options:\n- A ($54$): omits the leading coefficient or one factor.\n- B ($63$): extrapolates linearly from $P(2)=21$ and ignores the cubic factorisation.\n- C ($72$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($81$): takes the wrong sign in the third factor and makes the product too large.\n- E ($84$): uses the wrong sign for the third root.\n\nConclusion:\nTherefore the answer is C ($72$).",
+        "solution.commonErrorCauses.0": "Option A ($54$): omits the leading coefficient or one factor.\nCorrection: When roots and the leading coefficient are known, write the factorised form first. Use one function value to determine the remaining factor, then substitute the target input; this is usually shorter than expanding coefficients.",
+        "solution.commonErrorCauses.1": "Option B ($63$): extrapolates linearly from $P(2)=21$ and ignores the cubic factorisation.\nCorrection: When roots and the leading coefficient are known, write the factorised form first. Use one function value to determine the remaining factor, then substitute the target input; this is usually shorter than expanding coefficients.",
+        "solution.commonErrorCauses.2": "Option D ($81$): takes the wrong sign in the third factor and makes the product too large.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.3": "Option E ($84$): uses the wrong sign for the third root.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.examFocus": "The factorised form of a polynomial and an unknown root.",
+        "solution.reviewGuidance": "When roots and the leading coefficient are known, write the factorised form first. Use one function value to determine the remaining factor, then substitute the target input; this is usually shorter than expanding coefficients."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-9D26AA60B6FB-V2",
+      "sourceHash": "9b6ea0af96f27f678e338867c055f494914b1789f9b894698263788389136c2d",
+      "cn": {
+        "solution.examFocus": "倍角预处理、复合角条件反解、再次倍角与减角公式的四步链",
+        "solution.reviewGuidance": "先由已知 $\\tan\\theta$ 构造 $\\tan2\\theta$，再把复合角条件化成关于 $t=\\tan\\phi$ 的一次分式方程；恢复 $t$ 后依次完成倍角与减角，并检查象限和分母。",
+        "solution.correctSolution": "已知条件:\n- 两个角均为锐角，$\\tan\\theta=1/2$，且 $\\tan(2\\theta+\\phi)=-17/6$。\n\n解题步骤:\n1. 首先，$\\tan2\\theta=2(1/2)/(1-(1/2)^2)=4/3$。\n2. 令 $t=\\tan\\phi$。和角公式给出 $(4/3+t)/(1-4t/3)=-17/6$，所以 $t=3/2$。\n3. 因此，$\\tan2\\phi=2(3/2)/(1-(3/2)^2)=-12/5$。\n4. 所以 $\\tan(2\\phi-\\theta)=(-12/5-1/2)/(1+(-12/5)(1/2))=29/2$。\n   ※ 中文点拨：先构造 $\\tan2\\theta$ 才能从复合角条件恢复 $\\tan\\phi$；最后分子、分母同为负，结果为正。\n\n验证:\n- $t=3/2>0$ 与锐角 $\\phi$ 相符；它满足已知复合角方程，且所有公式分母均非零。\n\n选项核对:\n- A：最终商漏掉第二次变号。\n- B：取最终分子的绝对值 $29/10$，然后漏掉除以分母 $-1/5$。\n- C：是 $\\tan2\\phi$ 的绝对值。\n- D：是完整四步运算链得到的精确值。\n- E：计算 $\\tan3\\theta=(4/3+1/2)/(1-(4/3)(1/2))=11/2$，并给出这个中间值，而不是 $\\tan(2\\phi-\\theta)$。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "未先计算 $\\tan2\\theta$，直接把复合角条件当成 $\\theta+\\phi$。",
+        "solution.commonErrorCauses.1": "解关于 $\\tan\\phi$ 的分式方程时符号或通分错误。",
+        "solution.commonErrorCauses.2": "计算 $\\tan2\\phi$ 或最终减角时遗漏负分母。",
+        "content.title": "角 $\\theta$ 和 $\\phi$ 满足 $0<\\theta<\\frac\\pi2$、$0<\\phi<\\frac\\pi2$、$\\tan\\theta=\\frac12$ 和 $\\tan(2\\theta+\\phi)=-\\frac{17}{6}$。",
+        "content.blocks.0.text": "角 $\\theta$ 和 $\\phi$ 满足 $0<\\theta<\\frac\\pi2$、$0<\\phi<\\frac\\pi2$、$\\tan\\theta=\\frac12$ 和 $\\tan(2\\theta+\\phi)=-\\frac{17}{6}$。",
+        "content.blocks.1.text": "求 $\\tan(2\\phi-\\theta)$ 的精确值。"
+      },
+      "en": {
+        "solution.correctSolution": "Known conditions:\n- Both angles are acute, $\\tan\\theta=1/2$, and $\\tan(2\\theta+\\phi)=-17/6$.\n\nSolution steps:\n1. First, $\\tan2\\theta=2(1/2)/(1-(1/2)^2)=4/3$.\n2. Let $t=\\tan\\phi$. The addition formula gives $(4/3+t)/(1-4t/3)=-17/6$, so $t=3/2$.\n3. Hence $\\tan2\\phi=2(3/2)/(1-(3/2)^2)=-12/5$.\n4. Therefore $\\tan(2\\phi-\\theta)=(-12/5-1/2)/(1+(-12/5)(1/2))=29/2$.\n   ※ Key point: First construct $\\tan2\\theta$ to recover $\\tan\\phi$ from the compound-angle condition; the final numerator and denominator are both negative, giving a positive result.\n\nVerification:\n- $t=3/2>0$ is consistent with acute $\\phi$; it satisfies the given compound-angle equation, and all formula denominators are non-zero.\n\nOption check:\n- A: loses the second sign change in the final quotient.\n- B: takes the magnitude of the final numerator, $29/10$, and then omits division by the denominator $-1/5$.\n- C: is the magnitude of $\\tan2\\phi$.\n- D: is the exact value after the full four-stage chain.\n- E: computes $\\tan3\\theta=(4/3+1/2)/(1-(4/3)(1/2))=11/2$ and reports that intermediate value instead of $\\tan(2\\phi-\\theta)$.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "A four-step chain: prepare a double angle, solve a compound-angle condition, apply another double angle, then use the angle-difference formula.",
+        "solution.reviewGuidance": "First use the known $\\tan\\theta$ to construct $\\tan2\\theta$, then convert the compound-angle condition into a linear rational equation in $t=\\tan\\phi$. After recovering $t$, apply the double-angle and difference formulae in turn, checking quadrants and denominators.",
+        "solution.commonErrorCauses.0": "Failing to calculate $\\tan2\\theta$ first and treating the compound-angle condition directly as $\\theta+\\phi$.",
+        "solution.commonErrorCauses.1": "Making a sign or common-denominator error when solving the rational equation in $\\tan\\phi$.",
+        "solution.commonErrorCauses.2": "Overlooking a negative denominator when calculating $\\tan2\\phi$ or the final angle difference."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-9F6C7E364395-V2",
+      "sourceHash": "68d16ebb57c036516d10f8ab8abb632f3b6e6f0d8452a5ce2a18cd5741384678",
+      "cn": {
+        "solution.examFocus": "指数代换、指数根和转乘积、韦达定理与有序正根比",
+        "solution.reviewGuidance": "先用 $y=2^x$ 把指数方程化为正根二次方程；利用 $2^{r+s}$ 直接恢复参数，再求第二方程的两正根并按 $u<v$ 计算比值。",
+        "solution.correctSolution": "已知条件:\n- 两个指数方程共用参数 $a$；第一个方程的根满足 $r+s=3$，第二个方程的有序根为 $u<v$。\n\n解题步骤:\n1. 令 $y=2^x>0$。第一个方程变为 $y^2-(a-2)y+a=0$。\n2. 代换后的两个根为 $2^r$ 和 $2^s$，所以其乘积为 $2^{r+s}=8$。因此由韦达定理得 $a=8$。\n3. 第二个方程变为 $y^2-8y+8=0$，根为 $4-2\\sqrt2$ 和 $4+2\\sqrt2$。\n4. 由于 $u<v$，有 $2^{v-u}=2^v/2^u=(4+2\\sqrt2)/(4-2\\sqrt2)=3+2\\sqrt2$。\n   ※ 中文点拨：根和 $r+s$ 在指数代换后对应两正根的乘积，而非它们的和。\n\n验证:\n- 当 $a=8$ 时，第一个代换后二次方程的根为 $2,4$，其以 $2$ 为底的对数之和为 $3$；第二个代换后方程的根均为正，且顺序明确。\n\n选项核对:\n- A：是所求比值的倒数。\n- B：是代换后较大的根。\n- C：是有理化后的有序根之比。\n- D：将正确比值加倍。\n- E：是恢复出的参数。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "把 $r+s=3$ 误译为代换后两根之和等于 $8$。",
+        "solution.commonErrorCauses.1": "得到 $a=8$ 后没有为第二个方程重新建立二次式。",
+        "solution.commonErrorCauses.2": "因 $u<v$ 而颠倒了 $2^v/2^u$ 的顺序。",
+        "content.title": "对于 $a>2$，方程 $2^x+a\\cdot2^{-x}=a-2$ 恰有两个实数解 $r<s$，且 $r+s=3$。",
+        "content.blocks.0.text": "对于 $a>2$，方程 $2^x+a\\cdot2^{-x}=a-2$ 恰有两个实数解 $r<s$，且 $r+s=3$。",
+        "content.blocks.1.text": "方程 $2^x+a\\cdot2^{-x}=a$ 有两个实数解 $u<v$。",
+        "content.blocks.2.text": "$2^{v-u}$ 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Known conditions:\n- The two exponential equations share $a$; the roots of the first satisfy $r+s=3$, and the second has ordered roots $u<v$.\n\nSolution steps:\n1. Put $y=2^x>0$. The first equation becomes $y^2-(a-2)y+a=0$.\n2. Its transformed roots are $2^r$ and $2^s$, so their product is $2^{r+s}=8$. Vieta therefore gives $a=8$.\n3. The second equation becomes $y^2-8y+8=0$, with roots $4-2\\sqrt2$ and $4+2\\sqrt2$.\n4. Since $u<v$, $2^{v-u}=2^v/2^u=(4+2\\sqrt2)/(4-2\\sqrt2)=3+2\\sqrt2$.\n   ※ Key point: After the exponential substitution, the root sum $r+s$ corresponds to the product of the two positive roots, not their sum.\n\nVerification:\n- With $a=8$, the first transformed quadratic has roots $2,4$, whose logarithms base $2$ sum to $3$; the second transformed roots are positive and ordered.\n\nOption check:\n- A: is the reciprocal of the required ratio.\n- B: is the larger transformed root.\n- C: is the rationalised ordered root ratio.\n- D: doubles the correct ratio.\n- E: is the recovered parameter.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Exponential substitution, converting a sum of exponential roots into a product, Vieta's formula and the ratio of ordered positive roots.",
+        "solution.reviewGuidance": "First use $y=2^x$ to turn the exponential equation into a quadratic with positive roots. Recover the parameter directly using $2^{r+s}$, then find the second equation's two positive roots and use $u<v$ to form the ratio.",
+        "solution.commonErrorCauses.0": "Misinterpreting $r+s=3$ as saying that the sum of the transformed roots is $8$.",
+        "solution.commonErrorCauses.1": "Failing to form a new quadratic for the second equation after obtaining $a=8$.",
+        "solution.commonErrorCauses.2": "Using $u<v$ but reversing the order of $2^v/2^u$."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-9FE1DCDDA284-V2",
+      "sourceHash": "65dc2525747581a7f625c9a2a7355fd583f645d9622dfa0afc70290e62c9beb8",
+      "cn": {
+        "solution.examFocus": "复合函数展开、显然整根引导的三次式分解、区间筛选与代数降幂",
+        "solution.reviewGuidance": "先完整展开复合函数并合并为首一三次式；用简单整根完成因式分解，再以开区间唯一选根，最后借二次关系降低 $f(x)$ 中的幂次。",
+        "solution.correctSolution": "已知条件:\n- $f(x)=x^3+2x$，定义方程包含复合输入 $2x-1$，所求根满足 $0<x<1$。\n\n解题步骤:\n1. 展开复合函数之差：$f(2x-1)-f(x)=7x^3-12x^2+8x-3$。\n2. 将其与 $-26x^2+8x+4$ 相等，得 $7(x^3+2x^2-1)=0$。\n3. 由于 $x=-1$ 是一个根，$x^3+2x^2-1=(x+1)(x^2+x-1)$。区间 $0<x<1$ 仅保留 $x=(\\sqrt5-1)/2$。\n4. 由 $x^2+x=1$，得 $x^3=2x-1$。所以 $f(x)=x^3+2x=4x-1=2\\sqrt5-3$。\n   ※ 中文点拨：整根 $-1$ 只用于分解三次式，最终必须用区间条件选择正的二次根。\n\n验证:\n- 所选 $x$ 位于 $(0,1)$，满足因式分解后的方程，因此也满足原复合函数方程。\n\n选项核对:\n- A：给出已知恒等式 $x^2+x=1$，而不是计算 $f(x)$。\n- B：等于 $2x=\\sqrt5-1$，因此漏掉三次项 $x^3$。\n- C：等于 $3x-1=(3\\sqrt5-5)/2$；来自错误降幂 $x^3=x-1$。\n- D：使用正确降幂 $x^3=2x-1$，得到 $f(x)=4x-1$。\n- E：等于 $x+1$；它来自将 $x^3$ 换为 $x^2$，因为 $x^2+2x=x+1$。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "展开 $f(2x-1)$ 时漏掉线性部分 $2(2x-1)$。",
+        "solution.commonErrorCauses.1": "发现整根 $-1$ 后误把它保留为满足 $0<x<1$ 的解。",
+        "solution.commonErrorCauses.2": "求得正根后直接展开根式立方，未利用 $x^2+x=1$ 降幂。",
+        "content.title": "函数为 $f(x)=x^3+2x$。",
+        "content.blocks.0.text": "函数为 $f(x)=x^3+2x$。",
+        "content.blocks.1.text": "对于 $0<x<1$，$x$ 满足 $f(2x-1)-f(x)=-2(13x^2-4x-2)$。",
+        "content.blocks.2.text": "$f(x)$ 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Known conditions:\n- $f(x)=x^3+2x$, the defining equation contains the composite input $2x-1$, and the required root satisfies $0<x<1$.\n\nSolution steps:\n1. Expand the composite difference: $f(2x-1)-f(x)=7x^3-12x^2+8x-3$.\n2. Equating this to $-26x^2+8x+4$ gives $7(x^3+2x^2-1)=0$.\n3. Since $x=-1$ is a root, $x^3+2x^2-1=(x+1)(x^2+x-1)$. The interval $0<x<1$ leaves only $x=(\\sqrt5-1)/2$.\n4. From $x^2+x=1$, $x^3=2x-1$. Therefore $f(x)=x^3+2x=4x-1=2\\sqrt5-3$.\n   ※ Key point: The integer root $-1$ is used only to factorise the cubic; use the interval condition to select the positive quadratic root.\n\nVerification:\n- The selected $x$ lies in $(0,1)$, satisfies the factored equation, and hence satisfies the original composite-function equation.\n\nOption check:\n- A: reports the known identity $x^2+x=1$ instead of evaluating $f(x)$.\n- B: equals $2x=\\sqrt5-1$ and therefore omits the cubic term $x^3$.\n- C: equals $3x-1=(3\\sqrt5-5)/2$; it follows from the false reduction $x^3=x-1$.\n- D: uses the correct reduction $x^3=2x-1$, giving $f(x)=4x-1$.\n- E: equals $x+1$; it results from replacing $x^3$ by $x^2$, since $x^2+2x=x+1$.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Expanding a composite function, factorising a cubic using an obvious integer root, interval filtering and reducing powers algebraically.",
+        "solution.reviewGuidance": "Expand the composite function fully and combine terms into a monic cubic. Factorise using a simple integer root, select the unique root in the open interval, then use the quadratic relation to reduce powers in $f(x)$.",
+        "solution.commonErrorCauses.0": "When expanding $f(2x-1)$, omitting the linear part $2(2x-1)$.",
+        "solution.commonErrorCauses.1": "After finding the integer root $-1$, incorrectly retaining it as a solution satisfying $0<x<1$.",
+        "solution.commonErrorCauses.2": "Expanding the radical cube directly after finding the positive root, instead of using $x^2+x=1$ to reduce powers."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-A51EDA176DBA-V2",
+      "sourceHash": "6c0d26892e1f6e97e111ac69f9560e05f86eecc16cf8135912de27c6a5bc1d5b",
+      "cn": {
+        "solution.examFocus": "奇数项重编号、两层错位相减与等比级数求和",
+        "solution.reviewGuidance": "先用一次错位相减求 $A=\\sum kr^{k-1}$，再对目标级数错位相减；整个过程只调用普通等比级数公式。",
+        "solution.correctSolution": "已知条件:\n- 只需求 $u_n=\\dfrac{(n+1)(n+2)}{2^n}$ 的奇数下标项之和。\n- 只需使用收敛等比级数的和，不使用幂级数求导。\n\n解题步骤:\n1. 令 $n=2k-1$，$r=1/4$，则\n   $u_{2k-1}=\\dfrac{(2k)(2k+1)}{2^{2k-1}}=k(2k+1)r^{k-1}$。\n2. 定义\n   $G=1+r+r^2+\\cdots=\\dfrac{1}{1-r}=\\dfrac43$\n   以及 $A=1+2r+3r^2+\\cdots$。\n   错位相减：$(1-r)A=G$，所以 $A=\\dfrac{G}{1-r}=\\dfrac{16}{9}$。\n3. 令\n   $S=3+10r+21r^2+36r^3+\\cdots=\\sum_{k=1}^{\\infty}k(2k+1)r^{k-1}$。\n4. 将 $S$ 错位一项后，相邻系数差为 $4k-1$，因此\n   $(1-r)S=3+7r+11r^2+\\cdots=4A-G$。\n5. 所以\n   $\\dfrac34S=4\\left(\\dfrac{16}{9}\\right)-\\dfrac43=\\dfrac{52}{9}$，\n   得 $S=\\dfrac{208}{27}$。\n\n验证:\n- 五个选项均超过前四项的小计，因此仅估计正的尾和无法选出答案；必须完成精确的两次错位相减。\n\n选项核对:\n- A：完成两次错位相减，并解出最后方程中的 $S$。\n- B：将 $52/9$ 除以 $2/3$，而不是实际因子 $1-r=3/4$。\n- C：减去 $rG$ 而不是 $G$，用于关系 $(1-r)S=4A-G$。\n- D：漏掉减去 $G$，使用 $(1-r)S=4A$。\n- E：加上 $G$ 而不是减去，使用 $(1-r)S=4A+G$。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选项 B：第二次错位使用了错误的乘数。\n修正：本题 $r=1/4$，所以 $1-r=3/4$，不是 $2/3$。",
+        "solution.commonErrorCauses.1": "选项 C：等比修正项多错位了一项。\n修正：系数列 $4k-1$ 对应 $4A-G$，不是 $4A-rG$。",
+        "solution.commonErrorCauses.2": "选项 D：漏掉常数等比级数。\n修正：逐项写出相邻系数差，保留每一项的 $-1$。",
+        "solution.commonErrorCauses.3": "选项 E：系数差的符号取错。\n修正：计算 $k(2k+1)-(k-1)(2k-1)=4k-1$。",
+        "content.title": "对于 \\(n\\ge1\\)，令 \\(u_n=\\dfrac{(n+1)(n+2)}{2^n}\\)。",
+        "content.blocks.0.text": "对于 \\(n\\ge1\\)，令 \\(u_n=\\dfrac{(n+1)(n+2)}{2^n}\\)。",
+        "content.blocks.1.text": "和 \\(u_1+u_3+u_5+\\cdots\\) 是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Only the odd-indexed terms of $u_n=\\dfrac{(n+1)(n+2)}{2^n}$ are required.\n- Only the sum of a convergent geometric series is needed; no power-series differentiation is used.\n\nSolution steps:\n1. Put $n=2k-1$ and $r=1/4$. Then\n   $u_{2k-1}=\\dfrac{(2k)(2k+1)}{2^{2k-1}}=k(2k+1)r^{k-1}$.\n2. Define\n   $G=1+r+r^2+\\cdots=\\dfrac{1}{1-r}=\\dfrac43$\n   and $A=1+2r+3r^2+\\cdots$.\n   Shift and subtract: $(1-r)A=G$, so $A=\\dfrac{G}{1-r}=\\dfrac{16}{9}$.\n3. Let\n   $S=3+10r+21r^2+36r^3+\\cdots=\\sum_{k=1}^{\\infty}k(2k+1)r^{k-1}$.\n4. After shifting $S$ by one place, the successive coefficient differences are $4k-1$. Hence\n   $(1-r)S=3+7r+11r^2+\\cdots=4A-G$.\n5. Therefore\n   $\\dfrac34S=4\\left(\\dfrac{16}{9}\\right)-\\dfrac43=\\dfrac{52}{9}$,\n   so $S=\\dfrac{208}{27}$.\n\nVerification:\n- All five options exceed the first four-term subtotal, so a positive-tail estimate alone cannot select the answer; the exact two-stage subtraction is required.\n\nChecking the options:\n- A: completes both shift-and-subtract stages and solves the final equation for $S$.\n- B: divides $52/9$ by $2/3$ instead of the actual factor $1-r=3/4$.\n- C: subtracts $rG$ instead of $G$ in $(1-r)S=4A-G$.\n- D: omits the subtraction of $G$ and uses $(1-r)S=4A$.\n- E: adds $G$ instead of subtracting it and uses $(1-r)S=4A+G$.\n\nConclusion:\nTherefore the answer is A.",
+        "solution.examFocus": "Reindexing odd terms, two stages of shifting and subtracting, and summing a geometric series.",
+        "solution.reviewGuidance": "First use one shift-and-subtract step to find $A=\\sum kr^{k-1}$, then shift and subtract the target series; only the ordinary geometric-series formula is needed throughout.",
+        "solution.commonErrorCauses.0": "Option B: the second shift uses the wrong multiplier.\nCorrection: Here $r=1/4$, so $1-r=3/4$, not $2/3$.",
+        "solution.commonErrorCauses.1": "Option C: the geometric correction is shifted one extra place.\nCorrection: The coefficient sequence $4k-1$ corresponds to $4A-G$, not $4A-rG$.",
+        "solution.commonErrorCauses.2": "Option D: the constant geometric series is omitted.\nCorrection: Write each adjacent coefficient difference and retain the $-1$ in every term.",
+        "solution.commonErrorCauses.3": "Option E: the coefficient difference is given the wrong sign.\nCorrection: Calculate $k(2k+1)-(k-1)(2k-1)=4k-1$."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-A9E300A13FE3",
+      "sourceHash": "817c7ec61fa57098ebe70cdc64735abd70ece159a5d23265563de6602a500bad",
+      "cn": {
+        "solution.examFocus": "换底、对数定义与指数关系联立",
+        "solution.reviewGuidance": "多底数对数联立时，选一个共同底数并用单一变量表示所有对数。对数等式同时也是幂关系，先转成 $y=x^k$ 往往能减少未知量。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- $\\log_xy=3$ 意味着 $y=x^3$。\n- $\\log_4y=\\dfrac12\\log_2y$。\n\n解题步骤:\n1. 令 $a=\\log_2x$，则 $\\log_2y=3a$。关键检查：先把不同底数的对数改写成以 $2$ 为底，再使用幂关系。\n2. 因此，方程变为 $a+\\dfrac{3a}{2}=5$，所以 $a=2$。\n3. 所以 $x=2^2=4$，$y=4^3=64$，得到 $x+y=68$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $68$，与选项 D 一致。\n\n选项核对:\n- A（$20$）：将关系 $y=x^3$ 换成 $y=x^2$。\n- B（$64$）：只给出 $y$。\n- C（$66$）：求得 $\\log_2x=2$，却使用 $x=2$。\n- D（$68$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- E（$72$）：独立处理两个对数方程，并忽略 $y=x^3$。\n\n结论:\n因此答案为 D（$68$）。",
+        "solution.commonErrorCauses.0": "选项 A（$20$）：将关系 $y=x^3$ 换成 $y=x^2$。\n修正：多底数对数联立时，选一个共同底数并用单一变量表示所有对数。对数等式同时也是幂关系，先转成 $y=x^k$ 往往能减少未知量。",
+        "solution.commonErrorCauses.1": "选项 B（$64$）：只给出 $y$。\n修正：多底数对数联立时，选一个共同底数并用单一变量表示所有对数。对数等式同时也是幂关系，先转成 $y=x^k$ 往往能减少未知量。",
+        "solution.commonErrorCauses.2": "选项 C（$66$）：求得 $\\log_2x=2$，却使用 $x=2$。\n修正：多底数对数联立时，选一个共同底数并用单一变量表示所有对数。对数等式同时也是幂关系，先转成 $y=x^k$ 往往能减少未知量。",
+        "solution.commonErrorCauses.3": "选项 E（$72$）：独立处理两个对数方程，并忽略 $y=x^3$。\n修正：多底数对数联立时，选一个共同底数并用单一变量表示所有对数。对数等式同时也是幂关系，先转成 $y=x^k$ 往往能减少未知量。",
+        "content.title": "正实数 \\(x\\) 和 \\(y\\) 满足 \\(\\log_2x+\\log_4y=5\\) 和 \\(\\log_xy=3\\)。",
+        "content.blocks.0.text": "正实数 \\(x\\) 和 \\(y\\) 满足 \\(\\log_2x+\\log_4y=5\\) 和 \\(\\log_xy=3\\)。",
+        "content.blocks.1.text": "\\(x+y\\) 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- $\\log_xy=3$ means $y=x^3$.\n- $\\log_4y=\\dfrac12\\log_2y$.\n\nSolution steps:\n1. Let $a=\\log_2x$. Then $\\log_2y=3a$. Key check: Rewrite logarithms with different bases in base $2$ before using the power relation.\n2. Therefore, the equation becomes $a+\\dfrac{3a}{2}=5$, so $a=2$.\n3. Therefore, $x=2^2=4$ and $y=4^3=64$, giving $x+y=68$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $68$, which matches option D.\n\nChecking the options:\n- A ($20$): replaces the relation $y=x^3$ by $y=x^2$.\n- B ($64$): reports only $y$.\n- C ($66$): finds $\\log_2x=2$ but then uses $x=2$.\n- D ($68$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- E ($72$): treats the two logarithmic equations independently and ignores $y=x^3$.\n\nConclusion:\nTherefore the answer is D ($68$).",
+        "solution.commonErrorCauses.0": "Option A ($20$): replaces the relation $y=x^3$ by $y=x^2$.\nCorrection: For simultaneous logarithmic equations with different bases, choose a common base and express all logarithms in one variable. A logarithmic equality is also a power relation; converting it first into $y=x^k$ often reduces the number of unknowns.",
+        "solution.commonErrorCauses.1": "Option B ($64$): reports only $y$.\nCorrection: For simultaneous logarithmic equations with different bases, choose a common base and express all logarithms in one variable. A logarithmic equality is also a power relation; converting it first into $y=x^k$ often reduces the number of unknowns.",
+        "solution.commonErrorCauses.2": "Option C ($66$): finds $\\log_2x=2$ but then uses $x=2$.\nCorrection: For simultaneous logarithmic equations with different bases, choose a common base and express all logarithms in one variable. A logarithmic equality is also a power relation; converting it first into $y=x^k$ often reduces the number of unknowns.",
+        "solution.commonErrorCauses.3": "Option E ($72$): treats the two logarithmic equations independently and ignores $y=x^3$.\nCorrection: For simultaneous logarithmic equations with different bases, choose a common base and express all logarithms in one variable. A logarithmic equality is also a power relation; converting it first into $y=x^k$ often reduces the number of unknowns.",
+        "solution.examFocus": "Changing the base, the definition of logarithms and simultaneous exponential relationships.",
+        "solution.reviewGuidance": "For simultaneous logarithmic equations with different bases, choose a common base and express all logarithms in one variable. A logarithmic equality is also a power relation; converting it first into $y=x^k$ often reduces the number of unknowns."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-BD71BE6E39A5",
+      "sourceHash": "d749904d8b32b53ec7d858ba720378e6e6977904e10859971ba39ee6fe7bb31c",
+      "cn": {
+        "solution.examFocus": "根式有理化与步长二的望远镜求和",
+        "solution.reviewGuidance": "根式分母若为 $\\sqrt{n+k}+\\sqrt n$，先乘共轭。展开少量项观察消去跨度；跨度为 $k$ 时，通常会在首尾各保留 $k$ 个边界项。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 每个分母都含有两个被开方数相差 $2$ 的平方根。\n- $N$ 为正整数。\n\n解题步骤:\n1. 将每一项有理化：$\\frac1{\\sqrt{n+2}+\\sqrt n}=\\frac{\\sqrt{n+2}-\\sqrt n}{2}$。关键检查：消去步长为 $2$，因此末端保留两个平方根项，而不是一个。\n2. 中间项消去，剩下 $\\frac12\\left(\\sqrt{N+1}+\\sqrt{N+2}-1-\\sqrt2\\right)$。\n3. 将其与 $1+\\frac{\\sqrt2}{2}$ 相等，得 $\\sqrt{N+1}+\\sqrt{N+2}=3+2\\sqrt2$。当 $N=7$ 时，左边为 $\\sqrt8+3=3+2\\sqrt2$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $7$，与选项 C 一致。\n\n选项核对:\n- A（$5$）：过早结束逐项消去，丢掉最后两项。\n- B（$6$）：只保留一个末端项，并发生下标偏移。\n- C（$7$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- D（$8$）：只保留一个末端项，并发生下标偏移。\n- E（$9$）：将 $\\sqrt8$ 当作 $4$。\n\n结论:\n因此答案为 C（$7$）。",
+        "solution.commonErrorCauses.0": "选项 A（$5$）：过早结束逐项消去，丢掉最后两项。\n修正：根式分母若为 $\\sqrt{n+k}+\\sqrt n$，先乘共轭。展开少量项观察消去跨度；跨度为 $k$ 时，通常会在首尾各保留 $k$ 个边界项。",
+        "solution.commonErrorCauses.1": "选项 B（$6$）：只保留一个末端项，并发生下标偏移。\n修正：根式分母若为 $\\sqrt{n+k}+\\sqrt n$，先乘共轭。展开少量项观察消去跨度；跨度为 $k$ 时，通常会在首尾各保留 $k$ 个边界项。",
+        "solution.commonErrorCauses.2": "选项 D（$8$）：只保留一个末端项，并发生下标偏移。\n修正：根式分母若为 $\\sqrt{n+k}+\\sqrt n$，先乘共轭。展开少量项观察消去跨度；跨度为 $k$ 时，通常会在首尾各保留 $k$ 个边界项。",
+        "solution.commonErrorCauses.3": "选项 E（$9$）：将 $\\sqrt8$ 当作 $4$。\n修正：根式分母若为 $\\sqrt{n+k}+\\sqrt n$，先乘共轭。展开少量项观察消去跨度；跨度为 $k$ 时，通常会在首尾各保留 $k$ 个边界项。",
+        "content.title": "对于正整数 \\(N\\)，",
+        "content.blocks.0.text": "对于正整数 \\(N\\)，",
+        "content.blocks.2.text": "\\(N\\) 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- Each denominator contains two square roots whose radicands differ by $2$.\n- $N$ is a positive integer.\n\nSolution steps:\n1. Rationalise each term: $\\frac1{\\sqrt{n+2}+\\sqrt n}=\\frac{\\sqrt{n+2}-\\sqrt n}{2}$. Key check: The cancellation advances in steps of $2$, so two square-root terms remain at the end rather than one.\n2. The intermediate terms cancel, leaving $\\frac12\\left(\\sqrt{N+1}+\\sqrt{N+2}-1-\\sqrt2\\right)$.\n3. Equating this to $1+\\frac{\\sqrt2}{2}$ gives $\\sqrt{N+1}+\\sqrt{N+2}=3+2\\sqrt2$. For $N=7$, the left side is $\\sqrt8+3=3+2\\sqrt2$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $7$, which matches option C.\n\nChecking the options:\n- A ($5$): stops the telescoping cancellation too early and loses the last two terms.\n- B ($6$): results from retaining only one final term and shifting the index.\n- C ($7$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($8$): results from retaining only one final term and shifting the index.\n- E ($9$): treats $\\sqrt8$ as $4$.\n\nConclusion:\nTherefore the answer is C ($7$).",
+        "solution.commonErrorCauses.0": "Option A ($5$): stops the telescoping cancellation too early and loses the last two terms.\nCorrection: For a denominator $\\sqrt{n+k}+\\sqrt n$, multiply by the conjugate first. Expand a few terms to observe the cancellation span; when the span is $k$, there are usually $k$ boundary terms left at each end.",
+        "solution.commonErrorCauses.1": "Option B ($6$): results from retaining only one final term and shifting the index.\nCorrection: For a denominator $\\sqrt{n+k}+\\sqrt n$, multiply by the conjugate first. Expand a few terms to observe the cancellation span; when the span is $k$, there are usually $k$ boundary terms left at each end.",
+        "solution.commonErrorCauses.2": "Option D ($8$): results from retaining only one final term and shifting the index.\nCorrection: For a denominator $\\sqrt{n+k}+\\sqrt n$, multiply by the conjugate first. Expand a few terms to observe the cancellation span; when the span is $k$, there are usually $k$ boundary terms left at each end.",
+        "solution.commonErrorCauses.3": "Option E ($9$): treats $\\sqrt8$ as $4$.\nCorrection: For a denominator $\\sqrt{n+k}+\\sqrt n$, multiply by the conjugate first. Expand a few terms to observe the cancellation span; when the span is $k$, there are usually $k$ boundary terms left at each end.",
+        "solution.examFocus": "Rationalising surds and telescoping sums with a step of two.",
+        "solution.reviewGuidance": "For a denominator $\\sqrt{n+k}+\\sqrt n$, multiply by the conjugate first. Expand a few terms to observe the cancellation span; when the span is $k$, there are usually $k$ boundary terms left at each end."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-BEE4C2B89B2C",
+      "sourceHash": "ac5a552c7fcfa233b2e84c3f9c9cb238283f445cedd58539e237cadc85db2bbc",
+      "cn": {
+        "solution.examFocus": "指数换元与二次方程",
+        "solution.reviewGuidance": "指数方程同时含 $a^x$ 与 $a^{-x}$ 时，用正变量换元可化成二次方程。解完后务必通过对数或熟悉幂值还原到原变量。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 令 $y=2^x>0$，则 $2^{x+1}=2y$，$2^{1-x}=2/y$。\n- 求得 $y$ 后，需要还原为指数 $x$。\n\n解题步骤:\n1. 方程变为 $2y+\\frac2y=5$，即 $2y^2-5y+2=0$。关键检查：二次方程的根是 $2^x$ 的值，不是 $x$ 本身的值。\n2. 因此，解得 $y=2$ 或 $y=\\frac12$。\n3. 所以 $x_1=1$，$x_2=-1$，乘积为 $-1$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $-1$，与选项 D 一致。\n\n选项核对:\n- A（$0$）：给出两根之和，而不是乘积。\n- B（$1$）：将两个根的绝对值相乘。\n- C（$-2$）：将正确乘积乘以方程中的系数 $2$。\n- D（$-1$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- E（$2$）：使用绝对值后再将结果加倍。\n\n结论:\n因此答案为 D（$-1$）。",
+        "solution.commonErrorCauses.0": "选项 A（$0$）：给出两根之和，而不是乘积。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.1": "选项 B（$1$）：将两个根的绝对值相乘。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.2": "选项 C（$-2$）：将正确乘积乘以方程中的系数 $2$。\n修正：指数方程同时含 $a^x$ 与 $a^{-x}$ 时，用正变量换元可化成二次方程。解完后务必通过对数或熟悉幂值还原到原变量。",
+        "solution.commonErrorCauses.3": "选项 E（$2$）：使用绝对值后再将结果加倍。\n修正：指数方程同时含 $a^x$ 与 $a^{-x}$ 时，用正变量换元可化成二次方程。解完后务必通过对数或熟悉幂值还原到原变量。",
+        "content.title": "方程",
+        "content.blocks.0.text": "方程",
+        "content.blocks.2.text": "有两个实数解 \\(x_1\\) 和 \\(x_2\\)。\\(x_1x_2\\) 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- Let $y=2^x>0$, so $2^{x+1}=2y$ and $2^{1-x}=2/y$.\n- After finding $y$, the values must be converted back to exponents $x$.\n\nSolution steps:\n1. The equation becomes $2y+\\frac2y=5$, or $2y^2-5y+2=0$. Key check: The roots of the quadratic are values of $2^x$, not values of $x$ itself.\n2. Therefore, solving gives $y=2$ or $y=\\frac12$.\n3. Hence $x_1=1$ and $x_2=-1$, whose product is $-1$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $-1$, which matches option D.\n\nChecking the options:\n- A ($0$): gives the sum of the roots rather than their product.\n- B ($1$): multiplies the absolute values of the two roots.\n- C ($-2$): multiplies the correct product by the coefficient $2$ from the equation.\n- D ($-1$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- E ($2$): uses absolute values and then doubles the result.\n\nConclusion:\nTherefore the answer is D ($-1$).",
+        "solution.commonErrorCauses.0": "Option A ($0$): gives the sum of the roots rather than their product.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.1": "Option B ($1$): multiplies the absolute values of the two roots.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.2": "Option C ($-2$): multiplies the correct product by the coefficient $2$ from the equation.\nCorrection: When an exponential equation contains both $a^x$ and $a^{-x}$, substitution with a positive variable gives a quadratic. After solving, convert back to the original variable using logarithms or familiar powers.",
+        "solution.commonErrorCauses.3": "Option E ($2$): uses absolute values and then doubles the result.\nCorrection: When an exponential equation contains both $a^x$ and $a^{-x}$, substitution with a positive variable gives a quadratic. After solving, convert back to the original variable using logarithms or familiar powers.",
+        "solution.examFocus": "Exponential substitution and quadratic equations.",
+        "solution.reviewGuidance": "When an exponential equation contains both $a^x$ and $a^{-x}$, substitution with a positive variable gives a quadratic. After solving, convert back to the original variable using logarithms or familiar powers."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-C23DC1ABD05E",
+      "sourceHash": "1d25955dac71d6ed659cac6210f88f6c4baf19d58f7f44eac366df25dc0aa593",
+      "cn": {
+        "solution.examFocus": "多项式根、乘积求导与倒数和",
+        "solution.reviewGuidance": "根的倒数型对称和可从多项式乘积形式出发。记住 $P'(x)/P(x)$ 等于各个 $1/(x-r_i)$ 的和，可以避免显式求三次方程的根。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- $P(x)=(x-\\alpha)(x-\\beta)(x-\\gamma)$。\n- 对数求导可合并三个倒数项。\n\n解题步骤:\n1. 使用 $\\dfrac{P'(x)}{P(x)}=\\dfrac1{x-\\alpha}+\\dfrac1{x-\\beta}+\\dfrac1{x-\\gamma}$。关键检查：各分母写成代入点减去根，与 $P'/P$ 对应；颠倒顺序会改变整体符号。\n2. 由于 $P'(x)=3x^2-3$，有 $P'(2)=9$。\n3. 又有 $P(2)=8-6+1=3$，所以所求和为 $P'(2)/P(2)=3$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $3$，与选项 C 一致。\n\n选项核对:\n- A（$1$）：用 $P(2)$ 和 $P'(2)$ 构造错误的比值。\n- B（$2$）：认为三个分母相等，用根数代替所求和。\n- C（$3$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- D（$\\dfrac92$）：将 $P'(2)$ 除以输入值 $2$，而不是 $P(2)$。\n- E（$9$）：只使用 $P'(2)$。\n\n结论:\n因此答案为 C（$3$）。",
+        "solution.commonErrorCauses.0": "选项 A（$1$）：用 $P(2)$ 和 $P'(2)$ 构造错误的比值。\n修正：根的倒数型对称和可从多项式乘积形式出发。记住 $P'(x)/P(x)$ 等于各个 $1/(x-r_i)$ 的和，可以避免显式求三次方程的根。",
+        "solution.commonErrorCauses.1": "选项 B（$2$）：认为三个分母相等，用根数代替所求和。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.2": "选项 D（$\\dfrac92$）：将 $P'(2)$ 除以输入值 $2$，而不是 $P(2)$。\n修正：根的倒数型对称和可从多项式乘积形式出发。记住 $P'(x)/P(x)$ 等于各个 $1/(x-r_i)$ 的和，可以避免显式求三次方程的根。",
+        "solution.commonErrorCauses.3": "选项 E（$9$）：只使用 $P'(2)$。\n修正：根的倒数型对称和可从多项式乘积形式出发。记住 $P'(x)/P(x)$ 等于各个 $1/(x-r_i)$ 的和，可以避免显式求三次方程的根。",
+        "content.title": "多项式 \\(P(x)=x^3-3x+1\\) 的根为 \\(\\alpha,\\beta,\\gamma\\)。",
+        "content.blocks.0.text": "多项式 \\(P(x)=x^3-3x+1\\) 的根为 \\(\\alpha,\\beta,\\gamma\\)。",
+        "content.blocks.1.text": "\\(\\dfrac1{2-\\alpha}+\\dfrac1{2-\\beta}+\\dfrac1{2-\\gamma}\\) 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- $P(x)=(x-\\alpha)(x-\\beta)(x-\\gamma)$.\n- Logarithmic differentiation combines the three reciprocal terms.\n\nSolution steps:\n1. Use $\\dfrac{P'(x)}{P(x)}=\\dfrac1{x-\\alpha}+\\dfrac1{x-\\beta}+\\dfrac1{x-\\gamma}$. Key check: Writing every denominator as evaluation point minus root matches $P'/P$; reversing that order changes the overall sign.\n2. Since $P'(x)=3x^2-3$, $P'(2)=9$.\n3. Also $P(2)=8-6+1=3$, so the required sum is $P'(2)/P(2)=3$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $3$, which matches option C.\n\nChecking the options:\n- A ($1$): forms an incorrect ratio from $P(2)$ and $P'(2)$.\n- B ($2$): treats the three denominators as equal and replaces the sum by the number of roots.\n- C ($3$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($\\dfrac92$): divides $P'(2)$ by the input $2$ rather than by $P(2)$.\n- E ($9$): uses only $P'(2)$.\n\nConclusion:\nTherefore the answer is C ($3$).",
+        "solution.commonErrorCauses.0": "Option A ($1$): forms an incorrect ratio from $P(2)$ and $P'(2)$.\nCorrection: Start from the polynomial's product form for symmetric reciprocal sums involving its roots. Remember that $P'(x)/P(x)$ equals the sum of the terms $1/(x-r_i)$, avoiding the need to find the roots of the cubic explicitly.",
+        "solution.commonErrorCauses.1": "Option B ($2$): treats the three denominators as equal and replaces the sum by the number of roots.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.2": "Option D ($\\dfrac92$): divides $P'(2)$ by the input $2$ rather than by $P(2)$.\nCorrection: Start from the polynomial's product form for symmetric reciprocal sums involving its roots. Remember that $P'(x)/P(x)$ equals the sum of the terms $1/(x-r_i)$, avoiding the need to find the roots of the cubic explicitly.",
+        "solution.commonErrorCauses.3": "Option E ($9$): uses only $P'(2)$.\nCorrection: Start from the polynomial's product form for symmetric reciprocal sums involving its roots. Remember that $P'(x)/P(x)$ equals the sum of the terms $1/(x-r_i)$, avoiding the need to find the roots of the cubic explicitly.",
+        "solution.examFocus": "Polynomial roots, differentiating a product and reciprocal sums.",
+        "solution.reviewGuidance": "Start from the polynomial's product form for symmetric reciprocal sums involving its roots. Remember that $P'(x)/P(x)$ equals the sum of the terms $1/(x-r_i)$, avoiding the need to find the roots of the cubic explicitly."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-D32296657AAD",
+      "sourceHash": "587a3fb347f96d667f6a141ce4f2dd3c6082d3af54dd98f244b26925aeebc1d0",
+      "cn": {
+        "solution.examFocus": "图像交点、判别式与最大整数",
+        "solution.reviewGuidance": "两幅图像的交点数可以转成一个方程的实根数。题目强调不同交点时，判别式必须严格大于零；最后再处理整数边界。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 交点坐标满足 $2x^2-4x+k-3=0$。\n- 两个不同交点要求两个不同实根。\n\n解题步骤:\n1. 判别式为 $(-4)^2-4(2)(k-3)=40-8k$。关键检查：“两个不同”要求严格不等式；当 $k=5$ 时，曲线与直线相切，而不是相交于两点。\n2. 因此，条件 $40-8k>0$ 给出 $k<5$。\n3. 所以小于 $5$ 的最大整数为 $4$。\n4. 对照每个选项检查推得的截距、符号和变换；只有选项 B 具有所有要求的特征。\n\n选项核对:\n- A（$5$）：使判别式为零。\n- B（$4$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- C（$3$）：满足不等式，但不是最大整数。\n- D（$6$）：将临界值加 $1$，却未检查交点条件。\n- E（$2$）：也满足 $k<5$，但不是最大整数。\n\n结论:\n因此答案为 B（$4$）。",
+        "solution.commonErrorCauses.0": "选项 A（$5$）：使判别式为零。\n修正：两幅图像的交点数可以转成一个方程的实根数。题目强调不同交点时，判别式必须严格大于零；最后再处理整数边界。",
+        "solution.commonErrorCauses.1": "选项 C（$3$）：满足不等式，但不是最大整数。\n修正：两幅图像的交点数可以转成一个方程的实根数。题目强调不同交点时，判别式必须严格大于零；最后再处理整数边界。",
+        "solution.commonErrorCauses.2": "选项 D（$6$）：将临界值加 $1$，却未检查交点条件。\n修正：两幅图像的交点数可以转成一个方程的实根数。题目强调不同交点时，判别式必须严格大于零；最后再处理整数边界。",
+        "solution.commonErrorCauses.3": "选项 E（$2$）：也满足 $k<5$，但不是最大整数。\n修正：两幅图像的交点数可以转成一个方程的实根数。题目强调不同交点时，判别式必须严格大于零；最后再处理整数边界。",
+        "content.title": "图像 \\(y=2x^2-3x+k\\) 与直线 \\(y=x+3\\) 相交于两个不同的点。",
+        "content.blocks.0.text": "图像 \\(y=2x^2-3x+k\\) 与直线 \\(y=x+3\\) 相交于两个不同的点。",
+        "content.blocks.1.text": "\\(k\\) 的最大整数值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The intersection coordinates satisfy $2x^2-4x+k-3=0$.\n- Two distinct intersections require two distinct real roots.\n\nSolution steps:\n1. The discriminant is $(-4)^2-4(2)(k-3)=40-8k$. Key check: The words 'two distinct' require a strict inequality; at $k=5$ the curves are tangent rather than meeting twice.\n2. Therefore, the condition $40-8k>0$ gives $k<5$.\n3. Therefore, the greatest integer below $5$ is $4$.\n4. Check the derived intercepts, signs and transformation against each option; only option B has every required feature.\n\nChecking the options:\n- A ($5$): makes the discriminant zero.\n- B ($4$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C ($3$): satisfies the inequality but is not the greatest integer.\n- D ($6$): adds $1$ to the critical value without checking the intersection condition.\n- E ($2$): also satisfies $k<5$ but is not the greatest integer.\n\nConclusion:\nTherefore the answer is B ($4$).",
+        "solution.commonErrorCauses.0": "Option A ($5$): makes the discriminant zero.\nCorrection: The number of intersections of two graphs can be converted into the number of real roots of an equation. Distinct intersections require a strictly positive discriminant; handle the integer boundary afterwards.",
+        "solution.commonErrorCauses.1": "Option C ($3$): satisfies the inequality but is not the greatest integer.\nCorrection: The number of intersections of two graphs can be converted into the number of real roots of an equation. Distinct intersections require a strictly positive discriminant; handle the integer boundary afterwards.",
+        "solution.commonErrorCauses.2": "Option D ($6$): adds $1$ to the critical value without checking the intersection condition.\nCorrection: The number of intersections of two graphs can be converted into the number of real roots of an equation. Distinct intersections require a strictly positive discriminant; handle the integer boundary afterwards.",
+        "solution.commonErrorCauses.3": "Option E ($2$): also satisfies $k<5$ but is not the greatest integer.\nCorrection: The number of intersections of two graphs can be converted into the number of real roots of an equation. Distinct intersections require a strictly positive discriminant; handle the integer boundary afterwards.",
+        "solution.examFocus": "Graph intersections, the discriminant and the greatest integer.",
+        "solution.reviewGuidance": "The number of intersections of two graphs can be converted into the number of real roots of an equation. Distinct intersections require a strictly positive discriminant; handle the integer boundary afterwards."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-D363C28E207E",
+      "sourceHash": "1250d10d8dccde12fe0954047cfb4374ebb3ad9d175862cb408c25971e279564",
+      "cn": {
+        "solution.examFocus": "绝对值函数、变号点与分段定积分",
+        "solution.reviewGuidance": "绝对值积分先找被积函数的全部零点，再画符号表。每个区间按正负决定是否加负号，最后相加的是几何面积而非带符号面积。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- $x^2-x-2=(x+1)(x-2)$ 在 $x=-1$ 和 $x=2$ 处变号。\n- 绝对值积分必须在两个变号点处分段。\n\n解题步骤:\n1. 函数在 $[-2,-1]$ 和 $[2,3]$ 上非负，在 $[-1,2]$ 上非正。关键检查：绝对值积分应在被积函数变号的各个区间分别改变符号，而不是最后统一取绝对值。\n2. 设 $f(x)=x^2-x-2$，所求面积为 $\\int_{-2}^{-1}f(x)\\,dx-\\int_{-1}^{2}f(x)\\,dx+\\int_{2}^{3}f(x)\\,dx$。\n3. 三块正面积为 $11/6$、$27/6$ 和 $11/6$，相加得 $49/6$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $\\dfrac{49}{6}$，与选项 C 一致。\n\n选项核对:\n- A（$\\dfrac{5}{6}$）：先计算普通积分，最后统一取绝对值。\n- B（$\\dfrac{9}{2}$）：只计入两根之间的面积。\n- C（$\\dfrac{49}{6}$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- D（$\\dfrac{19}{3}$）：漏掉两个外侧正区间中的一个。\n- E（$\\dfrac{38}{3}$）：将中间面积计入两次。\n\n结论:\n因此答案为 C（$\\dfrac{49}{6}$）。",
+        "solution.commonErrorCauses.0": "选项 A（$\\dfrac{5}{6}$）：先计算普通积分，最后统一取绝对值。\n修正：绝对值积分先找被积函数的全部零点，再画符号表。每个区间按正负决定是否加负号，最后相加的是几何面积而非带符号面积。",
+        "solution.commonErrorCauses.1": "选项 B（$\\dfrac{9}{2}$）：只计入两根之间的面积。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.2": "选项 D（$\\dfrac{19}{3}$）：漏掉两个外侧正区间中的一个。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.3": "选项 E（$\\dfrac{38}{3}$）：将中间面积计入两次。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "content.title": "计算 \\(\\displaystyle\\int_{-2}^{3}\\left|x^2-x-2\\right|\\,dx\\) 的值。",
+        "content.blocks.0.text": "计算 \\(\\displaystyle\\int_{-2}^{3}\\left|x^2-x-2\\right|\\,dx\\) 的值。",
+        "content.blocks.1.alt": "从x=−2到x=3的图像y=x²−x−2，区分了横轴上方和下方的区域。",
+        "content.images.0.alt": "从x=−2到x=3的图像y=x²−x−2，区分了横轴上方和下方的区域。",
+        "content.images.0.svg.text.0": "y=x²−x−2的正负区域",
+        "content.images.0.svg.text.1": "x",
+        "content.images.0.svg.text.2": "y",
+        "content.images.0.svg.text.3": "−2",
+        "content.images.0.svg.text.4": "−1",
+        "content.images.0.svg.text.5": "2",
+        "content.images.0.svg.text.6": "3",
+        "content.images.0.svg.text.7": "y = x² − x − 2"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- $x^2-x-2=(x+1)(x-2)$ changes sign at $x=-1$ and $x=2$.\n- The absolute-value integral must be split at both sign changes.\n\nSolution steps:\n1. The function is non-negative on $[-2,-1]$ and $[2,3]$, and non-positive on $[-1,2]$. Key check: For an absolute-value integral, change the sign separately on each interval where the integrand changes sign rather than taking one absolute value at the end.\n2. With $f(x)=x^2-x-2$, the required area is $\\int_{-2}^{-1}f(x)\\,dx-\\int_{-1}^{2}f(x)\\,dx+\\int_{2}^{3}f(x)\\,dx$.\n3. The three positive areas are $11/6$, $27/6$ and $11/6$, giving $49/6$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $\\dfrac{49}{6}$, which matches option C.\n\nChecking the options:\n- A ($\\dfrac{5}{6}$): evaluates the ordinary integral first and then takes one absolute value.\n- B ($\\dfrac{9}{2}$): includes only the area between the roots.\n- C ($\\dfrac{49}{6}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($\\dfrac{19}{3}$): omits one of the two outer positive intervals.\n- E ($\\dfrac{38}{3}$): counts the middle area twice.\n\nConclusion:\nTherefore the answer is C ($\\dfrac{49}{6}$).",
+        "solution.commonErrorCauses.0": "Option A ($\\dfrac{5}{6}$): evaluates the ordinary integral first and then takes one absolute value.\nCorrection: For an absolute-value integral, find all zeros of the integrand first and draw a sign table. Decide whether a minus sign is needed on each interval; the final sum is geometric area rather than signed area.",
+        "solution.commonErrorCauses.1": "Option B ($\\dfrac{9}{2}$): includes only the area between the roots.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.2": "Option D ($\\dfrac{19}{3}$): omits one of the two outer positive intervals.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.3": "Option E ($\\dfrac{38}{3}$): counts the middle area twice.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.examFocus": "Absolute-value functions, sign changes and piecewise definite integrals.",
+        "solution.reviewGuidance": "For an absolute-value integral, find all zeros of the integrand first and draw a sign table. Decide whether a minus sign is needed on each interval; the final sum is geometric area rather than signed area."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-DC926B139406",
+      "sourceHash": "b87a374a768ccaff3733f194fde2e2bc0896b4e60ca0596df1b0734ae67d019c",
+      "cn": {
+        "solution.examFocus": "偏移圆、对称交点与切线斜率",
+        "solution.reviewGuidance": "偏移圆先读出圆心，再从圆心到交点计算半径方向。若两个交点具有明显对称性，可预判切线斜率的符号关系，再进行数值计算。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 圆心为 $(2,-1)$，直线 $x=5$ 与圆相交于两点。\n- 每个点处的切线斜率为对应半径斜率的负倒数。\n\n解题步骤:\n1. 代入 $x=5$ 得 $9+(y+1)^2=10$，所以 $y=0$ 或 $y=-2$。关键检查：同一条竖直弦上的两个点关于水平直径对称，因此它们的切线斜率必互为相反数。\n2. 因此，半径斜率为 $1/3$ 和 $-1/3$，切线斜率为 $-3$ 和 $3$。\n3. 所以 $m_Am_B=(-3)(3)=-9$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $-9$，与选项 B 一致。\n\n选项核对:\n- A（$-3$）：给出一条切线的斜率，而不是斜率乘积。\n- B（$-9$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- C（$-\\dfrac19$）：直接将两条半径的斜率相乘。\n- D（$\\dfrac19$）：取倒数，但丢掉负号。\n- E（$9$）：忽略两条切线斜率异号。\n\n结论:\n因此答案为 B（$-9$）。",
+        "solution.commonErrorCauses.0": "选项 A（$-3$）：给出一条切线的斜率，而不是斜率乘积。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.1": "选项 C（$-\\dfrac19$）：直接将两条半径的斜率相乘。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.2": "选项 D（$\\dfrac19$）：取倒数，但丢掉负号。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.3": "选项 E（$9$）：忽略两条切线斜率异号。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "content.title": "直线 \\(x=5\\) 与圆 \\((x-2)^2+(y+1)^2=10\\) 相交于 \\(A\\) 和 \\(B\\)。设圆在 \\(A\\) 和 \\(B\\) 处的切线斜率分别为 \\(m_A\\) 和 \\(m_B\\)。",
+        "content.blocks.0.text": "直线 \\(x=5\\) 与圆 \\((x-2)^2+(y+1)^2=10\\) 相交于 \\(A\\) 和 \\(B\\)。设圆在 \\(A\\) 和 \\(B\\) 处的切线斜率分别为 \\(m_A\\) 和 \\(m_B\\)。",
+        "content.blocks.1.alt": "一个圆心偏离原点的圆，竖直直线x=5与圆相交于A、B两点。",
+        "content.blocks.2.text": "\\(m_Am_B\\) 的值是多少？",
+        "content.images.0.alt": "一个圆心偏离原点的圆，竖直直线x=5与圆相交于A、B两点。",
+        "content.images.0.svg.text.0": "圆心偏离原点的圆与竖直直线x=5相交",
+        "content.images.0.svg.text.1": "x",
+        "content.images.0.svg.text.2": "y",
+        "content.images.0.svg.text.3": "x = 5",
+        "content.images.0.svg.text.4": "C",
+        "content.images.0.svg.text.5": "A",
+        "content.images.0.svg.text.6": "B"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The circle has centre $(2,-1)$, and the line $x=5$ meets the circle at two points.\n- At each point, the tangent gradient is the negative reciprocal of the corresponding radius gradient.\n\nSolution steps:\n1. Substituting $x=5$ gives $9+(y+1)^2=10$, so $y=0$ or $y=-2$. Key check: The two points on the same vertical chord are symmetric about the horizontal diameter, so their tangent gradients must be opposites.\n2. Therefore, the radius gradients are $1/3$ and $-1/3$, so the tangent gradients are $-3$ and $3$.\n3. Therefore, $m_Am_B=(-3)(3)=-9$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $-9$, which matches option B.\n\nChecking the options:\n- A ($-3$): reports one tangent gradient rather than their product.\n- B ($-9$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C ($-\\dfrac19$): multiplies the two radius gradients directly.\n- D ($\\dfrac19$): takes a reciprocal but loses the negative sign.\n- E ($9$): ignores that the tangent gradients have opposite signs.\n\nConclusion:\nTherefore the answer is B ($-9$).",
+        "solution.commonErrorCauses.0": "Option A ($-3$): reports one tangent gradient rather than their product.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.1": "Option C ($-\\dfrac19$): multiplies the two radius gradients directly.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.2": "Option D ($\\dfrac19$): takes a reciprocal but loses the negative sign.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.3": "Option E ($9$): ignores that the tangent gradients have opposite signs.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.examFocus": "A circle away from the origin, symmetric intersections and tangent gradients.",
+        "solution.reviewGuidance": "For a circle away from the origin, identify the centre first, then use the direction from the centre to each intersection to find the radius gradient. If the intersections have clear symmetry, predict the sign relationship between tangent gradients before calculating their values."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-DCE3EDABAEAE-V2",
+      "sourceHash": "dd9cf3e20f7d342febd7740ad2b6e9f75e905a23b3cc722e068ab05f2e96f9b4",
+      "cn": {
+        "solution.examFocus": "指数曲线对称位移、四次量与可行分支",
+        "solution.reviewGuidance": "先以对称中心参数化两交点，再把四次条件降为关于 $d^2$ 的二次方程；筛选位移后再代回指数函数。",
+        "solution.correctSolution": "已知条件:\n- 水平直线与关于 $x=1/2$ 对称的曲线有两个有序交点，其横坐标的四次幂之和已知。\n\n解题步骤:\n1. 写出 $r=1/2-d$ 和 $s=1/2+d$，其中 $d>0$。\n2. 奇次项相消：$r^4+s^4=1/8+3d^2+2d^4$。\n3. 令其等于 $41/8$：$2d^4+3d^2-5=0=(2d^2+5)(d^2-1)$。\n4. 由于 $d>0$，得 $d=1$。所以 $(2r-1)^2=(2d)^2=4$。\n5. 公共高度为 $c=1-e^{-4}$。\n   ※ 四次对称量把位移平方提升为二次方程，必须排除负的 $d^2$ 分支。\n\n验证:\n- $r=-1/2,s=3/2$ 的四次幂之和为 $41/8$，且对应曲线高度相同。\n\n选项核对:\n- B：正确的公共高度。\n- A：漏掉 $1-$。\n- C：将 $2d^2$ 作为指数。\n- D：直接使用 $d^2$。\n- E：使用 $2d$ 的四次幂。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "展开对称四次幂时保留本应相消的奇次项。",
+        "solution.commonErrorCauses.1": "把 $d^2$ 的负根视为可行。",
+        "solution.commonErrorCauses.2": "曲线指数需要 $(2d)^2$，而不是 $d^2$ 或 $(2d)^4$。",
+        "content.title": "对于 $0<c<1$，水平直线 $y=c$ 与曲线 $y=1-e^{-(2x-1)^2}$ 相交于横坐标 $x=r$ 和 $x=s$，其中 $r<s$，且 $r^4+s^4=\\frac{41}{8}$。",
+        "content.blocks.0.text": "对于 $0<c<1$，水平直线 $y=c$ 与曲线 $y=1-e^{-(2x-1)^2}$ 相交于横坐标 $x=r$ 和 $x=s$，其中 $r<s$，且 $r^4+s^4=\\frac{41}{8}$。",
+        "content.blocks.1.text": "$c$ 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- A horizontal line has two ordered intersections with a curve symmetric about $x=1/2$, and their fourth powers have known sum.\n\nSolution steps:\n1. Write $r=1/2-d$ and $s=1/2+d$, where $d>0$.\n2. The odd terms cancel: $r^4+s^4=1/8+3d^2+2d^4$.\n3. Set this equal to $41/8$: $2d^4+3d^2-5=0=(2d^2+5)(d^2-1)$.\n4. Since $d>0$, $d=1$. Therefore $(2r-1)^2=(2d)^2=4$.\n5. The common level is $c=1-e^{-4}$.\n   ※ The symmetric fourth-power quantity gives a quadratic in the squared displacement; reject the negative $d^2$ branch.\n\nVerification:\n- $r=-1/2,s=3/2$ give fourth-power sum $41/8$ and the same curve height.\n\nChecking the options:\n- B: the correct common level.\n- A: omits $1-$.\n- C: uses $2d^2$ as the exponent.\n- D: uses $d^2$ directly.\n- E: uses the fourth power of $2d$.\n\nConclusion:\nTherefore the answer is B.",
+        "solution.examFocus": "Symmetric displacements on an exponential curve, fourth powers and the feasible branch.",
+        "solution.reviewGuidance": "Parameterise the two intersections using the symmetry centre, reduce the fourth-power condition to a quadratic in $d^2$, filter the displacement, then substitute it into the exponential function.",
+        "solution.commonErrorCauses.0": "Retaining odd-power terms that should cancel when expanding the symmetric fourth powers.",
+        "solution.commonErrorCauses.1": "Treating a negative root for $d^2$ as feasible.",
+        "solution.commonErrorCauses.2": "The curve's exponent requires $(2d)^2$, not $d^2$ or $(2d)^4$."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-DE7F3124B17E",
+      "sourceHash": "513d4e17422d0e8541695dc8cd337213c993bed646715f3cb3738b3f199aefd2",
+      "cn": {
+        "solution.examFocus": "有理不等式、禁值与整数计数",
+        "solution.reviewGuidance": "有理不等式先化为一个分式，再把分子零点和分母零点一起排序。完成连续区间的符号判断后，最后再叠加整数、区间或其他离散限制。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- $x$ 是 $[-10,10]$ 内的整数，定义域排除 $x=-1,2$。\n- 分母会变号，因此不能不加限制地交叉相乘求解。\n\n解题步骤:\n1. 将表达式移到一边并通分：$\\dfrac{x-2}{x+1}-\\dfrac{x+1}{x-2}=\\dfrac{3(1-2x)}{(x+1)(x-2)}>0$。关键检查：含变量的分母可能变号，因此交叉相乘前应控制其符号；合并分式后使用符号表更稳妥。\n2. 因此，在临界值 $-1$、$\\dfrac12$ 和 $2$ 处分析符号，得 $x<-1$ 或 $\\dfrac12<x<2$。\n3. 在题设整数范围内，解为 $-10,-9,\\ldots,-2$ 和 $1$，共 $10$ 个整数。\n4. 将边界值以及每个区间中的一个值代入原不等式检验；有效区间对应选项 D。\n\n选项核对:\n- A（$8$）：排除端点 $-10$，并漏掉 $1$。\n- B（$9$）：漏掉整数 $1$，它位于 $(\\tfrac12,2)$ 中。\n- C（$11$）：错误地计入被排除的值 $-1$。\n- D（$10$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- E（$12$）：将两个被排除的值 $-1$ 和 $2$ 都计入。\n\n结论:\n因此答案为 D（$10$）。",
+        "solution.commonErrorCauses.0": "选项 A（$8$）：排除端点 $-10$，并漏掉 $1$。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.1": "选项 B（$9$）：漏掉整数 $1$，它位于 $(\\tfrac12,2)$ 中。\n修正：有理不等式先化为一个分式，再把分子零点和分母零点一起排序。完成连续区间的符号判断后，最后再叠加整数、区间或其他离散限制。",
+        "solution.commonErrorCauses.2": "选项 C（$11$）：错误地计入被排除的值 $-1$。\n修正：有理不等式先化为一个分式，再把分子零点和分母零点一起排序。完成连续区间的符号判断后，最后再叠加整数、区间或其他离散限制。",
+        "solution.commonErrorCauses.3": "选项 E（$12$）：将两个被排除的值 $-1$ 和 $2$ 都计入。\n修正：有理不等式先化为一个分式，再把分子零点和分母零点一起排序。完成连续区间的符号判断后，最后再叠加整数、区间或其他离散限制。",
+        "content.title": "整数 \\(x\\) 满足 \\(-10\\le x\\le 10\\)、\\(x\\ne -1,2\\)，且 \\(\\dfrac{x-2}{x+1}>\\dfrac{x+1}{x-2}\\)。",
+        "content.blocks.0.text": "整数 \\(x\\) 满足 \\(-10\\le x\\le 10\\)、\\(x\\ne -1,2\\)，且 \\(\\dfrac{x-2}{x+1}>\\dfrac{x+1}{x-2}\\)。",
+        "content.blocks.1.text": "\\(x\\) 有多少个可能值？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- $x$ is an integer in $[-10,10]$, and $x=-1,2$ are excluded from the domain.\n- The denominators change sign, so the inequality cannot be solved by unrestricted cross-multiplication.\n\nSolution steps:\n1. Bring the expressions to one side and combine them: $\\dfrac{x-2}{x+1}-\\dfrac{x+1}{x-2}=\\dfrac{3(1-2x)}{(x+1)(x-2)}>0$. Key check: A denominator containing the variable can change sign, so control its sign before cross-multiplying; a sign table after combining fractions is safer.\n2. Therefore, a sign analysis at the critical values $-1$, $\\dfrac12$ and $2$ gives $x<-1$ or $\\dfrac12<x<2$.\n3. Therefore, within the stated integer range, the solutions are $-10,-9,\\ldots,-2$ and $1$, giving $10$ integers.\n4. Test the boundary values and one value from each interval in the original inequality; the valid interval corresponds to option D.\n\nChecking the options:\n- A ($8$): excludes the endpoint $-10$ and also misses $1$.\n- B ($9$): omits the integer $1$ from $(\\tfrac12,2)$.\n- C ($11$): incorrectly includes the excluded value $-1$.\n- D ($10$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- E ($12$): includes both excluded values $-1$ and $2$.\n\nConclusion:\nTherefore the answer is D ($10$).",
+        "solution.commonErrorCauses.0": "Option A ($8$): excludes the endpoint $-10$ and also misses $1$.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.1": "Option B ($9$): omits the integer $1$ from $(\\tfrac12,2)$.\nCorrection: Combine a rational inequality into one fraction, then order the numerator and denominator zeros together. Analyse the signs on continuous intervals before applying integer, interval or other discrete restrictions.",
+        "solution.commonErrorCauses.2": "Option C ($11$): incorrectly includes the excluded value $-1$.\nCorrection: Combine a rational inequality into one fraction, then order the numerator and denominator zeros together. Analyse the signs on continuous intervals before applying integer, interval or other discrete restrictions.",
+        "solution.commonErrorCauses.3": "Option E ($12$): includes both excluded values $-1$ and $2$.\nCorrection: Combine a rational inequality into one fraction, then order the numerator and denominator zeros together. Analyse the signs on continuous intervals before applying integer, interval or other discrete restrictions.",
+        "solution.examFocus": "Rational inequalities, excluded values and counting integers.",
+        "solution.reviewGuidance": "Combine a rational inequality into one fraction, then order the numerator and denominator zeros together. Analyse the signs on continuous intervals before applying integer, interval or other discrete restrictions."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-E52D83775726",
+      "sourceHash": "8511068a32450823c773adc6167eb0544fca4c0076477e1a3742d1422e94edbd",
+      "cn": {
+        "solution.examFocus": "不同步长的梯形法则与缺失纵坐标",
+        "solution.reviewGuidance": "梯形法则先写统一结构：步长乘以“端点半和加内部点”。更换步长时，内部点集合也会改变；把两次估计分别列式，再联立缺失纵坐标。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 较细的梯形法则估计使用五个纵坐标，步长为 $1$。\n- 较粗的估计使用 $x=0,2,4$，步长为 $2$。\n\n解题步骤:\n1. 较粗的估计为 $2[(2+2)/2+q]=4+2q=14$，得 $q=5$。关键检查：每个端点权重为一半，内部纵坐标权重为一，最后将括号乘以步长。\n2. 较细的估计为 $(2+2)/2+p+q+5=p+q+7=18$。\n3. 因此，根据题设条件，$p+q=11$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $11$，与选项 E 一致。\n\n选项核对:\n- A（$9$）：漏掉一个完整的内部纵坐标。\n- B（$10$）：漏掉一个端点的一半权重。\n- C（$13$）：将端点当成内部点，导致多加 $2$。\n- D（$12$）：两个端点纵坐标都使用完整权重。\n- E（$11$）：正确，与独立推导的结果一致，并满足全部题设条件。\n\n结论:\n因此答案为 E（$11$）。",
+        "solution.commonErrorCauses.0": "选项 A（$9$）：漏掉一个完整的内部纵坐标。\n修正：梯形法则先写统一结构：步长乘以“端点半和加内部点”。更换步长时，内部点集合也会改变；把两次估计分别列式，再联立缺失纵坐标。",
+        "solution.commonErrorCauses.1": "选项 B（$10$）：漏掉一个端点的一半权重。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.2": "选项 C（$13$）：将端点当成内部点，导致多加 $2$。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.3": "选项 D（$12$）：两个端点纵坐标都使用完整权重。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "content.title": "函数的纵坐标 \\(2,p,q,5,2\\) 分别对应 \\(x=0,1,2,3,4\\)。采用步长 \\(1\\) 的梯形法则估计值为 \\(18\\)。仅使用 \\(x=0,2,4\\)、步长 \\(2\\) 时，估计值为 \\(14\\)。",
+        "content.blocks.0.text": "函数的纵坐标 \\(2,p,q,5,2\\) 分别对应 \\(x=0,1,2,3,4\\)。采用步长 \\(1\\) 的梯形法则估计值为 \\(18\\)。仅使用 \\(x=0,2,4\\)、步长 \\(2\\) 时，估计值为 \\(14\\)。",
+        "content.blocks.1.alt": "在x=0、1、2、3、4处等间隔取五个纵坐标，x=1和x=2处的纵坐标标为p和q。",
+        "content.blocks.2.text": "\\(p+q\\) 的值是多少？",
+        "content.images.0.alt": "在x=0、1、2、3、4处等间隔取五个纵坐标，x=1和x=2处的纵坐标标为p和q。",
+        "content.images.0.svg.text.0": "用于两次梯形法则估计的五个等间隔纵坐标",
+        "content.images.0.svg.text.1": "0",
+        "content.images.0.svg.text.2": "1",
+        "content.images.0.svg.text.3": "2",
+        "content.images.0.svg.text.4": "3",
+        "content.images.0.svg.text.5": "4",
+        "content.images.0.svg.text.6": "x",
+        "content.images.0.svg.text.7": "2",
+        "content.images.0.svg.text.8": "p",
+        "content.images.0.svg.text.9": "q",
+        "content.images.0.svg.text.10": "5",
+        "content.images.0.svg.text.11": "2",
+        "content.images.0.svg.text.12": "等间隔的纵坐标"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The finer trapezium estimate uses five ordinates with step width $1$.\n- The coarser estimate uses $x=0,2,4$ with step width $2$.\n\nSolution steps:\n1. The coarse estimate is $2[(2+2)/2+q]=4+2q=14$, giving $q=5$. Key check: Use half weight at each endpoint and full weight at each interior ordinate, then multiply the bracket by the step length.\n2. The finer estimate is $(2+2)/2+p+q+5=p+q+7=18$.\n3. From the stated conditions, therefore $p+q=11$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $11$, which matches option E.\n\nChecking the options:\n- A ($9$): omits one complete interior ordinate.\n- B ($10$): omits one endpoint's half-weight.\n- C ($13$): treats an endpoint as an interior point and adds $2$ too much.\n- D ($12$): gives both endpoint ordinates full weight.\n- E ($11$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion:\nTherefore the answer is E ($11$).",
+        "solution.commonErrorCauses.0": "Option A ($9$): omits one complete interior ordinate.\nCorrection: Write the trapezium rule in its common form first: step size multiplied by (half the sum of the endpoint ordinates plus the interior ordinates). Changing the step size also changes the set of interior points. Form the two estimates separately, then solve simultaneously for the missing ordinates.",
+        "solution.commonErrorCauses.1": "Option B ($10$): omits one endpoint's half-weight.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.2": "Option C ($13$): treats an endpoint as an interior point and adds $2$ too much.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.3": "Option D ($12$): gives both endpoint ordinates full weight.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.examFocus": "The trapezium rule with different step sizes and missing ordinates.",
+        "solution.reviewGuidance": "Write the trapezium rule in its common form first: step size multiplied by (half the sum of the endpoint ordinates plus the interior ordinates). Changing the step size also changes the set of interior points. Form the two estimates separately, then solve simultaneously for the missing ordinates."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-E9184A07B63B",
+      "sourceHash": "2922101d778415c0f2aaa4ce5af34792643cd39d7d9cfaf2308a5c2824ad5a91",
+      "cn": {
+        "solution.examFocus": "对数合并、二次方程与定义域",
+        "solution.reviewGuidance": "解对数方程前先写定义域；合并和指数化后解代数方程，最后必须用最初的真数条件筛根。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 对数真数要求 $x>6$。\n- 同底对数可以合并成乘积的对数。\n\n解题步骤:\n1. 合并对数得 $\\log_5[(x-2)(x-6)]=2$，所以 $(x-2)(x-6)=25$。关键检查：将二次方程的两个代数根都代回对数定义域检查。\n2. 因此，得到 $x^2-8x-13=0$，根为 $x=4\\pm\\sqrt{29}$。\n3. 只有 $4+\\sqrt{29}>6$，所以这是可取的根。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $4+\\sqrt{29}$，与选项 A 一致。\n\n选项核对:\n- A（$4+\\sqrt{29}$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- B（$4-\\sqrt{29}$）：位于对数定义域之外。\n- C（$8+\\sqrt{13}$）：错误展开 $(x-2)(x-6)=25$。\n- D（$4+\\sqrt{13}$）：常数项处理错误。\n- E（$8$）：只保留两次平移之和 $2+6$。\n\n结论:\n因此答案为 A（$4+\\sqrt{29}$）。",
+        "solution.commonErrorCauses.0": "选项 B（$4-\\sqrt{29}$）：位于对数定义域之外。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.1": "选项 C（$8+\\sqrt{13}$）：错误展开 $(x-2)(x-6)=25$。\n修正：解对数方程前先写定义域；合并和指数化后解代数方程，最后必须用最初的真数条件筛根。",
+        "solution.commonErrorCauses.2": "选项 D（$4+\\sqrt{13}$）：常数项处理错误。\n修正：解对数方程前先写定义域；合并和指数化后解代数方程，最后必须用最初的真数条件筛根。",
+        "solution.commonErrorCauses.3": "选项 E（$8$）：只保留两次平移之和 $2+6$。\n修正：解对数方程前先写定义域；合并和指数化后解代数方程，最后必须用最初的真数条件筛根。",
+        "content.title": "对于 \\(x>6\\)，",
+        "content.blocks.0.text": "对于 \\(x>6\\)，",
+        "content.blocks.2.text": "\\(x\\) 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The logarithm arguments require $x>6$.\n- Logarithms with the same base can be combined into the logarithm of a product.\n\nSolution steps:\n1. Combine the logarithms to obtain $\\log_5[(x-2)(x-6)]=2$, so $(x-2)(x-6)=25$. Key check: Test both algebraic roots of the quadratic against the logarithm domain.\n2. Therefore, this becomes $x^2-8x-13=0$, with roots $x=4\\pm\\sqrt{29}$.\n3. Only $4+\\sqrt{29}>6$, so this is the admissible root.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $4+\\sqrt{29}$, which matches option A.\n\nChecking the options:\n- A ($4+\\sqrt{29}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- B ($4-\\sqrt{29}$): lies outside the logarithmic domain.\n- C ($8+\\sqrt{13}$): expands $(x-2)(x-6)=25$ incorrectly.\n- D ($4+\\sqrt{13}$): results from an error in the constant term.\n- E ($8$): keeps only the sum of the two shifts, $2+6$.\n\nConclusion:\nTherefore the answer is A ($4+\\sqrt{29}$).",
+        "solution.commonErrorCauses.0": "Option B ($4-\\sqrt{29}$): lies outside the logarithmic domain.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.1": "Option C ($8+\\sqrt{13}$): expands $(x-2)(x-6)=25$ incorrectly.\nCorrection: State the domain before solving a logarithmic equation. Combine the logarithms, exponentiate and solve the algebraic equation, then filter roots using the original argument conditions.",
+        "solution.commonErrorCauses.2": "Option D ($4+\\sqrt{13}$): results from an error in the constant term.\nCorrection: State the domain before solving a logarithmic equation. Combine the logarithms, exponentiate and solve the algebraic equation, then filter roots using the original argument conditions.",
+        "solution.commonErrorCauses.3": "Option E ($8$): keeps only the sum of the two shifts, $2+6$.\nCorrection: State the domain before solving a logarithmic equation. Combine the logarithms, exponentiate and solve the algebraic equation, then filter roots using the original argument conditions.",
+        "solution.examFocus": "Combining logarithms, quadratic equations and the domain.",
+        "solution.reviewGuidance": "State the domain before solving a logarithmic equation. Combine the logarithms, exponentiate and solve the algebraic equation, then filter roots using the original argument conditions."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-EA8BF613A1F5",
+      "sourceHash": "c592fa43a3fa953857a7bf0dcdea21fef7981c68c0da5f28ca7916763d3cc46b",
+      "cn": {
+        "solution.examFocus": "曲线交点与两曲线间面积",
+        "solution.reviewGuidance": "两曲线面积固定分三步：先求交点，接着判断上下关系，最后对“上减下”积分。图形用于确认区间和符号，精确面积仍由定积分给出。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 交点满足 $x^2=2x+3$。\n- 在两个交点之间，直线位于抛物线上方。\n\n解题步骤:\n1. 解 $x^2-2x-3=0$，得交点横坐标 $x=-1$ 和 $x=3$。关键检查：由交点确定积分限，对上方曲线减去下方曲线积分。\n2. 围成的面积为 $\\int_{-1}^{3}(2x+3-x^2)\\,dx$。\n3. 因此，计算 $[x^2+3x-x^3/3]_{-1}^{3}$，得 $32/3$。\n4. 对照每个选项检查推得的截距、符号和变换；只有选项 C 具有所有要求的特征。\n\n选项核对:\n- A（$\\dfrac{16}{3}$）：将积分再次除以 $2$。\n- B（$8$）：用底为 $4$、高为 $4$ 的三角形近似该区域。\n- C（$\\dfrac{32}{3}$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- D（$12$）：将 $x=0$ 处的高度差用作整个区间上的恒定高度。\n- E（$\\dfrac{64}{3}$）：将同一个围成区域计数两次。\n\n结论:\n因此答案为 C（$\\dfrac{32}{3}$）。",
+        "solution.commonErrorCauses.0": "选项 A（$\\dfrac{16}{3}$）：将积分再次除以 $2$。\n修正：两曲线面积固定分三步：先求交点，接着判断上下关系，最后对“上减下”积分。图形用于确认区间和符号，精确面积仍由定积分给出。",
+        "solution.commonErrorCauses.1": "选项 B（$8$）：用底为 $4$、高为 $4$ 的三角形近似该区域。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.2": "选项 D（$12$）：将 $x=0$ 处的高度差用作整个区间上的恒定高度。\n修正：两曲线面积固定分三步：先求交点，接着判断上下关系，最后对“上减下”积分。图形用于确认区间和符号，精确面积仍由定积分给出。",
+        "solution.commonErrorCauses.3": "选项 E（$\\dfrac{64}{3}$）：将同一个围成区域计数两次。\n修正：两曲线面积固定分三步：先求交点，接着判断上下关系，最后对“上减下”积分。图形用于确认区间和符号，精确面积仍由定积分给出。",
+        "content.title": "直线 \\(y=2x+3\\) 与抛物线 \\(y=x^2\\) 围成一个有限区域。",
+        "content.blocks.0.text": "直线 \\(y=2x+3\\) 与抛物线 \\(y=x^2\\) 围成一个有限区域。",
+        "content.blocks.1.alt": "抛物线y=x²与直线y=2x+3，阴影标出了它们围成的区域。",
+        "content.blocks.2.text": "这个区域的面积是多少？",
+        "content.images.0.alt": "抛物线y=x²与直线y=2x+3，阴影标出了它们围成的区域。",
+        "content.images.0.svg.text.0": "y=x²与y=2x+3围成的区域",
+        "content.images.0.svg.text.1": "x",
+        "content.images.0.svg.text.2": "y",
+        "content.images.0.svg.text.3": "y = 2x + 3",
+        "content.images.0.svg.text.4": "y = x²"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The intersections satisfy $x^2=2x+3$.\n- Between the two intersections, the line lies above the parabola.\n\nSolution steps:\n1. Solving $x^2-2x-3=0$ gives intersection coordinates $x=-1$ and $x=3$. Key check: Take the integration limits from the intersections and integrate the upper curve minus the lower curve.\n2. The enclosed area is $\\int_{-1}^{3}(2x+3-x^2)\\,dx$.\n3. Therefore, evaluating $[x^2+3x-x^3/3]_{-1}^{3}$ gives $32/3$.\n4. Check the derived intercepts, signs and transformation against each option; only option C has every required feature.\n\nChecking the options:\n- A ($\\dfrac{16}{3}$): divides the integral by $2$ again.\n- B ($8$): approximates the region by a triangle of base $4$ and height $4$.\n- C ($\\dfrac{32}{3}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($12$): uses the height difference at $x=0$ as a constant height over the interval.\n- E ($\\dfrac{64}{3}$): counts the same enclosed region twice.\n\nConclusion:\nTherefore the answer is C ($\\dfrac{32}{3}$).",
+        "solution.commonErrorCauses.0": "Option A ($\\dfrac{16}{3}$): divides the integral by $2$ again.\nCorrection: For area between curves, follow three steps: find intersections, establish which curve is above, then integrate the upper minus the lower. Use the diagram to check the interval and signs; the definite integral gives the exact area.",
+        "solution.commonErrorCauses.1": "Option B ($8$): approximates the region by a triangle of base $4$ and height $4$.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.2": "Option D ($12$): uses the height difference at $x=0$ as a constant height over the interval.\nCorrection: For area between curves, follow three steps: find intersections, establish which curve is above, then integrate the upper minus the lower. Use the diagram to check the interval and signs; the definite integral gives the exact area.",
+        "solution.commonErrorCauses.3": "Option E ($\\dfrac{64}{3}$): counts the same enclosed region twice.\nCorrection: For area between curves, follow three steps: find intersections, establish which curve is above, then integrate the upper minus the lower. Use the diagram to check the interval and signs; the definite integral gives the exact area.",
+        "solution.examFocus": "Curve intersections and the area between two curves.",
+        "solution.reviewGuidance": "For area between curves, follow three steps: find intersections, establish which curve is above, then integrate the upper minus the lower. Use the diagram to check the interval and signs; the definite integral gives the exact area."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-F0B236413DB2",
+      "sourceHash": "bd927497f506cd36837d45fc0d61f6a976446c5dc591013f41342577994b5391",
+      "cn": {
+        "solution.examFocus": "圆上点的切线方程与对称联立",
+        "solution.reviewGuidance": "原点圆的切线公式能把几何垂直关系直接变成线性方程。遇到对称弦时，先判断交点所在的对称轴，再联立切线，既快也便于查错。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 弦的端点满足 $x^2+3^2=25$，所以它们的 $x$ 坐标为 $\\pm4$。\n- 圆 $x^2+y^2=25$ 在 $(x_1,y_1)$ 处的切线为 $x_1x+y_1y=25$。\n\n解题步骤:\n1. 端点为 $A=(4,3)$ 和 $B=(-4,3)$，对应切线为 $4x+3y=25$ 和 $-4x+3y=25$。关键检查：两个端点关于 $y$ 轴对称，所以两条切线的交点也应位于 $y$ 轴上。\n2. 联立求解得 $P=(0,25/3)$。\n3. 因此，根据题设条件，$OP=25/3$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $\\dfrac{25}{3}$，与选项 D 一致。\n\n选项核对:\n- A（$5$）：只使用圆的半径。\n- B（$\\dfrac{16}{3}$）：使用 $16/3$ 代替 $R^2/3$。\n- C（$\\dfrac{20}{3}$）：错误地组合弦长 $8$ 与高度 $3$。\n- D（$\\dfrac{25}{3}$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- E（$10$）：将圆的直径作为 $OP$。\n\n结论:\n因此答案为 D（$\\dfrac{25}{3}$）。",
+        "solution.commonErrorCauses.0": "选项 A（$5$）：只使用圆的半径。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.1": "选项 B（$\\dfrac{16}{3}$）：使用 $16/3$ 代替 $R^2/3$。\n修正：原点圆的切线公式能把几何垂直关系直接变成线性方程。遇到对称弦时，先判断交点所在的对称轴，再联立切线，既快也便于查错。",
+        "solution.commonErrorCauses.2": "选项 C（$\\dfrac{20}{3}$）：错误地组合弦长 $8$ 与高度 $3$。\n修正：原点圆的切线公式能把几何垂直关系直接变成线性方程。遇到对称弦时，先判断交点所在的对称轴，再联立切线，既快也便于查错。",
+        "solution.commonErrorCauses.3": "选项 E（$10$）：将圆的直径作为 $OP$。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "content.title": "直线 \\(y=3\\) 与圆 \\(x^2+y^2=25\\) 相交于 \\(A\\) 和 \\(B\\)。在 \\(A\\) 和 \\(B\\) 处的切线相交于 \\(P\\)。",
+        "content.blocks.0.text": "直线 \\(y=3\\) 与圆 \\(x^2+y^2=25\\) 相交于 \\(A\\) 和 \\(B\\)。在 \\(A\\) 和 \\(B\\) 处的切线相交于 \\(P\\)。",
+        "content.blocks.1.alt": "圆心为O的圆，水平弦AB及A、B两点处相交于P的切线。",
+        "content.blocks.2.text": "长度 \\(OP\\) 是多少，其中 \\(O\\) 为原点？",
+        "content.images.0.alt": "圆心为O的圆，水平弦AB及A、B两点处相交于P的切线。",
+        "content.images.0.svg.text.0": "水平弦两端点处的切线相交于P",
+        "content.images.0.svg.text.1": "O",
+        "content.images.0.svg.text.2": "A",
+        "content.images.0.svg.text.3": "B",
+        "content.images.0.svg.text.4": "P",
+        "content.images.0.svg.text.5": "示意图未按比例绘制"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The chord endpoints satisfy $x^2+3^2=25$, so their $x$-coordinates are $\\pm4$.\n- The tangent to $x^2+y^2=25$ at $(x_1,y_1)$ is $x_1x+y_1y=25$.\n\nSolution steps:\n1. The endpoints are $A=(4,3)$ and $B=(-4,3)$, giving tangents $4x+3y=25$ and $-4x+3y=25$. Key check: The two endpoints are symmetric about the $y$-axis, so the intersection of their tangents should also lie on the $y$-axis.\n2. Solving simultaneously gives $P=(0,25/3)$.\n3. From the stated conditions, therefore $OP=25/3$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $\\dfrac{25}{3}$, which matches option D.\n\nChecking the options:\n- A ($5$): uses only the circle's radius.\n- B ($\\dfrac{16}{3}$): uses $16/3$ in place of $R^2/3$.\n- C ($\\dfrac{20}{3}$): combines the chord length $8$ and height $3$ incorrectly.\n- D ($\\dfrac{25}{3}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- E ($10$): uses the diameter of the circle as $OP$.\n\nConclusion:\nTherefore the answer is D ($\\dfrac{25}{3}$).",
+        "solution.commonErrorCauses.0": "Option A ($5$): uses only the circle's radius.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.1": "Option B ($\\dfrac{16}{3}$): uses $16/3$ in place of $R^2/3$.\nCorrection: For a circle centred at the origin, the tangent formula turns a geometric perpendicular relationship directly into a linear equation. With a symmetric chord, identify the symmetry axis containing the tangent intersection before solving the tangent equations together; this is quick and makes checking easier.",
+        "solution.commonErrorCauses.2": "Option C ($\\dfrac{20}{3}$): combines the chord length $8$ and height $3$ incorrectly.\nCorrection: For a circle centred at the origin, the tangent formula turns a geometric perpendicular relationship directly into a linear equation. With a symmetric chord, identify the symmetry axis containing the tangent intersection before solving the tangent equations together; this is quick and makes checking easier.",
+        "solution.commonErrorCauses.3": "Option E ($10$): uses the diameter of the circle as $OP$.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.examFocus": "The tangent equation at a point on a circle and symmetric simultaneous equations.",
+        "solution.reviewGuidance": "For a circle centred at the origin, the tangent formula turns a geometric perpendicular relationship directly into a linear equation. With a symmetric chord, identify the symmetry axis containing the tangent intersection before solving the tangent equations together; this is quick and makes checking easier."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-F7BD7555B66F",
+      "sourceHash": "279cb9b93c2cf151a7ff2b7a82026a29861812a754d90693c3fac36409e55a98",
+      "cn": {
+        "solution.examFocus": "弧度、环形扇形周长与面积",
+        "solution.reviewGuidance": "复合扇形先把边界逐段列出：外弧、内弧和两条径向边。面积则用外扇形减内扇形。周长与面积虽然使用同一个角度，但半径的组合方式不同。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 两条弧长之和为 $3\\theta+7\\theta=10\\theta$。\n- 每条径向边长为 $7-3=4$。\n\n解题步骤:\n1. 周长条件为 $10\\theta+2(4)=23$，所以 $\\theta=3/2$。关键检查：环形扇形的直边长等于两半径之差，而不是外半径。\n2. 环形扇形的面积为 $\\dfrac12\\theta(7^2-3^2)$。\n3. 代入得 $\\dfrac12\\cdot\\dfrac32\\cdot40=30$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $30$，与选项 D 一致。\n\n选项核对:\n- A（$15$）：将正确扇形面积再次除以 $2$。\n- B（$24$）：只使用外弧，或径向边处理错误。\n- C（$40$）：只计算 $7^2-3^2$，漏掉因子 $\\theta/2$。\n- D（$30$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- E（$60$）：漏掉扇形面积公式中的因子 $1/2$。\n\n结论:\n因此答案为 D（$30$）。",
+        "solution.commonErrorCauses.0": "选项 A（$15$）：将正确扇形面积再次除以 $2$。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.1": "选项 B（$24$）：只使用外弧，或径向边处理错误。\n修正：复合扇形先把边界逐段列出：外弧、内弧和两条径向边。面积则用外扇形减内扇形。周长与面积虽然使用同一个角度，但半径的组合方式不同。",
+        "solution.commonErrorCauses.2": "选项 C（$40$）：只计算 $7^2-3^2$，漏掉因子 $\\theta/2$。\n修正：复合扇形先把边界逐段列出：外弧、内弧和两条径向边。面积则用外扇形减内扇形。周长与面积虽然使用同一个角度，但半径的组合方式不同。",
+        "solution.commonErrorCauses.3": "选项 E（$60$）：漏掉扇形面积公式中的因子 $1/2$。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "content.title": "一个环形扇形的内半径为 \\(3\\)，外半径为 \\(7\\)，圆心角为 \\(\\theta\\) 弧度。包括两条弧和两条直边在内的周长为 \\(23\\)。",
+        "content.blocks.0.text": "一个环形扇形的内半径为 \\(3\\)，外半径为 \\(7\\)，圆心角为 \\(\\theta\\) 弧度。包括两条弧和两条直边在内的周长为 \\(23\\)。",
+        "content.blocks.1.alt": "内半径为3、外半径为7、圆心角为θ的环形扇形。",
+        "content.blocks.2.text": "它的面积是多少？",
+        "content.images.0.alt": "内半径为3、外半径为7、圆心角为θ的环形扇形。",
+        "content.images.0.svg.text.0": "内半径3、外半径7、圆心角θ的环形扇形",
+        "content.images.0.svg.text.1": "θ",
+        "content.images.0.svg.text.2": "3",
+        "content.images.0.svg.text.3": "7"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The two arc lengths sum to $3\\theta+7\\theta=10\\theta$.\n- Each radial side has length $7-3=4$.\n\nSolution steps:\n1. The perimeter condition is $10\\theta+2(4)=23$, so $\\theta=3/2$. Key check: The straight sides of an annular sector have length equal to the difference of the radii, not the outer radius.\n2. The area of the annular sector is $\\dfrac12\\theta(7^2-3^2)$.\n3. Substitution gives $\\dfrac12\\cdot\\dfrac32\\cdot40=30$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $30$, which matches option D.\n\nChecking the options:\n- A ($15$): divides the correct sector area by $2$ again.\n- B ($24$): uses only the outer arc or mishandles the radial sides.\n- C ($40$): calculates only $7^2-3^2$ and omits the factor $\\theta/2$.\n- D ($30$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- E ($60$): omits the factor $1/2$ in the sector area formula.\n\nConclusion:\nTherefore the answer is D ($30$).",
+        "solution.commonErrorCauses.0": "Option A ($15$): divides the correct sector area by $2$ again.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.1": "Option B ($24$): uses only the outer arc or mishandles the radial sides.\nCorrection: List a composite sector's boundary piece by piece: the outer arc, inner arc and two radial sides. Subtract the inner sector from the outer sector for the area. Although perimeter and area use the same angle, they combine the radii differently.",
+        "solution.commonErrorCauses.2": "Option C ($40$): calculates only $7^2-3^2$ and omits the factor $\\theta/2$.\nCorrection: List a composite sector's boundary piece by piece: the outer arc, inner arc and two radial sides. Subtract the inner sector from the outer sector for the area. Although perimeter and area use the same angle, they combine the radii differently.",
+        "solution.commonErrorCauses.3": "Option E ($60$): omits the factor $1/2$ in the sector area formula.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.examFocus": "Radians and the perimeter and area of an annular sector.",
+        "solution.reviewGuidance": "List a composite sector's boundary piece by piece: the outer arc, inner arc and two radial sides. Subtract the inner sector from the outer sector for the area. Although perimeter and area use the same angle, they combine the radii differently."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-F8BE753B3878",
+      "sourceHash": "bd8ae26baca3d237bb6ee32bc7741feced0f8cee685861eb858d6cb789f5670d",
+      "cn": {
+        "solution.examFocus": "多项式整除、模化简与余式定理",
+        "solution.reviewGuidance": "遇到二次多项式整除四次多项式，可直接在该二次关系下不断降低幂次。最后求线性因式的余数时，再用余式定理代入对应零点。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 以 $x^2+x+1$ 为模，$x^3\\equiv1$ 且 $x^4\\equiv x$。\n- 除以 $x+1$ 的余数为 $P(-1)$。\n\n解题步骤:\n1. 将 $P(x)$ 对 $x^2+x+1$ 取模，得 $(a-b+1)(x+1)$，所以 $b=a+1$。关键检查：整除条件可用多项式模运算处理，无需完整长除法。\n2. 由于 $P(2)=17+10a+4b=77$，代入 $b=a+1$ 得 $a=4$、$b=5$。\n3. 因此，$P(-1)=1-4+5-4+1=-1$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $-1$，与选项 A 一致。\n\n选项核对:\n- A（$-1$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- B（$1$）：丢掉奇次幂项的负号。\n- C（$5$）：只使用系数 $b$。\n- D（$9$）：只改变一个奇次幂项的符号，代入点为 $x=-1$。\n- E（$15$）：计算 $P(1)$，而不是 $P(-1)$。\n\n结论:\n因此答案为 A（$-1$）。",
+        "solution.commonErrorCauses.0": "选项 B（$1$）：丢掉奇次幂项的负号。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.1": "选项 C（$5$）：只使用系数 $b$。\n修正：遇到二次多项式整除四次多项式，可直接在该二次关系下不断降低幂次。最后求线性因式的余数时，再用余式定理代入对应零点。",
+        "solution.commonErrorCauses.2": "选项 D（$9$）：只改变一个奇次幂项的符号，代入点为 $x=-1$。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.3": "选项 E（$15$）：计算 $P(1)$，而不是 $P(-1)$。\n修正：遇到二次多项式整除四次多项式，可直接在该二次关系下不断降低幂次。最后求线性因式的余数时，再用余式定理代入对应零点。",
+        "content.title": "多项式 \\(P(x)=x^4+ax^3+bx^2+ax+1\\) 能被 \\(x^2+x+1\\) 整除。",
+        "content.blocks.0.text": "多项式 \\(P(x)=x^4+ax^3+bx^2+ax+1\\) 能被 \\(x^2+x+1\\) 整除。",
+        "content.blocks.1.text": "已知 \\(P(2)=77\\)，求 \\(P(x)\\) 除以 \\(x+1\\) 的余数。"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- Modulo $x^2+x+1$, $x^3\\equiv1$ and $x^4\\equiv x$.\n- The remainder on division by $x+1$ is $P(-1)$.\n\nSolution steps:\n1. Reducing $P(x)$ modulo $x^2+x+1$ gives $(a-b+1)(x+1)$, so $b=a+1$. Key check: Use polynomial modular arithmetic for the divisibility condition instead of carrying out a full long division.\n2. Since $P(2)=17+10a+4b=77$, substitution of $b=a+1$ gives $a=4$ and $b=5$.\n3. Therefore, $P(-1)=1-4+5-4+1=-1$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $-1$, which matches option A.\n\nChecking the options:\n- A ($-1$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- B ($1$): loses the negative signs on the odd-power terms.\n- C ($5$): uses only the coefficient $b$.\n- D ($9$): changes the sign of only one odd-power term at $x=-1$.\n- E ($15$): evaluates $P(1)$ instead of $P(-1)$.\n\nConclusion:\nTherefore the answer is A ($-1$).",
+        "solution.commonErrorCauses.0": "Option B ($1$): loses the negative signs on the odd-power terms.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.1": "Option C ($5$): uses only the coefficient $b$.\nCorrection: When a quadratic divides a quartic, repeatedly reduce powers using the quadratic relation. To find the remainder for a linear divisor afterwards, apply the remainder theorem at its root.",
+        "solution.commonErrorCauses.2": "Option D ($9$): changes the sign of only one odd-power term at $x=-1$.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.3": "Option E ($15$): evaluates $P(1)$ instead of $P(-1)$.\nCorrection: When a quadratic divides a quartic, repeatedly reduce powers using the quadratic relation. To find the remainder for a linear divisor afterwards, apply the remainder theorem at its root.",
+        "solution.examFocus": "Polynomial divisibility, modular reduction and the remainder theorem.",
+        "solution.reviewGuidance": "When a quadratic divides a quartic, repeatedly reduce powers using the quadratic relation. To find the remainder for a linear divisor afterwards, apply the remainder theorem at its root."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-F8C750EA591B",
+      "sourceHash": "eb6081fe0c4a0e523b605c9748fb81c8ad92868b64236682fc6289c225525018",
+      "cn": {
+        "solution.examFocus": "由图像重构函数、复合变换与根距",
+        "solution.reviewGuidance": "图像给出根和顶点时，先重构原函数。处理 $f(a-x)$ 时可设新变量，把横向反射和平移与纵向变换分开；若只问距离，平移和反射不会改变根距。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 由根和开口方向，$f(x)=-(x+2)(x-4)$，最大值为 $9$。\n- 变换后图像的根满足 $2f(3-x)-5=0$。\n\n解题步骤:\n1. 令 $u=3-x$，再解 $f(u)=5/2$。关键检查：题目只求两根间距离，因此可用二次方程的根差公式，无需分别写出两个复杂的根。\n2. 方程 $-(u+2)(u-4)=5/2$ 变为 $2u^2-4u-11=0$，根间距为 $\\sqrt{(-4)^2-4(2)(-11)}/2=\\sqrt{26}$。\n3. 因此，变换 $x=3-u$ 为反射与平移，保持两根的间距不变。\n4. 对照每个选项检查推得的截距、符号和变换；只有选项 C 具有所有要求的特征。\n\n选项核对:\n- A（$\\dfrac{\\sqrt{26}}2$）：根间距公式中除以 $2$ 两次。\n- B（$\\sqrt{13}$）：两根相减时漏掉因子 $2$。\n- C（$\\sqrt{26}$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- D（$2\\sqrt{26}$）：将竖直因子 $2$ 当作水平伸缩因子。\n- E（$13$）：将根间距平方的一半当作间距本身。\n\n结论:\n因此答案为 C（$\\sqrt{26}$）。",
+        "solution.commonErrorCauses.0": "选项 A（$\\dfrac{\\sqrt{26}}2$）：根间距公式中除以 $2$ 两次。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.1": "选项 B（$\\sqrt{13}$）：两根相减时漏掉因子 $2$。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.2": "选项 D（$2\\sqrt{26}$）：将竖直因子 $2$ 当作水平伸缩因子。\n修正：先统一单位和数量级，再代入题干对应公式；最后用量纲与数量级同时复核。",
+        "solution.commonErrorCauses.3": "选项 E（$13$）：将根间距平方的一半当作间距本身。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "content.title": "图像 \\(y=f(x)\\) 是一条二次曲线，根为 \\(-2\\) 和 \\(4\\)，最高点为 \\((1,9)\\)。定义新图像 \\(y=2f(3-x)-5\\)。",
+        "content.blocks.0.text": "图像 \\(y=f(x)\\) 是一条二次曲线，根为 \\(-2\\) 和 \\(4\\)，最高点为 \\((1,9)\\)。定义新图像 \\(y=2f(3-x)-5\\)。",
+        "content.blocks.1.alt": "开口向下的二次曲线，根为−2和4，最高点为(1,9)。",
+        "content.blocks.2.text": "新图像的两个 \\(x\\) 截距之间的距离是多少？",
+        "content.images.0.alt": "开口向下的二次曲线，根为−2和4，最高点为(1,9)。",
+        "content.images.0.svg.text.0": "根为−2和4、最高点为(1,9)的二次曲线",
+        "content.images.0.svg.text.1": "x",
+        "content.images.0.svg.text.2": "y",
+        "content.images.0.svg.text.3": "−2",
+        "content.images.0.svg.text.4": "4",
+        "content.images.0.svg.text.5": "(1, 9)",
+        "content.images.0.svg.text.6": "y = f(x)"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- From its roots and orientation, $f(x)=-(x+2)(x-4)$, whose maximum value is $9$.\n- The roots of the transformed graph satisfy $2f(3-x)-5=0$.\n\nSolution steps:\n1. Let $u=3-x$. Then solve $f(u)=5/2$. Key check: The question asks only for the distance between the roots, so use the quadratic root-difference formula instead of writing both complicated roots.\n2. The equation $-(u+2)(u-4)=5/2$ becomes $2u^2-4u-11=0$, whose root separation is $\\sqrt{(-4)^2-4(2)(-11)}/2=\\sqrt{26}$.\n3. Therefore, the transformation $x=3-u$ is a reflection and translation, so it preserves the separation of the two roots.\n4. Check the derived intercepts, signs and transformation against each option; only option C has every required feature.\n\nChecking the options:\n- A ($\\dfrac{\\sqrt{26}}2$): divides by $2$ twice in the root-separation formula.\n- B ($\\sqrt{13}$): misses the factor $2$ when subtracting the two roots.\n- C ($\\sqrt{26}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($2\\sqrt{26}$): treats the vertical factor $2$ as a horizontal scale factor.\n- E ($13$): uses half of the squared root separation as the separation itself.\n\nConclusion:\nTherefore the answer is C ($\\sqrt{26}$).",
+        "solution.commonErrorCauses.0": "Option A ($\\dfrac{\\sqrt{26}}2$): divides by $2$ twice in the root-separation formula.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.1": "Option B ($\\sqrt{13}$): misses the factor $2$ when subtracting the two roots.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.2": "Option D ($2\\sqrt{26}$): treats the vertical factor $2$ as a horizontal scale factor.\nCorrection: First use consistent units and orders of magnitude, then substitute into the formula corresponding to the question; finally check both dimensions and order of magnitude.",
+        "solution.commonErrorCauses.3": "Option E ($13$): uses half of the squared root separation as the separation itself.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.examFocus": "Reconstructing a function from a graph, composite transformations and root separation.",
+        "solution.reviewGuidance": "When a graph gives roots and a vertex, reconstruct the original function first. For $f(a-x)$, use a new variable to separate horizontal reflection and translation from vertical transformations. If only distance is required, translation and reflection do not alter root separation."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-FFFD906746D2",
+      "sourceHash": "409798f9f0036476189b2d03eff0351cadfe71bd6da14748c9988f2015bf3bd8",
+      "cn": {
+        "solution.examFocus": "余式定理与多项式系数重构",
+        "solution.reviewGuidance": "多项式给出多个线性因式的余数时，先翻译成函数值。若取值点成对出现，如 $1$ 与 $-1$，优先相加或相减以消去部分系数，再求目标函数值。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 余式定理给出 $P(-1)=-4$、$P(1)=10$ 和 $P(2)=17$。\n- 这三个方程确定 $a$、$b$ 和 $c$。\n\n解题步骤:\n1. 由 $P(1)-P(-1)=14$，得 $2+2b=14$，所以 $b=6$。关键检查：先将 $x=1$ 和 $x=-1$ 处的方程相减，高效消去 $a$ 和 $c$。\n2. 因此，由 $P(1)=10$，得 $a+c=3$；由 $P(2)=17$，得 $4a+c=-3$。所以 $a=-2$，$c=5$。\n3. 因此，$P(3)=27-18+18+5=32$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $32$，与选项 E 一致。\n\n选项核对:\n- A（$-32$）：错误处理 $ax^2$ 的符号，其中 $a=-2$。\n- B（$23$）：从已知函数值作线性外推，忽略三次项。\n- C（$36$）：使用有限差分法时，将已知三次项的贡献重复计入。\n- D（$29$）：漏掉部分常数贡献。\n- E（$32$）：正确，与独立推导的结果一致，并满足全部题设条件。\n\n结论:\n因此答案为 E（$32$）。",
+        "solution.commonErrorCauses.0": "选项 A（$-32$）：错误处理 $ax^2$ 的符号，其中 $a=-2$。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.1": "选项 B（$23$）：从已知函数值作线性外推，忽略三次项。\n修正：多项式给出多个线性因式的余数时，先翻译成函数值。若取值点成对出现，如 $1$ 与 $-1$，优先相加或相减以消去部分系数，再求目标函数值。",
+        "solution.commonErrorCauses.2": "选项 C（$36$）：使用有限差分法时，将已知三次项的贡献重复计入。\n修正：多项式给出多个线性因式的余数时，先翻译成函数值。若取值点成对出现，如 $1$ 与 $-1$，优先相加或相减以消去部分系数，再求目标函数值。",
+        "solution.commonErrorCauses.3": "选项 D（$29$）：漏掉部分常数贡献。\n修正：多项式给出多个线性因式的余数时，先翻译成函数值。若取值点成对出现，如 $1$ 与 $-1$，优先相加或相减以消去部分系数，再求目标函数值。",
+        "content.title": "多项式 \\(P(x)=x^3+ax^2+bx+c\\) 的余数分别为 \\(-4\\)、\\(10\\) 和 \\(17\\)，对应的除式依次为 \\(x+1\\)、\\(x-1\\) 和 \\(x-2\\)。",
+        "content.blocks.0.text": "多项式 \\(P(x)=x^3+ax^2+bx+c\\) 的余数分别为 \\(-4\\)、\\(10\\) 和 \\(17\\)，对应的除式依次为 \\(x+1\\)、\\(x-1\\) 和 \\(x-2\\)。",
+        "content.blocks.1.text": "\\(P(3)\\) 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The remainder theorem gives $P(-1)=-4$, $P(1)=10$ and $P(2)=17$.\n- These three equations determine $a$, $b$ and $c$.\n\nSolution steps:\n1. From $P(1)-P(-1)=14$, obtain $2+2b=14$, so $b=6$. Key check: Subtract the equations at $x=1$ and $x=-1$ first to eliminate $a$ and $c$ efficiently.\n2. Therefore, from $P(1)=10$, $a+c=3$; from $P(2)=17$, $4a+c=-3$. Hence $a=-2$ and $c=5$.\n3. Therefore, $P(3)=27-18+18+5=32$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $32$, which matches option E.\n\nChecking the options:\n- A ($-32$): mishandles the sign of $ax^2$ when $a=-2$.\n- B ($23$): extrapolates linearly from the given values and ignores the cubic term.\n- C ($36$): double-counts the known cubic contribution in a finite-difference approach.\n- D ($29$): omits part of the constant contribution.\n- E ($32$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion:\nTherefore the answer is E ($32$).",
+        "solution.commonErrorCauses.0": "Option A ($-32$): mishandles the sign of $ax^2$ when $a=-2$.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.1": "Option B ($23$): extrapolates linearly from the given values and ignores the cubic term.\nCorrection: When remainders for several linear divisors are given, convert them into function values first. If inputs occur in pairs such as $1$ and $-1$, add or subtract first to eliminate some coefficients, then find the target function value.",
+        "solution.commonErrorCauses.2": "Option C ($36$): double-counts the known cubic contribution in a finite-difference approach.\nCorrection: When remainders for several linear divisors are given, convert them into function values first. If inputs occur in pairs such as $1$ and $-1$, add or subtract first to eliminate some coefficients, then find the target function value.",
+        "solution.commonErrorCauses.3": "Option D ($29$): omits part of the constant contribution.\nCorrection: When remainders for several linear divisors are given, convert them into function values first. If inputs occur in pairs such as $1$ and $-1$, add or subtract first to eliminate some coefficients, then find the target function value.",
+        "solution.examFocus": "The remainder theorem and reconstructing polynomial coefficients.",
+        "solution.reviewGuidance": "When remainders for several linear divisors are given, convert them into function values first. If inputs occur in pairs such as $1$ and $-1$, add or subtract first to eliminate some coefficients, then find the target function value."
+      }
+    }
+  ]
+}

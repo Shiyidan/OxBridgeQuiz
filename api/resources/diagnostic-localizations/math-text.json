@@ -1,0 +1,723 @@
+{
+  "version": 1,
+  "review": {
+    "status": "verified",
+    "papers": 16,
+    "questions": 1046,
+    "notes": [
+      "仅使用Codex语言能力逐项翻译和审校；扫描已发布年度诊断试卷的原始正文、选项、可见图文和原解析，不调用外部翻译API。",
+      "只收录数学文本宏中的自然语言；保留变量、单位、元素/化学式、DNA碱基串、罗马编号、标准数学算子lcm及数学序数后缀st/nd/rd/th。P下标in表示输入功率，作为变量标识保留。",
+      "Hz，正确及values: NaNO等混合宏只翻译自然语言，保持单位Hz及化学式片段NaNO不变。",
+      "of出现在53% of 84=84% of 53的百分数乘法式中，中文使用“乘以”，保持数字、运算关系和次序不变。",
+      "canonical把经审校的中英连接词同义形式归一到实际出现过的原英文；不对未知宏、未知文案或数学运算做模糊匹配。",
+      "no\\\\ reaction等包含TeX显式空格的描述仍属于自然语言并已翻译；total是总电阻的下标标识，不翻译。"
+    ]
+  },
+  "macros": [
+    "text",
+    "textit",
+    "textbf",
+    "mbox",
+    "textrm",
+    "textsf",
+    "textnormal",
+    "texttt",
+    "operatorname",
+    "mathrm",
+    "mathit",
+    "mathbf",
+    "mathsf"
+  ],
+  "entries": {
+    "charge": {
+      "cn": "电荷量",
+      "en": "charge"
+    },
+    "voltage": {
+      "cn": "电压",
+      "en": "voltage"
+    },
+    "lose thermal energy": {
+      "cn": "损失热能",
+      "en": "lose thermal energy"
+    },
+    "by convection": {
+      "cn": "通过对流",
+      "en": "by convection"
+    },
+    "greatest rate of emission of": {
+      "cn": "发射速率最大的",
+      "en": "greatest rate of emission of"
+    },
+    "thermal radiation": {
+      "cn": "热辐射",
+      "en": "thermal radiation"
+    },
+    "P\\ and\\ Q": {
+      "cn": "P\\ 和\\ Q",
+      "en": "P\\ and\\ Q"
+    },
+    "R\\ and\\ S": {
+      "cn": "R\\ 和\\ S",
+      "en": "R\\ and\\ S"
+    },
+    "total distance": {
+      "cn": "总路程",
+      "en": "total distance"
+    },
+    "total time": {
+      "cn": "总时间",
+      "en": "total time"
+    },
+    "same": {
+      "cn": "相同",
+      "en": "same"
+    },
+    "different": {
+      "cn": "不同",
+      "en": "different"
+    },
+    "does not occur": {
+      "cn": "不发生",
+      "en": "does not occur"
+    },
+    "Value": {
+      "cn": "数值",
+      "en": "Value"
+    },
+    "Frequency": {
+      "cn": "频数",
+      "en": "Frequency"
+    },
+    "by": {
+      "cn": "×",
+      "en": "by"
+    },
+    "degree": {
+      "cn": "度",
+      "en": "degree"
+    },
+    "no": {
+      "cn": "不出现",
+      "en": "no"
+    },
+    "at least one": {
+      "cn": "至少一次出现",
+      "en": "at least one"
+    },
+    "一次也没有": {
+      "cn": "一次也没有",
+      "en": "no occurrences"
+    },
+    "travelled": {
+      "cn": "已行驶",
+      "en": "travelled"
+    },
+    "distance from": {
+      "cn": "到以下位置的距离：",
+      "en": "distance from"
+    },
+    "starting position": {
+      "cn": "起点",
+      "en": "starting position"
+    },
+    "average speed": {
+      "cn": "平均速率",
+      "en": "average speed"
+    },
+    "effect on frequency": {
+      "cn": "对频率的影响",
+      "en": "effect on frequency"
+    },
+    "effect on wavelength": {
+      "cn": "对波长的影响",
+      "en": "effect on wavelength"
+    },
+    "decrease": {
+      "cn": "减小",
+      "en": "decrease"
+    },
+    "increase": {
+      "cn": "增大",
+      "en": "increase"
+    },
+    "no effect": {
+      "cn": "无影响",
+      "en": "no effect"
+    },
+    "change in": {
+      "cn": "变化量：",
+      "en": "change in"
+    },
+    "doubles": {
+      "cn": "变为两倍",
+      "en": "doubles"
+    },
+    "no change": {
+      "cn": "不变",
+      "en": "no change"
+    },
+    "halves": {
+      "cn": "减半",
+      "en": "halves"
+    },
+    "decreases by": {
+      "cn": "减少",
+      "en": "decreases by"
+    },
+    "increases by": {
+      "cn": "增加",
+      "en": "increases by"
+    },
+    "is": {
+      "cn": "为",
+      "en": "is"
+    },
+    "Anode (positive electrode):": {
+      "cn": "阳极（正极）：",
+      "en": "Anode (positive electrode):"
+    },
+    "Cathode (negative electrode):": {
+      "cn": "阴极（负极）：",
+      "en": "Cathode (negative electrode):"
+    },
+    "volume of gas": {
+      "cn": "气体体积",
+      "en": "volume of gas"
+    },
+    "produced": {
+      "cn": "已生成",
+      "en": "produced"
+    },
+    "reason for reduction in rate of": {
+      "cn": "速率降低的原因：",
+      "en": "reason for reduction in rate of"
+    },
+    "gas production after 3 minutes": {
+      "cn": "3分钟后的产气",
+      "en": "gas production after 3 minutes"
+    },
+    "all enzyme active sites are": {
+      "cn": "全部酶活性位点都被",
+      "en": "all enzyme active sites are"
+    },
+    "occupied": {
+      "cn": "占据",
+      "en": "occupied"
+    },
+    "carbon dioxide concentration is": {
+      "cn": "二氧化碳浓度",
+      "en": "carbon dioxide concentration is"
+    },
+    "too low": {
+      "cn": "过低",
+      "en": "too low"
+    },
+    "photosynthesis enzymes": {
+      "cn": "光合作用酶",
+      "en": "photosynthesis enzymes"
+    },
+    "denatured": {
+      "cn": "变性",
+      "en": "denatured"
+    },
+    "Key": {
+      "cn": "图例",
+      "en": "Key"
+    },
+    "higher": {
+      "cn": "更高",
+      "en": "higher"
+    },
+    "not higher": {
+      "cn": "不高于",
+      "en": "not higher"
+    },
+    "glucose": {
+      "cn": "葡萄糖",
+      "en": "glucose"
+    },
+    "carbon dioxide": {
+      "cn": "二氧化碳",
+      "en": "carbon dioxide"
+    },
+    "lactic acid": {
+      "cn": "乳酸",
+      "en": "lactic acid"
+    },
+    "density of an iron atom": {
+      "cn": "铁原子的密度",
+      "en": "density of an iron atom"
+    },
+    "density of an iron nucleus": {
+      "cn": "铁原子核的密度",
+      "en": "density of an iron nucleus"
+    },
+    "Table 1": {
+      "cn": "表1",
+      "en": "Table 1"
+    },
+    "Table 2": {
+      "cn": "表2",
+      "en": "Table 2"
+    },
+    "Reaction Q:": {
+      "cn": "反应Q：",
+      "en": "Reaction Q:"
+    },
+    "Reaction R:": {
+      "cn": "反应R：",
+      "en": "Reaction R:"
+    },
+    "cathode": {
+      "cn": "阴极",
+      "en": "cathode"
+    },
+    "(negative electrode)": {
+      "cn": "（负极）",
+      "en": "(negative electrode)"
+    },
+    "anode": {
+      "cn": "阳极",
+      "en": "anode"
+    },
+    "(positive electrode)": {
+      "cn": "（正极）",
+      "en": "(positive electrode)"
+    },
+    "experiment Q": {
+      "cn": "实验Q",
+      "en": "experiment Q"
+    },
+    "experiment R": {
+      "cn": "实验R",
+      "en": "experiment R"
+    },
+    "fungi": {
+      "cn": "真菌",
+      "en": "fungi"
+    },
+    "bacteria": {
+      "cn": "细菌",
+      "en": "bacteria"
+    },
+    "animals": {
+      "cn": "动物",
+      "en": "animals"
+    },
+    "cactus": {
+      "cn": "仙人掌",
+      "en": "cactus"
+    },
+    "rat": {
+      "cn": "鼠",
+      "en": "rat"
+    },
+    "rattlesnake": {
+      "cn": "响尾蛇",
+      "en": "rattlesnake"
+    },
+    "hawk": {
+      "cn": "鹰",
+      "en": "hawk"
+    },
+    "downwards": {
+      "cn": "向下",
+      "en": "downwards"
+    },
+    "upwards": {
+      "cn": "向上",
+      "en": "upwards"
+    },
+    "horizontally": {
+      "cn": "水平地",
+      "en": "horizontally"
+    },
+    "results for clinostat 1": {
+      "cn": "回转器1的结果",
+      "en": "results for clinostat 1"
+    },
+    "results for clinostat 2": {
+      "cn": "回转器2的结果",
+      "en": "results for clinostat 2"
+    },
+    "father is": {
+      "cn": "父亲为",
+      "en": "father is"
+    },
+    "homozygous dominant": {
+      "cn": "显性纯合子",
+      "en": "homozygous dominant"
+    },
+    "heterozygous": {
+      "cn": "杂合子",
+      "en": "heterozygous"
+    },
+    "girl": {
+      "cn": "女孩",
+      "en": "girl"
+    },
+    "and": {
+      "cn": "和",
+      "en": "and",
+      "canonical": "and"
+    },
+    "red": {
+      "cn": "红色",
+      "en": "red"
+    },
+    "wavelength of": {
+      "cn": "波长：",
+      "en": "wavelength of"
+    },
+    "number of atoms of": {
+      "cn": "原子数：",
+      "en": "number of atoms of"
+    },
+    "solute distance": {
+      "cn": "溶质移动距离",
+      "en": "solute distance"
+    },
+    "solvent-front distance": {
+      "cn": "溶剂前沿移动距离",
+      "en": "solvent-front distance"
+    },
+    "broken": {
+      "cn": "断裂的",
+      "en": "broken"
+    },
+    "formed": {
+      "cn": "形成的",
+      "en": "formed"
+    },
+    "volume of the cone": {
+      "cn": "圆锥体积",
+      "en": "volume of the cone"
+    },
+    "volume of the hemisphere": {
+      "cn": "半球体积",
+      "en": "volume of the hemisphere"
+    },
+    "是第14行末项": {
+      "cn": "是第14行末项",
+      "en": "is the last entry in row 14"
+    },
+    "位于第27列": {
+      "cn": "位于第27列",
+      "en": "lies in column 27"
+    },
+    "Angle": {
+      "cn": "角",
+      "en": "Angle",
+      "canonical": "angle"
+    },
+    "与": {
+      "cn": "与",
+      "en": "and",
+      "canonical": "and"
+    },
+    "或": {
+      "cn": "或",
+      "en": "or",
+      "canonical": "or"
+    },
+    "constant": {
+      "cn": "常量",
+      "en": "constant"
+    },
+    "number of atoms of R": {
+      "cn": "R原子数",
+      "en": "number of atoms of R"
+    },
+    "number of atoms of S": {
+      "cn": "S原子数",
+      "en": "number of atoms of S"
+    },
+    "Hz，正确": {
+      "cn": "Hz，正确",
+      "en": "Hz, correct"
+    },
+    "为白色": {
+      "cn": "为白色",
+      "en": "is white"
+    },
+    "lysine": {
+      "cn": "赖氨酸",
+      "en": "lysine"
+    },
+    "value:": {
+      "cn": "数值：",
+      "en": "value:"
+    },
+    "只需": {
+      "cn": "只需",
+      "en": "requires only"
+    },
+    "values: NaNO": {
+      "cn": "数值：NaNO",
+      "en": "values: NaNO"
+    },
+    "初速": {
+      "cn": "初始速率",
+      "en": "initial rate"
+    },
+    "黄色": {
+      "cn": "黄色",
+      "en": "yellow"
+    },
+    "灰色": {
+      "cn": "灰色",
+      "en": "grey"
+    },
+    "where": {
+      "cn": "其中",
+      "en": "where"
+    },
+    "median": {
+      "cn": "中位数",
+      "en": "median"
+    },
+    "mean": {
+      "cn": "平均数",
+      "en": "mean"
+    },
+    "There are no values of": {
+      "cn": "不存在满足条件的取值：",
+      "en": "There are no values of"
+    },
+    "no conclusion is possible": {
+      "cn": "无法得出结论",
+      "en": "no conclusion is possible"
+    },
+    "or": {
+      "cn": "或",
+      "en": "or",
+      "canonical": "or"
+    },
+    "can take any value": {
+      "cn": "可取任意值",
+      "en": "can take any value"
+    },
+    "alkane": {
+      "cn": "烷烃",
+      "en": "alkane"
+    },
+    "[diagram not to scale]": {
+      "cn": "[图形未按比例绘制]",
+      "en": "[diagram not to scale]"
+    },
+    "of": {
+      "cn": "乘以",
+      "en": "of"
+    },
+    "experiment 1:": {
+      "cn": "实验1：",
+      "en": "experiment 1:"
+    },
+    "experiment 2:": {
+      "cn": "实验2：",
+      "en": "experiment 2:"
+    },
+    "experiment 3:": {
+      "cn": "实验3：",
+      "en": "experiment 3:"
+    },
+    "protons": {
+      "cn": "质子",
+      "en": "protons"
+    },
+    "neutrons": {
+      "cn": "中子",
+      "en": "neutrons"
+    },
+    "electrons": {
+      "cn": "电子",
+      "en": "electrons"
+    },
+    "experiment": {
+      "cn": "实验",
+      "en": "experiment"
+    },
+    "metal 1": {
+      "cn": "金属1",
+      "en": "metal 1"
+    },
+    "metal 2": {
+      "cn": "金属2",
+      "en": "metal 2"
+    },
+    "reading on voltmeter / V": {
+      "cn": "电压表读数 / V",
+      "en": "reading on voltmeter / V"
+    },
+    "person 1": {
+      "cn": "个体1",
+      "en": "person 1"
+    },
+    "person 2": {
+      "cn": "个体2",
+      "en": "person 2"
+    },
+    "angle": {
+      "cn": "角",
+      "en": "angle",
+      "canonical": "angle"
+    },
+    "so": {
+      "cn": "因此",
+      "en": "so",
+      "canonical": "therefore"
+    },
+    "therefore": {
+      "cn": "因此",
+      "en": "therefore",
+      "canonical": "therefore"
+    },
+    "for": {
+      "cn": "对于",
+      "en": "for"
+    },
+    "prime factor of": {
+      "cn": "是以下数的质因数：",
+      "en": "prime factor of"
+    },
+    "if": {
+      "cn": "如果",
+      "en": "if",
+      "canonical": "if"
+    },
+    "for all real": {
+      "cn": "对于所有实数",
+      "en": "for all real",
+      "canonical": "for all real"
+    },
+    "then": {
+      "cn": "则",
+      "en": "then"
+    },
+    "Since": {
+      "cn": "因为",
+      "en": "Since"
+    },
+    "It follows that": {
+      "cn": "由此可得",
+      "en": "It follows that"
+    },
+    "Therefore": {
+      "cn": "因此",
+      "en": "Therefore",
+      "canonical": "therefore"
+    },
+    "which factorises to give": {
+      "cn": "因式分解得",
+      "en": "which factorises to give"
+    },
+    "is divisible by": {
+      "cn": "能被以下数整除：",
+      "en": "is divisible by"
+    },
+    "So": {
+      "cn": "因此",
+      "en": "So",
+      "canonical": "therefore"
+    },
+    "For all integers": {
+      "cn": "对于所有整数",
+      "en": "For all integers"
+    },
+    "the expression": {
+      "cn": "表达式",
+      "en": "the expression"
+    },
+    "is divisible by 3.": {
+      "cn": "能被3整除。",
+      "en": "is divisible by 3."
+    },
+    "which is always a multiple of 3.": {
+      "cn": "其值总是3的倍数。",
+      "en": "which is always a multiple of 3."
+    },
+    "For all real numbers": {
+      "cn": "对于所有实数",
+      "en": "For all real numbers",
+      "canonical": "for all real"
+    },
+    "By FTC,": {
+      "cn": "由微积分基本定理，",
+      "en": "By FTC,"
+    },
+    "giving": {
+      "cn": "得到",
+      "en": "giving"
+    },
+    "is a multiple of": {
+      "cn": "是以下数的倍数：",
+      "en": "is a multiple of"
+    },
+    "is not a multiple of": {
+      "cn": "不是以下数的倍数：",
+      "en": "is not a multiple of"
+    },
+    "minimum of": {
+      "cn": "最小值：",
+      "en": "minimum of"
+    },
+    "maximum of": {
+      "cn": "最大值：",
+      "en": "maximum of"
+    },
+    "area of": {
+      "cn": "面积：",
+      "en": "area of"
+    },
+    "for all": {
+      "cn": "对于所有",
+      "en": "for all"
+    },
+    "if and only if": {
+      "cn": "当且仅当",
+      "en": "if and only if"
+    },
+    "If": {
+      "cn": "如果",
+      "en": "If",
+      "canonical": "if"
+    },
+    "is a prime, then": {
+      "cn": "是质数，则",
+      "en": "is a prime, then"
+    },
+    "is a power of": {
+      "cn": "是以以下数为底的幂：",
+      "en": "is a power of"
+    },
+    "循环块整数值": {
+      "cn": "循环块整数值",
+      "en": "integer represented by the repeating block"
+    },
+    "位数": {
+      "cn": "位数",
+      "en": "number of digits"
+    },
+    "no\\ reaction": {
+      "cn": "无\\ 反应",
+      "en": "no\\ reaction"
+    },
+    "is odd": {
+      "cn": "为奇数",
+      "en": "is odd"
+    },
+    "is even": {
+      "cn": "为偶数",
+      "en": "is even"
+    },
+    "true": {
+      "cn": "真",
+      "en": "true"
+    },
+    "false": {
+      "cn": "假",
+      "en": "false"
+    }
+  }
+}

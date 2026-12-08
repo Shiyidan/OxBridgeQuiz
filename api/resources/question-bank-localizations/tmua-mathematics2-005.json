@@ -1,0 +1,790 @@
+{
+  "examType": "TMUA",
+  "subjectCode": "220000",
+  "questions": [
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-BCB9B4DF0CC8",
+      "sourceHash": "1c43adc5eb894a38d3ff8108f434e71445a6d363f7d6d81a9c2881c7839b4bc6",
+      "cn": {
+        "content.title": "正数 $u$ 和 $v$ 满足 $\\log u+\\log v=\\log15$，其中所有对数均采用同一个有效底数。某学生的解答如下。",
+        "content.blocks.0.text": "正数 $u$ 和 $v$ 满足 $\\log u+\\log v=\\log15$，其中所有对数均采用同一个有效底数。某学生的解答如下。",
+        "content.blocks.4.text": "以下哪一项最准确地评价了该学生的解答？",
+        "content.options.0.text": "解答完全正确",
+        "content.options.1.text": "解答有误，首个错误出现在第 (I) 行",
+        "content.options.2.text": "解答有误，首个错误出现在第 (II) 行",
+        "content.options.3.text": "解答有误，首个错误出现在第 (III) 行",
+        "content.options.4.text": "必须知道对数的底数",
+        "solution.correctSolution": "已知条件:\n- 正数 $u,v$ 满足 $\\log u+\\log v=\\log15$，所有对数采用同一个有效底数。\n\n解题步骤:\n1. 由对数乘积法则得 $\\log(uv)=\\log15$，因此第 (I) 行正确。\n2. 固定有效底数的对数函数是一一对应的，所以对数值相等推出 $uv=15$；第 (II) 行正确。\n3. 乘积 $uv=15$ 并不推出 $u+v=15$，例如可取 $u=3$ 和 $v=5$。\n4. 因此，第 (III) 行是首个错误。\n\n选项核对:\n- A：第 (III) 行把乘积条件换成和的条件，因此解答并非完全正确。\n- B：对正数 $u,v$，恒等式 $\\log u+\\log v=\\log(uv)$ 成立，因此第 (I) 行正确。\n- C：固定有效底数的对数函数是一一对应的，因此第 (II) 行正确。\n- D：推论 $uv=15\\Rightarrow u+v=15$ 不成立，因此第 (III) 行是首个错误。\n- E：无须知道底数的具体数值，只需始终使用同一个有效底数。\n\n结论:\n因此答案为 D。",
+        "solution.examFocus": "逐行区分对数乘积律、对数函数单射性以及乘积与和之间不存在的推论。",
+        "solution.reviewGuidance": "复习时把三条基本对数律分别配一个数值反例，特别比较 $\\log(uv)$ 与 $\\log(u+v)$。看到从乘积转到和的步骤时，立即用 $(u,v)=(3,5)$ 检验。",
+        "solution.commonErrorCauses.0": "把 $\\log u+\\log v$ 错写成 $\\log(u+v)$。",
+        "solution.commonErrorCauses.1": "认为必须知道底数数值才能比较相等对数。",
+        "solution.commonErrorCauses.2": "由 $uv=15$ 直接推出 $u+v=15$。",
+        "solution.commonErrorCauses.3": "只用一个满足条件的数对验证，而没有判断该结论是否对全部正数成立。",
+        "content.blocks.2.text": "(II)  $uv=15$",
+        "content.blocks.3.text": "(III)  $u+v=15$"
+      },
+      "en": {
+        "solution.examFocus": "Distinguish the logarithm product law, injectivity of a logarithm and an invalid inference from a product to a sum, checking each line in order.",
+        "solution.reviewGuidance": "For revision, pair each basic logarithm law with an example showing an invalid alternative, particularly comparing $\\log(uv)$ with $\\log(u+v)$. Test any step from a product to a sum using $(u,v)=(3,5)$.",
+        "solution.commonErrorCauses.0": "Incorrectly rewrite $\\log u+\\log v$ as $\\log(u+v)$.",
+        "solution.commonErrorCauses.1": "Assume that the numerical base must be known to compare equal logarithms.",
+        "solution.commonErrorCauses.2": "Incorrectly infer from $uv=15$ that $u+v=15$.",
+        "solution.commonErrorCauses.3": "Check only one pair satisfying the conditions, without determining whether the conclusion holds for every admissible pair of positive numbers.",
+        "solution.correctSolution": "Given:\n- Positive numbers $u,v$ satisfy $\\log u+\\log v=\\log15$, with all logarithms taken to the same valid base.\n\nSolution steps:\n1. The product law gives $\\log(uv)=\\log15$, so line (I) is correct.\n2. A logarithm with a fixed valid base is one-to-one, hence equality of the logarithms gives $uv=15$; line (II) is correct.\n3. The product $uv=15$ does not imply $u+v=15$; for example, $u=3$ and $v=5$.\n4. Therefore line (III) is the first error.\n\nOption check:\n- A: Line (III) replaces a product condition by a sum condition, so the attempt is not completely correct.\n- B: For positive $u,v$, the identity $\\log u+\\log v=\\log(uv)$ is valid, so line (I) is correct.\n- C: A logarithm to a fixed valid base is one-to-one, so line (II) is correct.\n- D: The implication $uv=15\\Rightarrow u+v=15$ is false, so line (III) is the first error.\n- E: The exact base need not be known; it is enough that the same valid base is used throughout.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-BCED56461476",
+      "sourceHash": "1bd5d0021f7eb49706bdccb735abe4ace5e6bdeb433a85fa1b3a7138ebc6667a",
+      "cn": {
+        "content.title": "设 $c$ 为实数。$c$ 取哪些值时，方程 $\\displaystyle\\int_0^a(x^2-c)\\,dx=0$ 存在满足 $0<a<3$ 的解？",
+        "content.blocks.0.text": "设 $c$ 为实数。$c$ 取哪些值时，方程 $\\displaystyle\\int_0^a(x^2-c)\\,dx=0$ 存在满足 $0<a<3$ 的解？",
+        "solution.reviewGuidance": "先求定积分，并利用所求解非零的条件约去变量因子，再把解的取值区间严格转换为参数区间。含参数上下限时，先化成参数与解之间的方程，再检查全部限制。",
+        "solution.correctSolution": "已知条件:\n- 设 $c$ 为实数。$c$ 取哪些值时，方程 $\\displaystyle\\int_0^a(x^2-c)\\,dx=0$ 存在满足 $0<a<3$ 的解？\n\n解题步骤:\n1. 计算积分并提取因子 $a$，得到 $a^3/3-ca=a(a^2/3-c)$。\n2. 利用 $a>0$ 得 $a^2=3c$。因此，满足 $a>0$ 的非零解必须满足 $a^2=3c$。\n3. 将 $0<a<3$ 转换为 $c$ 的严格区间：条件 $0<a<3$ 等价于 $0<3c<9$，所以 $0<c<3$。\n   ※ 积分后约去指定的非零变量因子，再把解的区间严格转换为参数区间。\n\n选项核对:\n- B：对应 $0<c<3$。\n- A：允许 $c$ 为负，与 $a^2=3c$ 不符；因此 $c<0$ 不成立。\n- C：误用 $a^2=c$，漏掉系数 $3$，得到错误范围 $0<c<9$。\n- D：对参数 $c$，候选范围 $c>3$ 会使正解大于3，违反题设的严格上界。\n- E：$c>9$ 同样使正解超出允许区间，不能满足题设。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.2": "候选范围不能满足解的上界：由 $a<3$ 应得到参数小于3，而非 $c>3$。",
+        "solution.commonErrorCauses.3": "错误范围 $c>9$ 使正解超过3，无法满足指定的解区间。",
+        "solution.examFocus": "含参数被积函数与解的存在区间",
+        "solution.commonErrorCauses.0": "允许 $c<0$，\n与 $a^2=3c$ 的非负性冲突，因此得到 $c<0$。",
+        "solution.commonErrorCauses.1": "漏掉系数 $3$，\n把关系错写为 $a^2=c$，因此得到 $0<c<9$。"
+      },
+      "en": {
+        "solution.examFocus": "A parameter-dependent integrand and the interval in which a solution must exist",
+        "solution.reviewGuidance": "Evaluate the definite integral, cancel the variable factor using the requirement that the solution is nonzero, and translate the solution interval strictly into a parameter interval. With a parameter-dependent limit, first obtain an equation relating the parameter and the solution, then check every restriction.",
+        "solution.commonErrorCauses.0": "Allow $c<0$, contradicting the nonnegativity in $a^2=3c$, and therefore obtain $c<0$.",
+        "solution.commonErrorCauses.1": "Omit the factor $3$ and incorrectly use $a^2=c$, obtaining $0<c<9$.",
+        "solution.commonErrorCauses.2": "The proposed range violates the upper bound: $a<3$ requires the parameter to be below 3, rather than $c>3$.",
+        "solution.commonErrorCauses.3": "The incorrect range $c>9$ forces the positive solution above 3, outside the required solution interval.",
+        "solution.correctSolution": "Given:\n- Let $c$ be real. For which values of $c$ does $\\displaystyle\\int_0^a(x^2-c)\\,dx=0$ have a solution satisfying $0<a<3$?\n\nSolution steps:\n1. Evaluate the integral and factor out $a$. The integral is $a^3/3-ca=a(a^2/3-c)$.\n2. Use $a>0$ to obtain $a^2=3c$. Since $a>0$, the non-zero solution satisfies $a^2=3c$.\n3. Translate $0<a<3$ into a strict interval for $c$. The condition $0<a<3$ is equivalent to $0<3c<9$, hence $0<c<3$.\n   ※ After integrating, cancel the specified nonzero variable and translate its required interval into a strict interval for the parameter.\n\nOption check:\n- B: matches $0<c<3$.\n- A: allow negative $c$ despite $a^2=3c$, which produces $c<0$.\n- C: use $a^2=c$ and miss the factor $3$, which produces $0<c<9$.\n- D: For the parameter $c$, the proposed range $c>3$ forces the positive solution above 3 and violates the strict upper bound.\n- E: The range $c>9$ also puts the positive solution outside the required interval.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-CC5C3711CD26",
+      "sourceHash": "c0d5c831a1a3718542a696566fc8ee458a40ba98e93b9dcf78ea0d883ab24f42",
+      "cn": {
+        "content.title": "直线 $y=mx+n$ 与曲线 $y=x^2$ 相交于两个不同的点，两图像之间围成的有限区域面积为 $\\dfrac92$。求 $m^2+4n$。",
+        "content.blocks.0.text": "直线 $y=mx+n$ 与曲线 $y=x^2$ 相交于两个不同的点，两图像之间围成的有限区域面积为 $\\dfrac92$。求 $m^2+4n$。",
+        "solution.correctSolution": "已知条件:\n- 直线 $y=mx+n$ 与曲线 $y=x^2$ 相交于两个不同的点，围成的有限区域面积为 $\\dfrac92$。求 $m^2+4n$。\n\n解题步骤:\n1. 将两图像的竖直间距写为 $(x-r)(s-x)$。设两交点横坐标为 $r<s$，则 $mx+n-x^2=(x-r)(s-x)$。\n2. 使用精确面积公式 $(s-r)^3/6$：该竖直间距从 $r$ 到 $s$ 的积分为 $(s-r)^3/6$。\n3. 将根距与 $x^2-mx-n$ 的判别式联系起来。由 $(s-r)^3/6=9/2$，得到 $s-r=3$。\n4. 求根距的平方：方程 $x^2-mx-n=0$ 两根之差的平方为 $m^2+4n$，因此 $m^2+4n=9$。\n   ※ 以两交点横坐标表示图像差，面积仅依赖根距，根距平方对应判别式。\n\n选项核对:\n- C：对应 $9$。\n- A：把根距直接当作根距的平方，得到 $3$。\n- B：若所求值为 $6$，面积应为√6，与题设面积不符。\n- D：若所求值为 $12$，面积应为4√3，与题设面积不符。\n- E：方程的判别式应为m²+4n；不能误用 $m^2-4n$，而候选 $18$ 对应的面积9√2也不符。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.1": "没有用面积关系核对候选：若根距平方为 $6$，围成的面积为√6，而非题设的四点五。",
+        "solution.commonErrorCauses.2": "候选 $12$ 对应的根距立方为24√3，围成的面积为4√3，与题设不符。",
+        "solution.commonErrorCauses.3": "方程 $x^2-mx-n=0$ 的判别式为m²+4n；候选 $18$ 不满足题设面积关系。",
+        "solution.examFocus": "直线与抛物线面积及根距",
+        "solution.reviewGuidance": "以两交点横坐标表示图像差，利用面积只依赖根距，并把根距平方对应到判别式。面积题先确定上下曲线和交点，再把面积写成非负差的定积分；含参数时保留几何约束。适用边界：必须同时保留题面给出的定义域、开闭端点或几何可行性；代数上得到的根只有回代全部条件后才能进入答案。",
+        "solution.commonErrorCauses.0": "把根距 $3$ 直接作为题目所问的根距平方，\n因此得到 $3$。"
+      },
+      "en": {
+        "solution.examFocus": "Area between a line and a parabola, and separation of the roots",
+        "solution.reviewGuidance": "Express the gap between the graphs using the intersection abscissae; the area depends only on the root separation, whose square equals the discriminant. Identify the upper and lower curves and their intersections before integrating their nonnegative difference. Retain every domain, endpoint and geometric restriction, and check algebraic candidates against all the conditions.",
+        "solution.commonErrorCauses.0": "Use the root separation $3$ directly instead of its square, obtaining $3$.",
+        "solution.commonErrorCauses.1": "Fail to check the area corresponding to the candidate: squared root separation $6$ gives area √6 rather than the stated four and a half.",
+        "solution.commonErrorCauses.2": "The candidate $12$ gives cubed root separation 24√3 and area 4√3, inconsistent with the stated area.",
+        "solution.commonErrorCauses.3": "The discriminant of $x^2-mx-n=0$ is m²+4n; the candidate $18$ does not satisfy the given area relation.",
+        "solution.correctSolution": "Given:\n- The line $y=mx+n$ intersects $y=x^2$ at two distinct points. The finite area between the two graphs is $\\dfrac92$. Determine $m^2+4n$.\n\nSolution steps:\n1. Express the vertical separation as $(x-r)(s-x)$. If the intersection abscissae are $r<s$, then $mx+n-x^2=(x-r)(s-x)$.\n2. Use the exact area formula $(s-r)^3/6$. Its integral from $r$ to $s$ is $(s-r)^3/6$.\n3. Relate root separation to the discriminant of $x^2-mx-n$. Thus $(s-r)^3/6=9/2$, so $s-r=3$.\n4. Solve for the squared root separation. The roots of $x^2-mx-n=0$ have squared separation $m^2+4n$, hence $m^2+4n=9$.\n   ※ Express the gap between the graphs using the intersection abscissae. The area depends only on their separation, whose square equals the discriminant.\n\nOption check:\n- C: matches $9$.\n- A: use the root separation rather than its square, which produces $3$.\n- B: If the required value were $6$, the area would be √6, inconsistent with the given area.\n- D: If the required value were $12$, the area would be 4√3, inconsistent with the given area.\n- E: The discriminant is m²+4n, rather than $m^2-4n$; the candidate $18$ would also give the wrong area, 9√2.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-D145F02A0716",
+      "sourceHash": "22baa6da6df177ff11b8f706358f67bce0bc2a641909d944c63161911d85f675",
+      "cn": {
+        "content.title": "某多项式函数的图像关于 $y$ 轴对称，穿过 $x$ 轴的位置仅为 $x=\\pm2$，满足 $f(0)=-3$，且趋于 $+\\infty$（当 $|x|\\to\\infty$ 时）。\n下列哪种描述可能符合该图像？",
+        "content.blocks.0.text": "某多项式函数的图像关于 $y$ 轴对称，穿过 $x$ 轴的位置仅为 $x=\\pm2$，满足 $f(0)=-3$，且趋于 $+\\infty$（当 $|x|\\to\\infty$ 时）。\n下列哪种描述可能符合该图像？",
+        "content.options.0.text": "偶四次多项式，在 $-2$ 和 $2$ 处穿过横轴，且图像两端均向上延伸",
+        "content.options.1.text": "关于 $x$ 轴对称的四次函数",
+        "content.options.2.text": "在两个根处均与横轴相切的偶二次函数",
+        "content.options.3.text": "根为 $-2,0,2$ 的三次函数",
+        "content.options.4.text": "图像两端均向上延伸的奇三次函数",
+        "solution.examFocus": "用偶性、零点处的穿轴行为及首项系数判断多项式图像，并构造满足条件的实例。",
+        "solution.reviewGuidance": "关于纵轴对称要求多项式为偶函数；两端均向上要求次数为偶数且首项系数为正。穿过横轴的零点须为奇数重。最后同时核对纵截距与全部图像条件，不能只凭某一特征选图。",
+        "solution.commonErrorCauses.0": "把关于纵轴的对称误作关于横轴的对称，忽略非零函数的图像不能关于横轴对称。",
+        "solution.commonErrorCauses.1": "忽略零点的穿轴与相切区别，或未同时核对多项式的奇偶性、两端趋势和纵截距。",
+        "solution.correctSolution": "已知条件:\n- 多项式函数图像关于 $y$ 轴对称，穿过 $x$ 轴的位置仅为 $x=\\pm2$，满足 $f(0)=-3$，且趋于 $+\\infty$（当 $|x|\\to\\infty$ 时）。判断哪种描述可能成立。\n\n解题步骤:\n1. 关于 $y$ 轴对称要求多项式为偶函数。图像两端均向上，要求次数为偶数且首项系数为正。\n2. 在 $x=-2$ 和 $x=2$ 处穿过横轴，要求这两个根的重数均为奇数。又由 $f(0)=-3$ 可知 $x=0$ 不是根。\n3. 构造 $f(x)=\\frac34(x^2-4)(x^2+1)$。这是首项系数为正的偶四次多项式，仅有的实根为 $-2$ 和 $2$，且 $f(0)=\\frac34(-4)(1)=-3$。\n4. 该实例说明：偶四次多项式可以在 $-2$ 和 $2$ 处穿过横轴，且两端均向上。其余描述违反奇偶性、穿轴行为、函数对称性或非零截距条件。\n5. 该描述对应选项A。\n\n选项核对:\n- A：可以是在 $-2$ 和 $2$ 处穿轴且两端向上的偶四次多项式。\n- B：非零函数的图像不能关于 $x$ 轴对称，这与函数在同一横坐标处只有一个函数值不符。\n- C：二次多项式不能在两个不同实根处均与横轴相切，而且题设要求穿轴。\n- D：所列根 $-2,0,2$ 包含零，与非零纵截距不符。\n- E：奇三次函数的图像两端方向相反，不可能均向上。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Use parity, crossing behaviour at roots and the leading coefficient to assess a polynomial graph, and construct a valid example.",
+        "solution.reviewGuidance": "Symmetry about the vertical axis requires an even polynomial. Both ends rising requires even degree and a positive leading coefficient. Roots where the graph crosses the axis have odd multiplicity. Check the vertical intercept and all graphical conditions together rather than selecting a description from one feature alone.",
+        "solution.commonErrorCauses.0": "Confuse symmetry about the vertical axis with symmetry about the horizontal axis; a nonzero function graph cannot have horizontal-axis symmetry.",
+        "solution.commonErrorCauses.1": "Confuse crossing and touching at a root, or fail to check parity, end behaviour and the vertical intercept together.",
+        "solution.correctSolution": "Given:\n- A polynomial graph is symmetric about the $y$-axis, crosses the $x$-axis only at $x=\\pm2$, has $f(0)=-3$, and tends to $+\\infty$ as $|x|\\to\\infty$.\nWhich description is possible?\n\nSolution steps:\n1. Symmetry about the $y$-axis requires an even polynomial. Rising at both ends requires even degree with a positive leading coefficient.\n2. Crossing at $x=-2$ and $x=2$ requires odd multiplicity at each of those roots. Also, $f(0)=-3$ confirms that $x=0$ is not a root.\n3. Construct $f(x)=\\frac34(x^2-4)(x^2+1)$. It is an even quartic with positive leading coefficient, its only real roots are $-2$ and $2$, and $f(0)=\\frac34(-4)(1)=-3$.\n4. The witness confirms an even quartic crossing at $-2$ and $2$ with both ends rising. The other descriptions violate parity, crossing behaviour, function symmetry, or the nonzero intercept.\n5. This possible description matches option A.\n\nOption check:\n- A: An even quartic crossing at $-2$ and $2$ with both ends rising is possible, as the constructed example shows.\n- B: A nonzero function graph cannot be symmetric about the $x$-axis, since this would require two function values at the same input.\n- C: A quadratic cannot touch the axis at two distinct real roots; moreover, the stated graph crosses at its roots.\n- D: The roots $-2,0,2$ include zero, contradicting the nonzero vertical intercept.\n- E: An odd cubic has opposite end behaviour and cannot rise at both ends.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-D23AF27CCFC1",
+      "sourceHash": "6a6f92f2a0de864d93ee370d5ef1baa08b8fc72e986eafef8e3e245710501284",
+      "cn": {
+        "content.title": "图中给出了",
+        "content.blocks.0.text": "图中给出了",
+        "content.blocks.2.text": "$y=f(x)$ 的图像与直线 $y=8$。方程 $f(x)=8$ 有多少个实数解？",
+        "content.blocks.1.alt": "开口向上、顶点为(2,−1)的抛物线与水平直线y=8相交于两个点。",
+        "content.images.0.alt": "开口向上、顶点为(2,−1)的抛物线与水平直线y=8相交于两个点。",
+        "content.images.0.svg.text.0": "开口向上、顶点为(2,−1)的抛物线与水平直线y=8相交于两个点。",
+        "solution.correctSolution": "已知条件:\n- 图中给出了 $y=f(x)$ 的图像与直线 $y=8$。方程 $f(x)=8$ 有多少个实数解？\n- 开口向上、顶点为(2,−1)的抛物线与水平直线y=8相交于两个点。\n\n解题步骤:\n1. 找出水平直线与抛物线的两个交点。直线 $y=8$ 与抛物线相交于两个点，其横坐标分别为 $x=-1$ 和 $x=5$。\n2. 两个不同的交点横坐标对应方程 $f(x)=8$ 的两个不同实根，因此有 $2$ 个实数解。\n\n选项核对:\n- C：对应 $2$。\n- A：漏掉图中两个可见交点，错误地认为有 $0$ 个实根。\n- B：把顶点误当作唯一交点，得到 $1$；顶点实际并不在该水平直线上。\n- D：除两个交点外又把顶点计入，错误地得到 $3$。\n- E：将左右两支各重复计算一次，错误地得到 $4$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "没有将图中两个真实交点与方程的根对应起来，错误地得到 $0$。",
+        "solution.examFocus": "图像交点与方程实根个数",
+        "solution.reviewGuidance": "把方程的实根解释为水平线与函数图像的不同交点，并只按不同横坐标计数。看到二次函数的图像、根或系数条件时，先在图像特征、韦达关系与判别式之间建立对应，再处理符号和重根边界。",
+        "solution.commonErrorCauses.1": "把顶点误当成水平线与抛物线的唯一交点，\n因此得到 $1$。",
+        "solution.commonErrorCauses.2": "在两个真实交点之外又把顶点重复计入，\n因此得到 $3$。",
+        "solution.commonErrorCauses.3": "把左右两支各重复计算一次，\n交点总数被加倍，因此得到 $4$。"
+      },
+      "en": {
+        "solution.examFocus": "Intersections of graphs and the number of real solutions",
+        "solution.reviewGuidance": "Interpret each real root as a distinct intersection between the horizontal line and the function graph, counting each distinct abscissa once. Relate graphical features to Vieta’s relations and the discriminant when working with quadratics, then check sign restrictions and repeated-root boundaries.",
+        "solution.commonErrorCauses.0": "Fail to associate the two actual intersections with the equation’s roots, incorrectly obtaining $0$.",
+        "solution.commonErrorCauses.1": "Treat the vertex as the only intersection between the horizontal line and parabola, incorrectly obtaining $1$.",
+        "solution.commonErrorCauses.2": "Count the vertex in addition to the two genuine intersections, incorrectly obtaining $3$.",
+        "solution.commonErrorCauses.3": "Count each branch twice, doubling the intersection count and obtaining $4$.",
+        "solution.correctSolution": "Given:\n- The diagram shows the graph of $y=f(x)$ and the line $y=8$.  How many real solutions does the equation $f(x)=8$ have?\n- An upward-opening parabola with vertex at (2, -1) is crossed twice by the horizontal line y equals 8.\n\nSolution steps:\n1. Identify both intersections of the horizontal line with the plotted parabola. The horizontal line $y=8$ meets the parabola at two points, with $x=-1$ and $x=5$.\n2. Translate the two distinct intersection abscissae into the number of real solutions of $f(x)=8$. Hence there are $2$ real solutions.\n\nOption check:\n- C: matches $2$.\n- A: This overlooks both visible intersections and incorrectly gives $0$ real roots.\n- B: This treats the vertex as the only intersection and gives $1$, although the vertex is not on the horizontal line.\n- D: count the vertex in addition to the two intersections, which produces $3$.\n- E: count both branches twice, which produces $4$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-D28981F248A1",
+      "sourceHash": "1dc92b502a5238353a20be0cbeb96f80074e4beade05a76ed530bdc68554b47d",
+      "cn": {
+        "content.title": "函数 $f$ 为奇函数，$g$ 为偶函数。已知 $\\displaystyle\\int_0^3g(x)\\,dx=5$，求 $\\displaystyle\\int_{-3}^3\\bigl(f(x)+xg(x)+2g(x)\\bigr)\\,dx$。",
+        "content.blocks.0.text": "函数 $f$ 为奇函数，$g$ 为偶函数。已知 $\\displaystyle\\int_0^3g(x)\\,dx=5$，求 $\\displaystyle\\int_{-3}^3\\bigl(f(x)+xg(x)+2g(x)\\bigr)\\,dx$。",
+        "solution.correctSolution": "已知条件:\n- 函数 $f$ 为奇函数，$g$ 为偶函数。已知 $\\displaystyle\\int_0^3g(x)\\,dx=5$，求 $\\displaystyle\\int_{-3}^3\\bigl(f(x)+xg(x)+2g(x)\\bigr)\\,dx$。\n\n解题步骤:\n1. 逐项判断 $f$、$xg$ 和 $2g$ 的奇偶性。$f$ 为奇函数，$xg(x)$ 也为奇函数，所以它们的积分均为 $0$（积分区间为 $[-3,3]$）。\n2. 在对称区间上消去奇函数项。由于 $g$ 为偶函数，$\\int_{-3}^3g=2\\int_0^3g=10$。\n3. 将 $g$ 的半区间积分加倍，再乘系数 $2$；剩余的系数 $2$ 使结果为 $20$。\n   ※ 奇函数项在对称区间上的积分为零；偶函数项的积分为半区间积分的两倍。\n\n选项核对:\n- D：对应 $20$。\n- A：把所有项都误判为奇函数，得到 $0$。\n- B：只使用已知的半区间积分，得到 $5$。\n- C：仅将半区间积分加倍，漏乘系数 $2$，得到 $10$。\n- E：奇函数项的积分为零，不能额外增加贡献而得到 $30$。\n\n结论:\n因此答案为 D。",
+        "solution.examFocus": "奇偶函数在对称区间的积分",
+        "solution.reviewGuidance": "逐项判断奇偶性，奇函数项在对称区间消失，偶函数项由半区间积分加倍。利用定积分性质时先统一区间，再使用线性、奇偶性或换元，负号与上下限必须同步处理。",
+        "solution.commonErrorCauses.0": "把三个被积项全部误判为奇函数，\n因此得到 $0$。",
+        "solution.commonErrorCauses.1": "只使用给出的半区间积分，\n既未利用偶性加倍也未乘外系数，因此得到 $5$。",
+        "solution.commonErrorCauses.2": "只完成偶函数的区间加倍，\n漏乘题目中的系数 $2$，因此得到 $10$。",
+        "solution.commonErrorCauses.3": "让本应在对称区间抵消的奇函数项产生额外贡献，\n因此得到 $30$。"
+      },
+      "en": {
+        "solution.examFocus": "Integrating odd and even functions over a symmetric interval",
+        "solution.reviewGuidance": "Check parity term by term. Odd terms vanish over a symmetric interval, while an even term has twice its half-interval integral. Align the intervals before applying linearity, symmetry or substitution, and handle minus signs and integration limits consistently.",
+        "solution.commonErrorCauses.0": "Misclassify all three terms as odd, obtaining $0$.",
+        "solution.commonErrorCauses.1": "Use only the given half-interval integral, without doubling for evenness or multiplying by the external coefficient, obtaining $5$.",
+        "solution.commonErrorCauses.2": "Double the interval for the even function but omit the coefficient $2$, obtaining $10$.",
+        "solution.commonErrorCauses.3": "Assign an additional contribution to odd terms whose integrals vanish over the symmetric interval, incorrectly obtaining $30$.",
+        "solution.correctSolution": "Given:\n- The function $f$ is odd and $g$ is even. Given that $\\displaystyle\\int_0^3g(x)\\,dx=5$, evaluate $\\displaystyle\\int_{-3}^3\\bigl(f(x)+xg(x)+2g(x)\\bigr)\\,dx$.\n\nSolution steps:\n1. Determine the parity of $f$, $xg$ and $2g$. $f$ is odd and $xg(x)$ is odd, so both integrate to $0$ over $[-3,3]$.\n2. Eliminate the odd terms on the symmetric interval. Since $g$ is even, $\\int_{-3}^3g=2\\int_0^3g=10$.\n3. Double the half-interval integral of $g$, then apply the coefficient $2$. The remaining factor $2$ gives $20$.\n   ※ Check parity term by term: odd terms vanish on the symmetric interval, while the even term has twice its half-interval integral.\n\nOption check:\n- D: matches $20$.\n- A: treat every term as odd, which produces $0$.\n- B: use only the given half-interval integral, which produces $5$.\n- C: double the half-interval integral once but omit the coefficient $2$, which produces $10$.\n- E: The odd terms integrate to zero, so they cannot add an extra contribution to give $30$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-D54AB19A1A63",
+      "sourceHash": "e57d8fa193a458855c607ff18a222bffbbdca38b98dd41b033920051aba0b1d0",
+      "cn": {
+        "content.title": "图中给出了",
+        "content.blocks.0.text": "图中给出了",
+        "content.blocks.2.text": "$y=\\sin x$ 与 $y=\\cos2x$ 在 $0\\le x\\le2\\pi$ 上的图像。共有多少个交点？",
+        "content.blocks.1.alt": "正弦曲线与两倍自变量的余弦曲线画在同一坐标系中，在0至2π之间共有三个交点。",
+        "content.images.0.alt": "正弦曲线与两倍自变量的余弦曲线画在同一坐标系中，在0至2π之间共有三个交点。",
+        "content.images.0.svg.text.0": "正弦曲线与两倍自变量的余弦曲线画在同一坐标系中，在0至2π之间共有三个交点。",
+        "content.images.0.svg.text.4": "sin x",
+        "content.images.0.svg.text.5": "cos 2x",
+        "solution.correctSolution": "已知条件:\n- 图中给出了 $y=\\sin x$ 与 $y=\\cos2x$ 在 $0\\le x\\le2\\pi$ 上的图像。求交点个数。\n- 两条曲线在0至2π范围内共有三个交点。\n\n解题步骤:\n1. 在闭区间内令两图像的纵坐标相等。交点满足 $\\sin x=\\cos2x=1-2\\sin^2x$。\n2. 将 $\\cos2x$ 换成 $1-2\\sin^2x$ 并因式分解，得 $(2\\sin x-1)(\\sin x+1)=0$。\n3. 在完整区间内分别解 $\\sin x=1/2$ 和 $\\sin x=-1$。在 $[0,2\\pi]$ 上，$\\sin x=1/2$ 有两个解，$\\sin x=-1$ 有一个解，共有 $3$ 个。\n4. 按不同横坐标计数，并正确检查区间端点。\n   ※ 将交点问题转成三角方程，因式分解后在整个闭区间内分别列举不同的解。\n\n选项核对:\n- C：对应 $3$。\n- A：只统计 $\\sin x=-1$ 的解，得到 $1$。\n- B：只统计 $\\sin x=1/2$ 的两个解，得到 $2$。\n- D：将两曲线的共同最低点重复计算，得到 $4$。\n- E：把两个不满足方程的区间端点都额外计入，得到 $5$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.3": "将两个不满足方程的区间端点都额外计入，错误地得到 $5$。",
+        "solution.examFocus": "三角函数图像交点计数",
+        "solution.reviewGuidance": "把交点转为三角方程，因式分解后在完整闭区间逐支枚举不同解。三角函数图像题先读振幅、中线和周期；交点计数则把两条曲线的纵坐标相等转成方程并在指定区间枚举。",
+        "solution.commonErrorCauses.0": "只保留 $\\sin x=-1$ 这一分支的解，\n因此得到 $1$。",
+        "solution.commonErrorCauses.1": "只保留 $\\sin x=\\frac12$ 的两个解，\n因此得到 $2$。",
+        "solution.commonErrorCauses.2": "把两曲线的共同最低点重复计数，\n因此得到 $4$。"
+      },
+      "en": {
+        "solution.examFocus": "Counting intersections of trigonometric graphs",
+        "solution.reviewGuidance": "Translate intersections into a trigonometric equation, factor it and enumerate distinct solutions of each branch over the whole closed interval. Read the amplitude, midline and period when analysing graphs; for intersection counts, equate the ordinates and solve over the specified interval.",
+        "solution.commonErrorCauses.0": "Retain only the solution of $\\sin x=-1$, obtaining $1$.",
+        "solution.commonErrorCauses.1": "Retain only the two solutions of $\\sin x=\\frac12$, obtaining $2$.",
+        "solution.commonErrorCauses.2": "Count the curves’ common minimum twice, obtaining $4$.",
+        "solution.commonErrorCauses.3": "Add both endpoints even though neither satisfies the equation, incorrectly obtaining $5$.",
+        "solution.correctSolution": "Given:\n- The diagram shows $y=\\sin x$ and $y=\\cos2x$ for $0\\le x\\le2\\pi$.  How many intersections are there?\n- The sine curve and the cosine of twice x curve are plotted together from 0 to 2 pi and have three intersections.\n\nSolution steps:\n1. Identify the required equality of the two plotted ordinates over the closed interval. At an intersection, $\\sin x=\\cos2x=1-2\\sin^2x$.\n2. Replace $\\cos2x$ by $1-2\\sin^2x$ and factor. Thus $(2\\sin x-1)(\\sin x+1)=0$.\n3. Solve both branches $\\sin x=1/2$ and $\\sin x=-1$ on the full interval. On $[0,2\\pi]$, $\\sin x=1/2$ has two solutions and $\\sin x=-1$ has one, for a total of $3$.\n4. Count distinct abscissae, including the endpoint convention correctly.\n   ※ Turn intersections into a trigonometric equation, factor it and enumerate the distinct solutions of both branches over the entire closed interval.\n\nOption check:\n- C: matches $3$.\n- A: count only the solution from $\\sin x=-1$, which produces $1$.\n- B: count only the two solutions from $\\sin x=1/2$, which produces $2$.\n- D: double-count the common minimum, which produces $4$.\n- E: Adding both endpoints, neither of which satisfies the equation, incorrectly gives $5$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-D7A22B3C9669",
+      "sourceHash": "d7c149c59d5ce1edf1518cc00b4c2150f677ee337609797f6a8a7c208a58a0f1",
+      "cn": {
+        "content.title": "已知 $A=(0,0)$、$B=(6,0)$，且 $BC$ 的中点为 $(5,2)$。求 $C$ 的坐标。",
+        "content.blocks.0.text": "已知 $A=(0,0)$、$B=(6,0)$，且 $BC$ 的中点为 $(5,2)$。求 $C$ 的坐标。",
+        "solution.examFocus": "由线段中点与一个端点反求另一端点的坐标。",
+        "solution.reviewGuidance": "对横、纵坐标分别使用中点公式：另一端点坐标等于中点坐标的两倍减去已知端点坐标。求得结果后，再把两端点坐标取平均，检查是否还原给定中点。",
+        "solution.commonErrorCauses.0": "把中点坐标直接作为所求端点，或将中点加倍后漏减已知端点。",
+        "solution.commonErrorCauses.1": "只对一个坐标完成中点公式的反向运算，未同时核对横、纵坐标。",
+        "solution.correctSolution": "已知条件:\n- $A=(0,0)$、$B=(6,0)$，且 $BC$ 的中点为 $(5,2)$。求 $C$ 的坐标。\n\n解题步骤:\n1. 设BC的中点为M=(5,2)。\n2. 由 $C=2M-B$ 得 $C=(10,4)-(6,0)=(4,4)$。\n3. 选C。\n\n选项核对:\n- A：把中点误作端点，得到 $(5,2)$。\n- B：漏减 $B$，得到 $(10,4)$。\n- C：对应 $(4,4)$。\n- D：不能通过加上 $B/2$ 得到所求端点；候选 $(8,4)$ 与已知端点的中点横坐标为7，并非5。\n- E：只对一个坐标正确反求端点，得到 $(4,2)$。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Recovering an endpoint from a segment’s midpoint and its other endpoint",
+        "solution.reviewGuidance": "Apply the midpoint formula to each coordinate: the unknown endpoint equals twice the midpoint minus the known endpoint. Check the result by averaging the two endpoints and confirming the given midpoint.",
+        "solution.commonErrorCauses.0": "Use the midpoint as the requested endpoint, or double the midpoint without subtracting the known endpoint.",
+        "solution.commonErrorCauses.1": "Reverse the midpoint calculation for only one coordinate instead of checking both coordinates.",
+        "solution.correctSolution": "Given:\n- $A=(0,0)$, $B=(6,0)$, and the midpoint of $BC$ is $(5,2)$. What are the coordinates of $C$?\n\nSolution steps:\n1. Let M=(5,2) be the midpoint of BC.\n2. Use $C=2M-B$ to obtain $C=(10,4)-(6,0)=(4,4)$.\n3. Choose C.\n\nOption check:\n- A: reports the midpoint, giving $(5,2)$.\n- B: omits subtracting $B$, giving $(10,4)$.\n- C: matches $(4,4)$.\n- D: Adding $B/2$ does not give the required endpoint; the candidate $(8,4)$ has midpoint horizontal coordinate 7 with the known endpoint, rather than 5.\n- E: doubles only one coordinate, giving $(4,2)$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-D9D7CFD9A5B3",
+      "sourceHash": "62abc0e7b700d8d67b01ca35aac8f61d4cf1b7bae24a4478b5c39a1de50eafda",
+      "cn": {
+        "content.title": "二次方程 $x^2+px+q=0$ 的系数为实数。下列哪个条件是它具有两个不同正根的充要条件？",
+        "content.blocks.0.text": "二次方程 $x^2+px+q=0$ 的系数为实数。下列哪个条件是它具有两个不同正根的充要条件？",
+        "content.options.0.text": "$p>0$、$q>0$ 且 $p^2>4q$",
+        "content.options.1.text": "$p<0$、$q>0$ 且 $p^2>4q$",
+        "content.options.2.text": "$p<0$、$q<0$ 且 $p^2>4q$",
+        "content.options.3.text": "$p<0$ 且 $q>0$",
+        "content.options.4.text": "$q>0$ 且 $p^2\\ge4q$",
+        "solution.correctSolution": "已知条件:\n- 二次方程 $x^2+px+q=0$ 的系数为实数。求它有两个不同正根的充要条件。\n\n解题步骤:\n1. 对根的和与积使用韦达定理。设根为 $r,s$，则 $r+s=-p$ 且 $rs=q$。\n2. 再加上保证两根实且互异的严格判别式条件。两正根要求 $-p>0$ 和 $q>0$，两不同实根还要求 $p^2-4q>0$。\n3. 这些条件也足以使两根都为正：两实根的和、积均为正，故两根均为正。\n   ※ 将韦达关系与严格判别式条件结合，既证明必要性，也证明充分性。\n\n选项核对:\n- B：对应 $p<0$、$q>0$ 且 $p^2>4q$。\n- A：把根和的符号写反，得到 $p>0$、$q>0$ 且 $p^2>4q$，实际两根均为负。\n- C：两根的积为负会迫使两根异号，因此 $p<0$、$q<0$ 且 $p^2>4q$ 不符。\n- D：仅有 $p<0$ 且 $q>0$，未保证两根实且互异。\n- E：$q>0$ 且 $p^2\\ge4q$ 既可能包含重根，也未规定根和为正。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "把根和 $-p$ 的符号关系写反，错误要求 $p>0$，得到 $p>0$、$q>0$ 且 $p^2>4q$。",
+        "solution.commonErrorCauses.1": "要求积为负，迫使两根异号，得到 $p<0$、$q<0$ 且 $p^2>4q$。",
+        "solution.commonErrorCauses.2": "只检查和与积，未保证两根实且互异，得到 $p<0$ 且 $q>0$。",
+        "solution.commonErrorCauses.3": "选用 $q>0$ 且 $p^2\\ge4q$ 时，既允许重根，也漏掉根和为正的条件。",
+        "solution.examFocus": "二次方程两正根的充要条件",
+        "solution.reviewGuidance": "联合韦达关系与严格判别式，既证明必要性也证明这些条件足够排除负根。看到二次函数的图像、根或系数条件时，先在图像特征、韦达关系与判别式之间建立对应，再处理符号和重根边界。"
+      },
+      "en": {
+        "solution.examFocus": "Necessary and sufficient conditions for two positive roots of a quadratic",
+        "solution.reviewGuidance": "Combine Vieta’s relations with a strict discriminant inequality, proving necessity and showing that the conditions also rule out negative roots. Relate graphical features, root relations and the discriminant before addressing signs and repeated-root boundaries.",
+        "solution.commonErrorCauses.0": "Reverse the sign relation for the root sum $-p$, incorrectly requiring $p>0$ and obtaining $p>0$, $q>0$ and $p^2>4q$.",
+        "solution.commonErrorCauses.1": "Require a negative product, which forces opposite signs, and obtain $p<0$, $q<0$ and $p^2>4q$.",
+        "solution.commonErrorCauses.2": "Check only the sum and product and omit the strict discriminant condition for distinct real roots, obtaining $p<0$ and $q>0$.",
+        "solution.commonErrorCauses.3": "The choice $q>0$ and $p^2\\ge4q$ allows repeated roots and also omits the requirement that the root sum be positive.",
+        "solution.correctSolution": "Given:\n- The quadratic $x^2+px+q=0$ has real coefficients. Which condition is necessary and sufficient for it to have two distinct positive roots?\n\nSolution steps:\n1. Apply Vieta's relations for sum and product. For roots $r,s$, Vieta gives $r+s=-p$ and $rs=q$.\n2. Add the strict discriminant condition for distinct real roots. Two positive roots require $-p>0$ and $q>0$, while two distinct real roots require $p^2-4q>0$.\n3. Show the three inequalities also force both roots to be positive. Conversely these three conditions give real roots with positive sum and positive product, so both are positive.\n   ※ Combine Vieta’s relations with a strict discriminant inequality. Prove necessity and show that the conditions also exclude negative roots.\n\nOption check:\n- B: matches $p<0$, $q>0$ and $p^2>4q$.\n- A: use the wrong sign for the sum of roots, which produces $p>0$, $q>0$ and $p^2>4q$.\n- C: use a negative product, which forces opposite signs, which produces $p<0$, $q<0$ and $p^2>4q$.\n- D: omit the discriminant condition, which produces $p<0$ and $q>0$.\n- E: The conditions $q>0$ and $p^2\\ge4q$ allow repeated roots and also omit positivity of the root sum.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-DA960212972C",
+      "sourceHash": "25e0b170eb9bd9403cc1bfe0503c812a09d01912dbffa2ea85005655bcf2b67e",
+      "cn": {
+        "content.title": "下列哪个条件是 $x^2<9$ 的充分但不必要条件？",
+        "content.blocks.0.text": "下列哪个条件是 $x^2<9$ 的充分但不必要条件？",
+        "solution.examFocus": "用解集的真包含关系判断充分但不必要条件。",
+        "solution.reviewGuidance": "先求目标不等式的完整解集。候选条件若保证变量落在该解集内，就是充分条件；若其解集只是目标解集的真子集，则不是必要条件。单侧界限通常不能保证同时满足另一侧界限。",
+        "solution.commonErrorCauses.0": "只检查一个端点限制，忽略目标解集必须同时满足上下界。",
+        "solution.commonErrorCauses.1": "把等价条件选作充分但不必要条件，未检查候选解集是否为真子集。",
+        "solution.correctSolution": "已知条件:\n- 求 $x^2<9$ 的充分但不必要条件。\n\n解题步骤:\n1. $x^2<9$ 等价于 $-3<x<3$。\n2. 充分但不必要条件的解集必须是 $(-3,3)$ 的真子集。\n3. 区间 $-2<x<2$ 正是这样的真子集。\n\n选项核对:\n- A：仅有上界而缺少下界，$x<3$ 不充分。\n- B：仅有下界而缺少上界，$x>-3$ 不充分。\n- C：对应 $-2<x<2$。\n- D：$-3<x<3$ 是等价条件，因而也是必要条件。\n- E：$x\\ne3$ 只排除一个边界值，不能保证目标不等式成立。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Using strict inclusion between solution sets to identify a sufficient but not necessary condition",
+        "solution.reviewGuidance": "Find the complete solution set of the target inequality first. A candidate condition is sufficient if it restricts the variable to that set, but not necessary if its solution set is a proper subset. A one-sided bound generally does not guarantee the other bound.",
+        "solution.commonErrorCauses.0": "Check only one endpoint restriction and overlook that the target set requires both lower and upper bounds.",
+        "solution.commonErrorCauses.1": "Choose an equivalent condition as sufficient but unnecessary, without checking whether its set is a proper subset.",
+        "solution.correctSolution": "Given:\n- Which condition is sufficient but not necessary for $x^2<9$?\n\nSolution steps:\n1. $x^2<9$ is equivalent to $-3<x<3$.\n2. A sufficient but not necessary condition must be a proper subset of $(-3,3)$.\n3. The interval $-2<x<2$ is such a proper subset.\n\nOption check:\n- A: omits the lower bound, giving $x<3$.\n- B: omits the upper bound, giving $x>-3$.\n- C: matches $-2<x<2$.\n- D: chooses an equivalent condition, giving $-3<x<3$.\n- E: excludes only one boundary, giving $x\\ne3$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-DBE6A2871E38",
+      "sourceHash": "ad65e37c0e74ac0e0b53569fbb0180dcb71d2733989007a5b4172cbbfa907ed3",
+      "cn": {
+        "content.title": "设 $G(x)=\\int_1^{x^2}t\\,dt$。求 $G(2)$。",
+        "content.blocks.0.text": "设 $G(x)=\\int_1^{x^2}t\\,dt$。求 $G(2)$。",
+        "solution.commonErrorCauses.0": "直接把自变量值当作积分上限，未先计算上限中自变量的平方。",
+        "solution.correctSolution": "已知条件:\n- $G(x)=\\int_1^{x^2}t\\,dt$。求 $G(2)$。\n\n解题步骤:\n1. 在上限中代入 $x=2$，得 $G(2)=\\int_1^4 t\\,dt$。\n2. 计算 $[t^2/2]_1^4=(16-1)/2=15/2$。\n\n选项核对:\n- A：先将上限 $x^2$ 算为4，再求积分；候选 $7/2$ 不符合正确积分结果。\n- B：对应 $15/2$。\n- C：漏减下限处的原函数值，得到 $8$。\n- D：漏掉系数 $1/2$，得到 $15$。\n- E：误用上限 $2$ 而非 $4$，得到 $3/2$。\n\n结论:\n因此答案为 B。",
+        "solution.examFocus": "幂函数积分：确定积分区间、符号和函数关系，再计算定积分或面积。",
+        "solution.reviewGuidance": "先确定上下限和曲线在每段的符号，再写积分。求完后用求导检查原函数；题目问面积时单独处理每个区域。",
+        "solution.commonErrorCauses.1": "求原函数时指数加一后没有除以新的指数。\n写完原函数后先求导核对。"
+      },
+      "en": {
+        "solution.examFocus": "Integrating a power: determine the integration interval, signs and functional relationships before evaluating an integral or area.",
+        "solution.reviewGuidance": "Identify the limits and the sign of the integrand on each interval before integrating. Differentiate the antiderivative as a check; for an area, handle each region separately.",
+        "solution.commonErrorCauses.0": "Use the input itself as the upper limit without first squaring it as required by the limit expression.",
+        "solution.commonErrorCauses.1": "Increase the power by one when integrating but fail to divide by the new exponent. Differentiate the antiderivative to check it.",
+        "solution.correctSolution": "Given:\n- $G(x)=\\int_1^{x^2}t\\,dt$. What is $G(2)$?\n\nSolution steps:\n1. Substitute $x=2$ into the upper limit: $G(2)=\\int_1^4 t\\,dt$.\n2. Evaluate $[t^2/2]_1^4=(16-1)/2=15/2$.\n\nOption check:\n- A: First evaluate the upper limit $x^2$ as 4, then integrate; the candidate $7/2$ does not match the correct integral.\n- B: matches $15/2$.\n- C: omits the lower-limit contribution, giving $8$.\n- D: omits the factor $1/2$, giving $15$.\n- E: uses upper limit $2$ instead of $4$, giving $3/2$.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-DF146BCA2722",
+      "sourceHash": "e9344b7a2e6402e7ffa782b9bac921a24c5f7aa4c035809961d7f4b05f8cd431",
+      "cn": {
+        "content.title": "曲线 $y=4x$ 与 $y=x^2$ 围成一个有限区域。竖直直线 $x=t$ 满足 $0<t<4$，其左侧面积占总面积的 $\\dfrac5{32}$。求 $t$。",
+        "content.blocks.0.text": "曲线 $y=4x$ 与 $y=x^2$ 围成一个有限区域。竖直直线 $x=t$ 满足 $0<t<4$，其左侧面积占总面积的 $\\dfrac5{32}$。求 $t$。",
+        "solution.correctSolution": "已知条件:\n- 曲线 $y=4x$ 与 $y=x^2$ 围成有限区域。竖直直线 $x=t$ 满足 $0<t<4$，其左侧面积占总面积的 $\\dfrac5{32}$。求 $t$。\n\n解题步骤:\n1. 求交点横坐标 $x=0,4$，并求总面积，得到 $\\int_0^4(4x-x^2)\\,dx=32/3$。\n2. 左侧面积可写为 $\\int_0^t(4x-x^2)\\,dx$。直线 $x=t$ 左侧的面积为 $2t^2-t^3/3$。\n3. 令它等于总面积的 $5/32$：由 $(5/32)(32/3)=5/3$ 得三次方程 $t^3-6t^2+5=0$。\n4. 利用 $0<t<4$ 及给定的左侧面积比例选根，得到 $t=1$。由于 $t=1$ 是根，另外两根均在 $(0,4)$ 之外，因此 $t=1$。\n   ※ 先求总面积，再写左侧面积的积分方程，最后用区间条件筛选三次方程的根。\n\n选项核对:\n- B：对应 $1$。\n- A：将正确分割横坐标再除以二，得到 $\\dfrac12$。\n- C：候选 $\\dfrac32$ 给出左侧面积27/8，而不是所需的5/3。\n- D：误取两图像竖直间距最大处的横坐标，得到 $2$。\n- E：候选 $\\dfrac52$ 给出左侧面积175/24，与所需的5/3不符。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.1": "没有把候选值代入累计面积公式核对；候选 $\\dfrac32$ 给出的左侧面积为27/8，不符合题设比例。",
+        "solution.commonErrorCauses.3": "没有按累计面积筛选分割位置；候选 $\\dfrac52$ 给出的左侧面积为175/24，不符合题设比例。",
+        "solution.examFocus": "面积分割与参数上限",
+        "solution.reviewGuidance": "先求总面积，再把左侧面积写成含上限的积分方程，最后用区间条件筛选三次方程根。面积题先确定上下曲线和交点，再把面积写成非负差的定积分；含参数时保留几何约束。适用边界：必须同时保留题面给出的定义域、开闭端点或几何可行性；代数上得到的根只有回代全部条件后才能进入答案。",
+        "solution.commonErrorCauses.0": "把正确分割横坐标再除以 $2$，\n因此得到 $\\dfrac12$。",
+        "solution.commonErrorCauses.2": "取图像竖直间距最大的横坐标，\n混淆高度与累计面积，因此得到 $2$。"
+      },
+      "en": {
+        "solution.examFocus": "Dividing an enclosed area using a parameter-dependent upper limit",
+        "solution.reviewGuidance": "Find the total area, express the left area as an integral with a variable upper limit, then use the interval to select a root of the cubic. Identify the upper and lower curves and their intersections before integrating a nonnegative difference. Retain domain, endpoint and geometric restrictions, and check algebraic candidates against all the conditions.",
+        "solution.commonErrorCauses.0": "Divide the correct separating abscissa by $2$, obtaining $\\dfrac12$.",
+        "solution.commonErrorCauses.1": "Fail to check the candidate in the cumulative-area formula: $\\dfrac32$ gives left area 27/8 and fails the stated fraction.",
+        "solution.commonErrorCauses.2": "Use the abscissa of maximum vertical separation, confusing height with accumulated area and obtaining $2$.",
+        "solution.commonErrorCauses.3": "Fail to determine the divider using cumulative area: $\\dfrac52$ gives left area 175/24 and fails the stated fraction.",
+        "solution.correctSolution": "Given:\n- The curves $y=4x$ and $y=x^2$ enclose a finite region. A vertical line $x=t$, where $0<t<4$, leaves $\\dfrac5{32}$ of the total enclosed area to its left. Determine $t$.\n\nSolution steps:\n1. Find the intersections $x=0,4$ and the total enclosed area. The total area is $\\int_0^4(4x-x^2)\\,dx=32/3$.\n2. Express the left subarea as $\\int_0^t(4x-x^2)\\,dx$. The area to the left of $x=t$ is $2t^2-t^3/3$.\n3. Equate it to $5/32$ of the total and form the cubic. Setting this equal to $(5/32)(32/3)=5/3$ gives $t^3-6t^2+5=0$.\n4. Use $0<t<4$ and the stated left-area fraction to select $t=1$. Since $t=1$ is a root and the remaining roots lie outside $(0,4)$, $t=1$.\n   ※ Find the total area, express the left area as an integral with a variable upper limit, then select a root of the cubic that satisfies the required interval.\n\nOption check:\n- B: matches $1$.\n- A: halve the correct divider abscissa, which produces $\\dfrac12$.\n- C: The candidate $\\dfrac32$ gives left area 27/8 rather than the required 5/3.\n- D: use the point where the vertical separation is greatest, which produces $2$.\n- E: The candidate $\\dfrac52$ gives left area 175/24, inconsistent with the required 5/3.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-E2637F12BE30",
+      "sourceHash": "38e8be5289df88a7bfce0b81fa772b584acd34dcaac19c19099648ce3c526acd",
+      "cn": {
+        "content.title": "设 $f(x)=\\dfrac{2x+3}{x-4}$。下列哪个陈述正确？",
+        "content.blocks.0.text": "设 $f(x)=\\dfrac{2x+3}{x-4}$。下列哪个陈述正确？",
+        "content.options.0.text": "定义域排除 $4$，值域排除 $2$。",
+        "content.options.1.text": "定义域排除 $2$，值域排除 $4$。",
+        "content.options.2.text": "$f$ 在定义域的每一段上均递增。",
+        "content.options.4.text": "$f$ 没有实数零点。",
+        "solution.correctSolution": "已知条件:\n- 设 $f(x)=\\dfrac{2x+3}{x-4}$。判断哪个陈述正确。\n\n解题步骤:\n1. 将 $f(x)$ 改写为 $2+11/(x-4)$。分母要求排除 $x=4$。\n2. 逐项核对定义域、值域、单调性、截距与零点。由 $f(x)=2+11/(x-4)$ 可知 $y=2$ 不可能取到。另有 $f'(x)=-11/(x-4)^2<0$、$f(0)=-3/4$，零点为 $x=-3/2$。\n   ※ 先改写为平移后的倒数函数，再分别检查渐近线、导数、函数值和零点。\n\n选项核对:\n- A：定义域排除 $4$，值域排除 $2$。\n- B：交换了竖直与水平渐近线的数值，误认为定义域排除 $2$、值域排除 $4$。\n- C：仅凭首项系数为正就认为 $f$ 在定义域的每一段上递增，实际导数为负。\n- D：计算 $f(0)$ 时漏掉负号，误得 $f(0)=\\dfrac34$。\n- E：误以为分式函数不能与 $x$ 轴相交，进而认为 $f$ 没有实数零点。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "交换竖直与水平渐近线的数值，将排除值写反，误认为定义域排除 $2$、值域排除 $4$。",
+        "solution.commonErrorCauses.1": "只看分子、分母首项系数为正就断言 $f$ 在定义域的每一段上递增，忽略导数恒负。",
+        "solution.commonErrorCauses.2": "计算 $f(0)$ 时漏掉负号，误得 $f(0)=\\dfrac34$。",
+        "solution.commonErrorCauses.3": "误以为分式函数没有横轴交点，未令分子为零就断言 $f$ 没有实数零点。",
+        "solution.examFocus": "分式函数的定义域、值域与单调性",
+        "solution.reviewGuidance": "先化成平移后的倒数函数，分别核对渐近线、导数、函数值和零点。面对定义域、值域和复合函数，先记录不可取值与端点，再做代换、分段或单调性分析。"
+      },
+      "en": {
+        "solution.examFocus": "The domain, range and monotonicity of a rational function",
+        "solution.reviewGuidance": "Rewrite the function as a translated reciprocal function, then check asymptotes, its derivative, function values and zeros separately. Record excluded values and endpoints before substitution, piecewise analysis or monotonicity arguments.",
+        "solution.commonErrorCauses.0": "Swap the vertical and horizontal asymptote values, incorrectly claiming that the domain excludes $2$ and the range excludes $4$.",
+        "solution.commonErrorCauses.1": "Infer that $f$ is increasing on each part of its domain from the positive leading coefficients, ignoring its negative derivative.",
+        "solution.commonErrorCauses.2": "Lose the negative sign when evaluating $f(0)$ and incorrectly obtain $f(0)=\\dfrac34$.",
+        "solution.commonErrorCauses.3": "Assume a rational function cannot cross the horizontal axis and fail to set the numerator to zero, claiming that $f$ has no real zero.",
+        "solution.correctSolution": "Given:\n- Let $f(x)=\\dfrac{2x+3}{x-4}$. Which statement is correct?\n\nSolution steps:\n1. Rewrite $f(x)$ as $2+11/(x-4)$. The denominator excludes $x=4$.\n2. Check the domain, range, monotonicity, intercept and zero against the five statements. Writing $f(x)=2+11/(x-4)$ shows that $y=2$ is impossible. Also $f'(x)=-11/(x-4)^2<0$, $f(0)=-3/4$, and the zero is $x=-3/2$.\n   ※ Rewrite the function as a translated reciprocal function, then check the asymptotes, derivative, intercept and zero separately.\n\nOption check:\n- A: correctly states: The domain excludes $4$ and the range excludes $2$.\n- B: interchange the vertical and horizontal asymptote values, giving the incorrect statement: The domain excludes $2$ and the range excludes $4$.\n- C: infer an increasing function from the positive leading coefficients, leading to the incorrect claim that $f$ is increasing on each part of its domain.\n- D: lose the negative sign when evaluating $f(0)$, which produces $f(0)=\\dfrac34$.\n- E: assume a rational function cannot cross the $x$-axis, leading to the incorrect claim that $f$ has no real zero.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-E2B07B6B3B55",
+      "sourceHash": "e7ec2fdd6da736ee597336f890dd9b0eec63b2650698711b94a68f30bc2f1aee",
+      "cn": {
+        "content.title": "$y$ 在 $x=0,\\dfrac12,1,\\dfrac32$ 处的值依次为 $2,5,10,17$。用梯形法估算 $\\displaystyle\\int_0^{3/2}y\\,dx$。",
+        "content.blocks.0.text": "$y$ 在 $x=0,\\dfrac12,1,\\dfrac32$ 处的值依次为 $2,5,10,17$。用梯形法估算 $\\displaystyle\\int_0^{3/2}y\\,dx$。",
+        "solution.correctSolution": "已知条件:\n- $y$ 在 $x=0,\\dfrac12,1,\\dfrac32$ 处的值依次为 $2,5,10,17$。用梯形法估算 $\\displaystyle\\int_0^{3/2}y\\,dx$。\n\n解题步骤:\n1. 相邻横坐标的间距为 $h=1/2$。使用步长 $h=1/2$，梯形估计为 $h[\\tfrac12(2)+5+10+\\tfrac12(17)]=\\tfrac12(24.5)=49/4$。\n2. 只对首、末两个纵坐标使用一半权重。\n3. 精确计算加权和。\n\n选项核对:\n- C：对应 $\\dfrac{49}{4}$。\n- A：漏掉数值为5的内部纵坐标，得到 $\\dfrac{39}{4}$。\n- B：正确的加权纵坐标和为24.5，乘步长后并非候选 $\\dfrac{45}{4}$。\n- D：不能误用步长 $1$；正确步长为二分之一，所得估计也不是 $\\dfrac{51}{4}$。\n- E：内部纵坐标须取完整权重；候选 $\\dfrac{55}{4}$ 不等于正确的梯形估计。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.1": "没有正确使用首末点半权、内部点全权及统一步长；候选 $\\dfrac{45}{4}$ 与正确加权和不符。",
+        "solution.commonErrorCauses.2": "实际步长是 $\\frac12$，不能取成 $1$；正确的梯形估计并非候选 $\\dfrac{51}{4}$。",
+        "solution.commonErrorCauses.3": "没有正确核对端点和内部点的权重；候选 $\\dfrac{55}{4}$ 不等于正确的加权和乘步长。",
+        "solution.examFocus": "梯形法的步长与权重",
+        "solution.reviewGuidance": "确认等距步长，只给首末纵坐标一半权重，再计算加权和。数值积分题先确认步长和端点权重；涉及误差时依据函数形状或误差阶判断高估、低估与收敛方向。",
+        "solution.commonErrorCauses.0": "漏掉一个内部纵坐标，\n因此得到 $\\dfrac{39}{4}$。"
+      },
+      "en": {
+        "solution.examFocus": "Step size and weights in the trapezium rule",
+        "solution.reviewGuidance": "Confirm the uniform step size and give half weight only to the first and last ordinates before calculating the weighted sum. In numerical integration, check spacing and endpoint weights first; when discussing error, use the graph’s shape or the error order to assess overestimation, underestimation and convergence.",
+        "solution.commonErrorCauses.0": "Omit one interior ordinate, obtaining $\\dfrac{39}{4}$.",
+        "solution.commonErrorCauses.1": "Fail to apply half weights at the endpoints, full weights at interior points and the common step correctly; $\\dfrac{45}{4}$ does not match the resulting estimate.",
+        "solution.commonErrorCauses.2": "The actual step is $\\frac12$, rather than $1$; the correct trapezium estimate is not the candidate $\\dfrac{51}{4}$.",
+        "solution.commonErrorCauses.3": "Fail to check the endpoint and interior weights correctly; $\\dfrac{55}{4}$ is not the correct weighted sum multiplied by the step.",
+        "solution.correctSolution": "Given:\n- The values of $y$ at $x=0,\\dfrac12,1,\\dfrac32$ are $2,5,10,17$ respectively. Use the trapezium rule to estimate $\\displaystyle\\int_0^{3/2}y\\,dx$.\n\nSolution steps:\n1. Identify the common step size $h=1/2$. With step $h=1/2$, the trapezium estimate is $h[\\tfrac12(2)+5+10+\\tfrac12(17)]=\\tfrac12(24.5)=49/4$.\n2. Apply half weights to the first and last ordinates only.\n3. Evaluate the weighted sum exactly.\n\nOption check:\n- C: matches $\\dfrac{49}{4}$.\n- A: Omitting the interior ordinate with value 5 gives $\\dfrac{39}{4}$.\n- B: The correct weighted ordinate sum is 24.5; multiplying by the step does not give $\\dfrac{45}{4}$.\n- D: The step must not be taken as $1$: its correct value is one half, and the estimate is not $\\dfrac{51}{4}$.\n- E: Interior ordinates need full weights; $\\dfrac{55}{4}$ is not the correct trapezium estimate.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-E7480D59E116",
+      "sourceHash": "d6b09ab1c5debc619ad9f70d6145acf7f277374c61ba4631084bd5b29652b0ab",
+      "cn": {
+        "content.title": "图中在数轴上标出了集合 $S$ 和 $T$。",
+        "content.blocks.0.text": "图中在数轴上标出了集合 $S$ 和 $T$。",
+        "content.blocks.2.text": "可以推出下列哪个陈述？",
+        "content.blocks.1.alt": "数轴上，从−2到2的开区间S完全包含在从−5到3的开区间T内。",
+        "content.images.0.alt": "数轴上，从−2到2的开区间S完全包含在从−5到3的开区间T内。",
+        "content.images.0.svg.text.0": "数轴上，从−2到2的开区间S完全包含在从−5到3的开区间T内。",
+        "content.options.0.text": "$S$ 中的每个元素都属于 $T$",
+        "content.options.1.text": "两个区间没有公共元素",
+        "content.options.2.text": "$T$ 中的每个元素都属于 $S$",
+        "content.options.3.text": "$S$ 中存在不属于 $T$ 的元素",
+        "solution.examFocus": "根据数轴区间判断集合的包含关系与蕴含方向。",
+        "solution.reviewGuidance": "先读取两个区间及开闭端点，再检查一个区间的每个点是否都落在另一区间内。真包含关系只保证一个方向的蕴含，不代表两集合相等，也不能把包含方向颠倒。",
+        "solution.commonErrorCauses.0": "将集合包含方向颠倒，或把有公共元素的区间误认为不相交。",
+        "solution.commonErrorCauses.1": "把真子集误当作相等集合，没有比较两侧端点及较大区间中额外的元素。",
+        "solution.correctSolution": "已知条件:\n- 图中在数轴上标出了集合 $S$ 和 $T$。\n\n解题步骤:\n1. 数轴显示 $S=(-2,2)$ 且 $T=(-5,3)$。$S$ 的每个点都在 $-5$ 与 $3$ 之间。\n2. 因此 $S\\subset T$，所以 $S$ 的每个元素都属于 $T$。只有选项A是必然结论。\n\n选项核对:\n- A：$S$ 中的每个元素都属于 $T$。\n- B：忽略两个区间的重叠，误认为它们没有公共元素。\n- C：颠倒包含方向，误认为 $T$ 中的每个元素都属于 $S$。\n- D：否定图中显示的包含关系，误认为 $S$ 中有元素不属于 $T$。\n- E：把子集关系误作集合相等，得到 $S=T$。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Reading interval inclusion from a number line and determining the direction of implication",
+        "solution.reviewGuidance": "Read the intervals and their open or closed endpoints, then check whether every point of one lies in the other. Proper inclusion gives an implication in only one direction; it does not establish equality and must not be reversed.",
+        "solution.commonErrorCauses.0": "Reverse the inclusion direction, or mistake overlapping intervals for disjoint intervals.",
+        "solution.commonErrorCauses.1": "Confuse a proper subset with an equal set, without comparing the endpoints and the extra elements of the larger interval.",
+        "solution.correctSolution": "Given:\n- The diagram shows the sets $S$ and $T$ on a number line.\n\nSolution steps:\n1. The number line shows $S=(-2,2)$ and $T=(-5,3)$. Every point of $S$ lies between $-5$ and $3$.\n2. Therefore $S\\subset T$, so every element of $S$ is an element of $T$. Option A is the unique implied statement.\n\nOption check:\n- A: correctly states: Every element of $S$ is an element of $T$.\n- B: ignores the overlap, leading to the incorrect claim that the intervals are disjoint.\n- C: reverses containment, leading to the incorrect claim that every element of $T$ is an element of $S$.\n- D: denies the displayed inclusion, leading to the incorrect claim that some element of $S$ is not in $T$.\n- E: confuses subset with equality, giving $S=T$.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-E7C83F9B4D85",
+      "sourceHash": "03eebcf08cb393c37dc773c5912f6a8891afd78bed3ce30e7866a5067c4a81fd",
+      "cn": {
+        "content.title": "一名学生认为，由 $\\log(ab)=\\log a+\\log b$ 可推出 $\\log(a+b)=\\log a+\\log b$。\n对于正数 $a,b$，下列哪个评价正确？",
+        "content.blocks.0.text": "一名学生认为，由 $\\log(ab)=\\log a+\\log b$ 可推出 $\\log(a+b)=\\log a+\\log b$。\n对于正数 $a,b$，下列哪个评价正确？",
+        "content.options.0.text": "推理无效，因为该对数法则适用于乘积而非和",
+        "content.options.1.text": "只要 $a+b=1$，推理就成立",
+        "content.options.2.text": "推理仅在 $a=b$ 时成立",
+        "content.options.3.text": "推理对所有正数 $a,b$ 都成立",
+        "content.options.4.text": "推理无效，因为对数函数递减",
+        "solution.correctSolution": "已知条件:\n- 学生认为，由 $\\log(ab)=\\log a+\\log b$ 可推出 $\\log(a+b)=\\log a+\\log b$。对于正数 $a,b$，判断哪个评价正确。\n\n解题步骤:\n1. 恒等式 $\\log(ab)=\\log a+\\log b$ 是乘积法则，不能将其中的 $ab$ 直接换成 $a+b$。\n2. 例如取 $a=b=1$，所声称的结论变成 $\\log 2=0$，并不成立，所以该推理无效。\n3. 其余选项也不能使推理成立；尤其是 $a+b=1$ 并不推出 $ab=a+b$。因此只有A正确。\n\n选项核对:\n- A：推理无效，因为乘积对数法则不适用于和。\n- B：误认为固定和能迫使乘积与和相等，因而认为 $a+b=1$ 时推理总成立。\n- C：虚构了该法则不要求的条件，认为仅在 $a=b$ 时推理才成立。\n- D：将乘积法则错误推广到加法，认为对所有正数 $a,b$ 都成立。\n- E：错误原因是误用法则，不能归因于对数函数递减。\n\n结论:\n因此答案为 A。",
+        "solution.examFocus": "对数律：使用指数、对数的同底关系和定义域完成变形。",
+        "solution.reviewGuidance": "尽量把指数化成同底，或把对数式合并到一个对数中。变形前后都保留真数为正的条件，最后代回原式。",
+        "solution.commonErrorCauses.0": "把 $\\log(ab)$ 错拆成对数相乘，或把幂次移出时漏掉系数。\n只使用标准对数律逐步变形。",
+        "solution.commonErrorCauses.1": "忽略对数真数必须为正。\n求出候选值后先检查定义域。"
+      },
+      "en": {
+        "solution.examFocus": "Logarithm laws: transform expressions using a common base while retaining their domains.",
+        "solution.reviewGuidance": "Express powers with a common base or combine logarithmic terms into one logarithm. Retain positivity of every argument during transformations, and substitute back into the original relation.",
+        "solution.commonErrorCauses.0": "Incorrectly split $\\log(ab)$ into a product of logarithms, or omit a coefficient when bringing an exponent outside. Apply only the standard logarithm laws, one step at a time.",
+        "solution.commonErrorCauses.1": "Ignore the requirement that logarithm arguments be positive. Check the domain before accepting candidate values.",
+        "solution.correctSolution": "Given:\n- A student argues that $\\log(ab)=\\log a+\\log b$ implies $\\log(a+b)=\\log a+\\log b$.\nWhich assessment is correct for positive $a,b$?\n\nSolution steps:\n1. The identity $\\log(ab)=\\log a+\\log b$ is a product law. It gives no rule replacing $ab$ by $a+b$.\n2. For instance, $a=b=1$ makes the proposed conclusion $\\log 2=0$, which is false, so the student’s inference is invalid.\n3. The remaining options do not repair the inference: in particular, $a+b=1$ does not force $ab=a+b$. Hence option A is uniquely correct.\n\nOption check:\n- A: correctly states: The argument is invalid because the logarithm law applies to a product, not a sum.\n- B: assumes that a fixed sum forces the product and sum to be equal, leading to the incorrect claim that it is valid whenever $a+b=1$.\n- C: invents an equality condition unrelated to the law, leading to the incorrect claim that it is valid only when $a=b$.\n- D: extends a product law to addition, leading to the incorrect claim that the argument is valid for all positive $a,b$.\n- E: gives the wrong reason by claiming it is invalid because logarithms are decreasing.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-EBF57351AB1D",
+      "sourceHash": "2b1da11dabe532f15c7f5de4e611fe2233fd2f021ae3f053901052333040ee62",
+      "cn": {
+        "content.title": "用两个等宽小区间的梯形法估算 $\\int_0^2 x^2\\,dx$。下列哪一行同时给出了估计值及误差方向？",
+        "content.blocks.0.text": "用两个等宽小区间的梯形法估算 $\\int_0^2 x^2\\,dx$。下列哪一行同时给出了估计值及误差方向？",
+        "content.blocks.1.alt": "表格各行分别给出梯形法的估计值及其误差方向。",
+        "content.images.0.alt": "表格各行分别给出梯形法的估计值及其误差方向。",
+        "content.images.0.svg.text.0": "表格各行分别给出梯形法的估计值及其误差方向。",
+        "content.images.0.svg.text.1": "估计值",
+        "content.images.0.svg.text.2": "误差方向",
+        "content.images.0.svg.text.5": "低估",
+        "content.images.0.svg.text.8": "高估",
+        "content.images.0.svg.text.11": "高估",
+        "content.images.0.svg.text.14": "精确值",
+        "content.images.0.svg.text.17": "低估",
+        "content.options.0.text": "$2$，低估",
+        "content.options.1.text": "$3$，高估",
+        "content.options.2.text": "$4$，高估",
+        "content.options.3.text": "$8/3$，精确值",
+        "content.options.4.text": "$3$，低估",
+        "solution.correctSolution": "已知条件:\n- 用两个等宽小区间的梯形法估算 $\\int_0^2 x^2\\,dx$。求估计值及误差方向。\n\n解题步骤:\n1. 区间 $[0,2]$ 分成两个等宽小区间，故 $h=1$，纵坐标依次为 $0,1,4$。\n2. 梯形估计值为 $\\tfrac h2(0+2\\cdot1+4)=3$。\n3. 由于 $x^2$ 严格为凸函数，各弦均位于曲线上方，所以梯形法高估积分。\n\n选项核对:\n- A（$2$，低估）：漏掉中间纵坐标的全部贡献，且误差方向也错误。\n- B（$3$，高估）：估计值为 $3$，曲线的凸性说明这是高估。\n- C（$4$，高估）：使用了错误的加权和。\n- D（$8/3$，精确值）：给出的是精确积分，而非梯形估计。\n- E（$3$，低估）：估计值正确，但误差方向相反。\n\n结论:\n因此答案为 B。",
+        "solution.examFocus": "梯形法则：正确使用梯形法则，并由曲率判断估计偏大还是偏小。",
+        "solution.reviewGuidance": "先写步长 $h$ 和全部纵坐标，再按“首项、内部项两倍、末项”代入。估计值算完后单独用曲率判断高估或低估。",
+        "solution.commonErrorCauses.0": "中间纵坐标只计了一次。\n等距梯形法则中，内部纵坐标的权重为 $2$。",
+        "solution.commonErrorCauses.1": "算出估计值后凭数值大小猜误差方向。\n先看曲线凹凸：弦在曲线上方时梯形法则高估，在下方时低估。"
+      },
+      "en": {
+        "solution.examFocus": "Apply the trapezium rule correctly and use curvature to determine whether the estimate is high or low.",
+        "solution.reviewGuidance": "Write the step $h$ and all the ordinates, then apply endpoint weights of one and interior weights of two before multiplying by half the step. Assess overestimation or underestimation separately using curvature.",
+        "solution.commonErrorCauses.0": "Count the middle ordinate only once. In the equally spaced trapezium rule, each interior ordinate has weight $2$.",
+        "solution.commonErrorCauses.1": "Guess the error direction from the numerical estimate. Check curvature: chords above the curve give an overestimate, while chords below it give an underestimate.",
+        "solution.correctSolution": "Given:\n- The trapezium rule with two equal strips is used to estimate $\\int_0^2 x^2\\,dx$. Which row gives the estimate and the direction of the error?\n\nSolution steps:\n1. With two equal strips on $[0,2]$, $h=1$ and the ordinates are $0,1,4$.\n2. The trapezium estimate is $\\tfrac h2(0+2\\cdot1+4)=3$.\n3. Since $x^2$ is strictly convex, its chords lie above the curve, so the estimate is an overestimate.\n\nOption check:\n- A ($2$, an underestimate): omits the entire contribution of the middle ordinate and gives the wrong error direction.\n- B ($3$, an overestimate): matches the estimate $3$ and the overestimate implied by convexity.\n- C ($4$, an overestimate): uses an incorrect weighted sum.\n- D ($8/3$, exact): gives the exact integral rather than the trapezium estimate.\n- E ($3$, an underestimate): has the correct estimate but reverses the error direction.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-EDE79BA58A82",
+      "sourceHash": "d6af9d006f3922ba875241ca03828bea88b6437a83d009c5e971bfc5fe766a28",
+      "cn": {
+        "content.title": "在三角形 $ABC$ 中，$A=30^\\circ$、$a=5$、$b=8$，且 $B$ 为钝角。求 $c$。",
+        "content.blocks.0.text": "在三角形 $ABC$ 中，$A=30^\\circ$、$a=5$、$b=8$，且 $B$ 为钝角。求 $c$。",
+        "solution.correctSolution": "已知条件:\n- 三角形 $ABC$ 中，$A=30^\\circ$、$a=5$、$b=8$，且 $B$ 为钝角。求 $c$。\n\n解题步骤:\n1. 对 $A=30^\\circ$ 使用余弦定理：$5^2=8^2+c^2-2(8)c\\cos30^\\circ$。\n2. 得到 $c^2-8\\sqrt3c+39=0$，因此 $c=4\\sqrt3\\pm3$。\n3. $B$ 为钝角要求 $\\cos B<0$，只有 $c=4\\sqrt3-3$ 满足。\n\n选项核对:\n- A：对应 $4\\sqrt3-3$。\n- B：照抄边 $b$，得到 $8$。\n- C：候选 $3\\sqrt3-2$ 不满足由已知边、角列出的余弦定理方程。\n- D：选择了对应 $B$ 为锐角的另一分支，得到 $4\\sqrt3+3$。\n- E：候选 $5$ 不满足已知边、角关系，不能因一条已知边长就断言它与所求边相等。\n\n结论:\n因此答案为 A。",
+        "solution.examFocus": "正弦/余弦定理与三角形面积：正确使用三角公式、图像周期和对称性，并保留角度范围。",
+        "solution.reviewGuidance": "先标出边角对应或一个周期内的关键点，再使用公式。求出候选角后按题目范围、象限和对称性逐一筛选。",
+        "solution.commonErrorCauses.0": "在正弦定理或余弦定理中打乱了边角对应。\n先把每条边与其对角配对。",
+        "solution.commonErrorCauses.1": "求出一个三角函数值后漏掉同范围内的另一个角。\n结合象限和周期列全解。"
+      },
+      "en": {
+        "solution.examFocus": "Sine and cosine rules and triangle area: apply the trigonometric formulae while retaining the required angle range.",
+        "solution.reviewGuidance": "Match each side to its opposite angle before applying a formula. After finding possible angles, check the stated ranges, quadrants and any symmetry to select the valid cases.",
+        "solution.commonErrorCauses.0": "Mix up the side-angle correspondence in the sine or cosine rule. Pair every side with its opposite angle first.",
+        "solution.commonErrorCauses.1": "Find one angle from a trigonometric value but overlook another possible angle in the allowed range. Use the relevant quadrants and periods to enumerate all cases.",
+        "solution.correctSolution": "Given:\n- In triangle $ABC$, $A=30^\\circ$, $a=5$, $b=8$, and $B$ is obtuse. What is $c$?\n\nSolution steps:\n1. Apply the cosine rule at $A=30^\\circ$: $5^2=8^2+c^2-2(8)c\\cos30^\\circ$.\n2. This gives $c^2-8\\sqrt3c+39=0$, so $c=4\\sqrt3\\pm3$.\n3. The obtuse-angle condition at $B$ requires $\\cos B<0$; only $c=4\\sqrt3-3$ satisfies it.\n\nOption check:\n- A: matches $4\\sqrt3-3$.\n- B: copies side $b$, giving $8$.\n- C: The candidate $3\\sqrt3-2$ does not satisfy the cosine-rule equation determined by the known sides and angle.\n- D: uses the acute value of $B$, giving $4\\sqrt3+3$.\n- E: The candidate $5$ fails the given side-angle relationship; one known side alone does not justify equal side lengths.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-F178AD12FD1B",
+      "sourceHash": "a25b262f5971a7b353375fe15457932458a1817c0f464662200fb67eda8cce9c",
+      "cn": {
+        "content.title": "某二次方程的实根 $r,s$ 满足 $rs=4$。\n下列哪个陈述可能成立，但并非必然成立？",
+        "content.blocks.0.text": "某二次方程的实根 $r,s$ 满足 $rs=4$。\n下列哪个陈述可能成立，但并非必然成立？",
+        "content.options.2.text": "$r\\ne0$ 且 $s\\ne0$",
+        "solution.examFocus": "利用满足条件的实例与反例，区分必然、可能但不必然及不可能的结论。",
+        "solution.reviewGuidance": "先列出固定乘积的必然后果，再用一组可行根证明所选陈述可能成立，用另一组可行根证明它并不必然成立。不能把必然真命题误选为仅可能成立的陈述。",
+        "solution.commonErrorCauses.0": "选中固定乘积必然推出的性质，没有区分“必然成立”与“可能但非必然”。",
+        "solution.commonErrorCauses.1": "只找到一个支持实例就认定结论必然成立，没有再构造仍满足乘积条件的反例。",
+        "solution.correctSolution": "已知条件:\n- 二次方程的实根 $r,s$ 满足 $rs=4$。求可能成立但并非必然成立的陈述。\n\n解题步骤:\n1. 由于 $rs=4>0$，两根同号且均非零，同时 $r^2s^2=16$；这些结论均必然成立。\n2. $r+s=4$ 在 $r=s=2$ 时成立，但并不必然成立，例如可取 $r=1$ 和 $s=4$。\n3. $r+s=0$ 在 $rs=4$ 时不可能成立，因此所求陈述唯一确定。\n\n选项核对:\n- A：$rs>0$ 是固定乘积的必然后果，不符合“并非必然”的要求。\n- B：对应 $r+s=4$。\n- C：$r\\ne0$ 且 $s\\ne0$ 必然成立，并非仅可能成立。\n- D：$r+s=0$ 与已知正乘积不相容，不可能成立。\n- E：$r^2s^2=16$ 是固定乘积的必然后果。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Use examples and counterexamples to distinguish guaranteed, possible but not guaranteed, and impossible conclusions.",
+        "solution.reviewGuidance": "Identify the necessary consequences of the fixed product first. Use one admissible root pair to show that the chosen statement can hold and another to show that it need not hold. A necessarily true statement does not meet the requirement of being possible but not guaranteed.",
+        "solution.commonErrorCauses.0": "Choose a necessary consequence of the fixed product without distinguishing necessity from mere possibility.",
+        "solution.commonErrorCauses.1": "Treat one supporting example as a proof of necessity instead of seeking an admissible counterexample.",
+        "solution.correctSolution": "Given:\n- The real roots $r,s$ of a quadratic satisfy $rs=4$.\nWhich statement can be true but need not be true?\n\nSolution steps:\n1. Since $rs=4>0$, the roots have the same sign, neither is zero, and $r^2s^2=16$; these statements must hold.\n2. $r+s=4$ can hold when $r=s=2$, but it need not hold, for example when $r=1$ and $s=4$.\n3. $r+s=0$ is impossible when $rs=4$, so the required statement is identified uniquely.\n\nOption check:\n- A: The statement $rs>0$ must hold from the fixed product, so it fails the requirement that it need not be true.\n- B: matches $r+s=4$.\n- C: The conditions $r\\ne0$ and $s\\ne0$ must hold, rather than merely being possible.\n- D: chooses an impossible statement, giving $r+s=0$.\n- E: chooses a consequence of the fixed product, giving $r^2s^2=16$.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-F182588DBEEC",
+      "sourceHash": "8e05c353e72c4c91b8d58316bd1fb3fd0161454d525cc5932ce46b2e256dc044",
+      "cn": {
+        "content.title": "某二次函数在固定区间上，用一个及两个等宽小区间的复合梯形法所得估计值分别为 $T_1=18$ 和 $T_2=15$。求积分的精确值。",
+        "content.blocks.0.text": "某二次函数在固定区间上，用一个及两个等宽小区间的复合梯形法所得估计值分别为 $T_1=18$ 和 $T_2=15$。求积分的精确值。",
+        "solution.correctSolution": "已知条件:\n- 固定区间上二次函数的单区间及双区间梯形估计分别为 $T_1=18$ 和 $T_2=15$。求积分精确值。\n\n解题步骤:\n1. 二次函数的梯形误差严格按 $h^2$ 缩放。误差与 $h^2$ 成正比，因此 $T_1-I=4(T_2-I)$。\n2. 单区间误差为双区间误差的四倍，故 $18-I=4(15-I)$，得到 $3I=42$，即 $I=14$。\n3. 解该一次方程即可得到精确积分。\n   ※ 利用二次函数梯形误差与步长平方成正比的精确关系求积分。\n\n选项核对:\n- C：对应 $14$。\n- A：从较细估计中再次减去两次估计之差，得到 $12$。\n- B：候选 $13$ 使两误差为5和2，比例并非四比一。\n- D：将较细网格估计直接当作精确值，得到 $15$。\n- E：候选 $16$ 使两误差异号，不符合固定二次函数的梯形误差关系。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.1": "误差应按 $h^2$ 缩放；候选 $13$ 对应的两误差为5和2，并非所需的四比一。",
+        "solution.commonErrorCauses.3": "候选 $16$ 对应的两误差异号，不满足同一二次函数的梯形误差缩放关系。",
+        "solution.examFocus": "梯形法误差阶外推",
+        "solution.reviewGuidance": "利用二次函数梯形误差与步长平方成正比，建立粗细网格误差关系求精确积分。数值积分题先确认步长和端点权重；涉及误差时依据函数形状或误差阶判断高估、低估与收敛方向。",
+        "solution.commonErrorCauses.0": "在两估计之差上再做一次无依据的相减，\n因此得到 $12$。",
+        "solution.commonErrorCauses.2": "把较细网格估计当作精确积分，\n因此得到 $15$。"
+      },
+      "en": {
+        "solution.examFocus": "Extrapolating with the order of the trapezium-rule error",
+        "solution.reviewGuidance": "For a quadratic, trapezium error is proportional to the square of the step. Relate coarse- and fine-grid errors to obtain the exact integral. Check the spacing and endpoint weights first; use curvature or the error order to assess the direction of error and convergence.",
+        "solution.commonErrorCauses.0": "Subtract the difference between the estimates from the finer estimate once more, obtaining $12$.",
+        "solution.commonErrorCauses.1": "The errors must scale with $h^2$; the candidate $13$ gives errors 5 and 2, which are not in the required four-to-one ratio.",
+        "solution.commonErrorCauses.2": "Treat the finer-grid estimate as exact, obtaining $15$.",
+        "solution.commonErrorCauses.3": "The candidate $16$ gives errors of opposite signs, inconsistent with the trapezium-error scaling for the same quadratic.",
+        "solution.correctSolution": "Given:\n- For a quadratic function on a fixed interval, the composite trapezium estimates with one and two equal strips are $T_1=18$ and $T_2=15$. Determine the exact value of the integral.\n\nSolution steps:\n1. Use the exact $h^2$ trapezium-error scaling for a quadratic. For a quadratic, the trapezium error is proportional to $h^2$, so $T_1-I=4(T_2-I)$.\n2. Relate the one-strip error to four times the two-strip error. Hence $18-I=4(15-I)$, giving $3I=42$ and $I=14$.\n3. Solve the resulting linear equation for the exact integral.\n   ※ For a quadratic, the trapezium error is exactly proportional to the square of the step. Relate the coarse and fine errors to recover the exact integral.\n\nOption check:\n- C: matches $14$.\n- A: subtract the two estimates once more, which produces $12$.\n- B: The candidate $13$ gives errors 5 and 2 rather than the required four-to-one ratio.\n- D: treat the finer estimate as exact, which produces $15$.\n- E: The candidate $16$ gives errors of opposite signs and fails the quadratic trapezium-error relation.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-F4375693BFC7",
+      "sourceHash": "edf0f53c69f928886d4af4b0612746d3d62647c35827fc5fc36cb4b9fda50f19",
+      "cn": {
+        "content.title": "对实数 $k$，一名学生考虑方程 $3^x-3^{k-x}=2$。他令 $t=3^x$，并认为所得二次方程有两个实根，所以有两个实数 $x$。下列哪个判断正确？",
+        "content.blocks.0.text": "对实数 $k$，一名学生考虑方程 $3^x-3^{k-x}=2$。他令 $t=3^x$，并认为所得二次方程有两个实根，所以有两个实数 $x$。下列哪个判断正确？",
+        "content.options.0.text": "应作代换 $t=x^3$。",
+        "content.options.1.text": "二次方程一根为正、一根为负，因此只有一根能等于 $3^x$。",
+        "content.options.2.text": "对每个 $k$，判别式均为负。",
+        "content.options.3.text": "只有当 $k>0$ 时，两根才都为正。",
+        "content.options.4.text": "当 $k=0$ 时，方程无解。",
+        "solution.correctSolution": "已知条件:\n- 对实数 $k$，学生考虑方程 $3^x-3^{k-x}=2$，令 $t=3^x$ 后根据二次方程的两个实根，断言有两个实数 $x$。判断错误所在。\n\n解题步骤:\n1. 令 $t=3^x$，将 $3^{k-x}$ 写成 $3^k/t$，得到 $t^2-2t-3^k=0$。\n2. 解方程 $t^2-2t-3^k=0$，其根为 $1\\pm\\sqrt{1+3^k}$。\n3. 必须保留条件 $t>0$。由于 $3^k>0$，带负号的根为负，带正号的根为正。\n4. 学生遗漏了代换变量的可取条件。由于 $t=3^x$ 必须为正，恰有一个实数 $x$，对每个实数 $k$ 皆如此。\n   ※ 不仅要检查二次方程的判别式，还须用指数变量恒正的条件排除负根。\n\n选项核对:\n- B：二次方程一正根一负根，只有正根可等于 $3^x$。\n- A：误把指数代换换成无关的三次代换，提出 $t=x^3$。\n- C：尽管 $4+4\\cdot3^k>0$，仍错误声称对每个 $k$ 判别式都为负。\n- D：只按 $k$ 的符号判断根的正负，误认为仅当 $k>0$ 时两根都为正。\n- E：在 $k=0$ 时排除了仍然有效的正根，误认为 $k=0$ 时无解。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "把指数代换误换为无关的 $t=x^3$，提出错误代换 $t=x^3$。",
+        "solution.commonErrorCauses.1": "判别式始终为正，却错误断言对所有 $k$ 都为负。",
+        "solution.commonErrorCauses.2": "只按 $k$ 的符号判断根的正负，忽略根式始终大于 $1$，误认为 $k>0$ 时两根才都为正。",
+        "solution.commonErrorCauses.3": "在 $k=0$ 时排除仍存在的正根，误认为 $k=0$ 时方程无解。",
+        "solution.examFocus": "指数代换的可行根判断",
+        "solution.reviewGuidance": "代换后不仅看判别式，还要用指数变量恒正筛掉负的代数根。指数方程先统一底数或代换为正变量；得到代数根后必须回到指数变量的正值条件筛选。"
+      },
+      "en": {
+        "solution.examFocus": "Checking admissible roots after an exponential substitution",
+        "solution.reviewGuidance": "After substitution, check more than the discriminant: the exponential variable is always positive, so reject negative algebraic roots. Use a common base or substitute a positive variable, then enforce its positivity when selecting roots.",
+        "solution.commonErrorCauses.0": "Replace the exponential substitution by an unrelated $t=x^3$, proposing the incorrect substitution $t=x^3$.",
+        "solution.commonErrorCauses.1": "Claim that the discriminant is negative for every $k$, even though it is always positive.",
+        "solution.commonErrorCauses.2": "Judge the root signs using only the sign of $k$, overlooking that the square root always exceeds $1$, and claim that both roots are positive only when $k>0$.",
+        "solution.commonErrorCauses.3": "Discard the valid positive root at $k=0$ and claim that no solution exists when $k=0$.",
+        "solution.correctSolution": "Given:\n- For real $k$, a student considers $3^x-3^{k-x}=2$. They set $t=3^x$ and argue that the resulting quadratic has two real roots, so there are two real values of $x$. Which diagnosis is correct?\n\nSolution steps:\n1. Set $t=3^x$ and rewrite $3^{k-x}$ as $3^k/t$. The substitution gives $t^2-2t-3^k=0$.\n2. Obtain and solve $t^2-2t-3^k=0$. Its roots are $1\\pm\\sqrt{1+3^k}$.\n3. Apply the answer-critical condition $t>0$. Since $3^k>0$, the minus root is negative and the plus root is positive.\n4. Identify the student's precise admissibility error. Because $t=3^x$ must be positive, there is exactly one real $x$ for every real $k$.\n   ※ After substitution, check more than the discriminant: the exponential variable is always positive, so discard the negative algebraic root.\n\nOption check:\n- B: correctly states: The quadratic has one positive and one negative root, so exactly one root can equal $3^x$.\n- A: replace the exponential substitution with an unrelated cubic one, giving the incorrect statement: The substitution should be $t=x^3$.\n- C: claim a negative discriminant despite $4+4\\cdot3^k>0$, giving the incorrect statement: The discriminant is negative for every $k$.\n- D: make positivity depend only on the sign of $k$, giving the incorrect statement: Both roots are positive only when $k>0$.\n- E: reject the valid positive root at $k=0$, giving the incorrect statement: The equation has no solution when $k=0$.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-F47A0B0409AF",
+      "sourceHash": "a2be729f629a9b842fd7a7321de29c0b074cd4a058c41c16a8ff49f7c9e64bf0",
+      "cn": {
+        "content.title": "正数 $x,y$ 满足 $x+y=18$。求 $xy$ 的最大值。",
+        "content.blocks.0.text": "正数 $x,y$ 满足 $x+y=18$。求 $xy$ 的最大值。",
+        "solution.examFocus": "在正数定和条件下，通过配方求乘积上界，并验证等号可以取到。",
+        "solution.reviewGuidance": "先利用和固定消去一个变量，记录其正值范围，再把乘积配成常数减去平方。由平方非负得到上界后，必须检查等号条件是否满足原题；仅得到一个可行但较小的乘积不能说明最大值。",
+        "solution.commonErrorCauses.0": "把某一组可行正数的乘积直接作为最大值，没有与等分时的乘积比较。",
+        "solution.commonErrorCauses.1": "得到上界后没有检查等号能否在原来的正数范围内取到。",
+        "solution.correctSolution": "已知条件:\n- 正数 $x,y$ 满足 $x+y=18$。求 $xy$ 的最大值。\n\n解题步骤:\n1. 由和固定得 $y=18-x$，正数条件要求 $0<x<18$。\n2. 代入乘积，得 $xy=x(18-x)=18x-x^2$。\n3. 配方得 $xy=81-(x-9)^2\\le81$。\n4. 等号在 $x=9$ 时成立。此时 $y=18-9=9$，两数均为正，所以上界 $81$ 可以取到。\n5. 可取到的最大值 $81$ 对应C。\n\n选项核对:\n- A：$80$ 可以取到，但小于81，并非最大值。\n- B：$72$ 可以取到，但小于81，并非最大值。\n- C：对应 $81$。\n- D：$90$ 超过配方所得上界，无法取到。\n- E：$162$ 超过配方所得上界，无法取到。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Find the maximum product of positive numbers with a fixed sum by completing the square, and verify that equality is attainable.",
+        "solution.reviewGuidance": "Use the fixed sum to eliminate one variable and record its positive range. Write the product as a constant minus a square. After finding the upper bound, verify the equality case in the original domain; one feasible smaller product does not establish a maximum.",
+        "solution.commonErrorCauses.0": "Treat the product of one feasible positive pair as the maximum without comparing it with the equal-split case.",
+        "solution.commonErrorCauses.1": "Find an upper bound but fail to check whether its equality case belongs to the original positive domain.",
+        "solution.correctSolution": "Given:\n- Positive numbers $x,y$ satisfy $x+y=18$. What is the maximum value of $xy$?\n\nSolution steps:\n1. Rearrange the fixed-sum condition as $y=18-x$. Positivity gives $0<x<18$.\n2. Substitute into the product: $xy=x(18-x)=18x-x^2$.\n3. Complete the square: $xy=81-(x-9)^2\\le81$.\n4. Equality holds at $x=9$. Then $y=18-9=9$, and both values are positive, so the upper bound $81$ is attained.\n5. The attained maximum $81$ matches option C.\n\nOption check:\n- A: The value $80$ is attainable but is below 81, so it is not the maximum.\n- B: The value $72$ is attainable but is below 81, so it is not the maximum.\n- C: matches $81$.\n- D: The value $90$ exceeds the upper bound from completing the square and cannot be attained.\n- E: The value $162$ exceeds the upper bound from completing the square and cannot be attained.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-F7F5360E54CB",
+      "sourceHash": "a4a643878e2323aedcd53f8b383ff5168bba5b5643c2f9c09c8c8c0896406685",
+      "cn": {
+        "content.title": "某可导函数满足 $f'(x)=(x+2)(x-1)$。\n下列哪个陈述正确？",
+        "content.blocks.0.text": "某可导函数满足 $f'(x)=(x+2)(x-1)$。\n下列哪个陈述正确？",
+        "content.options.0.text": "两个驻点都不是极值点",
+        "content.options.1.text": "$f$ 在两个驻点处均有极小值",
+        "content.options.2.text": "$f$ 在 $x=-2$ 处有局部极大值，在 $x=1$ 处有局部极小值",
+        "content.options.3.text": "$f$ 在两个驻点处均有极大值",
+        "content.options.4.text": "$f$ 在 $x=-2$ 处有局部极小值，在 $x=1$ 处有局部极大值",
+        "solution.correctSolution": "已知条件:\n- 某可导函数满足 $f'(x)=(x+2)(x-1)$。判断哪个陈述正确。\n\n解题步骤:\n1. 驻点的横坐标为 $x=-2$ 和 $x=1$。\n2. 在由这两点分成的三个区间上，(x+2)(x−1)的符号依次为正、负、正。因此f在−2处由递增变为递减，在1处由递减变为递增。\n3. 所以f在−2处有局部极大值，在1处有局部极小值，选C。\n\n选项核对:\n- A：把 $f'$ 的单根当作驻点拐点，误认为两个驻点都不是极值点。\n- B：只使用 $f'=0$，误认为 $f$ 在两点处均有极小值。\n- C：$f$ 在 $x=-2$ 处有局部极大值，在 $x=1$ 处有局部极小值。\n- D：忽略导数的符号变化，误认为 $f$ 在两点处均有极大值。\n- E：将导数的符号变化方向颠倒，认为 $f$ 在 $x=-2$ 处有极小值、在 $x=1$ 处有极大值。\n\n结论:\n因此答案为 C。",
+        "solution.examFocus": "导数应用：把切线、法线、驻点或最值条件准确转成导数方程。",
+        "solution.reviewGuidance": "先写导数和题干对应的几何含义，再列参数方程。求得候选值后代回切线、驻点或单调性条件，范围不符的值直接排除。",
+        "solution.commonErrorCauses.0": "求出导数后没有把题干中的切线、法线或驻点条件写成方程。\n导数值必须与题干给出的几何条件相连。",
+        "solution.commonErrorCauses.1": "得到参数候选值后没有代回原条件。\n重点检查定义域、正负和是否存在两个不同驻点。"
+      },
+      "en": {
+        "solution.examFocus": "Applications of derivatives: translate tangent, normal, stationary-point or extremum conditions into derivative equations.",
+        "solution.reviewGuidance": "Write the derivative and the geometric meaning of each condition before forming equations. Check candidates against the original tangent, stationarity or monotonicity requirements and reject values outside the allowed domain.",
+        "solution.commonErrorCauses.0": "Differentiate without expressing the stated tangent, normal or stationary-point condition as an equation. Connect derivative values to the given geometric conditions.",
+        "solution.commonErrorCauses.1": "Accept candidate parameter values without checking the original conditions. Check the domain, signs and any requirement for distinct stationary points.",
+        "solution.correctSolution": "Given:\n- A differentiable function satisfies $f'(x)=(x+2)(x-1)$.\nWhich statement is correct?\n\nSolution steps:\n1. The critical points are $x=-2$ and $x=1$.\n2. Because (x+2)(x-1) has signs +,-,+ across the three intervals, f changes from increasing to decreasing at -2 and from decreasing to increasing at 1.\n3. Thus f has a local maximum at -2 and a local minimum at 1, so choose C.\n\nOption check:\n- A: treats simple roots of $f'$ as stationary inflections, leading to the incorrect claim that neither stationary point is an extremum.\n- B: uses only $f'=0$, leading to the incorrect claim that $f$ has minima at both points.\n- C: is correct: $f$ has a local maximum at $x=-2$ and a local minimum at $x=1$.\n- D: ignores the sign changes, leading to the incorrect claim that $f$ has maxima at both points.\n- E: reverses the derivative transitions, leading to the incorrect claim that $f$ has a local minimum at $x=-2$ and a local maximum at $x=1$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-F897CE51A48A",
+      "sourceHash": "1f5346760bce129662bbeb1663eaf01189bc3505d434273abbfa76ce4996abc1",
+      "cn": {
+        "content.title": "求 $x$，已知 $16^x=8\\sqrt2$。",
+        "content.blocks.0.text": "求 $x$，已知 $16^x=8\\sqrt2$。",
+        "solution.correctSolution": "已知条件:\n- 求 $x$，已知 $16^x=8\\sqrt2$。\n\n解题步骤:\n1. 将两边写成以 $2$ 为底的幂：$16^x=2^{4x}$，且 $8\\sqrt2=2^{7/2}$。\n2. 比较指数并解 $4x=7/2$。由 $4x=7/2$ 得 $x=7/8$。\n\n选项核对:\n- C：对应 $\\dfrac78$。\n- A：误用指数 $5/2$ 表示 $8\\sqrt2$，得到 $\\dfrac58$。\n- B：目标指数为 $7/2$；若把右侧漏写根号因子而只保留 $2$ 的三次幂，再除以左侧指数系数 $4$，会误得 $\\dfrac34$。\n- D：将精确值粗略取为 $1$，得到 $1$。\n- E：左侧指数应为 $4$ 乘以 $x$；候选 $\\dfrac98$ 使指数为四点五，与三点五不符。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.1": "目标指数是 $\\frac72$；若忽略根号因子、把右侧只写成 $2$ 的三次幂，再除以左侧指数系数 $4$，会误得 $\\dfrac34$。",
+        "solution.commonErrorCauses.3": "必须保留 $16^x=2^{4x}$ 的指数乘法关系；候选 $\\dfrac98$ 使指数为四点五，与右侧的三点五不符。",
+        "solution.examFocus": "指数统一底数",
+        "solution.reviewGuidance": "把两边都写成同一底数的幂，严格比较指数并解线性方程。指数方程先统一底数或代换为正变量；得到代数根后必须回到指数变量的正值条件筛选。",
+        "solution.commonErrorCauses.0": "把 $8\\sqrt2$ 的指数误写成 $\\frac52$，\n因此得到 $\\dfrac58$。",
+        "solution.commonErrorCauses.2": "把精确分数指数四舍五入为 $1$，\n因此得到 $1$。"
+      },
+      "en": {
+        "solution.examFocus": "Using a common base in an exponential equation",
+        "solution.reviewGuidance": "Write both sides as powers of the same base, equate their exponents and solve the linear equation. For exponential substitutions, remember to reject any algebraic root that violates positivity.",
+        "solution.commonErrorCauses.0": "Miswrite the exponent of $8\\sqrt2$ as $\\frac52$, obtaining $\\dfrac58$.",
+        "solution.commonErrorCauses.1": "The target exponent is $\\frac72$. Omitting the square-root factor and using only the third power of $2$, then dividing by the left exponent coefficient $4$, incorrectly gives $\\dfrac34$.",
+        "solution.commonErrorCauses.2": "Round the exact fractional result to $1$, obtaining $1$.",
+        "solution.commonErrorCauses.3": "Retain the multiplication of exponents in $16^x=2^{4x}$; the candidate $\\dfrac98$ gives exponent four and a half rather than the required three and a half.",
+        "solution.correctSolution": "Given:\n- Determine $x$ if $16^x=8\\sqrt2$.\n\nSolution steps:\n1. Express both sides as powers of $2$. Write $16^x=2^{4x}$ and $8\\sqrt2=2^{7/2}$.\n2. Equate exponents and solve $4x=7/2$. Hence $4x=7/2$ and $x=7/8$.\n\nOption check:\n- C: matches $\\dfrac78$.\n- A: use exponent $5/2$ for $8\\sqrt2$, which produces $\\dfrac58$.\n- B: The target exponent is $7/2$. Omitting the square-root factor and retaining only the third power of $2$, then dividing by the left exponent coefficient $4$, incorrectly gives $\\dfrac34$.\n- D: round the exact exponent to $1$, which produces $1$.\n- E: The left exponent is $4$ multiplied by $x$; the candidate $\\dfrac98$ gives four and a half rather than three and a half.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-FF91C4698B9A",
+      "sourceHash": "0b0cd1c96e2d6b04303df4642a2f05b2d6216a7be08742fa0c4f89bcb66e8b68",
+      "cn": {
+        "content.title": "一个圆位于 $y$ 轴右侧并与之相切，圆心在 $x$ 轴上，且经过点 $(8,6)$。下列哪个是该圆的方程？",
+        "content.blocks.0.text": "一个圆位于 $y$ 轴右侧并与之相切，圆心在 $x$ 轴上，且经过点 $(8,6)$。下列哪个是该圆的方程？",
+        "solution.correctSolution": "已知条件:\n- 圆位于 $y$ 轴右侧并与之相切，圆心在 $x$ 轴上，且经过点 $(8,6)$。求圆的方程。\n\n解题步骤:\n1. 由相切条件将圆心写为 $(r,0)$。圆与 $y$ 轴相切，若半径为 $r$，则右侧圆的圆心为 $(r,0)$。\n2. 从圆心 $(r,0)$ 到已知点 $(8,6)$ 的距离平方等于 $r^2$。过点 $(8,6)$ 要求 $(8-r)^2+36=r^2$，因此 $r=25/4$。\n3. 解 $100-16r=0$ 并写圆方程，得 $(x-25/4)^2+y^2=625/16$。\n   ※ 用半径表示圆心，再由过定点条件确定半径。\n\n选项核对:\n- A：对应 $\\left(x-\\dfrac{25}{4}\\right)^2+y^2=\\dfrac{625}{16}$。\n- B：右端误用半径 $r$ 而非半径平方 $r^2$，得到 $\\left(x-\\dfrac{25}{4}\\right)^2+y^2=\\dfrac{25}{4}$。\n- C：擅自把精确半径改成相邻半整数，得到 $\\left(x-\\dfrac{13}{2}\\right)^2+y^2=\\dfrac{169}{4}$，不再经过定点。\n- D：仅利用圆上点 $(8,6)$ 构造 $(x-8)^2+y^2=36$，但该圆的圆心为(8,0)、半径为6，不与纵轴相切。\n- E：不能凭 $3$-$4$-$5$ 数组猜半径；候选 $(x-5)^2+y^2=25$ 虽与纵轴相切，却不经过给定点。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.2": "仅利用圆上点 $(8,6)$ 构造候选圆 $(x-8)^2+y^2=36$，未检查其圆心到纵轴的距离8与半径6不相等。",
+        "solution.commonErrorCauses.3": "套用 $3$-$4$-$5$ 数组猜半径；候选 $(x-5)^2+y^2=25$ 虽满足相切，却不满足过定点条件。",
+        "solution.examFocus": "与坐标轴相切的圆",
+        "solution.reviewGuidance": "用半径表示圆心坐标，再由已知点到圆心的距离等于半径建立方程。圆与切线题先确定圆心和半径方向；切点处半径是切线的法向量，方程必须同时通过切点。",
+        "solution.commonErrorCauses.0": "圆方程右端写成半径 $r$ 而不是半径平方 $r^2$，\n因此得到 $\\left(x-\\dfrac{25}{4}\\right)^2+y^2=\\dfrac{25}{4}$。",
+        "solution.commonErrorCauses.1": "把精确半径擅自取成相邻半整数，\n破坏过定点条件，因此得到 $\\left(x-\\dfrac{13}{2}\\right)^2+y^2=\\dfrac{169}{4}$。"
+      },
+      "en": {
+        "solution.examFocus": "A circle tangent to a coordinate axis",
+        "solution.reviewGuidance": "Express the centre in terms of the radius, then equate the distance from the given point to the radius. Identify the centre and radius direction first; the radius at a point of tangency is normal to the tangent, and any tangent equation must pass through that point.",
+        "solution.commonErrorCauses.0": "Use radius $r$ rather than squared radius $r^2$ on the right, obtaining $\\left(x-\\dfrac{25}{4}\\right)^2+y^2=\\dfrac{25}{4}$.",
+        "solution.commonErrorCauses.1": "Replace the exact radius by a nearby half-integer, losing the given-point condition and obtaining $\\left(x-\\dfrac{13}{2}\\right)^2+y^2=\\dfrac{169}{4}$.",
+        "solution.commonErrorCauses.2": "Use the given point $(8,6)$ to form the candidate $(x-8)^2+y^2=36$, but fail to check that its centre’s distance 8 from the vertical axis differs from its radius 6.",
+        "solution.commonErrorCauses.3": "Guess the radius using the $3$-$4$-$5$ triple; the candidate $(x-5)^2+y^2=25$ is tangent to the axis but does not pass through the given point.",
+        "solution.correctSolution": "Given:\n- A circle lies to the right of the $y$-axis, is tangent to it, has centre on the $x$-axis, and passes through $(8,6)$. Which is its equation?\n\nSolution steps:\n1. Represent the centre as $(r,0)$ using tangency to the $y$-axis. If the radius is $r$, tangency and the stated side put the centre at $(r,0)$.\n2. Equate the squared distance from $(r,0)$ to $(8,6)$ to $r^2$. Passing through $(8,6)$ gives $(8-r)^2+36=r^2$, so $r=25/4$.\n3. Solve $100-16r=0$ and write the circle equation. Hence the equation is $(x-25/4)^2+y^2=625/16$.\n   ※ Write the centre coordinates in terms of the radius, then equate the distance from the given point to the radius.\n\nOption check:\n- A: matches $\\left(x-\\dfrac{25}{4}\\right)^2+y^2=\\dfrac{625}{16}$.\n- B: use $r$ instead of $r^2$ on the right-hand side, which produces $\\left(x-\\dfrac{25}{4}\\right)^2+y^2=\\dfrac{25}{4}$.\n- C: round the exact radius to a nearby half-integer, which produces $\\left(x-\\dfrac{13}{2}\\right)^2+y^2=\\dfrac{169}{4}$.\n- D: The candidate based on the given point $(8,6)$, namely $(x-8)^2+y^2=36$, has centre (8,0) and radius 6, so it is not tangent to the vertical axis.\n- E: The $3$-$4$-$5$ triple cannot justify the radius: $(x-5)^2+y^2=25$ is tangent to the axis but misses the given point.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "TMUA-2025-P1-Q01-LR1",
+      "sourceHash": "687cfef326cd6919edfdb161bd66f2edaf7d84ebddad5b58bcba3635e19cfe0e",
+      "cn": {
+        "content.title": "某非常数等差数列的第1、第4及第9项依次为一个等比数列的前三项。",
+        "content.blocks.0.text": "某非常数等差数列的第1、第4及第9项依次为一个等比数列的前三项。",
+        "content.blocks.1.text": "求该等比数列的公比。",
+        "solution.correctSolution": "已知条件:\n- 某非常数等差数列的第1、第4及第9项依次为等比数列的前三项，求等比数列的公比。\n\n解题步骤:\n1. 设等差数列首项为 $a$、非零公差为 $d$，则第 $n$ 项为 $a+(n-1)d$。\n2. 第1、第4及第9项依次为 $a$、$a+3d$ 和 $a+8d$。\n3. 连续三个等比数列项中，中项的平方等于相邻两项之积，因此 $(a+3d)^2=a(a+8d)$。\n4. 展开得 $a^2+6ad+9d^2=a^2+8ad$，即 $d(9d-2a)=0$。由于 $d\\ne0$，所以 $a=9d/2$。\n5. 公比为 $(a+3d)/a=(9d/2+3d)/(9d/2)=5/3$，选C。\n\n核验:\n- 取 $d=2$，抽出的三项为 $9,15,25$，相邻两项之比均为 $5/3$。\n\n选项核对:\n- C：正确，为 $\\frac{5}{3}$。\n- A：公比 $1$ 会使抽出的三项相等，迫使 $d=0$，与非常数条件矛盾。\n- B：若公比为 $3/2$，由 $(a+3d)/a=3/2$ 得 $a=6d$，不符合等比条件推出的 $a=9d/2$。\n- D：公比 $7/4$ 会从第一个比值得到 $a=4d$，此时第二个比值为 $(a+8d)/(a+3d)=12/7\\ne7/4$。\n- E：公比 $2$ 先给出 $a=3d$（由 $a+3d=2a$），等差数列抽出的第三项为 $11d$，而等比关系要求 $12d$。\n- F：公比 $3$ 给出 $a=3d/2$，之后的比值为 $(a+8d)/(a+3d)=19/9$，并非 $3$。\n\n结论:\n因此答案为 C。",
+        "solution.examFocus": "等差数列抽取项与等比中项关系",
+        "solution.reviewGuidance": "把等差数列的第 $1,4,9$ 项写成 $a,a+3d,a+8d$，再用等比数列中项平方关系。约去公差前必须保留“非恒定”条件，并用所得比例构造一组数值回代。",
+        "solution.commonErrorCauses.0": "选项 A：把公比取为 $1$ 会迫使 $d=0$，\n与非恒定条件冲突。",
+        "solution.commonErrorCauses.1": "选项 B：只用前两项比值会得到 $a=6d$，\n但它不满足三项的中项平方关系。",
+        "solution.commonErrorCauses.2": "选项 D：令首个比值为 $7/4$ 后，\n第二个比值变成 $12/7$，两者不等。",
+        "solution.commonErrorCauses.3": "选项 E：把公比取 $2$ 时，\n第三项按等比应为 $12d$，而等差抽取项是 $11d$。",
+        "solution.commonErrorCauses.4": "选项 F：由首比值 $3$ 推出的第二比值为 $19/9$，\n没有继续核对第三项。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Selected terms of an arithmetic sequence and the geometric-mean relation",
+        "solution.reviewGuidance": "Write the $1,4,9$ terms of the arithmetic sequence as $a,a+3d,a+8d$, then apply the squared-middle-term relation for a geometric sequence. Retain the non-constant condition before dividing by the common difference, and check the resulting ratio with a numerical example.",
+        "solution.commonErrorCauses.0": "Option A: a ratio of $1$ forces $d=0$, contradicting the non-constant condition.",
+        "solution.commonErrorCauses.1": "Option B: the first ratio gives $a=6d$, but this fails the squared-middle-term relation for all three terms.",
+        "solution.commonErrorCauses.2": "Option D: setting the first ratio to $7/4$ makes the second ratio $12/7$, so they differ.",
+        "solution.commonErrorCauses.3": "Option E: with ratio $2$, the geometric third term would be $12d$, while the selected arithmetic term is $11d$.",
+        "solution.commonErrorCauses.4": "Option F: a first ratio of $3$ gives a second ratio of $19/9$; the third term was not checked.",
+        "solution.correctSolution": "Given:\n- The first, fourth and ninth terms of a non-constant arithmetic sequence are the first three terms of a geometric sequence. What is the common ratio of the geometric sequence?\n\nSolution steps:\n1. Let the arithmetic sequence have first term $a$ and non-zero common difference $d$, so its $n$th term is $a+(n-1)d$.\n2. The first, fourth and ninth terms are therefore $a$, $a+3d$ and $a+8d$.\n3. For three consecutive geometric terms, the square of the middle term equals the product of its neighbours: $(a+3d)^2=a(a+8d)$.\n4. Expanding gives $a^2+6ad+9d^2=a^2+8ad$, hence $d(9d-2a)=0$. Since $d\\ne0$, $a=9d/2$.\n5. The common ratio is $(a+3d)/a=(9d/2+3d)/(9d/2)=5/3$, selecting C.\n\nVerification:\n- Taking $d=2$ gives selected terms $9,15,25$, and both successive ratios are $5/3$.\n\nOption check:\n- C: correct — $\\frac{5}{3}$.\n- A: Ratio $1$ would make the selected geometric terms equal and hence force $d=0$, contradicting the non-constant arithmetic sequence.\n- B: If the ratio were $3/2$, then $(a+3d)/a=3/2$ would give $a=6d$, inconsistent with $a=9d/2$ from the geometric condition.\n- D: Ratio $7/4$ would require $a=4d$ from the first ratio, and then $(a+8d)/(a+3d)=12/7\\ne7/4$.\n- E: Ratio $2$ gives $a=3d$ from $a+3d=2a$, but the third selected term would be $11d$ rather than the required $12d$.\n- F: Ratio $3$ gives $a=3d/2$, after which $(a+8d)/(a+3d)=19/9$, not $3$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "TMUA-2025-P1-Q02-LR1",
+      "sourceHash": "09f77afdf60a6ea0f9e084114863f10cd3776656b4611d1a69081802e32d1f34",
+      "cn": {
+        "content.title": "设 $f(x)=a-(bx+c)^2$，其中 $b\\ne0$。",
+        "content.blocks.0.text": "设 $f(x)=a-(bx+c)^2$，其中 $b\\ne0$。",
+        "content.blocks.1.text": "下列哪个陈述正确？",
+        "content.options.0.text": "$f$ 的最小值为 $a$，在 $x=-c/b$ 处取到。",
+        "content.options.1.text": "$f$ 的最大值为 $a$，在 $x=-c/b$ 处取到。",
+        "content.options.2.text": "$f$ 的最大值为 $a$，在 $x=c/b$ 处取到。",
+        "content.options.3.text": "$f$ 的最小值为 $-a$，在 $x=-c/b$ 处取到。",
+        "content.options.4.text": "$f$ 没有驻点。",
+        "content.options.5.text": "$f$ 对所有实数 $x$ 均递增。",
+        "solution.correctSolution": "已知条件:\n- 设 $f(x)=a-(bx+c)^2$，其中 $b\\ne0$。判断哪个陈述正确。\n\n解题步骤:\n1. 对任意实数 $x$，均有 $(bx+c)^2\\ge0$。\n2. 从 $a$ 中减去这个平方，得 $f(x)=a-(bx+c)^2\\le a$，所以 $a$ 为上界而非下界。\n3. 由于 $b\\ne0$，方程 $bx+c=0$ 的唯一解为 $x=-c/b$。\n4. 上界可以取到，所以 $f$ 有最大值 $a$，取值位置为 $x=-c/b$，选B。\n\n核验:\n- 在 $x=-c/b$ 处，有 $bx+c=0$ 且 $f(x)=a$；其他实数 $x$ 使被减去的平方为正。\n\n选项核对:\n- B：$f$ 有最大值 $a$，取值位置为 $x=-c/b$。\n- A：由 $f(x)\\le a$ 可知 $a$ 为最大值而非最小值。\n- C：平方项在 $bx+c=0$ 时为零，解为 $-c/b$ 而非 $c/b$。\n- D：在 $x=-c/b$ 处，函数值为 $a$ 而非 $-a$，且该点为开口向下抛物线的顶点。\n- E：求导得 $f'(x)=-2b(bx+c)$，它的实数零点为 $x=-c/b$，该点存在是因为 $b\\ne0$。\n- F：导数在 $-c/b$ 处变号，函数在该点一侧递增、另一侧递减。\n\n结论:\n因此答案为 B。",
+        "solution.examFocus": "二次函数顶点式、极值与取等条件",
+        "solution.reviewGuidance": "把 $f(x)=a-(bx+c)^2$ 直接看成顶点式：平方项恒不小于零，因此 $f(x)\\le a$，且 $bx+c=0$ 时取等。必须同时说明极值方向和取等条件。",
+        "solution.commonErrorCauses.0": "选项 A：把上界误判为下界。",
+        "solution.commonErrorCauses.1": "选项 C：解线性方程时漏掉负号。",
+        "solution.commonErrorCauses.2": "选项 D：同时误读了顶点纵坐标与开口方向。",
+        "solution.commonErrorCauses.3": "选项 E：忽略了唯一驻点。",
+        "solution.commonErrorCauses.4": "选项 F：把分段单调误写为全域递增。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Vertex form of a quadratic, extrema and the equality condition",
+        "solution.reviewGuidance": "Read $f(x)=a-(bx+c)^2$ directly as vertex form: the square is nonnegative, so $f(x)\\le a$, with equality when $bx+c=0$. State both the direction of the extremum and its equality condition.",
+        "solution.commonErrorCauses.0": "Option A: mistake an upper bound for a lower bound.",
+        "solution.commonErrorCauses.1": "Option C: omit the minus sign when solving the linear equation.",
+        "solution.commonErrorCauses.2": "Option D: misread both the vertex height and the direction in which the parabola opens.",
+        "solution.commonErrorCauses.3": "Option E: overlook the unique stationary point.",
+        "solution.commonErrorCauses.4": "Option F: mistake monotonicity on separate intervals for increase over the entire real line.",
+        "solution.correctSolution": "Given:\n- Let $f(x)=a-(bx+c)^2$, where $b\\ne0$. Which statement is true?\n\nSolution steps:\n1. For every real $x$, $(bx+c)^2\\ge0$.\n2. Subtracting this square from $a$ gives $f(x)=a-(bx+c)^2\\le a$, so $a$ is an upper bound rather than a lower bound.\n3. Because $b\\ne0$, the equation $bx+c=0$ has the unique solution $x=-c/b$.\n4. The upper bound is attained at that point, so $f$ has maximum value $a$ at $x=-c/b$, selecting B.\n\nVerification:\n- At $x=-c/b$, $bx+c=0$ and $f(x)=a$; at every other real $x$, the subtracted square is positive.\n\nOption check:\n- B: correct — $f$ has a maximum value $a$ at $x=-c/b$.\n- A: The inequality is $f(x)\\le a$, so $a$ is a maximum, not a minimum.\n- C: The square vanishes at $bx+c=0$, whose solution is $-c/b$, not $c/b$.\n- D: At $x=-c/b$ the value is exactly $a$, not $-a$, and it is the top of the downward parabola.\n- E: Differentiating gives $f'(x)=-2b(bx+c)$, which has the real zero $x=-c/b$ because $b\\ne0$.\n- F: The derivative changes sign at $-c/b$, so the function increases on one side and decreases on the other.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "TMUA-2025-P1-Q03-LR1",
+      "sourceHash": "4da2dfc364fcaca84cf915afe8c5188b9d53d59626e62e745511f0e9cd626396",
+      "cn": {
+        "content.title": "某等比数列的各项均为正数，且无穷项之和为 $1$。",
+        "content.blocks.0.text": "某等比数列的各项均为正数，且无穷项之和为 $1$。",
+        "content.blocks.1.text": "求其第三项的最大可能值。",
+        "solution.correctSolution": "已知条件:\n- 某等比数列的无穷项之和为 $1$，且各项均为正数。求第三项的最大可能值。\n\n解题步骤:\n1. 设公比为正数 $r$，收敛及正数条件要求 $0<r<1$。\n2. 设首项为 $u$，则 $u/(1-r)=1$，所以 $u=1-r$。\n3. 第三项为 $T(r)=ur^2=(1-r)r^2=r^2-r^3$。\n4. 由 $T'(r)=2r-3r^2=r(2-3r)$，可知唯一的内部驻点为 $r=2/3$；两端极限均为 $0$，因此该驻点给出最大值。\n5. $T(2/3)=(1/3)(4/9)=4/27$，选C。\n\n核验:\n- 取 $r=2/3$，无穷和为 $(1-r)/(1-r)=1$，第三项为 $(1/3)(4/9)=4/27$。\n\n选项核对:\n- C：正确，为 $\\frac4{27}$。\n- A：$1/8$ 来自试取 $r=1/2$，但 $T'(1/2)=1/4>0$，第三项在此仍递增。\n- B：$1/6$ 比已证明的最大值 $4/27$ 大 $1/54$，任何允许的 $r$ 都不能产生该值。\n- D：$1/4$ 是 $r(1-r)$ 的最大值，并非所求第三项 $r^2(1-r)$ 的最大值。\n- E：$1/3$ 是最优公比下的首项 $1-r$，此时 $r=2/3$，并非第三项。\n- F：$4/9$ 是 $r^2$ 在 $r=2/3$ 处的值，漏乘首项 $1-r=1/3$。\n\n结论:\n因此答案为 C。",
+        "solution.examFocus": "收敛等比数列的参数化与单项最值",
+        "solution.reviewGuidance": "用和为 $1$ 写出首项，再把目标项表示成公比 $r$ 的函数，并保留 $0<r<1$。比较驻点与两端极限，才能确认是区间内的最大值。",
+        "solution.commonErrorCauses.0": "选项 A：代入看似对称的 $r=1/2$ 后没有检验驻点条件。",
+        "solution.commonErrorCauses.1": "选项 B：给出的数值超过导数确定的全局上界。",
+        "solution.commonErrorCauses.2": "选项 D：少乘了一个公比 $r$，\n实际优化成第二项。",
+        "solution.commonErrorCauses.3": "选项 E：找到了最优公比却报告了首项。",
+        "solution.commonErrorCauses.4": "选项 F：只算 $r^2$，\n漏乘首项。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Parameterising a convergent geometric sequence and maximising one term",
+        "solution.reviewGuidance": "Use the sum $1$ to express the first term, then write the target term as a function of the ratio $r$, retaining $0<r<1$. Compare the stationary value with both endpoint limits to establish the maximum.",
+        "solution.commonErrorCauses.0": "Option A: try the apparently symmetric value $r=1/2$ without checking stationarity.",
+        "solution.commonErrorCauses.1": "Option B: propose a value above the global upper bound established by differentiation.",
+        "solution.commonErrorCauses.2": "Option D: omit one factor of $r$ and optimise the second term instead.",
+        "solution.commonErrorCauses.3": "Option E: find the optimal ratio but report the first term.",
+        "solution.commonErrorCauses.4": "Option F: calculate only $r^2$ and omit the first-term factor.",
+        "solution.correctSolution": "Given:\n- A geometric sequence has sum to infinity $1$ and all its terms are positive. What is the maximum possible value of its third term?\n\nSolution steps:\n1. Let the positive common ratio be $r$. Convergence and positivity give $0<r<1$.\n2. If the first term is $u$, then $u/(1-r)=1$, so $u=1-r$.\n3. The third term is $T(r)=ur^2=(1-r)r^2=r^2-r^3$.\n4. $T'(r)=2r-3r^2=r(2-3r)$, so the only interior stationary point is $r=2/3$; the endpoint limits are both $0$, making it the maximum.\n5. $T(2/3)=(1/3)(4/9)=4/27$, selecting C.\n\nVerification:\n- At $r=2/3$, the sum is $(1-r)/(1-r)=1$ and the third term is $(1/3)(4/9)=4/27$.\n\nOption check:\n- C: correct — $\\frac4{27}$.\n- A: $1/8$ is obtained by trying $r=1/2$, but $T'(1/2)=1/4>0$, so the third term is still increasing there.\n- B: $1/6$ exceeds the proven maximum $4/27$ by $1/54$, so no admissible $r$ can produce it.\n- D: $1/4$ is the maximum of $r(1-r)$, not of the required third term $r^2(1-r)$.\n- E: $1/3$ is the first term $1-r$ at the optimal $r=2/3$, not the third term.\n- F: $4/9$ is $r^2$ at $r=2/3$; it omits the first-term factor $1-r=1/3$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "TMUA-2025-P1-Q04-LR1",
+      "sourceHash": "2971f7b46d6f9b8c969e2edcc2f0fd92f05a018342402d9cac24fffc0c214f97",
+      "cn": {
+        "content.title": "如图所示的方形螺线满足 $OR=1$，之后每段长度均为前一段的 $3/4$。",
+        "content.blocks.0.text": "如图所示的方形螺线满足 $OR=1$，之后每段长度均为前一段的 $3/4$。",
+        "content.blocks.1.text": "螺线收敛到点 $P$。",
+        "content.blocks.2.text": "求 $OP$。",
+        "content.blocks.3.alt": "首段OR=1、收敛到P的方形螺线。",
+        "content.images.0.alt": "首段OR=1、收敛到P的方形螺线。",
+        "content.images.0.svg.text.0": "收敛到P的方形螺线",
+        "content.images.0.svg.text.1": "OR的长度为一，之后每段长度均为前一段的四分之三。",
+        "solution.correctSolution": "已知条件:\n- 方形螺线满足 $OR=1$，每段长度均为前一段的 $3/4$，螺线收敛到 $P$。求 $OP$。\n\n解题步骤:\n1. 设 $r=3/4$。相邻线段转过直角，所以水平与竖直方向的贡献分别正负交替。\n2. 水平位移的极限为 $1-r^2+r^4-\\cdots=1/(1+r^2)=16/25$。\n3. 竖直位移的极限为 $r-r^3+r^5-\\cdots=r/(1+r^2)=12/25$。\n4. 因此 $OP=\\sqrt{(16/25)^2+(12/25)^2}=20/25=4/5$，选B。\n\n核验:\n- 分量 $16/25$ 与 $12/25$ 构成按比例缩放的 $3$-$4$-$5$ 直角三角形，因此合位移为 $20/25=4/5$。\n\n选项核对:\n- B：正确，为 $\\frac45$。\n- A：分量为 $16/25$ 与 $12/25$，合位移的平方为 $16/25$ 而非 $9/25$。\n- C：$OP$ 不是首段 $OR=1$，后续垂直方向的位移会改变终点。\n- D：$5/4$ 是正确的 $3$-$4$-$5$ 比例所得距离 $4/5$ 的倒数。\n- E：$16/25$ 只是 $P$ 的水平坐标，并非到 $O$ 的距离。\n- F：$12/25$ 只是 $P$ 的竖直坐标。\n\n结论:\n因此答案为 B。",
+        "solution.examFocus": "方形螺线的坐标分解与等比级数极限",
+        "solution.reviewGuidance": "把方形螺线在水平、竖直方向分别分解为交错的等比级数，先求极限坐标，再用勾股定理合成 $OP$。任何一个坐标分量都不等于最终距离。",
+        "solution.commonErrorCauses.0": "选项 A：把合位移误算为 $3/5$，\n其平方与两分量平方和不符。",
+        "solution.commonErrorCauses.1": "选项 C：把首段长度直接当作极限位移。",
+        "solution.commonErrorCauses.2": "选项 D：在化简根式后误取倒数。",
+        "solution.commonErrorCauses.3": "选项 E：把横向分量当成斜距。",
+        "solution.commonErrorCauses.4": "选项 F：把纵向分量当成 $OP$。",
+        "content.images.0.svg.text.7": "OR = 1"
+      },
+      "en": {
+        "content.blocks.4.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Coordinate components of a square spiral and limits of geometric series",
+        "solution.reviewGuidance": "Separate the horizontal and vertical displacements into alternating geometric series. Find the limiting coordinates before combining them with Pythagoras’ theorem to obtain $OP$. Neither coordinate component alone is the final distance.",
+        "solution.commonErrorCauses.0": "Option A: incorrectly obtain resultant $3/5$, whose square differs from the sum of the squared components.",
+        "solution.commonErrorCauses.1": "Option C: use the first segment length as the limiting displacement.",
+        "solution.commonErrorCauses.2": "Option D: take the reciprocal after simplifying the square root.",
+        "solution.commonErrorCauses.3": "Option E: report the horizontal component as the full distance.",
+        "solution.commonErrorCauses.4": "Option F: report the vertical component as $OP$.",
+        "solution.correctSolution": "Given:\n- In the square spiral shown, $OR=1$ and every segment has length $3/4$ of the preceding segment. The spiral converges to $P$. Find $OP$.\n\nSolution steps:\n1. Let $r=3/4$. Successive sides turn through right angles, so horizontal and vertical contributions alternate in sign.\n2. The limiting horizontal displacement is $1-r^2+r^4-\\cdots=1/(1+r^2)=16/25$.\n3. The limiting vertical displacement is $r-r^3+r^5-\\cdots=r/(1+r^2)=12/25$.\n4. Hence $OP=\\sqrt{(16/25)^2+(12/25)^2}=20/25=4/5$, selecting B.\n\nVerification:\n- The components $16/25$ and $12/25$ form a scaled $3$-$4$-$5$ triangle, so their resultant is $20/25=4/5$.\n\nOption check:\n- B: correct — $\\frac45$.\n- A: The limiting components are $16/25$ and $12/25$, whose squared resultant is $16/25$, not $9/25$.\n- C: $OP$ is not the first segment $OR=1$; later perpendicular displacements change the endpoint.\n- D: $5/4$ is the reciprocal of the correct scaled $3$-$4$-$5$ resultant $4/5$.\n- E: $16/25$ is only the horizontal coordinate of $P$, not the distance from $O$.\n- F: $12/25$ is only the vertical coordinate of $P$.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "TMUA-2025-P1-Q05-LR1",
+      "sourceHash": "9506f40c3c0d0789b63067472d8f07398fad26999babcd5aeccfe8accf414462",
+      "cn": {
+        "content.title": "以 $O=(0,0)$ 为圆心的圆经过 $A=(4,2)$。",
+        "content.blocks.0.text": "以 $O=(0,0)$ 为圆心的圆经过 $A=(4,2)$。",
+        "content.blocks.1.text": "圆在 $A$ 处的切线与两条坐标轴的正半轴相交。",
+        "content.blocks.2.text": "求阴影部分的面积。",
+        "content.blocks.3.alt": "圆心位于原点的圆在(4,2)处的切线与两条坐标轴围成三角形，三角形内、圆外的部分为阴影。",
+        "content.images.0.alt": "圆心位于原点的圆在(4,2)处的切线与两条坐标轴围成三角形，三角形内、圆外的部分为阴影。",
+        "content.images.0.svg.text.0": "圆、切线与阴影区域",
+        "content.images.0.svg.text.1": "以原点为圆心的圆经过(4,2)，该点处的切线与两条坐标轴的正半轴相交。坐标轴三角形内、圆外的部分为阴影。",
+        "solution.correctSolution": "已知条件:\n- 圆心为 $O=(0,0)$，圆经过 $A=(4,2)$。圆在 $A$ 处的切线与两条坐标轴的正半轴相交，求阴影面积。\n\n解题步骤:\n1. 由于 $A=(4,2)$ 在圆上，故 $r^2=4^2+2^2=20$。\n2. 半径 $OA$ 垂直于切线，切线方程为 $4x+2y=20$，正半轴截距为 $5$ 与 $10$。\n3. 坐标轴与切线围成的直角三角形面积为 $\\tfrac12\\cdot5\\cdot10=25$。\n4. 三角形内的圆形部分为四分之一圆扇形，面积为 $\\tfrac14\\pi r^2=5\\pi$。\n5. 因此阴影面积为 $25-5\\pi$，选A。\n\n核验:\n- 切线三角形面积为 $25$，四分之一圆面积为 $5\\pi$，相减得 $25-5\\pi$。\n\n选项核对:\n- A：正确，为 $25-5\\pi$。\n- B：切线三角形的面积为 $25$ 而非 $20$，其截距为 $5$ 与 $10$。\n- C：$10\\pi$ 是半圆面积，但坐标轴只围出 $90^\\circ$ 的扇形，其面积为 $5\\pi$。\n- D：$50$ 与 $10\\pi$ 均将实际三角形面积和扇形面积加倍。\n- E：$5\\pi$ 是应减去的扇形面积，并非剩余阴影面积。\n- F：$25$ 还包含扇形，是整个切线三角形的面积。\n\n结论:\n因此答案为 A。",
+        "solution.examFocus": "圆的切线、坐标轴截距与组合面积",
+        "solution.reviewGuidance": "由 $OA$ 求半径，再用半径与切线垂直求两轴截距。阴影是坐标轴三角形减去第一象限四分之一圆；两块面积应独立算清后再相减。",
+        "solution.commonErrorCauses.0": "选项 B：三角形面积的底高读取错误。",
+        "solution.commonErrorCauses.1": "选项 C：把四分之一圆扇形误当半圆。",
+        "solution.commonErrorCauses.2": "选项 D：底高面积与扇形面积同时重复计算。",
+        "solution.commonErrorCauses.3": "选项 E：只报告被减去的扇形。",
+        "solution.commonErrorCauses.4": "选项 F：漏减圆内扇形。"
+      },
+      "en": {
+        "content.blocks.4.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "A circle tangent, coordinate-axis intercepts and composite area",
+        "solution.reviewGuidance": "Use $OA$ to find the radius, then use the perpendicular radius and tangent to find the axis intercepts. The shaded region is the coordinate-axis triangle minus the first-quadrant quarter circle; calculate the two areas separately before subtracting.",
+        "solution.commonErrorCauses.0": "Option B: read the triangle’s base or height incorrectly.",
+        "solution.commonErrorCauses.1": "Option C: use a semicircle instead of a quarter-circle sector.",
+        "solution.commonErrorCauses.2": "Option D: double both the triangle area and the sector area.",
+        "solution.commonErrorCauses.3": "Option E: report only the sector being subtracted.",
+        "solution.commonErrorCauses.4": "Option F: omit subtraction of the circular sector.",
+        "solution.correctSolution": "Given:\n- A circle centred at $O=(0,0)$ passes through $A=(4,2)$. The tangent at $A$ meets the positive coordinate axes. Find the shaded area.\n\nSolution steps:\n1. Since $A=(4,2)$ lies on the circle centred at the origin, $r^2=4^2+2^2=20$.\n2. The radius $OA$ is normal to the tangent, whose equation is $4x+2y=20$; its positive intercepts are $5$ and $10$.\n3. The coordinate axes and tangent enclose a right triangle of area $\\tfrac12\\cdot5\\cdot10=25$.\n4. The part of the circle inside that triangle is a quarter-circle sector, with area $\\tfrac14\\pi r^2=5\\pi$.\n5. Therefore the shaded area is $25-5\\pi$, selecting A.\n\nVerification:\n- The tangent triangle has area $25$ and the quarter-circle sector has area $5\\pi$, so the difference is $25-5\\pi$.\n\nOption check:\n- A: correct — $25-5\\pi$.\n- B: The tangent triangle area is $25$, not $20$; its intercepts are $5$ and $10$.\n- C: $10\\pi$ is a semicircle area, but the axes enclose only a $90^\\circ$ sector of area $5\\pi$.\n- D: Both $50$ and $10\\pi$ double the actual triangle and sector areas.\n- E: $5\\pi$ is the sector being removed, not the remaining shaded region.\n- F: $25$ includes the circular sector and therefore gives the whole tangent triangle rather than the shaded part.\n\nConclusion:\nTherefore the answer is A."
+      }
+    }
+  ]
+}

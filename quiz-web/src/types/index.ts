@@ -112,8 +112,20 @@ export interface LearningAnalysis {
   review_guidance?: string
 }
 
+export type QuestionLanguage = 'cn' | 'en'
+
+/** 单语言内容只承载展示字段；作答接口不提供 learning_analysis。 */
+export interface QuestionLocalization {
+  title: string
+  content_blocks: RichContentBlock[]
+  options: Option[]
+  images: QuestionImage[]
+  learning_analysis?: LearningAnalysis
+}
+
 /** 标准题目结构：前端渲染、练习、考试和报告统一使用这一份结构。 */
 export interface Question {
+  localizations?: Record<QuestionLanguage, QuestionLocalization>
   id: string
   uniqueCode?: string
   code?: string
@@ -142,7 +154,8 @@ export interface Question {
 }
 
 /** 作答接口题目：服务端不会下发正确答案或解析。 */
-export type AttemptQuestion = Omit<Question, 'answer' | 'learning_analysis'> & {
+export type AttemptQuestion = Omit<Question, 'answer' | 'learning_analysis' | 'localizations'> & {
+  localizations?: Record<QuestionLanguage, Omit<QuestionLocalization, 'learning_analysis'>>
   answer?: never
   learning_analysis?: never
 }

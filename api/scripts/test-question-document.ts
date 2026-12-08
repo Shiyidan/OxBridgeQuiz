@@ -76,6 +76,15 @@ assert.deepEqual(bilingualDisplay.learning_analysis, {
   correct_solution: '先求电流，再求电荷量。', common_error_causes: ['分钟应换算为秒。'], review_guidance: '核对单位。',
 })
 assert.deepEqual(solutionToLearningAnalysis(resolveQuestionLanguage(bilingual.solution, 'solution')), bilingualDisplay.learning_analysis)
+// 合并后的双语入口可显式覆盖默认显示；完整语言数据供题卡切换，旧学习页面保持原有默认值。
+for (const language of ['cn', 'en'] as const) {
+  const localized = formatQuestionRow(bilingual, language)
+  assert.equal(localized.title, bilingual.content[language].title)
+  assert.deepEqual(localized.content_blocks, bilingual.content[language].blocks)
+  assert.equal(localized.learning_analysis.correct_solution, bilingual.solution[language].correctSolution)
+  assert.deepEqual(localized.learning_analysis, bilingualDisplay.localizations[language].learning_analysis)
+  assert.deepEqual(localized.answer, ['A'])
+}
 const bilingualAttempt = formatQuestionForAttempt(bilingual)
 assert.equal(bilingualAttempt.options.length, 2)
 assert.equal(bilingualAttempt.content_blocks.length, 2)

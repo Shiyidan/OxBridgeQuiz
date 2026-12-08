@@ -1,0 +1,532 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "110000",
+  "questions": [
+    {
+      "code": "ESAT-M1-AI-MOCK-A60CE5A95555",
+      "sourceHash": "2d2c10c63d51792d6cad91c5c05c67ed7ccad50eb848cc0e73fbe9d3989f9dfd",
+      "cn": {
+        "content.title": "满足下式的最大整数 $x$ 是多少？\n\n$$2x+1<11\\leq 3x+2?$$",
+        "content.blocks.0.text": "满足下式的最大整数 $x$ 是多少？\n\n$$2x+1<11\\leq 3x+2?$$",
+        "solution.reviewGuidance": "复习“分别解连锁不等式两侧的约束，再从交集中筛选符合条件的整数”时，先独立完成推导，完整写出 $2x+1<11$、$x<5$、$11\\leq 3x+2$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 满足下式的最大整数 $x$ 是多少？\n\n$$2x+1<11\\leq 3x+2?$$\n\n解题步骤:\n1. 由 $2x+1<11$，得 $x<5$。\n2. 由 $11\\leq 3x+2$，得 $x\\geq 3$。\n3. 因此 $3\\leq x<5$，其中最大的整数为 $4$。\n\n选项核对:\n- A：$2$，不满足下界条件。\n- B：$3$，是区间内最小的整数，而非最大的整数。\n- C：$4$，与第 3 步的结果一致。\n- D：$5$，被严格上界排除。\n- E：$6$，超过允许上界。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $2$，不满足另一个下界条件；由 $2x+1<11$ 得 $x<5$ 后，仍需与连锁不等式另一侧取交集。",
+        "solution.commonErrorCauses.1": "选择 B 得到 $3$，选成了最小允许整数。由 $2x+1<11$ 得 $x<5$ 后，应找交集内最大的整数。",
+        "solution.commonErrorCauses.2": "选择 D 得到 $5$，忽略了严格上界；$2x+1<11$ 要求 $x<5$，不能取等号。",
+        "solution.commonErrorCauses.3": "选择 E 得到 $6$，超过上界；由 $2x+1<11$ 得 $x<5$，可直接排除。"
+      },
+      "en": {
+        "solution.examFocus": "Solve both parts of a compound inequality, intersect their ranges and select the required integer.",
+        "solution.reviewGuidance": "Solve $2x+1<11$ to obtain $x<5$, then solve $11\\leq 3x+2$. Intersect the ranges and select the greatest admissible integer, checking strict and inclusive boundaries separately.",
+        "solution.commonErrorCauses.0": "Option A gives $2$, which fails the lower bound. Solve $2x+1<11$ to obtain $x<5$, then impose the other side of the compound inequality as well.",
+        "solution.commonErrorCauses.1": "Option B gives $3$, the least admissible integer rather than the greatest. Use $2x+1<11$ and $x<5$ with the other bound to select the greatest integer.",
+        "solution.commonErrorCauses.2": "Option D gives $5$, ignoring strictness. The inequality $2x+1<11$ requires $x<5$, so equality is excluded.",
+        "solution.commonErrorCauses.3": "Option E gives $6$, above the upper bound. From $2x+1<11$ obtain $x<5$ and exclude this candidate.",
+        "solution.correctSolution": "Given:\n\n- What is the greatest integer $x$ satisfying\n$$2x+1<11\\leq 3x+2?$$\n\nSolution steps:\n\n1. From $2x+1<11$, obtain $x<5$.\n2. From $11\\leq 3x+2$, obtain $x\\geq 3$.\n3. Thus $3\\leq x<5$, whose greatest integer value is $4$.\n\nChecking the options:\n\n- A: $2$— does not satisfy the lower bound.\n- B: $3$— is the least integer in the interval, not the greatest.\n- C: $4$— matches the final result established in step 3.\n- D: $5$— is excluded by the strict upper bound.\n- E: $6$— lies above the upper bound.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-ACA8CE2A2D5B",
+      "sourceHash": "526152b5d4f7eb8dcb673e7196678c8685c4107443eb041b19dacc0abe07e6c5",
+      "cn": {
+        "content.title": "7200 英镑的拨款按 $7:5$ 分给初级项目和高级项目。高级项目所得部分再按 $2:1:2$ 分给三个项目。其中中间的高级项目分得多少？",
+        "content.blocks.0.text": "7200 英镑的拨款按 $7:5$ 分给初级项目和高级项目。高级项目所得部分再按 $2:1:2$ 分给三个项目。其中中间的高级项目分得多少？",
+        "content.options.0.text": "500 英镑",
+        "content.options.1.text": "720 英镑",
+        "content.options.2.text": "1000 英镑",
+        "content.options.3.text": "1200 英镑",
+        "content.options.4.text": "600 英镑",
+        "solution.reviewGuidance": "复习“连续完成两次比例分配，并取出题目指定的那一份”时，先独立完成推导，完整写出 $\\dfrac{5}{7+5}\\times7200=3000$、$2+1+2=5$、$3000/5=600$，再逐步算到最终结果。完成后分别说明选项 A、B、C、D 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 7200 英镑的拨款按 $7:5$ 分给初级项目和高级项目。高级项目所得部分再按 $2:1:2$ 分给三个项目。其中中间的高级项目分得多少？\n\n解题步骤:\n1. 高级项目分得 $\\dfrac{5}{7+5}\\times7200=3000$ 英镑。\n2. 第二次分配的总份数为 $2+1+2=5$。\n3. 中间项目占一份，因此得到 $3000/5=600$ 英镑。\n4. 将各份额代回两次比例分配，核对总和与原拨款一致，确认选项 E。\n\n选项核对:\n- A：500 英镑，把高级项目份额错误地分成六份。\n- B：720 英镑，取了全部拨款的十分之一。\n- C：1000 英镑，将高级项目份额平均分给三个项目。\n- D：1200 英镑，给中间项目分配了两份，而不是一份。\n- E：600 英镑，与第 3 步结果一致。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A 得到500英镑，把高级份额错误地分成六份。高级份额为 $\\dfrac{5}{7+5}\\times7200=3000$，第二次分配实际有 $2+1+2=5$ 份。",
+        "solution.commonErrorCauses.1": "选择 B 得到720英镑，取了总拨款的十分之一，未连续处理两次比例。先求 $\\dfrac{5}{7+5}\\times7200=3000$，再按 $2+1+2=5$ 份分配。",
+        "solution.commonErrorCauses.2": "选择 C 得到1000英镑，将高级份额平均分成三份。应先求 $\\dfrac{5}{7+5}\\times7200=3000$，再按总份数 $2+1+2=5$ 分配。",
+        "solution.commonErrorCauses.3": "选择 D 得到1200英镑，错误分给中间项目两份。先求高级份额 $\\dfrac{5}{7+5}\\times7200=3000$，第二次总份数为 $2+1+2=5$，中间项目只占一份。"
+      },
+      "en": {
+        "solution.examFocus": "Apply two successive ratio allocations and select the specified share.",
+        "solution.reviewGuidance": "First find the senior share $\\dfrac{5}{7+5}\\times7200=3000$. The second allocation has $2+1+2=5$ parts, and the middle project gets $3000/5=600$. Check which pool is being divided at each stage and how many parts the requested project receives.",
+        "solution.commonErrorCauses.0": "Option A gives £500 by dividing the senior share into six parts. The senior share is $\\dfrac{5}{7+5}\\times7200=3000$, and the second allocation actually has $2+1+2=5$ parts.",
+        "solution.commonErrorCauses.1": "Option B gives £720 by taking one tenth of the entire grant. First calculate $\\dfrac{5}{7+5}\\times7200=3000$, then use $2+1+2=5$ parts for the second allocation.",
+        "solution.commonErrorCauses.2": "Option C gives £1000 by splitting the senior share equally three ways. Calculate $\\dfrac{5}{7+5}\\times7200=3000$, then allocate according to the total $2+1+2=5$ parts.",
+        "solution.commonErrorCauses.3": "Option D gives £1200 by assigning two parts to the middle project. Its pool is $\\dfrac{5}{7+5}\\times7200=3000$, and $2+1+2=5$ parts are shared with the middle project receiving only one.",
+        "solution.correctSolution": "Given:\n\n- A grant of £7200 is divided between junior and senior projects in the ratio $7:5$. The senior-project share is then divided among three projects in the ratio $2:1:2$. How much does the middle senior project receive?\n\nSolution steps:\n\n1. The senior-project share is $\\dfrac{5}{7+5}\\times7200=3000$.\n2. The second ratio has $2+1+2=5$ parts.\n3. The middle project receives one part, so it receives $3000/5=600$.\n4. Substitute the result into the original ratio and verify that all parts reproduce the stated total; this confirms option E.\n\nChecking the options:\n\n- A: £500 — divides the senior share into six parts.\n- B: £720 — takes one tenth of the full grant.\n- C: £1000 — divides the senior share equally among three projects.\n- D: £1200 — assigns two parts rather than one to the middle project.\n- E: £600 — matches the final result established in step 3.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-AFBABE00078D",
+      "sourceHash": "88dedea320f46af86ea5967fcfb27d2e62b87781fe6320cfb00295ef546dae91",
+      "cn": {
+        "content.title": "化简\n\n$$\\frac{27^{n+1}\\times 9^{2-n}}{3^{n+2}}.$$",
+        "content.blocks.0.text": "化简\n\n$$\\frac{27^{n+1}\\times 9^{2-n}}{3^{n+2}}.$$",
+        "solution.reviewGuidance": "复习“把不同底数统一为同一底数，并识别含字母指数在运算中的消去”时，先独立完成推导，完整写出 $27=3^3$、$9=3^2$、$3(n+1)+2(2-n)-(n+2)$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 化简\n\n$$\\frac{27^{n+1}\\times 9^{2-n}}{3^{n+2}}.$$\n\n解题步骤:\n1. 将底数统一，写成 $27=3^3$ 和 $9=3^2$。\n2. 总指数为 $3(n+1)+2(2-n)-(n+2)$。\n3. 整理为 $3n+3+4-2n-n-2=5$，因此原式为 $3^5$。\n4. 将化简结果 $3^5$ 与统一底数后的原表达式核对，确认选项 C。\n\n选项核对:\n- A：$3^3$，指数为3，与完整合并后得到的5不符。\n- B：$3^4$，合并常数项时计算错误。\n- C：$3^5$，与第 3 步结果一致。\n- D：$3^{n+5}$，未将全部含 $n$ 的指数项消去。\n- E：$3^{2n+5}$，把本应相减的指数项误作相加。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $3^3$，但完整的指数合并应为5。先将 $27=3^3$、$9=3^2$ 代入，保留全部常数与符号。",
+        "solution.commonErrorCauses.1": "选择 B 得到 $3^4$，常数项合并错误。应从 $27=3^3$ 和 $9=3^2$ 出发逐项展开指数。",
+        "solution.commonErrorCauses.2": "选择 D 得到 $3^{n+5}$，没有消去全部 $n$ 项。将 $27=3^3$ 代入后，继续核对所有底数转换与指数相减。",
+        "solution.commonErrorCauses.3": "选择 E 得到 $3^{2n+5}$，错误处理指数相减。使用 $27=3^3$、$9=3^2$ 时，括号外的负号必须作用于全部项。"
+      },
+      "en": {
+        "solution.examFocus": "Convert to a common base and identify cancellation of variable exponent terms.",
+        "solution.reviewGuidance": "Write $27=3^3$ and $9=3^2$, then combine exponents as $3(n+1)+2(2-n)-(n+2)$. Expand the brackets with their signs, cancel every variable term and check the remaining constant.",
+        "solution.commonErrorCauses.0": "Option A gives $3^3$, but the complete exponent simplifies to 5. Substitute $27=3^3$ and $9=3^2$, retaining every constant and sign.",
+        "solution.commonErrorCauses.1": "Option B gives $3^4$ by collecting the constants incorrectly. Use $27=3^3$ and $9=3^2$, then expand all exponent terms.",
+        "solution.commonErrorCauses.2": "Option D gives $3^{n+5}$ by failing to cancel every $n$ term. After using $27=3^3$, check the remaining base conversion and exponent subtraction.",
+        "solution.commonErrorCauses.3": "Option E gives $3^{2n+5}$ by mishandling exponent subtraction. With $27=3^3$ and $9=3^2$, apply each outside minus sign to every term of its bracket.",
+        "solution.correctSolution": "Given:\n\n- Simplify\n$$\\frac{27^{n+1}\\times 9^{2-n}}{3^{n+2}}.$$\n\nSolution steps:\n\n1. Write $27=3^3$ and $9=3^2$.\n2. The total exponent is $3(n+1)+2(2-n)-(n+2)$.\n3. This simplifies to $3n+3+4-2n-n-2=5$, so the expression is $3^5$.\n4. Check the simplified result $3^5$ against the original expression after conversion to a common base; this confirms option C.\n\nChecking the options:\n\n- A: $3^3$— uses exponent 3 instead of the value 5 obtained by collecting all exponent terms.\n- B: $3^4$— makes an arithmetic error when collecting constants.\n- C: $3^5$— matches the final result established in step 3.\n- D: $3^{n+5}$— fails to cancel all terms containing $n$.\n- E: $3^{2n+5}$— adds exponent terms that should be subtracted.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-B6A230F88351",
+      "sourceHash": "78fa495fc31366b930e6da94874c7f9ba74b8f33d4f62dca6d71eaec4c90b3c8",
+      "cn": {
+        "content.title": "一个正多边形的每个外角为 $24^\\circ$。该多边形有多少条边？",
+        "content.blocks.0.text": "一个正多边形的每个外角为 $24^\\circ$。该多边形有多少条边？",
+        "content.blocks.1.alt": "一个正多边形，标出其中一个外角为24度。",
+        "content.images.0.alt": "一个正多边形，标出其中一个外角为24度。",
+        "content.images.0.svg.text.0": "一个正多边形，标出其中一个外角为24度。",
+        "content.images.0.svg.text.2": "正多边形",
+        "solution.reviewGuidance": "复习“根据正多边形边数与外角或内角的关系求未知量”时，先独立完成推导，完整写出 $360^\\circ$、$360/24=15$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 一个正多边形的每个外角为 $24^\\circ$。该多边形有多少条边？\n\n解题步骤:\n1. 多边形一周的外角和为 $360^\\circ$。\n2. 正多边形的各个外角相等。\n3. 因此边数为 $360/24=15$。\n4. 核对外角和、每个外角的角度及边数，可确认选项 B。\n\n选项核对:\n- A：$12$，将 $360$ 除以 $30$，未使用题给外角。\n- B：$15$，与第 3 步结果一致。\n- C：$18$，使用了 $432/24$，外角总和错误。\n- D：$24$，把角度当作边数报告。\n- E：$30$，先把外角减半，再计算边数。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $12$，把 $360$ 除以 $30$，没有使用题设外角。",
+        "solution.commonErrorCauses.1": "选择 C 得到 $18$，使用 $432/24$，但一周的外角和应为 $360^\\circ$。",
+        "solution.commonErrorCauses.2": "选择 D 得到 $24$，把外角角度当成边数。应使用外角和 $360^\\circ$，计算 $360/24=15$。",
+        "solution.commonErrorCauses.3": "选择 E 得到 $30$，误将外角减半。应直接以外角和 $360^\\circ$ 求 $360/24=15$。",
+        "content.images.0.svg.text.1": "24°"
+      },
+      "en": {
+        "solution.examFocus": "Use the relationship between the number of sides and an exterior angle of a regular polygon.",
+        "solution.reviewGuidance": "Use the exterior-angle sum $360^\\circ$ and calculate $360/24=15$. Keep the given exterior angle distinct from an interior angle or a side count, and check the divisor and total angle.",
+        "solution.commonErrorCauses.0": "Option A gives $12$ by dividing $360$ by $30$, not the stated exterior angle.",
+        "solution.commonErrorCauses.1": "Option C gives $18$ by using $432/24$, although the exterior-angle sum is $360^\\circ$.",
+        "solution.commonErrorCauses.2": "Option D gives $24$ by reporting the angle as a side count. Use the exterior-angle sum $360^\\circ$ and calculate $360/24=15$.",
+        "solution.commonErrorCauses.3": "Option E gives $30$ by halving the exterior angle first. Use $360^\\circ$ and directly calculate $360/24=15$.",
+        "solution.correctSolution": "Given:\n\n- Each exterior angle of a regular polygon is $24^\\circ$. How many sides does the polygon have?\n\nSolution steps:\n\n1. The exterior angles of any polygon sum to $360^\\circ$.\n2. For a regular polygon, all exterior angles are equal.\n3. Therefore the number of sides is $360/24=15$.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option B.\n\nChecking the options:\n\n- A: $12$— divides $360$ by $30$.\n- B: $15$— matches the final result established in step 3.\n- C: $18$— uses $432/24$.\n- D: $24$— reports the angle as the side count.\n- E: $30$— uses half of the exterior angle.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-BEA68311D54D-V2",
+      "sourceHash": "c92bba99ade7a39cbd6835b0565b6e25ac387fe5de849e17c7460898bb8f06a0",
+      "cn": {
+        "content.title": "图中给出一条直线的图像。",
+        "content.blocks.0.text": "图中给出一条直线的图像。",
+        "content.blocks.1.text": "下列哪个方程表示该直线？",
+        "content.blocks.2.alt": "直线与 y 轴交于6，与 x 轴交于3。",
+        "content.images.0.alt": "直线与 y 轴交于6，与 x 轴交于3。",
+        "content.images.0.svg.text.0": "直线与 y 轴交于6，与 x 轴交于3。",
+        "solution.correctSolution": "已知条件:\n- 图示直线与两坐标轴的交点为 $(0,6)$ 和 $(3,0)$。\n\n解题步骤:\n1. 直线与 y 轴交于6，与 x 轴交于3。\n2. 斜率为 $(0-6)/(3-0)=-2$，所以 $y=-2x+6$。\n   ※ 图线向右下降且纵截距为正；先由两个截距求斜率，再写出斜截式并整理。\n3. 整理得 $2x+y=6$。\n\n验证:\n- 只有选项 A 符合独立求得的结论 $2x+y=6$。\n\n选项核对:\n- A：与 $2x+y=6$ 一致。\n- B：错误使用正斜率，而图示斜率为负。\n- C：斜率正确，但将纵截距的正号改为负号。\n- D：将斜率的绝对值误取为倒数。\n- E：把横截距直接当成了方程常数项。\n\n结论:\n因此答案为 A。",
+        "content.images.0.svg.text.1": "-1",
+        "content.images.0.svg.text.2": "0",
+        "content.images.0.svg.text.3": "1",
+        "content.images.0.svg.text.4": "2",
+        "content.images.0.svg.text.5": "3",
+        "content.images.0.svg.text.6": "4",
+        "content.images.0.svg.text.7": "5",
+        "content.images.0.svg.text.8": "-4",
+        "content.images.0.svg.text.9": "-2",
+        "content.images.0.svg.text.10": "0",
+        "content.images.0.svg.text.11": "2",
+        "content.images.0.svg.text.12": "4",
+        "content.images.0.svg.text.13": "6",
+        "content.images.0.svg.text.14": "8",
+        "content.images.0.svg.text.15": "x",
+        "content.images.0.svg.text.16": "y"
+      },
+      "en": {
+        "solution.examFocus": "Identify a line equation from its gradient and intercepts.",
+        "solution.reviewGuidance": "Read two explicitly marked intercepts, calculate the gradient and write the slope-intercept equation. Check the gradient sign before comparing intercepts. Do not infer an exact equation from an unscaled sketch without numerical labels.",
+        "solution.commonErrorCauses.0": "Ignoring that the line falls to the right and assigning a positive gradient.",
+        "solution.commonErrorCauses.1": "Finding the correct gradient but changing the positive vertical intercept to a negative value.",
+        "solution.commonErrorCauses.2": "Taking the reciprocal of the gradient magnitude.",
+        "solution.commonErrorCauses.3": "Using the horizontal intercept directly as the equation constant.",
+        "solution.correctSolution": "Given:\n- The plotted line crosses the axes at $(0,6)$ and $(3,0)$.\n\nSolution steps:\n1. The line crosses the y-axis at 6 and the x-axis at 3.\n2. Its gradient is $(0-6)/(3-0)=-2$, so $y=-2x+6$.\n   ※ The line falls to the right and has a positive vertical intercept. Use both intercepts to find its gradient before writing and rearranging the slope-intercept equation.\n3. Rearranging gives $2x+y=6$.\n\nVerification:\n- Only option A matches the independently derived conclusion $2x+y=6$.\n\nChecking the options:\n- A: matches $2x+y=6$.\n- B: Use a positive gradient instead of the negative gradient shown.\n- C: Keep the gradient but reverse the sign of the y-intercept.\n- D: Use the reciprocal gradient magnitude.\n- E: Read the x-intercept as the constant term.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-CA0A58ECFEAB",
+      "sourceHash": "46134abff3e82e2439e3ae723b68f4cb84c6ad04796f9cd3bee9eb60f1eb62a8",
+      "cn": {
+        "content.title": "点光源的光强 $I$ 与离光源距离 $d$ 的平方成反比。在距离 $3$ 米处，光强为 $720$ 个单位。求距离 $12$ 米处的光强。",
+        "content.blocks.0.text": "点光源的光强 $I$ 与离光源距离 $d$ 的平方成反比。在距离 $3$ 米处，光强为 $720$ 个单位。求距离 $12$ 米处的光强。",
+        "solution.reviewGuidance": "复习“识别反比例幂关系，并用尺度因子判断量随长度变化的规律”时，先独立完成推导，完整写出 $I=\\dfrac{k}{d^2}$、$3$、$12$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 点光源的光强 $I$ 与离光源距离 $d$ 的平方成反比。在距离 $3$ 米处，光强为 $720$ 个单位。求距离 $12$ 米处的光强。\n\n解题步骤:\n1. 写出反平方关系 $I=\\dfrac{k}{d^2}$。\n2. 距离由 $3$ $m$ 增加到 $12$ $m$，即 $d$ 扩大到原来的 $4$ 倍。\n3. 因此，光强除以 $4^2=16$，得 $I=720/16=45$。\n4. 将结果代回反平方关系，核对原距离与新距离对应的比例，可确认选项 C。\n\n选项核对:\n- A：$20$，相当于将720除以36，而正确因子为16，不能由题给距离比得到。\n- B：$40$，使用了错误的缩小因子 $18$。\n- C：$45$，与第 3 步结果一致。\n- D：$80$，相当于除以9，而题给距离比的平方为16。\n- E：$180$，只除以 $4$，而没有除以 $4^2$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $20$，相当于把原光强除以36，与反平方关系不符。应使用 $I=\\dfrac{k}{d^2}$，从原距离 $3$ 出发求正确的距离比。",
+        "solution.commonErrorCauses.1": "选择 B 得到 $40$，使用了错误因子 $18$。应根据 $I=\\dfrac{k}{d^2}$，将距离比平方后取反向变化。",
+        "solution.commonErrorCauses.2": "选择 D 得到 $80$，相当于将光强除以9，而非16。应从 $I=\\dfrac{k}{d^2}$ 与原距离 $3$ 出发，比较新旧距离并平方。",
+        "solution.commonErrorCauses.3": "选择 E 得到 $180$，只除以 $4$，未使用反平方关系要求的 $4^2$。"
+      },
+      "en": {
+        "solution.examFocus": "Identify inverse-power proportionality and use the distance scale factor to determine the change.",
+        "solution.reviewGuidance": "Write $I=\\dfrac{k}{d^2}$. Compare distances $3$ and $12$, find their ratio and square it before applying the inverse change to intensity. Check the result against the original proportionality.",
+        "solution.commonErrorCauses.0": "Option A gives $20$ by effectively dividing 720 by 36 rather than 16. Use $I=\\dfrac{k}{d^2}$ and the initial distance $3$ to form the correct distance ratio.",
+        "solution.commonErrorCauses.1": "Option B gives $40$ by using the wrong factor $18$. Apply the squared distance ratio in $I=\\dfrac{k}{d^2}$.",
+        "solution.commonErrorCauses.2": "Option D gives $80$, effectively dividing by 9 rather than 16. Use $I=\\dfrac{k}{d^2}$ and the original distance $3$ to determine the squared distance ratio.",
+        "solution.commonErrorCauses.3": "Option E gives $180$ by dividing by $4$ rather than $4^2$.",
+        "solution.correctSolution": "Given:\n\n- The intensity $I$ of light from a point source is inversely proportional to the square of the distance $d$ from the source. At a distance of $3$ m, the intensity is $720$ units. What is the intensity at a distance of $12$ m?\n\nSolution steps:\n\n1. Write $I=\\dfrac{k}{d^2}$.\n2. Increasing the distance from $3$ $m$ to $12$ $m$ multiplies $d$ by $4$.\n3. Therefore the intensity is divided by $4^2=16$, so $I=720/16=45$.\n4. Check the new intensity against the original inverse-square relationship and the distance ratio; this confirms option C.\n\nChecking the options:\n\n- A: $20$— would divide the original intensity by 36 rather than the required 16, so it does not match the stated distance ratio.\n- B: $40$— uses an incorrect scale factor of $18$.\n- C: $45$— matches the final result established in step 3.\n- D: $80$— would divide the original intensity by 9 rather than by the square of the correct distance ratio, which is 16.\n- E: $180$— divides by $4$ rather than $4^2$.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-CD0767FFEC8E",
+      "sourceHash": "ab3ac4ee19143878140ca73aef72eedbe84f03fd6e39a3d07c1984073db95a06",
+      "cn": {
+        "content.title": "$22$ 名员工的平均年龄为 $37.6$ 岁。新加入 $5$ 名员工后，平均年龄变为 $39.1$ 岁。将新员工的平均年龄取整到最接近的一岁，结果是多少？",
+        "content.blocks.0.text": "$22$ 名员工的平均年龄为 $37.6$ 岁。新加入 $5$ 名员工后，平均年龄变为 $39.1$ 岁。将新员工的平均年龄取整到最接近的一岁，结果是多少？",
+        "solution.reviewGuidance": "复习“由人数和平均数还原原总量与新总量，再求新增一组的平均数”时，先独立完成推导，完整写出 $22\\times37.6=827.2$、$27\\times39.1=1055.7$、$1055.7-827.2=228.5$，再逐步算到最终结果。完成后分别说明选项 A、B、C、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- $22$ 名员工的平均年龄为 $37.6$ 岁。新加入 $5$ 名员工后，平均年龄变为 $39.1$ 岁。将新员工的平均年龄取整到最接近的一岁，结果是多少？\n\n解题步骤:\n1. 原员工的年龄总和为 $22\\times37.6=827.2$。\n2. 加入新员工后的年龄总和为 $27\\times39.1=1055.7$。\n3. 因此，五名新员工的年龄总和为 $1055.7-827.2=228.5$。\n4. 他们的平均年龄为 $228.5/5=45.7$，取整后为 $46$。\n5. 核对新员工年龄总和、人数与所求平均数，并在最后一步取整，确认选项 D。\n\n选项核对:\n- A：$39$，使用了加入新员工后的整体平均年龄，而非新员工单独的平均数。\n- B：$42$，与由两组年龄总和相减得到的新员工平均数45.7不符。\n- C：$44$，不是45.7按题目要求取整后的结果。\n- D：$46$，与第 4 步结果一致。\n- E：$48$，不符合新员工年龄总和228.5与人数5所确定的平均数。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $39$，混淆了整体与新增组的平均数。应先计算 $22\\times37.6=827.2$ 与 $27\\times39.1=1055.7$，用总量差求新增组。",
+        "solution.commonErrorCauses.1": "选择 B 得到 $42$，与总量差所得均值不符。核对 $22\\times37.6=827.2$ 和 $27\\times39.1=1055.7$，再将两者之差除以新增人数。",
+        "solution.commonErrorCauses.2": "选择 C 得到 $44$，并非精确均值45.7的正确取整。应保留 $22\\times37.6=827.2$ 与 $27\\times39.1=1055.7$ 的精度，在最终均值处才取整。",
+        "solution.commonErrorCauses.3": "选择 E 得到 $48$，不符合新增组的年龄总和。应从 $22\\times37.6=827.2$ 与 $27\\times39.1=1055.7$ 的差求出新增组均值，而非直接使用平均数的变化。"
+      },
+      "en": {
+        "solution.examFocus": "Recover old and new totals from headcounts and means to find the mean of an added group.",
+        "solution.reviewGuidance": "Compute the original total $22\\times37.6=827.2$, the new total $27\\times39.1=1055.7$ and their difference $1055.7-827.2=228.5$. Divide by the number of new employees and round only the final mean.",
+        "solution.commonErrorCauses.0": "Option A gives $39$ by confusing the overall mean with the new group’s mean. Use totals $22\\times37.6=827.2$ and $27\\times39.1=1055.7$, then subtract.",
+        "solution.commonErrorCauses.1": "Option B gives $42$, which does not match the mean obtained from the total difference. Check $22\\times37.6=827.2$ and $27\\times39.1=1055.7$, then divide their difference by the added headcount.",
+        "solution.commonErrorCauses.2": "Option C gives $44$, not the required rounding of the exact mean 45.7. Retain the precision in $22\\times37.6=827.2$ and $27\\times39.1=1055.7$, rounding only the final mean.",
+        "solution.commonErrorCauses.3": "Option E gives $48$, inconsistent with the new group’s total. Subtract $22\\times37.6=827.2$ from the new total $27\\times39.1=1055.7$ and divide by the added headcount rather than using a change in means directly.",
+        "solution.correctSolution": "Given:\n\n- The mean age of $22$ employees is $37.6$ years. After $5$ new employees join, the mean age becomes $39.1$ years. To the nearest year, what is the mean age of the new employees?\n\nSolution steps:\n\n1. The original total age is $22\\times37.6=827.2$.\n2. The new total age is $27\\times39.1=1055.7$.\n3. Therefore, the five new employees have total age $1055.7-827.2=228.5$.\n4. Their mean age is $228.5/5=45.7$, which rounds to $46$.\n5. Check the new group’s total age, its headcount and the requested mean, then round only the final value; this confirms option D.\n\nChecking the options:\n\n- A: $39$— uses the new overall mean.\n- B: $42$— does not match the new-group mean 45.7 obtained by subtracting the verified total ages.\n- C: $44$— is not the requested rounding of 45.7.\n- D: $46$— matches the final result established in step 4.\n- E: $48$— is inconsistent with the new group total 228.5 divided by its headcount of five.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-D6889F48E8C4",
+      "sourceHash": "5b8976f2a194e9f31e9aa8e68d0aef63d5ee225f88ea1213e22f9f2e300ded2d",
+      "cn": {
+        "content.title": "一个数比另一个数的两倍大 $7$，这两个数之和为 $37$。求其中较大的数。",
+        "content.blocks.0.text": "一个数比另一个数的两倍大 $7$，这两个数之和为 $37$。求其中较大的数。",
+        "solution.reviewGuidance": "复习“把两条文字条件分别转化为方程，并联立求解”时，先独立完成推导，完整写出 $2x+7$、$x+(2x+7)=37$、$3x=30$，再逐步算到最终结果。完成后分别说明选项 A、B、C、D 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 一个数比另一个数的两倍大 $7$，这两个数之和为 $37$。求其中较大的数。\n\n解题步骤:\n1. 设较小的数为 $x$，则较大的数为 $2x+7$。\n2. 因此 $x+(2x+7)=37$，得 $3x=30$，所以 $x=10$。\n3. 较大的数为 $2(10)+7=27$。\n4. 将 $27$ 与求得的较小数代回原来的两条条件，可确认选项 E。\n\n选项核对:\n- A：$10$，是较小的数。\n- B：$17$，只给较小的数加了 $7$，没有先加倍。\n- C：$20$，只将较小的数加倍，漏掉了 $7$。\n- D：$24$，不能由正确处理 $37-7$ 后的方程得到；原方程要求先除以3，再求较大数。\n- E：$27$，与第 3 步结果一致。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $10$，求出了较小数。应将它代入 $2x+7$，并核对总和条件 $x+(2x+7)=37$。",
+        "solution.commonErrorCauses.1": "选择 B 得到 $17$，只加上了 $7$，没有依照 $2x+7$ 先将较小数加倍。",
+        "solution.commonErrorCauses.2": "选择 C 得到 $20$，将较小数加倍后漏加 $7$，未完整计算 $2x+7$。",
+        "solution.commonErrorCauses.3": "选择 D 得到 $24$，不符合原方程。正确处理 $37-7$ 后需除以3求较小数，再代入 $2x+7$。"
+      },
+      "en": {
+        "solution.examFocus": "Translate two verbal conditions into equations and solve them together.",
+        "solution.reviewGuidance": "Express the greater number as $2x+7$, form $x+(2x+7)=37$, and solve $3x=30$. Substitute into the expression for the requested greater number, then check both original conditions.",
+        "solution.commonErrorCauses.0": "Option A gives $10$, the smaller number. Substitute it into $2x+7$ and check the total $x+(2x+7)=37$.",
+        "solution.commonErrorCauses.1": "Option B gives $17$ by adding $7$ without first doubling the smaller number as required by $2x+7$.",
+        "solution.commonErrorCauses.2": "Option C gives $20$ by doubling the smaller number but omitting $7$ from $2x+7$.",
+        "solution.commonErrorCauses.3": "Option D gives $24$, inconsistent with the equation. Evaluate $37-7$, divide by three for the smaller number, then substitute into $2x+7$.",
+        "solution.correctSolution": "Given:\n\n- One number is $7$ greater than twice another number. The sum of the two numbers is $37$. What is the greater number?\n\nSolution steps:\n\n1. Let the smaller number be $x$; then the greater number is $2x+7$.\n2. Therefore, $x+(2x+7)=37$, so $3x=30$ and $x=10$.\n3. The greater number is $2(10)+7=27$.\n4. Substitute $27$ into the original relation and verify every stated restriction; this confirms option E.\n\nChecking the options:\n\n- A: $10$— is the smaller number.\n- B: $17$— adds $7$ to the smaller number only.\n- C: $20$— uses twice the smaller number but omits $7$.\n- D: $24$— does not follow from correctly evaluating $37-7$, dividing by three, then finding the greater number.\n- E: $27$— matches the final result established in step 3.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-DD612787BF7D",
+      "sourceHash": "c7ec8f8d9b0878d5a0601976ddb7338857568cea64495ee45531de99b34fbcc7",
+      "cn": {
+        "content.title": "从4名数学学生、3名物理学生和2名化学学生中，等可能地随机选出一个两人小组。已知所选两人学习同一科目，求他们都学习数学的概率。",
+        "content.blocks.0.text": "从4名数学学生、3名物理学生和2名化学学生中，等可能地随机选出一个两人小组。已知所选两人学习同一科目，求他们都学习数学的概率。",
+        "solution.reviewGuidance": "复习“把条件事件转换为新的样本空间，再在其中计算目标事件所占比例”时，先独立完成推导，完整写出 $\\binom{4}{2}=6$、$\\binom{3}{2}=3$、$\\binom{2}{2}=1$，再逐步算到最终结果。完成后分别说明选项 A、B、C、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 从4名数学学生、3名物理学生和2名化学学生中，随机选出一个两人小组。\n- 已知所选两人学习同一科目。\n\n解题步骤:\n1. 在这一条件下，样本空间只保留同科目的学生对。数学、物理、化学的学生对数依次为 $\\binom{4}{2}=6$、$\\binom{3}{2}=3$ 和 $\\binom{2}{2}=1$。\n2. 因此，条件样本空间包含 $6+3+1=10$ 个等可能的学生对。\n3. 其中六对均由数学学生组成，所以所求概率为 $\\dfrac{6}{10}=\\dfrac{3}{5}$。\n4. 核对有利结果与总结果采用相同条件，且概率在0与1之间，确认选项 D。\n\n选项核对:\n- A：$\\frac{1}{6}$，使用了无条件概率 $\\binom{4}{2}/\\binom{9}{2}$。\n- B：$\\frac{4}{9}$，使用了数学学生的人数占比，没有计算学生对。\n- C：$\\frac{1}{2}$，在条件化后，将数学与非数学两类误当成等可能。\n- D：$\\frac{3}{5}$，与第 3 步结果一致。\n- E：$\\frac{2}{3}$，遗漏化学学生对，错误使用 $6/(6+3)$。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $\\frac{1}{6}$，使用无条件概率 $\\binom{4}{2}/\\binom{9}{2}$。虽然数学学生对有 $\\binom{4}{2}=6$ 对，分母仍需按“同科目”条件重新限定。",
+        "solution.commonErrorCauses.1": "选择 B 得到 $\\frac{4}{9}$，用了学生人数占比。应计算数学学生对 $\\binom{4}{2}=6$、物理学生对 $\\binom{3}{2}=3$，并计入化学学生对。",
+        "solution.commonErrorCauses.2": "选择 C 得到 $\\frac{1}{2}$，将数学与非数学两类当成等可能。实际数学学生对为 $\\binom{4}{2}=6$，物理学生对为 $\\binom{3}{2}=3$，不能仅按类别数均分。",
+        "solution.commonErrorCauses.3": "选择 E 得到 $\\frac{2}{3}$，错误使用 $6/(6+3)$，漏掉化学学生对。数学学生对 $\\binom{4}{2}=6$ 应除以全部同科目学生对的总数。"
+      },
+      "en": {
+        "solution.examFocus": "Condition the sample space first, then count the target pairs within it.",
+        "solution.reviewGuidance": "Count the same-subject pairs: $\\binom{4}{2}=6$, $\\binom{3}{2}=3$ and $\\binom{2}{2}=1$. Use their total as the conditional denominator, then select the Mathematics pairs. Check that numerator and denominator use the same restriction.",
+        "solution.commonErrorCauses.0": "Option A gives $\\frac{1}{6}$ using the unconditional probability $\\binom{4}{2}/\\binom{9}{2}$. Although there are $\\binom{4}{2}=6$ Mathematics pairs, the denominator must be restricted to same-subject pairs.",
+        "solution.commonErrorCauses.1": "Option B gives $\\frac{4}{9}$ using student counts rather than pair counts. Count Mathematics pairs $\\binom{4}{2}=6$, Physics pairs $\\binom{3}{2}=3$ and the Chemistry pair.",
+        "solution.commonErrorCauses.2": "Option C gives $\\frac{1}{2}$ by treating Mathematics and non-Mathematics as equally likely categories. There are $\\binom{4}{2}=6$ Mathematics pairs and $\\binom{3}{2}=3$ Physics pairs, so counting categories equally is invalid.",
+        "solution.commonErrorCauses.3": "Option E gives $\\frac{2}{3}$ using $6/(6+3)$ and omitting the Chemistry pair. Divide the $\\binom{4}{2}=6$ Mathematics pairs by all same-subject pairs.",
+        "solution.correctSolution": "Given:\n\n- A two-person team is selected at random from 4 Mathematics students, 3 Physics students and 2 Chemistry students.\n- It is given that the two selected students study the same subject.\n\nSolution steps:\n\n1. Under this condition, only same-subject pairs remain in the sample space. The numbers of Mathematics, Physics and Chemistry pairs are $\\binom{4}{2}=6$, $\\binom{3}{2}=3$ and $\\binom{2}{2}=1$, respectively.\n2. Therefore, the conditional sample space contains $6+3+1=10$ equally likely pairs.\n3. Six of these pairs consist of two Mathematics students, so the required probability is $\\dfrac{6}{10}=\\dfrac{3}{5}$.\n4. Check that the favourable and total counts use the same restrictions and that the probability lies between 0 and 1; this confirms option D.\n\nChecking the options:\n\n- A: $\\frac{1}{6}$— uses the unconditional probability $\\binom{4}{2}/\\binom{9}{2}$.\n- B: $\\frac{4}{9}$— uses the proportion of Mathematics students instead of counting pairs.\n- C: $\\frac{1}{2}$— treats Mathematics and non-Mathematics as equally likely categories after conditioning.\n- D: $\\frac{3}{5}$— matches the final result established in step 3.\n- E: $\\frac{2}{3}$— omits the Chemistry pair and uses $6/(6+3)$.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-MOCK-F822E31232C2",
+      "sourceHash": "0a1ad6a253f9f6d63fd8b19aba31d471da2baafd13adc6486669970fc1d4d54c",
+      "cn": {
+        "content.title": "调查中，$48$ 名学生乘公交车，$37$ 名学生乘火车，$15$ 名学生两者都乘。另有 $6$ 名学生两者都不乘。共调查了多少名学生？",
+        "content.blocks.0.text": "调查中，$48$ 名学生乘公交车，$37$ 名学生乘火车，$15$ 名学生两者都乘。另有 $6$ 名学生两者都不乘。共调查了多少名学生？",
+        "solution.reviewGuidance": "复习“用两集合的容斥关系计算人数，并把两个集合都不属于的情况计入总数”时，先独立完成推导，完整写出 $48+37-15=70$、$15$、$6$，再逐步算到最终结果。完成后分别说明选项 A、B、C、D 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n- 调查中，$48$ 名学生乘公交车，$37$ 名学生乘火车，$15$ 名学生两者都乘。另有 $6$ 名学生两者都不乘。共调查了多少名学生？\n\n解题步骤:\n1. 乘公交车或火车的人数为 $48+37-15=70$。\n2. 两者都乘的 $15$ 人被计算了两次，需减去一次。\n3. 再加入两者都不乘的 $6$ 人，得 $70+6=76$。\n\n选项核对:\n- A：$64$，从并集人数中减去了两者都不乘的6人，而不是把他们加入总数。\n- B：$70$，只求出了公交车与火车两个集合的并集。\n- C：$85$，直接将公交车与火车人数相加，未扣除重叠部分，也未加入两者都不乘的人。\n- D：$106$，将全部所给人数相加，再次加入了已被计算的重叠部分。\n- E：$76$，与第 3 步结果一致。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A 得到 $64$，在并集人数 $48+37-15=70$ 的基础上减去了两者都不乘的6人。重叠的 $15$ 人只需扣除一次，两者都不乘的人应加入总数。",
+        "solution.commonErrorCauses.1": "选择 B 得到 $70$，只计算并集 $48+37-15=70$；重叠的 $15$ 人处理正确，但还需加入两者都不乘的人。",
+        "solution.commonErrorCauses.2": "选择 C 得到 $85$，直接相加未处理重叠。应先算 $48+37-15=70$，将重复计入的 $15$ 人扣除一次，再加上集合外人数。",
+        "solution.commonErrorCauses.3": "选择 D 得到 $106$，把所有给定人数直接相加。应先用 $48+37-15=70$ 扣除重复计入的 $15$ 人，再加上集合外人数。"
+      },
+      "en": {
+        "solution.examFocus": "Apply inclusion–exclusion to two sets, then include those outside both sets.",
+        "solution.reviewGuidance": "Find the union $48+37-15=70$, subtracting the overlap of $15$ once. Then add the $6$ outside both sets to obtain the survey total. Distinguish the union from the full sample.",
+        "solution.commonErrorCauses.0": "Option A gives $64$ by subtracting the six outside both sets from the union $48+37-15=70$. Subtract the overlap of $15$ once, but add those outside both sets to the survey total.",
+        "solution.commonErrorCauses.1": "Option B gives $70$, only the union $48+37-15=70$. The overlap of $15$ is treated correctly, but those outside both sets are missing.",
+        "solution.commonErrorCauses.2": "Option C gives $85$ by adding the bus and train counts without correcting overlap. Calculate $48+37-15=70$, subtracting the $15$ counted twice once, then add those outside both.",
+        "solution.commonErrorCauses.3": "Option D gives $106$ by adding every stated number. First form $48+37-15=70$ to remove the overlap of $15$ counted twice, then add the outside group.",
+        "solution.correctSolution": "Given:\n\n- In a survey, $48$ students travel by bus, $37$ travel by train, and $15$ use both bus and train. A further $6$ use neither. How many students were surveyed?\n\nSolution steps:\n\n1. The number using bus or train is $48+37-15=70$.\n2. The $15$ using both were counted twice and must be subtracted once.\n3. Including the $6$ using neither gives $70+6=76$.\n\nChecking the options:\n\n- A: $64$— subtracts the six outside both sets from the union instead of adding them.\n- B: $70$— finds only the union of bus and train.\n- C: $85$— adds bus and train without correcting the overlap.\n- D: $106$— adds every stated number, including the overlap again.\n- E: $76$— matches the final result established in step 3.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-001-LR3",
+      "sourceHash": "7fdf76b83b54fa83ec49baafd333f513d71d2f59cd11672ddbc5b9b3286b8794",
+      "cn": {
+        "content.title": "一名骑行者先行驶 $8\\text{ km}$，速度为 $16\\text{ km/h}$；再行驶 $6\\text{ km}$，速度为 $12\\text{ km/h}$。",
+        "content.blocks.0.text": "一名骑行者先行驶 $8\\text{ km}$，速度为 $16\\text{ km/h}$；再行驶 $6\\text{ km}$，速度为 $12\\text{ km/h}$。",
+        "content.blocks.1.text": "求骑行者全程的平均速度。",
+        "solution.correctSolution": "已知条件:\n- 一名骑行者先行驶 $8\\text{ km}$，速度为 $16\\text{ km/h}$；再行驶 $6\\text{ km}$，速度为 $12\\text{ km/h}$。求全程平均速度。\n\n解题步骤:\n1. 使用 $v_{\\mathrm{avg}}=\\text{总路程}/\\text{总时间}$；先根据给定的两段速度求各段用时。\n2. 两段用时分别为 $8/16=1/2$ 小时与 $6/12=1/2$ 小时。\n3. 总路程为 $8+6=14$ 千米，总用时为 $1/2+1/2=1$ 小时。\n4. 平均速度为总路程除以总时间，因此 $v_{\\mathrm{avg}}=14/1=14\\text{ km/h}$。\n   ※ 分母必须是总时间，而不是路程的段数。\n\n验证:\n- 全程恰好用时 $1$ 小时；总路程 $14\\text{ km}$ 除以总时间 $1$ 小时，验证平均速度为 $14\\text{ km/h}$。\n\n选项核对:\n- C：与 $14\\text{ km/h}$ 一致。\n- A：$12\\text{ km/h}$ 只是第二段速度；若全程实际 $1$ 小时均用此速度，只行驶 $12$ 千米，而非 $14$ 千米。\n- B：按 $13\\text{ km/h}$ 行驶实际的 $1$ 小时，只得到 $13$ 千米，比总路程少 $1$ 千米。\n- D：按 $15\\text{ km/h}$ 行驶实际的 $1$ 小时，得到 $15$ 千米，比实际路程多一千米。\n- E：$16\\text{ km/h}$ 只是第一段速度；全程均用该速度会行驶 $16$ 千米，而不是 $14$ 千米。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：把第二段速度 $12\\text{ km/h}$ 直接当成全程平均速度；实际总时间为 $1$ 小时、总路程为 $14$ 千米。",
+        "solution.commonErrorCauses.1": "选项 B：把平均速度取成 $13\\text{ km/h}$，\n但它在实际 $1$ 小时内只对应 $13$ 千米，少于总路程 $14$ 千米。",
+        "solution.commonErrorCauses.2": "选项 D：把平均速度取成 $15\\text{ km/h}$，\n它在 $1$ 小时内对应 $15$ 千米，比实际总路程多 $1$ 千米。",
+        "solution.commonErrorCauses.3": "选项 E：把第一段速度 $16\\text{ km/h}$ 当成全程速度，\n忽略了第二段较慢行程对总时间的贡献。"
+      },
+      "en": {
+        "solution.examFocus": "Calculate average speed from total distance and total time, using consistent compound units.",
+        "solution.reviewGuidance": "Average speed is total distance divided by total time. Find each leg’s travel time before combining them rather than simply averaging speeds. Divide the total distance by the total time, and check that the final unit remains $\\text{km/h}$.",
+        "solution.commonErrorCauses.0": "Option A uses the second-leg speed $12\\text{ km/h}$ as the whole-journey average. The actual total time is $1$ hour and total distance is $14$ kilometres.",
+        "solution.commonErrorCauses.1": "Option B uses average speed $13\\text{ km/h}$, but over the actual $1$ hour this gives only $13$ kilometres, less than the total $14$ kilometres.",
+        "solution.commonErrorCauses.2": "Option D uses average speed $15\\text{ km/h}$, which over $1$ hour gives $15$ kilometres, exceeding the actual total by $1$ kilometre.",
+        "solution.commonErrorCauses.3": "Option E uses the first-leg speed $16\\text{ km/h}$ for the whole journey, ignoring the slower second leg’s contribution to the total time.",
+        "solution.correctSolution": "Given:\n- A cyclist travels $8\\text{ km}$ at $16\\text{ km/h}$ and then $6\\text{ km}$ at $12\\text{ km/h}$. What is the cyclist's average speed for the whole journey?\n\nSolution steps:\n1. Use $v_{\\mathrm{avg}}=\\text{total distance}/\\text{total time}$; the two stated speeds must first be converted into travel times.\n2. The two travel times are $8/16=1/2$ hour and $6/12=1/2$ hour.\n3. Add the legs: total distance is $8+6=14$ km and total time is $1/2+1/2=1$ hour.\n4. Average speed is total distance divided by total time, so $v_{\\mathrm{avg}}=14/1=14\\text{ km/h}$.\n   ※ The denominator must be total time, not the number of journey legs.\n\nVerification:\n- The journey lasts exactly $1$ hour, and $14\\text{ km}$ in $1$ hour confirms $14\\text{ km/h}$.\n\nChecking the options:\n- C: matches $14\\text{ km/h}$.\n- A: $12\\text{ km/h}$ is only the speed on the second leg; over the actual $1$ hour it accounts for $12$ km, not the $14$ km travelled.\n- B: At $13\\text{ km/h}$ for the actual $1$ hour, the implied distance is $13$ km, which is $1$ km short of the journey total.\n- D: At $15\\text{ km/h}$ for the actual $1$ hour, the implied distance is $15$ km, one kilometre more than was travelled.\n- E: $16\\text{ km/h}$ is the speed on the first leg only; using it for the whole hour would give $16$ km rather than $14$ km.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-002-LR3",
+      "sourceHash": "910c6651a4c19018d50b32b345d714daad2e5c1f7b772ff410860713085da642",
+      "cn": {
+        "content.title": "将 $\\dfrac{(6.0\\times10^{-4})(3.0\\times10^8)}{9.0\\times10^{-2}}$ 写成科学记数法的标准形式。",
+        "content.blocks.0.text": "将 $\\dfrac{(6.0\\times10^{-4})(3.0\\times10^8)}{9.0\\times10^{-2}}$ 写成科学记数法的标准形式。",
+        "solution.correctSolution": "已知条件:\n- 将 $\\dfrac{(6.0\\times10^{-4})(3.0\\times10^8)}{9.0\\times10^{-2}}$ 写成科学记数法的标准形式。\n\n解题步骤:\n1. 将普通系数与 $10$ 的幂分别计算，最后再规范化系数。\n2. 系数相乘得 $(6.0)(3.0)=18.0$，幂相乘得 $10^{-4}10^8=10^4$。\n3. 所以分子为 $18.0\\times10^4=1.8\\times10^5$。\n4. 除以 $9.0\\times10^{-2}$，得 $(1.8/9.0)\\times10^{5-(-2)}=0.2\\times10^7$。\n5. 规范化系数：$0.2\\times10^7=2.0\\times10^6$。\n\n验证:\n- 代入计算得 $(6.0\\times10^{-4})(3.0\\times10^8)/(9.0\\times10^{-2})=2{,}000{,}000$。\n\n选项核对:\n- C：与 $2.0\\times10^6$ 一致。\n- A：$2.0\\times10^4$ 乘以除数只得到 $1.8\\times10^3$，但原分子为 $1.8\\times10^5$；这相当于忽略了除数中的 $10^{-2}$。\n- B：反乘检验 $(2.0\\times10^5)(9.0\\times10^{-2})=1.8\\times10^4$，比分子少一个数量级。\n- D：反乘检验 $(2.0\\times10^7)(9.0\\times10^{-2})=1.8\\times10^6$，是分子的十倍，说明规范化指数多了一位。\n- E：反乘检验 $(2.0\\times10^8)(9.0\\times10^{-2})=1.8\\times10^7$，是分子的 $100$ 倍，说明指数多了两位。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：忽略了除数中的 $10^{-2}$；反乘只能还原出 $1.8\\times10^3$，\n而不是分子 $1.8\\times10^5$。",
+        "solution.commonErrorCauses.1": "选项 B：指数少算一位；选项反乘除数得到 $1.8\\times10^4$，\n仍比分子小 $10$ 倍。",
+        "solution.commonErrorCauses.2": "选项 D：把规范化后的指数多加了 $1$；反乘得到 $1.8\\times10^6$，\n是原分子的 $10$ 倍。",
+        "solution.commonErrorCauses.3": "选项 E：指数多了两位；选项反乘后是 $1.8\\times10^7$，\n比原分子大 $100$ 倍。"
+      },
+      "en": {
+        "solution.examFocus": "Calculate coefficients and powers of ten separately, then normalise scientific notation.",
+        "solution.reviewGuidance": "Use two parallel calculations: ordinary coefficients and powers of ten. Normalise the final coefficient while adjusting the exponent consistently. For the powers of $10$, dividing by $10^{-2}$ multiplies by $10^2$. Finally put the coefficient in $1\\leq a<10$.",
+        "solution.commonErrorCauses.0": "Option A ignores the divisor’s factor $10^{-2}$. Multiplication back gives only $1.8\\times10^3$ instead of the numerator $1.8\\times10^5$.",
+        "solution.commonErrorCauses.1": "Option B loses one power of ten. Multiplication by the divisor gives $1.8\\times10^4$, which is $10$ times smaller than the numerator.",
+        "solution.commonErrorCauses.2": "Option D adds an extra $1$ to the normalised exponent. Multiplication back gives $1.8\\times10^6$, which is $10$ times the numerator.",
+        "solution.commonErrorCauses.3": "Option E has an exponent two places too large. Multiplication back gives $1.8\\times10^7$, which is $100$ times the numerator.",
+        "solution.correctSolution": "Given:\n- Write $\\dfrac{(6.0\\times10^{-4})(3.0\\times10^8)}{9.0\\times10^{-2}}$ in standard form.\n\nSolution steps:\n1. Treat the ordinary coefficients and the powers of $10$ as two separate calculations, then normalize the coefficient only at the end.\n2. Multiply the coefficients: $(6.0)(3.0)=18.0$, and combine the powers to get $10^{-4}10^8=10^4$.\n3. The numerator is $18.0\\times10^4=1.8\\times10^5$.\n4. Divide by $9.0\\times10^{-2}$: $(1.8/9.0)\\times10^{5-(-2)}=0.2\\times10^7$.\n5. Normalize the coefficient: $0.2\\times10^7=2.0\\times10^6$.\n\nVerification:\n- Substitution gives $(6.0\\times10^{-4})(3.0\\times10^8)/(9.0\\times10^{-2})=2{,}000{,}000$.\n\nChecking the options:\n- C: matches $2.0\\times10^6$.\n- A: Multiplying $2.0\\times10^4$ by the divisor gives $1.8\\times10^3$, whereas the numerator is $1.8\\times10^5$; the $10^{-2}$ in the divisor has effectively been ignored.\n- B: The check $(2.0\\times10^5)(9.0\\times10^{-2})=1.8\\times10^4$ is one power of ten below the numerator.\n- D: The check $(2.0\\times10^7)(9.0\\times10^{-2})=1.8\\times10^6$ is ten times the numerator, so the normalized exponent is one too large.\n- E: The check $(2.0\\times10^8)(9.0\\times10^{-2})=1.8\\times10^7$ is $100$ times the numerator, showing a two-place exponent error.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-003-LR3",
+      "sourceHash": "119aeb08a4f93fd3ff0ec6ca428699115d7cfb97f7640de3ffd2dae2883c9c2f",
+      "cn": {
+        "content.title": "求所有实数 $x$，使其同时满足 $\\dfrac{7-3x}{5}+\\dfrac{x+1}{2}>\\dfrac9{10}$ 与 $3x+1\\geq13$。",
+        "content.blocks.0.text": "求所有实数 $x$，使其同时满足 $\\dfrac{7-3x}{5}+\\dfrac{x+1}{2}>\\dfrac9{10}$ 与 $3x+1\\geq13$。",
+        "solution.reviewGuidance": "分别求解两个不等式，保留各自端点是否取等，最后取共同覆盖的区间。题干要求同时满足时，可画两条数轴取重叠部分。清除分母时应注意乘数符号；本题乘十为正，不改变方向。",
+        "solution.correctSolution": "已知条件:\n- 必须同时满足 $\\dfrac{7-3x}{5}+\\dfrac{x+1}{2}>\\dfrac9{10}$ 与 $3x+1\\geq13$。\n\n解题步骤:\n1. 将第一个不等式两边乘以 $10>0$，得 $2(7-3x)+5(x+1)>9$。化简为 $19-x>9$，所以 $-x>-10$，即 $x<10$。\n   ※ 将负未知数大于负十改写为未知数小于十，相当于两边乘负一，必须翻转不等号方向。\n2. 解第二个不等式：由 $3x+1\\geq13$ 得 $3x\\geq12$，所以 $x\\geq4$。\n3. 将 $x<10$ 与 $x\\geq4$ 取交集，得 $4\\leq x<10$。\n   ※ 同时满足表示取交集；左端来自非严格下界，右端来自严格上界。\n\n验证:\n- 当 $x=4$ 时两个不等式均成立；当 $x=10$ 时，第一个不等式变为等式，不满足严格的 $>$。\n\n选项核对:\n- B：与 $4\\leq x<10$ 一致。\n- A：错误排除了 $x=4$，但第二个不等式允许等号，第一个不等式在此也成立。\n- C：将第二个不等式误解为 $x<4$，这些值不满足第二个不等式。\n- D：整理 $-x>-10$ 时方向错误，还纳入了边界 $10$，这些值均不满足第一个不等式。\n- E：错误纳入 $x=10$，该点使第一个不等式等于而非大于 $9/10$。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.2": "整理负未知数大于负十时，没有正确处理负号与严格性，错误得到未知数大于等于十。"
+      },
+      "en": {
+        "solution.examFocus": "Solve each linear inequality, reverse the direction when multiplying by a negative value, and intersect the ranges with correct endpoints.",
+        "solution.reviewGuidance": "Solve each inequality independently and retain whether each endpoint is strict. A request to satisfy both conditions means intersecting their ranges. When clearing denominators, check the multiplier’s sign; multiplying by positive ten here preserves the direction.",
+        "solution.commonErrorCauses.0": "Making the second inequality’s non-strict lower bound strict and incorrectly excluding four.",
+        "solution.commonErrorCauses.1": "Misreading three times the unknown being at least twelve as the unknown being less than four.",
+        "solution.commonErrorCauses.2": "Mishandling both the negative sign and strictness when rearranging the negative unknown being greater than negative ten, incorrectly including values at or above ten.",
+        "solution.commonErrorCauses.3": "Including the strict upper boundary ten in the solution set.",
+        "solution.correctSolution": "Given:\n- Both $\\dfrac{7-3x}{5}+\\dfrac{x+1}{2}>\\dfrac9{10}$ and $3x+1\\geq13$ must hold.\n\nSolution steps:\n1. Multiply the first inequality by $10>0$: $2(7-3x)+5(x+1)>9$. This simplifies to $19-x>9$, so $-x>-10$ and hence $x<10$.\n   ※ Passing from the negative unknown being greater than negative ten to the unknown being less than ten multiplies by negative one, so reverse the inequality.\n2. Solve the second inequality: $3x+1\\geq13$ gives $3x\\geq12$ and therefore $x\\geq4$.\n3. Intersect $x<10$ with $x\\geq4$ to obtain $4\\leq x<10$.\n   ※ Satisfying both conditions means taking their intersection; the lower boundary is inclusive and the upper boundary is strict.\n\nVerification:\n- At $x=4$ both inequalities hold, while at $x=10$ the first becomes equality and fails the strict $>$ sign.\n\nChecking the options:\n- B: matches $4\\leq x<10$.\n- A: incorrectly excludes $x=4$, although the second inequality is non-strict and the first is satisfied there.\n- C: reverses the second inequality to $x<4$, whose values violate that inequality.\n- D: mishandles the direction when rearranging $-x>-10$ and also includes the boundary $10$; these values violate the first inequality.\n- E: includes $x=10$, where the first inequality has equality rather than a value greater than $9/10$.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-004-LR3",
+      "sourceHash": "ecf61c9d9c7faa0e2647960867a556e30a7d90a34a182abbec3b7977d6abdeb3",
+      "cn": {
+        "content.title": "某饮料中，糖浆与水的体积比为 $5:2$。",
+        "content.blocks.0.text": "某饮料中，糖浆与水的体积比为 $5:2$。",
+        "content.blocks.1.text": "加入 $90\\text{ ml}$ 糖浆后，体积比变为 $4:1$。求饮料原来的总体积。",
+        "solution.correctSolution": "已知条件:\n- 某饮料中，糖浆与水的体积比为 $5:2$。 加入 $90\\text{ ml}$ 糖浆后，体积比变为 $4:1$。求饮料原来的总体积。\n\n解题步骤:\n1. 用七个相等的比例份表示原混合物，加入糖浆时只改变糖浆部分。\n2. 设原糖浆与水的体积分别为 $5k$ 毫升与 $2k$ 毫升。\n3. 加入糖浆后有 $(5k+90):(2k)=4:1$，所以 $5k+90=8k$。\n4. 解 $3k=90$，得 $k=30$。\n5. 因此原饮料体积为 $5k+2k=7k=210\\text{ ml}$。\n\n验证:\n- 当 $k=30$ 时，加入后糖浆为 $240$ 毫升，水为 $60$ 毫升，体积比为 $4:1$。\n\n选项核对:\n- C：与 $210\\text{ ml}$ 一致。\n- A：若原体积为 $180$ 毫升，加入后的比值为 $(5\\cdot180+630)/(2\\cdot180)=17/4=4.25$，而不是 $4$。\n- B：若原体积为 $200$ 毫升，新比值为 $(1000+630)/400=163/40=4.075$，糖浆占比仍过高。\n- D：若原体积为 $240$ 毫升，新比值为 $(1200+630)/480=61/16=3.8125$，小于 $4$。\n- E：若原体积为 $270$ 毫升，新比值为 $(1350+630)/540=11/3$，而不是 $4$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：把初始体积取为 $180$ ml 时，\n新糖浆水比为 $17:4$，不是 $4:1$。",
+        "solution.commonErrorCauses.1": "选项 B：取 $200$ ml 会得到新比值 $163:40=4.075$，\n仍高于 $4:1$。",
+        "solution.commonErrorCauses.2": "选项 D：取 $240$ ml 会得到 $61:16=3.8125$，\n低于题设的 $4:1$。",
+        "solution.commonErrorCauses.3": "选项 E：取 $270$ ml 后新比值为 $11:3$，\n不能满足 $4:1$。"
+      },
+      "en": {
+        "solution.examFocus": "Model a ratio mixture after adding a fixed quantity to one component.",
+        "solution.reviewGuidance": "Represent both original components using a common ratio scale, change only the component receiving the addition, and find the total at the end. Use the same $k$ for syrup and water, then add only to the syrup side before forming the new ratio.",
+        "solution.commonErrorCauses.0": "Option A: An initial volume of $180$ ml gives the new syrup-to-water ratio $17:4$, not $4:1$.",
+        "solution.commonErrorCauses.1": "Option B: An initial volume of $200$ ml gives ratio $163:40=4.075$, still above $4:1$.",
+        "solution.commonErrorCauses.2": "Option D: An initial volume of $240$ ml gives $61:16=3.8125$, below the required $4:1$.",
+        "solution.commonErrorCauses.3": "Option E: An initial volume of $270$ ml gives ratio $11:3$, not $4:1$.",
+        "solution.correctSolution": "Given:\n- A drink contains syrup and water in the ratio $5:2$. After $90\\text{ ml}$ of syrup is added, the ratio is $4:1$. What was the initial volume of the drink?\n\nSolution steps:\n1. Represent the original mixture by seven equal ratio-parts so that the added syrup changes only the syrup term.\n2. Write the initial syrup and water amounts as $5k$ ml and $2k$ ml.\n3. After adding syrup, $(5k+90):(2k)=4:1$, so $5k+90=8k$.\n4. Solve $3k=90$ to obtain $k=30$.\n5. The initial volume was $5k+2k=7k=210\\text{ ml}$.\n\nVerification:\n- With $k=30$, syrup is $240$ ml and water is $60$ ml after the addition, giving $4:1$.\n\nChecking the options:\n- C: matches $210\\text{ ml}$.\n- A: If the initial total were $180$ ml, the new ratio would be $(5\\cdot180+630)/(2\\cdot180)=17/4=4.25$, not $4$.\n- B: For an initial total of $200$ ml, the new ratio is $(1000+630)/400=163/40=4.075$, so it is still too syrup-rich.\n- D: For an initial total of $240$ ml, the new ratio is $(1200+630)/480=61/16=3.8125$, below $4$.\n- E: For an initial total of $270$ ml, the new ratio is $(1350+630)/540=11/3$, not $4$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-005-LR3",
+      "sourceHash": "7e8e02656ba349de69e5aa092fdf41ab6d3a3e915befb60df5cfe38a5ea3f215",
+      "cn": {
+        "content.title": "设 $U_n=3n+1$，$V_n=an+b$。",
+        "content.blocks.0.text": "设 $U_n=3n+1$，$V_n=an+b$。",
+        "content.blocks.1.text": "若 $V_4=U_7$ 且 $V_{10}-V_6=20$，求 $a+b$。",
+        "solution.correctSolution": "已知条件:\n- 设 $U_n=3n+1$，$V_n=an+b$。 若 $V_4=U_7$ 且 $V_{10}-V_6=20$，求 $a+b$。\n\n解题步骤:\n1. 两项之差 $V_{10}-V_6$ 可以消去 $b$，从而先确定线性变化率 $a$。\n2. $U_7=3(7)+1=22$，所以 $V_4=4a+b=22$。\n3. 有 $V_{10}-V_6=(10a+b)-(6a+b)=4a=20$。\n4. 因此 $a=5$。\n5. 代入 $4a+b=22$，得 $20+b=22$，所以 $b=2$，从而 $a+b=7$。\n\n验证:\n- 当 $a=5,b=2$ 时，$V_4=22=U_7$ 且 $V_{10}-V_6=20$，满足两条条件。\n\n选项核对:\n- C：与 $7$ 一致。\n- A：已知 $a=5$，若 $a+b=5$，则 $b=0$，使 $V_4=20$，而非 $U_7=22$。\n- B：若 $a=5$，取 $a+b=6$ 会得 $b=1$，所以 $V_4=21$，比 $U_7$ 少1。\n- D：若 $a=5$，取 $a+b=8$ 会得 $b=3$，所以 $V_4=23$，而不是 $22$。\n- E：若 $a=5$，取 $a+b=9$ 会得 $b=4$，所以 $V_4=24$，比要求值大2。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：由差值条件已确定 $a=5$；选择 $5$ 等于再令 $b=0$，\n使 $V_4=20\\ne22$。",
+        "solution.commonErrorCauses.1": "选项 B：选择 $6$ 会推出 $b=1$，\n于是 $V_4=21$，比 $U_7=22$ 少 $1$。",
+        "solution.commonErrorCauses.2": "选项 D：选择 $8$ 会推出 $b=3$，\n从而 $V_4=23$，不满足首个条件。",
+        "solution.commonErrorCauses.3": "选项 E：选择 $9$ 会推出 $b=4$，\n使 $V_4=24$，比 $U_7$ 大 $2$。"
+      },
+      "en": {
+        "solution.examFocus": "Determine the linear rate and constant term in two sequence formulas.",
+        "solution.reviewGuidance": "For a sequence of the form $an+b$, subtracting two terms eliminates $b$ and is usually the quickest way to find $a$. Use $V_{10}-V_6$ to eliminate $b$ and find $a$, then use a single-term condition to find $b$.",
+        "solution.commonErrorCauses.0": "Option A: The difference condition fixes $a=5$. Selecting $5$ also forces $b=0$, giving $V_4=20\\ne22$.",
+        "solution.commonErrorCauses.1": "Option B: Selecting $6$ forces $b=1$, giving $V_4=21$. Compared with $U_7=22$, this is $1$ too small.",
+        "solution.commonErrorCauses.2": "Option D: Selecting $8$ forces $b=3$ and gives $V_4=23$, violating the first condition.",
+        "solution.commonErrorCauses.3": "Option E: Selecting $9$ forces $b=4$ and gives $V_4=24$. Compared with $U_7$, this is $2$ too large.",
+        "solution.correctSolution": "Given:\n- Let $U_n=3n+1$ and $V_n=an+b$. If $V_4=U_7$ and $V_{10}-V_6=20$, find $a+b$.\n\nSolution steps:\n1. Use the difference $V_{10}-V_6$ first because it eliminates $b$ and isolates the common linear rate $a$.\n2. $U_7=3(7)+1=22$, so $V_4=4a+b=22$.\n3. $V_{10}-V_6=(10a+b)-(6a+b)=4a=20$.\n4. Hence $a=5$.\n5. Substitute into $4a+b=22$: $20+b=22$, so $b=2$ and $a+b=7$.\n\nVerification:\n- For $a=5,b=2$, $V_4=22=U_7$ and $V_{10}-V_6=20$.\n\nChecking the options:\n- C: matches $7$.\n- A: Since $a=5$, the value $a+b=5$ would force $b=0$, giving $V_4=20$ instead of $U_7=22$.\n- B: With $a=5$, the value $a+b=6$ gives $b=1$ and hence $V_4=21$, one below $U_7$.\n- D: With $a=5$, the value $a+b=8$ gives $b=3$ and hence $V_4=23$, not $22$.\n- E: With $a=5$, the value $a+b=9$ gives $b=4$ and hence $V_4=24$, two above the required value.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-006-LR3",
+      "sourceHash": "c97e1b3d95537fe3f9d1810af4105aaf714400461e0a7131453bb441293b9914",
+      "cn": {
+        "content.title": "解方程 $\\dfrac{3x-2}{x+1}=2$，其中 $x\\ne-1$。",
+        "content.blocks.0.text": "解方程 $\\dfrac{3x-2}{x+1}=2$，其中 $x\\ne-1$。",
+        "solution.correctSolution": "已知条件:\n- 解方程 $\\dfrac{3x-2}{x+1}=2$，其中 $x\\ne-1$。\n\n解题步骤:\n1. 清除分母前先记录不允许的值 $x=-1$，再求解所得一次方程。\n2. 因为 $x\\ne-1$，可将两边乘以 $x+1$，得到 $3x-2=2(x+1)$。\n3. 展开得 $3x-2=2x+2$。\n4. 两边减去 $2x$ 再加上 $2$，得到 $x=4$。\n5. $4$ 不等于不允许的值 $-1$，因此符合定义域限制。\n\n验证:\n- 将 $x=4$ 代入原式左边得 $(12-2)/(4+1)=2$。\n\n选项核对:\n- D：与 $4$ 一致。\n- A：当 $x=1$ 时，$(3x-2)/(x+1)=1/2$，不等于 $2$。\n- B：当 $x=2$ 时，左边为 $4/3$，不满足原分式方程。\n- C：当 $x=3$ 时，左边为 $7/4$，虽接近但不等于 $2$。\n- E：当 $x=5$ 时，左边为 $13/6$，大于 $2$，不满足方程。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选项 A：代入 $x=1$ 时左边为 $1/2$，\n说明清分母或展开括号时出错。",
+        "solution.commonErrorCauses.1": "选项 B：代入 $x=2$ 得 $4/3$，\n不是右边的 $2$。",
+        "solution.commonErrorCauses.2": "选项 C：代入 $x=3$ 得 $7/4$；不能因数值接近 $2$ 就作为方程解。",
+        "solution.commonErrorCauses.3": "选项 E：代入 $x=5$ 得 $13/6$，不满足原方程；该候选比正确解大 $1$。"
+      },
+      "en": {
+        "solution.examFocus": "Retain the domain restriction, clear a denominator and verify a rational-equation solution.",
+        "solution.reviewGuidance": "Record denominator restrictions before clearing fractions. Expanding brackets and checking the original equation are separate checks. After noting $x\\ne-1$, cross-multiply, expand $2(x+1)$ completely and substitute the solution back.",
+        "solution.commonErrorCauses.0": "Option A: At $x=1$ the left side is $1/2$, revealing an error in clearing the denominator or expanding brackets.",
+        "solution.commonErrorCauses.1": "Option B: At $x=2$ the left side is $4/3$, not the required $2$.",
+        "solution.commonErrorCauses.2": "Option C: At $x=3$ the left side is $7/4$; being close to $2$ does not make it a solution.",
+        "solution.commonErrorCauses.3": "Option E: At $x=5$ the left side is $13/6$, so it fails the equation. This candidate is $1$ above the correct solution.",
+        "solution.correctSolution": "Given:\n- Solve $\\dfrac{3x-2}{x+1}=2$, where $x\\ne-1$.\n\nSolution steps:\n1. Record the excluded value $x=-1$ before clearing the denominator, then solve the resulting linear equation.\n2. Because $x\\ne-1$, multiply both sides by $x+1$ to get $3x-2=2(x+1)$.\n3. Expand: $3x-2=2x+2$.\n4. Subtract $2x$ and add $2$ to obtain $x=4$.\n5. $4$ is allowed because it is not the excluded value $-1$.\n\nVerification:\n- The original left side at $x=4$ is $(12-2)/(4+1)=2$.\n\nChecking the options:\n- D: matches $4$.\n- A: At $x=1$, $(3x-2)/(x+1)=1/2$, not $2$.\n- B: At $x=2$, the left side is $4/3$, so this value does not solve the original fraction equation.\n- C: At $x=3$, the left side is $7/4$, which is close to but not equal to $2$.\n- E: At $x=5$, the left side is $13/6$, which exceeds $2$ and fails the equation.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-007-LR3",
+      "sourceHash": "4fea0c85662fe867b9144d1f1b836c989ec64959a6d34f9204ceef28636a6185",
+      "cn": {
+        "content.title": "两个正数的和为 $17$，积为 $60$。",
+        "content.blocks.0.text": "两个正数的和为 $17$，积为 $60$。",
+        "content.blocks.1.text": "求其中较大的数。",
+        "solution.correctSolution": "已知条件:\n- 两个正数的和为 $17$，积为 $60$。 求其中较大的数。\n\n解题步骤:\n1. 根据两数之和，用其中一个数表示另一个数；也可把两数视为已知根和、根积的二次方程的根。\n2. 设两数为 $t^2-17t+60=0$ 的两根。\n3. 因式分解：$t^2-17t+60=(t-5)(t-12)$。\n4. 所以两个正数为 $5$ 与 $12$。\n5. 较大的数为 $12$。\n\n验证:\n- $5+12=17$ 且 $5\\times12=60$，原来的两条条件均满足。\n\n选项核对:\n- D：与 $12$ 一致。\n- A：若一个数为 $8$，另一数为 $9$，乘积为 $72$，而非 $60$；并且 $8$ 还不是较大数。\n- B：若较大数为 $10$，另一数为 $7$，但 $10\\times7=70$，不满足乘积条件。\n- C：若较大数为 $11$，另一数为 $6$，乘积为 $66$，而非 $60$。\n- E：若较大数为 $15$，另一数为 $2$，乘积只有 $30$。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选项 A：若取 $8$，\n另一数由和确定为 $9$，乘积为 $72$，且 $8$ 还不是较大数。",
+        "solution.commonErrorCauses.1": "选项 B：较大数取 $10$ 时另一数为 $7$，\n乘积 $70\\ne60$。",
+        "solution.commonErrorCauses.2": "选项 C：较大数取 $11$ 时另一数为 $6$，\n乘积为 $66$，仍不符合题设。",
+        "solution.commonErrorCauses.3": "选项 E：取 $15$ 时另一数为 $2$，\n乘积只有 $30$。"
+      },
+      "en": {
+        "solution.examFocus": "Model two numbers as roots of a quadratic with known sum and product.",
+        "solution.reviewGuidance": "Treat the numbers as quadratic roots, or test a candidate using the sum to obtain its partner. The other number $=17-$ the candidate; check their product as well as which number is greater.",
+        "solution.commonErrorCauses.0": "Option A: Choosing $8$ makes the other number $9$, with product $72$; moreover, $8$ is not the greater number.",
+        "solution.commonErrorCauses.1": "Option B: A greater number of $10$ pairs with $7$, but their product is $70\\ne60$.",
+        "solution.commonErrorCauses.2": "Option C: A greater number of $11$ pairs with $6$, giving product $66$ rather than the required product.",
+        "solution.commonErrorCauses.3": "Option E: Choosing $15$ makes the other number $2$, giving product only $30$.",
+        "solution.correctSolution": "Given:\n- Two positive numbers have sum $17$ and product $60$. What is the larger number?\n\nSolution steps:\n1. Use the stated sum to express one number in terms of the other, or equivalently regard the two numbers as roots with known sum and product.\n2. Let the numbers be roots of $t^2-17t+60=0$.\n3. Factor: $t^2-17t+60=(t-5)(t-12)$.\n4. The two positive numbers are $5$ and $12$.\n5. The larger number is $12$.\n\nVerification:\n- $5+12=17$ and $5\\times12=60$, so both original conditions hold.\n\nChecking the options:\n- D: matches $12$.\n- A: If $8$ were one number, the other would be $9$ and their product would be $72$, not $60$; moreover $8$ would not be the larger one.\n- B: A larger number of $10$ pairs with $7$, but $10\\times7=70$, so the product condition fails.\n- C: A larger number of $11$ pairs with $6$, giving product $66$ rather than $60$.\n- E: A larger number of $15$ pairs with $2$, and their product is only $30$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-008-LR3",
+      "sourceHash": "abcb5261f668a1bab236146258ecdab8b77d54dbcad40c7a1751655963e07a3d",
+      "cn": {
+        "content.title": "将一枚公平的八面骰子投掷两次。",
+        "content.blocks.0.text": "将一枚公平的八面骰子投掷两次。",
+        "content.blocks.1.text": "至少有一次掷出 $2$ 的概率是多少？",
+        "solution.reviewGuidance": "遇到“至少一次”时，可优先考虑补事件，把并集计数转成独立事件概率相乘。将目标写为 $1-P(\\text{一次也没有})$，再利用两次投掷的独立性。",
+        "solution.correctSolution": "已知条件:\n- 将一枚公平的八面骰子投掷两次。 至少有一次掷出 $2$ 的概率是多少？\n\n解题步骤:\n1. 考虑“至少一次出现 $2$”的补事件，即两次均不出现 $2$。\n2. “至少一次出现 $2$”与“两次均不出现 $2$”互为补事件。\n   ※ 补事件法能避免重复计算“两次都出现 $2$”的情形。\n3. 单次不出现 $2$ 的概率为 $7/8$。\n4. 根据独立性，$P(\\text{不出现 }2)=(7/8)^2=49/64$。\n5. 因此 $P(\\text{至少一次出现 }2)=1-49/64=15/64$。\n\n验证:\n- 按有序结果对计数共有 $64$ 种结果；其中 $49$ 种没有 $2$，因此有利结果为 $15$ 种。\n\n选项核对:\n- C：与 $\\dfrac{15}{64}$ 一致。\n- A：$1/8$ 只表示一次指定投掷出现 $2$ 的概率，忽略了另一次出现 $2$ 的机会。\n- B：$7/64$ 没有包含所有恰有一个 $2$ 的有序结果，也未计入两个 $2$ 的结果；仅恰好一次出现 $2$ 就有 $14/64$ 的概率。\n- D：$49/64=(7/8)^2$ 表示补事件，即两次均不出现 $2$。\n- E：$7/8$ 是单次指定投掷不出现 $2$ 的概率，而不是两次投掷至少出现一个 $2$ 的概率。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：只计算了一次指定投掷出现 $2$ 的概率，\n漏掉另一次机会。",
+        "solution.commonErrorCauses.1": "选项 B：只计入了部分“恰好一次出现 $2$”的有序结果；仅恰好一次就有 $14/64$。",
+        "solution.commonErrorCauses.2": "选项 D：把补事件 $(7/8)^2$ 直接当成答案；它表示两次都不出现 $2$。",
+        "solution.commonErrorCauses.3": "选项 E：使用了单次“不出现 $2$”的概率 $7/8$，\n没有处理两次投掷。"
+      },
+      "en": {
+        "solution.examFocus": "Use the complement for “at least once” in independent repeated trials.",
+        "solution.reviewGuidance": "For “at least one”, consider the complement, which often replaces union counting with a product of independent probabilities. Write the target as $1-P(\\text{no occurrences})$ and use independence.",
+        "solution.commonErrorCauses.0": "Option A counts only one specified opportunity to roll $2$ and omits the other.",
+        "solution.commonErrorCauses.1": "Option B counts only some ordered outcomes with exactly one $2$; those outcomes alone have probability $14/64$.",
+        "solution.commonErrorCauses.2": "Option D reports the complement $(7/8)^2$ as the answer, although it means neither roll is a $2$.",
+        "solution.commonErrorCauses.3": "Option E uses the single-roll probability of not getting a $2$, namely $7/8$, rather than treating both rolls.",
+        "solution.correctSolution": "Given:\n- A fair eight-sided die is rolled twice. What is the probability that at least one roll shows a $2$?\n\nSolution steps:\n1. Count the complement of 'at least one $2$': neither roll shows $2$.\n2. Use the complement: 'at least one $2$' is the complement of 'no $2$ on either roll'.\n   ※ The complement avoids double-counting the outcome with two rolls of $2$.\n3. A single roll is not $2$ with probability $7/8$.\n4. Independence gives $P(\\text{no }2)=(7/8)^2=49/64$.\n5. Therefore $P(\\text{at least one }2)=1-49/64=15/64$.\n\nVerification:\n- Counting ordered pairs gives $64$ outcomes; $49$ contain no $2$, leaving $15$ favourable outcomes.\n\nChecking the options:\n- C: matches $\\dfrac{15}{64}$.\n- A: $1/8$ is the probability of a $2$ on one specified roll only; it ignores the second opportunity to roll a $2$.\n- B: $7/64$ counts neither all ordered one-$2$ outcomes nor the double-$2$ outcome; exactly one $2$ alone already has probability $14/64$.\n- D: $49/64=(7/8)^2$ is the complement event: neither roll shows $2$.\n- E: $7/8$ is the probability that one specified roll is not $2$, not the probability across two rolls of at least one $2$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-009-LR3",
+      "sourceHash": "3246a71de0660dfdf74b20b16b7d8ac6105ae31e7bf6e73ae30cbba133cf4b8e",
+      "cn": {
+        "content.title": "化简 $\\dfrac{x^2-16}{x^2-x-12}\\cdot\\dfrac{x-4}{x+3}$，其中 $x\\ne-3,4$。",
+        "content.blocks.0.text": "化简 $\\dfrac{x^2-16}{x^2-x-12}\\cdot\\dfrac{x-4}{x+3}$，其中 $x\\ne-3,4$。",
+        "solution.correctSolution": "已知条件:\n- 化简 $\\dfrac{x^2-16}{x^2-x-12}\\cdot\\dfrac{x-4}{x+3}$，其中 $x\\ne-3,4$。\n\n解题步骤:\n1. 先将每个二次式完全因式分解；约分只能在完整因子之间进行。\n2. 因式分解得 $x^2-16=(x-4)(x+4)$ 与 $x^2-x-12=(x-4)(x+3)$。\n3. 代入得 $\\dfrac{(x-4)(x+4)}{(x-4)(x+3)}\\cdot\\dfrac{x-4}{x+3}$。\n4. 只约去一个公因子 $x-4$，并保留原式限制 $x\\ne-3,4$。\n5. 化简式为 $\\dfrac{(x+4)(x-4)}{(x+3)^2}=\\dfrac{x^2-16}{(x+3)^2}$。\n\n验证:\n- 当 $x=5$ 时，原式和 $\\dfrac{x^2-16}{(x+3)^2}$ 均等于 $9/64$。\n\n选项核对:\n- C：与 $\\dfrac{x^2-16}{(x+3)^2}$ 一致。\n- A：当 $x=5$ 时该选项为 $1/8$，但原式为 $9/64$；它漏掉了因子 $(x+4)/(x+3)$。\n- B：分母因子应为 $x+3$，而不是 $x-3$；当 $x=5$ 时该选项为 $9/2$，而不是 $9/64$。\n- D：不能将整个式子约成恒等于 $1$；允许值 $x=5$ 就给出反例 $9/64$。\n- E：将保留下来的因子 $x+4$ 换成了第二个 $x-4$；当 $x=5$ 时只得到 $1/64$，而不是 $9/64$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：漏掉了因子 $(x+4)/(x+3)$；取 $x=5$ 时选项为 $1/8$，\n原式为 $9/64$。",
+        "solution.commonErrorCauses.1": "选项 B：把因式 $x+3$ 错写为 $x-3$；代入 $x=5$ 后与原式相差很大。",
+        "solution.commonErrorCauses.2": "选项 D：跨加减项约分后误判为 $1$；合法取值 $x=5$ 直接给出反例 $9/64$。",
+        "solution.commonErrorCauses.3": "选项 E：把保留下来的 $x+4$ 错当成另一个 $x-4$，\n在 $x=5$ 时只得到 $1/64$。"
+      },
+      "en": {
+        "solution.examFocus": "Factor and cancel rational expressions while preserving the original domain.",
+        "solution.reviewGuidance": "Factor complicated rational expressions before cancelling; never cancel across a sum or difference. Retain excluded values even when their factors cancel. Factor both quadratics completely, match common factors, then carry the original restrictions into the simplified result.",
+        "solution.commonErrorCauses.0": "Option A loses the factor $(x+4)/(x+3)$. At $x=5$, the option gives $1/8$ while the original gives $9/64$.",
+        "solution.commonErrorCauses.1": "Option B replaces the factor $x+3$ with $x-3$; substitution of $x=5$ gives a very different value from the original.",
+        "solution.commonErrorCauses.2": "Option D cancels across sums or differences and incorrectly gets $1$. The allowed value $x=5$ gives the counterexample $9/64$.",
+        "solution.commonErrorCauses.3": "Option E replaces the surviving $x+4$ with another $x-4$; at $x=5$ it gives only $1/64$.",
+        "solution.correctSolution": "Given:\n- Simplify $\\dfrac{x^2-16}{x^2-x-12}\\cdot\\dfrac{x-4}{x+3}$, where $x\\ne-3,4$.\n\nSolution steps:\n1. Factor every quadratic completely before cancelling; cancellation is permitted only between complete factors.\n2. Factor $x^2-16=(x-4)(x+4)$ and $x^2-x-12=(x-4)(x+3)$.\n3. Substitute the factors: $\\dfrac{(x-4)(x+4)}{(x-4)(x+3)}\\cdot\\dfrac{x-4}{x+3}$.\n4. Cancel only one common factor $x-4$, retaining the original restrictions $x\\ne-3,4$.\n5. The simplified expression is $\\dfrac{(x+4)(x-4)}{(x+3)^2}=\\dfrac{x^2-16}{(x+3)^2}$.\n\nVerification:\n- At $x=5$, both the original expression and $\\dfrac{x^2-16}{(x+3)^2}$ equal $9/64$.\n\nChecking the options:\n- C: matches $\\dfrac{x^2-16}{(x+3)^2}$.\n- A: At $x=5$, this gives $1/8$, whereas the original expression is $9/64$; one factor $(x+4)/(x+3)$ has been lost.\n- B: The denominator factor is $x+3$, not $x-3$; at $x=5$ this option is $9/2$ rather than $9/64$.\n- D: Cancellation cannot make the expression identically $1$; for example the permitted value $x=5$ gives $9/64$.\n- E: This replaces the surviving factor $x+4$ by a second $x-4$; at $x=5$ it gives $1/64$ instead of $9/64$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-010-LR3",
+      "sourceHash": "ba66177ae8db9057ae90ca2ccc7226318ceff7995891bf4a3ad7de3df78989d8",
+      "cn": {
+        "content.title": "二次方程 $x^2-10x+c=0$ 的两根之差为 $4$。",
+        "content.blocks.0.text": "二次方程 $x^2-10x+c=0$ 的两根之差为 $4$。",
+        "content.blocks.1.text": "求 $c$。",
+        "solution.correctSolution": "已知条件:\n- 二次方程 $x^2-10x+c=0$ 的两根之差为 $4$。 求 $c$。\n\n解题步骤:\n1. 将两根表示为 $r$ 与 $r+4$，利用 $x$ 的系数求根和，并利用 $c$ 求根积。\n2. 设两根为 $r$ 和 $r+4$。\n3. 两根之和为 $10$，所以 $r+(r+4)=10$，得 $r=3$。\n4. 两根为 $3$ 和 $7$。\n5. 根积等于常数项，因此 $c=3\\times7=21$。\n\n验证:\n- 展开得 $(x-3)(x-7)=x^2-10x+21$。\n\n选项核对:\n- D：与 $21$ 一致。\n- A：若 $c=18$，判别式为 $100-72=28$，根差为 $\\sqrt{28}$，而不是 $4$。\n- B：若 $c=19$，判别式为 $24$，根差为 $\\sqrt{24}$。\n- C：若 $c=20$，判别式为 $20$，根差为 $\\sqrt{20}$。\n- E：若 $c=22$，判别式为 $12$，根差为 $\\sqrt{12}$，小于 $4$。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选项 A：取 $c=18$ 时判别式为 $28$，\n两根之差是 $\\sqrt{28}$，不是 $4$。",
+        "solution.commonErrorCauses.1": "选项 B：取 $c=19$ 得判别式 $24$，\n没有满足根差平方为 $16$。",
+        "solution.commonErrorCauses.2": "选项 C：取 $c=20$ 时两根差为 $\\sqrt{20}$，\n仍大于 $4$。",
+        "solution.commonErrorCauses.3": "选项 E：取 $c=22$ 时判别式只有 $12$，\n根差小于 $4$。"
+      },
+      "en": {
+        "solution.examFocus": "Combine the sum, difference and product of the roots of a quadratic.",
+        "solution.reviewGuidance": "Parameterise the roots from their difference, then use the sum to locate them and the product for the constant term. Write the roots as $r,r+4$, use their sum, and finally determine $c$ from their product.",
+        "solution.commonErrorCauses.0": "Option A: At $c=18$, the discriminant is $28$, so the root difference is $\\sqrt{28}$ rather than $4$.",
+        "solution.commonErrorCauses.1": "Option B: At $c=19$, the discriminant is $24$, which does not equal the required squared root difference $16$.",
+        "solution.commonErrorCauses.2": "Option C: At $c=20$, the root difference is $\\sqrt{20}$, greater than $4$.",
+        "solution.commonErrorCauses.3": "Option E: At $c=22$, the discriminant is only $12$, making the root difference smaller than $4$.",
+        "solution.correctSolution": "Given:\n- The quadratic equation $x^2-10x+c=0$ has roots that differ by $4$. Find $c$.\n\nSolution steps:\n1. Parameterise the roots as $r$ and $r+4$, then use the coefficient of $x$ for their sum and $c$ for their product.\n2. Let the roots be $r$ and $r+4$.\n3. Their sum is $10$, so $r+(r+4)=10$ and $r=3$.\n4. The roots are $3$ and $7$.\n5. Their product is the constant term, so $c=3\\times7=21$.\n\nVerification:\n- Substitution gives $(x-3)(x-7)=x^2-10x+21$.\n\nChecking the options:\n- D: matches $21$.\n- A: For $c=18$, the discriminant is $100-72=28$, so the root difference is $\\sqrt{28}$ rather than $4$.\n- B: For $c=19$, the discriminant is $24$, giving root difference $\\sqrt{24}$.\n- C: For $c=20$, the discriminant is $20$, so the roots differ by $\\sqrt{20}$.\n- E: For $c=22$, the discriminant is $12$, so the roots differ by $\\sqrt{12}$, less than $4$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-011-LR3",
+      "sourceHash": "6e43b55335dab6a8a031a5353af0e78900ff98b7af115d25750a45f63dcad566",
+      "cn": {
+        "content.title": "两个相似立体的表面积比为 $9:16$。",
+        "content.blocks.0.text": "两个相似立体的表面积比为 $9:16$。",
+        "content.blocks.1.text": "较小立体的体积为 $81\\text{ cm}^3$。求较大立体的体积。",
+        "solution.correctSolution": "已知条件:\n- 两个相似立体的表面积比为 $9:16$。 较小立体的体积为 $81\\text{ cm}^3$。求较大立体的体积。\n\n解题步骤:\n1. 先由表面积比求线性尺度比，再对线性比应用体积的立方规律。\n2. 相似立体的表面积比 $9:16$ 对应线性尺度比 $3:4$。\n3. 体积按线性比的三次方变化，因此体积比为 $3^3:4^3=27:64$。\n   ※ 体积比是线性比的三次方，不是面积比。\n4. 较大立体的体积为 $81\\times64/27$。\n5. 由于 $81/27=3$，体积为 $3\\times64=192\\text{ cm}^3$。\n\n验证:\n- $192/81=64/27=(4/3)^3$，符合所需体积倍率。\n\n选项核对:\n- D：与 $192\\text{ cm}^3$ 一致。\n- A：$144/81=16/9$ 只是重复使用表面积比；体积应按 $(4/3)^3=64/27$ 变化。\n- B：$162/81=2$ 不是所需立方倍率 $64/27$。\n- C：$180/81=20/9$，既非面积比 $16/9$，也非体积比 $64/27$。\n- E：$216/81=8/3$ 大于正确倍率 $64/27$，不是由线性倍率 $4/3$ 立方得到。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选项 A：把面积比 $16:9$ 直接当成体积比，\n少做了从线性比到三次方的转换。",
+        "solution.commonErrorCauses.1": "选项 B：把体积随意加倍；实际体积倍率应为 $64/27$。",
+        "solution.commonErrorCauses.2": "选项 C：使用了没有几何尺度依据的倍率 $20/9$，\n不符合相似立体的三次方规律。",
+        "solution.commonErrorCauses.3": "选项 E：把体积倍率算成 $8/3$；正确的是 $(4/3)^3=64/27$。"
+      },
+      "en": {
+        "solution.examFocus": "Convert between linear, surface-area and volume scales for similar solids.",
+        "solution.reviewGuidance": "Scale according to dimension: first powers for length, squares for area and cubes for volume. Take the square root of the area ratio for the linear ratio, then cube the linear ratio to obtain the volume ratio.",
+        "solution.commonErrorCauses.0": "Option A uses the area ratio $16:9$ as the volume ratio, omitting the conversion through a cubic linear scale.",
+        "solution.commonErrorCauses.1": "Option B doubles the volume without justification; the required volume multiplier is $64/27$.",
+        "solution.commonErrorCauses.2": "Option C uses multiplier $20/9$, which has no basis in the cubic scaling law for these similar solids.",
+        "solution.commonErrorCauses.3": "Option E uses volume multiplier $8/3$, whereas the correct value is $(4/3)^3=64/27$.",
+        "solution.correctSolution": "Given:\n- Two similar solids have surface-area ratio $9:16$. The smaller solid has volume $81\\text{ cm}^3$. What is the volume of the larger solid?\n\nSolution steps:\n1. Convert the surface-area ratio to a linear ratio before applying the cubic scaling law for volume.\n2. For similar solids, surface-area ratio $9:16$ gives linear scale factor $3:4$.\n3. Volumes scale with the cube of the linear factor, so the volume ratio is $3^3:4^3=27:64$.\n   ※ The volume ratio is the cube of the linear ratio, not the area ratio.\n4. The larger volume is $81\\times64/27$.\n5. Since $81/27=3$, the volume is $3\\times64=192\\text{ cm}^3$.\n\nVerification:\n- $192/81=64/27=(4/3)^3$, matching the required volume scale.\n\nChecking the options:\n- D: matches $192\\text{ cm}^3$.\n- A: $144/81=16/9$ merely reuses the surface-area ratio; volume must scale as $(4/3)^3=64/27$.\n- B: $162/81=2$ is not the required cubic scale factor $64/27$.\n- C: $180/81=20/9$, which is neither the area ratio $16/9$ nor the volume ratio $64/27$.\n- E: $216/81=8/3$ exceeds the correct factor $64/27$; it does not arise from cubing the linear factor $4/3$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-012-LR3",
+      "sourceHash": "3073cc5170ac7e4a3bc59dd176ab5d6be8281630bdb15f9b734810c74a7abc7c",
+      "cn": {
+        "content.title": "圆中一条弧所对的圆心角为 $110^\\circ$。",
+        "content.blocks.0.text": "圆中一条弧所对的圆心角为 $110^\\circ$。",
+        "content.blocks.1.text": "同一条弧所对的圆周角是多少？",
+        "solution.correctSolution": "已知条件:\n- 圆中一条弧所对的圆心角为 $110^\\circ$。 同一条弧所对的圆周角是多少？\n\n解题步骤:\n1. 两个角对应同一条弧，所以圆心角是圆周角的两倍。\n2. 同弧所对角满足：圆心角等于圆周角的两倍。\n3. 设圆周角为 $\\theta$，则 $2\\theta=110^\\circ$。\n4. 因此 $\\theta=55^\\circ$。\n\n验证:\n- $2\\times55^\\circ=110^\\circ$，符合两角关系。\n\n选项核对:\n- C：与 $55^\\circ$ 一致。\n- A：将 $45^\\circ$ 加倍，只得到 $90^\\circ$ 的圆心角，而不是 $110^\\circ$。\n- B：$50^\\circ$ 的圆周角对应 $100^\\circ$ 的圆心角。\n- D：$60^\\circ$ 的圆周角要求圆心角为 $120^\\circ$。\n- E：$70^\\circ$ 的圆周角要求圆心角为 $140^\\circ$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：圆周角取 $45^\\circ$ 只能对应 $90^\\circ$ 的圆心角。",
+        "solution.commonErrorCauses.1": "选项 B：把 $110^\\circ$ 错减后得到 $50^\\circ$；其两倍只有 $100^\\circ$。",
+        "solution.commonErrorCauses.2": "选项 D：取 $60^\\circ$ 会对应 $120^\\circ$ 的圆心角，\n比题设多 $10^\\circ$。",
+        "solution.commonErrorCauses.3": "选项 E：取 $70^\\circ$ 会对应 $140^\\circ$ 的圆心角，\n不是同一弧的 $110^\\circ$。"
+      },
+      "en": {
+        "solution.examFocus": "Use the theorem relating centre and circumference angles standing on the same arc.",
+        "solution.reviewGuidance": "First confirm that both angles stand on the same arc, rather than judging by the apparent size of a diagram. Then use the relation: angle at the centre $=2\\times$ angle at the circumference.",
+        "solution.commonErrorCauses.0": "Option A: A circumference angle of $45^\\circ$ corresponds to a central angle of only $90^\\circ$.",
+        "solution.commonErrorCauses.1": "Option B: The stated central angle $110^\\circ$ does not correspond to the proposed circumference angle $50^\\circ$, whose double would be only $100^\\circ$.",
+        "solution.commonErrorCauses.2": "Option D: A circumference angle of $60^\\circ$ corresponds to a central angle of $120^\\circ$, which exceeds the given angle by $10^\\circ$.",
+        "solution.commonErrorCauses.3": "Option E: A circumference angle of $70^\\circ$ corresponds to $140^\\circ$, not the given $110^\\circ$ on the same arc.",
+        "solution.correctSolution": "Given:\n- In a circle, an arc subtends an angle of $110^\\circ$ at the centre. What angle does the same arc subtend at the circumference?\n\nSolution steps:\n1. Identify that both angles stand on the same arc, so the central angle is twice the circumference angle.\n2. Angles standing on the same arc satisfy: angle at the centre is twice the angle at the circumference.\n3. Let the circumference angle be $\\theta$; then $2\\theta=110^\\circ$.\n4. Therefore $\\theta=55^\\circ$.\n\nVerification:\n- $2\\times55^\\circ=110^\\circ$, so the arc-angle relation is satisfied.\n\nChecking the options:\n- C: matches $55^\\circ$.\n- A: Doubling $45^\\circ$ gives a central angle of $90^\\circ$, not $110^\\circ$.\n- B: A $50^\\circ$ circumference angle would subtend a $100^\\circ$ central angle.\n- D: A $60^\\circ$ circumference angle would require a $120^\\circ$ central angle.\n- E: A $70^\\circ$ circumference angle would require a $140^\\circ$ central angle.\n\nConclusion:\nTherefore the answer is C."
+      }
+    }
+  ]
+}

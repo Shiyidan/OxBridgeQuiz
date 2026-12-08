@@ -1,0 +1,526 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "110000",
+  "questions": [
+    {
+      "code": "ESAT-M1-DIRECT-035-LR3",
+      "sourceHash": "c40896be22f5db145b8923498b6a3c1ed5dacf414e16a8203883daac42151ad4",
+      "cn": {
+        "solution.examFocus": "切线—半径垂直性质与勾股定理",
+        "solution.reviewGuidance": "圆的切线长度题要主动补画圆心到切点的半径；直角三角形一旦出现即可用勾股。先画出圆心到切点的半径并标直角，再对 $5,12,d$ 使用勾股定理。",
+        "solution.correctSolution": "已知条件:\n- 一条长为$12\\text{ cm}$的切线段与半径为$5\\text{ cm}$的圆相切。求线段位于圆外的端点到圆心的距离。\n\n解题步骤:\n1. 连到切点的半径与切线垂直，构成两条直角边为$5$和$12$的直角三角形。\n2. 连到切点的半径与切线垂直。\n3. 半径$5$厘米与切线段$12$厘米是该直角三角形的两条直角边。\n4. 设圆心到外端点的距离为$d$，则$d^2=5^2+12^2$。\n5. $d=\\sqrt{25+144}=\\sqrt{169}=13\\text{ cm}$。\n\n验证:\n- $5^2+12^2=13^2$，即常见的$5$、$12$、$13$勾股数组。\n\n选项核对:\n- C：与$13\\text{ cm}$一致。\n- A：若斜边为$7$厘米，其平方为$49$，但两条垂直直角边要求斜边平方为$5^2+12^2=169$。\n- B：$12$厘米只是切线长，漏掉了垂直半径；其平方仅为$144$。\n- D：$15^2=225$，不等于勾股平方和$169$。\n- E：$17$厘米是两长度的算术和$5+12$，但垂直的两段长度应按勾股定理合并。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：把两长度作了减法；斜边平方应为 $25+144=169$。",
+        "solution.commonErrorCauses.1": "选项 B：直接选了切线段长度，\n漏掉半径构成的另一条直角边。",
+        "solution.commonErrorCauses.2": "选项 D：斜边取 $15$ 无法满足 $d^2=5^2+12^2$。",
+        "solution.commonErrorCauses.3": "选项 E：把直角边直接相加为 $17$，\n没有使用勾股定理。",
+        "content.title": "一条长为$12\\text{ cm}$的切线段与半径为$5\\text{ cm}$的圆相切。",
+        "content.blocks.0.text": "一条长为$12\\text{ cm}$的切线段与半径为$5\\text{ cm}$的圆相切。",
+        "content.blocks.1.text": "这条线段位于圆外的端点到圆心的距离是多少？"
+      },
+      "en": {
+        "solution.examFocus": "Perpendicularity of a tangent and radius, and Pythagoras.",
+        "solution.reviewGuidance": "Draw the radius from the centre to the point of tangency and mark the right angle. Then use Pythagoras with $5,12,d$. Identifying the right triangle turns the tangent-length question into a distance calculation.",
+        "solution.commonErrorCauses.0": "Option A subtracts the two lengths, although the hypotenuse must have square $25+144=169$.",
+        "solution.commonErrorCauses.1": "Option B selects the tangent length directly and omits the other leg supplied by the radius.",
+        "solution.commonErrorCauses.2": "Option D uses a hypotenuse of $15$, which does not satisfy $d^2=5^2+12^2$.",
+        "solution.commonErrorCauses.3": "Option E adds the perpendicular legs directly to obtain $17$, without using Pythagoras.",
+        "solution.correctSolution": "Given:\n- A tangent segment of length $12\\text{ cm}$ touches a circle of radius $5\\text{ cm}$. How far is the external endpoint of the segment from the centre of the circle?\n\nSolution steps:\n1. The radius to the tangent point is perpendicular to the tangent, giving a right triangle with legs $5$ and $12$.\n2. A radius to a tangent point is perpendicular to the tangent.\n3. The radius $5$ cm and tangent $12$ cm are perpendicular legs of a right triangle.\n4. If the centre-to-endpoint distance is $d$, then $d^2=5^2+12^2$.\n5. $d=\\sqrt{25+144}=\\sqrt{169}=13\\text{ cm}$.\n\nVerification:\n- $5^2+12^2=13^2$, the familiar $5$-$12$-$13$ triple.\n\nOption check:\n- C: matches $13\\text{ cm}$.\n- A: A hypotenuse of $7$ cm would have square $49$, but the two perpendicular legs require $5^2+12^2=169$.\n- B: $12$ cm is the tangent length itself and omits the perpendicular radius; its square is only $144$.\n- D: $15^2=225$, which does not equal the Pythagorean sum $169$.\n- E: $17$ cm is the arithmetic sum $5+12$, but the perpendicular lengths must be combined by Pythagoras.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-037-LR3",
+      "sourceHash": "de83eb2d9b7fb9292c30c8c5c6352761e8ef6c864393b7f383e94d96eabd45b6",
+      "cn": {
+        "solution.examFocus": "圆内接正方形的对角线关系与面积差",
+        "solution.reviewGuidance": "内接正方形最直接的长度是对角线；面积公式 $A=d^2/2$ 可避免先求边长。利用正方形对角线等于直径，先由对角线求正方形面积，再用圆面积减去它。",
+        "solution.correctSolution": "已知条件:\n- 一个正方形内接于半径为$3\\text{ cm}$的圆。求圆内、正方形外的部分面积。\n\n解题步骤:\n1. 用圆面积减去内接正方形面积，其中圆的直径就是正方形的对角线。\n2. 圆面积为$\\pi(3)^2=9\\pi\\text{ cm}^2$。\n3. 正方形对角线等于圆的直径，因此$d=6$厘米。\n4. 对角线为$d$的正方形面积为$d^2/2$，故其面积为$36/2=18\\text{ cm}^2$。\n5. 所求面积为$9\\pi-18\\text{ cm}^2$。\n\n验证:\n- $9\\pi-18>0$，因为$\\pi>2$，符合圆内部分面积为正的要求。\n\n选项核对:\n- C：与$(9\\pi-18)\\text{ cm}^2$一致。\n- A：减去$9$相当于把正方形边长当成半径；对角线实际为$6$，所以面积为$6^2/2=18$。\n- B：正方形面积$12$与对角线$6$不符；对角线公式给出面积$d^2/2=18$。\n- D：圆面积为$\\pi(3)^2=9\\pi$，而非$18\\pi$。\n- E：虽然$18$是正确的正方形面积，但又将圆面积错误加倍为$18\\pi$。\n- F：$9\\pi$是整个圆面积，没有减去内接正方形的$18\\text{ cm}^2$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：误把正方形边长当成半径 $3$，\n从而面积少算一半。",
+        "solution.commonErrorCauses.1": "选项 B：由对角线 $6$ 应得面积 $18$，\n选项却减去没有依据的 $12$。",
+        "solution.commonErrorCauses.2": "选项 D：把圆面积多乘了 $2$；半径为 $3$ 时只能是 $9\\pi$。",
+        "solution.commonErrorCauses.3": "选项 E：正方形面积正确，\n但圆面积被错误加倍。",
+        "solution.commonErrorCauses.4": "选项 F：只算了圆面积，\n漏减内接正方形面积。",
+        "content.title": "一个正方形内接于半径为$3\\text{ cm}$的圆。",
+        "content.blocks.0.text": "一个正方形内接于半径为$3\\text{ cm}$的圆。",
+        "content.blocks.1.text": "圆内、正方形外的部分面积是多少？"
+      },
+      "en": {
+        "solution.examFocus": "The diagonal of an inscribed square and the difference of areas.",
+        "solution.reviewGuidance": "For an inscribed square, the diagonal is the most direct length to use. The formula $A=d^2/2$ avoids first finding the side. Set the diagonal equal to the circle's diameter, calculate the square's area and subtract it from the circle's area.",
+        "solution.commonErrorCauses.0": "Option A treats the radius $3$ as the square's side and obtains only half the correct square area.",
+        "solution.commonErrorCauses.1": "Option B has diagonal $6$, which gives area $18$, rather than the unsupported $12$.",
+        "solution.commonErrorCauses.2": "Option D introduces an extra factor of $2$ into the circle area; at radius $3$ the area is $9\\pi$.",
+        "solution.commonErrorCauses.3": "Option E has the correct square area but incorrectly doubles the circle's area.",
+        "solution.commonErrorCauses.4": "Option F calculates only the circle's area and fails to subtract the inscribed square.",
+        "solution.correctSolution": "Given:\n- A square is inscribed in a circle of radius $3\\text{ cm}$. What is the area inside the circle but outside the square?\n\nSolution steps:\n1. Subtract the area of the inscribed square from the circle area, using the circle diameter as the square diagonal.\n2. The circle area is $\\pi(3)^2=9\\pi\\text{ cm}^2$.\n3. The square's diagonal equals the circle's diameter, so $d=6$ cm.\n4. A square with diagonal $d$ has area $d^2/2$, so its area is $36/2=18\\text{ cm}^2$.\n5. The required area is $9\\pi-18\\text{ cm}^2$.\n\nVerification:\n- $9\\pi-18>0$ because $\\pi>2$, as required for an area inside the circle.\n\nOption check:\n- C: matches $(9\\pi-18)\\text{ cm}^2$.\n- A: Subtracting $9$ treats the square side as the radius; the square diagonal is $6$, so its area is $6^2/2=18$.\n- B: A square area of $12$ is incompatible with diagonal $6$; the diagonal formula gives area $d^2/2=18$.\n- D: The circle area is $\\pi(3)^2=9\\pi$, not $18\\pi$.\n- E: Although $18$ is the correct square area, the circle area has again been doubled to $18\\pi$.\n- F: $9\\pi$ is the whole circle area and does not remove the inscribed square's $18\\text{ cm}^2$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-038-LR3",
+      "sourceHash": "2ce73fbbab7f798129d45f3faa8c4d91605ce54d4018115043bc69e87980f8a1",
+      "cn": {
+        "content.options.5.text": "以上选项均不正确",
+        "solution.examFocus": "组合矩形总尺寸与对角线计算",
+        "solution.reviewGuidance": "网格对角线题只需要外接矩形的总宽高；内部共有几条缝隙要先数清。先分别求整个组合图形的总宽和总高，再把它们当直角边求对角线。",
+        "solution.correctSolution": "已知条件:\n- 四块相同的长方形地块排成$2$行$2$列。每块宽$57\\text{ m}$、高$23\\text{ m}$。两列间隔$6\\text{ m}$，两行间隔$4\\text{ m}$。求从外框左下角到右上角的直线距离。\n\n解题步骤:\n1. 求出包含水平、竖直两处内部间隔的外框总宽与总高，再用勾股定理求外框对角线。\n2. 水平方向总长度为$2(57)+6=120$米。\n3. 竖直方向总长度为$2(23)+4=50$米。\n4. 角到角的距离$d$满足$d^2=120^2+50^2$。\n5. $d=\\sqrt{14{,}400+2{,}500}=\\sqrt{16{,}900}=130$米。\n\n验证:\n- $120^2+50^2=130^2$，验证了距离的精确值。\n\n选项核对:\n- C：与$130\\text{ m}$一致。\n- A：$120$米只是外框总宽，所求角到角的距离还必须考虑$50$米的高度。\n- B：$125^2=15625$，但外框尺寸要求对角线平方为$120^2+50^2=16900$。\n- D：$135^2=18225$，超过所需的勾股平方和$16900$。\n- E：$140^2=19600$不等于$120^2+50^2$。\n- F：由于$120^2+50^2=130^2$，选项中已有精确值，不能选“以上均不是”。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：只求出总宽 $120$ 米，\n没有计算矩形外框对角线。",
+        "solution.commonErrorCauses.1": "选项 B：平方检验不成立：$125^2$ 小于宽高平方和 $16900$。",
+        "solution.commonErrorCauses.2": "候选对角线$135$的平方过大，不等于外框宽、高的平方和。",
+        "solution.commonErrorCauses.3": "选项 E：$140$ 不满足外框宽高 $120,50$ 的勾股关系。",
+        "solution.commonErrorCauses.4": "选项 F：勾股和恰为 $130^2$，\n选项中已有精确答案。",
+        "content.title": "四块相同的长方形地块排成$2$行$2$列。每块宽$57\\text{ m}$、高$23\\text{ m}$。两列间隔$6\\text{ m}$，两行间隔$4\\text{ m}$。",
+        "content.blocks.0.text": "四块相同的长方形地块排成$2$行$2$列。每块宽$57\\text{ m}$、高$23\\text{ m}$。两列间隔$6\\text{ m}$，两行间隔$4\\text{ m}$。",
+        "content.blocks.1.text": "从外框左下角到右上角的直线距离是多少？"
+      },
+      "en": {
+        "solution.examFocus": "Find the outer dimensions of a composite rectangle and calculate its diagonal.",
+        "solution.reviewGuidance": "Only the full outer width and height are needed for a grid diagonal. Count the internal gaps first, calculate the total spans separately, and use them as the perpendicular legs.",
+        "solution.commonErrorCauses.0": "Option A finds only the total width $120$ metres, without calculating the outer diagonal.",
+        "solution.commonErrorCauses.1": "Option B fails the square check: $125^2$ is smaller than the required sum of squares $16900$.",
+        "solution.commonErrorCauses.2": "The candidate diagonal $135$ has a square larger than the sum of the outer width and height squared.",
+        "solution.commonErrorCauses.3": "Option E's $140$ does not satisfy Pythagoras for the outer dimensions $120,50$.",
+        "solution.commonErrorCauses.4": "Option F misses that the Pythagorean sum is exactly $130^2$, so a precise listed answer exists.",
+        "solution.correctSolution": "Given:\n- Four identical rectangular plots are arranged in a $2$ by $2$ grid. Each plot is $57\\text{ m}$ wide and $23\\text{ m}$ high. The gap between the columns is $6\\text{ m}$ and the gap between the rows is $4\\text{ m}$. What is the straight-line distance from the bottom-left outer corner to the top-right outer corner?\n\nSolution steps:\n1. Find the complete outer width and height, including the two internal gaps, then apply Pythagoras to the outer diagonal.\n2. The total horizontal span is $2(57)+6=120$ m.\n3. The total vertical span is $2(23)+4=50$ m.\n4. The corner-to-corner distance $d$ satisfies $d^2=120^2+50^2$.\n5. $d=\\sqrt{14{,}400+2{,}500}=\\sqrt{16{,}900}=130$ m.\n\nVerification:\n- $120^2+50^2=130^2$, confirming the exact distance.\n\nOption check:\n- C: matches $130\\text{ m}$.\n- A: $120$ m is only the total outer width; the requested corner-to-corner distance must also include the $50$ m height.\n- B: $125^2=15625$, but the outer dimensions require diagonal square $120^2+50^2=16900$.\n- D: $135^2=18225$, exceeding the required Pythagorean sum $16900$.\n- E: $140^2=19600$ is not $120^2+50^2$.\n- F: An exact listed value exists because $120^2+50^2=130^2$, so 'none' is false.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-039-LR3",
+      "sourceHash": "fe75c58ab7a89349299a62b31c75405d99a1eb7486467cc6df74751f615811ea",
+      "cn": {
+        "solution.examFocus": "科学记数法加法与同指数约分",
+        "solution.reviewGuidance": "含加法的科学记数法不能逐项随意约分；先合并分子，再统一做除法。先把分子两项写成同一指数，相加后让分母的 $10^8$ 明确约去。",
+        "solution.correctSolution": "已知条件:\n- 计算$\\dfrac{3.6\\times10^9+3.6\\times10^8}{1.8\\times10^8}$。\n\n解题步骤:\n1. 先把分子两项写成同一10的幂并合并，再将系数相除、指数相减。\n2. 将分子写成同一指数：$3.6\\times10^9+3.6\\times10^8=36\\times10^8+3.6\\times10^8$。\n3. 分子为$39.6\\times10^8$。\n4. 除以$1.8\\times10^8$，得$(39.6/1.8)\\times10^{8-8}$。\n5. $39.6/1.8=22$，因此结果为$22$。\n\n验证:\n- 反乘可得$22(1.8\\times10^8)=39.6\\times10^8=3.96\\times10^9$，正好恢复原分子。\n\n选项核对:\n- C：与$22$一致。\n- A：将$2.2$乘以除数，得到$3.96\\times10^8$，仅为分子$3.96\\times10^9$的十分之一。\n- B：$11(1.8\\times10^8)=1.98\\times10^9$，只等于分子的一半，没有还原原分子。\n- D：$110(1.8\\times10^8)=1.98\\times10^{10}$，为分子的五倍。\n- E：$2.2\\times10^8$没有正确约去共同的$10^8$因子，仍多带了10的幂。\n- F：$2.2\\times10^9$比正确商大$10^8$倍，正确商为$22$。\n- G：$22\\times10^8$等于$2.2\\times10^9$，仍保留了本应约去的10的幂。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：忽略了分子分母指数相差 $10^1$；反乘只还原出十分之一的分子。",
+        "solution.commonErrorCauses.1": "合并$3.6\\times10^9$与$3.6\\times10^8$后未核对总数；候选反乘只能恢复分子的一半。",
+        "solution.commonErrorCauses.2": "选项 D：结果多出五倍，\n指数与系数同时没有正确约简。",
+        "solution.commonErrorCauses.3": "共同因子$10^8$应约去，系数也应为22而非2.2；该候选同时未正确处理系数与指数。",
+        "solution.commonErrorCauses.4": "选项 F：把分子量级直接带到商中，\n结果比正确值大 $10^8$ 倍。",
+        "solution.commonErrorCauses.5": "选项 G：虽然系数出现 $22$，\n却又多乘 $10^8$；共同指数本应完全约去。",
+        "content.title": "计算$\\dfrac{3.6\\times10^9+3.6\\times10^8}{1.8\\times10^8}$。",
+        "content.blocks.0.text": "计算$\\dfrac{3.6\\times10^9+3.6\\times10^8}{1.8\\times10^8}$。"
+      },
+      "en": {
+        "solution.examFocus": "Addition in scientific notation and cancellation of equal powers.",
+        "solution.reviewGuidance": "Handle the numerator's sum before the final division. Express both terms with the same power, add their coefficients, then explicitly cancel the common $10^8$ from numerator and denominator.",
+        "solution.commonErrorCauses.0": "Option A misses the factor $10^1$ between the numerator and denominator scales; multiplication back recovers only one tenth of the numerator.",
+        "solution.commonErrorCauses.1": "Failing to check the total after combining $3.6\\times10^9$ and $3.6\\times10^8$; multiplying the candidate back gives only half the numerator.",
+        "solution.commonErrorCauses.2": "Option D is five times too large because the coefficient and exponent have not been simplified correctly.",
+        "solution.commonErrorCauses.3": "The common factor $10^8$ must cancel, and the coefficient must be 22 rather than 2.2; the candidate mishandles both coefficient and exponent.",
+        "solution.commonErrorCauses.4": "Option F carries the numerator's scale directly into the quotient and is $10^8$ times too large.",
+        "solution.commonErrorCauses.5": "Option G contains coefficient $22$ but also an extra factor $10^8$ that should have cancelled.",
+        "solution.correctSolution": "Given:\n- Calculate $\\dfrac{3.6\\times10^9+3.6\\times10^8}{1.8\\times10^8}$.\n\nSolution steps:\n1. Combine the two numerator terms at the same power of ten, then divide coefficients and subtract exponents.\n2. Write the numerator with a common power: $3.6\\times10^9+3.6\\times10^8=36\\times10^8+3.6\\times10^8$.\n3. The numerator is $39.6\\times10^8$.\n4. Divide by $1.8\\times10^8$: $(39.6/1.8)\\times10^{8-8}$.\n5. $39.6/1.8=22$, so the value is $22$.\n\nVerification:\n- Substitution confirms $22(1.8\\times10^8)=39.6\\times10^8=3.96\\times10^9$, the original numerator.\n\nOption check:\n- C: matches $22$.\n- A: Multiplying $2.2$ by the divisor gives $3.96\\times10^8$, only one tenth of the numerator $3.96\\times10^9$.\n- B: $11(1.8\\times10^8)=1.98\\times10^9$, exactly half the numerator, so it does not recover the original numerator.\n- D: $110(1.8\\times10^8)=1.98\\times10^{10}$, five times the numerator.\n- E: $2.2\\times10^8$ retains a power of ten after the common $10^8$ factor should have cancelled, and its coefficient is 2.2 rather than 22.\n- F: $2.2\\times10^9$ is $10^8$ times the exact quotient $22$.\n- G: $22\\times10^8$ equals $2.2\\times10^9$, again retaining a power of ten that should cancel.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-040-LR3",
+      "sourceHash": "457d23c82cd0beff88ef3ab49eb767e37f2321a015493510b59a8b3ec30a1dcd",
+      "cn": {
+        "solution.examFocus": "共轭倒数结构、对称与反对称幂递推、二次方程根与判别式、根式精确运算",
+        "solution.reviewGuidance": "先用两根关系把判别式化成 $(u-v)^2$；再从 $x+x^{-1}$ 与 $x-x^{-1}$ 分别建立 $S_n$、$D_n$ 递推。两条支路汇合后再平方，可显著减少展开与符号错误。",
+        "solution.correctSolution": "已知条件:\n- $x=(3+\\sqrt5)/2$。\n- 首一二次方程$t^2-pt+q=0$的两根为题目给出的$u$和$v$。\n\n解题步骤:\n1. 有理化得$x^{-1}=(3-\\sqrt5)/2$，因此\n   $x+x^{-1}=3$且$x-x^{-1}=\\sqrt5$。\n   ※ 共轭数互为倒数是两条高次幂链的共同入口，直接展开会掩盖结构。\n2. 由于$p=u+v$且$q=uv$，所以\n   $p^2-4q=(u+v)^2-4uv=(u-v)^2$。\n   ※ 关键决策是先把判别式改写成两根之差的平方，而不是分别计算 $p$ 和 $q$。\n3. 令$S_n=x^n+x^{-n}$，则$S_n=3S_{n-1}-S_{n-2}$，初值为$S_0=2$及$S_1=3$。由此得\n   $S_2=7$、$S_3=18$、$S_4=47$及$S_5=123$。另外，\n   $x^2-x^{-2}=(x-x^{-1})(x+x^{-1})=3\\sqrt5$。\n   因此$u=123/(3\\sqrt5)=41\\sqrt5/5$。\n4. 令$D_n=x^n-x^{-n}$。同样的递推关系给出$D_n=3D_{n-1}-D_{n-2}$，初值为$D_0=0$及$D_1=\\sqrt5$。于是\n   $D_2=3\\sqrt5$且$D_3=8\\sqrt5$，所以\n   $v=D_3/S_1=8\\sqrt5/3$。\n5. 因此\n   $u-v=(41/5-8/3)\\sqrt5=83\\sqrt5/15$，进而\n   $(u-v)^2=83^2\\times5/15^2=6889/45$。\n   ※ 两根必须先通分再平方；相邻选项对应两条递推链末步的细小误差，粗略估值不能代替精确计算。\n\n验证:\n- 直接计算可得$p=u+v=163\\sqrt5/15$及$q=uv=328/3$；因此$p^2-4q=26569/45-19680/45=6889/45$。\n- 数值上$u\\approx18.34$且$v\\approx5.96$，所以$(u-v)^2\\approx153.1$，与$6889/45$一致。\n\n选项核对:\n- A：在对称幂递推中将$S_5=122$误当成正确值，而非$123$。\n- B：是$(u-v)^2$的精确值。\n- C：在对称幂递推中将$S_5=124$误当成正确值，而非$123$。\n- D：在反对称幂递推中误用$D_3=7\\sqrt5$，而非$8\\sqrt5$。\n- E：在反对称幂递推中误用$D_3=9\\sqrt5$，而非$8\\sqrt5$。\n- F：只报告$u-v$，没有完成所需的平方。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "分别求 $p$、$q$ 后展开，未识别 $p^2-4q=(u-v)^2$。",
+        "solution.commonErrorCauses.1": "把对称幂与反对称幂混用，或把递推中的减号写成加号。",
+        "solution.commonErrorCauses.2": "得到 $u-v$ 后漏平方，或平方时遗漏 $(\\sqrt5)^2=5$。",
+        "content.title": "设$x=\\dfrac{3+\\sqrt5}{2}$。",
+        "content.blocks.0.text": "设$x=\\dfrac{3+\\sqrt5}{2}$。",
+        "content.blocks.1.text": "二次方程$t^2-pt+q=0$的两根为$u=\\dfrac{x^5+x^{-5}}{x^2-x^{-2}}$及$v=\\dfrac{x^3-x^{-3}}{x+x^{-1}}$。",
+        "content.blocks.2.text": "求$p^2-4q$的精确值。"
+      },
+      "en": {
+        "solution.examFocus": "Reciprocal conjugates, symmetric and antisymmetric power recurrences, quadratic roots and discriminants, and exact surd arithmetic.",
+        "solution.reviewGuidance": "First express the discriminant as $(u-v)^2$. Use $x+x^{-1}$ and $x-x^{-1}$ to form the respective $S_n$ and $D_n$ recurrences. Combine the two branches before squaring to reduce expansion and sign errors.",
+        "solution.commonErrorCauses.0": "Calculating $p$ and $q$ separately without recognising $p^2-4q=(u-v)^2$.",
+        "solution.commonErrorCauses.1": "Mixing symmetric and antisymmetric powers, or replacing the subtraction in the recurrence with addition.",
+        "solution.commonErrorCauses.2": "Stopping at $u-v$ without squaring, or forgetting that $(\\sqrt5)^2=5$.",
+        "solution.correctSolution": "Given:\n- $x=(3+\\sqrt5)/2$.\n- The monic quadratic $t^2-pt+q=0$ has the two displayed roots $u$ and $v$.\n\nSolution steps:\n1. Rationalising gives $x^{-1}=(3-\\sqrt5)/2$, so\n   $x+x^{-1}=3$ and $x-x^{-1}=\\sqrt5$.\n   ※ The reciprocal conjugates provide the shared starting point for both power recurrences; direct expansion hides this structure.\n2. Because $p=u+v$ and $q=uv$,\n   $p^2-4q=(u+v)^2-4uv=(u-v)^2$.\n   ※ Rewrite the discriminant as the square of the root difference before calculating $p$ and $q$ separately.\n3. Let $S_n=x^n+x^{-n}$. Then $S_n=3S_{n-1}-S_{n-2}$, with $S_0=2$ and $S_1=3$. Hence\n   $S_2=7$, $S_3=18$, $S_4=47$, $S_5=123$. Also\n   $x^2-x^{-2}=(x-x^{-1})(x+x^{-1})=3\\sqrt5$.\n   Therefore $u=123/(3\\sqrt5)=41\\sqrt5/5$.\n4. Let $D_n=x^n-x^{-n}$. The same recurrence gives $D_n=3D_{n-1}-D_{n-2}$, with $D_0=0$ and $D_1=\\sqrt5$. Thus\n   $D_2=3\\sqrt5$ and $D_3=8\\sqrt5$, so\n   $v=D_3/S_1=8\\sqrt5/3$.\n5. Hence\n   $u-v=(41/5-8/3)\\sqrt5=83\\sqrt5/15$, so\n   $(u-v)^2=83^2\\times5/15^2=6889/45$.\n   ※ Put the roots over a common denominator before squaring. Nearby choices reflect small final-step recurrence errors, so a rough approximation cannot replace an exact calculation.\n\nVerification:\n- Directly, $p=u+v=163\\sqrt5/15$ and $q=uv=328/3$; therefore $p^2-4q=26569/45-19680/45=6889/45$.\n- Numerically $u\\approx18.34$ and $v\\approx5.96$, so $(u-v)^2\\approx153.1$, consistent with $6889/45$.\n\nOption check:\n- A: uses $S_5=122$ instead of $123$ in the symmetric-power branch.\n- B: is the exact value of $(u-v)^2$.\n- C: uses $S_5=124$ instead of $123$ in the symmetric-power branch.\n- D: uses $D_3=7\\sqrt5$ instead of $8\\sqrt5$ in the antisymmetric branch.\n- E: uses $D_3=9\\sqrt5$ instead of $8\\sqrt5$ in the antisymmetric branch.\n- F: reports $u-v$ without applying the required square.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-041-LR3",
+      "sourceHash": "9acece54de30db018ed78b9d88bd1c46a8cbb44b5228c9a981a3b084557d6978",
+      "cn": {
+        "solution.examFocus": "含根式与分式公式的主变量重排",
+        "solution.reviewGuidance": "复杂公式变形按“平方—清分母—展开—收集目标变量—除系数”固定顺序进行。先消根号和分母，完整展开两侧，再把所有含 $m$ 的项放一侧并提取 $m$。",
+        "solution.correctSolution": "已知条件:\n- 将$P=2\\pi\\sqrt{\\dfrac{a(N-4m)}{h(N-3m)}}$变形，解出$m$。\n\n解题步骤:\n1. 两边平方一次以消去根号，交叉相乘，再将所有含$m$的项收集到同一侧。\n2. 两边平方：$P^2=\\dfrac{4\\pi^2a(N-4m)}{h(N-3m)}$。\n3. 交叉相乘：$P^2h(N-3m)=4\\pi^2a(N-4m)$。\n4. 展开：$P^2hN-3P^2hm=4\\pi^2aN-16\\pi^2am$。\n5. 收集$m$项：$m(16\\pi^2a-3P^2h)=N(4\\pi^2a-P^2h)$。\n   ※ 收集 $m$ 时把系数整体保留在括号内。\n6. 相除得$m=\\dfrac{N(4\\pi^2a-P^2h)}{16\\pi^2a-3P^2h}$。\n\n验证:\n- 将所得表达式代入收集后的关于$m$的一次方程，两侧相等。\n\n选项核对:\n- C：与$m=\\dfrac{N(4\\pi^2a-P^2h)}{16\\pi^2a-3P^2h}$一致。\n- A：分子是正确分子的相反数，分母却不变，因此由收集后的一次方程得到的是$-m$而非$m$。\n- B：分母系数必须来自$16\\pi^2am-3P^2hm$；收集这些项不会得到$12\\pi^2a-4P^2h$。\n- D：移项不变号才会出现这些加号；正确展开要求分子、分母分别含差$4\\pi^2a-P^2h$及$16\\pi^2a-3P^2h$。\n- E：平方已消去原式中的根号，没有理由再把最终分离出的$m$平方。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：只把分子整体变号却未同步改变分母，\n相当于得到 $-m$。",
+        "solution.commonErrorCauses.1": "选项 B：收集 $m$ 项时把系数 $16$ 与 $3$ 错成 $12$ 与 $4$。",
+        "solution.commonErrorCauses.2": "选项 D：移项时没有改变符号，\n把分子分母中的差都误写成和。",
+        "solution.commonErrorCauses.3": "选项 E：把为消根号而进行的平方错误地再次作用到最终的 $m$ 表达式。",
+        "content.title": "将$P=2\\pi\\sqrt{\\dfrac{a(N-4m)}{h(N-3m)}}$变形，解出$m$。",
+        "content.blocks.0.text": "将$P=2\\pi\\sqrt{\\dfrac{a(N-4m)}{h(N-3m)}}$变形，解出$m$。"
+      },
+      "en": {
+        "solution.examFocus": "Rearranging a formula containing a square root and a fraction to isolate the required variable.",
+        "solution.reviewGuidance": "Follow the sequence: square, clear the denominator, expand, collect the target variable and divide by its coefficient. Remove the radical and denominator first, expand both sides fully, then collect the $m$ terms and factor out $m$.",
+        "solution.commonErrorCauses.0": "Option A changes only the numerator's sign without changing the denominator, giving $-m$.",
+        "solution.commonErrorCauses.1": "Option B collects the $m$ terms but changes coefficients $16$ and $3$ to $12$ and $4$.",
+        "solution.commonErrorCauses.2": "Option D moves terms without changing their signs, replacing both differences by sums.",
+        "solution.commonErrorCauses.3": "Option E incorrectly reapplies the squaring step to the final expression for $m$.",
+        "solution.correctSolution": "Given:\n- Rearrange $P=2\\pi\\sqrt{\\dfrac{a(N-4m)}{h(N-3m)}}$ to make $m$ the subject.\n\nSolution steps:\n1. Remove the square root by squaring once, cross-multiply, and then collect every term containing $m$ on one side.\n2. Square both sides: $P^2=\\dfrac{4\\pi^2a(N-4m)}{h(N-3m)}$.\n3. Cross-multiply: $P^2h(N-3m)=4\\pi^2a(N-4m)$.\n4. Expand: $P^2hN-3P^2hm=4\\pi^2aN-16\\pi^2am$.\n5. Collect the $m$ terms: $m(16\\pi^2a-3P^2h)=N(4\\pi^2a-P^2h)$.\n   ※ Keep the complete coefficient in brackets when collecting $m$.\n6. Divide to obtain $m=\\dfrac{N(4\\pi^2a-P^2h)}{16\\pi^2a-3P^2h}$.\n\nVerification:\n- Substituting the derived expression into the collected linear equation in $m$ makes both sides identical.\n\nOption check:\n- C: matches $m=\\dfrac{N(4\\pi^2a-P^2h)}{16\\pi^2a-3P^2h}$.\n- A: Its numerator is the negative of the required numerator while the denominator is unchanged, so it gives $-m$ rather than $m$ from the collected linear equation.\n- B: The denominator coefficients must come from $16\\pi^2am-3P^2hm$; $12\\pi^2a-4P^2h$ cannot be obtained by collecting those terms.\n- D: The plus signs would arise from moving terms without changing their signs; the expansion requires the differences $4\\pi^2a-P^2h$ and $16\\pi^2a-3P^2h$.\n- E: Squaring removed the original square root from the equation; there is no further operation that squares the isolated value of $m$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-042-LR3",
+      "sourceHash": "28ff6dac4a7965fab896144f06eeadf4d251bb0e559d92df13d40192c36ac04e",
+      "cn": {
+        "solution.examFocus": "均值变化中由总和差确定被移除数据",
+        "solution.reviewGuidance": "均值题一旦增删数据，立即改写为总和；被移除部分的总和等于原总和减剩余总和。把两个均值都转换成总和，相减得到被删两数的固定和，再逐个核对选项。",
+        "solution.correctSolution": "已知条件:\n- $14$个数的平均数为$8$。移除两个数后，其余各数的平均数为$7$。判断哪一对不可能是移除的数。\n\n解题步骤:\n1. 将两个平均数都改写为总和，两个总和之差就是移除的两数必须具有的和。\n2. 原总和为$14\\times8=112$。\n3. 剩余总和为$12\\times7=84$。\n4. 因此移除的两数之和必须为$112-84=28$。\n5. $10$及$15$之和为$25$，而其余各对之和均为$28$。\n\n验证:\n- $10+15=25\\ne28$，所以这两个数不可能是被移除的一对。\n\n选项核对:\n- B：对应$10$和$15$。\n- A：$9+19=28$，恰为所需的移除总量，因此可以移除这一对。\n- C：$12+16=28$，移除后总和为$84$，平均数为$84/12=7$。\n- D：$13+15=28$，满足由总量给出的充要条件。\n- E：$17+11=28$；移除的两个数的先后顺序不影响结果，因此这一对可行。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选项 A：该对数之和正好为 $28$，\n与总量差一致，因此不是“不可能”的一对。",
+        "solution.commonErrorCauses.1": "选项 C：移除 $12,16$ 后剩余总和为 $84$、平均数为 $7$，\n完全可行。",
+        "solution.commonErrorCauses.2": "选项 D：两数和为 $28$，\n满足由两个平均数推出的条件。",
+        "solution.commonErrorCauses.3": "选项 E：$17+11=28$，\n两数书写次序不影响移除后的总和。",
+        "content.title": "$14$个数的平均数为$8$。移除两个数后，其余各数的平均数为$7$。",
+        "content.blocks.0.text": "$14$个数的平均数为$8$。移除两个数后，其余各数的平均数为$7$。",
+        "content.blocks.1.text": "哪一对不可能是移除的两个数？",
+        "content.options.0.text": "$9$和$19$",
+        "content.options.1.text": "$10$和$15$",
+        "content.options.2.text": "$12$和$16$",
+        "content.options.3.text": "$13$和$15$",
+        "content.options.4.text": "$17$和$11$"
+      },
+      "en": {
+        "solution.examFocus": "Use the change in totals to recover removed data from two means.",
+        "solution.reviewGuidance": "When observations are added or removed, convert each mean into a total immediately. Subtract the remaining total from the original total to obtain the fixed sum of the removed pair, then check each option.",
+        "solution.commonErrorCauses.0": "Option A has the required sum $28$, so it is possible and cannot answer “cannot”.",
+        "solution.commonErrorCauses.1": "Option C removes $12,16$, leaving total $84$ and mean $7$, so the pair is possible.",
+        "solution.commonErrorCauses.2": "Option D has sum $28$ and satisfies the condition obtained from the two means.",
+        "solution.commonErrorCauses.3": "Option E gives $17+11=28$; the order of the removed numbers does not affect the total.",
+        "solution.correctSolution": "Given:\n- The mean of $14$ numbers is $8$. Two numbers are removed and the mean of the remaining numbers is $7$. Which pair cannot be the removed numbers?\n\nSolution steps:\n1. Convert both means to totals; the difference of the totals is the necessary sum of the two removed numbers.\n2. The original total is $14\\times8=112$.\n3. The remaining total is $12\\times7=84$.\n4. Therefore the two removed numbers must sum to $112-84=28$.\n5. The pair $10$ and $15$ sums to $25$, whereas every other listed pair sums to $28$.\n\nVerification:\n- $10+15=25\\ne28$, so that pair cannot be the removed pair.\n\nOption check:\n- B: matches $10$ and $15$.\n- A: $9+19=28$, exactly the required removed total, so this pair can be removed.\n- C: $12+16=28$, so removing this pair leaves total $84$ and mean $84/12=7$.\n- D: $13+15=28$, so this pair satisfies the necessary and sufficient total condition.\n- E: $17+11=28$; the order of the two removed numbers is irrelevant, so this pair is possible.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-044-LR3",
+      "sourceHash": "30bce9950ab8322e999c5c9bbb7599598d83ee08474a0a8c6b83956e68407dea",
+      "cn": {
+        "solution.examFocus": "偏态数据中集中趋势统计量的选择",
+        "solution.reviewGuidance": "统计量选择先辨认任务是“中心”还是“离散”；明显偏态或异常值存在时，中位数通常比均值稳健。先按题目要求筛出集中趋势量，再在偏态条件下比较其抗极端值能力。",
+        "solution.correctSolution": "已知条件:\n- 对于明显偏斜的数值数据，通常最适合衡量集中趋势的统计量是什么？\n\n解题步骤:\n1. 先区分集中趋势指标与离散程度指标，再选择不易受极端值影响的中心统计量。\n2. 明显偏斜意味着分布尾部的极端值集中向一侧延伸。\n3. 平均数对这些极端值敏感，中位数则由中间位置的观测值决定。\n4. 极差、四分位距及标准差衡量离散程度，而非集中趋势。\n5. 因此中位数通常是最适合的集中趋势指标。\n\n验证:\n- 改变一个极端观测值，可能使平均数大幅变化，却不改变排序后中间位置的观测值。\n\n选项核对:\n- B：中位数是正确选择。\n- A：平均数虽衡量中心，但长尾中的极端观测值会显著拉动它，因此通常不适合用作明显偏态数据的稳健中心。\n- C：极差为$\\max-\\min$，衡量整体离散程度，而非集中趋势；它也只取决于两个极端值。\n- D：四分位距不易受极端值影响，但衡量的是中间$50\\%$数据的离散程度，而非中心值。\n- E：标准差衡量围绕平均数的离散程度，本身也对极端值敏感，并非集中趋势指标。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选项 A：平均数虽是集中趋势指标，\n却会被偏斜分布尾部的极端值明显拉动。",
+        "solution.commonErrorCauses.1": "选项 C：极差描述离散程度而非中心位置，\n并且只由最大最小值决定。",
+        "solution.commonErrorCauses.2": "选项 D：四分位距虽然稳健，\n但衡量的是中间 $50\\%$ 的离散程度。",
+        "solution.commonErrorCauses.3": "选项 E：标准差是离散指标，\n并会放大极端值的影响，不能回答中心位置。",
+        "content.title": "对于明显偏斜的数值数据，通常最适合衡量集中趋势的统计量是什么？",
+        "content.blocks.0.text": "对于明显偏斜的数值数据，通常最适合衡量集中趋势的统计量是什么？",
+        "content.options.0.text": "平均数",
+        "content.options.1.text": "中位数",
+        "content.options.2.text": "极差",
+        "content.options.3.text": "四分位距",
+        "content.options.4.text": "标准差"
+      },
+      "en": {
+        "solution.examFocus": "Choose a measure of central tendency for skewed data.",
+        "solution.reviewGuidance": "First decide whether the task concerns centre or spread. For pronounced skew or outliers, the median is usually more robust than the mean. Identify the central-tendency measures, then compare their resistance to extremes.",
+        "solution.commonErrorCauses.0": "Option A is a measure of centre, but extreme observations in the skewed tail can move the mean substantially.",
+        "solution.commonErrorCauses.1": "Option C describes spread rather than centre and depends only on the maximum and minimum.",
+        "solution.commonErrorCauses.2": "Option D is robust but describes the spread of the middle $50\\%$ of the data.",
+        "solution.commonErrorCauses.3": "Option E measures spread and emphasises extreme values, so it does not answer the question about centre.",
+        "solution.correctSolution": "Given:\n- Which statistic is usually the most suitable measure of central tendency for strongly skewed numerical data?\n\nSolution steps:\n1. First distinguish measures of centre from measures of spread, then choose the centre measure resistant to extreme values.\n2. Strong skew means extreme values pull the distribution's tail to one side.\n3. The mean is sensitive to those extreme values, while the median depends only on the middle position.\n4. Range, interquartile range and standard deviation measure spread rather than central tendency.\n5. Therefore the median is usually the most suitable measure of central tendency.\n\nVerification:\n- Changing an extreme observation can move the mean substantially without changing the middle ranked observation.\n\nOption check:\n- B: matches Median.\n- A: The mean is a measure of centre, but extreme observations in the long tail can move it substantially, so it is not usually the robust choice for strong skew.\n- C: The range is $\\max-\\min$ and measures total spread, not central tendency; it also depends only on the two extremes.\n- D: The interquartile range is resistant to extremes, but it measures the spread of the middle $50\\%$, not its central value.\n- E: Standard deviation measures dispersion around the mean and is itself sensitive to extreme values; it is not a measure of central tendency.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-045-LR3",
+      "sourceHash": "efb39475545d5c9343ca5d61f2c6940aa8157bf84d9becce511488ce7b59d8e1",
+      "cn": {
+        "solution.examFocus": "含两个参数的公式变形与通分",
+        "solution.reviewGuidance": "公式重排时优先先隔离目标变量，再做形式美化；过早通分会增加漏项风险。先乘 $x$ 清除外层分母，隔离 $y$，最后才通分；每一步保留所有项。",
+        "solution.correctSolution": "已知条件:\n- 求$y$关于其他字母的表达式：$\\dfrac{y+2x}{x}=\\dfrac{x}{b}+\\dfrac{b}{x}$。\n\n解题步骤:\n1. 消去分母$x$，分离出$y$，最后才将三项通分到共同分母$b$。\n2. 乘以$x$：$y+2x=x^2/b+b$。\n3. 减去$2x$：$y=x^2/b+b-2x$。\n4. 通分到分母$b$：$b=b^2/b$且$2x=2bx/b$。\n5. 因此$y=\\dfrac{x^2+b^2-2bx}{b}$。\n\n验证:\n- 将所得表达式加上$2x$，得到$x^2/b+b$，恢复清分母后的方程。\n\n选项核对:\n- B：与$y=\\dfrac{x^2+b^2-2bx}{b}$一致。\n- A：这是$y+2x$的表达式，并非$y$；尚未减去$2x$。\n- C：分子应含$-2bx$，这是将$-2x$通分到分母$b$后的结果，此处却只有$-bx$。\n- D：$x^2/(bx)=x/b$，它改变了所需的$x^2/b$，在其分母中多加了$x$。\n- E：漏掉了整体除以$b$的操作，并遗漏了$x^2$项；代入后不能恢复原方程。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选项 A：停在 $y+2x=x^2/b+b$，\n漏掉移项所需的 $-2x$。",
+        "solution.commonErrorCauses.1": "选项 C：通分时把 $-2x$ 写成 $-bx/b$，\n漏掉系数 $2$。",
+        "solution.commonErrorCauses.2": "选项 D：在第一项分母中多写了一个 $x$，\n把 $x^2/b$ 错约成 $x/b$。",
+        "solution.commonErrorCauses.3": "选项 E：通分后丢失整体分母 $b$，\n各项量级也不再与原式一致。",
+        "content.title": "求$y$关于其他字母的表达式：$\\dfrac{y+2x}{x}=\\dfrac{x}{b}+\\dfrac{b}{x}$。",
+        "content.blocks.0.text": "求$y$关于其他字母的表达式：$\\dfrac{y+2x}{x}=\\dfrac{x}{b}+\\dfrac{b}{x}$。"
+      },
+      "en": {
+        "solution.examFocus": "Rearranging a formula with two parameters and combining fractions.",
+        "solution.reviewGuidance": "Isolate the required variable before rewriting its form. Multiply by $x$ first, isolate $y$, then use a common denominator, retaining every term.",
+        "solution.commonErrorCauses.0": "Option A stops at $y+2x=x^2/b+b$ and omits the required $-2x$.",
+        "solution.commonErrorCauses.1": "Option C rewrites $-2x$ as $-bx/b$, losing the coefficient $2$.",
+        "solution.commonErrorCauses.2": "Option D adds an extra $x$ in the first denominator, changing $x^2/b$ into $x/b$.",
+        "solution.commonErrorCauses.3": "Option E loses the overall denominator $b$, so the terms no longer match the original equation.",
+        "solution.correctSolution": "Given:\n- Make $y$ the subject of $\\dfrac{y+2x}{x}=\\dfrac{x}{b}+\\dfrac{b}{x}$.\n\nSolution steps:\n1. Clear the denominator $x$, isolate $y$, and only then express the three terms over the common denominator $b$.\n2. Multiply by $x$: $y+2x=x^2/b+b$.\n3. Subtract $2x$: $y=x^2/b+b-2x$.\n4. Use denominator $b$: $b=b^2/b$ and $2x=2bx/b$.\n5. Thus $y=\\dfrac{x^2+b^2-2bx}{b}$.\n\nVerification:\n- Adding $2x$ to the derived expression gives $x^2/b+b$, which reconstructs the cleared equation.\n\nOption check:\n- B: matches $y=\\dfrac{x^2+b^2-2bx}{b}$.\n- A: This is the expression for $y+2x$, not $y$; the term $2x$ has not been subtracted.\n- C: The numerator should contain $-2bx$ after writing $-2x$ over denominator $b$; this option has only $-bx$.\n- D: $x^2/(bx)=x/b$, so this changes the required term $x^2/b$ by inserting an extra factor $x$ in its denominator.\n- E: This is missing the overall division by $b$ and also omits the $x^2$ term; substituting it cannot reconstruct the original equation.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-046-LR3",
+      "sourceHash": "74e88c958b4d0ffc7cb9aabea6e7028abbe73dde70ab6622e270159d8a6067a3",
+      "cn": {
+        "solution.examFocus": "独立事件中“恰好一个成功”的分类加法",
+        "solution.reviewGuidance": "“恰好一个成功”对应异或：成功—失败与失败—成功两个分支缺一不可，且两分支互斥，所以相加。分别利用独立性计算每个分支的乘积，再将分支概率相加。",
+        "solution.correctSolution": "已知条件:\n- 利娅参加一局国际象棋和一场羽毛球比赛，两场结果相互独立。她赢国际象棋的概率为$2/3$，赢羽毛球的概率为$3/5$。求恰好赢一场的概率。\n\n解题步骤:\n1. 把“恰好赢一场”分成两个互斥分支，在每个分支内利用独立性将概率相乘。\n2. 两个互斥情形为：赢国际象棋而输羽毛球，或输国际象棋而赢羽毛球。\n   ※ “恰好一个”包含两个相反次序的分支。\n3. $P(C\\cap B^c)=\\dfrac23\\times\\dfrac25=\\dfrac4{15}$。\n4. $P(C^c\\cap B)=\\dfrac13\\times\\dfrac35=\\dfrac3{15}$。\n5. 将两个互斥情形相加：$\\dfrac4{15}+\\dfrac3{15}=\\dfrac7{15}$。\n\n验证:\n- $7/15$加上两场都赢的概率$6/15$及两场都输的概率$2/15$，恰为$1$。\n\n选项核对:\n- C：与$\\dfrac7{15}$一致。\n- A：$4/15=P(C)P(B^c)$只计算“赢棋、输羽毛球”，遗漏另一个恰好赢一场的分支。\n- B：$2/5$只是输羽毛球的概率，其中既含赢棋也含输棋，不等于所问事件。\n- D：$3/5$是羽毛球获胜的概率，未限制国际象棋结果，因此包含两场都赢的情形。\n- E：恰好赢一场的补事件包含两场都赢$6/15$与两场都输$2/15$，合计$8/15$，并非$4/15$；后者才是候选$11/15$所暗含的补集概率。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：只计算“赢棋、输羽毛球”这一支，\n漏掉“输棋、赢羽毛球”。",
+        "solution.commonErrorCauses.1": "选项 B：把“羽毛球输”的边缘概率当成答案，\n其中还混有两场都输的情况。",
+        "solution.commonErrorCauses.2": "选项 D：直接使用羽毛球获胜概率，\n错误包含了两场都赢的结果。",
+        "solution.commonErrorCauses.3": "选项 E：用补事件检验时，\n两场同结果的概率为 $8/15$；选项隐含补集只有 $4/15$。",
+        "content.title": "利娅参加一局国际象棋和一场羽毛球比赛，两场结果相互独立。",
+        "content.blocks.0.text": "利娅参加一局国际象棋和一场羽毛球比赛，两场结果相互独立。",
+        "content.blocks.1.text": "她赢国际象棋的概率为$2/3$，赢羽毛球的概率为$3/5$。她恰好赢一场的概率是多少？"
+      },
+      "en": {
+        "solution.examFocus": "Partition “exactly one success” for independent events into disjoint cases.",
+        "solution.reviewGuidance": "Exactly one success is exclusive or: success–failure and failure–success are both needed. Multiply probabilities within each independent branch, then add the disjoint branch probabilities.",
+        "solution.commonErrorCauses.0": "Option A calculates only “win chess, lose badminton” and omits “lose chess, win badminton”.",
+        "solution.commonErrorCauses.1": "Option B uses the marginal probability of losing badminton, which also includes losing both games.",
+        "solution.commonErrorCauses.2": "Option D uses the probability of winning badminton directly and incorrectly includes winning both games.",
+        "solution.commonErrorCauses.3": "For option E, the probability of equal outcomes is $8/15$, but the proposed answer implies a complement of only $4/15$.",
+        "solution.correctSolution": "Given:\n- Leah plays one game of chess and one game of badminton. The results are independent. She wins the chess game with probability $2/3$ and the badminton game with probability $3/5$. What is the probability that she wins exactly one game?\n\nSolution steps:\n1. Partition 'exactly one win' into two disjoint branches and multiply probabilities within each independent branch.\n2. Exactly one win has two disjoint cases: win chess and lose badminton, or lose chess and win badminton.\n   ※ Exactly one win includes the two branches with opposite orders of success and failure.\n3. $P(C\\cap B^c)=\\dfrac23\\times\\dfrac25=\\dfrac4{15}$.\n4. $P(C^c\\cap B)=\\dfrac13\\times\\dfrac35=\\dfrac3{15}$.\n5. Add the disjoint cases: $\\dfrac4{15}+\\dfrac3{15}=\\dfrac7{15}$.\n\nVerification:\n- $7/15$ plus the probabilities of two wins $6/15$ and two losses $2/15$ equals $1$.\n\nOption check:\n- C: matches $\\dfrac7{15}$.\n- A: $4/15=P(C)P(B^c)$ counts only 'win chess and lose badminton' and omits the other exactly-one branch.\n- B: $2/5$ is simply the probability of losing badminton; it includes both a chess win and a chess loss, so it is not the exactly-one event.\n- D: $3/5$ is the probability of winning badminton regardless of the chess result, so it includes the two-win outcome.\n- E: For exactly one win, the complement consists of two wins $6/15$ and two losses $2/15$; hence the complement is $8/15$, not $4/15$ as $11/15$ would imply.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-047-LR3",
+      "sourceHash": "42b461767b237f30bf0d9ab2a09e21a61c6a2056e7e3ac6fd4ab44da8e045d9d",
+      "cn": {
+        "solution.examFocus": "混合分数与循环小数的排序及中位数",
+        "solution.reviewGuidance": "求中位数前先统一数值表示；$0.\\dot4=4/9$，不能当作有限小数 $0.4$。把分数、有限小数和循环小数统一比较并完整排序，再按奇数个数据取正中项。",
+        "solution.correctSolution": "已知条件:\n- 求$\\dfrac15$、$0.\\dot4$、$\\dfrac58$、$0.3$、$0.7$、$\\dfrac9{10}$及$1$的中位数。\n\n解题步骤:\n1. 将分数和循环小数改写为便于比较的形式，将七个观测值排序，再定位第四个。\n2. 换算或比较各数值：$1/5=0.2$、$0.\\dot4=4/9\\approx0.444$及$5/8=0.625$。\n3. 递增排序为$0.2,0.3,0.\\dot4,5/8,0.7,0.9,1$。\n4. 七个数的中位数是第四个。\n5. 第四个值为$5/8$。\n\n验证:\n- $5/8$下方有三个数，上方也有三个数，确认它是中位数。\n\n选项核对:\n- C：与$\\dfrac58$一致。\n- A：$0.3$是排序后第二个数，并非第四个。\n- B：$0.\\dot4=4/9\\approx0.444$是第三个数，紧邻并低于$5/8$。\n- D：$0.7$是第五个数，比中位数位置高一位。\n- E：$9/10=0.9$是第六个数，明显高于第四个位置。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A：排序后 $0.3$ 位于第 $2$ 个，\n不是七个数的中间位置。",
+        "solution.commonErrorCauses.1": "选项 B：循环小数 $0.\\dot4$ 约为 $0.444$，\n排序后只在第 $3$ 位。",
+        "solution.commonErrorCauses.2": "选项 D：$0.7$ 排在第 $5$ 位，\n比中位位置高一位。",
+        "solution.commonErrorCauses.3": "选项 E：$9/10$ 排在第 $6$ 位，\n不能作为中位数。",
+        "content.title": "$\\dfrac15$、$0.\\dot4$、$\\dfrac58$、$0.3$、$0.7$、$\\dfrac9{10}$及$1$的中位数是多少？",
+        "content.blocks.0.text": "$\\dfrac15$、$0.\\dot4$、$\\dfrac58$、$0.3$、$0.7$、$\\dfrac9{10}$及$1$的中位数是多少？"
+      },
+      "en": {
+        "solution.examFocus": "Order fractions and recurring decimals to find a median.",
+        "solution.reviewGuidance": "Use comparable numerical forms before finding the median: $0.\\dot4=4/9$ is not the terminating decimal $0.4$. Order all fractions, terminating decimals and recurring decimals, then take the middle observation for an odd number of values.",
+        "solution.commonErrorCauses.0": "Option A's $0.3$ is in position $2$, rather than the middle of seven observations.",
+        "solution.commonErrorCauses.1": "Option B's recurring decimal $0.\\dot4$ is about $0.444$ and occupies position $3$.",
+        "solution.commonErrorCauses.2": "Option D's $0.7$ is in position $5$, one above the median position.",
+        "solution.commonErrorCauses.3": "Option E's $9/10$ is in position $6$ and cannot be the median.",
+        "solution.correctSolution": "Given:\n- What is the median of $\\dfrac15$, $0.\\dot4$, $\\dfrac58$, $0.3$, $0.7$, $\\dfrac9{10}$ and $1$?\n\nSolution steps:\n1. Convert the fractions and recurring decimal to comparable values, order all seven observations, and locate the fourth one.\n2. Convert or compare the values: $1/5=0.2$, $0.\\dot4=4/9\\approx0.444$, and $5/8=0.625$.\n3. In ascending order they are $0.2,0.3,0.\\dot4,5/8,0.7,0.9,1$.\n4. With seven values, the median is the fourth value.\n5. The fourth value is $5/8$.\n\nVerification:\n- There are three values below $5/8$ and three above it, confirming it is the median.\n\nOption check:\n- C: matches $\\dfrac58$.\n- A: $0.3$ is the second value in the ordered list, not the fourth.\n- B: $0.\\dot4=4/9\\approx0.444$ is the third ordered value, immediately below $5/8$.\n- D: $0.7$ is the fifth value, so it lies one position above the median.\n- E: $9/10=0.9$ is the sixth value, well above the fourth position.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E02-001",
+      "sourceHash": "cf02b99f1e907169239d6696d73ec76909ad8f0d9a77fd0a4a1b14b2ca5a4131",
+      "cn": {
+        "solution.examFocus": "角度关系与角度和：先把平行线、三角形、四边形或圆中的角关系写清，再列角度和方程，再用题干全部条件排除看似接近的结果。",
+        "solution.reviewGuidance": "重做时写出 $15x+15=180$、$x=11$、$72^\\circ$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 B、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 三角形$PQR$的三个角分别为$(7x-5)^\\circ$、$(5x+9)^\\circ$及$(3x+11)^\\circ$。\n- 求最大角与最小角之差。\n- 标记图是已知信息的一部分，须结合文字读取。\n\n解题步骤:\n\n1. 由内角和得$15x+15=180$，因此$x=11$。\n2. 三个角分别为$72^\\circ$、$64^\\circ$及$44^\\circ$。\n3. 所求角度差为$72-44=28^\\circ$。\n\n选项核对:\n\n- A：$28^\\circ$是完整计算得到的结果。\n- B：$20^\\circ$是中间角减最小角，而非最大角减最小角。\n- C：$32^\\circ$来自漏掉内角和中的常数15后，误用$x=12$。\n- D：$36^\\circ$来自只减去变量项、得到$4x$，又误用$x=9$。\n- E：$40^\\circ$来自将系数差$7-3$直接按十度为单位解释，而没有求出完整角度差。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：把题目要求的“最大角减最小角”错做成了另一组角之差。核对时应依次保留 $15x+15=180$、$x=11$、$72^\\circ$，再得到$28^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：列式时漏掉了常数项。核对时应依次保留 $15x+15=180$、$x=11$、$72^\\circ$，再得到$28^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：只处理含变量项，没有保留完整表达式。核对时应依次保留 $15x+15=180$、$x=11$、$72^\\circ$，再得到$28^\\circ$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：把系数之差直接当成了题目所求量。核对时应依次保留 $15x+15=180$、$x=11$、$72^\\circ$，再得到$28^\\circ$，并用原条件排除该选项。",
+        "content.title": "三角形$PQR$的三个角分别为$(7x-5)^\\circ$、$(5x+9)^\\circ$及$(3x+11)^\\circ$。",
+        "content.blocks.0.text": "三角形$PQR$的三个角分别为$(7x-5)^\\circ$、$(5x+9)^\\circ$及$(3x+11)^\\circ$。",
+        "content.blocks.1.text": "最大角与最小角之差是多少？",
+        "content.blocks.2.alt": "题目示意图",
+        "content.images.0.alt": "题目示意图",
+        "content.images.0.svg.text.0": "顶点为P、Q、R的三角形，图形不按比例绘制。"
+      },
+      "en": {
+        "solution.examFocus": "Angle relations and angle sums: identify the relevant geometric relations, form the angle-sum equation and use every stated condition to distinguish nearby options.",
+        "solution.reviewGuidance": "When retrying, record $15x+15=180$, $x=11$ and $72^\\circ$, identifying each quantity, sign and condition. Explain where B, C, D and E change a condition, object or operation. Aim to solve similar questions independently, verify the result in the original conditions and identify the specific error behind each wrong option.",
+        "solution.commonErrorCauses.0": "Option B subtracts a different pair of angles instead of the smallest from the largest. Retain $15x+15=180$, $x=11$ and $72^\\circ$, then obtain $28^\\circ$ and check the original conditions.",
+        "solution.commonErrorCauses.1": "Option C omits a constant when forming the equation. Retain $15x+15=180$, $x=11$ and $72^\\circ$, then obtain $28^\\circ$ and check the original conditions.",
+        "solution.commonErrorCauses.2": "Option D keeps only the variable terms instead of the complete expressions. Retain $15x+15=180$, $x=11$ and $72^\\circ$, then obtain $28^\\circ$ and check the original conditions.",
+        "solution.commonErrorCauses.3": "Option E treats a coefficient difference directly as the requested angle difference. Retain $15x+15=180$, $x=11$ and $72^\\circ$, then obtain $28^\\circ$ and check the original conditions.",
+        "solution.correctSolution": "Given:\n\n- The angles of triangle $PQR$ are $(7x-5)^\\circ$, $(5x+9)^\\circ$ and $(3x+11)^\\circ$.\n- What is the difference between the largest and smallest angles?\n- The labelled diagram is part of the given information and must be read together with the text.\n\nSolution steps:\n\n1. The angle sum gives $15x+15=180$, so $x=11$.\n2. The three angles are $72^\\circ$, $64^\\circ$ and $44^\\circ$.\n3. The required difference is $72-44=28^\\circ$.\n\nOption check:\n\n- A: $28^\\circ$ is the result established by the completed calculation.\n- B: $20^\\circ$— Subtract the smallest angle from the middle angle instead of from the largest angle.\n- C: $32^\\circ$— Use $x=12$ after omitting the constant 15 from the angle sum.\n- D: $36^\\circ$— Subtract only the variable terms, $4x$, then use an incorrect $x=9$.\n- E: $40^\\circ$— Use the coefficient difference $7-3$ as tens of degrees.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E02-002",
+      "sourceHash": "1358d95b34c053bfcb3ab363f2cd2ea295de1b9820d6ca1e9ca0639a10ca4989",
+      "cn": {
+        "solution.examFocus": "三集合韦恩图的互斥分区、总人数方程与指定集合人数。",
+        "solution.reviewGuidance": "重做时写出 $14+9+12+8+3x=73$、$x=10$、$14+10+10+8=42$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 73名学生每人至少学习法语、德语、西班牙语中的一门。其中14人只学法语，9人只学德语，12人只学西班牙语，8人三门都学。\n- 恰好学习每一种两门语言组合的学生人数相等。\n- 求学习法语的学生人数。\n\n解题步骤:\n\n1. 设每个恰学两门语言的分区人数为$x$。\n2. 由$14+9+12+8+3x=73$得$x=10$。\n3. 学习法语的人数为$14+10+10+8=42$。\n4. 将$42$与原有分区关系逐项核验，确认符合全部限制，因此选B。\n\n选项核对:\n\n- A：$32$只计算法语单科、一个涉及法语的两门分区及三门分区，漏掉另一个涉及法语的两门分区。\n- B：$42$是完整计算得到的结果。\n- C：$34$计算了法语单科及两个两门分区，却漏掉三门分区。\n- D：$50$将三门都学的学生重复计算了一次。\n- E：$44$将每个两门分区误用为11，而非10。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择A时漏掉一个涉及法语的两门语言分区。核对时应依次保留$14+9+12+8+3x=73$、$x=10$、$14+10+10+8=42$，再得到$42$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择C时漏掉三门语言都学的8人。核对时应依次保留$14+9+12+8+3x=73$、$x=10$、$14+10+10+8=42$，再得到$42$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择D时将三门语言都学的8人计算了两次。核对时应依次保留$14+9+12+8+3x=73$、$x=10$、$14+10+10+8=42$，再得到$42$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择E时把每个两门语言分区误取为11人，而非10人。核对时应依次保留$14+9+12+8+3x=73$、$x=10$、$14+10+10+8=42$，再得到$42$，并用原条件排除该选项。",
+        "content.title": "73名学生每人至少学习法语、德语、西班牙语中的一门。其中14人只学法语，9人只学德语，12人只学西班牙语，8人三门都学。",
+        "content.blocks.0.text": "73名学生每人至少学习法语、德语、西班牙语中的一门。其中14人只学法语，9人只学德语，12人只学西班牙语，8人三门都学。",
+        "content.blocks.1.text": "恰好学习每一种两门语言组合的学生人数相等。",
+        "content.blocks.2.text": "学习法语的学生有多少人？"
+      },
+      "en": {
+        "solution.examFocus": "Use disjoint regions of a three-set Venn diagram to form a total-count equation and count a specified set.",
+        "solution.reviewGuidance": "Record $14+9+12+8+3x=73$, $x=10$ and $14+10+10+8=42$, explaining each quantity, sign and condition. Identify the specific error in A, C, D and E. Aim to solve similar questions independently, verify the result against the original conditions and explain each wrong option.",
+        "solution.commonErrorCauses.0": "Option A omits one French pair-only region. Retain $14+9+12+8+3x=73$, $x=10$ and $14+10+10+8=42$, then obtain $42$ and check the original conditions.",
+        "solution.commonErrorCauses.1": "Option C omits the eight students taking all three languages. Retain $14+9+12+8+3x=73$, $x=10$ and $14+10+10+8=42$, then obtain $42$ and check the original conditions.",
+        "solution.commonErrorCauses.2": "Option D counts the eight students taking all three languages twice. Retain $14+9+12+8+3x=73$, $x=10$ and $14+10+10+8=42$, then obtain $42$ and check the original conditions.",
+        "solution.commonErrorCauses.3": "Option E uses eleven instead of ten in each pair-only region. Retain $14+9+12+8+3x=73$, $x=10$ and $14+10+10+8=42$, then obtain $42$ and check the original conditions.",
+        "solution.correctSolution": "Given:\n\n- Each of 73 students studies at least one of French, German and Spanish. Of these students, 14 study only French, 9 study only German and 12 study only Spanish. Eight study all three languages.\n- The numbers who study exactly each pair of languages are equal.\n- How many students study French?\n\nSolution steps:\n\n1. Therefore, let $x$ be the number in each exactly-two-language region.\n2. Therefore, $14+9+12+8+3x=73$, so $x=10$.\n3. The number studying French is $14+10+10+8=42$.\n4. Substitute $42$ into the original relation and verify every stated restriction; this confirms option B.\n\nOption check:\n\n- A: $32$— Count the French-only group, one pair-only region and the all-three region, omitting the other French pair-only region.\n- B: $42$ is the result established by the completed calculation.\n- C: $34$— Count the French-only group and both pair-only regions but omit the all-three region.\n- D: $50$— Count the all-three group twice.\n- E: $44$— Use 11 rather than 10 for each pair-only region.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E02-003",
+      "sourceHash": "27ee768cb499377864ddc21a95c2434ae2eddb1a85d5cd03ed4b9e8b51d92604",
+      "cn": {
+        "solution.examFocus": "加法、乘法与条件概率：先判断是“且”“或”还是条件事件，再选乘法、加法或条件概率公式，再用题干全部条件排除看似接近的结果。",
+        "solution.reviewGuidance": "重做时写出 $p/(p+q+r)$、$q/(p+q+r)$、$pq/(p+q+r)^2$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 盒中有$p$枚绿色、$q$枚白色及$r$枚黑色筹码。随机抽取一枚，记录颜色后放回盒中，再随机抽取第二枚。\n- 求第一次为绿色、第二次为白色的概率。\n\n解题步骤:\n\n1. 放回后，两次抽取相互独立，且总数分母相同。\n2. 将$p/(p+q+r)$与$q/(p+q+r)$相乘。\n3. 结果为$pq/(p+q+r)^2$。\n4. 核对有利结果与总结果采用同样限制，并检验概率在0至1之间，确认选项C。\n\n选项核对:\n\n- A：$\\dfrac{pq}{p+q+r}$将分子相乘，却在分母中只使用一次总数。\n- B：$\\dfrac{p+q}{(p+q+r)^2}$将有利数量相加，而非将指定次序事件的概率相乘。\n- C：$\\dfrac{pq}{(p+q+r)^2}$是完整计算得到的结果。\n- D：$\\dfrac{p^2}{(p+q+r)^2}$将两次都当成绿色。\n- E：$\\dfrac{2pq}{(p+q+r)^2}$同时计算先绿后白与先白后绿，但题目指定了次序。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "只使用一次总数分母，遗漏了第二次独立抽取的分母。核对时应依次保留$p/(p+q+r)$、$q/(p+q+r)$、$pq/(p+q+r)^2$，再得到$\\dfrac{pq}{(p+q+r)^2}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "将分子中的有利数量相加，而非将两次抽取的概率相乘。核对时应依次保留$p/(p+q+r)$、$q/(p+q+r)$、$pq/(p+q+r)^2$，再得到$\\dfrac{pq}{(p+q+r)^2}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "将第二次也当作抽到绿色，改变了所求颜色。核对时应依次保留$p/(p+q+r)$、$q/(p+q+r)$、$pq/(p+q+r)^2$，再得到$\\dfrac{pq}{(p+q+r)^2}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "把先白后绿也计入，未保留题目指定的次序。核对时应依次保留$p/(p+q+r)$、$q/(p+q+r)$、$pq/(p+q+r)^2$，再得到$\\dfrac{pq}{(p+q+r)^2}$，并用原条件排除该选项。",
+        "content.title": "盒中有$p$枚绿色、$q$枚白色及$r$枚黑色筹码。随机抽取一枚，记录颜色后放回盒中，再随机抽取第二枚。",
+        "content.blocks.0.text": "盒中有$p$枚绿色、$q$枚白色及$r$枚黑色筹码。随机抽取一枚，记录颜色后放回盒中，再随机抽取第二枚。",
+        "content.blocks.1.text": "第一次为绿色、第二次为白色的概率是多少？"
+      },
+      "en": {
+        "solution.examFocus": "Addition, multiplication and conditional probability: identify “and”, “or” or a conditioning event before choosing the rule, then check every stated restriction.",
+        "solution.reviewGuidance": "Record $p/(p+q+r)$, $q/(p+q+r)$ and $pq/(p+q+r)^2$, explaining the quantities, notation and conditions at each step. Explain where A, B, D and E change the event, condition or operation. Aim to solve similar questions independently, verify the result and identify each specific wrong-option error.",
+        "solution.commonErrorCauses.0": "Option A uses only one total denominator rather than one for each independent draw. Retain $p/(p+q+r)$, $q/(p+q+r)$ and $pq/(p+q+r)^2$, then obtain $\\dfrac{pq}{(p+q+r)^2}$ and check the original conditions.",
+        "solution.commonErrorCauses.1": "Option B adds the favourable counts instead of multiplying the ordered-event probabilities. Retain $p/(p+q+r)$, $q/(p+q+r)$ and $pq/(p+q+r)^2$, then obtain $\\dfrac{pq}{(p+q+r)^2}$ and check the original conditions.",
+        "solution.commonErrorCauses.2": "Option D treats the second counter as green as well, changing the required colours. Retain $p/(p+q+r)$, $q/(p+q+r)$ and $pq/(p+q+r)^2$, then obtain $\\dfrac{pq}{(p+q+r)^2}$ and check the original conditions.",
+        "solution.commonErrorCauses.3": "Option E also counts white then green, ignoring the specified order. Retain $p/(p+q+r)$, $q/(p+q+r)$ and $pq/(p+q+r)^2$, then obtain $\\dfrac{pq}{(p+q+r)^2}$ and check the original conditions.",
+        "solution.correctSolution": "Given:\n\n- A box contains $p$ green counters, $q$ white counters and $r$ black counters. A counter is selected at random, its colour is recorded, and it is returned to the box. A second counter is then selected at random.\n- What is the probability that the first counter is green and the second counter is white?\n\nSolution steps:\n\n1. Therefore, replacement makes the two draws independent with the same denominator.\n2. Therefore, multiply $p/(p+q+r)$ by $q/(p+q+r)$.\n3. The result is $pq/(p+q+r)^2$.\n4. Check that the favourable and total counts use the same restrictions and that the probability lies between 0 and 1; this confirms option C.\n\nOption check:\n\n- A: $\\dfrac{pq}{p+q+r}$— Multiply the numerators but use only one total in the denominator.\n- B: $\\dfrac{p+q}{(p+q+r)^2}$— Add favourable counts instead of multiplying ordered-event probabilities.\n- C: $\\dfrac{pq}{(p+q+r)^2}$ is the result established by the completed calculation.\n- D: $\\dfrac{p^2}{(p+q+r)^2}$— Treat both draws as green.\n- E: $\\dfrac{2pq}{(p+q+r)^2}$— Count both green-then-white and white-then-green although order is specified.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E02-004",
+      "sourceHash": "ab0d620db0ba1276e14cdd129f465caa49ea43dace57b8247d7f64c6b24407ff",
+      "cn": {
+        "solution.examFocus": "素数、因数与倍数结构：先完成质因数分解或整除检验，再检查候选数是否满足全部限制，再用题干全部条件排除看似接近的结果。",
+        "solution.reviewGuidance": "重做时写出 $24^2=576<600$、$25^2=625>600$、$p<25$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 求最大的素数$p$，使$p^2<600$。\n\n解题步骤:\n\n1. 由于$24^2=576<600$且$25^2=625>600$，所以$p<25$。\n2. 25以下最大的素数为23。\n3. 将$23$代入原关系并逐一核验全部限制，确认选项D。\n\n选项核对:\n\n- A：$19$是符合平方限制但并非最大的附近素数。\n- B：$29$是在上界之外的下一个素数，不满足平方限制。\n- C：$25$既不是素数，其平方也不满足严格上界。\n- D：$23$是完整计算得到的结果。\n- E：$31$来自将$\\sqrt{600}$估得过高。\n\n结论:\n\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选了可行但并非最大的素数19。核对时应依次保留$24^2=576<600$、$25^2=625>600$、$p<25$，再得到$23$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "候选29超过平方条件给出的上界。核对时应依次保留$24^2=576<600$、$25^2=625>600$、$p<25$，再得到$23$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "候选25既不为素数，也不满足平方小于600。核对时应依次保留$24^2=576<600$、$25^2=625>600$、$p<25$，再得到$23$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "将平方根上界估得过高，候选31平方超过600。核对时应依次保留$24^2=576<600$、$25^2=625>600$、$p<25$，再得到$23$，并用原条件排除该选项。",
+        "content.title": "求最大的素数$p$，使$p^2<600$。",
+        "content.blocks.0.text": "求最大的素数$p$，使$p^2<600$。"
+      },
+      "en": {
+        "solution.examFocus": "Prime factors and divisibility: factor or test candidates first, then check every restriction and rule out nearby values.",
+        "solution.reviewGuidance": "Record $24^2=576<600$, $25^2=625>600$ and $p<25$, explaining each quantity, sign and condition. Identify the error in A, B, C and E. Aim to solve similar questions independently, verify results and explain each wrong choice.",
+        "solution.commonErrorCauses.0": "Option A selects the feasible but non-maximal prime 19. Retain $24^2=576<600$, $25^2=625>600$ and $p<25$, then obtain $23$ and check the original conditions.",
+        "solution.commonErrorCauses.1": "Option B selects 29, above the bound imposed by its square. Retain $24^2=576<600$, $25^2=625>600$ and $p<25$, then obtain $23$ and check the original conditions.",
+        "solution.commonErrorCauses.2": "Option C selects 25, which is neither prime nor below the strict square bound. Retain $24^2=576<600$, $25^2=625>600$ and $p<25$, then obtain $23$ and check the original conditions.",
+        "solution.commonErrorCauses.3": "Option E overestimates the square-root boundary; 31 squared exceeds 600. Retain $24^2=576<600$, $25^2=625>600$ and $p<25$, then obtain $23$ and check the original conditions.",
+        "solution.correctSolution": "Given:\n\n- What is the greatest prime number $p$ such that $p^2<600$?\n\nSolution steps:\n\n1. Therefore, $24^2=576<600$ and $25^2=625>600$, so $p<25$.\n2. The greatest prime below 25 is 23.\n3. Substitute $23$ into the original relation and verify every stated restriction; this confirms option D.\n\nOption check:\n\n- A: $19$— Select a smaller nearby prime.\n- B: $29$— Choose the next prime above the boundary.\n- C: $25$— Use the integer boundary without checking primality.\n- D: $23$ is the result established by the completed calculation.\n- E: $31$— Estimate $\\sqrt{600}$ too high.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E02-005",
+      "sourceHash": "cf5ceecbc2d2d128f52af50b0ab52315af27a9169f6fc6abaf266c20e204a402",
+      "cn": {
+        "solution.examFocus": "二次方程的根与判别：把方程整理到标准形式，求根后检查定义域和题干附加条件，再用题干全部条件排除看似接近的结果。",
+        "solution.reviewGuidance": "重做时写出 $2x(4x+3)=0$、$x=0$、$x=-3/4$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、D 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 求方程$8x^2+6x=0$的解集。\n\n解题步骤:\n\n1. 因式分解得$2x(4x+3)=0$。\n2. 因此$x=0$或$x=-3/4$。\n3. 展开因式，并将所得根代入原方程核验，确认选项E。\n\n选项核对:\n\n- A：$\\left\\{0,\\dfrac{4}{3}\\right\\}$将分子、分母颠倒，并丢掉负号。\n- B：$\\left\\{0,-\\dfrac{4}{3}\\right\\}$只颠倒分子、分母。\n- C：$\\left\\{0,\\dfrac{3}{4}\\right\\}$只丢掉负号。\n- D：$\\left\\{-\\dfrac{3}{4},\\dfrac{3}{4}\\right\\}$漏掉零根，又加入多余的正根。\n- E：$\\left\\{0,-\\dfrac{3}{4}\\right\\}$是完整计算得到的结果。\n\n结论:\n\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "既将分子分母颠倒，又遗漏负号。核对时应依次保留$2x(4x+3)=0$、$x=0$、$x=-3/4$，再得到$\\left\\{0,-\\dfrac{3}{4}\\right\\}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "将非零根的分子分母颠倒。核对时应依次保留$2x(4x+3)=0$、$x=0$、$x=-3/4$，再得到$\\left\\{0,-\\dfrac{3}{4}\\right\\}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "将非零根的负号丢掉。核对时应依次保留$2x(4x+3)=0$、$x=0$、$x=-3/4$，再得到$\\left\\{0,-\\dfrac{3}{4}\\right\\}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "遗漏零根，并额外引入正根。核对时应依次保留$2x(4x+3)=0$、$x=0$、$x=-3/4$，再得到$\\left\\{0,-\\dfrac{3}{4}\\right\\}$，并用原条件排除该选项。",
+        "content.title": "方程$8x^2+6x=0$的解集是什么？",
+        "content.blocks.0.text": "方程$8x^2+6x=0$的解集是什么？"
+      },
+      "en": {
+        "solution.examFocus": "Quadratic roots and discriminants: put the equation in standard form, solve it, then check the domain and every extra condition before choosing the answer.",
+        "solution.reviewGuidance": "Record $2x(4x+3)=0$, $x=0$ and $x=-3/4$, explaining the quantities, signs and conditions. Explain the changes made in A, B, C and D. Aim to solve similar questions independently, verify the roots in the original equation and identify each wrong-option error.",
+        "solution.commonErrorCauses.0": "Option A both reverses the fraction and loses the negative sign. Retain $2x(4x+3)=0$, $x=0$ and $x=-3/4$, then obtain $\\left\\{0,-\\dfrac{3}{4}\\right\\}$ and check the original equation.",
+        "solution.commonErrorCauses.1": "Option B reverses the numerator and denominator of the nonzero root. Retain $2x(4x+3)=0$, $x=0$ and $x=-3/4$, then obtain $\\left\\{0,-\\dfrac{3}{4}\\right\\}$ and check the original equation.",
+        "solution.commonErrorCauses.2": "Option C loses the negative sign of the nonzero root. Retain $2x(4x+3)=0$, $x=0$ and $x=-3/4$, then obtain $\\left\\{0,-\\dfrac{3}{4}\\right\\}$ and check the original equation.",
+        "solution.commonErrorCauses.3": "Option D omits the zero root and introduces a spurious positive root. Retain $2x(4x+3)=0$, $x=0$ and $x=-3/4$, then obtain $\\left\\{0,-\\dfrac{3}{4}\\right\\}$ and check the original equation.",
+        "solution.correctSolution": "Given:\n\n- What is the solution set of $8x^2+6x=0$?\n\nSolution steps:\n\n1. Factor to obtain $2x(4x+3)=0$.\n2. Therefore, $x=0$ or $x=-3/4$.\n3. Expand the factors and substitute the resulting root values into the original equation; this confirms option E.\n\nOption check:\n\n- A: $\\left\\{0,\\dfrac{4}{3}\\right\\}$— Reverse numerator and denominator and lose the negative sign.\n- B: $\\left\\{0,-\\dfrac{4}{3}\\right\\}$— Reverse numerator and denominator only.\n- C: $\\left\\{0,\\dfrac{3}{4}\\right\\}$— Lose the negative sign only.\n- D: $\\left\\{-\\dfrac{3}{4},\\dfrac{3}{4}\\right\\}$— Discard the zero root and introduce a spurious positive root.\n- E: $\\left\\{0,-\\dfrac{3}{4}\\right\\}$ is the result established by the completed calculation.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E02-006",
+      "sourceHash": "5aadae3d0306795c4529701337bef7aa7e5706d7d92ddf714125573577b45f59",
+      "cn": {
+        "solution.examFocus": "均值、总量与统计比较：先用“均值乘个数”还原总量，再加入或移除数据后重新除以新个数，再用题干全部条件排除看似接近的结果。",
+        "solution.reviewGuidance": "重做时写出 $56n+72(24-n)=68\\times24$、$n=6$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 B、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 全班24名学生，平均分68。P组平均分56，其余学生平均分72。\n- 求P组人数。\n\n解题步骤:\n\n1. 设P组有$n$人。\n2. 按总分列式，得$56n+72(24-n)=68\\times24$。\n3. 因此$-16n=-96$，得$n=6$。\n4. 核验组内人数在0至24之间，并代回加权平均数方程得到68，确认选项A。\n\n选项核对:\n\n- A：$6$是完整计算得到的结果。\n- B：$4$将均值差$72-68$直接当成人数。\n- C：$8$不满足加权平均方程；均值差$68-56$和$72-68$应按反比确定人数比，并不能得到该候选。\n- D：$12$错误假设两组人数相等。\n- E：$18$把两组的正确人数颠倒。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "把均值差4误当成人数，未结合两个组的总分。核对时应依次保留$56n+72(24-n)=68\\times24$、$n=6$，再得到$6$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "候选8反代得到的加权平均数并非68，不能仅凭两个均值差选择该值。核对时应依次保留$56n+72(24-n)=68\\times24$、$n=6$，再得到$6$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "错误假设两组人数相等，而总体均值并不处于两个组均值的中点。核对时应依次保留$56n+72(24-n)=68\\times24$、$n=6$，再得到$6$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "求得正确比例后颠倒了P组与其余组的人数。核对时应依次保留$56n+72(24-n)=68\\times24$、$n=6$，再得到$6$，并用原条件排除该选项。",
+        "content.title": "全班24名学生，平均分68。P组平均分56，其余学生平均分72。",
+        "content.blocks.0.text": "全班24名学生，平均分68。P组平均分56，其余学生平均分72。",
+        "content.blocks.1.text": "P组有多少名学生？"
+      },
+      "en": {
+        "solution.examFocus": "Means, totals and statistical comparisons: recover totals by multiplying means by counts, combine the groups and check every condition.",
+        "solution.reviewGuidance": "Record $56n+72(24-n)=68\\times24$ and $n=6$, explaining the quantities, signs and conditions. Identify where B, C, D and E change the group, condition or operation. Aim to solve similar questions independently, verify the result and explain each wrong option.",
+        "solution.commonErrorCauses.0": "Option B treats a mean difference of 4 as the group count without using the group totals. Retain $56n+72(24-n)=68\\times24$ and $n=6$, then obtain $6$ and check the original conditions.",
+        "solution.commonErrorCauses.1": "Option C gives a weighted mean different from 68 when 8 is substituted; the two mean differences do not justify that count. Retain $56n+72(24-n)=68\\times24$ and $n=6$, then obtain $6$ and check the original conditions.",
+        "solution.commonErrorCauses.2": "Option D assumes equal group sizes although the overall mean is not the midpoint of the two group means. Retain $56n+72(24-n)=68\\times24$ and $n=6$, then obtain $6$ and check the original conditions.",
+        "solution.commonErrorCauses.3": "Option E reverses the counts of group P and the remaining group. Retain $56n+72(24-n)=68\\times24$ and $n=6$, then obtain $6$ and check the original conditions.",
+        "solution.correctSolution": "Given:\n\n- A class contains 24 students. The mean mark for the whole class is 68. The mean mark for the students in group P is 56, and the mean mark for the remaining students is 72.\n- How many students are in group P?\n\nSolution steps:\n\n1. Therefore, let $n$ be the number in group P.\n2. Calculate to obtain $56n+72(24-n)=68\\times24$.\n3. Therefore, $-16n=-96$, so $n=6$.\n4. Check that the group count lies between 0 and 24 and that substitution gives the weighted mean 68; this confirms option A.\n\nOption check:\n\n- A: $6$ is the result established by the completed calculation.\n- B: $4$— Use the difference $72-68$ as the group size.\n- C: $8$ does not satisfy the weighted-mean equation. The mean differences $68-56$ and $72-68$ determine the group counts in inverse ratio and do not give this candidate.\n- D: $12$— Assume the two groups are equal in size.\n- E: $18$— Reverse the correct group sizes.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E02-007",
+      "sourceHash": "31dc34d1baf56b966aa5029089062e3d9f4d4ccb56388c223817ff1065aaef31",
+      "cn": {
+        "solution.examFocus": "按比例分配并还原各部分：先求总份数和每份大小，再只取题目指定的那一份，再用题干全部条件排除看似接近的结果。",
+        "solution.reviewGuidance": "重做时写出 $2s$、$6s$、$s+2s+6s=630$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 普丽娅、罗汉、萨拉分配630英镑。普丽娅所得是罗汉的三倍，罗汉所得是萨拉的两倍。\n- 求罗汉所得。\n\n解题步骤:\n\n1. 设萨拉得到$s$英镑。\n2. 则罗汉得到$2s$英镑，普丽娅得到$6s$英镑。\n3. 因此$s+2s+6s=630$，得$s=70$。\n4. 所以罗汉得到$140$英镑。\n5. 将140英镑代回原关系，并逐一核验全部限制，确认选项B。\n\n选项核对:\n\n- A：70英镑是萨拉的份额。\n- B：140英镑是完整计算得到的结果。\n- C：105英镑来自将总额分成六等份。\n- D：210英镑不满足三人完整的6:2:1分配比例；罗汉的正确份额为140英镑。\n- E：420英镑是普丽娅的份额。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "报告了萨拉的份额，而非罗汉的份额。核对时应依次保留$2s$、$6s$、$s+2s+6s=630$，再得到140英镑，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "将总额分为六等份，没有使用三人正确的份数。核对时应依次保留$2s$、$6s$、$s+2s+6s=630$，再得到140英镑，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "未用完整的6:2:1比例核对罗汉的份额，误选210英镑。核对时应依次保留$2s$、$6s$、$s+2s+6s=630$，再得到140英镑，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "报告了普丽娅的份额，而非罗汉的份额。核对时应依次保留$2s$、$6s$、$s+2s+6s=630$，再得到140英镑，并用原条件排除该选项。",
+        "content.title": "普丽娅、罗汉、萨拉分配630英镑。普丽娅所得是罗汉的三倍，罗汉所得是萨拉的两倍。",
+        "content.blocks.0.text": "普丽娅、罗汉、萨拉分配630英镑。普丽娅所得是罗汉的三倍，罗汉所得是萨拉的两倍。",
+        "content.blocks.1.text": "罗汉得到多少钱？",
+        "content.options.0.text": "70英镑",
+        "content.options.1.text": "140英镑",
+        "content.options.2.text": "105英镑",
+        "content.options.3.text": "210英镑",
+        "content.options.4.text": "420英镑"
+      },
+      "en": {
+        "solution.examFocus": "Divide an amount in a ratio: find the total number of parts and one-part value, then select the requested share and check the original conditions.",
+        "solution.reviewGuidance": "Record $2s$, $6s$ and $s+2s+6s=630$, explaining the quantities, signs and conditions. Identify the errors in A, C, D and E. Aim to solve similar questions independently, verify the result and explain each wrong option.",
+        "solution.commonErrorCauses.0": "Option A reports Sara's share rather than Rohan's. Retain $2s$, $6s$ and $s+2s+6s=630$, then obtain £140 and check the original conditions.",
+        "solution.commonErrorCauses.1": "Option C divides the total into six equal parts instead of using the correct shares. Retain $2s$, $6s$ and $s+2s+6s=630$, then obtain £140 and check the original conditions.",
+        "solution.commonErrorCauses.2": "Option D does not match the full 6:2:1 ratio and gives £210 instead of the correct share. Retain $2s$, $6s$ and $s+2s+6s=630$, then obtain £140 and check the original conditions.",
+        "solution.commonErrorCauses.3": "Option E reports Priya's share rather than Rohan's. Retain $2s$, $6s$ and $s+2s+6s=630$, then obtain £140 and check the original conditions.",
+        "solution.correctSolution": "Given:\n\n- A sum of £630 is divided between Priya, Rohan and Sara. Priya receives three times as much as Rohan, and Rohan receives twice as much as Sara.\n- How much does Rohan receive?\n\nSolution steps:\n\n1. Let Sara receive £$s$.\n2. Therefore, Rohan receives £$2s$ and Priya receives £$6s$.\n3. Therefore, $s+2s+6s=630$, so $s=70$.\n4. Therefore, Rohan receives £$140$.\n5. Substitute £140 into the original relation and verify every stated restriction; this confirms option B.\n\nOption check:\n\n- A: £70 — Give Sara's share.\n- B: £140 is the result established by the completed calculation.\n- C: £105 — Divide the total into six equal parts.\n- D: £210 — This does not satisfy the complete 6:2:1 share ratio; Rohan's correct share is £140.\n- E: £420 — Give Priya's share.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E02-008",
+      "sourceHash": "bf1698591bcc66ba910e67cf789eafdcce8fe6c4cc9eb2fa465aab267f85978e",
+      "cn": {
+        "solution.examFocus": "两集合容斥计数、交集人数与从总体随机抽样的概率。",
+        "solution.reviewGuidance": "重做时写出 $64-12=52$、$35+29-52=12$、$12/64=3/16$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 某年级有64名学生，其中12人既不选美术，也不选音乐。其余学生中，35人选美术，29人选音乐。\n- 从整个年级随机选一人，求此人同时选美术和音乐的概率。\n\n解题步骤:\n\n1. 至少选一门的人数为$64-12=52$。\n2. 由容斥公式，同时选两门的人数为$35+29-52=12$。\n3. 所求概率为$12/64=3/16$。\n\n选项核对:\n\n- A：$\\dfrac{3}{32}$将交集人数除以年级总人数的两倍。\n- B：$\\dfrac{3}{13}$误将抽样范围限制在至少选一门的52人中。\n- C：$\\dfrac{3}{16}$是完整计算得到的结果。\n- D：$\\dfrac{5}{16}$对应64人中的20人，而正确交集人数为12，并不相符。\n- E：$\\dfrac{13}{16}$使用并集而非交集。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "将交集人数除以年级总人数的两倍，错误扩大分母。核对时应依次保留$64-12=52$、$35+29-52=12$、$12/64=3/16$，再得到$\\dfrac{3}{16}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "误以至少选一门的52人为分母，没有从整个年级抽样。核对时应依次保留$64-12=52$、$35+29-52=12$、$12/64=3/16$，再得到$\\dfrac{3}{16}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "候选比例暗含交集20人，但容斥得出的正确交集仅12人。核对时应依次保留$64-12=52$、$35+29-52=12$、$12/64=3/16$，再得到$\\dfrac{3}{16}$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "把至少选一门的并集人数作为有利人数，而非同时选两门的交集。核对时应依次保留$64-12=52$、$35+29-52=12$、$12/64=3/16$，再得到$\\dfrac{3}{16}$，并用原条件排除该选项。",
+        "content.title": "某年级有64名学生，其中12人既不选美术，也不选音乐。其余学生中，35人选美术，29人选音乐。",
+        "content.blocks.0.text": "某年级有64名学生，其中12人既不选美术，也不选音乐。其余学生中，35人选美术，29人选音乐。",
+        "content.blocks.1.text": "从整个年级随机选一人，此人同时选美术和音乐的概率是多少？"
+      },
+      "en": {
+        "solution.examFocus": "Use two-set inclusion–exclusion to count the intersection and calculate its probability in the full population.",
+        "solution.reviewGuidance": "Record $64-12=52$, $35+29-52=12$ and $12/64=3/16$, explaining each quantity and condition. Identify the error in A, B, D and E. Aim to solve similar questions independently, verify the result and explain every wrong option.",
+        "solution.commonErrorCauses.0": "Option A divides the intersection by twice the year-group total. Retain $64-12=52$, $35+29-52=12$ and $12/64=3/16$, then obtain $\\dfrac{3}{16}$ and check the original conditions.",
+        "solution.commonErrorCauses.1": "Option B uses only the 52 students taking at least one subject as the denominator. Retain $64-12=52$, $35+29-52=12$ and $12/64=3/16$, then obtain $\\dfrac{3}{16}$ and check the original conditions.",
+        "solution.commonErrorCauses.2": "Option D implies an intersection of 20 students, whereas inclusion–exclusion gives only 12. Retain $64-12=52$, $35+29-52=12$ and $12/64=3/16$, then obtain $\\dfrac{3}{16}$ and check the original conditions.",
+        "solution.commonErrorCauses.3": "Option E counts the union instead of the intersection. Retain $64-12=52$, $35+29-52=12$ and $12/64=3/16$, then obtain $\\dfrac{3}{16}$ and check the original conditions.",
+        "solution.correctSolution": "Given:\n\n- A year group contains 64 students. Twelve students take neither art nor music. Of the remaining students, 35 take art and 29 take music.\n- If one student is selected at random from the year group, what is the probability that the student takes both art and music?\n\nSolution steps:\n\n1. The number taking art or music is $64-12=52$.\n2. By inclusion-exclusion, the number taking both is $35+29-52=12$.\n3. The required probability is $12/64=3/16$.\n\nOption check:\n\n- A: $\\dfrac{3}{32}$— Divide the intersection by twice the year-group total.\n- B: $\\dfrac{3}{13}$— Condition on the 52 students taking at least one subject.\n- C: $\\dfrac{3}{16}$ is the result established by the completed calculation.\n- D: $\\dfrac{5}{16}$ would represent 20 of the 64 students, whereas the actual intersection contains 12.\n- E: $\\dfrac{13}{16}$— Use the union rather than the intersection.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E02-009",
+      "sourceHash": "ceb2274d1fc8d2c6f7bab558d5816656ef8fd6bb079d6e9b20ca962d8b471561",
+      "cn": {
+        "solution.examFocus": "由递推关系生成数列：严格按递推规则从已知项逐项生成，记录每次增量，再用题干全部条件排除看似接近的结果。",
+        "solution.reviewGuidance": "重做时写出 $43-4\\times7=15$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 A、B、C、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.correctSolution": "已知条件:\n\n- 某等差数列的第七项为43，公差为7。\n- 求第三项。\n\n解题步骤:\n\n1. 从第七项倒推到第三项，需要减去四个公差。\n2. 计算得$43-4\\times7=15$。\n3. 从所得结果向后增加四个公差，可恢复第七项43，确认选项D。\n\n选项核对:\n\n- A：$8$减去了五个公差。\n- B：$29$只减去了两个公差。\n- C：$22$只减去了三个公差。\n- D：$15$是完整计算得到的结果。\n- E：$36$只减去了一个公差。\n\n结论:\n\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "减去了5个公差，而从第七项到第三项应减去四个。核对时应回到关键关系$43-4\\times7=15$，完整计算后得到$15$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "减去了2个公差，而从第七项到第三项应减去四个。核对时应回到关键关系$43-4\\times7=15$，完整计算后得到$15$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "减去了3个公差，而从第七项到第三项应减去四个。核对时应回到关键关系$43-4\\times7=15$，完整计算后得到$15$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "减去了1个公差，而从第七项到第三项应减去四个。核对时应回到关键关系$43-4\\times7=15$，完整计算后得到$15$，并用原条件排除该选项。",
+        "content.title": "某等差数列的第七项为43，公差为7。",
+        "content.blocks.0.text": "某等差数列的第七项为43，公差为7。",
+        "content.blocks.1.text": "第三项是多少？"
+      },
+      "en": {
+        "solution.examFocus": "Generate sequence terms by following the recurrence or common difference, record each change and check every stated condition.",
+        "solution.reviewGuidance": "Record $43-4\\times7=15$, explaining the term positions, signs and conditions. Identify the changes made in A, B, C and E. Aim to solve similar questions independently, verify the result and explain every wrong option.",
+        "solution.commonErrorCauses.0": "Subtracting 5 common differences instead of the four between terms seven and three. Return to $43-4\\times7=15$, complete the calculation to obtain $15$ and check the original conditions.",
+        "solution.commonErrorCauses.1": "Subtracting 2 common differences instead of the four between terms seven and three. Return to $43-4\\times7=15$, complete the calculation to obtain $15$ and check the original conditions.",
+        "solution.commonErrorCauses.2": "Subtracting 3 common differences instead of the four between terms seven and three. Return to $43-4\\times7=15$, complete the calculation to obtain $15$ and check the original conditions.",
+        "solution.commonErrorCauses.3": "Subtracting 1 common difference instead of the four between terms seven and three. Return to $43-4\\times7=15$, complete the calculation to obtain $15$ and check the original conditions.",
+        "solution.correctSolution": "Given:\n\n- The seventh term of an arithmetic sequence is 43 and the common difference is 7.\n- What is the third term?\n\nSolution steps:\n\n1. The third term is four common differences before the seventh term.\n2. Calculate to obtain $43-4\\times7=15$.\n3. Advance four common differences from the result to recover the seventh term, 43; this confirms option D.\n\nOption check:\n\n- A: $8$— Subtract five common differences.\n- B: $29$— Subtract two common differences.\n- C: $22$— Subtract three common differences.\n- D: $15$ is the result established by the completed calculation.\n- E: $36$— Subtract one common difference.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    }
+  ]
+}

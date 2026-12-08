@@ -1,0 +1,4227 @@
+{
+  "paperId": "1791979296119771819",
+  "sourceHash": "49fa4f9db3b5176a5fbfc1506ac21ca97870e832860d67493301675dc24d1123",
+  "review": {
+    "status": "verified",
+    "notes": [
+      "第1题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第2题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第3题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第4题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第5题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第6题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第7题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第8题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第9题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第10题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第11题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第12题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第13题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第14题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第15题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第16题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第17题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第18题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第19题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第20题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第21题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第22题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第23题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第24题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第25题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第26题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第27题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第28题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第29题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第30题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第31题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第32题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第33题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第34题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第35题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第36题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第37题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第38题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第39题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第40题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第41题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第42题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第43题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第44题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第45题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第46题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第47题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第48题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第49题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第50题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第51题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第52题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第53题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第54题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第55题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第56题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第57题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第58题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第59题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第60题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第61题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第62题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第63题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第64题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第65题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第66题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第67题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第68题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第69题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第70题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第71题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第72题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第73题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第74题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第75题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第76题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第77题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第78题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第79题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第80题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第81题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第82题：已逐行复核中英文题意、选项、可见图文、解析和错因；公式及选项身份保持原样。",
+      "第17题：原解析用“中位数未必是已有数”否定“中位数不能是已有数”的必然性，论证方向不充分。中英文均补明“中间两个数相等时，中位数可为已有数”的反例理由；答案C（仅陈述2）不变。",
+      "第42题：原错因误称“电流表所在支路”，与题中电压表及正确推导不符。中英文改为比较下方支路电流与通过外侧串联电阻的总电流；题干、公式和答案E不变。",
+      "科学术语统一：surds=根式，bearing=方位角，extension=伸长量，specific latent heat=比潜热，empirical formula=最简式，ploidy=倍性，codon=密码子。氨基酸中文选项按标准三字母缩写逐项等价转换，顺序和计数保持原样。"
+    ]
+  },
+  "translations": {
+    "Evaluate $(\\sqrt7+\\sqrt3)^2-(\\sqrt7-\\sqrt3)^2.$": {
+      "cn": "计算 $(\\sqrt7+\\sqrt3)^2-(\\sqrt7-\\sqrt3)^2.$"
+    },
+    "根式的精确运算与平方差结构": {
+      "en": "Exact calculations with surds and the difference of conjugate squares"
+    },
+    "遇到共轭形式的平方差，先识别 $(a+b)^2-(a-b)^2=4ab$，再做根式乘法；训练时保留精确值，不转小数。": {
+      "en": "For the difference of two conjugate squares, first identify $(a+b)^2-(a-b)^2=4ab$, then multiply the surds. Keep exact values during practice rather than converting to decimals."
+    },
+    "【考察点】": {
+      "en": "【Concept assessed】"
+    },
+    "【题目解析】": {
+      "en": "【Solution】"
+    },
+    "已知条件:": {
+      "en": "Given:"
+    },
+    "- Evaluate $(\\sqrt7+\\sqrt3)^2-(\\sqrt7-\\sqrt3)^2.$": {
+      "cn": "- 计算 $(\\sqrt7+\\sqrt3)^2-(\\sqrt7-\\sqrt3)^2.$"
+    },
+    "解题步骤:": {
+      "en": "Working:"
+    },
+    "1. Use $(a+b)^2-(a-b)^2=4ab$ with $a=\\sqrt7$ and $b=\\sqrt3$.": {
+      "cn": "1. 在 $(a+b)^2-(a-b)^2=4ab$ 中取 $a=\\sqrt7$、$b=\\sqrt3$。"
+    },
+    "2. The value is $4\\sqrt7\\sqrt3=4\\sqrt{21}$, which matches option F.": {
+      "cn": "2. 结果为 $4\\sqrt7\\sqrt3=4\\sqrt{21}$，对应选项 F。"
+    },
+    "选项核对:": {
+      "en": "Option check:"
+    },
+    "- F: 与上述计算或判断一致。": {
+      "en": "- F: Consistent with the calculation or reasoning above."
+    },
+    "- 其余选项对应常见的概念、符号或计算错误。": {
+      "en": "- The other options reflect common conceptual, sign or calculation errors."
+    },
+    "结论:": {
+      "en": "Conclusion:"
+    },
+    "分别完全展开后漏掉交叉项的符号。": {
+      "en": "Losing the signs of the cross terms when expanding the two squares separately."
+    },
+    "把 $\\sqrt7\\sqrt3$ 错写成 $\\sqrt{10}$。": {
+      "en": "Incorrectly writing $\\sqrt7\\sqrt3$ as $\\sqrt{10}$."
+    },
+    "Find the complete set of values of $x$ which satisfy the inequality": {
+      "cn": "求满足下列不等式的 $x$ 的全部取值"
+    },
+    "含分数系数的一次不等式": {
+      "en": "Linear inequalities with fractional coefficients"
+    },
+    "先用最小公倍数清除分母，再逐项展开。每一步只做一种变形，并在最后用一个大于 10 的数回代检查。": {
+      "en": "First clear the denominators using their lowest common multiple, then expand each term. Make one type of transformation at each step, and finally check by substituting a number greater than 10."
+    },
+    "- Find the complete set of values of $x$ which satisfy the inequality": {
+      "cn": "- 求满足下列不等式的 $x$ 的全部取值"
+    },
+    "1. Multiply by 6: $3(3x-2)-4(x-4)<6x$.": {
+      "cn": "1. 两边同乘 6：$3(3x-2)-4(x-4)<6x$。"
+    },
+    "2. Simplifying gives $5x+10<6x$, hence $x>10$; this is option H.": {
+      "cn": "2. 化简得 $5x+10<6x$，因此 $x>10$；对应选项 H。"
+    },
+    "- H: 与上述计算或判断一致。": {
+      "en": "- H: Consistent with the calculation or reasoning above."
+    },
+    "去括号时把 $-4(x-4)$ 的常数项符号写错。": {
+      "en": "Using the wrong sign for the constant term when expanding $-4(x-4)$."
+    },
+    "移项后没有保持不等号方向；本题没有乘除负数，不需要反向。": {
+      "en": "Failing to preserve the inequality sign when rearranging. No multiplication or division by a negative number is involved here, so the sign need not be reversed."
+    },
+    "The equation gives $y$ in terms of $x$:": {
+      "cn": "下式给出 $y$ 关于 $x$ 的表达式："
+    },
+    "Which one of the following is a rearrangement for $x$ in terms of $y$?": {
+      "cn": "下列哪一项是将上式变形所得的 $x$ 关于 $y$ 的表达式？"
+    },
+    "含平方项公式的反向变形与正负根": {
+      "en": "Rearranging a formula containing a squared expression and retaining both square roots"
+    },
+    "对“平方后求原变量”的题，固定执行：孤立平方项、开平方写 $\\pm$、最后解线性式；用代回原式检查两支。": {
+      "en": "When recovering a variable from a squared expression, always isolate the square, include $\\pm$ when taking square roots, and finally solve the linear equation. Check both branches by substituting into the original formula."
+    },
+    "- The equation gives $y$ in terms of $x$:": {
+      "cn": "- 下式给出 $y$ 关于 $x$ 的表达式："
+    },
+    "- Which one of the following is a rearrangement for $x$ in terms of $y$?": {
+      "cn": "- 下列哪一项是将上式变形所得的 $x$ 关于 $y$ 的表达式？"
+    },
+    "1. Rearrange to $(1-x/2)^2=(3-y)/4$.": {
+      "cn": "1. 变形得 $(1-x/2)^2=(3-y)/4$。"
+    },
+    "2. Take both square roots: $1-x/2=\\pm\\sqrt{(3-y)/4}$.": {
+      "cn": "2. 取正、负两个平方根：$1-x/2=\\pm\\sqrt{(3-y)/4}$。"
+    },
+    "3. Solving for $x$ gives $x=2\\pm2\\sqrt{(3-y)/4}$, option E.": {
+      "cn": "3. 解出 $x$，得 $x=2\\pm2\\sqrt{(3-y)/4}$，对应选项 E。"
+    },
+    "- E: 与上述计算或判断一致。": {
+      "en": "- E: Consistent with the calculation or reasoning above."
+    },
+    "开平方时只保留正根。": {
+      "en": "Keeping only the positive square root."
+    },
+    "把 $3-y$ 写成 $3+y$，或漏乘外层的 2。": {
+      "en": "Writing $3-y$ as $3+y$, or omitting the outer factor of 2."
+    },
+    "The resistance to the motion of a car is directly proportional to the square of the speed of the car.": {
+      "cn": "汽车行驶时受到的阻力与车速的平方成正比。"
+    },
+    "The car increases its speed by 20%.": {
+      "cn": "汽车的速度提高了 20%。"
+    },
+    "What is the percentage increase in the resistance to the motion of the car?": {
+      "cn": "汽车行驶时受到的阻力增加了百分之几？"
+    },
+    "平方正比例下的百分比变化": {
+      "en": "Percentage changes in a square proportionality relationship"
+    },
+    "比例变化题先写“新量/旧量”。若 $y\\propto x^n$，比例因子变为 $k^n$；最后减 1 才是百分比增量。": {
+      "en": "For proportional changes, first write the ratio of the new quantity to the original quantity. If $y\\propto x^n$, the scale factor becomes $k^n$. Subtract 1 at the end to obtain the fractional increase."
+    },
+    "- The resistance to the motion of a car is directly proportional to the square of the speed of the car.": {
+      "cn": "- 汽车行驶时受到的阻力与车速的平方成正比。"
+    },
+    "- The car increases its speed by 20%.": {
+      "cn": "- 汽车的速度提高了 20%。"
+    },
+    "- What is the percentage increase in the resistance to the motion of the car?": {
+      "cn": "- 汽车行驶时受到的阻力增加了百分之几？"
+    },
+    "1. If $R\\propto v^2$, increasing speed by 20% multiplies $v$ by $1.2$.": {
+      "cn": "1. 若 $R\\propto v^2$，速度提高 20% 就使 $v$ 变为原来的 $1.2$。"
+    },
+    "2. Resistance is multiplied by $1.2^2=1.44$, so the increase is 44%, option C.": {
+      "cn": "2. 阻力变为原来的 $1.2^2=1.44$，因此增幅为 44%，对应选项 C。"
+    },
+    "- C: 与上述计算或判断一致。": {
+      "en": "- C: Consistent with the calculation or reasoning above."
+    },
+    "把阻力也直接增加 20%，忽略平方关系。": {
+      "en": "Increasing the resistance by just 20% and ignoring the square relationship."
+    },
+    "把新值 144% 误当成增加量 144%。": {
+      "en": "Mistaking the new value, 144% of the original, for a 144% increase."
+    },
+    "The equation of a curve is $y=px^2+qx$, where $p$ and $q$ are constants.": {
+      "cn": "一条曲线的方程为 $y=px^2+qx$，其中 $p$ 和 $q$ 为常数。"
+    },
+    "The curve passes through the points $(2,6)$ and $(4,-4)$.": {
+      "cn": "曲线经过点 $(2,6)$ 和 $(4,-4)$。"
+    },
+    "What is the value of $q-p$?": {
+      "cn": "$q-p$ 的值是多少？"
+    },
+    "由曲线上两点建立并求解联立方程": {
+      "en": "Forming and solving simultaneous equations using two points on a curve"
+    },
+    "看到“曲线经过两点”，立即分别代入形成两个方程；先消去同系数变量，最后按题目要求计算组合量。": {
+      "en": "When a curve passes through two given points, substitute each point to form two equations. First eliminate the variable with matching coefficients, then calculate the combination requested."
+    },
+    "- The equation of a curve is $y=px^2+qx$, where $p$ and $q$ are constants.": {
+      "cn": "- 一条曲线的方程为 $y=px^2+qx$，其中 $p$ 和 $q$ 为常数。"
+    },
+    "- The curve passes through the points $(2,6)$ and $(4,-4)$.": {
+      "cn": "- 曲线经过点 $(2,6)$ 和 $(4,-4)$。"
+    },
+    "- What is the value of $q-p$?": {
+      "cn": "- $q-p$ 的值是多少？"
+    },
+    "1. Substitute $(2,6)$: $4p+2q=6$, so $2p+q=3$.": {
+      "cn": "1. 代入 $(2,6)$：$4p+2q=6$，因此 $2p+q=3$。"
+    },
+    "2. Substitute $(4,-4)$: $16p+4q=-4$, so $4p+q=-1$.": {
+      "cn": "2. 代入 $(4,-4)$：$16p+4q=-4$，因此 $4p+q=-1$。"
+    },
+    "3. Subtracting gives $p=-2$, then $q=7$, so $q-p=9$, option E.": {
+      "cn": "3. 两式相减得 $p=-2$，再得 $q=7$，因此 $q-p=9$，对应选项 E。"
+    },
+    "代入负纵坐标时漏掉负号。": {
+      "en": "Omitting the minus sign when substituting a negative vertical coordinate."
+    },
+    "求出 $p,q$ 后计算成 $p-q$。": {
+      "en": "After finding $p,q$, calculating $p-q$ instead of the requested quantity."
+    },
+    "Which of the following is a simplification of $4-\\frac{x(3x+1)}{x^2(3x^2-2x-1)}?$": {
+      "cn": "下列哪一项是 $4-\\frac{x(3x+1)}{x^2(3x^2-2x-1)}?$ 的化简结果"
+    },
+    "因式分解后化简代数分式": {
+      "en": "Simplifying algebraic fractions by factorisation"
+    },
+    "代数分式先因式分解再约分，不要一开始全部展开；约分后再通分，能显著减少符号错误。": {
+      "en": "Factorise algebraic fractions before cancelling; avoid expanding everything at the outset. Cancel first, then use a common denominator to reduce sign errors."
+    },
+    "- Which of the following is a simplification of $4-\\frac{x(3x+1)}{x^2(3x^2-2x-1)}?$": {
+      "cn": "- 下列哪一项是 $4-\\frac{x(3x+1)}{x^2(3x^2-2x-1)}?$ 的化简结果"
+    },
+    "1. Factor $3x^2-2x-1=(3x+1)(x-1)$ and cancel $3x+1$.": {
+      "cn": "1. 将 $3x^2-2x-1=(3x+1)(x-1)$ 因式分解，再约去 $3x+1$。"
+    },
+    "2. The expression becomes $4-1/[x(x-1)]$.": {
+      "cn": "2. 原式化为 $4-1/[x(x-1)]$。"
+    },
+    "3. Using the common denominator gives $(4x^2-4x-1)/[x(x-1)]$, option D.": {
+      "cn": "3. 通分得 $(4x^2-4x-1)/[x(x-1)]$，对应选项 D。"
+    },
+    "- D: 与上述计算或判断一致。": {
+      "en": "- D: Consistent with the calculation or reasoning above."
+    },
+    "把二次式错误分解为 $(3x-1)(x-1)$。": {
+      "en": "Incorrectly factorising the quadratic expression as $(3x-1)(x-1)$."
+    },
+    "通分时漏掉减去的 1。": {
+      "en": "Omitting the subtraction of 1 when combining fractions."
+    },
+    "The ball for a garden game is a solid sphere of volume $192\\,\\mathrm{cm^3}$.": {
+      "cn": "一种花园游戏所用的球是体积为 $192\\,\\mathrm{cm^3}$ 的实心球。"
+    },
+    "For the children's version of the game the ball is a solid sphere made of the same material, but the radius is reduced by 25%.": {
+      "cn": "儿童版游戏使用的球由同种材料制成，也是实心球，但半径缩小了 25%。"
+    },
+    "What is the volume, in $\\mathrm{cm^3}$, of the children's ball?": {
+      "cn": "儿童用球的体积是多少（单位：$\\mathrm{cm^3}$）？"
+    },
+    "相似立体的长度与体积比例": {
+      "en": "Length and volume scale factors for similar solids"
+    },
+    "长度、面积、体积比例分别取一次方、平方、立方。遇到相似立体先写长度比例，再决定幂次。": {
+      "en": "Length, area and volume scale as the first, second and third powers of the linear scale factor, respectively. For similar solids, establish the length ratio first, then choose the appropriate power."
+    },
+    "- The ball for a garden game is a solid sphere of volume $192\\,\\mathrm{cm^3}$.": {
+      "cn": "- 一种花园游戏所用的球是体积为 $192\\,\\mathrm{cm^3}$ 的实心球。"
+    },
+    "- For the children's version of the game the ball is a solid sphere made of the same material, but the radius is reduced by 25%.": {
+      "cn": "- 儿童版游戏使用的球由同种材料制成，也是实心球，但半径缩小了 25%。"
+    },
+    "- What is the volume, in $\\mathrm{cm^3}$, of the children's ball?": {
+      "cn": "- 儿童用球的体积是多少（单位：$\\mathrm{cm^3}$）？"
+    },
+    "1. The radius scale factor is $0.75$.": {
+      "cn": "1. 半径的缩放因子为 $0.75$。"
+    },
+    "2. Volume scales with the cube, so the new volume is $192(0.75)^3=81\\,\\mathrm{cm^3}$, option B.": {
+      "cn": "2. 体积按长度比例的三次方变化，因此新体积为 $192(0.75)^3=81\\,\\mathrm{cm^3}$，对应选项 B。"
+    },
+    "- B: 与上述计算或判断一致。": {
+      "en": "- B: Consistent with the calculation or reasoning above."
+    },
+    "把体积也只减少 25%。": {
+      "en": "Reducing the volume by just 25% as well."
+    },
+    "误用面积比例 $0.75^2$。": {
+      "en": "Incorrectly using the area scale factor $0.75^2$."
+    },
+    "The diagram shows a right-angled triangle, with sides of length $x+4$, $2x+2$ and $3x$, all in cm.": {
+      "cn": "图中所示为一个直角三角形，三边长分别为 $x+4$、$2x+2$ 和 $3x$，单位均为 cm。"
+    },
+    "What is the area, in $\\mathrm{cm^2}$, of the triangle?": {
+      "cn": "该三角形的面积是多少（单位：$\\mathrm{cm^2}$）？"
+    },
+    "Right-angled triangle with sides x + 4, 2x + 2 and 3x.": {
+      "cn": "三边长分别为 x + 4、2x + 2 和 3x 的直角三角形。"
+    },
+    "勾股定理与直角三角形面积": {
+      "en": "Pythagoras' theorem and the area of a right triangle"
+    },
+    "图形题先把直角对应的两条边确定为勾股式左侧；解出参数后先检查边长为正，再代入面积公式。": {
+      "en": "First identify the two sides enclosing the right angle and place their squares on the same side of the Pythagorean equation. After solving for the parameter, check that all lengths are positive before calculating the area."
+    },
+    "- The diagram shows a right-angled triangle, with sides of length $x+4$, $2x+2$ and $3x$, all in cm.": {
+      "cn": "- 图中所示为一个直角三角形，三边长分别为 $x+4$、$2x+2$ 和 $3x$，单位均为 cm。"
+    },
+    "- What is the area, in $\\mathrm{cm^2}$, of the triangle?": {
+      "cn": "- 该三角形的面积是多少（单位：$\\mathrm{cm^2}$）？"
+    },
+    "1. Apply Pythagoras: $(x+4)^2+(2x+2)^2=(3x)^2$.": {
+      "cn": "1. 由勾股定理：$(x+4)^2+(2x+2)^2=(3x)^2$。"
+    },
+    "2. This simplifies to $x^2-4x-5=0$, giving the positive length solution $x=5$.": {
+      "cn": "2. 化简得 $x^2-4x-5=0$，取使边长为正的解 $x=5$。"
+    },
+    "3. The legs are 9 cm and 12 cm, so area $=\\tfrac12\\times9\\times12=54\\,\\mathrm{cm^2}$, option F.": {
+      "cn": "3. 两条直角边长分别为 9 cm 和 12 cm，因此面积为 $=\\tfrac12\\times9\\times12=54\\,\\mathrm{cm^2}$，对应选项 F。"
+    },
+    "没有识别 $3x$ 是斜边。": {
+      "en": "Failing to identify $3x$ as the hypotenuse."
+    },
+    "保留使边长不合理的负根。": {
+      "en": "Keeping a negative root that gives invalid side lengths."
+    },
+    "Given that": {
+      "cn": "已知"
+    },
+    "what is the value of $x$?": {
+      "cn": "$x$ 的值是多少？"
+    },
+    "统一底数并比较指数": {
+      "en": "Expressing powers with a common base and comparing exponents"
+    },
+    "指数方程优先统一为同一底数；分母移成负指数后，再逐项检查括号中的指数是否整体相乘。": {
+      "en": "For exponential equations, first express all powers with the same base. When moving a denominator into the numerator as a negative power, check that each exponent in brackets is multiplied in full."
+    },
+    "- Given that $9^{2x-1}\\times\\frac{1}{27^x}=81^x,$ what is the value of $x$?": {
+      "cn": "- 已知 $9^{2x-1}\\times\\frac{1}{27^x}=81^x,$，求 $x$ 的值。"
+    },
+    "1. Write all terms with base 3: $9^{2x-1}=3^{4x-2}$, $27^{-x}=3^{-3x}$ and $81^x=3^{4x}$.": {
+      "cn": "1. 将各项均写成以 3 为底的幂：$9^{2x-1}=3^{4x-2}$、$27^{-x}=3^{-3x}$ 和 $81^x=3^{4x}$。"
+    },
+    "2. Thus $3^{x-2}=3^{4x}$, so $x-2=4x$ and $x=-2/3$, option A.": {
+      "cn": "2. 于是 $3^{x-2}=3^{4x}$，因此 $x-2=4x$，进而 $x=-2/3$，对应选项 A。"
+    },
+    "- A: 与上述计算或判断一致。": {
+      "en": "- A: Consistent with the calculation or reasoning above."
+    },
+    "把分母中的 $27^x$ 写成 $3^{3x}$ 而没有取负指数。": {
+      "en": "Writing the denominator $27^x$ as $3^{3x}$ without using a negative exponent."
+    },
+    "把 $(3^2)^{2x-1}$ 的指数写成 $2x-2$。": {
+      "en": "Writing the exponent of $(3^2)^{2x-1}$ as $2x-2$."
+    },
+    "$PR$ and $QS$ are the diagonals of a rhombus $PQRS$.": {
+      "cn": "$PR$ 和 $QS$ 是菱形 $PQRS$ 的两条对角线。"
+    },
+    "The area of $PQRS$ is $11\\,\\mathrm{cm^2}$.": {
+      "cn": "$PQRS$ 的面积为 $11\\,\\mathrm{cm^2}$。"
+    },
+    "What is the difference, in cm, between the two possible lengths of $PR$?": {
+      "cn": "$PR$ 的两种可能长度相差多少 cm？"
+    },
+    "菱形面积公式形成二次方程": {
+      "en": "Forming a quadratic equation using the area of a rhombus"
+    },
+    "参数几何题先建立尺寸表达式，再用面积公式形成方程；所有根都要回到长度条件中检验。": {
+      "en": "For a geometry problem involving a parameter, first express the lengths in terms of it, then form an equation using the area formula. Check every root against the conditions for valid lengths."
+    },
+    "- $PR$ and $QS$ are the diagonals of a rhombus $PQRS$.": {
+      "cn": "- $PR$ 和 $QS$ 是菱形 $PQRS$ 的两条对角线。"
+    },
+    "- $PR=(3x+2)\\,\\mathrm{cm}$ and $QS=(8-2x)\\,\\mathrm{cm}$.": {
+      "cn": "- $PR=(3x+2)\\,\\mathrm{cm}$ 且 $QS=(8-2x)\\,\\mathrm{cm}$。"
+    },
+    "- The area of $PQRS$ is $11\\,\\mathrm{cm^2}$.": {
+      "cn": "- $PQRS$ 的面积为 $11\\,\\mathrm{cm^2}$。"
+    },
+    "1. Use area $=\\tfrac12(PR)(QS)$: $\\tfrac12(3x+2)(8-2x)=11$.": {
+      "cn": "1. 利用面积公式 $=\\tfrac12(PR)(QS)$：$\\tfrac12(3x+2)(8-2x)=11$。"
+    },
+    "2. This gives $3x^2-10x+3=0$, so $x=1/3$ or $x=3$.": {
+      "cn": "2. 得到 $3x^2-10x+3=0$，因此 $x=1/3$ 或 $x=3$。"
+    },
+    "3. The corresponding $PR$ lengths are 3 cm and 11 cm; the difference is 8 cm, option D.": {
+      "cn": "3. 对应的 $PR$ 长度分别为 3 cm 和 11 cm，相差 8 cm，对应选项 D。"
+    },
+    "忘记菱形面积公式中的 $\\tfrac12$。": {
+      "en": "Forgetting the factor $\\tfrac12$ in the area formula for a rhombus."
+    },
+    "只取一个二次方程根，漏掉题目所问的两种长度。": {
+      "en": "Keeping only one quadratic root and missing the two possible lengths requested."
+    },
+    "The diagram shows two congruent right-angled triangles $PQR$ and $TSR$ with right angles at $Q$ and $S$, respectively.": {
+      "cn": "图中所示为两个全等的直角三角形 $PQR$ 和 $TSR$，直角分别位于 $Q$ 和 $S$。"
+    },
+    "Two congruent right-angled triangles PQR and TSR; diagram not to scale.": {
+      "cn": "两个全等直角三角形 PQR 和 TSR；图形未按比例绘制。"
+    },
+    "$PRT$ is a straight line.": {
+      "cn": "$PRT$ 在同一直线上。"
+    },
+    "What is the length, in cm, of $QS$?": {
+      "cn": "$QS$ 的长度是多少 cm？"
+    },
+    "Two congruent right triangles PQR and TSR on straight line PRT.": {
+      "cn": "位于直线 PRT 上的两个全等直角三角形 PQR 和 TSR。"
+    },
+    "全等直角三角形中的坐标或投影距离": {
+      "en": "Coordinate or projection distances in congruent right triangles"
+    },
+    "3-4-5 三角形可用相似比例或坐标分解求投影。共线结构中先求基线总长，再减去两端投影。": {
+      "en": "For a 3-4-5 triangle, use similarity or coordinate components to find projections. In a collinear configuration, first determine the full baseline length, then subtract the projections at both ends."
+    },
+    "- The diagram shows two congruent right-angled triangles $PQR$ and $TSR$ with right angles at $Q$ and $S$, respectively.": {
+      "cn": "- 图中所示为两个全等的直角三角形 $PQR$ 和 $TSR$，直角分别位于 $Q$ 和 $S$。"
+    },
+    "- $PQ=TS=3\\,\\mathrm{cm}$, $QR=SR=4\\,\\mathrm{cm}$, and $PRT$ is a straight line.": {
+      "cn": "- $PQ=TS=3\\,\\mathrm{cm}$、$QR=SR=4\\,\\mathrm{cm}$，且 $PRT$ 在同一直线上。"
+    },
+    "- What is the length, in cm, of $QS$?": {
+      "cn": "- $QS$ 的长度是多少 cm？"
+    },
+    "1. Each triangle is a $3$-$4$-$5$ triangle, so $PR=RT=5$.": {
+      "cn": "1. 每个三角形都是 $3$-$4$-$5$ 三角形，因此 $PR=RT=5$。"
+    },
+    "2. Relative to the 5 cm baseline, the horizontal projection from $P$ to $Q$ is $3^2/5=1.8$ cm and the height is $3\\times4/5=2.4$ cm; symmetrically $S$ is 1.8 cm left of $T$.": {
+      "cn": "2. 以长为 5 cm 的边为基线，$P$ 到 $Q$ 的水平投影为 $3^2/5=1.8$ cm，高为 $3\\times4/5=2.4$ cm；由对称性，$S$ 位于 $T$ 左侧 1.8 cm 处。"
+    },
+    "3. Hence $QS=10-2(1.8)=6.4$ cm, option E.": {
+      "cn": "3. 因此 $QS=10-2(1.8)=6.4$ cm，对应选项 E。"
+    },
+    "把图按比例目测，忽略题注 not to scale。": {
+      "cn": "凭图形比例目测，忽略“图形未按比例绘制”的题注。",
+      "en": "Estimating lengths from the diagram and ignoring the note that it is not drawn to scale."
+    },
+    "直接把两条 4 cm 边相加，未求它们的水平投影。": {
+      "cn": "直接把两条 4 cm 边相加，未求它们的水平投影。",
+      "en": "Adding the two 4 cm sides directly without finding their horizontal projections."
+    },
+    "The total of three numbers $p$, $q$ and $r$ is 375.": {
+      "cn": "三个数 $p$、$q$ 和 $r$ 的和为 375。"
+    },
+    "The ratio $p:q$ is $5:7$.": {
+      "cn": "比值 $p:q$ 为 $5:7$。"
+    },
+    "The ratio $q:r$ is $4:11$.": {
+      "cn": "比值 $q:r$ 为 $4:11$。"
+    },
+    "What is the value of $p+r$?": {
+      "cn": "$p+r$ 的值是多少？"
+    },
+    "共享中项的复合比例": {
+      "en": "Combining ratios with a shared middle quantity"
+    },
+    "两组比例共享一个量时，先把共享项化成最小公倍数，再写三项统一比例。": {
+      "en": "When two ratios share a quantity, rescale them so that the shared entries equal their lowest common multiple, then write a single three-part ratio."
+    },
+    "- The total of three numbers $p$, $q$ and $r$ is 375.": {
+      "cn": "- 三个数 $p$、$q$ 和 $r$ 的和为 375。"
+    },
+    "- The ratio $p:q$ is $5:7$ and the ratio $q:r$ is $4:11$.": {
+      "cn": "- 比值 $p:q$ 为 $5:7$，比值 $q:r$ 为 $4:11$。"
+    },
+    "- What is the value of $p+r$?": {
+      "cn": "- $p+r$ 的值是多少？"
+    },
+    "1. Make the two values of $q$ equal: $p:q=20:28$ and $q:r=28:77$.": {
+      "cn": "1. 将两个比中的 $q$ 统一：$p:q=20:28$ 和 $q:r=28:77$。"
+    },
+    "2. Thus $p:q:r=20:28:77$, totalling 125 parts; the scale factor is $375/125=3$.": {
+      "cn": "2. 因此 $p:q:r=20:28:77$，共 125 份；每份的数值为 $375/125=3$。"
+    },
+    "3. $p+r=(20+77)\\times3=291$, option G.": {
+      "cn": "3. $p+r=(20+77)\\times3=291$，对应选项 G。"
+    },
+    "- G: 与上述计算或判断一致。": {
+      "en": "- G: Consistent with the calculation or reasoning above."
+    },
+    "直接把 $5:7$ 与 $4:11$ 拼成 $5:7:11$。": {
+      "en": "Directly combining $5:7$ and $4:11$ to give $5:7:11$."
+    },
+    "求出比例后忘记按总和 375 缩放。": {
+      "en": "Forgetting to scale the ratio to give a total of 375."
+    },
+    "The straight line $P$ has equation $3y-2x=12$ and intercepts the $y$-axis at the point $(0,p)$.": {
+      "cn": "直线 $P$ 的方程为 $3y-2x=12$，与 $y$ 轴交于点 $(0,p)$。"
+    },
+    "The straight line $Q$ is parallel to $P$, passes through the point $(6,-1)$ and intercepts the $y$-axis at the point $(0,q)$.": {
+      "cn": "直线 $Q$ 平行于 $P$，经过点 $(6,-1)$，并与 $y$ 轴交于点 $(0,q)$。"
+    },
+    "What is the value of $p-q$?": {
+      "cn": "$p-q$ 的值是多少？"
+    },
+    "平行直线的斜率与截距": {
+      "en": "Gradients and intercepts of parallel lines"
+    },
+    "直线题统一先化成 $y=mx+c$。平行只固定斜率，再用给定点重新求截距。": {
+      "en": "First write each line in the form $y=mx+c$. Parallelism fixes only the gradient; use the given point to find the new intercept."
+    },
+    "- The straight line $P$ has equation $3y-2x=12$ and intercepts the $y$-axis at the point $(0,p)$.": {
+      "cn": "- 直线 $P$ 的方程为 $3y-2x=12$，与 $y$ 轴交于点 $(0,p)$。"
+    },
+    "- The straight line $Q$ is parallel to $P$, passes through the point $(6,-1)$ and intercepts the $y$-axis at the point $(0,q)$.": {
+      "cn": "- 直线 $Q$ 平行于 $P$，经过点 $(6,-1)$，并与 $y$ 轴交于点 $(0,q)$。"
+    },
+    "- What is the value of $p-q$?": {
+      "cn": "- $p-q$ 的值是多少？"
+    },
+    "1. Rewrite $P$ as $y=\\frac23x+4$, so $p=4$.": {
+      "cn": "1. 将 $P$ 改写为 $y=\\frac23x+4$，因此 $p=4$。"
+    },
+    "2. A parallel line has slope $2/3$. For $Q$, $-1=(2/3)\\cdot6+q$, giving $q=-5$.": {
+      "cn": "2. 平行直线的斜率为 $2/3$。对 $Q$，有 $-1=(2/3)\\cdot6+q$，解得 $q=-5$。"
+    },
+    "3. Therefore $p-q=4-(-5)=9$, option D.": {
+      "cn": "3. 因此 $p-q=4-(-5)=9$，对应选项 D。"
+    },
+    "把平行误判为截距也相同。": {
+      "en": "Assuming parallel lines also have the same intercept."
+    },
+    "计算 $p-q$ 时漏掉 $q$ 的负号。": {
+      "en": "When calculating $p-q$, omitting the minus sign of $q$."
+    },
+    "The vertices of a rectangle have coordinates:": {
+      "cn": "一个矩形的顶点坐标如下："
+    },
+    "$PQRS$ is transformed by a clockwise rotation of $90^\\circ$ about $P$ followed by a reflection in the $x$-axis.": {
+      "cn": "$PQRS$ 先顺时针旋转 $90^\\circ$（旋转中心为 $P$），再关于 $x$ 轴反射。"
+    },
+    "What are the coordinates of the final position of $R$?": {
+      "cn": "$R$ 最终位置的坐标是多少？"
+    },
+    "以指定中心旋转后再反射的复合变换": {
+      "en": "Composing a rotation about a specified centre with a reflection"
+    },
+    "非原点旋转使用“平移到中心—旋转向量—平移回去”；多个变换必须严格按题目顺序执行。": {
+      "en": "For a rotation about a point other than the origin, translate to the centre, rotate the relative vector, then translate back. Apply multiple transformations strictly in the stated order."
+    },
+    "- The vertices of a rectangle have coordinates $P(4,5)$, $Q(4,8)$, $R(10,8)$ and $S(10,5)$.": {
+      "cn": "- 矩形的顶点坐标为 $P(4,5)$、$Q(4,8)$、$R(10,8)$ 和 $S(10,5)$。"
+    },
+    "- $PQRS$ is transformed by a clockwise rotation of $90^\\circ$ about $P$ followed by a reflection in the $x$-axis.": {
+      "cn": "- $PQRS$ 先顺时针旋转 $90^\\circ$（旋转中心为 $P$），再关于 $x$ 轴反射。"
+    },
+    "- What are the coordinates of the final position of $R$?": {
+      "cn": "- $R$ 最终位置的坐标是多少？"
+    },
+    "1. Relative to $P$, the vector to $R$ is $(6,3)$.": {
+      "cn": "1. 相对于 $P$，指向 $R$ 的向量为 $(6,3)$。"
+    },
+    "2. A clockwise $90^\\circ$ rotation maps $(6,3)$ to $(3,-6)$, so the rotated point is $(7,-1)$.": {
+      "cn": "2. 顺时针旋转 $90^\\circ$ 将 $(6,3)$ 变为 $(3,-6)$，因此旋转后的点为 $(7,-1)$。"
+    },
+    "3. Reflection in the $x$-axis gives $(7,1)$, option G.": {
+      "cn": "3. 关于 $x$ 轴反射后得到 $(7,1)$，对应选项 G。"
+    },
+    "绕原点旋转而不是绕 $P$。": {
+      "en": "Rotating about the origin instead of about $P$."
+    },
+    "把顺时针变换写成 $(-y,x)$。": {
+      "en": "Using $(-y,x)$ as the clockwise rotation rule."
+    },
+    "Box A contains exactly 10 balls, of which 6 are red and 4 are blue.": {
+      "cn": "A 箱中恰有 10 个球，其中 6 个红球、4 个蓝球。"
+    },
+    "Box B contains exactly 15 balls, of which 3 are red and 12 are blue.": {
+      "cn": "B 箱中恰有 15 个球，其中 3 个红球、12 个蓝球。"
+    },
+    "All the balls are identical in every respect, apart from colour.": {
+      "cn": "除颜色外，所有球的其他特征都完全相同。"
+    },
+    "One of the two boxes is chosen at random by tossing two fair coins, as follows:": {
+      "cn": "通过抛掷两枚公平硬币，按如下规则随机选择其中一个箱子："
+    },
+    "“If both coins show heads, box A is selected. Otherwise box B is selected.”": {
+      "cn": "“若两枚硬币均为正面，则选 A 箱；否则选 B 箱。”"
+    },
+    "One ball is then randomly taken from the selected box.": {
+      "cn": "然后从选中的箱子中随机取出一个球。"
+    },
+    "What is the probability that a red ball is taken?": {
+      "cn": "取出红球的概率是多少？"
+    },
+    "分支概率与全概率计算": {
+      "en": "Branch probabilities and the law of total probability"
+    },
+    "两阶段随机过程画分支树：先写路径概率，再乘路径内概率，最后把互斥路径相加。": {
+      "en": "For a two-stage random process, draw a probability tree. Write the branch probabilities, multiply along each path, then add the mutually exclusive paths."
+    },
+    "- Box A contains exactly 10 balls, of which 6 are red and 4 are blue. Box B contains exactly 15 balls, of which 3 are red and 12 are blue.": {
+      "cn": "- A 箱中恰有 10 个球，其中 6 个红球、4 个蓝球。B 箱中恰有 15 个球，其中 3 个红球、12 个蓝球。"
+    },
+    "- One of the two boxes is chosen by tossing two fair coins: if both coins show heads, box A is selected; otherwise box B is selected.": {
+      "cn": "- 抛掷两枚公平硬币来选择箱子：若两枚硬币均为正面，则选 A 箱；否则选 B 箱。"
+    },
+    "- One ball is then randomly taken from the selected box. What is the probability that a red ball is taken?": {
+      "cn": "- 然后从选中的箱子中随机取出一个球。取出红球的概率是多少？"
+    },
+    "1. Box A is selected only by HH, so $P(A)=1/4$ and $P(B)=3/4$.": {
+      "cn": "1. 只有两枚硬币均为正面时才选 A 箱，因此 $P(A)=1/4$ 且 $P(B)=3/4$。"
+    },
+    "3. This is option C.": {
+      "cn": "3. 对应选项 C。"
+    },
+    "把两个箱子当作等概率选择。": {
+      "en": "Treating the two boxes as equally likely to be selected."
+    },
+    "只计算条件概率，未乘选择箱子的概率。": {
+      "en": "Calculating only the conditional probability without multiplying by the probability of selecting the box."
+    },
+    "Three towns Ryeton, Tonbridge and Uphampton are represented on the diagram by the points labelled $R$, $T$ and $U$, respectively.": {
+      "cn": "Ryeton、Tonbridge 和 Uphampton 三个城镇在图中分别用标为 $R$、$T$ 和 $U$ 的点表示。"
+    },
+    "Locations of Ryeton, Tonbridge and Uphampton.": {
+      "cn": "Ryeton、Tonbridge 和 Uphampton 的位置。"
+    },
+    "[diagram not to scale]": {
+      "cn": "[图形未按比例绘制]"
+    },
+    "The distance from Tonbridge to Ryeton is the same as the distance from Tonbridge to Uphampton.": {
+      "cn": "Tonbridge 到 Ryeton 的距离与 Tonbridge 到 Uphampton 的距离相同。"
+    },
+    "Uphampton is south of Tonbridge.": {
+      "cn": "Uphampton 位于 Tonbridge 的正南方。"
+    },
+    "Ryeton is on a bearing of $210^\\circ$ from Tonbridge.": {
+      "cn": "从 Tonbridge 看，Ryeton 的方位角为 $210^\\circ$。"
+    },
+    "What is the bearing of Uphampton from Ryeton?": {
+      "cn": "从 Ryeton 看，Uphampton 的方位角是多少？"
+    },
+    "Bearing sketch for towns R, T and U with north marked.": {
+      "cn": "标有北向的 R、T、U 三镇方位示意图。"
+    },
+    "方位角与等腰三角形方向推理": {
+      "en": "Bearings and directional reasoning in an isosceles triangle"
+    },
+    "方位角题可将方向转成东、北分量；最终答案必须回到“从哪个点看向哪个点”，并用三位数表示。": {
+      "en": "For bearings, convert directions into east and north components if useful. Ensure the final answer is measured from the specified starting point towards the specified destination, and express it using three digits."
+    },
+    "- Three towns Ryeton, Tonbridge and Uphampton are represented by points $R$, $T$ and $U$.": {
+      "cn": "- Ryeton、Tonbridge 和 Uphampton 三个城镇分别用点 $R$、$T$ 和 $U$ 表示。"
+    },
+    "- The distance from Tonbridge to Ryeton is the same as the distance from Tonbridge to Uphampton. Uphampton is south of Tonbridge. Ryeton is on a bearing of $210^\\circ$ from Tonbridge.": {
+      "cn": "- Tonbridge 到 Ryeton 的距离与 Tonbridge 到 Uphampton 的距离相同。Uphampton 位于 Tonbridge 的正南方。从 Tonbridge 看，Ryeton 的方位角为 $210^\\circ$。"
+    },
+    "- What is the bearing of Uphampton from Ryeton?": {
+      "cn": "- 从 Ryeton 看，Uphampton 的方位角是多少？"
+    },
+    "1. Take $T$ as the origin and the common distance as 1. Then $U=(0,-1)$.": {
+      "cn": "1. 以 $T$ 为原点，设两段相等的距离为 1，则 $U=(0,-1)$。"
+    },
+    "2. A bearing of $210^\\circ$ gives $R=(\\sin210^\\circ,\\cos210^\\circ)=(-1/2,-\\sqrt3/2)$.": {
+      "cn": "2. 由方位角 $210^\\circ$ 得 $R=(\\sin210^\\circ,\\cos210^\\circ)=(-1/2,-\\sqrt3/2)$。"
+    },
+    "3. The vector $R\\to U=(1/2,\\sqrt3/2-1)$ points on bearing $105^\\circ$, option C.": {
+      "cn": "3. 向量 $R\\to U=(1/2,\\sqrt3/2-1)$ 的方位角为 $105^\\circ$，对应选项 C。"
+    },
+    "从 Tonbridge 而不是 Ryeton 读取最终方位。": {
+      "cn": "从 Tonbridge 而不是 Ryeton 读取最终方位。",
+      "en": "Reading the final bearing from Tonbridge instead of from Ryeton."
+    },
+    "把方位角从东向逆时针量，而不是从北向顺时针量。": {
+      "en": "Measuring bearings anticlockwise from east instead of clockwise from north."
+    },
+    "A list of five numbers has mean $x$, median $y$ and range $z$.": {
+      "cn": "一组五个数的平均数为 $x$，中位数为 $y$，极差为 $z$。"
+    },
+    "A sixth number is added to the list. This sixth number is greater than $x$.": {
+      "cn": "向这组数据加入第六个数，该数大于 $x$。"
+    },
+    "Which of the following statements must be true?": {
+      "cn": "下列哪些陈述必定正确？"
+    },
+    "  1  The median of the six numbers cannot be one of the numbers in the list.": {
+      "cn": "  1  这六个数的中位数不可能是数据中的某个数。"
+    },
+    "  2  The mean of the six numbers is greater than $x$.": {
+      "cn": "  2  这六个数的平均数大于 $x$。"
+    },
+    "  3  The range of the six numbers is greater than $z$.": {
+      "cn": "  3  这六个数的极差大于 $z$。"
+    },
+    "none of them": {
+      "cn": "均不正确"
+    },
+    "1 only": {
+      "cn": "仅 1"
+    },
+    "2 only": {
+      "cn": "仅 2"
+    },
+    "3 only": {
+      "cn": "仅 3"
+    },
+    "1 and 2 only": {
+      "cn": "仅 1 和 2"
+    },
+    "1 and 3 only": {
+      "cn": "仅 1 和 3"
+    },
+    "2 and 3 only": {
+      "cn": "仅 2 和 3"
+    },
+    "1, 2 and 3": {
+      "cn": "1、2 和 3"
+    },
+    "新增数据对均值、中位数和极差的必然影响": {
+      "en": "Necessary effects of adding a data value on the mean, median and range"
+    },
+    "统计量变化题要用反例检验“必须”。均值可用总和证明；中位数和极差则尝试构造边界内的新数。": {
+      "en": "Use counterexamples to test claims that must be true. Prove the mean claim using the total; for the median and range, try adding a value within the existing extremes."
+    },
+    "- A list of five numbers has mean $x$, median $y$ and range $z$.": {
+      "cn": "- 一组五个数的平均数为 $x$，中位数为 $y$，极差为 $z$。"
+    },
+    "- A sixth number, greater than $x$, is added to the list.": {
+      "cn": "- 向这组数据加入一个大于 $x$ 的第六个数。"
+    },
+    "- Which of the following statements must be true?": {
+      "cn": "- 下列哪些陈述必定正确？"
+    },
+    "1. Adding a value greater than the old mean must raise the mean, so statement 2 is always true.": {
+      "cn": "1. 加入一个大于原平均数的数，必定使平均数增大，因此陈述 2 始终正确。"
+    },
+    "2. For six values the median is the mean of the middle two, so it need not be an existing value; statement 1 is not necessary.": {
+      "cn": "2. 六个数的中位数是中间两个数的平均值；若这两个数相等，中位数就可以是数据中的某个数，因此陈述 1 并非必然成立。",
+      "en": "2. For six values, the median is the mean of the middle two. These can be equal, so the median can be one of the listed values; statement 1 is not necessarily true."
+    },
+    "3. The new value can lie within the old minimum and maximum, so the range need not increase; statement 3 is not necessary. Option C follows.": {
+      "cn": "3. 新增的数可以位于原最小值和最大值之间，因此极差不一定增大；陈述 3 并非必然成立。故选项 C 正确。"
+    },
+    "把“can be true”与“must be true”混淆。": {
+      "cn": "混淆“可能正确”与“必定正确”。",
+      "en": "Confusing a statement that can be true with one that must be true."
+    },
+    "认为大于均值就一定大于原最大值。": {
+      "en": "Assuming that a value greater than the mean must also exceed the original maximum."
+    },
+    "A solid pyramid has a square base of side length 12 cm and a vertical height of $h$ cm.": {
+      "cn": "一个实心棱锥的底面为边长 12 cm 的正方形，垂直高度为 $h$ cm。"
+    },
+    "Square-based pyramid with side 12 cm and vertical height h; diagram not to scale.": {
+      "cn": "底面边长为 12 cm、垂直高度为 h 的正四棱锥；图形未按比例绘制。"
+    },
+    "The volume of the pyramid, in $\\mathrm{cm^3}$, is equal to the total surface area of the pyramid, in $\\mathrm{cm^2}$.": {
+      "cn": "棱锥的体积（单位：$\\mathrm{cm^3}$）与其总表面积（单位：$\\mathrm{cm^2}$）在数值上相等。"
+    },
+    "What is the value of $h$?": {
+      "cn": "$h$ 的值是多少？"
+    },
+    "(volume of pyramid $=\\dfrac{1}{3}\\times$ area of base $\\times$ vertical height)": {
+      "cn": "（棱锥体积 $=\\dfrac{1}{3}\\times$ 底面积 $\\times$ 垂直高度）"
+    },
+    "Square-based pyramid": {
+      "cn": "正四棱锥"
+    },
+    "12 cm": {
+      "cn": "12 cm"
+    },
+    "正方形棱锥的体积与总表面积联立": {
+      "en": "Equating the volume and total surface area of a square-based pyramid"
+    },
+    "立体几何中先区分垂直高与斜高；用截面勾股求斜高，再分别写体积和所有外表面面积。": {
+      "en": "Distinguish the vertical height from the slant height. Use Pythagoras' theorem in a cross-section to find the slant height, then write the volume and the areas of all external faces separately."
+    },
+    "- A solid pyramid has a square base of side length 12 cm and a vertical height of $h$ cm.": {
+      "cn": "- 一个实心棱锥的底面为边长 12 cm 的正方形，垂直高度为 $h$ cm。"
+    },
+    "- The volume of the pyramid, in $\\mathrm{cm^3}$, is equal to the total surface area of the pyramid, in $\\mathrm{cm^2}$.": {
+      "cn": "- 棱锥的体积（单位：$\\mathrm{cm^3}$）与其总表面积（单位：$\\mathrm{cm^2}$）在数值上相等。"
+    },
+    "- What is the value of $h$?": {
+      "cn": "- $h$ 的值是多少？"
+    },
+    "1. The slant height of a triangular face is $\\ell=\\sqrt{h^2+6^2}$.": {
+      "cn": "1. 三角形侧面的斜高为 $\\ell=\\sqrt{h^2+6^2}$。"
+    },
+    "2. Total surface area is $144+4(\\tfrac12\\cdot12\\ell)=144+24\\ell$, while volume is $48h$.": {
+      "cn": "2. 总表面积为 $144+4(\\tfrac12\\cdot12\\ell)=144+24\\ell$，体积为 $48h$。"
+    },
+    "3. Set $48h=144+24\\sqrt{h^2+36}$. This gives $2h-6=\\sqrt{h^2+36}$ and hence $h=8$, option E.": {
+      "cn": "3. 令 $48h=144+24\\sqrt{h^2+36}$，得到 $2h-6=\\sqrt{h^2+36}$，进而 $h=8$，对应选项 E。"
+    },
+    "把垂直高度 $h$ 直接当成三角侧面的高。": {
+      "en": "Using the vertical height $h$ as the height of a triangular face."
+    },
+    "总表面积漏掉正方形底面。": {
+      "en": "Omitting the square base from the total surface area."
+    },
+    "Find the area of the shape bounded by the four lines:": {
+      "cn": "求由以下四条直线围成的图形的面积："
+    },
+    "由直线边界求梯形面积": {
+      "en": "Finding a trapezium's area from its bounding lines"
+    },
+    "线性边界面积题先求端点高度，再识别梯形；也可用定积分作复核。": {
+      "en": "First find the heights at the two ends, then identify the trapezium. A definite integral can also be used as a check."
+    },
+    "- Find the area of the shape bounded by the four lines:": {
+      "cn": "- 求由以下四条直线围成的图形的面积："
+    },
+    "1. The sloping boundary is $y=(4-x)/2$.": {
+      "cn": "1. 倾斜的边界为 $y=(4-x)/2$。"
+    },
+    "2. At $x=-6$, $y=5$; at $x=0$, $y=2$.": {
+      "cn": "2. 当 $x=-6$ 时，$y=5$；当 $x=0$ 时，$y=2$。"
+    },
+    "3. The region is a trapezium of width 6 with parallel heights 5 and 2, so area $=6(5+2)/2=21$, option C.": {
+      "cn": "3. 该区域是宽为 6、两条平行边长分别为 5 和 2 的梯形，因此面积为 $=6(5+2)/2=21$，对应选项 C。"
+    },
+    "只用三角形面积，忽略 $x=0$ 处高度不为零。": {
+      "en": "Using a triangle area formula and overlooking that the height at $x=0$ is non-zero."
+    },
+    "把两条竖直边之间的距离写成 6 以外的值。": {
+      "en": "Using a distance other than 6 between the two vertical boundaries."
+    },
+    "The curve": {
+      "cn": "曲线"
+    },
+    "has a local maximum when $x=-1$ and a local minimum when $x=3$.": {
+      "cn": "在 $x=-1$ 时有局部极大值，在 $x=3$ 时有局部极小值。"
+    },
+    "What is the value of $p$?": {
+      "cn": "$p$ 的值是多少？"
+    },
+    "用驻点作为导函数二次式的根": {
+      "en": "Using stationary-point coordinates as roots of the quadratic derivative"
+    },
+    "给出极值横坐标时先对原函数求导，再把这些横坐标作为导函数的根，用根的和积快速求参数。": {
+      "en": "When the horizontal coordinates of extrema are given, differentiate first, then treat these coordinates as roots of the derivative. Use their sum and product to find parameters efficiently."
+    },
+    "- The curve $y=x^3+px^2+qx+r$ has a local maximum when $x=-1$ and a local minimum when $x=3$.": {
+      "cn": "- 曲线 $y=x^3+px^2+qx+r$ 在 $x=-1$ 时有局部极大值，在 $x=3$ 时有局部极小值。"
+    },
+    "- What is the value of $p$?": {
+      "cn": "- $p$ 的值是多少？"
+    },
+    "1. $dy/dx=3x^2+2px+q$ has roots $-1$ and 3.": {
+      "cn": "1. $dy/dx=3x^2+2px+q$ 的根为 $-1$ 和 3。"
+    },
+    "2. The sum of roots is 2, but for the derivative it is $-2p/3$.": {
+      "cn": "2. 两根之和为 2，而由导函数可知两根之和为 $-2p/3$。"
+    },
+    "3. Thus $-2p/3=2$, so $p=-3$, option B.": {
+      "cn": "3. 因此 $-2p/3=2$，故 $p=-3$，对应选项 B。"
+    },
+    "把原三次函数的根与驻点横坐标混淆。": {
+      "en": "Confusing roots of the original cubic function with the horizontal coordinates of stationary points."
+    },
+    "在二次式根和公式中漏掉系数 3。": {
+      "en": "Omitting the coefficient 3 in the quadratic root-sum formula."
+    },
+    "When simplified, $\\dfrac{1}{(1-\\sqrt2)^3}$ is written as $a+b\\sqrt2$, where $a$ and $b$ are integers.": {
+      "cn": "化简后，$\\dfrac{1}{(1-\\sqrt2)^3}$ 可写为 $a+b\\sqrt2$，其中 $a$ 和 $b$ 为整数。"
+    },
+    "What is the value of $b$?": {
+      "cn": "$b$ 的值是多少？"
+    },
+    "根式分母有理化与立方展开": {
+      "en": "Rationalising a surd denominator and expanding a cube"
+    },
+    "遇到 $(a\\pm\\sqrt b)^{-n}$，先一次有理化得到简洁等价式，再做幂展开，比直接展开分母稳定。": {
+      "en": "For $(a\\pm\\sqrt b)^{-n}$, rationalise once to obtain a simpler equivalent expression, then expand the power. This is more reliable than expanding the denominator directly."
+    },
+    "- When simplified, $\\dfrac{1}{(1-\\sqrt2)^3}$ is written as $a+b\\sqrt2$, where $a$ and $b$ are integers.": {
+      "cn": "- 化简后，$\\dfrac{1}{(1-\\sqrt2)^3}$ 可写为 $a+b\\sqrt2$，其中 $a$ 和 $b$ 为整数。"
+    },
+    "- What is the value of $b$?": {
+      "cn": "- $b$ 的值是多少？"
+    },
+    "1. Since $(1-\\sqrt2)(1+\\sqrt2)=-1$, $1/(1-\\sqrt2)=-(1+\\sqrt2)$.": {
+      "cn": "1. 因为 $(1-\\sqrt2)(1+\\sqrt2)=-1$，所以 $1/(1-\\sqrt2)=-(1+\\sqrt2)$。"
+    },
+    "2. Cubing gives $-(1+\\sqrt2)^3=-(7+5\\sqrt2)$.": {
+      "cn": "2. 取三次方得 $-(1+\\sqrt2)^3=-(7+5\\sqrt2)$。"
+    },
+    "3. Therefore $b=-5$, option B.": {
+      "cn": "3. 因此 $b=-5$，对应选项 B。"
+    },
+    "有理化时漏掉乘积为 $-1$ 的负号。": {
+      "en": "Omitting the minus sign when the rationalising product equals $-1$."
+    },
+    "展开 $(1+\\sqrt2)^3$ 时根式项系数计算错误。": {
+      "en": "Calculating the surd coefficient incorrectly when expanding $(1+\\sqrt2)^3$."
+    },
+    "It is given that": {
+      "cn": "已知"
+    },
+    "where $0^\\circ<x<90^\\circ$.": {
+      "cn": "其中 $0^\\circ<x<90^\\circ$。"
+    },
+    "What are the possible values of $\\tan x$?": {
+      "cn": "$\\tan x$ 的可能取值有哪些？"
+    },
+    "$\\frac12$ or $\\frac13$": {
+      "cn": "$\\frac12$ 或 $\\frac13$"
+    },
+    "$\\frac1{\\sqrt3}$ or $\\frac1{2\\sqrt2}$": {
+      "cn": "$\\frac1{\\sqrt3}$ 或 $\\frac1{2\\sqrt2}$"
+    },
+    "$\\frac{\\sqrt3}{2}$ or $\\frac{2\\sqrt2}{3}$": {
+      "cn": "$\\frac{\\sqrt3}{2}$ 或 $\\frac{2\\sqrt2}{3}$"
+    },
+    "$\\sqrt3$ or $2\\sqrt2$": {
+      "cn": "$\\sqrt3$ 或 $2\\sqrt2$"
+    },
+    "$3$ or $2$": {
+      "cn": "$3$ 或 $2$"
+    },
+    "三角恒等变形后解关于余弦的二次方程": {
+      "en": "Using trigonometric identities to form a quadratic in cosine"
+    },
+    "含 $\\tan$、$\\sin$、$\\cos$ 的方程可统一为一个函数；先利用象限保证符号，再从余弦换算正切。": {
+      "en": "Rewrite an equation involving $\\tan$, $\\sin$ and $\\cos$ in terms of one trigonometric function. Use the quadrant to determine signs, then convert from cosine to tangent."
+    },
+    "- It is given that $7\\cos x+\\tan x\\sin x=5$, where $0^\\circ<x<90^\\circ$.": {
+      "cn": "- 已知 $7\\cos x+\\tan x\\sin x=5$，其中 $0^\\circ<x<90^\\circ$。"
+    },
+    "- What are the possible values of $\\tan x$?": {
+      "cn": "- $\\tan x$ 的可能取值有哪些？"
+    },
+    "1. Use $\\tan x\\sin x=\\sin^2x/\\cos x$ and multiply by $\\cos x$.": {
+      "cn": "1. 利用 $\\tan x\\sin x=\\sin^2x/\\cos x$，再乘以 $\\cos x$。"
+    },
+    "2. With $c=\\cos x$, $7c^2+(1-c^2)=5c$, so $6c^2-5c+1=0$ and $c=1/2$ or $1/3$.": {
+      "cn": "2. 令 $c=\\cos x$，则 $7c^2+(1-c^2)=5c$，因此 $6c^2-5c+1=0$，进而 $c=1/2$ 或 $1/3$。"
+    },
+    "3. In the first quadrant these give $\\tan x=\\sqrt3$ or $2\\sqrt2$, option D.": {
+      "cn": "3. 在第一象限中，分别得到 $\\tan x=\\sqrt3$ 或 $2\\sqrt2$，对应选项 D。"
+    },
+    "把 $\\tan x\\sin x$ 写成 $\\sin^2x$，漏除 $\\cos x$。": {
+      "en": "Writing $\\tan x\\sin x$ as $\\sin^2x$ and omitting division by $\\cos x$."
+    },
+    "求出余弦后直接把它当作正切答案。": {
+      "en": "Treating the cosine value as the requested tangent value."
+    },
+    "An equilateral triangle of side 8 cm is drawn so that its vertices lie on the circumference of a circle, as shown in the diagram.": {
+      "cn": "如图，绘制一个边长为 8 cm 的等边三角形，使其三个顶点均位于某圆的圆周上。"
+    },
+    "Equilateral triangle of side 8 cm inscribed in a circle.": {
+      "cn": "内接于圆的边长为 8 cm 的等边三角形。"
+    },
+    "What is the total of the three areas shaded in the diagram, in $\\mathrm{cm^2}$?": {
+      "cn": "图中三块阴影区域的总面积是多少（单位：$\\mathrm{cm^2}$）？"
+    },
+    "Equilateral triangle of side 8 cm inscribed in a circle with shaded segments.": {
+      "cn": "边长为 8 cm 的等边三角形内接于圆，圆内三块弓形区域涂有阴影。"
+    },
+    "等边三角形外接圆半径与圆减三角形面积": {
+      "en": "Circumradius of an equilateral triangle and subtracting its area from the circle"
+    },
+    "等边三角形外接圆题记住 $R=a/\\sqrt3$；阴影是整圆减三角形，避免逐块计算。": {
+      "en": "For the circumcircle of an equilateral triangle, remember $R=a/\\sqrt3$. Find the shaded area by subtracting the triangle from the whole circle rather than calculating each segment separately."
+    },
+    "- An equilateral triangle of side 8 cm is drawn with its vertices on a circle.": {
+      "cn": "- 绘制一个边长为 8 cm 的等边三角形，使其三个顶点均位于一个圆上。"
+    },
+    "- What is the total shaded area, in $\\mathrm{cm^2}$?": {
+      "cn": "- 阴影总面积是多少（单位：$\\mathrm{cm^2}$）？"
+    },
+    "1. For an equilateral triangle of side 8, the circumradius is $R=8/\\sqrt3$.": {
+      "cn": "1. 边长为 8 的等边三角形的外接圆半径为 $R=8/\\sqrt3$。"
+    },
+    "2. Circle area is $\\pi R^2=64\\pi/3$ and triangle area is $(\\sqrt3/4)8^2=16\\sqrt3$.": {
+      "cn": "2. 圆的面积为 $\\pi R^2=64\\pi/3$，三角形的面积为 $(\\sqrt3/4)8^2=16\\sqrt3$。"
+    },
+    "3. The shaded area is $64\\pi/3-16\\sqrt3=\\frac{16}{3}(4\\pi-3\\sqrt3)$, option E.": {
+      "cn": "3. 阴影面积为 $64\\pi/3-16\\sqrt3=\\frac{16}{3}(4\\pi-3\\sqrt3)$，对应选项 E。"
+    },
+    "把内切圆半径与外接圆半径混淆。": {
+      "en": "Confusing the inradius with the circumradius."
+    },
+    "只计算一个圆弓形而未求三块总面积。": {
+      "en": "Calculating only one circular segment instead of the total area of all three."
+    },
+    "Which one of the following is the real solution of the equation": {
+      "cn": "下列哪一项是以下方程的实数解"
+    },
+    "指数换元化为二次方程并筛选正根": {
+      "en": "Substituting in an exponential equation to obtain a quadratic and retaining the positive root"
+    },
+    "同时出现 $a^{2x}$ 与 $a^x$ 时令 $u=a^x$；解完二次方程必须用 $u>0$ 筛根，再取对数。": {
+      "en": "When $a^{2x}$ and $a^x$ occur together, set $u=a^x$. After solving the quadratic, use $u>0$ to reject invalid roots before taking logarithms."
+    },
+    "- Which is the real solution of": {
+      "cn": "- 以下方程的实数解是哪一项"
+    },
+    "1. Let $u=5^x>0$. Then $5^{2x+1}=5u^2$, so the equation is $15u^2-u-2=0$.": {
+      "cn": "1. 令 $u=5^x>0$，则 $5^{2x+1}=5u^2$，因此原方程为 $15u^2-u-2=0$。"
+    },
+    "2. Factor: $(3u+1)(5u-2)=0$. Only the positive root is $u=2/5$.": {
+      "cn": "2. 因式分解得 $(3u+1)(5u-2)=0$，唯一的正根为 $u=2/5$。"
+    },
+    "3. Thus $x=\\log_5(2/5)$, option B.": {
+      "cn": "3. 因此 $x=\\log_5(2/5)$，对应选项 B。"
+    },
+    "把 $5^{2x+1}$ 写成 $5^{2x}+1$。": {
+      "en": "Writing $5^{2x+1}$ as $5^{2x}+1$."
+    },
+    "保留负的换元根，忽略 $5^x>0$。": {
+      "en": "Keeping a negative root of the substituted variable and overlooking $5^x>0$."
+    },
+    "For a particular function $f(x)$, it is given that:": {
+      "cn": "对于某个函数 $f(x)$，已知："
+    },
+    "and also:": {
+      "cn": "还已知："
+    },
+    "Find the value of $\\int_2^4 f(x)\\,dx$.": {
+      "cn": "求 $\\int_2^4 f(x)\\,dx$ 的值。"
+    },
+    "用区间可加性把定积分化为联立方程": {
+      "en": "Using additivity of definite integrals to form simultaneous equations"
+    },
+    "组合积分题先按公共分点定义最少数量的区间积分，再用积分可加性把所有式子改写为线性方程。": {
+      "en": "For combinations of integrals, define the fewest necessary interval integrals using shared division points. Then use additivity to rewrite all expressions as linear equations."
+    },
+    "- For a function $f(x)$,": {
+      "cn": "- 对于函数 $f(x)$，"
+    },
+    "- and": {
+      "cn": "- 且"
+    },
+    "1. Let $A=\\int_{-2}^{2}f(x)\\,dx$ and $B=\\int_2^4f(x)\\,dx$.": {
+      "cn": "1. 令 $A=\\int_{-2}^{2}f(x)\\,dx$ 且 $B=\\int_2^4f(x)\\,dx$。"
+    },
+    "2. The equations become $2A+B=4$ and $5A-(A+B)=7$, i.e. $4A-B=7$.": {
+      "cn": "2. 方程变为 $2A+B=4$ 和 $5A-(A+B)=7$，即 $4A-B=7$。"
+    },
+    "3. Solving gives $A=11/6$ and $B=1/3$, option A.": {
+      "cn": "3. 联立解得 $A=11/6$ 和 $B=1/3$，对应选项 A。"
+    },
+    "把 $\\int_{-2}^{4}f$ 看作独立未知量，未拆成 $A+B$。": {
+      "en": "Treating $\\int_{-2}^{4}f$ as an independent unknown instead of splitting it into $A+B$."
+    },
+    "漏掉第一积分前的系数 2 或 5。": {
+      "en": "Omitting the coefficient 2 or 5 before the first integral."
+    },
+    "what is the coefficient of $x^4$ in the expansion of $f(x)$ in powers of $x$?": {
+      "cn": "$x^4$ 的系数是多少（将 $f(x)$ 按 $x$ 的幂展开）？"
+    },
+    "二项式展开的指定项与积分后幂次变化": {
+      "en": "A specified term in a binomial expansion and the change in powers after integration"
+    },
+    "积分与系数题先反推积分前幂次；用二项式通项求系数后，再执行幂次加一、系数除以新幂。": {
+      "en": "For coefficient questions involving integration, work backwards to find the required power before integration. Use the general binomial term to find its coefficient, then increase the power by one and divide the coefficient by the new power."
+    },
+    "- Given $f(x)=\\int_0^x(3+2t)^7\\,dt,$ what is the coefficient of $x^4$ in the expansion of $f(x)$?": {
+      "cn": "- 已知 $f(x)=\\int_0^x(3+2t)^7\\,dt,$，求 $x^4$ 的系数（将 $f(x)$ 展开）。"
+    },
+    "1. An $x^4$ term after integration comes from the $t^3$ term in $(3+2t)^7$.": {
+      "cn": "1. 积分后出现的 $x^4$ 项来自积分前的 $t^3$ 项，该项位于 $(3+2t)^7$ 中。"
+    },
+    "2. Its coefficient is $\\binom73 3^4 2^3=35\\times81\\times8=22680$.": {
+      "cn": "2. 其系数为 $\\binom73 3^4 2^3=35\\times81\\times8=22680$。"
+    },
+    "3. Integrating $22680t^3$ gives $5670x^4$, option E.": {
+      "cn": "3. 对 $22680t^3$ 积分得 $5670x^4$，对应选项 E。"
+    },
+    "直接寻找展开式中的 $t^4$ 项。": {
+      "en": "Looking directly for the $t^4$ term in the expansion."
+    },
+    "求出 22680 后忘记积分要除以 4。": {
+      "en": "Finding 22680 but forgetting to divide by 4 when integrating."
+    },
+    "The three internal angles in a triangle are $\\alpha$, $\\beta$ and $\\theta$, and": {
+      "cn": "一个三角形的三个内角分别为 $\\alpha$、$\\beta$ 和 $\\theta$，且"
+    },
+    "What is the value of $\\theta$ in degrees?": {
+      "cn": "$\\theta$ 的值为多少度？"
+    },
+    "联立方程求三角函数值并利用三角形内角": {
+      "en": "Finding trigonometric values from simultaneous equations and using triangle angles"
+    },
+    "三角函数值对应角可能不唯一；结合题设角域或几何内角和筛选，而不是机械取主值。": {
+      "en": "A trigonometric value can correspond to more than one angle. Use the stated domain or the angle sum of the triangle to select valid values rather than taking the principal value automatically."
+    },
+    "- The internal angles of a triangle are $\\alpha$, $\\beta$ and $\\theta$, and": {
+      "cn": "- 一个三角形的内角为 $\\alpha$、$\\beta$ 和 $\\theta$，且"
+    },
+    "- What is $\\theta$ in degrees?": {
+      "cn": "- $\\theta$ 为多少度？"
+    },
+    "1. Let $u=\\tan\\alpha$ and $v=\\sin\\beta$. Solving the two linear equations gives $u=1$ and $v=1/2$.": {
+      "cn": "1. 令 $u=\\tan\\alpha$ 和 $v=\\sin\\beta$，解这两个一次方程得 $u=1$ 和 $v=1/2$。"
+    },
+    "2. For triangle angles, $\\alpha=45^\\circ$. Although $\\sin\\beta=1/2$ also allows $150^\\circ$, that would make the angle sum exceed $180^\\circ$, so $\\beta=30^\\circ$.": {
+      "cn": "2. 由于是三角形内角，有 $\\alpha=45^\\circ$。虽然 $\\sin\\beta=1/2$ 也允许 $150^\\circ$，但这会使内角和超过 $180^\\circ$，因此 $\\beta=30^\\circ$。"
+    },
+    "3. $\\theta=180^\\circ-45^\\circ-30^\\circ=105^\\circ$, option D.": {
+      "cn": "3. $\\theta=180^\\circ-45^\\circ-30^\\circ=105^\\circ$，对应选项 D。"
+    },
+    "解出 $\\sin\\beta=1/2$ 后忽略补角可能性。": {
+      "en": "After finding $\\sin\\beta=1/2$, ignoring the possible supplementary angle."
+    },
+    "未用三角形内角和排除 $150^\\circ$。": {
+      "en": "Failing to rule out $150^\\circ$ using the triangle angle sum."
+    },
+    "Find the complete set of values of $x$ for which": {
+      "cn": "求使下式成立的 $x$ 的全部取值"
+    },
+    "$x<-1$ or $x>4$": {
+      "cn": "$x<-1$ 或 $x>4$"
+    },
+    "因式分解含重根的三次不等式": {
+      "en": "Factorising a cubic inequality with a repeated root"
+    },
+    "多项式不等式先完全因式分解并标记根的重数；偶重根不变号，严格不等式排除所有根。": {
+      "en": "Fully factorise the polynomial and mark each root's multiplicity. An even-multiplicity root does not change the sign, and a strict inequality excludes every root."
+    },
+    "- Find the complete set of values of $x$ for which": {
+      "cn": "- 求使下式成立的 $x$ 的全部取值"
+    },
+    "1. Test simple roots: $x=-1$ is a root. Factorisation gives $(x+1)^2(x-4)$.": {
+      "cn": "1. 试代简单数值，发现 $x=-1$ 是一个根。因式分解得 $(x+1)^2(x-4)$。"
+    },
+    "2. The squared factor is non-negative and does not change sign at $x=-1$.": {
+      "cn": "2. 平方因子非负，并且在 $x=-1$ 处不改变符号。"
+    },
+    "3. The product is strictly positive only when $x-4>0$, so $x>4$, option F.": {
+      "cn": "3. 只有当 $x-4>0$ 时乘积严格为正，因此 $x>4$，对应选项 F。"
+    },
+    "把重根 $-1$ 当作会改变符号的单根。": {
+      "en": "Treating the repeated root $-1$ as a simple root that changes the sign."
+    },
+    "在严格不等式中包含根。": {
+      "en": "Including roots in the solution of a strict inequality."
+    },
+    "A transverse wave is travelling through a medium. The distance between successive wave peaks is 8.4 cm and the total distance travelled by a particle during one complete oscillation is 5.6 cm.": {
+      "cn": "一列横波正在介质中传播。相邻波峰之间的距离为 8.4 cm，一个介质质点完成一次全振动所经过的总路程为 5.6 cm。"
+    },
+    "What is the amplitude and wavelength of the wave?": {
+      "cn": "该波的振幅和波长分别是多少？"
+    },
+    "amplitude 1.4 cm; wavelength 4.2 cm": {
+      "cn": "振幅 1.4 cm；波长 4.2 cm"
+    },
+    "amplitude 1.4 cm; wavelength 8.4 cm": {
+      "cn": "振幅 1.4 cm；波长 8.4 cm"
+    },
+    "amplitude 2.1 cm; wavelength 2.8 cm": {
+      "cn": "振幅 2.1 cm；波长 2.8 cm"
+    },
+    "amplitude 2.1 cm; wavelength 5.6 cm": {
+      "cn": "振幅 2.1 cm；波长 5.6 cm"
+    },
+    "amplitude 2.8 cm; wavelength 4.2 cm": {
+      "cn": "振幅 2.8 cm；波长 4.2 cm"
+    },
+    "amplitude 2.8 cm; wavelength 8.4 cm": {
+      "cn": "振幅 2.8 cm；波长 8.4 cm"
+    },
+    "amplitude 4.2 cm; wavelength 2.8 cm": {
+      "cn": "振幅 4.2 cm；波长 2.8 cm"
+    },
+    "amplitude 4.2 cm; wavelength 5.6 cm": {
+      "cn": "振幅 4.2 cm；波长 5.6 cm"
+    },
+    "波长定义与单次振动路程和振幅的关系": {
+      "en": "Definition of wavelength and the relationship between oscillation path length and amplitude"
+    },
+    "区分波的传播距离与介质粒子的振动路程：峰到峰给波长，粒子一个周期从一端到另一端再返回共走 $4A$。": {
+      "en": "Distinguish the distance travelled by the wave from the path length of a medium particle. Peak-to-peak distance gives the wavelength, while a particle travels a total distance $4A$ in one period, going from one extreme to the other and back."
+    },
+    "- A transverse wave is travelling through a medium. The distance between successive wave peaks is 8.4 cm and the total distance travelled by a particle during one complete oscillation is 5.6 cm.": {
+      "cn": "- 一列横波正在介质中传播。相邻波峰之间的距离为 8.4 cm，一个介质质点完成一次全振动所经过的总路程为 5.6 cm。"
+    },
+    "- What is the amplitude and wavelength of the wave?": {
+      "cn": "- 该波的振幅和波长分别是多少？"
+    },
+    "1. Successive peaks are one wavelength apart, so $\\lambda=8.4\\,\\mathrm{cm}$.": {
+      "cn": "1. 相邻波峰间相距一个波长，因此 $\\lambda=8.4\\,\\mathrm{cm}$。"
+    },
+    "2. In one complete oscillation a particle travels $4A$, hence $4A=5.6\\,\\mathrm{cm}$ and $A=1.4\\,\\mathrm{cm}$.": {
+      "cn": "2. 一次全振动中质点经过的路程为 $4A$，因此 $4A=5.6\\,\\mathrm{cm}$，进而 $A=1.4\\,\\mathrm{cm}$。"
+    },
+    "3. The pair is option B.": {
+      "cn": "3. 这组数值对应选项 B。"
+    },
+    "把峰到峰距离当成半个波长。": {
+      "en": "Treating the peak-to-peak distance as half a wavelength."
+    },
+    "把一次完整振动的路程写成 $2A$ 而不是 $4A$。": {
+      "en": "Writing the path length in one complete oscillation as $2A$ instead of $4A$."
+    },
+    "A builder lifts bags of cement onto the back of a lorry. Each bag has a mass of 25 kg. It takes the builder 2.5 minutes to load ten bags.": {
+      "cn": "一名建筑工人将水泥袋搬上卡车后部。每袋质量为 25 kg，搬运十袋共用时 2.5 分钟。"
+    },
+    "Builder lifting a 25 kg cement bag by 1.5 m onto a lorry.": {
+      "cn": "工人将一袋 25 kg 的水泥提升 1.5 m，搬到卡车上。"
+    },
+    "What are the total work done, $T$, on the ten bags and the average power required for $T$?": {
+      "cn": "对这十袋水泥所做的总功 $T$ 及完成 $T$ 所需的平均功率分别是多少？"
+    },
+    "(gravitational field strength = $10\\,\\mathrm{N\\,kg^{-1}}$)": {
+      "cn": "（重力场强度 = $10\\,\\mathrm{N\\,kg^{-1}}$）"
+    },
+    "Original table of total work and average power.": {
+      "cn": "原题的总功与平均功率表。"
+    },
+    "Work and power table": {
+      "cn": "功与功率表"
+    },
+    "total work done T / J": {
+      "cn": "总功 T / J"
+    },
+    "average power / W": {
+      "cn": "平均功率 / W"
+    },
+    "total work 375 J; average power 2.5 W": {
+      "cn": "总功 375 J；平均功率 2.5 W"
+    },
+    "total work 375 J; average power 150 W": {
+      "cn": "总功 375 J；平均功率 150 W"
+    },
+    "total work 625 J; average power 4.2 W": {
+      "cn": "总功 625 J；平均功率 4.2 W"
+    },
+    "total work 625 J; average power 250 W": {
+      "cn": "总功 625 J；平均功率 250 W"
+    },
+    "total work 3750 J; average power 25 W": {
+      "cn": "总功 3750 J；平均功率 25 W"
+    },
+    "total work 3750 J; average power 1500 W": {
+      "cn": "总功 3750 J；平均功率 1500 W"
+    },
+    "total work 6250 J; average power 42 W": {
+      "cn": "总功 6250 J；平均功率 42 W"
+    },
+    "total work 6250 J; average power 2500 W": {
+      "cn": "总功 6250 J；平均功率 2500 W"
+    },
+    "重力势能变化、总功与平均功率": {
+      "en": "Changes in gravitational potential energy, total work and average power"
+    },
+    "功率题先明确能量变化，再统一 SI 单位。重力功只取竖直高度，平均功率用总功除以总时间。": {
+      "cn": "功率题先明确能量变化，再统一为国际单位制单位。克服重力做功只取竖直高度，平均功率用总功除以总时间。",
+      "en": "First identify the energy change and convert all quantities to SI units. Work against gravity depends only on the vertical height; average power is total work divided by total time."
+    },
+    "- A builder lifts bags of cement onto the back of a lorry. Each bag has a mass of 25 kg. It takes the builder 2.5 minutes to load ten bags.": {
+      "cn": "- 一名建筑工人将水泥袋搬上卡车后部。每袋质量为 25 kg，搬运十袋共用时 2.5 分钟。"
+    },
+    "- What are the total work done, $T$, on the ten bags and the average power required for $T$? Use $g=10\\,\\mathrm{N\\,kg^{-1}}$.": {
+      "cn": "- 对这十袋水泥所做的总功 $T$ 及完成 $T$ 所需的平均功率分别是多少？取 $g=10\\,\\mathrm{N\\,kg^{-1}}$。"
+    },
+    "1. For one bag, work against gravity is $mgh=25\\times10\\times1.5=375\\,\\mathrm{J}$; the horizontal distance is irrelevant.": {
+      "cn": "1. 对一袋水泥，克服重力所做的功为 $mgh=25\\times10\\times1.5=375\\,\\mathrm{J}$；水平距离与此无关。"
+    },
+    "2. For ten bags, $T=3750\\,\\mathrm{J}$.": {
+      "cn": "2. 对十袋水泥，有 $T=3750\\,\\mathrm{J}$。"
+    },
+    "3. The time is $2.5\\,\\mathrm{min}=150\\,\\mathrm{s}$, so $P=T/t=25\\,\\mathrm{W}$, option E.": {
+      "cn": "3. 所用时间为 $2.5\\,\\mathrm{min}=150\\,\\mathrm{s}$，因此 $P=T/t=25\\,\\mathrm{W}$，对应选项 E。"
+    },
+    "把图中的 2.0 m 水平距离计入重力势能。": {
+      "en": "Including the 2.0 m horizontal distance shown in the diagram in the gravitational potential energy change."
+    },
+    "没有把分钟换成秒。": {
+      "en": "Failing to convert minutes to seconds."
+    },
+    "The current–voltage graph for a diode is shown.": {
+      "cn": "图示为某二极管的电流—电压特性曲线。"
+    },
+    "Current-voltage graph for a diode.": {
+      "cn": "某二极管的电流—电压特性曲线。"
+    },
+    "The diode is connected in series with a resistor and a 6.0 V battery. The current in the circuit is 8.0 mA.": {
+      "cn": "将该二极管与一个电阻及一节 6.0 V 电池串联。电路中的电流为 8.0 mA。"
+    },
+    "What is the resistance of the resistor?": {
+      "cn": "该电阻的阻值是多少？"
+    },
+    "(Assume that the battery has negligible resistance.)": {
+      "cn": "（假设电池内阻可忽略。）"
+    },
+    "Current-voltage characteristic graph for a diode.": {
+      "cn": "某二极管的电流—电压特性曲线图。"
+    },
+    "从二极管特性图读取电压并应用串联电压关系": {
+      "en": "Reading a diode's voltage from its characteristic graph and applying the series voltage rule"
+    },
+    "非欧姆元件与电阻串联时，先从曲线在给定电流处读元件电压，再由电压和求电阻电压。": {
+      "en": "For a non-ohmic component in series with a resistor, first read the component's voltage at the given current from its characteristic curve. Then use the sum of voltages to find the voltage across the resistor."
+    },
+    "- The current-voltage graph for a diode is shown.": {
+      "cn": "- 图示为某二极管的电流—电压特性曲线。"
+    },
+    "- The diode is connected in series with a resistor and a 6.0 V battery. The current in the circuit is 8.0 mA.": {
+      "cn": "- 将该二极管与一个电阻及一节 6.0 V 电池串联。电路中的电流为 8.0 mA。"
+    },
+    "- What is the resistance of the resistor? Assume that the battery has negligible resistance.": {
+      "cn": "- 该电阻的阻值是多少？假设电池内阻可忽略。"
+    },
+    "1. At $8.0\\,\\mathrm{mA}$ the graph gives a diode voltage of about $1.2\\,\\mathrm{V}$.": {
+      "cn": "1. 在 $8.0\\,\\mathrm{mA}$ 处，从图中读出二极管两端电压约为 $1.2\\,\\mathrm{V}$。"
+    },
+    "2. The resistor therefore has $6.0-1.2=4.8\\,\\mathrm{V}$ across it.": {
+      "cn": "2. 因此电阻两端的电压为 $6.0-1.2=4.8\\,\\mathrm{V}$。"
+    },
+    "3. $R=V/I=4.8/0.008=600\\,\\Omega$, option F.": {
+      "cn": "3. $R=V/I=4.8/0.008=600\\,\\Omega$，对应选项 F。"
+    },
+    "直接用电池的 6.0 V 除以电流，忽略二极管分压。": {
+      "en": "Dividing the battery's full 6.0 V by the current and ignoring the voltage across the diode."
+    },
+    "把 $8.0\\,\\mathrm{mA}$ 当作 8.0 A。": {
+      "en": "Treating $8.0\\,\\mathrm{mA}$ as 8.0 A."
+    },
+    "Two electromagnetic waves $P$ and $Q$ travel in a vacuum and the ratio of their wavelengths is:": {
+      "cn": "两列电磁波 $P$ 和 $Q$ 在真空中传播，它们的波长之比为："
+    },
+    "Which row in the table shows the ratio of their speeds, the ratio of their frequencies, and identifies the possible natures of $P$ and $Q$?": {
+      "cn": "表中哪一行给出了两者的速度比、频率比，以及 $P$ 和 $Q$ 可能所属的电磁波种类？"
+    },
+    "Original table comparing waves P and Q.": {
+      "cn": "比较电磁波 P 和 Q 的原题表格。"
+    },
+    "Electromagnetic wave comparison": {
+      "cn": "电磁波比较"
+    },
+    "speed of P": {
+      "cn": "P 的速度"
+    },
+    "speed of Q": {
+      "cn": "Q 的速度"
+    },
+    "frequency of P": {
+      "cn": "P 的频率"
+    },
+    "frequency of Q": {
+      "cn": "Q 的频率"
+    },
+    "nature of P": {
+      "cn": "P 的种类"
+    },
+    "nature of Q": {
+      "cn": "Q 的种类"
+    },
+    "microwave": {
+      "cn": "微波"
+    },
+    "X-ray": {
+      "cn": "X 射线"
+    },
+    "radio wave": {
+      "cn": "无线电波"
+    },
+    "infrared": {
+      "cn": "红外线"
+    },
+    "ultraviolet": {
+      "cn": "紫外线"
+    },
+    "visible light": {
+      "cn": "可见光"
+    },
+    "gamma": {
+      "cn": "伽马射线"
+    },
+    "speed ratio 1.0; frequency ratio 1.0 × 10⁻⁸; P microwave; Q X-ray": {
+      "cn": "速度比 1.0；频率比 1.0 × 10⁻⁸；P 为微波；Q 为 X 射线"
+    },
+    "speed ratio 1.0; frequency ratio 1.0 × 10⁻⁸; P microwave; Q radio wave": {
+      "cn": "速度比 1.0；频率比 1.0 × 10⁻⁸；P 为微波；Q 为无线电波"
+    },
+    "speed ratio 1.0; frequency ratio 1.0 × 10⁸; P infrared; Q ultraviolet": {
+      "cn": "速度比 1.0；频率比 1.0 × 10⁸；P 为红外线；Q 为紫外线"
+    },
+    "speed ratio 1.0; frequency ratio 1.0 × 10⁸; P visible light; Q infrared": {
+      "cn": "速度比 1.0；频率比 1.0 × 10⁸；P 为可见光；Q 为红外线"
+    },
+    "speed ratio 1.0 × 10⁸; frequency ratio 1.0; P gamma; Q X-ray": {
+      "cn": "速度比 1.0 × 10⁸；频率比 1.0；P 为伽马射线；Q 为 X 射线"
+    },
+    "speed ratio 1.0 × 10⁸; frequency ratio 1.0; P gamma; Q infrared": {
+      "cn": "速度比 1.0 × 10⁸；频率比 1.0；P 为伽马射线；Q 为红外线"
+    },
+    "speed ratio 1.0 × 10⁸; frequency ratio 1.0 × 10¹⁶; P infrared; Q radio wave": {
+      "cn": "速度比 1.0 × 10⁸；频率比 1.0 × 10¹⁶；P 为红外线；Q 为无线电波"
+    },
+    "speed ratio 1.0 × 10⁸; frequency ratio 1.0 × 10¹⁶; P visible light; Q ultraviolet": {
+      "cn": "速度比 1.0 × 10⁸；频率比 1.0 × 10¹⁶；P 为可见光；Q 为紫外线"
+    },
+    "真空中电磁波速度、频率与波长的反比关系": {
+      "en": "The inverse relationship between frequency and wavelength for electromagnetic waves in vacuum"
+    },
+    "电磁谱题先固定真空速度相同，再用 $f\\lambda=c$ 反比判断；最后按长波到短波顺序核对波段。": {
+      "en": "For electromagnetic-spectrum questions, first use the common speed in vacuum, then apply the inverse relationship $f\\lambda=c$. Finally check the wave types in order from long to short wavelength."
+    },
+    "- Two electromagnetic waves $P$ and $Q$ travel in a vacuum and $\\lambda_P/\\lambda_Q=1.0\\times10^8$.": {
+      "cn": "- 两列电磁波 $P$ 和 $Q$ 在真空中传播，且 $\\lambda_P/\\lambda_Q=1.0\\times10^8$。"
+    },
+    "- Which row shows the ratio of their speeds, the ratio of their frequencies, and possible natures of $P$ and $Q$?": {
+      "cn": "- 哪一行给出了两者的速度比、频率比，以及 $P$ 和 $Q$ 可能所属的电磁波种类？"
+    },
+    "1. All electromagnetic waves travel at the same speed in vacuum, so $v_P/v_Q=1$.": {
+      "cn": "1. 所有电磁波在真空中的传播速度均相同，因此 $v_P/v_Q=1$。"
+    },
+    "2. Since $c=f\\lambda$, $f_P/f_Q=\\lambda_Q/\\lambda_P=10^{-8}$.": {
+      "cn": "2. 因为 $c=f\\lambda$，所以 $f_P/f_Q=\\lambda_Q/\\lambda_P=10^{-8}$。"
+    },
+    "3. P has the much longer wavelength; microwave versus X-ray is consistent, giving option A.": {
+      "cn": "3. P 的波长远长于 Q；P 为微波、Q 为 X 射线符合条件，故选项 A 正确。"
+    },
+    "认为不同电磁波在真空中的速度不同。": {
+      "en": "Assuming different electromagnetic waves travel at different speeds in vacuum."
+    },
+    "把频率比写成与波长比同向。": {
+      "en": "Taking the frequency ratio in the same direction as the wavelength ratio."
+    },
+    "A block of aluminium of mass 0.80 kg, initially at a temperature of $-21\\,^\\circ\\mathrm{C}$, is supplied with 54 000 J of thermal energy.": {
+      "cn": "一块质量为 0.80 kg 的铝块初温为 $-21\\,^\\circ\\mathrm{C}$，现向其提供 54 000 J 的热能。"
+    },
+    "The specific heat capacity of aluminium is $900\\,\\mathrm{J\\,kg^{-1}\\,^\\circ C^{-1}}$.": {
+      "cn": "铝的比热容为 $900\\,\\mathrm{J\\,kg^{-1}\\,^\\circ C^{-1}}$。"
+    },
+    "What is the final temperature of the block?": {
+      "cn": "铝块的最终温度是多少？"
+    },
+    "(Assume that there is no other transfer of energy between the block and the surroundings.)": {
+      "cn": "（假设铝块与周围环境之间没有其他能量传递。）"
+    },
+    "比热容公式与带负初温的温度变化": {
+      "en": "Specific heat capacity and temperature change from a negative initial temperature"
+    },
+    "热量计算先求温度变化，不是末温；最后把温升与带符号的初始温度相加。": {
+      "en": "First calculate the temperature change rather than the final temperature. Then add the rise to the initial temperature, retaining its sign."
+    },
+    "- A block of aluminium of mass 0.80 kg, initially at a temperature of $-21^\\circ\\mathrm{C}$, is supplied with 54 000 J of thermal energy.": {
+      "cn": "- 一块质量为 0.80 kg 的铝块初温为 $-21^\\circ\\mathrm{C}$，现向其提供 54 000 J 的热能。"
+    },
+    "- The specific heat capacity of aluminium is $900\\,\\mathrm{J\\,kg^{-1}\\,^{\\circ}C^{-1}}$.": {
+      "cn": "- 铝的比热容为 $900\\,\\mathrm{J\\,kg^{-1}\\,^{\\circ}C^{-1}}$。"
+    },
+    "- What is the final temperature of the block? Assume no other energy transfer.": {
+      "cn": "- 铝块的最终温度是多少？假设不存在其他能量传递。"
+    },
+    "1. Use $Q=mc\\Delta T$: $\\Delta T=54000/(0.80\\times900)=75^\\circ\\mathrm{C}$.": {
+      "cn": "1. 利用 $Q=mc\\Delta T$：$\\Delta T=54000/(0.80\\times900)=75^\\circ\\mathrm{C}$。"
+    },
+    "2. The final temperature is $-21+75=54^\\circ\\mathrm{C}$, option C.": {
+      "cn": "2. 最终温度为 $-21+75=54^\\circ\\mathrm{C}$，对应选项 C。"
+    },
+    "把 $75^\\circ\\mathrm{C}$ 的温升直接当成末温。": {
+      "en": "Taking the temperature rise $75^\\circ\\mathrm{C}$ as the final temperature."
+    },
+    "忽略初温为负。": {
+      "en": "Overlooking that the initial temperature is negative."
+    },
+    "A light spring is used to support a range of loads.": {
+      "cn": "用一根轻弹簧悬挂不同的载荷。"
+    },
+    "The spring obeys Hooke’s law. The system is in equilibrium.": {
+      "cn": "弹簧遵循胡克定律，系统处于平衡状态。"
+    },
+    "Which of the following statements is/are correct?": {
+      "cn": "下列哪些陈述正确？"
+    },
+    "  1  The tension in the spring is directly proportional to the length of the spring.": {
+      "cn": "  1  弹簧中的拉力与弹簧长度成正比。"
+    },
+    "  2  The tension in the spring and the weight of the load it supports are a Newton’s third law pair of forces.": {
+      "cn": "  2  弹簧拉力与所悬挂载荷的重力构成牛顿第三定律中的一对作用力与反作用力。"
+    },
+    "  3  When the extension of the spring is doubled, the energy stored in the spring increases by a factor of four.": {
+      "cn": "  3  弹簧伸长量加倍时，其储存的能量变为原来的四倍。"
+    },
+    "胡克定律、弹性势能与第三定律力对": {
+      "en": "Hooke's law, elastic potential energy and Newton's third-law force pairs"
+    },
+    "弹簧题分清原长、长度和伸长量；第三定律力对作用在不同物体上，而平衡力作用在同一物体上。": {
+      "en": "Distinguish a spring's natural length, total length and extension. Third-law force pairs act on different objects, whereas balanced forces act on the same object."
+    },
+    "- A light spring is used to support a range of loads. The spring obeys Hooke's law and the system is in equilibrium.": {
+      "cn": "- 用一根轻弹簧悬挂不同的载荷。弹簧遵循胡克定律，系统处于平衡状态。"
+    },
+    "- Which statements are correct?": {
+      "cn": "- 哪些陈述正确？"
+    },
+    "- 1. The tension is directly proportional to the length of the spring.  2. The tension and the weight of the supported load are a Newton's third-law pair.  3. When extension is doubled, the energy stored increases by a factor of four.": {
+      "cn": "- 1. 弹簧拉力与其长度成正比。2. 弹簧拉力与载荷重力构成牛顿第三定律中的一对力。3. 伸长量加倍时，弹簧储存的能量变为原来的四倍。"
+    },
+    "1. Hooke's law makes tension proportional to extension, not total length, so 1 is false.": {
+      "cn": "1. 胡克定律表明拉力与伸长量成正比，而不是与总长度成正比，因此陈述 1 错误。"
+    },
+    "2. Tension and weight both act on the load and are not a third-law pair, so 2 is false.": {
+      "cn": "2. 弹簧拉力和重力都作用在载荷上，不构成牛顿第三定律中的一对力，因此陈述 2 错误。"
+    },
+    "3. Elastic energy is $\\tfrac12kx^2$; doubling $x$ quadruples it, so only 3 is correct, option D.": {
+      "cn": "3. 弹性势能为 $\\tfrac12kx^2$；$x$ 加倍时，弹性势能变为四倍，因此仅陈述 3 正确，对应选项 D。"
+    },
+    "把弹簧长度与伸长量混为一谈。": {
+      "en": "Confusing the spring's total length with its extension."
+    },
+    "把平衡的两力误认为作用力与反作用力。": {
+      "en": "Mistaking two balanced forces for an action-reaction pair."
+    },
+    "A water-tight cylinder with a thin, freely moving piston contains $2.0\\times10^{-3}\\,\\mathrm{m^3}$ of trapped air at atmospheric pressure of $1.0\\times10^5\\,\\mathrm{Pa}$.": {
+      "cn": "一个不漏水的圆筒内装有薄且可自由移动的活塞，筒内封闭空气的体积为 $2.0\\times10^{-3}\\,\\mathrm{m^3}$，压强等于大气压 $1.0\\times10^5\\,\\mathrm{Pa}$。"
+    },
+    "When the cylinder is submerged in water of constant density $1000\\,\\mathrm{kg\\,m^{-3}}$, the volume of air in the cylinder decreases to $4.0\\times10^{-4}\\,\\mathrm{m^3}$.": {
+      "cn": "将圆筒浸入密度恒为 $1000\\,\\mathrm{kg\\,m^{-3}}$ 的水中后，筒内空气体积减小至 $4.0\\times10^{-4}\\,\\mathrm{m^3}$。"
+    },
+    "The piston is at a depth $h$ below the surface of the water and the water surface is open to the atmosphere.": {
+      "cn": "活塞位于水面下深度 $h$ 处，水面与大气相通。"
+    },
+    "What is the depth $h$?": {
+      "cn": "深度 $h$ 是多少？"
+    },
+    "(gravitational field strength = $10\\,\\mathrm{N\\,kg^{-1}}$; assume that the temperature of the air remains constant and that air is an ideal gas)": {
+      "cn": "（重力场强度 = $10\\,\\mathrm{N\\,kg^{-1}}$；假设空气温度保持不变，且空气可视为理想气体。）"
+    },
+    "玻意耳定律与液体静压的绝对压强": {
+      "en": "Boyle's law and absolute pressure in a fluid"
+    },
+    "气体与液体压强联立时，玻意耳定律用绝对压强；水深公式给表压，因此两者之间要加减大气压。": {
+      "en": "When combining gas and liquid pressure equations, Boyle's law uses absolute pressure, while the depth formula gives gauge pressure. Add or subtract atmospheric pressure to convert between them."
+    },
+    "- A water-tight cylinder with a freely moving piston contains $2.0\\times10^{-3}\\,\\mathrm{m^3}$ of air at atmospheric pressure $1.0\\times10^5\\,\\mathrm{Pa}$.": {
+      "cn": "- 一个不漏水的圆筒内装有可自由移动的活塞，筒内空气体积为 $2.0\\times10^{-3}\\,\\mathrm{m^3}$，压强等于大气压 $1.0\\times10^5\\,\\mathrm{Pa}$。"
+    },
+    "- Under water the volume decreases to $4.0\\times10^{-4}\\,\\mathrm{m^3}$. The water surface is open to the atmosphere.": {
+      "cn": "- 在水下，空气体积减小至 $4.0\\times10^{-4}\\,\\mathrm{m^3}$。水面与大气相通。"
+    },
+    "- What is the depth $h$? Use $g=10\\,\\mathrm{N\\,kg^{-1}}$, water density $1000\\,\\mathrm{kg\\,m^{-3}}$, constant temperature and an ideal gas.": {
+      "cn": "- 深度 $h$ 是多少？取 $g=10\\,\\mathrm{N\\,kg^{-1}}$，水的密度为 $1000\\,\\mathrm{kg\\,m^{-3}}$，空气温度保持不变，并视为理想气体。"
+    },
+    "1. At constant temperature, $P_1V_1=P_2V_2$, so $P_2=1.0\\times10^5\\times(2.0\\times10^{-3})/(4.0\\times10^{-4})=5.0\\times10^5\\,\\mathrm{Pa}$.": {
+      "cn": "1. 温度恒定时，$P_1V_1=P_2V_2$，因此 $P_2=1.0\\times10^5\\times(2.0\\times10^{-3})/(4.0\\times10^{-4})=5.0\\times10^5\\,\\mathrm{Pa}$。"
+    },
+    "2. The water contributes gauge pressure $4.0\\times10^5\\,\\mathrm{Pa}$ after subtracting atmospheric pressure.": {
+      "cn": "2. 减去大气压后，水产生的表压为 $4.0\\times10^5\\,\\mathrm{Pa}$。"
+    },
+    "3. $\\rho gh=4.0\\times10^5$ gives $h=40\\,\\mathrm{m}$, option A.": {
+      "cn": "3. 由 $\\rho gh=4.0\\times10^5$ 得 $h=40\\,\\mathrm{m}$，对应选项 A。"
+    },
+    "把 $P_2$ 全部当作水压，未减大气压。": {
+      "en": "Taking all of $P_2$ as the water pressure without subtracting atmospheric pressure."
+    },
+    "体积比取反。": {
+      "en": "Reversing the volume ratio."
+    },
+    "The secondary coil of an ideal, 100% efficient transformer is connected to a resistor by cables of total resistance $1500\\,\\Omega$.": {
+      "cn": "一个理想变压器的效率为 100%，其副线圈通过总电阻为 $1500\\,\\Omega$ 的电缆接至一个电阻。"
+    },
+    "The current in the primary coil is 4.0 A. There are 240 turns in the primary coil and 4800 turns in the secondary coil.": {
+      "cn": "原线圈中的电流为 4.0 A。原线圈有 240 匝，副线圈有 4800 匝。"
+    },
+    "What is the power produced as heat in the cables?": {
+      "cn": "电缆中以热的形式产生的功率是多少？"
+    },
+    "理想变压器匝数比、电流比与导线损耗": {
+      "en": "Turns ratio, current ratio and cable losses in an ideal transformer"
+    },
+    "理想变压器中电压比与匝数比同向，电流比反向；先判断电缆在二次侧，再使用 $I^2R$。": {
+      "en": "In an ideal transformer, voltage follows the turns ratio while current follows its inverse. Identify that the cables are on the secondary side before using $I^2R$."
+    },
+    "- The secondary coil of an ideal, 100% efficient transformer is connected to a resistor by cables of total resistance $1500\\,\\Omega$.": {
+      "cn": "- 一个理想变压器的效率为 100%，其副线圈通过总电阻为 $1500\\,\\Omega$ 的电缆接至一个电阻。"
+    },
+    "- The current in the primary coil is 4.0 A. There are 240 turns in the primary coil and 4800 turns in the secondary coil.": {
+      "cn": "- 原线圈中的电流为 4.0 A。原线圈有 240 匝，副线圈有 4800 匝。"
+    },
+    "- What is the power produced as heat in the cables?": {
+      "cn": "- 电缆中以热的形式产生的功率是多少？"
+    },
+    "1. For an ideal transformer, $I_s/I_p=N_p/N_s=240/4800=1/20$.": {
+      "cn": "1. 对于理想变压器，有 $I_s/I_p=N_p/N_s=240/4800=1/20$。"
+    },
+    "2. Thus $I_s=4.0/20=0.20\\,\\mathrm{A}$.": {
+      "cn": "2. 因此 $I_s=4.0/20=0.20\\,\\mathrm{A}$。"
+    },
+    "3. Cable heating is $I_s^2R=(0.20)^2\\times1500=60\\,\\mathrm{W}$, option A.": {
+      "cn": "3. 电缆的热功率为 $I_s^2R=(0.20)^2\\times1500=60\\,\\mathrm{W}$，对应选项 A。"
+    },
+    "把电流比写成与匝数比同向。": {
+      "en": "Taking the current ratio in the same direction as the turns ratio."
+    },
+    "用一次侧 4.0 A 计算电缆损耗。": {
+      "en": "Using the primary current of 4.0 A to calculate cable losses."
+    },
+    "Heat is supplied to an initially solid substance at a rate of 60 W.": {
+      "cn": "以 60 W 的恒定功率向一种初始为固态的物质供热。"
+    },
+    "The graph shows the variation of the temperature of the substance with time.": {
+      "cn": "图中所示为该物质的温度随时间的变化。"
+    },
+    "Temperature-time graph for a heated substance.": {
+      "cn": "受热物质的温度—时间图像。"
+    },
+    "What is the mass of the substance?": {
+      "cn": "该物质的质量是多少？"
+    },
+    "(specific latent heat of fusion of substance = $100\\,\\mathrm{J\\,g^{-1}}$; assume that there is no heat transferred to the surroundings)": {
+      "cn": "（该物质的比熔化潜热 = $100\\,\\mathrm{J\\,g^{-1}}$；假设没有热量传递给周围环境。）"
+    },
+    "Heating curve with a constant-temperature melting plateau.": {
+      "cn": "具有恒温熔化平台的加热曲线。"
+    },
+    "加热曲线平台、功率与熔化潜热": {
+      "en": "The melting plateau on a heating curve, power and latent heat of fusion"
+    },
+    "加热曲线中只有水平平台对应相变潜热。先精确读出平台时长，再用 $E=Pt=mL$。": {
+      "en": "Only the horizontal plateau of a heating curve corresponds to latent heat during a phase change. Read its duration carefully, then use $E=Pt=mL$."
+    },
+    "- Heat is supplied to an initially solid substance at a rate of 60 W.": {
+      "cn": "- 以 60 W 的恒定功率向一种初始为固态的物质供热。"
+    },
+    "- The graph shows the variation of temperature with time.": {
+      "cn": "- 图中所示为温度随时间的变化。"
+    },
+    "- What is the mass of the substance? The specific latent heat of fusion is $100\\,\\mathrm{J\\,g^{-1}}$ and no heat is transferred to the surroundings.": {
+      "cn": "- 该物质的质量是多少？其比熔化潜热为 $100\\,\\mathrm{J\\,g^{-1}}$，且没有热量传递给周围环境。"
+    },
+    "1. The constant-temperature melting stage lasts from 15 s to 60 s, so $\\Delta t=45\\,\\mathrm{s}$.": {
+      "cn": "1. 恒温熔化阶段从 15 s 持续到 60 s，因此 $\\Delta t=45\\,\\mathrm{s}$。"
+    },
+    "2. Energy used for fusion is $E=P\\Delta t=60\\times45=2700\\,\\mathrm{J}$.": {
+      "cn": "2. 用于熔化的能量为 $E=P\\Delta t=60\\times45=2700\\,\\mathrm{J}$。"
+    },
+    "3. $m=E/L=2700/100=27\\,\\mathrm{g}$, option E.": {
+      "cn": "3. $m=E/L=2700/100=27\\,\\mathrm{g}$，对应选项 E。"
+    },
+    "把整段 80 s 都用于潜热计算。": {
+      "en": "Using the full 80 s in the latent-heat calculation."
+    },
+    "从图上把平台起点误读为 20 s。": {
+      "en": "Misreading the start of the plateau as 20 s."
+    },
+    "Two tanks of water are connected by a solid cylindrical copper bar of length $l$ and diameter $d$.": {
+      "cn": "两个水箱通过一根长为 $l$、直径为 $d$ 的实心圆柱形铜棒相连。"
+    },
+    "The bar is insulated.": {
+      "cn": "铜棒外包有隔热材料。"
+    },
+    "One tank contains water at $90\\,^\\circ\\mathrm{C}$ and the other tank contains water at temperature $\\theta$.": {
+      "cn": "一个水箱中的水温为 $90\\,^\\circ\\mathrm{C}$，另一个水箱中的水温为 $\\theta$。"
+    },
+    "Two water tanks joined by an insulated cylindrical copper bar.": {
+      "cn": "两个水箱通过一根外包隔热材料的圆柱形铜棒相连。"
+    },
+    "For which of the following conditions is thermal energy conducted along the bar at the lowest rate?": {
+      "cn": "在以下哪组条件下，沿铜棒传导热能的速率最低？"
+    },
+    "Original table of bar length, diameter and water temperature.": {
+      "cn": "列出铜棒长度、直径及水温的原题表格。"
+    },
+    "Two water tanks joined by an insulated solid cylindrical copper bar, with both water temperatures labelled.": {
+      "cn": "两个水箱通过一根外包隔热材料的实心圆柱形铜棒相连，图中标有两箱水的温度。"
+    },
+    "Two water tanks connected by an insulated cylindrical bar": {
+      "cn": "通过外包隔热材料的圆柱形棒相连的两个水箱"
+    },
+    "solid cylindrical bar": {
+      "cn": "实心圆柱形棒"
+    },
+    "insulation": {
+      "cn": "隔热材料"
+    },
+    "water at temperature ": {
+      "cn": "水温为 "
+    },
+    "water at 90 °C": {
+      "cn": "90 °C 的水"
+    },
+    "Copper bar conditions": {
+      "cn": "铜棒条件"
+    },
+    "d / cm": {
+      "cn": "d / cm"
+    },
+    "热传导速率对横截面积、长度和温差的依赖": {
+      "en": "Dependence of heat conduction rate on cross-sectional area, length and temperature difference"
+    },
+    "定性传导题写比例式 $\\dot Q\\propto d^2(\\Delta T)/l$，逐个变量判断使速率变小的方向。": {
+      "en": "For qualitative conduction questions, write the proportionality $\\dot Q\\propto d^2(\\Delta T)/l$, then determine how changing each variable reduces the rate."
+    },
+    "- Two tanks of water are connected by an insulated solid cylindrical copper bar of length $l$ and diameter $d$.": {
+      "cn": "- 两个水箱通过一根长为 $l$、直径为 $d$ 且外包隔热材料的实心圆柱形铜棒相连。"
+    },
+    "- One tank is at $90^\\circ\\mathrm{C}$ and the other is at temperature $\\theta$.": {
+      "cn": "- 一个水箱温度为 $90^\\circ\\mathrm{C}$，另一个水箱温度为 $\\theta$。"
+    },
+    "- For which conditions is thermal energy conducted along the bar at the lowest rate?": {
+      "cn": "- 在哪组条件下，沿铜棒传导热能的速率最低？"
+    },
+    "1. For one material, conduction rate is proportional to $A\\Delta T/l$, with $A\\propto d^2$.": {
+      "cn": "1. 对于同一种材料，热传导速率与 $A\\Delta T/l$ 成正比，其中 $A\\propto d^2$。"
+    },
+    "2. The lowest rate needs the smallest diameter, greatest length and smallest temperature difference.": {
+      "cn": "2. 热传导速率最低需要直径最小、长度最大且温差最小。"
+    },
+    "3. Choose $d=4.0\\,\\mathrm{mm}$, $l=0.80\\,\\mathrm{m}$ and $\\theta=40^\\circ\\mathrm{C}$, option F.": {
+      "cn": "3. 应选 $d=4.0\\,\\mathrm{mm}$、$l=0.80\\,\\mathrm{m}$ 和 $\\theta=40^\\circ\\mathrm{C}$，对应选项 F。"
+    },
+    "把较低的 $\\theta$ 当成较小温差；实际温差是 $90-\\theta$。": {
+      "en": "Mistaking a lower $\\theta$ for a smaller temperature difference; the actual difference is $90-\\theta$."
+    },
+    "认为直径越大热阻越大。": {
+      "en": "Assuming a larger diameter gives greater thermal resistance."
+    },
+    "A U-shaped permanent magnet rests on a balance.": {
+      "cn": "一个 U 形永磁体放在天平上。"
+    },
+    "A straight, horizontal wire of length 5.0 cm is fixed in position between the poles of the magnet, perpendicular to the horizontal magnetic field.": {
+      "cn": "一根长为 5.0 cm 的水平直导线固定在磁体两极之间，与水平磁场垂直。"
+    },
+    "There is a current of 2.0 A in the wire and the reading on the balance is 202 g.": {
+      "cn": "导线中通有 2.0 A 的电流，天平读数为 202 g。"
+    },
+    "When the direction of the 2.0 A current is reversed, the reading changes to 198 g.": {
+      "cn": "将 2.0 A 电流的方向反转后，天平读数变为 198 g。"
+    },
+    "What is the strength of the magnetic field?": {
+      "cn": "磁感应强度是多少？"
+    },
+    "电流受力方向反转与秤读数差的二倍关系": {
+      "en": "Reversing the magnetic force on a current-carrying wire and the factor of two in balance readings"
+    },
+    "凡是“反向前后读数差”，先画 $+F$ 与 $-F$，差值通常为 $2F$；再用 $F=BIL$。": {
+      "en": "For a change in reading after reversal, first represent the two readings as $+F$ and $-F$. Their difference is usually $2F$. Then use $F=BIL$."
+    },
+    "- A U-shaped permanent magnet rests on a balance. A 5.0 cm horizontal wire is fixed between its poles, perpendicular to the field.": {
+      "cn": "- 一个 U 形永磁体放在天平上。一根长为 5.0 cm 的水平导线固定在磁体两极之间，与磁场垂直。"
+    },
+    "- With a current of 2.0 A the balance reads 202 g. When the current is reversed, the reading becomes 198 g.": {
+      "cn": "- 电流为 2.0 A 时天平读数为 202 g，电流反向后读数变为 198 g。"
+    },
+    "- What is the magnetic field strength? Use $g=10\\,\\mathrm{N\\,kg^{-1}}$.": {
+      "cn": "- 磁感应强度是多少？取 $g=10\\,\\mathrm{N\\,kg^{-1}}$。"
+    },
+    "1. Reversing current reverses the magnetic force, so the 4 g change in reading equals $2F/g$ rather than $F/g$.": {
+      "cn": "1. 电流反向使磁力方向反转，因此读数变化 4 g 对应 $2F/g$，而不是 $F/g$。"
+    },
+    "2. Thus $2F=0.004\\times10=0.040\\,\\mathrm{N}$ and $F=0.020\\,\\mathrm{N}$.": {
+      "cn": "2. 因此 $2F=0.004\\times10=0.040\\,\\mathrm{N}$ 且 $F=0.020\\,\\mathrm{N}$。"
+    },
+    "3. $B=F/(IL)=0.020/(2.0\\times0.050)=0.20\\,\\mathrm{T}$, option C.": {
+      "cn": "3. $B=F/(IL)=0.020/(2.0\\times0.050)=0.20\\,\\mathrm{T}$，对应选项 C。"
+    },
+    "把 4 g 的读数差全部当作单向磁力，漏掉反向导致的 $2F$。": {
+      "en": "Taking the full 4 g change in reading as the force in one direction and missing the factor $2F$ caused by reversal."
+    },
+    "没有把 5.0 cm 换成 0.050 m。": {
+      "cn": "没有把 5.0 cm 换成 0.050 m。",
+      "en": "Failing to convert 5.0 cm to 0.050 m."
+    },
+    "The radioactive isotope $X$ becomes the stable isotope $Y$ after a succession of decays involving only the emission of alpha and beta ($\\beta^-$) particles.": {
+      "cn": "放射性同位素 $X$ 经过一系列衰变变为稳定同位素 $Y$，衰变过程中仅放出 α 粒子和 β（$\\beta^-$）粒子。"
+    },
+    "During the decay of one nucleus from $X$ to $Y$, a total of seven particles are emitted. It is known that more of these particles are alpha particles than beta particles.": {
+      "cn": "一个原子核从 $X$ 衰变为 $Y$ 的过程中，共放出七个粒子，且已知其中 α 粒子比 β 粒子多。"
+    },
+    "The atomic number of $X$ is $Z$ and the mass number of $X$ is $A$.": {
+      "cn": "$X$ 的原子序数为 $Z$，$X$ 的质量数为 $A$。"
+    },
+    "Which row in the table could give the atomic number and the mass number of $Y$?": {
+      "cn": "表中哪一行可能给出 $Y$ 的原子序数和质量数？"
+    },
+    "Original table of possible atomic and mass numbers of isotope Y.": {
+      "cn": "列出同位素 Y 可能的原子序数和质量数的原题表格。"
+    },
+    "Atomic and mass numbers of isotope Y": {
+      "cn": "同位素 Y 的原子序数和质量数"
+    },
+    "atomic number of Y": {
+      "cn": "Y 的原子序数"
+    },
+    "mass number of Y": {
+      "cn": "Y 的质量数"
+    },
+    "atomic number Z − 2; mass number A − 12": {
+      "cn": "原子序数 Z − 2；质量数 A − 12"
+    },
+    "atomic number Z − 5; mass number A − 8": {
+      "cn": "原子序数 Z − 5；质量数 A − 8"
+    },
+    "atomic number Z − 8; mass number A − 20": {
+      "cn": "原子序数 Z − 8；质量数 A − 20"
+    },
+    "atomic number Z − 10; mass number A − 24": {
+      "cn": "原子序数 Z − 10；质量数 A − 24"
+    },
+    "atomic number Z − 11; mass number A − 16": {
+      "cn": "原子序数 Z − 11；质量数 A − 16"
+    },
+    "连续 α、β⁻ 衰变对质量数和原子序数的累计影响": {
+      "en": "Cumulative changes in mass number and atomic number during alpha and beta-minus decays"
+    },
+    "连续核衰变用两个计数变量：α 对 $(A,Z)$ 贡献 $(-4,-2)$，β⁻ 贡献 $(0,+1)$，再联立文字条件。": {
+      "en": "Use two counting variables for successive nuclear decays: for $(A,Z)$, alpha decay contributes $(-4,-2)$ and beta-minus decay contributes $(0,+1)$. Combine these with the stated conditions."
+    },
+    "- The radioactive isotope $X$ becomes stable isotope $Y$ after a succession of alpha and beta-minus decays.": {
+      "cn": "- 放射性同位素 $X$ 经过一系列 α 衰变和 β⁻ 衰变，变为稳定同位素 $Y$。"
+    },
+    "- Seven particles are emitted in total, with more alpha particles than beta particles. The atomic number and mass number of $X$ are $Z$ and $A$.": {
+      "cn": "- 共放出七个粒子，其中 α 粒子比 β 粒子多。$X$ 的原子序数和质量数分别为 $Z$ 和 $A$。"
+    },
+    "- Which row could give the atomic number and mass number of $Y$?": {
+      "cn": "- 哪一行可能给出 $Y$ 的原子序数和质量数？"
+    },
+    "1. Let the numbers of alpha and beta-minus particles be $a$ and $b$, so $a+b=7$ and $a>b$.": {
+      "cn": "1. 设 α 粒子和 β⁻ 粒子的数量分别为 $a$ 和 $b$，则 $a+b=7$ 且 $a>b$。"
+    },
+    "2. Mass number changes by $-4a$ and atomic number by $-2a+b$.": {
+      "cn": "2. 质量数的变化为 $-4a$，原子序数的变化为 $-2a+b$。"
+    },
+    "3. Option C has mass change $-20$, so $a=5$; then $b=2$ and atomic change $-10+2=-8$. All conditions hold.": {
+      "cn": "3. 选项 C 的质量数变化为 $-20$，因此 $a=5$；进而 $b=2$，原子序数变化为 $-10+2=-8$，满足所有条件。"
+    },
+    "认为 β⁻ 衰变使原子序数减 1；实际增加 1。": {
+      "en": "Assuming beta-minus decay decreases the atomic number by 1; it actually increases it by 1."
+    },
+    "只核对质量数变化，未核对粒子总数和多数条件。": {
+      "en": "Checking only the change in mass number, without checking the total number of particles and which type is more numerous."
+    },
+    "The kinetic energy of an object of mass 4.0 kg, travelling in a straight line, increases from 32 J to 200 J in 3.0 seconds due to a constant resultant force.": {
+      "cn": "一个质量为 4.0 kg 的物体沿直线运动，在恒定合力作用下，其动能在 3.0 秒内由 32 J 增加至 200 J。"
+    },
+    "What is the value of this resultant force?": {
+      "cn": "该合力的大小是多少？"
+    },
+    "由动能求速度，再由匀加速求合力": {
+      "en": "Finding speeds from kinetic energies, then finding the resultant force from constant acceleration"
+    },
+    "动能变化题若要力，先从两端动能分别求速度，再用运动学和 $F=ma$；不要把焦耳每秒与牛顿混淆。": {
+      "en": "To find force from kinetic energy data, first calculate both endpoint speeds, then use kinematics and $F=ma$. Do not confuse joules per second with newtons."
+    },
+    "- The kinetic energy of a 4.0 kg object travelling in a straight line increases from 32 J to 200 J in 3.0 s due to a constant resultant force.": {
+      "cn": "- 一个质量为 4.0 kg 的物体沿直线运动，在恒定合力作用下，其动能在 3.0 s 内由 32 J 增加至 200 J。"
+    },
+    "- What is the resultant force?": {
+      "cn": "- 合力是多少？"
+    },
+    "1. From $E_k=\\tfrac12mv^2$, the initial speed is 4 m/s and final speed is 10 m/s.": {
+      "cn": "1. 由 $E_k=\\tfrac12mv^2$ 得初速度为 4 m/s，末速度为 10 m/s。"
+    },
+    "2. Constant force gives constant acceleration: $a=(10-4)/3=2\\,\\mathrm{m\\,s^{-2}}$.": {
+      "cn": "2. 恒定合力产生恒定加速度：$a=(10-4)/3=2\\,\\mathrm{m\\,s^{-2}}$。"
+    },
+    "3. $F=ma=4.0\\times2=8.0\\,\\mathrm{N}$, option C.": {
+      "cn": "3. $F=ma=4.0\\times2=8.0\\,\\mathrm{N}$，对应选项 C。"
+    },
+    "用动能差除以时间得到功率后直接当作力。": {
+      "en": "Dividing the kinetic energy change by time to obtain power, then treating it as force."
+    },
+    "对动能与速度使用线性比例。": {
+      "en": "Using a linear relationship between kinetic energy and speed."
+    },
+    "In the following circuit, all five resistors have the same resistance.": {
+      "cn": "下图电路中的五个电阻阻值均相同。"
+    },
+    "Circuit containing five equal resistors, a battery and a voltmeter.": {
+      "cn": "由五个相同电阻、电池和电压表构成的电路。"
+    },
+    "The reading on the voltmeter is $1.0\\,\\mathrm{V}$.": {
+      "cn": "电压表读数为 $1.0\\,\\mathrm{V}$。"
+    },
+    "What is the voltage across the battery?": {
+      "cn": "电池两端的电压是多少？"
+    },
+    "Five-resistor circuit with a voltmeter across one lower resistor.": {
+      "cn": "五电阻电路，电压表接在下方一个电阻两端。"
+    },
+    "复杂串并联电路中的支路电压和总电流": {
+      "en": "Branch voltages and total current in a compound series-parallel circuit"
+    },
+    "串并联混合电路先标出共同电压，再用相同电阻下 $I\\propto V$ 比较支路电流；最后沿整条回路相加电压降。": {
+      "en": "First identify the common voltage across parallel branches. For equal resistors, use $I\\propto V$ to compare branch currents. Finally add voltage drops around a complete loop."
+    },
+    "- In the circuit shown, all five resistors have the same resistance.": {
+      "cn": "- 图示电路中，五个电阻的阻值均相同。"
+    },
+    "- The voltmeter reads 1.0 V. What is the voltage across the battery?": {
+      "cn": "- 电压表读数为 1.0 V。电池两端电压是多少？"
+    },
+    "1. The voltmeter is across one of two equal series resistors in the lower branch, so the parallel network has 2.0 V across it.": {
+      "cn": "1. 电压表接在下方支路两个相同串联电阻中的一个两端，因此整个并联部分两端的电压为 2.0 V。"
+    },
+    "2. The upper single-resistor branch therefore carries twice the lower-branch current. The current in each outer series resistor is three times the lower-branch current, so each drops 3.0 V.": {
+      "cn": "2. 上方单电阻支路中的电流因此为下方支路的两倍。流过外侧每个串联电阻的电流是下方支路电流的三倍，所以它们各分得 3.0 V 电压。"
+    },
+    "3. Battery voltage is $3.0+2.0+3.0=8.0\\,\\mathrm{V}$, option E.": {
+      "cn": "3. 电池电压为 $3.0+2.0+3.0=8.0\\,\\mathrm{V}$，对应选项 E。"
+    },
+    "把五个电阻误认为全部串联。": {
+      "en": "Treating all five resistors as connected in series."
+    },
+    "忽略电流表所在支路与总电流不同。": {
+      "en": "Overlooking the difference between the lower-branch current and the total current through the outer series resistors.",
+      "cn": "忽略下方支路电流与通过外侧串联电阻的总电流不同。"
+    },
+    "Two hovercraft travel horizontally in opposite directions along the same straight line. The mass and speed of each hovercraft are shown in the diagram. Horizontal resistive forces acting on each hovercraft are negligible.": {
+      "cn": "两艘气垫船沿同一直线在水平方向相向运动。图中标有各船的质量和速度，每艘船所受的水平阻力均可忽略。"
+    },
+    "Mass and velocity of two hovercraft travelling in opposite directions.": {
+      "cn": "相向运动的两艘气垫船的质量和速度。"
+    },
+    "The hovercraft collide and stick together. The collision lasts for 0.10 s.": {
+      "cn": "两艘气垫船碰撞后粘在一起，碰撞持续时间为 0.10 s。"
+    },
+    "Just before the collision, what is the total kinetic energy and the magnitude of the total momentum of the two hovercraft, and what is the magnitude of the average force acting horizontally on each hovercraft during the collision?": {
+      "cn": "碰撞前瞬间，两船的总动能和总动量的大小分别是多少？碰撞过程中每艘船所受平均水平作用力的大小是多少？"
+    },
+    "Two hovercraft moving towards one another with masses and speeds labelled.": {
+      "cn": "两艘相向运动的气垫船，图中标有各自质量和速度。"
+    },
+    "相反方向动量、总动能与碰撞冲量": {
+      "en": "Oppositely directed momenta, total kinetic energy and collision impulse"
+    },
+    "动量是矢量、动能是标量。碰撞表格题分别计算两者，再用单个物体的动量变化求冲量力。": {
+      "en": "Momentum is a vector, whereas kinetic energy is a scalar. Calculate them separately, then use the momentum change of a single object to find the average collision force."
+    },
+    "- Two hovercraft travel horizontally in opposite directions. Hovercraft M has mass 1000 kg and speed 20 m/s; hovercraft N has mass 2000 kg and speed 10 m/s. Resistive forces are negligible.": {
+      "cn": "- 两艘气垫船沿水平方向相向运动。气垫船 M 的质量为 1000 kg、速度为 20 m/s；气垫船 N 的质量为 2000 kg、速度为 10 m/s。阻力可忽略。"
+    },
+    "- They collide and stick together. The collision lasts 0.10 s.": {
+      "cn": "- 两船碰撞后粘在一起，碰撞持续 0.10 s。"
+    },
+    "- Just before collision, what are the total kinetic energy, magnitude of total momentum, and average force acting on each hovercraft?": {
+      "cn": "- 碰撞前瞬间的总动能、总动量大小以及碰撞过程中每艘船所受平均作用力分别是多少？"
+    },
+    "1. The kinetic energies are 200 kJ and 100 kJ, totalling 300 kJ.": {
+      "cn": "1. 两船的动能分别为 200 kJ 和 100 kJ，总动能为 300 kJ。"
+    },
+    "2. The momenta are equal and opposite: $1000\\times20=2000\\times10=20000\\,\\mathrm{kg\\,m\\,s^{-1}}$, so total momentum magnitude is zero.": {
+      "cn": "2. 两船动量大小相等、方向相反：$1000\\times20=2000\\times10=20000\\,\\mathrm{kg\\,m\\,s^{-1}}$，因此总动量大小为零。"
+    },
+    "3. They stop after sticking; each changes momentum by 20000 in 0.10 s, so average force is 200 kN. Option F.": {
+      "cn": "3. 两船粘在一起后停止运动；各船在 0.10 s 内的动量变化量大小为 20000，因此平均力为 200 kN，对应选项 F。"
+    },
+    "把相反方向的动量按大小相加。": {
+      "en": "Adding the magnitudes of momenta that point in opposite directions."
+    },
+    "认为动能也因方向相反而相消。": {
+      "en": "Assuming kinetic energies also cancel because the velocities are opposite."
+    },
+    "The graph shows how a car's velocity changes in 85 seconds.": {
+      "cn": "图中所示为一辆汽车在 85 秒内的速度变化。"
+    },
+    "What proportion of the total distance is travelled at constant velocity?": {
+      "cn": "汽车以恒定速度行驶的路程占总路程的比例是多少？"
+    },
+    "Velocity-time graph for a car over 85 seconds.": {
+      "cn": "一辆汽车在 85 秒内的速度—时间图像。"
+    },
+    "速度—时间图下面积与分段路程比例": {
+      "en": "Area under a velocity-time graph and the fraction of distance in each stage"
+    },
+    "速度—时间图的路程是面积。先按三角形和矩形分段求面积，再做所求部分与总面积之比。": {
+      "en": "Distance is the area under the velocity-time graph. Find the triangular and rectangular areas separately, then divide the requested part by the total area."
+    },
+    "- The graph shows how a car's velocity changes in 85 seconds.": {
+      "cn": "- 图中所示为一辆汽车在 85 秒内的速度变化。"
+    },
+    "- What proportion of the total distance is travelled at constant velocity?": {
+      "cn": "- 汽车以恒定速度行驶的路程占总路程的比例是多少？"
+    },
+    "1. Constant-speed distance is the rectangle $16\\times60=960\\,\\mathrm{m}$.": {
+      "cn": "1. 匀速阶段的路程对应矩形面积 $16\\times60=960\\,\\mathrm{m}$。"
+    },
+    "2. The acceleration and deceleration triangles have areas $\\tfrac12(15)(16)=120$ and $\\tfrac12(10)(16)=80$ m.": {
+      "cn": "2. 加速和减速阶段对应的三角形面积分别为 $\\tfrac12(15)(16)=120$ 和 $\\tfrac12(10)(16)=80$ m。"
+    },
+    "3. Total distance is 1160 m, so the fraction is $960/1160=24/29$, option D.": {
+      "cn": "3. 总路程为 1160 m，因此所求比例为 $960/1160=24/29$，对应选项 D。"
+    },
+    "用时间比例代替图下面积比例。": {
+      "en": "Using the fraction of time instead of the fraction of area under the graph."
+    },
+    "漏掉减速阶段的三角形面积。": {
+      "en": "Omitting the triangular area during deceleration."
+    },
+    "A block is designed with a cylindrical channel to accommodate a hot-water pipe. The block is 100 cm long and it has a square cross-section of side 22.0 cm with a cylindrical hole in the middle, as shown in the diagram:": {
+      "cn": "一个块状物体内设有用于容纳热水管的圆柱形通道。物体长 100 cm，横截面是边长为 22.0 cm 的正方形，中央有一个圆柱形孔，如图所示："
+    },
+    "Block with square cross-section and a cylindrical channel; diagram not to scale.": {
+      "cn": "横截面为正方形、中央有圆柱形通道的块状物体；图形未按比例绘制。"
+    },
+    "The diameter of the cylindrical hole is 14.0 cm and the density of the material from which the block is made is $0.100\\,\\mathrm{g\\,cm^{-3}}$.": {
+      "cn": "圆柱形孔的直径为 14.0 cm，制成该物体的材料密度为 $0.100\\,\\mathrm{g\\,cm^{-3}}$。"
+    },
+    "What is the mass of the block?": {
+      "cn": "该物体的质量是多少？"
+    },
+    "(take $\\pi$ to be $\\dfrac{22}{7}$)": {
+      "cn": "（取 $\\pi$ 为 $\\dfrac{22}{7}$）"
+    },
+    "Block with cylindrical channel": {
+      "cn": "带圆柱形通道的块状物体"
+    },
+    "22.0 cm": {
+      "cn": "22.0 cm"
+    },
+    "100 cm": {
+      "cn": "100 cm"
+    },
+    "1.32 kg": {
+      "cn": "1.32 kg"
+    },
+    "3.30 kg": {
+      "cn": "3.30 kg"
+    },
+    "13.2 kg": {
+      "cn": "13.2 kg"
+    },
+    "33.0 kg": {
+      "cn": "33.0 kg"
+    },
+    "132 kg": {
+      "cn": "132 kg"
+    },
+    "330 kg": {
+      "cn": "330 kg"
+    },
+    "1320 kg": {
+      "cn": "1320 kg"
+    },
+    "3300 kg": {
+      "cn": "3300 kg"
+    },
+    "复合立体体积与密度换算": {
+      "en": "Volume of a composite solid and density conversions"
+    },
+    "带孔立体先在截面上做“外面积减内面积”，再乘长度；密度单位与体积单位匹配后再换 kg。": {
+      "cn": "带孔立体先在截面上做“外面积减内面积”，再乘长度；密度单位与体积单位匹配后再换算为 kg。",
+      "en": "For a solid with a hole, subtract the inner cross-sectional area from the outer area, then multiply by the length. Match the volume units to the density units before converting the mass to kilograms."
+    },
+    "- A 100 cm long block has a square cross-section of side 22.0 cm and a central cylindrical channel of diameter 14.0 cm.": {
+      "cn": "- 一个长为 100 cm 的块状物体，横截面为边长 22.0 cm 的正方形，中央有直径 14.0 cm 的圆柱形通道。"
+    },
+    "- The material density is $0.100\\,\\mathrm{g\\,cm^{-3}}$. What is the mass of the block? Take $\\pi=22/7$.": {
+      "cn": "- 材料密度为 $0.100\\,\\mathrm{g\\,cm^{-3}}$，该物体的质量是多少？取 $\\pi=22/7$。"
+    },
+    "1. Cross-sectional material area is $22^2-\\pi(7^2)=484-154=330\\,\\mathrm{cm^2}$.": {
+      "cn": "1. 材料的横截面积为 $22^2-\\pi(7^2)=484-154=330\\,\\mathrm{cm^2}$。"
+    },
+    "2. Volume is $330\\times100=33000\\,\\mathrm{cm^3}$.": {
+      "cn": "2. 体积为 $330\\times100=33000\\,\\mathrm{cm^3}$。"
+    },
+    "3. At $0.100\\,\\mathrm{g\\,cm^{-3}}$, mass is 3300 g = 3.30 kg, option B.": {
+      "cn": "3. 当密度为 $0.100\\,\\mathrm{g\\,cm^{-3}}$ 时，质量为 3300 g = 3.30 kg，对应选项 B。"
+    },
+    "用直径 14 cm 当作半径。": {
+      "cn": "用直径 14 cm 当作半径。",
+      "en": "Using the 14 cm diameter as the radius."
+    },
+    "没有从整体方柱体积中减去圆柱通道。": {
+      "en": "Failing to subtract the cylindrical channel from the full square prism."
+    },
+    "A sample initially contains equal numbers of atoms of a radioactive isotope $X$ and a stable isotope $Y$.": {
+      "cn": "一个样本最初含有数量相等的放射性同位素 $X$ 原子和稳定同位素 $Y$ 原子。"
+    },
+    "Isotope $X$ has a half-life of 3 years and decays in a single stage to the stable isotope $Y$.": {
+      "cn": "同位素 $X$ 的半衰期为 3 年，经过一次衰变即变为稳定同位素 $Y$。"
+    },
+    "What is the ratio": {
+      "cn": "以下比值是多少"
+    },
+    "in the sample 6 years later?": {
+      "cn": "在 6 年后的样本中？"
+    },
+    "The sample contains only isotope Y.": {
+      "cn": "样本中仅含有同位素 Y。"
+    },
+    "半衰期与衰变产物累积": {
+      "en": "Half-life and accumulation of decay products"
+    },
+    "母核衰变为题中稳定子核时，分别记账：母核按半衰期减少，减少的数量必须加到子核原有数量。": {
+      "en": "Track parent and daughter nuclei separately. The parent population decreases according to the half-life, and the number lost must be added to the initial population of stable daughter nuclei."
+    },
+    "- A sample initially contains equal numbers of atoms of a radioactive isotope $X$ and a stable isotope $Y$.": {
+      "cn": "- 一个样本最初含有数量相等的放射性同位素 $X$ 原子和稳定同位素 $Y$ 原子。"
+    },
+    "- $X$ has a half-life of 3 years and decays in a single stage to stable $Y$.": {
+      "cn": "- $X$ 的半衰期为 3 年，经过一次衰变即变为稳定的 $Y$。"
+    },
+    "- What is the ratio number of atoms of $X$ : number of atoms of $Y$ in the sample 6 years later?": {
+      "cn": "- 6 年后样本中，$X$ 的原子数与 $Y$ 的原子数之比是多少？"
+    },
+    "1. Six years is two half-lives, so $X$ falls from $N$ to $N/4$.": {
+      "cn": "1. 6 年等于两个半衰期，因此 $X$ 的原子数从 $N$ 减少至 $N/4$。"
+    },
+    "2. The decayed $3N/4$ becomes $Y$, which adds to the initial $N$, giving $7N/4$ atoms of $Y$.": {
+      "cn": "2. 衰变的 $3N/4$ 转变为 $Y$，再加上最初的 $N$，得到 $7N/4$ 个 $Y$ 原子。"
+    },
+    "3. The ratio is $(N/4):(7N/4)=1:7$, option B.": {
+      "cn": "3. 比值为 $(N/4):(7N/4)=1:7$，对应选项 B。"
+    },
+    "只计算剩余 $X$，没有把衰变产物加入 $Y$。": {
+      "en": "Calculating only the remaining $X$ without adding the decay products to $Y$."
+    },
+    "把两次半衰期误算为减少到一半。": {
+      "en": "Assuming that after two half-lives only half the original amount remains."
+    },
+    "HBr reacts with pent-2-ene in an addition reaction.": {
+      "cn": "溴化氢与 2-戊烯发生加成反应。"
+    },
+    "Which of the following products is/are formed in the reaction?": {
+      "cn": "下列哪些产物会在该反应中生成？"
+    },
+    "烯烃与 HBr 的加成位置异构体": {
+      "cn": "烯烃与溴化氢加成生成的位置异构体",
+      "en": "Positional isomers formed by adding hydrogen bromide to an alkene"
+    },
+    "有机加成题先标出双键两端碳；新增的两个原子只能分别加到这两个碳上，再判断可能的位置异构体。": {
+      "en": "First mark the carbon atoms at the two ends of the double bond. The two added atoms must attach to these carbons; then identify the possible positional isomers."
+    },
+    "- HBr reacts with pent-2-ene in an addition reaction.": {
+      "cn": "- 溴化氢与 2-戊烯发生加成反应。"
+    },
+    "- Which products are formed?": {
+      "cn": "- 会生成哪些产物？"
+    },
+    "1. The double bond in pent-2-ene is between carbon 2 and carbon 3.": {
+      "cn": "1. 2-戊烯的双键位于第 2 和第 3 号碳之间。"
+    },
+    "2. Adding H and Br across it can place Br on carbon 2 or carbon 3, producing structures 1 and 3.": {
+      "cn": "2. 氢和溴加成到双键两端时，溴可接在第 2 或第 3 号碳上，形成结构 1 和 3。"
+    },
+    "3. Structure 2 would put Br on terminal carbon 1 and cannot result directly from addition across the original double bond; option F.": {
+      "cn": "3. 结构 2 中溴接在末端第 1 号碳上，不能直接由原双键加成得到；故选项 F 正确。"
+    },
+    "把加成误认为取代，生成 1-溴戊烷。": {
+      "en": "Mistaking addition for substitution and producing 1-bromopentane."
+    },
+    "认为不对称烯烃只能生成一个位置异构体。": {
+      "en": "Assuming an unsymmetrical alkene can form only one positional isomer."
+    },
+    "In which of the following solids does the bonding consist of single covalent bonds only?": {
+      "cn": "下列哪些固体的化学键仅由单共价键组成？"
+    },
+    "  1  graphite": {
+      "cn": "  1  石墨"
+    },
+    "巨型结构中的成键类型": {
+      "en": "Bonding types in giant structures"
+    },
+    "结构—成键题要同时核对“结构类型”和题干限定词 only；特别记住 graphite 的离域电子与金属氧化物的离子结构。": {
+      "cn": "结构与成键题既要判断结构类型，也要注意题干中“仅”的限制；尤其要记住石墨中的离域电子及金属氧化物的离子结构。",
+      "en": "Check both the structure type and the limiting word 'only'. In particular, remember the delocalised electrons in graphite and the ionic structure of metal oxides."
+    },
+    "- In which of the following solids does the bonding consist of single covalent bonds only?": {
+      "cn": "- 下列哪些固体的化学键仅由单共价键组成？"
+    },
+    "- 1. graphite  2. $\\mathrm{SiO_2}$  3. $\\mathrm{Al_2O_3}$": {
+      "cn": "- 1. 石墨  2. $\\mathrm{SiO_2}$  3. $\\mathrm{Al_2O_3}$"
+    },
+    "1. Silicon dioxide is a giant covalent network containing single Si-O covalent bonds.": {
+      "cn": "1. 二氧化硅为巨型共价网络结构，含有 Si—O 单共价键。"
+    },
+    "2. Graphite has delocalised electrons and C-C bonding is not described as single covalent bonds only.": {
+      "cn": "2. 石墨存在离域电子，其碳—碳成键不能仅用单共价键来描述。"
+    },
+    "3. Aluminium oxide is predominantly ionic. Therefore only 2 is correct, option C.": {
+      "cn": "3. 氧化铝主要为离子化合物，因此仅陈述 2 正确，对应选项 C。"
+    },
+    "把所有巨型共价结构都概括为只有单键。": {
+      "en": "Describing every giant covalent structure as containing only single bonds."
+    },
+    "把金属氧化物 $\\mathrm{Al_2O_3}$ 判为分子共价物质。": {
+      "en": "Classifying the metal oxide $\\mathrm{Al_2O_3}$ as a molecular covalent substance."
+    },
+    "Four samples, labelled W, X, Y and Z, were investigated using paper chromatography with a solvent that caused any mixtures present to be fully separated. The results are shown in the chromatogram.": {
+      "cn": "使用能使所有混合物充分分离的溶剂，对标为 W、X、Y 和 Z 的四个样品进行纸色谱分析，结果如色谱图所示。"
+    },
+    "Paper chromatogram for samples W, X, Y and Z.": {
+      "cn": "样品 W、X、Y 和 Z 的纸色谱图。"
+    },
+    "What is the $R_f$ value of the spot with the strongest attraction to the mobile phase relative to the stationary phase and that is from a sample containing only one substance?": {
+      "cn": "来自仅含一种物质的样品、且相对于固定相最易被流动相携带的斑点，其 $R_f$ 值是多少？"
+    },
+    "Paper chromatogram for W, X, Y and Z.": {
+      "cn": "W、X、Y 和 Z 的纸色谱图。"
+    },
+    "色谱纯度判断与 $R_f$ 计算": {
+      "en": "Determining purity from a chromatogram and calculating $R_f$"
+    },
+    "色谱题按两步：斑点数判断纯度，再用 $R_f=\\text{solute distance}/\\text{solvent-front distance}$。": {
+      "en": "Use two steps: determine purity from the number of spots, then apply $R_f=\\text{solute distance}/\\text{solvent-front distance}$."
+    },
+    "- Four samples W, X, Y and Z were investigated using paper chromatography. The solvent fully separated any mixtures.": {
+      "cn": "- 对 W、X、Y、Z 四个样品进行了纸色谱分析，所用溶剂能使其中的混合物充分分离。"
+    },
+    "- What is the $R_f$ value of the spot with the strongest attraction to the mobile phase, relative to the stationary phase, that is from a sample containing only one substance?": {
+      "cn": "- 来自仅含一种物质的样品、且相对于固定相最易被流动相携带的斑点，其 $R_f$ 值是多少？"
+    },
+    "1. A sample containing only one substance produces one spot; W and Z satisfy this.": {
+      "cn": "1. 仅含一种物质的样品只产生一个斑点；W 和 Z 满足这一条件。"
+    },
+    "2. The stronger attraction to the mobile phase corresponds to the larger travel distance, so choose Z's spot at 8 cm rather than W's at 6 cm.": {
+      "cn": "2. 越易被流动相携带，移动距离越大，因此应选移动了 8 cm 的 Z 斑点，而不是移动了 6 cm 的 W 斑点。"
+    },
+    "3. $R_f=8/10=0.80$, option E.": {
+      "cn": "3. $R_f=8/10=0.80$，对应选项 E。"
+    },
+    "只选最高斑点，未先确认该样品是否为单一物质。": {
+      "en": "Selecting the highest spot without first checking that its sample contains a single substance."
+    },
+    "用起点到斑点距离除以斑点到溶剂前沿距离。": {
+      "en": "Dividing the distance from the origin to the spot by the distance from the spot to the solvent front."
+    },
+    "A mass spectrometer is a device that can measure the mass of isotopes. It shows this data as a spectrum, giving both the relative mass and the percentage abundance of each isotope.": {
+      "cn": "质谱仪是一种能测量同位素质量的仪器，以质谱的形式给出各同位素的相对质量和百分丰度。"
+    },
+    "The charts indicate the relative mass and percentage abundance for lithium atoms, carbon atoms and oxygen atoms found in a sample taken from a nuclear reactor.": {
+      "cn": "图表显示了一个取自核反应堆的样本中，锂、碳和氧各同位素的相对质量及百分丰度。"
+    },
+    "Mass spectra for lithium, carbon and oxygen atoms.": {
+      "cn": "锂、碳和氧原子的质谱。"
+    },
+    "Using this data, what is the largest possible relative molar mass of lithium carbonate?": {
+      "cn": "根据这些数据，碳酸锂的最大可能相对摩尔质量是多少？"
+    },
+    "Isotope abundance charts for lithium, carbon and oxygen.": {
+      "cn": "锂、碳和氧的同位素丰度图。"
+    },
+    "由同位素谱选择最大同位素质量组合": {
+      "en": "Selecting the heaviest possible isotope combination from mass spectra"
+    },
+    "区分“平均相对质量”和“某分子的最大可能同位素质量”；后者逐元素选谱图中实际存在的最重同位素。": {
+      "en": "Distinguish an average relative mass from the largest possible isotopic mass of one formula unit. For the latter, choose the heaviest isotope actually present for each element."
+    },
+    "- Mass spectra give the relative masses and percentage abundances of lithium, carbon and oxygen isotopes as shown.": {
+      "cn": "- 质谱给出了锂、碳和氧各同位素的相对质量及百分丰度，如图所示。"
+    },
+    "- Using this data, what is the largest possible relative molar mass of lithium carbonate?": {
+      "cn": "- 根据这些数据，碳酸锂的最大可能相对摩尔质量是多少？"
+    },
+    "1. Lithium carbonate is $\\mathrm{Li_2CO_3}$.": {
+      "cn": "1. 碳酸锂的化学式为 $\\mathrm{Li_2CO_3}$。"
+    },
+    "2. For the largest possible isotopic mass, use the heaviest isotope shown for each element: Li-7, C-13 and O-18.": {
+      "cn": "2. 要得到最大的同位素组合质量，应对每种元素选用图中存在的最重同位素：锂-7、碳-13 和氧-18。"
+    },
+    "3. $2(7)+13+3(18)=81$, option G.": {
+      "cn": "3. $2(7)+13+3(18)=81$，对应选项 G。"
+    },
+    "计算加权平均相对原子质量，而题目问最大可能分子质量。": {
+      "en": "Calculating weighted average relative atomic masses when the question asks for the largest possible mass of an isotopic formula unit."
+    },
+    "漏掉 $\\mathrm{Li_2CO_3}$ 中氧的系数 3。": {
+      "en": "Omitting the subscript 3 for oxygen in $\\mathrm{Li_2CO_3}$."
+    },
+    "The following information about metals labelled P, Q, R and S is given.": {
+      "cn": "已知标为 P、Q、R 和 S 的四种金属具有以下性质。"
+    },
+    "• Metals P and S can be extracted by electrolysis, but not by reaction with carbon.": {
+      "cn": "• 金属 P 和 S 可通过电解提取，但不能用碳还原提取。"
+    },
+    "• Metals Q and R can be extracted by reaction with carbon.": {
+      "cn": "• 金属 Q 和 R 可通过与碳反应提取。"
+    },
+    "• Metal S forms positive ions more readily than metal P.": {
+      "cn": "• 金属 S 比金属 P 更容易形成正离子。"
+    },
+    "• Metal R reacts with the oxide of metal Q.": {
+      "cn": "• 金属 R 能与金属 Q 的氧化物反应。"
+    },
+    "What is the order of reactivity of these four metals, starting with the most reactive?": {
+      "cn": "按活泼性由强到弱排列，这四种金属的顺序是什么？"
+    },
+    "由提取方法、离子形成和置换反应排列金属活动性": {
+      "en": "Ordering metal reactivity using extraction methods, ion formation and displacement"
+    },
+    "活动性信息转成不等式链：提取方法先分组，随后用“更易形成阳离子”和“能置换”确定组内顺序。": {
+      "en": "Convert each statement into a reactivity inequality. Use extraction methods to form groups, then use ease of cation formation and displacement to order the metals within each group."
+    },
+    "- Metals P and S can be extracted by electrolysis but not by carbon. Metals Q and R can be extracted by carbon.": {
+      "cn": "- 金属 P 和 S 可通过电解提取，但不能用碳还原；金属 Q 和 R 可以用碳还原提取。"
+    },
+    "- S forms positive ions more readily than P. R reacts with the oxide of Q.": {
+      "cn": "- S 比 P 更容易形成正离子。R 能与 Q 的氧化物反应。"
+    },
+    "- What is the order of reactivity, starting with the most reactive?": {
+      "cn": "- 按活泼性由强到弱，顺序是什么？"
+    },
+    "1. P and S are above carbon, while Q and R are below carbon.": {
+      "cn": "1. P 和 S 的活泼性高于碳，Q 和 R 的活泼性低于碳。"
+    },
+    "2. S forms cations more readily than P, so $S>P$.": {
+      "cn": "2. S 比 P 更易形成阳离子，因此 $S>P$。"
+    },
+    "3. R displaces Q from its oxide, so $R>Q$. Combining gives $S>P>R>Q$, option H.": {
+      "cn": "3. R 能将 Q 从其氧化物中置换出来，因此 $R>Q$。综合得 $S>P>R>Q$，对应选项 H。"
+    },
+    "把能被碳还原的金属放在碳以上。": {
+      "en": "Placing metals that can be reduced by carbon above carbon in the reactivity series."
+    },
+    "把 R 与 Q 的置换方向颠倒。": {
+      "en": "Reversing the direction of displacement between R and Q."
+    },
+    "A simple ion of an element with atomic number $x$ has a mass number of $(2x+2)$.": {
+      "cn": "某元素的一个简单离子的原子序数为 $x$，质量数为 $(2x+2)$。"
+    },
+    "The ion has a charge of $-2$.": {
+      "cn": "该离子所带电荷为 $-2$。"
+    },
+    "How many protons, neutrons and electrons are present in this ion?": {
+      "cn": "该离子中分别有多少个质子、中子和电子？"
+    },
+    "Original table of proton, neutron and electron counts.": {
+      "cn": "列出质子、中子和电子数目的原题表格。"
+    },
+    "Numbers of protons, neutrons and electrons": {
+      "cn": "质子、中子和电子数目"
+    },
+    "protons": {
+      "cn": "质子"
+    },
+    "neutrons": {
+      "cn": "中子"
+    },
+    "electrons": {
+      "cn": "电子"
+    },
+    "protons: x − 2; neutrons: x + 4; electrons: x − 2": {
+      "cn": "质子数：x − 2；中子数：x + 4；电子数：x − 2"
+    },
+    "protons: x − 2; neutrons: x + 4; electrons: x": {
+      "cn": "质子数：x − 2；中子数：x + 4；电子数：x"
+    },
+    "protons: x − 2; neutrons: x + 4; electrons: x + 2": {
+      "cn": "质子数：x − 2；中子数：x + 4；电子数：x + 2"
+    },
+    "protons: x; neutrons: x + 2; electrons: x − 2": {
+      "cn": "质子数：x；中子数：x + 2；电子数：x − 2"
+    },
+    "protons: x; neutrons: x + 2; electrons: x": {
+      "cn": "质子数：x；中子数：x + 2；电子数：x"
+    },
+    "protons: x; neutrons: x + 2; electrons: x + 2": {
+      "cn": "质子数：x；中子数：x + 2；电子数：x + 2"
+    },
+    "原子序数、质量数和离子电荷的粒子计数": {
+      "en": "Counting particles using atomic number, mass number and ionic charge"
+    },
+    "固定关系：$p=Z$，$n=A-Z$，负电荷表示电子多于质子。按此顺序逐项计算。": {
+      "en": "Use the fixed relationships $p=Z$ and $n=A-Z$. A negative charge means there are more electrons than protons. Calculate each quantity in that order."
+    },
+    "- A simple ion of an element with atomic number $x$ has mass number $2x+2$ and charge $-2$.": {
+      "cn": "- 某元素的一个简单离子的原子序数为 $x$，质量数为 $2x+2$，所带电荷为 $-2$。"
+    },
+    "- How many protons, neutrons and electrons are present?": {
+      "cn": "- 其中分别有多少个质子、中子和电子？"
+    },
+    "1. Atomic number gives $x$ protons.": {
+      "cn": "1. 原子序数表明质子数为 $x$。"
+    },
+    "2. Neutrons equal mass number minus protons: $(2x+2)-x=x+2$.": {
+      "cn": "2. 中子数等于质量数减去质子数：$(2x+2)-x=x+2$。"
+    },
+    "3. A $2-$ ion has two extra electrons, so electrons $=x+2$. Option F.": {
+      "cn": "3. 带 $2-$ 电荷的离子多出两个电子，因此电子数为 $=x+2$，对应选项 F。"
+    },
+    "把质量数直接当作中子数。": {
+      "en": "Taking the mass number directly as the neutron count."
+    },
+    "负离子却从电子数中减 2。": {
+      "en": "Subtracting 2 electrons for a negative ion."
+    },
+    "A 116 g sample of an oxide of iron contains 84 g of iron.": {
+      "cn": "一份质量为 116 g 的铁氧化物样品含有 84 g 铁。"
+    },
+    "Which of the following is the empirical formula of this oxide of iron?": {
+      "cn": "以下哪一项是该铁氧化物的最简式？"
+    },
+    "($A_r$ values: O = 16; Fe = 56)": {
+      "cn": "（$A_r$ 值：O = 16；Fe = 56）"
+    },
+    "质量数据求经验式": {
+      "en": "Finding an empirical formula from mass data"
+    },
+    "经验式永远先把各元素质量除以相对原子质量，再把摩尔比化成最小整数。": {
+      "en": "Always divide each element's mass by its relative atomic mass first, then reduce the mole ratio to the smallest whole numbers."
+    },
+    "- A 116 g sample of an oxide of iron contains 84 g of iron.": {
+      "cn": "- 一份质量为 116 g 的铁氧化物样品含有 84 g 铁。"
+    },
+    "- Which is the empirical formula? Use $A_r(\\mathrm{O})=16$ and $A_r(\\mathrm{Fe})=56$.": {
+      "cn": "- 最简式是哪一项？取 $A_r(\\mathrm{O})=16$ 和 $A_r(\\mathrm{Fe})=56$。"
+    },
+    "1. Oxygen mass is $116-84=32$ g.": {
+      "cn": "1. 氧的质量为 $116-84=32$ g。"
+    },
+    "2. Moles are Fe: $84/56=1.5$ and O: $32/16=2$.": {
+      "cn": "2. 物质的量分别为：Fe 为 $84/56=1.5$，O 为 $32/16=2$。"
+    },
+    "3. The ratio $1.5:2$ becomes $3:4$, giving $\\mathrm{Fe_3O_4}$, option E.": {
+      "cn": "3. 比值 $1.5:2$ 化为 $3:4$，得到 $\\mathrm{Fe_3O_4}$，对应选项 E。"
+    },
+    "直接用质量 84:32 作为下标比。": {
+      "en": "Using the mass ratio 84:32 directly as the subscript ratio."
+    },
+    "没有把 1.5:2 化为最简整数比。": {
+      "en": "Failing to reduce 1.5:2 to the smallest whole-number ratio."
+    },
+    "Which of the following chemical equations represent(s) a redox reaction?": {
+      "cn": "下列哪些化学方程式表示氧化还原反应？"
+    },
+    "用氧化态变化识别完整氧化还原反应": {
+      "en": "Identifying complete redox reactions from changes in oxidation states"
+    },
+    "完整氧化还原反应必须同时出现氧化与还原；对每个方程列出至少两个相关元素的反应前后氧化态。": {
+      "en": "A complete redox reaction requires both oxidation and reduction. For each equation, compare the oxidation states of at least two relevant elements before and after the reaction."
+    },
+    "- Which chemical equations represent a redox reaction?": {
+      "cn": "- 哪些化学方程式表示氧化还原反应？"
+    },
+    "1. In equation 1, Cu(II) is reduced to Cu(I) while iodide is oxidised to iodine, so it is redox.": {
+      "cn": "1. 方程式 1 中，二价铜被还原为一价铜，同时碘离子被氧化为碘，因此是氧化还原反应。"
+    },
+    "2. Equation 2 is a reduction half-equation only; it does not by itself represent a complete chemical reaction with simultaneous oxidation.": {
+      "cn": "2. 方程式 2 仅为还原半反应，单独不能表示同时发生氧化过程的完整化学反应。"
+    },
+    "3. In equation 3 oxidation states do not change. Hence only 1, option B.": {
+      "cn": "3. 方程式 3 中，各元素的氧化态均未改变。因此仅 1 正确，对应选项 B。"
+    },
+    "看到电子就把半方程直接当作完整 redox reaction。": {
+      "cn": "看到电子就把半反应方程式直接当作完整的氧化还原反应。",
+      "en": "Treating a half-equation as a complete redox reaction simply because electrons appear."
+    },
+    "只检查一种元素的氧化态。": {
+      "en": "Checking the oxidation state of only one element."
+    },
+    "X is an anhydrous salt of iron containing one type of cation and one type of anion.": {
+      "cn": "X 是一种无水铁盐，仅含一种阳离子和一种阴离子。"
+    },
+    "An aqueous solution of X gives a white precipitate when aqueous barium chloride is added in the presence of hydrochloric acid.": {
+      "cn": "在盐酸存在下，向 X 的水溶液中加入氯化钡溶液，产生白色沉淀。"
+    },
+    "On adding aqueous sodium hydroxide to an aqueous solution of X, a brown precipitate formed immediately.": {
+      "cn": "向 X 的水溶液中加入氢氧化钠溶液，立即产生棕色沉淀。"
+    },
+    "The relative atomic mass of iron is 56, and its atomic number is 26.": {
+      "cn": "铁的相对原子质量为 56，原子序数为 26。"
+    },
+    "What is the relative molar mass of X?": {
+      "cn": "X 的相对摩尔质量是多少？"
+    },
+    "($A_r$ values: C = 12; N = 14; O = 16; S = 32; Cl = 35.5; Br = 80)": {
+      "cn": "（$A_r$ 值：C = 12；N = 14；O = 16；S = 32；Cl = 35.5；Br = 80）"
+    },
+    "阴、阳离子检验结合盐的式量": {
+      "en": "Identifying cations and anions and calculating a salt's formula mass"
+    },
+    "定性检验题先独立确认阴、阳离子，再用电荷守恒写化学式，最后计算式量。": {
+      "en": "Identify the cation and anion independently, then balance charges to write the formula and calculate the formula mass."
+    },
+    "- X is an anhydrous iron salt with one cation and one anion. Its solution gives a white precipitate with acidified barium chloride and an immediate brown precipitate with sodium hydroxide.": {
+      "cn": "- X 是一种仅含一种阳离子和一种阴离子的无水铁盐。其溶液与酸化的氯化钡溶液产生白色沉淀，与氢氧化钠溶液立即产生棕色沉淀。"
+    },
+    "- Iron has relative atomic mass 56 and atomic number 26.": {
+      "cn": "- 铁的相对原子质量为 56，原子序数为 26。"
+    },
+    "- What is the relative molar mass of X? Use $A_r$: C 12, N 14, O 16, S 32, Cl 35.5, Br 80.": {
+      "cn": "- X 的相对摩尔质量是多少？取 $A_r$：C 12、N 14、O 16、S 32、Cl 35.5、Br 80。"
+    },
+    "1. Acidified barium chloride giving a white precipitate identifies sulfate ions.": {
+      "cn": "1. 与酸化的氯化钡溶液产生白色沉淀，表明存在硫酸根离子。"
+    },
+    "2. A brown precipitate with sodium hydroxide identifies $\\mathrm{Fe^{3+}}$.": {
+      "cn": "2. 与氢氧化钠溶液产生棕色沉淀，表明存在 $\\mathrm{Fe^{3+}}$。"
+    },
+    "3. The salt is $\\mathrm{Fe_2(SO_4)_3}$ and $M_r=2(56)+3[32+4(16)]=400$, option H.": {
+      "cn": "3. 该盐为 $\\mathrm{Fe_2(SO_4)_3}$，且 $M_r=2(56)+3[32+4(16)]=400$，对应选项 H。"
+    },
+    "把棕色沉淀误判为 $\\mathrm{Fe^{2+}}$。": {
+      "en": "Misidentifying the brown precipitate as $\\mathrm{Fe^{2+}}$."
+    },
+    "写出 $\\mathrm{FeSO_4}$ 后未用电荷配平。": {
+      "en": "Failing to balance charges after writing $\\mathrm{FeSO_4}$."
+    },
+    "In the electrolysis of dilute sulfuric acid, hydrogen gas is formed at the negative electrode (cathode) and oxygen gas is formed at the positive electrode (anode).": {
+      "cn": "电解稀硫酸时，负极（阴极）产生氢气，正极（阳极）产生氧气。"
+    },
+    "If 100 g of hydrogen gas is formed in the electrolysis of dilute sulfuric acid, what mass of oxygen gas is also formed?": {
+      "cn": "如果电解稀硫酸产生了 100 g 氢气，同时会产生多少质量的氧气？"
+    },
+    "($A_r$ values: H = 1; O = 16)": {
+      "cn": "（$A_r$ 值：H = 1；O = 16）"
+    },
+    "水电解产物的摩尔比与质量换算": {
+      "en": "Mole ratios and mass conversions for products of water electrolysis"
+    },
+    "气体产物先由配平方程取摩尔比，再用各自分子量转质量；不要跨过摩尔这一步。": {
+      "en": "First use the balanced equation to obtain the mole ratio of the gases, then convert to masses using their molecular masses. Do not skip the mole calculation."
+    },
+    "- In electrolysis of dilute sulfuric acid, hydrogen forms at the cathode and oxygen at the anode.": {
+      "cn": "- 电解稀硫酸时，阴极产生氢气，阳极产生氧气。"
+    },
+    "- If 100 g of hydrogen gas is formed, what mass of oxygen gas is also formed? Use $A_r(\\mathrm{H})=1$, $A_r(\\mathrm{O})=16$.": {
+      "cn": "- 如果产生 100 g 氢气，同时会产生多少质量的氧气？取 $A_r(\\mathrm{H})=1$、$A_r(\\mathrm{O})=16$。"
+    },
+    "1. The gas ratio from $2\\mathrm{H_2O}\\rightarrow2\\mathrm{H_2}+\\mathrm{O_2}$ is $n(\\mathrm{H_2}):n(\\mathrm{O_2})=2:1$.": {
+      "cn": "1. 由 $2\\mathrm{H_2O}\\rightarrow2\\mathrm{H_2}+\\mathrm{O_2}$ 得气体的物质的量之比为 $n(\\mathrm{H_2}):n(\\mathrm{O_2})=2:1$。"
+    },
+    "2. 100 g $\\mathrm{H_2}$ is 50 mol, so oxygen is 25 mol.": {
+      "cn": "2. 100 g $\\mathrm{H_2}$ 为 50 mol，因此氧气为 25 mol。"
+    },
+    "3. Mass of oxygen is $25\\times32=800$ g, option D.": {
+      "cn": "3. 氧气质量为 $25\\times32=800$ g，对应选项 D。"
+    },
+    "把 2:1 摩尔比直接当作质量比。": {
+      "en": "Using the 2:1 mole ratio directly as the mass ratio."
+    },
+    "使用氧原子的 16 而不是 $\\mathrm{O_2}$ 的 32。": {
+      "en": "Using the atomic mass 16 for oxygen instead of the molecular mass 32 for $\\mathrm{O_2}$."
+    },
+    "0.005 mol of a chloride of element X was dissolved in water and then reacted with excess silver nitrate solution to form a precipitate of silver chloride, AgCl.": {
+      "cn": "将 0.005 mol 元素 X 的某种氯化物溶于水，再与过量硝酸银溶液反应，生成氯化银 AgCl 沉淀。"
+    },
+    "This precipitate is the only product of this reaction that contains chlorine.": {
+      "cn": "该沉淀是此反应中唯一含氯的产物。"
+    },
+    "After filtering, washing and drying, the mass of the precipitate was recorded to be 1.435 g.": {
+      "cn": "经过滤、洗涤和干燥，测得沉淀质量为 1.435 g。"
+    },
+    "Which of the following could be the formula of the chloride of X?": {
+      "cn": "以下哪一项可能是 X 的这种氯化物的化学式？"
+    },
+    "($M_r$ value: AgCl = 143.5)": {
+      "cn": "（$M_r$ 值：AgCl = 143.5）"
+    },
+    "沉淀质量反推化合物中氯离子计量数": {
+      "en": "Inferring the number of chloride ions per formula unit from precipitate mass"
+    },
+    "沉淀反推组成时先把沉淀质量化成物质的量，再利用一一对应离子关系求每个化学式单位的离子数。": {
+      "en": "Convert precipitate mass to moles, then use the one-to-one ion relationship to find the number of ions per formula unit."
+    },
+    "- 0.005 mol of a chloride of element X is reacted with excess silver nitrate. The only chlorine-containing product is AgCl.": {
+      "cn": "- 0.005 mol 元素 X 的某种氯化物与过量硝酸银反应，唯一含氯产物为 AgCl。"
+    },
+    "- After filtering, washing and drying, 1.435 g of AgCl is obtained.": {
+      "cn": "- 经过滤、洗涤和干燥，得到 1.435 g AgCl。"
+    },
+    "- Which could be the formula of the chloride? Use $M_r(\\mathrm{AgCl})=143.5$.": {
+      "cn": "- 该氯化物的化学式可能是哪一项？取 $M_r(\\mathrm{AgCl})=143.5$。"
+    },
+    "1. Moles of AgCl are $1.435/143.5=0.0100$ mol, equal to moles of chloride ions.": {
+      "cn": "1. AgCl 的物质的量为 $1.435/143.5=0.0100$ mol，等于氯离子的物质的量。"
+    },
+    "2. Each 0.005 mol of compound therefore supplies $0.0100/0.005=2$ chloride ions.": {
+      "cn": "2. 因此，每 0.005 mol 化合物提供的氯离子数按比值计算为 $0.0100/0.005=2$。"
+    },
+    "3. The formula is $\\mathrm{XCl_2}$, option D.": {
+      "cn": "3. 化学式为 $\\mathrm{XCl_2}$，对应选项 D。"
+    },
+    "把 AgCl 质量直接与原氯化物质量比较。": {
+      "cn": "把 AgCl 质量直接与原氯化物质量比较。",
+      "en": "Comparing the AgCl mass directly with the mass of the original chloride."
+    },
+    "忘记每摩尔 AgCl 对应一摩尔氯离子。": {
+      "cn": "忘记每摩尔 AgCl 对应一摩尔氯离子。",
+      "en": "Forgetting that one mole of AgCl corresponds to one mole of chloride ions."
+    },
+    "A chemical equation that represents the reaction of phosphorus with concentrated nitric acid is:": {
+      "cn": "表示磷与浓硝酸反应的化学方程式为："
+    },
+    "What is the value of the sum $w+x+y+z$?": {
+      "cn": "$w+x+y+z$ 的和是多少？"
+    },
+    "含多个含氮产物的代数配平": {
+      "en": "Algebraic balancing with multiple nitrogen-containing products"
+    },
+    "复杂配平用未知系数建立元素守恒方程；先处理只出现在少数物质中的元素，再解联立方程。": {
+      "en": "For complex equations, assign unknown coefficients and form element-balance equations. Start with elements occurring in fewer species, then solve the simultaneous equations."
+    },
+    "- A chemical equation representing the reaction of phosphorus with concentrated nitric acid is": {
+      "cn": "- 表示磷与浓硝酸反应的化学方程式为"
+    },
+    "- What is $w+x+y+z$?": {
+      "cn": "- $w+x+y+z$ 是多少？"
+    },
+    "1. Phosphorus balance gives $x=4$. Hydrogen balance gives $w+2=3x=12$, so $w=10$.": {
+      "cn": "1. 由磷元素守恒得 $x=4$，由氢元素守恒得 $w+2=3x=12$，因此 $w=10$。"
+    },
+    "2. Nitrogen gives $y+z=10$; oxygen gives $3w+1=4x+y+2z$, hence $y+2z=15$.": {
+      "cn": "2. 由氮元素守恒得 $y+z=10$；由氧元素守恒得 $3w+1=4x+y+2z$，因此 $y+2z=15$。"
+    },
+    "3. Thus $y=z=5$ and $w+x+y+z=10+4+5+5=24$, option A.": {
+      "cn": "3. 因此 $y=z=5$ 且 $w+x+y+z=10+4+5+5=24$，对应选项 A。"
+    },
+    "漏计左侧固定系数为 1 的水。": {
+      "en": "Overlooking the water on the left with its fixed coefficient of 1."
+    },
+    "只配平元素总数，未联立区分 NO 与 NO₂。": {
+      "cn": "只配平元素总数，未联立区分一氧化氮与二氧化氮。",
+      "en": "Balancing only the total element counts without solving simultaneously for NO and NO₂."
+    },
+    "A 2.40 g lump of magnesium was added to $500\\,\\mathrm{cm^3}$ of a $2.00\\,\\mathrm{mol\\,dm^{-3}}$ solution of HCl in a conical flask that was on an electronic balance. The neck of the flask was plugged with cotton wool, and the decrease in mass of the flask and its contents was recorded at regular intervals.": {
+      "cn": "将一块 2.40 g 的镁加入放在电子天平上的锥形瓶中，瓶内有 $500\\,\\mathrm{cm^3}$、浓度为 $2.00\\,\\mathrm{mol\\,dm^{-3}}$ 的盐酸。用棉花塞住瓶口，按固定时间间隔记录锥形瓶及其内容物的质量减小量。"
+    },
+    "The mass of the hydrogen released (equal to the mass loss recorded) was plotted against time. The result is line 1 on the graph.": {
+      "cn": "将释放的氢气质量（等于记录到的质量损失）对时间作图，得到图中的曲线 1。"
+    },
+    "Mass of hydrogen against time for line 1 and line 2.": {
+      "cn": "氢气质量随时间变化的曲线 1 和曲线 2。"
+    },
+    "Which of the following experiments performed under the same conditions would give line 2?": {
+      "cn": "在相同条件下进行以下哪项实验，会得到曲线 2？"
+    },
+    "($A_r$ value: Mg = 24.0)": {
+      "cn": "（$A_r$ 值：Mg = 24.0）"
+    },
+    "mass of": {
+      "cn": "质量"
+    },
+    "hydrogen": {
+      "cn": "氢气"
+    },
+    "line 2": {
+      "cn": "曲线 2"
+    },
+    "line 1": {
+      "cn": "曲线 1"
+    },
+    "time": {
+      "cn": "时间"
+    },
+    "a 2.40 g lump of magnesium added to 500 cm³ of 2.00 mol dm⁻³ H₂SO₄": {
+      "cn": "将一块 2.40 g 的镁加入 500 cm³、2.00 mol dm⁻³ 的硫酸"
+    },
+    "2.40 g of magnesium powder added to 500 cm³ of 2.00 mol dm⁻³ HCl": {
+      "cn": "将 2.40 g 镁粉加入 500 cm³、2.00 mol dm⁻³ 的盐酸"
+    },
+    "a 2.40 g lump of magnesium added to 1000 cm³ of 2.00 mol dm⁻³ HCl": {
+      "cn": "将一块 2.40 g 的镁加入 1000 cm³、2.00 mol dm⁻³ 的盐酸"
+    },
+    "a 4.80 g lump of magnesium added to 500 cm³ of 2.00 mol dm⁻³ HCl": {
+      "cn": "将一块 4.80 g 的镁加入 500 cm³、2.00 mol dm⁻³ 的盐酸"
+    },
+    "4.80 g of magnesium powder added to 500 cm³ of 2.00 mol dm⁻³ HCl": {
+      "cn": "将 4.80 g 镁粉加入 500 cm³、2.00 mol dm⁻³ 的盐酸"
+    },
+    "速率曲线的初始斜率和最终产气量的联合判断": {
+      "en": "Using both the initial gradient and final gas yield of a reaction-rate curve"
+    },
+    "分析反应速率图时先分开读取两个信息：初始斜率由反应速率因素决定，最终平台由限量试剂的物质的量决定。本题还要用酸的物质的量确认 4.80 g 镁能够完全反应。": {
+      "en": "Read two features separately: the initial gradient depends on factors affecting reaction rate, while the final plateau depends on the amount of limiting reagent. Here, also calculate the acid amount to confirm that 4.80 g of magnesium can react completely."
+    },
+    "- Line 2 has a steeper initial gradient than line 1.": {
+      "cn": "- 曲线 2 的初始斜率比曲线 1 大。"
+    },
+    "- Line 2 reaches twice the final mass of hydrogen shown by line 1.": {
+      "cn": "- 曲线 2 最终达到的氢气质量是曲线 1 的两倍。"
+    },
+    "- The original experiment uses 2.40 g of magnesium with excess hydrochloric acid.": {
+      "cn": "- 原实验使用 2.40 g 镁和过量盐酸。"
+    },
+    "1. A steeper initial gradient requires a larger reaction rate, so magnesium powder is preferred to a lump because it has a larger surface area.": {
+      "cn": "1. 初始斜率更大意味着反应速率更快，因此应选表面积更大的镁粉，而不是镁块。"
+    },
+    "2. The final hydrogen mass is proportional to the amount of limiting magnesium. Doubling magnesium from 2.40 g to 4.80 g doubles the final amount of hydrogen.": {
+      "cn": "2. 最终氢气质量与限量试剂镁的物质的量成正比。将镁由 2.40 g 增至 4.80 g，会使最终氢气产量加倍。"
+    },
+    "3. The original 500 cm³ of 2.00 mol dm⁻³ HCl contains 1.00 mol HCl, enough to react with 0.20 mol Mg, so 4.80 g of magnesium can react completely.": {
+      "cn": "3. 原有的 500 cm³、2.00 mol dm⁻³ 盐酸含有 1.00 mol HCl，足以使 0.20 mol Mg 反应，因此 4.80 g 镁能够完全反应。"
+    },
+    "- E: 4.80 g of magnesium powder gives both the faster initial rate and twice the final hydrogen mass.": {
+      "cn": "- E：4.80 g 镁粉既能使初始反应更快，也能使最终氢气质量加倍。"
+    },
+    "- A–D: each misses either the required rate increase or the required doubling of the limiting magnesium.": {
+      "cn": "- A—D：均未同时满足初始反应速率增大与限量镁的用量加倍这两个条件。"
+    },
+    "只根据粉末反应更快判断选项，却没有核对曲线平台所代表的最终产气量。": {
+      "en": "Selecting an option solely because powder reacts faster, without checking the final gas yield represented by the plateau."
+    },
+    "只把镁的质量加倍，却忽略块状镁不能产生题图所示的更大初始斜率。": {
+      "en": "Doubling the magnesium mass but ignoring that a lump does not give the larger initial gradient required by the graph."
+    },
+    "A technician needs to separate three liquids (X, Y and Z) which have been accidentally mixed together. None of the liquids react with each other.": {
+      "cn": "一名技术人员需要分离意外混合在一起的三种液体 X、Y 和 Z。它们彼此不发生反应。"
+    },
+    "Boiling points and densities of liquids X, Y and Z.": {
+      "cn": "液体 X、Y 和 Z 的沸点与密度。"
+    },
+    "X and Z are miscible, but Y is immiscible with both X and Z.": {
+      "cn": "X 与 Z 互溶，但 Y 与 X、Z 都不互溶。"
+    },
+    "The technician uses a separating funnel to separate the upper and lower layers of the mixture.": {
+      "cn": "技术人员使用分液漏斗，将混合物的上、下两层分开。"
+    },
+    "What should the technician do next to maximise separation of the three liquids?": {
+      "cn": "接下来应如何操作，才能尽可能分离这三种液体？"
+    },
+    "Properties of liquids X, Y and Z": {
+      "cn": "液体 X、Y 和 Z 的性质"
+    },
+    "liquid": {
+      "cn": "液体"
+    },
+    "boiling point / °C": {
+      "cn": "沸点 / °C"
+    },
+    "density / g cm⁻³": {
+      "cn": "密度 / g cm⁻³"
+    },
+    "distil the lower layer at 51°C": {
+      "cn": "在 51°C 蒸馏下层液体"
+    },
+    "distil the lower layer at 65°C": {
+      "cn": "在 65°C 蒸馏下层液体"
+    },
+    "distil the lower layer at 100°C": {
+      "cn": "在 100°C 蒸馏下层液体"
+    },
+    "distil the upper layer at 51°C": {
+      "cn": "在 51°C 蒸馏上层液体"
+    },
+    "distil the upper layer at 65°C": {
+      "cn": "在 65°C 蒸馏上层液体"
+    },
+    "distil the upper layer at 100°C": {
+      "cn": "在 100°C 蒸馏上层液体"
+    },
+    "密度判层、互溶性与蒸馏温度选择": {
+      "en": "Using density to identify layers, miscibility and the choice of distillation temperature"
+    },
+    "混合物分离先用互溶性确定每层组成，再用密度定上下；只对仍含多种液体的层选择合适蒸馏温度。": {
+      "en": "Use miscibility to establish each layer's composition, then density to identify the upper and lower layers. Distil only the layer that still contains a mixture, at an appropriate temperature."
+    },
+    "- Liquids X, Y and Z have boiling points 65°C, 51°C and 100°C, and densities 0.79, 0.68 and $1.00\\,\\mathrm{g\\,cm^{-3}}$, respectively.": {
+      "cn": "- 液体 X、Y 和 Z 的沸点依次为 65°C、51°C 和 100°C，密度依次为 0.79、0.68 和 $1.00\\,\\mathrm{g\\,cm^{-3}}$。"
+    },
+    "- X and Z are miscible; Y is immiscible with both. A separating funnel has separated the upper and lower layers.": {
+      "cn": "- X 与 Z 互溶；Y 与两者均不互溶。已用分液漏斗将上、下两层分开。"
+    },
+    "- What should be done next to maximise separation?": {
+      "cn": "- 接下来应如何操作，以尽可能分离各液体？"
+    },
+    "1. Y is the least dense and immiscible, so it is the upper layer on its own.": {
+      "cn": "1. Y 的密度最小，且与其他液体不互溶，因此 Y 单独构成上层。"
+    },
+    "2. The lower layer contains miscible X and Z.": {
+      "cn": "2. 下层含有互溶的 X 和 Z。"
+    },
+    "3. Distilling the lower layer at X's lower boiling point, 65°C, separates X from Z; option B.": {
+      "cn": "3. 在 X 的较低沸点 65°C 蒸馏下层，可将 X 与 Z 分开，故选项 B 正确。"
+    },
+    "看到 Y 沸点最低就蒸馏上层，尽管上层已经是纯 Y。": {
+      "en": "Distilling the upper layer because Y has the lowest boiling point, even though that layer is already pure Y."
+    },
+    "忽略密度，错判上下层。": {
+      "en": "Ignoring density and identifying the layers incorrectly."
+    },
+    "In each of the following procedures an excess of the metal is added to $1.0\\,\\mathrm{dm^3}$ of a $1.0\\,\\mathrm{mol\\,dm^{-3}}$ solution of the acid.": {
+      "cn": "以下每个实验中，均将过量金属加入体积为 $1.0\\,\\mathrm{dm^3}$、浓度为 $1.0\\,\\mathrm{mol\\,dm^{-3}}$ 的酸溶液。"
+    },
+    "  copper added to sulfuric acid": {
+      "cn": "  将铜加入硫酸"
+    },
+    "  iron added to hydrochloric acid": {
+      "cn": "  将铁加入盐酸"
+    },
+    "  magnesium added to sulfuric acid": {
+      "cn": "  将镁加入硫酸"
+    },
+    "  zinc added to hydrochloric acid": {
+      "cn": "  将锌加入盐酸"
+    },
+    "Which row in the following table identifies combinations of metal and acid that will react and produce the largest, and the smallest, theoretical mass of anhydrous salt?": {
+      "cn": "下表哪一行正确指出了能发生反应、且分别产生最大与最小理论质量无水盐的金属和酸的组合？"
+    },
+    "($M_r$ values: $\\mathrm{CuSO_4}=160$; $\\mathrm{FeCl_2}=127$; $\\mathrm{MgSO_4}=120$; $\\mathrm{ZnCl_2}=136$)": {
+      "cn": "（$M_r$ 值：$\\mathrm{CuSO_4}=160$；$\\mathrm{FeCl_2}=127$；$\\mathrm{MgSO_4}=120$；$\\mathrm{ZnCl_2}=136$）"
+    },
+    "Original table of reactions producing the largest and smallest masses of salt.": {
+      "cn": "列出产生最大和最小盐质量的反应的原题表格。"
+    },
+    "Largest and smallest theoretical masses of salt": {
+      "cn": "无水盐的最大与最小理论质量"
+    },
+    "reaction that produces": {
+      "cn": "产生以下结果的反应"
+    },
+    "the largest mass of salt": {
+      "cn": "最大盐质量"
+    },
+    "the smallest mass of salt": {
+      "cn": "最小盐质量"
+    },
+    "Cu and H₂SO₄": {
+      "cn": "铜和硫酸"
+    },
+    "Fe and HCl": {
+      "cn": "铁和盐酸"
+    },
+    "Mg and H₂SO₄": {
+      "cn": "镁和硫酸"
+    },
+    "Zn and HCl": {
+      "cn": "锌和盐酸"
+    },
+    "largest: Cu and H₂SO₄; smallest: Fe and HCl": {
+      "cn": "最大：铜和硫酸；最小：铁和盐酸"
+    },
+    "largest: Cu and H₂SO₄; smallest: Mg and H₂SO₄": {
+      "cn": "最大：铜和硫酸；最小：镁和硫酸"
+    },
+    "largest: Fe and HCl; smallest: Zn and HCl": {
+      "cn": "最大：铁和盐酸；最小：锌和盐酸"
+    },
+    "largest: Mg and H₂SO₄; smallest: Fe and HCl": {
+      "cn": "最大：镁和硫酸；最小：铁和盐酸"
+    },
+    "largest: Mg and H₂SO₄; smallest: Zn and HCl": {
+      "cn": "最大：镁和硫酸；最小：锌和盐酸"
+    },
+    "largest: Zn and HCl; smallest: Mg and H₂SO₄": {
+      "cn": "最大：锌和盐酸；最小：镁和硫酸"
+    },
+    "酸为限量试剂时不同计量比的盐质量比较": {
+      "en": "Comparing salt masses with an acid as the limiting reagent and different stoichiometric ratios"
+    },
+    "理论产量比较必须先找限量试剂并按方程求盐的摩尔数，最后才乘相对式量。": {
+      "en": "First identify the limiting reagent and calculate the moles of salt from the equation. Only then multiply by the relative formula mass to compare theoretical yields."
+    },
+    "- An excess of metal is added to $1.0\\,\\mathrm{dm^3}$ of a $1.0\\,\\mathrm{mol\\,dm^{-3}}$ acid solution in each procedure: Cu + H₂SO₄, Fe + HCl, Mg + H₂SO₄, Zn + HCl.": {
+      "cn": "- 每次均将过量金属加入 $1.0\\,\\mathrm{dm^3}$、浓度为 $1.0\\,\\mathrm{mol\\,dm^{-3}}$ 的酸溶液，组合分别为：铜与硫酸、铁与盐酸、镁与硫酸、锌与盐酸。"
+    },
+    "- Which row gives the reacting combinations producing the largest and smallest theoretical masses of anhydrous salt?": {
+      "cn": "- 哪一行给出了能发生反应、且分别产生最大与最小理论质量无水盐的组合？"
+    },
+    "- Use $M_r$: CuSO₄ 160, FeCl₂ 127, MgSO₄ 120, ZnCl₂ 136.": {
+      "cn": "- 取 $M_r$：CuSO₄ 160、FeCl₂ 127、MgSO₄ 120、ZnCl₂ 136。"
+    },
+    "1. Copper does not react with dilute sulfuric acid, so exclude those rows.": {
+      "cn": "1. 铜不与稀硫酸反应，因此排除相关选项。"
+    },
+    "2. One mole H₂SO₄ forms one mole MgSO₄: mass 120 g. One mole HCl forms only 0.5 mol FeCl₂ or ZnCl₂: masses 63.5 g and 68 g.": {
+      "cn": "2. 1 mol H₂SO₄ 生成 1 mol MgSO₄，质量为 120 g；1 mol HCl 只能生成 0.5 mol FeCl₂ 或 ZnCl₂，质量分别为 63.5 g 和 68 g。"
+    },
+    "3. Largest is MgSO₄ and smallest is FeCl₂, option D.": {
+      "cn": "3. 最大的是 MgSO₄，最小的是 FeCl₂，对应选项 D。"
+    },
+    "只比较盐的相对式量，忽略 HCl 的 2:1 计量比。": {
+      "cn": "只比较盐的相对式量，忽略盐酸反应中的 2:1 计量比。",
+      "en": "Comparing only relative formula masses and overlooking the 2:1 stoichiometric ratio for HCl."
+    },
+    "认为铜能置换稀硫酸中的氢。": {
+      "en": "Assuming copper displaces hydrogen from dilute sulfuric acid."
+    },
+    "3.4 g of an impure sample of silicon tetrachloride is reacted with water. The mixture is then filtered and the resulting solution made up to $250\\,\\mathrm{cm^3}$.": {
+      "cn": "将 3.4 g 不纯的四氯化硅样品与水反应，过滤后将所得溶液定容至 $250\\,\\mathrm{cm^3}$。"
+    },
+    "$12.5\\,\\mathrm{cm^3}$ of this solution is neutralised exactly by $20.0\\,\\mathrm{cm^3}$ of $0.100\\,\\mathrm{mol\\,dm^{-3}}$ sodium hydroxide.": {
+      "cn": "取其中 $12.5\\,\\mathrm{cm^3}$ 溶液，恰好被体积为 $20.0\\,\\mathrm{cm^3}$、浓度为 $0.100\\,\\mathrm{mol\\,dm^{-3}}$ 的氢氧化钠溶液中和。"
+    },
+    "What is the percentage purity of the silicon tetrachloride?": {
+      "cn": "四氯化硅的纯度百分比是多少？"
+    },
+    "($M_r$ value: $\\mathrm{SiCl_4}=170$. Assume that the impurity does not react.)": {
+      "cn": "（$M_r$ 值：$\\mathrm{SiCl_4}=170$。假设杂质不参与反应。）"
+    },
+    "分取滴定、总体放大与纯度计算": {
+      "en": "Aliquot titration, scaling to the full solution and percentage purity"
+    },
+    "分取滴定固定链条：滴定剂摩尔数→分取样 HCl→总体倍数→原物质摩尔数→质量百分比。": {
+      "cn": "分取滴定按固定链条计算：滴定剂物质的量→分取样中氯化氢的物质的量→放大至总体→原物质的物质的量→质量百分比。",
+      "en": "Follow this chain for an aliquot titration: moles of titrant → moles of HCl in the aliquot → scale to the full solution → moles of the original compound → percentage by mass."
+    },
+    "- 3.4 g of an impure silicon tetrachloride sample reacts with water. After filtration the solution is made up to 250 cm³.": {
+      "cn": "- 将 3.4 g 不纯的四氯化硅样品与水反应，过滤后将溶液定容至 250 cm³。"
+    },
+    "- A 12.5 cm³ aliquot is neutralised by 20.0 cm³ of $0.100\\,\\mathrm{mol\\,dm^{-3}}$ NaOH. What is the percentage purity? Use $M_r(\\mathrm{SiCl_4})=170$.": {
+      "cn": "- 取 12.5 cm³ 溶液，用 20.0 cm³、浓度为 $0.100\\,\\mathrm{mol\\,dm^{-3}}$ 的氢氧化钠溶液恰好中和。纯度百分比是多少？取 $M_r(\\mathrm{SiCl_4})=170$。"
+    },
+    "1. The aliquot contains $0.0200\\times0.100=0.00200$ mol HCl.": {
+      "cn": "1. 分取的溶液中含有 $0.0200\\times0.100=0.00200$ mol HCl。"
+    },
+    "2. The full 250 cm³ contains 20 times this, 0.0400 mol HCl, corresponding to 0.0100 mol SiCl₄.": {
+      "cn": "2. 全部 250 cm³ 溶液中含有其 20 倍，即 0.0400 mol HCl，对应 0.0100 mol SiCl₄。"
+    },
+    "3. Pure SiCl₄ mass is $0.0100\\times170=1.70$ g, so purity is $1.70/3.4=50\\%$, option E.": {
+      "cn": "3. 纯 SiCl₄ 的质量为 $0.0100\\times170=1.70$ g，因此纯度为 $1.70/3.4=50\\%$，对应选项 E。"
+    },
+    "忘记从 12.5 cm³ 放大到 250 cm³。": {
+      "cn": "忘记从 12.5 cm³ 放大到 250 cm³。",
+      "en": "Forgetting to scale from the 12.5 cm³ aliquot to the full 250 cm³."
+    },
+    "忽略每 1 mol SiCl₄ 生成 4 mol HCl。": {
+      "cn": "忽略每 1 mol SiCl₄ 生成 4 mol HCl。",
+      "en": "Overlooking that 1 mol SiCl₄ produces 4 mol HCl."
+    },
+    "The Haber process is represented by the following chemical equation:": {
+      "cn": "哈伯法可用以下化学方程式表示："
+    },
+    "What is the overall enthalpy change for the reaction?": {
+      "cn": "该反应的总焓变是多少？"
+    },
+    "(Bond enthalpies: $\\mathrm{N\\equiv N}=945\\,\\mathrm{kJ\\,mol^{-1}}$; $\\mathrm{H-H}=435\\,\\mathrm{kJ\\,mol^{-1}}$; $\\mathrm{N-H}=390\\,\\mathrm{kJ\\,mol^{-1}}$)": {
+      "cn": "（键焓：$\\mathrm{N\\equiv N}=945\\,\\mathrm{kJ\\,mol^{-1}}$；$\\mathrm{H-H}=435\\,\\mathrm{kJ\\,mol^{-1}}$；$\\mathrm{N-H}=390\\,\\mathrm{kJ\\,mol^{-1}}$）"
+    },
+    "键能法计算反应焓变": {
+      "en": "Calculating reaction enthalpy from bond enthalpies"
+    },
+    "键能法先在配平方程层面数键：断键吸能、成键放能，统一使用 $\\Delta H=\\sum E_\\text{broken}-\\sum E_\\text{formed}$。": {
+      "en": "Count bonds using the balanced equation. Breaking bonds absorbs energy and forming bonds releases it; consistently use $\\Delta H=\\sum E_\\text{broken}-\\sum E_\\text{formed}$."
+    },
+    "- The Haber process is $\\mathrm{N_2+3H_2\\rightarrow2NH_3}$.": {
+      "cn": "- 哈伯法的反应为 $\\mathrm{N_2+3H_2\\rightarrow2NH_3}$。"
+    },
+    "- What is the overall enthalpy change? Bond enthalpies: N≡N 945, H-H 435, N-H 390 $\\mathrm{kJ\\,mol^{-1}}$.": {
+      "cn": "- 总焓变是多少？键焓：N≡N 为 945，H—H 为 435，N—H 为 390 $\\mathrm{kJ\\,mol^{-1}}$。"
+    },
+    "1. Bonds broken: one N≡N and three H-H, total $945+3(435)=2250$ kJ mol⁻¹.": {
+      "cn": "1. 断裂一个 N≡N 键和三个 H—H 键，共需 $945+3(435)=2250$ kJ mol⁻¹。"
+    },
+    "2. Bonds formed: six N-H bonds in two NH₃, total $6(390)=2340$ kJ mol⁻¹.": {
+      "cn": "2. 形成的键为两个 NH₃ 中共六个 N—H 键，总键焓为 $6(390)=2340$ kJ mol⁻¹。"
+    },
+    "3. $\\Delta H=\\text{broken}-\\text{formed}=2250-2340=-90\\,\\mathrm{kJ\\,mol^{-1}}$, option B.": {
+      "cn": "3. $\\Delta H=\\text{broken}-\\text{formed}=2250-2340=-90\\,\\mathrm{kJ\\,mol^{-1}}$，对应选项 B。"
+    },
+    "每个 NH₃ 只计一个 N-H 键。": {
+      "cn": "每个 NH₃ 只计一个 N—H 键。",
+      "en": "Counting only one N-H bond in each NH₃ molecule."
+    },
+    "用形成键能减断键能，符号反向。": {
+      "en": "Subtracting bonds broken from bonds formed and reversing the sign."
+    },
+    "The diagram shows the electrolysis of molten lead(II) bromide, $\\mathrm{PbBr_2}$, using graphite electrodes to separate the compound into its elements.": {
+      "cn": "图示为使用石墨电极电解熔融溴化铅(II) $\\mathrm{PbBr_2}$，将该化合物分解为组成元素。"
+    },
+    "Electrolysis of molten lead(II) bromide using graphite electrodes.": {
+      "cn": "使用石墨电极电解熔融溴化铅(II)。"
+    },
+    "Which of the following statements about this electrolysis is/are correct?": {
+      "cn": "下列关于该电解过程的陈述，哪些正确？"
+    },
+    "  1  Lead is formed at the negative electrode.": {
+      "cn": "  1  铅在负极生成。"
+    },
+    "  2  Electrons flow through the external circuit away from the positive electrode towards the negative electrode.": {
+      "cn": "  2  电子经外电路从正极流出，流向负极。"
+    },
+    "  3  Bromine molecules and lead are produced in a $2:1$ molar ratio.": {
+      "cn": "  3  生成的溴分子与铅的物质的量之比为 $2:1$。"
+    },
+    "Electrolysis of molten lead bromide with graphite electrodes.": {
+      "cn": "使用石墨电极电解熔融溴化铅。"
+    },
+    "熔融盐电解的电极产物、电子流和产物计量": {
+      "en": "Electrode products, electron flow and product stoichiometry in molten-salt electrolysis"
+    },
+    "熔融盐电解先写两条半方程，再相加得到产物摩尔比；同时区分电子在外电路与离子在电解质中的移动。": {
+      "en": "First write both half-equations, then add them to obtain the product mole ratio. Distinguish electron movement in the external circuit from ion movement in the electrolyte."
+    },
+    "- The diagram shows electrolysis of molten lead(II) bromide using graphite electrodes.": {
+      "cn": "- 图示为使用石墨电极电解熔融溴化铅(II)。"
+    },
+    "- 1. Lead is formed at the negative electrode.  2. Electrons flow through the external circuit away from the positive electrode towards the negative electrode.  3. Bromine molecules and lead are produced in a 2:1 molar ratio.": {
+      "cn": "- 1. 铅在负极生成。2. 电子经外电路从正极流出，流向负极。3. 生成的溴分子与铅的物质的量之比为 2:1。"
+    },
+    "1. $\\mathrm{Pb^{2+}}$ is reduced at the negative cathode, so statement 1 is true.": {
+      "cn": "1. $\\mathrm{Pb^{2+}}$ 在负的阴极被还原，因此陈述 1 正确。"
+    },
+    "2. Electrons are removed at the positive electrode and supplied through the external circuit to the negative electrode, so statement 2 is true.": {
+      "cn": "2. 正极处的电子被移走，并通过外电路向负极供给电子，因此陈述 2 正确。"
+    },
+    "3. Overall $\\mathrm{PbBr_2\\rightarrow Pb+Br_2}$ gives a 1:1 molar ratio, so statement 3 is false. Option E.": {
+      "cn": "3. 总反应 $\\mathrm{PbBr_2\\rightarrow Pb+Br_2}$ 给出的物质的量之比为 1:1，因此陈述 3 错误，对应选项 E。"
+    },
+    "把正电荷离子吸引到正极。": {
+      "en": "Assuming positively charged ions are attracted to the positive electrode."
+    },
+    "从两个 Br⁻ 误推得 Br₂ 与 Pb 为 2:1。": {
+      "cn": "由两个溴离子错误推得溴分子与铅的物质的量之比为 2:1。",
+      "en": "Inferring a 2:1 Br₂-to-Pb ratio from the involvement of two Br⁻ ions."
+    },
+    "Which of the following statements is/are correct for both bacterial cells and sperm cells?": {
+      "cn": "下列哪些陈述对细菌细胞和精子细胞都正确？"
+    },
+    "  1  The cell can divide.": {
+      "cn": "  1  该细胞能够分裂。"
+    },
+    "  2  The cell contains DNA.": {
+      "cn": "  2  该细胞含有 DNA。"
+    },
+    "  3  The cell has a cell wall.": {
+      "cn": "  3  该细胞具有细胞壁。"
+    },
+    "  4  The cell has a nucleus.": {
+      "cn": "  4  该细胞具有细胞核。"
+    },
+    "  5  The cell can carry out respiration.": {
+      "cn": "  5  该细胞能够进行呼吸作用。"
+    },
+    "4 only": {
+      "cn": "仅 4"
+    },
+    "2 and 5 only": {
+      "cn": "仅 2 和 5"
+    },
+    "3 and 4 only": {
+      "cn": "仅 3 和 4"
+    },
+    "3 and 5 only": {
+      "cn": "仅 3 和 5"
+    },
+    "1, 2 and 5 only": {
+      "cn": "仅 1、2 和 5"
+    },
+    "1, 3 and 4 only": {
+      "cn": "仅 1、3 和 4"
+    },
+    "原核细胞与精子细胞的共同结构和功能": {
+      "en": "Structures and functions shared by prokaryotic cells and sperm cells"
+    },
+    "比较细胞时按结构和功能逐项建表，特别区分“有 DNA”和“有细胞核”并非同义。": {
+      "cn": "比较细胞时，按结构与功能逐项核对，尤其要区分“含有 DNA”与“具有细胞核”。",
+      "en": "Compare cell structures and functions item by item. In particular, containing DNA does not mean having a nucleus."
+    },
+    "- Which statements are correct for both bacterial cells and sperm cells?": {
+      "cn": "- 哪些陈述对细菌细胞和精子细胞都正确？"
+    },
+    "- 1. The cell can divide.  2. The cell contains DNA.  3. The cell has a cell wall.  4. The cell has a nucleus.  5. The cell can carry out respiration.": {
+      "cn": "- 1. 细胞能够分裂。2. 细胞含有 DNA。3. 细胞具有细胞壁。4. 细胞具有细胞核。5. 细胞能够进行呼吸作用。"
+    },
+    "1. Both cells contain DNA and can respire, so statements 2 and 5 are true.": {
+      "cn": "1. 两种细胞都含有 DNA，也都能够进行呼吸作用，因此陈述 2 和 5 正确。"
+    },
+    "2. A sperm cell cannot divide; it has no cell wall, while a bacterium has no nucleus.": {
+      "cn": "2. 精子细胞不能分裂，也没有细胞壁；细菌没有细胞核。"
+    },
+    "3. Therefore only 2 and 5 are common, option D.": {
+      "cn": "3. 因此两者仅共同满足 2 和 5，对应选项 D。"
+    },
+    "把细菌的 DNA 区域称为细胞核。": {
+      "cn": "把细菌中的 DNA 所在区域称为细胞核。",
+      "en": "Calling the DNA-containing region of a bacterium a nucleus."
+    },
+    "认为精子能像一般体细胞一样分裂。": {
+      "en": "Assuming sperm cells can divide like ordinary somatic cells."
+    },
+    "Which one of the following statements about cells or tissues is correct?": {
+      "cn": "下列关于细胞或组织的陈述，哪一项正确？"
+    },
+    "Any adult stem cells can naturally give rise to all tissue.": {
+      "cn": "任何成体干细胞在自然条件下都能分化形成所有组织。"
+    },
+    "Endocrine glands secrete enzymes into the bloodstream.": {
+      "cn": "内分泌腺向血液中分泌酶。"
+    },
+    "Embryonic stem cells divide by meiosis to form all cell types.": {
+      "cn": "胚胎干细胞通过减数分裂形成所有细胞类型。"
+    },
+    "Receptor cells send chemical impulses along neurones.": {
+      "cn": "感受器细胞沿神经元发送化学冲动。"
+    },
+    "The stomach wall contains a tissue that enables movement of food.": {
+      "cn": "胃壁中含有一种能够推动食物运动的组织。"
+    },
+    "细胞分化、内分泌和组织功能的基本辨析": {
+      "en": "Basic distinctions in cell differentiation, endocrine secretion and tissue function"
+    },
+    "细胞与组织陈述题逐一核对术语：干细胞潜能、mitosis/meiosis、hormone/enzyme、electrical/chemical signal。": {
+      "cn": "逐项核对细胞与组织陈述中的术语：干细胞分化潜能、有丝分裂与减数分裂、激素与酶、电信号与化学信号。",
+      "en": "Check the terminology in each statement: stem-cell potency, mitosis versus meiosis, hormones versus enzymes, and electrical versus chemical signals."
+    },
+    "- Which statement about cells or tissues is correct?": {
+      "cn": "- 哪一项关于细胞或组织的陈述正确？"
+    },
+    "1. The stomach wall contains muscle tissue whose contraction moves food, so E is correct.": {
+      "cn": "1. 胃壁含有肌肉组织，其收缩能够推动食物运动，因此 E 正确。"
+    },
+    "2. Adult stem cells are not all pluripotent; endocrine glands secrete hormones, and embryonic stem cells divide by mitosis.": {
+      "cn": "2. 成体干细胞并非都具有多能性；内分泌腺分泌激素；胚胎干细胞通过有丝分裂增殖。"
+    },
+    "3. Nerve impulses are electrical along neurones rather than chemical throughout, eliminating D.": {
+      "cn": "3. 沿神经元传导的神经冲动是电信号，并非全程为化学信号，因此排除 D。"
+    },
+    "把 hormone 与 enzyme 混淆。": {
+      "cn": "混淆激素与酶。",
+      "en": "Confusing hormones with enzymes."
+    },
+    "把有丝分裂与减数分裂混淆。": {
+      "en": "Confusing mitosis with meiosis."
+    },
+    "The diagram represents a section of DNA.": {
+      "cn": "图中表示 DNA 的一部分。"
+    },
+    "DNA diagram with components labelled 1, 2 and 3.": {
+      "cn": "标有 1、2 和 3 的 DNA 结构图。"
+    },
+    "What do the parts labelled 1, 2 and 3 represent?": {
+      "cn": "标为 1、2 和 3 的部分分别代表什么？"
+    },
+    "Original answer table for DNA components 1, 2 and 3.": {
+      "cn": "DNA 组成部分 1、2 和 3 的原题答案表。"
+    },
+    "DNA component table": {
+      "cn": "DNA 组成部分表"
+    },
+    "1 and 2": {
+      "cn": "1 和 2"
+    },
+    "and 3": {
+      "cn": "和 3"
+    },
+    "base": {
+      "cn": "碱基"
+    },
+    "phosphate": {
+      "cn": "磷酸基团"
+    },
+    "glycerol": {
+      "cn": "甘油"
+    },
+    "gene": {
+      "cn": "基因"
+    },
+    "sugar": {
+      "cn": "糖"
+    },
+    "amino acid": {
+      "cn": "氨基酸"
+    },
+    "nucleotide": {
+      "cn": "核苷酸"
+    },
+    "DNA strand": {
+      "cn": "DNA 链"
+    },
+    "fatty acid": {
+      "cn": "脂肪酸"
+    },
+    "1: base; 2: phosphate; 3: glycerol; together: gene": {
+      "cn": "1：碱基；2：磷酸基团；3：甘油；三者合为：基因"
+    },
+    "1: base; 2: sugar; 3: amino acid; together: gene": {
+      "cn": "1：碱基；2：糖；3：氨基酸；三者合为：基因"
+    },
+    "1: phosphate; 2: sugar; 3: base; together: nucleotide": {
+      "cn": "1：磷酸基团；2：糖；3：碱基；三者合为：核苷酸"
+    },
+    "1: phosphate; 2: sugar; 3: base; together: DNA strand": {
+      "cn": "1：磷酸基团；2：糖；3：碱基；三者合为：DNA 链"
+    },
+    "1: sugar; 2: phosphate; 3: base; together: nucleotide": {
+      "cn": "1：糖；2：磷酸基团；3：碱基；三者合为：核苷酸"
+    },
+    "1: sugar; 2: phosphate; 3: fatty acid; together: DNA strand": {
+      "cn": "1：糖；2：磷酸基团；3：脂肪酸；三者合为：DNA 链"
+    },
+    "DNA 核苷酸的磷酸、糖和碱基组成": {
+      "cn": "DNA 核苷酸的磷酸基团、糖和碱基组成",
+      "en": "The phosphate, sugar and base components of a DNA nucleotide"
+    },
+    "熟悉 DNA 示意图符号：phosphate–sugar 构成骨架，base 连在 sugar 上；三者合称 nucleotide。": {
+      "cn": "熟悉 DNA 示意图的符号：磷酸基团和糖构成骨架，碱基连接在糖上，三者合称核苷酸。",
+      "en": "In DNA diagrams, phosphate and sugar form the backbone, and a base attaches to the sugar. These three components together form a nucleotide."
+    },
+    "- The diagram represents a section of DNA.": {
+      "cn": "- 图中表示 DNA 的一部分。"
+    },
+    "- What do the parts labelled 1, 2 and 3 represent, and what do 1, 2 and 3 together form?": {
+      "cn": "- 标为 1、2 和 3 的部分分别是什么？三者合在一起构成什么？"
+    },
+    "1. In the standard representation, the circle is phosphate, the pentagon is sugar and the rectangle is a base.": {
+      "cn": "1. 在常见示意图中，圆形代表磷酸基团，五边形代表糖，矩形代表碱基。"
+    },
+    "2. Labels 1, 2 and 3 therefore identify phosphate, sugar and base.": {
+      "cn": "2. 因此，标号 1、2 和 3 依次代表磷酸基团、糖和碱基。"
+    },
+    "3. These three components together form one nucleotide, option C.": {
+      "cn": "3. 这三个部分合在一起构成一个核苷酸，对应选项 C。"
+    },
+    "把糖和磷酸的图形符号对调。": {
+      "en": "Swapping the diagram symbols for sugar and phosphate."
+    },
+    "把单个核苷酸称为一条 DNA 链或一个基因。": {
+      "cn": "把单个核苷酸称为一条 DNA 链或一个基因。",
+      "en": "Calling a single nucleotide a DNA strand or a gene."
+    },
+    "Using the information in the table, which animal (A–F) is most at risk of extinction?": {
+      "cn": "根据表中信息，哪种动物（A—F）的灭绝风险最大？"
+    },
+    "Table of geographic range, habitat tolerance and population size for animals A to F.": {
+      "cn": "动物 A 至 F 的地理分布范围、栖息地耐受范围及种群大小表。"
+    },
+    "Extinction-risk data for animals A to F.": {
+      "cn": "动物 A 至 F 的灭绝风险数据。"
+    },
+    "Extinction risk data": {
+      "cn": "灭绝风险数据"
+    },
+    "animal": {
+      "cn": "动物"
+    },
+    "geographic range": {
+      "cn": "地理分布范围"
+    },
+    "habitat tolerance": {
+      "cn": "栖息地耐受范围"
+    },
+    "population size": {
+      "cn": "种群大小"
+    },
+    "restricted": {
+      "cn": "有限"
+    },
+    "broad": {
+      "cn": "宽"
+    },
+    "large": {
+      "cn": "大"
+    },
+    "extensive": {
+      "cn": "广泛"
+    },
+    "narrow": {
+      "cn": "窄"
+    },
+    "small": {
+      "cn": "小"
+    },
+    "Animal A — restricted range; broad habitat tolerance; large population": {
+      "cn": "动物 A——分布范围有限；栖息地耐受范围宽；种群大"
+    },
+    "Animal B — extensive range; broad habitat tolerance; large population": {
+      "cn": "动物 B——分布范围广；栖息地耐受范围宽；种群大"
+    },
+    "Animal C — restricted range; narrow habitat tolerance; small population": {
+      "cn": "动物 C——分布范围有限；栖息地耐受范围窄；种群小"
+    },
+    "Animal D — extensive range; narrow habitat tolerance; small population": {
+      "cn": "动物 D——分布范围广；栖息地耐受范围窄；种群小"
+    },
+    "Animal E — restricted range; broad habitat tolerance; small population": {
+      "cn": "动物 E——分布范围有限；栖息地耐受范围宽；种群小"
+    },
+    "Animal F — extensive range; broad habitat tolerance; small population": {
+      "cn": "动物 F——分布范围广；栖息地耐受范围宽；种群小"
+    },
+    "由地理范围、栖息地耐受度和种群大小判断灭绝风险": {
+      "en": "Assessing extinction risk from geographic range, habitat tolerance and population size"
+    },
+    "生态风险判断把每个特征转换为风险方向；优先选择同时具备最多不利因素的组合。": {
+      "en": "Determine whether each feature increases or reduces ecological risk, then choose the combination with the most unfavourable factors."
+    },
+    "- Using the information in the table, which animal A-F is most at risk of extinction?": {
+      "cn": "- 根据表中信息，动物 A—F 中哪一种的灭绝风险最大？"
+    },
+    "- A: restricted range, broad tolerance, large population. B: extensive, broad, large. C: restricted, narrow, small. D: extensive, narrow, small. E: restricted, broad, small. F: extensive, broad, small.": {
+      "cn": "- A：分布范围有限、耐受范围宽、种群大。B：分布范围广、耐受范围宽、种群大。C：分布范围有限、耐受范围窄、种群小。D：分布范围广、耐受范围窄、种群小。E：分布范围有限、耐受范围宽、种群小。F：分布范围广、耐受范围宽、种群小。"
+    },
+    "1. Extinction risk is greatest with a restricted range, narrow habitat tolerance and small population.": {
+      "cn": "1. 分布范围有限、栖息地耐受范围窄且种群小时，灭绝风险最大。"
+    },
+    "2. Only animal C combines all three risk factors.": {
+      "cn": "2. 只有动物 C 同时具备这三个风险因素。"
+    },
+    "3. Therefore C is the most at risk, option C.": {
+      "cn": "3. 因此 C 的灭绝风险最大，对应选项 C。"
+    },
+    "只看种群大小而忽略范围和耐受度。": {
+      "en": "Considering only population size while ignoring range and tolerance."
+    },
+    "把 broad tolerance 误认为风险更高。": {
+      "cn": "把较宽的栖息地耐受范围误认为风险更高。",
+      "en": "Assuming broad habitat tolerance increases extinction risk."
+    },
+    "An ecologist used a $50\\,\\mathrm{cm}\\times50\\,\\mathrm{cm}$ square quadrat to estimate the number of meadow buttercups present in a field with an area of $50\\,\\mathrm{m^2}$. The quadrat was distributed randomly on ten occasions in the field and the number of buttercups counted in each quadrat.": {
+      "cn": "一名生态学家使用边长为 $50\\,\\mathrm{cm}\\times50\\,\\mathrm{cm}$ 的正方形样方，估算一块面积为 $50\\,\\mathrm{m^2}$ 的田地中草地毛茛的数量。在田地中随机放置样方十次，记录每个样方中的毛茛数。"
+    },
+    "Quatrat number and buttercup count for ten samples.": {
+      "cn": "十次取样的样方编号及毛茛数量。"
+    },
+    "How many buttercups were there estimated to be in the $50\\,\\mathrm{m^2}$ field?": {
+      "cn": "估计这块 $50\\,\\mathrm{m^2}$ 的田地中有多少株毛茛？"
+    },
+    "Quadrat counts": {
+      "cn": "样方计数"
+    },
+    "quadrat": {
+      "cn": "样方"
+    },
+    "number of buttercups": {
+      "cn": "毛茛数量"
+    },
+    "样方平均密度外推种群数量": {
+      "en": "Extrapolating a population from mean quadrat density"
+    },
+    "样方外推按“平均每样方→每平方米密度→总面积”三步，并先统一长度单位。": {
+      "en": "Use three steps: mean count per quadrat → density per square metre → total field area. First make the length units consistent."
+    },
+    "- A 50 cm × 50 cm quadrat was placed randomly ten times in a 50 m² field. The buttercup counts were 3, 10, 0, 4, 21, 19, 6, 11, 15 and 3.": {
+      "cn": "- 在一块 50 m² 的田地中随机放置 50 cm × 50 cm 的样方十次，毛茛计数依次为 3、10、0、4、21、19、6、11、15 和 3。"
+    },
+    "- How many buttercups were estimated to be in the field?": {
+      "cn": "- 估计田地中有多少株毛茛？"
+    },
+    "1. The total count is 92, so the mean is 9.2 plants per quadrat.": {
+      "cn": "1. 总计数为 92，因此平均每个样方有 9.2 株。"
+    },
+    "2. Each quadrat is $0.50\\times0.50=0.25\\,\\mathrm{m^2}$, giving density $9.2/0.25=36.8\\,\\mathrm{m^{-2}}$.": {
+      "cn": "2. 每个样方面积为 $0.50\\times0.50=0.25\\,\\mathrm{m^2}$，因此密度为 $9.2/0.25=36.8\\,\\mathrm{m^{-2}}$。"
+    },
+    "3. Estimated total is $36.8\\times50=1840$, option D.": {
+      "cn": "3. 估计总数为 $36.8\\times50=1840$，对应选项 D。"
+    },
+    "把 50 cm × 50 cm 误写为 0.5 m²。": {
+      "cn": "把 50 cm × 50 cm 误写为 0.5 m²。",
+      "en": "Incorrectly converting 50 cm × 50 cm to 0.5 m²."
+    },
+    "直接把十次总数乘田地面积。": {
+      "en": "Multiplying the total from all ten samples directly by the field area."
+    },
+    "The photomicrograph shows a section through the wall of a human bronchus, one of the tubes which carries air towards the lungs.": {
+      "cn": "显微照片显示了人体支气管壁的一个切面，支气管是将空气输送至肺部的管道之一。"
+    },
+    "A student studying this structure annotated the photomicrograph by describing the cells found in two different layers in the wall of the bronchus.": {
+      "cn": "一名学生研究这一结构，并在显微照片上标注了支气管壁中两个不同层次所含细胞的特征。"
+    },
+    "Annotated photomicrograph of two layers in the wall of a human bronchus.": {
+      "cn": "标注了人体支气管壁两个层次的显微照片。"
+    },
+    "The student used these observations to write some conclusions.": {
+      "cn": "该学生根据这些观察写下了一些结论。"
+    },
+    "Which of the following conclusions is/are correct?": {
+      "cn": "以下哪些结论正确？"
+    },
+    "  1  The two different layers are both tissues.": {
+      "cn": "  1  这两个不同的层次都是组织。"
+    },
+    "  2  The bronchus can be described as an organ.": {
+      "cn": "  2  支气管可以称为一个器官。"
+    },
+    "  3  Amino acids are found in the cytoplasm of cells in each layer.": {
+      "cn": "  3  两层细胞的细胞质中都存在氨基酸。"
+    },
+    "Annotated bronchus-wall photomicrograph converted to pure vector tones.": {
+      "cn": "转换为纯矢量明暗图形的支气管壁显微照片，附有标注。"
+    },
+    "组织、器官层级与蛋白质合成所需物质": {
+      "en": "Tissue and organ levels of organisation and the materials needed for protein synthesis"
+    },
+    "生命层级题从定义判断：tissue 是协同工作的细胞群，organ 由多种组织构成；蛋白质合成依赖细胞质中的氨基酸。": {
+      "cn": "依据定义判断生命结构层次：组织是协同发挥功能的细胞群；器官由多种组织构成；蛋白质合成需要细胞质中的氨基酸。",
+      "en": "Use definitions to distinguish levels of organisation: a tissue is a group of cells working together, and an organ comprises several tissues. Protein synthesis requires amino acids in the cytoplasm."
+    },
+    "- The photomicrograph shows a section through the wall of a human bronchus. Two annotations describe a single layer containing goblet cells and ciliated cells, and another layer made of similar cells that synthesise and secrete a protein.": {
+      "cn": "- 显微照片显示了人体支气管壁的切面。两处标注分别描述了含杯状细胞和纤毛细胞的单层结构，以及由形态相似、能合成并分泌某种蛋白质的细胞组成的另一层结构。"
+    },
+    "- Which conclusions are correct?": {
+      "cn": "- 哪些结论正确？"
+    },
+    "- 1. The two different layers are both tissues.  2. The bronchus can be described as an organ.  3. Amino acids are found in the cytoplasm of cells in each layer.": {
+      "cn": "- 1. 两个不同的层次都是组织。2. 支气管可称为器官。3. 每层细胞的细胞质中都存在氨基酸。"
+    },
+    "1. Each organised layer of cells performing a function is a tissue, so 1 is true.": {
+      "cn": "1. 每一层细胞都按一定方式组织并发挥功能，因此属于组织，陈述 1 正确。"
+    },
+    "2. The bronchus contains multiple tissues working together, so it is an organ; 2 is true.": {
+      "cn": "2. 支气管含有多种协同发挥作用的组织，因此属于器官，陈述 2 正确。"
+    },
+    "3. All living cells require amino acids in the cytoplasm for protein synthesis, so 3 is true. Option G.": {
+      "cn": "3. 所有活细胞进行蛋白质合成都需要细胞质中的氨基酸，因此陈述 3 正确，对应选项 G。"
+    },
+    "认为同一组织只能包含一种细胞类型。": {
+      "en": "Assuming a tissue can contain only one cell type."
+    },
+    "把器官限定为实心结构，排除支气管。": {
+      "en": "Restricting the term organ to solid structures and excluding the bronchus."
+    },
+    "A student carried out an investigation using the diffusion of a gas along a tube to model movement of gases in the air space of a leaf. An alkaline gas was released from a solution that evaporated from the cotton wool.": {
+      "cn": "一名学生利用气体沿管道扩散的实验，模拟气体在叶片内部气体空间中的运动。棉花中的溶液挥发，释放出一种碱性气体。"
+    },
+    "As the gas diffused, it caused damp litmus paper to change colour.": {
+      "cn": "气体扩散时，使湿润的石蕊试纸变色。"
+    },
+    "The time was recorded when each piece of litmus paper changed colour.": {
+      "cn": "记录每片石蕊试纸变色的时间。"
+    },
+    "The apparatus and a graph of the results are shown below.": {
+      "cn": "实验装置及结果图像如下。"
+    },
+    "Diffusion tube apparatus and graph of time against distance.": {
+      "cn": "气体扩散管装置及时间随距离变化的图像。"
+    },
+    "Which of the following statements about the investigation is/are correct?": {
+      "cn": "以下关于该实验的陈述，哪些正确？"
+    },
+    "  1  The dependent variable has been plotted on the $x$-axis.": {
+      "cn": "  1  因变量绘制在 $x$ 轴上。"
+    },
+    "  2  If diffusion of the gas was slower, the graph line would become steeper.": {
+      "cn": "  2  如果气体扩散更慢，图线会更陡。"
+    },
+    "  3  If a more concentrated solution was used in an identical set of apparatus, the data collected would result in a line on the graph below the points plotted for the original gas.": {
+      "cn": "  3  如果在相同装置中使用浓度更高的溶液，所得数据对应的图线会位于原气体数据点的下方。"
+    },
+    "Diffusion tube and time-distance graph.": {
+      "cn": "扩散管及时间—距离图像。"
+    },
+    "扩散实验中的变量、图线斜率和浓度影响": {
+      "en": "Variables, graph gradient and concentration effects in a diffusion experiment"
+    },
+    "实验图像先明确横轴自变量、纵轴因变量，再把“更快/更慢”翻译为同一距离所需时间的变化。": {
+      "en": "First identify the independent variable on the horizontal axis and the dependent variable on the vertical axis. Then translate faster or slower diffusion into the time needed to travel the same distance."
+    },
+    "- An alkaline gas diffused from cotton wool along a tube and changed damp litmus paper at 2 cm intervals. The time for each paper to change colour was plotted against distance.": {
+      "cn": "- 一种碱性气体从棉花处沿管道扩散，使每隔 2 cm 放置的湿润石蕊试纸变色。将各试纸变色所需时间对距离作图。"
+    },
+    "- 1. The dependent variable is on the x-axis.  2. Slower diffusion would make the line steeper.  3. A more concentrated source would give a line below the original points.": {
+      "cn": "- 1. 因变量在 x 轴上。2. 扩散更慢会使图线更陡。3. 气源浓度更高时，图线会位于原数据点下方。"
+    },
+    "1. Time is the dependent variable and is plotted on the y-axis, so statement 1 is false.": {
+      "cn": "1. 时间是因变量，绘制在 y 轴上，因此陈述 1 错误。"
+    },
+    "2. Slower diffusion means more time for the same distance, increasing the time/distance gradient; statement 2 is true.": {
+      "cn": "2. 扩散更慢意味着经过同一距离需要更长时间，时间与距离之比增大，故陈述 2 正确。"
+    },
+    "3. A more concentrated source reaches each position sooner, so points lie lower; statement 3 is true. Option G.": {
+      "cn": "3. 气源浓度更高时，各位置更早达到变色条件，数据点更低，因此陈述 3 正确，对应选项 G。"
+    },
+    "把改变的距离当作因变量。": {
+      "en": "Treating the distance being varied as the dependent variable."
+    },
+    "把更快扩散误认为图线更陡。": {
+      "en": "Assuming faster diffusion gives a steeper line."
+    },
+    "A bacterium was genetically modified by inserting a human gene into a plasmid. A plasmid is a small circle of DNA that can be used to transfer genes into bacterial cells. These modified bacteria then secrete the protein that the human gene codes for. The gene contains a sequence of bases that is not repeated anywhere else in its DNA and is not found in the DNA of other organisms. This sequence of bases is found in every allele of this gene.": {
+      "cn": "将一个人类基因插入质粒，对某细菌进行了基因改造。质粒是可用于将基因转移至细菌细胞中的小型环状 DNA。改造后的细菌会分泌该人类基因编码的蛋白质。该基因含有一段碱基序列，这段序列在其 DNA 的其他位置均不重复，也不存在于其他生物的 DNA 中。该基因的每个等位基因都含有这段碱基序列。"
+    },
+    "Assuming that no mutations occur, how many copies of this base sequence would you expect to find at each of the stages $X$, $Y$ and $Z$?": {
+      "cn": "假设不发生突变，在 $X$、$Y$ 和 $Z$ 各阶段中，预计分别有多少份这段碱基序列？"
+    },
+    "Stages X, Y and Z in transfer of a human gene to a bacterium, followed by the answer table.": {
+      "cn": "将人类基因转入细菌的 X、Y、Z 各阶段，后附答案表。"
+    },
+    "Gene engineering flow diagram from human cell to purified protein.": {
+      "cn": "从人类细胞到纯化蛋白质的基因工程流程图。"
+    },
+    "Human gene transfer stages and answer table": {
+      "cn": "人类基因转移阶段及答案表"
+    },
+    "one human liver cell containing": {
+      "cn": "一个人类肝细胞，其中含有"
+    },
+    "required gene": {
+      "cn": "目标基因"
+    },
+    "one copy of gene removed from human cell": {
+      "cn": "从人类细胞中取出一份基因"
+    },
+    "gene inserted into one bacterial plasmid": {
+      "cn": "将基因插入一个细菌质粒"
+    },
+    "one modified plasmid moved into bacterial": {
+      "cn": "将一个改造后的质粒转入细菌"
+    },
+    "cell and human protein released": {
+      "cn": "细胞，并释放人类蛋白质"
+    },
+    "purified human protein": {
+      "cn": "纯化的人类蛋白质"
+    },
+    "number of copies of DNA sequence found": {
+      "cn": "检测到的 DNA 序列拷贝数"
+    },
+    "stage X": {
+      "cn": "阶段 X"
+    },
+    "stage Y": {
+      "cn": "阶段 Y"
+    },
+    "stage Z": {
+      "cn": "阶段 Z"
+    },
+    "二倍体细胞、单个重组质粒与蛋白质产品中的 DNA 拷贝数": {
+      "cn": "二倍体细胞、单个重组质粒及蛋白质产物中的 DNA 拷贝数",
+      "en": "DNA sequence copy numbers in a diploid cell, a single recombinant plasmid and a protein product"
+    },
+    "基因工程流程题逐阶段判断材料类型：细胞看染色体倍性，质粒看插入拷贝，纯蛋白不含 DNA。": {
+      "cn": "逐阶段判断基因工程流程中的材料类型：细胞看染色体倍性，质粒看插入拷贝数，纯蛋白质不含 DNA。",
+      "en": "Identify the material at each stage: use ploidy for a cell, insertion copy number for a plasmid, and remember that purified protein contains no DNA."
+    },
+    "- A human gene was inserted into a bacterial plasmid. Its unique base sequence is present in every allele of the gene and absent elsewhere.": {
+      "cn": "- 一个人类基因被插入细菌质粒。该基因的每个等位基因都含有某段独特的碱基序列，而其他位置均不存在该序列。"
+    },
+    "- Assuming no mutation, how many copies of this sequence are expected at stage X (one human liver cell), Y (one plasmid containing the gene), and Z (purified human protein)?": {
+      "cn": "- 假设不发生突变，在阶段 X（一个人类肝细胞）、Y（一个含有该基因的质粒）和 Z（纯化的人类蛋白质）中，预计各有多少份该序列？"
+    },
+    "1. A diploid liver cell has two alleles, each containing the sequence, so X has 2 copies.": {
+      "cn": "1. 二倍体肝细胞有两个等位基因，每个均含有该序列，因此 X 有 2 份。"
+    },
+    "2. One isolated gene inserted into one plasmid gives 1 copy at Y.": {
+      "cn": "2. 将一份分离出的基因插入一个质粒，因此 Y 中有 1 份。"
+    },
+    "3. Purified protein contains no DNA, so Z has 0 copies. Option D.": {
+      "cn": "3. 纯化蛋白质不含 DNA，因此 Z 中有 0 份，对应选项 D。"
+    },
+    "把蛋白质中编码信息误当作仍含 DNA。": {
+      "cn": "把蛋白质中体现的编码信息误当作蛋白质仍含有 DNA。",
+      "en": "Mistaking the information encoded in a protein for the continued presence of DNA in that protein."
+    },
+    "忽略体细胞是二倍体并有两个等位基因。": {
+      "en": "Overlooking that a somatic cell is diploid and has two alleles."
+    },
+    "A student set up an experiment to measure the rate of photosynthesis, as shown in the diagram.": {
+      "cn": "一名学生按图搭建实验装置，测量光合作用速率。"
+    },
+    "Pond-weed photosynthesis apparatus.": {
+      "cn": "水草光合作用实验装置。"
+    },
+    "Data was collected and plotted on a graph.": {
+      "cn": "收集数据后，将其绘制成图像。"
+    },
+    "If plotted, which of the following variables would give a gradient that is directly proportional to the rate of photosynthesis?": {
+      "cn": "以下哪些变量组合在作图后，所得图线的斜率与光合作用速率成正比？"
+    },
+    "(All other variables were kept constant.)": {
+      "cn": "（其他变量均保持不变。）"
+    },
+    "Table of x-axis and y-axis variables for statements 1 to 3.": {
+      "cn": "陈述 1 至 3 中 x 轴和 y 轴变量的表格。"
+    },
+    "Variables plotted for photosynthesis investigation": {
+      "cn": "光合作用实验中作图所用的变量"
+    },
+    "x-axis": {
+      "cn": "x 轴"
+    },
+    "y-axis": {
+      "cn": "y 轴"
+    },
+    "volume of CO₂ released": {
+      "cn": "释放的二氧化碳体积"
+    },
+    "number of gas bubbles": {
+      "cn": "气泡数"
+    },
+    "released per minute": {
+      "cn": "每分钟释放"
+    },
+    "volume of oxygen": {
+      "cn": "氧气体积"
+    },
+    "released": {
+      "cn": "释放的"
+    },
+    "用图像斜率表示光合作用速率": {
+      "en": "Representing photosynthesis rate using a graph gradient"
+    },
+    "要让斜率代表速率，应把累积产物放纵轴、时间放横轴；已经是“每分钟”的量不再通过斜率求速率。": {
+      "en": "To make gradient represent a rate, plot accumulated product on the vertical axis and time on the horizontal axis. A quantity already expressed per minute is itself a rate; its graph's gradient does not give that rate."
+    },
+    "- A pond-weed apparatus was used to measure the rate of photosynthesis.": {
+      "cn": "- 使用水草装置测量光合作用速率。"
+    },
+    "- Which plotted variables would give a gradient directly proportional to the rate?": {
+      "cn": "- 哪些变量组合的图线斜率与光合作用速率成正比？"
+    },
+    "- 1. x: time; y: volume of CO₂ released.  2. x: time; y: number of gas bubbles released per minute.  3. x: volume of oxygen released; y: time.": {
+      "cn": "- 1. x：时间；y：释放的二氧化碳体积。2. x：时间；y：每分钟释放的气泡数。3. x：释放的氧气体积；y：时间。"
+    },
+    "1. Photosynthesis releases oxygen, not carbon dioxide, so graph 1 is invalid.": {
+      "cn": "1. 光合作用释放氧气，而不是二氧化碳，因此图像 1 不符合要求。"
+    },
+    "2. Bubbles per minute is already a rate; plotting it against time gives a value, not a gradient proportional to rate, so 2 is invalid.": {
+      "cn": "2. 每分钟的气泡数本身已是速率；将其对时间作图时，纵坐标值而非斜率与反应速率成正比，因此 2 不符合要求。"
+    },
+    "3. Plotting time against oxygen volume gives gradient $\\Delta t/\\Delta V$, the inverse of rate; 3 is invalid. Hence option A.": {
+      "cn": "3. 将时间对氧气体积作图，得到的斜率为 $\\Delta t/\\Delta V$，是速率的倒数；3 不符合要求。因此选项 A 正确。"
+    },
+    "把 CO₂ 当作光合作用产物。": {
+      "cn": "把二氧化碳当作光合作用的产物。",
+      "en": "Treating CO₂ as a product of photosynthesis."
+    },
+    "未检查哪一个变量在纵轴，导致把倒数斜率当作速率。": {
+      "en": "Failing to check the vertical-axis variable and taking the reciprocal gradient as the rate."
+    },
+    "Bacteria reproduce asexually by dividing into two by binary fission.": {
+      "cn": "细菌通过二分裂一分为二，进行无性繁殖。"
+    },
+    "Which of the following statements is/are correct about binary fission in bacteria?": {
+      "cn": "下列关于细菌二分裂的陈述，哪些正确？"
+    },
+    "  1  As it is a form of asexual reproduction, there cannot be any variation in the offspring.": {
+      "cn": "  1  因为属于无性繁殖，所以后代不可能存在变异。"
+    },
+    "  2  It can lead to a repeated doubling in population size if there are no limiting factors.": {
+      "cn": "  2  如果没有限制因素，二分裂可以使种群数量不断加倍。"
+    },
+    "  3  If binary fission occurs every 20 minutes, one bacterium would become $72^2$ bacteria in 24 hours.": {
+      "cn": "  3  如果每 20 分钟发生一次二分裂，一个细菌在 24 小时后将变为 $72^2$ 个细菌。"
+    },
+    "二分裂、变异来源与指数增长": {
+      "en": "Binary fission, sources of variation and exponential growth"
+    },
+    "重复倍增使用指数模型 $N=N_0 2^n$；无性繁殖降低遗传重组但不排除突变。": {
+      "en": "Use the exponential model $N=N_0 2^n$ for repeated doubling. Asexual reproduction reduces genetic recombination but does not rule out mutation."
+    },
+    "- Bacteria reproduce asexually by binary fission.": {
+      "cn": "- 细菌通过二分裂进行无性繁殖。"
+    },
+    "- 1. Asexual reproduction means there cannot be variation in offspring.  2. Population size can repeatedly double if there are no limiting factors.  3. If fission occurs every 20 minutes, one bacterium becomes $72^2$ bacteria in 24 hours.": {
+      "cn": "- 1. 无性繁殖意味着后代不可能有变异。2. 没有限制因素时，种群数量可以不断加倍。3. 若每 20 分钟分裂一次，一个细菌在 24 小时后变为 $72^2$ 个细菌。"
+    },
+    "1. Mutation can create variation even in asexual reproduction, so 1 is false.": {
+      "cn": "1. 即使是无性繁殖，突变也能产生变异，因此陈述 1 错误。"
+    },
+    "2. Without limiting factors each fission doubles the population, so 2 is true.": {
+      "cn": "2. 没有限制因素时，每次分裂都使种群数量加倍，因此陈述 2 正确。"
+    },
+    "3. There are 72 intervals in 24 hours, giving $2^{72}$ bacteria, not $72^2$; statement 3 is false. Option C.": {
+      "cn": "3. 24 小时包含 72 个分裂周期，因此得到 $2^{72}$ 个细菌，而不是 $72^2$；陈述 3 错误，对应选项 C。"
+    },
+    "把克隆理解为绝不可能发生突变。": {
+      "en": "Interpreting cloning as making mutation impossible."
+    },
+    "把 72 次倍增写成 $72^2$ 而不是 $2^{72}$。": {
+      "en": "Writing 72 doublings as $72^2$ rather than $2^{72}$."
+    },
+    "Which of the following may stay the same when a mutation occurs in a human gene that codes for a protein?": {
+      "cn": "一个编码蛋白质的人类基因发生突变时，下列哪些项目可能保持不变？"
+    },
+    "  1  the genotype of the organism’s offspring": {
+      "cn": "  1  该生物后代的基因型"
+    },
+    "  2  the phenotype of the organism": {
+      "cn": "  2  该生物的表型"
+    },
+    "  3  the sequence of amino acids in the protein": {
+      "cn": "  3  该蛋白质的氨基酸序列"
+    },
+    "基因突变不一定改变遗传、表型或蛋白质序列": {
+      "en": "A gene mutation need not change inheritance, phenotype or the protein sequence"
+    },
+    "mutation 的影响分三层检查：是否在生殖细胞、是否改变蛋白、蛋白变化是否足以改变表型。": {
+      "cn": "从三个层次检查突变的影响：是否发生于生殖细胞，是否改变蛋白质，以及蛋白质变化是否足以改变表型。",
+      "en": "Assess mutation effects at three levels: whether the mutation occurs in a germ cell, whether it changes the protein, and whether the protein change is sufficient to alter the phenotype."
+    },
+    "- Which may stay the same when a mutation occurs in a human gene that codes for a protein?": {
+      "cn": "- 一个编码蛋白质的人类基因发生突变时，哪些项目可能保持不变？"
+    },
+    "- 1. the genotype of the organism's offspring  2. the phenotype of the organism  3. the amino-acid sequence of the protein": {
+      "cn": "- 1. 该生物后代的基因型  2. 该生物的表型  3. 蛋白质的氨基酸序列"
+    },
+    "1. A somatic mutation may not be inherited, so offspring genotype may stay the same.": {
+      "cn": "1. 体细胞突变可能不被遗传，因此后代基因型可能保持不变。"
+    },
+    "2. A mutation can be silent or have no observable effect, so phenotype may stay the same.": {
+      "cn": "2. 突变可能是同义突变，也可能没有可观察的影响，因此表型可能保持不变。"
+    },
+    "3. Degeneracy of the genetic code can leave the amino-acid sequence unchanged. All three may stay the same, option H.": {
+      "cn": "3. 遗传密码的简并性可使氨基酸序列保持不变。这三项都可能不变，对应选项 H。"
+    },
+    "认为任何基因突变必然遗传给后代。": {
+      "en": "Assuming every gene mutation must be inherited by offspring."
+    },
+    "认为碱基变化必然改变氨基酸。": {
+      "en": "Assuming every base change must change an amino acid."
+    },
+    "A child is affected by a dominant genetic condition. All of his cells have the same genotype.": {
+      "cn": "一名儿童患有某种显性遗传病。他的所有细胞具有相同的基因型。"
+    },
+    "The allele associated with this condition is not present in either of his parents.": {
+      "cn": "与该疾病相关的等位基因在其父母双方中均不存在。"
+    },
+    "Which of the following statements could explain this?": {
+      "cn": "以下哪些陈述可能解释这种情况？"
+    },
+    "  1  A mutation occurred during meiosis in his father.": {
+      "cn": "  1  其父亲在减数分裂过程中发生了突变。"
+    },
+    "  2  A random mutation occurred in his DNA after he was born.": {
+      "cn": "  2  他出生后，其 DNA 中发生了一次随机突变。"
+    },
+    "  3  Both of his grandmothers had the condition.": {
+      "cn": "  3  他的祖母和外祖母均患有此病。"
+    },
+    "新发显性突变的发生阶段与全身细胞一致性": {
+      "en": "Timing of a new dominant mutation and consistency of genotype throughout the body"
+    },
+    "遗传异常题用细胞谱系反推突变时间：越早发生，受影响细胞范围越广；显性等位基因通常在携带者中表现。": {
+      "en": "Use cell lineage to infer when a mutation occurred: earlier mutations affect more cells. A dominant allele is generally expressed in a carrier."
+    },
+    "- A child is affected by a dominant genetic condition. All his cells have the same genotype, but the associated allele is absent from both parents.": {
+      "cn": "- 一名儿童患有某种显性遗传病。他的所有细胞基因型相同，但其父母双方均没有相关等位基因。"
+    },
+    "- Which could explain this?": {
+      "cn": "- 哪些情况可能解释这一现象？"
+    },
+    "- 1. A mutation occurred during meiosis in his father.  2. A random mutation occurred in his DNA after he was born.  3. Both grandmothers had the condition.": {
+      "cn": "- 1. 父亲减数分裂时发生突变。2. 儿童出生后其 DNA 发生随机突变。3. 祖母和外祖母均患病。"
+    },
+    "1. A mutation during meiosis can enter a sperm; after fertilisation the allele is copied to all the child's cells, so 1 could explain it.": {
+      "cn": "1. 减数分裂时的突变可进入精子；受精后，该等位基因会复制到儿童的所有细胞中，因此 1 可能解释这一现象。"
+    },
+    "2. A mutation after birth would affect only a lineage of cells, not all cells, so 2 cannot.": {
+      "cn": "2. 出生后的突变只会影响某一细胞谱系，而非所有细胞，因此 2 不能解释。"
+    },
+    "3. With a dominant allele, unaffected parents would not silently transmit it merely because grandmothers were affected; 3 does not explain the stated parents. Option B.": {
+      "cn": "3. 对于显性等位基因，不能仅因祖母和外祖母患病，就认为不患病的父母会隐性携带并传递该基因；3 不能解释题述父母均不含该等位基因的情况。故选项 B 正确。"
+    },
+    "忽略“all cells have the same genotype”对突变时间的限制。": {
+      "cn": "忽略“所有细胞基因型相同”对突变发生时间的限制。",
+      "en": "Overlooking the restriction that 'all cells have the same genotype' places on when the mutation occurred."
+    },
+    "把显性性状当作可在未患病父母中隐性携带。": {
+      "en": "Treating a dominant allele as if unaffected parents could carry it silently."
+    },
+    "Phosphatase enzymes break the bond between a phosphate group and the rest of a molecule.": {
+      "cn": "磷酸酶能够切断磷酸基团与分子其余部分之间的化学键。"
+    },
+    "Phenolphthalein phosphate (PPP) is colourless and is a substrate for phosphatase enzymes.": {
+      "cn": "酚酞磷酸酯（PPP）为无色物质，是磷酸酶的底物。"
+    },
+    "• The phosphate group of PPP can be removed by the phosphatase enzyme to produce the indicator phenolphthalein.": {
+      "cn": "• 磷酸酶可去除 PPP 的磷酸基团，生成指示剂酚酞。"
+    },
+    "• Phenolphthalein goes pink in alkaline conditions.": {
+      "cn": "• 酚酞在碱性条件下呈粉红色。"
+    },
+    "Five tubes were set up with equal concentrations of PPP and a plant phosphatase enzyme.": {
+      "cn": "设置五支试管，各管中 PPP 和植物磷酸酶的浓度相同。"
+    },
+    "Each tube was at a different pH. The tubes were incubated at the same temperature. After 10 minutes $\\mathrm{Na_2CO_3}$ was then added to each tube until a pH of 9.5 was reached. The colour was observed immediately and then again after another 5 minutes.": {
+      "cn": "各试管的初始 pH 不同，在相同温度下孵育。10 分钟后，向每管加入 $\\mathrm{Na_2CO_3}$，直至 pH 达到 9.5。立即观察颜色，再过 5 分钟后再次观察。"
+    },
+    "Results of the phosphatase experiment at five initial pH values.": {
+      "cn": "磷酸酶在五个不同初始 pH 条件下的实验结果。"
+    },
+    "  1  $\\mathrm{Na_2CO_3}$ solution inhibited the activity of the phosphatase enzyme.": {
+      "cn": "  1  $\\mathrm{Na_2CO_3}$ 溶液抑制了磷酸酶的活性。"
+    },
+    "  2  More substrate was produced in conditions of high acidity compared to low acidity.": {
+      "cn": "  2  与酸性较弱的条件相比，酸性较强时产生的底物更多。"
+    },
+    "  3  The optimum pH for this plant phosphatase must be 5.2.": {
+      "cn": "  3  这种植物磷酸酶的最适 pH 必定为 5.2。"
+    },
+    "Phosphatase experiment results": {
+      "cn": "磷酸酶实验结果"
+    },
+    "tube": {
+      "cn": "试管"
+    },
+    "pH of the initial": {
+      "cn": "初始反应的 pH"
+    },
+    "reaction": {
+      "cn": "反应"
+    },
+    "colour immediately after": {
+      "cn": "加入后立即观察的颜色"
+    },
+    "Na₂CO₃ addition": {
+      "cn": "加入 Na₂CO₃"
+    },
+    "pale pink": {
+      "cn": "浅粉红色"
+    },
+    "pink": {
+      "cn": "粉红色"
+    },
+    "dark pink": {
+      "cn": "深粉红色"
+    },
+    "colourless": {
+      "cn": "无色"
+    },
+    "colour after another": {
+      "cn": "再过以下时间后的颜色"
+    },
+    "5 minutes": {
+      "cn": "5 分钟"
+    },
+    "酶的 pH 实验、指示剂读数与结论强度": {
+      "cn": "酶的酸碱度实验、指示剂读数与结论强度",
+      "en": "Enzyme pH experiments, indicator readings and the strength of conclusions"
+    },
+    "酶实验先追踪 substrate/product 与指示剂的因果链；结论用词 must 需要比“本组最高”更强的证据。": {
+      "cn": "先追踪酶实验中底物、产物与指示剂之间的因果关系。“必定”成立的结论，需要比“本组测试值中最高”更强的证据。",
+      "en": "First trace the causal links between substrate, product and indicator. A claim that an optimum 'must' have a particular value needs stronger evidence than that value being the highest among those tested."
+    },
+    "- PPP is colourless; phosphatase removes phosphate to produce phenolphthalein, which is pink in alkaline conditions. Tubes at initial pH 3.2, 4.2, 5.2, 8.2 and 9.2 were incubated, then all raised to pH 9.5 with Na₂CO₃.": {
+      "cn": "- PPP 无色；磷酸酶去除其磷酸基团后生成酚酞，酚酞在碱性条件下呈粉红色。将初始 pH 分别为 3.2、4.2、5.2、8.2 和 9.2 的试管孵育后，均用 Na₂CO₃ 将 pH 调至 9.5。"
+    },
+    "- The first three became pale pink, pink and dark pink; the last two stayed colourless, and no colours changed after another five minutes.": {
+      "cn": "- 前三管依次变为浅粉红、粉红和深粉红，后两管仍无色，再过五分钟颜色均未变化。"
+    },
+    "1. No further colour change after raising to pH 9.5 shows the enzyme did not continue producing phenolphthalein, supporting inhibition; 1 is correct.": {
+      "cn": "1. pH 升至 9.5 后颜色不再变化，说明酶没有继续生成酚酞，支持酶活性受到抑制，因此陈述 1 正确。"
+    },
+    "2. Phenolphthalein is product, not substrate, so 2 is false.": {
+      "cn": "2. 酚酞是产物，不是底物，因此陈述 2 错误。"
+    },
+    "3. pH 5.2 gave the highest result among tested values, but the true optimum could lie between them; 'must be 5.2' is too strong. Only 1, option B.": {
+      "cn": "3. pH 5.2 在测试值中结果最高，但真正最适值可能位于测试点之间；“必定为 5.2”的说法过强。因此仅 1 正确，对应选项 B。"
+    },
+    "把颜色深浅解释为 PPP substrate 的生成量。": {
+      "cn": "把颜色深浅解释为底物 PPP 的生成量。",
+      "en": "Interpreting colour intensity as the amount of PPP substrate produced."
+    },
+    "由离散测试点直接断言精确最适 pH。": {
+      "cn": "由离散测试点直接断言精确的最适酸碱度。",
+      "en": "Inferring an exact optimum pH directly from discrete test points."
+    },
+    "A gene found on the X chromosome in humans has two alleles, dominant and recessive.": {
+      "cn": "人类 X 染色体上的某基因具有显性和隐性两种等位基因。"
+    },
+    "Individuals who have only recessive alleles have a condition that affects their eyesight.": {
+      "cn": "仅含隐性等位基因的个体会患有一种影响视力的疾病。"
+    },
+    "The inheritance of the condition in one family is shown in the family tree.": {
+      "cn": "某家族中该疾病的遗传情况如家系图所示。"
+    },
+    "Family tree for an X-linked eyesight condition.": {
+      "cn": "某种 X 连锁视力疾病的家系图。"
+    },
+    "If one living skin cell from each member of this family were analysed, how many of the following alleles would be found?": {
+      "cn": "如果分析每位家庭成员的一个活皮肤细胞，下列两种等位基因各会检测到多少份？"
+    },
+    "Answer table for recessive and dominant allele counts.": {
+      "cn": "隐性和显性等位基因数量的答案表。"
+    },
+    "Pedigree for an X-linked recessive condition.": {
+      "cn": "X 连锁隐性遗传病的家系图。"
+    },
+    "Allele counts in family members": {
+      "cn": "家庭成员中的等位基因数"
+    },
+    "number of copies of": {
+      "cn": "拷贝数"
+    },
+    "the recessive allele": {
+      "cn": "隐性等位基因"
+    },
+    "the dominant allele": {
+      "cn": "显性等位基因"
+    },
+    "2 recessive; 7 dominant": {
+      "cn": "隐性 2 份；显性 7 份"
+    },
+    "2 recessive; 12 dominant": {
+      "cn": "隐性 2 份；显性 12 份"
+    },
+    "2 recessive; 14 dominant": {
+      "cn": "隐性 2 份；显性 14 份"
+    },
+    "4 recessive; 7 dominant": {
+      "cn": "隐性 4 份；显性 7 份"
+    },
+    "4 recessive; 12 dominant": {
+      "cn": "隐性 4 份；显性 12 份"
+    },
+    "4 recessive; 14 dominant": {
+      "cn": "隐性 4 份；显性 14 份"
+    },
+    "6 recessive; 7 dominant": {
+      "cn": "隐性 6 份；显性 7 份"
+    },
+    "6 recessive; 12 dominant": {
+      "cn": "隐性 6 份；显性 12 份"
+    },
+    "X 连锁隐性家系图中按性别和表型统计等位基因": {
+      "en": "Counting alleles by sex and phenotype in an X-linked recessive pedigree"
+    },
+    "X 连锁统计先按性别确定每人 X 染色体数量，再按 key 对 carrier 和 affected 分配等位基因，最后逐人相加。": {
+      "cn": "统计 X 连锁等位基因时，先按性别确定每人的 X 染色体数，再根据图例判断携带者和患者的等位基因组成，最后逐人相加。",
+      "en": "First determine the number of X chromosomes from each person's sex. Use the key to assign alleles to carriers and affected individuals, then sum the copies across the family."
+    },
+    "- A family tree shows inheritance of an X-linked condition caused by a recessive allele.": {
+      "cn": "- 家系图显示了一种由隐性等位基因导致的 X 连锁疾病的遗传情况。"
+    },
+    "- If one living skin cell from each family member is analysed, how many copies of the recessive and dominant alleles are found?": {
+      "cn": "- 分析每位家庭成员的一个活皮肤细胞时，隐性与显性等位基因分别有多少份？"
+    },
+    "1. Each male contributes one X-linked allele and each female contributes two.": {
+      "cn": "1. 每名男性提供一个 X 连锁等位基因，每名女性提供两个。"
+    },
+    "2. Count one recessive copy in every carrier female and one in every affected male; the pedigree gives 4 recessive copies.": {
+      "cn": "2. 每名女性携带者计一份隐性等位基因，每名患病男性也计一份；根据家系图共计 4 份隐性等位基因。"
+    },
+    "3. All remaining X chromosomes carry the dominant allele, giving 12 dominant copies. Option E.": {
+      "cn": "3. 其余 X 染色体均携带显性等位基因，共计 12 份，对应选项 E。"
+    },
+    "给男性计两个 X 连锁等位基因。": {
+      "en": "Counting two X-linked alleles for each male."
+    },
+    "把女性携带者计作两个隐性等位基因。": {
+      "en": "Counting two recessive alleles for a female carrier."
+    },
+    "The graphs show oxygen uptake before, during and after strenuous exercise.": {
+      "cn": "图中所示为剧烈运动前、运动中和运动后的摄氧量。"
+    },
+    "Which shaded area correctly represents the additional oxygen taken in to repay the oxygen debt acquired through anaerobic respiration?": {
+      "cn": "哪幅图中的阴影区域正确表示了偿还无氧呼吸所致氧债而额外摄入的氧气？"
+    },
+    "Option A oxygen-uptake graph.": {
+      "cn": "选项 A 的摄氧量图像。"
+    },
+    "Option B oxygen-uptake graph.": {
+      "cn": "选项 B 的摄氧量图像。"
+    },
+    "Option C oxygen-uptake graph.": {
+      "cn": "选项 C 的摄氧量图像。"
+    },
+    "Option D oxygen-uptake graph.": {
+      "cn": "选项 D 的摄氧量图像。"
+    },
+    "Option E oxygen-uptake graph.": {
+      "cn": "选项 E 的摄氧量图像。"
+    },
+    "Option F oxygen-uptake graph.": {
+      "cn": "选项 F 的摄氧量图像。"
+    },
+    "运动后过量氧耗与氧债面积的图像表示": {
+      "en": "Graphical representation of excess post-exercise oxygen uptake and oxygen debt"
+    },
+    "生理图像的“additional”表示相对基线的差值；先标静息基线，再只取运动后曲线与基线之间的面积。": {
+      "cn": "生理图像中的“额外”表示相对于基线的差值。先标出静息基线，再仅取运动后曲线与基线之间的面积。",
+      "en": "In physiological graphs, 'additional' means above the baseline. Mark the resting baseline first, then use only the post-exercise area between the curve and that baseline."
+    },
+    "- The graphs show oxygen uptake before, during and after strenuous exercise.": {
+      "cn": "- 图中所示为剧烈运动前、运动中和运动后的摄氧量。"
+    },
+    "- Which shaded area correctly represents the additional oxygen taken in to repay the oxygen debt acquired through anaerobic respiration?": {
+      "cn": "- 哪幅图中的阴影区域正确表示了偿还无氧呼吸所致氧债而额外摄入的氧气？"
+    },
+    "1. Oxygen debt is repaid after exercise, during recovery.": {
+      "cn": "1. 氧债在运动后的恢复期偿还。"
+    },
+    "2. The relevant amount is oxygen uptake above the resting baseline, not the whole post-exercise area down to zero.": {
+      "cn": "2. 相关氧气量为高于静息基线的摄氧量，而不是运动后从曲线一直到零的全部面积。"
+    },
+    "3. Option A shades exactly the excess recovery oxygen above rest.": {
+      "cn": "3. 选项 A 的阴影恰好表示恢复期高于静息水平的额外摄氧量。"
+    },
+    "把运动期间的面积也计入偿还氧债。": {
+      "en": "Including oxygen taken up during exercise in the repayment of oxygen debt."
+    },
+    "把恢复期全部氧耗而非高于静息水平的部分着色。": {
+      "en": "Shading all oxygen uptake during recovery rather than only the excess above the resting level."
+    },
+    "An investigation was carried out using clones of one plant.": {
+      "cn": "使用同一植物的克隆个体开展了一项研究。"
+    },
+    "Twenty plants of the same initial height were selected and divided into four equal groups. Each group was grown for six months and their environments were controlled as follows:": {
+      "cn": "选取二十株初始高度相同的植株，平均分为四组，各培养六个月，环境控制如下："
+    },
+    "• kept at a different temperature to each other": {
+      "cn": "• 各组保持在不同温度下"
+    },
+    "• grown in a pot with an equal mass of soil with the same nutrients": {
+      "cn": "• 各组种在花盆中，土壤质量相等、养分相同"
+    },
+    "• watered with an equal volume of water": {
+      "cn": "• 各组浇等量的水"
+    },
+    "• kept in the same light intensity": {
+      "cn": "• 各组保持相同光照强度"
+    },
+    "After six months, the height of the plants was measured. The mean height of the plants in each pot was calculated. The results are shown in the chart.": {
+      "cn": "六个月后测量植株高度，并计算每盆植株的平均高度，结果如图所示。"
+    },
+    "Mean plant height after six months at four temperatures.": {
+      "cn": "四种温度下培养六个月后的平均株高。"
+    },
+    "Which of the following statements could explain the results?": {
+      "cn": "下列哪些陈述可能解释这些结果？"
+    },
+    "  1  The difference in mean height between plants in pot 1 and plants in pot 2 could be due to the environment.": {
+      "cn": "  1  第 1 盆与第 2 盆的平均株高差异可能由环境造成。"
+    },
+    "  2  The mean height of plants in pot 4 equals that of plants in pot 3 because of another environmental factor in addition to temperature.": {
+      "cn": "  2  第 4 盆与第 3 盆平均株高相同，可能是由温度以外的另一环境因素造成的。"
+    },
+    "  3  The mean height of plants in pot 3 equals that of plants in pot 4 because of the genotype of the plants.": {
+      "cn": "  3  第 3 盆与第 4 盆平均株高相同，可能是由植株的基因型造成的。"
+    },
+    "Bar chart of mean plant height for pots 1 to 4.": {
+      "cn": "第 1 至第 4 盆平均株高的柱状图。"
+    },
+    "克隆实验中环境与基因对连续变异的可能解释": {
+      "en": "Possible environmental and genetic explanations for continuous variation in clones"
+    },
+    "实验推断注意 could 与 must。克隆控制遗传差异，但共同基因型仍决定反应范围；环境控制也可能不完全。": {
+      "cn": "实验推断要区分“可能”与“必然”。克隆控制了遗传差异，但共同基因型仍会决定反应范围；环境控制也可能不完全。",
+      "en": "Distinguish 'could' from 'must' in experimental inference. Clones control genetic differences, but their shared genotype still determines the range of responses, and environmental controls may be incomplete."
+    },
+    "- Clones of one plant were divided into four equal groups and grown for six months at different temperatures. Soil, nutrients, water and light intensity were controlled.": {
+      "cn": "- 将同一植物的克隆个体平均分为四组，在不同温度下培养六个月，控制土壤、养分、水量和光照强度。"
+    },
+    "- The mean heights are shown in the chart. Which statements could explain the results?": {
+      "cn": "- 平均株高如图所示。哪些陈述可能解释这些结果？"
+    },
+    "- 1. The difference between pots 1 and 2 could be due to environment.  2. Equal means for pots 3 and 4 could be due to another environmental factor.  3. Equal means for pots 3 and 4 could be due to genotype.": {
+      "cn": "- 1. 第 1、2 盆的差异可能由环境造成。2. 第 3、4 盆平均高度相同可能由另一环境因素造成。3. 第 3、4 盆平均高度相同可能由基因型造成。"
+    },
+    "1. Temperature is an environmental variable and can explain the difference between pots 1 and 2, so 1 could be true.": {
+      "cn": "1. 温度属于环境变量，可以解释第 1、2 盆的差异，因此 1 可能正确。"
+    },
+    "2. An uncontrolled environmental factor could make pots 3 and 4 equal, so 2 could be true.": {
+      "cn": "2. 某个未受控制的环境因素可能使第 3、4 盆高度相同，因此 2 可能正确。"
+    },
+    "3. Because clones share genotype, a common genetically limited response can also allow equal heights, so 3 could be true.": {
+      "cn": "3. 克隆个体基因型相同，共同的遗传限制也可能使其高度相同，因此 3 可能正确。"
+    },
+    "4. The question asks could explain, so all three are possible; option H.": {
+      "cn": "4. 题目问的是“可能解释”，三者均有可能，因此选项 H 正确。"
+    },
+    "把 controlled variables 理解为不存在任何未控制环境因素。": {
+      "cn": "把“控制变量”理解为不存在任何未受控制的环境因素。",
+      "en": "Interpreting controlled variables as ruling out every uncontrolled environmental factor."
+    },
+    "看到 clones 就认为 genotype 对生长没有作用。": {
+      "cn": "看到克隆个体就认为基因型对生长没有作用。",
+      "en": "Assuming genotype has no effect on growth because the plants are clones."
+    },
+    "An investigation was carried out on the effect of substrate concentration on an enzyme-controlled reaction.": {
+      "cn": "研究了底物浓度对酶催化反应的影响。"
+    },
+    "Four different concentrations of substrate were tested. In each case, the concentration of product was measured at regular intervals following the introduction of the substrate.": {
+      "cn": "共测试四种不同的底物浓度。每次加入底物后，均按固定时间间隔测量产物浓度。"
+    },
+    "All the other variables were kept constant.": {
+      "cn": "其他所有变量保持不变。"
+    },
+    "The results obtained are shown on the graph.": {
+      "cn": "所得结果如图所示。"
+    },
+    "Product concentration against time for four substrate concentrations.": {
+      "cn": "四种底物浓度下产物浓度随时间的变化。"
+    },
+    "  1  As substrate concentration increases, the time taken to produce 0.2 arbitrary units of product increases.": {
+      "cn": "  1  随底物浓度升高，产生 0.2 个任意单位产物所需的时间增加。"
+    },
+    "  2  Doubling the substrate concentration always doubles the rate of the reaction.": {
+      "cn": "  2  底物浓度加倍，总会使反应速率加倍。"
+    },
+    "  3  The average rate of reaction for a substrate concentration of $1.0\\,\\mathrm{mmol\\,dm^{-3}}$ is 0.005 arbitrary units per second.": {
+      "cn": "  3  底物浓度为 $1.0\\,\\mathrm{mmol\\,dm^{-3}}$ 时，平均反应速率为每秒 0.005 个任意单位。"
+    },
+    "酶反应曲线的时间、速率和底物饱和效应": {
+      "en": "Time, rate and substrate saturation in enzyme reaction curves"
+    },
+    "酶曲线分别读初始斜率、达到固定产量的时间和平台；平均速率用总变化除以总时间，并检查单位。": {
+      "en": "Read the initial gradient, time to reach a fixed product amount and plateau separately. Calculate average rate as total change divided by total time, checking the units."
+    },
+    "- Four substrate concentrations were tested in an enzyme-controlled reaction. Product concentration was measured over time, with all other variables constant.": {
+      "cn": "- 在酶催化反应中测试四种底物浓度，记录产物浓度随时间的变化，其他变量均保持不变。"
+    },
+    "- 1. Higher substrate concentration increases the time to produce 0.2 arbitrary units.  2. Doubling substrate always doubles rate.  3. The average rate at 1.0 mmol dm⁻³ is 0.005 arbitrary units per second.": {
+      "cn": "- 1. 底物浓度升高使产生 0.2 个任意单位产物的时间增加。2. 底物浓度加倍，总会使速率加倍。3. 浓度为 1.0 mmol dm⁻³ 时，平均速率为每秒 0.005 个任意单位。"
+    },
+    "1. Higher substrate concentration reaches 0.2 units sooner, not later, so 1 is false.": {
+      "cn": "1. 底物浓度越高，越早达到 0.2 个单位，而不是更晚，因此 1 错误。"
+    },
+    "2. At high concentration enzymes become saturated, so doubling substrate does not always double rate; 2 is false.": {
+      "cn": "2. 底物浓度较高时，酶会达到饱和，浓度加倍不一定使速率加倍，因此 2 错误。"
+    },
+    "3. For 1.0 mmol dm⁻³ the graph reaches about 0.60 units at 120 s, giving $0.60/120=0.005$ units s⁻¹; 3 is true. Option D.": {
+      "cn": "3. 当浓度为 1.0 mmol dm⁻³ 时，图中 120 s 处约有 0.60 个单位产物，因此平均速率为 $0.60/120=0.005$ 单位 s⁻¹；3 正确，对应选项 D。"
+    },
+    "把曲线更陡解释为达到同一产量所需时间更长。": {
+      "en": "Interpreting a steeper curve as taking longer to reach the same product amount."
+    },
+    "忽略酶活性位点饱和。": {
+      "en": "Ignoring saturation of enzyme active sites."
+    },
+    "The sequence of a coding section of DNA is shown below.": {
+      "cn": "下方给出了一段 DNA 编码区的序列。"
+    },
+    "The number of each type of amino acid coded for by this sequence of DNA bases is shown in the table.": {
+      "cn": "表中列出了这段 DNA 碱基序列所编码的各类氨基酸数目。"
+    },
+    "Counts of Arg, Leu, Pro, Trp and Val coded for by the sequence.": {
+      "cn": "该序列编码的精氨酸、亮氨酸、脯氨酸、色氨酸和缬氨酸数目。"
+    },
+    "What is the correct sequence of amino acids coded for by this sequence of DNA?": {
+      "cn": "这段 DNA 编码的正确氨基酸序列是什么？"
+    },
+    "Amino acid counts": {
+      "cn": "氨基酸计数"
+    },
+    "coded for": {
+      "cn": "编码的"
+    },
+    "number of this type of": {
+      "cn": "该类型的数量"
+    },
+    "amino acid present": {
+      "cn": "存在的氨基酸"
+    },
+    "Arg": {
+      "cn": "精氨酸"
+    },
+    "Leu": {
+      "cn": "亮氨酸"
+    },
+    "Pro": {
+      "cn": "脯氨酸"
+    },
+    "Trp": {
+      "cn": "色氨酸"
+    },
+    "Val": {
+      "cn": "缬氨酸"
+    },
+    "Leu-Trp-Trp-Leu-Arg-Pro-Pro-Leu-Leu-Val-Leu-Val-Val-Trp-Trp-Trp": {
+      "cn": "亮氨酸-色氨酸-色氨酸-亮氨酸-精氨酸-脯氨酸-脯氨酸-亮氨酸-亮氨酸-缬氨酸-亮氨酸-缬氨酸-缬氨酸-色氨酸-色氨酸-色氨酸"
+    },
+    "Leu-Trp-Trp-Leu-Arg-Pro-Pro-Leu-Leu-Trp-Leu-Trp-Val-Val-Val-Val": {
+      "cn": "亮氨酸-色氨酸-色氨酸-亮氨酸-精氨酸-脯氨酸-脯氨酸-亮氨酸-亮氨酸-色氨酸-亮氨酸-色氨酸-缬氨酸-缬氨酸-缬氨酸-缬氨酸"
+    },
+    "Leu-Val-Trp-Trp-Leu-Arg-Pro-Pro-Leu-Leu-Trp-Leu-Val-Val-Trp-Trp": {
+      "cn": "亮氨酸-缬氨酸-色氨酸-色氨酸-亮氨酸-精氨酸-脯氨酸-脯氨酸-亮氨酸-亮氨酸-色氨酸-亮氨酸-缬氨酸-缬氨酸-色氨酸-色氨酸"
+    },
+    "Leu-Trp-Trp-Leu-Arg-Pro-Pro-Leu-Leu-Val-Leu-Val-Val-Trp-Trp-Trp-Leu": {
+      "cn": "亮氨酸-色氨酸-色氨酸-亮氨酸-精氨酸-脯氨酸-脯氨酸-亮氨酸-亮氨酸-缬氨酸-亮氨酸-缬氨酸-缬氨酸-色氨酸-色氨酸-色氨酸-亮氨酸"
+    },
+    "Leu-Trp-Trp-Leu-Arg-Pro-Pro-Leu-Leu-Trp-Leu-Trp-Val-Val-Val-Val-Leu": {
+      "cn": "亮氨酸-色氨酸-色氨酸-亮氨酸-精氨酸-脯氨酸-脯氨酸-亮氨酸-亮氨酸-色氨酸-亮氨酸-色氨酸-缬氨酸-缬氨酸-缬氨酸-缬氨酸-亮氨酸"
+    },
+    "Leu-Leu-Trp-Trp-Leu-Arg-Pro-Pro-Leu-Leu-Trp-Leu-Val-Val-Trp-Trp-Val": {
+      "cn": "亮氨酸-亮氨酸-色氨酸-色氨酸-亮氨酸-精氨酸-脯氨酸-脯氨酸-亮氨酸-亮氨酸-色氨酸-亮氨酸-缬氨酸-缬氨酸-色氨酸-色氨酸-缬氨酸"
+    },
+    "Leu-Val-Trp-Trp-Leu-Leu-Pro-Pro-Leu-Leu-Trp-Leu-Val-Val-Trp-Trp-Leu": {
+      "cn": "亮氨酸-缬氨酸-色氨酸-色氨酸-亮氨酸-亮氨酸-脯氨酸-脯氨酸-亮氨酸-亮氨酸-色氨酸-亮氨酸-缬氨酸-缬氨酸-色氨酸-色氨酸-亮氨酸"
+    },
+    "Leu-Val-Trp-Trp-Leu-Arg-Pro-Pro-Leu-Leu-Trp-Leu-Val-Val-Trp-Trp-Leu": {
+      "cn": "亮氨酸-缬氨酸-色氨酸-色氨酸-亮氨酸-精氨酸-脯氨酸-脯氨酸-亮氨酸-亮氨酸-色氨酸-亮氨酸-缬氨酸-缬氨酸-色氨酸-色氨酸-亮氨酸"
+    },
+    "按三联体读取编码序列并用氨基酸计数排除选项": {
+      "en": "Reading a coding sequence in triplets and eliminating options using amino-acid counts"
+    },
+    "序列题先确定 reading frame，每三碱基一组；选项题可同时用总长度、各氨基酸计数和局部顺序三重校验。": {
+      "cn": "先确定阅读框，按每三个碱基分组；对于选择题，可用总长度、各氨基酸计数和局部顺序进行三重校验。",
+      "en": "Establish the reading frame first and group bases in threes. Check options using total length, the count of each amino acid and local sequence order."
+    },
+    "- The coding DNA sequence is": {
+      "cn": "- DNA 编码序列为"
+    },
+    "- It codes for Arg 1, Leu 6, Pro 2, Trp 5 and Val 3. What is the correct amino-acid sequence?": {
+      "cn": "- 它编码 1 个精氨酸、6 个亮氨酸、2 个脯氨酸、5 个色氨酸和 3 个缬氨酸。正确的氨基酸序列是什么？"
+    },
+    "1. The 51 bases form 17 codons, so the sequence must contain 17 amino acids.": {
+      "cn": "1. 51 个碱基构成 17 个密码子，因此序列应含 17 个氨基酸。"
+    },
+    "2. Use the supplied totals to reject sequences with incorrect counts, while keeping the codon order fixed.": {
+      "cn": "2. 利用给出的总数排除计数不符的序列，同时保持密码子顺序不变。"
+    },
+    "3. Only option H has 17 entries in the required order with Arg 1, Leu 6, Pro 2, Trp 5 and Val 3.": {
+      "cn": "3. 只有选项 H 含有顺序正确的 17 个氨基酸，其中精氨酸 1 个、亮氨酸 6 个、脯氨酸 2 个、色氨酸 5 个、缬氨酸 3 个。"
+    },
+    "从第二或第三个碱基开始分组三联体。": {
+      "en": "Starting triplet grouping from the second or third base."
+    },
+    "只核对总长度，未核对每种氨基酸数量和顺序。": {
+      "en": "Checking only the total length without checking the count and order of each amino acid."
+    }
+  }
+}

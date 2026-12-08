@@ -11,6 +11,7 @@ import { parseJsonArray } from './jsonField.js'
 import { createQuestionUniqueCode } from './id.js'
 import { questionJsonArray } from './questionMeta.js'
 import { buildQuestionStorage, questionObject, getQuestionAnswer, resolveQuestionLanguage, solutionToLearningAnalysis } from './questionDocument.js'
+import { QUESTION_LANGUAGES, questionContent, questionSolution, validateQuestionLocalization, validateTranslationCopy, type QuestionLanguage } from './questionLocalization.js'
 
 // 仅缺失值和标准 unknown 可落为空；其他非三档难度直接拒绝，不兼容旧难度枚举。
 function normalizeDifficulty(value: unknown): QuestionDifficulty | null {
@@ -21,7 +22,36 @@ function normalizeDifficulty(value: unknown): QuestionDifficulty | null {
   return value
 }
 
-type QuestionSyncOptions = { mode: 'solution-formatting' }
+type QuestionSyncOptions = { mode: 'solution-formatting' | 'localization' }
+
+// 双语维护逐题保留原文、身份与答案，已有答卷也可安全补译；原文变化时拒绝过期计划。
+async function syncLocalizations(tx: Prisma.TransactionClient, paperId: string | null, patches: any[]): Promise<string[]> {
+  if (!paperId || !patches.length || patches.some(patch => typeof patch?.id !== 'string')) throw new Error('双语维护必须指定试卷和题目')
+  const ids = patches.map(patch => patch.id as string)
+  if (new Set(ids).size !== ids.length) throw new Error('双语维护包含重复题目')
+  const rows = await tx.question.findMany({ where: { paperId, id: { in: ids } } })
+  if (rows.length !== ids.length) throw new Error('双语维护包含不属于该试卷的题目')
+  for (const patch of patches) {
+    const row = rows.find(row => row.id === patch.id)!
+    if (!isDeepStrictEqual(row.content, patch.expectedContent) || !isDeepStrictEqual(row.solution, patch.expectedSolution)) throw new Error('题目原文已变化，请重新翻译')
+    validateQuestionLocalization(patch.content, patch.solution)
+    if (!isDeepStrictEqual(getQuestionAnswer(row), getQuestionAnswer(patch))) throw new Error('翻译不得更改正确答案')
+    const sourceContent = (row.content as any).original ?? row.content
+    const sourceSolution = (row.solution as any).original ?? questionSolution(row.solution)
+    if (!isDeepStrictEqual(patch.content.original, sourceContent) || !isDeepStrictEqual(patch.solution.original, sourceSolution)) throw new Error('翻译必须完整保留原文')
+    for (const language of QUESTION_LANGUAGES) {
+      validateTranslationCopy({ title: row.title, ...sourceContent }, patch.content[language], 'content', row.id)
+      validateTranslationCopy(sourceSolution, patch.solution[language], 'solution', row.id)
+    }
+    const result = await tx.question.updateMany({ where: { id: row.id, paperId, updatedAt: row.updatedAt,
+      content: { equals: patch.expectedContent }, solution: { equals: patch.expectedSolution },
+    }, data: {
+      content: patch.content, solution: patch.solution, updatedAt: row.updatedAt,
+    } })
+    if (result.count !== 1) throw new Error('题目已被并发修改，请重新翻译')
+  }
+  return ids
+}
 
 // 解析排版维护只原位更新说明文字，保留答案、题目 ID 与已有作答关联，并拒绝过期的修正计划。
 async function syncSolutionFormatting(
@@ -135,6 +165,10 @@ export async function syncPaperQuestions(
   transactionClient?: Prisma.TransactionClient,
   options?: QuestionSyncOptions,
 ): Promise<string[]> {
+  if (options?.mode === 'localization') {
+    if (transactionClient) return syncLocalizations(transactionClient, paperId, questions)
+    return prisma.$transaction(tx => syncLocalizations(tx, paperId, questions))
+  }
   if (options?.mode === 'solution-formatting') {
     if (transactionClient) return syncSolutionFormatting(transactionClient, paperId, questions)
     return prisma.$transaction((tx) => syncSolutionFormatting(tx, paperId, questions))
@@ -156,15 +190,22 @@ export function getPaperQuestions(paperId: string) {
   })
 }
 
-// 将唯一题目源中的 content、solution 和 meta 映射为既有题卡 DTO，避免业务页面自行兼容字段。
-export function formatQuestionRow(row: any): Record<string, any> {
+// 既有题卡默认英文题面、中文解析；显式语言选择和双语投影供新题卡切换，统一保留题目身份。
+export function formatQuestionRow(row: any, language?: QuestionLanguage): Record<string, any> {
   const meta = questionObject(row.meta, 'meta')
-  const content = resolveQuestionLanguage(row.content, 'content')
+  const stored = questionObject(row.content, 'content')
+  const content = language ? questionContent(stored, language) : resolveQuestionLanguage(stored, 'content')
   const source = questionObject(meta.source ?? {}, 'meta.source')
   return {
     content_blocks: content.blocks,
     images: content.images,
-    learning_analysis: solutionToLearningAnalysis(resolveQuestionLanguage(row.solution, 'solution')),
+    learning_analysis: language
+      ? solutionToLearningAnalysis(row.solution, language)
+      : solutionToLearningAnalysis(resolveQuestionLanguage(row.solution, 'solution')),
+    ...(stored.cn ? { localizations: Object.fromEntries(QUESTION_LANGUAGES.map(key => {
+      const c = questionContent(stored, key)
+      return [key, { title: c.title, content_blocks: c.blocks, options: c.options, images: c.images, learning_analysis: solutionToLearningAnalysis(row.solution, key) }]
+    })) } : {}),
     source_examType: source.examType,
     year: source.year,
     is_ai_generated: meta.is_ai_generated,

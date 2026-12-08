@@ -1,0 +1,602 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "120000",
+  "questions": [
+    {
+      "code": "ESAT-M2-AI-V3-2EE70F6B283A",
+      "sourceHash": "4cca1a37e128c8dbee6b30437b71e09ab6bc449eacb402c957cca9aee6608b9a",
+      "cn": {
+        "solution.examFocus": "等差数列前项和的二次结构",
+        "solution.reviewGuidance": "等差数列的前项和可视为无常数项的二次函数。给出两个不同下标的和时，可以直接确定这个二次式，再求新的部分和。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 对于等差数列，$S_n$ 是关于 $n$ 的常数项为零的二次式。\n- $S_{10}=100$ 且 $S_{20}=300$。\n\n解题步骤:\n1. 设 $S_n=An^2+Bn$，则 $100A+10B=100$ 且 $400A+20B=300$。关键检查：直接使用 $S_n$ 的二次结构，无需先求首项与公差。\n2. 用第二个方程减去第一个方程的两倍，得 $200A=100$，所以 $A=\\frac12$，$B=5$。\n3. 因此，$S_{30}=\\frac12(30)^2+5(30)=600$。\n4. 将结果代回题设的项或级数关系，验证相邻项的差或比。\n\n选项核对:\n- A（$500$）：认为第三组十项的和与第二组相同。\n- B（$550$）：将 $S_n$ 的变化作线性外推。\n- C（$600$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- D（$650$）：二次项系数或代入 $n=30$ 时处理出错。\n\n结论:\n因此答案为 C（$600$）。",
+        "solution.commonErrorCauses.0": "选项 A（$500$）：认为第三组十项的和与第二组相同。\n修正：等差数列的前项和可视为无常数项的二次函数。给出两个不同下标的和时，可以直接确定这个二次式，再求新的部分和。",
+        "solution.commonErrorCauses.1": "选项 B（$550$）：将 $S_n$ 的变化作线性外推。\n修正：等差数列的前项和可视为无常数项的二次函数。给出两个不同下标的和时，可以直接确定这个二次式，再求新的部分和。",
+        "solution.commonErrorCauses.2": "选项 D（$650$）：二次项系数或代入 $n=30$ 时处理出错。\n修正：等差数列的前项和可视为无常数项的二次函数。给出两个不同下标的和时，可以直接确定这个二次式，再求新的部分和。",
+        "content.title": "一个等差数列的前 \\(10\\) 项之和为 \\(100\\)，前 \\(20\\) 项之和为 \\(300\\)。",
+        "content.blocks.0.text": "一个等差数列的前 \\(10\\) 项之和为 \\(100\\)，前 \\(20\\) 项之和为 \\(300\\)。",
+        "content.blocks.1.text": "前 \\(30\\) 项之和是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- For an arithmetic sequence, $S_n$ is a quadratic expression in $n$ with zero constant term.\n- $S_{10}=100$ and $S_{20}=300$.\n\nSolution steps:\n1. Write $S_n=An^2+Bn$. Then $100A+10B=100$ and $400A+20B=300$. Key check: Use the quadratic structure of $S_n$ directly instead of first finding the first term and common difference.\n2. Subtracting twice the first equation from the second gives $200A=100$, so $A=\\frac12$ and $B=5$.\n3. Therefore, $S_{30}=\\frac12(30)^2+5(30)=600$.\n4. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio\n\nChecking the options:\n- A ($500$): assumes the third block of ten terms has the same sum as the second.\n- B ($550$): extrapolates the changes in $S_n$ linearly.\n- C ($600$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($650$): mishandles the quadratic coefficient or the substitution $n=30$.\n\nConclusion:\nTherefore the answer is C ($600$).",
+        "solution.commonErrorCauses.0": "Option A ($500$): assumes the third block of ten terms has the same sum as the second.\nCorrection: The partial sum of an arithmetic sequence can be treated as a quadratic function with zero constant term. Two sums at different indices determine that quadratic directly, allowing another partial sum to be calculated.",
+        "solution.commonErrorCauses.1": "Option B ($550$): extrapolates the changes in $S_n$ linearly.\nCorrection: The partial sum of an arithmetic sequence can be treated as a quadratic function with zero constant term. Two sums at different indices determine that quadratic directly, allowing another partial sum to be calculated.",
+        "solution.commonErrorCauses.2": "Option D ($650$): mishandles the quadratic coefficient or the substitution $n=30$.\nCorrection: The partial sum of an arithmetic sequence can be treated as a quadratic function with zero constant term. Two sums at different indices determine that quadratic directly, allowing another partial sum to be calculated.",
+        "solution.examFocus": "The quadratic structure of partial sums of an arithmetic sequence.",
+        "solution.reviewGuidance": "The partial sum of an arithmetic sequence can be treated as a quadratic function with zero constant term. Two sums at different indices determine that quadratic directly, allowing another partial sum to be calculated."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-30EBB01A287D",
+      "sourceHash": "02e2818c829e8bc07cc4db9c1a4c6cf49f32daa45fddfa27b7f692018c7dc8bf",
+      "cn": {
+        "solution.examFocus": "定积分面积比例与移动分界线",
+        "solution.reviewGuidance": "移动直线分割曲边面积时，先把比例转成总面积的份额，再对移动上限建立积分方程。幂函数积分会改变指数，因此分界位置通常不是面积比例的线性结果。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 总面积为 $\\int_0^2x^2\\,dx=8/3$。\n- 面积比为 $1:3$ 意味着左侧部分占总面积的四分之一。\n\n解题步骤:\n1. 左侧面积为 $(1/4)(8/3)=2/3$。关键检查：比 $1:3$ 共有四份，不要直接将总面积乘以三分之一。\n2. 因此，$\\int_0^a x^2\\,dx=a^3/3=2/3$。\n3. 所以 $a^3=2$，$a=\\sqrt[3]{2}$。\n4. 对照每个选项检查推得的截距、符号和变换；只有选项 B 具有所有要求的特征。\n\n选项核对:\n- A（$\\dfrac23$）：将面积比当作 $x$ 坐标之比。\n- B（$\\sqrt[3]{2}$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- C（$\\sqrt2$）：使用平方根，而不是积分产生的三次关系。\n- D（$\\sqrt[3]{6}$）：令左侧面积等于 $2$。\n- E（$\\dfrac32$）：直接将坐标之比写成 $a:2=3:4$。\n\n结论:\n因此答案为 B（$\\sqrt[3]{2}$）。",
+        "solution.commonErrorCauses.0": "选项 A（$\\dfrac23$）：将面积比当作 $x$ 坐标之比。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.1": "选项 C（$\\sqrt2$）：使用平方根，而不是积分产生的三次关系。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.2": "选项 D（$\\sqrt[3]{6}$）：令左侧面积等于 $2$。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.3": "选项 E（$\\dfrac32$）：直接将坐标之比写成 $a:2=3:4$。\n修正：移动直线分割曲边面积时，先把比例转成总面积的份额，再对移动上限建立积分方程。幂函数积分会改变指数，因此分界位置通常不是面积比例的线性结果。",
+        "content.title": "直线 \\(x=a\\)，其中 \\(0<a<2\\)，将曲线 \\(y=x^2\\) 下方从 \\(x=0\\) 到 \\(x=2\\) 的面积按 \\(1:3\\) 分割，较小区域位于左侧。",
+        "content.blocks.0.text": "直线 \\(x=a\\)，其中 \\(0<a<2\\)，将曲线 \\(y=x^2\\) 下方从 \\(x=0\\) 到 \\(x=2\\) 的面积按 \\(1:3\\) 分割，较小区域位于左侧。",
+        "content.blocks.1.alt": "从x=0到x=2的曲线y=x²，由竖直直线x=a分成两个阴影区域。",
+        "content.blocks.2.text": "\\(a\\) 的精确值是多少？",
+        "content.images.0.alt": "从x=0到x=2的曲线y=x²，由竖直直线x=a分成两个阴影区域。",
+        "content.images.0.svg.text.0": "直线x=a分割曲线y=x²下方的面积",
+        "content.images.0.svg.text.1": "x",
+        "content.images.0.svg.text.2": "y",
+        "content.images.0.svg.text.3": "a",
+        "content.images.0.svg.text.4": "2",
+        "content.images.0.svg.text.5": "y = x²"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The total area is $\\int_0^2x^2\\,dx=8/3$.\n- An area ratio of $1:3$ means the left part is one quarter of the total area.\n\nSolution steps:\n1. The left-hand area is $(1/4)(8/3)=2/3$. Key check: A ratio of $1:3$ has four total parts; do not multiply the total area directly by one third.\n2. Therefore, $\\int_0^a x^2\\,dx=a^3/3=2/3$.\n3. Therefore, $a^3=2$ and $a=\\sqrt[3]{2}$.\n4. Check the derived intercepts, signs and transformation against each option; only option B has every required feature.\n\nChecking the options:\n- A ($\\dfrac23$): treats the area ratio as a ratio of $x$-coordinates.\n- B ($\\sqrt[3]{2}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C ($\\sqrt2$): uses a square root rather than the cubic relation produced by integration.\n- D ($\\sqrt[3]{6}$): sets the left-hand area equal to $2$.\n- E ($\\dfrac32$): directly writes the coordinate ratio as $a:2=3:4$.\n\nConclusion:\nTherefore the answer is B ($\\sqrt[3]{2}$).",
+        "solution.commonErrorCauses.0": "Option A ($\\dfrac23$): treats the area ratio as a ratio of $x$-coordinates.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.1": "Option C ($\\sqrt2$): uses a square root rather than the cubic relation produced by integration.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.2": "Option D ($\\sqrt[3]{6}$): sets the left-hand area equal to $2$.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.3": "Option E ($\\dfrac32$): directly writes the coordinate ratio as $a:2=3:4$.\nCorrection: When a moving line divides an area under a curve, convert the ratio into a fraction of the total area, then form an integral equation with a variable upper limit. Integration changes the exponent of a power function, so the dividing position is generally not a linear consequence of the area ratio.",
+        "solution.examFocus": "Definite-integral area ratios and a moving dividing line.",
+        "solution.reviewGuidance": "When a moving line divides an area under a curve, convert the ratio into a fraction of the total area, then form an integral equation with a variable upper limit. Integration changes the exponent of a power function, so the dividing position is generally not a linear consequence of the area ratio."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-47E45EC65998",
+      "sourceHash": "cf7d8ab95b5e5509a44a99ea7d5ba7c239f4304593e3271e5badbc668bbab2f6",
+      "cn": {
+        "solution.examFocus": "导数、切线截距与面积约束",
+        "solution.reviewGuidance": "切线与坐标轴围成面积时，先写完整切线方程，再分别令 $x=0$、$y=0$ 求截距。面积使用长度的绝对值，而题目最终可能要求的是斜率、切点或参数中的另一项。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 当 $x=a$ 时，切线斜率为 $2a$。\n- 切线与坐标轴的截距决定三角形面积。\n\n解题步骤:\n1. 切线为 $y-a^2=2a(x-a)$，即 $y=2ax-a^2$。关键检查：纵截距为负，但几何面积使用其正的长度 $a^2$。\n2. 两个截距的长度为 $a/2$ 和 $a^2$，所以面积为 $\\dfrac12\\cdot\\dfrac a2\\cdot a^2=a^3/4$。\n3. 由 $a^3/4=54$，得 $a=6$，切线斜率为 $2a=12$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $12$，与选项 D 一致。\n\n选项核对:\n- A（$6$）：仅给出切点的 $x$ 坐标 $a$。\n- B（$9$）：使用错误导数 $\\tfrac32x$。\n- C（$18$）：使用错误导数 $3x$。\n- D（$12$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- E（$-12$）：将负的 $y$ 截距当作斜率的符号。\n\n结论:\n因此答案为 D（$12$）。",
+        "solution.commonErrorCauses.0": "选项 A（$6$）：仅给出切点的 $x$ 坐标 $a$。\n修正：切线与坐标轴围成面积时，先写完整切线方程，再分别令 $x=0$、$y=0$ 求截距。面积使用长度的绝对值，而题目最终可能要求的是斜率、切点或参数中的另一项。",
+        "solution.commonErrorCauses.1": "选项 B（$9$）：使用错误导数 $\\tfrac32x$。\n修正：切线与坐标轴围成面积时，先写完整切线方程，再分别令 $x=0$、$y=0$ 求截距。面积使用长度的绝对值，而题目最终可能要求的是斜率、切点或参数中的另一项。",
+        "solution.commonErrorCauses.2": "选项 C（$18$）：使用错误导数 $3x$。\n修正：切线与坐标轴围成面积时，先写完整切线方程，再分别令 $x=0$、$y=0$ 求截距。面积使用长度的绝对值，而题目最终可能要求的是斜率、切点或参数中的另一项。",
+        "solution.commonErrorCauses.3": "选项 E（$-12$）：将负的 $y$ 截距当作斜率的符号。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "content.title": "曲线 \\(y=x^2\\) 在 \\(P=(a,a^2)\\) 处的切线，其中 \\(a>0\\)，与坐标轴围成一个三角形。该三角形的面积为 \\(54\\)。",
+        "content.blocks.0.text": "曲线 \\(y=x^2\\) 在 \\(P=(a,a^2)\\) 处的切线，其中 \\(a>0\\)，与坐标轴围成一个三角形。该三角形的面积为 \\(54\\)。",
+        "content.blocks.1.alt": "抛物线y=x²、P点处的切线，以及切线与坐标轴围成的截距三角形。",
+        "content.blocks.2.text": "切线的斜率是多少？",
+        "content.images.0.alt": "抛物线y=x²、P点处的切线，以及切线与坐标轴围成的截距三角形。",
+        "content.images.0.svg.text.0": "抛物线与切线围成一个截距三角形",
+        "content.images.0.svg.text.1": "x",
+        "content.images.0.svg.text.2": "y",
+        "content.images.0.svg.text.3": "P",
+        "content.images.0.svg.text.4": "y = x²",
+        "content.images.0.svg.text.5": "示意图未按比例绘制"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- At $x=a$, the tangent gradient is $2a$.\n- The intercepts of the tangent with the coordinate axes determine the triangle's area.\n\nSolution steps:\n1. The tangent is $y-a^2=2a(x-a)$, or $y=2ax-a^2$. Key check: The vertical intercept is negative, but the geometric area uses its positive length $a^2$.\n2. Its intercept lengths are $a/2$ and $a^2$, so the area is $\\dfrac12\\cdot\\dfrac a2\\cdot a^2=a^3/4$.\n3. From $a^3/4=54$, $a=6$, and the tangent gradient is $2a=12$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $12$, which matches option D.\n\nChecking the options:\n- A ($6$): reports only the $x$-coordinate $a$ of the point of contact.\n- B ($9$): uses the incorrect derivative $\\tfrac32x$.\n- C ($18$): uses the incorrect derivative $3x$.\n- D ($12$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- E ($-12$): treats the negative $y$-intercept as the sign of the gradient.\n\nConclusion:\nTherefore the answer is D ($12$).",
+        "solution.commonErrorCauses.0": "Option A ($6$): reports only the $x$-coordinate $a$ of the point of contact.\nCorrection: When a tangent forms an area with the coordinate axes, write its full equation first, then set $x=0$ and $y=0$ separately to find the intercepts. Use absolute lengths for the area; the final question may instead ask for the gradient, point of tangency or another parameter.",
+        "solution.commonErrorCauses.1": "Option B ($9$): uses the incorrect derivative $\\tfrac32x$.\nCorrection: When a tangent forms an area with the coordinate axes, write its full equation first, then set $x=0$ and $y=0$ separately to find the intercepts. Use absolute lengths for the area; the final question may instead ask for the gradient, point of tangency or another parameter.",
+        "solution.commonErrorCauses.2": "Option C ($18$): uses the incorrect derivative $3x$.\nCorrection: When a tangent forms an area with the coordinate axes, write its full equation first, then set $x=0$ and $y=0$ separately to find the intercepts. Use absolute lengths for the area; the final question may instead ask for the gradient, point of tangency or another parameter.",
+        "solution.commonErrorCauses.3": "Option E ($-12$): treats the negative $y$-intercept as the sign of the gradient.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.examFocus": "Derivatives, tangent intercepts and an area constraint.",
+        "solution.reviewGuidance": "When a tangent forms an area with the coordinate axes, write its full equation first, then set $x=0$ and $y=0$ separately to find the intercepts. Use absolute lengths for the area; the final question may instead ask for the gradient, point of tangency or another parameter."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-4930E4CD9E18",
+      "sourceHash": "ae6108188840be0e81e034202b27e63f647040af6d4d00be323f8f14f4748685",
+      "cn": {
+        "solution.examFocus": "截距式、面积约束与根的关系",
+        "solution.reviewGuidance": "截距与面积同时出现时，截距式能直接连接几何和代数。若题目问两个可能值的和或积，优先使用二次方程根与系数的关系。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 设两个正截距为 $p$ 和 $q$，则直线为 $\\frac{x}{p}+\\frac{y}{q}=1$。\n- 面积条件给出 $pq=24$，过给定点的条件给出 $\\frac2p+\\frac1q=1$。\n\n解题步骤:\n1. 将过点条件乘以 $pq$，得到 $2q+p=24$，所以 $p=24-2q$。关键检查：只需求两个截距之和，无需分别求出两个含根式的截距。\n2. 因此，代入 $pq=24$ 得 $q^2-12q+12=0$。\n3. 两个可能的 $y$ 截距是该方程的根，根的和为 $12$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $12$，与选项 A 一致。\n\n选项核对:\n- A（$12$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- B（$6$）：将和除以 $2$，给出平均数。\n- C（$24$）：给出截距的乘积 $24$。\n- D（$4\\sqrt3$）：求两根之差时，将判别式错误化简。\n- E（$12+4\\sqrt6$）：将两个同号的根式项相加。\n\n结论:\n因此答案为 A（$12$）。",
+        "solution.commonErrorCauses.0": "选项 B（$6$）：将和除以 $2$，给出平均数。\n修正：截距与面积同时出现时，截距式能直接连接几何和代数。若题目问两个可能值的和或积，优先使用二次方程根与系数的关系。",
+        "solution.commonErrorCauses.1": "选项 C（$24$）：给出截距的乘积 $24$。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.2": "选项 D（$4\\sqrt3$）：求两根之差时，将判别式错误化简。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.3": "选项 E（$12+4\\sqrt6$）：将两个同号的根式项相加。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "content.title": "一条直线与正 \\(x\\) 轴交于 \\(A\\)，与正 \\(y\\) 轴交于 \\(B\\)。它经过 \\((2,1)\\)，三角形 \\(OAB\\) 的面积为 \\(12\\)。",
+        "content.blocks.0.text": "一条直线与正 \\(x\\) 轴交于 \\(A\\)，与正 \\(y\\) 轴交于 \\(B\\)。它经过 \\((2,1)\\)，三角形 \\(OAB\\) 的面积为 \\(12\\)。",
+        "content.blocks.1.text": "有两条可能的直线。它们的 \\(y\\) 截距之和是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- Let the positive intercepts be $p$ and $q$, so the line is $\\frac{x}{p}+\\frac{y}{q}=1$.\n- The area condition gives $pq=24$, and passing through the point gives $\\frac2p+\\frac1q=1$.\n\nSolution steps:\n1. Multiply the point condition by $pq$ to obtain $2q+p=24$, so $p=24-2q$. Key check: Only the sum of the two intercepts is required, so there is no need to find both radical intercepts separately.\n2. Therefore, substituting into $pq=24$ gives $q^2-12q+12=0$.\n3. The two possible $y$-intercepts are the roots of this equation, whose sum is $12$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $12$, which matches option A.\n\nChecking the options:\n- A ($12$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- B ($6$): divides the sum by $2$ and reports the mean.\n- C ($24$): gives the intercept product $24$.\n- D ($4\\sqrt3$): simplifies the discriminant incorrectly when finding the root difference.\n- E ($12+4\\sqrt6$): adds two radical terms with the same sign.\n\nConclusion:\nTherefore the answer is A ($12$).",
+        "solution.commonErrorCauses.0": "Option B ($6$): divides the sum by $2$ and reports the mean.\nCorrection: When intercepts and area occur together, the intercept form directly connects geometry and algebra. If the question asks for the sum or product of two possible values, prioritise the relationships between a quadratic equation's roots and coefficients.",
+        "solution.commonErrorCauses.1": "Option C ($24$): gives the intercept product $24$.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.2": "Option D ($4\\sqrt3$): simplifies the discriminant incorrectly when finding the root difference.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.3": "Option E ($12+4\\sqrt6$): adds two radical terms with the same sign.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.examFocus": "The intercept form, an area constraint and relationships between roots.",
+        "solution.reviewGuidance": "When intercepts and area occur together, the intercept form directly connects geometry and algebra. If the question asks for the sum or product of two possible values, prioritise the relationships between a quadratic equation's roots and coefficients."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-49E79C08AAB0",
+      "sourceHash": "713d8a393a264160e2b769e39eeecd628180757b9f32d8e43d779cfe25f7f725",
+      "cn": {
+        "solution.examFocus": "参数三次函数的驻点与不变量",
+        "solution.reviewGuidance": "参数以平移组合 $x-a$ 出现时，优先围绕该变量重写导数和函数值。驻点位置随参数移动并不意味着峰谷高度差也变化，最终要通过代回和相减确认。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 参数 $a$ 使驻点水平移动，同时也出现在这些点的函数值中。\n- 竖直距离为极大值减去极小值。\n\n解题步骤:\n1. 由于 $f'(x)=3[(x-a)^2-1]$，驻点位于 $x=a-1$ 和 $x=a+1$。关键检查：使用 $x-a$ 的形式，揭示驻点关于 $a$ 的对称性，减少展开。\n2. 因此，三次项系数为正，说明 $x=a-1$ 为极大值点，$x=a+1$ 为极小值点。\n3. 直接代入得 $f(a-1)-f(a+1)=4$，所有含参数的项均相消。\n4. 对照每个选项检查推得的截距、符号和变换；只有选项 B 具有所有要求的特征。\n\n选项核对:\n- A（$2$）：只求出一个驻点的函数值相对于中心的偏移。\n- B（$4$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- C（$2|a|$）：错误地使竖直距离线性依赖于 $a$。\n- D（$4|a|$）：错误地使竖直距离线性依赖于 $a$。\n- E（$4(a^2+1)^{3/2}$）：求导错误，得到虚假的竖直距离 $4(a^2+1)^{3/2}$。\n\n结论:\n因此答案为 B（$4$）。",
+        "solution.commonErrorCauses.0": "选项 A（$2$）：只求出一个驻点的函数值相对于中心的偏移。\n修正：参数以平移组合 $x-a$ 出现时，优先围绕该变量重写导数和函数值。驻点位置随参数移动并不意味着峰谷高度差也变化，最终要通过代回和相减确认。",
+        "solution.commonErrorCauses.1": "选项 C（$2|a|$）：错误地使竖直距离线性依赖于 $a$。\n修正：参数以平移组合 $x-a$ 出现时，优先围绕该变量重写导数和函数值。驻点位置随参数移动并不意味着峰谷高度差也变化，最终要通过代回和相减确认。",
+        "solution.commonErrorCauses.2": "选项 D（$4|a|$）：错误地使竖直距离线性依赖于 $a$。\n修正：参数以平移组合 $x-a$ 出现时，优先围绕该变量重写导数和函数值。驻点位置随参数移动并不意味着峰谷高度差也变化，最终要通过代回和相减确认。",
+        "solution.commonErrorCauses.3": "选项 E（$4(a^2+1)^{3/2}$）：求导错误，得到虚假的竖直距离 $4(a^2+1)^{3/2}$。\n修正：参数以平移组合 $x-a$ 出现时，优先围绕该变量重写导数和函数值。驻点位置随参数移动并不意味着峰谷高度差也变化，最终要通过代回和相减确认。",
+        "content.title": "对于实常数 \\(a\\)，设 \\(f(x)=x^3-3ax^2+3(a^2-1)x\\)。",
+        "content.blocks.0.text": "对于实常数 \\(a\\)，设 \\(f(x)=x^3-3ax^2+3(a^2-1)x\\)。",
+        "content.blocks.1.text": "图像 \\(y=f(x)\\) 的极大值点与极小值点之间的竖直距离是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The parameter $a$ translates the stationary points horizontally and also appears in their function values.\n- The vertical separation is the local maximum value minus the local minimum value.\n\nSolution steps:\n1. Since $f'(x)=3[(x-a)^2-1]$, the stationary points occur at $x=a-1$ and $x=a+1$. Key check: Use the form $x-a$ to expose the symmetry of the stationary points about $a$ and reduce expansion.\n2. Therefore, the positive cubic coefficient makes $x=a-1$ the local maximum and $x=a+1$ the local minimum.\n3. Direct substitution gives $f(a-1)-f(a+1)=4$, with all parameter terms cancelling.\n4. Check the derived intercepts, signs and transformation against each option; only option B has every required feature.\n\nChecking the options:\n- A ($2$): finds only one stationary value's displacement from the centre.\n- B ($4$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C ($2|a|$): incorrectly makes the vertical separation depend linearly on $a$.\n- D ($4|a|$): incorrectly makes the vertical separation depend linearly on $a$.\n- E ($4(a^2+1)^{3/2}$): differentiates incorrectly and obtains the spurious separation $4(a^2+1)^{3/2}$.\n\nConclusion:\nTherefore the answer is B ($4$).",
+        "solution.commonErrorCauses.0": "Option A ($2$): finds only one stationary value's displacement from the centre.\nCorrection: When a parameter appears in a translation combination $x-a$, rewrite the derivative and function values around that variable first. Stationary points moving with a parameter does not imply that the height difference between the peak and trough also changes; confirm it by substitution and subtraction.",
+        "solution.commonErrorCauses.1": "Option C ($2|a|$): incorrectly makes the vertical separation depend linearly on $a$.\nCorrection: When a parameter appears in a translation combination $x-a$, rewrite the derivative and function values around that variable first. Stationary points moving with a parameter does not imply that the height difference between the peak and trough also changes; confirm it by substitution and subtraction.",
+        "solution.commonErrorCauses.2": "Option D ($4|a|$): incorrectly makes the vertical separation depend linearly on $a$.\nCorrection: When a parameter appears in a translation combination $x-a$, rewrite the derivative and function values around that variable first. Stationary points moving with a parameter does not imply that the height difference between the peak and trough also changes; confirm it by substitution and subtraction.",
+        "solution.commonErrorCauses.3": "Option E ($4(a^2+1)^{3/2}$): differentiates incorrectly and obtains the spurious separation $4(a^2+1)^{3/2}$.\nCorrection: When a parameter appears in a translation combination $x-a$, rewrite the derivative and function values around that variable first. Stationary points moving with a parameter does not imply that the height difference between the peak and trough also changes; confirm it by substitution and subtraction.",
+        "solution.examFocus": "Stationary points and invariants of a cubic function with a parameter.",
+        "solution.reviewGuidance": "When a parameter appears in a translation combination $x-a$, rewrite the derivative and function values around that variable first. Stationary points moving with a parameter does not imply that the height difference between the peak and trough also changes; confirm it by substitution and subtraction."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-4A73C420202C",
+      "sourceHash": "1b907a6c0dc613af27ab73e805dfd59ceeabba2bd835c02d43ea4912b3b385db",
+      "cn": {
+        "solution.examFocus": "圆心定位、半径斜率与切线方程",
+        "solution.reviewGuidance": "坐标圆同时给出圆心轨迹和圆上点时，先用等距条件找圆心；切线问题再转成“半径与切线垂直”。图形只帮助辨认关系，数值必须由坐标方程得到。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 将圆心写为 $C=(h,h)$，并使用 $CA=CB$。\n- 切线 $AT$ 与半径 $CA$ 垂直。\n\n解题步骤:\n1. 由 $(h-2)^2+h^2=h^2+(h-4)^2$，得 $h=3$，所以 $C=(3,3)$。关键检查：切线斜率为半径斜率的负倒数，而不是圆心到原点的连线斜率。\n2. $CA$ 的斜率为 $3$，所以切线斜率为 $-1/3$。\n3. 因此，经过 $A=(2,0)$ 的切线为 $y=-\\dfrac13(x-2)$。令 $x=0$，得截距 $y=\\dfrac23$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $\\dfrac23$，与选项 C 一致。\n\n选项核对:\n- A（$-\\dfrac23$）：大小正确，但截距符号处理错误。\n- B（$\\dfrac13$）：只给出切线斜率的大小。\n- C（$\\dfrac23$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- D（$2$）：将 $x$ 坐标（点 $A$ 的横坐标）作为 $y$ 截距。\n- E（$3$）：将圆心坐标 $3$ 当作切线截距。\n\n结论:\n因此答案为 C（$\\dfrac23$）。",
+        "solution.commonErrorCauses.0": "选项 A（$-\\dfrac23$）：大小正确，但截距符号处理错误。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.1": "选项 B（$\\dfrac13$）：只给出切线斜率的大小。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.2": "选项 D（$2$）：将 $x$ 坐标（点 $A$ 的横坐标）作为 $y$ 截距。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.3": "选项 E（$3$）：将圆心坐标 $3$ 当作切线截距。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "content.title": "圆心 \\(C\\) 位于直线 \\(y=x\\) 上。圆经过 \\(A=(2,0)\\) 和 \\(B=(0,4)\\)。圆在 \\(A\\) 点的切线与 \\(y\\) 轴交于 \\(T\\)。",
+        "content.blocks.0.text": "圆心 \\(C\\) 位于直线 \\(y=x\\) 上。圆经过 \\(A=(2,0)\\) 和 \\(B=(0,4)\\)。圆在 \\(A\\) 点的切线与 \\(y\\) 轴交于 \\(T\\)。",
+        "content.blocks.1.alt": "坐标图显示点A、B，位于y=x上的圆心，以及A点处的切线。",
+        "content.blocks.2.text": "\\(y\\) 坐标（点 \\(T\\) 的纵坐标）是多少？",
+        "content.images.0.alt": "坐标图显示点A、B，位于y=x上的圆心，以及A点处的切线。",
+        "content.images.0.svg.text.0": "圆心位于y=x上的坐标圆及A点处的切线",
+        "content.images.0.svg.text.1": "x",
+        "content.images.0.svg.text.2": "y",
+        "content.images.0.svg.text.3": "y = x",
+        "content.images.0.svg.text.4": "A",
+        "content.images.0.svg.text.5": "B",
+        "content.images.0.svg.text.6": "C",
+        "content.images.0.svg.text.7": "T"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- Write the centre as $C=(h,h)$ and use $CA=CB$.\n- The tangent $AT$ is perpendicular to the radius $CA$.\n\nSolution steps:\n1. From $(h-2)^2+h^2=h^2+(h-4)^2$, obtain $h=3$, so $C=(3,3)$. Key check: The tangent gradient is the negative reciprocal of the radius gradient, not the gradient from the centre to the origin.\n2. The gradient of $CA$ is $3$, so the tangent gradient is $-1/3$.\n3. Therefore, the tangent through $A=(2,0)$ is $y=-\\dfrac13(x-2)$. Setting $x=0$ gives the intercept $y=\\dfrac23$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $\\dfrac23$, which matches option C.\n\nChecking the options:\n- A ($-\\dfrac23$): uses the correct magnitude but mishandles the intercept sign.\n- B ($\\dfrac13$): reports only the magnitude of the tangent gradient.\n- C ($\\dfrac23$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($2$): uses the $x$-coordinate of $A$ as the $y$-intercept.\n- E ($3$): uses the centre coordinate $3$ as the tangent intercept.\n\nConclusion:\nTherefore the answer is C ($\\dfrac23$).",
+        "solution.commonErrorCauses.0": "Option A ($-\\dfrac23$): uses the correct magnitude but mishandles the intercept sign.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.1": "Option B ($\\dfrac13$): reports only the magnitude of the tangent gradient.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.2": "Option D ($2$): uses the $x$-coordinate of $A$ as the $y$-intercept.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.3": "Option E ($3$): uses the centre coordinate $3$ as the tangent intercept.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.examFocus": "Locating a circle's centre, the gradient of a radius and the tangent equation.",
+        "solution.reviewGuidance": "When a coordinate-circle problem gives both the locus of the centre and points on the circle, use equal distances to locate the centre first. Then use the perpendicular relationship between the radius and tangent. The diagram helps identify relationships; numerical values must come from coordinate equations."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-55A2C812A185",
+      "sourceHash": "45ae89319c42bc317bbea7cd887701207b502ba23b1a19daea3f7d9dc2d237ce",
+      "cn": {
+        "solution.examFocus": "三角方程因式分解、周期与端点计数",
+        "solution.reviewGuidance": "含单一三角函数的多项式方程先代数分解，再对每个允许的函数值单独列解。跨多个周期时，直接把基本解平移并与闭区间比较，比凭图像估数更可靠。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 方程是关于 $\\sin x$ 的二次方程。\n- 区间长度为 $3\\pi$，因此每个平移后的基本解都必须与闭区间端点比较。\n\n解题步骤:\n1. 因式分解得 $(2\\sin x-1)(\\sin x-1)=0$。关键检查：分别处理每个正弦值，并明确检查是否计入端点 $3\\pi$。\n2. 因此，方程 $\\sin x=1$ 在区间内给出 $x=\\pi/2$ 和 $x=5\\pi/2$。\n3. 方程 $\\sin x=1/2$ 给出 $x=\\pi/6,5\\pi/6,13\\pi/6,17\\pi/6$，所以共有 $6$ 个解。\n4. 将边界值以及每个区间中的一个值代入原不等式检验；有效区间对应选项 E。\n\n选项核对:\n- A（$4$）：只计入 $\\sin x=1/2$ 的四个解。\n- B（$5$）：漏掉 $x=17\\pi/6$。\n- C（$8$）：错误地认为 $\\sin x=1$ 在每个周期有两个解。\n- D（$7$）：计入不满足方程的端点 $x=3\\pi$。\n- E（$6$）：正确，与独立推导的结果一致，并满足全部题设条件。\n\n结论:\n因此答案为 E（$6$）。",
+        "solution.commonErrorCauses.0": "选项 A（$4$）：只计入 $\\sin x=1/2$ 的四个解。\n修正：含单一三角函数的多项式方程先代数分解，再对每个允许的函数值单独列解。跨多个周期时，直接把基本解平移并与闭区间比较，比凭图像估数更可靠。",
+        "solution.commonErrorCauses.1": "选项 B（$5$）：漏掉 $x=17\\pi/6$。\n修正：含单一三角函数的多项式方程先代数分解，再对每个允许的函数值单独列解。跨多个周期时，直接把基本解平移并与闭区间比较，比凭图像估数更可靠。",
+        "solution.commonErrorCauses.2": "选项 C（$8$）：错误地认为 $\\sin x=1$ 在每个周期有两个解。\n修正：含单一三角函数的多项式方程先代数分解，再对每个允许的函数值单独列解。跨多个周期时，直接把基本解平移并与闭区间比较，比凭图像估数更可靠。",
+        "solution.commonErrorCauses.3": "选项 D（$7$）：计入不满足方程的端点 $x=3\\pi$。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "content.title": "有多少个 \\(x\\) 值在区间 \\(0\\le x\\le3\\pi\\) 内满足 \\(2\\sin^2x-3\\sin x+1=0\\)？",
+        "content.blocks.0.text": "有多少个 \\(x\\) 值在区间 \\(0\\le x\\le3\\pi\\) 内满足 \\(2\\sin^2x-3\\sin x+1=0\\)？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The equation is quadratic in $\\sin x$.\n- The interval has length $3\\pi$, so every translated basic solution must be checked against the closed endpoints.\n\nSolution steps:\n1. Factorise to obtain $(2\\sin x-1)(\\sin x-1)=0$. Key check: Treat each sine level separately, then check explicitly whether the endpoint $3\\pi$ is included.\n2. Therefore, the equation $\\sin x=1$ gives $x=\\pi/2$ and $x=5\\pi/2$ in the interval.\n3. Therefore, the equation $\\sin x=1/2$ gives $x=\\pi/6,5\\pi/6,13\\pi/6,17\\pi/6$, so there are $6$ solutions altogether.\n4. Test the boundary values and one value from each interval in the original inequality; the valid interval corresponds to option E.\n\nChecking the options:\n- A ($4$): counts only the four solutions of $\\sin x=1/2$.\n- B ($5$): omits $x=17\\pi/6$.\n- C ($8$): incorrectly gives two solutions per period for $\\sin x=1$.\n- D ($7$): includes the endpoint $x=3\\pi$, which does not satisfy the equation.\n- E ($6$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion:\nTherefore the answer is E ($6$).",
+        "solution.commonErrorCauses.0": "Option A ($4$): counts only the four solutions of $\\sin x=1/2$.\nCorrection: Factorise a polynomial equation involving a single trigonometric function algebraically first, then list solutions separately for each permitted function value. Across multiple periods, shift the basic solutions and compare them with the closed interval; this is more reliable than estimating the count from a graph.",
+        "solution.commonErrorCauses.1": "Option B ($5$): omits $x=17\\pi/6$.\nCorrection: Factorise a polynomial equation involving a single trigonometric function algebraically first, then list solutions separately for each permitted function value. Across multiple periods, shift the basic solutions and compare them with the closed interval; this is more reliable than estimating the count from a graph.",
+        "solution.commonErrorCauses.2": "Option C ($8$): incorrectly gives two solutions per period for $\\sin x=1$.\nCorrection: Factorise a polynomial equation involving a single trigonometric function algebraically first, then list solutions separately for each permitted function value. Across multiple periods, shift the basic solutions and compare them with the closed interval; this is more reliable than estimating the count from a graph.",
+        "solution.commonErrorCauses.3": "Option D ($7$): includes the endpoint $x=3\\pi$, which does not satisfy the equation.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.examFocus": "Factorising trigonometric equations, periodicity and counting endpoints.",
+        "solution.reviewGuidance": "Factorise a polynomial equation involving a single trigonometric function algebraically first, then list solutions separately for each permitted function value. Across multiple periods, shift the basic solutions and compare them with the closed interval; this is more reliable than estimating the count from a graph."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-5DBD93009E76",
+      "sourceHash": "d55f8955cefd6306dd4dc4422fea5fafb0844def72afc28e185dbcf96d992261",
+      "cn": {
+        "solution.examFocus": "和角平方、倍角与倒数恒等式",
+        "solution.reviewGuidance": "看到 $\\sin\\theta\\pm\\cos\\theta$，先平方往往能直接得到 $\\sin2\\theta$。含 $\\tan\\theta+\\cot\\theta$ 时，把它统一成 $1/(\\sin\\theta\\cos\\theta)$，可避免分别求两种三角比。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- $(\\sin\\theta+\\cos\\theta)^2=1+\\sin2\\theta$。\n- $\\tan\\theta+\\cot\\theta=1/(\\sin\\theta\\cos\\theta)=2/\\sin2\\theta$。\n\n解题步骤:\n1. 将已知关系平方，得 $1+\\sin2\\theta=1/9$，所以 $\\sin2\\theta=-8/9$。关键检查：较小的和可能意味着正弦与余弦异号；绝对值消去了剩余的符号歧义。\n2. 因此，$\\tan\\theta+\\cot\\theta=2/(-8/9)=-9/4$。\n3. 按要求取绝对值，得 $9/4$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $\\dfrac94$，与选项 E 一致。\n\n选项核对:\n- A（$\\dfrac49$）：取正确结果的倒数。\n- B（$\\dfrac89$）：求得 $2\\sin\\theta\\cos\\theta=-8/9$ 后就停止。\n- C（$\\dfrac32$）：将 $1/(2|\\sin\\theta+\\cos\\theta|)$ 作为目标表达式。\n- D（$\\dfrac{17}{8}$）：错误地使用 $(\\sin\\theta-\\cos\\theta)^2=17/9$ 中的分子。\n- E（$\\dfrac94$）：正确，与独立推导的结果一致，并满足全部题设条件。\n\n结论:\n因此答案为 E（$\\dfrac94$）。",
+        "solution.commonErrorCauses.0": "选项 A（$\\dfrac49$）：取正确结果的倒数。\n修正：看到 $\\sin\\theta\\pm\\cos\\theta$，先平方往往能直接得到 $\\sin2\\theta$。含 $\\tan\\theta+\\cot\\theta$ 时，把它统一成 $1/(\\sin\\theta\\cos\\theta)$，可避免分别求两种三角比。",
+        "solution.commonErrorCauses.1": "选项 B（$\\dfrac89$）：求得 $2\\sin\\theta\\cos\\theta=-8/9$ 后就停止。\n修正：看到 $\\sin\\theta\\pm\\cos\\theta$，先平方往往能直接得到 $\\sin2\\theta$。含 $\\tan\\theta+\\cot\\theta$ 时，把它统一成 $1/(\\sin\\theta\\cos\\theta)$，可避免分别求两种三角比。",
+        "solution.commonErrorCauses.2": "选项 C（$\\dfrac32$）：将 $1/(2|\\sin\\theta+\\cos\\theta|)$ 作为目标表达式。\n修正：看到 $\\sin\\theta\\pm\\cos\\theta$，先平方往往能直接得到 $\\sin2\\theta$。含 $\\tan\\theta+\\cot\\theta$ 时，把它统一成 $1/(\\sin\\theta\\cos\\theta)$，可避免分别求两种三角比。",
+        "solution.commonErrorCauses.3": "选项 D（$\\dfrac{17}{8}$）：错误地使用 $(\\sin\\theta-\\cos\\theta)^2=17/9$ 中的分子。\n修正：看到 $\\sin\\theta\\pm\\cos\\theta$，先平方往往能直接得到 $\\sin2\\theta$。含 $\\tan\\theta+\\cot\\theta$ 时，把它统一成 $1/(\\sin\\theta\\cos\\theta)$，可避免分别求两种三角比。",
+        "content.title": "角 \\(\\theta\\) 满足 \\(\\sin\\theta+\\cos\\theta=\\dfrac13\\)。",
+        "content.blocks.0.text": "角 \\(\\theta\\) 满足 \\(\\sin\\theta+\\cos\\theta=\\dfrac13\\)。",
+        "content.blocks.1.text": "\\(\\left|\\tan\\theta+\\cot\\theta\\right|\\) 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- $(\\sin\\theta+\\cos\\theta)^2=1+\\sin2\\theta$.\n- $\\tan\\theta+\\cot\\theta=1/(\\sin\\theta\\cos\\theta)=2/\\sin2\\theta$.\n\nSolution steps:\n1. Squaring the given relation gives $1+\\sin2\\theta=1/9$, so $\\sin2\\theta=-8/9$. Key check: A small sum can mean sine and cosine have opposite signs; the absolute value removes the remaining sign ambiguity.\n2. Therefore, $\\tan\\theta+\\cot\\theta=2/(-8/9)=-9/4$.\n3. Taking the required absolute value gives $9/4$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $\\dfrac94$, which matches option E.\n\nChecking the options:\n- A ($\\dfrac49$): takes the reciprocal of the correct result.\n- B ($\\dfrac89$): stops after finding $2\\sin\\theta\\cos\\theta=-8/9$.\n- C ($\\dfrac32$): uses $1/(2|\\sin\\theta+\\cos\\theta|)$ as the target expression.\n- D ($\\dfrac{17}{8}$): incorrectly uses the numerator from $(\\sin\\theta-\\cos\\theta)^2=17/9$.\n- E ($\\dfrac94$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion:\nTherefore the answer is E ($\\dfrac94$).",
+        "solution.commonErrorCauses.0": "Option A ($\\dfrac49$): takes the reciprocal of the correct result.\nCorrection: When you see $\\sin\\theta\\pm\\cos\\theta$, squaring often gives $\\sin2\\theta$ directly. Rewrite $\\tan\\theta+\\cot\\theta$ as $1/(\\sin\\theta\\cos\\theta)$ to avoid finding the two trigonometric ratios separately.",
+        "solution.commonErrorCauses.1": "Option B ($\\dfrac89$): stops after finding $2\\sin\\theta\\cos\\theta=-8/9$.\nCorrection: When you see $\\sin\\theta\\pm\\cos\\theta$, squaring often gives $\\sin2\\theta$ directly. Rewrite $\\tan\\theta+\\cot\\theta$ as $1/(\\sin\\theta\\cos\\theta)$ to avoid finding the two trigonometric ratios separately.",
+        "solution.commonErrorCauses.2": "Option C ($\\dfrac32$): uses $1/(2|\\sin\\theta+\\cos\\theta|)$ as the target expression.\nCorrection: When you see $\\sin\\theta\\pm\\cos\\theta$, squaring often gives $\\sin2\\theta$ directly. Rewrite $\\tan\\theta+\\cot\\theta$ as $1/(\\sin\\theta\\cos\\theta)$ to avoid finding the two trigonometric ratios separately.",
+        "solution.commonErrorCauses.3": "Option D ($\\dfrac{17}{8}$): incorrectly uses the numerator from $(\\sin\\theta-\\cos\\theta)^2=17/9$.\nCorrection: When you see $\\sin\\theta\\pm\\cos\\theta$, squaring often gives $\\sin2\\theta$ directly. Rewrite $\\tan\\theta+\\cot\\theta$ as $1/(\\sin\\theta\\cos\\theta)$ to avoid finding the two trigonometric ratios separately.",
+        "solution.examFocus": "Squaring a sum of trigonometric ratios, double angles and reciprocal identities.",
+        "solution.reviewGuidance": "When you see $\\sin\\theta\\pm\\cos\\theta$, squaring often gives $\\sin2\\theta$ directly. Rewrite $\\tan\\theta+\\cot\\theta$ as $1/(\\sin\\theta\\cos\\theta)$ to avoid finding the two trigonometric ratios separately."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-655314EABEC1",
+      "sourceHash": "077df00f9a1404a338fdc5b67a0fa61c52e69b02f60530818031870434a6a068",
+      "cn": {
+        "solution.examFocus": "重根条件、因式定理与多项式重构",
+        "solution.reviewGuidance": "看到 $(x-a)^2$ 整除某个多项式，应立即转成“在 $a$ 处函数值为零且导数值也为零”。这一做法可以推广到更高重数：重数决定连续为零的导数阶数。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 由于 $(x-1)^2$ 是 $P(x)-2$ 的因式，有 $P(1)=2$ 和 $P'(1)=0$。\n- 由于 $(x+1)^2$ 是 $P(x)+6$ 的因式，有 $P(-1)=-6$ 和 $P'(-1)=0$。\n\n解题步骤:\n1. 设 $P(x)=ax^3+bx^2+cx+d$，将四个条件代入 $P$ 和 $P'$。关键检查：重因式同时给出函数值条件和导数值条件。\n2. 解联立方程得 $a=-2$、$b=0$、$c=6$ 和 $d=-2$。\n3. 因此，$P(2)=-2(8)+6(2)-2=-6$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $-6$，与选项 B 一致。\n\n选项核对:\n- A（$-10$）：使用 $P'(-1)=0$ 时，错误处理一次项的符号。\n- B（$-6$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- C（$-2$）：只使用常数项 $d=-2$。\n- D（$2$）：丢掉 $P(-1)=-6$ 中的负号。\n- E（$6$）：丢掉 $P(-1)=-6$ 中的负号。\n\n结论:\n因此答案为 B（$-6$）。",
+        "solution.commonErrorCauses.0": "选项 A（$-10$）：使用 $P'(-1)=0$ 时，错误处理一次项的符号。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.1": "选项 C（$-2$）：只使用常数项 $d=-2$。\n修正：看到 $(x-a)^2$ 整除某个多项式，应立即转成“在 $a$ 处函数值为零且导数值也为零”。这一做法可以推广到更高重数：重数决定连续为零的导数阶数。",
+        "solution.commonErrorCauses.2": "选项 D（$2$）：丢掉 $P(-1)=-6$ 中的负号。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.3": "选项 E（$6$）：丢掉 $P(-1)=-6$ 中的负号。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "content.title": "三次多项式 \\(P\\) 满足：\\(P(x)-2\\) 能被 \\((x-1)^2\\) 整除，且 \\(P(x)+6\\) 能被 \\((x+1)^2\\) 整除。",
+        "content.blocks.0.text": "三次多项式 \\(P\\) 满足：\\(P(x)-2\\) 能被 \\((x-1)^2\\) 整除，且 \\(P(x)+6\\) 能被 \\((x+1)^2\\) 整除。",
+        "content.blocks.1.text": "\\(P(2)\\) 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- Since $(x-1)^2$ is a factor of $P(x)-2$, $P(1)=2$ and $P'(1)=0$.\n- Since $(x+1)^2$ is a factor of $P(x)+6$, $P(-1)=-6$ and $P'(-1)=0$.\n\nSolution steps:\n1. Let $P(x)=ax^3+bx^2+cx+d$ and substitute the four conditions into $P$ and $P'$. Key check: A repeated factor supplies both a function-value condition and a derivative condition.\n2. Solving the simultaneous equations gives $a=-2$, $b=0$, $c=6$ and $d=-2$.\n3. Therefore, $P(2)=-2(8)+6(2)-2=-6$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $-6$, which matches option B.\n\nChecking the options:\n- A ($-10$): mishandles the sign of the linear term when using $P'(-1)=0$.\n- B ($-6$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C ($-2$): uses only the constant term $d=-2$.\n- D ($2$): arises from losing the negative sign in $P(-1)=-6$.\n- E ($6$): arises from losing the negative sign in $P(-1)=-6$.\n\nConclusion:\nTherefore the answer is B ($-6$).",
+        "solution.commonErrorCauses.0": "Option A ($-10$): mishandles the sign of the linear term when using $P'(-1)=0$.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.1": "Option C ($-2$): uses only the constant term $d=-2$.\nCorrection: When $(x-a)^2$ divides a polynomial, immediately use the fact that both its function value and derivative are zero at $a$. This extends to higher multiplicities: the multiplicity determines the successive derivative orders that vanish.",
+        "solution.commonErrorCauses.2": "Option D ($2$): arises from losing the negative sign in $P(-1)=-6$.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.3": "Option E ($6$): arises from losing the negative sign in $P(-1)=-6$.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.examFocus": "Repeated-root conditions, the factor theorem and reconstructing a polynomial.",
+        "solution.reviewGuidance": "When $(x-a)^2$ divides a polynomial, immediately use the fact that both its function value and derivative are zero at $a$. This extends to higher multiplicities: the multiplicity determines the successive derivative orders that vanish."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-673D1B4F8028",
+      "sourceHash": "bec9a18436593b3f832c1b8915f8dde7eb5027d54e3728b1d69fcc15b57a072a",
+      "cn": {
+        "solution.examFocus": "对称联立方程、分类讨论与有序对计数",
+        "solution.reviewGuidance": "对称联立方程先相减，常能分解出“变量相等”与“变量和固定”等分支。每个分支独立求解后，再按有序对去重计数。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 交换 $x$ 和 $y$ 后，两个方程保持不变。\n- 将两式相减，解分为 $x=y$ 和 $x+y=3$ 两种情况。\n\n解题步骤:\n1. 相减并因式分解，得 $(x-y)(x+y-3)=0$。关键检查：因式分解产生的两种情况都要处理；交换有序对中的两个数通常得到不同的解。\n2. 若 $x=y$，则 $x^2-5x+5=0$，它有两个实根，因此给出两个位于对角线上的解。\n3. 若 $x+y=3$，代入得 $x^2-3x+2=0$，产生 $(1,2)$ 和 $(2,1)$。因此共有 $4$ 个有序对。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $4$，与选项 C 一致。\n\n选项核对:\n- A（$2$）：只计入满足 $x+y=3$ 的两个解。\n- B（$3$）：将 $(1,2)$ 和 $(2,1)$ 视为同一个解。\n- C（$4$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- D（$5$）：重复计数某个有序对，或数错二次方程的根数。\n- E（$6$）：重复计数某个有序对，或数错二次方程的根数。\n\n结论:\n因此答案为 C（$4$）。",
+        "solution.commonErrorCauses.0": "选项 A（$2$）：只计入满足 $x+y=3$ 的两个解。\n修正：对称联立方程先相减，常能分解出“变量相等”与“变量和固定”等分支。每个分支独立求解后，再按有序对去重计数。",
+        "solution.commonErrorCauses.1": "选项 B（$3$）：将 $(1,2)$ 和 $(2,1)$ 视为同一个解。\n修正：对称联立方程先相减，常能分解出“变量相等”与“变量和固定”等分支。每个分支独立求解后，再按有序对去重计数。",
+        "solution.commonErrorCauses.2": "选项 D（$5$）：重复计数某个有序对，或数错二次方程的根数。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.3": "选项 E（$6$）：重复计数某个有序对，或数错二次方程的根数。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "content.title": "联立方程为",
+        "content.blocks.0.text": "联立方程为",
+        "content.blocks.2.text": "有多少个实数有序对 \\((x,y)\\) 同时满足两个方程？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The two equations are unchanged when $x$ and $y$ are interchanged.\n- Subtracting them separates the solutions into the cases $x=y$ and $x+y=3$.\n\nSolution steps:\n1. Subtract and factor to obtain $(x-y)(x+y-3)=0$. Key check: Process both cases produced by the factorisation; interchanging an ordered pair usually gives a different solution.\n2. If $x=y$, then $x^2-5x+5=0$, which has two real roots and therefore gives two diagonal solutions.\n3. If $x+y=3$, substitution gives $x^2-3x+2=0$, producing $(1,2)$ and $(2,1)$. There are $4$ ordered pairs altogether.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $4$, which matches option C.\n\nChecking the options:\n- A ($2$): counts only the two solutions with $x+y=3$.\n- B ($3$): treats $(1,2)$ and $(2,1)$ as the same solution.\n- C ($4$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($5$): double-counts an ordered pair or miscounts the roots of a quadratic.\n- E ($6$): double-counts an ordered pair or miscounts the roots of a quadratic.\n\nConclusion:\nTherefore the answer is C ($4$).",
+        "solution.commonErrorCauses.0": "Option A ($2$): counts only the two solutions with $x+y=3$.\nCorrection: Subtract symmetric simultaneous equations first; this often factorises into cases such as equal variables or a fixed sum. Solve each case independently, then remove duplicate ordered pairs before counting.",
+        "solution.commonErrorCauses.1": "Option B ($3$): treats $(1,2)$ and $(2,1)$ as the same solution.\nCorrection: Subtract symmetric simultaneous equations first; this often factorises into cases such as equal variables or a fixed sum. Solve each case independently, then remove duplicate ordered pairs before counting.",
+        "solution.commonErrorCauses.2": "Option D ($5$): double-counts an ordered pair or miscounts the roots of a quadratic.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.3": "Option E ($6$): double-counts an ordered pair or miscounts the roots of a quadratic.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.examFocus": "Symmetric simultaneous equations, case analysis and counting ordered pairs.",
+        "solution.reviewGuidance": "Subtract symmetric simultaneous equations first; this often factorises into cases such as equal variables or a fixed sum. Solve each case independently, then remove duplicate ordered pairs before counting."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-681561C9AEDB",
+      "sourceHash": "c1a8eb096f28a11ec9c9849ba2ea74336c9d501836ed2a322c114aede7c50465",
+      "cn": {
+        "solution.examFocus": "余弦定理、面积公式与外接圆半径",
+        "solution.reviewGuidance": "三角形外接圆问题若给两边及夹角，通常先用余弦定理补第三边，再用夹角面积公式。最后选择扩展正弦定理或 $abc/(4\\Delta)$，以已知量最完整的一条为准。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 两条边长为 $7$ 和 $8$，夹角为 $60^\\circ$。\n- 可由 $R=\\dfrac{abc}{4\\Delta}$ 求外接圆半径。\n\n解题步骤:\n1. 余弦定理给出 $AB^2=7^2+8^2-2(7)(8)\\cos60^\\circ=57$，所以 $AB=\\sqrt{57}$。关键检查：外接圆半径公式需要三条边长与面积；已知两边及夹角时，可由余弦定理和面积公式得到这些量。\n2. 三角形面积为 $\\Delta=\\dfrac12(7)(8)\\sin60^\\circ=14\\sqrt3$。\n3. 因此，$R=\\dfrac{7\\cdot8\\cdot\\sqrt{57}}{4\\cdot14\\sqrt3}=\\sqrt{19}$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $\\sqrt{19}$，与选项 B 一致。\n\n选项核对:\n- A（$\\dfrac{\\sqrt{57}}2$）：将第三边除以 $2$，如同三角形为直角三角形。\n- B（$\\sqrt{19}$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- C（$\\dfrac{7\\sqrt3}{3}$）：认为长为 $7$ 的边是 $60^\\circ$ 角的对边。\n- D（$\\sqrt{57}$）：停在第三边长。\n- E（$19$）：求得 $R^2=19$，但没有开平方。\n\n结论:\n因此答案为 B（$\\sqrt{19}$）。",
+        "solution.commonErrorCauses.0": "选项 A（$\\dfrac{\\sqrt{57}}2$）：将第三边除以 $2$，如同三角形为直角三角形。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.1": "选项 C（$\\dfrac{7\\sqrt3}{3}$）：认为长为 $7$ 的边是 $60^\\circ$ 角的对边。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.2": "选项 D（$\\sqrt{57}$）：停在第三边长。\n修正：三角形外接圆问题若给两边及夹角，通常先用余弦定理补第三边，再用夹角面积公式。最后选择扩展正弦定理或 $abc/(4\\Delta)$，以已知量最完整的一条为准。",
+        "solution.commonErrorCauses.3": "选项 E（$19$）：求得 $R^2=19$，但没有开平方。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "content.title": "三角形 \\(ABC\\) 中，\\(AC=7\\)、\\(BC=8\\)，且 \\(\\angle C=60^\\circ\\)。",
+        "content.blocks.0.text": "三角形 \\(ABC\\) 中，\\(AC=7\\)、\\(BC=8\\)，且 \\(\\angle C=60^\\circ\\)。",
+        "content.blocks.1.alt": "两条边长为7和8、夹角为60度的三角形。",
+        "content.blocks.2.text": "该三角形的外接圆半径的精确值是多少？",
+        "content.images.0.alt": "两条边长为7和8、夹角为60度的三角形。",
+        "content.images.0.svg.text.0": "三角形ABC，AC为7、BC为8、角C为60度",
+        "content.images.0.svg.text.1": "7",
+        "content.images.0.svg.text.2": "8",
+        "content.images.0.svg.text.3": "60°",
+        "content.images.0.svg.text.4": "A",
+        "content.images.0.svg.text.5": "B",
+        "content.images.0.svg.text.6": "C"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- Two sides have lengths $7$ and $8$, with included angle $60^\\circ$.\n- The circumradius can be found from $R=\\dfrac{abc}{4\\Delta}$.\n\nSolution steps:\n1. The cosine rule gives $AB^2=7^2+8^2-2(7)(8)\\cos60^\\circ=57$, so $AB=\\sqrt{57}$. Key check: The circumradius formula needs all three side lengths and the area; the cosine rule and area formula provide them when two sides and the included angle are known.\n2. The triangle's area is $\\Delta=\\dfrac12(7)(8)\\sin60^\\circ=14\\sqrt3$.\n3. Therefore, $R=\\dfrac{7\\cdot8\\cdot\\sqrt{57}}{4\\cdot14\\sqrt3}=\\sqrt{19}$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $\\sqrt{19}$, which matches option B.\n\nChecking the options:\n- A ($\\dfrac{\\sqrt{57}}2$): divides the third side by $2$, as if the triangle were right-angled.\n- B ($\\sqrt{19}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C ($\\dfrac{7\\sqrt3}{3}$): treats the side of length $7$ as opposite the $60^\\circ$ angle.\n- D ($\\sqrt{57}$): stops at the third side length.\n- E ($19$): obtains $R^2=19$ but does not take the square root.\n\nConclusion:\nTherefore the answer is B ($\\sqrt{19}$).",
+        "solution.commonErrorCauses.0": "Option A ($\\dfrac{\\sqrt{57}}2$): divides the third side by $2$, as if the triangle were right-angled.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.1": "Option C ($\\dfrac{7\\sqrt3}{3}$): treats the side of length $7$ as opposite the $60^\\circ$ angle.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.2": "Option D ($\\sqrt{57}$): stops at the third side length.\nCorrection: When a triangle's circumcircle problem gives two sides and their included angle, usually find the third side with the cosine rule, then calculate the area using the included angle. Finally choose the extended sine rule or $abc/(4\\Delta)$, depending on which uses the most fully known quantities.",
+        "solution.commonErrorCauses.3": "Option E ($19$): obtains $R^2=19$ but does not take the square root.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.examFocus": "The cosine rule, the area formula and the circumradius.",
+        "solution.reviewGuidance": "When a triangle's circumcircle problem gives two sides and their included angle, usually find the third side with the cosine rule, then calculate the area using the included angle. Finally choose the extended sine rule or $abc/(4\\Delta)$, depending on which uses the most fully known quantities."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-69903EA6FDA0",
+      "sourceHash": "0461ae95ccc75e6dbf7afa86a2f31eb4852524a26d08f371f18519692ca37c43",
+      "cn": {
+        "solution.examFocus": "二次函数顶点式、截距与根间距离",
+        "solution.reviewGuidance": "给出顶点和另一个点时，先用顶点式确定伸缩系数。根间距离可从两个对称根直接相减，不必先完整展开成一般式。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 顶点式为 $f(x)=a(x-2)^2-3$。\n- 图像给出 $f(0)=5$。\n\n解题步骤:\n1. 由 $5=4a-3$，得 $a=2$，所以 $f(x)=2(x-2)^2-3$。关键检查：题目求两个横坐标之间的距离，因此将两个根式项相减会使其大小加倍。\n2. 因此，令 $f(x)=0$ 得 $(x-2)^2=\\frac32$，两个根为 $2\\pm\\sqrt{\\frac32}$。\n3. 两者间距为 $2\\sqrt{\\frac32}=\\sqrt6$。\n4. 对照每个选项检查推得的截距、符号和变换；只有选项 B 具有所有要求的特征。\n\n选项核对:\n- A（$\\sqrt3$）：将 $(0-2)^2$ 算成 $2$，从而得到 $\\sqrt3$。\n- B（$\\sqrt6$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- C（$2\\sqrt3$）：忽略给定的 $y$ 截距，将伸缩系数取为 $1$。\n- D（$3$）：使用竖直距离 $3$，即顶点到 $x$ 轴的距离。\n- E（$6$）：将该竖直距离加倍。\n\n结论:\n因此答案为 B（$\\sqrt6$）。",
+        "solution.commonErrorCauses.0": "选项 A（$\\sqrt3$）：将 $(0-2)^2$ 算成 $2$，从而得到 $\\sqrt3$。\n修正：给出顶点和另一个点时，先用顶点式确定伸缩系数。根间距离可从两个对称根直接相减，不必先完整展开成一般式。",
+        "solution.commonErrorCauses.1": "选项 C（$2\\sqrt3$）：忽略给定的 $y$ 截距，将伸缩系数取为 $1$。\n修正：先统一单位和数量级，再代入题干对应公式；最后用量纲与数量级同时复核。",
+        "solution.commonErrorCauses.2": "选项 D（$3$）：使用竖直距离 $3$，即顶点到 $x$ 轴的距离。\n修正：给出顶点和另一个点时，先用顶点式确定伸缩系数。根间距离可从两个对称根直接相减，不必先完整展开成一般式。",
+        "solution.commonErrorCauses.3": "选项 E（$6$）：将该竖直距离加倍。\n修正：给出顶点和另一个点时，先用顶点式确定伸缩系数。根间距离可从两个对称根直接相减，不必先完整展开成一般式。",
+        "content.title": "图示二次函数的顶点为 \\((2,-3)\\)，\\(y\\) 截距为 \\((0,5)\\)。",
+        "content.blocks.0.text": "图示二次函数的顶点为 \\((2,-3)\\)，\\(y\\) 截距为 \\((0,5)\\)。",
+        "content.blocks.1.alt": "开口向上的抛物线坐标图，顶点为(2,−3)，纵截距点为(0,5)，两个横截距未标数值。",
+        "content.blocks.2.text": "两个 \\(x\\) 截距之间距离的精确值是多少？",
+        "content.images.0.alt": "开口向上的抛物线坐标图，顶点为(2,−3)，纵截距点为(0,5)，两个横截距未标数值。",
+        "content.images.0.svg.text.0": "开口向上的二次曲线，标出顶点和纵截距",
+        "content.images.0.svg.text.1": "x",
+        "content.images.0.svg.text.2": "y",
+        "content.images.0.svg.text.3": "(2, −3)",
+        "content.images.0.svg.text.4": "(0, 5)",
+        "content.images.0.svg.text.5": "y = f(x)"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The vertex form is $f(x)=a(x-2)^2-3$.\n- The graph gives $f(0)=5$.\n\nSolution steps:\n1. From $5=4a-3$, obtain $a=2$, so $f(x)=2(x-2)^2-3$. Key check: The question asks for the distance between the two abscissae, so subtracting the radical terms doubles their magnitude.\n2. Therefore, setting $f(x)=0$ gives $(x-2)^2=\\frac32$, with roots $2\\pm\\sqrt{\\frac32}$.\n3. Their separation is $2\\sqrt{\\frac32}=\\sqrt6$.\n4. Check the derived intercepts, signs and transformation against each option; only option B has every required feature.\n\nChecking the options:\n- A ($\\sqrt3$): evaluates $(0-2)^2$ as $2$ and consequently obtains $\\sqrt3$.\n- B ($\\sqrt6$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C ($2\\sqrt3$): ignores the given $y$-intercept and takes the scale factor as $1$.\n- D ($3$): uses the vertical distance $3$ from the vertex to the $x$-axis.\n- E ($6$): doubles that vertical distance.\n\nConclusion:\nTherefore the answer is B ($\\sqrt6$).",
+        "solution.commonErrorCauses.0": "Option A ($\\sqrt3$): evaluates $(0-2)^2$ as $2$ and consequently obtains $\\sqrt3$.\nCorrection: When the vertex and another point are given, use the vertex form to determine the scale factor first. Find the distance between roots by directly subtracting the two symmetric roots; there is no need to expand fully into the general form.",
+        "solution.commonErrorCauses.1": "Option C ($2\\sqrt3$): ignores the given $y$-intercept and takes the scale factor as $1$.\nCorrection: First use consistent units and orders of magnitude, then substitute into the formula corresponding to the question; finally check both dimensions and order of magnitude.",
+        "solution.commonErrorCauses.2": "Option D ($3$): uses the vertical distance $3$ from the vertex to the $x$-axis.\nCorrection: When the vertex and another point are given, use the vertex form to determine the scale factor first. Find the distance between roots by directly subtracting the two symmetric roots; there is no need to expand fully into the general form.",
+        "solution.commonErrorCauses.3": "Option E ($6$): doubles that vertical distance.\nCorrection: When the vertex and another point are given, use the vertex form to determine the scale factor first. Find the distance between roots by directly subtracting the two symmetric roots; there is no need to expand fully into the general form.",
+        "solution.examFocus": "The vertex form of a quadratic, intercepts and the distance between roots.",
+        "solution.reviewGuidance": "When the vertex and another point are given, use the vertex form to determine the scale factor first. Find the distance between roots by directly subtracting the two symmetric roots; there is no need to expand fully into the general form."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-6F8F45BDA92E",
+      "sourceHash": "0de167959da8a4e89268a684653e635d4cf0abc394a902a0f408b837a3b66227",
+      "cn": {
+        "solution.examFocus": "体积建模、导数最值与几何可行域",
+        "solution.reviewGuidance": "实际最值题先由图形写出目标函数和可行域，再求导。代数驻点只是候选，最终必须用尺寸、正值或边界条件筛选；这一筛选往往正是题目的第二个决策点。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 折叠后，盒子高度为 $x$，底面尺寸为 $(12-2x)$ 乘 $(8-2x)$。\n- 几何定义域为 $0<x<4$。\n\n解题步骤:\n1. 体积为 $V(x)=x(12-2x)(8-2x)=96x-40x^2+4x^3$。关键检查：将每个驻点代回实际尺寸范围；不在 $0<x<4$ 内的根不能作为盒子尺寸。\n2. 求导得 $V'(x)=96-80x+12x^2=4(3x^2-20x+24)$。\n3. 驻点为 $x=(10\\pm2\\sqrt7)/3$。较大的根超过 $4$，所以最大值在 $x=(10-2\\sqrt7)/3$ 处取得。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $\\dfrac{10-2\\sqrt7}{3}$，与选项 A 一致。\n\n选项核对:\n- A（$\\dfrac{10-2\\sqrt7}{3}$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- B（$\\dfrac{10+2\\sqrt7}{3}$）：是导数方程的另一个根，但超过上界 $4$。\n- C（$\\dfrac{5-\\sqrt7}{3}$）：求解驻点方程时多引入了因子 $2$。\n- D（$2$）：未经最优化论证，就选择某条边长的一半。\n- E（$\\dfrac83$）：使用较短边的三分之一，而未检查 $V'(x)$。\n\n结论:\n因此答案为 A（$\\dfrac{10-2\\sqrt7}{3}$）。",
+        "solution.commonErrorCauses.0": "选项 B（$\\dfrac{10+2\\sqrt7}{3}$）：是导数方程的另一个根，但超过上界 $4$。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.1": "选项 C（$\\dfrac{5-\\sqrt7}{3}$）：求解驻点方程时多引入了因子 $2$。\n修正：先统一单位和数量级，再代入题干对应公式；最后用量纲与数量级同时复核。",
+        "solution.commonErrorCauses.2": "选项 D（$2$）：未经最优化论证，就选择某条边长的一半。\n修正：实际最值题先由图形写出目标函数和可行域，再求导。代数驻点只是候选，最终必须用尺寸、正值或边界条件筛选；这一筛选往往正是题目的第二个决策点。",
+        "solution.commonErrorCauses.3": "选项 E（$\\dfrac83$）：使用较短边的三分之一，而未检查 $V'(x)$。\n修正：实际最值题先由图形写出目标函数和可行域，再求导。代数驻点只是候选，最终必须用尺寸、正值或边界条件筛选；这一筛选往往正是题目的第二个决策点。",
+        "content.title": "从薄板四角各剪去边长为 \\(x\\) 的正方形，原薄板为 \\(12\\) 乘 \\(8\\) 的长方形。将余下部分折成无盖盒子。",
+        "content.blocks.0.text": "从薄板四角各剪去边长为 \\(x\\) 的正方形，原薄板为 \\(12\\) 乘 \\(8\\) 的长方形。将余下部分折成无盖盒子。",
+        "content.blocks.1.alt": "12乘8的长方形，四角剪去边长为x的正方形后折成无盖盒子。",
+        "content.blocks.2.text": "\\(x\\) 的精确值为何时，体积最大？",
+        "content.images.0.alt": "12乘8的长方形，四角剪去边长为x的正方形后折成无盖盒子。",
+        "content.images.0.svg.text.0": "四角剪去正方形的长方形薄板",
+        "content.images.0.svg.text.1": "12",
+        "content.images.0.svg.text.2": "8",
+        "content.images.0.svg.text.3": "x",
+        "content.images.0.svg.text.4": "虚线表示折线"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- After folding, the box has height $x$ and base dimensions $(12-2x)$ by $(8-2x)$.\n- The geometric domain is $0<x<4$.\n\nSolution steps:\n1. The volume is $V(x)=x(12-2x)(8-2x)=96x-40x^2+4x^3$. Key check: Return each stationary point to the physical dimension range; a root outside $0<x<4$ cannot be a box dimension.\n2. Differentiate to obtain $V'(x)=96-80x+12x^2=4(3x^2-20x+24)$.\n3. The stationary points are $x=(10\\pm2\\sqrt7)/3$. The larger root exceeds $4$, so the maximum occurs at $x=(10-2\\sqrt7)/3$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $\\dfrac{10-2\\sqrt7}{3}$, which matches option A.\n\nChecking the options:\n- A ($\\dfrac{10-2\\sqrt7}{3}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- B ($\\dfrac{10+2\\sqrt7}{3}$): is the other derivative root but exceeds the upper bound $4$.\n- C ($\\dfrac{5-\\sqrt7}{3}$): introduces an extra factor of $2$ when solving the stationary-point equation.\n- D ($2$): chooses half a side length without an optimisation argument.\n- E ($\\dfrac83$): uses one third of the shorter side without checking $V'(x)$.\n\nConclusion:\nTherefore the answer is A ($\\dfrac{10-2\\sqrt7}{3}$).",
+        "solution.commonErrorCauses.0": "Option B ($\\dfrac{10+2\\sqrt7}{3}$): is the other derivative root but exceeds the upper bound $4$.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.1": "Option C ($\\dfrac{5-\\sqrt7}{3}$): introduces an extra factor of $2$ when solving the stationary-point equation.\nCorrection: First use consistent units and orders of magnitude, then substitute into the formula corresponding to the question; finally check both dimensions and order of magnitude.",
+        "solution.commonErrorCauses.2": "Option D ($2$): chooses half a side length without an optimisation argument.\nCorrection: In a practical optimisation problem, use the diagram to write the objective function and feasible domain before differentiating. Algebraic stationary points are only candidates; filter them using dimensions, positivity or boundary conditions. This filtering is often the second key decision in the question.",
+        "solution.commonErrorCauses.3": "Option E ($\\dfrac83$): uses one third of the shorter side without checking $V'(x)$.\nCorrection: In a practical optimisation problem, use the diagram to write the objective function and feasible domain before differentiating. Algebraic stationary points are only candidates; filter them using dimensions, positivity or boundary conditions. This filtering is often the second key decision in the question.",
+        "solution.examFocus": "Modelling volume, differentiation for extrema and geometric feasibility.",
+        "solution.reviewGuidance": "In a practical optimisation problem, use the diagram to write the objective function and feasible domain before differentiating. Algebraic stationary points are only candidates; filter them using dimensions, positivity or boundary conditions. This filtering is often the second key decision in the question."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-78C13A98AE8E-V2",
+      "sourceHash": "e61b8ec499acb3877057f2f3296d621be014bab67f019333ccfb964ead89652b",
+      "cn": {
+        "solution.examFocus": "圆切线截距、对称变量压缩、根式反解与有序分支",
+        "solution.reviewGuidance": "先由切线建立三边，再用 $s=a+b,c=ab$ 压缩周长；恢复差的大小后，必须用截距倒数关系选择符号。",
+        "solution.correctSolution": "已知条件:\n- $P=(a,b)$ 是半径为 $5$ 的圆上位于第一象限的点；该点处的切线与坐标轴围成周长已知的三角形。\n\n解题步骤:\n1. $P$ 点处的切线为 $ax+by=25$，所以 $OS=25/a$，$OT=25/b$。\n2. 利用 $a^2+b^2=25$，有 $ST=\\sqrt{(25/a)^2+(25/b)^2}=125/(ab)$。\n3. 令 $s=a+b,c=ab$，周长为 $L=25(s+5)/c$。由于 $c=(s^2-25)/2$，化简得 $L=50/(s-5)$。\n4. 令 $L=(25+15\\sqrt5)/2$，得 $s=3\\sqrt5$，进而 $c=(s^2-25)/2=10$。\n5. 因此，$(a-b)^2=s^2-4c=5$。由于 $OS>OT$，有 $a<b$，所以 $a-b=-\\sqrt5$。\n6. 所以 $a^2-b^2=(a-b)(a+b)=-15$。\n   ※ 截距大小关系与坐标大小关系方向相反。\n\n验证:\n- 求得的无序坐标为 $\\sqrt5,2\\sqrt5$；其顺序满足 $OS>OT$，并给出题设周长。\n\n选项核对:\n- A：$-10=-ab$；将坐标乘积与所求平方差混淆。\n- B：求得 $(a-b)^2=5$ 后，错误地将顺序决定的符号直接加到非负平方上，得到 $-5$。\n- C：$+15$ 使用相反顺序 $a>b$，与 $OS>OT$ 矛盾。\n- D：$(a-b)(a+b)=(-\\sqrt5)(3\\sqrt5)=-15$ 使用了允许的顺序。\n- E：$5=(a-b)^2$，未继续乘以 $a+b$。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "把切线方程常数写成半径 $5$ 而非 $25$。",
+        "solution.commonErrorCauses.1": "漏掉三角形第三边 $ST$。",
+        "solution.commonErrorCauses.2": "由 $OS>OT$ 错判为 $a>b$。",
+        "content.title": "圆 $x^2+y^2=25$ 的圆心为 $O=(0,0)$。",
+        "content.blocks.0.text": "圆 $x^2+y^2=25$ 的圆心为 $O=(0,0)$。",
+        "content.blocks.1.text": "点 $P=(a,b)$ 位于该圆的第一象限部分。",
+        "content.blocks.2.text": "过 $P$ 的切线与正 $x$ 轴交于 $S$，与正 $y$ 轴交于 $T$。",
+        "content.blocks.3.text": "三角形 $OST$ 的周长为 $\\frac{25+15\\sqrt5}{2}$，且 $OS>OT$。",
+        "content.blocks.4.text": "$a^2-b^2$ 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- $P=(a,b)$ is a first-quadrant point on the radius-$5$ circle; its tangent forms an axis-intercept triangle of known perimeter.\n\nSolution steps:\n1. The tangent at $P$ is $ax+by=25$, so $OS=25/a$ and $OT=25/b$.\n2. Using $a^2+b^2=25$, $ST=\\sqrt{(25/a)^2+(25/b)^2}=125/(ab)$.\n3. Let $s=a+b,c=ab$. The perimeter is $L=25(s+5)/c$. Since $c=(s^2-25)/2$, this simplifies to $L=50/(s-5)$.\n4. Set $L=(25+15\\sqrt5)/2$ to obtain $s=3\\sqrt5$, then $c=(s^2-25)/2=10$.\n5. Thus $(a-b)^2=s^2-4c=5$. Because $OS>OT$, $a<b$, so $a-b=-\\sqrt5$.\n6. Therefore $a^2-b^2=(a-b)(a+b)=-15$.\n   ※ The ordering of the intercepts is opposite to the ordering of the coordinates.\n\nVerification:\n- The recovered unordered coordinates are $\\sqrt5,2\\sqrt5$; their order satisfies $OS>OT$ and produces the stated perimeter.\n\nChecking the options:\n- A: $-10=-ab$; this confuses the coordinate product with the requested difference of squares.\n- B: after finding $(a-b)^2=5$, this incorrectly attaches the ordering sign directly to the non-negative square, giving $-5$.\n- C: $+15$ uses the opposite ordering $a>b$, contrary to $OS>OT$.\n- D: $(a-b)(a+b)=(-\\sqrt5)(3\\sqrt5)=-15$ uses the permitted ordering.\n- E: $5=(a-b)^2$ stops before multiplying by $a+b$.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Circle-tangent intercepts, compression using symmetric variables, recovering quantities involving radicals and choosing the ordered branch.",
+        "solution.reviewGuidance": "First use the tangent to find all three sides, then compress the perimeter using $s=a+b,c=ab$. After recovering the magnitude of the difference, use the reciprocal relationship between coordinates and intercepts to choose its sign.",
+        "solution.commonErrorCauses.0": "Writing the constant in the tangent equation as the radius $5$ instead of $25$.",
+        "solution.commonErrorCauses.1": "Omitting the triangle's third side $ST$.",
+        "solution.commonErrorCauses.2": "Inferring from $OS>OT$ incorrectly that $a>b$."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-7E85BC514226-V2",
+      "sourceHash": "72bfd29904b253d4eb45aa92ad7959f038eadaeac18bfad4ccc506e522ffd4c3",
+      "cn": {
+        "solution.examFocus": "相位统一、三角方程双分支、区间枚举与严格筛选",
+        "solution.reviewGuidance": "先统一相位得到等正弦结构，分别枚举两族通解，再施加严格不等式；求和应在去重和筛选完成之后。",
+        "solution.correctSolution": "已知条件:\n- 在 $0\\le x<2\\pi$ 上同时求解三角等式和严格不等式。\n\n解题步骤:\n1. 写出 $\\sin t+\\cos t=\\sqrt2\\sin(t+\\pi/4)$，所以 $\\sin(x+\\pi/4)=\\sin(5x+\\pi/4)$。\n2. 等正弦的第一个分支给出 $x=-k\\pi/2$，因此区间内为 $0,\\pi/2,\\pi,3\\pi/2$。\n3. 第二个分支给出 $x=\\pi/12+k\\pi/3$，因此有 $\\pi/12,5\\pi/12,3\\pi/4,13\\pi/12,17\\pi/12,7\\pi/4$。\n4. 施加 $\\cos2x<0$，保留下来的值为 $\\pi/2,3\\pi/2,5\\pi/12,17\\pi/12$；等号情况排除。\n5. 它们的和为 $2\\pi+22\\pi/12=23\\pi/6$。\n   ※ 等正弦方程有两族通解，严格不等式必须逐族筛选。\n\n验证:\n- 两个正弦分支已穷尽所有情况；保留的四个值均满足两个原始条件。\n\n选项核对:\n- C：完整筛选后的和。\n- A：仅保留第二族中符合条件的值。\n- B：仅保留第一族中符合条件的值。\n- D：忽略不等式。\n- E：将严格不等式改为非严格不等式。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "只保留 $A=B+2k\\pi$ 一族。",
+        "solution.commonErrorCauses.1": "列根时遗漏半开区间端点规则。",
+        "solution.commonErrorCauses.2": "把 $\\cos2x<0$ 错当成 $\\le0$。",
+        "content.title": "将 $x$ 在 $0\\le x<2\\pi$ 内，同时满足 $\\sin x+\\cos x=\\sin5x+\\cos5x$ 和 $\\cos2x<0$ 的所有值相加。",
+        "content.blocks.0.text": "将 $x$ 在 $0\\le x<2\\pi$ 内，同时满足 $\\sin x+\\cos x=\\sin5x+\\cos5x$ 和 $\\cos2x<0$ 的所有值相加。",
+        "content.blocks.1.text": "它们的和是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Solve the trigonometric equality and the strict inequality simultaneously on $0\\le x<2\\pi$.\n\nSolution steps:\n1. Write $\\sin t+\\cos t=\\sqrt2\\sin(t+\\pi/4)$, so $\\sin(x+\\pi/4)=\\sin(5x+\\pi/4)$.\n2. The first sine-equality branch gives $x=-k\\pi/2$, hence $0,\\pi/2,\\pi,3\\pi/2$ in the interval.\n3. The second branch gives $x=\\pi/12+k\\pi/3$, hence $\\pi/12,5\\pi/12,3\\pi/4,13\\pi/12,17\\pi/12,7\\pi/4$.\n4. Apply $\\cos2x<0$: the survivors are $\\pi/2,3\\pi/2,5\\pi/12,17\\pi/12$; equality cases are excluded.\n5. Their sum is $2\\pi+22\\pi/12=23\\pi/6$.\n   ※ An equality of sines has two solution families; filter each family using the strict inequality.\n\nVerification:\n- The two sine branches are exhaustive; the four survivors all satisfy both original conditions.\n\nChecking the options:\n- C: the complete filtered sum.\n- A: keeps only the second-family survivors.\n- B: keeps only the first-family survivors.\n- D: ignores the inequality.\n- E: changes the strict inequality to a non-strict one.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Unifying phase, both branches of a trigonometric equation, interval enumeration and strict filtering.",
+        "solution.reviewGuidance": "Unify the phases to obtain an equality of sines, enumerate both general-solution families, then apply the strict inequality. Sum the values only after filtering and removing duplicates.",
+        "solution.commonErrorCauses.0": "Keeping only the family $A=B+2k\\pi$.",
+        "solution.commonErrorCauses.1": "Overlooking the half-open interval endpoint rule when listing roots.",
+        "solution.commonErrorCauses.2": "Misreading $\\cos2x<0$ as $\\le0$."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-7F2A331ECC74",
+      "sourceHash": "c9230ef4b856e0e21840859501a4b21fc1051f16cd77ffd1102f12356ebb7e81",
+      "cn": {
+        "solution.examFocus": "导数条件与多项式系数联立",
+        "solution.reviewGuidance": "含函数值和导数值的多项式条件，应分别写出原式与导数式。求得系数后，在负数点代入时按幂次奇偶逐项检查符号。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- $f'(x)=3x^2+2ax+b$。\n- 两个函数值条件和一个导数条件确定 $a$、$b$ 和 $c$。\n\n解题步骤:\n1. 由 $f'(1)=2$，得 $2a+b=-1$；由 $f(1)=6$，得 $a+b+c=5$。关键检查：代入 $x=-1$ 时，奇次幂项变号，偶次幂项不变号。\n2. 由 $f(2)=10$，得 $4a+2b+c=2$。解得 $a=-2$、$b=3$ 和 $c=4$。\n3. 因此，$f(-1)=-1-2-3+4=-2$。\n4. 将结果代回题设的项或级数关系，验证相邻项的差或比。\n\n选项核对:\n- A（$-6$）：漏掉常数项 $c=4$，代入点为 $x=-1$。\n- B（$0$）：丢失部分负号。\n- C（$-2$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- D（$2$）：将导数值 $f'(1)=2$ 当作函数值。\n- E（$6$）：将已知值 $f(1)$ 当作目标值。\n\n结论:\n因此答案为 C（$-2$）。",
+        "solution.commonErrorCauses.0": "选项 A（$-6$）：漏掉常数项 $c=4$，代入点为 $x=-1$。\n修正：含函数值和导数值的多项式条件，应分别写出原式与导数式。求得系数后，在负数点代入时按幂次奇偶逐项检查符号。",
+        "solution.commonErrorCauses.1": "选项 B（$0$）：丢失部分负号。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.2": "选项 D（$2$）：将导数值 $f'(1)=2$ 当作函数值。\n修正：含函数值和导数值的多项式条件，应分别写出原式与导数式。求得系数后，在负数点代入时按幂次奇偶逐项检查符号。",
+        "solution.commonErrorCauses.3": "选项 E（$6$）：将已知值 $f(1)$ 当作目标值。\n修正：含函数值和导数值的多项式条件，应分别写出原式与导数式。求得系数后，在负数点代入时按幂次奇偶逐项检查符号。",
+        "content.title": "多项式 \\(f(x)=x^3+ax^2+bx+c\\) 满足 \\(f(1)=6\\)、\\(f'(1)=2\\) 和 \\(f(2)=10\\)。",
+        "content.blocks.0.text": "多项式 \\(f(x)=x^3+ax^2+bx+c\\) 满足 \\(f(1)=6\\)、\\(f'(1)=2\\) 和 \\(f(2)=10\\)。",
+        "content.blocks.1.text": "\\(f(-1)\\) 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- $f'(x)=3x^2+2ax+b$.\n- The two function-value conditions and the derivative condition determine $a$, $b$ and $c$.\n\nSolution steps:\n1. From $f'(1)=2$, obtain $2a+b=-1$; from $f(1)=6$, obtain $a+b+c=5$. Key check: When substituting $x=-1$, the odd-power terms change sign and the even-power term does not.\n2. From $f(2)=10$, obtain $4a+2b+c=2$. Solving gives $a=-2$, $b=3$ and $c=4$.\n3. Therefore, $f(-1)=-1-2-3+4=-2$.\n4. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio\n\nChecking the options:\n- A ($-6$): omits the constant term $c=4$ at $x=-1$.\n- B ($0$): loses some of the negative signs.\n- C ($-2$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($2$): uses the derivative value $f'(1)=2$ as the function value.\n- E ($6$): uses the given value $f(1)$ as the target value.\n\nConclusion:\nTherefore the answer is C ($-2$).",
+        "solution.commonErrorCauses.0": "Option A ($-6$): omits the constant term $c=4$ at $x=-1$.\nCorrection: When polynomial conditions involve both function and derivative values, write the original expression and its derivative separately. After finding the coefficients, check each sign according to whether the power is odd or even when substituting a negative input.",
+        "solution.commonErrorCauses.1": "Option B ($0$): loses some of the negative signs.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.2": "Option D ($2$): uses the derivative value $f'(1)=2$ as the function value.\nCorrection: When polynomial conditions involve both function and derivative values, write the original expression and its derivative separately. After finding the coefficients, check each sign according to whether the power is odd or even when substituting a negative input.",
+        "solution.commonErrorCauses.3": "Option E ($6$): uses the given value $f(1)$ as the target value.\nCorrection: When polynomial conditions involve both function and derivative values, write the original expression and its derivative separately. After finding the coefficients, check each sign according to whether the power is odd or even when substituting a negative input.",
+        "solution.examFocus": "Simultaneous conditions on derivatives and polynomial coefficients.",
+        "solution.reviewGuidance": "When polynomial conditions involve both function and derivative values, write the original expression and its derivative separately. After finding the coefficients, check each sign according to whether the power is odd or even when substituting a negative input."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-83AB72DFE218",
+      "sourceHash": "df45c13617700b339030acf5f1759e1cdda0920d657133b7285afdee73695fd8",
+      "cn": {
+        "solution.examFocus": "几何数列、公比符号与无限和",
+        "solution.reviewGuidance": "当条件只确定 $r^2$ 时，要主动检查正、负两个公比。分别确认 $|r|<1$ 后再使用无限几何级数公式，并在最后重新读清题目要求的是和、差还是其中一种结果。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 首项为 $20$，且 $u_3=\\frac45$、$u_5=\\frac4{125}$。\n- 公比可以为正或负，两种情况均满足 $|r|<1$。\n\n解题步骤:\n1. 由 $u_3=20r^2=\\frac45$，得 $r^2=\\frac1{25}$，因此 $r=\\pm\\frac15$。关键检查：所求为两个可能无穷和的和，而不是原数列的一项。\n2. 因此，当 $r=\\frac15$ 时，$S_+=\\frac{20}{1-1/5}=25$；当 $r=-\\frac15$ 时，$S_-=\\frac{20}{1+1/5}=\\frac{50}{3}$。\n3. 两个可能无穷和的和为 $25+\\frac{50}{3}=\\frac{125}{3}$。\n4. 将结果代回题设的项或级数关系，验证相邻项的差或比。\n\n选项核对:\n- A（$25$）：只保留正公比或负公比的一种情况。\n- B（$\\frac{50}{3}$）：只保留正公比或负公比的一种情况。\n- C（$50$）：将两种情况都按正公比计算。\n- D（$\\frac{125}{3}$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- E（$\\frac{125}{6}$）：取两个和的平均数。\n\n结论:\n因此答案为 D（$\\frac{125}{3}$）。",
+        "solution.commonErrorCauses.0": "选项 A（$25$）：只保留正公比或负公比的一种情况。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.1": "选项 B（$\\frac{50}{3}$）：只保留正公比或负公比的一种情况。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.2": "选项 C（$50$）：将两种情况都按正公比计算。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.3": "选项 E（$\\frac{125}{6}$）：取两个和的平均数。\n修正：当条件只确定 $r^2$ 时，要主动检查正、负两个公比。分别确认 $|r|<1$ 后再使用无限几何级数公式，并在最后重新读清题目要求的是和、差还是其中一种结果。",
+        "content.title": "一个实数等比数列的首项为 \\(20\\)，第三项为 \\(\\frac45\\)，第五项为 \\(\\frac4{125}\\)。",
+        "content.blocks.0.text": "一个实数等比数列的首项为 \\(20\\)，第三项为 \\(\\frac45\\)，第五项为 \\(\\frac4{125}\\)。",
+        "content.blocks.1.text": "公比可取正负两种符号。这两种情况下的无穷和相加，结果是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The first term is $20$, with $u_3=\\frac45$ and $u_5=\\frac4{125}$.\n- The common ratio may be positive or negative, and both possibilities satisfy $|r|<1$.\n\nSolution steps:\n1. From $u_3=20r^2=\\frac45$, $r^2=\\frac1{25}$ and hence $r=\\pm\\frac15$. Key check: The required quantity is the sum of the two possible infinite sums, not a term of the original sequence.\n2. Therefore, for $r=\\frac15$, $S_+=\\frac{20}{1-1/5}=25$; for $r=-\\frac15$, $S_-=\\frac{20}{1+1/5}=\\frac{50}{3}$.\n3. The sum of the two possible infinite sums is $25+\\frac{50}{3}=\\frac{125}{3}$.\n4. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio\n\nChecking the options:\n- A ($25$): retains only the positive- or negative-ratio case.\n- B ($\\frac{50}{3}$): retains only the positive- or negative-ratio case.\n- C ($50$): evaluates both cases as if the ratio were positive.\n- D ($\\frac{125}{3}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- E ($\\frac{125}{6}$): averages the two sums.\n\nConclusion:\nTherefore the answer is D ($\\frac{125}{3}$).",
+        "solution.commonErrorCauses.0": "Option A ($25$): retains only the positive- or negative-ratio case.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.1": "Option B ($\\frac{50}{3}$): retains only the positive- or negative-ratio case.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.2": "Option C ($50$): evaluates both cases as if the ratio were positive.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.3": "Option E ($\\frac{125}{6}$): averages the two sums.\nCorrection: When the conditions determine only $r^2$, actively check both positive and negative common ratios. Verify $|r|<1$ separately before using the infinite geometric-series formula, and finally reread whether the question asks for their sum, difference or only one result.",
+        "solution.examFocus": "Geometric sequences, the sign of the common ratio and infinite sums.",
+        "solution.reviewGuidance": "When the conditions determine only $r^2$, actively check both positive and negative common ratios. Verify $|r|<1$ separately before using the infinite geometric-series formula, and finally reread whether the question asks for their sum, difference or only one result."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-84F7983EC3B3",
+      "sourceHash": "c4ffa1b522e1c50cd2224c3e4ca8b5b2058086a15bc6a1288e843abfcf0f7796",
+      "cn": {
+        "solution.examFocus": "导数、驻点数目与参数判别式",
+        "solution.reviewGuidance": "参数控制驻点个数时，把问题转换为导数方程的实根个数。严格区分两个不同根、一个重复根和无实根，再叠加整数或给定区间的限制。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 有两个不同驻点，要求 $f'(x)=0$ 有两个不同实根。\n- 参数 $q$ 还限制为题设区间内的整数。\n\n解题步骤:\n1. 求导得 $f'(x)=3\\left[x^2-4x+q^2-2q\\right]$。关键检查：判别式为零只给出一个重复驻点，因此不满足两个不同点的要求。\n2. 判别式条件为 $16-4(q^2-2q)>0$，即 $q^2-2q-4<0$。\n3. 因此，$1-\\sqrt5<q<1+\\sqrt5$，得到整数 $-1,0,1,2,3$，共五个值。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $5$，与选项 E 一致。\n\n选项核对:\n- A（$3$）：将 $(q-1)^2<5$ 的两端各少计一个整数。\n- B（$4$）：漏掉 $q=-1$。\n- C（$6$）：计入一个区间外的整数。\n- D（$7$）：将判别式为零的边界情况计作两个不同驻点。\n- E（$5$）：正确，与独立推导的结果一致，并满足全部题设条件。\n\n结论:\n因此答案为 E（$5$）。",
+        "solution.commonErrorCauses.0": "选项 A（$3$）：将 $(q-1)^2<5$ 的两端各少计一个整数。\n修正：参数控制驻点个数时，把问题转换为导数方程的实根个数。严格区分两个不同根、一个重复根和无实根，再叠加整数或给定区间的限制。",
+        "solution.commonErrorCauses.1": "选项 B（$4$）：漏掉 $q=-1$。\n修正：参数控制驻点个数时，把问题转换为导数方程的实根个数。严格区分两个不同根、一个重复根和无实根，再叠加整数或给定区间的限制。",
+        "solution.commonErrorCauses.2": "选项 C（$6$）：计入一个区间外的整数。\n修正：参数控制驻点个数时，把问题转换为导数方程的实根个数。严格区分两个不同根、一个重复根和无实根，再叠加整数或给定区间的限制。",
+        "solution.commonErrorCauses.3": "选项 D（$7$）：将判别式为零的边界情况计作两个不同驻点。\n修正：参数控制驻点个数时，把问题转换为导数方程的实根个数。严格区分两个不同根、一个重复根和无实根，再叠加整数或给定区间的限制。",
+        "content.title": "设 \\(f(x)=x^3-6x^2+3(q^2-2q)x\\)，其中 \\(q\\) 为整数，且 \\(-10\\le q\\le10\\)。",
+        "content.blocks.0.text": "设 \\(f(x)=x^3-6x^2+3(q^2-2q)x\\)，其中 \\(q\\) 为整数，且 \\(-10\\le q\\le10\\)。",
+        "content.blocks.1.text": "有多少个 \\(q\\) 值使 \\(f\\) 恰有两个不同驻点？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- Two distinct stationary points require $f'(x)=0$ to have two distinct real roots.\n- The parameter $q$ is also restricted to integers in the stated interval.\n\nSolution steps:\n1. Differentiate to obtain $f'(x)=3\\left[x^2-4x+q^2-2q\\right]$. Key check: A zero discriminant gives one repeated stationary point and therefore does not satisfy the requirement for two distinct points.\n2. The discriminant condition is $16-4(q^2-2q)>0$, or $q^2-2q-4<0$.\n3. Therefore, $1-\\sqrt5<q<1+\\sqrt5$, giving the integers $-1,0,1,2,3$: five values.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $5$, which matches option E.\n\nChecking the options:\n- A ($3$): narrows each end of $(q-1)^2<5$ by one integer.\n- B ($4$): omits $q=-1$.\n- C ($6$): includes one integer outside the interval.\n- D ($7$): includes a discriminant-zero boundary as two distinct stationary points.\n- E ($5$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion:\nTherefore the answer is E ($5$).",
+        "solution.commonErrorCauses.0": "Option A ($3$): narrows each end of $(q-1)^2<5$ by one integer.\nCorrection: When a parameter controls the number of stationary points, convert the problem into counting real roots of the derivative equation. Distinguish two distinct roots, one repeated root and no real roots strictly, then apply integer or interval restrictions.",
+        "solution.commonErrorCauses.1": "Option B ($4$): omits $q=-1$.\nCorrection: When a parameter controls the number of stationary points, convert the problem into counting real roots of the derivative equation. Distinguish two distinct roots, one repeated root and no real roots strictly, then apply integer or interval restrictions.",
+        "solution.commonErrorCauses.2": "Option C ($6$): includes one integer outside the interval.\nCorrection: When a parameter controls the number of stationary points, convert the problem into counting real roots of the derivative equation. Distinguish two distinct roots, one repeated root and no real roots strictly, then apply integer or interval restrictions.",
+        "solution.commonErrorCauses.3": "Option D ($7$): includes a discriminant-zero boundary as two distinct stationary points.\nCorrection: When a parameter controls the number of stationary points, convert the problem into counting real roots of the derivative equation. Distinguish two distinct roots, one repeated root and no real roots strictly, then apply integer or interval restrictions.",
+        "solution.examFocus": "Derivatives, the number of stationary points and discriminants involving parameters.",
+        "solution.reviewGuidance": "When a parameter controls the number of stationary points, convert the problem into counting real roots of the derivative equation. Distinguish two distinct roots, one repeated root and no real roots strictly, then apply integer or interval restrictions."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-8624ED889885",
+      "sourceHash": "39607b9f2577f85f6ef73bf837425c968cd0d17eebf46e6e4883069e7668c919",
+      "cn": {
+        "solution.examFocus": "半圆直角、斜边高定理与面积",
+        "solution.reviewGuidance": "直径对应的圆周角把半圆问题转成直角三角形。垂足把斜边分成两段时，可用 $h^2=pq$ 快速求高，再用完整直径作为三角形的底。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- $QB=16-4=12$。\n- 由于半圆所对圆周角为直角，$\\angle APB=90^\\circ$，且 $PQ$ 是斜边上的高。\n\n解题步骤:\n1. 直角三角形斜边高定理给出 $PQ^2=AQ\\cdot QB=4\\cdot12=48$。关键检查：高的垂足将斜边分成 $AQ$ 和 $QB$，因此可直接应用直角三角形斜边高定理。\n2. 根据题设条件，得 $PQ=4\\sqrt3$。\n3. 以 $AB$ 为底，面积为 $\\frac12\\cdot16\\cdot4\\sqrt3=32\\sqrt3$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $32\\sqrt3$，与选项 A 一致。\n\n选项核对:\n- A（$32\\sqrt3$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- B（$16\\sqrt3$）：面积计算中漏掉实际底边长。\n- C（$64\\sqrt3$）：忘记除以 $2$。\n- D（$48$）：将线段 $BQ=12$ 当作高。\n- E（$32$）：求得 $PQ=4\\sqrt3$ 后，丢失根式因子。\n\n结论:\n因此答案为 A（$32\\sqrt3$）。",
+        "solution.commonErrorCauses.0": "选项 B（$16\\sqrt3$）：面积计算中漏掉实际底边长。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.1": "选项 C（$64\\sqrt3$）：忘记除以 $2$。\n修正：直径对应的圆周角把半圆问题转成直角三角形。垂足把斜边分成两段时，可用 $h^2=pq$ 快速求高，再用完整直径作为三角形的底。",
+        "solution.commonErrorCauses.2": "选项 D（$48$）：将线段 $BQ=12$ 当作高。\n修正：直径对应的圆周角把半圆问题转成直角三角形。垂足把斜边分成两段时，可用 $h^2=pq$ 快速求高，再用完整直径作为三角形的底。",
+        "solution.commonErrorCauses.3": "选项 E（$32$）：求得 $PQ=4\\sqrt3$ 后，丢失根式因子。\n修正：直径对应的圆周角把半圆问题转成直角三角形。垂足把斜边分成两段时，可用 $h^2=pq$ 快速求高，再用完整直径作为三角形的底。",
+        "content.title": "点 \\(A\\) 和 \\(B\\) 是半圆直径的两个端点，\\(AB=16\\)。点 \\(P\\) 位于半圆上，从 \\(P\\) 向 \\(AB\\) 作垂线，与 \\(AB\\) 交于 \\(Q\\)。",
+        "content.blocks.0.text": "点 \\(A\\) 和 \\(B\\) 是半圆直径的两个端点，\\(AB=16\\)。点 \\(P\\) 位于半圆上，从 \\(P\\) 向 \\(AB\\) 作垂线，与 \\(AB\\) 交于 \\(Q\\)。",
+        "content.blocks.1.text": "若 \\(AQ=4\\)，三角形 \\(APB\\) 面积的精确值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- $QB=16-4=12$.\n- Since an angle in a semicircle is a right angle, $\\angle APB=90^\\circ$, and $PQ$ is the altitude to the hypotenuse.\n\nSolution steps:\n1. The right-triangle altitude theorem gives $PQ^2=AQ\\cdot QB=4\\cdot12=48$. Key check: The foot of the altitude divides the hypotenuse into $AQ$ and $QB$, so the right-triangle altitude theorem applies directly.\n2. The stated conditions give $PQ=4\\sqrt3$.\n3. Using $AB$ as the base, the area is $\\frac12\\cdot16\\cdot4\\sqrt3=32\\sqrt3$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $32\\sqrt3$, which matches option A.\n\nChecking the options:\n- A ($32\\sqrt3$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- B ($16\\sqrt3$): omits the actual base length from the area calculation.\n- C ($64\\sqrt3$): forgets to divide by $2$.\n- D ($48$): uses the segment $BQ=12$ as the altitude.\n- E ($32$): loses the radical factor after finding $PQ=4\\sqrt3$.\n\nConclusion:\nTherefore the answer is A ($32\\sqrt3$).",
+        "solution.commonErrorCauses.0": "Option B ($16\\sqrt3$): omits the actual base length from the area calculation.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.1": "Option C ($64\\sqrt3$): forgets to divide by $2$.\nCorrection: The angle subtended by a diameter turns the semicircle problem into a right-triangle problem. When the altitude foot divides the hypotenuse into two segments, use $h^2=pq$ to find the height quickly, then use the full diameter as the triangle's base.",
+        "solution.commonErrorCauses.2": "Option D ($48$): uses the segment $BQ=12$ as the altitude.\nCorrection: The angle subtended by a diameter turns the semicircle problem into a right-triangle problem. When the altitude foot divides the hypotenuse into two segments, use $h^2=pq$ to find the height quickly, then use the full diameter as the triangle's base.",
+        "solution.commonErrorCauses.3": "Option E ($32$): loses the radical factor after finding $PQ=4\\sqrt3$.\nCorrection: The angle subtended by a diameter turns the semicircle problem into a right-triangle problem. When the altitude foot divides the hypotenuse into two segments, use $h^2=pq$ to find the height quickly, then use the full diameter as the triangle's base.",
+        "solution.examFocus": "The angle in a semicircle, the right-triangle altitude theorem and area.",
+        "solution.reviewGuidance": "The angle subtended by a diameter turns the semicircle problem into a right-triangle problem. When the altitude foot divides the hypotenuse into two segments, use $h^2=pq$ to find the height quickly, then use the full diameter as the triangle's base."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-89CF491AF2DE",
+      "sourceHash": "45ba34a0acf5d7dfb5208a73e22f610d082fe8233ab0191512304e690b1bb978",
+      "cn": {
+        "solution.examFocus": "指数互倒结构与平方恒等式",
+        "solution.reviewGuidance": "出现 $a+a^{-1}$ 并要求 $a^2+a^{-2}$ 时，直接平方并扣除 $2$。这种对称结构通常无需先求出 $a$。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- $9^x=(3^x)^2$ 且 $9^{-x}=(3^{-x})^2$。\n- 已知表达式为一个正量与其倒数的和。\n\n解题步骤:\n1. 将已知关系平方：$(3^x+3^{-x})^2=3^{2x}+2+3^{-2x}$。关键检查：平方的交叉项始终为 $2$，因为 $3^x\\cdot3^{-x}=1$。\n2. 因此，$9^x+9^{-x}=\\left(\\frac{10}{3}\\right)^2-2$。\n3. 结果为 $\\frac{100}{9}-\\frac{18}{9}=\\frac{82}{9}$。\n4. 将结果代回题设的项或级数关系，验证相邻项的差或比。\n\n选项核对:\n- A（$\\frac{100}{9}$）：将已知和平方，但没有去掉交叉项。\n- B（$\\frac{64}{9}$）：从平方后的表达式中减去错误的量。\n- C（$\\frac{10}{3}$）：直接重复已知值，没有平方。\n- D（$\\frac{91}{9}$）：只减去 $1$。\n- E（$\\frac{82}{9}$）：正确，与独立推导的结果一致，并满足全部题设条件。\n\n结论:\n因此答案为 E（$\\frac{82}{9}$）。",
+        "solution.commonErrorCauses.0": "选项 A（$\\frac{100}{9}$）：将已知和平方，但没有去掉交叉项。\n修正：出现 $a+a^{-1}$ 并要求 $a^2+a^{-2}$ 时，直接平方并扣除 $2$。这种对称结构通常无需先求出 $a$。",
+        "solution.commonErrorCauses.1": "选项 B（$\\frac{64}{9}$）：从平方后的表达式中减去错误的量。\n修正：出现 $a+a^{-1}$ 并要求 $a^2+a^{-2}$ 时，直接平方并扣除 $2$。这种对称结构通常无需先求出 $a$。",
+        "solution.commonErrorCauses.2": "选项 C（$\\frac{10}{3}$）：直接重复已知值，没有平方。\n修正：出现 $a+a^{-1}$ 并要求 $a^2+a^{-2}$ 时，直接平方并扣除 $2$。这种对称结构通常无需先求出 $a$。",
+        "solution.commonErrorCauses.3": "选项 D（$\\frac{91}{9}$）：只减去 $1$。\n修正：出现 $a+a^{-1}$ 并要求 $a^2+a^{-2}$ 时，直接平方并扣除 $2$。这种对称结构通常无需先求出 $a$。",
+        "content.title": "实数 \\(x\\) 满足",
+        "content.blocks.0.text": "实数 \\(x\\) 满足",
+        "content.blocks.2.text": "\\(9^x+9^{-x}\\) 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- $9^x=(3^x)^2$ and $9^{-x}=(3^{-x})^2$.\n- The given expression is the sum of a positive quantity and its reciprocal.\n\nSolution steps:\n1. Square the given relation: $(3^x+3^{-x})^2=3^{2x}+2+3^{-2x}$. Key check: The cross term in the square is always $2$ because $3^x\\cdot3^{-x}=1$.\n2. Therefore, $9^x+9^{-x}=\\left(\\frac{10}{3}\\right)^2-2$.\n3. The result is $\\frac{100}{9}-\\frac{18}{9}=\\frac{82}{9}$.\n4. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio\n\nChecking the options:\n- A ($\\frac{100}{9}$): squares the given sum but does not remove the cross term.\n- B ($\\frac{64}{9}$): removes an incorrect amount from the squared expression.\n- C ($\\frac{10}{3}$): repeats the given value without squaring.\n- D ($\\frac{91}{9}$): subtracts only $1$.\n- E ($\\frac{82}{9}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion:\nTherefore the answer is E ($\\frac{82}{9}$).",
+        "solution.commonErrorCauses.0": "Option A ($\\frac{100}{9}$): squares the given sum but does not remove the cross term.\nCorrection: When $a+a^{-1}$ is given and $a^2+a^{-2}$ is required, square directly and subtract $2$. This symmetric structure usually avoids finding $a$ first.",
+        "solution.commonErrorCauses.1": "Option B ($\\frac{64}{9}$): removes an incorrect amount from the squared expression.\nCorrection: When $a+a^{-1}$ is given and $a^2+a^{-2}$ is required, square directly and subtract $2$. This symmetric structure usually avoids finding $a$ first.",
+        "solution.commonErrorCauses.2": "Option C ($\\frac{10}{3}$): repeats the given value without squaring.\nCorrection: When $a+a^{-1}$ is given and $a^2+a^{-2}$ is required, square directly and subtract $2$. This symmetric structure usually avoids finding $a$ first.",
+        "solution.commonErrorCauses.3": "Option D ($\\frac{91}{9}$): subtracts only $1$.\nCorrection: When $a+a^{-1}$ is given and $a^2+a^{-2}$ is required, square directly and subtract $2$. This symmetric structure usually avoids finding $a$ first.",
+        "solution.examFocus": "Reciprocal exponential structure and the square identity.",
+        "solution.reviewGuidance": "When $a+a^{-1}$ is given and $a^2+a^{-2}$ is required, square directly and subtract $2$. This symmetric structure usually avoids finding $a$ first."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-8D738C51CA57",
+      "sourceHash": "2fa8dc88444de356913f29bf7652817610e7c88ba43cc3d3c11056884040e9ed",
+      "cn": {
+        "solution.examFocus": "圆的接触弦与切点坐标根和",
+        "solution.reviewGuidance": "原点圆从外点 $(p,q)$ 引切线时，两切点满足 $px+qy=r^2$。与圆联立后，若只问坐标和，可直接使用二次方程根的关系。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 从 $(8,1)$ 引出的两条切线的切点位于接触弦 $8x+y=25$ 上。\n- 每个切点也位于圆上。\n\n解题步骤:\n1. 因此，由接触弦方程得 $y=25-8x$。关键检查：接触弦使两个切点同时满足一个线性方程，避免分别计算切线斜率。\n2. 代入圆方程得 $x^2+(25-8x)^2=25$，即 $65x^2-400x+600=0$。\n3. 由于 $x_A$ 和 $x_B$ 是两个根，$x_A+x_B=\\frac{400}{65}=\\frac{80}{13}$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $\\frac{80}{13}$，与选项 A 一致。\n\n选项核对:\n- A（$\\frac{80}{13}$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- B（$\\frac{40}{13}$）：化简时不必要地除以 $2$。\n- C（$\\frac{25}{8}$）：将半径的平方除以外点的 $x$ 坐标。\n- D（$10$）：没有建立接触弦关系，而将外点坐标与半径组合。\n- E（$\\frac{16}{5}$）：使用一个接近 $25/8$ 的投影值，代替两个坐标之和。\n\n结论:\n因此答案为 A（$\\frac{80}{13}$）。",
+        "solution.commonErrorCauses.0": "选项 B（$\\frac{40}{13}$）：化简时不必要地除以 $2$。\n修正：原点圆从外点 $(p,q)$ 引切线时，两切点满足 $px+qy=r^2$。与圆联立后，若只问坐标和，可直接使用二次方程根的关系。",
+        "solution.commonErrorCauses.1": "选项 C（$\\frac{25}{8}$）：将半径的平方除以外点的 $x$ 坐标。\n修正：原点圆从外点 $(p,q)$ 引切线时，两切点满足 $px+qy=r^2$。与圆联立后，若只问坐标和，可直接使用二次方程根的关系。",
+        "solution.commonErrorCauses.2": "选项 D（$10$）：没有建立接触弦关系，而将外点坐标与半径组合。\n修正：原点圆从外点 $(p,q)$ 引切线时，两切点满足 $px+qy=r^2$。与圆联立后，若只问坐标和，可直接使用二次方程根的关系。",
+        "solution.commonErrorCauses.3": "选项 E（$\\frac{16}{5}$）：使用一个接近 $25/8$ 的投影值，代替两个坐标之和。\n修正：原点圆从外点 $(p,q)$ 引切线时，两切点满足 $px+qy=r^2$。与圆联立后，若只问坐标和，可直接使用二次方程根的关系。",
+        "content.title": "从 \\(P=(8,1)\\) 向圆 \\(x^2+y^2=25\\) 引两条切线，切点为 \\(A\\) 和 \\(B\\)。",
+        "content.blocks.0.text": "从 \\(P=(8,1)\\) 向圆 \\(x^2+y^2=25\\) 引两条切线，切点为 \\(A\\) 和 \\(B\\)。",
+        "content.blocks.1.text": "\\(x_A+x_B\\) 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The two points of contact from $(8,1)$ lie on the chord of contact $8x+y=25$.\n- Each point of contact also lies on the circle.\n\nSolution steps:\n1. Therefore, from the chord of contact, $y=25-8x$. Key check: The chord of contact places both tangent points on one linear equation, avoiding separate tangent-gradient calculations.\n2. Substituting into the circle gives $x^2+(25-8x)^2=25$, or $65x^2-400x+600=0$.\n3. Since $x_A$ and $x_B$ are the two roots, $x_A+x_B=\\frac{400}{65}=\\frac{80}{13}$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $\\frac{80}{13}$, which matches option A.\n\nChecking the options:\n- A ($\\frac{80}{13}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- B ($\\frac{40}{13}$): divides by $2$ unnecessarily during simplification.\n- C ($\\frac{25}{8}$): divides the squared radius by the external point's $x$-coordinate.\n- D ($10$): combines the external point coordinate and radius without forming the chord of contact.\n- E ($\\frac{16}{5}$): uses a single projection near $25/8$ in place of the sum of two coordinates.\n\nConclusion:\nTherefore the answer is A ($\\frac{80}{13}$).",
+        "solution.commonErrorCauses.0": "Option B ($\\frac{40}{13}$): divides by $2$ unnecessarily during simplification.\nCorrection: For tangents from an external point $(p,q)$ to a circle centred at the origin, both tangent points satisfy $px+qy=r^2$. Combine this with the circle equation; if only the coordinate sum is required, use the relationships between quadratic roots directly.",
+        "solution.commonErrorCauses.1": "Option C ($\\frac{25}{8}$): divides the squared radius by the external point's $x$-coordinate.\nCorrection: For tangents from an external point $(p,q)$ to a circle centred at the origin, both tangent points satisfy $px+qy=r^2$. Combine this with the circle equation; if only the coordinate sum is required, use the relationships between quadratic roots directly.",
+        "solution.commonErrorCauses.2": "Option D ($10$): combines the external point coordinate and radius without forming the chord of contact.\nCorrection: For tangents from an external point $(p,q)$ to a circle centred at the origin, both tangent points satisfy $px+qy=r^2$. Combine this with the circle equation; if only the coordinate sum is required, use the relationships between quadratic roots directly.",
+        "solution.commonErrorCauses.3": "Option E ($\\frac{16}{5}$): uses a single projection near $25/8$ in place of the sum of two coordinates.\nCorrection: For tangents from an external point $(p,q)$ to a circle centred at the origin, both tangent points satisfy $px+qy=r^2$. Combine this with the circle equation; if only the coordinate sum is required, use the relationships between quadratic roots directly.",
+        "solution.examFocus": "The chord of contact and the sum of tangent-point coordinates.",
+        "solution.reviewGuidance": "For tangents from an external point $(p,q)$ to a circle centred at the origin, both tangent points satisfy $px+qy=r^2$. Combine this with the circle equation; if only the coordinate sum is required, use the relationships between quadratic roots directly."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-8E33FB5BD33D",
+      "sourceHash": "eca498b1bcbf200dd500aee35e139b545bdf8ebef5e8e2971da61efb5a1cd3ed",
+      "cn": {
+        "solution.examFocus": "分式函数复合、定义域与二次方程根的关系",
+        "solution.reviewGuidance": "遇到分式函数复合，先完成代入和约分，再单独列出每一层分母的限制。若最终得到二次方程，根与系数关系可以减少不必要的根式运算，但定义域核对仍不能省略。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- $f(x)=\\dfrac{2x+1}{x-1}$，函数复合时，内层和外层的分母都必须非零。\n- 所求为方程 $f(f(x))=x$ 的两个实根之积。\n\n解题步骤:\n1. 复合函数，得 $f(f(x))=\\dfrac{5x+1}{x+2}$。关键检查：每个根都要满足复合分式函数两层的定义域限制，不能只检查外层分母。\n2. 令 $\\dfrac{5x+1}{x+2}=x$，得 $x^2-3x-1=0$。\n3. 两个根均不等于 $1$ 或 $-2$，所以都位于原复合函数的定义域中。由韦达定理，两根乘积为 $-1$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $-1$，与选项 B 一致。\n\n选项核对:\n- A（$-\\dfrac{13}{4}$）：错误地将判别式 $13$ 纳入两根乘积。\n- B（$-1$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- C（$1$）：使用韦达定理时丢掉负号。\n- D（$3$）：给出两根之和 $3$，而不是所求乘积。\n- E（$\\dfrac{13}{4}$）：错误地将判别式 $13$ 纳入两根乘积。\n\n结论:\n因此答案为 B（$-1$）。",
+        "solution.commonErrorCauses.0": "选项 A（$-\\dfrac{13}{4}$）：错误地将判别式 $13$ 纳入两根乘积。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.1": "选项 C（$1$）：使用韦达定理时丢掉负号。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.2": "选项 D（$3$）：给出两根之和 $3$，而不是所求乘积。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.3": "选项 E（$\\dfrac{13}{4}$）：错误地将判别式 $13$ 纳入两根乘积。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "content.title": "函数 \\(f\\) 由 \\(f(x)=\\dfrac{2x+1}{x-1}\\) 定义，其中实数 \\(x\\) 取使表达式有定义的所有值。",
+        "content.blocks.0.text": "函数 \\(f\\) 由 \\(f(x)=\\dfrac{2x+1}{x-1}\\) 定义，其中实数 \\(x\\) 取使表达式有定义的所有值。",
+        "content.blocks.1.text": "方程 \\(f(f(x))=x\\) 有两个实数解。这两个解的乘积是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- $f(x)=\\dfrac{2x+1}{x-1}$, and both the inner and outer denominators must remain non-zero when the function is composed.\n- The required value is the product of the two real roots of $f(f(x))=x$.\n\nSolution steps:\n1. Compose the function to obtain $f(f(x))=\\dfrac{5x+1}{x+2}$. Key check: Test every root against the domain restrictions of both layers of the composite rational function, not only the outer denominator.\n2. Set $\\dfrac{5x+1}{x+2}=x$, giving $x^2-3x-1=0$.\n3. Neither root equals $1$ or $-2$, so both lie in the domain of the original composite function. By Vieta's formula, their product is $-1$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $-1$, which matches option B.\n\nChecking the options:\n- A ($-\\dfrac{13}{4}$): incorrectly incorporates the discriminant $13$ into the root product.\n- B ($-1$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C ($1$): loses the negative sign when applying Vieta's formula.\n- D ($3$): gives the root sum $3$ rather than the requested product.\n- E ($\\dfrac{13}{4}$): incorrectly incorporates the discriminant $13$ into the root product.\n\nConclusion:\nTherefore the answer is B ($-1$).",
+        "solution.commonErrorCauses.0": "Option A ($-\\dfrac{13}{4}$): incorrectly incorporates the discriminant $13$ into the root product.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.1": "Option C ($1$): loses the negative sign when applying Vieta's formula.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.2": "Option D ($3$): gives the root sum $3$ rather than the requested product.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.3": "Option E ($\\dfrac{13}{4}$): incorrectly incorporates the discriminant $13$ into the root product.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.examFocus": "Composition of rational functions, the domain and relationships between quadratic roots.",
+        "solution.reviewGuidance": "For a composition of rational functions, substitute and simplify first, then list the denominator restrictions for each layer separately. If a quadratic results, relationships between roots and coefficients reduce unnecessary radical calculations, but domain checks must still be performed."
+      }
+    }
+  ]
+}

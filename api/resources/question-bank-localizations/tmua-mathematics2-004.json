@@ -1,0 +1,727 @@
+{
+  "examType": "TMUA",
+  "subjectCode": "220000",
+  "questions": [
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-655BFF298316",
+      "sourceHash": "39d7c807ea293a3d69b8e37a4d5096d97347504aa37f4425cad43b498f1b9543",
+      "cn": {
+        "content.title": "对于 $f(x)=x^3-3x^2+kx$，两个驻点的 $x$ 坐标之差为 $2$。求 $k$。",
+        "content.blocks.0.text": "对于 $f(x)=x^3-3x^2+kx$，两个驻点的 $x$ 坐标之差为 $2$。求 $k$。",
+        "solution.examFocus": "导数应用：把切线、法线、驻点或最值条件准确转成导数方程。",
+        "solution.reviewGuidance": "先写导数和题干对应的几何含义，再列参数方程。求得候选值后代回切线、驻点或单调性条件，范围不符的值直接排除。",
+        "solution.correctSolution": "已知条件:\n- 对于 $f(x)=x^3-3x^2+kx$，两个驻点的 $x$ 坐标之差为 $2$。求 $k$。\n\n解题步骤:\n1. $f'(x)=3x^2-6x+k$，其两个根就是驻点的横坐标。\n2. 两根为 $x=1\\pm\\dfrac{\\sqrt{36-12k}}{6}$。\n3. 两根之差为 $\\dfrac{\\sqrt{36-12k}}{3}$。\n4. 令该差等于 $2$，得 $36-12k=36$，所以 $k=0$。\n\n选项核对:\n- A：$6$ 不满足题设的驻点条件。\n- B：$-3$ 不满足题设的驻点条件。\n- C：与正确值 $0$ 一致。\n- D：$1$ 不满足题设的驻点条件。\n- E：$3$ 不满足两个驻点横坐标相差 2 的条件。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "求出导数后没有把题干中的切线、法线或驻点条件写成方程。\n导数值必须与题干给出的几何条件相连。",
+        "solution.commonErrorCauses.1": "得到参数候选值后没有代回原条件。\n重点检查定义域、正负和是否存在两个不同驻点。"
+      },
+      "en": {
+        "solution.examFocus": "Applications of derivatives: translate tangent, normal, stationary-point or extremum conditions into derivative equations.",
+        "solution.reviewGuidance": "Write down the derivative and its geometric meaning before forming the parameter equation. Substitute candidate values back into the tangent, stationary-point or monotonicity conditions and reject values outside the required range.",
+        "solution.commonErrorCauses.0": "After differentiating, fail to express the tangent, normal or stationary-point condition as an equation.\nLink the derivative value to the geometric condition stated in the question.",
+        "solution.commonErrorCauses.1": "Do not substitute candidate parameter values back into the original conditions.\nCheck the domain, signs and any requirement for two distinct stationary points.",
+        "solution.correctSolution": "Given:\n- For $f(x)=x^3-3x^2+kx$, the two stationary points have $x$-coordinates that differ by $2$. What is $k$?\n\nSolution steps:\n1. $f'(x)=3x^2-6x+k$, and its two roots are the stationary-point coordinates.\n2. The roots are $x=1\\pm\\dfrac{\\sqrt{36-12k}}{6}$.\n3. Their difference is $\\dfrac{\\sqrt{36-12k}}{3}$.\n4. Setting this equal to $2$ gives $36-12k=36$, so $k=0$.\n\nChecking the options:\n- A: does not satisfy the derivative condition stated in the question, giving $6$.\n- B: does not satisfy the derivative condition stated in the question, giving $-3$.\n- C: matches $0$.\n- D: does not satisfy the derivative condition stated in the question, giving $1$.\n- E: does not satisfy the derivative condition stated in the question, giving $3$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-67B90A5BBD38",
+      "sourceHash": "cb0336f2bbba81bdc968c5ec8f0fbd2196a7407692e3f5946ab4270b63c6d92d",
+      "cn": {
+        "content.title": "当 $n$ 为整数时，$-n^2+12n-20$ 的最大值是多少？",
+        "content.blocks.0.text": "当 $n$ 为整数时，$-n^2+12n-20$ 的最大值是多少？",
+        "solution.examFocus": "二次函数与方程：结合方程、不等式、定义域和图像性质判断函数关系。",
+        "solution.reviewGuidance": "先找定义域和临界点，再决定用代数还是图像分区。得到根或区间后，用一个测试点和代回原式核对边界。",
+        "solution.correctSolution": "已知条件:\n- 当 $n$ 为整数时，$-n^2+12n-20$ 的最大值是多少？\n\n解题步骤:\n1. 配方得 $-n^2+12n-20=16-(n-6)^2$。\n2. 当 $n$ 为整数时，该式在 $n=6$ 处取最大值。\n3. 最大值为 $16$。\n\n选项核对:\n- A：$20$ 不等于配方所得的最大值。\n- B：未确定顶点就取 $n=4$，得到 $12$。\n- C：将取值点偏离顶点一个单位，得到 $15$。\n- D：将顶点横坐标的平方误当作最大值，得到 $36$。\n- E：正确值为 $16$。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "只解了对应方程，却没有检查定义域或不等式区间。\n临界点只负责分段，最终还要判断各区间符号。",
+        "solution.commonErrorCauses.1": "平方或因式分解后漏掉一个根，或保留了增根。\n所有候选值都要代回原条件。"
+      },
+      "en": {
+        "solution.examFocus": "Quadratic functions and equations: combine equations, inequalities, domains and graphical properties to determine function behaviour.",
+        "solution.reviewGuidance": "Identify the domain and critical points before choosing an algebraic or graphical analysis. After finding roots or intervals, use a test point and substitution into the original expression to check the boundaries.",
+        "solution.commonErrorCauses.0": "Solve the associated equation without checking the domain or inequality interval.\nCritical points divide the domain into intervals; the sign on each interval must still be checked.",
+        "solution.commonErrorCauses.1": "Lose a root after squaring or factorising, or retain an extraneous root.\nSubstitute every candidate into the original conditions.",
+        "solution.correctSolution": "Given:\n- For integer $n$, what is the greatest value of $-n^2+12n-20$?\n\nSolution steps:\n1. Complete the square: $-n^2+12n-20=16-(n-6)^2$.\n2. For integer $n$, this is maximised at $n=6$.\n3. The greatest value is $16$.\n\nChecking the options:\n- A: gives $20$, which differs from the maximum obtained by completing the square.\n- B: uses $n=4$ without locating the vertex, giving $12$.\n- C: shifts the vertex by one, giving $15$.\n- D: reports the square of the vertex coordinate, giving $36$.\n- E: matches $16$.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-67EC91814B79",
+      "sourceHash": "924df38d733cf16f6f169ebe070944f1e3b76f2bcdf6cc2ea32a4da2c2c24cd5",
+      "cn": {
+        "content.title": "一个直角三角形的两条直角边长为 $12$ 和 $8$。一个矩形的一顶点位于直角顶点处，两条边沿着两条直角边，且对角顶点位于斜边上。该矩形的最大面积是多少？",
+        "content.blocks.0.text": "一个直角三角形的两条直角边长为 $12$ 和 $8$。一个矩形的一顶点位于直角顶点处，两条边沿着两条直角边，且对角顶点位于斜边上。该矩形的最大面积是多少？",
+        "solution.examFocus": "函数与常见函数性质：结合方程、不等式、定义域和图像性质判断函数关系。",
+        "solution.reviewGuidance": "先找定义域和临界点，再决定用代数还是图像分区。得到根或区间后，用一个测试点和代回原式核对边界。",
+        "solution.correctSolution": "已知条件:\n- 一个直角三角形的两条直角边长为 $12$ 和 $8$。一个矩形的一顶点位于直角顶点处，两条边沿着两条直角边，且对角顶点位于斜边上。该矩形的最大面积是多少？\n\n解题步骤:\n1. 将直角顶点放在原点，以两条直角边为坐标轴。设矩形的对角顶点为斜边上的 $(u,v)$。\n2. 斜边经过 $(12,0)$ 和 $(0,8)$，故其截距式为 $\\frac{u}{12}+\\frac{v}{8}=1$。\n3. 整理得 $v=8-\\frac23u$，代入矩形面积，得 $A=uv=8u-\\frac23u^2$。\n4. 配方得 $A=24-\\frac23(u-6)^2\\le24$。\n5. 取 $u=6$ 时，由斜边方程得 $v=4$，此时符合条件的矩形面积为 $6\\times4=24$。\n6. 最大面积 $24$ 对应选项 E。\n\n选项核对:\n- A：$20$ 小于能够达到的最大面积。\n- B：$32$ 超过已证明的面积上界。\n- C：$16$ 小于能够达到的最大面积。\n- D：$48$ 是整个直角三角形的面积，并非内接矩形的最大面积。\n- E：正确值为 $24$。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "只解了对应方程，却没有检查定义域或不等式区间。\n临界点只负责分段，最终还要判断各区间符号。",
+        "solution.commonErrorCauses.1": "平方或因式分解后漏掉一个根，或保留了增根。\n所有候选值都要代回原条件。"
+      },
+      "en": {
+        "solution.examFocus": "Function properties: use the equation, inequalities, domain and graph to determine function behaviour.",
+        "solution.reviewGuidance": "Identify the domain and critical points before choosing an algebraic or graphical analysis. After finding roots or intervals, use a test point and substitution into the original expression to check the boundaries.",
+        "solution.commonErrorCauses.0": "Solve the associated equation without checking the domain or inequality interval.\nCritical points divide the domain into intervals; the sign on each interval must still be checked.",
+        "solution.commonErrorCauses.1": "Lose a root after squaring or factorising, or retain an extraneous root.\nSubstitute every candidate into the original conditions.",
+        "solution.correctSolution": "Given:\n- A right triangle has perpendicular sides of lengths $12$ and $8$. A rectangle has one vertex at the right angle, sides along the perpendicular sides, and opposite vertex on the hypotenuse. What is its maximum area?\n\nSolution steps:\n1. Place the right-angle vertex at the origin and use the two legs as coordinate axes. Let the opposite rectangle vertex be $(u,v)$ on the hypotenuse.\n2. The hypotenuse through $(12,0)$ and $(0,8)$ has intercept form $\\frac{u}{12}+\\frac{v}{8}=1$.\n3. Rearrange to $v=8-\\frac23u$ and substitute into the rectangle area: $A=uv=8u-\\frac23u^2$.\n4. Complete the square: $A=24-\\frac23(u-6)^2\\le24$.\n5. At $u=6$, the hypotenuse relation gives $v=4$. The valid rectangle has area $6\\times4=24$.\n6. The maximum area $24$ matches option E.\n\nChecking the options:\n- A: gives $20$, which is below the attainable maximum area.\n- B: gives $32$, which exceeds the proven area bound.\n- C: gives $16$, which is below the attainable maximum area.\n- D: gives $48$, the area of the whole right triangle rather than the maximum rectangle area.\n- E: matches $24$.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-6E8ACFCD1DC8",
+      "sourceHash": "c7c00d2b2b2ce9fb1a0e73e9d5177e7b1c7609c582209574ce87742b874f5164",
+      "cn": {
+        "content.title": "曲线 $y=kx(6-x)$，其中 $k>0$，所围区域的面积为 $72$，该区域位于两个零点之间、曲线与 $x$ 轴之间。求 $k$。",
+        "content.blocks.0.text": "曲线 $y=kx(6-x)$，其中 $k>0$，所围区域的面积为 $72$，该区域位于两个零点之间、曲线与 $x$ 轴之间。求 $k$。",
+        "solution.examFocus": "曲线与坐标轴围成面积",
+        "solution.reviewGuidance": "由零点确定积分区间，把面积写成参数乘固定积分，再解比例常数。面积题先确定上下曲线和交点，再把面积写成非负差的定积分；含参数时保留几何约束。",
+        "solution.correctSolution": "已知条件:\n- 曲线 $y=kx(6-x)$，其中 $k>0$，所围区域的面积为 $72$，该区域位于两个零点之间、曲线与 $x$ 轴之间。求 $k$。\n\n解题步骤:\n1. 以两个零点 $0$ 和 $6$ 为积分上下限。零点为 $0$ 和 $6$，且 $\\int_0^6 x(6-x)\\,dx=[3x^2-x^3/3]_0^6=36$。\n2. 所围面积为 $k\\int_0^6x(6-x)\\,dx$。因此 $36k=72$，得 $k=2$。\n3. 计算积分并解出 $k$。\n\n选项核对:\n- C：正确值为 $2$。\n- A：$\\dfrac12$ 不满足题目给定的面积条件。\n- B：误将无参数曲线的面积视为 $72$，得到 $1$。\n- D：底为 $6$、高为 $9k$ 的三角形不能代替曲线下的准确面积；候选值 $3$ 不满足面积条件。\n- E：积分时不能只处理 $6x$ 项；候选值 $4$ 不满足完整积分给出的面积条件。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "不能把比例因子任意再除以 $2$；候选值 $\\dfrac12$ 不满足面积条件。",
+        "solution.commonErrorCauses.1": "把无参数曲线面积误当成题给面积，\n直接取 $k=1$，因此得到 $1$。",
+        "solution.commonErrorCauses.2": "用三角形面积代替曲线下的准确面积，不能验证候选值 $3$。",
+        "solution.commonErrorCauses.3": "应同时积分 $6x$ 与 $-x^2$ 两项；候选值 $4$ 不满足完整的面积条件。"
+      },
+      "en": {
+        "solution.examFocus": "Area enclosed by a curve and an axis",
+        "solution.reviewGuidance": "Use the zeros as the integration limits, write the area as the parameter times a fixed integral and solve for the scale factor. For area problems, determine the bounding curves and intersections first, express area as an integral of a non-negative difference and retain geometric constraints when parameters occur.",
+        "solution.commonErrorCauses.0": "Do not divide the scale factor arbitrarily by another $2$; the candidate $\\dfrac12$ does not satisfy the area condition.",
+        "solution.commonErrorCauses.1": "Mistake the unscaled curve area for the stated area, taking $k=1$ and giving $1$.",
+        "solution.commonErrorCauses.2": "Use a triangle in place of the exact area under the curve, which does not validate the candidate $3$.",
+        "solution.commonErrorCauses.3": "Integrate both $6x$ and $-x^2$; the candidate $4$ does not satisfy the complete area condition.",
+        "solution.correctSolution": "Given:\n- The curve $y=kx(6-x)$, where $k>0$, encloses an area of $72$ with the $x$-axis between its zeros. Determine $k$.\n\nSolution steps:\n1. Use the two zeros $0$ and $6$ as the integration limits. The zeros are $0$ and $6$, and $\\int_0^6 x(6-x)\\,dx=[3x^2-x^3/3]_0^6=36$.\n2. Write the enclosed area as $k\\int_0^6x(6-x)\\,dx$. Therefore $36k=72$, so $k=2$.\n3. Evaluate the integral and solve for $k$.\n\nChecking the options:\n- C: matches $2$.\n- A: gives $\\dfrac12$, which does not satisfy the stated area condition.\n- B: uses $72$ as the unscaled area, producing $1$.\n- D: cannot replace the exact curve area by a triangle with base $6$ and height $9k$; the candidate $3$ fails the area condition.\n- E: cannot integrate only the term $6x$; the candidate $4$ fails the area condition from the complete integral.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-6F9B8FBEA515",
+      "sourceHash": "51162b53f9383c53a606161053ec23fa9c5a976b86cce8304e12b579be83ed52",
+      "cn": {
+        "content.title": "已知 $\\displaystyle\\int_0^4f(x)\\,dx=6$、$\\displaystyle\\int_0^1f(x)\\,dx=2$ 和 $\\displaystyle\\int_1^4g(x)\\,dx=-3$。计算 $\\displaystyle\\int_1^4(2f(x)-g(x))\\,dx$。",
+        "content.blocks.0.text": "已知 $\\displaystyle\\int_0^4f(x)\\,dx=6$、$\\displaystyle\\int_0^1f(x)\\,dx=2$ 和 $\\displaystyle\\int_1^4g(x)\\,dx=-3$。计算 $\\displaystyle\\int_1^4(2f(x)-g(x))\\,dx$。",
+        "solution.examFocus": "定积分区间可加性与线性",
+        "solution.reviewGuidance": "先用区间相减得到同一积分区间上的函数积分，再应用线性并处理负积分的负号。利用定积分性质时先统一区间，再使用线性、奇偶性或换元，负号与上下限必须同步处理。",
+        "solution.correctSolution": "已知条件:\n- 已知 $\\displaystyle\\int_0^4f(x)\\,dx=6$、$\\displaystyle\\int_0^1f(x)\\,dx=2$ 和 $\\displaystyle\\int_1^4g(x)\\,dx=-3$。计算 $\\displaystyle\\int_1^4(2f(x)-g(x))\\,dx$。\n\n解题步骤:\n1. 将 $[0,1]$ 上的积分从 $[0,4]$ 上的积分中减去，得 $\\int_1^4f=6-2=4$。\n2. 对两个已知积分分别应用系数 $2$ 和 $-1$，得 $\\int_1^4(2f-g)=2(4)-(-3)=11$。\n3. 注意给定的 $g$ 的积分为负，减去它时须保留正确符号。\n\n选项核对:\n- C：正确值为 $11$。\n- A：将负的 $g$ 积分相加而非相减，得到 $5$。\n- B：应从 $\\int_0^4f$ 中扣去 $[0,1]$ 上的部分；候选值 $8$ 还漏减了给定的另一项积分。\n- D：将 $f$ 和 $g$ 的积分都加倍，得到 $14$。\n- E：$17$ 不满足统一区间后应用线性性质所得的结果。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "减去负的 $g$ 积分时仍按加负数处理，\n双重负号错误，因此得到 $5$。",
+        "solution.commonErrorCauses.1": "先将 $[0,4]$ 上的 $f$ 积分扣去 $[0,1]$ 上的部分；候选值 $8$ 只保留了两倍的目标区间积分，漏减另一项。",
+        "solution.commonErrorCauses.2": "把 $g$ 的积分也乘以 $2$，\n误读线性组合系数，因此得到 $14$。",
+        "solution.commonErrorCauses.3": "候选值 $17$ 不满足统一区间后应用积分线性性质所得的结果。"
+      },
+      "en": {
+        "solution.examFocus": "Interval additivity and linearity of definite integrals",
+        "solution.reviewGuidance": "Subtract intervals to obtain the function integrals over the same interval, then apply linearity and handle subtraction of a negative integral. Align intervals before using linearity, parity or substitution; account for signs and limits together.",
+        "solution.commonErrorCauses.0": "Subtract the negative integral of $g$ as though adding a negative number, giving $5$.",
+        "solution.commonErrorCauses.1": "For the interval $[0,4]$ and function $f$, first remove the part on $[0,1]$; the candidate $8$ retains only twice the required-interval integral and omits the other term.",
+        "solution.commonErrorCauses.2": "Multiply the integral of $g$ by $2$ as well, misreading the linear-combination coefficients and giving $14$.",
+        "solution.commonErrorCauses.3": "The candidate $17$ fails the result obtained by aligning the intervals and applying linearity.",
+        "solution.correctSolution": "Given:\n- It is given that $\\displaystyle\\int_0^4f(x)\\,dx=6$, $\\displaystyle\\int_0^1f(x)\\,dx=2$ and $\\displaystyle\\int_1^4g(x)\\,dx=-3$. Evaluate $\\displaystyle\\int_1^4(2f(x)-g(x))\\,dx$.\n\nSolution steps:\n1. Subtract the integral on $[0,1]$ from the integral on $[0,4]$. $\\int_1^4f=6-2=4$.\n2. Apply coefficients $2$ and $-1$ to the two known integrals. Therefore $\\int_1^4(2f-g)=2(4)-(-3)=11$.\n3. Keep the sign of the given negative integral of $g$.\n\nChecking the options:\n- C: matches $11$.\n- A: adds the negative integral of $g$ instead of subtracting it, which produces $5$.\n- B: must remove from $\\int_0^4f$ the part on $[0,1]$; the candidate $8$ also omits subtraction of the other given integral.\n- D: doubles both $f$ and $g$ integrals, which produces $14$.\n- E: gives $17$, which differs from the result obtained by aligning the intervals and applying linearity.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-732627A912B6",
+      "sourceHash": "19ad421ebf470a11b684263e1613452cd265cbb059c65a4261424ed458a28103",
+      "cn": {
+        "content.title": "设 $f(x)=x^4+ax^3+bx^2$。$x$ 坐标为 $1$ 的点既是驻点，也是拐点。求 $3a+b$。",
+        "content.blocks.0.text": "设 $f(x)=x^4+ax^3+bx^2$。$x$ 坐标为 $1$ 的点既是驻点，也是拐点。求 $3a+b$。",
+        "solution.examFocus": "驻点与拐点的导数条件",
+        "solution.reviewGuidance": "把同一点既是驻点又是拐点翻译为一阶、二阶导数同时为零，再解系数方程。极值、拐点和最优化题先把几何语言翻译成导数条件，再结合定义域或二阶导数完成分类。",
+        "solution.correctSolution": "已知条件:\n- 设 $f(x)=x^4+ax^3+bx^2$。$x$ 坐标为 $1$ 的点既是驻点，也是拐点。求 $3a+b$。\n\n解题步骤:\n1. 驻点与拐点条件分别给出 $f'(1)=0$ 和 $f''(1)=0$，即 $f'(1)=4+3a+2b=0$ 与 $f''(1)=12+6a+2b=0$。\n2. 对函数求两次导，建立关于 $a,b$ 的两个一次方程。相减得 $8+3a=0$，所以 $a=-8/3$；进而得 $b=2$。\n3. 解出系数后求 $3a+b$，得 $3a+b=-6$。\n   ※ 将同一点既为驻点又为拐点转化为一阶、二阶导数同时为零，再联立求系数。\n\n选项核对:\n- B：与正确值 $-6$ 一致。\n- A：$-8$ 不等于两个导数条件共同确定的系数组合。\n- C：$-4$ 不等于两个导数条件共同确定的系数组合。\n- D：不能用 $f(1)=0$ 替换 $f''(1)=0$；候选值 $2$ 也不满足正确的系数关系。\n- E：$6$ 不等于两个导数条件共同确定的系数组合。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "候选值 $-8$ 没有通过驻点与拐点两个条件的联合核验。",
+        "solution.commonErrorCauses.1": "候选值 $-4$ 没有通过两个导数条件的联合核验。",
+        "solution.commonErrorCauses.2": "不能用函数值为零替代拐点条件；候选值 $2$ 不满足正确的系数关系。",
+        "solution.commonErrorCauses.3": "候选值 $6$ 不等于两个条件共同确定的系数组合。"
+      },
+      "en": {
+        "solution.examFocus": "Derivative conditions for stationary points and inflection points",
+        "solution.reviewGuidance": "Translate a point being both stationary and an inflection into vanishing first and second derivatives, then solve the coefficient equations. For extrema, inflections and optimization, translate geometry into derivative conditions before using the domain or second derivative for classification.",
+        "solution.commonErrorCauses.0": "The candidate $-8$ does not pass the joint stationary-point and inflection-point conditions.",
+        "solution.commonErrorCauses.1": "The candidate $-4$ does not pass both derivative conditions.",
+        "solution.commonErrorCauses.2": "Do not replace the inflection condition by a zero function value; the candidate $2$ fails the correct coefficient relationship.",
+        "solution.commonErrorCauses.3": "The candidate $6$ differs from the coefficient combination determined by both conditions.",
+        "solution.correctSolution": "Given:\n- Let $f(x)=x^4+ax^3+bx^2$. The point with $x$-coordinate $1$ is both stationary and a point of inflection. Determine $3a+b$.\n\nSolution steps:\n1. Translate stationary and inflection conditions into $f'(1)=0$ and $f''(1)=0$. The conditions are $f'(1)=4+3a+2b=0$ and $f''(1)=12+6a+2b=0$.\n2. Differentiate twice to form two linear equations in $a,b$. Subtracting gives $8+3a=0$, so $a=-8/3$; then $b=2$.\n3. Solve the system and evaluate $3a+b$. Hence $3a+b=-6$.\n   ※ Translate the same point being stationary and an inflection into vanishing first and second derivatives, then solve the coefficient equations.\n\nChecking the options:\n- B: matches $-6$.\n- A: gives $-8$, which differs from the coefficient combination determined by both derivative conditions.\n- C: gives $-4$, which differs from the coefficient combination determined by both derivative conditions.\n- D: cannot substitute $f(1)=0$ for $f''(1)=0$; the candidate $2$ also fails the correct coefficient relationship.\n- E: gives $6$, which differs from the coefficient combination determined by both conditions.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-732AC8E084F2",
+      "sourceHash": "dc1a254b32194c617c6876fa5fc15c8ddbb55ad7b4dd5fd232dabd50f80cb870",
+      "cn": {
+        "content.title": "函数 $f$ 在 $[a,b]$ 上严格凸。设 $I=\\displaystyle\\int_a^bf(x)\\,dx$，$T_4,T_8$ 是分别使用 $4$ 个、$8$ 个等宽小区间的复合梯形法估计值。哪种大小关系必然成立？",
+        "content.blocks.0.text": "函数 $f$ 在 $[a,b]$ 上严格凸。设 $I=\\displaystyle\\int_a^bf(x)\\,dx$，$T_4,T_8$ 是分别使用 $4$ 个、$8$ 个等宽小区间的复合梯形法估计值。哪种大小关系必然成立？",
+        "solution.examFocus": "凸函数与梯形估计单调性",
+        "solution.reviewGuidance": "用弦在严格凸曲线上方说明高估，并用网格加密使弦更贴近曲线来比较两次估计。数值积分题先确认步长和端点权重；涉及误差时依据函数形状或误差阶判断高估、低估与收敛方向。",
+        "solution.correctSolution": "已知条件:\n- 函数 $f$ 在 $[a,b]$ 上严格凸。设 $I=\\displaystyle\\int_a^bf(x)\\,dx$，$T_4,T_8$ 是分别使用 $4$ 个、$8$ 个等宽小区间的复合梯形法估计值。哪种大小关系必然成立？\n\n解题步骤:\n1. 严格凸图像的弦位于曲线上方，所以每个梯形法估计值都大于 $I$。\n2. 通过加细分割比较 $T_8$ 与 $T_4$。加细分割会降低弦形成的高估值，因此 $I<T_8<T_4$。\n3. 准确积分值小于两个估计值。\n   ※ 由弦位于严格凸曲线上方判断高估，再由网格加密比较两次估计值。\n\n选项核对:\n- B：正确关系为 $I<T_8<T_4$。\n- A：误用了凹函数的大小关系，得到 $T_4<T_8<I$。\n- C：将准确积分值放在两个高估值之间，得到 $T_8<I<T_4$。\n- D：误认为加细分割将低估变为高估，得到 $T_4<I<T_8$。\n- E：将严格凸函数当成一次函数，误认为 $T_4=T_8=I$。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "套用严格凹函数的低估排序，\n因此得到 $T_4<T_8<I$。",
+        "solution.commonErrorCauses.1": "知道两次都是高估，\n却把真值放在两者之间，因此得到 $T_8<I<T_4$。",
+        "solution.commonErrorCauses.2": "误以为加密会把低估变成高估，\n因此得到 $T_4<I<T_8$。",
+        "solution.commonErrorCauses.3": "把严格凸函数当成直线，\n断言所有估计都精确，因此得到 $T_4=T_8=I$。"
+      },
+      "en": {
+        "solution.examFocus": "Convex functions and monotonicity of trapezium estimates",
+        "solution.reviewGuidance": "Use chords lying above a strictly convex curve to show overestimation, then compare estimates by refining the mesh so the chords approach the curve more closely. Check the step width and endpoint weights first; assess error using the shape or error order to determine overestimation, underestimation and convergence direction.",
+        "solution.commonErrorCauses.0": "Use the underestimation ordering for a strictly concave function, giving $T_4<T_8<I$.",
+        "solution.commonErrorCauses.1": "Know both estimates are above the integral but still place the exact value between them, giving $T_8<I<T_4$.",
+        "solution.commonErrorCauses.2": "Assume refinement changes underestimation into overestimation, giving $T_4<I<T_8$.",
+        "solution.commonErrorCauses.3": "Treat the strictly convex function as a straight line and claim all estimates are exact, giving $T_4=T_8=I$.",
+        "solution.correctSolution": "Given:\n- A function $f$ is strictly convex on $[a,b]$. Let $I=\\displaystyle\\int_a^bf(x)\\,dx$, and let $T_4,T_8$ be composite trapezium estimates using $4$ and $8$ equal strips. Which ordering must hold?\n\nSolution steps:\n1. Relate strict convexity to the position of secant chords above the graph. For a strictly convex graph, every chord lies above the curve, so each trapezium estimate overestimates $I$.\n2. Use partition refinement to compare $T_8$ with $T_4$. Refining the partition lowers the chordal overestimate, hence $I<T_8<T_4$.\n3. Place the exact integral below both estimates.\n   ※ Use chords above a strictly convex curve to establish overestimation, then compare the estimates by refining the mesh so the chords fit the curve more closely.\n\nChecking the options:\n- B: matches $I<T_8<T_4$.\n- A: applies the concave-function ordering, which produces $T_4<T_8<I$.\n- C: places the exact integral between the two overestimates, which produces $T_8<I<T_4$.\n- D: assumes refinement changes an underestimate into an overestimate, which produces $T_4<I<T_8$.\n- E: treats a strictly convex function as linear, which produces $T_4=T_8=I$.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-761B19E27DF9",
+      "sourceHash": "d2829b94368eef0d3f4c0514a9a6c42080ec6fbc6f0c46d5c3ca85fb88973a04",
+      "cn": {
+        "content.title": "设 $a,b>0$，且 $a\\ne1$、$b\\ne1$。定义 $A:\\log_a b=\\log_b a$、$B:a=b$ 和 $C:ab=1$。考虑下列陈述。",
+        "content.blocks.0.text": "设 $a,b>0$，且 $a\\ne1$、$b\\ne1$。定义 $A:\\log_a b=\\log_b a$、$B:a=b$ 和 $C:ab=1$。考虑下列陈述。",
+        "content.blocks.1.text": "I  $A$ 是 $B$ 或 $C$ 的充分条件。",
+        "content.blocks.2.text": "II  $C$ 是 $A$ 的充分条件。",
+        "content.blocks.3.text": "III  $B$ 是 $A$ 的必要条件。",
+        "content.blocks.4.text": "哪些陈述成立？",
+        "content.options.0.text": "均不成立",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II、III 均成立",
+        "solution.examFocus": "把对数互为倒数的等式转化为 $t^2=1$，保留 $t=1$ 与 $t=-1$ 两个分支。",
+        "solution.reviewGuidance": "复习时先用换底公式把两个对数写成互为倒数的量，再完整求解 $t^2=1$。对“必要”主张专门寻找满足结论但不满足候选条件的反例。",
+        "solution.correctSolution": "已知条件:\n- 对于正数 $a,b\\ne1$，定义 $A:\\log_a b=\\log_b a$、$B:a=b$ 和 $C:ab=1$。\n\n解题步骤:\n1. 对陈述 I，令 $t=\\dfrac{\\ln a}{\\ln b}$，则 $t=1/t$，故 $t=1$ 或 $t=-1$，即 $a=b$ 或 $ab=1$。因此 I 成立。\n2. 对陈述 II，若 $ab=1$，则 $\\log_a b=\\log_b a=-1$，所以 II 成立。\n3. 对陈述 III，$ab=1$ 可以在 $a\\ne b$ 时成立，故 $B$ 并非 $A$ 的必要条件，III 不成立。\n4. 只有 I 和 II 成立。\n\n选项核对:\n- A：表示均不成立，与逐项判断所得的“仅 I 和 II”不符。\n- B：表示仅 I，与逐项判断所得的“仅 I 和 II”不符。\n- C：表示仅 II，与逐项判断所得的“仅 I 和 II”不符。\n- D：表示仅 III，与逐项判断所得的“仅 I 和 II”不符。\n- E：恰好保留所有成立的陈述，即仅 I 和 II。\n- F：表示仅 I 和 III，与逐项判断所得的“仅 I 和 II”不符。\n- G：表示仅 II 和 III，与逐项判断所得的“仅 I 和 II”不符。\n- H：表示 I、II、III 均成立，与逐项判断所得的“仅 I 和 II”不符。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "由 $t^2=1$ 只保留 $t=1$。",
+        "solution.commonErrorCauses.1": "误认为 $ab=1$ 时两个对数互为相反数。",
+        "solution.commonErrorCauses.2": "把充分条件和必要条件方向写反。",
+        "solution.commonErrorCauses.3": "用 $a=b$ 的特例代替对所有满足 $A$ 的情况证明。"
+      },
+      "en": {
+        "solution.examFocus": "Convert the equality of reciprocal logarithms into $t^2=1$, retaining both $t=1$ and $t=-1$ branches.",
+        "solution.reviewGuidance": "Use the change-of-base formula to express the logarithms as reciprocals, then solve $t^2=1$ completely. To test necessity, seek an example satisfying the conclusion but not the proposed necessary condition.",
+        "solution.commonErrorCauses.0": "Solve $t^2=1$ but retain only the branch $t=1$.",
+        "solution.commonErrorCauses.1": "Assume that the logarithms are negatives of each other when $ab=1$.",
+        "solution.commonErrorCauses.2": "Reverse the directions of sufficiency and necessity.",
+        "solution.commonErrorCauses.3": "Use the special case $a=b$ instead of proving the claim for every case satisfying $A$.",
+        "solution.correctSolution": "Given:\n- For positive $a,b\\ne1$, define $A:\\log_a b=\\log_b a$, $B:a=b$ and $C:ab=1$.\n\nSolution steps:\n1. For statement I, put $t=\\dfrac{\\ln a}{\\ln b}$; then $t=1/t$, so $t=1$ or $t=-1$, giving $a=b$ or $ab=1$. Thus I is true.\n2. For statement II, if $ab=1$, then $\\log_a b=\\log_b a=-1$, so II is true.\n3. For statement III, $ab=1$ may hold with $a\\ne b$, so $B$ is not necessary for $A$ and III is false.\n4. The true statements are I and II only.\n\nChecking the options:\n- A: This represents none of I, II and III, whereas the statement-by-statement test gives I and II only.\n- B: This represents I only, whereas the statement-by-statement test gives I and II only.\n- C: This represents II only, whereas the statement-by-statement test gives I and II only.\n- D: This represents III only, whereas the statement-by-statement test gives I and II only.\n- E: This retains exactly the true statements: I and II only.\n- F: This represents I and III only, whereas the statement-by-statement test gives I and II only.\n- G: This represents II and III only, whereas the statement-by-statement test gives I and II only.\n- H: This represents I, II and III, whereas the statement-by-statement test gives I and II only.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-76BA7C7ACAEB",
+      "sourceHash": "1cf53b9106dc2dce97843a8a02148eb2fad57c521edeabf8b970610d4bd848ce",
+      "cn": {
+        "content.title": "对于 $a,b>0$，$|x|<a$ 与 $|x|<b$ 的解集相同。\n哪个条件是充要条件？",
+        "content.blocks.0.text": "对于 $a,b>0$，$|x|<a$ 与 $|x|<b$ 的解集相同。\n哪个条件是充要条件？",
+        "solution.examFocus": "一次与二次不等式：结合方程、不等式、定义域和图像性质判断函数关系。",
+        "solution.reviewGuidance": "先找定义域和临界点，再决定用代数还是图像分区。得到根或区间后，用一个测试点和代回原式核对边界。",
+        "solution.correctSolution": "已知条件:\n- 对于 $a,b>0$，$|x|<a$ 与 $|x|<b$ 的解集相同。\n哪个条件是充要条件？\n\n解题步骤:\n1. 由于 a 和 b 均为正数，两个解集分别为开区间 (-a,a) 和 (-b,b)。\n2. 相同的开区间必须具有相同的两个端点，所以 $a=b$ 是必要条件。\n3. 反过来，$a=b$ 使两个区间相同，因此该条件也充分，选项 A 正确。\n\n选项核对:\n- A：正确条件为 $a=b$。\n- B：用互为倒数关系替代端点相等，得到 $ab=1$。\n- C：要求一个区间是另一个的真子集，即 $a<b$，并不能使两区间相同。\n- D：只规定一个方向的包含关系，即 $a\\ge b$，不能保证相等。\n- E：只规定子集关系而未要求相等，即 $a\\le b$。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "只解了对应方程，却没有检查定义域或不等式区间。\n临界点只负责分段，最终还要判断各区间符号。",
+        "solution.commonErrorCauses.1": "平方或因式分解后漏掉一个根，或保留了增根。\n所有候选值都要代回原条件。"
+      },
+      "en": {
+        "solution.examFocus": "Linear and quadratic inequalities: combine equations, inequalities, domains and graphical properties to determine function behaviour.",
+        "solution.reviewGuidance": "Identify the domain and critical points before choosing an algebraic or graphical analysis. After finding roots or intervals, use a test point and substitution into the original expression to check the boundaries.",
+        "solution.commonErrorCauses.0": "Solve the associated equation without checking the domain or inequality interval.\nCritical points divide the domain into intervals; the sign on each interval must still be checked.",
+        "solution.commonErrorCauses.1": "Lose a root after squaring or factorising, or retain an extraneous root.\nSubstitute every candidate into the original conditions.",
+        "solution.correctSolution": "Given:\n- For $a,b>0$, the solution sets of $|x|<a$ and $|x|<b$ are identical.\nWhich condition is necessary and sufficient?\n\nSolution steps:\n1. Because a and b are positive, the two solution sets are the open intervals (-a,a) and (-b,b).\n2. Identical open intervals must have the same two endpoints, so $a=b$ is necessary.\n3. Conversely, $a=b$ makes the two intervals identical, so the condition is also sufficient and option A is correct.\n\nChecking the options:\n- A: matches $a=b$.\n- B: replaces endpoint equality by a reciprocal relation, giving $ab=1$.\n- C: requires a proper subset, giving $a<b$.\n- D: requires only one direction of inclusion rather than equality, giving $a\\ge b$.\n- E: uses subset instead of equality, giving $a\\le b$.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-7C441EAF6999",
+      "sourceHash": "b39c4f0e4970c2417a057cce27eeaca769dd4dc6a5c8a0d5d8ef75002191b323",
+      "cn": {
+        "content.title": "设 $f(x)=\\sqrt{x}$、$g(x)=x-1$。\n下列哪项正确？",
+        "content.blocks.0.text": "设 $f(x)=\\sqrt{x}$、$g(x)=x-1$。\n下列哪项正确？",
+        "content.options.0.text": "两个复合函数的定义域均为 $x\\ge1$",
+        "content.options.1.text": "两个复合函数的定义域均为 $x\\ge0$",
+        "content.options.2.text": "$f\\circ g$ 的定义域为 $x\\ge0$，而 $g\\circ f$ 的定义域为 $x\\ge1$",
+        "content.options.3.text": "$f\\circ g$ 的定义域为 $x\\ge1$，而 $g\\circ f$ 的定义域为 $x\\ge0$",
+        "content.options.4.text": "两个复合函数的定义域均为全体实数",
+        "solution.examFocus": "函数与常见函数性质：结合方程、不等式、定义域和图像性质判断函数关系。",
+        "solution.reviewGuidance": "先找定义域和临界点，再决定用代数还是图像分区。得到根或区间后，用一个测试点和代回原式核对边界。",
+        "solution.correctSolution": "已知条件:\n- 设 $f(x)=\\sqrt{x}$、$g(x)=x-1$。\n下列哪项正确？\n\n解题步骤:\n1. 复合函数为 $(f\\circ g)(x)=\\sqrt{x-1}$，因此定义域为 $x\\ge1$。\n2. 另一个复合函数为 $(g\\circ f)(x)=\\sqrt{x}-1$，因此定义域为 $x\\ge0$。\n3. 将这两个定义域与选项对照，确定正确选项。\n\n选项核对:\n- A：将第一个复合函数的限制强加给第二个，误认为二者定义域均为 $x\\ge1$。\n- B：忽略 $f\\circ g$ 中内部表达式的平移，误认为二者定义域均为 $x\\ge0$。\n- C：颠倒复合顺序，误认为 $f\\circ g$ 的定义域为 $x\\ge0$，而 $g\\circ f$ 的定义域为 $x\\ge1$。\n- D：正确，$f\\circ g$ 的定义域为 $x\\ge1$，而 $g\\circ f$ 的定义域为 $x\\ge0$。\n- E：忽略平方根的限制，误认为两个复合函数对全体实数均有定义。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "只解了对应方程，却没有检查定义域或不等式区间。\n临界点只负责分段，最终还要判断各区间符号。",
+        "solution.commonErrorCauses.1": "平方或因式分解后漏掉一个根，或保留了增根。\n所有候选值都要代回原条件。"
+      },
+      "en": {
+        "solution.examFocus": "Function properties: combine equations, inequalities, domains and graphs to determine function behaviour.",
+        "solution.reviewGuidance": "Identify the domain and critical points before choosing an algebraic or graphical analysis. After finding roots or intervals, use a test point and substitution into the original expression to check the boundaries.",
+        "solution.commonErrorCauses.0": "Solve the associated equation without checking the domain or inequality interval.\nCritical points divide the domain into intervals; the sign on each interval must still be checked.",
+        "solution.commonErrorCauses.1": "Lose a root after squaring or factorising, or retain an extraneous root.\nSubstitute every candidate into the original conditions.",
+        "solution.correctSolution": "Given:\n- Let $f(x)=\\sqrt{x}$ and $g(x)=x-1$.\nWhich statement is correct?\n\nSolution steps:\n1. The composition is $(f\\circ g)(x)=\\sqrt{x-1}$, so its domain is $x\\ge1$.\n2. The other composition is $(g\\circ f)(x)=\\sqrt{x}-1$, so its domain is $x\\ge0$.\n3. These two domains identify the correct option.\n\nChecking the options:\n- A: transfers the first composition restriction to the second, incorrectly claiming both domains are $x\\ge1$.\n- B: ignores the inner shift in $f\\circ g$, incorrectly claiming both domains are $x\\ge0$.\n- C: swaps the composition order, incorrectly claiming the domain of $f\\circ g$ is $x\\ge0$, while the domain of $g\\circ f$ is $x\\ge1$.\n- D: is correct: the domain of $f\\circ g$ is $x\\ge1$, while the domain of $g\\circ f$ is $x\\ge0$.\n- E: ignores the square-root restriction, incorrectly claiming both compositions have all real numbers as domain.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-7F3ED91C813C",
+      "sourceHash": "f53f2cb972fca5e896764732ccca2b644eada1b98818e71997564128c1c01cd8",
+      "cn": {
+        "content.title": "设 $f(x)=x^4-8ax^2$，其中 $a>0$。下列哪项正确？",
+        "content.blocks.0.text": "设 $f(x)=x^4-8ax^2$，其中 $a>0$。下列哪项正确？",
+        "content.options.0.text": "有一个极大值为 $0$ 的极大点，以及两个极小值为 $-16a^2$ 的极小点。",
+        "content.options.1.text": "有三个极小点。",
+        "content.options.2.text": "有一个极小值为 $0$ 的极小点，以及两个极大值为 $16a^2$ 的极大点。",
+        "content.options.3.text": "唯一的驻点位于 $x=0$。",
+        "content.options.4.text": "两个非零驻点的函数值为 $-8a^2$。",
+        "solution.examFocus": "参数多项式的极值分类",
+        "solution.reviewGuidance": "因式分解一阶导数找全驻点，再用二阶导数和函数值区分一个极大与两个极小。极值、拐点和最优化题先把几何语言翻译成导数条件，再结合定义域或二阶导数完成分类。",
+        "solution.correctSolution": "已知条件:\n- 设 $f(x)=x^4-8ax^2$，其中 $a>0$。下列哪项正确？\n\n解题步骤:\n1. 因式分解 $f'(x)$，求出全部三个驻点横坐标。求导得 $f'(x)=4x(x^2-4a)$，所以驻点位于 $x=0$ 和 $x=\\pm2\\sqrt a$。\n2. 利用 $a>0$ 保留两个非零实驻点。由 $f''(0)=-16a<0$，可知原点为极大点。\n3. 在各驻点处计算 $f''$。当 $x=\\pm2\\sqrt a$ 时，$f''(x)=32a>0$ 且 $f(x)=-16a^2$，所以这两点为极小点。\n4. 将 $x=\\pm2\\sqrt a$ 代入 $f$。\n   ※ 因式分解一阶导数找全驻点，再用二阶导数和函数值区分一个极大点与两个极小点。\n\n选项核对:\n- A：正确，有一个极大值为 $0$ 的极大点，以及两个极小值为 $-16a^2$ 的极小点。\n- B：错误地把所有驻点均视为极小点，因而误选三个极小点。\n- C：颠倒了二阶导数分类和极值的符号，误选一个极小值 $0$ 和两个极大值 $16a^2$。\n- D：约去因子 $x^2-4a$ 而漏掉两个驻点，误认为唯一驻点位于 $x=0$。\n- E：不能用 $x^2=2a$ 替代 $x^2=4a$；所列非零驻点值 $-8a^2$ 也不符合正确代入结果。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "把所有驻点一律判成极小点，\n因此得到 有三个极小点。",
+        "solution.commonErrorCauses.1": "把二阶导数正负分类完全颠倒，\n并把极值符号写反，因此得到 有一个极小值为 $0$ 的极小点，以及两个极大值为 $16a^2$ 的极大点。",
+        "solution.commonErrorCauses.2": "约去因子 $x^2-4a$，\n漏掉两个非零驻点，因此得到 唯一的驻点位于 $x=0$。",
+        "solution.commonErrorCauses.3": "非零驻点不能使用 $x^2=2a$ 替代 $x^2=4a$；候选函数值 $-8a^2$ 不符合正确代入结果。"
+      },
+      "en": {
+        "solution.examFocus": "Classifying extrema of a polynomial with a parameter",
+        "solution.reviewGuidance": "Factor the first derivative to find every stationary point, then use the second derivative and function values to distinguish one local maximum from two local minima. For extrema, inflections and optimization, translate geometry into derivative conditions and use the domain or second derivative to complete the classification.",
+        "solution.commonErrorCauses.0": "Treat every stationary point as a local minimum, incorrectly claiming there are three local minima.",
+        "solution.commonErrorCauses.1": "Reverse the second-derivative classifications and the signs of the extrema, claiming a local minimum of value $0$ and two local maxima of value $16a^2$.",
+        "solution.commonErrorCauses.2": "Cancel the factor $x^2-4a$ and lose two non-zero stationary points, claiming the only stationary point is at $x=0$.",
+        "solution.commonErrorCauses.3": "Do not substitute $x^2=2a$ for $x^2=4a$; the claimed stationary value $-8a^2$ also fails the correct substitution.",
+        "solution.correctSolution": "Given:\n- Let $f(x)=x^4-8ax^2$, where $a>0$. Which statement is correct?\n\nSolution steps:\n1. Factor $f'(x)$ and obtain all three stationary abscissae. Differentiating gives $f'(x)=4x(x^2-4a)$, so the stationary points are $x=0$ and $x=\\pm2\\sqrt a$.\n2. Use $a>0$ to keep both non-zero real stationary points. Since $f''(0)=-16a<0$, the origin is a local maximum.\n3. Evaluate $f''$ at each stationary point. At $x=\\pm2\\sqrt a$, $f''(x)=32a>0$ and $f(x)=-16a^2$, so these are two local minima.\n4. Substitute $x=\\pm2\\sqrt a$ into $f$.\n   ※ Factor the first derivative to find every stationary point, then use the second derivative and function values to distinguish one local maximum from two local minima.\n\nChecking the options:\n- A: is correct: there is a local maximum of value $0$ and two local minima of value $-16a^2$.\n- B: treats every stationary point as a minimum, incorrectly claiming there are three local minima.\n- C: reverses the second-derivative classifications and the sign of the extremal value, incorrectly claiming there is a local minimum of value $0$ and two local maxima of value $16a^2$.\n- D: cancels the factor $x^2-4a$ and loses two stationary points, incorrectly claiming the only stationary point is at $x=0$.\n- E: cannot substitute $x^2=2a$ for $x^2=4a$; the claimed non-zero stationary value $-8a^2$ also fails the correct substitution.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-82D7B32FCCD9",
+      "sourceHash": "e056b83d44c2666ed8a9231ff4e6df2b72de4ad60a718b1335660367d4446cb5",
+      "cn": {
+        "content.title": "设 $f(x)=x+1$、$g(x)=2x$。\n下列哪项必然成立？",
+        "content.blocks.0.text": "设 $f(x)=x+1$、$g(x)=2x$。\n下列哪项必然成立？",
+        "content.options.0.text": "$f(g(x))=2x+2$ 且 $g(f(x))=2x+1$",
+        "content.options.1.text": "$f(g(x))=g(f(x))$",
+        "content.options.2.text": "两个复合函数都无法在全体实数 $x$ 上定义",
+        "content.options.3.text": "两个复合函数均等于 $3x$",
+        "content.options.4.text": "$f(g(x))=2x+1$ 且 $g(f(x))=2x+2$",
+        "solution.examFocus": "按内外顺序计算两个复合函数，并比较表达式和定义域。",
+        "solution.reviewGuidance": "先计算内层函数，再将整个结果代入外层函数，保留每个常数项。交换复合顺序后重新计算，不能假设两者相同。",
+        "solution.correctSolution": "已知条件:\n- 设 $f(x)=x+1$、$g(x)=2x$。\n下列哪项必然成立？\n\n解题步骤:\n1. 将 g(x)=2x 代入 f，得 f(g(x))=f(2x)=2x+1。\n2. 将 f(x)=x+1 代入 g，得 g(f(x))=g(x+1)=2x+2。\n3. 两个函数及其两个复合函数均对每个实数 x 有定义，因此 E 是唯一正确选项。\n\n选项核对:\n- A：颠倒了复合顺序，误认为 $f(g(x))=2x+2$ 且 $g(f(x))=2x+1$。\n- B：误以为函数复合满足交换律，认为 $f(g(x))=g(f(x))$。\n- C：添加了不存在的定义域限制，误认为二者都不能在全体实数 $x$ 上定义。\n- D：$3x$ 不是上述任一复合函数的表达式。\n- E：正确，$f(g(x))=2x+1$ 且 $g(f(x))=2x+2$。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "不能只套用 $f(x-a)$ 一类的水平平移模板来计算复合函数。\n应将内层结果整体作为外层输入，再逐项代入。",
+        "solution.commonErrorCauses.1": "只对两个函数作简单相加，未区分代入顺序。\n先求内层结果，再将其完整代入外层。"
+      },
+      "en": {
+        "solution.examFocus": "Evaluate both compositions in their inner-to-outer order and compare their formulas and domains.",
+        "solution.reviewGuidance": "Calculate the inner function first and substitute the whole result into the outer function, retaining every constant term. Recalculate when the order is reversed rather than assuming the compositions agree.",
+        "solution.commonErrorCauses.0": "Do not apply a horizontal-translation template such as $f(x-a)$ alone to calculate a composition.\nSubstitute the complete inner result as the outer input and evaluate every term.",
+        "solution.commonErrorCauses.1": "Add the function formulas directly without respecting substitution order.\nCalculate the inner result first and substitute it completely into the outer function.",
+        "solution.correctSolution": "Given:\n- Let $f(x)=x+1$ and $g(x)=2x$.\nWhich statement is necessarily true?\n\nSolution steps:\n1. Substituting g(x)=2x into f gives f(g(x))=f(2x)=2x+1.\n2. Substituting f(x)=x+1 into g gives g(f(x))=g(x+1)=2x+2.\n3. Both functions and both compositions are defined for every real x, so option E is the unique correct statement.\n\nChecking the options:\n- A: swaps the orders, giving $f(g(x))=2x+2$ and $g(f(x))=2x+1$.\n- B: assumes composition is commutative, giving $f(g(x))=g(f(x))$.\n- C: invents a domain restriction, incorrectly claiming neither composition is defined for all real $x$.\n- D: gives $3x$, which is not the formula for either composition.\n- E: matches $f(g(x))=2x+1$ and $g(f(x))=2x+2$.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-833EFC6ED9E0",
+      "sourceHash": "e6b16c544d7e9f3ae4135a3c510e4a2a912cb2759e5b6292f1e8504c9e39538d",
+      "cn": {
+        "content.title": "设 $x>0$。定义 $P:\\log_2x<3$、$Q:x<8$ 和 $R:x^2<64$。",
+        "content.blocks.0.text": "设 $x>0$。定义 $P:\\log_2x<3$、$Q:x<8$ 和 $R:x^2<64$。",
+        "content.blocks.1.text": "哪个选项正确描述了 $P$、$Q$ 与 $R$ 的逻辑关系？",
+        "content.options.0.text": "$P\\Rightarrow Q\\Rightarrow R$，但反向不成立",
+        "content.options.1.text": "$R\\Rightarrow Q\\Rightarrow P$，但反向不成立",
+        "content.options.2.text": "$P$、$Q$ 和 $R$ 等价",
+        "content.options.3.text": "$P\\Leftrightarrow Q$，但 $R$ 更弱",
+        "content.options.4.text": "$Q\\Leftrightarrow R$，但 $P$ 更强",
+        "solution.examFocus": "把对数不等式和平方不等式都还原到同一个正数区间，再比较条件强弱。",
+        "solution.reviewGuidance": "复习时把每个条件分别化成数轴区间，再比较集合是否相同。条件 $P$ 比 $Q$ 强，等价于 $P$ 的解集是 $Q$ 解集的真子集；这比只看式子外观可靠。",
+        "solution.correctSolution": "已知条件:\n- 当 $x>0$ 时，定义 $P:\\log_2x<3$、$Q:x<8$ 和 $R:x^2<64$。\n\n解题步骤:\n1. 底数 $2$ 大于 $1$，因此 $\\log_2x<3\\Leftrightarrow x<2^3=8$，故 $P\\Leftrightarrow Q$。\n2. 由于 $x>0$，有 $x^2<64\\Leftrightarrow0<x<8$，故 $R\\Leftrightarrow Q$。\n3. 所以三个条件在所给定义域上等价。\n\n选项核对:\n- A：在 $x>0$ 时，$Q$ 蕴含 $P$，且 $R$ 也蕴含 $Q$，因此并非只有单向关系。\n- B：在所给定义域上，所有反向蕴含也成立，不能称为不可逆的蕴含链。\n- C：$P$ 与 $R$ 均等价于 $x<8$，其中 $x>0$，因此三者等价。\n- D：在正数范围内，$R$ 与 $Q$ 等价，并不更弱。\n- E：$P$ 同样与 $Q$ 等价，并不比其余两个条件更强。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "忘记底数大于 1，未判断对数不等号方向。",
+        "solution.commonErrorCauses.1": "由 $x^2<64$ 写成 $x<8$ 时没有使用题干的 $x>0$。",
+        "solution.commonErrorCauses.2": "只验证一个方向就认为条件等价。",
+        "solution.commonErrorCauses.3": "把同一解集的不同代数写法误判成强弱不同。"
+      },
+      "en": {
+        "solution.examFocus": "Reduce logarithmic and quadratic inequalities to the same positive interval before comparing their strength.",
+        "solution.reviewGuidance": "Convert each condition to an interval on a number line, then compare whether the sets coincide. A condition $P$ being stronger than $Q$ means the solution set of $P$ is a proper subset of the solution set of $Q$; this is more reliable than comparing the appearance of the formulas.",
+        "solution.commonErrorCauses.0": "Forget that the base exceeds 1 and fail to determine the direction of the logarithmic inequality.",
+        "solution.commonErrorCauses.1": "Reduce $x^2<64$ to $x<8$ without using the given condition $x>0$.",
+        "solution.commonErrorCauses.2": "Check only one implication and claim equivalence.",
+        "solution.commonErrorCauses.3": "Mistake different algebraic forms of the same solution set for conditions of different strengths.",
+        "solution.correctSolution": "Given:\n- For $x>0$, define $P:\\log_2x<3$, $Q:x<8$ and $R:x^2<64$.\n\nSolution steps:\n1. Since the base $2$ is greater than $1$, $\\log_2x<3\\Leftrightarrow x<2^3=8$, so $P\\Leftrightarrow Q$.\n2. Since $x>0$, $x^2<64\\Leftrightarrow0<x<8$, so $R\\Leftrightarrow Q$.\n3. Thus all three conditions are equivalent on the stated domain.\n\nChecking the options:\n- A: On $x>0$, $Q$ implies $P$ and $R$ also implies $Q$, so the relationship is not only one-way.\n- B: All reverse implications hold on the stated domain, so an irreversible chain is incorrect.\n- C: Both $P$ and $R$ are equivalent to $x<8$ when $x>0$, so all three conditions are equivalent.\n- D: The condition $R$ is equivalent to $Q$ on the positive domain and is not weaker.\n- E: The condition $P$ is also equivalent to $Q$ and is not stronger than the other two.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-870D1EC65290",
+      "sourceHash": "2e4793e9ed241e135583d4e92951c1b7f6882bd78ceb7c52cf7e69f41e8b30b4",
+      "cn": {
+        "content.title": "图中表示了以下区间：",
+        "content.blocks.0.text": "图中表示了以下区间：",
+        "content.blocks.2.text": "$S=[-4,2)$、$T=(-1,5]$。哪个条件是 $x\\in S\\cap T$ 的充分但不必要条件？",
+        "content.blocks.1.alt": "数轴上两个区间分别为 S：左端 -4 取到、右端 2 不取；T：左端 -1 不取、右端 5 取到。重叠部分位于 -1 与 2 之间。",
+        "content.images.0.alt": "数轴上两个区间分别为 S：左端 -4 取到、右端 2 不取；T：左端 -1 不取、右端 5 取到。重叠部分位于 -1 与 2 之间。",
+        "content.images.0.svg.text.0": "数轴上两个区间分别为 S：左端 -4 取到、右端 2 不取；T：左端 -1 不取、右端 5 取到。重叠部分位于 -1 与 2 之间。",
+        "solution.examFocus": "区间交集与充分非必要条件",
+        "solution.reviewGuidance": "先按端点开闭求交集，再选择严格包含于交集的候选区间。看到必要、充分或集合包含关系时，把条件分别写成解集；真值判断就转化为子集、等集或反例判断。",
+        "solution.correctSolution": "已知条件:\n- 图中表示【示意图 main-diagram】$S=[-4,2)$ 与 $T=(-1,5]$。哪个条件是 $x\\in S\\cap T$ 的充分但不必要条件？\n- 数轴上 S 的左端 -4 取到、右端 2 不取；T 的左端 -1 不取、右端 5 取到。重叠部分位于 -1 与 2 之间。\n\n解题步骤:\n1. 读取两个区间端点的开闭情况，得 $S\\cap T=(-1,2)$。\n2. 先求交集 $(-1,2)$。区间 $[0,1]$ 是 $(-1,2)$ 的真子集，因此它是充分但不必要条件。\n3. 找出交集的真子集对应的选项。B 与交集等价，其余条件均包含交集外的数值。\n\n选项核对:\n- A：正确条件为 $0\\le x\\le1$。\n- B：选择与交集等价的条件，它同时也是必要条件，即 $-1<x<2$。\n- C：只使用 $S$ 而忽略 $T$，得到 $-4\\le x<2$。\n- D：只使用 $T$ 而忽略 $S$，得到 $-1<x\\le5$。\n- E：只保留共同上界而丢失下界，得到 $x<2$。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择与交集 $(-1,2)$ 等价的条件，\n因此它也是必要条件，因此得到 $-1<x<2$。",
+        "solution.commonErrorCauses.1": "只使用集合 $S$，\n完全忽略集合 $T$ 的下界，因此得到 $-4\\le x<2$。",
+        "solution.commonErrorCauses.2": "只使用集合 $T$，\n完全忽略集合 $S$ 的上界，因此得到 $-1<x\\le5$。",
+        "solution.commonErrorCauses.3": "只保留公共上界，\n丢掉交集的下界，因此得到 $x<2$。"
+      },
+      "en": {
+        "solution.examFocus": "Interval intersections and sufficient but not necessary conditions",
+        "solution.reviewGuidance": "Find the intersection with correct endpoint inclusion, then select a candidate interval strictly contained in it. Express conditions as solution sets to turn logical comparisons into subset, equality or counterexample questions.",
+        "solution.commonErrorCauses.0": "Choose a condition equivalent to the intersection $(-1,2)$, which is necessary as well, giving $-1<x<2$.",
+        "solution.commonErrorCauses.1": "Use only the set $S$, ignoring the lower bound from $T$, giving $-4\\le x<2$.",
+        "solution.commonErrorCauses.2": "Use only the set $T$, ignoring the upper bound from $S$, giving $-1<x\\le5$.",
+        "solution.commonErrorCauses.3": "Keep only the common upper bound and lose the intersection's lower bound, giving $x<2$.",
+        "solution.correctSolution": "Given:\n- The diagram represents [diagram main-diagram]$S=[-4,2)$ and $T=(-1,5]$.  Which condition is sufficient but not necessary for $x\\in S\\cap T$?\n- Two number-line intervals show S from closed minus 4 to open 2 and T from open minus 1 to closed 5, with overlap from minus 1 to 2.\n\nSolution steps:\n1. Read the open and closed endpoints of both intervals. $S\\cap T=(-1,2)$.\n2. Form the intersection $(-1,2)$. The interval $[0,1]$ is a proper subset of $(-1,2)$, so it is sufficient but not necessary.\n3. Identify the option that is a proper subset of the intersection. Option B is equivalent to the intersection, while the other conditions include values outside it.\n\nChecking the options:\n- A: matches $0\\le x\\le1$.\n- B: chooses the equivalent condition $-1<x<2$, which is necessary as well.\n- C: uses $S$ alone and ignores $T$, which produces $-4\\le x<2$.\n- D: uses $T$ alone and ignores $S$, which produces $-1<x\\le5$.\n- E: keeps only the common upper bound and loses the lower bound, which produces $x<2$.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-9159B44F7C0E",
+      "sourceHash": "2bf0fdba8d849dbb725eb5fd6465d1540cbde10f1a45510cb2e5be099b906053",
+      "cn": {
+        "content.title": "某学生声称，$y=f(3x-6)$ 的图像可由 $y=f(x)$ 的图像先沿水平方向拉伸至原来的 $3$ 倍，再向右平移 $6$ 个单位得到。哪种更正有效？",
+        "content.blocks.0.text": "某学生声称，$y=f(3x-6)$ 的图像可由 $y=f(x)$ 的图像先沿水平方向拉伸至原来的 $3$ 倍，再向右平移 $6$ 个单位得到。哪种更正有效？",
+        "content.options.0.text": "沿水平方向压缩，缩放因子为 $\\dfrac13$，再向右平移 $2$ 个单位。",
+        "content.options.1.text": "先向左平移 $6$ 个单位，再沿水平方向拉伸至原来的 $3$ 倍。",
+        "content.options.2.text": "沿水平方向压缩，缩放因子为 $3$，再向上平移 $6$ 个单位。",
+        "content.options.3.text": "先向左平移 $2$ 个单位，再沿水平方向缩放，缩放因子为 $\\dfrac13$。",
+        "content.options.4.text": "只需向右平移 $6$ 个单位。",
+        "solution.examFocus": "复合内部变换的因式分解",
+        "solution.reviewGuidance": "先写成标准形式 $3(x-2)$，再区分水平压缩与向右平移。函数图像变换先把内部表达式因式分解为标准形式；内部系数控制水平缩放，括号内平移方向与符号相反。",
+        "solution.correctSolution": "已知条件:\n- 某学生声称，$y=f(3x-6)$ 的图像可由 $y=f(x)$ 的图像先沿水平方向拉伸至原来的 $3$ 倍，再向右平移 $6$ 个单位得到。哪种更正有效？\n\n解题步骤:\n1. 将输入因式分解为 $3(x-2)$。由 $3x-6=3(x-2)$，先将 $y=f(x)$ 的图像水平压缩，缩放因子为 $1/3$，得到 $y=f(3x)$；再向右平移 $2$ 个单位，得到 $y=f(3(x-2))$。\n2. 分别解释内部平移和水平缩放。这并非拉伸至原来的 $3$ 倍，平移量也不是 $6$。\n3. 正确描述水平压缩和向右平移。\n   ※ 先写成标准形式 $3(x-2)$，再区分水平压缩与向右平移。\n\n选项核对:\n- A：正确，先水平压缩，缩放因子为 $\\dfrac13$，再向右平移 $2$ 个单位。\n- B：将平移方向与缩放因子都读反，误选先向左平移 $6$ 个单位、再水平拉伸至原来的 $3$ 倍。\n- C：将内部常数 $6$ 错用于竖直平移，且未正确取水平系数的倒数；所列水平缩放因子 $3$ 与向上平移 $6$ 个单位均不符合原变换。\n- D：先向左平移 $2$ 个单位，再沿水平方向缩放，缩放因子为 $\\dfrac13$；这一顺序和方向均不符合原变换。\n- E：完全忽略内部系数 $3$，误认为只需向右平移 $6$ 个单位。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "同时把平移方向和水平缩放因子读反，\n因此得到 先向左平移 $6$ 个单位，再沿水平方向拉伸至原来的 $3$ 倍。",
+        "solution.commonErrorCauses.1": "内部平移量不能直接读为 $6$；所列水平缩放因子 $3$ 和向上平移 $6$ 个单位均不符合原变换。",
+        "solution.commonErrorCauses.2": "先向左平移 $2$ 个单位，再水平缩放，缩放因子为 $\\dfrac13$，这一顺序和方向均不符合原变换。",
+        "solution.commonErrorCauses.3": "完全忽略内部系数 $3$ 带来的水平压缩，\n因此得到 只需向右平移 $6$ 个单位。"
+      },
+      "en": {
+        "solution.examFocus": "Factoring the input in a composite transformation",
+        "solution.reviewGuidance": "First write the input in standard form $3(x-2)$, then separate horizontal compression from the rightward translation. Factor the inner expression first: its coefficient controls horizontal scaling, and the direction of the horizontal shift is opposite to the sign inside the brackets.",
+        "solution.commonErrorCauses.0": "Reverse both the translation direction and the horizontal scale factor, incorrectly choosing a translation $6$ units left followed by a horizontal stretch by factor $3$.",
+        "solution.commonErrorCauses.1": "Do not read the internal shift directly as $6$; the stated horizontal factor $3$ and upward shift of $6$ units do not match the transformation.",
+        "solution.commonErrorCauses.2": "Translate $2$ units left and then apply horizontal scale factor $\\dfrac13$; both this order and direction differ from the required transformation.",
+        "solution.commonErrorCauses.3": "Ignore the horizontal compression caused by the internal coefficient $3$, incorrectly claiming that only a translation $6$ units right is needed.",
+        "solution.correctSolution": "Given:\n- A student says that $y=f(3x-6)$ is obtained from $y=f(x)$ by a horizontal stretch of factor $3$ followed by a translation $6$ units to the right. Which correction is valid?\n\nSolution steps:\n1. Factor the input as $3(x-2)$. Since $3x-6=3(x-2)$, first compressing $y=f(x)$ horizontally by factor $1/3$ gives $y=f(3x)$; translating that graph $2$ units to the right gives $y=f(3(x-2))$.\n2. Separate the internal translation from the horizontal scale. This is not a stretch by $3$, and the shift is not $6$.\n3. State the rightward shift and compression.\n   ※ First write the input in standard form $3(x-2)$, then distinguish horizontal compression from the rightward translation.\n\nChecking the options:\n- A: is correct: compress horizontally by factor $\\dfrac13$, then translate $2$ units right.\n- B: reverses both the translation direction and the scale factor, incorrectly choosing: translate $6$ units left and then stretch horizontally by factor $3$.\n- C: misuses the internal constant $6$ as a vertical shift and misreads the horizontal scale; the stated horizontal factor $3$ and upward shift of $6$ units do not match the transformation.\n- D: translates $2$ units left and then applies horizontal scale factor $\\dfrac13$; both this order and direction differ from the required transformation.\n- E: ignores the coefficient $3$ entirely, incorrectly claiming that only a translation $6$ units right is required.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-9416FB342AF4",
+      "sourceHash": "c9cb6f185bea59b9a251441b320fbe62661dbf5da3d36d5d4c6b2b8f658340ee",
+      "cn": {
+        "content.title": "已知 $F'(x)=3x^2-2x$ 且 $F(1)=5$。求 $F(2)$。",
+        "content.blocks.0.text": "已知 $F'(x)=3x^2-2x$ 且 $F(1)=5$。求 $F(2)$。",
+        "solution.examFocus": "利用微积分基本定理和已知函数值，求另一个点的函数值。",
+        "solution.reviewGuidance": "先对导函数积分，求出两点之间的函数值变化，再加上已知初值。也可先求不定积分，再用初值确定积分常数；最后求导并代入初值核对。",
+        "solution.correctSolution": "已知条件:\n- 已知 $F'(x)=3x^2-2x$ 且 $F(1)=5$。求 $F(2)$。\n\n解题步骤:\n1. 由微积分基本定理，$F(2)-F(1)=\\int_1^2(3x^2-2x)\\,dx$。\n2. 一个原函数为 $x^3-x^2$，所以积分为 $[x^3-x^2]_1^2=4$。\n3. 因此 $F(2)=5+4=9$。\n\n选项核对:\n- A：遗漏积分常数，得到 $4$。\n- B：将 $F$ 当作常函数，得到 $5$。\n- C：正确值为 $9$。\n- D：应正确积分 $-2x$；候选值 $8$ 不满足导数和初值条件。\n- E：原函数中的 $x^2$ 项应取负号；候选值 $13$ 不满足给定的导数和初值条件。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "只计算函数值的变化量，忘记加上已知初值。\n定积分给出两点函数值之差，并不直接给出终点函数值。",
+        "solution.commonErrorCauses.1": "遗漏积分常数，或在积分时改变系数和符号。\n用已知初值确定常数，再对原函数求导核验。"
+      },
+      "en": {
+        "solution.examFocus": "Use the fundamental theorem of calculus and a known function value to find the value at another point.",
+        "solution.reviewGuidance": "Integrate the derivative to find the change between the two points, then add the known initial value. Alternatively, find an indefinite integral and use the initial value to determine its constant; differentiate and substitute the initial condition to check.",
+        "solution.commonErrorCauses.0": "Calculate only the change in function value and forget to add the known initial value.\nA definite integral gives the difference between endpoint values, not the final value itself.",
+        "solution.commonErrorCauses.1": "Omit the integration constant or change coefficients and signs during integration.\nUse the initial value to determine the constant, then differentiate the antiderivative to check.",
+        "solution.correctSolution": "Given:\n- $F'(x)=3x^2-2x$ and $F(1)=5$. What is $F(2)$?\n\nSolution steps:\n1. By the fundamental theorem of calculus, $F(2)-F(1)=\\int_1^2(3x^2-2x)\\,dx$.\n2. An antiderivative is $x^3-x^2$, so the integral is $[x^3-x^2]_1^2=4$.\n3. Thus $F(2)=5+4=9$.\n\nChecking the options:\n- A: omits the integration constant, giving $4$.\n- B: treats $F$ as constant, giving $5$.\n- C: matches $9$.\n- D: must integrate $-2x$ correctly; the candidate $8$ does not satisfy both the derivative and initial condition.\n- E: must use a negative $x^2$ term in the antiderivative; the candidate $13$ does not satisfy the derivative and initial condition.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-967C895C6E1C",
+      "sourceHash": "961145f520934a8197afcc788548a57eeddf7678f7e2991792ad4e4a003de625",
+      "cn": {
+        "content.title": "图中给出了 $y=f(x)$ 的图像。",
+        "content.blocks.0.text": "图中给出了 $y=f(x)$ 的图像。",
+        "content.blocks.2.text": "哪个数值是“若 $f(x)>0$，则 $x>3$”这一论断的反例？",
+        "content.blocks.1.alt": "一条开口向上的抛物线与 x 轴交于 -1 和 3，顶点位于 x 轴下方。",
+        "content.images.0.alt": "一条开口向上的抛物线与 x 轴交于 -1 和 3，顶点位于 x 轴下方。",
+        "content.images.0.svg.text.0": "一条开口向上的抛物线与 x 轴交于 -1 和 3，顶点位于 x 轴下方。",
+        "solution.examFocus": "二次函数与方程：结合方程、不等式、定义域和图像性质判断函数关系。",
+        "solution.reviewGuidance": "先找定义域和临界点，再决定用代数还是图像分区。得到根或区间后，用一个测试点和代回原式核对边界。",
+        "solution.correctSolution": "已知条件:\n- 图中给出了 $y=f(x)$ 的图像。\n\n解题步骤:\n1. 图像与 $x$ 轴交于 $x=-1$ 和 $x=3$。抛物线开口向上，所以$f(x)>0$ 对应 $x<-1$ 或 $x>3$。\n2. 当 $x=-2$ 时，前件 $f(x)>0$ 为真，但后件 $x>3$ 为假。因此 $x=-2$ 是反例，选项 E 正确。\n\n选项核对:\n- A：选择两根的中点，得到 $x=1$，不能使前件成立。\n- B：选择了满足 $f(x)<0$ 的点，即 $x=0$，前件不成立。\n- C：选择满足 $f(x)=0$ 的根，即 $x=3$，严格不等式的前件不成立。\n- D：选择另一个位于两根之间的点，即 $x=2$，前件不成立。\n- E：正确反例为 $x=-2$。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "只解了对应方程，却没有检查定义域或不等式区间。\n临界点只负责分段，最终还要判断各区间符号。",
+        "solution.commonErrorCauses.1": "平方或因式分解后漏掉一个根，或保留了增根。\n所有候选值都要代回原条件。"
+      },
+      "en": {
+        "solution.examFocus": "Quadratic functions and equations: combine equations, inequalities, domains and graphical properties to determine function behaviour.",
+        "solution.reviewGuidance": "Identify the domain and critical points before choosing an algebraic or graphical analysis. After finding roots or intervals, use a test point and substitution into the original expression to check the boundaries.",
+        "solution.commonErrorCauses.0": "Solve the associated equation without checking the domain or inequality interval.\nCritical points divide the domain into intervals; the sign on each interval must still be checked.",
+        "solution.commonErrorCauses.1": "Lose a root after squaring or factorising, or retain an extraneous root.\nSubstitute every candidate into the original conditions.",
+        "solution.correctSolution": "Given:\n- The graph of $y=f(x)$ is shown.\n\nSolution steps:\n1. The graph crosses the $x$-axis at $x=-1$ and $x=3$. Since the parabola opens upwards, $f(x)>0$ for $x<-1$ or $x>3$.\n2. At $x=-2$ the antecedent $f(x)>0$ is true but the conclusion $x>3$ is false. Thus $x=-2$ is a counterexample and option E is correct.\n\nChecking the options:\n- A: chooses the midpoint between roots, giving $x=1$.\n- B: chooses a point where $f(x)<0$, giving $x=0$.\n- C: uses a root where $f(x)=0$, giving $x=3$.\n- D: chooses another interior point, giving $x=2$.\n- E: matches $x=-2$.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-96956AC8972E",
+      "sourceHash": "88b70e13b6505c86cedc9cde92116a6538984eec6b0e45d5384fd8dd3aa6c9c1",
+      "cn": {
+        "content.title": "当 $k>0$ 时，曲线 $y=kx$ 与 $y=x^2$ 围成面积 $\\dfrac{9}{2}$。求 $k$。",
+        "content.blocks.0.text": "当 $k>0$ 时，曲线 $y=kx$ 与 $y=x^2$ 围成面积 $\\dfrac{9}{2}$。求 $k$。",
+        "solution.examFocus": "定积分与面积：确定积分区间、符号和函数关系，再计算定积分或面积。",
+        "solution.reviewGuidance": "先确定上下限和曲线在每段的符号，再写积分。求完后用求导检查原函数；题目问面积时单独处理每个区域。",
+        "solution.correctSolution": "已知条件:\n- 当 $k>0$ 时，曲线 $y=kx$ 与 $y=x^2$ 围成面积 $\\dfrac{9}{2}$。求 $k$。\n\n解题步骤:\n1. 两曲线交点满足 $kx=x^2$。交点横坐标为 $x=0$ 或 $x=k$，其中 $k>0$。\n2. 在 $0<x<k$ 时，直线在抛物线上方，所以所围面积为 $\\int_0^k(kx-x^2)\\,dx$。\n3. 面积为 $[\\tfrac{k}{2}x^2-\\tfrac13x^3]_0^k=\\tfrac16k^3$。\n4. 因此 $\\tfrac16k^3=\\tfrac92$，得 $k^3=27$，所以 $k=3$。\n\n选项核对:\n- A：$6$ 不满足给定的面积条件。\n- B：正确值为 $3$。\n- C：$27$ 是参数的三次方，而不是所求参数本身。\n- D：$\\dfrac{9}{2}$ 是给定的面积，不能直接当作参数值。\n- E：$\\sqrt[3]{9}$ 不满足正确的面积方程。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "把有向积分直接当成几何总面积。\n曲线穿过坐标轴时要分段并对面积取正。",
+        "solution.commonErrorCauses.1": "求原函数时指数加一后没有除以新的指数。\n写完原函数后先求导核对。"
+      },
+      "en": {
+        "solution.examFocus": "Definite integrals and areas: determine limits, signs and function relationships before evaluating an integral or area.",
+        "solution.reviewGuidance": "Determine the integration limits and the sign of the curve on each interval first. Differentiate the antiderivative to check it; for area questions, handle each region separately.",
+        "solution.commonErrorCauses.0": "Treat a signed integral directly as the total geometric area.\nSplit the domain where the curve crosses the axis and take each area as positive.",
+        "solution.commonErrorCauses.1": "Increase the exponent when integrating without dividing by the new exponent.\nDifferentiate the antiderivative to check it.",
+        "solution.correctSolution": "Given:\n- For $k>0$, the curves $y=kx$ and $y=x^2$ enclose an area of $\\dfrac{9}{2}$. What is $k$?\n\nSolution steps:\n1. The curves meet where $kx=x^2$, so $x=0$ or $x=k$ because $k>0$.\n2. On $0<x<k$, the line lies above the parabola, so the enclosed area is $\\int_0^k(kx-x^2)\\,dx$.\n3. This area is $[\\tfrac{k}{2}x^2-\\tfrac13x^3]_0^k=\\tfrac16k^3$.\n4. Hence $\\tfrac16k^3=\\tfrac92$, giving $k^3=27$ and $k=3$.\n\nChecking the options:\n- A: gives $6$, which fails the given area condition.\n- B: matches $3$.\n- C: gives $27$, the cube of the parameter rather than the parameter itself.\n- D: gives $\\dfrac{9}{2}$, the stated area rather than the parameter.\n- E: gives $\\sqrt[3]{9}$, which fails the correct area equation.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-975D11CC8A1A",
+      "sourceHash": "97157bb276321cf5909f5643ed647e97b2ac62c7222a5ee77ec8620634f05153",
+      "cn": {
+        "content.title": "当 $k>0$ 时，$y=e^x$ 与 $y=kx$ 可以有多少个交点？哪些 $k$ 值能使交点恰有两个？",
+        "content.blocks.0.text": "当 $k>0$ 时，$y=e^x$ 与 $y=kx$ 可以有多少个交点？哪些 $k$ 值能使交点恰有两个？",
+        "content.options.0.text": "所有 $k>0$",
+        "content.options.1.text": "$0<k<1$",
+        "content.options.2.text": "$k>e$",
+        "content.options.3.text": "$1<k<e$",
+        "content.options.4.text": "$k=e$",
+        "solution.examFocus": "将曲线与参数直线的交点方程转为比值函数的水平截线问题，用导数求阈值并判断交点数。",
+        "solution.reviewGuidance": "先由交点方程确定自变量必须为正，再把参数写成关于自变量的函数。用导数判断它先减后增的形状，同时检查两端极限，从而区分无交点、相切及两个交点。",
+        "solution.correctSolution": "已知条件:\n- 当 $k>0$ 时，$y=e^x$ 与 $y=kx$ 可以有多少个交点？哪些 $k$ 值能使交点恰有两个？\n\n解题步骤:\n1. 方程 $e^x=kx$ 在 $k>0$ 时的任何解都满足 $x>0$，可改写为 $k=e^x/x$。\n2. 对于 $h(x)=e^x/x$，在 $x>0$ 上，有 $h'(x)=e^x(x-1)/x^2$，所以唯一最小值为 $h(1)=e$。 该函数在正轴两端均趋于正无穷。\n3. 因此两曲线恰有两个交点当且仅当 $k>e$；参数低于阈值时没有交点，等于阈值时只有一个交点。\n\n选项核对:\n- A：忽略阈值，误选所有 $k>0$。\n- B：只比较原点处的斜率，误选 $0<k<1$。\n- C：正确范围为 $k>e$。\n- D：把最小值条件反向，误选 $1<k<e$。\n- E：把相切时的一个交点算作两个，误选 $k=e$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "直接套用 $f(x-a)$ 的平移模板判断交点数，未分析交点方程中参数与自变量的关系。\n先确定自变量为正，再研究相应比值函数的最小值。",
+        "solution.commonErrorCauses.1": "只看函数值，没有用导数符号判断增减或转折。\n先找驻点，再分区判断。"
+      },
+      "en": {
+        "solution.examFocus": "Turn intersections with a parameter-dependent line into horizontal-level intersections of a ratio function, then use its minimum to determine the threshold and root count.",
+        "solution.reviewGuidance": "Use the intersection equation to establish a positive input, then express the parameter as a function of that input. Differentiate to show decrease followed by increase, and check both endpoint limits to distinguish no intersection, tangency and two intersections.",
+        "solution.commonErrorCauses.0": "Apply a translation template such as $f(x-a)$ directly to count intersections without analysing how the parameter relates to the input.\nEstablish a positive input and find the minimum of the resulting ratio function.",
+        "solution.commonErrorCauses.1": "Look only at function values without using derivative signs to identify increasing and decreasing intervals or turning points.\nFind stationary points first, then analyse the intervals.",
+        "solution.correctSolution": "Given:\n- For $k>0$, how many intersections can $y=e^x$ and $y=kx$ have? For which $k$ are there exactly two?\n\nSolution steps:\n1. Any solution of $e^x=kx$ with $k>0$ has $x>0$, and the equation becomes $k=e^x/x$.\n2. For $h(x)=e^x/x$ on $x>0$, $h'(x)=e^x(x-1)/x^2$, so its unique minimum is $h(1)=e$. The function tends to positive infinity at both ends of the positive half-line.\n3. Therefore the curves meet twice exactly when $k>e$. Below the threshold there are no intersections, and at the threshold there is one intersection.\n\nChecking the options:\n- A: ignores the threshold, giving the incorrect range of all $k>0$.\n- B: compares only slopes at the origin, giving $0<k<1$.\n- C: matches $k>e$.\n- D: reverses the minimum condition, giving $1<k<e$.\n- E: counts a tangent as two intersections, giving $k=e$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-A3E1AB86BEA8",
+      "sourceHash": "eef121157f4a12a80f3cd55ffbf60ab0b4e91ea67a14306d40f6c997aae4ec5e",
+      "cn": {
+        "content.title": "$y=x^3-3x$ 与 $y=x$ 之间有多少个交点？",
+        "content.blocks.0.text": "$y=x^3-3x$ 与 $y=x$ 之间有多少个交点？",
+        "solution.examFocus": "图像交点与联立方程：结合定义域、函数性质和图像变化，判断给出的关系或结论。",
+        "solution.reviewGuidance": "先写定义域，再画出关键点、交点或变换前后的对应关系。算出结果后用端点、单调性和图像位置做一次快速核对。",
+        "solution.correctSolution": "已知条件:\n- $y=x^3-3x$ 与 $y=x$ 之间有多少个交点？\n\n解题步骤:\n1. 令两者的 $y$ 值相等，得 $x^3-3x=x$。\n2. 因式分解 $x^3-4x=x(x-2)(x+2)$，得 $x=-2,0,2$。\n3. 三个不同的 $x$ 值分别给出三个交点。\n\n选项核对:\n- A：遗漏零根，得到 $2$ 个交点。\n- B：只保留 $x=0$ 这一根，得到 $1$ 个交点。\n- C：只比较端点趋势而未求交点，错误地认为有 $0$ 个。\n- D：正确数量为 $3$。\n- E：$4$ 不等于交点方程的不同实根数。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "忽略定义域或函数的单调区间，直接使用代数变形。\n候选解必须同时落在题干允许的范围内。",
+        "solution.commonErrorCauses.1": "图像变换的方向写反。\n先跟踪一个关键点，再判断水平和竖直移动。"
+      },
+      "en": {
+        "solution.examFocus": "Graph intersections and simultaneous equations: combine domains, function properties and graphical changes to assess the proposed relationship or conclusion.",
+        "solution.reviewGuidance": "Write the domain first, then mark key points, intersections or correspondences before and after a transformation. Check the result quickly against endpoints, monotonicity and positions on the graph.",
+        "solution.commonErrorCauses.0": "Use algebraic transformations without accounting for the domain or monotonicity intervals.\nCandidate solutions must also lie in the range permitted by the question.",
+        "solution.commonErrorCauses.1": "Reverse the direction of a graph transformation.\nTrack a key point before identifying horizontal and vertical shifts.",
+        "solution.correctSolution": "Given:\n- How many points of intersection are there between $y=x^3-3x$ and $y=x$?\n\nSolution steps:\n1. Equate the two $y$-values: $x^3-3x=x$.\n2. Factor $x^3-4x=x(x-2)(x+2)$, giving $x=-2,0,2$.\n3. The three distinct $x$-values give three intersection points.\n\nChecking the options:\n- A: omits the zero root, giving $2$.\n- B: retains only the root $x=0$, giving $1$.\n- C: compares only end behaviour, giving $0$.\n- D: matches $3$.\n- E: gives $4$, which differs from the number of distinct real roots of the intersection equation.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-A5548FE9EFAB",
+      "sourceHash": "9390939fd83fa3470d05e3abc112d5ec6f008e5cb0c7e0c7738f199e3c7c6931",
+      "cn": {
+        "content.title": "某学生写出 $\\displaystyle\\int_0^1(2x+1)^3\\,dx=\\left[\\dfrac{(2x+1)^4}{4}\\right]_0^1$。正确结果应是多少？",
+        "content.blocks.0.text": "某学生写出 $\\displaystyle\\int_0^1(2x+1)^3\\,dx=\\left[\\dfrac{(2x+1)^4}{4}\\right]_0^1$。正确结果应是多少？",
+        "solution.examFocus": "复合幂函数积分与链式系数",
+        "solution.reviewGuidance": "识别学生原函数漏除了内函数导数，补上系数后再作端点求差。定积分计算先写正确原函数，复合幂要补内函数导数；含参数上下限时先化为参数方程再筛根。",
+        "solution.correctSolution": "已知条件:\n- 某学生写出 $\\displaystyle\\int_0^1(2x+1)^3\\,dx=\\left[\\dfrac{(2x+1)^4}{4}\\right]_0^1$。正确结果应是多少？\n\n解题步骤:\n1. 学生漏除了内函数的导数 $2$。由于 $d(2x+1)/dx=2$，正确原函数为 $(2x+1)^4/8$。\n2. 使用正确原函数 $(2x+1)^4/8$，得定积分为 $(3^4-1^4)/8=80/8=10$。\n3. 分别代入 $1$ 和 $0$，以上限值减下限值。\n\n选项核对:\n- B：正确值为 $10$。\n- A：将端点四次幂之差除以 $16$，得到 $5$。\n- C：沿用学生的分母 $4$，得到 $20$。\n- D：将内函数导数相乘而非相除，得到 $40$。\n- E：只取端点四次幂之差而漏除正确的系数，得到 $80$。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "把端点四次幂之差多除了一次 $2$，\n因此得到 $5$。",
+        "solution.commonErrorCauses.1": "沿用学生的分母 $4$，\n没有补除内函数导数 $2$，因此得到 $20$。",
+        "solution.commonErrorCauses.2": "把链式系数乘上而不是除去，\n因此得到 $40$。",
+        "solution.commonErrorCauses.3": "只计算端点四次幂之差，漏除正确的系数，得到 $80$。"
+      },
+      "en": {
+        "solution.examFocus": "Integrating a power of a composite function and its chain-rule factor",
+        "solution.reviewGuidance": "Identify the missing division by the inner derivative in the proposed antiderivative, restore the factor and evaluate the endpoint difference. Write the correct antiderivative first; account for the inner derivative in composite powers. For parameter-dependent limits, form the parameter equation and screen its roots.",
+        "solution.commonErrorCauses.0": "Divide the difference of the fourth powers by an extra $2$, giving $5$.",
+        "solution.commonErrorCauses.1": "Keep the student's denominator $4$ without dividing by the inner derivative $2$, giving $20$.",
+        "solution.commonErrorCauses.2": "Multiply by the chain-rule factor instead of dividing by it, giving $40$.",
+        "solution.commonErrorCauses.3": "Take only the difference of the endpoint fourth powers without dividing by the correct factor, giving $80$.",
+        "solution.correctSolution": "Given:\n- A student writes $\\displaystyle\\int_0^1(2x+1)^3\\,dx=\\left[\\dfrac{(2x+1)^4}{4}\\right]_0^1$. Which value should replace the student's result?\n\nSolution steps:\n1. Identify the missing division by the inner derivative $2$. Because $d(2x+1)/dx=2$, the antiderivative is $(2x+1)^4/8$.\n2. Use the corrected antiderivative $(2x+1)^4/8$. Thus the integral is $(3^4-1^4)/8=80/8=10$.\n3. Evaluate at $1$ and $0$.\n\nChecking the options:\n- B: matches $10$.\n- A: divides the endpoint difference by $16$, which produces $5$.\n- C: retains the student's denominator $4$, which produces $20$.\n- D: multiplies by the inner derivative instead of dividing by it, which produces $40$.\n- E: takes only the difference of the endpoint fourth powers without dividing by the correct factor, giving $80$.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-A863BD00C926",
+      "sourceHash": "f9c0b0f41a6380d96017095f96207e5b1d69b5a73daf440b795daed13c49f063",
+      "cn": {
+        "content.title": "正数 $x$ 满足 $x+4/x\\le5$。$x$ 的最大可能值是多少？",
+        "content.blocks.0.text": "正数 $x$ 满足 $x+4/x\\le5$。$x$ 的最大可能值是多少？",
+        "content.options.0.text": "$2$",
+        "content.options.1.text": "$1$",
+        "content.options.2.text": "$4$",
+        "content.options.3.text": "不存在最大值",
+        "content.options.4.text": "$5$",
+        "solution.examFocus": "一次与二次不等式：结合方程、不等式、定义域和图像性质判断函数关系。",
+        "solution.reviewGuidance": "先找定义域和临界点，再决定用代数还是图像分区。得到根或区间后，用一个测试点和代回原式核对边界。",
+        "solution.correctSolution": "已知条件:\n- 正数 $x$ 满足 $x+4/x\\le5$。$x$ 的最大可能值是多少？\n\n解题步骤:\n1. 因为 $x>0$，两边乘以 $x$ 时不改变不等号方向，得 $x^2+4\\le5x$。\n2. 因式分解得 $(x-1)(x-4)\\le0$，因此 $1\\le x\\le4$。\n3. 最大可能值为 $4$。\n\n选项核对:\n- A：只取算术平均数与几何平均数不等式的等号条件，得到 $2$。\n- B：选择了下端点，得到 $1$。\n- C：正确值为 $4$。\n- D：忽略上端点可以取到，误认为不存在最大值。\n- E：忽略倒数项，误取 $5$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "只解了对应方程，却没有检查定义域或不等式区间。\n临界点只负责分段，最终还要判断各区间符号。",
+        "solution.commonErrorCauses.1": "平方或因式分解后漏掉一个根，或保留了增根。\n所有候选值都要代回原条件。"
+      },
+      "en": {
+        "solution.examFocus": "Linear and quadratic inequalities: combine equations, inequalities, domains and graphical properties to determine function behaviour.",
+        "solution.reviewGuidance": "Identify the domain and critical points before choosing an algebraic or graphical analysis. After finding roots or intervals, use a test point and substitution into the original expression to check the boundaries.",
+        "solution.commonErrorCauses.0": "Solve the associated equation without checking the domain or inequality interval.\nCritical points divide the domain into intervals; the sign on each interval must still be checked.",
+        "solution.commonErrorCauses.1": "Lose a root after squaring or factorising, or retain an extraneous root.\nSubstitute every candidate into the original conditions.",
+        "solution.correctSolution": "Given:\n- A positive number $x$ satisfies $x+4/x\\le5$. What is the greatest possible value of $x$?\n\nSolution steps:\n1. Because $x>0$, multiply by $x$ without reversing the inequality: $x^2+4\\le5x$.\n2. Factor to get $(x-1)(x-4)\\le0$, hence $1\\le x\\le4$.\n3. The greatest possible value is $4$.\n\nChecking the options:\n- A: uses the equality point from AM-GM only, giving $2$.\n- B: chooses the lower endpoint, giving $1$.\n- C: matches $4$.\n- D: ignores the closed upper bound, incorrectly claiming that no greatest value exists.\n- E: ignores the reciprocal term, giving $5$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-A92949035276",
+      "sourceHash": "b195a3a3debd416193512d0501256a5c958ed66a7c5c401d0b41068603d67835",
+      "cn": {
+        "content.title": "$f(x)=(x-1)/(x+1)$ 在哪些区间上递增？",
+        "content.blocks.0.text": "$f(x)=(x-1)/(x+1)$ 在哪些区间上递增？",
+        "content.options.0.text": "仅 $(-\\infty,-1)$",
+        "content.options.1.text": "$(-\\infty,-1)$ 和 $(-1,\\infty)$",
+        "content.options.2.text": "仅 $(-1,1)$",
+        "content.options.3.text": "全体实数",
+        "content.options.4.text": "仅 $(-1,\\infty)$",
+        "solution.examFocus": "导数应用：把切线、法线、驻点或最值条件准确转成导数方程。",
+        "solution.reviewGuidance": "先写导数和题干对应的几何含义，再列参数方程。求得候选值后代回切线、驻点或单调性条件，范围不符的值直接排除。",
+        "solution.correctSolution": "已知条件:\n- $f(x)=(x-1)/(x+1)$ 在哪些区间上递增？\n\n解题步骤:\n1. 对 f(x)=(x-1)/(x+1) 求导，得 f'(x)=2/(x+1)^2。\n2. 函数在有定义处导数恒正，而 $x=-1$ 将定义域分成两段。\n3. 因此 f 在 (-∞,-1) 和 (-1,∞) 上分别递增，应选 B。\n\n选项核对:\n- A：丢掉一个定义域分支，只选择 $(-\\infty,-1)$。\n- B：正确区间为 $(-\\infty,-1)$ 和 $(-1,\\infty)$。\n- C：$(-1,1)$ 只是递增区间的一部分，并不完整。\n- D：忽略定义域中缺失的点，误选全体实数。\n- E：丢掉负轴分支，只选择 $(-1,\\infty)$。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "求出导数后没有把题干中的切线、法线或驻点条件写成方程。\n导数值必须与题干给出的几何条件相连。",
+        "solution.commonErrorCauses.1": "得到参数候选值后没有代回原条件。\n重点检查定义域、正负和是否存在两个不同驻点。"
+      },
+      "en": {
+        "solution.examFocus": "Applications of derivatives: translate tangent, normal, stationary-point or extremum conditions into derivative equations.",
+        "solution.reviewGuidance": "Write down the derivative and its geometric meaning before forming the parameter equation. Substitute candidate values back into the tangent, stationary-point or monotonicity conditions and reject values outside the required range.",
+        "solution.commonErrorCauses.0": "After differentiating, fail to express the tangent, normal or stationary-point condition as an equation.\nLink the derivative value to the geometric condition stated in the question.",
+        "solution.commonErrorCauses.1": "Do not substitute candidate parameter values back into the original conditions.\nCheck the domain, signs and any requirement for two distinct stationary points.",
+        "solution.correctSolution": "Given:\n- On which intervals is $f(x)=(x-1)/(x+1)$ increasing?\n\nSolution steps:\n1. Differentiate f(x)=(x-1)/(x+1): f'(x)=2/(x+1)^2.\n2. This derivative is positive wherever f is defined, while $x=-1$ splits the domain.\n3. Therefore f is increasing on each interval (-∞,-1) and (-1,∞), so choose B.\n\nChecking the options:\n- A: discards one domain branch, giving $(-\\infty,-1)$ only.\n- B: matches $(-\\infty,-1)$ and $(-1,\\infty)$.\n- C: gives only $(-1,1)$, an incomplete part of the increasing intervals.\n- D: ignores the domain hole, incorrectly including all real numbers.\n- E: discards the negative branch, giving $(-1,\\infty)$ only.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-AEF1C90D3527",
+      "sourceHash": "a30af37adcbc5a8e647d851efe0d1d1e8ba00dde33163cf4d954f551857aeca9",
+      "cn": {
+        "content.title": "图中给出了以下函数的部分图像：",
+        "content.blocks.0.text": "图中给出了以下函数的部分图像：",
+        "content.blocks.2.text": "$y=A\\cos(Bx)+C$，其中 $A>0$ 且 $B>0$。求 $A+B+C$。",
+        "content.blocks.1.alt": "余弦曲线的最大值为 7、最小值为 -1、中线为 3，相邻极大点之间的水平距离为 π。",
+        "content.images.0.alt": "余弦曲线的最大值为 7、最小值为 -1、中线为 3，相邻极大点之间的水平距离为 π。",
+        "content.images.0.svg.text.0": "余弦曲线的最大值为 7、最小值为 -1、中线为 3，相邻极大点之间的水平距离为 π。",
+        "solution.examFocus": "余弦函数图像参数",
+        "solution.reviewGuidance": "由最大最小值求振幅与中线，由一个完整周期求角频率，最后合并参数。三角函数图像题先读振幅、中线和周期；交点计数则把两条曲线的纵坐标相等转成方程并在指定区间枚举。",
+        "solution.correctSolution": "已知条件:\n- 图中给出了【示意图 main-diagram】$y=A\\cos(Bx)+C$ 的部分图像，其中 $A>0$ 且 $B>0$。求 $A+B+C$。\n- 余弦曲线的最大值为 7、最小值为 -1、中线为 3，相邻极大点之间的水平距离为 π。\n\n解题步骤:\n1. 从图中读取最大值、最小值和一个完整周期。最大值 $7$ 与最小值 $-1$ 给出 $A=4$、$C=3$。\n2. 将极值转化为振幅 $A$ 和中线 $C$。周期为 $\\pi$，所以 $B=2$。\n3. 由 $2\\pi/B=\\pi$ 求得 $B$，因此 $A+B+C=9$。\n4. 将三个参数相加。\n   ※ 由最大、最小值求振幅和中线，再由完整周期求角频率，最后合并参数。\n\n选项核对:\n- C：正确值为 $9$。\n- A：不能直接将最大值当作振幅；候选值 $7$ 不等于正确的参数和。\n- B：振幅不能直接取值域跨度；候选值 $8$ 不等于正确的参数和。\n- D：不能取 $B=1$，因为实际周期为 $\\pi$；候选值 $10$ 不等于正确的参数和。\n- E：竖直平移量应为中线值，而非最小值；候选值 $11$ 不等于正确的参数和。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "最大值 $7$ 不等于振幅，候选值 $7$ 也不等于正确的参数和。",
+        "solution.commonErrorCauses.1": "振幅应将值域跨度除以 $2$；候选值 $8$ 不等于正确的参数和。",
+        "solution.commonErrorCauses.2": "由周期 $\\pi$ 不能取 $B=1$；候选值 $10$ 不等于正确的参数和。",
+        "solution.commonErrorCauses.3": "最小值 $-1$ 不等于中线值；候选值 $11$ 不等于正确的参数和。"
+      },
+      "en": {
+        "solution.examFocus": "Parameters of a cosine graph",
+        "solution.reviewGuidance": "Find the amplitude and midline from the maximum and minimum, derive the angular frequency from one full period, then combine the parameters. For trigonometric graphs, read amplitude, midline and period first; for intersection counts, equate the curve values and enumerate solutions on the specified interval.",
+        "solution.commonErrorCauses.0": "The maximum $7$ is not the amplitude, and the candidate $7$ also differs from the correct parameter sum.",
+        "solution.commonErrorCauses.1": "Divide the range span by $2$ to obtain the amplitude; the candidate $8$ differs from the correct parameter sum.",
+        "solution.commonErrorCauses.2": "The period $\\pi$ does not permit $B=1$; the candidate $10$ differs from the correct parameter sum.",
+        "solution.commonErrorCauses.3": "The minimum $-1$ is not the midline; the candidate $11$ differs from the correct parameter sum.",
+        "solution.correctSolution": "Given:\n- The diagram shows one part of [diagram main-diagram]$y=A\\cos(Bx)+C$, where $A>0$ and $B>0$.  Determine $A+B+C$.\n- A cosine curve has maximum 7, minimum minus 1, midline 3, and consecutive maxima separated by pi.\n\nSolution steps:\n1. Read the maximum, minimum and one full period from the plotted graph. The maximum $7$ and minimum $-1$ give $A=4$ and $C=3$.\n2. Convert the extreme values into amplitude $A$ and midline $C$. The period is $\\pi$, so $B=2$.\n3. Use $2\\pi/B=\\pi$ to obtain $B$. Therefore $A+B+C=9$.\n4. Add the three recovered parameters.\n   ※ Find the amplitude and midline from the maximum and minimum, obtain the angular frequency from one full period, then combine the parameters.\n\nChecking the options:\n- C: matches $9$.\n- A: cannot use the maximum as the amplitude; the candidate $7$ differs from the correct parameter sum.\n- B: cannot use the range span directly as the amplitude; the candidate $8$ differs from the correct parameter sum.\n- D: cannot take $B=1$ when the actual period is $\\pi$; the candidate $10$ differs from the correct parameter sum.\n- E: must use the midline rather than the minimum as the vertical shift; the candidate $11$ differs from the correct parameter sum.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-AFDD6783A6C6",
+      "sourceHash": "f08ed0a966e51164f418d1afef9238fd7977f868b4fed03a4870eca9a58dfcfc",
+      "cn": {
+        "content.title": "用两个等宽小区间、每个宽度为 $1$，由纵坐标 $2,y,6$ 得到的梯形法估计值为 $8$。求 $y$。",
+        "content.blocks.0.text": "用两个等宽小区间、每个宽度为 $1$，由纵坐标 $2,y,6$ 得到的梯形法估计值为 $8$。求 $y$。",
+        "solution.examFocus": "梯形法则：正确使用梯形法则，并由曲率判断估计偏大还是偏小。",
+        "solution.reviewGuidance": "先写步长 $h$ 和全部纵坐标，再按“首项、内部项两倍、末项”代入。估计值算完后单独用曲率判断高估或低估。",
+        "solution.correctSolution": "已知条件:\n- 用两个等宽小区间、每个宽度为 $1$，由纵坐标 $2,y,6$ 得到的梯形法估计值为 $8$。求 $y$。\n\n解题步骤:\n1. 两个等宽小区间的宽度为 1，纵坐标为 2、y、6，梯形法估计值为 (1/2)(2+2y+6)=4+y。\n2. 令 $4+y=8$。\n3. 得 $y=4$，所以选 E。\n\n选项核对:\n- A：$2$ 不满足正确的梯形法方程。\n- B：$3$ 不满足正确的梯形法方程。\n- C：直接抄取最后一个纵坐标，得到 $6$。\n- D：$5$ 不满足正确的梯形法方程。\n- E：正确值为 $4$。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "中间纵坐标只计了一次。\n等距梯形法则中，内部纵坐标的权重为 $2$。",
+        "solution.commonErrorCauses.1": "算出估计值后凭数值大小猜误差方向。\n先看曲线凹凸：弦在曲线上方时梯形法则高估，在下方时低估。"
+      },
+      "en": {
+        "solution.examFocus": "The trapezium rule: apply the rule correctly and use curvature to determine whether the estimate is above or below the integral.",
+        "solution.reviewGuidance": "First write the step width $h$ and all ordinates, then apply the weights: first ordinate, twice each interior ordinate, and last ordinate. After calculating the estimate, assess overestimation or underestimation separately using the curvature.",
+        "solution.commonErrorCauses.0": "Count an interior ordinate only once.\nIn the equally spaced trapezium rule, every interior ordinate has weight $2$.",
+        "solution.commonErrorCauses.1": "Guess the error direction from the numerical estimate alone.\nExamine curvature first: chords above the curve give an overestimate, while chords below give an underestimate.",
+        "solution.correctSolution": "Given:\n- Using two equal strips of width $1$, the trapezium estimate from ordinates $2,y,6$ is $8$. What is $y$?\n\nSolution steps:\n1. For two equal strips of width 1 with ordinates 2,y,6, the trapezium estimate is (1/2)(2+2y+6)=4+y.\n2. Set $4+y=8$.\n3. Thus $y=4$, so choose E.\n\nChecking the options:\n- A: gives $2$, which does not satisfy the correct trapezium-rule equation.\n- B: gives $3$, which does not satisfy the correct trapezium-rule equation.\n- C: copies the final ordinate, giving $6$.\n- D: gives $5$, which does not satisfy the correct trapezium-rule equation.\n- E: matches $4$.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-B15E425F2CE0",
+      "sourceHash": "1f5212403c778d77497b1d5983e3c271b3f01f1739e345e6f7e378a0d0538796",
+      "cn": {
+        "content.title": "已知 $0<a<2$，且 $\\int_0^a x\\,dx=\\int_a^2 x\\,dx$。求 $a$。",
+        "content.blocks.0.text": "已知 $0<a<2$，且 $\\int_0^a x\\,dx=\\int_a^2 x\\,dx$。求 $a$。",
+        "solution.examFocus": "定积分与面积：确定积分区间、符号和函数关系，再计算定积分或面积。",
+        "solution.reviewGuidance": "先确定上下限和曲线在每段的符号，再写积分。求完后用求导检查原函数；题目问面积时单独处理每个区域。",
+        "solution.correctSolution": "已知条件:\n- 已知 $0<a<2$，且 $\\int_0^a x\\,dx=\\int_a^2 x\\,dx$。求 $a$。\n\n解题步骤:\n1. 分别计算两个积分：$\\int_0^a x\\,dx=a^2/2$，$\\int_a^2 x\\,dx=(4-a^2)/2$。\n2. 令两者相等，得 $a^2=2$。\n3. 因为 $a>0$，所以 $a=\\sqrt2$。\n\n选项核对:\n- A：把区间长度直接平分，得到 $1$。\n- B：应保留方程两边的 $a^2$ 项；$\\sqrt3$ 不满足两个积分相等的条件。\n- C：$3/2$ 不满足两个积分相等的条件。\n- D：正确值为 $\\sqrt2$。\n- E：直接取上界 $2$，且不符合参数的严格范围。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "把有向积分直接当成几何总面积。\n曲线穿过坐标轴时要分段并对面积取正。",
+        "solution.commonErrorCauses.1": "求原函数时指数加一后没有除以新的指数。\n写完原函数后先求导核对。"
+      },
+      "en": {
+        "solution.examFocus": "Definite integrals and areas: determine limits, signs and function relationships before evaluating an integral or area.",
+        "solution.reviewGuidance": "Determine the integration limits and the sign of the curve on each interval first. Differentiate the antiderivative to check it; for area questions, handle each region separately.",
+        "solution.commonErrorCauses.0": "Treat a signed integral directly as the total geometric area.\nSplit the domain where the curve crosses the axis and take each area as positive.",
+        "solution.commonErrorCauses.1": "Increase the exponent when integrating without dividing by the new exponent.\nDifferentiate the antiderivative to check it.",
+        "solution.correctSolution": "Given:\n- For $0<a<2$, $\\int_0^a x\\,dx=\\int_a^2 x\\,dx$. What is $a$?\n\nSolution steps:\n1. Evaluate both integrals: $\\int_0^a x\\,dx=a^2/2$ and $\\int_a^2 x\\,dx=(4-a^2)/2$.\n2. Equating them gives $a^2=2$.\n3. Since $a>0$, $a=\\sqrt2$.\n\nChecking the options:\n- A: halves the interval length, giving $1$.\n- B: must retain both $a^2$ terms; the candidate $\\sqrt3$ does not make the integrals equal.\n- C: gives $3/2$, which does not make the two integrals equal.\n- D: matches $\\sqrt2$.\n- E: takes the upper bound, giving $2$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-B79B58FF3523",
+      "sourceHash": "899d24332eb0b07ca02ad8ab507727d06d8ef93ea3b1d4384d8b88edce5edd53",
+      "cn": {
+        "content.title": "一个三角形的三边长为 $5,7,8$。最大内角的余弦值是多少？",
+        "content.blocks.0.text": "一个三角形的三边长为 $5,7,8$。最大内角的余弦值是多少？",
+        "solution.examFocus": "三角图像、对称与周期：正确使用三角公式、图像周期和对称性，并保留角度范围。",
+        "solution.reviewGuidance": "先标出边角对应或一个周期内的关键点，再使用公式。求出候选角后按题目范围、象限和对称性逐一筛选。",
+        "solution.correctSolution": "已知条件:\n- 一个三角形的三边长为 $5,7,8$。最大内角的余弦值是多少？\n\n解题步骤:\n1. 最大内角对应最长边 $8$。\n2. 由余弦定理，$\\cos\\theta=\\dfrac{5^2+7^2-8^2}{2\\cdot5\\cdot7}=\\dfrac17$。\n\n选项核对:\n- A：将余弦定理的分子改为其相反数，得到 $-1/7$。\n- B：$3/7$ 不符合正确的余弦定理计算。\n- C：将边长比直接当作余弦，得到 $5/8$。\n- D：正确值为 $1/7$。\n- E：$1/8$ 不符合正确的余弦定理计算。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "在正弦定理或余弦定理中打乱了边角对应。\n先把每条边与其对角配对。",
+        "solution.commonErrorCauses.1": "求出一个三角函数值后漏掉同范围内的另一个角。\n结合象限和周期列全解。"
+      },
+      "en": {
+        "solution.examFocus": "Trigonometric graphs, symmetry and periodicity: use identities, periods and symmetry correctly while retaining the angle range.",
+        "solution.reviewGuidance": "Mark corresponding sides and angles or the key points in one period before applying a formula. Screen candidate angles against the stated range, quadrants and symmetry.",
+        "solution.commonErrorCauses.0": "Mismatch sides and their opposite angles in the sine or cosine rule.\nPair each side with its opposite angle first.",
+        "solution.commonErrorCauses.1": "Find one angle from a trigonometric value but miss another angle in the same range.\nUse quadrants and periodicity to list every solution.",
+        "solution.correctSolution": "Given:\n- A triangle has side lengths $5,7,8$. What is the cosine of its largest angle?\n\nSolution steps:\n1. The largest angle is opposite the longest side, $8$.\n2. By the cosine rule, $\\cos\\theta=\\dfrac{5^2+7^2-8^2}{2\\cdot5\\cdot7}=\\dfrac17$.\n\nChecking the options:\n- A: reverses the cosine-rule numerator, giving $-1/7$.\n- B: gives $3/7$, which does not satisfy the correct cosine-rule calculation.\n- C: uses a side ratio as cosine, giving $5/8$.\n- D: matches $1/7$.\n- E: gives $1/8$, which does not satisfy the correct cosine-rule calculation.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-B79F69193AFE",
+      "sourceHash": "73183704a43fe17701fd2d463e4334eea06dcfe59129f489a69222b59fbca115",
+      "cn": {
+        "content.title": "$f(x)=x^2$ 在 $[0,b]$ 上的平均值为 $3$，其中 $b>0$。求 $b$。",
+        "content.blocks.0.text": "$f(x)=x^2$ 在 $[0,b]$ 上的平均值为 $3$，其中 $b>0$。求 $b$。",
+        "solution.examFocus": "幂函数积分：确定积分区间、符号和函数关系，再计算定积分或面积。",
+        "solution.reviewGuidance": "先确定上下限和曲线在每段的符号，再写积分。求完后用求导检查原函数；题目问面积时单独处理每个区域。",
+        "solution.correctSolution": "已知条件:\n- $f(x)=x^2$ 在 $[0,b]$ 上的平均值为 $3$，其中 $b>0$。求 $b$。\n\n解题步骤:\n1. $x^2$ 在 $[0,b]$ 上的平均值为 $\\dfrac1b\\int_0^b x^2\\,dx=\\dfrac{b^2}{3}$。\n2. 令 $b^2/3=3$，得 $b^2=9$。\n3. 因为 $b>0$，所以 $b=3$。\n\n选项核对:\n- A：遗漏系数 $1/3$，得到 $\\sqrt3$。\n- B：正确值为 $3$。\n- C：把 $b^2=9$ 误解为 $b=9$，得到 $9$。\n- D：$3\\sqrt3$ 不满足区间平均值条件。\n- E：$1$ 不满足区间平均值条件。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "把有向积分直接当成几何总面积。\n曲线穿过坐标轴时要分段并对面积取正。",
+        "solution.commonErrorCauses.1": "求原函数时指数加一后没有除以新的指数。\n写完原函数后先求导核对。"
+      },
+      "en": {
+        "solution.examFocus": "Integrals of powers: determine the interval, sign and function relationship before evaluating a definite integral or area.",
+        "solution.reviewGuidance": "Determine the integration limits and the sign of the curve on each interval first. Differentiate the antiderivative to check it; for area questions, handle each region separately.",
+        "solution.commonErrorCauses.0": "Treat a signed integral directly as the total geometric area.\nSplit the domain where the curve crosses the axis and take each area as positive.",
+        "solution.commonErrorCauses.1": "Increase the exponent when integrating without dividing by the new exponent.\nDifferentiate the antiderivative to check it.",
+        "solution.correctSolution": "Given:\n- The mean value of $f(x)=x^2$ on $[0,b]$ is $3$, where $b>0$. What is $b$?\n\nSolution steps:\n1. The mean value of $x^2$ on $[0,b]$ is $\\dfrac1b\\int_0^b x^2\\,dx=\\dfrac{b^2}{3}$.\n2. Set $b^2/3=3$, giving $b^2=9$.\n3. Since $b>0$, $b=3$.\n\nChecking the options:\n- A: omits the factor $1/3$, giving $\\sqrt3$.\n- B: matches $3$.\n- C: solves $b^2=9$ as $b=9$, giving $9$.\n- D: gives $3\\sqrt3$, which fails the mean-value condition on the interval.\n- E: gives $1$, which fails the mean-value condition on the interval.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-BAA361FAD89D",
+      "sourceHash": "dd3acaf93bee8b59767f19b8cba4cd34ed7219034dd7406048e0099a9431b4fe",
+      "cn": {
+        "content.title": "图中给出了以下曲线和切线：",
+        "content.blocks.0.text": "图中给出了以下曲线和切线：",
+        "content.blocks.2.text": "$y=x^3-3x$ 及其在点 $P$ 处的切线，其中该点的 $x$ 坐标为正。切线的 $y$ 轴截距为 $-16$，切线上点 $Q$ 的 $x$ 坐标为 $5$。求该点的 $y$ 坐标，即 $Q$ 的纵坐标。",
+        "content.blocks.1.alt": "三次曲线 y = x³ - 3x 在 y 轴右侧的 P 点处有一条切线；切线与 y 轴交于 -16，并经过横坐标为 5 的点 Q。",
+        "content.images.0.alt": "三次曲线 y = x³ - 3x 在 y 轴右侧的 P 点处有一条切线；切线与 y 轴交于 -16，并经过横坐标为 5 的点 Q。",
+        "content.images.0.svg.text.0": "三次曲线 y = x³ - 3x 在 y 轴右侧的 P 点处有一条切线；切线与 y 轴交于 -16，并经过横坐标为 5 的点 Q。",
+        "solution.examFocus": "导数、切线方程与截距条件",
+        "solution.reviewGuidance": "先在一般切点求导并写出切线方程，再用纵截距确定切点横坐标，最后求目标点纵坐标。切线上的点不必在原曲线上，应代入正确的直线方程，并核验切点满足题目给定的正值条件。",
+        "solution.correctSolution": "已知条件:\n- 图中给出了【示意图 main-diagram】$y=x^3-3x$ 及其在点 $P$ 处的切线，该点的 $x$ 坐标为正。切线的 $y$ 轴截距为 $-16$，点 $Q$ 在切线上，其 $x$ 坐标为 $5$。求该点的 $y$ 坐标，即 $Q$ 的纵坐标。\n- 三次曲线 y = x³ - 3x 在 y 轴右侧 P 点处有一条切线；切线与 y 轴交于 -16，并经过横坐标为 5 的 Q 点。\n\n解题步骤:\n1. 由图中条件选择正的切点横坐标。在 $x=a$ 处，切线为 $y=(3a^2-3)x-2a^3$。\n2. 切线方程 $y=(3a^2-3)x-2a^3$ 对应切点 $x=a$。 由纵截距得 $-2a^3=-16$，所以 $a=2$，符合图中正值条件。\n3. 利用截距 $-16$ 得 $a=2$，并核对符号。切线为 $y=9x-16$，所以 $x=5$ 处的纵坐标为 $29$。\n4. 计算 $9(5)-16$，得到点 $Q$ 的纵坐标。\n   ※ 先在一般切点处求导并写出切线，再用纵截距确定切点参数，最后求目标点纵坐标。\n\n选项核对:\n- C：正确值为 $29$。\n- A：需要代入切线而非原曲线；在 $x=5$ 处，候选值 $25$ 不满足切线方程。\n- B：切线斜率不能只取 $3a^2$ 而漏掉 $-3x$ 对应的导数项；候选值 $27$ 不满足正确的切线关系。\n- D：误写为 $y=9x-14$，得到 $31$。\n- E：应先确定切线，再代入 $x=5$；候选值 $33$ 不满足正确的切线方程。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "目标点应在切线上；代入 $x=5$ 后，候选值 $25$ 不满足切线方程。",
+        "solution.commonErrorCauses.1": "求导时应保留 $-3x$ 的导数 $-3$；候选值 $27$ 不满足正确的切线关系。",
+        "solution.commonErrorCauses.2": "使用纵截距时发生常数项错误，\n把切线写成 $y=9x-14$，因此得到 $31$。",
+        "solution.commonErrorCauses.3": "应先由截距确定切点及切线，再代入 $x=5$；候选值 $33$ 不满足正确的切线方程。"
+      },
+      "en": {
+        "solution.examFocus": "Derivatives, tangent equations and intercept conditions",
+        "solution.reviewGuidance": "Differentiate at a general point and write its tangent equation. Use the vertical intercept to determine the point of contact, then find the required ordinate. A point on the tangent need not lie on the original curve: substitute into the correct line equation and verify the positive-coordinate restriction on the point of contact.",
+        "solution.commonErrorCauses.0": "The target point lies on the tangent; after substituting $x=5$, the candidate $25$ fails the tangent equation.",
+        "solution.commonErrorCauses.1": "Retain the derivative of $-3x$, namely $-3$; the candidate $27$ fails the correct tangent relationship.",
+        "solution.commonErrorCauses.2": "Make a constant-term error in the vertical intercept, writing $y=9x-14$ and giving $31$.",
+        "solution.commonErrorCauses.3": "Determine the point of contact and tangent from the intercept before substituting $x=5$; the candidate $33$ fails the correct tangent equation.",
+        "solution.correctSolution": "Given:\n- The diagram shows [diagram main-diagram]$y=x^3-3x$ and its tangent at a point $P$ with positive $x$-coordinate. The tangent has $y$-intercept $-16$, and $Q$ on the tangent has $x$-coordinate $5$.  Determine the $y$-coordinate of $Q$.\n- A cubic y equals x cubed minus 3x has a tangent at a point P to the right of the y-axis; the tangent crosses the y-axis at -16 and contains Q above x equals 5.\n\nSolution steps:\n1. Use the figure to select the positive tangency abscissa. At $x=a$, the tangent is $y=(3a^2-3)x-2a^3$.\n2. Derive the tangent equation $y=(3a^2-3)x-2a^3$ at $x=a$. Its intercept gives $-2a^3=-16$, so the positive graphical branch gives $a=2$.\n3. Apply the intercept $-16$ to obtain $a=2$ rather than an inadmissible sign choice. The tangent is $y=9x-16$, hence at $x=5$ the ordinate is $29$.\n4. Evaluate $9(5)-16$ for point $Q$.\n   ※ Differentiate and write the tangent at a general point, use the vertical intercept to determine its parameter, then find the specified ordinate.\n\nChecking the options:\n- C: matches $29$.\n- A: must use the tangent rather than the original curve at $x=5$; the candidate $25$ fails the tangent equation.\n- B: cannot use gradient $3a^2$ while omitting the derivative of $-3x$; the candidate $27$ fails the correct tangent relationship.\n- D: uses $y=9x-14$ after an intercept error, giving $31$.\n- E: must determine the tangent before substituting $x=5$; the candidate $33$ fails the correct tangent equation.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS2-BAF293682C44",
+      "sourceHash": "1857d3ff3858350a31d7fc2a25bddff7736d982ff921f5c005fcab757a2664dd",
+      "cn": {
+        "content.title": "计算 $\\displaystyle\\int_0^2(3x^2-4x+1)\\,dx$。",
+        "content.blocks.0.text": "计算 $\\displaystyle\\int_0^2(3x^2-4x+1)\\,dx$。",
+        "solution.examFocus": "二次多项式定积分",
+        "solution.reviewGuidance": "逐项积分并在两个端点求差，保留常数项积分所得的线性项。定积分计算先写正确原函数，复合幂要补内函数导数；含参数上下限时先化为参数方程再筛根。",
+        "solution.correctSolution": "已知条件:\n- 计算 $\\displaystyle\\int_0^2(3x^2-4x+1)\\,dx$。\n\n解题步骤:\n1. 对多项式逐项积分，得一个原函数为 $x^3-2x^2+x$。\n2. 分别代入两个积分端点。当 $x=2$ 时，原函数值为 $8-8+2=2$；当 $x=0$ 时，原函数值为 $0$。\n\n选项核对:\n- C：正确值为 $2$。\n- A：颠倒上限与下限的作差顺序，得到 $-2$。\n- B：将正负项抵消后漏掉线性项，得到 $0$。\n- D：$4$ 不等于按原函数端点差求出的积分。\n- E：$6$ 不等于按原函数端点差求出的积分。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "把定积分上下限顺序反转，\n答案符号相反，因此得到 $-2$。",
+        "solution.commonErrorCauses.1": "只消去正负二次项，\n漏掉常数项积分产生的线性项，因此得到 $0$。",
+        "solution.commonErrorCauses.2": "候选值 $4$ 不满足按原函数两端值作差所得的积分结果。",
+        "solution.commonErrorCauses.3": "候选值 $6$ 不满足按原函数两端值作差所得的积分结果。"
+      },
+      "en": {
+        "solution.examFocus": "Definite integrals of quadratic polynomials",
+        "solution.reviewGuidance": "Integrate term by term and take the endpoint difference, retaining the linear term obtained by integrating the constant. Write the correct antiderivative first; account for the inner derivative in composite powers. For parameter-dependent limits, form the parameter equation and screen its roots.",
+        "solution.commonErrorCauses.0": "Reverse the integration-limit order and change the sign, giving $-2$.",
+        "solution.commonErrorCauses.1": "Cancel the positive and negative contributions but omit the linear term from integrating the constant, giving $0$.",
+        "solution.commonErrorCauses.2": "The candidate $4$ differs from the integral obtained by subtracting antiderivative endpoint values.",
+        "solution.commonErrorCauses.3": "The candidate $6$ differs from the integral obtained by subtracting antiderivative endpoint values.",
+        "solution.correctSolution": "Given:\n- Evaluate $\\displaystyle\\int_0^2(3x^2-4x+1)\\,dx$.\n\nSolution steps:\n1. Integrate each polynomial term. An antiderivative is $x^3-2x^2+x$.\n2. Evaluate the antiderivative at the two limits. At $x=2$ this equals $8-8+2=2$, and at $x=0$ it is $0$.\n\nChecking the options:\n- C: matches $2$.\n- A: reverses the upper and lower limits, which produces $-2$.\n- B: cancels the positive and negative terms and omits the linear term, which produces $0$.\n- D: gives $4$, which differs from the antiderivative endpoint difference.\n- E: gives $6$, which differs from the antiderivative endpoint difference.\n\nConclusion:\nTherefore the answer is C."
+      }
+    }
+  ]
+}

@@ -1,0 +1,576 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "120000",
+  "questions": [
+    {
+      "code": "ESAT-DIR-0824-M2-Q005-20260825-V11",
+      "sourceHash": "3818327162d8fc7a21c42a64d8a46e2045d1226af37b7c33b7701378c5af429a",
+      "cn": {
+        "solution.examFocus": "利用对数加法把连加式化为可约分的连乘积",
+        "solution.reviewGuidance": "先把前三个分数写成 $(9/8)(10/9)(11/10)$，用斜线标出相邻分子、分母的消去，再推广到末项。最后应只剩 $64/8=8$，并用 $2^3=8$ 核验对数值；若仍留下阶乘或 63，说明约分链没有完成。",
+        "solution.correctSolution": "已知条件:\n- 求和从 $\\log_2(9/8)$ 开始，各项中的分数连续递增，直到 $\\log_2(64/63)$。\n\n解题步骤:\n1. 使用 $\\log_b u+\\log_b v=\\log_b(uv)$ 将整个和合并。\n2. 连乘积逐项约分：$(9/8)(10/9)\\cdots(64/63)=64/8=8$。\n   ※ 先看首个未消去的分母和最后未消去的分子，无需逐项算对数。\n3. 计算 $\\log_2 8=3$。\n\n验证:\n- 以相应的底数对这个和取幂，得到连乘积 $(9/8)(10/9)\\cdots(64/63)=8=2^3$。\n\n选项核对:\n- C：与 $3$ 一致。\n- A：选项 A 是将逐项约分的各个分数颠倒后得到的结果。\n- B：选项 B 对应于在题设最后一个因子之前就截断连乘积。\n- D：要得到选项 D，连乘积的末端必须是128，而不是题面中的64。\n- E：选项 E 忽略了使连乘积逐项消去的分母约分。\n- F：选项 F 给出了最后一个分母，而不是连乘积 $64/8$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "把每个分数倒置后再连乘，\n得到 $\\log_2(1/8)=-3$。",
+        "solution.commonErrorCauses.1": "在乘积尚未到 $64/63$ 时提前截断，\n使连乘只化到 4。",
+        "solution.commonErrorCauses.2": "把末端分子错误延伸到 128，\n使用了题面之外的因子。",
+        "solution.commonErrorCauses.3": "把分子连乘保留下来，\n却没有与相邻分母约分。",
+        "solution.commonErrorCauses.4": "把最后一个分母 63 误当成整个连乘积。",
+        "content.title": "计算 $\\log_2(9/8)+\\log_2(10/9)+\\cdots+\\log_2(64/63)$ 的值。",
+        "content.blocks.0.text": "计算 $\\log_2(9/8)+\\log_2(10/9)+\\cdots+\\log_2(64/63)$ 的值。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The sum runs from $\\log_2(9/8)$ through consecutive ratios to $\\log_2(64/63)$.\n\nSolution steps:\n1. Use $\\log_b u+\\log_b v=\\log_b(uv)$ to combine the entire sum.\n2. The product telescopes: $(9/8)(10/9)\\cdots(64/63)=64/8=8$.\n   ※ Identify the first uncancelled denominator and the last uncancelled numerator; there is no need to evaluate each logarithm separately.\n3. Evaluate $\\log_2 8=3$.\n\nVerification:\n- Exponentiating the sum gives the product $(9/8)(10/9)\\cdots(64/63)=8=2^3$.\n\nChecking the options:\n- C: matches $3$.\n- A: Option A is obtained by reversing the telescoping ratios.\n- B: Option B corresponds to truncating the telescoping product before its stated final factor.\n- D: Option D would require the product to end at 128 rather than the visible endpoint 64.\n- E: Option E ignores the denominator cancellation that makes the product telescope.\n- F: Option F reports the last denominator instead of the product $64/8$.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Use the logarithm addition law to turn a sum into a telescoping product.",
+        "solution.reviewGuidance": "First write the first three fractions as $(9/8)(10/9)(11/10)$, mark the cancellation between adjacent numerators and denominators, then extend this to the final term. Only $64/8=8$ should remain. Check the logarithm using $2^3=8$; a remaining factorial or 63 means that the cancellation is incomplete.",
+        "solution.commonErrorCauses.0": "Inverting every fraction before multiplying gives $\\log_2(1/8)=-3$.",
+        "solution.commonErrorCauses.1": "Stopping the product before reaching $64/63$, so that it simplifies only to 4.",
+        "solution.commonErrorCauses.2": "Extending the final numerator incorrectly to 128 and using factors that are not in the question.",
+        "solution.commonErrorCauses.3": "Keeping the product of the numerators without cancelling against adjacent denominators.",
+        "solution.commonErrorCauses.4": "Mistaking the final denominator, 63, for the entire product."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q006-20260825-V11",
+      "sourceHash": "bcfedba130c7f347545489c8fbd0553c6d42dd42bb124d1c55eb5e22f421b8a7",
+      "cn": {
+        "solution.examFocus": "先求外点到圆心距离，再减半径得到点到圆的最短距离",
+        "solution.reviewGuidance": "画出圆心 $O$、切点 $T$ 与外点 $P$，并标出直角 $OT\\perp PT$。草稿中必须区分 $PT=12$、$OP=13$ 与点到圆的最短距离 $OP-5=8$；能解释这三个长度各自代表什么，才不会误选切线长或圆心距。",
+        "solution.correctSolution": "已知条件:\n- 圆的半径为 $5$。\n- 从圆外点 $P$ 引出的切线长为 $12$。\n\n解题步骤:\n1. 过切点的半径与切线垂直，所以 $OP^2=5^2+12^2$。\n2. 计算得 $OP=13$。\n3. 减去半径：点到圆的最短距离为 $13-5=8$。\n   ※ 圆心距与点到圆周的最短距离相差一个半径。\n\n验证:\n- 沿半径方向的距离为 $8$，因此点到圆心的距离为 $8+5=13$，且 $13^2=5^2+12^2$。\n\n选项核对:\n- C：与 $8$ 个单位一致。\n- A：选项 A 给出的是切线长，而不是沿半径方向到圆的距离。\n- B：选项 B 在圆心距上加上半径，而不是减去半径。\n- D：选项 D 仅为半径，没有使用切线信息。\n- E：选项 E 是尚未按要求减去半径的圆心距。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "把已知切线长 12 直接当作点到圆的最短距离。",
+        "solution.commonErrorCauses.1": "求得 $OP=13$ 后又加半径，\n得到 $13+5=18$。",
+        "solution.commonErrorCauses.2": "只报告半径 5，\n没有使用外点位置。",
+        "solution.commonErrorCauses.3": "停在圆心距 $OP=13$，\n没有完成到圆周的最后一步。",
+        "content.title": "一个圆的半径为 $5$。",
+        "content.blocks.0.text": "一个圆的半径为 $5$。",
+        "content.blocks.1.text": "从圆外一点 $P$ 向圆引切线，切线长为 $12$。",
+        "content.blocks.2.text": "点 $P$ 到圆的最短距离是多少？",
+        "content.options.0.text": "$12$ 个单位",
+        "content.options.1.text": "$18$ 个单位",
+        "content.options.2.text": "$8$ 个单位",
+        "content.options.3.text": "$5$ 个单位",
+        "content.options.4.text": "$13$ 个单位"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The circle has radius $5$.\n- A tangent from the external point $P$ has length $12$.\n\nSolution steps:\n1. The radius to the tangent point is perpendicular to the tangent, so $OP^2=5^2+12^2$.\n2. Calculate $OP=13$.\n3. Subtract the radius: the shortest point-to-circle distance is $13-5=8$.\n   ※ The distance to the centre and the shortest distance to the circumference differ by one radius.\n\nVerification:\n- The radial distance is $8$, so the centre distance is $8+5=13$, and $13^2=5^2+12^2$.\n\nChecking the options:\n- C: matches $8$ units.\n- A: Option A reports the tangent length, not the radial distance to the circle.\n- B: Option B adds the radius to the centre distance instead of subtracting it.\n- D: Option D is merely the radius and does not use the tangent information.\n- E: Option E is the centre distance before the required radius subtraction.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Find the distance from the external point to the centre, then subtract the radius to obtain the shortest distance to the circle.",
+        "solution.reviewGuidance": "Draw the centre $O$, tangent point $T$ and external point $P$, and mark the right angle $OT\\perp PT$. Distinguish $PT=12$, $OP=13$ and the shortest distance to the circle, $OP-5=8$, in your working. Explain what each of these three lengths represents to avoid choosing the tangent length or the distance to the centre.",
+        "solution.commonErrorCauses.0": "Treating the given tangent length of 12 as the shortest distance from the point to the circle.",
+        "solution.commonErrorCauses.1": "Adding the radius after finding $OP=13$, giving $13+5=18$.",
+        "solution.commonErrorCauses.2": "Reporting only the radius, 5, without using the external point's position.",
+        "solution.commonErrorCauses.3": "Stopping at the centre distance $OP=13$ without taking the final step to the circumference."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q007-20260825-V11",
+      "sourceHash": "b719af89e96083ac11e2bfcb2ad23ef29952f6988a5796a67680fdedf12a8ed3",
+      "cn": {
+        "solution.examFocus": "识别共轭因子合并后只含偶次幂",
+        "solution.reviewGuidance": "在展开前先做两项检查：两个因子的指数是否相同，以及两个底数是否互为共轭。把原式写成 $(1-16x^2)^6$ 后，明确写出幂次只能是 $2r$；能据此直接排除全部非零选项，才算掌握这类系数题。",
+        "solution.correctSolution": "已知条件:\n- 表达式为 $(1-4x)^6(1+4x)^6$。\n- 所求为 $x^7$ 的系数。\n\n解题步骤:\n1. 由于指数相等，将共轭的底数合并：\n   $(1-4x)^6(1+4x)^6=[(1-4x)(1+4x)]^6$。\n2. 因此，乘积为 $(1-16x^2)^6$。\n3. 其通项包含 $(x^2)^r=x^{2r}$，所以仅出现 $x$ 的偶次幂。由于 $7$ 是奇数，$x^7$ 的系数为 $0$。\n   ※ 判断奇偶性后即可停止，不需要展开13个可能的幂次。\n\n验证:\n- 将 $x$ 换成 $-x$ 后，乘积不变，这也独立验证了所有奇次幂的系数均为零。\n\n选项核对:\n- D：与系数 $0$ 一致。\n- A、B、C、E、F 和 G：均非零，因此都与完整乘积为偶多项式这一事实矛盾。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "分别展开两个六次式后只保留某个局部交叉项，\n会选 A、B、C、E、F 或 G 中的非零数；完整共轭乘积里所有奇次项必须成对相消。",
+        "content.title": "求 $x^7$ 在 $(1-4x)^6(1+4x)^6$ 展开式中的系数。",
+        "content.blocks.0.text": "求 $x^7$ 在 $(1-4x)^6(1+4x)^6$ 展开式中的系数。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The expression is $(1-4x)^6(1+4x)^6$.\n- The required coefficient is that of $x^7$.\n\nSolution steps:\n1. Because the exponents are equal, combine the conjugate bases:\n   $(1-4x)^6(1+4x)^6=[(1-4x)(1+4x)]^6$.\n2. Hence the product is $(1-16x^2)^6$.\n3. Its general term contains $(x^2)^r=x^{2r}$, so only even powers of $x$ occur. Since $7$ is odd, the coefficient of $x^7$ is $0$.\n   ※ Stop once parity has been established; there is no need to expand all 13 possible powers.\n\nVerification:\n- Replacing $x$ by $-x$ leaves the product unchanged, independently confirming that every odd-power coefficient is zero.\n\nChecking the options:\n- D: matches coefficient $0$.\n- A, B, C, E, F and G: are all non-zero, so each contradicts the fact that the complete product is an even polynomial.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Recognise that combining conjugate factors leaves only even powers.",
+        "solution.reviewGuidance": "Before expanding, check whether the two factors have the same exponent and whether their bases are conjugates. After writing the expression as $(1-16x^2)^6$, state explicitly that the powers must be $2r$. Being able to rule out every non-zero option directly from this shows understanding of this type of coefficient question.",
+        "solution.commonErrorCauses.0": "Expanding the two sixth-degree expressions separately and keeping only a particular cross term can lead to a non-zero value in A, B, C, E, F or G; in the complete conjugate product, all odd-power terms must cancel in pairs."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q008-20260825-V11",
+      "sourceHash": "6231de841307e2d69a9471a0648512975d92e1c2c78c1a64fc271ba315076fde",
+      "cn": {
+        "solution.examFocus": "把定积分拆成一次项贡献与常数参数贡献，再解线性方程",
+        "solution.reviewGuidance": "请把积分拆成两栏计算：左栏写 $\\int_0^25x\\,dx=10$，右栏写 $\\int_0^2m\\,dx=2m$，再合并为线性方程。自检时把所得 $m$ 放回原积分，必须精确还原 14，而不是只与某个选项接近。",
+        "solution.correctSolution": "已知条件:\n- 参数 $m$ 相对于 $x$ 是常数。\n- 定积分满足 $\\int_0^2(5x+m)\\,dx=14$。\n\n解题步骤:\n1. 对含变量的项积分：$\\int_0^2 5x\\,dx=[5x^2/2]_0^2=10$。\n2. 在长度为2的区间上对常数积分：$\\int_0^2m\\,dx=[mx]_0^2=2m$。\n   ※ 常数项的积分要乘区间长度，而不是仍写成 $m$。\n3. 因此，$10+2m=14$，所以 $2m=4$，得 $m=2$。\n\n验证:\n- 代入得 $\\int_0^2(5x+2)\\,dx=10+4=14$。\n\n选项核对:\n- D：与 $m=2$ 一致。\n- A、B 和 C：给出的积分值分别为 $8,10$ 和 $12$，均小于 $14$。\n- E、F 和 G：给出的积分值分别为 $16,18$ 和 $20$，均大于 $14$。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "把 $\\int_0^2m\\,dx$ 错写成 $m$，\n会由 $10+m=14$ 得到 $m=4$，对应 F；应使用区间长度得到 $2m$。",
+        "solution.commonErrorCauses.1": "把常数项的区间长度错当成 4，\n会由 $10+4m=14$ 得到 $m=1$，对应 C。",
+        "solution.commonErrorCauses.2": "不建立 $10+2m=14$ 而直接试选 A、B、E 或 G，\n回代分别得到 $8,10,16,20$，均不能满足给定积分值。",
+        "content.title": "已知 $\\int_0^2(5x+m)\\,dx=14$。",
+        "content.blocks.0.text": "已知 $\\int_0^2(5x+m)\\,dx=14$。",
+        "content.blocks.1.text": "$m$ 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The parameter $m$ is constant with respect to $x$.\n- The definite integral satisfies $\\int_0^2(5x+m)\\,dx=14$.\n\nSolution steps:\n1. Integrate the variable term: $\\int_0^2 5x\\,dx=[5x^2/2]_0^2=10$.\n2. Integrate the constant over an interval of length 2: $\\int_0^2m\\,dx=[mx]_0^2=2m$.\n   ※ The integral of the constant term must include the interval length, rather than remaining $m$.\n3. Therefore $10+2m=14$, so $2m=4$ and $m=2$.\n\nVerification:\n- Substitution gives $\\int_0^2(5x+2)\\,dx=10+4=14$.\n\nChecking the options:\n- D: matches $m=2$.\n- A, B and C: give integral values $8,10$ and $12$, all below $14$.\n- E, F and G: give integral values $16,18$ and $20$, all above $14$.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Separate the definite integral into contributions from the linear term and the constant parameter, then solve the linear equation.",
+        "solution.reviewGuidance": "Calculate the integral in two columns: write $\\int_0^25x\\,dx=10$ on the left and $\\int_0^2m\\,dx=2m$ on the right, then combine them into a linear equation. Check by substituting the resulting $m$ into the original integral: it must give exactly 14, rather than merely being close to an option.",
+        "solution.commonErrorCauses.0": "Writing $\\int_0^2m\\,dx$ incorrectly as $m$ leads from $10+m=14$ to $m=4$, corresponding to F; the interval length should instead give $2m$.",
+        "solution.commonErrorCauses.1": "Taking the interval length for the constant term incorrectly as 4 leads from $10+4m=14$ to $m=1$, corresponding to C.",
+        "solution.commonErrorCauses.2": "Trying A, B, E or G directly without forming $10+2m=14$ gives $8,10,16,20$ respectively on substitution, none of which satisfies the given integral value."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q009-20260825-V11",
+      "sourceHash": "51d24fbdbd2e865bea2cca75e43e4b69b69324b00ed529ef4dd3f9ebef48406e",
+      "cn": {
+        "solution.examFocus": "用定体积约束消元，最小化表面积并辨认最大面",
+        "solution.reviewGuidance": "先列一张三行小表：面尺寸分别为 $x\\times2x$、$x\\times y$、$2x\\times y$，每类各有两个面，由此重建 $S=4x^2+6xy$。求得 $x=6,y=8$ 后，再单独比较 $72,48,96$；最终输出应是最大单面面积 96，而不是总表面积。",
+        "solution.correctSolution": "已知条件:\n- 长方体的尺寸为 $x$、$2x$ 和 $y$ 厘米。\n- 体积为 $576\\,\\mathrm{cm^3}$，且总表面积最小。\n\n解题步骤:\n1. 由 $2x^2y=576$，写出 $y=288/x^2$。\n2. 对于封闭长方体，$S=2(2x^2+xy+2xy)=4x^2+6xy=4x^2+1728/x$。\n   ※ 这是封闭长方体，三对相对面都必须计入总表面积。\n3. 令 $S'=8x-1728/x^2=0$，得 $x^3=216$，所以 $x=6$，$y=8$。\n4. 三种面的面积为 $72$、$48$ 和 $96\\,\\mathrm{cm^2}$；最大的是 $12\\times8=96\\,\\mathrm{cm^2}$。\n   ※ 题目问单个最大面的面积，不是总表面积。\n\n验证:\n- 当 $x=6$ 时，$S''=8+3456/x^3=24>0$；三种面的面积为 $72$、$48$ 和 $96\\,\\mathrm{cm^2}$。\n\n选项核对:\n- D：与 $96\\,\\mathrm{cm^2}$ 一致。\n- A：选项 A 是较小侧面的面积 $xy=48$，不是最大面的面积。\n- B：选项 B 为 $y^2$；长方体没有尺寸为 $y$ 乘 $y$ 的面。\n- C：选项 C 错将长边取为10，而不是 $2x=12$。\n- E：选项 E 将两个较小面的面积相加，得到 $72+48=120$，但题目问的是一个面的面积。\n- F：选项 F 将一对面的倍数因子误用于一个面的面积。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "优化后选了较小侧面 $xy=6\\times8=48$。",
+        "solution.commonErrorCauses.1": "把高度 8 误当成正方形边长，\n计算了题目中不存在的 $y^2=64$ 面。",
+        "solution.commonErrorCauses.2": "把长边 $2x=12$ 错写成 10，\n与 $y=8$ 相乘得到 80。",
+        "solution.commonErrorCauses.3": "把两个较小单面面积 $72$ 与 $48$ 相加，\n得到 120；题目要求的是一个面的面积，不是两个不同面的总和。",
+        "solution.commonErrorCauses.4": "把 $2x^2=72$ 再重复乘 2，\n得到 144。",
+        "content.title": "一个长方体的尺寸为 $x$、$2x$ 和 $y$ 厘米，体积为 $576\\,\\mathrm{cm^3}$。",
+        "content.blocks.0.text": "一个长方体的尺寸为 $x$、$2x$ 和 $y$ 厘米，体积为 $576\\,\\mathrm{cm^3}$。",
+        "content.blocks.1.text": "其表面积最小。",
+        "content.blocks.2.text": "它的最大面的面积是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The cuboid dimensions are $x$, $2x$ and $y$ cm.\n- Its volume is $576\\,\\mathrm{cm^3}$ and its total surface area is minimal.\n\nSolution steps:\n1. From $2x^2y=576$, write $y=288/x^2$.\n2. For a closed cuboid, $S=2(2x^2+xy+2xy)=4x^2+6xy=4x^2+1728/x$.\n   ※ This is a closed cuboid, so all three pairs of opposite faces must be included in its total surface area.\n3. Set $S'=8x-1728/x^2=0$, giving $x^3=216$, so $x=6$ and $y=8$.\n4. The face areas are $72$, $48$ and $96\\,\\mathrm{cm^2}$; the largest is $12\\times8=96\\,\\mathrm{cm^2}$.\n   ※ The question asks for the area of the largest single face, not the total surface area.\n\nVerification:\n- At $x=6$, $S''=8+3456/x^3=24>0$; the three face areas are $72$, $48$ and $96\\,\\mathrm{cm^2}$.\n\nChecking the options:\n- D: matches $96\\,\\mathrm{cm^2}$.\n- A: Option A is the smaller side face $xy=48$, not the largest face.\n- B: Option B is $y^2$; no face of the cuboid has dimensions $y$ by $y$.\n- C: Option C uses an incorrect long side 10 instead of $2x=12$.\n- E: Option E adds the two smaller face areas $72+48=120$, but the question asks for one face.\n- F: Option F imports a pair-of-faces factor into the area of one face.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Use the fixed-volume constraint to eliminate a variable, minimise the surface area and identify the largest face.",
+        "solution.reviewGuidance": "First make a three-row table of face dimensions: $x\\times2x$, $x\\times y$, $2x\\times y$. There are two faces of each type, giving $S=4x^2+6xy$. After finding $x=6,y=8$, compare $72,48,96$ separately; the final answer is the largest single-face area, 96, rather than the total surface area.",
+        "solution.commonErrorCauses.0": "Choosing the smaller side face $xy=6\\times8=48$ after optimisation.",
+        "solution.commonErrorCauses.1": "Treating the height, 8, as the side of a square and calculating a nonexistent face $y^2=64$.",
+        "solution.commonErrorCauses.2": "Writing the long side $2x=12$ incorrectly as 10 and multiplying it by $y=8$ to obtain 80.",
+        "solution.commonErrorCauses.3": "Adding the two smaller single-face areas $72$ and $48$ to obtain 120; the question asks for one face, not the combined area of two different faces.",
+        "solution.commonErrorCauses.4": "Multiplying $2x^2=72$ by 2 again to obtain 144."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q010-20260825-V11",
+      "sourceHash": "892c20151694a0bf27580e528fe1fce5604c1a52cf57cb39805647067e6f98d1",
+      "cn": {
+        "solution.examFocus": "依次使用两个函数值条件消去参数并保留二次方程的全部根",
+        "solution.reviewGuidance": "把 $f(1)=0$ 解成 $q=-1-p-p^2$，再完整代入 $f(2)=3$；不要同时心算两个参数。解出 $p=3,-1$ 后，分别写出对应的 $q=-13,-1$ 并核对两个函数值，两个分支都通过才满足“所有可能值”。",
+        "solution.correctSolution": "已知条件:\n- 函数为 $f(x)=x^3+px^2+qx+p^2$。\n- $f(1)=0$ 且 $f(2)=3$。\n\n解题步骤:\n1. 由 $f(1)=0$，得 $1+p+q+p^2=0$，所以 $q=-1-p-p^2$。\n2. 代入 $f(2)=3$：$8+4p+2q+p^2=3$，化简为 $p^2-2p-3=0$。\n3. 因式分解，得 $(p-3)(p+1)=0$。\n   ※ 题目要求所有可能值，因式分解后的两个分支都要保留。\n\n验证:\n- 当 $p=3$ 时，$q=-13$；当 $p=-1$ 时，$q=-1$；两组值均满足 $f(1)=0$ 和 $f(2)=3$。\n\n选项核对:\n- B：与 $p=3$ 或 $p=-1$ 一致。\n- A：选项 A 是错误二次方程 $p^2-2p-4=0$ 的根集。\n- C：选项 C 漏掉了有效的第二个根 $p=-1$。\n- D：选项 D 是 $p^2-2p-2=0$ 的根集，而不是所推得方程的根集。\n- E：有效的具体数值组中 $p=3$ 和 $p=-1$ 与选项 E 矛盾。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "把常数项误化为 $-4$，\n解了错误方程 $p^2-2p-4=0$。",
+        "solution.commonErrorCauses.1": "因式分解后只保留 $p-3=0$，\n漏掉 $p+1=0$。",
+        "solution.commonErrorCauses.2": "把常数项误化为 $-2$，\n解了 $p^2-2p-2=0$。",
+        "solution.commonErrorCauses.3": "把两个函数值条件误看成相互矛盾，\n未利用 $q$ 可被第一式消去。",
+        "content.title": "设 $f(x)=x^3+px^2+qx+p^2$。",
+        "content.blocks.0.text": "设 $f(x)=x^3+px^2+qx+p^2$。",
+        "content.blocks.1.text": "已知 $f(1)=0$ 且 $f(2)=3$。",
+        "content.blocks.2.text": "求 $p$ 的所有可能值。",
+        "content.options.1.text": "$p=3$ 或 $p=-1$",
+        "content.options.4.text": "不存在满足条件的值"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The function is $f(x)=x^3+px^2+qx+p^2$.\n- $f(1)=0$ and $f(2)=3$.\n\nSolution steps:\n1. From $f(1)=0$, obtain $1+p+q+p^2=0$, hence $q=-1-p-p^2$.\n2. Substitute into $f(2)=3$: $8+4p+2q+p^2=3$, which reduces to $p^2-2p-3=0$.\n3. Factor $(p-3)(p+1)=0$.\n   ※ All possible values are required, so retain both branches after factorisation.\n\nVerification:\n- For $p=3$, $q=-13$; for $p=-1$, $q=-1$; both pairs satisfy $f(1)=0$ and $f(2)=3$.\n\nChecking the options:\n- B: matches $p=3$ or $p=-1$.\n- A: Option A is the root set of the wrong quadratic $p^2-2p-4=0$.\n- C: Option C omits the valid second root $p=-1$.\n- D: Option D is the root set of $p^2-2p-2=0$, not the derived equation.\n- E: Option E is contradicted by the explicit valid pairs with $p=3$ and $p=-1$.\n\nConclusion:\nTherefore the answer is B.",
+        "solution.examFocus": "Use the two function-value conditions in turn to eliminate a parameter and retain all roots of the quadratic equation.",
+        "solution.reviewGuidance": "Solve $f(1)=0$ for $q=-1-p-p^2$, then substitute the full expression into $f(2)=3$; do not try to handle both parameters mentally at once. After finding $p=3,-1$, write the corresponding $q=-13,-1$ and check both function values. Both branches must pass to meet the requirement for “all possible values”.",
+        "solution.commonErrorCauses.0": "Simplifying the constant term incorrectly to $-4$ and solving the wrong equation $p^2-2p-4=0$.",
+        "solution.commonErrorCauses.1": "Keeping only $p-3=0$ after factorisation and omitting $p+1=0$.",
+        "solution.commonErrorCauses.2": "Simplifying the constant term incorrectly to $-2$ and solving $p^2-2p-2=0$.",
+        "solution.commonErrorCauses.3": "Mistaking the two function-value conditions for a contradiction and failing to use the first equation to eliminate $q$."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q011-20260825-V11",
+      "sourceHash": "6515ae929ea256242657cacaf71a8758a8663edc704d80f68cc632f43812467a",
+      "cn": {
+        "solution.examFocus": "从正方形位置确定内切圆圆心与半径，再展开标准方程",
+        "solution.reviewGuidance": "先在坐标轴上写出正方形的四个顶点 $(-4,0),(4,0),(4,8),(-4,8)$，再读出中心与半径。完成展开后必须反向配方一次；若不能还原为 $x^2+(y-4)^2=16$，说明一次项符号或常数消去有误。",
+        "solution.correctSolution": "已知条件:\n- 正方形下边的两个端点为 $(-4,0)$ 和 $(4,0)$。\n- 正方形位于 $x$ 轴上方，圆内切于正方形。\n\n解题步骤:\n1. 下边长为 $4-(-4)=8$，所以正方形的每条边长均为8。\n2. 正方形关于 $y$ 轴对称，从 $y=0$ 延伸至 $y=8$。正方形的中心，也就是圆心，为 $(0,4)$。\n3. 内切圆的半径为正方形边长的一半，所以 $r=4$，圆的方程为 $x^2+(y-4)^2=16$。\n4. 展开得 $x^2+y^2-8y+16=16$，所以 $x^2+y^2-8y=0$。\n   ※ 一次项决定圆心位置，展开后两边的16要同时消去。\n\n验证:\n- 将选项 D 配方，得到 $x^2+(y-4)^2=16$，圆心为 $(0,4)$，半径为4。\n\n选项核对:\n- D：符合所需圆心和半径。\n- A、G 和 H：圆心的 $y$ 坐标为负，因此圆位于 $x$ 轴的错误一侧。\n- C 和 F：将圆心移至 $x=-4$，而没有保持在 $y$ 轴上。\n- E：将圆心移至 $x=4$。\n- B：化为 $x^2+(y-4)^2=0$，它表示一个点，而不是半径为4的圆。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "把 $y-4$ 展开成带 $+8y$ 的形式，\n会把圆心放到 $y=-4$，从而误选 A、G 或 H。",
+        "solution.commonErrorCauses.1": "把下边两个端点误当成圆心的横坐标，\n会将圆心移到 $x=-4$ 或 $x=4$，从而误选 C、F 或 E。",
+        "solution.commonErrorCauses.2": "展开 $x^2+(y-4)^2=16$ 后忘记消去等式两边的 16，\n会得到 B；配方可看出它的半径其实为 0。",
+        "content.title": "一个位于 $x$ 轴上方的正方形，其下方两个顶点为 $(-4,0)$ 和 $(4,0)$。",
+        "content.blocks.0.text": "一个位于 $x$ 轴上方的正方形，其下方两个顶点为 $(-4,0)$ 和 $(4,0)$。",
+        "content.blocks.1.text": "一个圆内切于该正方形。",
+        "content.blocks.2.text": "哪个方程表示这个圆？"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The lower side of the square runs from $(-4,0)$ to $(4,0)$.\n- The square lies above the $x$-axis, and the circle is inscribed in it.\n\nSolution steps:\n1. The lower side has length $4-(-4)=8$, so every side of the square has length 8.\n2. The square is symmetric about the $y$-axis and extends from $y=0$ to $y=8$. Its centre, and hence the circle's centre, is $(0,4)$.\n3. The inscribed circle has radius half the side length, so $r=4$ and its equation is $x^2+(y-4)^2=16$.\n4. Expanding gives $x^2+y^2-8y+16=16$, hence $x^2+y^2-8y=0$.\n   ※ The linear term determines the centre's position; cancel 16 on both sides after expanding.\n\nVerification:\n- Completing the square in option D returns $x^2+(y-4)^2=16$, with centre $(0,4)$ and radius 4.\n\nChecking the options:\n- D: matches the required centre and radius.\n- A, G and H: have a negative $y$-coordinate for the centre, so their circles lie on the wrong side of the $x$-axis.\n- C and F: shift the centre to $x=-4$ instead of keeping it on the $y$-axis.\n- E: shifts the centre to $x=4$.\n- B: reduces to $x^2+(y-4)^2=0$, which is a single point rather than a circle of radius 4.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Determine the centre and radius of an inscribed circle from the square's position, then expand its standard equation.",
+        "solution.reviewGuidance": "First mark the square's four vertices $(-4,0),(4,0),(4,8),(-4,8)$ on the axes, then identify its centre and radius. Complete the square again after expanding; failure to recover $x^2+(y-4)^2=16$ indicates an error in the linear-term signs or the cancellation of constants.",
+        "solution.commonErrorCauses.0": "Expanding $y-4$ with a $+8y$ term puts the centre at $y=-4$, leading to A, G or H.",
+        "solution.commonErrorCauses.1": "Treating the lower endpoints as the centre's horizontal coordinate moves the centre to $x=-4$ or $x=4$, leading to C, F or E.",
+        "solution.commonErrorCauses.2": "Failing to cancel 16 on both sides after expanding $x^2+(y-4)^2=16$ gives B; completing the square shows that its radius is actually 0."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q012-20260825-V11",
+      "sourceHash": "790fb4e7286ab9945689478a47036f1719f6528d451803d9e01946dc5f268b01",
+      "cn": {
+        "solution.examFocus": "由第五项确定公比大小，再用第六项符号选择分支",
+        "solution.reviewGuidance": "先由 $20r^4=5$ 写出两个分支 $r=\\pm1/\\sqrt2$，再逐项检查第六项 $20r^5$ 的符号，明确划掉负分支。代入无穷和公式前再标记 $|r|<1$；最后把 $20/(1-1/\\sqrt2)$ 有理化回原式核验。",
+        "solution.correctSolution": "已知条件:\n- 该等比级数收敛，首项为 $20$，第五项为 $5$。\n- 第六项为正。\n\n解题步骤:\n1. 由 $20r^4=5$ 得 $r^4=1/4$，所以 $r=\\pm1/\\sqrt2$。\n2. 由于第六项为 $20r^5$ 且为正，取 $r=1/\\sqrt2$。\n   ※ 第五项只能确定 $|r|$；第六项为正才排除负公比。\n3. 因为 $|r|<1$，收敛条件得到满足。因此\n   $S_\\infty=20/(1-1/\\sqrt2)$。\n4. 将分母有理化：\n   $S_\\infty=20\\sqrt2/(\\sqrt2-1)=20\\sqrt2(\\sqrt2+1)=20(2+\\sqrt2)$。\n\n验证:\n- 所选公比 $r=1/\\sqrt2$ 使第五项为 $20r^4=5$，第六项为正，即 $20r^5>0$，且满足 $|r|<1$。\n\n选项核对:\n- C：与 $20(2+\\sqrt2)$ 一致。\n- A：漏掉了有理化过程中产生的额外常数项。\n- B：符号错误，且不等于任何一个可取四次根分支对应的和。\n- D：是使用不允许的负公比 $r=-1/\\sqrt2$ 得到的和。\n- E：没有解四次根方程，而取 $r=1/2$。\n- F：来自取 $r=-1/2$，这既不满足 $r^4=1/4$，也不能使第六项为正。\n- G：对应于 $r=-\\sqrt2$，级数不收敛，且不满足第五项条件。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "有理化 $20/(1-1/\\sqrt2)$ 时漏掉一个常数项，\n写成 $20(1+\\sqrt2)$。",
+        "solution.commonErrorCauses.1": "共轭化简时同时丢失常数项并反转根号项符号。",
+        "solution.commonErrorCauses.2": "选择了 $r=-1/\\sqrt2$，\n忽略第六项必须为正。",
+        "solution.commonErrorCauses.3": "把 $r^4=1/4$ 误读为 $r=1/2$，\n得到 $20/(1-1/2)=40$。",
+        "solution.commonErrorCauses.4": "把 $r^4=1/4$ 误解为 $r=-1/2$，\n会写出 $20/(1+1/2)$ 而选 F；该公比不满足第五项且第六项为负。",
+        "solution.commonErrorCauses.5": "把公比误写成 $-\\sqrt2$，\n既不满足第五项也不满足收敛条件。",
+        "content.title": "一个收敛的等比级数，首项为20，第五项为5。",
+        "content.blocks.0.text": "一个收敛的等比级数，首项为20，第五项为5。",
+        "content.blocks.1.text": "它的第六项为正。",
+        "content.blocks.2.text": "它的无穷和是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The geometric series is convergent, with first term $20$ and fifth term $5$.\n- Its sixth term is positive.\n\nSolution steps:\n1. Use $20r^4=5$ to obtain $r^4=1/4$ and hence $r=\\pm1/\\sqrt2$.\n2. Since the sixth term is $20r^5$ and is positive, select $r=1/\\sqrt2$.\n   ※ The fifth term determines only $|r|$; the positive sixth term rules out the negative ratio.\n3. The convergence condition is satisfied because $|r|<1$. Therefore\n   $S_\\infty=20/(1-1/\\sqrt2)$.\n4. Rationalise the denominator:\n   $S_\\infty=20\\sqrt2/(\\sqrt2-1)=20\\sqrt2(\\sqrt2+1)=20(2+\\sqrt2)$.\n\nVerification:\n- The selected ratio $r=1/\\sqrt2$ produces fifth term $20r^4=5$, positive sixth term $20r^5>0$, and satisfies $|r|<1$.\n\nChecking the options:\n- C: matches $20(2+\\sqrt2)$.\n- A: omits the extra constant term produced during rationalisation.\n- B: has the wrong sign and does not equal the sum for either admissible fourth-root branch.\n- D: is the sum obtained from the forbidden negative ratio $r=-1/\\sqrt2$.\n- E: comes from taking $r=1/2$ instead of solving the fourth-root equation.\n- F: comes from taking $r=-1/2$, which neither satisfies $r^4=1/4$ nor makes the sixth term positive.\n- G: corresponds to $r=-\\sqrt2$, which is non-convergent and fails the fifth-term condition.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Determine the magnitude of the common ratio from the fifth term, then select the branch using the sign of the sixth term.",
+        "solution.reviewGuidance": "From $20r^4=5$, first write both branches $r=\\pm1/\\sqrt2$, then check the sign of the sixth term $20r^5$ and explicitly reject the negative branch. Mark $|r|<1$ before using the infinite-sum formula. Finally, rationalise $20/(1-1/\\sqrt2)$ and check it against the original expression.",
+        "solution.commonErrorCauses.0": "Omitting a constant term when rationalising $20/(1-1/\\sqrt2)$ and writing $20(1+\\sqrt2)$.",
+        "solution.commonErrorCauses.1": "Losing a constant term and reversing the sign of the radical term while simplifying with a conjugate.",
+        "solution.commonErrorCauses.2": "Choosing $r=-1/\\sqrt2$ and overlooking the requirement that the sixth term be positive.",
+        "solution.commonErrorCauses.3": "Misreading $r^4=1/4$ as $r=1/2$ and obtaining $20/(1-1/2)=40$.",
+        "solution.commonErrorCauses.4": "Misinterpreting $r^4=1/4$ as $r=-1/2$ leads to $20/(1+1/2)$ and hence F; this ratio fails the fifth-term condition and makes the sixth term negative.",
+        "solution.commonErrorCauses.5": "Writing the common ratio incorrectly as $-\\sqrt2$, failing both the fifth-term and convergence conditions."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q013-20260825-V11",
+      "sourceHash": "b122dbf75e5663170b869f99367d619f5f66fd3afddb1277107fb49143ea2f25",
+      "cn": {
+        "solution.examFocus": "组合切线直角三角形、风筝面积与扇形面积",
+        "solution.reviewGuidance": "在图上标出两个切点，依次核验三项：每个圆心角为 $60^\\circ$、切线长为 $5\\sqrt3$、小扇形角为 $120^\\circ$。最后用“两个直角三角形面积之和减小扇形”重建表达式；若写成加号，就与目标区域的位置不符。",
+        "solution.correctSolution": "已知条件:\n- 从点 $P$ 引出的两条切线与一个圆心为 $C$、半径为 $5\\,\\mathrm{cm}$ 的圆相切。\n- 距离 $PC$ 为 $10\\,\\mathrm{cm}$。\n- 所求区域由两条切线和劣弧围成。\n\n解题步骤:\n1. 设其中一条切线的切点为 $T$。由于 $CT\\perp PT$，三角形 $PCT$ 为直角三角形，且 $\\cos\\angle PCT=CT/PC=5/10=1/2$。所以 $\\angle PCT=60^\\circ$。\n2. 两个切线三角形全等，因此两条过切点的半径之间的圆心角为 $2\\times60^\\circ=120^\\circ$。\n3. 由勾股定理，$PT=\\sqrt{10^2-5^2}=5\\sqrt3$。一个切线三角形的面积为 $\\frac12(5)(5\\sqrt3)=25\\sqrt3/2$，因此两个三角形组成的筝形面积为 $25\\sqrt3$。\n4. $120^\\circ$ 的小扇形面积为 $(120/360)\\pi(5^2)=25\\pi/3$。\n5. 从筝形面积中减去扇形面积：\n   $25\\sqrt3-25\\pi/3=\\frac{25}{3}(3\\sqrt3-\\pi)$。\n   ※ “两条切线与小弧之间”对应风筝去掉小扇形。\n\n验证:\n- 扇形位于筝形内部，且 $25\\sqrt3>25\\pi/3$，所以所得区域面积为正，单位为 $\\mathrm{cm^2}$。\n\n选项核对:\n- A：与 $\\frac{25}{3}(3\\sqrt3-\\pi)\\,\\mathrm{cm^2}$ 一致。\n- B：在筝形面积上加上小扇形，而不是减去。\n- C 和 D：漏掉扇形的系数 $1/3$；D 还使用了错误符号。\n- E：将两个切线三角形的总面积取得过小。\n- F：颠倒相减顺序，并改变了扇形的倍数。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "把小扇形面积加到风筝面积上，\n而阴影区域应扣除扇形。",
+        "solution.commonErrorCauses.1": "把 $120^\\circ$ 扇形的 $1/3$ 系数应用不完整，\n并把整个结果错误地提成 $25$。",
+        "solution.commonErrorCauses.2": "同时错误地加入扇形并丢失三分之一比例。",
+        "solution.commonErrorCauses.3": "把两只直角三角形的总面积低估为 $50\\sqrt3/3$。",
+        "solution.commonErrorCauses.4": "把区域方向反过来，\n用扇形去减风筝，并又改变了扇形倍数。",
+        "content.title": "从点 $P$ 引出的两条切线与一个半径为 $5\\,\\mathrm{cm}$、圆心为 $C$ 的圆相切。",
+        "content.blocks.0.text": "从点 $P$ 引出的两条切线与一个半径为 $5\\,\\mathrm{cm}$、圆心为 $C$ 的圆相切。",
+        "content.blocks.1.text": "距离 $PC$ 为 $10\\,\\mathrm{cm}$。",
+        "content.blocks.2.text": "两条切线与劣弧围成的区域面积是多少？以 $\\mathrm{cm^2}$ 为单位。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Two tangents from $P$ touch a circle with centre $C$ and radius $5\\,\\mathrm{cm}$.\n- The distance $PC$ is $10\\,\\mathrm{cm}$.\n- The required region is bounded by the two tangents and the minor arc.\n\nSolution steps:\n1. Let a tangent touch the circle at $T$. Since $CT\\perp PT$, triangle $PCT$ is right-angled and $\\cos\\angle PCT=CT/PC=5/10=1/2$. Thus $\\angle PCT=60^\\circ$.\n2. The two tangent triangles are congruent, so the central angle between the two radii to the contact points is $2\\times60^\\circ=120^\\circ$.\n3. By Pythagoras, $PT=\\sqrt{10^2-5^2}=5\\sqrt3$. One tangent triangle has area $\\frac12(5)(5\\sqrt3)=25\\sqrt3/2$, so the two triangles form a kite of area $25\\sqrt3$.\n4. The $120^\\circ$ minor sector has area $(120/360)\\pi(5^2)=25\\pi/3$.\n5. Subtract the sector from the kite:\n   $25\\sqrt3-25\\pi/3=\\frac{25}{3}(3\\sqrt3-\\pi)$.\n   ※ The region between the two tangents and the minor arc is the kite with the minor sector removed.\n\nVerification:\n- The sector lies inside the kite and $25\\sqrt3>25\\pi/3$, so the resulting bounded area is positive and has units $\\mathrm{cm^2}$.\n\nChecking the options:\n- A: matches $\\frac{25}{3}(3\\sqrt3-\\pi)\\,\\mathrm{cm^2}$.\n- B: adds the minor sector to the kite instead of removing it.\n- C and D: lose the sector's factor $1/3$; D also uses the wrong sign.\n- E: uses too small a total area for the two tangent triangles.\n- F: reverses the subtraction and changes the sector multiplier.\n\nConclusion:\nTherefore the answer is A.",
+        "solution.examFocus": "Combine right-angled tangent triangles, the area of a kite and the area of a sector.",
+        "solution.reviewGuidance": "Mark the two tangent points and check three facts in turn: each angle at the centre is $60^\\circ$, the tangent length is $5\\sqrt3$, and the minor sector angle is $120^\\circ$. Rebuild the expression as the combined area of the two right-angled triangles minus the minor sector; a plus sign would not match the location of the required region.",
+        "solution.commonErrorCauses.0": "Adding the minor-sector area to the kite area, whereas the shaded region requires the sector to be subtracted.",
+        "solution.commonErrorCauses.1": "For the $120^\\circ$ sector, applying the $1/3$ factor incompletely and incorrectly taking $25$ as a common factor for the entire result.",
+        "solution.commonErrorCauses.2": "Adding the sector incorrectly while also losing the one-third proportion.",
+        "solution.commonErrorCauses.3": "Underestimating the combined area of the two right-angled triangles as $50\\sqrt3/3$.",
+        "solution.commonErrorCauses.4": "Reversing the region by subtracting the kite from the sector, while also changing the sector multiplier."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q018-20260825-V11",
+      "sourceHash": "7de4380efb507cc403c5ea5dd5e831bd2445ae7cedc63a988ca0ce2fdabdf6d8",
+      "cn": {
+        "solution.examFocus": "按顺序执行向量平移与关于水平直线的反射",
+        "solution.reviewGuidance": "用顶点作双重核验：$(0,0)\\to(-4,3)\\to(-4,-1)$，并记录最后开口向下。代数上则把平移后的整个函数值代入 $y\\mapsto2-y$；顶点、开口和最终方程三者一致，才说明变换顺序与符号都正确。",
+        "solution.correctSolution": "已知条件:\n- 原曲线为 $y=x^2$。\n- 先按向量 $\\binom{-4}{3}$ 平移，再关于 $y=1$ 反射。\n\n解题步骤:\n1. 按 $(-4,3)$ 平移，将 $y=x^2$ 变为 $y=(x+4)^2+3$。\n2. 关于 $y=1$ 反射，将每个纵坐标 $y$ 映射为 $2-y$。\n   ※ 关于 $y=1$ 反射时，纵坐标统一映射为 $2-y$。\n3. 因此，$y=2-[(x+4)^2+3]=-1-(x+4)^2$。\n\n验证:\n- 平移后的顶点 $(-4,3)$ 反射至 $(-4,-1)$，与 $y=-1-(x+4)^2$ 一致。\n\n选项核对:\n- E：与 $y=-1-(x+4)^2$ 一致。\n- A：选项 A 具有反射后的形状，但水平平移错误。\n- B：选项 B 仍开口向上，因此不是关于 $y=1$ 的反射结果。\n- C：选项 C 将顶点放在反射轴上，而没有将其反射至高度−1。\n- D：选项 D 的两次变换均不正确。\n- F：选项 F 的水平平移正确，但没有作竖直方向的反射。\n- G：选项 G 的顶点为 $(4,5)$，而不是 $(-4,-1)$。\n- H：选项 H 错将反射变成了向上平移。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "把向左平移 4 写成 $(x-4)^2$，\n会把顶点移到 $x=4$，从而误选 A、D 或 G。",
+        "solution.commonErrorCauses.1": "反射时只改常数而没有把整个函数值映射为 $2-y$，\n曲线会错误地保持开口向上，对应 B、F 或 H。",
+        "solution.commonErrorCauses.2": "把反射轴 $y=1$ 直接当成新顶点高度，\n会选 C；原顶点高度 3 应关于 1 映到 $2-3=-1$。",
+        "content.title": "将曲线 $y=x^2$ 按向量 $\\binom{-4}{3}$ 平移。",
+        "content.blocks.0.text": "将曲线 $y=x^2$ 按向量 $\\binom{-4}{3}$ 平移。",
+        "content.blocks.1.text": "随后将所得曲线关于直线 $y=1$ 反射。",
+        "content.blocks.2.text": "哪个方程表示最终所得的曲线？"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The starting curve is $y=x^2$.\n- It is translated by $\\binom{-4}{3}$ and then reflected in $y=1$.\n\nSolution steps:\n1. Translation by $(-4,3)$ changes $y=x^2$ to $y=(x+4)^2+3$.\n2. Reflection in $y=1$ maps every ordinate $y$ to $2-y$.\n   ※ Reflection in $y=1$ maps every ordinate to $2-y$.\n3. Thus $y=2-[(x+4)^2+3]=-1-(x+4)^2$.\n\nVerification:\n- The translated vertex $(-4,3)$ reflects to $(-4,-1)$, matching $y=-1-(x+4)^2$.\n\nChecking the options:\n- E: matches $y=-1-(x+4)^2$.\n- A: Option A has the reflected shape but the wrong horizontal translation.\n- B: Option B remains upward-opening and therefore is not a reflection in $y=1$.\n- C: Option C places the vertex on the mirror line instead of reflecting it to height -1.\n- D: Option D performs neither transformation correctly.\n- F: Option F has the correct horizontal shift but no vertical reflection.\n- G: Option G has vertex $(4,5)$ rather than $(-4,-1)$.\n- H: Option H incorrectly turns the reflection into an upward translation.\n\nConclusion:\nTherefore the answer is E.",
+        "solution.examFocus": "Carry out a vector translation followed by reflection in a horizontal line, in the stated order.",
+        "solution.reviewGuidance": "Use the vertex for a second check: $(0,0)\\to(-4,3)\\to(-4,-1)$, and note that the final curve opens downwards. Algebraically, substitute the entire translated function value into $y\\mapsto2-y$. Agreement between the vertex, opening direction and final equation confirms the order and signs of the transformations.",
+        "solution.commonErrorCauses.0": "Writing a translation 4 units left as $(x-4)^2$ moves the vertex to $x=4$, leading to A, D or G.",
+        "solution.commonErrorCauses.1": "Changing only the constant during reflection, instead of mapping the whole function value to $2-y$, leaves the curve incorrectly opening upwards, as in B, F or H.",
+        "solution.commonErrorCauses.2": "Treating the reflection axis $y=1$ as the new vertex height leads to C; the original height, 3, should be reflected about 1 to $2-3=-1$."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q019-20260825-V11",
+      "sourceHash": "c963c644761b90efd6d5b87233d55ebe91c9e2fd83e8e60ab1b70456ebcd4b42",
+      "cn": {
+        "solution.examFocus": "由交点锁定对称区间并积分缩放后的抛物线间距",
+        "solution.reviewGuidance": "在草稿上先写交点 $x=\\pm2$，再写高度 $8-2x^2\\geq0$。积分后分别计算 $F(2)=32/3$ 与 $F(-2)=-32/3$，并用对称式 $2\\int_0^2(8-2x^2)\\,dx$ 复核；两种方法都应得到 $64/3$。",
+        "solution.correctSolution": "已知条件:\n- 曲线 $C$ 的方程为 $y=16-2x^2$。\n- 直线 $L$ 的方程为 $y=8$。\n- 所求面积由这两个图像围成。\n\n解题步骤:\n1. 由 $16-2x^2=8$ 求交点，得 $x^2=4$，所以 $x=-2$ 或 $x=2$。\n2. 在 $[-2,2]$ 上，曲线位于直线上方，竖直间距为 $(16-2x^2)-8=8-2x^2$。因此\n   $A=\\int_{-2}^{2}(8-2x^2)\\,dx$。\n   ※ 先确认高度在整个积分区间内非负，再写上方曲线减下方直线。\n3. 利用对称性计算：\n   $A=2\\int_0^2(8-2x^2)\\,dx=2[8x-2x^3/3]_0^2=2(16-16/3)=64/3$。\n\n验证:\n- 间距在 $x=\\pm2$ 处为零，最大高度为8。结果 $64/3$ 为正，并小于外接矩形面积 $4\\times8=32$。\n\n选项核对:\n- C：与 $\\frac{64}{3}$ 平方单位一致。\n- A 和 B：从外接矩形面积32中减去 $56/3$ 或 $44/3$，而不是正确的抛物线扣除面积 $\\int_{-2}^{2}2x^2\\,dx=32/3$。\n- D 和 E：仅减去 $20/3$ 或 $8/3$，因此从外接矩形中扣除的面积过少。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "把 $\\int_{-2}^{2}2x^2\\,dx$ 高估为 $56/3$ 或 $44/3$，\n会从外接矩形面积 32 中扣除过多，分别误选 A 或 B。",
+        "solution.commonErrorCauses.1": "只计算部分区间而把 $\\int_{-2}^{2}2x^2\\,dx$ 低估为 $20/3$ 或 $8/3$，\n会分别得到 $76/3$ 或 $88/3$，误选 D 或 E。",
+        "content.title": "曲线 $C$ 的方程为 $y=16-2x^2$。",
+        "content.blocks.0.text": "曲线 $C$ 的方程为 $y=16-2x^2$。",
+        "content.blocks.1.text": "直线 $L$ 的方程为 $y=8$。",
+        "content.blocks.2.text": "两图像围成的面积是多少平方单位？"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Curve $C$ has equation $y=16-2x^2$.\n- Line $L$ has equation $y=8$.\n- The required area is enclosed by the two graphs.\n\nSolution steps:\n1. Find the intersections from $16-2x^2=8$. This gives $x^2=4$, so $x=-2$ and $x=2$.\n2. On $[-2,2]$, the curve lies above the line and the vertical gap is $(16-2x^2)-8=8-2x^2$. Hence\n   $A=\\int_{-2}^{2}(8-2x^2)\\,dx$.\n   ※ Check that the height is non-negative throughout the integration interval, then subtract the lower line from the upper curve.\n3. Use symmetry and evaluate:\n   $A=2\\int_0^2(8-2x^2)\\,dx=2[8x-2x^3/3]_0^2=2(16-16/3)=64/3$.\n\nVerification:\n- The gap vanishes at $x=\\pm2$ and has maximum height 8. The result $64/3$ is positive and smaller than the bounding rectangle area $4\\times8=32$.\n\nChecking the options:\n- C: matches $\\frac{64}{3}$ square units.\n- A and B: result from subtracting $56/3$ or $44/3$, rather than the correct parabolic deduction $\\int_{-2}^{2}2x^2\\,dx=32/3$, from the bounding rectangle area 32.\n- D and E: result from subtracting only $20/3$ or $8/3$, so too little of the bounding rectangle is removed.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Use the intersections to determine a symmetric interval and integrate the scaled vertical gap below a parabola.",
+        "solution.reviewGuidance": "First write the intersections $x=\\pm2$, then the height $8-2x^2\\geq0$. After integrating, calculate $F(2)=32/3$ and $F(-2)=-32/3$ separately, and check using the symmetric expression $2\\int_0^2(8-2x^2)\\,dx$; both methods should give $64/3$.",
+        "solution.commonErrorCauses.0": "Overestimating $\\int_{-2}^{2}2x^2\\,dx$ as $56/3$ or $44/3$ subtracts too much from the bounding rectangle area, 32, leading to A or B respectively.",
+        "solution.commonErrorCauses.1": "Calculating only part of the interval and underestimating $\\int_{-2}^{2}2x^2\\,dx$ as $20/3$ or $8/3$ gives $76/3$ or $88/3$ respectively, leading to D or E."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q020-20260825-V11",
+      "sourceHash": "8a1aeba0b2804bf129f28295f65fe47b89ff8ad68a32681b767e0edf33070140",
+      "cn": {
+        "solution.examFocus": "把正弦三倍角方程分支化并在非对称闭区间计数",
+        "solution.reviewGuidance": "请按零、正、负三个正弦分支分别列根，并把 $-\\pi/2$ 与 $\\pi$ 作为边界逐个比较。自检关键是说明 $-\\pi+\\beta<-\\pi/2$，而 $-\\beta$ 在区间内；不要只写“各有几个根”而省略根的位置。",
+        "solution.correctSolution": "已知条件:\n- 方程为 $2\\sin3\\theta=\\sin\\theta$。\n- 解限制在闭区间 $[-\\pi/2,\\pi]$ 内。\n\n解题步骤:\n1. 代入 $\\sin3\\theta=3\\sin\\theta-4\\sin^3\\theta$：\n   $6\\sin\\theta-8\\sin^3\\theta=\\sin\\theta$。\n2. 因式分解得 $\\sin\\theta(5-8\\sin^2\\theta)=0$。因此，$\\sin\\theta=0$ 或 $\\sin\\theta=\\pm\\sqrt{5/8}$。\n3. 设 $\\beta=\\arcsin\\sqrt{5/8}$，其中 $0<\\beta<\\pi/2$。分支 $\\sin\\theta=0$ 给出 $\\theta=0$ 和 $\\theta=\\pi$。\n4. 分支 $\\sin\\theta=\\sqrt{5/8}$ 给出 $\\theta=\\beta$ 和 $\\theta=\\pi-\\beta$。\n5. 分支 $\\sin\\theta=-\\sqrt{5/8}$ 在区间内仅给出 $\\theta=-\\beta$；$-\\pi+\\beta$ 小于 $-\\pi/2$。\n   ※ 区间向正方向延伸得更远，因此正、负正弦分支的根数不同。\n6. 五个不同的解为 $0$、$\\pi$、$\\beta$、$\\pi-\\beta$ 和 $-\\beta$。\n\n验证:\n- 所列每个值均位于 $[-\\pi/2,\\pi]$ 内，并满足因式分解后的一个分支；正弦为负分支的第二个解位于区间外。\n\n选项核对:\n- D：与完整计数 $5$ 个解一致。\n- A：仅计入 $\\sin\\theta=0$ 给出的两个根。\n- B：计入两个正弦为零的根和 $-\\beta$，但漏掉正弦为正的两个根。\n- C：计入正弦为零和为正的分支，但漏掉 $-\\beta$。\n- E：认为每个分支均有两个根，错误地计入 $-\\pi+\\beta$。\n- F：计入全部五个根，但将端点或零分支的两个值 $0$ 和 $\\pi$ 均重复计数。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "因式分解后只处理 $\\sin\\theta=0$，\n会漏掉另外三个合法根而选 A。",
+        "solution.commonErrorCauses.1": "只在负正弦分支找到 $-\\beta$，却漏掉正正弦分支的两个根，\n会把总数算成 3 而选 B。",
+        "solution.commonErrorCauses.2": "认为负正弦分支在区间内没有根，\n会漏掉 $-\\beta$，把总数算成 4 而选 C。",
+        "solution.commonErrorCauses.3": "把区间外的 $-\\pi+\\beta$ 也保留，\n会把三个分支都按两个根计数而选 E。",
+        "solution.commonErrorCauses.4": "列根时把 $0$ 与 $\\pi$ 各重复一次，\n会在正确的 5 个根上多算 2 个而选 F。",
+        "content.title": "方程 $2\\sin3\\theta=\\sin\\theta$ 在 $-\\pi/2\\leq\\theta\\leq\\pi$ 中有多少个解？",
+        "content.blocks.0.text": "方程 $2\\sin3\\theta=\\sin\\theta$ 在 $-\\pi/2\\leq\\theta\\leq\\pi$ 中有多少个解？",
+        "content.options.0.text": "2个解",
+        "content.options.1.text": "3个解",
+        "content.options.2.text": "4个解",
+        "content.options.3.text": "5个解",
+        "content.options.4.text": "6个解",
+        "content.options.5.text": "7个解"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The equation is $2\\sin3\\theta=\\sin\\theta$.\n- Solutions are restricted to the closed interval $[-\\pi/2,\\pi]$.\n\nSolution steps:\n1. Substitute $\\sin3\\theta=3\\sin\\theta-4\\sin^3\\theta$:\n   $6\\sin\\theta-8\\sin^3\\theta=\\sin\\theta$.\n2. Factorise to obtain $\\sin\\theta(5-8\\sin^2\\theta)=0$. Hence $\\sin\\theta=0$ or $\\sin\\theta=\\pm\\sqrt{5/8}$.\n3. Let $\\beta=\\arcsin\\sqrt{5/8}$, where $0<\\beta<\\pi/2$. The branch $\\sin\\theta=0$ gives $\\theta=0$ and $\\theta=\\pi$.\n4. The branch $\\sin\\theta=\\sqrt{5/8}$ gives $\\theta=\\beta$ and $\\theta=\\pi-\\beta$.\n5. The branch $\\sin\\theta=-\\sqrt{5/8}$ gives only $\\theta=-\\beta$ in the interval; $-\\pi+\\beta$ is less than $-\\pi/2$.\n   ※ The interval extends farther in the positive direction, so the positive- and negative-sine branches have different numbers of roots.\n6. The five distinct solutions are $0$, $\\pi$, $\\beta$, $\\pi-\\beta$ and $-\\beta$.\n\nVerification:\n- Every listed value lies in $[-\\pi/2,\\pi]$ and satisfies one factored branch; the second negative-sine solution lies outside the interval.\n\nChecking the options:\n- D: matches the complete count of $5$ solutions.\n- A: counts only the two roots from $\\sin\\theta=0$.\n- B: counts the two zero-sine roots and $-\\beta$, but omits both positive-sine roots.\n- C: counts the zero and positive branches, but omits $-\\beta$.\n- E: assigns two roots to every branch, incorrectly including $-\\pi+\\beta$.\n- F: counts all five roots but double-counts both endpoint/zero-branch values $0$ and $\\pi$.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Split a sine triple-angle equation into branches and count roots on an asymmetric closed interval.",
+        "solution.reviewGuidance": "List roots separately for the zero, positive and negative sine branches, then compare them individually with the boundaries $-\\pi/2$ and $\\pi$. The key check is to explain that $-\\pi+\\beta<-\\pi/2$, while $-\\beta$ lies within the interval; do not merely state how many roots each branch has without locating them.",
+        "solution.commonErrorCauses.0": "Handling only $\\sin\\theta=0$ after factorisation omits three other valid roots and leads to A.",
+        "solution.commonErrorCauses.1": "Finding $-\\beta$ on the negative-sine branch but omitting the two positive-sine roots gives a total of 3, leading to B.",
+        "solution.commonErrorCauses.2": "Assuming that the negative-sine branch has no roots in the interval omits $-\\beta$ and gives a total of 4, leading to C.",
+        "solution.commonErrorCauses.3": "Retaining $-\\pi+\\beta$ outside the interval assigns two roots to all three branches, leading to E.",
+        "solution.commonErrorCauses.4": "Listing $0$ and $\\pi$ twice each adds 2 to the correct count of 5, leading to F."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q021-20260825-V11",
+      "sourceHash": "2f3c58bf7445d954411a149876d0ba9387eeeb4058c624f34df3951c6e8aa55b",
+      "cn": {
+        "solution.examFocus": "对负斜率直线与抛物线的交点方程使用零判别式",
+        "solution.reviewGuidance": "先独立完成移项，确认一次项是 $4x$；再写 $\\Delta=0$ 求参数。最后把交点方程化成 $2(x+1)^2=0$，用重根形式核验切线条件，而不是只核对答案字母。",
+        "solution.correctSolution": "已知条件:\n- 直线为 $y=-x+k$。\n- 它与曲线 $y=2x^2+3x+4$ 相切。\n\n解题步骤:\n1. 在交点处，$-x+k=2x^2+3x+4$，所以 $2x^2+4x+4-k=0$。\n2. 相切要求存在重根，因此\n   $\\Delta=4^2-4(2)(4-k)=0$。\n   ※ 移项时要把直线中的 $-x$ 与曲线中的 $3x$ 合并成 $4x$。\n3. 化简 $16-32+8k=0$，得 $k=2$。\n\n验证:\n- 当 $k=2$ 时，交点方程为 $2x^2+4x+2=2(x+1)^2=0$，直接显示其重根。\n\n选项核对:\n- F：与 $k=2$ 一致。\n- A、B、C、D 和 E：对应判别式分别为 $-32,-24,-16,-8$ 和 $-4$，因此这些直线与抛物线没有交点。\n- G：对应判别式为 $8>0$，所以直线与抛物线相交于两点，而不是相切。\n\n结论:\n因此答案为 F。",
+        "solution.commonErrorCauses.0": "只联立方程却没有把“相切”落实为重根，\n会接受 A–E 这些判别式为负的参数；它们实际对应无实交点。",
+        "solution.commonErrorCauses.1": "只检查有实交点而不检查交点个数，\n会选判别式为 $8$ 的 G；两个不同实根表示割线而不是切线。",
+        "content.title": "直线 $y=-x+k$ 与曲线 $y=2x^2+3x+4$ 相切。",
+        "content.blocks.0.text": "直线 $y=-x+k$ 与曲线 $y=2x^2+3x+4$ 相切。",
+        "content.blocks.1.text": "$k$ 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The line is $y=-x+k$.\n- It is tangent to the curve $y=2x^2+3x+4$.\n\nSolution steps:\n1. At an intersection, $-x+k=2x^2+3x+4$, so $2x^2+4x+4-k=0$.\n2. Tangency requires a repeated root, hence\n   $\\Delta=4^2-4(2)(4-k)=0$.\n   ※ When rearranging, combine the line's $-x$ with the curve's $3x$ to obtain $4x$.\n3. Simplify $16-32+8k=0$ to obtain $k=2$.\n\nVerification:\n- With $k=2$, the intersection equation is $2x^2+4x+2=2(x+1)^2=0$, displaying the repeated root directly.\n\nChecking the options:\n- F: matches $k=2$.\n- A, B, C, D and E: give discriminants $-32,-24,-16,-8$ and $-4$, so those lines do not meet the parabola.\n- G: gives discriminant $8>0$, so the line meets the parabola twice rather than being tangent.\n\nConclusion:\nTherefore the answer is F.",
+        "solution.examFocus": "Set the discriminant of the intersection equation for a negative-gradient line and a parabola equal to zero.",
+        "solution.reviewGuidance": "First rearrange independently and confirm that the linear term is $4x$, then set $\\Delta=0$ to find the parameter. Finally, rewrite the intersection equation as $2(x+1)^2=0$ and check tangency using the repeated-root form, rather than checking only the answer letter.",
+        "solution.commonErrorCauses.0": "Forming simultaneous equations without applying the repeated-root condition for tangency can lead to accepting A–E, whose discriminants are negative; these actually give no real intersections.",
+        "solution.commonErrorCauses.1": "Checking only that real intersections exist, without checking their number, leads to G, whose discriminant is $8$; two distinct real roots describe a secant rather than a tangent."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q024-20260825-V1",
+      "sourceHash": "f831f233732270ed3df175feb1df2e23ce230c98138809d7597a6ae710927425",
+      "cn": {
+        "solution.examFocus": "从圆方程提取半径，求外点到圆心距离，再减半径得到点到圆的最短距离",
+        "solution.reviewGuidance": "先由圆方程圈出半径 7，再画圆心、切点和外点形成的直角三角形。草稿中依次标明切线长 24、圆心距 25、最短距离 $25-7=18$；若答案仍是 24 或 25，说明混淆了三种不同长度。",
+        "solution.correctSolution": "已知条件:\n- 圆 $C$ 的方程为 $(x-3)^2+(y+2)^2=49$，所以半径为 $7$。\n- 从圆外点 $P$ 引出的切线长为 $24$。\n\n解题步骤:\n1. 由方程得半径为 $7$。过切点的半径与切线垂直，所以 $OP^2=7^2+24^2$。\n2. 计算得 $OP=25$。\n3. 减去半径：点到圆的最短距离为 $25-7=18$。\n   ※ 圆心距与点到圆周的最短距离相差一个半径。\n\n验证:\n- 点到圆心的距离为 $18+7=25$，且 $25^2=7^2+24^2$。\n\n选项核对:\n- C：与 $18$ 个单位一致。\n- A：选项 A 给出切线长，而不是沿半径方向的最短距离。\n- B：选项 B 在圆心距上加上半径，而不是减去。\n- D：选项 D 只是半径，没有使用切线信息。\n- E：选项 E 是尚未按要求减去半径的圆心距。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "把已知切线长 24 直接当作点到圆的最短距离。",
+        "solution.commonErrorCauses.1": "求得 $OP=25$ 后又加半径，\n得到 $25+7=32$。",
+        "solution.commonErrorCauses.2": "只从圆方程读出半径 7，\n未使用切线长。",
+        "solution.commonErrorCauses.3": "停在圆心距 $OP=25$，\n没有完成到圆周的最后一步。",
+        "content.title": "圆 $C$ 的方程为 $(x-3)^2+(y+2)^2=49$。",
+        "content.blocks.0.text": "圆 $C$ 的方程为 $(x-3)^2+(y+2)^2=49$。",
+        "content.blocks.1.text": "从圆外点 $P$ 向 $C$ 引出的切线长为 $24$。",
+        "content.blocks.2.text": "点 $P$ 到 $C$ 的最短距离是多少？",
+        "content.options.0.text": "$24$ 个单位",
+        "content.options.1.text": "$32$ 个单位",
+        "content.options.2.text": "$18$ 个单位",
+        "content.options.3.text": "$7$ 个单位",
+        "content.options.4.text": "$25$ 个单位"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Circle $C$ has equation $(x-3)^2+(y+2)^2=49$, so its radius is $7$.\n- A tangent from the external point $P$ has length $24$.\n\nSolution steps:\n1. The equation gives radius $7$. The radius to the tangent point is perpendicular to the tangent, so $OP^2=7^2+24^2$.\n2. Calculate $OP=25$.\n3. Subtract the radius: the shortest point-to-circle distance is $25-7=18$.\n   ※ The distance to the centre and the shortest distance to the circumference differ by one radius.\n\nVerification:\n- The centre distance is $18+7=25$, and $25^2=7^2+24^2$.\n\nChecking the options:\n- C: matches $18$ units.\n- A: Option A reports the tangent length, not the shortest radial distance.\n- B: Option B adds the radius to the centre distance instead of subtracting it.\n- D: Option D is only the radius and does not use the tangent information.\n- E: Option E is the centre distance before the required radius subtraction.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Read the radius from the circle's equation, find the distance from the external point to the centre, then subtract the radius to obtain the shortest distance to the circle.",
+        "solution.reviewGuidance": "First identify the radius, 7, from the circle equation, then draw the right-angled triangle formed by the centre, tangent point and external point. Label the tangent length, 24, the centre distance, 25, and the shortest distance $25-7=18$ in turn. An answer of 24 or 25 indicates confusion between these three different lengths.",
+        "solution.commonErrorCauses.0": "Treating the given tangent length of 24 as the shortest distance from the point to the circle.",
+        "solution.commonErrorCauses.1": "Adding the radius after finding $OP=25$, giving $25+7=32$.",
+        "solution.commonErrorCauses.2": "Reading only the radius, 7, from the circle equation without using the tangent length.",
+        "solution.commonErrorCauses.3": "Stopping at the centre distance $OP=25$ without taking the final step to the circumference."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q025-20260825-V11",
+      "sourceHash": "70b07b56e9abc0e2a12dc1efedd5e934841dcebb1744fb5773a07ba8db5139e7",
+      "cn": {
+        "solution.examFocus": "把共轭二项式乘积化成 $x^2$ 的多项式并判断奇次项系数",
+        "solution.reviewGuidance": "先圈出相同指数 5，再把两个底数相乘为 $4-x^2$。随后用一般幂次 $2r$ 判断 $x^3$ 不可能出现；若两个因子的指数不相同，就不能直接套用这一步，必须重新分析未配对的因子。",
+        "solution.correctSolution": "已知条件:\n- 表达式为 $(2-x)^5(2+x)^5$。\n- 所求为 $x^3$ 的系数。\n\n解题步骤:\n1. 由于指数相等，将共轭的底数合并：\n   $(2-x)^5(2+x)^5=[(2-x)(2+x)]^5$。\n2. 因此，乘积为 $(4-x^2)^5$。\n3. 每一项都包含 $(x^2)^r=x^{2r}$，所以仅出现偶次幂。因此，奇次幂 $x^3$ 的系数为 $0$。\n   ※ 先识别偶函数结构，可避免不必要的二项式逐项展开。\n\n验证:\n- 将 $x$ 换成 $-x$ 后，原乘积不变，这也独立证明了所有奇次幂的系数均为零。\n\n选项核对:\n- D：与系数 $0$ 一致。\n- A、B、C、E、F 和 G：均非零，因此不可能是这个偶多项式中 $x^3$ 的系数。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "分别展开两个五次式并截取局部交叉项，\n会得到 A、B、C、E、F 或 G 中的非零数；完整共轭乘积中奇次项必然全部相消。",
+        "content.title": "求 $x^3$ 在 $(2-x)^5(2+x)^5$ 展开式中的系数。",
+        "content.blocks.0.text": "求 $x^3$ 在 $(2-x)^5(2+x)^5$ 展开式中的系数。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The expression is $(2-x)^5(2+x)^5$.\n- The required coefficient is that of $x^3$.\n\nSolution steps:\n1. Since the exponents are equal, combine the conjugate bases:\n   $(2-x)^5(2+x)^5=[(2-x)(2+x)]^5$.\n2. Hence the product is $(4-x^2)^5$.\n3. Every term contains $(x^2)^r=x^{2r}$, so only even powers occur. The coefficient of the odd power $x^3$ is therefore $0$.\n   ※ Recognising the even-function structure first avoids unnecessary term-by-term binomial expansion.\n\nVerification:\n- Replacing $x$ by $-x$ leaves the original product unchanged, independently proving that all odd-power coefficients vanish.\n\nChecking the options:\n- D: matches coefficient $0$.\n- A, B, C, E, F and G: are all non-zero and therefore cannot be coefficients of $x^3$ in this even polynomial.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Combine a product of conjugate binomials into a polynomial in $x^2$ and determine the coefficients of odd powers.",
+        "solution.reviewGuidance": "First mark the equal exponent, 5, then multiply the two bases to obtain $4-x^2$. Use the general power $2r$ to establish that $x^3$ cannot occur. If the two factors have unequal exponents, this step cannot be applied directly; analyse the unpaired factors separately.",
+        "solution.commonErrorCauses.0": "Expanding the two fifth-degree expressions separately and keeping particular cross terms gives a non-zero value in A, B, C, E, F or G; in the complete conjugate product, all odd-power terms must cancel."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q026-20260825-V11",
+      "sourceHash": "7287150969f32eb9be8bba77f685428fa31309877de3d7271d29776ea240a30e",
+      "cn": {
+        "solution.examFocus": "正确处理 $x^2$ 与常数参数在定积分中的不同贡献",
+        "solution.reviewGuidance": "把 $x^2$ 与 $m$ 的积分分开书写，尤其要把 $[mx]_0^2=2m$ 展开出来。解出 $m$ 后，逐项相加检查 $8/3+6=26/3$；若分母没有统一或常数项未乘区间长度，回代会立即暴露错误。",
+        "solution.correctSolution": "已知条件:\n- 参数 $m$ 相对于 $x$ 是常数。\n- 定积分满足 $\\int_0^2(x^2+m)\\,dx=\\frac{26}{3}$。\n\n解题步骤:\n1. 计算变量部分：$\\int_0^2x^2\\,dx=[x^3/3]_0^2=8/3$。\n2. 在长度为2的区间上计算常数部分：$\\int_0^2m\\,dx=[mx]_0^2=2m$。\n   ※ $m$ 是常数，但它在长度为2的整个区间上都有贡献。\n3. 因此，$8/3+2m=26/3$。减去 $8/3$，得 $2m=6$，所以 $m=3$。\n\n验证:\n- 代入得 $\\int_0^2(x^2+3)\\,dx=8/3+6=26/3$。\n\n选项核对:\n- D：与 $m=3$ 一致。\n- A、B 和 C：分别给出 $8/3,14/3$ 和 $20/3$，均小于所需积分值。\n- E、F 和 G：分别给出 $32/3,38/3$ 和 $44/3$，均大于所需积分值。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "把 $\\int_0^2m\\,dx$ 错写成 $m$，\n会由 $8/3+m=26/3$ 得到 $m=6$，对应 G；正确贡献应为 $2m$。",
+        "solution.commonErrorCauses.1": "把常数项的贡献错写成 $3m$，\n会由 $8/3+3m=26/3$ 得到 $m=2$，对应 C。",
+        "solution.commonErrorCauses.2": "不先建立 $8/3+2m=26/3$ 而直接试选 A、B、E 或 F，\n回代分别得到 $8/3,14/3,32/3,38/3$，均与题设不符。",
+        "content.title": "已知 $\\int_0^2(x^2+m)\\,dx=\\frac{26}{3}$。",
+        "content.blocks.0.text": "已知 $\\int_0^2(x^2+m)\\,dx=\\frac{26}{3}$。",
+        "content.blocks.1.text": "$m$ 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The parameter $m$ is constant with respect to $x$.\n- The definite integral satisfies $\\int_0^2(x^2+m)\\,dx=\\frac{26}{3}$.\n\nSolution steps:\n1. Evaluate the variable part: $\\int_0^2x^2\\,dx=[x^3/3]_0^2=8/3$.\n2. Evaluate the constant part over an interval of length 2: $\\int_0^2m\\,dx=[mx]_0^2=2m$.\n   ※ $m$ is constant, but it contributes over the entire interval of length 2.\n3. Hence $8/3+2m=26/3$. Subtracting $8/3$ gives $2m=6$, so $m=3$.\n\nVerification:\n- Substitution gives $\\int_0^2(x^2+3)\\,dx=8/3+6=26/3$.\n\nChecking the options:\n- D: matches $m=3$.\n- A, B and C: give $8/3,14/3$ and $20/3$, all below the required integral.\n- E, F and G: give $32/3,38/3$ and $44/3$, all above the required integral.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Handle the different contributions of $x^2$ and a constant parameter correctly in a definite integral.",
+        "solution.reviewGuidance": "Write the integrals of $x^2$ and $m$ separately, explicitly expanding $[mx]_0^2=2m$. After finding $m$, check the sum term by term: $8/3+6=26/3$. Substitution immediately exposes a failure to use a common denominator or to multiply the constant by the interval length.",
+        "solution.commonErrorCauses.0": "Writing $\\int_0^2m\\,dx$ incorrectly as $m$ leads from $8/3+m=26/3$ to $m=6$, corresponding to G; the correct contribution is $2m$.",
+        "solution.commonErrorCauses.1": "Writing the constant contribution incorrectly as $3m$ leads from $8/3+3m=26/3$ to $m=2$, corresponding to C.",
+        "solution.commonErrorCauses.2": "Trying A, B, E or F directly without first forming $8/3+2m=26/3$ gives $8/3,14/3,32/3,38/3$ respectively on substitution, none of which matches the stated condition."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-M2-Q027-20260825-V11",
+      "sourceHash": "01f6bc51ba9af343a69b5fa09d562ddb73adcf40ecf7eadbc8162b67e8699354",
+      "cn": {
+        "solution.examFocus": "用体积约束把无盖正方形底盒的材料面积化为单变量并验证最小值",
+        "solution.reviewGuidance": "画一个无盖盒并标出“一块底面、四块侧面”，据此写 $A=x^2+4xh$，再用 $h=108/x^2$ 消元。求得 $x=6$ 后必须同时检查 $A''(6)>0$ 和 $6^2\\times3=108$；最终答案的单位应为厘米，而不是 $\\mathrm{cm^2}$。",
+        "solution.correctSolution": "已知条件:\n- 无盖盒子的底面是边长 $x$ 厘米的正方形，体积为 $108\\,\\mathrm{cm^3}$。\n- 材料用于一个底面和四个侧面，且总面积最小。\n\n解题步骤:\n1. 设正方形底面的边长为 $x$，高为 $h$。由 $x^2h=108$，写出 $h=108/x^2$。\n2. 无盖盒子所用材料面积为 $A=x^2+4xh=x^2+432/x$。\n   ※ 无盖意味着只有一个底面；四个侧面的总面积是 $4xh$。\n3. 令 $A'=2x-432/x^2=0$，得 $x^3=216$，所以 $x=6$。\n   ※ 驻点还要用二阶导数或端点趋势确认是最小值。\n4. 所求底边长为 $6\\,\\mathrm{cm}$，不是高度或某个面的面积。\n\n验证:\n- 当 $x=6$ 时，$A''=2+864/x^3=6>0$，因此驻点为极小值点。\n- 对应高度为 $108/6^2=3\\,\\mathrm{cm}$，体积为 $6^2\\times3=108\\,\\mathrm{cm^3}$。\n\n选项核对:\n- D：与 $x=6\\,\\mathrm{cm}$ 一致。\n- A：选项 A 是最优高度，而不是正方形底面的边长。\n- B：选项 B 来自漏掉侧面因子的关系，而不是 $x^3=216$。\n- C：选项 C 来自不完整的条件 $x^3=108$。\n- E：选项 E 是一个侧面的面积，而不是长度。\n- F：选项 F 是正方形底面的面积，而不是其边长。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "优化后把高度 $h=108/6^2=3$ 报成题目所问的底边长。",
+        "solution.commonErrorCauses.1": "把材料面积中的侧面系数处理成 $x^3=108/2$，\n再把 $\\sqrt[3]{54}$ 约成 4。",
+        "solution.commonErrorCauses.2": "漏掉导数方程中的系数 2，\n使用 $x^3=108$ 并近似为 5。",
+        "solution.commonErrorCauses.3": "求得 $x=6,h=3$ 后报告了一个侧面的面积 $xh=18$。",
+        "solution.commonErrorCauses.4": "报告了底面积 $x^2=36$，\n而非底边长 $x=6$。",
+        "content.title": "一个无盖盒子的底面为边长 $x$ 厘米的正方形，体积为 $108\\,\\mathrm{cm^3}$。",
+        "content.blocks.0.text": "一个无盖盒子的底面为边长 $x$ 厘米的正方形，体积为 $108\\,\\mathrm{cm^3}$。",
+        "content.blocks.1.text": "底面与四个侧面所用材料的总面积最小。",
+        "content.blocks.2.text": "$x$ 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The open box has a square base of side $x$ cm and volume $108\\,\\mathrm{cm^3}$.\n- Material is used for one base and four sides, and its total area is minimal.\n\nSolution steps:\n1. Let the square base side be $x$ and the height be $h$. From $x^2h=108$, write $h=108/x^2$.\n2. The open box uses area $A=x^2+4xh=x^2+432/x$.\n   ※ An open top means there is only one base; the four sides have total area $4xh$.\n3. Set $A'=2x-432/x^2=0$, so $x^3=216$ and $x=6$.\n   ※ Use the second derivative or limiting behaviour to confirm that the stationary point is a minimum.\n4. The requested base side is $6\\,\\mathrm{cm}$, not the height or a face area.\n\nVerification:\n- At $x=6$, $A''=2+864/x^3=6>0$, so the stationary point is a minimum.\n- The corresponding height is $108/6^2=3\\,\\mathrm{cm}$ and the volume is $6^2\\times3=108\\,\\mathrm{cm^3}$.\n\nChecking the options:\n- D: matches $x=6\\,\\mathrm{cm}$.\n- A: Option A is the optimum height, not the square-base side length.\n- B: Option B follows a missing-side-factor relation rather than $x^3=216$.\n- C: Option C follows the incomplete condition $x^3=108$.\n- E: Option E is the area of one side face, not a length.\n- F: Option F is the square-base area rather than its side length.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.examFocus": "Use the volume constraint to express the material area of an open square-based box in one variable and verify its minimum.",
+        "solution.reviewGuidance": "Draw an open box and label one base and four side faces. Write $A=x^2+4xh$ and use $h=108/x^2$ to eliminate the height. After obtaining $x=6$, check both $A''(6)>0$ and $6^2\\times3=108$; the final answer should be in cm, rather than $\\mathrm{cm^2}$.",
+        "solution.commonErrorCauses.0": "Reporting the optimum height $h=108/6^2=3$ as the requested base side length.",
+        "solution.commonErrorCauses.1": "Handling the side-face coefficient in the material area to give $x^3=108/2$, then approximating $\\sqrt[3]{54}$ as 4.",
+        "solution.commonErrorCauses.2": "Omitting the coefficient 2 in the derivative equation, using $x^3=108$ and approximating it as 5.",
+        "solution.commonErrorCauses.3": "After finding $x=6,h=3$, reporting one side-face area $xh=18$.",
+        "solution.commonErrorCauses.4": "Reporting the base area $x^2=36$ rather than the base side length $x=6$."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-0067978B8733",
+      "sourceHash": "04509ddac79313d049326814dabd10d8f82096a42ad555a79a2452f4ec6f2de8",
+      "cn": {
+        "solution.examFocus": "半圆几何与固定底边的最大面积",
+        "solution.reviewGuidance": "固定底边的三角形面积随高单调变化。点受圆弧约束时，先找它到该底边的最大垂直距离，通常比处理三边长度更直接。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 底边 $AB=12$ 对于三角形 $APB$ 是固定的。\n- 点 $P$ 到直径 $AB$ 的垂直距离不能超过半径 $6$。\n\n解题步骤:\n1. 以 $AB$ 为底边，三角形面积为 $\\frac12\\cdot12\\cdot h=6h$。关键检查：无需分别求出 $AP$ 和 $BP$；底边固定时，面积只取决于高。\n2. 因此，最大高度 $h=6$ 在 $P$ 位于半圆最高点时取得。\n3. 最大面积为 $6\\cdot6=36$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $36$，与选项 B 一致。\n\n选项核对:\n- A（$18$）：除以 $2$ 两次。\n- B（$36$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- C（$24$）：使用高度 $4$，而不是半径 $6$。\n- D（$72$）：漏掉三角形面积公式中的因子 $1/2$。\n- E（$144$）：将直径的平方作为面积。\n\n结论:\n因此答案为 B（$36$）。",
+        "solution.commonErrorCauses.0": "选项 A（$18$）：除以 $2$ 两次。\n修正：固定底边的三角形面积随高单调变化。点受圆弧约束时，先找它到该底边的最大垂直距离，通常比处理三边长度更直接。",
+        "solution.commonErrorCauses.1": "选项 C（$24$）：使用高度 $4$，而不是半径 $6$。\n修正：固定底边的三角形面积随高单调变化。点受圆弧约束时，先找它到该底边的最大垂直距离，通常比处理三边长度更直接。",
+        "solution.commonErrorCauses.2": "选项 D（$72$）：漏掉三角形面积公式中的因子 $1/2$。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.3": "选项 E（$144$）：将直径的平方作为面积。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "content.title": "图中动点 \\(P\\) 位于一个直径为 \\(AB=12\\) 的半圆上。",
+        "content.blocks.0.text": "图中动点 \\(P\\) 位于一个直径为 \\(AB=12\\) 的半圆上。",
+        "content.blocks.1.alt": "直径AB长为12的半圆，动点P位于圆弧上，图中标示了P到AB的垂直高度。",
+        "content.blocks.2.text": "三角形 \\(APB\\) 的最大面积是多少？",
+        "content.images.0.alt": "直径AB长为12的半圆，动点P位于圆弧上，图中标示了P到AB的垂直高度。",
+        "content.images.0.svg.text.0": "直径AB为12、动点P位于其上的半圆",
+        "content.images.0.svg.text.1": "A",
+        "content.images.0.svg.text.2": "B",
+        "content.images.0.svg.text.3": "P",
+        "content.images.0.svg.text.4": "12",
+        "content.images.0.svg.text.5": "P可沿圆弧移动",
+        "content.images.0.svg.text.6": "示意图未按比例绘制"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The base $AB=12$ of triangle $APB$ is fixed.\n- The perpendicular distance from $P$ to the diameter $AB$ cannot exceed the radius $6$.\n\nSolution steps:\n1. With base $AB$, the triangle's area is $\\frac12\\cdot12\\cdot h=6h$. Key check: There is no need to find $AP$ and $BP$ separately; with a fixed base, the area depends only on the height.\n2. Therefore, the maximum height $h=6$ occurs when $P$ is the highest point of the semicircle.\n3. The maximum area is $6\\cdot6=36$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $36$, which matches option B.\n\nChecking the options:\n- A ($18$): divides by $2$ twice.\n- B ($36$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C ($24$): uses a height of $4$ instead of the radius $6$.\n- D ($72$): omits the factor $1/2$ in the triangle area formula.\n- E ($144$): uses the square of the diameter as the area.\n\nConclusion:\nTherefore the answer is B ($36$).",
+        "solution.commonErrorCauses.0": "Option A ($18$): divides by $2$ twice.\nCorrection: For a triangle with a fixed base, area varies monotonically with height. When a point is constrained to an arc, finding its greatest perpendicular distance from the base is usually more direct than working with all three side lengths.",
+        "solution.commonErrorCauses.1": "Option C ($24$): uses a height of $4$ instead of the radius $6$.\nCorrection: For a triangle with a fixed base, area varies monotonically with height. When a point is constrained to an arc, finding its greatest perpendicular distance from the base is usually more direct than working with all three side lengths.",
+        "solution.commonErrorCauses.2": "Option D ($72$): omits the factor $1/2$ in the triangle area formula.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.3": "Option E ($144$): uses the square of the diameter as the area.\nCorrection: Match each quantity in the diagram to an equation or geometric relation, then check again using intercepts, directions, boundaries or angles.",
+        "solution.examFocus": "Semicircle geometry and the maximum area with a fixed base.",
+        "solution.reviewGuidance": "For a triangle with a fixed base, area varies monotonically with height. When a point is constrained to an arc, finding its greatest perpendicular distance from the base is usually more direct than working with all three side lengths."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-0AD41EE72DDF",
+      "sourceHash": "559d0d53103762a7fd34c76cd3b38113c3be643fece5ba55e50e6eefafd247b6",
+      "cn": {
+        "solution.examFocus": "变上限积分、链式法则与驻点",
+        "solution.reviewGuidance": "变上限积分求导时，先把上限代入被积函数，再乘以上限函数的导数。求驻点后还要用原定义域筛选。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 积分上限为 $x^2$，因此需要同时使用微积分基本定理和链式法则。\n- 定义域限制为 $x>0$。\n\n解题步骤:\n1. 由微积分基本定理，$F'(x)=(3x^4-2x^2)\\cdot2x=2x^3(3x^2-2)$。关键检查：将 $t=x^2$ 代入被积函数后，还要乘上导数 $2x$，即积分上限 $x^2$ 的导数。\n2. 因此，驻点满足 $2x^3(3x^2-2)=0$。\n3. 由于 $x>0$，排除 $x=0$，得 $x=\\sqrt{\\frac23}$。\n4. 重新检查推得的方程、可取范围和实际所求量。最终所求值为 $\\sqrt{\\frac23}$，与选项 B 一致。\n\n选项核对:\n- A（$\\frac13$）：漏掉平方根，或错误求解 $3x^2=2$。\n- B（$\\sqrt{\\frac23}$）：正确，与独立推导的结果一致，并满足全部题设条件。\n- C（$\\frac23$）：漏掉平方根，或错误求解 $3x^2=2$。\n- D（$1$）：将积分下限 $1$ 当作驻点。\n- E（$\\sqrt{\\frac32}$）：颠倒分数或丢失系数。\n- F（$\\sqrt2$）：颠倒分数或丢失系数。\n\n结论:\n因此答案为 B（$\\sqrt{\\frac23}$）。",
+        "solution.commonErrorCauses.0": "选项 A（$\\frac13$）：漏掉平方根，或错误求解 $3x^2=2$。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.1": "选项 C（$\\frac23$）：漏掉平方根，或错误求解 $3x^2=2$。\n修正：先列出定义域、端点和可行性条件；求得候选值后逐一代回原题排除增根或越界值。",
+        "solution.commonErrorCauses.2": "选项 D（$1$）：将积分下限 $1$ 当作驻点。\n修正：变上限积分求导时，先把上限代入被积函数，再乘以上限函数的导数。求驻点后还要用原定义域筛选。",
+        "solution.commonErrorCauses.3": "选项 E（$\\sqrt{\\frac32}$）：颠倒分数或丢失系数。\n修正：变上限积分求导时，先把上限代入被积函数，再乘以上限函数的导数。求驻点后还要用原定义域筛选。",
+        "solution.commonErrorCauses.4": "选项 F（$\\sqrt2$）：颠倒分数或丢失系数。\n修正：变上限积分求导时，先把上限代入被积函数，再乘以上限函数的导数。求驻点后还要用原定义域筛选。",
+        "content.title": "对于 \\(x>0\\)，定义",
+        "content.blocks.0.text": "对于 \\(x>0\\)，定义",
+        "content.blocks.2.text": "当 \\(x\\) 为何值时，\\(F\\) 具有驻点？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The upper integration limit is $x^2$, so the fundamental theorem of calculus and the chain rule are both required.\n- The domain is restricted to $x>0$.\n\nSolution steps:\n1. By the fundamental theorem of calculus, $F'(x)=(3x^4-2x^2)\\cdot2x=2x^3(3x^2-2)$. Key check: After substituting $t=x^2$ into the integrand, include the derivative $2x$ of the upper limit $x^2$.\n2. Therefore, stationary points satisfy $2x^3(3x^2-2)=0$.\n3. Since $x>0$, exclude $x=0$ and obtain $x=\\sqrt{\\frac23}$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $\\sqrt{\\frac23}$, which matches option B.\n\nChecking the options:\n- A ($\\frac13$): omits the square root or solves $3x^2=2$ incorrectly.\n- B ($\\sqrt{\\frac23}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C ($\\frac23$): omits the square root or solves $3x^2=2$ incorrectly.\n- D ($1$): treats the lower integration limit $1$ as a stationary point.\n- E ($\\sqrt{\\frac32}$): inverts the fraction or loses a coefficient.\n- F ($\\sqrt2$): inverts the fraction or loses a coefficient.\n\nConclusion:\nTherefore the answer is B ($\\sqrt{\\frac23}$).",
+        "solution.commonErrorCauses.0": "Option A ($\\frac13$): omits the square root or solves $3x^2=2$ incorrectly.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.1": "Option C ($\\frac23$): omits the square root or solves $3x^2=2$ incorrectly.\nCorrection: First list the domain, endpoints and feasibility conditions; substitute each candidate into the original question to exclude extraneous or out-of-range values.",
+        "solution.commonErrorCauses.2": "Option D ($1$): treats the lower integration limit $1$ as a stationary point.\nCorrection: When differentiating an integral with a variable upper limit, substitute the upper limit into the integrand, then multiply by the derivative of the upper-limit function. Check stationary points against the original domain.",
+        "solution.commonErrorCauses.3": "Option E ($\\sqrt{\\frac32}$): inverts the fraction or loses a coefficient.\nCorrection: When differentiating an integral with a variable upper limit, substitute the upper limit into the integrand, then multiply by the derivative of the upper-limit function. Check stationary points against the original domain.",
+        "solution.commonErrorCauses.4": "Option F ($\\sqrt2$): inverts the fraction or loses a coefficient.\nCorrection: When differentiating an integral with a variable upper limit, substitute the upper limit into the integrand, then multiply by the derivative of the upper-limit function. Check stationary points against the original domain.",
+        "solution.examFocus": "Integrals with a variable upper limit, the chain rule and stationary points.",
+        "solution.reviewGuidance": "When differentiating an integral with a variable upper limit, substitute the upper limit into the integrand, then multiply by the derivative of the upper-limit function. Check stationary points against the original domain."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-0F833598F757",
+      "sourceHash": "8ddf573edd99c4f82ee1c6546e248bad94c22aaa9b7164346575adc229cf53a4",
+      "cn": {
+        "solution.examFocus": "递推数列、结构识别与连乘消去",
+        "solution.reviewGuidance": "递推中出现 $1+1/u_n$ 时，可以尝试把项写成相邻数列项的比。若形成 $a_{n+1}/a_n$，连乘通常会大幅消去，真正需要关注的是起止索引。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 递推关系为 $u_{n+1}=1+\\dfrac1{u_n}$，要求前十项的乘积。\n- 前几项为 $1,2,\\dfrac32,\\dfrac53,\\ldots$。\n\n解题步骤:\n1. 设斐波那契数列满足 $F_1=F_2=1$。由初始几项可以猜测，并用归纳法确认，$u_n=\\dfrac{F_{n+1}}{F_n}$。关键检查：递推式为分式时，先尝试相邻项是否能组成可逐项消去的比。\n2. 因此，$u_1u_2\\cdots u_{10}=\\dfrac{F_2}{F_1}\\dfrac{F_3}{F_2}\\cdots\\dfrac{F_{11}}{F_{10}}=F_{11}$。\n3. 由于 $F_{11}=89$，乘积为 $89$。\n4. 将结果代回题设的项或级数关系，验证相邻项的差或比。\n\n选项核对:\n- A（$34$）：是索引偏移后得到的邻近斐波那契数。\n- B（$55$）：是索引偏移后得到的邻近斐波那契数。\n- C（$144$）：是索引偏移后得到的邻近斐波那契数。\n- D（$90$）：将首项加到了正确乘积上。\n- E（$89$）：正确，与独立推导的结果一致，并满足全部题设条件。\n\n结论:\n因此答案为 E（$89$）。",
+        "solution.commonErrorCauses.0": "选项 A（$34$）：是索引偏移后得到的邻近斐波那契数。\n修正：递推中出现 $1+1/u_n$ 时，可以尝试把项写成相邻数列项的比。若形成 $a_{n+1}/a_n$，连乘通常会大幅消去，真正需要关注的是起止索引。",
+        "solution.commonErrorCauses.1": "选项 B（$55$）：是索引偏移后得到的邻近斐波那契数。\n修正：递推中出现 $1+1/u_n$ 时，可以尝试把项写成相邻数列项的比。若形成 $a_{n+1}/a_n$，连乘通常会大幅消去，真正需要关注的是起止索引。",
+        "solution.commonErrorCauses.2": "选项 C（$144$）：是索引偏移后得到的邻近斐波那契数。\n修正：递推中出现 $1+1/u_n$ 时，可以尝试把项写成相邻数列项的比。若形成 $a_{n+1}/a_n$，连乘通常会大幅消去，真正需要关注的是起止索引。",
+        "solution.commonErrorCauses.3": "选项 D（$90$）：将首项加到了正确乘积上。\n修正：递推中出现 $1+1/u_n$ 时，可以尝试把项写成相邻数列项的比。若形成 $a_{n+1}/a_n$，连乘通常会大幅消去，真正需要关注的是起止索引。",
+        "content.title": "数列由 \\(u_1=1\\) 和 \\(u_{n+1}=1+\\dfrac1{u_n}\\) 定义，其中 \\(n\\ge1\\)。",
+        "content.blocks.0.text": "数列由 \\(u_1=1\\) 和 \\(u_{n+1}=1+\\dfrac1{u_n}\\) 定义，其中 \\(n\\ge1\\)。",
+        "content.blocks.1.text": "\\(u_1u_2\\cdots u_{10}\\) 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The recurrence is $u_{n+1}=1+\\dfrac1{u_n}$, and the product of the first ten terms is required.\n- The first terms are $1,2,\\dfrac32,\\dfrac53,\\ldots$.\n\nSolution steps:\n1. Let the Fibonacci sequence satisfy $F_1=F_2=1$. The initial terms suggest, and induction confirms, that $u_n=\\dfrac{F_{n+1}}{F_n}$. Key check: When the recurrence is fractional, first test whether adjacent terms form a telescoping ratio.\n2. Therefore, $u_1u_2\\cdots u_{10}=\\dfrac{F_2}{F_1}\\dfrac{F_3}{F_2}\\cdots\\dfrac{F_{11}}{F_{10}}=F_{11}$.\n3. Since $F_{11}=89$, the product is $89$.\n4. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio\n\nChecking the options:\n- A ($34$): is a nearby Fibonacci number produced by an index shift.\n- B ($55$): is a nearby Fibonacci number produced by an index shift.\n- C ($144$): is a nearby Fibonacci number produced by an index shift.\n- D ($90$): adds the initial term to the correct product.\n- E ($89$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion:\nTherefore the answer is E ($89$).",
+        "solution.commonErrorCauses.0": "Option A ($34$): is a nearby Fibonacci number produced by an index shift.\nCorrection: When a recurrence contains $1+1/u_n$, try expressing each term as a ratio of adjacent terms in another sequence. A form $a_{n+1}/a_n$ often cancels extensively in a product; the starting and ending indices are what matter.",
+        "solution.commonErrorCauses.1": "Option B ($55$): is a nearby Fibonacci number produced by an index shift.\nCorrection: When a recurrence contains $1+1/u_n$, try expressing each term as a ratio of adjacent terms in another sequence. A form $a_{n+1}/a_n$ often cancels extensively in a product; the starting and ending indices are what matter.",
+        "solution.commonErrorCauses.2": "Option C ($144$): is a nearby Fibonacci number produced by an index shift.\nCorrection: When a recurrence contains $1+1/u_n$, try expressing each term as a ratio of adjacent terms in another sequence. A form $a_{n+1}/a_n$ often cancels extensively in a product; the starting and ending indices are what matter.",
+        "solution.commonErrorCauses.3": "Option D ($90$): adds the initial term to the correct product.\nCorrection: When a recurrence contains $1+1/u_n$, try expressing each term as a ratio of adjacent terms in another sequence. A form $a_{n+1}/a_n$ often cancels extensively in a product; the starting and ending indices are what matter.",
+        "solution.examFocus": "Recurrence relations, recognising structure and telescoping products.",
+        "solution.reviewGuidance": "When a recurrence contains $1+1/u_n$, try expressing each term as a ratio of adjacent terms in another sequence. A form $a_{n+1}/a_n$ often cancels extensively in a product; the starting and ending indices are what matter."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-17A9822AC6CD-V2",
+      "sourceHash": "1d18e58d658dc3b2d9d7d681f6bb4b44b8ca94c23721a8245043c27e4936881c",
+      "cn": {
+        "solution.examFocus": "含指标仿射递推、平移齐次化、等差和与有限等比和",
+        "solution.reviewGuidance": "先用给定项恢复参数；随后寻找一次式平移 $n+c$ 使递推齐次化，再把通项分解成等差部分与有限等比修正项分别求和。",
+        "solution.correctSolution": "已知条件:\n- 一个仿射递推式中同时含有未知正参数和指标 $n$；先由给定的一项确定参数，再求有限和。\n\n解题步骤:\n1. 计算 $u_2=(a+1)/2$、$u_3=(3a+5)/4$ 和 $u_4=(7a+17)/8$。\n2. 由于 $u_4=59/8$，有 $7a+17=59$，所以 $a=6$。\n3. 令 $v_n=u_n-(n+4)$。递推式变为 $v_{n+1}=v_n/2$，其中 $v_1=-5$。\n4. 因此，$u_n=n+4-5\\cdot2^{-(n-1)}$。\n5. 所以 $S_8=\\sum_{n=1}^8(n+4)-5\\sum_{n=1}^8 2^{-(n-1)}=68-10(1-2^{-8})=7429/128$。\n\n验证:\n- 通项公式给出 $u_1=0$ 和 $u_4=8-5/8=59/8$，并满足参数为 $a=6$ 时的递推关系。\n\n选项核对:\n- A：错误的平移 $u_n=n+3-4\\cdot2^{-(n-1)}$ 给出 $60-8(1-2^{-8})=1665/32$。\n- B：使用末端项 $2^{-7}$，而不是 $2^{-8}$，给出 $68-10(1-2^{-7})=3717/64$。\n- C：正确的等差部分与等比部分之和为 $68-10(1-2^{-8})=7429/128$。\n- D：将初始修正减半为 $5/2$，给出 $68-5(1-2^{-8})=16133/256$。\n- E：错误的平移 $u_n=n+5-6\\cdot2^{-(n-1)}$ 给出 $76-12(1-2^{-8})=4099/64$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "推算 $u_4$ 时把每一步新增的 $n$ 取错。",
+        "solution.commonErrorCauses.1": "平移只减去常数，未同时消去随 $n$ 变化的非齐次项。",
+        "solution.commonErrorCauses.2": "几何修正项从 $2^0$ 开始，却在求和时发生下标偏移。",
+        "content.title": "数列由 $u_1=0$ 和 $u_{n+1}=\\frac{u_n+a+n}{2}$ 定义，其中 $n\\ge1$，且 $a>0$。",
+        "content.blocks.0.text": "数列由 $u_1=0$ 和 $u_{n+1}=\\frac{u_n+a+n}{2}$ 定义，其中 $n\\ge1$，且 $a>0$。",
+        "content.blocks.1.text": "已知 $u_4=\\frac{59}{8}$，令 $S_n=\\sum_{k=1}^n u_k$。",
+        "content.blocks.2.text": "$S_8$ 的值是多少？"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- An affine recurrence contains both an unknown positive parameter and the index $n$; one term fixes the parameter before a finite sum is required.\n\nSolution steps:\n1. Compute $u_2=(a+1)/2$, $u_3=(3a+5)/4$ and $u_4=(7a+17)/8$.\n2. Since $u_4=59/8$, $7a+17=59$, so $a=6$.\n3. Set $v_n=u_n-(n+4)$. The recurrence becomes $v_{n+1}=v_n/2$, with $v_1=-5$.\n4. Hence $u_n=n+4-5\\cdot2^{-(n-1)}$.\n5. Therefore $S_8=\\sum_{n=1}^8(n+4)-5\\sum_{n=1}^8 2^{-(n-1)}=68-10(1-2^{-8})=7429/128$.\n\nVerification:\n- The closed form gives $u_1=0$ and $u_4=8-5/8=59/8$, and it reproduces the recurrence with $a=6$.\n\nChecking the options:\n- A: the wrong shift $u_n=n+3-4\\cdot2^{-(n-1)}$ gives $60-8(1-2^{-8})=1665/32$.\n- B: using the tail $2^{-7}$ instead of $2^{-8}$ gives $68-10(1-2^{-7})=3717/64$.\n- C: the correct arithmetic-plus-geometric sum is $68-10(1-2^{-8})=7429/128$.\n- D: halving the initial correction to $5/2$ gives $68-5(1-2^{-8})=16133/256$.\n- E: the wrong shift $u_n=n+5-6\\cdot2^{-(n-1)}$ gives $76-12(1-2^{-8})=4099/64$.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Affine recurrences involving the index, shifting to a homogeneous recurrence, arithmetic sums and finite geometric sums.",
+        "solution.reviewGuidance": "First recover the parameter from the given term, then seek a linear shift $n+c$ that makes the recurrence homogeneous. Split the general term into an arithmetic part and a finite geometric correction and sum them separately.",
+        "solution.commonErrorCauses.0": "When calculating $u_4$, using the wrong added value of $n$ at each step.",
+        "solution.commonErrorCauses.1": "Subtracting only a constant in the shift, without also removing the nonhomogeneous term that varies with $n$.",
+        "solution.commonErrorCauses.2": "Starting the geometric correction at $2^0$ but shifting the index incorrectly when summing."
+      }
+    },
+    {
+      "code": "ESAT-M2-AI-V3-26AC42FBAE0B",
+      "sourceHash": "a0932e9ca5e3a01e11a4fcab23f63546e041afc99c5bf4305063bd554ceb045a",
+      "cn": {
+        "solution.examFocus": "参数二次方程、判别式与整数筛选",
+        "solution.reviewGuidance": "含整数参数的交点题，先用判别式得到连续范围，再把给定整数逐一映射到范围。不要直接在原方程中盲目代入全部参数。",
+        "solution.correctSolution": "题目解析\n已知条件:\n- 交点方程为 $x^2-(2k+4)x+(k+5)=0$。\n- $k$ 是给定闭区间内的整数。\n\n解题步骤:\n1. 判别式为 $\\Delta=(2k+4)^2-4(k+5)=4(k^2+3k-1)$。关键检查：先解连续参数不等式，再列举有限个整数值，以免遗漏边界情况。\n2. 因此，条件 $k^2+3k-1>0$ 的临界根为 $\\frac{-3\\pm\\sqrt{13}}2$。\n3. 再结合 $-5\\le k\\le5$，得到 $k=-5,-4,1,2,3,4,5$，共 $7$ 个值。\n4. 对照每个选项检查推得的截距、符号和变换；只有选项 E 具有所有要求的特征。\n\n选项核对:\n- A（$5$）：只计数判别式不等式一侧的整数。\n- B（$6$）：漏掉一个可取的负整数或正整数。\n- C（$8$）：错误地计入 $k=0$。\n- D（$9$）：计入两个靠近边界但判别式不为正的整数。\n- E（$7$）：正确，与独立推导的结果一致，并满足全部题设条件。\n\n结论:\n因此答案为 E（$7$）。",
+        "solution.commonErrorCauses.0": "选项 A（$5$）：只计数判别式不等式一侧的整数。\n修正：含整数参数的交点题，先用判别式得到连续范围，再把给定整数逐一映射到范围。不要直接在原方程中盲目代入全部参数。",
+        "solution.commonErrorCauses.1": "选项 B（$6$）：漏掉一个可取的负整数或正整数。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.2": "选项 C（$8$）：错误地计入 $k=0$。\n修正：含整数参数的交点题，先用判别式得到连续范围，再把给定整数逐一映射到范围。不要直接在原方程中盲目代入全部参数。",
+        "solution.commonErrorCauses.3": "选项 D（$9$）：计入两个靠近边界但判别式不为正的整数。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "content.title": "对于整数 \\(k\\)，在 \\(-5\\le k\\le5\\) 的范围内，比较图像 \\(y=x^2-2kx+5\\) 与直线 \\(y=4x-k\\)。",
+        "content.blocks.0.text": "对于整数 \\(k\\)，在 \\(-5\\le k\\le5\\) 的范围内，比较图像 \\(y=x^2-2kx+5\\) 与直线 \\(y=4x-k\\)。",
+        "content.blocks.1.text": "有多少个 \\(k\\) 值使两个图像相交于两个不同的点？"
+      },
+      "en": {
+        "solution.correctSolution": "Question analysis\nGiven:\n- The intersection equation is $x^2-(2k+4)x+(k+5)=0$.\n- $k$ is an integer in the given closed interval.\n\nSolution steps:\n1. The discriminant is $\\Delta=(2k+4)^2-4(k+5)=4(k^2+3k-1)$. Key check: Solve the continuous parameter inequality first, then enumerate the finite integer values to avoid missing a boundary case.\n2. Therefore, the condition $k^2+3k-1>0$ has critical roots $\\frac{-3\\pm\\sqrt{13}}2$.\n3. Therefore, combining this with $-5\\le k\\le5$ gives $k=-5,-4,1,2,3,4,5$, a total of $7$ values.\n4. Check the derived intercepts, signs and transformation against each option; only option E has every required feature.\n\nChecking the options:\n- A ($5$): counts integers from only one side of the discriminant inequality.\n- B ($6$): omits one admissible negative or positive integer.\n- C ($8$): incorrectly includes $k=0$.\n- D ($9$): includes two integers near the boundary where the discriminant is not positive.\n- E ($7$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion:\nTherefore the answer is E ($7$).",
+        "solution.commonErrorCauses.0": "Option A ($5$): counts integers from only one side of the discriminant inequality.\nCorrection: For intersection problems with an integer parameter, use the discriminant to find a continuous range first, then check each given integer against that range. Do not blindly substitute every parameter value into the original equation.",
+        "solution.commonErrorCauses.1": "Option B ($6$): omits one admissible negative or positive integer.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.2": "Option C ($8$): incorrectly includes $k=0$.\nCorrection: For intersection problems with an integer parameter, use the discriminant to find a continuous range first, then check each given integer against that range. Do not blindly substitute every parameter value into the original equation.",
+        "solution.commonErrorCauses.3": "Option D ($9$): includes two integers near the boundary where the discriminant is not positive.\nCorrection: First fix the positive direction or sign convention, write each signed relation, then check the result against the directions in the diagram.",
+        "solution.examFocus": "Quadratic equations with parameters, discriminants and filtering integer values.",
+        "solution.reviewGuidance": "For intersection problems with an integer parameter, use the discriminant to find a continuous range first, then check each given integer against that range. Do not blindly substitute every parameter value into the original equation."
+      }
+    }
+  ]
+}

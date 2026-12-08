@@ -1,5 +1,6 @@
 // 统一题目文档与存储映射：内容、判分解析和管理来源分别只有一个权威入口。
 import { questionJsonArray } from './questionMeta.js'
+import { questionContent, questionSolution, validateQuestionLocalization, type QuestionLanguage } from './questionLocalization.js'
 
 export type QuestionDocument = {
   id?: string
@@ -37,8 +38,8 @@ export function getQuestionAnswer(row: { solution: unknown }): string[] {
 }
 
 // 学习分析的命名仅在固定旧题卡 DTO 边界转换，物理存储始终使用 solution。
-export function solutionToLearningAnalysis(raw: unknown): Record<string, any> {
-  const { answer: _answer, correctSolution, examFocus, commonErrorCauses, reviewGuidance, ...extra } = questionObject(raw, 'solution')
+export function solutionToLearningAnalysis(raw: unknown, language: QuestionLanguage = 'cn'): Record<string, any> {
+  const { correctSolution, examFocus, commonErrorCauses, reviewGuidance, ...extra } = questionSolution(raw, language)
   return {
     ...extra,
     ...(correctSolution !== undefined ? { correct_solution: correctSolution } : {}),
@@ -78,6 +79,11 @@ export function buildQuestionStorage(input: Record<string, any>) {
   }
   const meta: Record<string, any> = { ...(input.metaExtensions || {}), source }
   for (const key of ['is_ai_generated', 'origin', 'revision']) if (input[key] !== undefined) meta[key] = input[key]
+  if (input.localizedContent !== undefined || input.localizedSolution !== undefined) {
+    validateQuestionLocalization(input.localizedContent, input.localizedSolution)
+    if (JSON.stringify(input.localizedSolution.answer) !== JSON.stringify(solution.answer)) throw new Error('双语题目答案必须共用')
+    return { content: input.localizedContent, solution: input.localizedSolution, meta }
+  }
   return { content: { blocks, options: questionJsonArray(input.options, 'options'), images }, solution, meta }
 }
 
@@ -113,6 +119,7 @@ export function formatQuestionDocument(row: any): QuestionDocument {
 // 文档回到公共写入入口时只映射可编辑内容；ID、发布状态和时间不能由上传覆盖。
 export function canonicalQuestionToInput(document: QuestionDocument): Record<string, any> {
   const c = questionObject(document.content, 'content')
+  const display = questionContent(c)
   const m = questionObject(document.meta, 'meta')
   const source = questionObject(m.source ?? {}, 'meta.source')
   const { paperId: _paperId, number, moduleCode, moduleOrder, moduleQuestionNumber,
@@ -121,8 +128,12 @@ export function canonicalQuestionToInput(document: QuestionDocument): Record<str
     updatedAt: _updated, publishedAt: _published, archivedAt: _archived, source: _source, ...extensions } = m
   return {
     code: source.questionCode ?? document.code, sourceQuestionCode: source.questionCode ?? null,
-    examType: c.examType, title: c.title, content_blocks: c.blocks, options: c.options, images: c.images,
+    examType: c.examType, title: c.title ?? display.title, content_blocks: display.blocks, options: display.options, images: display.images,
     answer: getQuestionAnswer(document), learning_analysis: solutionToLearningAnalysis(document.solution),
+    ...(c.cn || c.en ? {
+      localizedContent: Object.fromEntries(['cn', 'en', 'original'].filter(key => c[key] !== undefined).map(key => [key, c[key]])),
+      localizedSolution: document.solution,
+    } : {}),
     question_type: c.questionType, difficulty: c.difficulty, qualityTier: c.qualityTier,
     subject: c.subject, subject_code: c.subjectCode, topic: c.topic, topic_code: c.topicCode,
     knowledge_points: c.knowledgePoints, number, module_code: moduleCode,

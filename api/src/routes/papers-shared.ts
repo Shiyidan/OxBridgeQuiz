@@ -130,7 +130,7 @@ export function parsePositiveInt(value: unknown, fallback: number, max?: number)
 }
 
 // 学生作答数据不得提前下发正确答案或题目解析，完整结构仅供管理员预览和交卷后报告使用。
-export function formatQuestionForAttempt(row: any) {
+export function formatQuestionForAttempt(row: any): Record<string, any> {
   const question = formatQuestionRow({
     ...row,
     solution: { answer: [] },
@@ -199,6 +199,10 @@ export function formatQuestionForAttempt(row: any) {
       }))
     : []
   return {
+    ...(row.content?.cn ? { localizations: Object.fromEntries(['cn', 'en'].map(key => {
+      const safe = formatQuestionForAttempt({ ...row, title: row.content[key].title, content: row.content[key] })
+      return [key, { title: safe.title, content_blocks: safe.content_blocks, options: safe.options, images: safe.images }]
+    })) } : {}),
     id: question.id,
     uniqueCode: question.uniqueCode,
     code: question.code,

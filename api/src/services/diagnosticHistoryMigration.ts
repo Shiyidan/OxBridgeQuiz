@@ -38,7 +38,8 @@ export function historyMigrationHash(value: unknown): string {
 // 同源同题可采用新版解析与分类；题干、选项、图片及正确答案必须一致，段落 inline 仅影响排版。
 function questionFingerprint(row: Row): string {
   const document = formatQuestionDocument(row)
-  const content = { ...row.content, blocks: row.content.blocks.map((block: Row) => {
+  const originalContent = row.content.original ?? row.content
+  const content = { ...originalContent, blocks: originalContent.blocks.map((block: Row) => {
     if (block.type !== 'paragraph') return block
     const { inline: _inline, ...semanticContent } = block
     return semanticContent

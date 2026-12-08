@@ -1,0 +1,2922 @@
+{
+  "paperId": "1791979298450529158",
+  "sourceHash": "d95cb368ed8cf7b10a04414f26bd6776948ac31c0d775fb3f1c17edd6c9659a9",
+  "review": {
+    "status": "verified",
+    "notes": [
+      "逐题核对40题题干、选项、图示文案、考点、解题步骤、复习建议及易错原因；统一术语、保留选项标签与全部数学表达式。",
+      "第1题：考查等半径两圆公共弦的代数消元与几何性质之间的对应：相减所得一次式不仅要化简正确，还应通过中点和垂直关系复核。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第2题：考查“导数确定积分限”与“对称区间奇偶性化简”的串联，关键不是机械展开原函数，而是识别只有常数项保留。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第3题：考查两个不同类型数列共享条件时的建模、消元及根的可行性筛选；必须把“convergent”作为数学约束，而非背景描述。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第4题：考查指数代换后定义域受限的二次函数最值：既要正确识别 \\(2^{x+3}=8\\cdot2^x\\)，也要确认顶点 \\(u=4\\) 位于 \\(u>0\\) 的可行域。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第5题：考查对二元分段函数规则的逐次调用：每次必须先判断乘积是否为 3 的倍数，尤其 \\(f(24)\\) 还需要继续求出 \\(f(8)\\)。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第6题：考查三角恒等式、代数因式分解与复合函数值域的连续衔接；约分前必须证明被约因子在 \\(\\cos x\\) 的可行范围内不为零。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第7题：考查由乘积符号判断函数正负、将绝对值积分改写成分段积分，以及理解 \\(f(|x|)\\) 是右半图像向左反射。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第8题：考查把“恰有一个交点”翻译成重复根条件，并通过两个判别式方程消元；常数项在移项时的符号是主要难点。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第9题：考查绝对值方程的分象限解释和几何量辨识；必须区分轴截距、边长、对角线与面积，不能把长度型结果直接作为答案。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第10题：考查梯形法的节点、步长和权重，以及对数线性组合的精确化简；最常见失分来自把外部 \\(h/2\\) 写成 \\(h\\) 或漏乘。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第11题：考查分数指数求导、导数因式分解和符号区间；最终还要把递减区间长度转化为整个单位区间的比例。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第12题：考查把四次式视为关于 \\(x^2\\) 的平方结构，并将得到的 \\(p^2\\) 正确传递到二次函数最值。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第13题：考查定积分可加性和双层求和的计数含义；关键是识别每个累积积分都是一个三角数。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第14题：考查用图像和值域计数超越方程的解；需要识别相切也只贡献一个不同的横坐标。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第15题：考查有限和与积分交换、周期三角波的平均值及横向缩放；遗漏图像“对所有 \\(x\\) 继续延拓”的条件会使结论失去依据。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第16题：考查二项式展开中升幂、降幂的位置对应和相邻项系数比；先由幂次确定 \\(n\\) 可显著简化计算。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第17题：考查径向方程转化、三角方程在有限范围内的完整列解，以及由平方半径判断同心圆数量和间距。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第18题：考查抛物线配方、绕非原点旋转和顶点式；用相对旋转中心的向量可避免复杂坐标公式。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第19题：考查嵌套指数—三角方程的分层求解和有序解计数；必须区分内层正弦角与最终变量 \\(\\theta\\)。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第20题：考查对数运算、圆的配方和定义域筛选；代数化简得到整圆后必须回到原对数条件确定真实弧段。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第21题：考查根式与负整数幂的统一表示、幂函数积分系数的准确处理，以及定积分中上限值减下限值的边界计算。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第22题：考查从正方形对角线性质提取垂直和平分条件，并把中点、斜率负倒数及直线方程串成完整推理链。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第23题：考查把概率分数还原为整数人数比例，并用参数化方法区分“所有可行情形都成立”的必要条件与单个充分实例。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第24题：考查对蕴含命题反例结构的精确理解：反例不是结论失败即可，而必须同时满足前件并否定析取结论的两个分支。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第25题：考查逐行审查证明的能力，尤其是平方等式取主平方根时绝对值不可省略，以及“第一处错误”与后续矛盾的区别。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第26题：考查必要条件与充分条件的双向拆分、罗尔定理只能保证至少存在驻点，以及利用低次多项式构造反例的能力。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第27题：考查把图形面积平分转化为中心共线条件，并结合圆方程、正方形顶点和直线截距完成几何到代数的转换。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第28题：考查罗尔定理的准确方向，以及用反例区分定理给出的充分条件是否同时也是必要条件。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第29题：考查多项式连续性、奇次多项式端行为和介值定理，并要求用反例识别“存在驻点”不足以保证存在实根。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第30题：考查条件命题反例的双重要求、质数下标筛选、整除判断和“最小值”带来的顺序检验。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第31题：考查对证明方向、逆命题和循环论证的识别；关键不是检查出某一行算错，而是确认推导是否真正从题设前提到达所需结论。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第32题：考查函数值、导数与定积分三种大小关系之间哪些可以合法传递，并要求用最小反例否定错误的全称命题。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第33题：考查二维不等式区域、全称命题的反例方法，以及对不等式相乘、相减等非法操作的警觉。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第34题：考查换元后线性方程组的求解，以及把指数函数值域和对数定义域条件重新施加到形式解上。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第35题：考查圆与坐标轴相切的代数判据；最简路线是把坐标轴方程代入并使用重根条件，而不是依赖带符号的圆心坐标。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第36题：考查绝对值函数的分段表示、直线与分段二次曲线的交点上界，以及‘证明可取值’必须同时给出上界和可实现例子。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第37题：考查复合对数的化简、换元后的一次函数比较，以及把两条函数图像的交点值解释为分段不等式的阈值。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第38题：考查正弦值对应锐角与补角的双解、三角形内角和约束，以及在‘全等视为相同’条件下进行完整分类计数。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第39题：考查 \\(\\sqrt{u^2}=|u|\\) 的绝对值处理、三角函数象限符号和闭区间整数计数。；中英文逐句对照，选项身份、推导及公式已核对。",
+      "第40题：考查绝对值递推函数的分段规律、奇偶项模式及分段定积分；关键是把正负半轴分别递推。；中英文逐句对照，选项身份、推导及公式已核对。"
+    ]
+  },
+  "translations": {
+    "已知条件 / Given": {
+      "cn": "已知条件",
+      "en": "Given"
+    },
+    "方法 / Method": {
+      "cn": "方法",
+      "en": "Method"
+    },
+    "解题步骤 / Working": {
+      "cn": "解题步骤",
+      "en": "Working"
+    },
+    "复核 / Verification": {
+      "cn": "复核",
+      "en": "Verification"
+    },
+    "选项核对 / Option check": {
+      "cn": "选项核对",
+      "en": "Option check"
+    },
+    "结论 / Conclusion": {
+      "cn": "结论",
+      "en": "Conclusion"
+    },
+    "（来源：2025年回忆题）": {
+      "en": "(Source: recalled question from 2025.)"
+    },
+    "Which statements are correct?": {
+      "cn": "哪些陈述是正确的？"
+    },
+    "Consider the following statements.": {
+      "cn": "考虑以下陈述。"
+    },
+    "None": {
+      "cn": "均不正确"
+    },
+    "I only": {
+      "cn": "仅 I"
+    },
+    "II only": {
+      "cn": "仅 II"
+    },
+    "III only": {
+      "cn": "仅 III"
+    },
+    "I and II only": {
+      "cn": "仅 I 和 II"
+    },
+    "I and III only": {
+      "cn": "仅 I 和 III"
+    },
+    "II and III only": {
+      "cn": "仅 II 和 III"
+    },
+    "I, II and III": {
+      "cn": "I、II 和 III"
+    },
+    "因此答案为 A。": {
+      "en": "Therefore, the answer is A."
+    },
+    "因此答案为 B。": {
+      "en": "Therefore, the answer is B."
+    },
+    "因此答案为 C。": {
+      "en": "Therefore, the answer is C."
+    },
+    "因此答案为 D。": {
+      "en": "Therefore, the answer is D."
+    },
+    "因此答案为 E。": {
+      "en": "Therefore, the answer is E."
+    },
+    "因此答案为 F。": {
+      "en": "Therefore, the answer is F."
+    },
+    "因此答案为 G。": {
+      "en": "Therefore, the answer is G."
+    },
+    "因此答案为 H。": {
+      "en": "Therefore, the answer is H."
+    },
+    "已知条件：": {
+      "en": "Given:"
+    },
+    "解题步骤：": {
+      "en": "Working:"
+    },
+    "结论：": {
+      "en": "Conclusion:"
+    },
+    "Two circles have the same radius.": {
+      "cn": "两个圆的半径相同。"
+    },
+    "The centre of one circle is \\((-2,1)\\).": {
+      "cn": "一个圆的圆心为 \\((-2,1)\\)。"
+    },
+    "The centre of the other circle is \\((3,-2)\\).": {
+      "cn": "另一个圆的圆心为 \\((3,-2)\\)。"
+    },
+    "The circles intersect at two distinct points.": {
+      "cn": "两个圆相交于两个不同的点。"
+    },
+    "What is the equation of the straight line through the two points at which the circles intersect?": {
+      "cn": "经过这两个交点的直线的方程是什么？"
+    },
+    "考查等半径两圆公共弦的代数消元与几何性质之间的对应：相减所得一次式不仅要化简正确，还应通过中点和垂直关系复核。": {
+      "en": "Tests the link between algebraic elimination for the common chord of equal-radius circles and its geometry: simplify the resulting linear equation, then check the midpoint and perpendicularity."
+    },
+    "知识补强：复习两圆方程相减为何会给出根轴，以及等半径时根轴就是圆心连线的垂直平分线。": {
+      "en": "Knowledge review: understand why subtracting two circle equations gives their radical axis, which for equal radii is the perpendicular bisector of the line joining the centres."
+    },
+    "练习动作：另取两组等半径圆心，分别用方程相减法和中点斜率法求公共弦，并核对两式完全一致。": {
+      "en": "Practice: choose two further pairs of equal-radius circle centres, find the common chord by subtraction and by midpoint-gradient geometry, and check that the equations agree."
+    },
+    "自检动作：得到直线后必做两项检查：代入圆心中点，并确认直线法向量与圆心差向量平行。": {
+      "en": "Self-check: substitute the midpoint of the centres and verify that the normal vector of the line is parallel to the difference of the centre vectors."
+    },
+    "- 两圆圆心为 \\((-2,1)\\) 和 \\((3,-2)\\)，半径相同且有两个交点。": {
+      "en": "- The centres are \\((-2,1)\\) and \\((3,-2)\\); the circles have equal radii and two intersections."
+    },
+    "求解目标：": {
+      "en": "Target:"
+    },
+    "- 求连接两个交点的公共弦所在直线。": {
+      "en": "- Find the line containing the common chord through both intersections."
+    },
+    "解题思路：": {
+      "en": "Approach:"
+    },
+    "写两圆方程后相减，使二次项和未知半径同时消失。": {
+      "en": "Subtract the circle equations to eliminate both quadratic terms and the unknown radius."
+    },
+    "1. 写出 \\((x+2)^2+(y-1)^2=r^2\\) 与 \\((x-3)^2+(y+2)^2=r^2\\)。": {
+      "en": "1. Write \\((x+2)^2+(y-1)^2=r^2\\) and \\((x-3)^2+(y+2)^2=r^2\\)."
+    },
+    "2. 两式相减得 \\(10x-6y-8=0\\)。": {
+      "en": "2. Subtract to obtain \\(10x-6y-8=0\\)."
+    },
+    "3. 化简为 \\(5x-3y=4\\)，并以中点 \\((\\frac12,-\\frac12)\\) 代入复核。": {
+      "en": "3. Simplify to \\(5x-3y=4\\) and verify by substituting the midpoint \\((\\frac12,-\\frac12)\\)."
+    },
+    "选项核对：": {
+      "en": "Option check:"
+    },
+    "- 只有 F 同时具有正确法向量和常数项。": {
+      "en": "- Only F has both the correct normal vector and constant term."
+    },
+    "复核：": {
+      "en": "Verification:"
+    },
+    "- 法向量 \\((5,-3)\\) 与圆心连线平行，所以该线与圆心连线垂直。": {
+      "en": "- The normal vector \\((5,-3)\\) is parallel to the line joining the centres, so the required line is perpendicular to it."
+    },
+    "展开第二个圆方程时把 \\(4y\\) 的符号写错，导致公共弦斜率方向错误。": {
+      "en": "Making a sign error in \\(4y\\) when expanding the second circle equation, giving an incorrect common-chord gradient."
+    },
+    "两式相减时左右两边采用不同顺序，使一次项与常数项没有整体同时变号。": {
+      "en": "Subtracting the two sides in inconsistent orders so the linear and constant terms do not change sign together."
+    },
+    "只凭系数外形选答案，没有用圆心中点必须落在公共弦上的条件检验常数。": {
+      "en": "Choosing by coefficient appearance alone without checking that the midpoint of the centres lies on the common chord."
+    },
+    "The curve \\(y=x^3-6x+3\\) has turning points at \\(x=\\alpha\\) and \\(x=\\beta\\), where \\(\\beta>\\alpha\\).": {
+      "cn": "曲线 \\(y=x^3-6x+3\\) 在 \\(x=\\alpha\\) 和 \\(x=\\beta\\) 处有极值点，其中 \\(\\beta>\\alpha\\)。"
+    },
+    "Find": {
+      "cn": "求"
+    },
+    "考查“导数确定积分限”与“对称区间奇偶性化简”的串联，关键不是机械展开原函数，而是识别只有常数项保留。": {
+      "en": "Tests the combination of using derivatives to find integration limits and parity to simplify an integral over a symmetric interval; the key is recognising that only the constant term remains."
+    },
+    "知识补强：复习转折点的导数条件，以及奇函数、偶函数在对称区间上的定积分性质。": {
+      "en": "Knowledge review: revise the derivative condition at a turning point and the definite-integral properties of odd and even functions on symmetric intervals.",
+      "cn": "知识补强：复习极值点的导数条件，以及奇函数、偶函数在对称区间上的定积分性质。"
+    },
+    "练习动作：对三道“奇函数加常数”的对称区间积分题，先不用原函数计算，再用原函数逐项验证。": {
+      "en": "Practice: solve three symmetric-interval integrals of an odd function plus a constant without first finding an antiderivative, then verify term by term using one."
+    },
+    "自检动作：写出积分区间长度并单独计算常数项；若最终没有这一项的贡献，就回查奇偶性判断。": {
+      "en": "Self-check: write the interval length and calculate the constant contribution separately; if it is absent from the result, revisit the parity argument."
+    },
+    "- 转折点满足 \\(3x^2-6=0\\)，且 \\(\\beta>\\alpha\\)。": {
+      "en": "- The turning points satisfy \\(3x^2-6=0\\), with \\(\\beta>\\alpha\\).",
+      "cn": "- 极值点满足 \\(3x^2-6=0\\)，且 \\(\\beta>\\alpha\\)。"
+    },
+    "- 计算 \\(\\int_{\\alpha}^{\\beta}(x^3-6x+3)\\,dx\\)。": {
+      "en": "- Evaluate \\(\\int_{\\alpha}^{\\beta}(x^3-6x+3)\\,dx\\)."
+    },
+    "先求上下限，再按奇偶性拆分积分。": {
+      "en": "Find the limits first, then split the integral by parity."
+    },
+    "1. 求得 \\(\\alpha=-\\sqrt2\\)、\\(\\beta=\\sqrt2\\)。": {
+      "en": "1. Obtain \\(\\alpha=-\\sqrt2\\) and \\(\\beta=\\sqrt2\\)."
+    },
+    "2. \\(x^3-6x\\) 在对称区间上的积分为 0。": {
+      "en": "2. The integral of \\(x^3-6x\\) over the symmetric interval is 0."
+    },
+    "3. 常数项给出 \\(3\\times2\\sqrt2=6\\sqrt2\\)。": {
+      "en": "3. The constant term contributes \\(3\\times2\\sqrt2=6\\sqrt2\\)."
+    },
+    "- 精确值 \\(6\\sqrt2\\) 仅对应 F。": {
+      "en": "- The exact value \\(6\\sqrt2\\) matches only F."
+    },
+    "- 直接代入原函数 \\(\\frac14x^4-3x^2+3x\\)，偶次项在两端相减为零。": {
+      "en": "- Substitute directly into the antiderivative \\(\\frac14x^4-3x^2+3x\\); the equal even-power terms cancel between the endpoints."
+    },
+    "解 \\(x^2=2\\) 时漏掉负根，导致积分区间或长度错误。": {
+      "en": "Losing the negative root when solving \\(x^2=2\\), changing the interval or its length."
+    },
+    "看到对称区间便把整个被积函数判成奇函数，忽略常数 3。": {
+      "en": "Treating the whole integrand as odd merely because the interval is symmetric and ignoring the constant 3."
+    },
+    "原函数在上下限代入后把同值偶次项相加，而不是执行上限减下限。": {
+      "en": "Adding equal even-power terms at the endpoints instead of subtracting the lower-limit value from the upper-limit value."
+    },
+    "An arithmetic progression and a convergent geometric progression each have first term \\(\\frac12\\).": {
+      "cn": "一个等差数列和一个收敛的等比数列，其首项均为 \\(\\frac12\\)。"
+    },
+    "The sum of the second terms of the two progressions is \\(\\frac12\\).": {
+      "cn": "这两个数列的第二项之和为 \\(\\frac12\\)。"
+    },
+    "The sum of the third terms of the two progressions is \\(\\frac18\\).": {
+      "cn": "这两个数列的第三项之和为 \\(\\frac18\\)。"
+    },
+    "What is the sum to infinity of the geometric progression?": {
+      "cn": "该等比数列的无穷项和是多少？"
+    },
+    "考查两个不同类型数列共享条件时的建模、消元及根的可行性筛选；必须把“convergent”作为数学约束，而非背景描述。": {
+      "en": "Tests modelling, elimination and selecting feasible roots when two types of progression share conditions; convergence is a mathematical constraint, not background information.",
+      "cn": "考查两个不同类型数列共享条件时的建模、消元及根的可行性筛选；必须把“收敛”作为数学约束，而非背景描述。"
+    },
+    "知识补强：复习等差、等比数列第 \\(n\\) 项表达式以及无穷等比级数公式的收敛前提。": {
+      "en": "Knowledge review: revise term \\(n\\) of arithmetic and geometric progressions and the convergence condition for the infinite geometric sum."
+    },
+    "练习动作：用“列第二项方程—列第三项方程—消去公差—筛公比”的固定顺序重做两组变式数据。": {
+      "en": "Practice: repeat two variants using the order: second-term equation, third-term equation, eliminate the common difference, then select the valid common ratio."
+    },
+    "自检动作：把最终的 \\(d\\) 与 \\(r\\) 代回第二、三项之和，并检查等比项是否趋于零。": {
+      "en": "Self-check: substitute the final \\(d\\) and \\(r\\) into both term-sum conditions and check that the geometric terms tend to zero."
+    },
+    "- 两数列首项均为 \\(\\frac12\\)，第二项和与第三项和分别已知。": {
+      "en": "- Both progressions have first term \\(\\frac12\\), and the sums of their second and third terms are given."
+    },
+    "- 求等比数列的无穷和。": {
+      "en": "- Find the sum to infinity of the geometric progression."
+    },
+    "设公差为 \\(d\\)、公比为 \\(r\\)，消去 \\(d\\) 后筛选收敛根。": {
+      "en": "Let the common difference be \\(d\\) and common ratio \\(r\\); eliminate \\(d\\), then select the convergent root."
+    },
+    "1. 第二项条件给出 \\(d=-\\frac12r\\)。": {
+      "en": "1. The second-term condition gives \\(d=-\\frac12r\\)."
+    },
+    "2. 第三项条件化为 \\(4r^2-8r+3=0\\)，根为 \\(\\frac12,\\frac32\\)。": {
+      "en": "2. The third-term condition reduces to \\(4r^2-8r+3=0\\), with roots \\(\\frac12,\\frac32\\)."
+    },
+    "3. 由 \\(|r|<1\\) 取 \\(r=\\frac12\\)，无穷和为 1。": {
+      "en": "3. Use \\(|r|<1\\) to choose \\(r=\\frac12\\); the sum to infinity is 1."
+    },
+    "- 数值 1 对应 G。": {
+      "en": "- The value 1 corresponds to G."
+    },
+    "- 取 \\(d=-\\frac14\\) 后，第二项和为 \\(\\frac12\\)，第三项和为 \\(\\frac18\\)。": {
+      "en": "- Taking \\(d=-\\frac14\\), the second-term sum is \\(\\frac12\\) and the third-term sum is \\(\\frac18\\)."
+    },
+    "把等比数列第三项写成 \\(ar\\) 而不是 \\(ar^2\\)，导致消元方程错误。": {
+      "en": "Writing the third geometric term as \\(ar\\) instead of \\(ar^2\\), producing the wrong elimination equation."
+    },
+    "求出两个公比后没有应用 \\(|r|<1\\)，错误保留发散根 \\(\\frac32\\)。": {
+      "en": "Finding two common ratios without applying \\(|r|<1\\) and incorrectly retaining the divergent root \\(\\frac32\\)."
+    },
+    "把首项 \\(\\frac12\\)、公比 \\(\\frac12\\) 或无穷和公式的分母彼此混淆。": {
+      "en": "Confusing the first term \\(\\frac12\\), ratio \\(\\frac12\\) and denominator of the infinite-sum formula."
+    },
+    "Find the minimum value of the function": {
+      "cn": "求以下函数的最小值："
+    },
+    "考查指数代换后定义域受限的二次函数最值：既要正确识别 \\(2^{x+3}=8\\cdot2^x\\)，也要确认顶点 \\(u=4\\) 位于 \\(u>0\\) 的可行域。": {
+      "en": "Tests quadratic optimisation on a restricted domain after exponential substitution: identify \\(2^{x+3}=8\\cdot2^x\\) correctly and check that the vertex \\(u=4\\) lies in the feasible domain \\(u>0\\)."
+    },
+    "知识补强：复习同底数幂的乘法规则，以及代换后变量定义域如何影响二次函数顶点。": {
+      "en": "Knowledge review: revise multiplication of powers with a common base and the effect of a substituted variable's domain on a quadratic vertex."
+    },
+    "练习动作：分别处理顶点位于正半轴、零点和负半轴的三道 \\(a^{2x}+ba^x+c\\) 最值题。": {
+      "en": "Practice: solve three \\(a^{2x}+ba^x+c\\) optimisation problems with the vertex on the positive axis, at zero and on the negative axis."
+    },
+    "自检动作：配方后先写出代换变量范围，再把候选顶点还原成原变量并实际代入原式。": {
+      "en": "Self-check: after completing the square, state the substituted variable's range, recover the original variable for the proposed vertex, and substitute into the original expression."
+    },
+    "- 待求最值的函数为 \\(2^{2x}-2^{x+3}+4\\)。": {
+      "en": "- The function to optimise is \\(2^{2x}-2^{x+3}+4\\)."
+    },
+    "- 求其全局最小值。": {
+      "en": "- Find its global minimum."
+    },
+    "令 \\(u=2^x\\)，将指数函数转化为正变量上的二次式。": {
+      "en": "Set \\(u=2^x\\), converting the exponential expression to a quadratic in a positive variable."
+    },
+    "1. 原式变为 \\(u^2-8u+4\\)。": {
+      "en": "1. The expression becomes \\(u^2-8u+4\\)."
+    },
+    "2. 配方为 \\((u-4)^2-12\\)。": {
+      "en": "2. Complete the square to obtain \\((u-4)^2-12\\)."
+    },
+    "3. \\(u=4\\) 对应 \\(x=2\\)，故最小值 −12 可取得。": {
+      "en": "3. The value \\(u=4\\) corresponds to \\(x=2\\), so the minimum −12 is attained."
+    },
+    "- −12 对应 B。": {
+      "en": "- The value −12 corresponds to B."
+    },
+    "- 代入 \\(x=2\\) 得 \\(16-32+4=-12\\)。": {
+      "en": "- Substituting \\(x=2\\) gives \\(16-32+4=-12\\)."
+    },
+    "把 \\(2^{x+3}\\) 错拆为 \\(2^x+2^3\\) 或 \\(2^x+3\\)，无法形成正确二次式。": {
+      "en": "Splitting \\(2^{x+3}\\) incorrectly as \\(2^x+2^3\\) or \\(2^x+3\\), preventing the correct quadratic form."
+    },
+    "完成平方时只写出平方项，漏掉常数平移 −12。": {
+      "en": "Writing only the square term and omitting the constant shift −12."
+    },
+    "求得二次式顶点后不检查 \\(u=2^x>0\\) 以及顶点能否对应实数 \\(x\\)。": {
+      "en": "Finding the quadratic vertex without checking \\(u=2^x>0\\) or whether it corresponds to a real \\(x\\)."
+    },
+    "The function \\(f\\) is such that": {
+      "cn": "函数 \\(f\\) 满足"
+    },
+    "for all positive integers \\(m\\) and \\(n\\).": {
+      "cn": "这对所有正整数 \\(m\\) 和 \\(n\\) 成立。"
+    },
+    "Given that \\(f(9)+f(16)-f(24)=0\\), what is the value of \\(f(3)\\)?": {
+      "cn": "已知 \\(f(9)+f(16)-f(24)=0\\)，\\(f(3)\\) 的值是多少？"
+    },
+    "考查对二元分段函数规则的逐次调用：每次必须先判断乘积是否为 3 的倍数，尤其 \\(f(24)\\) 还需要继续求出 \\(f(8)\\)。": {
+      "en": "Tests repeated use of a two-variable piecewise rule: decide at every step whether the product is a multiple of 3; in particular, \\(f(24)\\) requires further evaluation of \\(f(8)\\)."
+    },
+    "知识补强：复习分段定义的判定对象，明确本题判断的是乘积 \\(mn\\)，并梳理复合调用函数规则的顺序。": {
+      "en": "Knowledge review: identify what determines the piecewise branch, here the product \\(mn\\), and trace the order of nested function evaluations."
+    },
+    "练习动作：任选 6、8、12、18、20 四组乘积表示，分别写出相应函数值，标注每一步进入的分支。": {
+      "en": "Practice: choose four product representations from 6, 8, 12, 18 and 20, evaluate the corresponding function values, and label the branch used at each step."
+    },
+    "自检动作：求出 \\(f(3)\\) 后依次回算三个函数值，确认原等式左边严格等于 0。": {
+      "en": "Self-check: after finding \\(f(3)\\), recompute all three function values and verify that the original left-hand side is exactly 0."
+    },
+    "- 函数规则由 \\(mn\\) 是否为 3 的倍数决定。": {
+      "en": "- The rule depends on whether \\(mn\\) is a multiple of 3."
+    },
+    "- 求 \\(f(3)\\)。": {
+      "en": "- Find \\(f(3)\\)."
+    },
+    "把三个函数值都改写为 \\(t=f(3)\\) 的表达式。": {
+      "en": "Express all three function values in terms of \\(t=f(3)\\)."
+    },
+    "1. 得到 \\(f(9)=t^2\\) 与 \\(f(16)=16\\)。": {
+      "en": "1. Obtain \\(f(9)=t^2\\) and \\(f(16)=16\\)."
+    },
+    "2. 由 \\(f(24)=f(3)f(8)\\) 且 \\(f(8)=8\\)，得到 \\(f(24)=8t\\)。": {
+      "en": "2. From \\(f(24)=f(3)f(8)\\) and \\(f(8)=8\\), obtain \\(f(24)=8t\\)."
+    },
+    "3. 解 \\(t^2+16-8t=0\\)，得 \\(t=4\\)。": {
+      "en": "3. Solve \\(t^2+16-8t=0\\) to obtain \\(t=4\\)."
+    },
+    "- 数值 4 对应 F，其余值代回均不使左边为 0。": {
+      "en": "- The value 4 matches F; the other values do not make the left-hand side zero."
+    },
+    "- \\(f(9)=16\\)、\\(f(16)=16\\)、\\(f(24)=32\\)，所以 \\(16+16-32=0\\)。": {
+      "en": "- We have \\(f(9)=16\\), \\(f(16)=16\\) and \\(f(24)=32\\), so \\(16+16-32=0\\)."
+    },
+    "判断分支时看单个因子是否为 3 的倍数，而没有按定义检查乘积 \\(mn\\)。": {
+      "en": "Checking whether an individual factor is a multiple of 3 instead of testing the product \\(mn\\) as defined."
+    },
+    "把 \\(f(3)f(3)\\) 写成 \\(2f(3)\\)，丢失 \\(f(9)\\) 的平方项。": {
+      "en": "Writing \\(f(3)f(3)\\) as \\(2f(3)\\), losing the squared term in \\(f(9)\\)."
+    },
+    "求 \\(f(24)\\) 时停在 \\(f(3)f(8)\\)，没有再用非倍数分支确定 \\(f(8)=8\\)。": {
+      "en": "When finding \\(f(24)\\), stopping at \\(f(3)f(8)\\) without using the non-multiple branch again to determine \\(f(8)=8\\)."
+    },
+    "The function \\(f\\) is given by": {
+      "cn": "函数 \\(f\\) 定义为"
+    },
+    "Find the positive difference between the maximum and the minimum values of \\(f(x)\\).": {
+      "cn": "求 \\(f(x)\\) 的最大值与最小值的正差。"
+    },
+    "考查三角恒等式、代数因式分解与复合函数值域的连续衔接；约分前必须证明被约因子在 \\(\\cos x\\) 的可行范围内不为零。": {
+      "en": "Tests a chain of trigonometric identities, factorisation and ranges of composite functions; before cancellation, show that the cancelled factor is non-zero over the feasible range of \\(\\cos x\\)."
+    },
+    "知识补强：复习平方三角恒等式和单调函数作用于闭区间后端点次序的变化。": {
+      "en": "Knowledge review: revise squared trigonometric identities and how a monotonic function orders the images of interval endpoints."
+    },
+    "练习动作：把三个含 \\(\\sin^2x\\) 与 \\(\\cos x\\) 的分式统一成 \\(c\\) 的函数，逐一写出约分限制和值域。": {
+      "en": "Practice: rewrite three fractions containing \\(\\sin^2x\\) and \\(\\cos x\\) as functions of \\(c\\), stating cancellation restrictions and ranges."
+    },
+    "自检动作：选取 \\(\\cos x=-1,0,1\\) 三个值代回化简前后表达式，确认数值一致且端点给出极值。": {
+      "en": "Self-check: substitute the three values \\(\\cos x=-1,0,1\\) into both original and simplified expressions, checking agreement and the endpoint extrema."
+    },
+    "- \\(\\cos x\\) 的范围为 \\([-1,1]\\)，且分母含 \\(\\sin^2x\\)。": {
+      "en": "- The range of \\(\\cos x\\) is \\([-1,1]\\), and the denominator contains \\(\\sin^2x\\)."
+    },
+    "- 求函数最大值与最小值的正差。": {
+      "en": "- Find the positive difference between the maximum and minimum."
+    },
+    "统一改写为关于 \\(c=\\cos x\\) 的有理函数。": {
+      "en": "Rewrite everything as a rational function of \\(c=\\cos x\\)."
+    },
+    "1. 分母化为 \\((c+2)(c+3)\\)。": {
+      "en": "1. The denominator becomes \\((c+2)(c+3)\\)."
+    },
+    "2. 因 \\(c+3\\ne0\\)，约分得 \\(f=\\frac1{c+2}\\)。": {
+      "en": "2. Since \\(c+3\\ne0\\), cancellation gives \\(f=\\frac1{c+2}\\)."
+    },
+    "3. 端点值分别为 1 与 \\(\\frac13\\)，差为 \\(\\frac23\\)。": {
+      "en": "3. The endpoint values are 1 and \\(\\frac13\\), with difference \\(\\frac23\\)."
+    },
+    "- \\(\\frac23\\) 对应 D。": {
+      "en": "- The value \\(\\frac23\\) corresponds to D."
+    },
+    "- 分母 \\(c+2\\) 的范围是 \\([1,3]\\)，倒数范围正是 \\([\\frac13,1]\\)。": {
+      "en": "- The denominator \\(c+2\\) ranges over \\([1,3]\\), giving the reciprocal range \\([\\frac13,1]\\)."
+    },
+    "使用 \\(\\sin^2x=1-\\cos^2x\\) 时漏掉原式前的负号，分母无法正确因式分解。": {
+      "en": "Omitting the original minus sign when using \\(\\sin^2x=1-\\cos^2x\\), preventing correct factorisation of the denominator."
+    },
+    "直接约去 \\(\\cos x+3\\) 而不检查它在定义域内是否可能为零。": {
+      "en": "Cancelling \\(\\cos x+3\\) without checking whether it can be zero in the domain."
+    },
+    "把最大值、最小值或余弦自身的范围长度误当成题目所求的函数极差。": {
+      "en": "Confusing the maximum, minimum or cosine's own range length with the required function range."
+    },
+    "The function \\(f\\) is such that \\(f(0)=0\\), and \\(xf(x)>0\\) for all non-zero values of \\(x\\).": {
+      "cn": "函数 \\(f\\) 满足 \\(f(0)=0\\)，且 \\(xf(x)>0\\) 对所有非零 \\(x\\) 成立。"
+    },
+    "It is given that": {
+      "cn": "已知"
+    },
+    "and": {
+      "cn": "和"
+    },
+    "Evaluate": {
+      "cn": "计算"
+    },
+    "考查由乘积符号判断函数正负、将绝对值积分改写成分段积分，以及理解 \\(f(|x|)\\) 是右半图像向左反射。": {
+      "en": "Tests using a product's sign to determine function signs, splitting absolute-value integrals, and interpreting \\(f(|x|)\\) as reflection of the right-hand graph to the left."
+    },
+    "知识补强：复习绝对值作用于函数值和作用于自变量时对应的两种不同图像变换。": {
+      "en": "Knowledge review: distinguish absolute value applied to function values from absolute value applied to the independent variable."
+    },
+    "练习动作：画一条左右异号的示意曲线，分别标出 \\(|f(x)|\\) 与 \\(f(|x|)\\) 的图像和四个分区面积。": {
+      "en": "Practice: sketch a curve with opposite signs on its two halves and mark the graphs of \\(|f(x)|\\) and \\(f(|x|)\\) and the four partial areas."
+    },
+    "自检动作：联立求出 \\(L,R\\) 后，先回代两个已知积分，再用换元写清新旧上下限。": {
+      "en": "Self-check: after solving for \\(L,R\\), check both given integrals, then explicitly write the old and new limits under substitution."
+    },
+    "- \\(x\\) 与 \\(f(x)\\) 同号。": {
+      "en": "- The signs of \\(x\\) and \\(f(x)\\) agree."
+    },
+    "- 两个全区间积分分别为 4 和 8。": {
+      "en": "- The two full-interval integrals are 4 and 8."
+    },
+    "- 计算 \\(\\int_{-2}^{0}f(|x|)\\,dx\\)。": {
+      "en": "- Evaluate \\(\\int_{-2}^{0}f(|x|)\\,dx\\)."
+    },
+    "先解出原函数左右半区积分，再处理绝对值自变量。": {
+      "en": "Find the original left- and right-half integrals before handling the absolute-value argument."
+    },
+    "1. 设左右积分为 \\(L,R\\)，有 \\(L+R=4\\)。": {
+      "en": "1. Let the half-integrals be \\(L,R\\), with \\(L+R=4\\)."
+    },
+    "2. 由符号条件得 \\(-L+R=8\\)，故 \\(R=6,L=-2\\)。": {
+      "en": "2. The sign condition gives \\(-L+R=8\\), hence \\(R=6,L=-2\\)."
+    },
+    "3. \\(|x|\\) 将负半区映到正半区，所以目标等于 \\(R=6\\)。": {
+      "en": "3. The expression \\(|x|\\) maps the negative half to the positive half, so the target equals \\(R=6\\)."
+    },
+    "- 6 对应 G。": {
+      "en": "- The value 6 corresponds to G."
+    },
+    "- 由 \\(L=-2,R=6\\) 可回算有符号积分 4、绝对值积分 8。": {
+      "en": "- Using \\(L=-2,R=6\\) recovers the signed integral 4 and absolute-value integral 8."
+    },
+    "当 \\(x<0\\) 时除以负数却没有翻转不等号，误判 \\(f(x)\\) 的符号。": {
+      "en": "When \\(x<0\\), dividing by a negative value without reversing the inequality and misidentifying the sign of \\(f(x)\\)."
+    },
+    "把 \\(|f(x)|\\) 与 \\(f(|x|)\\) 当成同一种绝对值操作。": {
+      "en": "Treating \\(|f(x)|\\) and \\(f(|x|)\\) as the same absolute-value operation."
+    },
+    "换元 \\(u=-x\\) 时只处理微分符号而没有同时交换积分上下限。": {
+      "en": "Under substitution \\(u=-x\\), changing only the differential sign without exchanging the integration limits."
+    },
+    "The line \\(y=2x+3\\) meets the curve \\(y=x^2+bx+c\\) at exactly one point.": {
+      "cn": "直线 \\(y=2x+3\\) 与曲线 \\(y=x^2+bx+c\\) 恰有一个交点。"
+    },
+    "The line \\(y=4x-2\\) also meets the curve \\(y=x^2+bx+c\\) at exactly one point.": {
+      "cn": "直线 \\(y=4x-2\\) 也与曲线 \\(y=x^2+bx+c\\) 恰有一个交点。"
+    },
+    "What is the value of \\(b-c\\)?": {
+      "cn": "\\(b-c\\) 的值是多少？"
+    },
+    "考查把“恰有一个交点”翻译成重复根条件，并通过两个判别式方程消元；常数项在移项时的符号是主要难点。": {
+      "en": "Tests translating one intersection into a repeated-root condition and eliminating parameters using two zero-discriminant equations; moving constant terms with the right signs is crucial."
+    },
+    "知识补强：复习直线与抛物线交点个数和联立后二次方程判别式之间的对应关系。": {
+      "en": "Knowledge review: revise the correspondence between line-parabola intersections and the discriminant after combining their equations."
+    },
+    "练习动作：对同一抛物线配两条不同斜率直线，逐项写出二次方程的二次、一次、常数系数再求判别式。": {
+      "en": "Practice: combine one parabola with two lines of different gradients, listing each quadratic's coefficients before finding the discriminant."
+    },
+    "自检动作：解出参数后把它们回代到两个判别式，必须同时得到 0，再最后计算题目指定的参数组合。": {
+      "en": "Self-check: substitute the parameters into both discriminants and obtain 0 in each, then calculate the requested parameter combination."
+    },
+    "- 两条给定直线都与抛物线恰有一个交点。": {
+      "en": "- Both given lines have exactly one intersection with the parabola."
+    },
+    "- 求 \\(b-c\\)。": {
+      "en": "- Find \\(b-c\\)."
+    },
+    "对两次联立所得二次方程分别令判别式为 0。": {
+      "en": "Set the discriminant of each resulting quadratic to 0."
+    },
+    "1. 得 \\((b-2)^2-4(c-3)=0\\)。": {
+      "en": "1. Obtain \\((b-2)^2-4(c-3)=0\\)."
+    },
+    "2. 得 \\((b-4)^2-4(c+2)=0\\)。": {
+      "en": "2. Obtain \\((b-4)^2-4(c+2)=0\\)."
+    },
+    "3. 两式消元得 \\(b=-2,c=7\\)，故 \\(b-c=-9\\)。": {
+      "en": "3. Eliminating between the equations gives \\(b=-2,c=7\\), hence \\(b-c=-9\\)."
+    },
+    "- −9 对应 A。": {
+      "en": "- The value −9 corresponds to A."
+    },
+    "- 代回两个判别式均为 0，确认两次都只有一个交点。": {
+      "en": "- Both discriminants become 0, confirming one intersection in each case."
+    },
+    "联立第一条直线时把常数项写成 \\(c+3\\)，或第二条写成 \\(c-2\\)。": {
+      "en": "Writing the constant term as \\(c+3\\) for the first line or \\(c-2\\) for the second."
+    },
+    "把“一个交点”误解释为线性方程，未建立二次方程的零判别式。": {
+      "en": "Interpreting one intersection as a linear equation instead of setting the quadratic discriminant to zero."
+    },
+    "求出 \\(b,c\\) 后计算成 \\(b+c\\)、\\(c-b\\) 或 \\(2c\\)，没有按题目顺序作差。": {
+      "en": "After finding \\(b,c\\), calculating \\(b+c\\), \\(c-b\\) or \\(2c\\) instead of taking the difference in the stated order."
+    },
+    "Find the area enclosed by the graph of": {
+      "cn": "求以下图像围成的面积："
+    },
+    "考查绝对值方程的分象限解释和几何量辨识；必须区分轴截距、边长、对角线与面积，不能把长度型结果直接作为答案。": {
+      "en": "Tests quadrant-by-quadrant interpretation of an absolute-value equation and distinguishing intercepts, sides, diagonals and area; a length cannot serve as an area answer."
+    },
+    "知识补强：复习 \\(|x|+|y|=a\\) 的四象限分段直线及菱形的边长、对角线和面积公式。": {
+      "en": "Knowledge review: revise the piecewise lines of \\(|x|+|y|=a\\) in all four quadrants and the side, diagonal and area formulas for a rhombus."
+    },
+    "练习动作：分别画出 \\(|x|+|y|=2\\) 与 \\(|x-1|+|y+1|=2\\)，标出顶点并计算围成面积。": {
+      "en": "Practice: sketch \\(|x|+|y|=2\\) and \\(|x-1|+|y+1|=2\\), label their vertices and calculate the enclosed areas."
+    },
+    "自检动作：同时用四三角形法和对角线法计算；若两种结果不同，回查是否把边长或外接正方形误用。": {
+      "en": "Self-check: calculate by both four triangles and diagonals; if the results differ, check for misuse of a side length or circumscribed square."
+    },
+    "- 边界满足 \\(|x|+|y|=1\\)。": {
+      "en": "- The boundary satisfies \\(|x|+|y|=1\\)."
+    },
+    "- 求边界围成区域的面积。": {
+      "en": "- Find the area enclosed by the boundary."
+    },
+    "确定四个轴截点和各象限线段，再利用对称图形面积。": {
+      "en": "Find the four axis intercepts and quadrant segments, then use the symmetric shape."
+    },
+    "1. 得到四个顶点 \\((\\pm1,0),(0,\\pm1)\\)。": {
+      "en": "1. The four vertices are \\((\\pm1,0),(0,\\pm1)\\)."
+    },
+    "2. 图形为两条对角线长度都为 2 的正方形。": {
+      "en": "2. The shape is a square with both diagonals of length 2."
+    },
+    "3. 用对角线公式得面积 \\(\\frac12\\times2\\times2=2\\)。": {
+      "en": "3. The diagonal formula gives area \\(\\frac12\\times2\\times2=2\\)."
+    },
+    "- 2 对应 C。": {
+      "en": "- The value 2 corresponds to C."
+    },
+    "- 四个底高均为 1 的直角三角形总面积为 \\(4\\times\\frac12=2\\)。": {
+      "en": "- Four right triangles each have base and height 1, with total area \\(4\\times\\frac12=2\\)."
+    },
+    "只在第一象限去绝对值并计算一个三角形，忘记图形跨越四个象限。": {
+      "en": "Removing absolute values only in the first quadrant and calculating one triangle instead of the four-quadrant shape."
+    },
+    "把外接边长为 2 的正方形面积 4 当成实际旋转正方形面积。": {
+      "en": "Taking the circumscribed square's area 4 as the area of the actual rotated square."
+    },
+    "求得边长 \\(\\sqrt2\\) 后没有平方，混淆一维长度与二维面积。": {
+      "en": "Finding side length \\(\\sqrt2\\) without squaring it, confusing length and area."
+    },
+    "Use the trapezium rule with 3 strips to estimate": {
+      "cn": "用 3 个梯形的梯形法则估算"
+    },
+    "考查梯形法的节点、步长和权重，以及对数线性组合的精确化简；最常见失分来自把外部 \\(h/2\\) 写成 \\(h\\) 或漏乘。": {
+      "en": "Tests trapezium nodes, step size and weights, plus exact simplification of logarithmic linear combinations; a common error is replacing the external \\(h/2\\) with \\(h\\) or omitting it."
+    },
+    "知识补强：复习梯形法 \\(\\frac h2[y_0+2y_1+\\cdots+2y_{n-1}+y_n]\\) 的节点数与权重来源。": {
+      "en": "Knowledge review: revise the node count and weights in the trapezium rule \\(\\frac h2[y_0+2y_1+\\cdots+2y_{n-1}+y_n]\\)."
+    },
+    "练习动作：对同一函数分别用 2、3、6 个 strips 列出节点和权重，只化简表达式而不使用计算器。": {
+      "en": "Practice: list nodes and weights for 2, 3 and 6 strips for the same function, simplifying expressions without a calculator.",
+      "cn": "练习动作：对同一函数分别用 2、3、6 个梯形列出节点和权重，只化简表达式而不使用计算器。"
+    },
+    "自检动作：先核对节点数等于 strips 数加一，再估算函数正负和结果量级，最后检查对数合并是否只用了乘除法则。": {
+      "en": "Self-check: ensure the node count is the number of strips plus one, estimate the sign and scale, then check that logarithms were combined using only product and quotient laws.",
+      "cn": "自检动作：先核对节点数等于梯形数加一，再估算函数正负和结果量级，最后检查对数合并是否只用了乘除法则。"
+    },
+    "- 区间 \\([\\frac12,2]\\) 被分成 3 个等宽梯形，\\(f(x)=2\\log_{10}x\\)。": {
+      "en": "- The interval \\([\\frac12,2]\\) is divided into 3 equal-width trapezia, with \\(f(x)=2\\log_{10}x\\)."
+    },
+    "- 求梯形法估计值。": {
+      "en": "- Find the trapezium-rule estimate."
+    },
+    "列出四个节点，按端点一次、内部点两次加权。": {
+      "en": "List four nodes and weight endpoints once and interior nodes twice."
+    },
+    "1. 步长为 \\(\\frac12\\)，外部系数为 \\(\\frac14\\)。": {
+      "en": "1. The step size is \\(\\frac12\\) and the outside multiplier is \\(\\frac14\\)."
+    },
+    "2. 代入四个函数值形成加权和。": {
+      "en": "2. Substitute the four function values to form the weighted sum."
+    },
+    "3. 化简得 \\(\\log_{10}3-\\log_{10}2=\\log_{10}\\frac32\\)。": {
+      "en": "3. Simplification gives \\(\\log_{10}3-\\log_{10}2=\\log_{10}\\frac32\\)."
+    },
+    "- 该表达式对应 B。": {
+      "en": "- This expression matches B."
+    },
+    "- \\(\\log_{10}\\frac32\\) 为正且约 0.176，与区间内函数先负后正的面积量级一致。": {
+      "en": "- The value \\(\\log_{10}\\frac32\\) is positive and about 0.176, consistent with the scale of the signed area where the function changes from negative to positive."
+    },
+    "把区间总宽直接当作每条梯形宽，或把 3 个 strips 误解成 3 个节点。": {
+      "en": "Using the whole interval width for each strip or interpreting 3 strips as 3 nodes.",
+      "cn": "把区间总宽直接当作每条梯形宽，或把 3 个梯形误解成 3 个节点。"
+    },
+    "遗漏内部节点的系数 2，或把端点也重复计权。": {
+      "en": "Omitting the factor 2 on interior nodes or double-counting endpoints."
+    },
+    "合并对数时混淆乘法规则与加法规则，或漏掉整体因子 \\(h/2\\)。": {
+      "en": "Confusing the product and sum rules for logarithms or omitting the overall factor \\(h/2\\)."
+    },
+    "Find the fraction of the interval \\(0<x<1\\) for which \\(f(x)\\) is decreasing.": {
+      "cn": "求区间 \\(0<x<1\\) 中使 \\(f(x)\\) 递减的部分所占比例。"
+    },
+    "考查分数指数求导、导数因式分解和符号区间；最终还要把递减区间长度转化为整个单位区间的比例。": {
+      "en": "Tests fractional-power differentiation, factorising a derivative and its sign intervals, then converting the decreasing interval's length to a fraction of the unit interval."
+    },
+    "知识补强：复习分数指数幂的求导及二次式符号表。": {
+      "en": "Knowledge review: revise differentiation of fractional powers and quadratic sign charts."
+    },
+    "练习动作：对三个可因式分解的导函数画符号表，并写出递增、递减区间。": {
+      "en": "Practice: draw sign charts for three factorisable derivatives and state the increasing and decreasing intervals."
+    },
+    "自检动作：在每个候选区间任选一点代入导数，最后再单独计算区间长度。": {
+      "en": "Self-check: test one input in each candidate interval in the derivative, then calculate the interval length separately."
+    },
+    "- \\(f(x)=x^{1/7}(x^2-x+1)\\)，且 \\(0<x<1\\)。": {
+      "en": "- We have \\(f(x)=x^{1/7}(x^2-x+1)\\), with \\(0<x<1\\)."
+    },
+    "- 求函数递减部分占该区间的比例。": {
+      "en": "- Find the fraction of the interval on which the function decreases."
+    },
+    "求导后用临界点划分符号区间。": {
+      "en": "Differentiate and use critical points to split the sign intervals."
+    },
+    "2. 二次式分解为 \\((5x-1)(3x-1)\\)，而前置因子为正。": {
+      "en": "2. The quadratic factorises as \\((5x-1)(3x-1)\\), and the preceding factor is positive."
+    },
+    "3. 所以递减区间是 \\((\\frac15,\\frac13)\\)，长度为 \\(\\frac{2}{15}\\)。": {
+      "en": "3. The decreasing interval is therefore \\((\\frac15,\\frac13)\\), with length \\(\\frac{2}{15}\\)."
+    },
+    "- A 给出两个临界点之差；其余选项分别混入端点位置、补集或错误符号区间。": {
+      "en": "- A gives the difference between the critical points; other options confuse endpoint positions, complements or incorrect sign intervals."
+    },
+    "在 \\(x=\\frac14\\) 处两线性因子异号，在 \\(x=\\frac12\\) 处同号，符号判断一致。": {
+      "en": "At \\(x=\\frac14\\), the linear factors have opposite signs; at \\(x=\\frac12\\), they have the same sign, confirming the sign chart."
+    },
+    "分数指数求导时把 \\(x^{1/7}\\) 的指数或系数写错。": {
+      "en": "Using the wrong exponent or coefficient when differentiating \\(x^{1/7}\\)."
+    },
+    "只求出两个导数零点，没有检验各区间中导数的符号。": {
+      "en": "Finding only the derivative's zeros without checking its sign on each interval."
+    },
+    "把临界点坐标误当作递减区间长度，或选成正确长度的补数。": {
+      "en": "Taking a critical-point coordinate as the interval length or selecting the complementary length."
+    },
+    "The minimum value of the function \\(x^4-p^2x^2\\) is \\(-9\\).": {
+      "cn": "函数 \\(x^4-p^2x^2\\) 的最小值为 \\(-9\\)。"
+    },
+    "\\(p\\) is a real number.": {
+      "cn": "\\(p\\) 为实数。"
+    },
+    "Find the minimum value of the function \\(x^2-px+6\\).": {
+      "cn": "求函数 \\(x^2-px+6\\) 的最小值。"
+    },
+    "考查把四次式视为关于 \\(x^2\\) 的平方结构，并将得到的 \\(p^2\\) 正确传递到二次函数最值。": {
+      "en": "Tests viewing the quartic as a completed square in \\(x^2\\) and correctly carrying the resulting \\(p^2\\) into a quadratic optimisation."
+    },
+    "知识补强：复习四次式对 \\(x^2\\) 配方及二次函数顶点公式。": {
+      "en": "Knowledge review: revise completing the square in \\(x^2\\) for a quartic and the quadratic vertex formula."
+    },
+    "练习动作：完成两道“先由一个最值确定参数，再求另一个最值”的串联题。": {
+      "en": "Practice: solve two linked problems where one minimum determines a parameter used to find another minimum."
+    },
+    "自检动作：把配方结果展开还原原式，并用导数法复核第二个最小值。": {
+      "en": "Self-check: expand the completed square to recover the original expression and check the second minimum using derivatives."
+    },
+    "- 第一函数最小值为 \\(-9\\)。": {
+      "en": "- The first function has minimum \\(-9\\)."
+    },
+    "- \\(p\\) 为实数。": {
+      "en": "- The value \\(p\\) is real."
+    },
+    "- 求 \\(x^2-px+6\\) 的最小值。": {
+      "en": "- Find the minimum of \\(x^2-px+6\\)."
+    },
+    "先由第一函数配方确定 \\(p^2\\)，再对第二函数配方。": {
+      "en": "Complete the square in the first function to determine \\(p^2\\), then complete the square in the second."
+    },
+    "1. 第一函数最小值为 \\(-\\frac14p^4\\)，故 \\(p^4=36\\)。": {
+      "en": "1. The first minimum is \\(-\\frac14p^4\\), so \\(p^4=36\\)."
+    },
+    "2. 实数条件给出 \\(p^2=6\\)。": {
+      "en": "2. The real-number condition gives \\(p^2=6\\)."
+    },
+    "3. 第二函数最小值为 \\(6-\\frac14p^2=\\frac92\\)。": {
+      "en": "3. The second minimum is \\(6-\\frac14p^2=\\frac92\\)."
+    },
+    "- E 等于 \\(\\frac92\\)；其余选项来自把 \\(p\\)、\\(p^2\\) 或配方常数混淆。": {
+      "en": "- E equals \\(\\frac92\\); other options confuse \\(p\\), \\(p^2\\) or the completing-square constant."
+    },
+    "用导数求第二函数驻点 \\(x=p/2\\)，代入同样得到 \\(\\frac92\\)。": {
+      "en": "Differentiation gives stationary point \\(x=p/2\\) for the second function, yielding the same value \\(\\frac92\\)."
+    },
+    "把 \\(p^4=36\\) 错误化为 \\(p^2=\\pm6\\)，忽略平方非负。": {
+      "en": "Transforming \\(p^4=36\\) incorrectly into \\(p^2=\\pm6\\) and ignoring non-negativity of a square."
+    },
+    "第二次配方时把 \\(-p^2/4\\) 写成含 \\(p\\) 的一次项。": {
+      "en": "Writing \\(-p^2/4\\) as a linear term containing \\(p\\) in the second completion of the square."
+    },
+    "只求出顶点横坐标，没有把它代回求函数最小值。": {
+      "en": "Finding only the vertex's x-coordinate without substituting to obtain the minimum."
+    },
+    "The function \\(f\\) is such that, for every integer \\(n\\),": {
+      "cn": "函数 \\(f\\) 对每个整数 \\(n\\) 满足"
+    },
+    "考查定积分可加性和双层求和的计数含义；关键是识别每个累积积分都是一个三角数。": {
+      "en": "Tests additivity of definite integrals and the counting interpretation of a double sum; each accumulated integral is a triangular number."
+    },
+    "知识补强：复习定积分的区间可加性和三角数公式。": {
+      "en": "Knowledge review: revise interval additivity of definite integrals and the triangular-number formula."
+    },
+    "练习动作：把三个累积积分求和写成三角形表格，分别按行与按列求和。": {
+      "en": "Practice: arrange three sums of accumulated integrals in triangular tables and sum both by rows and by columns."
+    },
+    "自检动作：同时用逐项三角数法和交换计数法计算，确认两条路径一致。": {
+      "en": "Self-check: calculate both by individual triangular numbers and by reversing the counting order, checking agreement."
+    },
+    "- 每个单位区间积分依次为 \\(1,2,3,\\ldots\\)。": {
+      "en": "- The integrals over successive unit intervals are \\(1,2,3,\\ldots\\)."
+    },
+    "- 求 \\(\\sum_{r=1}^{8}\\int_0^r f(x)\\,dx\\)。": {
+      "en": "- Find \\(\\sum_{r=1}^{8}\\int_0^r f(x)\\,dx\\)."
+    },
+    "先求一般的累积积分，再列出八项相加。": {
+      "en": "Find the general accumulated integral, then add its eight values."
+    },
+    "2. \\(r=1\\) 至 8 时得到 \\(1,3,6,10,15,21,28,36\\)。": {
+      "en": "2. For \\(r=1\\) through 8, obtain \\(1,3,6,10,15,21,28,36\\)."
+    },
+    "3. 相加得 \\(120\\)。": {
+      "en": "3. Adding gives \\(120\\)."
+    },
+    "- C 给出 120；A 只取最后一项，其他数值来自漏项或重复计数。": {
+      "en": "- C gives 120; A uses only the final term, while the other values arise from omissions or repeated counting."
+    },
+    "也可交换计数次序：单位区间值 \\(j\\) 在 \\(r=j,\\ldots,8\\) 中出现 \\(9-j\\) 次，结果仍为 120。": {
+      "en": "Alternatively reverse the counting order: unit-interval value \\(j\\) occurs in \\(r=j,\\ldots,8\\) with multiplicity \\(9-j\\), again giving 120."
+    },
+    "把 \\(\\int_0^r\\) 直接替换成题设的 \\(\\int_r^{r+1}\\)。": {
+      "en": "Replacing \\(\\int_0^r\\) directly with the given \\(\\int_r^{r+1}\\)."
+    },
+    "只计算 \\(r=8\\) 的一个累积积分，漏掉外层求和。": {
+      "en": "Calculating only the accumulated integral at \\(r=8\\) and omitting the outer sum."
+    },
+    "展开双重求和时错误计算某个单位区间被重复计入的次数。": {
+      "en": "Counting incorrectly how often a unit interval is included when expanding the double sum."
+    },
+    "This question uses radians.": {
+      "cn": "本题使用弧度制。"
+    },
+    "Find the number of distinct values of \\(x\\) that satisfy the equation": {
+      "cn": "求满足以下方程的不同 \\(x\\) 值的个数："
+    },
+    "考查用图像和值域计数超越方程的解；需要识别相切也只贡献一个不同的横坐标。": {
+      "en": "Tests counting roots of a transcendental equation through graphs and ranges; a tangency contributes only one distinct x-coordinate."
+    },
+    "知识补强：复习余弦图像的周期、值域及图像交点与方程解的对应。": {
+      "en": "Knowledge review: revise the period and range of cosine and the correspondence between intersections and equation solutions."
+    },
+    "练习动作：对两道只要求解数的混合函数方程，先用符号和值域缩小区间，再画关键点。": {
+      "en": "Practice: for two mixed-function equations requiring only a root count, restrict the interval by signs and ranges before plotting key points."
+    },
+    "自检动作：对每个声称存在交点的小区间检查两端差值符号，并单独标记切点。": {
+      "en": "Self-check: check endpoint signs of the difference on every claimed crossing interval and mark tangencies separately."
+    },
+    "- 使用弧度，方程含二次函数与余弦函数。": {
+      "en": "- The equation uses radians and contains a quadratic and a cosine function."
+    },
+    "- 统计不同实数解的个数。": {
+      "en": "- Count the distinct real solutions."
+    },
+    "分别画出 \\(y=(x+1)(3-x)\\) 与 \\(y=2(1-\\cos\\pi x)\\) 并数交点。": {
+      "en": "Sketch \\(y=(x+1)(3-x)\\) and \\(y=2(1-\\cos\\pi x)\\) separately and count their intersections."
+    },
+    "1. 右图像非负，所以只需考察左图像非负的 \\([-1,3]\\)。": {
+      "en": "1. The right-hand graph is non-negative, so only consider \\([-1,3]\\), where the left-hand graph is non-negative."
+    },
+    "2. 两图像在 \\(x=1\\) 同为 4，形成一个相切交点。": {
+      "en": "2. Both graphs equal 4 at \\(x=1\\), forming a tangency."
+    },
+    "3. 另在 \\((-1,0)\\) 与 \\((2,3)\\) 各有一个交点，总数为 3。": {
+      "en": "3. There is also one intersection in each of \\((-1,0)\\) and \\((2,3)\\), giving 3 in total."
+    },
+    "- B 对应 3；A 漏切点，其余选项均多计不存在或重复的交点。": {
+      "en": "- B gives 3; A omits the tangency, while other options overcount non-existent or repeated intersections."
+    },
+    "比较 \\(x=-1,0,1,2,3\\) 的两边值，可锁定两次穿越和中心切点。": {
+      "en": "Comparing the values at \\(x=-1,0,1,2,3\\) locates two crossings and the central tangency."
+    },
+    "试图用普通代数方法精确解混合三角—二次方程，导致无效变形。": {
+      "en": "Trying to solve a mixed trigonometric-quadratic equation exactly by ordinary algebra and making invalid transformations."
+    },
+    "忽略相切点仍是一个解，或把相切误计成两个解。": {
+      "en": "Ignoring the tangency as a solution or counting it twice."
+    },
+    "没有利用右边非负限制范围，把周期图像在区间外的形状误计为交点。": {
+      "en": "Failing to use non-negativity of the right-hand side and counting periodic features outside the permitted interval."
+    },
+    "The diagram shows the graph of \\(y=f(x)\\).": {
+      "cn": "图中给出了 \\(y=f(x)\\) 的图像。"
+    },
+    "The graph consists of alternating straight-line segments of gradient \\(1\\) and \\(-1\\) and continues in this way for all values of \\(x\\).": {
+      "cn": "图像由斜率为 \\(1\\) 和 \\(-1\\) 的线段交替构成，并对 \\(x\\) 的所有取值一直如此延伸。"
+    },
+    "The function \\(g\\) is defined as": {
+      "cn": "函数 \\(g\\) 定义为"
+    },
+    "Find the value of": {
+      "cn": "求下式的值："
+    },
+    "Graph of a repeating triangular wave: zeros at even integers, height 1 at odd integers, with alternating gradients 1 and -1.": {
+      "cn": "周期三角波图像：偶整数处为零，奇整数处高度为 1，斜率交替为 1 和 −1。"
+    },
+    "Graph of y equals f of x": {
+      "cn": "y 等于 f(x) 的图像"
+    },
+    "A triangular wave starts at zero, reaches height one at x equals one, returns to zero at x equals two, repeats through x equals four, and rises to height one at x equals five.": {
+      "cn": "三角波从零出发，在 x=1 处达到高度 1，在 x=2 处返回零，重复至 x=4，并在 x=5 处升至高度 1。"
+    },
+    "考查有限和与积分交换、周期三角波的平均值及横向缩放；遗漏图像“对所有 \\(x\\) 继续延拓”的条件会使结论失去依据。": {
+      "en": "Tests exchanging a finite sum and integration, the mean height of a periodic triangular wave and horizontal scaling; the extension to all \\(x\\) is essential to the conclusion."
+    },
+    "知识补强：复习函数横向缩放、周期平均值和有限和的逐项积分。": {
+      "en": "Knowledge review: revise horizontal scaling, periodic mean values and termwise integration of finite sums."
+    },
+    "练习动作：分别画出 \\(f(x),f(2x),f(4x)\\) 在 \\([0,1]\\) 的图像并逐个数三角形面积。": {
+      "en": "Practice: sketch \\(f(x),f(2x),f(4x)\\) on \\([0,1]\\) and count the triangle areas individually."
+    },
+    "自检动作：同时用几何面积和换元积分两种方法复核任意第 \\(r\\) 项都等于 \\(\\frac12\\)。": {
+      "en": "Self-check: use both geometry and substitution to verify that any term \\(r\\) equals \\(\\frac12\\)."
+    },
+    "- \\(f\\) 是在所有 \\(x\\) 上以斜率 \\(\\pm1\\) 交替延拓的三角波。": {
+      "en": "- The function \\(f\\) is a triangular wave extending over all \\(x\\) with alternating gradients \\(\\pm1\\)."
+    },
+    "- \\(g\\) 含十个二进制缩放项。": {
+      "en": "- The function \\(g\\) contains ten terms scaled by powers of two."
+    },
+    "- 求 \\(\\int_0^1g(x)\\,dx\\)。": {
+      "en": "- Find \\(\\int_0^1g(x)\\,dx\\)."
+    },
+    "逐项积分，并用完整三角波的平均高度。": {
+      "en": "Integrate term by term and use the mean height of complete triangular waves."
+    },
+    "1. 将积分拆成十个 \\(\\int_0^1f(2^{r-1}x)\\,dx\\)。": {
+      "en": "1. Split the integral into ten integrals \\(\\int_0^1f(2^{r-1}x)\\,dx\\)."
+    },
+    "2. 每个缩放图像在该区间内由完整三角形组成，面积均为 \\(\\frac12\\)。": {
+      "en": "2. Each scaled graph consists of complete triangles over the interval, with area \\(\\frac12\\)."
+    },
+    "3. 十项相加得到 5。": {
+      "en": "3. Adding the ten terms gives 5."
+    },
+    "- C 给出 5；A、B 错设几何衰减，D、E、F 错把项数或项号当成面积。": {
+      "en": "- C gives 5; A and B incorrectly assume geometric decay, while D, E and F confuse term count or index with area."
+    },
+    "换元 \\(u=2^{r-1}x\\) 后，积分是 \\(2^{-(r-1)}\\int_0^{2^{r-1}}f(u)\\,du\\)；整数个单位宽三角形总面积为 \\(2^{r-2}\\)，结果仍为 \\(\\frac12\\)。": {
+      "en": "After substituting \\(u=2^{r-1}x\\), the integral is \\(2^{-(r-1)}\\int_0^{2^{r-1}}f(u)\\,du\\); the total area of an integer number of unit-width triangles is \\(2^{r-2}\\), giving \\(\\frac12\\) again."
+    },
+    "只考虑图像横向压缩，忘记固定区间内波形数量同步增加。": {
+      "en": "Considering horizontal compression without the corresponding increase in the number of waves inside the fixed interval."
+    },
+    "把十个积分当成不同等比项，没有先验证每一项的面积。": {
+      "en": "Treating the ten integrals as different geometric terms without first checking their areas."
+    },
+    "忽略三角波对所有 \\(x\\) 延拓的条件，擅自把图像在已画区间之外设为零。": {
+      "en": "Ignoring extension of the triangular wave to every \\(x\\) and setting the graph to zero outside the displayed interval."
+    },
+    "Consider the expansion of": {
+      "cn": "考虑下式的展开："
+    },
+    "The third term, in ascending powers of \\(x\\), is \\(105x^2\\).": {
+      "cn": "按 \\(x\\) 的升幂排列，第三项为 \\(105x^2\\)。"
+    },
+    "The fourth term, in ascending powers of \\(x\\), is \\(210x^3\\).": {
+      "cn": "按 \\(x\\) 的升幂排列，第四项为 \\(210x^3\\)。"
+    },
+    "The fourth term, in descending powers of \\(x\\), is \\(210x^3\\).": {
+      "cn": "按 \\(x\\) 的降幂排列，第四项为 \\(210x^3\\)。"
+    },
+    "Find the value of \\(\\left(\\frac{a}{b}\\right)^2\\).": {
+      "cn": "求 \\(\\left(\\frac{a}{b}\\right)^2\\) 的值。"
+    },
+    "考查二项式展开中升幂、降幂的位置对应和相邻项系数比；先由幂次确定 \\(n\\) 可显著简化计算。": {
+      "en": "Tests positions in ascending and descending binomial expansions and adjacent coefficient ratios; determining \\(n\\) from the powers first simplifies the calculation."
+    },
+    "知识补强：复习二项式通项及升幂、降幂编号之间的关系。": {
+      "en": "Knowledge review: revise the general binomial term and the relation between ascending and descending term numbers."
+    },
+    "练习动作：给定两个相邻项，分别用完整系数方程和相邻项比值法求参数比。": {
+      "en": "Practice: given adjacent terms, find the parameter ratio using both full coefficient equations and the adjacent-term ratio."
+    },
+    "自检动作：写出展开式首尾各四项，确认所用项的位置与 \\(x\\) 的幂次完全对应。": {
+      "en": "Self-check: write the first and last four terms and match their positions exactly to the powers of \\(x\\)."
+    },
+    "- 两个升幂项及一个降幂项的位置、系数和幂次已知。": {
+      "en": "- The positions, coefficients and powers of two ascending terms and one descending term are given."
+    },
+    "- 求 \\((a/b)^2\\)。": {
+      "en": "- Find \\((a/b)^2\\)."
+    },
+    "由降幂第四项确定次数，再列升幂相邻项方程。": {
+      "en": "Use the fourth descending term to find the degree, then write equations for the adjacent ascending terms."
+    },
+    "1. \\(n-3=3\\)，所以 \\(n=6\\)。": {
+      "en": "1. We have \\(n-3=3\\), so \\(n=6\\)."
+    },
+    "2. 得 \\(15a^4b^2=105\\) 与 \\(20a^3b^3=210\\)。": {
+      "en": "2. Obtain \\(15a^4b^2=105\\) and \\(20a^3b^3=210\\)."
+    },
+    "3. 两式相除得 \\(a/b=2/3\\)，平方为 \\(4/9\\)。": {
+      "en": "3. Dividing gives \\(a/b=2/3\\), whose square is \\(4/9\\)."
+    },
+    "- B 给出 \\(4/9\\)；其余选项来自组合数比倒置、漏平方或假设参数相等。": {
+      "en": "- B gives \\(4/9\\); other options reverse the binomial-coefficient ratio, omit the square or assume equal parameters."
+    },
+    "由 \\(a/b=2/3\\) 可验证两个系数方程之比确为 \\(105/210=1/2\\)。": {
+      "en": "The relation \\(a/b=2/3\\) confirms that the ratio of the coefficient equations is \\(105/210=1/2\\)."
+    },
+    "把第四个降幂项的幂次写成 \\(n-4\\)，从而得到错误的 \\(n\\)。": {
+      "en": "Writing the power of the fourth descending term as \\(n-4\\), giving an incorrect \\(n\\)."
+    },
+    "升幂第三、第四项的组合数下标写错。": {
+      "en": "Using incorrect lower indices for the third and fourth ascending binomial coefficients."
+    },
+    "方程相除后忘记题目还要求把 \\(a/b\\) 平方。": {
+      "en": "After dividing the equations, forgetting the requested square of \\(a/b\\)."
+    },
+    "Which of the following sketches shows the graph of": {
+      "cn": "以下哪个示意图给出了下式的图像："
+    },
+    "where \\(x^2+y^2\\le8\\pi\\)?": {
+      "cn": "其中 \\(x^2+y^2\\le8\\pi\\)？"
+    },
+    "Option A: eight concentric circles on coordinate axes.": {
+      "cn": "选项 A：坐标轴上的八个同心圆。"
+    },
+    "Concentric-circle sketch": {
+      "cn": "同心圆示意图"
+    },
+    "Eight concentric circles on x and y axes. Normalised radii are 20.3, 45.4, 73.2, 83.7, 101.5, 109.3, 123.5, 130.0.": {
+      "cn": "x、y 轴上有八个同心圆。归一化半径为 20.3、45.4、73.2、83.7、101.5、109.3、123.5、130.0。"
+    },
+    "Option B: eight concentric circles on coordinate axes.": {
+      "cn": "选项 B：坐标轴上的八个同心圆。"
+    },
+    "Eight concentric circles on x and y axes. Normalised radii are 3.2, 15.9, 41.1, 53.7, 79.1, 91.6, 117.2, 130.0.": {
+      "cn": "x、y 轴上有八个同心圆。归一化半径为 3.2、15.9、41.1、53.7、79.1、91.6、117.2、130.0。"
+    },
+    "Option C: eight concentric circles on coordinate axes.": {
+      "cn": "选项 C：坐标轴上的八个同心圆。"
+    },
+    "Eight concentric circles on x and y axes. Normalised radii are 15.9, 32.1, 48.4, 64.6, 81.3, 97.3, 113.7, 130.0.": {
+      "cn": "x、y 轴上有八个同心圆。归一化半径为 15.9、32.1、48.4、64.6、81.3、97.3、113.7、130.0。"
+    },
+    "Option D: eight concentric circles on coordinate axes.": {
+      "cn": "选项 D：坐标轴上的八个同心圆。"
+    },
+    "Eight concentric circles on x and y axes. Normalised radii are 43.4, 50.5, 59.3, 69.4, 80.9, 94.8, 111.1, 130.0.": {
+      "cn": "x、y 轴上有八个同心圆。归一化半径为 43.4、50.5、59.3、69.4、80.9、94.8、111.1、130.0。"
+    },
+    "Option E: eight concentric circles on coordinate axes.": {
+      "cn": "选项 E：坐标轴上的八个同心圆。"
+    },
+    "Eight concentric circles on x and y axes. Normalised radii are 2.4, 5.0, 16.1, 26.8, 48.7, 64.8, 108.1, 130.0.": {
+      "cn": "x、y 轴上有八个同心圆。归一化半径为 2.4、5.0、16.1、26.8、48.7、64.8、108.1、130.0。"
+    },
+    "考查径向方程转化、三角方程在有限范围内的完整列解，以及由平方半径判断同心圆数量和间距。": {
+      "en": "Tests radial substitution, complete trigonometric solution families in a finite range, and using squared radii to determine circle count and spacing."
+    },
+    "知识补强：复习 \\(\\sin u=1/2\\) 的两组周期解和 \\(x^2+y^2=R^2\\) 的圆几何意义。": {
+      "en": "Knowledge review: revise the two periodic solution families of \\(\\sin u=1/2\\) and the circle-geometric meaning of \\(x^2+y^2=R^2\\)."
+    },
+    "练习动作：为另一组径向三角方程列出平方半径，再画半径差的简表。": {
+      "en": "Practice: list squared radii for another radial trigonometric equation, then tabulate differences between the radii."
+    },
+    "自检动作：检查最小、最大和下一候选解是否满足边界，并确认 SVG 中每个选项恰有八个圆。": {
+      "en": "Self-check: test the smallest, largest and next candidate against the bounds, and confirm that every SVG option contains exactly eight circles.",
+      "cn": "自检动作：检查最小、最大和下一候选解是否满足边界，并确认矢量图中每个选项恰有八个圆。"
+    },
+    "- \\(\\sin(x^2+y^2)=1/2\\)，且 \\(x^2+y^2\\le8\\pi\\)。": {
+      "en": "- We have \\(\\sin(x^2+y^2)=1/2\\), with \\(x^2+y^2\\le8\\pi\\)."
+    },
+    "- 选择正确的同心圆示意图。": {
+      "en": "- Choose the correct concentric-circle sketch."
+    },
+    "先求所有允许的平方半径，再比较开平方后的圈距。": {
+      "en": "Find every allowed squared radius, then compare circle spacing after taking square roots."
+    },
+    "1. 在范围内列出两列周期解，共八个 \\(r^2\\) 值。": {
+      "en": "1. List both periodic families within the range, giving eight values of \\(r^2\\)."
+    },
+    "2. 因而图形由八个以原点为圆心的圆组成。": {
+      "en": "2. The graph therefore consists of eight circles centred at the origin."
+    },
+    "3. 相对半径为 \\(1,\\sqrt5,\\sqrt{13},\\sqrt{17},5,\\sqrt{29},\\sqrt{37},\\sqrt{41}\\)，其间距特征对应 A。": {
+      "en": "3. The relative radii are \\(1,\\sqrt5,\\sqrt{13},\\sqrt{17},5,\\sqrt{29},\\sqrt{37},\\sqrt{41}\\), whose spacing matches A."
+    },
+    "- A 同时满足八圈、外圈趋密和成对间距特征；B–E 至少破坏其中一项。": {
+      "en": "- A matches all three features: eight circles, increasing outer density and paired spacing; B–E each violate at least one."
+    },
+    "最大平方半径 \\(41\\pi/6<8\\pi\\)，下一解 \\(49\\pi/6>8\\pi\\)，确认没有漏圈或多圈。": {
+      "en": "The largest squared radius is \\(41\\pi/6<8\\pi\\) and the next solution is \\(49\\pi/6>8\\pi\\), confirming no missing or extra circle."
+    },
+    "只写出每周期的一支正弦解，导致圆的数量减半。": {
+      "en": "Listing only one sine solution per period, halving the circle count."
+    },
+    "把 \\(r^2\\) 的等差式间隔直接画成半径等距。": {
+      "en": "Drawing equally spaced radii from arithmetic spacing in \\(r^2\\)."
+    },
+    "只数圆圈数量，没有比较各候选图的径向间距差异。": {
+      "en": "Counting circles without comparing the radial spacing of the options."
+    },
+    "The curve with equation": {
+      "cn": "方程如下的曲线"
+    },
+    "is rotated \\(90^\\circ\\) clockwise about the point \\(P\\) to give the curve \\(C\\).": {
+      "cn": "顺时针旋转 \\(90^\\circ\\)，旋转中心为点 \\(P\\)，得到曲线 \\(C\\)。"
+    },
+    "Point \\(P\\) has x-coordinate \\(-2\\) and y-coordinate \\(3\\).": {
+      "cn": "点 \\(P\\) 的横坐标为 \\(-2\\)，纵坐标为 \\(3\\)。"
+    },
+    "What is the equation of \\(C\\)?": {
+      "cn": "\\(C\\) 的方程是什么？"
+    },
+    "考查抛物线配方、绕非原点旋转和顶点式；用相对旋转中心的向量可避免复杂坐标公式。": {
+      "en": "Tests completing the square for a parabola, rotating about a non-origin point and vertex form; relative vectors avoid complicated coordinate formulas."
+    },
+    "知识补强：复习顶点式和二维向量顺、逆时针 \\(90^\\circ\\) 的变换规则。": {
+      "en": "Knowledge review: revise vertex form and the vector rules for clockwise and anticlockwise rotations by \\(90^\\circ\\)."
+    },
+    "练习动作：选三个不在原点的旋转中心，只跟踪顶点和开口轴完成抛物线旋转。": {
+      "en": "Practice: choose three non-origin rotation centres and track only the vertex and opening axis."
+    },
+    "自检动作：把候选方程配方，逐项核对顶点相对中心的距离、方向和开口。": {
+      "en": "Self-check: complete the square in each candidate, then check the vertex's distance and direction from the centre and the opening direction."
+    },
+    "- 原曲线顶点 \\((2,3)\\)，旋转中心 \\((-2,3)\\)。": {
+      "en": "- The original vertex is \\((2,3)\\) and the rotation centre is \\((-2,3)\\)."
+    },
+    "- 求顺时针旋转 \\(90^\\circ\\) 后的曲线方程。": {
+      "en": "- Find the curve after clockwise rotation by \\(90^\\circ\\)."
+    },
+    "跟踪顶点相对 \\(P\\) 的向量和开口方向。": {
+      "en": "Track the vertex vector relative to \\(P\\) and the opening direction."
+    },
+    "1. 顶点相对 \\(P\\) 的向量是 \\((4,0)\\)。": {
+      "en": "1. The vertex vector relative to \\(P\\) is \\((4,0)\\)."
+    },
+    "2. 顺时针旋转后变为 \\((0,-4)\\)，新顶点是 \\((-2,-1)\\)。": {
+      "en": "2. After clockwise rotation it becomes \\((0,-4)\\), giving new vertex \\((-2,-1)\\)."
+    },
+    "3. 新曲线向下开口，方程 \\(y=-(x+2)^2-1=-x^2-4x-5\\)。": {
+      "en": "3. The new curve opens downwards, with equation \\(y=-(x+2)^2-1=-x^2-4x-5\\)."
+    },
+    "- 只有 B 同时具有正确顶点、对称轴和开口方向。": {
+      "en": "- Only B has the correct vertex, symmetry axis and opening direction."
+    },
+    "将 B 配方可恢复顶点 \\((-2,-1)\\)，与几何旋转结果一致。": {
+      "en": "Completing the square in B recovers vertex \\((-2,-1)\\), agreeing with the geometric rotation."
+    },
+    "绕原点而不是绕给定点 \\(P\\) 旋转。": {
+      "en": "Rotating about the origin rather than the given point \\(P\\)."
+    },
+    "把顺时针旋转误作逆时针，导致开口方向相反。": {
+      "en": "Using anticlockwise rather than clockwise rotation and reversing the opening direction."
+    },
+    "展开顶点式时把常数 \\(-1\\) 与平方展开常数合并错误。": {
+      "en": "Combining constant \\(-1\\) incorrectly with the constant from expanding the square."
+    },
+    "The equation": {
+      "cn": "方程"
+    },
+    "has exactly three solutions in the range \\(0^\\circ\\le\\theta\\le x^\\circ\\).": {
+      "cn": "在范围 \\(0^\\circ\\le\\theta\\le x^\\circ\\) 内恰有三个解。"
+    },
+    "What is the range of all possible values of \\(x\\)?": {
+      "cn": "\\(x\\) 的所有可能取值范围是什么？"
+    },
+    "考查嵌套指数—三角方程的分层求解和有序解计数；必须区分内层正弦角与最终变量 \\(\\theta\\)。": {
+      "en": "Tests layered solution and ordered-root counting for a nested exponential-trigonometric equation; distinguish the inner sine angle from the final variable \\(\\theta\\)."
+    },
+    "知识补强：复习 \\(\\sin^2\\phi=3/4\\) 的周期解、指数函数单调性和余弦方程通解。": {
+      "en": "Knowledge review: revise periodic solutions of \\(\\sin^2\\phi=3/4\\), monotonicity of exponentials and general solutions of cosine equations."
+    },
+    "练习动作：将嵌套方程拆成“内角—指数值—余弦值—变量解”四列表逐层求解。": {
+      "en": "Practice: organise a nested equation into four columns: inner angle, exponential value, cosine value and variable solutions."
+    },
+    "自检动作：把解按升序排列，并分别代入区间上下端点确认等号是否包含。": {
+      "en": "Self-check: order the solutions and test the interval endpoints separately to determine whether equality is included."
+    },
+    "- 方程在 \\(0^\\circ\\le\\theta\\le x^\\circ\\) 内恰有三个解。": {
+      "en": "- The equation has exactly three solutions in \\(0^\\circ\\le\\theta\\le x^\\circ\\)."
+    },
+    "- 确定所有可能的 \\(x\\) 范围。": {
+      "en": "- Determine the full possible range of \\(x\\)."
+    },
+    "先列出 \\(\\theta\\) 的有序解，再定位第三、第四个解。": {
+      "en": "List the ordered solutions for \\(\\theta\\), then identify the third and fourth."
+    },
+    "1. 正弦平方条件和指数值域给出 \\(\\cos\\theta=0,1/2,1\\)。": {
+      "en": "1. The squared-sine condition and exponential range give \\(\\cos\\theta=0,1/2,1\\)."
+    },
+    "2. 有序非负解是 \\(0^\\circ,60^\\circ,90^\\circ,270^\\circ,300^\\circ,\\ldots\\)。": {
+      "en": "2. The ordered non-negative solutions are \\(0^\\circ,60^\\circ,90^\\circ,270^\\circ,300^\\circ,\\ldots\\)."
+    },
+    "3. 闭区间要包含第三个而排除第四个，所以 \\(90\\le x<270\\)。": {
+      "en": "3. The closed interval must include the third but exclude the fourth, so \\(90\\le x<270\\)."
+    },
+    "- B 恰由第三、第四个解确定；其他区间漏解或纳入过多解。": {
+      "en": "- B is bounded by the third and fourth solutions; other intervals omit solutions or include too many."
+    },
+    "取 \\(x=90\\) 时有三个解，取接近但小于 270 的值仍为三个，而 \\(x=270\\) 时变成四个。": {
+      "en": "There are three solutions at \\(x=90\\) and still three just below 270, but four at \\(x=270\\)."
+    },
+    "把内层角 \\(60^\\circ,120^\\circ,\\ldots\\) 直接当作 \\(\\theta\\) 的解。": {
+      "en": "Treating the inner angle \\(60^\\circ,120^\\circ,\\ldots\\) directly as a solution for \\(\\theta\\)."
+    },
+    "解指数方程时忽略 \\(4^{\\cos\\theta}\\) 的值域，保留不可能的右端值。": {
+      "en": "Ignoring the range of \\(4^{\\cos\\theta}\\) when solving the exponential equation and retaining impossible right-hand values."
+    },
+    "忘记区间右端封闭，导致第四个解处应使用严格上界。": {
+      "en": "Forgetting the interval's closed right endpoint and failing to use a strict upper bound at the fourth solution."
+    },
+    "Find the length of the curve with equation": {
+      "cn": "求以下方程所表示曲线的长度："
+    },
+    "考查对数运算、圆的配方和定义域筛选；代数化简得到整圆后必须回到原对数条件确定真实弧段。": {
+      "en": "Tests logarithm laws, completing the square for a circle and domain filtering; after obtaining a full circle algebraically, return to the logarithm conditions to find the actual arc."
+    },
+    "知识补强：复习对数定义域、圆的一般式配方及直线截圆后的圆心角。": {
+      "en": "Knowledge review: revise logarithmic domains, completing the square for a general circle and the central angle cut off by a line."
+    },
+    "练习动作：对两个对数方程先写定义域，再化圆并在草图上涂出有效弧段。": {
+      "en": "Practice: for two logarithmic equations, state the domain first, reduce to a circle and shade the valid arc."
+    },
+    "自检动作：把弧段端点代回所有真数符号，并用半径向量夹角复核弧长比例。": {
+      "en": "Self-check: test endpoint argument signs and use the angle between radius vectors to verify the arc's fraction of the circumference."
+    },
+    "- 对数真数 \\(x-y\\)、\\(2-2x\\)、\\(y+5\\) 都必须为正。": {
+      "en": "- All logarithm arguments \\(x-y\\), \\(2-2x\\) and \\(y+5\\) must be positive."
+    },
+    "- 求原方程表示曲线的长度。": {
+      "en": "- Find the length of the curve represented by the original equation."
+    },
+    "把方程化为圆，再用原定义域截取有效圆弧。": {
+      "en": "Reduce the equation to a circle, then use the original domain to select its valid arc."
+    },
+    "1. 对数合并、去对数后配方得 \\((x+5)^2+(y-1)^2=36\\)。": {
+      "en": "1. Combine logarithms, remove them and complete the square to get \\((x+5)^2+(y-1)^2=36\\)."
+    },
+    "2. 圆心为 \\((-5,1)\\)，半径 6，整圆周长为 \\(12\\pi\\)。": {
+      "en": "2. The centre is \\((-5,1)\\), the radius is 6 and the full circumference is \\(12\\pi\\)."
+    },
+    "3. 条件 \\(x>y,x<1,y>-5\\) 只保留由 \\((1,1)\\) 到 \\((-5,-5)\\) 的四分之一圆弧，长度为 \\(3\\pi\\)。": {
+      "en": "3. Condition \\(x>y,x<1,y>-5\\) retains only the open quarter-circle arc with endpoints \\((1,1)\\) and \\((-5,-5)\\), with length \\(3\\pi\\).",
+      "cn": "3. 条件 \\(x>y,x<1,y>-5\\) 只保留以 \\((1,1)\\) 和 \\((-5,-5)\\) 为端点且不含端点的四分之一圆弧，长度为 \\(3\\pi\\)。"
+    },
+    "- D 给出 \\(3\\pi\\)；F 忽略定义域，E 选择了互补长弧，A–C 不是圆弧长度。": {
+      "en": "- D gives \\(3\\pi\\); F ignores the domain, E selects the complementary long arc, and A–C do not give the arc length."
+    },
+    "两交点相对圆心的半径向量为 \\((6,0)\\) 和 \\((0,-6)\\)，夹角为 \\(90^\\circ\\)，确认是四分之一圆。": {
+      "en": "The endpoint radius vectors are \\((6,0)\\) and \\((0,-6)\\), making angle \\(90^\\circ\\) and confirming a quarter circle."
+    },
+    "合并对数后只解代数方程，忘记保留所有真数为正的原始条件。": {
+      "en": "Solving only the algebraic equation after combining logarithms and forgetting positivity of every original argument."
+    },
+    "看到半径 6 就直接选完整圆周长 \\(12\\pi\\)。": {
+      "en": "Choosing the full circumference \\(12\\pi\\) as soon as the radius 6 is found."
+    },
+    "判断 \\(x>y\\) 的半平面方向错误，选成四分之三圆的长弧。": {
+      "en": "Selecting the wrong half-plane for \\(x>y\\) and taking the three-quarter-circle arc."
+    },
+    "考查根式与负整数幂的统一表示、幂函数积分系数的准确处理，以及定积分中上限值减下限值的边界计算。": {
+      "en": "Tests consistent power notation for radicals and negative powers, accurate integration coefficients, and upper-minus-lower boundary evaluation."
+    },
+    "知识补强：复习根式、分式与幂函数之间的转换，并整理 \\(x^n\\) 在正、负及分数指数下的积分公式。": {
+      "en": "Knowledge review: revise conversions between radicals, fractions and powers, and integration formulas for \\(x^n\\) with positive, negative and fractional exponents."
+    },
+    "练习动作：选择三组含负指数的定积分，逐题写出原函数、两个端点值和最终边界差，不跳步心算。": {
+      "en": "Practice: choose three definite integrals with negative powers and write the antiderivative, both endpoint values and their difference without mental shortcuts."
+    },
+    "自检动作：完成后对原函数求导，并用被积函数在区间内的符号估计答案正负与数量级。": {
+      "en": "Self-check: differentiate the antiderivative and use the integrand's sign on the interval to estimate the answer's sign and scale."
+    },
+    "- 被积函数为 \\(3\\sqrt{x}+\\frac{4}{x^2}\\)。": {
+      "en": "- The integrand is \\(3\\sqrt{x}+\\frac{4}{x^2}\\)."
+    },
+    "- 积分区间为 \\([1,4]\\)。": {
+      "en": "- The integration interval is \\([1,4]\\)."
+    },
+    "- 求该定积分的准确值并与选项对应。": {
+      "en": "- Find the exact definite integral and match it to an option."
+    },
+    "把根式和分式都写成幂函数，逐项积分后计算原函数在两个端点的差。": {
+      "en": "Rewrite radicals and fractions as powers, integrate term by term and subtract the endpoint values."
+    },
+    "- A、B、C 均对应幂次、系数或负号处理错误。": {
+      "en": "- A, B and C result from incorrect powers, coefficients or signs."
+    },
+    "- D 给出 \\(17\\)，与完整计算一致。": {
+      "en": "- D gives \\(17\\), agreeing with the full calculation."
+    },
+    "- E、F、G 均不能由正确的边界差得到。": {
+      "en": "- E, F and G cannot result from correct boundary evaluation."
+    },
+    "区间内被积函数为正，因此结果必须为正；对原函数求导可恢复原被积函数。": {
+      "en": "The integrand is positive on the interval, so the result must be positive; differentiating the antiderivative recovers the integrand."
+    },
+    "定积分等于 \\(17\\)，因此正确答案为 D。": {
+      "en": "The definite integral is \\(17\\), so the correct answer is D."
+    },
+    "把 \\(x^{-2}\\) 的原函数写成正的 \\(x^{-1}\\)，遗漏幂指数下降带来的负号。": {
+      "en": "Writing the antiderivative of \\(x^{-2}\\) as positive \\(x^{-1}\\), omitting the negative sign arising from the exponent."
+    },
+    "代入上下限后计算成下限减上限，或没有把下限处的负值整体括起来。": {
+      "en": "Subtracting upper from lower, or failing to bracket the negative lower-limit value as a whole."
+    },
+    "直接在端点计算被积函数而不是先求原函数，混淆定积分与函数值。": {
+      "en": "Evaluating the integrand at endpoints instead of finding an antiderivative, confusing an integral with function values."
+    },
+    "\\(A(0,2)\\) and \\(C(4,0)\\) are opposite vertices of the square \\(ABCD\\).": {
+      "cn": "\\(A(0,2)\\) 和 \\(C(4,0)\\) 是正方形 \\(ABCD\\) 的一对对角顶点。"
+    },
+    "What is the equation of the straight line through \\(B\\) and \\(D\\)?": {
+      "cn": "经过 \\(B\\) 和 \\(D\\) 的直线的方程是什么？"
+    },
+    "考查从正方形对角线性质提取垂直和平分条件，并把中点、斜率负倒数及直线方程串成完整推理链。": {
+      "en": "Tests extracting perpendicularity and bisection from square diagonals and linking midpoint, negative reciprocal gradient and line equation."
+    },
+    "知识补强：整理正方形两条对角线的平分、垂直和等长性质，并复习非竖直直线垂直时斜率乘积为 \\(-1\\)。": {
+      "en": "Knowledge review: organise the bisection, perpendicularity and equal-length properties of square diagonals; revise that perpendicular non-vertical lines have gradient product \\(-1\\)."
+    },
+    "练习动作：给出两组对角顶点，分别写出中点、已知对角线斜率和另一条对角线的点斜式。": {
+      "en": "Practice: for two pairs of opposite vertices, find the midpoint, known diagonal gradient and point-slope equation of the other diagonal."
+    },
+    "自检动作：把求得的中心代回直线，并检查两条对角线斜率乘积是否恰为 \\(-1\\)。": {
+      "en": "Self-check: substitute the centre into the line and check that the diagonal gradient product is exactly \\(-1\\)."
+    },
+    "- \\(A(0,2)\\) 与 \\(C(4,0)\\) 是正方形的对角顶点。": {
+      "en": "- The points \\(A(0,2)\\) and \\(C(4,0)\\) are opposite vertices of a square."
+    },
+    "- 正方形对角线互相垂直且互相平分。": {
+      "en": "- A square's diagonals are perpendicular and bisect each other."
+    },
+    "- 求经过另外两个顶点 \\(B,D\\) 的对角线方程。": {
+      "en": "- Find the diagonal through the other vertices \\(B,D\\)."
+    },
+    "直线 \\(BD\\) 必须经过 \\(AC\\) 的中点，并且斜率是 \\(AC\\) 斜率的负倒数。": {
+      "en": "The line \\(BD\\) must pass through the midpoint of \\(AC\\), with gradient the negative reciprocal of the gradient of \\(AC\\)."
+    },
+    "1. 中点为 \\(M((0+4)/2,(2+0)/2)=(2,1)\\)。": {
+      "en": "1. The midpoint is \\(M((0+4)/2,(2+0)/2)=(2,1)\\)."
+    },
+    "2. \\(m_{AC}=-1/2\\)，因此 \\(m_{BD}=2\\)。": {
+      "en": "2. We have \\(m_{AC}=-1/2\\), therefore \\(m_{BD}=2\\)."
+    },
+    "3. \\(y-1=2(x-2)\\)，即 \\(y=2x-3\\)。": {
+      "en": "3. We have \\(y-1=2(x-2)\\), equivalently \\(y=2x-3\\)."
+    },
+    "- A、B、C、D 的斜率不满足垂直条件或不经过中心。": {
+      "en": "- A, B, C and D fail the perpendicular-gradient condition or do not pass through the centre."
+    },
+    "- E 同时满足斜率为 \\(2\\) 且经过 \\(M(2,1)\\)。": {
+      "en": "- E has both gradient \\(2\\) and point \\(M(2,1)\\)."
+    },
+    "- F 只有斜率正确，截距不正确。": {
+      "en": "- F has the correct gradient but incorrect intercept."
+    },
+    "将 \\(M(2,1)\\) 代入 E 成立，且 \\(2\\times(-1/2)=-1\\)。": {
+      "en": "Substitution of \\(M(2,1)\\) satisfies E, and \\(2\\times(-1/2)=-1\\)."
+    },
+    "直线 \\(BD\\) 的方程为 \\(y=2x-3\\)，正确答案为 E。": {
+      "en": "The equation of \\(BD\\) is \\(y=2x-3\\); the correct answer is E."
+    },
+    "只计算了 \\(AC\\) 的斜率，却忘记 \\(BD\\) 应使用其负倒数。": {
+      "en": "Finding only the gradient of \\(AC\\) and forgetting to use its negative reciprocal for \\(BD\\)."
+    },
+    "求出正确斜率后直接猜截距，没有强制直线通过对角线共同中点。": {
+      "en": "Guessing the intercept after finding the gradient instead of requiring the line to pass through the common midpoint."
+    },
+    "把正方形边的垂直关系和对角线的垂直平分关系混为一谈。": {
+      "en": "Confusing perpendicular square sides with the perpendicular-bisector relation between diagonals."
+    },
+    "A student is chosen at random from a class. Each student is equally likely to be chosen.": {
+      "cn": "从一个班级中随机选取一名学生，每名学生被选中的机会相同。"
+    },
+    "Which of the following conditions is/are necessary for the probability that the student wears glasses to equal \\(\\frac{4}{15}\\)?": {
+      "cn": "以下哪些条件是该学生戴眼镜的概率等于 \\(\\frac{4}{15}\\) 的必要条件？"
+    },
+    "\\(\\mathrm{I}\\quad\\) Exactly 11 students in the class do not wear glasses.": {
+      "cn": "\\(\\mathrm{I}\\quad\\) 班上恰有 11 名学生不戴眼镜。"
+    },
+    "\\(\\mathrm{II}\\quad\\) The number of students in the class is divisible by 3.": {
+      "cn": "\\(\\mathrm{II}\\quad\\) 班级总人数能被 3 整除。"
+    },
+    "\\(\\mathrm{III}\\quad\\) The class contains 30 students, and 8 of them wear glasses.": {
+      "cn": "\\(\\mathrm{III}\\quad\\) 班上共有 30 名学生，其中 8 人戴眼镜。"
+    },
+    "none of them": {
+      "cn": "均不能"
+    },
+    "考查把概率分数还原为整数人数比例，并用参数化方法区分“所有可行情形都成立”的必要条件与单个充分实例。": {
+      "en": "Tests converting a probability fraction to integer population ratios and using a parameter to distinguish necessary conditions from individual sufficient examples."
+    },
+    "知识补强：区分充分条件和必要条件，并掌握由最简概率 \\(a/b\\) 推出人数为 \\(ak\\) 与 \\(bk\\) 的整数参数化。": {
+      "en": "Knowledge review: distinguish necessity and sufficiency and use reduced probability \\(a/b\\) to parameterise population counts as \\(ak\\) and \\(bk\\)."
+    },
+    "练习动作：对三个不同概率分别列出前三组可行人数，再判断给定人数陈述是必要、充分还是仅为实例。": {
+      "en": "Practice: for three probabilities, list the first three feasible population configurations and classify proposed conditions as necessary, sufficient or merely examples."
+    },
+    "自检动作：声称某条件必要时，主动改变倍数参数寻找反例；若找到仍满足原概率的配置，该条件就不必要。": {
+      "en": "Self-check: when claiming necessity, vary the scale parameter to seek a counterexample; a new configuration preserving the probability disproves necessity."
+    },
+    "- 学生等可能被选中。": {
+      "en": "- Every student is equally likely to be selected."
+    },
+    "- 戴眼镜概率为 \\(4/15\\)。": {
+      "en": "- The probability of wearing glasses is \\(4/15\\)."
+    },
+    "- 判断 I、II、III 中哪些在每个可行班级人数配置中都必须成立。": {
+      "en": "- Determine which of I, II and III hold for every feasible class configuration.",
+      "cn": "- 判断 I、II、III 中哪些在每个可行班级人数配置中都必须成立。"
+    },
+    "利用 \\(4/15\\) 为最简分数，把两类人数写成同一倍数形式，再逐项检验必要性。": {
+      "en": "Use the reduced fraction \\(4/15\\) to write both counts with one scale factor, then test necessity individually."
+    },
+    "1. 设戴眼镜人数为 \\(4k\\)，总人数为 \\(15k\\)，则不戴眼镜人数为 \\(11k\\)。": {
+      "en": "1. Let the number wearing glasses be \\(4k\\) and total count \\(15k\\); then the count without glasses is \\(11k\\)."
+    },
+    "2. I 只在 \\(k=1\\) 时成立，III 只给出 \\(k=2\\) 的配置，因此都不是必要条件。": {
+      "en": "2. I holds only for \\(k=1\\), while III gives only configuration \\(k=2\\), so neither is necessary.",
+      "cn": "2. I 只在 \\(k=1\\) 时成立，III 只给出 \\(k=2\\) 的配置，因此都不是必要条件。"
+    },
+    "3. \\(15k\\) 恒为 \\(3\\) 的倍数，所以 II 必要。": {
+      "en": "3. The total \\(15k\\) is always a multiple of \\(3\\), so II is necessary.",
+      "cn": "3. \\(15k\\) 恒为 \\(3\\) 的倍数，所以 II 必要。"
+    },
+    "- A 漏掉必然成立的 II。": {
+      "en": "- A omits the necessary condition II.",
+      "cn": "- A 漏掉必然成立的 II。"
+    },
+    "- B、D 误把特例当成必要条件。": {
+      "en": "- B and D mistake particular examples for necessary conditions."
+    },
+    "- C 只选择 II，判断正确。": {
+      "en": "- C selects only II and is correct.",
+      "cn": "- C 只选择 II，判断正确。"
+    },
+    "- E、F、G、H 都至少多选了 I 或 III。": {
+      "en": "- E, F, G and H each incorrectly include I or III.",
+      "cn": "- E、F、G、H 都至少多选了 I 或 III。"
+    },
+    "取 \\(k=3\\) 可得总人数 \\(45\\)、戴眼镜 \\(12\\)、不戴眼镜 \\(33\\)，概率仍为 \\(4/15\\)，而 I 与 III 均不成立。": {
+      "en": "Taking \\(k=3\\) gives total \\(45\\), with \\(12\\) wearing glasses and \\(33\\) without; the probability is still \\(4/15\\), while I and III both fail.",
+      "cn": "取 \\(k=3\\) 可得总人数 \\(45\\)、戴眼镜 \\(12\\)、不戴眼镜 \\(33\\)，概率仍为 \\(4/15\\)，而 I 与 III 均不成立。"
+    },
+    "只有条件 II 必要，正确答案为 C。": {
+      "en": "Only condition II is necessary; the correct answer is C.",
+      "cn": "只有条件 II 必要，正确答案为 C。"
+    },
+    "看到最简比例 \\(4:11\\) 后直接把比例项当成人数，忽略整体可乘以任意正整数。": {
+      "en": "Treating the terms of reduced ratio \\(4:11\\) as fixed counts and ignoring multiplication by any positive integer."
+    },
+    "把“能使概率成立的一种配置”误判为“概率成立时必须出现的配置”。": {
+      "en": "Mistaking one configuration that produces the probability for a configuration required whenever that probability occurs."
+    },
+    "没有用反例测试必要性，因而未发现 I 和 III 在其他倍数下会失效。": {
+      "en": "Failing to test necessity with counterexamples and missing that I and III fail at other scale factors.",
+      "cn": "没有用反例测试必要性，因而未发现 I 和 III 在其他倍数下会失效。"
+    },
+    "Consider the following claim about positive integers \\(a\\), \\(b\\) and \\(c\\):": {
+      "cn": "考虑以下关于正整数 \\(a\\)、\\(b\\) 和 \\(c\\) 的断言："
+    },
+    "if \\(a\\) is a factor of \\(bc\\), then \\(a\\) is a factor of \\(b\\) or \\(a\\) is a factor of \\(c\\)": {
+      "cn": "若 \\(a\\) 是 \\(bc\\) 的因子，则 \\(a\\) 是 \\(b\\) 的因子，或 \\(a\\) 是 \\(c\\) 的因子"
+    },
+    "Which of the following provide(s) a counterexample to this claim?": {
+      "cn": "以下哪些给出了该断言的反例？"
+    },
+    "考查对蕴含命题反例结构的精确理解：反例不是结论失败即可，而必须同时满足前件并否定析取结论的两个分支。": {
+      "en": "Tests the exact structure of a counterexample to an implication: it must satisfy the premise and falsify both branches of the disjunctive conclusion."
+    },
+    "知识补强：把命题 \\(P\\Rightarrow(Q\\lor R)\\) 的反例条件拆成三项：前件 P 成立，结论分支 Q 和 R 均不成立，并联系整除符号理解。": {
+      "en": "Knowledge review: split a counterexample to \\(P\\Rightarrow(Q\\lor R)\\) into three requirements: P is true, Q is false and R is false, interpreting each through divisibility."
+    },
+    "练习动作：为三条含“或”结论的命题各构造一组真例和一组反例，逐项标注前件与两个结论分支的真假。": {
+      "en": "Practice: for three statements with an “or” conclusion, construct a supporting case and counterexample, labelling the premise and both conclusions."
+    },
+    "自检动作：每次认定反例前使用三格清单核对：前件为真、第一个结论为假、第二个结论也为假。": {
+      "en": "Self-check: before accepting a counterexample, check that the premise is true and both conclusion branches are false."
+    },
+    "- 命题前件为 \\(a\\mid bc\\)。": {
+      "en": "- The premise is \\(a\\mid bc\\)."
+    },
+    "- 命题结论为 \\(a\\mid b\\) 或 \\(a\\mid c\\)。": {
+      "en": "- The conclusion is \\(a\\mid b\\) or \\(a\\mid c\\)."
+    },
+    "- 找出使前件真而结论假的数值组。": {
+      "en": "- Find configurations making the premise true and the conclusion false."
+    },
+    "逐组验证 \\(a\\mid bc\\)、\\(a\\mid b\\) 和 \\(a\\mid c\\)，并按蕴含命题反例定义判断。": {
+      "en": "For each configuration test \\(a\\mid bc\\), \\(a\\mid b\\) and \\(a\\mid c\\), applying the counterexample definition."
+    },
+    "1. I：\\(5\\mid200\\) 且 \\(5\\mid10\\)，不是反例。": {
+      "en": "1. I: \\(5\\mid200\\) and \\(5\\mid10\\), so it is not a counterexample."
+    },
+    "2. II：\\(8\\mid16\\)，但 \\(8\\nmid4\\) 且 \\(8\\nmid4\\)，是反例。": {
+      "en": "2. II: \\(8\\mid16\\), but \\(8\\nmid4\\) and \\(8\\nmid4\\), so it is a counterexample.",
+      "cn": "2. II：\\(8\\mid16\\)，但 \\(8\\nmid4\\) 且 \\(8\\nmid4\\)，是反例。"
+    },
+    "3. III：\\(6\\mid84\\) 且 \\(6\\mid12\\)，不是反例。": {
+      "en": "3. III: \\(6\\mid84\\) and \\(6\\mid12\\), so it is not a counterexample.",
+      "cn": "3. III：\\(6\\mid84\\) 且 \\(6\\mid12\\)，不是反例。"
+    },
+    "- C 只选择 II，符合逐组检验。": {
+      "en": "- C selects only II, matching the individual checks.",
+      "cn": "- C 只选择 II，符合逐组检验。"
+    },
+    "- 其余选项或漏掉 II，或错误加入 I、III。": {
+      "en": "- Other options omit II or incorrectly include I or III.",
+      "cn": "- 其余选项或漏掉 II，或错误加入 I、III。"
+    },
+    "II 中 \\(bc=4\\times4=16\\)，前件明确成立；两个因子均小于且不被 \\(8\\) 整除，结论明确失败。": {
+      "en": "In II, \\(bc=4\\times4=16\\), so the premise holds; both factors are smaller than and not divisible by \\(8\\), so the conclusion fails.",
+      "cn": "II 中 \\(bc=4\\times4=16\\)，前件明确成立；两个因子均小于且不被 \\(8\\) 整除，结论明确失败。"
+    },
+    "只有 II 提供反例，正确答案为 C。": {
+      "en": "Only II gives a counterexample; the correct answer is C.",
+      "cn": "只有 II 提供反例，正确答案为 C。"
+    },
+    "只检查命题结论是否失败，却没有先确认蕴含命题的前件在该数值组中成立。": {
+      "en": "Checking only whether the conclusion fails without confirming that the premise holds for the configuration."
+    },
+    "把“或”误读成“且”，错误要求 \\(a\\) 同时整除 \\(b\\) 与 \\(c\\)。": {
+      "en": "Reading “or” as “and” and incorrectly requiring \\(a\\) to divide both \\(b\\) and \\(c\\)."
+    },
+    "凭数值大小判断整除关系，没有实际计算 \\(bc\\) 或进行整数商检验。": {
+      "en": "Judging divisibility from sizes without calculating \\(bc\\) or checking an integer quotient."
+    },
+    "On which line is the first error in the following argument?": {
+      "cn": "以下论证中，第一处错误在哪一行？"
+    },
+    "\\(\\sin^2 x+\\cos^2 x=1\\) for all values of \\(x\\).": {
+      "cn": "\\(\\sin^2 x+\\cos^2 x=1\\) 对 \\(x\\) 的所有取值成立。"
+    },
+    "Therefore \\(\\cos x=\\sqrt{1-\\sin^2 x}\\) for all values of \\(x\\).": {
+      "cn": "因此 \\(\\cos x=\\sqrt{1-\\sin^2 x}\\) 对 \\(x\\) 的所有取值成立。"
+    },
+    "Hence \\(1+\\cos x=1+\\sqrt{1-\\sin^2 x}\\) for all values of \\(x\\).": {
+      "cn": "所以 \\(1+\\cos x=1+\\sqrt{1-\\sin^2 x}\\) 对 \\(x\\) 的所有取值成立。"
+    },
+    "Thus \\((1+\\cos x)^2=\\left(1+\\sqrt{1-\\sin^2 x}\\right)^2\\) for all values of \\(x\\).": {
+      "cn": "于是 \\((1+\\cos x)^2=\\left(1+\\sqrt{1-\\sin^2 x}\\right)^2\\) 对 \\(x\\) 的所有取值成立。"
+    },
+    "Substituting \\(x=\\pi\\) gives \\(0=4\\).": {
+      "cn": "代入 \\(x=\\pi\\) 得 \\(0=4\\)。"
+    },
+    "考查逐行审查证明的能力，尤其是平方等式取主平方根时绝对值不可省略，以及“第一处错误”与后续矛盾的区别。": {
+      "en": "Tests line-by-line proof checking, especially the absolute value required by a principal square root, and distinguishing the first error from a later contradiction."
+    },
+    "知识补强：牢记 \\(\\sqrt{y^2}=|y|\\)，并复习平方、开平方及取倒数等非等价变形需要附加的符号条件。": {
+      "en": "Knowledge review: remember \\(\\sqrt{y^2}=|y|\\) and the sign conditions needed for squaring, square roots and reciprocals to preserve equivalence."
+    },
+    "练习动作：对三段含根式或平方的推导逐行标记等价、单向蕴含或错误，并用具体数值验证可疑步骤。": {
+      "en": "Practice: label each line of three radical or squared-expression arguments as equivalent, a one-way implication or incorrect, testing suspicious steps numerically."
+    },
+    "自检动作：看到“for all values”时优先测试会改变符号的边界或特殊角，例如 \\(0,\\pi/2,\\pi\\)。": {
+      "en": "Self-check: for a claim covering all values, test sign-changing boundaries or special angles such as \\(0,\\pi/2,\\pi\\).",
+      "cn": "自检动作：看到“对所有取值”时优先测试会改变符号的边界或特殊角，例如 \\(0,\\pi/2,\\pi\\)。"
+    },
+    "- A 给出 \\(\\sin^2 x+\\cos^2 x=1\\)。": {
+      "en": "- Line A gives \\(\\sin^2 x+\\cos^2 x=1\\)."
+    },
+    "- 需要判断后续每一行是否对所有实数 \\(x\\) 都能由上一行推出。": {
+      "en": "- Check whether each subsequent line follows from the preceding one for every real \\(x\\)."
+    },
+    "- 找出论证中最早失效的一行。": {
+      "en": "- Find the earliest invalid line."
+    },
+    "顺序检查等式变形，并在开平方处保留主平方根对应的绝对值。": {
+      "en": "Check transformations in order, retaining the absolute value when taking a principal square root."
+    },
+    "1. A 可化为 \\(\\cos^2 x=1-\\sin^2 x\\)，正确。": {
+      "en": "1. A simplifies to \\(\\cos^2 x=1-\\sin^2 x\\) and is correct."
+    },
+    "2. 正确开平方结果应为 \\(|\\cos x|=\\sqrt{1-\\sin^2 x}\\)，所以 B 不对。": {
+      "en": "2. The correct square-root result is \\(|\\cos x|=\\sqrt{1-\\sin^2 x}\\), so B is false."
+    },
+    "3. 令 \\(x=\\pi\\)，B 左边为 \\(-1\\)，右边为 \\(1\\)，确认错误。": {
+      "en": "3. Take \\(x=\\pi\\); B has left side \\(-1\\) and right side \\(1\\), confirming the error."
+    },
+    "- A 为恒等式。": {
+      "en": "- A is an identity."
+    },
+    "- B 是首个错误。": {
+      "en": "- B is the first error."
+    },
+    "- C、D、E 都位于错误已经发生之后。": {
+      "en": "- C, D and E occur after the error has already happened."
+    },
+    "当 \\(\\cos x\\ge0\\) 时 B 可成立，但原句声称对所有 \\(x\\) 成立，取 \\(x=\\pi\\) 即失败。": {
+      "en": "B can hold when \\(\\cos x\\ge0\\), but it claims to hold for every \\(x\\); taking \\(x=\\pi\\) disproves this."
+    },
+    "第一处错误在 B，正确答案为 B。": {
+      "en": "The first error is B; the correct answer is B."
+    },
+    "把 \\(\\sqrt{y^2}\\) 直接写成 \\(y\\)，忽略主平方根恒为非负数。": {
+      "en": "Writing \\(\\sqrt{y^2}\\) directly as \\(y\\) and ignoring non-negativity of the principal square root."
+    },
+    "从最终矛盾倒推，把出现 \\(0=4\\) 的 E 行误当成第一处错误。": {
+      "en": "Working backwards from the final contradiction and taking line E, containing \\(0=4\\), as the first error."
+    },
+    "没有逐行区分“该行本身的运算合法”与“该行继承了更早的错误前提”。": {
+      "en": "Failing to distinguish a line's locally valid operation from an incorrect premise inherited from an earlier line."
+    },
+    "Consider the following two statements about the polynomial \\(f(x)\\):": {
+      "cn": "考虑以下关于多项式 \\(f(x)\\) 的两个陈述："
+    },
+    "P: \\(f(x)=0\\) for exactly three real values of \\(x\\)": {
+      "cn": "P：\\(f(x)=0\\) 恰好对三个实数 \\(x\\) 成立"
+    },
+    "Q: \\(f'(x)=0\\) for exactly two real values of \\(x\\)": {
+      "cn": "Q：\\(f'(x)=0\\) 恰好对两个实数 \\(x\\) 成立"
+    },
+    "Which one of the following is correct?": {
+      "cn": "下列哪个正确？"
+    },
+    "P is necessary but not sufficient for Q.": {
+      "cn": "P 是 Q 的必要但不充分条件。"
+    },
+    "P is sufficient but not necessary for Q.": {
+      "cn": "P 是 Q 的充分但不必要条件。"
+    },
+    "P is necessary and sufficient for Q.": {
+      "cn": "P 是 Q 的充分必要条件。"
+    },
+    "P is not necessary and not sufficient for Q.": {
+      "cn": "P 对 Q 既不必要也不充分。"
+    },
+    "考查必要条件与充分条件的双向拆分、罗尔定理只能保证至少存在驻点，以及利用低次多项式构造反例的能力。": {
+      "en": "Tests both directions of necessity and sufficiency, the “at least” limitation of Rolle's theorem, and constructing low-degree polynomial counterexamples."
+    },
+    "知识补强：用箭头分别表示“P 对 Q 充分”和“P 对 Q 必要”，并复习罗尔定理结论中的“至少”含义。": {
+      "en": "Knowledge review: use arrows for sufficiency and necessity of P for Q, and revise the “at least” in Rolle's conclusion."
+    },
+    "练习动作：针对必要充分关系题，强制填写两个反例槽位：一个用于否定 \\(P\\Rightarrow Q\\)，一个用于否定 \\(Q\\Rightarrow P\\)。": {
+      "en": "Practice: fill two counterexample slots in each necessity-sufficiency problem, one refuting \\(P\\Rightarrow Q\\) and one refuting \\(Q\\Rightarrow P\\)."
+    },
+    "自检动作：对所选多项式显式因式分解 \\(f\\) 与 \\(f'\\)，逐个列出不同实零点，避免凭图形印象计数。": {
+      "en": "Self-check: explicitly factor \\(f\\) and \\(f'\\) and list their distinct real zeros rather than counting by a visual impression."
+    },
+    "- P 表示 \\(f\\) 恰有三个实零点。": {
+      "en": "- P means that \\(f\\) has exactly three real zeros."
+    },
+    "- Q 表示 \\(f'\\) 恰有两个实零点。": {
+      "en": "- Q means that \\(f'\\) has exactly two real zeros."
+    },
+    "- 判断 P 与 Q 之间的必要、充分关系。": {
+      "en": "- Determine the necessity and sufficiency relations between P and Q."
+    },
+    "分别测试 P 是否推出 Q，以及 Q 是否推出 P；每个方向寻找一个反例。": {
+      "en": "Test both whether P implies Q and whether Q implies P, seeking one counterexample in each direction."
+    },
+    "1. 对 \\(f(x)=x^4-x^2\\)，P 成立，但 \\(f'(x)=2x(2x^2-1)\\) 有三个实零点，因此 P 不充分。": {
+      "en": "1. For \\(f(x)=x^4-x^2\\), P holds but \\(f'(x)=2x(2x^2-1)\\) has three real zeros, so P is not sufficient."
+    },
+    "2. 对 \\(g(x)=x^3-x+1\\)，Q 成立；其两个驻点值均为正，所以三次曲线仅有一个实零点，P 不成立，因此 P 不必要。": {
+      "en": "2. For \\(g(x)=x^3-x+1\\), Q holds; both stationary values are positive, so the cubic has only one real zero and P fails, showing P is not necessary."
+    },
+    "3. 两个方向都不成立，选择“not necessary and not sufficient”。": {
+      "en": "3. Neither direction holds, so choose neither necessary nor sufficient.",
+      "cn": "3. 两个方向都不成立，选择“既不必要也不充分”。"
+    },
+    "- A 错在仍认定 P 必要。": {
+      "en": "- A incorrectly retains necessity of P."
+    },
+    "- B 错在仍认定 P 充分。": {
+      "en": "- B incorrectly retains sufficiency of P."
+    },
+    "- C 同时错误认定两个方向成立。": {
+      "en": "- C incorrectly asserts both implications."
+    },
+    "- D 与双反例结论一致。": {
+      "en": "- D agrees with both counterexamples."
+    },
+    "罗尔定理从三个零点只能保证导函数至少有两个零点，不能排除更多驻点，这正是第一个反例利用的空隙。": {
+      "en": "Three zeros guarantee at least two derivative zeros by Rolle's theorem, but do not exclude more stationary points; the first counterexample exploits this gap."
+    },
+    "P 对 Q 既不必要也不充分，正确答案为 D。": {
+      "en": "P is neither necessary nor sufficient for Q; the correct answer is D."
+    },
+    "把罗尔定理的“至少两个导函数零点”误读为“恰好两个导函数零点”。": {
+      "en": "Reading at least two derivative zeros in Rolle's theorem as exactly two."
+    },
+    "只检验 P 推出 Q 的一个方向，就匆忙给出必要或充分关系。": {
+      "en": "Testing only whether P implies Q and prematurely judging necessity or sufficiency."
+    },
+    "构造反例时只数重根次数，没有核对题目所说的是不同实数取值的个数。": {
+      "en": "Counting root multiplicities in a counterexample rather than distinct real inputs as asked."
+    },
+    "A circle has equation \\((x-9)^2+(y+2)^2=4\\).": {
+      "cn": "一个圆的方程为 \\((x-9)^2+(y+2)^2=4\\)。"
+    },
+    "A square has vertices at \\((1,0)\\), \\((1,2)\\), \\((-1,2)\\) and \\((-1,0)\\).": {
+      "cn": "一个正方形的顶点为 \\((1,0)\\)、\\((1,2)\\)、\\((-1,2)\\) 和 \\((-1,0)\\)。"
+    },
+    "A straight line bisects both the area of the circle and the area of the square.": {
+      "cn": "一条直线同时平分该圆和该正方形的面积。"
+    },
+    "What is the \\(x\\)-coordinate of the point where this straight line meets the \\(x\\)-axis?": {
+      "cn": "此直线与 \\(x\\) 轴交点的 \\(x\\) 坐标是多少？"
+    },
+    "The straight line is not uniquely determined by the information given, so there is more than one possible point of intersection.": {
+      "cn": "所给信息不能唯一确定直线，因此有多个可能的交点。"
+    },
+    "There is no straight line that bisects both the area of the circle and the area of the square.": {
+      "cn": "不存在同时平分该圆和该正方形面积的直线。"
+    },
+    "考查把图形面积平分转化为中心共线条件，并结合圆方程、正方形顶点和直线截距完成几何到代数的转换。": {
+      "en": "Tests converting area bisection into a line through centres, then using a circle equation, square vertices and intercepts to move from geometry to algebra."
+    },
+    "知识补强：复习圆的标准方程读心方法、中心对称图形的面积平分性质，以及两点式直线方程。": {
+      "en": "Knowledge review: revise reading a circle's centre from standard form, area bisection of centrally symmetric figures and the two-point line equation."
+    },
+    "练习动作：给一个圆和一个矩形的中心坐标，先写唯一公共面积平分线，再分别求其横截距与纵截距。": {
+      "en": "Practice: given a circle centre and a rectangle centre, find their unique common area bisector and both axis intercepts."
+    },
+    "自检动作：将两中心坐标和最终轴交点都代回同一直线方程，三个点必须同时成立。": {
+      "en": "Self-check: substitute both centres and the final axis-intersection point into the same line equation; all three must satisfy it."
+    },
+    "- 圆心是 \\((9,-2)\\)。": {
+      "en": "- The circle's centre is \\((9,-2)\\)."
+    },
+    "- 正方形中心是 \\((0,1)\\)。": {
+      "en": "- The square's centre is \\((0,1)\\)."
+    },
+    "- 求同时平分两个图形面积的直线与 \\(x\\)-轴交点的横坐标。": {
+      "en": "- Find the x-coordinate where the common area bisector meets the \\(x\\)-axis."
+    },
+    "面积平分线必须通过两个中心，因此先求中心连线，再求其横截距。": {
+      "en": "The bisector must pass through both centres; find their joining line, then its x-intercept."
+    },
+    "1. 确定两中心 \\(C_1(9,-2)\\) 与 \\(C_2(0,1)\\)。": {
+      "en": "1. The centres are \\(C_1(9,-2)\\) and \\(C_2(0,1)\\)."
+    },
+    "2. 斜率为 \\(-1/3\\)，直线方程为 \\(y=1-x/3\\)。": {
+      "en": "2. The gradient is \\(-1/3\\), with line equation \\(y=1-x/3\\)."
+    },
+    "3. 令 \\(y=0\\)，解得 \\(x=3\\)。": {
+      "en": "3. Set \\(y=0\\) to obtain \\(x=3\\)."
+    },
+    "- B 给出 \\(3\\)，与方程求解一致。": {
+      "en": "- B gives \\(3\\), agreeing with the equation."
+    },
+    "- A、C、D、E、F 均不满足横轴交点条件。": {
+      "en": "- A, C, D, E and F fail the horizontal-axis intersection condition."
+    },
+    "- G 与两点确定唯一直线矛盾。": {
+      "en": "- G contradicts the unique line determined by two points."
+    },
+    "- H 与实际存在的中心连线矛盾。": {
+      "en": "- H contradicts the existing line joining the centres."
+    },
+    "直线在 \\(x=0\\) 时通过正方形中心，在 \\(x=9\\) 时取 \\(y=-2\\) 并通过圆心。": {
+      "en": "At \\(x=0\\) the line passes through the square's centre; at \\(x=9\\), it takes value \\(y=-2\\) and passes through the circle's centre."
+    },
+    "横轴交点的 \\(x\\)-坐标为 \\(3\\)，正确答案为 B。": {
+      "en": "The intersection has \\(x\\)-coordinate \\(3\\); the correct answer is B."
+    },
+    "把两个中心的中点误当成直线与坐标轴的交点，跳过直线方程。": {
+      "en": "Taking the midpoint of the centres as the axis intersection and skipping the line equation."
+    },
+    "从圆方程读圆心时忽略括号内符号相反，错误得到 \\((9,2)\\)。": {
+      "en": "Reading the circle's centre with the wrong bracket signs and obtaining \\((9,2)\\)."
+    },
+    "认为每个中心对称图形各有无数条平分线，就忽略两条约束的公共直线由两个中心唯一确定。": {
+      "en": "Noticing infinitely many bisectors for each centrally symmetric figure but overlooking that their common line is fixed by the two centres."
+    },
+    "Consider the following statement about the polynomial \\(p(x)\\), where \\(a\\) and \\(b\\) are real numbers with \\(a<b\\):": {
+      "cn": "考虑以下关于多项式 \\(p(x)\\) 的陈述，其中 \\(a\\) 和 \\(b\\) 为满足 \\(a<b\\) 的实数："
+    },
+    "(*) There exists a number \\(c\\) with \\(a<c<b\\) such that \\(p'(c)=0\\).": {
+      "cn": "(*) 存在数 \\(c\\)，满足 \\(a<c<b\\) 且 \\(p'(c)=0\\)。"
+    },
+    "Which one of the following is true?": {
+      "cn": "下列哪个陈述正确？"
+    },
+    "The condition \\(p(a)=p(b)\\) is necessary and sufficient for (*).": {
+      "cn": "条件 \\(p(a)=p(b)\\) 是 (*) 的充分必要条件。"
+    },
+    "The condition \\(p(a)=p(b)\\) is necessary but not sufficient for (*).": {
+      "cn": "条件 \\(p(a)=p(b)\\) 是 (*) 的必要但不充分条件。"
+    },
+    "The condition \\(p(a)=p(b)\\) is sufficient but not necessary for (*).": {
+      "cn": "条件 \\(p(a)=p(b)\\) 是 (*) 的充分但不必要条件。"
+    },
+    "The condition \\(p(a)=p(b)\\) is not necessary and not sufficient for (*).": {
+      "cn": "条件 \\(p(a)=p(b)\\) 对 (*) 既不必要也不充分。"
+    },
+    "考查罗尔定理的准确方向，以及用反例区分定理给出的充分条件是否同时也是必要条件。": {
+      "en": "Tests the precise direction of Rolle's theorem and using a counterexample to determine whether its sufficient condition is also necessary."
+    },
+    "知识补强：准确记忆罗尔定理的前提、结论和单向性，并区分原命题与逆命题。": {
+      "en": "Knowledge review: learn Rolle's premises, conclusion and one-way direction, distinguishing a statement from its converse."
+    },
+    "练习动作：画三条含驻点的多项式曲线，分别选择端点等高和不等高的区间，判断罗尔条件是否成立。": {
+      "en": "Practice: sketch three polynomials with stationary points and choose intervals with equal and unequal endpoint values, checking Rolle's conditions."
+    },
+    "自检动作：使用反例否定必要性时，逐项检查 \\(a<c<b\\)、\\(p'(c)=0\\) 以及 \\(p(a)\\ne p(b)\\)。": {
+      "en": "Self-check: when disproving necessity, verify \\(a<c<b\\), \\(p'(c)=0\\) and \\(p(a)\\ne p(b)\\) individually in the counterexample."
+    },
+    "- \\(p\\) 是多项式。": {
+      "en": "- The function \\(p\\) is a polynomial."
+    },
+    "- \\(a<b\\)，命题 (*) 要求区间内存在导函数零点。": {
+      "en": "- We have \\(a<b\\); statement (*) asks for a derivative zero inside the interval."
+    },
+    "- 判断 \\(p(a)=p(b)\\) 对 (*) 是必要、充分还是两者皆非。": {
+      "en": "- Classify \\(p(a)=p(b)\\) as necessary, sufficient or neither for (*)."
+    },
+    "先用罗尔定理确定充分性，再用一个开口向上的抛物线构造必要性的反例。": {
+      "en": "Use Rolle's theorem for sufficiency, then an upward-opening parabola for a counterexample to necessity."
+    },
+    "1. 多项式连续且可导，若 \\(p(a)=p(b)\\)，罗尔定理保证 (*)，故条件充分。": {
+      "en": "1. Polynomials are continuous and differentiable; if \\(p(a)=p(b)\\), Rolle's theorem guarantees (*), so the condition is sufficient."
+    },
+    "2. 取 \\(p(x)=x^2\\)、\\(a=-1\\)、\\(b=2\\)，则 \\(p'(0)=0\\) 且 \\(-1<0<2\\)。": {
+      "en": "2. Take \\(p(x)=x^2\\), \\(a=-1\\) and \\(b=2\\); then \\(p'(0)=0\\) and \\(-1<0<2\\)."
+    },
+    "3. 但 \\(p(-1)=1\\ne4=p(2)\\)，故端点相等不是必要条件。": {
+      "en": "3. But \\(p(-1)=1\\ne4=p(2)\\), so equal endpoint values are not necessary."
+    },
+    "- A 多认定了必要性。": {
+      "en": "- A incorrectly adds necessity."
+    },
+    "- B 错误否定充分性。": {
+      "en": "- B incorrectly denies sufficiency."
+    },
+    "- C 为充分但不必要，正确。": {
+      "en": "- C says sufficient but not necessary and is correct."
+    },
+    "- D 同样错误否定充分性。": {
+      "en": "- D also incorrectly denies sufficiency."
+    },
+    "反例同时满足 (*) 和端点不相等，足以否定必要性；罗尔定理则覆盖所有端点相等情形。": {
+      "en": "The counterexample satisfies (*) with unequal endpoint values, disproving necessity; Rolle's theorem covers all equal-endpoint cases."
+    },
+    "条件 \\(p(a)=p(b)\\) 充分但不必要，正确答案为 C。": {
+      "en": "Condition \\(p(a)=p(b)\\) is sufficient but not necessary; the correct answer is C."
+    },
+    "把罗尔定理误写成逆命题，认为有驻点就必须存在给定区间的等高端点。": {
+      "en": "Reversing Rolle's theorem and assuming a stationary point forces equal values at the given endpoints."
+    },
+    "只会引用定理证明充分性，却没有另行检验必要性是否可被反例推翻。": {
+      "en": "Citing the theorem for sufficiency without separately testing necessity using a counterexample."
+    },
+    "构造反例时让驻点落在端点上，未满足严格不等式 \\(a<c<b\\)。": {
+      "en": "Putting the stationary point at an endpoint in a counterexample and violating strict condition \\(a<c<b\\)."
+    },
+    "Consider the following statements about a polynomial \\(f(x)\\):": {
+      "cn": "考虑以下关于多项式 \\(f(x)\\) 的陈述："
+    },
+    "\\(\\mathrm{I}\\quad f(x)=px^3+qx^2+rx+s\\), where \\(p\\ne0\\).": {
+      "cn": "\\(\\mathrm{I}\\quad f(x)=px^3+qx^2+rx+s\\)，其中 \\(p\\ne0\\)。"
+    },
+    "\\(\\mathrm{II}\\quad\\) There is a real number \\(t\\) for which \\(f'(t)=0\\).": {
+      "cn": "\\(\\mathrm{II}\\quad\\) 存在实数 \\(t\\)，使 \\(f'(t)=0\\)。"
+    },
+    "\\(\\mathrm{III}\\quad\\) There are real numbers \\(u\\) and \\(v\\) for which \\(f(u)f(v)<0\\).": {
+      "cn": "\\(\\mathrm{III}\\quad\\) 存在实数 \\(u\\) 和 \\(v\\)，使 \\(f(u)f(v)<0\\)。"
+    },
+    "Which of these statements is/are sufficient for the equation \\(f(x)=0\\) to have a real solution?": {
+      "cn": "哪些陈述足以保证方程 \\(f(x)=0\\) 有实数解？"
+    },
+    "Complete table with rows A to H showing the Yes and No combinations for whether Statements I, II and III are sufficient.": {
+      "cn": "完整表格 A 至 H 行列出陈述 I、II、III 是否充分的全部“是/否”组合。"
+    },
+    "Sufficiency table for statements I, II and III": {
+      "cn": "陈述 I、II、III 的充分性表"
+    },
+    "Rows A to H show every Yes and No combination for whether statements I, II and III are sufficient.": {
+      "cn": "A 至 H 行给出陈述 I、II、III 是否充分的每一种“是/否”组合。"
+    },
+    "Statement I is": {
+      "cn": "陈述 I 是"
+    },
+    "sufficient": {
+      "cn": "充分的"
+    },
+    "Statement II is": {
+      "cn": "陈述 II 是"
+    },
+    "Statement III is": {
+      "cn": "陈述 III 是"
+    },
+    "Yes": {
+      "cn": "是"
+    },
+    "No": {
+      "cn": "否"
+    },
+    "I: Yes; II: Yes; III: Yes": {
+      "cn": "I：是；II：是；III：是"
+    },
+    "I: Yes; II: Yes; III: No": {
+      "cn": "I：是；II：是；III：否"
+    },
+    "I: Yes; II: No; III: Yes": {
+      "cn": "I：是；II：否；III：是"
+    },
+    "I: Yes; II: No; III: No": {
+      "cn": "I：是；II：否；III：否"
+    },
+    "I: No; II: Yes; III: Yes": {
+      "cn": "I：否；II：是；III：是"
+    },
+    "I: No; II: Yes; III: No": {
+      "cn": "I：否；II：是；III：否"
+    },
+    "I: No; II: No; III: Yes": {
+      "cn": "I：否；II：否；III：是"
+    },
+    "I: No; II: No; III: No": {
+      "cn": "I：否；II：否；III：否"
+    },
+    "考查多项式连续性、奇次多项式端行为和介值定理，并要求用反例识别“存在驻点”不足以保证存在实根。": {
+      "en": "Tests polynomial continuity, odd-degree end behaviour and the intermediate value theorem, using counterexamples to show that stationary points do not guarantee real roots."
+    },
+    "知识补强：对照整理罗尔定理与介值定理的前提和结论，并掌握奇次首项决定多项式两端行为。": {
+      "en": "Knowledge review: compare Rolle's theorem and the intermediate value theorem, and learn how an odd-degree leading term controls both ends."
+    },
+    "练习动作：为“有驻点但无实根”“函数值异号必有实根”“三次函数必有实根”分别写一个证明或反例。": {
+      "en": "Practice: give proofs or counterexamples for stationary points without roots, opposite function signs guaranteeing a root, and cubics guaranteeing a root."
+    },
+    "自检动作：处理充分性表格时逐列写下“证明”或“反例”，最后再按题面列顺序编码成 Yes 与 No。": {
+      "en": "Self-check: mark each sufficiency-table column with a proof or counterexample, then encode Yes and No in the given column order.",
+      "cn": "自检动作：处理充分性表格时逐列写下“证明”或“反例”，最后再按题面列顺序编码成“是”与“否”。"
+    },
+    "- \\(f\\) 是实系数多项式。": {
+      "en": "- The function \\(f\\) is a real-coefficient polynomial."
+    },
+    "- I、II、III 需要逐项判断是否足以保证 \\(f(x)=0\\) 有实解。": {
+      "en": "- Test separately whether I, II and III guarantee a real solution of \\(f(x)=0\\).",
+      "cn": "- I、II、III 需要逐项判断是否足以保证 \\(f(x)=0\\) 有实解。"
+    },
+    "- 确定三个陈述对应的充分性真假组合。": {
+      "en": "- Determine the true-false sufficiency combination."
+    },
+    "I 与 III 用连续性证明，II 用始终为正的多项式反例推翻。": {
+      "en": "Use continuity to prove I and III, and an always-positive polynomial to disprove II.",
+      "cn": "I 与 III 用连续性证明，II 用始终为正的多项式反例推翻。"
+    },
+    "1. I：真正的三次多项式在实轴两端取相反符号，因此至少穿过横轴一次，充分。": {
+      "en": "1. I: a genuine cubic has opposite signs at the two ends of the real axis and crosses at least once, so it is sufficient."
+    },
+    "2. II：\\(x^2+1\\) 有导函数零点却无实零点，因此不充分。": {
+      "en": "2. II: \\(x^2+1\\) has a derivative zero but no real zero, so it is not sufficient.",
+      "cn": "2. II：\\(x^2+1\\) 有导函数零点却无实零点，因此不充分。"
+    },
+    "3. III：\\(f(u)f(v)<0\\) 表明函数值异号，介值定理保证两点之间有实零点，充分。": {
+      "en": "3. III: \\(f(u)f(v)<0\\) gives opposite signs; the intermediate value theorem guarantees a real zero between the two points, so it is sufficient.",
+      "cn": "3. III：\\(f(u)f(v)<0\\) 表明函数值异号，介值定理保证两点之间有实零点，充分。"
+    },
+    "- 正确组合是 Yes、No、Yes。": {
+      "en": "- The combination is Yes, No, Yes.",
+      "cn": "- 正确组合是“是、否、是”。"
+    },
+    "- 只有 C 按 I、II、III 的列顺序给出该组合。": {
+      "en": "- Only C gives this combination in the I, II, III column order.",
+      "cn": "- 只有 C 按 I、II、III 的列顺序给出该组合。"
+    },
+    "I 的条件 \\(p\\ne0\\) 排除了三次项消失的退化情形；III 的严格小于零排除了同号或端点信息不足。": {
+      "en": "The condition \\(p\\ne0\\) in I excludes loss of the cubic term; the strict negative product in III excludes same-sign values or insufficient endpoint information.",
+      "cn": "I 的条件 \\(p\\ne0\\) 排除了三次项消失的退化情形；III 的严格小于零排除了同号或端点信息不足。"
+    },
+    "I 和 III 充分，II 不充分，正确答案为 C。": {
+      "en": "I and III are sufficient and II is not; the correct answer is C.",
+      "cn": "I 和 III 充分，II 不充分，正确答案为 C。"
+    },
+    "看到 \\(f'(t)=0\\) 就假定曲线必与横轴相交，忽略驻点高度可能始终为正。": {
+      "en": "Assuming \\(f'(t)=0\\) forces an x-axis crossing and ignoring that a stationary value may remain positive."
+    },
+    "没有利用三次项系数非零，因而错过奇次多项式在两端的相反趋势。": {
+      "en": "Failing to use the non-zero cubic coefficient and missing opposite end behaviour of an odd-degree polynomial."
+    },
+    "忘记多项式连续，未能从两个函数值异号直接调用介值定理。": {
+      "en": "Forgetting polynomial continuity and failing to apply the intermediate value theorem to opposite signs."
+    },
+    "The first seven terms of a sequence of positive integers are:": {
+      "cn": "一个正整数数列的前七项为："
+    },
+    "Consider the following statement about this sequence:": {
+      "cn": "考虑以下关于该数列的陈述："
+    },
+    "(*) If \\(n\\) is a prime number, then \\(u_n\\) is a multiple of \\(3\\) or \\(u_n\\) is a multiple of \\(5\\).": {
+      "cn": "(*) 若 \\(n\\) 为素数，则 \\(u_n\\) 为 \\(3\\) 的倍数，或 \\(u_n\\) 为 \\(5\\) 的倍数。"
+    },
+    "What is the smallest value of \\(n\\) that provides a counterexample to (*)?": {
+      "cn": "构成 (*) 反例的最小 \\(n\\) 值是多少？"
+    },
+    "考查条件命题反例的双重要求、质数下标筛选、整除判断和“最小值”带来的顺序检验。": {
+      "en": "Tests the two requirements for an implication counterexample, prime-index filtering, divisibility and ordered checking for a minimum."
+    },
+    "知识补强：复习条件命题的反例形式 \\(P\\land\\neg Q\\)，以及 \\(1\\) 不是质数和常用整除判定规则。": {
+      "en": "Knowledge review: revise counterexample form \\(P\\land\\neg Q\\), that \\(1\\) is not prime, and common divisibility tests."
+    },
+    "练习动作：对一个给定有限序列制作三列表格，依次记录下标是否为质数、对应项是否被 \\(3\\) 或 \\(5\\) 整除、是否构成反例。": {
+      "en": "Practice: for a finite sequence, tabulate whether the index is prime, whether its term is divisible by \\(3\\) or \\(5\\), and whether it is a counterexample."
+    },
+    "自检动作：答案涉及“smallest”时从最小候选开始逐个留下排除理由，直到首个满足全部条件的下标。": {
+      "en": "Self-check: for a smallest-value answer, check candidates in order and record the exclusion reason until the first index meeting all conditions.",
+      "cn": "自检动作：答案涉及“最小值”时从最小候选开始逐个留下排除理由，直到首个满足全部条件的下标。"
+    },
+    "- 前七项从 \\(u_1=15\\) 到 \\(u_7=59\\) 已给出。": {
+      "en": "- Terms from \\(u_1=15\\) to \\(u_7=59\\) are given."
+    },
+    "- 命题只对质数下标提出倍数结论。": {
+      "en": "- The statement makes the divisibility claim only for prime indices."
+    },
+    "- 找到最小的质数 \\(n\\)，使 \\(u_n\\) 既非 \\(3\\) 的倍数也非 \\(5\\) 的倍数。": {
+      "en": "- Find the smallest prime \\(n\\) such that \\(u_n\\) is a multiple of neither \\(3\\) nor \\(5\\)."
+    },
+    "按下标递增顺序先判断质数，再检查对应项的整除性。": {
+      "en": "Check indices in increasing order for primality, then test divisibility of the corresponding terms."
+    },
+    "1. \\(1\\) 非质数；\\(2\\) 与 \\(3\\) 虽为质数，但 \\(u_2=21\\)、\\(u_3=30\\) 满足倍数结论。": {
+      "en": "1. The index \\(1\\) is not prime; \\(2\\) and \\(3\\) are prime, but \\(u_2=21\\) and \\(u_3=30\\) satisfy the multiple conclusion."
+    },
+    "2. \\(4\\) 非质数，不能成为反例。": {
+      "en": "2. The index \\(4\\) is not prime and cannot give a counterexample."
+    },
+    "3. \\(5\\) 是质数，且 \\(44\\) 不被 \\(3\\) 或 \\(5\\) 整除，所以它是最小反例。": {
+      "en": "3. The index \\(5\\) is prime and \\(44\\) is divisible by neither \\(3\\) nor \\(5\\), so this is the smallest counterexample."
+    },
+    "- A、D、F 对应非质数下标。": {
+      "en": "- A, D and F correspond to non-prime indices."
+    },
+    "- B、C 对应项满足倍数结论。": {
+      "en": "- The terms in B and C satisfy the multiple conclusion."
+    },
+    "- E 是首个完整反例。": {
+      "en": "- E is the first full counterexample."
+    },
+    "- G 也是较晚的反例，但不满足最小要求。": {
+      "en": "- G is a later counterexample but does not meet the minimum requirement."
+    },
+    "\\(44\\) 除以 \\(3\\) 余 \\(2\\)，末位不是 \\(0\\) 或 \\(5\\)，故也不被 \\(5\\) 整除。": {
+      "en": "The value \\(44\\), when divided by \\(3\\), has remainder \\(2\\); its final digit is neither \\(0\\) nor \\(5\\), so it is also not divisible by \\(5\\)."
+    },
+    "最小反例下标为 \\(5\\)，正确答案为 E。": {
+      "en": "The smallest counterexample index is \\(5\\); the correct answer is E."
+    },
+    "把合数下标对应的失败结论当成反例，忽略条件命题要求前件必须为真。": {
+      "en": "Taking a failed conclusion at a composite index as a counterexample and ignoring the required true premise."
+    },
+    "把“或”理解为两项都要满足，错误否定只被 \\(3\\) 或只被 \\(5\\) 整除的项。": {
+      "en": "Reading “or” as requiring both and rejecting terms divisible only by \\(3\\) or only by \\(5\\)."
+    },
+    "找到 \\(n=7\\) 的反例后停止，没有继续确认更小的质数下标 \\(5\\)。": {
+      "en": "Stopping after finding the counterexample \\(n=7\\) without checking the smaller prime index \\(5\\)."
+    },
+    "A student attempts to solve the following problem, where \\(a\\) and \\(b\\) are non-zero real numbers:": {
+      "cn": "一名学生尝试解决以下问题，其中 \\(a\\) 和 \\(b\\) 为非零实数："
+    },
+    "Show that if \\(a^2-4b^3\\ge0\\), then there exist real numbers \\(x\\) and \\(y\\) such that": {
+      "cn": "证明：若 \\(a^2-4b^3\\ge0\\)，则存在实数 \\(x\\) 和 \\(y\\)，使"
+    },
+    "Consider the following attempt:": {
+      "cn": "考虑以下尝试："
+    },
+    "Which of the following best describes this attempt?": {
+      "cn": "以下哪个最准确地描述了这次尝试？"
+    },
+    "It is completely correct.": {
+      "cn": "完全正确。"
+    },
+    "It is incorrect, but it would be correct if written in the reverse order.": {
+      "cn": "不正确，但若按相反顺序书写则会正确。"
+    },
+    "It is incorrect, but the student has correctly proved the converse.": {
+      "cn": "不正确，但学生已经正确证明了逆命题。"
+    },
+    "It is incorrect because there is an error in line (II).": {
+      "cn": "不正确，因为第 (II) 行有错误。"
+    },
+    "It is incorrect because there is an error in line (III).": {
+      "cn": "不正确，因为第 (III) 行有错误。"
+    },
+    "It is incorrect because there is an error in line (IV).": {
+      "cn": "不正确，因为第 (IV) 行有错误。"
+    },
+    "考查对证明方向、逆命题和循环论证的识别；关键不是检查出某一行算错，而是确认推导是否真正从题设前提到达所需结论。": {
+      "en": "Tests proof direction, converse statements and circular reasoning; the issue is whether the argument starts from the given premise and reaches the required conclusion, rather than an arithmetic error."
+    },
+    "知识补强：复习命题、逆命题、充分条件与必要条件，并区分直接证明和循环论证。": {
+      "en": "Knowledge review: revise statements, converses, sufficiency and necessity, distinguishing direct proof from circular reasoning."
+    },
+    "练习动作：对一段五行证明逐行标出‘当前已知’与‘推出结果’，最后用箭头写出实际证明的命题方向。": {
+      "en": "Practice: label the current assumptions and resulting conclusion on every line of a five-line proof, then use an arrow to state what was actually proved."
+    },
+    "自检动作：遮住选项，分别用一句话写出原命题和学生实际证明的命题，确认两者是否同向。": {
+      "en": "Self-check: hide the options and state the original claim and the student's proved claim in one sentence each, checking their directions."
+    },
+    "- 待证明命题的方向是：由 \\(a^2-4b^3\\ge0\\) 推出存在满足指定关系的实数 \\(x,y\\)。": {
+      "en": "- The required direction is from \\(a^2-4b^3\\ge0\\) to the existence of real \\(x,y\\) satisfying the specified relations."
+    },
+    "- 学生的推导从任意实数均满足的平方非负式 \\((x-y)^2\\ge0\\) 出发。": {
+      "en": "- The student's argument starts from the non-negative square \\((x-y)^2\\ge0\\), valid for arbitrary real numbers."
+    },
+    "- 完成题设要求的数学判断，并确定正确选项 C。": {
+      "en": "- Make the required mathematical judgement and identify the correct option C."
+    },
+    "逐行检查等价或蕴含是否成立，再比较推导的前提与原命题的前提、结论方向。": {
+      "en": "Check equivalences or implications line by line, then compare the argument's assumptions and conclusion with those of the original claim."
+    },
+    "1. 由 \\((x-y)^2\\ge0\\) 展开得到 \\(x^2+y^2-2xy\\ge0\\)，所以 (I) 到 (II) 正确；而 \\((x+y)^2-4xy=x^2+y^2-2xy\\)，所以 (II) 到 (III) 也是恒等改写。": {
+      "en": "1. Expanding \\((x-y)^2\\ge0\\) gives \\(x^2+y^2-2xy\\ge0\\), so (I) to (II) is correct; also \\((x+y)^2-4xy=x^2+y^2-2xy\\), so (II) to (III) is an identity.",
+      "cn": "1. 由 \\((x-y)^2\\ge0\\) 展开得到 \\(x^2+y^2-2xy\\ge0\\)，所以 (I) 到 (II) 正确；而 \\((x+y)^2-4xy=x^2+y^2-2xy\\)，所以 (II) 到 (III) 也是恒等改写。"
+    },
+    "2. 从 (III) 乘以 \\(x^2y^2\\ge0\\) 不改变不等号方向，得到 (IV)，因此这一行也没有错误。": {
+      "en": "2. Multiplying (III) by \\(x^2y^2\\ge0\\) preserves the inequality and gives (IV), so that line is also correct.",
+      "cn": "2. 从 (III) 乘以 \\(x^2y^2\\ge0\\) 不改变不等号方向，得到 (IV)，因此这一行也没有错误。"
+    },
+    "3. 把 \\(a=xy(x+y)\\)、\\(b=xy\\) 代入 (IV) 才能得到 (V)。这实际上预先假设了原题要证明存在的 \\(x,y\\)，因而证明的是‘若存在这样的 \\(x,y\\)，则 \\(a^2-4b^3\\ge0\\)’。": {
+      "en": "3. Only substituting \\(a=xy(x+y)\\) and \\(b=xy\\) into (IV) produces (V). This assumes the existence of \\(x,y\\), which the original problem asks to prove, so the argument proves that existence of such \\(x,y\\) implies \\(a^2-4b^3\\ge0\\).",
+      "cn": "3. 把 \\(a=xy(x+y)\\)、\\(b=xy\\) 代入 (IV) 才能得到 (V)。这实际上预先假设了原题要证明存在的 \\(x,y\\)，因而证明的是‘若存在这样的 \\(x,y\\)，则 \\(a^2-4b^3\\ge0\\)’。"
+    },
+    "4. 所得命题与原题方向相反，正是原命题的逆命题，所以选择 C。": {
+      "en": "4. This reverses the original direction and proves its converse, so choose C."
+    },
+    "- A：忽略了 (IV) 到 (V) 使用了尚未证明存在的 \\(x,y\\)，因此整段推导并未证明题设方向。": {
+      "en": "- A: overlooks that (IV) to (V) uses \\(x,y\\), whose existence has not been proved, so the required direction remains unproved.",
+      "cn": "- A：忽略了 (IV) 到 (V) 使用了尚未证明存在的 \\(x,y\\)，因此整段推导并未证明题设方向。"
+    },
+    "- B：把现有等号和不等式逐行倒写，不能自动从 \\(a,b\\) 构造出实数 \\(x,y\\)；尤其乘以 \\(x^2y^2\\) 的步骤不可无条件逆推。": {
+      "en": "- B: reversing the displayed equalities and inequalities does not automatically turn \\(a,b\\) into a construction of real \\(x,y\\); in particular, multiplication by \\(x^2y^2\\) cannot be reversed unconditionally."
+    },
+    "- C：与完整推导的结论一致。": {
+      "en": "- C: agrees with the full argument."
+    },
+    "- D：(II) 只是展开 \\((x-y)^2\\)，代数完全正确。": {
+      "en": "- D: (II) merely expands \\((x-y)^2\\) and is algebraically correct.",
+      "cn": "- D：(II) 只是展开 \\((x-y)^2\\)，代数完全正确。"
+    },
+    "- E：(III) 与 (II) 左边恒等，因为 \\((x+y)^2-4xy=x^2+y^2-2xy\\)。": {
+      "en": "- E: (III) has the same left-hand expression as (II), because \\((x+y)^2-4xy=x^2+y^2-2xy\\).",
+      "cn": "- E：(III) 与 (II) 左边恒等，因为 \\((x+y)^2-4xy=x^2+y^2-2xy\\)。"
+    },
+    "- F：(IV) 由非负量 \\(x^2y^2\\) 乘入得到，不等号方向保持不变。": {
+      "en": "- F: (IV) multiplies by the non-negative quantity \\(x^2y^2\\), preserving the inequality.",
+      "cn": "- F：(IV) 由非负量 \\(x^2y^2\\) 乘入得到，不等号方向保持不变。"
+    },
+    "逐行看，(I) 展开就是 (II)；(II) 与 (III) 恒等；(III) 乘以非负的 \\(x^2y^2\\) 得到 (IV)。问题出在 (IV) 到 (V)：只有先假设 \\(a=xy(x+y)\\)、\\(b=xy\\)，才能把 (IV) 写成 \\(a^2-4b^3\\ge0\\)。因此学生证明的是‘存在这样的 \\(x,y\\) 会推出不等式’，而原题要求由不等式推出这样的 \\(x,y\\) 存在。两者互为逆命题，所以答案为 C。": {
+      "en": "Line by line, expanding (I) gives (II), (II) and (III) are identical, and multiplying (III) by non-negative \\(x^2y^2\\) gives (IV). The issue is (IV) to (V): assuming \\(a=xy(x+y)\\) and \\(b=xy\\) is needed to rewrite (IV) as \\(a^2-4b^3\\ge0\\). The student proves that existence of such \\(x,y\\) implies the inequality, whereas the problem asks for the inequality to imply existence of such \\(x,y\\). These are converse claims, so the answer is C.",
+      "cn": "逐行看，(I) 展开就是 (II)；(II) 与 (III) 恒等；(III) 乘以非负的 \\(x^2y^2\\) 得到 (IV)。问题出在 (IV) 到 (V)：只有先假设 \\(a=xy(x+y)\\)、\\(b=xy\\)，才能把 (IV) 写成 \\(a^2-4b^3\\ge0\\)。因此学生证明的是‘存在这样的 \\(x,y\\) 会推出不等式’，而原题要求由不等式推出这样的 \\(x,y\\) 存在。两者互为逆命题，所以答案为 C。"
+    },
+    "只检查每行代数是否正确，没有核对证明的起点和终点是否与原命题一致。": {
+      "en": "Checking algebra alone without comparing the argument's starting and finishing points to the original claim."
+    },
+    "把‘逆命题成立’误认为‘原命题成立’，忽略蕴含关系一般不能反向使用。": {
+      "en": "Assuming a true converse establishes the original statement, although implications generally cannot be reversed."
+    },
+    "认为把推导倒写即可完成证明，没有检查乘法和存在性步骤能否逆推。": {
+      "en": "Assuming the proof can simply be written backwards without checking multiplication and existence steps."
+    },
+    "Which of the following statements about polynomials \\(f\\) and \\(g\\) is/are true?": {
+      "cn": "以下关于多项式 \\(f\\) 和 \\(g\\) 的哪些陈述正确？"
+    },
+    "\\(\\mathrm{I}\\quad\\) If \\(f(x)\\ge g(x)\\) for all \\(x\\ge0\\), then \\(\\displaystyle \\int_0^x f(t)\\,dt\\ge\\int_0^x g(t)\\,dt\\) for all \\(x\\ge0\\).": {
+      "cn": "\\(\\mathrm{I}\\quad\\) 若 \\(f(x)\\ge g(x)\\) 对所有 \\(x\\ge0\\) 成立，则 \\(\\displaystyle \\int_0^x f(t)\\,dt\\ge\\int_0^x g(t)\\,dt\\) 对所有 \\(x\\ge0\\) 成立。"
+    },
+    "\\(\\mathrm{II}\\quad\\) If \\(f(x)\\ge g(x)\\) for all \\(x\\ge0\\), then \\(f'(x)\\ge g'(x)\\) for all \\(x\\ge0\\).": {
+      "cn": "\\(\\mathrm{II}\\quad\\) 若 \\(f(x)\\ge g(x)\\) 对所有 \\(x\\ge0\\) 成立，则 \\(f'(x)\\ge g'(x)\\) 对所有 \\(x\\ge0\\) 成立。"
+    },
+    "\\(\\mathrm{III}\\quad\\) If \\(f'(x)\\ge g'(x)\\) for all \\(x\\ge0\\), then \\(f(x)\\ge g(x)\\) for all \\(x\\ge0\\).": {
+      "cn": "\\(\\mathrm{III}\\quad\\) 若 \\(f'(x)\\ge g'(x)\\) 对所有 \\(x\\ge0\\) 成立，则 \\(f(x)\\ge g(x)\\) 对所有 \\(x\\ge0\\) 成立。"
+    },
+    "考查函数值、导数与定积分三种大小关系之间哪些可以合法传递，并要求用最小反例否定错误的全称命题。": {
+      "en": "Tests which order relations between function values, derivatives and definite integrals can be transferred, using simple counterexamples to refute false universal claims."
+    },
+    "知识补强：复习积分保序性、导数与单调性以及积分常数的作用。": {
+      "en": "Knowledge review: revise order preservation under integration, derivatives and monotonicity, and the role of integration constants."
+    },
+    "练习动作：分别构造‘函数值有序但导数无序’和‘导数有序但函数值无序’的两个一次或二次多项式反例。": {
+      "en": "Practice: construct linear or quadratic examples of ordered function values with unordered derivatives, and ordered derivatives with unordered function values."
+    },
+    "自检动作：每遇到全称陈述，先判断应给普遍证明还是找一个反例，并把反例代回全部条件。": {
+      "en": "Self-check: decide whether each universal claim needs a general proof or one counterexample, and verify every condition of the counterexample."
+    },
+    "- 三条陈述都比较两个多项式在 \\(x\\ge0\\) 上的大小、导数或定积分。": {
+      "en": "- The statements compare values, derivatives or definite integrals of two polynomials on \\(x\\ge0\\)."
+    },
+    "- 判断全称命题时，真命题需给出普遍理由，假命题只需一个反例。": {
+      "en": "- A true universal claim needs a general reason; one counterexample disproves a false one."
+    },
+    "- 完成题设要求的数学判断，并确定正确选项 B。": {
+      "en": "- Make the required mathematical judgement and identify the correct option B."
+    },
+    "对 I 使用积分的保序性，对 II、III 分别构造能保留函数大小但改变导数关系、或保留导数关系但改变函数高低的反例。": {
+      "en": "Use order preservation under integration for I; for II and III, construct examples preserving value order but changing derivative order, or preserving derivative order but changing vertical position.",
+      "cn": "对 I 使用积分的保序性，对 II、III 分别构造能保留函数大小但改变导数关系、或保留导数关系但改变函数高低的反例。"
+    },
+    "1. 若 \\(f(t)-g(t)\\ge0\\)，则 \\(\\int_0^x(f(t)-g(t))\\,dt\\ge0\\)，所以 I 对所有 \\(x\\ge0\\) 成立。": {
+      "en": "1. If \\(f(t)-g(t)\\ge0\\), then \\(\\int_0^x(f(t)-g(t))\\,dt\\ge0\\), so I holds for every \\(x\\ge0\\)."
+    },
+    "2. 令 \\(f(x)=(x-1)^2\\)、\\(g(x)=0\\)。虽然 \\(f(x)\\ge g(x)\\)，但 \\(f'(0)=-2<0=g'(0)\\)，所以 II 错。": {
+      "en": "2. Take \\(f(x)=(x-1)^2\\) and \\(g(x)=0\\). Although \\(f(x)\\ge g(x)\\), we have \\(f'(0)=-2<0=g'(0)\\), so II is false.",
+      "cn": "2. 令 \\(f(x)=(x-1)^2\\)、\\(g(x)=0\\)。虽然 \\(f(x)\\ge g(x)\\)，但 \\(f'(0)=-2<0=g'(0)\\)，所以 II 错。"
+    },
+    "3. 令 \\(f(x)=x\\)、\\(g(x)=x+1\\)。两者导数恒等于 1，但 \\(f(x)<g(x)\\)，所以 III 错。": {
+      "en": "3. Take \\(f(x)=x\\) and \\(g(x)=x+1\\). Both derivatives are identically 1, but \\(f(x)<g(x)\\), so III is false.",
+      "cn": "3. 令 \\(f(x)=x\\)、\\(g(x)=x+1\\)。两者导数恒等于 1，但 \\(f(x)<g(x)\\)，所以 III 错。"
+    },
+    "4. 只有 I 正确，对应选项 B。": {
+      "en": "4. Only I is true, corresponding to B."
+    },
+    "- A：忽略了非负函数的定积分仍非负，陈述 I 是积分保序性的直接结果。": {
+      "en": "- A: overlooks that the integral of a non-negative function is non-negative; I follows directly from order preservation."
+    },
+    "- B：与完整推导的结论一致。": {
+      "en": "- B: agrees with the full argument."
+    },
+    "- C：把函数值处处较大误当成斜率处处较大；\\((x-1)^2\\) 与 0 给出反例。": {
+      "en": "- C: confuses larger function values everywhere with larger slopes everywhere; \\((x-1)^2\\) and 0 give a counterexample."
+    },
+    "- D：导数比较只能控制差函数的单调性，不能确定初始高度；相差常数的函数反驳 III。": {
+      "en": "- D: derivative comparison controls monotonicity of the difference, not its initial height; functions differing by a constant refute III.",
+      "cn": "- D：导数比较只能控制差函数的单调性，不能确定初始高度；相差常数的函数反驳 III。"
+    },
+    "- E：I 正确但 II 可由具体反例否定，因此不能把两项同时选择。": {
+      "en": "- E: I is true but II has a counterexample, so both cannot be selected.",
+      "cn": "- E：I 正确但 II 可由具体反例否定，因此不能把两项同时选择。"
+    },
+    "- F：I 正确但 III 错，缺少一个函数值的基准条件。": {
+      "en": "- F: I is true but III is false without a reference function-value condition.",
+      "cn": "- F：I 正确但 III 错，缺少一个函数值的基准条件。"
+    },
+    "- G：II 与 III 都能被题设范围内的明确反例否定，不能视为恒真陈述。": {
+      "en": "- G: both II and III have explicit counterexamples within the given domain and are not universally true.",
+      "cn": "- G：II 与 III 都能被题设范围内的明确反例否定，不能视为恒真陈述。"
+    },
+    "- H：只有 I 具有对所有允许函数都成立的积分保序依据，II 与 III 均不充分。": {
+      "en": "- H: only I is justified for every allowed function by order preservation under integration; II and III are insufficient.",
+      "cn": "- H：只有 I 具有对所有允许函数都成立的积分保序依据，II 与 III 均不充分。"
+    },
+    "I 中 \\(f-g\\ge0\\)，故 \\(\\int_0^x(f-g)\\,dt\\ge0\\)，所以 I 真。II 可取 \\(f(x)=(x-1)^2\\)、\\(g(x)=0\\)，在 \\(x=0\\) 有 \\(f'(0)<g'(0)\\)，故假。III 可取 \\(f(x)=x\\)、\\(g(x)=x+1\\)，导数相同而 \\(f<g\\)，故假。因此只有 I 正确，答案为 B。": {
+      "en": "In I, \\(f-g\\ge0\\), hence \\(\\int_0^x(f-g)\\,dt\\ge0\\), so I is true. For II take \\(f(x)=(x-1)^2\\) and \\(g(x)=0\\); at \\(x=0\\), \\(f'(0)<g'(0)\\), so it is false. For III take \\(f(x)=x\\) and \\(g(x)=x+1\\), with equal derivatives but \\(f<g\\), so it is false. Therefore only I is true and the answer is B.",
+      "cn": "I 中 \\(f-g\\ge0\\)，故 \\(\\int_0^x(f-g)\\,dt\\ge0\\)，所以 I 真。II 可取 \\(f(x)=(x-1)^2\\)、\\(g(x)=0\\)，在 \\(x=0\\) 有 \\(f'(0)<g'(0)\\)，故假。III 可取 \\(f(x)=x\\)、\\(g(x)=x+1\\)，导数相同而 \\(f<g\\)，故假。因此只有 I 正确，答案为 B。"
+    },
+    "把图像在上方与图像斜率更大混为一谈。": {
+      "en": "Confusing a higher graph with a graph of greater gradient."
+    },
+    "忘记导数只决定变化率，函数仍可因积分常数而整体上下平移。": {
+      "en": "Forgetting that derivatives determine rates of change while integration constants can shift functions vertically."
+    },
+    "用单个示意图支持全称命题，却没有给出积分非负的普遍论证。": {
+      "en": "Supporting a universal statement with one sketch instead of proving non-negativity of the integral generally."
+    },
+    "A region \\(R\\) in the \\((x,y)\\)-plane is defined by the simultaneous inequalities": {
+      "cn": "区域 \\(R\\) 在 \\((x,y)\\) 平面内由以下联立不等式定义："
+    },
+    "Which of the following statements is/are true for every point in \\(R\\)?": {
+      "cn": "以下哪些陈述对 \\(R\\) 中的每一点均正确？"
+    },
+    "考查二维不等式区域、全称命题的反例方法，以及对不等式相乘、相减等非法操作的警觉。": {
+      "en": "Tests plane inequality regions, counterexamples to universal claims, and avoiding invalid multiplication or subtraction of inequalities."
+    },
+    "知识补强：复习平面不等式表示的区域，以及不等式乘除时对符号的要求。": {
+      "en": "Knowledge review: revise regions represented by plane inequalities and the sign restrictions for multiplying or dividing inequalities."
+    },
+    "练习动作：为每个‘对区域内所有点’的陈述，各找一个整数坐标反例并完整代入两条原不等式。": {
+      "en": "Practice: for every claim about all points in a region, find an integer-coordinate counterexample and substitute it fully into both original inequalities."
+    },
+    "自检动作：画出边界 \\(y=x+3\\) 和 \\(y=x^2+1\\)，确认所选反例确实位于两条曲线下方。": {
+      "en": "Self-check: draw boundaries \\(y=x+3\\) and \\(y=x^2+1\\) and confirm that each counterexample lies below both curves."
+    },
+    "- 区域条件等价于 \\(y<x+3\\) 且 \\(y<x^2+1\\)，即同时位于直线和抛物线下方。": {
+      "en": "- The region is equivalently \\(y<x+3\\) and \\(y<x^2+1\\), below both the line and parabola."
+    },
+    "- 每条陈述都声称对区域内每一点成立，因此一个满足原条件但违反陈述的点即可否定它。": {
+      "en": "- Each claim concerns every point in the region; one point satisfying the original conditions but violating the claim disproves it."
+    },
+    "- 完成题设要求的数学判断，并确定正确选项 A。": {
+      "en": "- Make the required mathematical judgement and identify the correct option A."
+    },
+    "不用非法地相乘或相减不等式，而是为 I、II、III 分别寻找可直接代入检验的反例。": {
+      "en": "Avoid invalid multiplication or subtraction of inequalities; find directly testable counterexamples for I, II and III.",
+      "cn": "不用非法地相乘或相减不等式，而是为 I、II、III 分别寻找可直接代入检验的反例。"
+    },
+    "1. 点 \\((10,0)\\) 满足 \\(0-10<3\\) 且 \\(0-10^2<1\\)，却不满足 \\(-1<10<2\\)，所以 I 假。": {
+      "en": "1. The point \\((10,0)\\) satisfies \\(0-10<3\\) and \\(0-10^2<1\\), but not \\(-1<10<2\\), so I is false."
+    },
+    "2. 取 \\((0,-2)\\)。它在 \\(R\\) 中，但 \\((y-x)(y-x^2)=(-2)(-2)=4\\not<3\\)，所以 II 假。": {
+      "en": "2. Take \\((0,-2)\\). It lies in \\(R\\), but \\((y-x)(y-x^2)=(-2)(-2)=4\\not<3\\), so II is false.",
+      "cn": "2. 取 \\((0,-2)\\)。它在 \\(R\\) 中，但 \\((y-x)(y-x^2)=(-2)(-2)=4\\not<3\\)，所以 II 假。"
+    },
+    "3. 取 \\((6,6)\\)。有 \\(6-6=0<3\\)、\\(6-36=-30<1\\)，但 \\(6\\not<5\\)，所以 III 假。": {
+      "en": "3. Take \\((6,6)\\). We have \\(6-6=0<3\\) and \\(6-36=-30<1\\), but \\(6\\not<5\\), so III is false.",
+      "cn": "3. 取 \\((6,6)\\)。有 \\(6-6=0<3\\)、\\(6-36=-30<1\\)，但 \\(6\\not<5\\)，所以 III 假。"
+    },
+    "4. 三条陈述均不对所有点成立，答案为 A。": {
+      "en": "4. None holds for every point, so the answer is A."
+    },
+    "- A：与完整推导的结论一致。": {
+      "en": "- A: agrees with the full argument."
+    },
+    "- B：区域向左右无限延伸，\\((10,0)\\) 已否定 I。": {
+      "en": "- B: the region extends indefinitely left and right, and \\((10,0)\\) already disproves I."
+    },
+    "- C：不能把两个上界不等式直接相乘；\\((0,-2)\\) 使乘积为 4。": {
+      "en": "- C: the two upper-bound inequalities cannot simply be multiplied; \\((0,-2)\\) gives product 4."
+    },
+    "- D：区域不是被 \\(y=5\\) 截住的，\\((6,6)\\) 是直接反例。": {
+      "en": "- D: the region is not cut off by \\(y=5\\); \\((6,6)\\) is a direct counterexample."
+    },
+    "- E：I 与 II 各自都有满足原区域两个不等式的点作为反例，不能选入。": {
+      "en": "- E: I and II each have counterexamples satisfying both original inequalities, so neither can be included.",
+      "cn": "- E：I 与 II 各自都有满足原区域两个不等式的点作为反例，不能选入。"
+    },
+    "- F：I 与 III 都可由区域内部的具体点直接否定，所以二者不能同时成立。": {
+      "en": "- F: I and III are each refuted by specific interior points, so the pair cannot hold universally.",
+      "cn": "- F：I 与 III 都可由区域内部的具体点直接否定，所以二者不能同时成立。"
+    },
+    "- G：II 与 III 都不能对整个无界区域保持成立，分别存在满足原条件的反例点。": {
+      "en": "- G: neither II nor III holds throughout the unbounded region; each has a counterexample satisfying the original conditions.",
+      "cn": "- G：II 与 III 都不能对整个无界区域保持成立，分别存在满足原条件的反例点。"
+    },
+    "- H：三个全称陈述都能找到满足原区域条件的明确反例，因此不可能全部成立。": {
+      "en": "- H: all three universal claims have explicit counterexamples in the original region, so they cannot all hold."
+    },
+    "区域为 \\(y<x+3\\) 与 \\(y<x^2+1\\) 的交集。用反例逐项检查：\\((10,0)\\) 否定 I；\\((0,-2)\\) 在区域内且乘积为 4，否定 II；\\((6,6)\\) 在区域内但 \\(y=6\\)，否定 III。因此没有陈述恒真，答案为 A。": {
+      "en": "The region is the intersection of \\(y<x+3\\) and \\(y<x^2+1\\). Check separately: \\((10,0)\\) refutes I; \\((0,-2)\\) lies in the region and has product 4, refuting II; \\((6,6)\\) lies in the region but \\(y=6\\), refuting III. Thus no claim is universal and the answer is A.",
+      "cn": "区域为 \\(y<x+3\\) 与 \\(y<x^2+1\\) 的交集。用反例逐项检查：\\((10,0)\\) 否定 I；\\((0,-2)\\) 在区域内且乘积为 4，否定 II；\\((6,6)\\) 在区域内但 \\(y=6\\)，否定 III。因此没有陈述恒真，答案为 A。"
+    },
+    "直接把两个不等式相乘，未检查因子符号。": {
+      "en": "Multiplying the inequalities without checking the factors' signs."
+    },
+    "从两条上界曲线的交点误判区域在水平方向或竖直方向有界。": {
+      "en": "Assuming the region is horizontally or vertically bounded from the intersection of its two upper boundaries."
+    },
+    "找到支持陈述的例子便认为全称命题成立，而没有主动寻找反例。": {
+      "en": "Taking a supporting example as proof of a universal statement instead of seeking counterexamples."
+    },
+    "Consider the following simultaneous equations, where \\(p\\) is a real number:": {
+      "cn": "考虑以下联立方程，其中 \\(p\\) 为实数："
+    },
+    "What is the complete range of \\(p\\) for which these simultaneous equations have a real solution \\((x,y)\\)?": {
+      "cn": "求 \\(p\\) 的完整范围，使该方程组有实数解 \\((x,y)\\)。"
+    },
+    "\\(p<1\\) or \\(p>2\\)": {
+      "cn": "\\(p<1\\) 或 \\(p>2\\)"
+    },
+    "\\(p\\ne1\\) and \\(p<2\\)": {
+      "cn": "\\(p\\ne1\\) 和 \\(p<2\\)"
+    },
+    "\\(p>1\\) and \\(p<2\\)": {
+      "cn": "\\(p>1\\) 和 \\(p<2\\)"
+    },
+    "All real values of \\(p\\)": {
+      "cn": "\\(p\\) 的所有实数值"
+    },
+    "考查换元后线性方程组的求解，以及把指数函数值域和对数定义域条件重新施加到形式解上。": {
+      "en": "Tests solving a linear system after substitution and restoring exponential range and logarithmic domain restrictions to the formal solution."
+    },
+    "知识补强：复习 \\(2^x\\) 的值域和 \\(\\log_2 y\\) 的定义域、值域。": {
+      "en": "Knowledge review: revise the range of \\(2^x\\) and the domain and range of \\(\\log_2 y\\)."
+    },
+    "练习动作：把含指数与对数的二元方程组换元为线性方程组，并在最后单列‘换元变量限制’一栏。": {
+      "en": "Practice: substitute to turn an exponential-logarithmic system into a linear system, then list the substituted-variable restrictions separately."
+    },
+    "自检动作：在所得参数区间内外各取一个 \\(p\\) 值，检查 \\(X\\) 的符号及原方程是否确有实数解。": {
+      "en": "Self-check: choose one parameter \\(p\\) inside and one outside the proposed interval and test the sign of \\(X\\) and existence of original real solutions."
+    },
+    "- 对任意实数 \\(x\\)，都有 \\(2^x>0\\)。": {
+      "en": "- For every real \\(x\\), we have \\(2^x>0\\)."
+    },
+    "- 对任意实数值 \\(Y\\)，方程 \\(\\log_2 y=Y\\) 都有唯一正实数解 \\(y=2^Y\\)。": {
+      "en": "- For every real value \\(Y\\), the equation \\(\\log_2 y=Y\\) has a unique positive real solution \\(y=2^Y\\)."
+    },
+    "令 \\(X=2^x\\)、\\(Y=\\log_2 y\\)，先解线性方程组，再把 \\(X>0\\) 的指数函数值域条件加回。": {
+      "en": "Set \\(X=2^x\\) and \\(Y=\\log_2 y\\), solve the linear system, then restore the exponential range restriction on \\(X>0\\)."
+    },
+    "1. 方程组化为 \\(pX+Y=2\\) 与 \\(X+Y=1\\)。相减得 \\((p-1)X=1\\)。": {
+      "en": "1. The system becomes \\(pX+Y=2\\) and \\(X+Y=1\\); subtraction gives \\((p-1)X=1\\)."
+    },
+    "2. 若 \\(p=1\\)，两式左边相同而右边不同，无解；若 \\(p\\ne1\\)，则 \\(X=1/(p-1)\\)、\\(Y=(p-2)/(p-1)\\)。": {
+      "en": "2. If \\(p=1\\), the left sides agree but the right sides differ, so there is no solution; if \\(p\\ne1\\), then \\(X=1/(p-1)\\) and \\(Y=(p-2)/(p-1)\\)."
+    },
+    "3. \\(Y\\) 对任意实数都对应某个 \\(y>0\\)，但 \\(X=2^x\\) 必须为正，所以 \\(1/(p-1)>0\\)，即 \\(p>1\\)。": {
+      "en": "3. Every real value \\(Y\\) corresponds to some \\(y>0\\), but \\(X=2^x\\) must be positive, so \\(1/(p-1)>0\\), equivalently \\(p>1\\)."
+    },
+    "4. 条件既必要又充分，因此选择 C。": {
+      "en": "4. This condition is necessary and sufficient, so choose C."
+    },
+    "- A：当 \\(p<1\\) 时 \\(X=1/(p-1)<0\\)，不可能等于 \\(2^x\\)。": {
+      "en": "- A: when \\(p<1\\), we have \\(X=1/(p-1)<0\\), which cannot equal \\(2^x\\)."
+    },
+    "- B：仅排除 \\(p=1\\) 只保证线性方程组有形式解，没有保证 \\(X>0\\)。": {
+      "en": "- B: excluding only \\(p=1\\) gives a formal linear-system solution but does not ensure \\(X>0\\)."
+    },
+    "- D：错误地把 \\(p<1\\) 纳入；这会给出负的 \\(X\\)。": {
+      "en": "- D: incorrectly includes \\(p<1\\), which gives negative \\(X\\)."
+    },
+    "- E：包含 \\(p<1\\) 的无效区间，并无理由把上界定在 2。": {
+      "en": "- E: includes invalid interval \\(p<1\\) and has no justification for an upper bound of 2."
+    },
+    "- F：\\(p=2\\) 及所有 \\(p>2\\) 也给出正的 \\(X\\)，不应排除。": {
+      "en": "- F: \\(p=2\\) and all \\(p>2\\) also give positive \\(X\\) and should be included."
+    },
+    "- G：遗漏了 \\(1<p\\le2\\) 的有效参数。": {
+      "en": "- G: omits valid parameters \\(1<p\\le2\\)."
+    },
+    "- H：\\(p=1\\) 方程矛盾，\\(p<1\\) 又违反 \\(2^x>0\\)。": {
+      "en": "- H: \\(p=1\\) makes the equations inconsistent, while \\(p<1\\) violates \\(2^x>0\\)."
+    },
+    "令 \\(X=2^x\\)、\\(Y=\\log_2 y\\)，则 \\(pX+Y=2\\)、\\(X+Y=1\\)。相减得 \\((p-1)X=1\\)。\\(p=1\\) 时矛盾；否则 \\(X=1/(p-1)\\)。由于 \\(X=2^x>0\\)，必须且只需 \\(p>1\\)。此时 \\(Y=(p-2)/(p-1)\\) 为实数，必有正数 \\(y=2^Y\\)。故答案为 C。": {
+      "en": "Set \\(X=2^x\\) and \\(Y=\\log_2 y\\); then \\(pX+Y=2\\) and \\(X+Y=1\\). Subtraction gives \\((p-1)X=1\\). At \\(p=1\\) there is a contradiction; otherwise \\(X=1/(p-1)\\). Since \\(X=2^x>0\\), the necessary and sufficient condition is \\(p>1\\). Then \\(Y=(p-2)/(p-1)\\) is real and there is a positive \\(y=2^Y\\). Hence the answer is C."
+    },
+    "解出 \\(X\\) 后忘记换元变量必须满足 \\(X>0\\)。": {
+      "en": "Finding \\(X\\) and forgetting that the substituted variable must satisfy \\(X>0\\)."
+    },
+    "只检查 \\(p\\ne1\\)，把线性方程的形式解误当成原方程实数解。": {
+      "en": "Checking only \\(p\\ne1\\) and mistaking a formal linear-system solution for an original real solution."
+    },
+    "错误地对 \\(Y\\) 追加多余范围限制，而忽略 \\(\\log_2 y\\) 可取任意实数。": {
+      "en": "Imposing an unnecessary range on \\(Y\\) and overlooking that \\(\\log_2 y\\) may be any real number."
+    },
+    "A circle has equation": {
+      "cn": "一个圆的方程为"
+    },
+    "where \\(a\\), \\(b\\) and \\(c\\) are non-zero real constants.": {
+      "cn": "其中 \\(a\\)、\\(b\\) 和 \\(c\\) 为非零实常数。"
+    },
+    "Which one of the following is a necessary and sufficient condition for the circle to be tangent to the \\(y\\)-axis?": {
+      "cn": "以下哪个是该圆与 \\(y\\) 轴相切的充分必要条件？"
+    },
+    "考查圆与坐标轴相切的代数判据；最简路线是把坐标轴方程代入并使用重根条件，而不是依赖带符号的圆心坐标。": {
+      "en": "Tests an algebraic tangency criterion for a circle and an axis; substitute the axis equation and require a repeated root rather than relying on a signed centre coordinate."
+    },
+    "知识补强：复习直线与圆相切、二次方程重根和判别式三者的等价关系。": {
+      "en": "Knowledge review: revise the equivalence of line-circle tangency, a repeated quadratic root and zero discriminant."
+    },
+    "练习动作：分别令 \\(x=0\\) 和 \\(y=0\\)，推导圆与两坐标轴相切的条件并对比系数。": {
+      "en": "Practice: set \\(x=0\\) and \\(y=0\\) separately, derive the two axis-tangency conditions and compare coefficients."
+    },
+    "自检动作：取一组满足 \\(b^2=4c\\) 的数值，代入 \\(y^2+by+c\\) 检查确有且仅有一个根。": {
+      "en": "Self-check: choose values satisfying \\(b^2=4c\\), substitute \\(y^2+by+c\\) and check that exactly one root occurs."
+    },
+    "- 圆与 \\(y\\)-轴相切等价于把 \\(x=0\\) 代入圆方程后，关于 \\(y\\) 的交点方程有重根。": {
+      "en": "- Tangency to the \\(y\\)-axis means substituting \\(x=0\\) gives an intersection equation in \\(y\\) with a repeated root."
+    },
+    "- 二次方程有重根当且仅当判别式等于零。": {
+      "en": "- A quadratic has a repeated root exactly when its discriminant is zero."
+    },
+    "直接令 \\(x=0\\) 求圆与 \\(y\\)-轴的交点，以判别式为零给出必要且充分条件。": {
+      "en": "Set \\(x=0\\) to find intersections with the \\(y\\)-axis; zero discriminant gives a necessary and sufficient condition."
+    },
+    "1. 在圆方程中令 \\(x=0\\)，得到 \\(y^2+by+c=0\\)。": {
+      "en": "1. Setting \\(x=0\\) in the circle equation gives \\(y^2+by+c=0\\)."
+    },
+    "2. 相切表示只有一个交点，即该二次方程有重根，所以判别式 \\(b^2-4c=0\\)。": {
+      "en": "2. Tangency means one intersection and therefore a repeated root, so the discriminant is \\(b^2-4c=0\\)."
+    },
+    "3. 整理得 \\(b^2=4c\\)。判别式条件与重根完全等价，因此既必要又充分。": {
+      "en": "3. Rearranging gives \\(b^2=4c\\). Zero discriminant and a repeated root are equivalent, making the condition necessary and sufficient."
+    },
+    "4. 对应选项 B。": {
+      "en": "4. This corresponds to B."
+    },
+    "- A：\\(a\\) 控制圆心的横坐标，但直接求与 \\(y\\)-轴交点时消失；相切判别式涉及 \\(b,c\\)。": {
+      "en": "- A: \\(a\\) controls the centre's horizontal coordinate but disappears when finding \\(y\\)-axis intersections directly; the discriminant involves \\(b,c\\)."
+    },
+    "- C：把圆心横坐标直接等同于半径，遗漏距离应取绝对值，且符号只覆盖圆心在一侧的情形。": {
+      "en": "- C: equates the centre's horizontal coordinate directly to the radius, omitting absolute value and covering only one side of the axis."
+    },
+    "- D：使用了圆心的纵坐标，而到 \\(y\\)-轴的距离由横坐标决定。": {
+      "en": "- D: uses the centre's vertical coordinate, whereas distance to the \\(y\\)-axis depends on the horizontal coordinate."
+    },
+    "- E：即使形式上使用横坐标，固定负号仍不能覆盖圆心位于 \\(y\\)-轴两侧的全部相切圆。": {
+      "en": "- E: even with the horizontal coordinate, the fixed minus sign cannot cover tangent circles on both sides of the \\(y\\)-axis."
+    },
+    "- F：同样把纵坐标分量误当成到 \\(y\\)-轴的距离。": {
+      "en": "- F: likewise mistakes the vertical component for distance to the \\(y\\)-axis."
+    },
+    "圆与 \\(y\\)-轴相切时，联立 \\(x=0\\) 与圆方程应只有一个实交点。代入得 \\(y^2+by+c=0\\)，其有重根当且仅当 \\(b^2-4c=0\\)。因此必要且充分条件为 \\(b^2=4c\\)，答案为 B。": {
+      "en": "For tangency to the \\(y\\)-axis, combining \\(x=0\\) with the circle equation must give one real intersection. Substitution gives \\(y^2+by+c=0\\), which has a repeated root exactly when \\(b^2-4c=0\\). Thus the necessary and sufficient condition is \\(b^2=4c\\) and the answer is B."
+    },
+    "混淆与 \\(x\\)-轴、\\(y\\)-轴相切时分别涉及哪个坐标方向。": {
+      "en": "Confusing which coordinate direction governs tangency to the \\(x\\)-axis and \\(y\\)-axis."
+    },
+    "用圆心坐标等于半径，却漏掉距离必须取绝对值。": {
+      "en": "Equating the centre coordinate to the radius without the absolute value required for distance."
+    },
+    "只证明某条件足以相切，没有验证它也是必要条件。": {
+      "en": "Proving only that a condition suffices for tangency without establishing necessity."
+    },
+    "\\(p\\) and \\(q\\) are real numbers, and the equation": {
+      "cn": "\\(p\\) 和 \\(q\\) 为实数，且方程"
+    },
+    "has exactly \\(k\\) distinct real solutions for \\(x\\).": {
+      "cn": "恰有 \\(k\\) 个不同的 \\(x\\) 实数解。"
+    },
+    "Which one of the following is the complete list of possible values for \\(k\\)?": {
+      "cn": "以下哪个是 \\(k\\) 的所有可能值的完整列表？"
+    },
+    "考查绝对值函数的分段表示、直线与分段二次曲线的交点上界，以及‘证明可取值’必须同时给出上界和可实现例子。": {
+      "en": "Tests piecewise absolute-value functions, bounds on intersections between a line and piecewise quadratics, and proving possible counts with both upper bounds and attainable examples."
+    },
+    "知识补强：复习 \\(x|x|\\) 的分段图像以及直线与二次函数的交点数。": {
+      "en": "Knowledge review: revise the piecewise graph of \\(x|x|\\) and line-quadratic intersection counts."
+    },
+    "练习动作：分别画出水平线、切线和过原点斜线，构造 1、2、3 个交点的实例。": {
+      "en": "Practice: draw horizontal lines, tangents and sloping lines through the origin to construct 1, 2 and 3 intersections."
+    },
+    "自检动作：若声称有四个交点，分别写出左右两侧对应二次方程的根号条件，检查根的符号是否能同时满足。": {
+      "en": "Self-check: for a proposed four-intersection case, write the root conditions on both quadratic branches and test whether all root signs can hold together."
+    },
+    "- \\(x|x|=x^2\\) 当 \\(x\\ge0\\)，而 \\(x|x|=-x^2\\) 当 \\(x<0\\)。": {
+      "en": "- We have \\(x|x|=x^2\\) when \\(x\\ge0\\), and \\(x|x|=-x^2\\) when \\(x<0\\)."
+    },
+    "- 求解方程等价于求曲线 \\(y=x|x|\\) 与直线 \\(y=px+q\\) 的交点数。": {
+      "en": "- Solving the equation means finding intersections of curve \\(y=x|x|\\) with line \\(y=px+q\\)."
+    },
+    "- 完成题设要求的数学判断，并确定正确选项 E。": {
+      "en": "- Make the required mathematical judgement and identify the correct option E."
+    },
+    "利用分段抛物线的图像说明至少一个、至多三个交点，再给出一、二、三个交点都能实现的参数例子。": {
+      "en": "Use the piecewise parabolic graph to show at least one and at most three intersections, then give parameters attaining one, two and three."
+    },
+    "1. 曲线连续并从左下延伸到右上，因此任意直线 \\(y=px+q\\) 至少与它相交一次，故 \\(k\\ne0\\)。": {
+      "en": "1. The curve is continuous from the lower left to the upper right, so every line \\(y=px+q\\) meets it at least once, giving \\(k\\ne0\\)."
+    },
+    "2. 每一侧都是一段二次曲线，直线在单侧至多有两个交点；若在一侧已有两个交点，截距符号会使另一侧至多再有一个，因此总数不超过 3。": {
+      "en": "2. Each branch is quadratic and has at most two intersections with a line; if one branch has two, the intercept sign allows at most one on the other, so the total is at most 3."
+    },
+    "3. \\(p=q=0\\) 时只有 \\(x=0\\)，实现 \\(k=1\\)；例如 \\(p=2,q=-1\\) 时，右支在 \\(x=1\\) 相切，左支另有一个负根，故实现 \\(k=2\\)。": {
+      "en": "3. For \\(p=q=0\\), only \\(x=0\\) occurs, attaining \\(k=1\\); for example, with \\(p=2,q=-1\\), the right branch is tangent at \\(x=1\\) and the left branch has another negative root, attaining \\(k=2\\)."
+    },
+    "4. 直线 \\(y=x\\) 与曲线在 \\(x=-1,0,1\\) 相交，实现 \\(k=3\\)。所以可能值恰为 \\(1,2,3\\)，选择 E。": {
+      "en": "4. The line \\(y=x\\) meets the curve at \\(x=-1,0,1\\), attaining \\(k=3\\). Thus the possible values are exactly \\(1,2,3\\); choose E."
+    },
+    "- A：包含不可能的 \\(k=0\\)，并漏掉可以由穿过三处分支的直线实现的 \\(k=3\\)。": {
+      "en": "- A: includes impossible \\(k=0\\) and omits attainable \\(k=3\\)."
+    },
+    "- B：仍错误包含 \\(k=0\\)；连续曲线与任意直线至少有一个交点。": {
+      "en": "- B: still includes \\(k=0\\), although continuity guarantees an intersection with every line."
+    },
+    "- C：同时错误包含 0 和 4；两侧二次分支的符号约束阻止总交点达到 4。": {
+      "en": "- C: incorrectly includes both 0 and 4; branch-sign restrictions prevent four intersections."
+    },
+    "- D：遗漏实际可实现的奇数交点 1 和 3，并包含不可能的 0、4。": {
+      "en": "- D: omits attainable odd counts 1 and 3 and includes impossible 0 and 4."
+    },
+    "- E：与完整推导的结论一致。": {
+      "en": "- E: agrees with the full argument."
+    },
+    "- F：虽然 1、2、3 可实现，但 4 不可实现。": {
+      "en": "- F: 1, 2 and 3 are attainable but 4 is not."
+    },
+    "曲线 \\(y=x|x|\\) 在 \\(x\\ge0\\) 为 \\(y=x^2\\)，在 \\(x<0\\) 为 \\(y=-x^2\\)。任意直线至少相交一次；由于每侧至多两个交点且一侧出现两个时另一侧至多一个，总数至多为 3。参数例子可分别实现 1、2、3 个交点，所以完整列表是 \\(1,2,3\\)，答案为 E。": {
+      "en": "The curve \\(y=x|x|\\) is, on \\(x\\ge0\\), given by \\(y=x^2\\), and on \\(x<0\\), given by \\(y=-x^2\\). Every line meets it at least once. Each side has at most two intersections, and two on one side allow at most one on the other, giving an upper bound of 3. Parameter examples attain 1, 2 and 3, so the complete list is \\(1,2,3\\); the answer is E."
+    },
+    "只看两段二次曲线各最多两个交点，便断言总数可以为 4，忽略截距符号的联动。": {
+      "en": "Adding two possible intersections per branch to claim four overall without the linked intercept-sign restriction."
+    },
+    "没有证明曲线与直线至少相交一次，误把 0 纳入可能值。": {
+      "en": "Failing to prove at least one intersection and incorrectly including 0."
+    },
+    "只给上界，没有为每个声称可能的交点数提供具体参数。": {
+      "en": "Giving only an upper bound without parameters attaining each claimed count."
+    },
+    "Consider the following functions defined for \\(x>1\\):": {
+      "cn": "考虑以下在 \\(x>1\\) 上定义的函数："
+    },
+    "Which one of the following is true for all values of \\(x>1\\)?": {
+      "cn": "以下哪个对 \\(x>1\\) 的所有取值均成立？"
+    },
+    "\\(0\\le f(x)\\le g(x)\\) or \\(g(x)\\le f(x)\\le0\\)": {
+      "cn": "\\(0\\le f(x)\\le g(x)\\) 或 \\(g(x)\\le f(x)\\le0\\)"
+    },
+    "\\(0\\le g(x)\\le f(x)\\) or \\(f(x)\\le g(x)\\le0\\)": {
+      "cn": "\\(0\\le g(x)\\le f(x)\\) 或 \\(f(x)\\le g(x)\\le0\\)"
+    },
+    "\\(\\frac12\\le f(x)\\le g(x)\\) or \\(g(x)\\le f(x)\\le\\frac12\\)": {
+      "cn": "\\(\\frac12\\le f(x)\\le g(x)\\) 或 \\(g(x)\\le f(x)\\le\\frac12\\)"
+    },
+    "\\(\\frac12\\le g(x)\\le f(x)\\) or \\(f(x)\\le g(x)\\le\\frac12\\)": {
+      "cn": "\\(\\frac12\\le g(x)\\le f(x)\\) 或 \\(f(x)\\le g(x)\\le\\frac12\\)"
+    },
+    "\\(1\\le f(x)\\le g(x)\\) or \\(g(x)\\le f(x)\\le1\\)": {
+      "cn": "\\(1\\le f(x)\\le g(x)\\) 或 \\(g(x)\\le f(x)\\le1\\)"
+    },
+    "\\(1\\le g(x)\\le f(x)\\) or \\(f(x)\\le g(x)\\le1\\)": {
+      "cn": "\\(1\\le g(x)\\le f(x)\\) 或 \\(f(x)\\le g(x)\\le1\\)"
+    },
+    "考查复合对数的化简、换元后的一次函数比较，以及把两条函数图像的交点值解释为分段不等式的阈值。": {
+      "en": "Tests simplifying composite logarithms, comparing linear functions of a substituted variable, and interpreting the common intersection value as the threshold in a piecewise comparison."
+    },
+    "知识补强：复习对数的乘积法则、幂法则和复合函数定义域。": {
+      "en": "Knowledge review: revise product and power logarithm laws and domains of composite functions."
+    },
+    "练习动作：把两个复合对数化为同一中间变量的线性函数，画出两条直线并标出交点。": {
+      "en": "Practice: express two composite logarithms as linear functions of one variable, draw the lines and mark their intersection."
+    },
+    "自检动作：分别取 \\(z=0\\) 和 \\(z=4\\)，代入 \\(f=z-1\\)、\\(g=z/2\\) 检查两个分支的排序。": {
+      "en": "Self-check: take \\(z=0\\) and \\(z=4\\) and substitute into \\(f=z-1\\) and \\(g=z/2\\), checking the ordering on both branches."
+    },
+    "- 当 \\(x>1\\) 时，\\(\\log_2 x>0\\)，两个函数都有定义。": {
+      "en": "- When \\(x>1\\), we have \\(\\log_2 x>0\\), so both functions are defined."
+    },
+    "- 变量 \\(z=\\log_2(\\log_2 x)\\) 可遍历所有实数。": {
+      "en": "- The variable \\(z=\\log_2(\\log_2 x)\\) spans all real values."
+    },
+    "- 完成题设要求的数学判断，并确定正确选项 F。": {
+      "en": "- Make the required mathematical judgement and identify the correct option F."
+    },
+    "用对数律把两个复合函数都化成 \\(z\\) 的一次函数，再比较两直线在交点两侧的次序。": {
+      "en": "Use logarithm laws to make both composites linear in \\(z\\), then compare the lines on either side of their intersection."
+    },
+    "1. \\(\\log_2\\sqrt{x}=\\frac12\\log_2x\\)，所以 \\(f(x)=\\log_2(\\frac12\\log_2x)=z-1\\)。": {
+      "en": "1. We have \\(\\log_2\\sqrt{x}=\\frac12\\log_2x\\), so \\(f(x)=\\log_2(\\frac12\\log_2x)=z-1\\)."
+    },
+    "2. \\(g(x)=\\log_2((\\log_2x)^{1/2})=\\frac12z\\)。因此只需比较 \\(z-1\\) 与 \\(z/2\\)。": {
+      "en": "2. We have \\(g(x)=\\log_2((\\log_2x)^{1/2})=\\frac12z\\), so compare only \\(z-1\\) and \\(z/2\\)."
+    },
+    "3. 两者在 \\(z=2\\) 相交，公共值为 1。若 \\(z\\ge2\\)，则 \\(f\\ge g\\ge1\\)；若 \\(z\\le2\\)，则 \\(f\\le g\\le1\\)。": {
+      "en": "3. They meet at \\(z=2\\), with common value 1. If \\(z\\ge2\\), then \\(f\\ge g\\ge1\\); if \\(z\\le2\\), then \\(f\\le g\\le1\\)."
+    },
+    "4. 这正是选项 F 的两个分支，且等号点同时满足二者。": {
+      "en": "4. These are exactly the two branches in F, and equality satisfies both."
+    },
+    "- A：阈值不是 0；两函数交换大小的公共值为 1。": {
+      "en": "- A: the threshold is not 0; the common value where the order changes is 1."
+    },
+    "- B：既用了错误阈值 0，也把交点两侧的函数次序写反。": {
+      "en": "- B: the ordering matches the correct option, but threshold 0 fails to cover every permitted input.",
+      "cn": "- B：函数排序形式正确，但分界值误取 0，不能对所有允许输入成立。"
+    },
+    "- C：阈值 \\(1/2\\) 不是两直线交点的函数值，且一侧次序不符。": {
+      "en": "- C: threshold \\(1/2\\) is not the intersection's function value, and one branch is incorrectly ordered."
+    },
+    "- D：函数次序形式接近正确，但分界值应为 1 而不是 \\(1/2\\)。": {
+      "en": "- D: the order is nearly correct, but the threshold is 1 rather than \\(1/2\\)."
+    },
+    "- E：分界值正确，但在 \\(z\\ge2\\) 时应为 \\(f\\ge g\\)，该选项写成相反次序。": {
+      "en": "- E: the threshold is correct, but when \\(z\\ge2\\) the order should be \\(f\\ge g\\), whereas this option reverses it."
+    },
+    "- F：与完整推导的结论一致。": {
+      "en": "- F: agrees with the full argument."
+    },
+    "令 \\(z=\\log_2(\\log_2x)\\)。由对数律得 \\(f=z-1\\)、\\(g=z/2\\)。两者在 \\(z=2\\) 时相等且值为 1。\\(z\\ge2\\) 时 \\(f\\ge g\\ge1\\)；\\(z\\le2\\) 时 \\(f\\le g\\le1\\)。因此答案为 F。": {
+      "en": "Set \\(z=\\log_2(\\log_2x)\\). Logarithm laws give \\(f=z-1\\) and \\(g=z/2\\). They agree at \\(z=2\\), with value 1. When \\(z\\ge2\\), \\(f\\ge g\\ge1\\); when \\(z\\le2\\), \\(f\\le g\\le1\\). Therefore the answer is F."
+    },
+    "把 \\(\\log_2(\\frac12u)\\) 误写成 \\(\\frac12\\log_2u\\)。": {
+      "en": "Writing \\(\\log_2(\\frac12u)\\) incorrectly as \\(\\frac12\\log_2u\\)."
+    },
+    "得到交点 \\(z=2\\) 后，误把 2 当成选项中的函数值阈值；实际公共函数值是 1。": {
+      "en": "After finding intersection \\(z=2\\), treating 2 as the function-value threshold instead of the actual common value 1."
+    },
+    "只比较 \\(f-g\\) 的符号，没有同时检查两函数位于阈值 1 的哪一侧。": {
+      "en": "Comparing only the sign of \\(f-g\\) without checking on which side of function-value threshold 1 both functions lie."
+    },
+    "A student chooses two distinct real numbers \\(x\\) and \\(y\\) with \\(0<x<y<1\\).": {
+      "cn": "一名学生选择两个不同的实数 \\(x\\) 和 \\(y\\)，且 \\(0<x<y<1\\)。"
+    },
+    "The student then attempts to draw a triangle \\(ABC\\) with:": {
+      "cn": "随后该学生尝试画三角形 \\(ABC\\)，满足："
+    },
+    "Which of the following statements is/are correct?": {
+      "cn": "以下哪些陈述正确？"
+    },
+    "\\(\\mathrm{I}\\quad\\) For some choice of \\(x\\) and \\(y\\), there is exactly one triangle the student could draw.": {
+      "cn": "\\(\\mathrm{I}\\quad\\) 对某组 \\(x\\) 和 \\(y\\)，学生恰好能画出一个三角形。"
+    },
+    "\\(\\mathrm{II}\\quad\\) For some choice of \\(x\\) and \\(y\\), there are exactly two different triangles the student could draw.": {
+      "cn": "\\(\\mathrm{II}\\quad\\) 对某组 \\(x\\) 和 \\(y\\)，学生恰好能画出两个不同的三角形。"
+    },
+    "\\(\\mathrm{III}\\quad\\) For some choice of \\(x\\) and \\(y\\), there are exactly three different triangles the student could draw.": {
+      "cn": "\\(\\mathrm{III}\\quad\\) 对某组 \\(x\\) 和 \\(y\\)，学生恰好能画出三个不同的三角形。"
+    },
+    "(Note that congruent triangles are considered to be the same.)": {
+      "cn": "（注意，全等三角形视为相同。）"
+    },
+    "考查正弦值对应锐角与补角的双解、三角形内角和约束，以及在‘全等视为相同’条件下进行完整分类计数。": {
+      "en": "Tests the acute and supplementary angles sharing a sine value, the angle-sum restriction and complete counting with congruent triangles identified."
+    },
+    "知识补强：复习 \\(\\sin\\alpha=\\sin(180^\\circ-\\alpha)\\) 和三角形内角和条件。": {
+      "en": "Knowledge review: revise \\(\\sin\\alpha=\\sin(180^\\circ-\\alpha)\\) and the triangle angle-sum condition."
+    },
+    "练习动作：画一个 2×2 表格枚举 \\(A,B\\) 的锐角/钝角组合，并逐格判断角和。": {
+      "en": "Practice: enumerate acute/obtuse combinations for \\(A,B\\) in a 2×2 table and test the angle sum in each cell."
+    },
+    "自检动作：任选 \\(0<x<y<1\\) 的数值计算 \\(\\theta,\\phi\\)，验证两种可行组合和两种不可行组合。": {
+      "en": "Self-check: choose numerical \\(0<x<y<1\\), calculate \\(\\theta,\\phi\\), and verify the two feasible and two infeasible combinations."
+    },
+    "- 令 \\(\\theta=\\sin^{-1}x\\)、\\(\\phi=\\sin^{-1}y\\)，则 \\(0<\\theta<\\phi<90^\\circ\\)。": {
+      "en": "- Set \\(\\theta=\\sin^{-1}x\\) and \\(\\phi=\\sin^{-1}y\\); then \\(0<\\theta<\\phi<90^\\circ\\)."
+    },
+    "- 给定正弦值时，三角形内角可能是对应锐角或其补角。": {
+      "en": "- A given sine value allows either the corresponding acute angle or its supplement as an interior angle."
+    },
+    "枚举 \\(A\\) 与 \\(B\\) 取锐角或钝角的四种组合，用两角和小于 \\(180^\\circ\\) 判断是否能组成三角形。": {
+      "en": "Enumerate acute or obtuse choices for \\(A\\) and \\(B\\), requiring their sum below \\(180^\\circ\\)."
+    },
+    "1. 若 \\(A=\\theta\\)、\\(B=\\phi\\)，两角和小于 \\(180^\\circ\\)，结合边 \\(AB=1\\) 唯一确定一个三角形。": {
+      "en": "1. If \\(A=\\theta\\) and \\(B=\\phi\\), the sum is below \\(180^\\circ\\); side \\(AB=1\\) then fixes one triangle."
+    },
+    "2. 若 \\(A=180^\\circ-\\theta\\)、\\(B=\\phi\\)，因 \\(\\phi>\\theta\\)，两角和大于 \\(180^\\circ\\)，不能成三角形。": {
+      "en": "2. If \\(A=180^\\circ-\\theta\\) and \\(B=\\phi\\), since \\(\\phi>\\theta\\), the sum exceeds \\(180^\\circ\\), so no triangle exists."
+    },
+    "3. 若 \\(A=\\theta\\)、\\(B=180^\\circ-\\phi\\)，两角和为 \\(180^\\circ-(\\phi-\\theta)<180^\\circ\\)，再唯一得到一个不同三角形。": {
+      "en": "3. If \\(A=\\theta\\) and \\(B=180^\\circ-\\phi\\), the sum is \\(180^\\circ-(\\phi-\\theta)<180^\\circ\\), giving one further distinct triangle."
+    },
+    "4. 两角均钝不可能。因此无论如何选择满足条件的 \\(x,y\\)，恰有两个非全等三角形；只有 II 正确，选择 C。": {
+      "en": "4. Both angles obtuse is impossible. Thus every allowed choice \\(x,y\\) gives exactly two non-congruent triangles; only II is true, so choose C.",
+      "cn": "4. 两角均钝不可能。因此无论如何选择满足条件的 \\(x,y\\)，恰有两个非全等三角形；只有 II 正确，选择 C。"
+    },
+    "- A：至少有锐角—锐角与锐角—钝角两种有效组合，所以 II 确实成立。": {
+      "en": "- A: both acute–acute and acute–obtuse combinations are valid, so II does hold.",
+      "cn": "- A：至少有锐角—锐角与锐角—钝角两种有效组合，所以 II 确实成立。"
+    },
+    "- B：三角形数量不会降为一个；两种有效角组合始终存在。": {
+      "en": "- B: the count never falls to one; both valid angle combinations always exist."
+    },
+    "- D：四种角组合中仅两种可行，不可能得到三个三角形。": {
+      "en": "- D: only two of four angle combinations are feasible, so three triangles are impossible."
+    },
+    "- E：I 错：不存在某组 \\(x,y\\) 只生成一个三角形。": {
+      "en": "- E: I is false; no choice \\(x,y\\) produces only one triangle."
+    },
+    "- F：I 与 III 都和四种角组合的完整计数冲突；实际可行组合始终恰有两种。": {
+      "en": "- F: I and III conflict with the full four-combination count; exactly two combinations are always feasible.",
+      "cn": "- F：I 与 III 都和四种角组合的完整计数冲突；实际可行组合始终恰有两种。"
+    },
+    "- G：II 对，但 III 错，不能同时选择。": {
+      "en": "- G: II is true but III is false, so both cannot be selected.",
+      "cn": "- G：II 对，但 III 错，不能同时选择。"
+    },
+    "- H：实际始终恰有两个三角形，I、III 都不成立。": {
+      "en": "- H: there are always exactly two triangles, so I and III are false.",
+      "cn": "- H：实际始终恰有两个三角形，I、III 都不成立。"
+    },
+    "设锐角 \\(\\theta=\\sin^{-1}x\\)、\\(\\phi=\\sin^{-1}y\\)，则 \\(\\theta<\\phi\\)。四种角组合中：\\((\\theta,\\phi)\\) 可行；\\((180^\\circ-\\theta,\\phi)\\) 角和超过 \\(180^\\circ\\)，不可行；\\((\\theta,180^\\circ-\\phi)\\) 可行；两角都钝不可行。给定边 \\(AB=1\\) 后，每种可行角组合唯一确定三角形，所以总是恰有两个，只有 II 正确，答案为 C。": {
+      "en": "Let the acute angles be \\(\\theta=\\sin^{-1}x\\) and \\(\\phi=\\sin^{-1}y\\), so \\(\\theta<\\phi\\). Of the four combinations, \\((\\theta,\\phi)\\) is feasible; \\((180^\\circ-\\theta,\\phi)\\) has sum above \\(180^\\circ\\) and is infeasible; \\((\\theta,180^\\circ-\\phi)\\) is feasible; both obtuse is infeasible. Side \\(AB=1\\) fixes one triangle for each feasible combination, so exactly two always occur. Only II is true and the answer is C.",
+      "cn": "设锐角 \\(\\theta=\\sin^{-1}x\\)、\\(\\phi=\\sin^{-1}y\\)，则 \\(\\theta<\\phi\\)。四种角组合中：\\((\\theta,\\phi)\\) 可行；\\((180^\\circ-\\theta,\\phi)\\) 角和超过 \\(180^\\circ\\)，不可行；\\((\\theta,180^\\circ-\\phi)\\) 可行；两角都钝不可行。给定边 \\(AB=1\\) 后，每种可行角组合唯一确定三角形，所以总是恰有两个，只有 II 正确，答案为 C。"
+    },
+    "只取反正弦的锐角主值，漏掉补角也有相同正弦值。": {
+      "en": "Taking only the principal acute inverse-sine value and omitting the supplement with the same sine."
+    },
+    "没有利用 \\(x<y\\) 推出 \\(\\theta<\\phi\\)，因而无法判断两种混合组合的角和。": {
+      "en": "Failing to use \\(x<y\\) to derive \\(\\theta<\\phi\\) and thus being unable to compare mixed angle sums."
+    },
+    "把镜像三角形重复计数，忽略全等三角形视为相同。": {
+      "en": "Counting mirror-image triangles separately despite the congruence convention."
+    },
+    "The angle \\(\\theta\\) can take any of the values \\(1^\\circ,2^\\circ,3^\\circ,\\ldots,359^\\circ,360^\\circ\\).": {
+      "cn": "角 \\(\\theta\\) 可取 \\(1^\\circ,2^\\circ,3^\\circ,\\ldots,359^\\circ,360^\\circ\\) 中的任意一个值。"
+    },
+    "For how many of these values of \\(\\theta\\) is it true that": {
+      "cn": "这些 \\(\\theta\\) 值中，有多少个使下式成立："
+    },
+    "考查 \\(\\sqrt{u^2}=|u|\\) 的绝对值处理、三角函数象限符号和闭区间整数计数。": {
+      "en": "Tests absolute values in \\(\\sqrt{u^2}=|u|\\), quadrant signs of trigonometric functions and integer counting in closed intervals."
+    },
+    "知识补强：复习平方根主值、绝对值和四象限三角函数符号。": {
+      "en": "Knowledge review: revise principal square roots, absolute values and trigonometric signs in the four quadrants."
+    },
+    "练习动作：制作 \\(\\sin\\theta\\)、\\(\\cos\\theta\\) 的四象限符号表，并单独列出轴上角。": {
+      "en": "Practice: tabulate quadrant signs of \\(\\sin\\theta\\) and \\(\\cos\\theta\\), listing axis angles separately."
+    },
+    "自检动作：用 \\(90^\\circ,135^\\circ,225^\\circ,360^\\circ\\) 四个代表角代入化简式，检查区间与端点判断。": {
+      "en": "Self-check: substitute the four representative angles \\(90^\\circ,135^\\circ,225^\\circ,360^\\circ\\) to check intervals and endpoint decisions."
+    },
+    "- 待计数角度是从 \\(1^\\circ\\) 到 \\(360^\\circ\\) 的整数角，包括两个端点。": {
+      "en": "- Count integer-degree angles from \\(1^\\circ\\) to \\(360^\\circ\\), including both endpoints."
+    },
+    "先把根式乘积化成绝对值，再按正弦、余弦的符号判断等式成立的象限和边界，最后包含端点计数。": {
+      "en": "Convert the radical products to absolute values, use sine and cosine signs to determine valid quadrants and boundaries, then count inclusively."
+    },
+    "1. 两个根式的乘积分别化为 \\(\\sqrt{1-\\sin^2\\theta}=|\\cos\\theta|\\) 与 \\(\\sqrt{1-\\cos^2\\theta}=|\\sin\\theta|\\)，等式化为 \\(\\sin\\theta|\\cos\\theta|+\\cos\\theta|\\sin\\theta|=0\\)。": {
+      "en": "1. The radical products become \\(\\sqrt{1-\\sin^2\\theta}=|\\cos\\theta|\\) and \\(\\sqrt{1-\\cos^2\\theta}=|\\sin\\theta|\\), reducing the equation to \\(\\sin\\theta|\\cos\\theta|+\\cos\\theta|\\sin\\theta|=0\\)."
+    },
+    "2. 若正弦、余弦同号且都非零，两项同号，和不为零；若异号，两项互相抵消。若其中一个为零，等式也成立。": {
+      "en": "2. If sine and cosine are non-zero with the same sign, both terms share a sign and do not sum to zero. If their signs differ, the terms cancel. If either is zero, the equality also holds."
+    },
+    "3. 因此有效范围为 \\(90^\\circ\\le\\theta\\le180^\\circ\\) 和 \\(270^\\circ\\le\\theta\\le360^\\circ\\)。": {
+      "en": "3. The valid ranges are therefore \\(90^\\circ\\le\\theta\\le180^\\circ\\) and \\(270^\\circ\\le\\theta\\le360^\\circ\\)."
+    },
+    "4. 每个闭区间包含 \\(91\\) 个整数角，共 \\(91+91=182\\)，选择 F。": {
+      "en": "4. Each closed interval contains \\(91\\) integer angles, giving \\(91+91=182\\); choose F."
+    },
+    "- A：忽略了第二、第四象限中正弦和余弦异号时两项完全抵消。": {
+      "en": "- A: ignores full cancellation in quadrants II and IV, where sine and cosine have opposite signs."
+    },
+    "- B：只考虑了单个轴上角，没有考虑整个异号象限。": {
+      "en": "- B: considers only an individual axis angle instead of entire opposite-sign quadrants."
+    },
+    "- C：可能只把 \\(180^\\circ,360^\\circ\\) 两个端点计入，遗漏区间内部。": {
+      "en": "- C: may count only the two endpoints \\(180^\\circ,360^\\circ\\) and omit the interior."
+    },
+    "- D：只数四个象限边界角，遗漏异号象限内所有整数角。": {
+      "en": "- D: counts only four quadrant boundary angles, omitting all interior integer angles in the opposite-sign quadrants."
+    },
+    "- E：只统计一个长度为 91 的闭区间并额外错加端点。": {
+      "en": "- E: counts one closed interval of 91 angles and incorrectly adds extra endpoints."
+    },
+    "- G：把三个象限或重叠端点错误纳入，符号判定不完整。": {
+      "en": "- G: includes three quadrants or overlapping endpoints because of incomplete sign analysis."
+    },
+    "- H：第一、第三象限内正弦和余弦同号，绝大多数角不满足等式。": {
+      "en": "- H: sine and cosine have the same sign in quadrants I and III, where most angles fail the equation."
+    },
+    "两个根式的乘积分别化为 \\(|\\cos\\theta|\\) 与 \\(|\\sin\\theta|\\)，原式等价于 \\(\\sin\\theta|\\cos\\theta|+\\cos\\theta|\\sin\\theta|=0\\)。正弦、余弦异号时两项抵消，其中一个为零时也成立，所以角度范围是 \\([90^\\circ,180^\\circ]\\) 与 \\([270^\\circ,360^\\circ]\\)。两个闭区间各有 91 个整数角，总数为 182，答案为 F。": {
+      "en": "The radical products become \\(|\\cos\\theta|\\) and \\(|\\sin\\theta|\\); the equation is equivalent to \\(\\sin\\theta|\\cos\\theta|+\\cos\\theta|\\sin\\theta|=0\\). Opposite sine and cosine signs cancel the terms, and zeros also work, giving ranges \\([90^\\circ,180^\\circ]\\) and \\([270^\\circ,360^\\circ]\\). Each closed interval has 91 integer angles, totalling 182; the answer is F."
+    },
+    "把 \\(\\sqrt{\\cos^2\\theta}\\) 直接写成 \\(\\cos\\theta\\)，漏掉绝对值。": {
+      "en": "Writing \\(\\sqrt{\\cos^2\\theta}\\) directly as \\(\\cos\\theta\\), omitting the absolute value."
+    },
+    "只考虑异号象限，忘记正弦或余弦为零的边界角也满足。": {
+      "en": "Considering only opposite-sign quadrants and forgetting the boundary angles where sine or cosine is zero."
+    },
+    "把包含两端点的整数区间长度算成终点减起点，漏加 1。": {
+      "en": "Counting an inclusive integer interval as upper minus lower without adding 1."
+    },
+    "A sequence of functions \\(f_1,f_2,f_3,\\ldots\\) is defined by": {
+      "cn": "函数序列 \\(f_1,f_2,f_3,\\ldots\\) 定义为"
+    },
+    "考查绝对值递推函数的分段规律、奇偶项模式及分段定积分；关键是把正负半轴分别递推。": {
+      "en": "Tests piecewise absolute-value recurrences, odd/even patterns and piecewise definite integration; iterate separately on the positive and negative half-axes."
+    },
+    "知识补强：复习绝对值分段、递推模式归纳和分段定积分。": {
+      "en": "Knowledge review: revise piecewise absolute values, induction of recurrence patterns and piecewise definite integrals."
+    },
+    "练习动作：先写出 \\(f_1,f_2,f_3,f_4\\) 在正负半轴的表达式，再用归纳法验证一般奇偶规律。": {
+      "en": "Practice: write \\(f_1,f_2,f_3,f_4\\) separately on the positive and negative half-axes, then prove the general odd/even pattern by induction."
+    },
+    "自检动作：把 \\(n=3\\) 代回递推式检查分段公式，并把最终积分拆成两个区间分别计算。": {
+      "en": "Self-check: substitute \\(n=3\\) into the recurrence to verify the pieces, then compute the final integral over two intervals."
+    },
+    "- 积分区间是 \\([-1,1]\\)，递推中的绝对值需要按 \\(x<0\\) 与 \\(x\\ge0\\) 分段。": {
+      "en": "- The interval is \\([-1,1]\\); split the recurrence's absolute value into cases \\(x<0\\) and \\(x\\ge0\\)."
+    },
+    "- \\(f_1(x)=|x|\\)，即负半轴为 \\(-x\\)，非负半轴为 \\(x\\)。": {
+      "en": "- We have \\(f_1(x)=|x|\\), namely \\(-x\\) on the negative half-axis and \\(x\\) on the non-negative half-axis."
+    },
+    "先算前几项发现奇偶规律，再用递推验证 \\(f_{99}\\) 的分段式，最后分别积分。": {
+      "en": "Find the pattern from initial terms, verify the piecewise expression for \\(f_{99}\\) by recurrence, then integrate the two pieces."
+    },
+    "1. 对 \\(x\\ge0\\)，若 \\(f_n(x)=nx\\)，则 \\(f_{n+1}(x)=|(n+1)x|=(n+1)x\\)，所以始终有 \\(f_n(x)=nx\\)。": {
+      "en": "1. For \\(x\\ge0\\), if \\(f_n(x)=nx\\), then \\(f_{n+1}(x)=|(n+1)x|=(n+1)x\\), so \\(f_n(x)=nx\\) always holds."
+    },
+    "2. 对 \\(x<0\\)，\\(f_1(x)=-x\\)，于是 \\(f_2(x)=|-x+x|=0\\)，\\(f_3(x)=|x|=-x\\)；因此奇数项为 \\(-x\\)，偶数项为 0。": {
+      "en": "2. For \\(x<0\\), we have \\(f_1(x)=-x\\), then \\(f_2(x)=|-x+x|=0\\) and \\(f_3(x)=|x|=-x\\); hence odd terms equal \\(-x\\) and even terms equal 0."
+    },
+    "3. 由于 99 为奇数，\\(f_{99}(x)=-x\\) 当 \\(x<0\\)，而 \\(f_{99}(x)=99x\\) 当 \\(x\\ge0\\)。": {
+      "en": "3. Since 99 is odd, \\(f_{99}(x)=-x\\) when \\(x<0\\), and \\(f_{99}(x)=99x\\) when \\(x\\ge0\\)."
+    },
+    "4. 积分为 \\(\\int_{-1}^0(-x)\\,dx+\\int_0^1 99x\\,dx=\\frac12+\\frac{99}{2}=50\\)，选择 E。": {
+      "en": "4. The integral is \\(\\int_{-1}^0(-x)\\,dx+\\int_0^1 99x\\,dx=\\frac12+\\frac{99}{2}=50\\); choose E."
+    },
+    "- A：把绝对值递推误当成正负区间相互抵消；实际上所有 \\(f_n\\) 都非负。": {
+      "en": "- A: assumes cancellation between the half-axes, although every \\(f_n\\) is non-negative."
+    },
+    "- B：只计算了负半轴小三角形的面积 \\(1/2\\)。": {
+      "en": "- B: includes only the small negative-half-axis triangle of area \\(1/2\\)."
+    },
+    "- C：把 \\(f_{99}\\) 误当成 \\(|x|\\)，忽略正半轴斜率随 \\(n\\) 增长。": {
+      "en": "- C: treats \\(f_{99}\\) as \\(|x|\\), ignoring that the positive-side slope grows with \\(n\\)."
+    },
+    "- D：只计算正半轴面积 \\(99/2\\)，漏掉负半轴面积 \\(1/2\\)。": {
+      "en": "- D: includes only positive-side area \\(99/2\\), omitting negative-side area \\(1/2\\)."
+    },
+    "- F：把正半轴三角形面积误算为底乘高，没有乘 \\(1/2\\)。": {
+      "en": "- F: uses base times height for the positive-side triangle and omits \\(1/2\\)."
+    },
+    "- G：在错误的正半轴面积基础上又加入负半轴 \\(1/2\\)。": {
+      "en": "- G: adds negative-side area \\(1/2\\) to an already incorrect positive-side area."
+    },
+    "- H：把两个分段的积分都按矩形面积或重复计算，未使用线性函数三角形面积。": {
+      "en": "- H: uses rectangular areas or double-counting for the two pieces instead of triangular areas under linear functions."
+    },
+    "对 \\(x\\ge0\\)，归纳得 \\(f_n(x)=nx\\)。对 \\(x<0\\)，函数在奇数项为 \\(-x\\)，偶数项为 0。故 \\(f_{99}(x)=-x\\)（\\(x<0\\)）且 \\(f_{99}(x)=99x\\)（\\(x\\ge0\\)）。于是 \\(\\int_{-1}^{1}f_{99}(x)\\,dx=\\frac12+\\frac{99}{2}=50\\)，答案为 E。": {
+      "en": "For \\(x\\ge0\\), induction gives \\(f_n(x)=nx\\). For \\(x<0\\), odd terms equal \\(-x\\) and even terms 0. Hence \\(f_{99}(x)=-x\\) for \\(x<0\\), and \\(f_{99}(x)=99x\\) for \\(x\\ge0\\). Thus \\(\\int_{-1}^{1}f_{99}(x)\\,dx=\\frac12+\\frac{99}{2}=50\\), and the answer is E."
+    },
+    "没有按 \\(x\\) 的正负拆开绝对值，直接猜测统一公式。": {
+      "en": "Guessing a single formula without splitting the absolute value by the sign of \\(x\\)."
+    },
+    "观察到前两项后错误外推，未区分奇数项和偶数项在负半轴的交替。": {
+      "en": "Extrapolating from two terms without distinguishing odd/even alternation on the negative half-axis."
+    },
+    "计算线性函数面积时漏掉三角形面积的 \\(1/2\\)，或漏算负半轴。": {
+      "en": "Omitting the triangular factor \\(1/2\\) when integrating a linear function or omitting the negative half-axis."
+    },
+    "- \\(f(9)+f(16)-f(24)=0\\)。": {
+      "en": "- \\(f(9)+f(16)-f(24)=0\\)."
+    },
+    "1. \\(f'(x)=\\frac17x^{-6/7}(15x^2-8x+1)\\)。": {
+      "en": "1. \\(f'(x)=\\frac17x^{-6/7}(15x^2-8x+1)\\)."
+    },
+    "1. \\(\\int_0^r f=\\sum_{j=1}^{r}j=\\frac12r(r+1)\\)。": {
+      "en": "1. \\(\\int_0^r f=\\sum_{j=1}^{r}j=\\frac12r(r+1)\\)."
+    },
+    "1. \\(3\\sqrt{x}+\\frac{4}{x^2}=3x^{1/2}+4x^{-2}\\)。": {
+      "en": "1. \\(3\\sqrt{x}+\\frac{4}{x^2}=3x^{1/2}+4x^{-2}\\)."
+    },
+    "2. \\(\\int(3x^{1/2}+4x^{-2})\\,dx=2x^{3/2}-4x^{-1}+C\\)。": {
+      "en": "2. \\(\\int(3x^{1/2}+4x^{-2})\\,dx=2x^{3/2}-4x^{-1}+C\\)."
+    },
+    "3. \\(\\left[2x^{3/2}-4x^{-1}\\right]_1^4=(16-1)-(2-4)=17\\)。": {
+      "en": "3. \\(\\left[2x^{3/2}-4x^{-1}\\right]_1^4=(16-1)-(2-4)=17\\)."
+    },
+    "- \\(\\sqrt{1-\\sin^2\\theta}=|\\cos\\theta|\\)，\\(\\sqrt{1-\\cos^2\\theta}=|\\sin\\theta|\\)。": {
+      "en": "- \\(\\sqrt{1-\\sin^2\\theta}=|\\cos\\theta|\\), \\(\\sqrt{1-\\cos^2\\theta}=|\\sin\\theta|\\)."
+    }
+  },
+  "questionOverrides": {
+    "32": {
+      "none of them": {
+        "cn": "均不正确"
+      }
+    },
+    "33": {
+      "none of them": {
+        "cn": "均不一定成立"
+      }
+    },
+    "38": {
+      "none of them": {
+        "cn": "均不正确"
+      }
+    }
+  }
+}

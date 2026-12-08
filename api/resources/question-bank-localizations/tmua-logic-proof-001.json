@@ -1,0 +1,581 @@
+{
+  "examType": "TMUA",
+  "subjectCode": "230000",
+  "questions": [
+    {
+      "code": "QB-TMUA-LOGICPROOF-0401375CA4EB",
+      "sourceHash": "41d893adf16d4335297a5a1ef868a03224211bc5ad211b554cd4031d5e74e203",
+      "cn": {
+        "content.title": "某学生尝试求解 $\\sqrt{x+6}=x$。哪个选项正确评价了这份解答？",
+        "content.blocks.0.text": "某学生尝试求解 $\\sqrt{x+6}=x$。哪个选项正确评价了这份解答？",
+        "content.blocks.1.text": "I  任何解都必须满足 $x+6=x^2$。",
+        "content.blocks.2.text": "II  因此 $x^2-x-6=0$。",
+        "content.blocks.3.text": "III  所以 $(x-3)(x+2)=0$。",
+        "content.blocks.4.text": "IV  候选值为 $x=3$ 和 $x=-2$。",
+        "content.blocks.5.text": "V  因此两个候选值都是原方程的解。",
+        "content.blocks.6.text": "VI  所以解集为 $\\{-2,3\\}$。",
+        "content.options.0.text": "解答正确。",
+        "content.options.1.text": "第一个错误出现在第 I 行。",
+        "content.options.2.text": "第一个错误出现在第 II 行。",
+        "content.options.3.text": "第一个错误出现在第 III 行。",
+        "content.options.4.text": "第一个错误出现在第 IV 行。",
+        "content.options.5.text": "第一个错误出现在第 V 行。",
+        "content.options.6.text": "第一个错误出现在第 VI 行。",
+        "solution.correctSolution": "已知条件:\n- 某学生尝试求解 $\\sqrt{x+6}=x$。哪个选项正确评价了这份解答？ I  任何解都必须满足 $x+6=x^2$。 II  因此 $x^2-x-6=0$。 III  所以 $(x-3)(x+2)=0$。 IV  候选值为 $x=3$ 和 $x=-2$。 V  因此两个候选值都是原方程的解。 VI  所以解集为 $\\{-2,3\\}$。\n\n解题步骤:\n1. 第 I—IV 行通过平方和因式分解，正确得到候选值 $x=3$ 和 $x=-2$。\n   ※ 这里的候选值包括 $x=-2$；后续必须依据原方程检查这些候选值。\n2. 将候选值代回原方程：$x=3$ 成立，而 $x=-2$ 不成立，因为平方根非负。\n   ※ 必须保留对 $x=-2$ 的原方程核验，不能直接接受候选值。\n3. 因此第 V 行是第一个错误。\n   ※ 首错定位以已经成立的前提为依据。\n\n选项核对:\n- F：正确，第一个错误出现在第 V 行。\n- A：没有检查平方后引入的候选值。\n- B：第 I 行明确只陈述必要条件，因此有效。\n- C：第 II 行是正确的移项整理。\n- D：因式分解正确。\n- E：检验之前，两个值都是合法的候选值。\n- G：第 VI 行的结论也错误，但它出现在第 V 行的错误之后。\n\n结论:\n因此答案为 F。",
+        "solution.commonErrorCauses.0": "选项 A：没有将平方后得到的候选值代回原方程，误接受了增根。",
+        "solution.commonErrorCauses.1": "选项 B：第 I 行只陈述任何解必须满足的必要条件，并未声称两方程等价，不应判为首错。",
+        "solution.commonErrorCauses.2": "选项 C：把正确的移项整理判为错误。",
+        "solution.commonErrorCauses.3": "选项 D：把正确的因式分解判为错误。",
+        "solution.commonErrorCauses.4": "选项 E：把待检验的候选值误当成已经断言有效的解；第 IV 行尚未作出这种断言。",
+        "solution.commonErrorCauses.5": "选项 G：只看到最后解集不对，忽略更早的第 V 行已错误接受所有候选值。"
+      },
+      "en": {
+        "solution.examFocus": "Locate the first invalid step by checking a mathematical argument line by line.",
+        "solution.reviewGuidance": "Reduce the stated information to relationships that can be checked, then derive the conclusion independently. To locate the first invalid step, identify the decisive premises before comparing the options. Use this method for the same form of proof-checking question; if the domain or quantifiers change, recheck the implication directions.",
+        "solution.commonErrorCauses.0": "Option A: accept an extraneous candidate introduced by squaring without checking it in the original equation.",
+        "solution.commonErrorCauses.1": "Option B: line I states only a necessary condition for a solution and does not claim equivalence, so it is valid.",
+        "solution.commonErrorCauses.2": "Option C: reject a correct rearrangement.",
+        "solution.commonErrorCauses.3": "Option D: reject a correct factorisation.",
+        "solution.commonErrorCauses.4": "Option E: mistake an untested candidate for a value already asserted to solve the equation; line IV makes no such assertion.",
+        "solution.commonErrorCauses.5": "Option G: notice the incorrect final set but miss the earlier acceptance of both candidates on line V.",
+        "solution.correctSolution": "Given:\n- The stem supplies the complete mathematical conditions and requested task: A student attempts to solve $\\sqrt{x+6}=x$. Which option correctly assesses the attempt? I Any solution must satisfy $x+6=x^2$. II Hence $x^2-x-6=0$. III Therefore $(x-3)(x+2)=0$. IV The candidates are $x=3$ and $x=-2$. V Therefore both candidates solve the original equation. VI Hence the solution set is $\\{-2,3\\}$.\n\nSolution steps:\n1. Lines I-IV correctly produce the candidates $x=3$ and $x=-2$ by squaring and factoring.\n   ※ The candidate $x=-2$ must still be checked against the original equation.\n2. Candidates must be checked in the original equation: $x=3$ works, while $x=-2$ does not because the square root is nonnegative.\n   ※ The candidate $x=-2$ must still be checked against the original equation.\n3. Thus line V is the first error.\n   ※ This identifies the first invalid step; subsequent reasoning must use only conclusions already established.\n\nChecking the options:\n- F: correctly identifies line V as the first error.\n- A: Fails to check the candidate introduced by squaring.\n- B: Line I is valid as a necessary condition, as explicitly worded.\n- C: Line II is a valid rearrangement.\n- D: The factorisation is correct.\n- E: Both values are legitimate candidates before checking.\n- G: Line VI fails at that step, but it follows the earlier error on line V.\n\nConclusion:\nTherefore the answer is F."
+      }
+    },
+    {
+      "code": "QB-TMUA-LOGICPROOF-0C39FC9E1D47",
+      "sourceHash": "3815cd6fbc1fcb0efb740ae41a485c1e74fa7cb8c1d4f5616e937d8e5a747fed",
+      "cn": {
+        "content.title": "两名学生尝试证明 $\\sqrt3$ 是无理数。哪种评价正确？",
+        "content.blocks.0.text": "两名学生尝试证明 $\\sqrt3$ 是无理数。哪种评价正确？",
+        "content.blocks.1.text": "证明 1：",
+        "content.blocks.2.text": "假设 $\\sqrt3=p/q$，且该分数已约为最简。",
+        "content.blocks.3.text": "则 $p^2=3q^2$，所以 $3$ 整除 $p$。",
+        "content.blocks.4.text": "写成 $p=3r$，可得 $q^2=3r^2$，所以 $3$ 整除 $q$，产生矛盾。",
+        "content.blocks.5.text": "证明 2：",
+        "content.blocks.6.text": "其小数展开以 $1.732\\ldots$ 开始，且不终止，因此 $\\sqrt3$ 是无理数。",
+        "content.options.0.text": "两个证明都正确。",
+        "content.options.1.text": "证明 1 正确；证明 2 错误，因为无限循环小数也可以是有理数。",
+        "content.options.2.text": "证明 1 错误，因为不能假设 $p$ 与 $q$ 互质；证明 2 正确。",
+        "content.options.3.text": "两个证明都错误。",
+        "content.options.4.text": "证明 1 正确；证明 2 错误的唯一原因是 $1.732$ 为有理数。",
+        "solution.correctSolution": "已知条件:\n- 两名学生尝试证明 $\\sqrt3$ 是无理数。哪种评价正确？ 证明 1： 假设 $\\sqrt3=p/q$，且该分数已约为最简。 则 $p^2=3q^2$，所以 $3$ 整除 $p$。 写成 $p=3r$，可得 $q^2=3r^2$，所以 $3$ 整除 $q$，产生矛盾。 证明 2： 其小数展开以 $1.732\\ldots$ 开始，且不终止，因此 $\\sqrt3$ 是无理数。\n\n解题步骤:\n1. 证明 1 是有效的反证法：$p^2$ 能被素数 $3$ 整除，可推出 $3\\mid p$，进而推出 $3\\mid q$，与最简分数的假设矛盾。\n   ※ 条件 $3\\mid q$ 必须与此前的整除关系及最简假设一并考虑。\n2. 证明 2 无效，因为无限循环小数仍可表示有理数；仅写出开头几位数字，不能证明小数不循环。\n   ※ 判断证明有效性时，只能使用已经得到的结论。\n\n选项核对:\n- B：正确，证明 1 有效，而无限不循环这一要求不能由证明 2 得到。\n- A：把小数不终止误当作无理数的充分条件。\n- C：有理数表示总可以约成分子、分母互质的形式。\n- D：否定了证明 1 中有效的反证。\n- E：问题并非有限截断值为有理数，而是仅有不终止、没有不循环，不能证明无理性。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "在识别证明错误判断中把选项 A（两个证明都正确。）当作结论，\n具体错误是接受了缺少依据的证明步骤或拒绝了有效论证。",
+        "solution.commonErrorCauses.1": "在识别证明错误判断中把选项 C（证明 1 错误，因为不能假设 $p$ 与 $q$ 互质；证明 2 正确。）当作结论，\n具体错误是接受了缺少依据的证明步骤或拒绝了有效论证。",
+        "solution.commonErrorCauses.2": "在识别证明错误判断中把选项 D（两个证明都错误。）当作结论，\n具体错误是接受了缺少依据的证明步骤或拒绝了有效论证。",
+        "solution.commonErrorCauses.3": "在识别证明错误判断中把选项 E（证明 1 正确；证明 2 错误的唯一原因是 $1.732$ 为有理数。）当作结论，\n具体错误是接受了缺少依据的证明步骤或拒绝了有效论证。"
+      },
+      "en": {
+        "solution.examFocus": "Check the assumptions and validity of each part of a proof.",
+        "solution.reviewGuidance": "Reduce the stated information to checkable relationships and derive the conclusion independently. When checking a proof paragraph by paragraph, identify the decisive assumptions before evaluating the options. Use this approach for the same form of proof-validity question, rechecking implication directions when domains or quantifiers change.",
+        "solution.commonErrorCauses.0": "Choosing option A (“Both proofs are correct”): accept an unsupported proof step or reject a valid argument.",
+        "solution.commonErrorCauses.1": "Choosing option C (“Proof 1 is incorrect because $p$ and $q$ cannot be assumed coprime; Proof 2 is correct”): accept an unsupported step or reject a valid argument.",
+        "solution.commonErrorCauses.2": "Choosing option D (“Both proofs are incorrect”): reject the valid contradiction argument in Proof 1.",
+        "solution.commonErrorCauses.3": "Choosing option E (“Proof 1 is correct; Proof 2 is incorrect only because $1.732$ is rational”): confuse the issue with a finite truncation instead of the missing non-repetition argument.",
+        "solution.correctSolution": "Given:\n- The stem supplies the complete mathematical conditions and requested task: Two students try to prove that $\\sqrt3$ is irrational. Which assessment is correct? Proof 1: Assume $\\sqrt3=p/q$ in lowest terms. Then $p^2=3q^2$, so $3$ divides $p$. Writing $p=3r$ gives $q^2=3r^2$, so $3$ divides $q$, a contradiction. Proof 2: The decimal expansion begins $1.732\\ldots$ and does not terminate, so $\\sqrt3$ is irrational.\n\nSolution steps:\n1. Proof 1 is a valid contradiction argument: divisibility of $p^2$ by the prime $3$ forces $3\\mid p$, and then $3\\mid q$, contradicting lowest terms.\n   ※ The conclusion $3\\mid q$ must be considered together with the preceding divisibility and lowest-terms assumption.\n2. Proof 2 is invalid because a non-terminating decimal may still be rational when it repeats; merely writing initial digits proves no non-repetition.\n   ※ This establishes the validity assessment; later reasoning must use only conclusions already obtained.\n\nChecking the options:\n- B: is correct: Proof 1 is valid, while a non-terminating repeating decimal may still be rational, invalidating Proof 2.\n- A: Treats non-termination as sufficient for irrationality.\n- C: A rational representation may always be reduced to coprime integers.\n- D: Rejects the valid contradiction in Proof 1.\n- E: The issue is not that a finite truncation is rational; it is that non-termination without non-repetition proves nothing.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-LOGICPROOF-1D3603F64D0C",
+      "sourceHash": "84fb35c1dcc98c35ce86a1d9e24d5a94772dc87adeda76a107e44292b816a75d",
+      "cn": {
+        "content.title": "设 $a=b\\ne0$。某学生声称证明了 $2=1$。哪个选项正确评价了这份论证？",
+        "content.blocks.0.text": "设 $a=b\\ne0$。某学生声称证明了 $2=1$。哪个选项正确评价了这份论证？",
+        "content.blocks.1.text": "I  $a^2=ab$",
+        "content.blocks.2.text": "II  $a^2-b^2=ab-b^2$",
+        "content.blocks.3.text": "III  $(a-b)(a+b)=b(a-b)$",
+        "content.blocks.4.text": "IV  $a+b=b$",
+        "content.blocks.5.text": "V  $2b=b$",
+        "content.blocks.6.text": "VI  $2=1$",
+        "content.options.0.text": "论证正确。",
+        "content.options.1.text": "第一个错误出现在第 I 行。",
+        "content.options.2.text": "第一个错误出现在第 II 行。",
+        "content.options.3.text": "第一个错误出现在第 III 行。",
+        "content.options.4.text": "第一个错误出现在第 IV 行。",
+        "content.options.5.text": "第一个错误出现在第 V 行。",
+        "content.options.6.text": "第一个错误出现在第 VI 行。",
+        "solution.correctSolution": "已知条件:\n- 设 $a=b\\ne0$。某学生声称证明了 $2=1$。哪个选项正确评价了这份论证？ I  $a^2=ab$ II  $a^2-b^2=ab-b^2$ III  $(a-b)(a+b)=b(a-b)$ IV  $a+b=b$ V  $2b=b$ VI  $2=1$\n\n解题步骤:\n1. 第 I—III 行均由 $a=b$ 通过合法代数运算得到。\n   ※ 必须保留条件 $a=b$，并据此核验后续运算。\n2. 第 IV 行约去了因子 $a-b$，但 $a-b=0$，属于除以零，因此这是第一个错误。\n   ※ 关系 $a-b=0$ 说明该因子不能被约去。\n\n选项核对:\n- E：正确，第一个错误出现在第 IV 行。\n- A：接受了隐含的除以零操作。\n- B：将 $a=b$ 两边乘以 $a$，即可得到第 I 行。\n- C：第 II 行是在两边减去同一个量。\n- D：第 III 行是正确的因式分解。\n- F：在第 IV 行基础上代入 $a=b$ 得第 V 行，因此第 V 行不是首错。\n- G：最后除以非零的 $b$ 是合法操作，错误发生在更早的约分。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "在常见数学谬误判断中把选项 A（论证正确。）当作结论，\n具体错误是没有依次检验每一行是否仍与上一行等价，因而错过了首个失效步骤。",
+        "solution.commonErrorCauses.1": "在常见数学谬误判断中把选项 B（第一个错误出现在第 I 行。）当作结论，\n具体错误是没有依次检验每一行是否仍与上一行等价，因而错过了首个失效步骤。",
+        "solution.commonErrorCauses.2": "在常见数学谬误判断中把选项 C（第一个错误出现在第 II 行。）当作结论，\n具体错误是没有依次检验每一行是否仍与上一行等价，因而错过了首个失效步骤。",
+        "solution.commonErrorCauses.3": "在常见数学谬误判断中把选项 D（第一个错误出现在第 III 行。）当作结论，\n具体错误是没有依次检验每一行是否仍与上一行等价，因而错过了首个失效步骤。",
+        "solution.commonErrorCauses.4": "在常见数学谬误判断中把选项 F（第一个错误出现在第 V 行。）当作结论，\n具体错误是没有依次检验每一行是否仍与上一行等价，因而错过了首个失效步骤。",
+        "solution.commonErrorCauses.5": "在常见数学谬误判断中把选项 G（第一个错误出现在第 VI 行。）当作结论，\n具体错误是没有依次检验每一行是否仍与上一行等价，因而错过了首个失效步骤。"
+      },
+      "en": {
+        "solution.examFocus": "Identify the first invalid step in an argument involving a common mathematical fallacy.",
+        "solution.reviewGuidance": "Reduce the stated information to checkable relationships and derive the conclusion independently. To locate the first invalid step, identify the decisive assumptions before comparing options. Apply the same process to similarly structured fallacy questions, rechecking implication directions if domains or quantifiers change.",
+        "solution.commonErrorCauses.0": "Choosing option A (“The argument is correct”): fail to check the steps in order and miss the first invalid cancellation.",
+        "solution.commonErrorCauses.1": "Choosing option B (“The first error occurs on line I”): reject an earlier valid step rather than the first invalid step.",
+        "solution.commonErrorCauses.2": "Choosing option C (“The first error occurs on line II”): reject a valid subtraction from both sides.",
+        "solution.commonErrorCauses.3": "Choosing option D (“The first error occurs on line III”): reject a valid factorisation.",
+        "solution.commonErrorCauses.4": "Choosing option F (“The first error occurs on line V”): identify a consequence of an earlier invalid step rather than the first error.",
+        "solution.commonErrorCauses.5": "Choosing option G (“The first error occurs on line VI”): overlook the earlier division by zero.",
+        "solution.correctSolution": "Given:\n- The stem supplies the complete mathematical conditions and requested task: Let $a=b\\ne0$. A student claims to prove that $2=1$. Which option correctly assesses the argument? I $a^2=ab$ II $a^2-b^2=ab-b^2$ III $(a-b)(a+b)=b(a-b)$ IV $a+b=b$ V $2b=b$ VI $2=1$.\n\nSolution steps:\n1. Lines I-III are valid algebraic consequences of $a=b$.\n   ※ The assumption $a=b$ must be retained when checking subsequent operations.\n2. Line IV cancels the factor $a-b$, but $a-b=0$, so this is division by zero and is the first error.\n   ※ The relation $a-b=0$ rules out cancelling this factor.\n\nChecking the options:\n- E: correctly identifies line IV as the first error.\n- A: Accepts an implicit division by zero.\n- B: Line I follows from multiplying $a=b$ by $a$.\n- C: Line II subtracts the same quantity from both sides.\n- D: Line III is a valid factorisation.\n- F: Line V follows from line IV after substituting $a=b$, so it is not first.\n- G: The final division by nonzero $b$ is valid; the earlier cancellation is the fault.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-LOGICPROOF-2805D9F3C760",
+      "sourceHash": "0890c4bba968548511a970257fd8d61b7bbad279c754699079d9cc45efa25129",
+      "cn": {
+        "content.title": "命题“对每个实数 $x$，都存在实数 $y$，使得 $y^2>x$”的否定是哪一项？",
+        "content.blocks.0.text": "命题“对每个实数 $x$，都存在实数 $y$，使得 $y^2>x$”的否定是哪一项？",
+        "content.options.0.text": "对每个实数 $x$ 和每个实数 $y$，都有 $y^2\\leq x$。",
+        "content.options.1.text": "存在实数 $x$，使得对每个实数 $y$，都有 $y^2\\leq x$。",
+        "content.options.2.text": "存在实数 $x$ 和实数 $y$，使得 $y^2\\leq x$。",
+        "content.options.3.text": "对每个实数 $x$，都存在实数 $y$，使得 $y^2\\leq x$。",
+        "content.options.4.text": "存在实数 $y$，使得对每个实数 $x$，都有 $y^2\\leq x$。",
+        "solution.correctSolution": "已知条件:\n- 命题“对每个实数 $x$，都存在实数 $y$，使得 $y^2>x$”的否定是哪一项？\n\n解题步骤:\n1. 否定 $\\forall x\\,\\exists y\\,(y^2>x)$ 时，须将两个量词都对换，并否定不等式。\n   ※ 原量词顺序为 $\\forall x\\,\\exists y\\,(y^2>x)$，否定时不能改变变量的先后顺序。\n2. 得到 $\\exists x\\,\\forall y\\,(y^2\\leq x)$。\n   ※ 这正是所需否定命题 $\\exists x\\,\\forall y\\,(y^2\\leq x)$。\n\n选项核对:\n- B：正确，存在实数 $x$，使得对每个实数 $y$，都有 $y^2\\leq x$。\n- A：只改变了内层存在量词，没有改变外层全称量词。\n- C：使用两个存在量词，得到更弱的命题。\n- D：只改变不等式，没有改变两个量词。\n- E：除了对换量词，还错误地颠倒了变量顺序。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "在命题否定判断中把选项 A（对每个实数 $x$ 和每个实数 $y$，都有 $y^2\\leq x$。）当作结论，\n具体错误是否定命题时没有同时转换量词、范围或逻辑连接词。",
+        "solution.commonErrorCauses.1": "在命题否定判断中把选项 C（存在实数 $x$ 和实数 $y$，使得 $y^2\\leq x$。）当作结论，\n具体错误是否定命题时没有同时转换量词、范围或逻辑连接词。",
+        "solution.commonErrorCauses.2": "在命题否定判断中把选项 D（对每个实数 $x$，都存在实数 $y$，使得 $y^2\\leq x$。）当作结论，\n具体错误是否定命题时没有同时转换量词、范围或逻辑连接词。",
+        "solution.commonErrorCauses.3": "在命题否定判断中把选项 E（存在实数 $y$，使得对每个实数 $x$，都有 $y^2\\leq x$。）当作结论，\n具体错误是否定命题时没有同时转换量词、范围或逻辑连接词。"
+      },
+      "en": {
+        "solution.examFocus": "Negate a proposition by transforming its quantifiers and logical connectives.",
+        "solution.reviewGuidance": "Reduce the given proposition to a checkable logical form and derive its negation independently. Identify the decisive quantifiers and connectives before comparing options. For this form of negation question, recheck scope and implication directions whenever the domain or quantifiers change.",
+        "solution.commonErrorCauses.0": "Choosing option A (“For every real $x$ and every real $y$, $y^2\\leq x$”): fail to change the outer quantifier while negating the statement.",
+        "solution.commonErrorCauses.1": "Choosing option C (“There is a real $x$ and a real $y$ such that $y^2\\leq x$”): fail to turn the inner existential quantifier into a universal one.",
+        "solution.commonErrorCauses.2": "Choosing option D (“For every real $x$, there is a real $y$ such that $y^2\\leq x$”): negate the inequality but leave both quantifiers unchanged.",
+        "solution.commonErrorCauses.3": "Choosing option E (“There is a real $y$ such that for every real $x$, $y^2\\leq x$”): reverse the variable order as well as changing the quantifiers.",
+        "solution.correctSolution": "Given:\n- The stem supplies the complete mathematical conditions and requested task: Which statement is the negation of ‘For every real number $x$, there is a real number $y$ such that $y^2>x$’.\n\nSolution steps:\n1. Negating $\\forall x\\,\\exists y\\,(y^2>x)$ reverses both quantifiers and negates the inequality.\n   ※ The original quantified form $\\forall x\\,\\exists y\\,(y^2>x)$ fixes the variable order and scope.\n2. The result is $\\exists x\\,\\forall y\\,(y^2\\leq x)$.\n   ※ The required negation is $\\exists x\\,\\forall y\\,(y^2\\leq x)$.\n\nChecking the options:\n- B: is correct: there is a real $x$ such that for every real $y$, $y^2\\leq x$.\n- A: Changes the inner existential quantifier but not the outer universal one.\n- C: Uses two existential quantifiers, making a much weaker claim.\n- D: Changes the inequality but leaves both quantifiers unchanged.\n- E: Reverses the variable order as well as the quantifiers.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-LOGICPROOF-4C81D2D6C6BC",
+      "sourceHash": "173170ad81fcd173246829340c139ac9eb60541a8ebe8888bf5ece4f6b2a1cc9",
+      "cn": {
+        "content.title": "对于实数，下列哪些推理始终有效？",
+        "content.blocks.0.text": "对于实数，下列哪些推理始终有效？",
+        "content.blocks.1.text": "I  由 $ab=ac$ 推出 $b=c$。",
+        "content.blocks.2.text": "II  由 $x^2=y^2$ 推出 $x=y$。",
+        "content.blocks.3.text": "III  由 $0<x<y$ 推出 $x^2<y^2$。",
+        "content.options.0.text": "以上推理均非始终有效",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II、III 均有效",
+        "solution.correctSolution": "已知条件:\n- 对于实数，下列哪些推理始终有效？ I  由 $ab=ac$ 推出 $b=c$。 II  由 $x^2=y^2$ 推出 $x=y$。 III  由 $0<x<y$ 推出 $x^2<y^2$。\n\n解题步骤:\n1. 推理 I 在 $a=0$ 时失效，因为此时 $ab=ac$ 不能保证 $b=c$。\n   ※ 检验 $b=c$ 是否必然成立时，应保留原前提的适用范围，不能先接受结论。\n2. 推理 II 失效，因为 $x^2=y^2$ 也允许 $x=-y$。\n   ※ 必须保留 $x=-y$ 这一符号分支。\n3. 推理 III 有效，因为平方运算在正实数范围内严格递增。\n   ※ 后续判断只能依据已经验证的有效推理。\n\n选项核对:\n- D：正确，仅 III 有效。\n- A：否定了正数范围内有效的平方推理。\n- B：忽略了公因子可能为零，并否定 III。\n- C：忽略符号分支 $x=-y$，并否定 III。\n- E：同时接受了无效约分与错误的符号推断。\n- F：接受了忽略零因子的谬误。\n- G：接受了丢失符号分支的谬误。\n- H：没有发现两条无效推理。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "在常见数学谬误判断中把选项 A（以上推理均非始终有效）当作结论，\n具体错误是对所列命题的真假或适用条件作了错误组合。",
+        "solution.commonErrorCauses.1": "在常见数学谬误判断中把选项 B（仅 I）当作结论，\n具体错误是对所列命题的真假或适用条件作了错误组合。",
+        "solution.commonErrorCauses.2": "在常见数学谬误判断中把选项 C（仅 II）当作结论，\n具体错误是对所列命题的真假或适用条件作了错误组合。",
+        "solution.commonErrorCauses.3": "在常见数学谬误判断中把选项 E（仅 I 和 II）当作结论，\n具体错误是对所列命题的真假或适用条件作了错误组合。",
+        "solution.commonErrorCauses.4": "在常见数学谬误判断中把选项 F（仅 I 和 III）当作结论，\n具体错误是对所列命题的真假或适用条件作了错误组合。",
+        "solution.commonErrorCauses.5": "在常见数学谬误判断中把选项 G（仅 II 和 III）当作结论，\n具体错误是对所列命题的真假或适用条件作了错误组合。",
+        "solution.commonErrorCauses.6": "在常见数学谬误判断中把选项 H（I、II、III 均有效）当作结论，\n具体错误是对所列命题的真假或适用条件作了错误组合。"
+      },
+      "en": {
+        "solution.examFocus": "Check each statement’s truth and match the resulting combination in a common-fallacy question.",
+        "solution.reviewGuidance": "Reduce the stated conditions to checkable relationships and derive the result independently. When matching a combination of statements, identify the decisive premises before assessing the options. Use this method for the same response format, rechecking implication directions when the domain or quantifiers change.",
+        "solution.commonErrorCauses.0": "Choosing A (“none of them”): misclassify the truth or applicability of the statements.",
+        "solution.commonErrorCauses.1": "Choosing B (“I only”): misclassify the truth or applicability of the statements.",
+        "solution.commonErrorCauses.2": "Choosing C (“II only”): misclassify the truth or applicability of the statements.",
+        "solution.commonErrorCauses.3": "Choosing E (“I and II only”): misclassify the truth or applicability of the statements.",
+        "solution.commonErrorCauses.4": "Choosing F (“I and III only”): misclassify the truth or applicability of the statements.",
+        "solution.commonErrorCauses.5": "Choosing G (“II and III only”): misclassify the truth or applicability of the statements.",
+        "solution.commonErrorCauses.6": "Choosing H (“I, II and III”): misclassify the truth or applicability of the statements.",
+        "solution.correctSolution": "Given:\n- The stem supplies the complete mathematical conditions and requested task: For real numbers, which of the following inferences are always valid? I From $ab=ac$, infer $b=c$. II From $x^2=y^2$, infer $x=y$. III From $0<x<y$, infer $x^2<y^2$.\n\nSolution steps:\n1. Inference I fails when $a=0$, since then $ab=ac$ does not force $b=c$.\n   ※ Test whether $b=c$ follows under the original assumptions rather than accepting it in advance.\n2. Inference II fails because $x^2=y^2$ also allows $x=-y$.\n   ※ Retain the possible sign branch $x=-y$.\n3. Inference III is valid because squaring is strictly increasing on positive real numbers.\n   ※ Subsequent assessment must use only inferences already verified as valid.\n\nChecking the options:\n- D: correctly retains III only.\n- A: Rejects the valid positive-domain squaring inference.\n- B: Ignores the possible zero factor and rejects III.\n- C: Ignores the sign branch $x=-y$ and rejects III.\n- E: Accepts both an invalid cancellation and an incorrect sign inference.\n- F: Accepts the zero-factor fallacy.\n- G: Accepts the lost-sign fallacy.\n- H: Fails to detect either invalid inference.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-LOGICPROOF-B3098D0B8465",
+      "sourceHash": "985a9c6c723eae9f6579c2917f0b869974d9f5cefe1fb55319d4175cfd03ab5f",
+      "cn": {
+        "content.title": "某学生尝试用数学归纳法证明前 $n$ 个正奇数之和为 $n^2$。哪个选项正确评价了这份证明？",
+        "content.blocks.0.text": "某学生尝试用数学归纳法证明前 $n$ 个正奇数之和为 $n^2$。哪个选项正确评价了这份证明？",
+        "content.blocks.1.text": "I  假设 $1+3+\\cdots+(2k-1)=k^2$。",
+        "content.blocks.2.text": "II  下一个奇数为 $2k+1$。",
+        "content.blocks.3.text": "III  因此 $1+3+\\cdots+(2k-1)+(2k+1)=k^2+2k-1$。",
+        "content.blocks.4.text": "IV  右端为 $(k+1)^2$。",
+        "content.blocks.5.text": "V  所以结论对 $k+1$ 成立。",
+        "content.blocks.6.text": "VI  由于结论在 $n=1$ 时成立，所以它对每个正整数 $n$ 都成立。",
+        "content.options.0.text": "证明正确。",
+        "content.options.1.text": "第一个错误出现在第 I 行。",
+        "content.options.2.text": "第一个错误出现在第 II 行。",
+        "content.options.3.text": "第一个错误出现在第 III 行。",
+        "content.options.4.text": "第一个错误出现在第 IV 行。",
+        "content.options.5.text": "第一个错误出现在第 V 行。",
+        "content.options.6.text": "第一个错误出现在第 VI 行。",
+        "solution.correctSolution": "已知条件:\n- 某学生尝试用数学归纳法证明前 $n$ 个正奇数之和为 $n^2$。哪个选项正确评价了这份证明？ I  假设 $1+3+\\cdots+(2k-1)=k^2$。 II  下一个奇数为 $2k+1$。 III  因此 $1+3+\\cdots+(2k-1)+(2k+1)=k^2+2k-1$。 IV  右端为 $(k+1)^2$。 V  所以结论对 $k+1$ 成立。 VI  由于结论在 $n=1$ 时成立，所以它对每个正整数 $n$ 都成立。\n\n解题步骤:\n1. 第 I、II 行正确写出了归纳假设和下一个奇数。\n   ※ 这两步均有效，后续推理应依据已经成立的前提。\n2. 加入下一项应得 $k^2+(2k+1)=k^2+2k+1$，而非 $k^2+2k-1$，所以第 III 行是首错。\n   ※ 错误表达式 $k^2+2k-1$ 不能被当作已经证实的等式继续使用。\n\n选项核对:\n- D：正确，第一个错误出现在第 III 行。\n- A：漏掉第 III 行中的加法错误。\n- B：归纳假设作为条件假设是有效的。\n- C：$2k+1$ 确实是下一个奇数。\n- E：第 IV 行已经建立在第 III 行的错误表达式之上。\n- F：结论依赖于更早的无效等式。\n- G：在归纳步骤已有错误之后，才得出结合初始情形的最终结论。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "在证明步骤排序判断中把选项 A（证明正确。）当作结论，\n具体错误是没有依次检验每一步是否能由归纳假设、已知事实或前一步合法推出，因而错过了首个失效步骤。",
+        "solution.commonErrorCauses.1": "在证明步骤排序判断中把选项 B（第一个错误出现在第 I 行。）当作结论，\n具体错误是没有依次检验每一步是否能由归纳假设、已知事实或前一步合法推出，因而错过了首个失效步骤。",
+        "solution.commonErrorCauses.2": "在证明步骤排序判断中把选项 C（第一个错误出现在第 II 行。）当作结论，\n具体错误是没有依次检验每一步是否能由归纳假设、已知事实或前一步合法推出，因而错过了首个失效步骤。",
+        "solution.commonErrorCauses.3": "在证明步骤排序判断中把选项 E（第一个错误出现在第 IV 行。）当作结论，\n具体错误是没有依次检验每一步是否能由归纳假设、已知事实或前一步合法推出，因而错过了首个失效步骤。",
+        "solution.commonErrorCauses.4": "在证明步骤排序判断中把选项 F（第一个错误出现在第 V 行。）当作结论，\n具体错误是没有依次检验每一步是否能由归纳假设、已知事实或前一步合法推出，因而错过了首个失效步骤。",
+        "solution.commonErrorCauses.5": "在证明步骤排序判断中把选项 G（第一个错误出现在第 VI 行。）当作结论，\n具体错误是没有依次检验每一步是否能由归纳假设、已知事实或前一步合法推出，因而错过了首个失效步骤。"
+      },
+      "en": {
+        "solution.examFocus": "Locate the first invalid step in an induction argument.",
+        "solution.reviewGuidance": "Reduce the stated information to checkable relationships, then derive the conclusion independently. To locate the first invalid step, identify the decisive assumptions before assessing the options. Apply the same method to similarly structured proofs, rechecking implication directions if the domain or quantifiers change.",
+        "solution.commonErrorCauses.0": "Choosing A (“The attempt is correct”): fail to check the steps in order and miss the first invalid inference.",
+        "solution.commonErrorCauses.1": "Choosing B (“The first error occurs on line I”): fail to distinguish a valid induction hypothesis from an invalid inference.",
+        "solution.commonErrorCauses.2": "Choosing C (“The first error occurs on line II”): fail to recognise the valid next-term statement.",
+        "solution.commonErrorCauses.3": "Choosing E (“The first error occurs on line IV”): overlook the earlier arithmetic error on line III.",
+        "solution.commonErrorCauses.4": "Choosing F (“The first error occurs on line V”): overlook the earlier invalid equality.",
+        "solution.commonErrorCauses.5": "Choosing G (“The first error occurs on line VI”): overlook the flawed induction step before the final conclusion.",
+        "solution.correctSolution": "Given:\n- The stem supplies the complete mathematical conditions and requested task: A student attempts to prove by induction that the sum of the first $n$ positive odd integers is $n^2$. Which option correctly assesses the attempt? I Assume $1+3+\\cdots+(2k-1)=k^2$. II The next odd integer is $2k+1$. III Therefore $1+3+\\cdots+(2k-1)+(2k+1)=k^2+2k-1$. IV The right-hand side is $(k+1)^2$. V Hence the result is true for $k+1$. VI Since the result is true for $n=1$, it is true for every positive integer $n$.\n\nSolution steps:\n1. Lines I and II correctly state the induction hypothesis and the next odd number.\n   ※ These steps are valid; later reasoning must rely on premises already established.\n2. Adding the next term gives $k^2+(2k+1)=k^2+2k+1$, not $k^2+2k-1$, so line III is the first error.\n   ※ The incorrect expression $k^2+2k-1$ cannot be used as an established equality.\n\nChecking the options:\n- D: correctly identifies line III as the first error.\n- A: Misses the incorrect addition in line III.\n- B: The induction hypothesis is a valid conditional assumption.\n- C: $2k+1$ is indeed the next odd integer.\n- E: Line IV is already based on the wrong expression from line III.\n- F: The conclusion depends on the earlier invalid equality.\n- G: The base-case conclusion is reached only after the flawed induction step.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-LOGICPROOF-FE957C0EF43E",
+      "sourceHash": "d4756b2f42d92765f94b97bb404840d3111895757793f559ea5653ac3d281283",
+      "cn": {
+        "content.title": "下列关于命题否定的哪些陈述成立？",
+        "content.blocks.0.text": "下列关于命题否定的哪些陈述成立？",
+        "content.blocks.1.text": "I  “对每个整数 $n$，$P(n)$ 成立”的否定是“存在整数 $n$，使 $P(n)$ 不成立”。",
+        "content.blocks.2.text": "II  “$P$ 蕴含 $Q$”的否定是“$P$ 且非 $Q$”。",
+        "content.blocks.3.text": "III  “存在整数 $n$，使 $P(n)$ 成立”的否定是“存在整数 $n$，使 $P(n)$ 不成立”。",
+        "content.options.0.text": "均不成立",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II、III 均成立",
+        "solution.correctSolution": "已知条件:\n- 下列关于命题否定的哪些陈述成立？ I  “对每个整数 $n$，$P(n)$ 成立”的否定是“存在整数 $n$，使 $P(n)$ 不成立”。 II  “$P$ 蕴含 $Q$”的否定是“$P$ 且非 $Q$”。 III  “存在整数 $n$，使 $P(n)$ 成立”的否定是“存在整数 $n$，使 $P(n)$ 不成立”。\n\n解题步骤:\n1. 陈述 I 正确地把全称命题的否定写为存在一个反例。\n   ※ 后续推理应仅使用已经验证的否定规律。\n2. 陈述 II 正确，因为 $P\\Rightarrow Q$ 的否定为 $P\\land\\neg Q$。\n   ※ 所需否定是 $P\\land\\neg Q$，须保留这一逻辑连接方式。\n3. 陈述 III 错误：存在命题的否定使用全称量词，而非存在量词。\n   ※ 后续判断应仅依据已经得到的逻辑结论。\n\n选项核对:\n- E：正确，仅 I 和 II。\n- A：否定了两条有效的否定规律。\n- B：漏掉蕴含命题的正确否定。\n- C：漏掉全称量词命题的正确否定。\n- D：只接受了错误的存在量词否定。\n- F：接受错误的 III，同时否定正确的 II。\n- G：接受错误的 III，同时否定正确的 I。\n- H：没有发现 III 中应将存在量词改为全称量词。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "在命题否定判断中把选项 A（均不成立）当作结论，\n具体错误是对所列命题的真假或适用条件作了错误组合。",
+        "solution.commonErrorCauses.1": "在命题否定判断中把选项 B（仅 I）当作结论，\n具体错误是对所列命题的真假或适用条件作了错误组合。",
+        "solution.commonErrorCauses.2": "在命题否定判断中把选项 C（仅 II）当作结论，\n具体错误是对所列命题的真假或适用条件作了错误组合。",
+        "solution.commonErrorCauses.3": "在命题否定判断中把选项 D（仅 III）当作结论，\n具体错误是对所列命题的真假或适用条件作了错误组合。",
+        "solution.commonErrorCauses.4": "在命题否定判断中把选项 F（仅 I 和 III）当作结论，\n具体错误是对所列命题的真假或适用条件作了错误组合。",
+        "solution.commonErrorCauses.5": "在命题否定判断中把选项 G（仅 II 和 III）当作结论，\n具体错误是对所列命题的真假或适用条件作了错误组合。",
+        "solution.commonErrorCauses.6": "在命题否定判断中把选项 H（I、II、III 均成立）当作结论，\n具体错误是对所列命题的真假或适用条件作了错误组合。"
+      },
+      "en": {
+        "solution.examFocus": "Check statements about negation individually, then match the correct combination.",
+        "solution.reviewGuidance": "Write the given statements in a checkable logical form and determine the conclusion independently. For a combination question, identify the decisive quantifiers and connectives before comparing the options. Recheck implication directions if the domain or quantifiers change.",
+        "solution.commonErrorCauses.0": "Choosing A (“none of them”): combine the statement truth values incorrectly.",
+        "solution.commonErrorCauses.1": "Choosing B (“I only”): combine the statement truth values incorrectly.",
+        "solution.commonErrorCauses.2": "Choosing C (“II only”): combine the statement truth values incorrectly.",
+        "solution.commonErrorCauses.3": "Choosing D (“III only”): combine the statement truth values incorrectly.",
+        "solution.commonErrorCauses.4": "Choosing F (“I and III only”): combine the statement truth values incorrectly.",
+        "solution.commonErrorCauses.5": "Choosing G (“II and III only”): combine the statement truth values incorrectly.",
+        "solution.commonErrorCauses.6": "Choosing H (“I, II and III”): combine the statement truth values incorrectly.",
+        "solution.correctSolution": "Given:\n- The stem supplies the complete mathematical conditions and requested task: Which of the following statements about negation are true? I The negation of ‘for every integer $n$, $P(n)$’ is ‘for some integer $n$, not $P(n)$’. II The negation of ‘$P$ implies $Q$’ is ‘$P$ and not $Q$’. III The negation of ‘for some integer $n$, $P(n)$’ is ‘for some integer $n$, not $P(n)$’.\n\nSolution steps:\n1. Statement I correctly changes a universal quantifier to an existential counterexample.\n   ※ Subsequent reasoning must use only negation rules already established.\n2. Statement II is correct because the negation of $P\\Rightarrow Q$ is $P\\land\\neg Q$.\n   ※ The required negation is $P\\land\\neg Q$, with this logical connective retained.\n3. Statement III is false: the negation of an existential statement is universal, not existential.\n   ※ Subsequent reasoning must use only negation rules already established.\n\nChecking the options:\n- E: correctly retains I and II only.\n- A: Rejects two valid negation laws.\n- B: Misses the correct negation of implication.\n- C: Misses the correct universal-quantifier negation.\n- D: Accepts only the incorrect existential negation.\n- F: Accepts false III and rejects true II.\n- G: Accepts false III and rejects true I.\n- H: Fails to switch an existential quantifier to a universal one in III.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-01590A54887A",
+      "sourceHash": "aa2974cfac3272fee9d66c114b31510b9647aa04d94e519ecf08da3bccc39fff",
+      "cn": {
+        "content.title": "$A,B,C$ 中恰有一个是起始命题。流程图给出了所有有效蕴含关系。最终已知 $D$ 为真、$E$ 为假。\n起始命题必然是哪一个？",
+        "content.blocks.0.text": "$A,B,C$ 中恰有一个是起始命题。流程图给出了所有有效蕴含关系。最终已知 $D$ 为真、$E$ 为假。\n起始命题必然是哪一个？",
+        "content.options.0.text": "$A$ 或 $C$",
+        "content.options.1.text": "无法唯一确定",
+        "content.blocks.1.alt": "A 蕴含 D。B 蕴含 E。C 同时蕴含 D 和 E。A、B、C 中恰有一个是起始命题。已知 D 真、E 假。",
+        "content.images.0.alt": "A 蕴含 D。B 蕴含 E。C 同时蕴含 D 和 E。A、B、C 中恰有一个是起始命题。已知 D 真、E 假。",
+        "content.images.0.svg.text.0": "A 蕴含 D。B 蕴含 E。C 同时蕴含 D 和 E。A、B、C 中恰有一个是起始命题。已知 D 真、E 假。",
+        "content.images.0.svg.text.6": "D 为真；E 为假",
+        "solution.correctSolution": "已知条件:\n- $A,B,C$ 中恰有一个是起始命题。流程图给出了所有有效蕴含关系。最终已知 $D$ 为真、$E$ 为假。\n起始命题必然是哪一个？\n\n解题步骤:\n1. 若从 B 开始，则可推出 E，与已知 E 为假矛盾。\n2. 若从 C 开始，也可推出 E，同样矛盾。\n3. 从 A 可以推出 D；图中没有从 A 推出 E 的箭头，这与已知最终状态相容。因此答案为 E。\n\n选项核对:\n- A：组合 $A$ 或 $C$ 不符合条件，因为其中一项会推出已知为假的终点。\n- B：在排除两个不可能的起点后，已经能够唯一确定，不能选“无法唯一确定”。\n- C：忽略了 $C$ 会推出 $E$，误选 $C$。\n- D：忽略 $B\\Rightarrow E$ 与 $\\neg E$ 矛盾，误选 $B$。\n- E：正确起点为 $A$。\n\n结论:\n因此答案为 E。",
+        "content.images.0.svg.text.1": "A",
+        "content.images.0.svg.text.2": "B",
+        "content.images.0.svg.text.3": "C",
+        "content.images.0.svg.text.4": "D",
+        "content.images.0.svg.text.5": "E"
+      },
+      "en": {
+        "solution.examFocus": "Follow an implication chain and distinguish valid contraposition from invalid converse reasoning.",
+        "solution.reviewGuidance": "Draw the conditions as arrows and move forward from what is known. When reasoning backwards, use only contraposition. Record each intermediate conclusion before checking the corresponding combination.",
+        "solution.commonErrorCauses.0": "Skip a necessary intermediate conclusion in the implication chain.\nWrite each arrow in order before passing the conclusion along.",
+        "solution.commonErrorCauses.1": "Reverse an arrow without using contraposition.\nOnly $P\\Rightarrow Q$ and $\\neg Q\\Rightarrow\\neg P$ are equivalent.",
+        "solution.correctSolution": "Given:\n- Exactly one of $A,B,C$ is the starting statement. The flowchart shows all valid implications. At the end, $D$ is true and $E$ is false.\nWhich statement must have been the start?\n\nSolution steps:\n1. Starting from B would imply E, contradicting that E is false.\n2. Starting from C would also imply E, again a contradiction.\n3. Starting from A implies D, and the diagram has no implication from A to E. This is consistent with the given final state; hence the answer is E.\n\nChecking the options:\n- A: The combination $A$ or $C$ includes a start that would imply the known-false endpoint E, so it is not the required unique start.\n- B: After the other two starts are excluded, the start is uniquely determined, so this option is incorrect.\n- C: ignores that $C$ forces $E$, giving $C$.\n- D: ignores that $B\\Rightarrow E$ contradicts $\\neg E$, giving $B$.\n- E: matches $A$.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-04A8093208CD",
+      "sourceHash": "c897063a13d9eb4d818cb7fe3dd87fb390f988b145fb49ef767726a9a41356cc",
+      "cn": {
+        "content.title": "在 $x>0$ 的条件下，A 表示 $x^2=1$，B 表示 $x\\ge1$，C 表示 $x\\le1$。考虑下列陈述：\nI　仅有 A 就足以推出 $x=1$。\nII　仅有 B 就足以推出 $x=1$。\nIII　B 与 C 同时成立就足以推出 $x=1$。\n哪一行正确给出了 I、II、III 的真假？",
+        "content.blocks.0.text": "在 $x>0$ 的条件下，A 表示 $x^2=1$，B 表示 $x\\ge1$，C 表示 $x\\le1$。考虑下列陈述：\nI　仅有 A 就足以推出 $x=1$。\nII　仅有 B 就足以推出 $x=1$。\nIII　B 与 C 同时成立就足以推出 $x=1$。\n哪一行正确给出了 I、II、III 的真假？",
+        "content.options.0.text": "I：是；II：是；III：是",
+        "content.options.1.text": "I：是；II：是；III：否",
+        "content.options.2.text": "I：是；II：否；III：是",
+        "content.options.3.text": "I：是；II：否；III：否",
+        "content.options.4.text": "I：否；II：是；III：是",
+        "content.options.5.text": "I：否；II：是；III：否",
+        "content.options.6.text": "I：否；II：否；III：是",
+        "content.options.7.text": "I：否；II：否；III：否",
+        "content.blocks.1.alt": "A 至 H 各行列出了陈述 I、II、III 的是与否组合。",
+        "content.images.0.alt": "A 至 H 各行列出了陈述 I、II、III 的是与否组合。",
+        "content.images.0.svg.text.0": "各编号陈述的真假组合",
+        "content.images.0.svg.text.1": "A 至 H 各行列出了陈述 I、II、III 的是与否组合。",
+        "content.images.0.svg.text.6": "是",
+        "content.images.0.svg.text.7": "是",
+        "content.images.0.svg.text.8": "是",
+        "content.images.0.svg.text.10": "是",
+        "content.images.0.svg.text.11": "是",
+        "content.images.0.svg.text.12": "否",
+        "content.images.0.svg.text.14": "是",
+        "content.images.0.svg.text.15": "否",
+        "content.images.0.svg.text.16": "是",
+        "content.images.0.svg.text.18": "是",
+        "content.images.0.svg.text.19": "否",
+        "content.images.0.svg.text.20": "否",
+        "content.images.0.svg.text.22": "否",
+        "content.images.0.svg.text.23": "是",
+        "content.images.0.svg.text.24": "是",
+        "content.images.0.svg.text.26": "否",
+        "content.images.0.svg.text.27": "是",
+        "content.images.0.svg.text.28": "否",
+        "content.images.0.svg.text.30": "否",
+        "content.images.0.svg.text.31": "否",
+        "content.images.0.svg.text.32": "是",
+        "content.images.0.svg.text.34": "否",
+        "content.images.0.svg.text.35": "否",
+        "content.images.0.svg.text.36": "否",
+        "solution.correctSolution": "已知条件:\n- 在 $x>0$ 的条件下，A 表示 $x^2=1$，B 表示 $x\\ge1$，C 表示 $x\\le1$。考虑下列陈述：\nI　仅有 A 就足以推出 $x=1$。\nII　仅有 B 就足以推出 $x=1$。\nIII　B 与 C 同时成立就足以推出 $x=1$。\n哪一行正确给出了 I、II、III 的真假？\n\n解题步骤:\n1. 在 $x>0$ 下，A 给出 $x^2=1$，于是 $x=1$；陈述 I 为真。\n2. 仅有 B 时仍允许 $x=2$ 等取值，所以陈述 II 为假。\n3. B 与 C 同时成立给出 $x\\ge1$ 和 $x\\le1$，因此 $x=1$；陈述 III 为真。\n4. 恰好 I 和 III 正确。\n5. 因此 I、II、III 的真假依次为“是、否、是”。\n\n选项核对:\n- A（I：是；II：是；III：是）：陈述 II 的真假不符。\n- B（I：是；II：是；III：否）：陈述 II、III 的真假不符。\n- C（I：是；II：否；III：是）：与已确定的真假完全一致。\n- D（I：是；II：否；III：否）：陈述 III 的真假不符。\n- E（I：否；II：是；III：是）：陈述 I、II 的真假不符。\n- F（I：否；II：是；III：否）：陈述 I、II、III 的真假均不符。\n- G（I：否；II：否；III：是）：陈述 I 的真假不符。\n- H（I：否；II：否；III：否）：陈述 I、III 的真假不符。\n\n结论:\n因此答案为 C。",
+        "content.images.0.svg.text.2": "I",
+        "content.images.0.svg.text.3": "II",
+        "content.images.0.svg.text.4": "III",
+        "content.images.0.svg.text.5": "A",
+        "content.images.0.svg.text.9": "B",
+        "content.images.0.svg.text.13": "C",
+        "content.images.0.svg.text.17": "D",
+        "content.images.0.svg.text.21": "E",
+        "content.images.0.svg.text.25": "F",
+        "content.images.0.svg.text.29": "G",
+        "content.images.0.svg.text.33": "H"
+      },
+      "en": {
+        "solution.examFocus": "Express necessary and sufficient conditions in the correct logical direction and use contraposition, counterexamples or quantifier order to test conclusions.",
+        "solution.reviewGuidance": "Rewrite each statement using arrows or quantifiers, then check which implications can be reversed. For a claimed necessary conclusion, use a counterexample to rule out any unsupported direction; determine the full truth table before choosing a row.",
+        "solution.commonErrorCauses.0": "Reverse the directions of sufficiency and necessity.\nWrite the implication first, then decide whether a converse or contrapositive is available.",
+        "solution.commonErrorCauses.1": "Eliminate combinations without checking every statement individually.\nDetermine the full truth table before selecting a row.",
+        "solution.correctSolution": "Given:\n- For $x>0$, let A mean $x^2=1$, B mean $x\\ge1$, and C mean $x\\le1$. Consider the statements:\nI  A alone is sufficient to conclude $x=1$.\nII  B alone is sufficient to conclude $x=1$.\nIII  B and C together are sufficient to conclude $x=1$.\nWhich row gives the correct truth values for statements I, II and III?\n\nSolution steps:\n1. Under $x>0$, statement A gives $x^2=1$, hence $x=1$; statement I is true.\n2. Statement B alone permits values such as $x=2$, so statement II is false.\n3. Statements B and C give $x\\ge1$ and $x\\le1$, hence $x=1$; statement III is true.\n4. Exactly statements I and III are correct.\n5. The truth values of statements I, II, III are therefore Yes, No, Yes.\n\nChecking the options:\n- A (I: Yes; II: Yes; III: Yes): disagrees with the established result for statement II.\n- B (I: Yes; II: Yes; III: No): disagrees with the established result for statements II, III.\n- C (I: Yes; II: No; III: Yes): matches the established truth values.\n- D (I: Yes; II: No; III: No): disagrees with the established result for statement III.\n- E (I: No; II: Yes; III: Yes): disagrees with the established result for statements I, II.\n- F (I: No; II: Yes; III: No): disagrees with the established result for statements I, II, III.\n- G (I: No; II: No; III: Yes): disagrees with the established result for statement I.\n- H (I: No; II: No; III: No): disagrees with the established result for statements I, III.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-09A3E146E551",
+      "sourceHash": "a27e5c8b174044bd2f1ff641117c707d7080c37d42e0f714fa9bff1d8c23d168",
+      "cn": {
+        "content.title": "某学生求解 $\\sqrt{x+2}=x$，平方后得到 $x^2-x-2=0$，解得 $x=2$ 或 $x=-1$。\n哪个值必须舍去，为什么？",
+        "content.blocks.0.text": "某学生求解 $\\sqrt{x+2}=x$，平方后得到 $x^2-x-2=0$，解得 $x=2$ 或 $x=-1$。\n哪个值必须舍去，为什么？",
+        "content.options.0.text": "$x=-1$，因为 $x+2<0$",
+        "content.options.1.text": "$x=-1$，因为原方程右边必须非负",
+        "content.options.2.text": "两个值都舍去，因为平方运算永远不可逆",
+        "content.options.3.text": "$x=2$，因为平方改变了它的符号",
+        "content.options.4.text": "两个值都不舍去，因为它们都满足平方后的方程",
+        "solution.correctSolution": "已知条件:\n- 某学生求解 $\\sqrt{x+2}=x$，平方后得到 $x^2-x-2=0$，解得 $x=2$ 或 $x=-1$。\n哪个值必须舍去，为什么？\n\n解题步骤:\n1. 原方程右边必须非负，所以 $x=-1$ 虽然满足平方后的方程，却是增根。\n2. 与选项对照，应选 B。\n\n选项核对:\n- A：由于 $x+2=1$，舍去 $x=-1$ 的理由不能写成 $x+2<0$。\n- B：正确，$x=-1$ 不符合原方程右边必须非负的要求。\n- C：错误地舍去了已经通过核验的有效根。\n- D：错误地舍去有效根 $x=2$，理由也不成立。\n- E：没有保留符号条件，误把平方前后的方程当成等价。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Follow an implication chain and distinguish valid contraposition from invalid converse reasoning.",
+        "solution.reviewGuidance": "Draw the conditions as arrows and move forward from what is known. When reasoning backwards, use only contraposition. Record each intermediate conclusion before checking the corresponding combination.",
+        "solution.commonErrorCauses.0": "Skip a necessary intermediate conclusion in the implication chain.\nWrite each arrow in order before passing the conclusion along.",
+        "solution.commonErrorCauses.1": "Reverse an arrow without using contraposition.\nOnly $P\\Rightarrow Q$ and $\\neg Q\\Rightarrow\\neg P$ are equivalent.",
+        "solution.correctSolution": "Given:\n- A student solves $\\sqrt{x+2}=x$ by squaring to obtain $x^2-x-2=0$, giving $x=2$ or $x=-1$.\nWhich value must be rejected, and why?\n\nSolution steps:\n1. The original equation has a non-negative right-hand side, so $x=-1$ is extraneous even though it satisfies the squared equation.\n2. Match the derived result to option B.\n\nChecking the options:\n- A: The radicand is $x+2=1$ at $x=-1$, so the claimed reason $x+2<0$ is false.\n- B: matches $x=-1$, because the original right-hand side must be non-negative.\n- C: discards a valid checked root, incorrectly rejecting both values on the claim that squaring is never reversible.\n- D: This rejects the valid root $x=2$ using a false sign-change claim.\n- E: treats the squared equation as equivalent without a sign condition, incorrectly retaining both values merely because they satisfy the squared equation.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-09EEBE9DCEA6",
+      "sourceHash": "f985e919b383113eeba9c8dc30916560e56ee9a24cbfc11c5bf479a803cdd65b",
+      "cn": {
+        "solution.reviewGuidance": "先把 I、II、III 分别写成真或假，并给每个判断留下一个定理、代数推导或反例。完成三个判断后再看组合选项，避免被选项顺序带着走。",
+        "content.title": "目标是证明：若 $n^2$ 为奇数，则 $n$ 为奇数，其中 $n$ 为整数。考虑以下证明方法：\nI　证明逆否命题：若 $n$ 为偶数，则 $n^2$ 为偶数。\nII　证明逆命题：若 $n$ 为奇数，则 $n^2$ 为奇数。\nIII　假设 $n^2$ 为奇数且 $n$ 为偶数，再推出矛盾。\n哪些方法能够证明原结论？",
+        "content.blocks.0.text": "目标是证明：若 $n^2$ 为奇数，则 $n$ 为奇数，其中 $n$ 为整数。考虑以下证明方法：\nI　证明逆否命题：若 $n$ 为偶数，则 $n^2$ 为偶数。\nII　证明逆命题：若 $n$ 为奇数，则 $n^2$ 为奇数。\nIII　假设 $n^2$ 为奇数且 $n$ 为偶数，再推出矛盾。\n哪些方法能够证明原结论？",
+        "content.options.0.text": "均不能",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II、III 均能",
+        "solution.correctSolution": "已知条件:\n- 目标是证明：若 $n^2$ 为奇数，则 $n$ 为奇数，其中 $n$ 为整数。\n\n解题步骤:\n1. 方法 I 证明逆否命题，它与目标蕴含在逻辑上等价。\n2. 方法 II 只证明逆命题，不能据此证明目标蕴含。\n3. 方法 III 是有效的反证法。因此 I 和 III 均可行。\n\n选项核对:\n- A：遗漏 I 和 III。\n- B：遗漏 III。\n- C：错误地包含 II，同时遗漏 I 和 III。\n- D：遗漏 I。\n- E：错误地包含 II，同时遗漏 III。\n- F：正确，仅 I 和 III。\n- G：错误地包含 II，同时遗漏 I。\n- H：错误地包含 II。\n\n结论:\n因此答案为 F。"
+      },
+      "en": {
+        "solution.examFocus": "Choose a proof method equivalent to, or sufficient for, the target proposition while preserving every implication direction.",
+        "solution.reviewGuidance": "Assess I, II and III separately and support each judgement with a theorem, derivation or counterexample. Only then match the combination, so the order of the options does not guide the reasoning.",
+        "solution.commonErrorCauses.0": "Eliminate combinations without first evaluating each statement.\nDetermine their truth values before selecting a combination.",
+        "solution.commonErrorCauses.1": "Treat a converse or a statement with reordered quantifiers as the original proposition.\nCheck each implication direction and quantifier order separately.",
+        "solution.correctSolution": "Given:\n- The target is to prove that $n^2$ odd implies $n$ odd for an integer $n$.\n\nSolution steps:\n1. Method I proves the contrapositive, which is logically equivalent to the target implication.\n2. Method II proves the converse, which does not establish the target implication.\n3. Method III is a valid proof by contradiction. Thus methods I and III work.\n\nChecking the options:\n- A: omits I, III.\n- B: omits III.\n- C: incorrectly includes II and omits I, III.\n- D: omits I.\n- E: incorrectly includes II and omits III.\n- F: matches the established set I and III only.\n- G: incorrectly includes II and omits I.\n- H: incorrectly includes II.\n\nConclusion:\nTherefore the answer is F."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-0DA31FE14C4C",
+      "sourceHash": "a151feb262187a06d6a14ae02860cf6e809c129165846d7021c443408d853a22",
+      "cn": {
+        "content.title": "某证明分别考虑 $x<0$、$x=0$ 和 $x>0$，其中 $x$ 为实数。为什么这构成完整的分类讨论？",
+        "content.blocks.0.text": "某证明分别考虑 $x<0$、$x=0$ 和 $x>0$，其中 $x$ 为实数。为什么这构成完整的分类讨论？",
+        "content.options.0.text": "所有情形都使用相同的代数运算",
+        "content.options.1.text": "只有 $x<0$ 与 $x>0$ 两种情形重要",
+        "content.options.2.text": "三种情形互斥，并覆盖每个实数",
+        "content.options.3.text": "每种情形都包含无穷多个实数",
+        "content.options.4.text": "每种情形都有一个正数代表",
+        "solution.correctSolution": "已知条件:\n- 某证明分别考虑 $x<0$、$x=0$ 和 $x>0$，其中 $x$ 为实数。为什么这构成完整的分类讨论？\n\n解题步骤:\n1. $x<0$、$x=0$ 和 $x>0$ 对每个实数 $x$ 都恰有一种成立，所以三种情形互斥且穷尽。\n2. 与选项对照，应选 C。\n\n选项核对:\n- A：混淆了运算过程相同与分类覆盖完整这两个概念。\n- B：只保留 $x<0$ 与 $x>0$，漏掉零这一边界情形。\n- C：正确，三种情形互斥并覆盖每个实数。\n- D：集合大小不能证明覆盖完整，而且零的情形并不包含无穷多个数。\n- E：这一性质既错误，也与分类是否完整无关。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Choose a proof method equivalent to, or sufficient for, the target proposition while preserving every implication direction.",
+        "solution.reviewGuidance": "Write the intended implication direction before selecting a direct proof, contraposition or contradiction. In induction, reduce the $k+1$ case to the known $k$ structure. Finally check every displayed equality.",
+        "solution.commonErrorCauses.0": "Prove only the converse of the original statement.\nA true converse does not establish the original implication; consider contraposition or contradiction.",
+        "solution.commonErrorCauses.1": "In induction, fail to express the new case as a multiple of the hypothesis plus a known multiple.\nRetain a structure such as $8^k-1$ before simplifying the remaining terms.",
+        "solution.correctSolution": "Given:\n- A proof considers separately $x<0$, $x=0$, and $x>0$ for a real number $x$. Why is this a complete proof by cases?\n\nSolution steps:\n1. Exactly one of $x<0$, $x=0$, and $x>0$ holds for every real $x$, so the cases are disjoint and exhaustive.\n2. Match the derived result to option C.\n\nChecking the options:\n- A: confuses identical working with logical completeness, incorrectly asserting that identical algebra establishes completeness.\n- B: omits the boundary case, incorrectly retaining only $x<0$ and $x>0$.\n- C: is correct: the three cases are mutually exclusive and cover every real number.\n- D: uses size rather than coverage and also overlooks that the zero case is a singleton.\n- E: states a false and irrelevant property, incorrectly claiming that every case has a positive representative.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-11EF35785678",
+      "sourceHash": "f0ba8fd6f37f3079dd024ac6a7dc875490bb2c449a8225f5d448bfc3d480fb2d",
+      "cn": {
+        "content.title": "哪个选项给出了 $x$ 的最大取值范围，使命题“$\\exists y\\in\\mathbb R$，满足 $y^2=x$”对范围内的每个 $x$ 都成立？",
+        "content.blocks.0.text": "哪个选项给出了 $x$ 的最大取值范围，使命题“$\\exists y\\in\\mathbb R$，满足 $y^2=x$”对范围内的每个 $x$ 都成立？",
+        "solution.correctSolution": "已知条件:\n- 哪个选项给出了 $x$ 的最大取值范围，使命题“$\\exists y\\in\\mathbb R$，满足 $y^2=x$”对范围内的每个 $x$ 都成立？\n\n解题步骤:\n1. 实数的平方非负，因此负数 $x$ 不可能对应实数见证。\n2. 对每个 $x\\ge0$，取 $y=\\sqrt{x}$ 即可得到实数见证，包括边界 $x=0$。\n   ※ 答案必须包含边界，并给出对应见证，例如边界处可取 $y=0$。\n\n选项核对:\n- C：正确范围为 $x\\ge0$。\n- A：$x<0$ 中的负数没有实数平方根。\n- B：$x>0$ 内每个值都可行，但遗漏零，所以不是最大范围。\n- D：$x\\le0$ 包含不可行的负数，同时遗漏所有可行的正数。\n- E：$x\\in\\mathbb Z$ 包含不可行的负整数，同时漏掉可行的非负非整数。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选 A 时保留了 $x<0$ 中没有实数平方根的负数。",
+        "solution.commonErrorCauses.1": "选 B 时将可行但不完整的范围 $x>0$ 当作最大范围，漏掉同样可行的零。",
+        "solution.commonErrorCauses.2": "选 D 时使用 $x\\le0$，其中负数不可行，而且所有正数都被遗漏。",
+        "solution.commonErrorCauses.3": "选 E 时使用 $x\\in\\mathbb Z$，既纳入不可行的负整数，又遗漏可行的非负非整数。",
+        "solution.reviewGuidance": "必要性来自平方非负，充分性来自主平方根；“最大取值范围”还要求排除虽可行但严格更小的子域。存在性问题若问最大定义域，要同时证明域内每点可行、域外每点不可行，并比较候选集合的包含关系。结论依赖 $y$ 被限制为实数；若允许复数，定义域会改变。"
+      },
+      "en": {
+        "solution.examFocus": "The real domain on which square roots exist and its maximality",
+        "solution.reviewGuidance": "Necessity follows from the nonnegativity of a real square, and sufficiency from the principal square root. “Largest domain” also requires excluding feasible but strictly smaller domains. Prove that every point inside the proposed domain is feasible and every point outside is not, then compare candidate sets by inclusion. The conclusion depends on $y$ being real; allowing complex values would change the domain.",
+        "solution.commonErrorCauses.0": "Option A includes the negative numbers $x<0$, which have no real square root.",
+        "solution.commonErrorCauses.1": "Option B uses the feasible but incomplete domain $x>0$ and misses zero, so it is not maximal.",
+        "solution.commonErrorCauses.2": "Option D uses $x\\le0$, including infeasible negatives and excluding feasible positive numbers.",
+        "solution.commonErrorCauses.3": "Option E uses $x\\in\\mathbb Z$, including infeasible negative integers and missing feasible nonnegative non-integers.",
+        "solution.correctSolution": "Given:\n- Which option gives the largest domain of $x$ for which the statement '$\\exists y\\in\\mathbb R$ such that $y^2=x$' is true for every permitted $x$?\n\nSolution steps:\n1. A real square is non-negative, so negative $x$ cannot have a real witness.\n2. For every $x\\ge0$, choosing $y=\\sqrt{x}$ supplies a real witness, including the boundary $x=0$.\n   ※ Include the boundary and give its witness, for example $y=0$ at that boundary.\n\nChecking the options:\n- C: matches $x\\ge0$.\n- A: Includes the negative numbers $x<0$, which have no real square root.\n- B: Uses the feasible domain $x>0$ but omits zero, so it is not the largest domain.\n- D: Uses $x\\le0$, including infeasible negatives and excluding feasible positives.\n- E: Uses $x\\in\\mathbb Z$, including infeasible negative integers and missing feasible nonnegative non-integers.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-127106D2AF02",
+      "sourceHash": "495c61e166c748a796739cce51d42f893d9ed589772ec72163fb677c843fbe87",
+      "cn": {
+        "content.title": "哪个函数是命题“若 $f'(x)>0$ 对某个实数 $x$ 成立，则 $f$ 在 $\\mathbb R$ 上递增”的反例？",
+        "content.blocks.0.text": "哪个函数是命题“若 $f'(x)>0$ 对某个实数 $x$ 成立，则 $f$ 在 $\\mathbb R$ 上递增”的反例？",
+        "solution.correctSolution": "已知条件:\n- 哪个函数是命题“若 $f'(x)>0$ 对某个实数 $x$ 成立，则 $f$ 在 $\\mathbb R$ 上递增”的反例？\n\n解题步骤:\n1. 对 $f(x)=x^3-3x$，导数在某些 $x$ 处为正，但在 $(-1,1)$ 内为负，因此该函数并非在全部实数上递增。\n2. 与选项对照，应选 D。\n\n选项核对:\n- A：$f(x)=x$ 在全体实数上递增，不是反例。\n- B：$f(x)=e^x$ 的导数处处为正，不是反例。\n- C：$f(x)=x^3$ 在全体实数上递增，虽然有一个点的导数为零，仍不是反例。\n- D：正确反例为 $f(x)=x^3-3x$。\n- E：$f(x)=2x+1$ 的导数为正常数，不是反例。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Form conjectures from examples and distinguish supporting examples, counterexamples and complete proofs.",
+        "solution.reviewGuidance": "Explore small examples before deciding whether a conjecture, counterexample or proof is required. A counterexample must satisfy the premise and falsify the conclusion; check both.",
+        "solution.commonErrorCauses.0": "Treat several supporting examples as a proof.\nFinitely many examples do not establish every case.",
+        "solution.commonErrorCauses.1": "Find a purported counterexample without checking the premise.\nA genuine counterexample satisfies the premise and falsifies the conclusion.",
+        "solution.correctSolution": "Given:\n- Which function is a counterexample to 'If $f'(x)>0$ for some real $x$, then $f$ is increasing on $\\mathbb R$'?\n\nSolution steps:\n1. For $f(x)=x^3-3x$, the derivative is positive for some $x$ but negative on $(-1,1)$, so the function is not increasing on all real numbers.\n2. Match the derived result to option D.\n\nChecking the options:\n- A: chooses a globally increasing function, giving $f(x)=x$.\n- B: chooses a function with positive derivative everywhere, giving $f(x)=e^x$.\n- C: chooses a globally increasing function with one zero derivative, giving $f(x)=x^3$.\n- D: matches $f(x)=x^3-3x$.\n- E: chooses a function with positive constant derivative, $f(x)=2x+1$, which is globally increasing and is not a counterexample.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-131DA66A9D73",
+      "sourceHash": "7e0831ca30ebb84ecdff532f2d40dece3cabb888333b6b3f0d9611cc0c6a1b1a",
+      "cn": {
+        "content.title": "对于整数 $n$，比较条件 $n\\equiv1\\pmod{10}$ 与 $n^2\\equiv1\\pmod{20}$。下列分类中哪一项正确？",
+        "content.blocks.0.text": "对于整数 $n$，比较条件 $n\\equiv1\\pmod{10}$ 与 $n^2\\equiv1\\pmod{20}$。下列分类中哪一项正确？",
+        "content.options.0.text": "前者是后者的充分但不必要条件。",
+        "content.options.1.text": "前者是后者的充分必要条件。",
+        "content.options.2.text": "前者是后者的必要但不充分条件。",
+        "content.options.3.text": "前者既不是后者的必要条件，也不是充分条件。",
+        "content.options.4.text": "第二个条件没有整数解。",
+        "solution.correctSolution": "已知条件:\n- 对于整数 $n$，比较条件 $n\\equiv1\\pmod{10}$ 与 $n^2\\equiv1\\pmod{20}$。下列分类中哪一项正确？\n\n解题步骤:\n1. 令 $n=10k+1$，则 $n^2-1=20k(5k+1)$，因此第一个条件足以推出第二个条件。\n2. 第一个条件并非必要条件：$n=9$ 时，$n^2=81\\equiv1\\pmod{20}$，但 $n\\not\\equiv1\\pmod{10}$。\n   ※ 反例必须同时验算两个同余式，不能只报一个整数。\n\n选项核对:\n- A：前者是后者的充分但不必要条件，与推导一致。\n- B：前者并非必要条件，不能判定为充分必要条件。\n- C：颠倒了充分性与必要性：实际是充分但不必要。\n- D：第一个条件确实充分，因此“既不必要也不充分”不成立。\n- E：第二个条件存在整数解，因此“没有整数解”不成立。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选 B 时误认为第一个条件也有必要性；上述反例已经否定这一点。",
+        "solution.commonErrorCauses.1": "选 C 时颠倒了充分性与必要性；实际是充分但不必要。",
+        "solution.commonErrorCauses.2": "选 D 时否认了已经通过代数证明的充分性。",
+        "solution.commonErrorCauses.3": "选 E 时声称第二个条件没有整数解，与已经给出的解相矛盾。"
+      },
+      "en": {
+        "solution.examFocus": "Proving sufficiency of a congruence condition and disproving necessity by a counterexample",
+        "solution.reviewGuidance": "Prove one implication algebraically, then test necessity with a value that satisfies the conclusion but not the proposed condition. Use a parametrisation to prove sufficiency and residue classes to find a counterexample.",
+        "solution.commonErrorCauses.0": "Option B incorrectly asserts necessity as well as sufficiency; the counterexample disproves necessity.",
+        "solution.commonErrorCauses.1": "Option C interchanges the two roles: the first condition is sufficient, but not necessary.",
+        "solution.commonErrorCauses.2": "Option D denies sufficiency even though the algebraic implication proves it.",
+        "solution.commonErrorCauses.3": "Option E says there are no integer solutions, contradicting the demonstrated solutions.",
+        "solution.correctSolution": "Given:\n- For an integer $n$, compare the conditions $n\\equiv1\\pmod{10}$ and $n^2\\equiv1\\pmod{20}$. Which classification is correct?\n\nSolution steps:\n1. Writing $n=10k+1$ shows $n^2-1=20k(5k+1)$, so the first condition is sufficient.\n2. It is not necessary: $n=9$ gives $n^2=81\\equiv1\\pmod{20}$ but $n\\not\\equiv1\\pmod{10}$.\n   ※ Verify both congruences for a counterexample; merely naming an integer is insufficient.\n\nChecking the options:\n- A: The first condition is sufficient but not necessary for the second.\n- B: Necessity fails, so the first condition is not necessary and sufficient.\n- C: This reverses the classification: the first condition is sufficient but not necessary.\n- D: The first condition is sufficient, so the assertion that it is neither necessary nor sufficient is false.\n- E: The second condition does have integer solutions, as the proof and counterexample show.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-133F0CA9AF82",
+      "sourceHash": "bea95a45f2c7980c6fe28811a8ead89cdace3bbe2c37fa3365c322dfafe8ed00",
+      "cn": {
+        "content.title": "某数列在前六项满足 $a_n=n^2$，即 $n=1,2,\\ldots,6$。下列哪项附加信息足以证明 $a_n=n^2$ 对每个正整数 $n$ 都成立？",
+        "content.blocks.0.text": "某数列在前六项满足 $a_n=n^2$，即 $n=1,2,\\ldots,6$。下列哪项附加信息足以证明 $a_n=n^2$ 对每个正整数 $n$ 都成立？",
+        "content.options.0.text": "第七项是 $49$。",
+        "content.options.1.text": "前六项的一阶差分都是奇数。",
+        "content.options.2.text": "$a_1=1$ 且 $a_{n+1}=a_n+2n+1$，其中递推式对每个正整数 $n$ 都成立。",
+        "content.options.3.text": "该数列递增。",
+        "content.options.4.text": "已经列出的每一项都是平方数。",
+        "solution.correctSolution": "已知条件:\n- 某数列在前六项满足 $a_n=n^2$，即 $n=1,2,\\ldots,6$。下列哪项附加信息足以证明 $a_n=n^2$ 对每个正整数 $n$ 都成立？\n\n解题步骤:\n1. 递推关系与首项共同确定整个数列。\n2. 用数学归纳法，若 $a_n=n^2$，则 $a_{n+1}=n^2+2n+1=(n+1)^2$。\n   ※ 充分的信息必须能从已知项确定所有后续项。\n\n选项核对:\n- C：给出了 $a_1=1$ 及递推式 $a_{n+1}=a_n+2n+1$，且该递推式对每个正整数 $n$ 都成立，足以完成归纳证明。\n- A：即使第七项是 $49$，仍然只能确定有限项，无法约束所有后续项。\n- B：前六项的差分性质只涉及有限项，不能决定以后各项。\n- D：递增性不能唯一决定数列，更不能保证每一项都符合指定通项。\n- E：已经列出的每一项都是平方数，这仍只是有限项的信息。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选 A 时只确定了一个额外的有限项 $49$，后续项仍不受约束。",
+        "solution.commonErrorCauses.1": "选 B 时把有限个初始差分的性质当成了约束整个数列的规则。",
+        "solution.commonErrorCauses.2": "选 D 时把递增性误当成能确定指定通项的充分信息。",
+        "solution.commonErrorCauses.3": "选 E 时只验证了已经列出的项，没有提供约束后续项的规则。"
+      },
+      "en": {
+        "solution.examFocus": "Turning a conjectured sequence formula into an induction proof using a global recurrence",
+        "solution.reviewGuidance": "Finitely many initial terms cannot determine an entire sequence. A base value and a recurrence valid for every $n$ provide both a generation rule and the inductive step. Look for information that controls every subsequent term.",
+        "solution.commonErrorCauses.0": "Option A only supplies one more finite term, $49$, and leaves later terms unconstrained.",
+        "solution.commonErrorCauses.1": "Option B describes differences of finitely many initial terms and does not constrain all later terms.",
+        "solution.commonErrorCauses.2": "Option D gives monotonicity, which does not determine the required formula.",
+        "solution.commonErrorCauses.3": "Option E describes only the displayed terms and supplies no rule for subsequent terms.",
+        "solution.correctSolution": "Given:\n- A sequence agrees with $a_n=n^2$ for $n=1,2,\\ldots,6$. Which additional information is sufficient to prove $a_n=n^2$ for every positive integer $n$?\n\nSolution steps:\n1. The recurrence and base value determine the entire sequence.\n2. Inductively, $a_n=n^2$ gives $a_{n+1}=n^2+2n+1=(n+1)^2$.\n   ※ Sufficient information must determine all subsequent terms from the known terms.\n\nChecking the options:\n- C: The base value $a_1=1$ and recurrence $a_{n+1}=a_n+2n+1$ for every positive integer $n$ complete an induction proof.\n- A: Knowing that the seventh term is $49$ still gives only finitely many terms and does not constrain every later term.\n- B: Differences of the first six terms concern only finitely many terms, so they do not determine the whole sequence.\n- D: An increasing sequence need not follow the proposed formula.\n- E: That every displayed term is a square supplies no rule for later terms.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-15007FA44127",
+      "sourceHash": "d7c2b5f7faa2e3eab4e5078f0c299305f8c10c2f5506f927f24ce901e4b784c7",
+      "cn": {
+        "content.title": "证明 $\\sqrt2$ 是无理数时，先假设 $\\sqrt2=a/b$，其中 $a,b$ 是互质的正整数。\n下列哪个矛盾可以完成这一标准证明？",
+        "content.blocks.0.text": "证明 $\\sqrt2$ 是无理数时，先假设 $\\sqrt2=a/b$，其中 $a,b$ 是互质的正整数。\n下列哪个矛盾可以完成这一标准证明？",
+        "content.options.0.text": "$a$ 和 $b$ 都是偶数。",
+        "content.options.1.text": "$b=0$。",
+        "content.options.2.text": "$a$ 和 $b$ 都是奇数。",
+        "content.options.3.text": "$a=b$。",
+        "content.options.4.text": "$a^2$ 是偶数，但 $a$ 是奇数。",
+        "solution.correctSolution": "已知条件:\n- 证明 $\\sqrt2$ 是无理数时，先假设 $\\sqrt2=a/b$，其中 $a,b$ 是互质的正整数。\n下列哪个矛盾可以完成这一标准证明？\n\n解题步骤:\n1. 由等式 $a^2=2b^2$ 可知 $a$ 为偶数，进而得到 $b$ 也为偶数，这与二者互质矛盾。\n2. 推导出的结果对应选项 A。\n\n选项核对:\n- A：$a$ 和 $b$ 都是偶数，与互质条件矛盾。\n- B：$b=0$ 虽与分母为正的条件矛盾，但不能从上述推导得出。\n- C：$a$ 和 $b$ 都是奇数，与推导出的奇偶性相反。\n- D：不能由比例关系得出 $a=b$。\n- E：$a^2$ 为偶数而 $a$ 为奇数违背整数的奇偶性性质，也不是此处推导出的结论。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Choosing a valid proof method and preserving the direction of each deduction",
+        "solution.reviewGuidance": "State the implication to be proved, then choose a direct proof, contraposition or contradiction. In induction, reduce the $k+1$ case to the known $k$ structure. Finally check each equality is an identity.",
+        "solution.commonErrorCauses.0": "Proving only the converse does not establish the original statement. Use a valid argument for the original implication, its contrapositive, or a contradiction.",
+        "solution.commonErrorCauses.1": "In an induction step, retain the structure of the hypothesis, such as $8^k-1$, before arranging the remaining terms.",
+        "solution.correctSolution": "Given:\n- A proof that $\\sqrt2$ is irrational begins by assuming $\\sqrt2=a/b$, where $a,b$ are coprime positive integers.\nWhich contradiction completes the standard argument?\n\nSolution steps:\n1. The equation $a^2=2b^2$ forces $a$ even and then $b$ even, contradicting coprimality.\n2. Match the derived result to option A.\n\nChecking the options:\n- A: Both $a$ and $b$ are even, contradicting coprimality.\n- B: contradicts the declared positive denominator without derivation, giving $b=0$.\n- C: reverses the parity consequence, giving Both $a$ and $b$ are odd.\n- D: infers equality from a ratio, giving $a=b$.\n- E: The claim that $a^2$ is even but $a$ is odd contradicts the parity lemma and is not the result derived in this proof.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-162958F8E36D",
+      "sourceHash": "00038592417f8bf022eb9d7979e0fa63fd20fc2e7cc0459dbaea72dfb27d79ff",
+      "cn": {
+        "content.title": "对于实数 $x$，条件 $x>5$ 与条件 $x^2>25$ 有怎样的关系？",
+        "content.blocks.0.text": "对于实数 $x$，条件 $x>5$ 与条件 $x^2>25$ 有怎样的关系？",
+        "content.options.0.text": "充分但不必要。",
+        "content.options.1.text": "充分且必要。",
+        "content.options.2.text": "必要但不充分。",
+        "content.options.3.text": "既不必要也不充分。",
+        "content.options.4.text": "仅在 $x=5$ 时等价。",
+        "solution.correctSolution": "已知条件:\n- 对于实数 $x$，条件 $x>5$ 与条件 $x^2>25$ 有怎样的关系？\n\n解题步骤:\n1. 若 $x>5$，则 $x^2>25$。\n2. 反向推理不成立，因为所有 $x<-5$ 也满足 $x^2>25$。\n   ※ 必须在数轴或文字中保留 $x<-5$ 分支。\n\n选项核对:\n- A：充分但不必要，与推导一致。\n- B：负数分支说明该条件并非必要条件，因此不是充分必要条件。\n- C：充分性与必要性颠倒了；实际是充分但不必要。\n- D：已证明充分性，故“既不必要也不充分”不成立。\n- E：$x=5$ 不满足任何一个严格不等式；单点处真假相同不能说明两个条件仅在此处等价。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选 B 时忽略了否定必要性的负数分支。",
+        "solution.commonErrorCauses.1": "选 C 时颠倒了充分性与必要性；实际是充分但不必要。",
+        "solution.commonErrorCauses.2": "选 D 时否认了正向推理已经证明的充分性。",
+        "solution.commonErrorCauses.3": "选 E 时只关注 $x=5$；该点不满足两个严格不等式，单点真假相同也不能证明“仅在该点等价”。"
+      },
+      "en": {
+        "solution.examFocus": "Positive and negative branches, and strict boundaries, in a squared inequality",
+        "solution.reviewGuidance": "Squaring loses sign information: $x^2>25$ is equivalent to $x>5$ or $x<-5$. Thus the one-sided condition is sufficient but not necessary. Recover both branches before comparing the conditions. These two branches apply here over the reals with a positive threshold; reconsider the classification if the domain or threshold changes.",
+        "solution.commonErrorCauses.0": "Option B ignores the negative branch, which disproves necessity.",
+        "solution.commonErrorCauses.1": "Option C reverses sufficiency and necessity: the first condition is sufficient but not necessary.",
+        "solution.commonErrorCauses.2": "Option D denies the sufficiency already established by the forward implication.",
+        "solution.commonErrorCauses.3": "Option E singles out $x=5$, which satisfies neither strict inequality; matching truth values at that point does not establish the claimed equivalence only there.",
+        "solution.correctSolution": "Given:\n- For a real number $x$, how is the condition $x>5$ related to the condition $x^2>25$?\n\nSolution steps:\n1. If $x>5$, then $x^2>25$.\n2. The reverse fails because every $x<-5$ also satisfies $x^2>25$.\n   ※ Retain the $x<-5$ branch on the number line or in the written argument.\n\nChecking the options:\n- A: The condition is sufficient but not necessary.\n- B: The negative branch disproves necessity, so the condition is not necessary and sufficient.\n- C: This reverses the roles: the condition is sufficient but not necessary.\n- D: The forward implication proves sufficiency, so this classification is false.\n- E: Neither strict inequality holds at $x=5$; matching truth values at that point does not establish equivalence only there.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-1854A5999DB3",
+      "sourceHash": "4e468ce245fe003abaf37d1134e60ba13339167a0201430b0460c4e26371d313",
+      "cn": {
+        "content.title": "某个数学归纳法证明假设 $\\sum_{k=1}^{n}\\frac{1}{k(k+1)}=\\frac{n}{n+1}$。加上 $\\frac{1}{(n+1)(n+2)}$ 后，化简的关键恒等式是哪一个？",
+        "content.blocks.0.text": "某个数学归纳法证明假设 $\\sum_{k=1}^{n}\\frac{1}{k(k+1)}=\\frac{n}{n+1}$。加上 $\\frac{1}{(n+1)(n+2)}$ 后，化简的关键恒等式是哪一个？",
+        "solution.correctSolution": "已知条件:\n- 某个数学归纳法证明假设 $\\sum_{k=1}^{n}\\frac{1}{k(k+1)}=\\frac{n}{n+1}$。加上 $\\frac{1}{(n+1)(n+2)}$ 后，化简的关键恒等式是哪一个？\n\n解题步骤:\n1. 通分后的公分母为 $(n+1)(n+2)$。\n2. 分子变为 $n(n+2)+1=(n+1)^2$，约分后得到所需的 $\\frac{n+1}{n+2}$。\n   ※ 每次约分前要展示共同因子，并确认分母在归纳范围内非零。\n\n选项核对:\n- B：$n(n+2)+1=(n+1)^2$ 正是化简所需的恒等式。\n- A：$n(n+2)-1=(n+1)^2$ 两边不相等，常数项的符号错误。\n- C：$n(n+1)+1=n(n+2)$ 不是对所有正整数成立的恒等式。\n- D：$(n+1)(n+2)=n^2+1$ 展开后不相等。\n- E：$n+2=2n$ 只在某个特定值成立，并非归纳步骤所需的恒等式。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选 A 时常数项符号错误；$n(n+2)-1=(n+1)^2$ 不成立。",
+        "solution.commonErrorCauses.1": "选 C 时将只对特定值成立的 $n(n+1)+1=n(n+2)$ 当成恒等式。",
+        "solution.commonErrorCauses.2": "选 D 时未正确展开乘积；$(n+1)(n+2)=n^2+1$ 不成立。",
+        "solution.commonErrorCauses.3": "选 E 时将只对特定值成立的 $n+2=2n$ 当成归纳步骤所需的恒等式。"
+      },
+      "en": {
+        "solution.examFocus": "Closing the algebra in an induction step for a telescoping sum",
+        "solution.reviewGuidance": "After adding the next term, recognise the perfect-square numerator and cancel a factor of $n+1$. Use the target denominator to combine fractions, then find the factorisation that produces the required form.",
+        "solution.commonErrorCauses.0": "Option A has the wrong sign on the constant term: $n(n+2)-1=(n+1)^2$ is false.",
+        "solution.commonErrorCauses.1": "Option C, $n(n+1)+1=n(n+2)$, is not an identity for all positive integers.",
+        "solution.commonErrorCauses.2": "Option D, $(n+1)(n+2)=n^2+1$, is contradicted by expansion.",
+        "solution.commonErrorCauses.3": "Option E, $n+2=2n$, holds only at one particular value and is not the identity required for induction.",
+        "solution.correctSolution": "Given:\n- An induction proof assumes $\\sum_{k=1}^{n}\\frac{1}{k(k+1)}=\\frac{n}{n+1}$. Which identity is the key simplification after adding $\\frac{1}{(n+1)(n+2)}$?\n\nSolution steps:\n1. Use the common denominator $(n+1)(n+2)$.\n2. The numerator becomes $n(n+2)+1=(n+1)^2$, leaving $\\frac{n+1}{n+2}$ as required.\n   ※ Before cancelling, exhibit the common factor and check that the denominator is nonzero throughout the induction range.\n\nChecking the options:\n- B: The identity $n(n+2)+1=(n+1)^2$ is exactly the required simplification.\n- A: The equation $n(n+2)-1=(n+1)^2$ has the wrong sign on the constant term and is false.\n- C: The equation $n(n+1)+1=n(n+2)$ is not an identity for all positive integers.\n- D: The equation $(n+1)(n+2)=n^2+1$ is false on expansion.\n- E: The equation $n+2=2n$ holds only at one particular value, so it cannot supply the induction identity.\n\nConclusion:\nTherefore the answer is B."
+      }
+    }
+  ]
+}

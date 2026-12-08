@@ -1,0 +1,412 @@
+{
+  "examType": "TMUA",
+  "subjectCode": "220000",
+  "questions": [
+    {
+      "code": "TMUA-DIRECT-R12-P1-Q013",
+      "sourceHash": "33218cb49214feafecde0e150ce8ad3285248bb0d1ab12f8063964c4911f4886",
+      "cn": {
+        "content.title": "曲线 \\(y=x^3-2x^2+1\\) 经过点 \\(P(2,1)\\)。直线 \\(l\\) 平行于曲线在 \\(P\\) 点处的切线，且 \\(l\\) 与该切线之间的垂直距离为 \\(3/\\sqrt{17}\\)。下列哪个选项给出了 \\(l\\) 所有可能的方程？",
+        "content.blocks.0.text": "曲线 \\(y=x^3-2x^2+1\\) 经过点 \\(P(2,1)\\)。直线 \\(l\\) 平行于曲线在 \\(P\\) 点处的切线，且 \\(l\\) 与该切线之间的垂直距离为 \\(3/\\sqrt{17}\\)。下列哪个选项给出了 \\(l\\) 所有可能的方程？",
+        "solution.correctSolution": "已知条件:\n- 曲线为 $y=x^3-2x^2+1$，点 $P(2,1)$ 在曲线上。\n- 直线 $l$ 平行于曲线在 $P$ 点处的切线，两直线之间的垂直距离为 $3/\\sqrt{17}$。\n- 需要给出 $l$ 所有可能的方程。\n\n解题步骤:\n1. 逐项求导得 $\\dfrac{dy}{dx}=3x^2-4x$。当 $x=2$ 时，切线斜率为 $3(2)^2-4(2)=12-8=4$。\n2. 经过 $P(2,1)$ 的切线为 $y-1=4(x-2)$，即 $4x-y-7=0$。与其平行的直线均可写成 $4x-y+c=0$。\n   ※ 平行线保持法向系数 $4$ 与 $-1$ 不变，只改变常数项。\n3. 对 $4x-y+c=0$ 和 $4x-y-7=0$，垂直距离为 $\\dfrac{\\lvert c+7\\rvert}{\\sqrt{4^2+(-1)^2}}=\\dfrac{\\lvert c+7\\rvert}{\\sqrt{17}}$。令其等于 $3/\\sqrt{17}$，得 $\\lvert c+7\\rvert=3$。\n4. 分别解两个分支：$c+7=3$ 得 $c=-4$；$c+7=-3$ 得 $c=-10$。因此直线为 $4x-y-4=0$ 和 $4x-y-10=0$。\n   ※ 正距离对应切线两侧的两条平行线，应保留两个符号分支。\n\n验证:\n- 当 $c=-4$ 时，$\\lvert c+7\\rvert=3$；当 $c=-10$ 时，同样有 $\\lvert c+7\\rvert=3$。两条直线与切线的距离均为 $3/\\sqrt{17}$。\n- 方程 $\\lvert c+7\\rvert=3$ 恰有 $c+7=3$ 和 $c+7=-3$ 两个实数分支，因此该平行线族中没有第三条有效直线。\n\n选项核对:\n- A：正确，完整的方程集合为 $4x-y-4=0$ 或 $4x-y-10=0$。\n- B：只取 $c+7=3$ 得 $4x-y-4=0$，漏掉有效分支 $c+7=-3$ 及其直线 $4x-y-10=0$。\n- C：把切线斜率误取为 $-4$ 而非 $4$，使 $4x+y-6=0$ 与实际切线不平行；而且只取一条直线，集合也不完整。\n- D：即使保留两个距离分支，$4x+y-6=0$ 和 $4x+y-12=0$ 的斜率仍为 $-4$，而切线及所有有效直线 $l$ 的斜率应为 $4$。\n\n结论:\n因此答案为 A。",
+        "content.options.0.text": "\\(4x-y-4=0\\) 或 \\(4x-y-10=0\\)",
+        "content.options.1.text": "仅 \\(4x-y-4=0\\)",
+        "content.options.2.text": "仅 \\(4x+y-6=0\\)",
+        "content.options.3.text": "\\(4x+y-6=0\\) 或 \\(4x+y-12=0\\)"
+      },
+      "en": {
+        "solution.examFocus": "Differentiate powers term by term, use a common normal form for parallel lines, and solve both branches of an absolute-value distance equation.",
+        "solution.reviewGuidance": "Use the derivative to find the tangent's direction. Write the tangent and parallel lines with identical normal coefficients, then use the difference between the constant terms to calculate their distance. Retain both absolute-value branches to obtain the lines on opposite sides of the tangent. The constant terms can be subtracted directly only after the normal coefficients have been made identical.",
+        "solution.commonErrorCauses.0": "Taking only $c+7=3$ gives only $4x-y-4=0$, omitting the parallel line on the other side.",
+        "solution.commonErrorCauses.1": "Changing the tangent gradient at $x=2$ from $4$ to $-4$, then keeping only one distance branch, gives a single line with the wrong direction.",
+        "solution.commonErrorCauses.2": "Keeping both distance branches after changing the gradient from $4$ to $-4$ gives two lines with the wrong direction.",
+        "solution.correctSolution": "Given:\n- The curve is $y=x^3-2x^2+1$, and the point $P(2,1)$ lies on the curve.\n- The line $l$ is parallel to the tangent at $P$, and its perpendicular distance from the tangent is $3/\\sqrt{17}$.\n- The required response must contain all possible equations of $l$.\n\nSolution:\n1. Differentiate term by term: $\\dfrac{dy}{dx}=3x^2-4x$. At $x=2$, the tangent gradient is $3(2)^2-4(2)=12-8=4$.\n2. The tangent through $P(2,1)$ is $y-1=4(x-2)$, equivalently $4x-y-7=0$. Every line parallel to it can therefore be written as $4x-y+c=0$.\n   ※ Keep the normal coefficients $4$ and $-1$ unchanged and vary only the constant term.\n3. For $4x-y+c=0$ and $4x-y-7=0$, the perpendicular distance is $\\dfrac{\\lvert c+7\\rvert}{\\sqrt{4^2+(-1)^2}}=\\dfrac{\\lvert c+7\\rvert}{\\sqrt{17}}$. Equating this to $3/\\sqrt{17}$ gives $\\lvert c+7\\rvert=3$.\n4. Resolve both branches: $c+7=3$ gives $c=-4$, while $c+7=-3$ gives $c=-10$. Hence all possible lines are $4x-y-4=0$ and $4x-y-10=0$.\n   ※ A positive distance gives one parallel line on each side of the tangent, so retain both sign branches.\n\nVerification:\n- For $c=-4$, $\\lvert c+7\\rvert=3$; for $c=-10$, $\\lvert c+7\\rvert=3$ again. Thus both lines have the required distance $3/\\sqrt{17}$ from the tangent.\n- The equation $\\lvert c+7\\rvert=3$ has exactly the two real branches $c+7=3$ and $c+7=-3$, so no third line in the parallel family is possible.\n\nChecking the options:\n- A: correct — The complete set is $4x-y-4=0$ or $4x-y-10=0$.\n- B: Keeping only $c+7=3$ produces $4x-y-4=0$, but omits the equally valid branch $c+7=-3$, which produces $4x-y-10=0$.\n- C: Using tangent gradient $-4$ instead of $4$ makes $4x+y-6=0$ non-parallel to the actual tangent, and retaining only one offset also leaves the required set incomplete.\n- D: Resolving both distance branches is not enough here: both $4x+y-6=0$ and $4x+y-12=0$ have gradient $-4$, whereas the tangent and every valid line $l$ have gradient $4$.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P1-Q014",
+      "sourceHash": "65ded11d288d2c6716909af3a32cb226c37515ffc2ac9be41a7d1bf3e2be3a80",
+      "cn": {
+        "content.title": "对于函数 \\(f\\)，若实数 \\(x\\) 满足 \\(f\\) 在 \\(x\\) 处可导且 \\(f(x)=f'(x)\\)，则称该实数为一个“重合输入”。考虑下面五个函数。",
+        "content.blocks.0.text": "对于函数 \\(f\\)，若实数 \\(x\\) 满足 \\(f\\) 在 \\(x\\) 处可导且 \\(f(x)=f'(x)\\)，则称该实数为一个“重合输入”。考虑下面五个函数。",
+        "solution.correctSolution": "已知条件:\n- 对函数 $f$，重合输入是一个实数 $x$，使得 $f$ 在该处可导且 $f(x)=f'(x)$。\n- 五个函数为 $f_1(x)=x+1$、$f_2(x)=x^4$、$f_3(x)=1/x$、$f_4(x)=x^2+1$ 和 $f_5(x)=\\sqrt{x}$。\n- 对各函数分别统计重合输入，再将五个计数相加。\n\n解题步骤:\n1. 应用幂法则求导，得 $f_1'(x)=1$、$f_2'(x)=4x^3$、$f_3'(x)=-1/x^2$、$f_4'(x)=2x$ 和 $f_5'(x)=1/(2\\sqrt{x})$。在各自的可导定义域内，五个方程分别为 $x+1=1$、$x^4=4x^3$、$1/x=-1/x^2$、$x^2+1=2x$ 和 $\\sqrt{x}=1/(2\\sqrt{x})$。\n   ※ 将倒数与根式看作负指数幂和分数指数幂，仍可应用幂法则。\n2. 对 $f_1$，$x+1=1$ 得 $x=0$。由于 $f_1$ 对所有实数 $x$ 均可导，解集为 $\\{0\\}$，个数为 $1$。\n3. 对 $f_2$，将 $x^4=4x^3$ 整理为 $x^3(x-4)=0$，得到 $x=0$ 与 $x=4$ 两个不同输入；因子 $x^3$ 的重数不产生额外输入。因此解集为 $\\{0,4\\}$，个数为 $2$。\n   ※ $x^3$ 的指数表示代数重数，不代表三个不同输入。\n4. 对 $f_3$，可导定义域为 $x\\ne0$。在该定义域上，将 $1/x=-1/x^2$ 两边乘以 $x^2$ 得 $x=-1$。该值符合定义域，因此解集为 $\\{-1\\}$，个数为 $1$。\n   ※ 乘以 $x^2$ 前保留 $x\\ne0$，确保变形有效。\n5. 对 $f_4$，将 $x^2+1=2x$ 整理为 $x^2-2x+1=0$，即 $(x-1)^2=0$。重因子只对应一个输入 $x=1$，因此解集为 $\\{1\\}$，个数为 $1$。\n6. 对 $f_5$，可导要求 $x>0$。将 $\\sqrt{x}=1/(2\\sqrt{x})$ 两边乘以 $2\\sqrt{x}$，得 $2x=1$，所以 $x=1/2$。该值为正，因此解集为 $\\{1/2\\}$，个数为 $1$。\n   ※ $\\sqrt{x}$ 在端点处不可导，所以可导条件为 $x>0$。\n7. 五个函数的计数分别为 $1$、$2$、$1$、$1$ 和 $1$。按函数分别计数，输入 $0$ 对 $f_1$ 和 $f_2$ 各贡献一次。因此总数为 $1+2+1+1+1=6$。\n   ※ 同一函数内只数不同输入；同一数值属于不同函数时仍分别计数。\n\n验证:\n- 倒数函数的解满足 $-1\\ne0$，根式函数的解满足 $1/2>0$，均符合各自的可导定义域。\n- 五个解集为 $\\{0\\}$、$\\{0,4\\}$、$\\{-1\\}$、$\\{1\\}$ 和 $\\{1/2\\}$，个数分别为 $1,2,1,1,1$，总和为 $6$。\n- 七个选项中，仅 D 为 $6$。\n\n选项核对:\n- D：正确，重合输入总数为 $6$。\n- A：将 $x>0$ 用于所有函数，删除其他分支中有效的 $0$ 和 $-1$，误得 $3$。\n- B：只对 $f_1$、$f_2$、$f_4$ 求导，漏掉负指数和分数指数分支，误得 $1+2+1=4$。\n- C：取所有函数解集的并集 $\\{0,4,-1,1,1/2\\}$，将共享输入 $0$ 只数一次，误得 $5$。\n- E：将 $(x-1)^2=0$ 的重根在 $f_4$ 中数两次，多算一次，误得 $7$。\n- F：将 $x^3(x-4)=0$ 的零根在 $f_2$ 中数三次，多算两次，误得 $8$。\n- G：同时按重数计算两个重根分支，将 $f_2$ 的零根数三次、$f_4$ 的根数两次，误得 $9$。\n\n结论:\n因此答案为 D。",
+        "content.blocks.3.text": "对每个函数分别计数，再将五个函数的结果相加，下列哪个选项给出了重合输入的总数？"
+      },
+      "en": {
+        "solution.examFocus": "Differentiate powers, apply each function's own domain, count repeated roots once within a function, and count shared inputs separately across functions.",
+        "solution.reviewGuidance": "For each function, differentiate, form and solve the equation, apply the differentiability domain and count distinct roots. Then add the five counts. When several functions and $f(x)=f'(x)$ are involved, list each solution set and determine whether the required count is a sum of cardinalities or the size of a union. Apply domain restrictions only to the relevant function. Count repeated roots once within each function, but shared values separately across different functions when required.",
+        "solution.commonErrorCauses.0": "Applying the restriction from $f_5$, namely $x>0$, to all functions removes the eligible zero inputs of $f_1$ and $f_2$ at $x=0$ and the eligible input of $f_3$ at $x=-1$, giving $3$.",
+        "solution.commonErrorCauses.1": "Assuming the power rule applies only to polynomials omits $f_3(x)=1/x$ and $f_5(x)=\\sqrt{x}$, leaving only $4$ inputs from the polynomial branches.",
+        "solution.commonErrorCauses.2": "Taking the union of the five solution sets counts $x=0$ only once for $f_1$ and $f_2$, reducing the required total incorrectly to $5$.",
+        "solution.commonErrorCauses.3": "For $f_4$, counting the double factor $(x-1)^2$ as two distinct inputs adds one and gives $7$.",
+        "solution.commonErrorCauses.4": "For $f_2$, treating $x^3$ as three distinct zero inputs counts $x=0$ twice too often and gives $8$.",
+        "solution.commonErrorCauses.5": "Counting the triple zero root of $f_2$ and double root of $f_4$ with multiplicity adds two and one extra inputs, respectively, giving $9$.",
+        "solution.correctSolution": "Given:\n- For a function $f$, a coincidence input is a real number $x$ at which $f$ is differentiable and $f(x)=f'(x)$.\n- The five functions are $f_1(x)=x+1$, $f_2(x)=x^4$, $f_3(x)=1/x$, $f_4(x)=x^2+1$ and $f_5(x)=\\sqrt{x}$.\n- Coincidence inputs are counted separately for each function before the five counts are added.\n\nSolution:\n1. Apply the power rule to obtain $f_1'(x)=1$, $f_2'(x)=4x^3$, $f_3'(x)=-1/x^2$, $f_4'(x)=2x$ and $f_5'(x)=1/(2\\sqrt{x})$. The five coincidence equations are therefore $x+1=1$, $x^4=4x^3$, $1/x=-1/x^2$, $x^2+1=2x$ and $\\sqrt{x}=1/(2\\sqrt{x})$, each on its own differentiable domain.\n   ※ Treat the reciprocal and square root as negative and fractional powers and use the power rule.\n2. For $f_1$, the equation $x+1=1$ gives $x=0$. Since $f_1$ is differentiable for every real $x$, its eligible solution set is $\\{0\\}$ and its count is $1$.\n3. For $f_2$, rearrange $x^4=4x^3$ to $x^3(x-4)=0$. This gives the two distinct real inputs $x=0$ and $x=4$; the multiplicity of the factor $x^3$ does not create extra inputs. Thus the eligible solution set is $\\{0,4\\}$ and its count is $2$.\n   ※ The exponent in $x^3$ denotes algebraic multiplicity, not three distinct inputs.\n4. For $f_3$, the differentiable domain is $x\\ne0$. On this domain, multiply $1/x=-1/x^2$ by $x^2$ to get $x=-1$. This value is allowed, so the eligible solution set is $\\{-1\\}$ and its count is $1$.\n   ※ Before multiplying by $x^2$, retain $x\\ne0$ to keep the transformation valid on the domain.\n5. For $f_4$, rearrange $x^2+1=2x$ to $x^2-2x+1=0$, so $(x-1)^2=0$. The repeated factor gives the single input $x=1$, so the eligible solution set is $\\{1\\}$ and its count is $1$.\n6. For $f_5$, differentiability requires $x>0$. On this domain, multiply $\\sqrt{x}=1/(2\\sqrt{x})$ by $2\\sqrt{x}$ to obtain $2x=1$, hence $x=1/2$. This value is positive, so the eligible solution set is $\\{1/2\\}$ and its count is $1$.\n   ※ The derivative of $\\sqrt{x}$ does not exist at the endpoint, so differentiability requires $x>0$.\n7. The five per-function counts are $1$, $2$, $1$, $1$ and $1$. Count the input $0$ once for $f_1$ and once for $f_2$, because the functions are counted separately. Therefore the required total is $1+2+1+1+1=6$.\n   ※ Count distinct inputs within a function; the same value contributes separately when it occurs for different functions.\n\nVerification:\n- The reciprocal solution satisfies $-1\\ne0$, and the square-root solution satisfies $1/2>0$, so both non-polynomial branches respect their own differentiability domains.\n- The five eligible solution sets are $\\{0\\}$, $\\{0,4\\}$, $\\{-1\\}$, $\\{1\\}$ and $\\{1/2\\}$, whose separate cardinalities are $1,2,1,1,1$ and sum to $6$.\n- Among the seven displayed totals, $6$ appears only in option D.\n\nChecking the options:\n- D: correct — The total number of coincidence inputs is $6$.\n- A: applies the restriction $x>0$ to all five functions, discards the eligible inputs $0$ and $-1$ from other branches, and obtains the total $3$.\n- B: differentiates only $f_1$, $f_2$ and $f_4$, omits the negative- and fractional-power branches, and totals $1+2+1=4$.\n- C: takes the union $\\{0,4,-1,1,1/2\\}$ across all functions and counts the shared input $0$ only once, producing $5$ instead of a sum of per-function counts.\n- E: counts the double root of $(x-1)^2=0$ twice for $f_4$, adding one extra coincidence input and giving the total $7$.\n- F: counts the zero of $x^3(x-4)=0$ three times for $f_2$, adds two spurious inputs, and obtains the total $8$.\n- G: uses algebraic multiplicity in both repeated-root branches, counts the zero of $f_2$ three times and the root of $f_4$ twice, and therefore produces $9$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P1-Q015",
+      "sourceHash": "55db9e6d45c6349c1c471ae062a6dcae89496dc756e9d280dc934c5e38e1035f",
+      "cn": {
+        "content.title": "曲线 \\(y=2x^2-4x\\) 的一条切线与曲线相切于某点，该点的横坐标在 \\([1,7/4]\\) 内。这条切线所有可能斜率的取值范围是什么？",
+        "content.blocks.0.text": "曲线 \\(y=2x^2-4x\\) 的一条切线与曲线相切于某点，该点的横坐标在 \\([1,7/4]\\) 内。这条切线所有可能斜率的取值范围是什么？",
+        "solution.correctSolution": "已知条件:\n- 曲线为 $y=2x^2-4x$。\n- 切点的 $x$ 坐标位于闭区间 $[1,7/4]$。\n\n解题步骤:\n1. 对 $y=2x^2-4x$ 求导，得切线斜率 $dy/dx=4x-4$。\n2. 端点处有 $4(1)-4=0$ 和 $4(7/4)-4=3$。\n3. 由于 $4x-4$ 在该闭区间上连续递增，斜率范围为 $[0,3]$。\n   ※ 导函数是一次函数，端点值给出整个闭区间上的值域。\n\n验证:\n- 原横坐标 $x$ 的区间为闭区间，因此两端斜率均可取。\n\n选项核对:\n- B：正确，为 $[0,3]$。\n- A：将上端点斜率误算为 $2$ 而非 $3$。\n- C：将下端点斜率误算为 $1$ 而非 $0$。\n- D：错误地删除两端斜率，写成开区间。\n- E：将右端点误当作 $x=2$，把范围扩展到 $4$。\n- F：导数符号反转，误得非正斜率范围。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "The tangent gradient equals the derivative; included endpoints determine the range on this closed interval.",
+        "solution.reviewGuidance": "Differentiate to obtain the tangent gradient $4x-4$, then map the closed interval $[1,7/4]$ through this increasing function. If the derivative is not monotonic on the given interval, also check its interior stationary points.",
+        "solution.commonErrorCauses.0": "Using the wrong upper-end input gives gradient $2$ and the incorrect range $[0,2]$.",
+        "solution.commonErrorCauses.1": "Miscomputing the gradient at $x=1$ as $1$ gives $[1,3]$.",
+        "solution.commonErrorCauses.2": "Ignoring that the $x$ interval is closed and writing the gradient range as $(0,3)$.",
+        "solution.commonErrorCauses.3": "Taking the right endpoint as $x=2$ extends the maximum gradient to $4$.",
+        "solution.commonErrorCauses.4": "Writing the derivative as $4-4x$ or reversing its sign gives $[-3,0]$.",
+        "solution.correctSolution": "Given:\n- The curve is $y=2x^2-4x$.\n- The tangent point has $x$-coordinate in the closed interval $[1,7/4]$.\n\nSolution:\n1. Differentiate $y=2x^2-4x$ to form the tangent-gradient relation $dy/dx=4x-4$.\n2. At the endpoints, $4(1)-4=0$ and $4(7/4)-4=3$.\n3. Since $4x-4$ is increasing and continuous on the closed interval, the possible gradients form $[0,3]$.\n   ※ The derivative is linear, so its endpoint values give its full range on the closed interval.\n\nVerification:\n- Both endpoint gradients are included because the original $x$ interval is closed.\n\nChecking the options:\n- B: correct — $[0,3]$.\n- A: selects option A, which takes the upper endpoint gradient as $2$ instead of $3$.\n- C: selects option C, which takes the lower endpoint gradient as $1$ instead of $0$.\n- D: selects option D, which drops both included endpoint gradients and writes an open interval.\n- E: selects option E, which uses $x=2$ as the right endpoint and extends the range to $4$.\n- F: selects option F, which reverses the derivative sign and obtains a non-positive range.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P1-Q016",
+      "sourceHash": "099134df9dd65f3be0a9772b2e69accc807f9e0dc6f0782d3ce23c768bf11cd9",
+      "cn": {
+        "content.title": "函数 \\(f(x)=\\cos(3x+\\pi/4)\\) 的图像是由函数 \\(g\\) 的图像向右平移 \\(\\pi/4\\) 得到的。求 \\(g(x)+\\cos3x\\)。",
+        "content.blocks.0.text": "函数 \\(f(x)=\\cos(3x+\\pi/4)\\) 的图像是由函数 \\(g\\) 的图像向右平移 \\(\\pi/4\\) 得到的。求 \\(g(x)+\\cos3x\\)。",
+        "solution.correctSolution": "已知条件:\n- 函数 $f(x)=\\cos(3x+\\pi/4)$ 的图像由 $g$ 的图像向右平移 $\\pi/4$ 得到。\n- 所求表达式为 $g(x)+\\cos3x$。\n\n解题步骤:\n1. 向右平移 $h$ 后为 $f(x)=g(x-h)$，因此有 $f(x)=g(x-\\pi/4)$。\n   ※ 右移后的函数值来自原函数更靠左的输入，所以是 $g(x-h)$。\n2. 用 $x$ 作为新的自变量替换 $x-\\pi/4$，得 $g(x)=f(x+\\pi/4)=\\cos(3x+3\\pi/4+\\pi/4)=\\cos(3x+\\pi)=-\\cos3x$。\n3. 因此 $g(x)+\\cos3x=-\\cos3x+\\cos3x=0$。\n\n验证:\n- 将 $g(x)=-\\cos3x$ 代回，对所有 $x$ 结果均为零。\n\n选项核对:\n- F：正确。$g(x)=f(x+\\pi/4)=\\cos(3x+\\pi)=-\\cos3x$，所以和为 $0$。\n- A：要求 $g(x)=\\cos3x$，与相位增加 $\\pi$ 矛盾。\n- B：为 $-2\\cos3x$，但加上的 $+\\cos3x$ 会抵消一个负项。\n- C：该正弦相位不符合所要求的平移。\n- D：向右平移 $\\pi/4$ 后，同样不应得到该相位。\n- E：所得和恒为零，因此不可能恒为一。\n\n结论:\n因此答案为 F。"
+      },
+      "en": {
+        "solution.examFocus": "Translate a graph horizontally and simplify the resulting cosine phase.",
+        "solution.reviewGuidance": "Write “shifting $g$ right by $\\pi/4$ gives $f$” as $f(x)=g(x-\\pi/4)$, then solve for $g(x)=f(x+\\pi/4)$. Horizontal translation changes the input; combine stretches or vertical shifts in the specified order.",
+        "solution.commonErrorCauses.0": "Reversing the signs in $x-h$ and $x+h$ when translating horizontally.",
+        "solution.commonErrorCauses.1": "Finding $g=-\\cos3x$ but failing to cancel it with the extra term.",
+        "solution.correctSolution": "Given:\n- The graph of $f(x)=\\cos(3x+\\pi/4)$ is obtained by translating the graph of $g$ to the right by $\\pi/4$.\n- The expression required is $g(x)+\\cos3x$.\n\nSolution:\n1. A right shift by $h$ gives the displayed function as $f(x)=g(x-h)$, so here $f(x)=g(x-\\pi/4)$.\n   ※ After a right shift, the value comes from an input further left on the original graph, giving $g(x-h)$.\n2. Put $x$ in place of $x-\\pi/4$: $g(x)=f(x+\\pi/4)=\\cos(3x+3\\pi/4+\\pi/4)=\\cos(3x+\\pi)=-\\cos3x$.\n3. Therefore $g(x)+\\cos3x=-\\cos3x+\\cos3x=0$.\n\nVerification:\n- Substituting $g(x)=-\\cos3x$ back into the required sum gives zero for every $x$.\n\nChecking the options:\n- F: is correct: $g(x)=f(x+\\pi/4)=\\cos(3x+\\pi)=-\\cos3x$, so the sum is $0$.\n- A: would require $g(x)=\\cos3x$, contradicting the phase shift by $\\pi$.\n- B: is $-2\\cos3x$, but one copy is cancelled by the added $+\\cos3x$.\n- C: uses a sine phase that does not follow from the required horizontal translation.\n- D: likewise has the wrong phase after translating by $\\pi/4$.\n- E: cannot hold for all x because the derived sum is identically zero.\n\nConclusion:\nTherefore the answer is F."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P1-Q017",
+      "sourceHash": "c6058e53b764b86c741838ae834ff0fe2a3ed81e06ece8970dbc15d3111cb8f8",
+      "cn": {
+        "content.title": "设 \\(p\\) 为奇函数，\\(q\\) 为偶函数。下列哪个结论一定成立？",
+        "content.blocks.0.text": "设 \\(p\\) 为奇函数，\\(q\\) 为偶函数。下列哪个结论一定成立？",
+        "solution.correctSolution": "已知条件:\n- $p$ 为奇函数，所以 $p(-x)=-p(x)$。\n- $q$ 为偶函数，所以 $q(-x)=q(x)$。\n\n解题步骤:\n1. 对 $p(x)+q(x)$，将 $x$ 换为 $-x$ 后得到 $-p(x)+q(x)$，所以和不一定为偶函数。\n2. 对 $p(x)q(x)$，将 $x$ 换为 $-x$ 后得到 $(-p(x))q(x)=-p(x)q(x)$，所以乘积为奇函数，不能断言它一定为偶函数。\n3. 对 $q(p(x))$，将 $x$ 换为 $-x$ 后得到 $q(p(-x))=q(-p(x))=q(p(x))$，所以它为偶函数。\n   ※ 偶函数在相反数处取值相同，这是正确选项的关键。\n4. 对 $p(q(x))$，将 $x$ 换为 $-x$ 后得到 $p(q(-x))=p(q(x))$，所以它关于 $x$ 为偶函数，不一定为奇函数。\n\n验证:\n- 取 $p(x)=x$ 和 $q(x)=x^2$，可验证其余结论并非必然成立。\n\n选项核对:\n- C：正确，$q(p(x))$ 是偶函数。\n- A：误认为奇函数与偶函数相加必为偶函数，但由 $p(-x)+q(-x)=-p(x)+q(x)$ 无法保证和具有偶对称或奇对称。\n- B：误认为乘积为偶函数，实际上 $p(-x)q(-x)=-p(x)q(x)$ 表明乘积为奇函数。\n- D：误判复合结果为奇函数，实际 $p(q(-x))=p(q(x))$ 表明它关于 $x$ 为偶函数。\n\n结论:\n因此答案为 C。",
+        "content.options.0.text": "\\(p(x)+q(x)\\) 是偶函数",
+        "content.options.1.text": "\\(p(x)q(x)\\) 是偶函数",
+        "content.options.2.text": "\\(q(p(x))\\) 是偶函数",
+        "content.options.3.text": "\\(p(q(x))\\) 是奇函数"
+      },
+      "en": {
+        "solution.examFocus": "Track signs under sums, products and compositions of odd and even functions.",
+        "solution.reviewGuidance": "Calculate $h(-x)$ directly for each composite function, applying parity from the inner to the outer function. Standard parity tests require a domain symmetric about zero. Here the even function q removes the negative sign produced by the odd inner function.",
+        "solution.commonErrorCauses.0": "Assuming an odd function plus an even function is even without comparing $h(-x)$ and $h(x)$.",
+        "solution.commonErrorCauses.1": "Calling the product even although its sign reverses when the input is negated.",
+        "solution.commonErrorCauses.2": "Using the oddness of $p$ to call $p(q(x))$ odd overlooks $q(-x)=q(x)$.",
+        "solution.correctSolution": "Given:\n- $p$ is an odd function, so $p(-x)=-p(x)$.\n- $q$ is an even function, so $q(-x)=q(x)$.\n\nSolution:\n1. For $p(x)+q(x)$, replacing $x$ by $-x$ gives $-p(x)+q(x)$, so the sum is not forced to be even.\n2. For $p(x)q(x)$, replacing $x$ by $-x$ gives $(-p(x))q(x)=-p(x)q(x)$, so the product is odd and need not be even.\n3. For $q(p(x))$, replacing $x$ by $-x$ gives $q(p(-x))=q(-p(x))=q(p(x))$, so it is even.\n   ※ An even function has the same value at opposite inputs; this identifies the correct option.\n4. For $p(q(x))$, replacing $x$ by $-x$ gives $p(q(-x))=p(q(x))$, so it is even in $x$, not necessarily odd.\n\nVerification:\n- Taking $p(x)=x$ and $q(x)=x^2$ shows the rejected claims are not forced.\n\nChecking the options:\n- C: correct — $q(p(x))$ is even.\n- A: selects option A, which assumes odd plus even is even, but $p(-x)+q(-x)=-p(x)+q(x)$ has neither required even symmetry nor required odd symmetry.\n- B: selects option B, which calls the product even, although $p(-x)q(-x)=-p(x)q(x)$ is odd.\n- D: selects option D, which assumes the odd outer function forces an odd composition, but $p(q(-x))=p(q(x))$ is even in $x$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P1-Q018",
+      "sourceHash": "a71ab8ce571e71202553264e5d8ed75c462acbd3ac9e3cdf9ed11f08920b067a",
+      "cn": {
+        "content.title": "设 \\(\\{u_n\\}\\) 为各项均非零的等比数列。下列哪个不等式对每个正整数 \\(k\\) 都成立？",
+        "content.blocks.0.text": "设 \\(\\{u_n\\}\\) 为各项均非零的等比数列。下列哪个不等式对每个正整数 \\(k\\) 都成立？",
+        "solution.correctSolution": "已知条件:\n- $(u_n)$ 为等比数列，各项均非零，因此公比满足 $r\\ne0$。\n- 不等式须对每个正整数下标成立，且不能假定公比为正。\n\n解题步骤:\n1. 对任意正整数间隔，有 $u_{k+m}=u_kr^m$，所以 $u_ku_{k+m}=u_k^2r^m$。\n2. 由于 $u_k^2>0$，间隔为偶数时，乘积对任意非零公比都为正；间隔为奇数时，乘积与公比同号。\n   ※ 题目未给出正公比；间隔的奇偶性决定公比的符号能否消去。\n3. A、B、D 的间隔分别为一、三、五；取 $r=-1$ 时，这些声称为正的乘积均为负。\n4. C 的间隔为四，乘积恒正。E 的间隔同样为四，却声称乘积为负，因此恒不成立。\n\n验证:\n- 对 C，$u_ku_{k+4}=u_k^2r^4>0$ 仅使用了题目给定的非零条件。\n\n选项核对:\n- A：不一定为正。公比为 $r=-1$ 时，$u_ku_{k+1}=u_k^2r<0$。\n- B：间隔也为奇数；$u_ku_{k+3}=u_k^2r^3<0$ 在 $r=-1$ 时成立。\n- C：正确，$u_ku_{k+4}=u_k^2r^4>0$，因为各项和公比均非零。\n- D：间隔为五，当 $r=-1$ 时为负，因此并非恒正。\n- E：错误，因为对任意非零公比，$u_{k+1}u_{k+5}=u_{k+1}^2r^4>0$。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Use index gaps and parity to determine the sign of products in a geometric sequence.",
+        "solution.reviewGuidance": "Write the product as a square times a power of $r$. The ratio is non-zero but need not be positive, so an even gap gives a positive product, while an odd gap retains the sign of $r$. Check the stated inequality direction as well.",
+        "solution.commonErrorCauses.0": "Assuming the common ratio is positive although only non-zero terms are specified.",
+        "solution.commonErrorCauses.1": "Failing to express the product as a square times a power of the ratio to test parity.",
+        "solution.correctSolution": "Given:\n- $(u_n)$ is geometric, every term is non-zero, and its common ratio is therefore $r\\ne0$.\n- The inequality must hold for every positive integer k without assuming r is positive.\n\nSolution:\n1. For any positive gap m, $u_{k+m}=u_kr^m$, so $u_ku_{k+m}=u_k^2r^m$.\n2. Because $u_k^2>0$, an even m makes the product positive for every non-zero r, whereas an odd m inherits the sign of r.\n   ※ The ratio is not assumed positive; the parity of the gap determines whether its sign cancels.\n3. Options A, B and D use gaps 1, 3 and 5; taking $r=-1$ makes each claimed positive product negative.\n4. Option C has gap 4 and is always positive. Option E also has gap 4 but claims negativity, so it is always false.\n\nVerification:\n- For C, $u_ku_{k+4}=u_k^2r^4>0$ uses only the stated non-zero conditions.\n\nChecking the options:\n- A: need not be positive: with common ratio $r=-1$, $u_ku_{k+1}=u_k^2r<0$.\n- B: also has an odd gap; $u_ku_{k+3}=u_k^2r^3<0$ when $r=-1$.\n- C: is correct: $u_ku_{k+4}=u_k^2r^4>0$ because every term and r are non-zero.\n- D: has gap five and becomes negative when $r=-1$, so it is not always positive.\n- E: is false because $u_{k+1}u_{k+5}=u_{k+1}^2r^4>0$ for every non-zero r.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P1-Q019",
+      "sourceHash": "9806d985ed95306509751f7b2bf942861572b69075e295ac2e78f8d49bc12368",
+      "cn": {
+        "content.title": "可导的奇函数 \\(f\\) 满足 \\(f(3)=0\\)。当 \\(x>0\\) 时，设 \\(g(x)=f(x)/x\\)，其中 \\(g'(x)=-(x-1)^2(x+2)\\)。下列哪个选项给出了 \\(x\\) 的取值集合，使得 \\((x^2-1)f(x)>0\\)？",
+        "content.blocks.0.text": "可导的奇函数 \\(f\\) 满足 \\(f(3)=0\\)。当 \\(x>0\\) 时，设 \\(g(x)=f(x)/x\\)，其中 \\(g'(x)=-(x-1)^2(x+2)\\)。下列哪个选项给出了 \\(x\\) 的取值集合，使得 \\((x^2-1)f(x)>0\\)？",
+        "solution.correctSolution": "已知条件:\n- $f$ 为可导奇函数，且 $f(3)=0$。\n- 当 $x>0$ 时，$g(x)=f(x)/x$，$g'(x)=-(x-1)^2(x+2)$。\n- 求实数 $x$ 的取值集合，使得 $(x^2-1)f(x)>0$。\n- 命名区间 $I,J,K,L,M,N$ 在 $-3,-1,0,1,3$ 处分割实数轴。\n\n解题步骤:\n1. 当 $x>0$ 时，$(x-1)^2\\ge0$ 且 $x+2>0$，所以 $g'(x)=-(x-1)^2(x+2)\\le0$；仅在 $x=1$ 处取等号，其他地方 $g'(x)<0$。\n2. 在任意正半轴子区间内，除了孤立点 $x=1$ 以外，导数均为负，不存在导数恒为零的区间。因此 $g$ 在 $(0,\\infty)$ 上严格递减。\n   ※ $g'\\le0$ 描述 $g$ 的变化方向，并不表示 $g\\le0$；$g$ 的正负须结合 $g(3)=0$。\n3. 由 $g(3)=f(3)/3=0$ 及 $g$ 的严格递减性，$g(x)>g(3)=0$ 在 $0<x<3$ 时成立，而 $g(x)<g(3)=0$ 在 $x>3$ 时成立。\n4. 将定义整理为 $f(x)=xg(x)$，适用于 $x>0$。由于 $x$ 为正，$f$ 与 $g$ 同号：$f(x)>0$ 在 $(0,3)$ 上成立，$f(x)<0$ 在 $(3,\\infty)$ 上成立。\n5. 奇性给出 $f(-x)=-f(x)$。反射正半轴区间并改变符号，得 $f(x)>0$ 在 $(-\\infty,-3)$ 上成立，$f(x)<0$ 在 $(-3,0)$ 上成立。\n   ※ 奇函数反射同时反转横坐标与函数值符号，不能照搬偶函数的反射规则。\n6. 另有 $x^2-1=(x-1)(x+1)$：当 $x<-1$ 或 $x>1$ 时为正；$-1<x<1$ 时为负；$x=\\pm1$ 时为零。\n7. 在 $I,J,K,L,M,N$ 上，$f$ 的符号依次为 $+,-,-,+,+,-$，而 $x^2-1$ 的符号为 $+,+,-,-,+,+$。逐列相乘，乘积符号为 $+,-,+,-,+,-$。\n   ※ 保留两条独立符号行后再相乘；中心区间的 $x^2-1<0$ 会反转函数符号。\n8. 因此 $(x^2-1)f(x)>0$ 恰在 $x\\in I\\cup K\\cup M$ 上成立，对应选项 A。\n\n验证:\n- 孤立的等式 $g'(1)=0$ 不产生常值区间；两侧均有 $g'(x)<0$，严格递减的结论仍成立。\n- 将已知值代入辅助定义，得 $g(3)=f(3)/3=0$，用于判断符号的零点有效。\n- 六个区间覆盖所有非边界实数；在 $-3,-1,0,1,3$ 处至少一个因子为零，因此均不满足严格不等式。\n- 只有 A 恰好包含乘积为正的三个区间 $I$、$K$ 和 $M$。\n\n选项核对:\n- A：正确，解集为 $I\\cup K\\cup M=(-\\infty,-3)\\cup(-1,0)\\cup(1,3)$。\n- B：将递减函数 $g$ 在零点两侧的大小关系写反，误判为 $g<0$ 在 $3$ 左侧成立、$g>0$ 在 $3$ 右侧成立，误得 $J\\cup L\\cup N$。\n- C：按偶函数反射保留正半轴的符号，漏掉 $f(-x)=-f(x)$ 中的负号，误得 $J\\cup M$。\n- D：直接采用 $f$ 为正的区间，忽略 $x^2-1<0$ 在 $(-1,1)$ 内会反转符号，误留 $L$ 而漏掉 $K$，得到 $I\\cup L\\cup M$。\n\n结论:\n因此答案为 A。",
+        "content.blocks.1.text": "设 \\(I=(-\\infty,-3)\\)、\\(J=(-3,-1)\\)、\\(K=(-1,0)\\)、\\(L=(0,1)\\)、\\(M=(1,3)\\) 和 \\(N=(3,\\infty)\\)。"
+      },
+      "en": {
+        "solution.examFocus": "Use the auxiliary derivative to establish monotonicity, transfer signs via $f=xg$, reflect signs using oddness, and multiply by the quadratic factor interval by interval.",
+        "solution.reviewGuidance": "Keep three levels distinct: $g'$ determines how $g$ changes, the known zero determines the signs of $g$ and $f$, and $x^2-1$ supplies an independent sign. Build a table in the order derivative, function, odd reflection, second factor, product. An isolated zero of the derivative does not make the function constant on an interval. A strict inequality excludes all boundary points where $f$ or $x^2-1$ is zero.",
+        "solution.commonErrorCauses.0": "Reversing the ordering around the zero of a decreasing $g$ gives, for $0<x<3$, $g<0$ and, for $x>3$, $g>0$, leading incorrectly to $J\\cup L\\cup N$.",
+        "solution.commonErrorCauses.1": "Reflecting signs unchanged from the positive to the negative half-axis omits the sign reversal in $f(-x)=-f(x)$ and gives $J\\cup M$.",
+        "solution.commonErrorCauses.2": "Taking the intervals where $f>0$ directly as the answer ignores the negative factor $x^2-1$ on $(-1,1)$, wrongly retaining $L$ and omitting $K$.",
+        "solution.correctSolution": "Given:\n- The function $f$ is odd and differentiable, and $f(3)=0$.\n- For $x>0$, $g(x)=f(x)/x$ and $g'(x)=-(x-1)^2(x+2)$.\n- The target is the set of real $x$ for which $(x^2-1)f(x)>0$.\n- The real line is partitioned into the named intervals $I,J,K,L,M,N$ at $-3,-1,0,1,3$.\n\nSolution:\n1. For $x>0$, the factors satisfy $(x-1)^2\\ge0$ and $x+2>0$. Hence $g'(x)=-(x-1)^2(x+2)\\le0$, with equality only at $x=1$ and $g'(x)<0$ elsewhere.\n2. The derivative is negative throughout every positive subinterval except possibly at the isolated point $x=1$; it is not zero on any interval. Therefore $g$ is strictly decreasing on $(0,\\infty)$.\n   ※ The condition $g'\\le0$ describes how $g$ changes; it does not imply $g\\le0$. The sign of $g$ must be established using $g(3)=0$.\n3. Since $g(3)=f(3)/3=0$ and $g$ is strictly decreasing, $g(x)>g(3)=0$ for $0<x<3$, while $g(x)<g(3)=0$ for $x>3$.\n4. Rearrange the definition to $f(x)=xg(x)$ for $x>0$. Because $x$ is positive there, $f$ has the same sign as $g$: $f(x)>0$ on $(0,3)$ and $f(x)<0$ on $(3,\\infty)$.\n5. Oddness gives $f(-x)=-f(x)$. Reflecting the positive-domain intervals with this sign reversal yields $f(x)>0$ on $(-\\infty,-3)$ and $f(x)<0$ on $(-3,0)$.\n   ※ Odd reflection reverses both the input direction and the function's sign; do not copy signs as for an even function.\n6. Independently, $x^2-1=(x-1)(x+1)$ is positive for $x<-1$ or $x>1$, negative for $-1<x<1$, and zero at $x=\\pm1$.\n7. Across $I,J,K,L,M,N$, the signs of $f$ are respectively $+,-,-,+,+,-$, while the signs of $x^2-1$ are $+,+,-,-,+,+$. Multiplying the two rows gives product signs $+,-,+,-,+,-$.\n   ※ Keep the two sign rows separate before multiplying column by column; $x^2-1<0$ reverses the signs in the middle intervals.\n8. Thus $(x^2-1)f(x)>0$ exactly for $x\\in I\\cup K\\cup M$, which is option A.\n\nVerification:\n- The isolated equality $g'(1)=0$ does not create a constant interval; $g'(x)<0$ on both sides, so the strictly decreasing conclusion is preserved.\n- Substitution into the auxiliary definition gives $g(3)=f(3)/3=0$, so the reference zero used in the sign ordering is valid.\n- The six named intervals exhaust all non-boundary real values; at $-3,-1,0,1,3$ at least one factor is zero, so none of those endpoints satisfies the strict inequality.\n- Only option A lists all and only the three positive-product intervals $I$, $K$ and $M$.\n\nChecking the options:\n- A: correct — The solution set is $I\\cup K\\cup M=(-\\infty,-3)\\cup(-1,0)\\cup(1,3)$.\n- B: results from reversing the side-of-zero ordering for a decreasing $g$: it assigns $g<0$ before $3$ and $g>0$ after $3$, which propagates to $J\\cup L\\cup N$.\n- C: treats the reflection as even and keeps the positive-side signs on the negative side; omitting the minus sign in $f(-x)=-f(x)$ produces $J\\cup M$.\n- D: copies the positive intervals of $f$ directly into the answer and ignores that $x^2-1<0$ on $(-1,1)$; this keeps $L$ instead of $K$ and gives $I\\cup L\\cup M$.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P1-Q020",
+      "sourceHash": "c80362a33809b4e7279f332abcfb749041564332a773d3446a70f6c0b38de7ba",
+      "cn": {
+        "content.title": "曲线 \\(C\\) 的方程为 \\(x^2+y^2=4+|x|y\\)。以下是关于 \\(C\\) 的三个陈述。",
+        "content.blocks.0.text": "曲线 \\(C\\) 的方程为 \\(x^2+y^2=4+|x|y\\)。以下是关于 \\(C\\) 的三个陈述。",
+        "solution.correctSolution": "已知条件:\n- 曲线由 $x^2+y^2=4+|x|y$ 定义。\n- 陈述 I 声称曲线恰好经过六个整点。\n- 陈述 II 声称曲线上各点到原点的距离均不超过 $2\\sqrt{2}$。\n- 陈述 III 声称围成的面积小于 $12$。\n\n解题步骤:\n1. 令 $u=|x|$，方程变为 $u^2+y^2-uy=4$。由下文的半径界，整点只需考虑 $u\\in\\{0,1,2\\}$。当 $u=0$ 时，$y=\\pm2$；当 $u=1$ 时，$y^2-y-3=0$ 无整数根；当 $u=2$ 时，$y=0$ 或 $y=2$。将横坐标还原为 $x=\\pm2$（对应 $u=2$），得到 $(0,2)$、$(0,-2)$、$(2,0)$、$(-2,0)$、$(2,2)$ 和 $(-2,2)$。因此陈述 I 为真。\n   ※ $u=|x|$ 隐去了符号；$u>0$ 时必须还原两个 $x$ 值。\n2. 写成 $x=r\\cos\\theta$、$y=r\\sin\\theta$，曲线方程为 $r^2(1-|\\cos\\theta|\\sin\\theta)=4$，所以 $r^2=4/(1-|\\cos\\theta|\\sin\\theta)$。\n3. 由于 $|\\cos\\theta|\\sin\\theta\\leq |\\cos\\theta||\\sin\\theta|\\leq 1/2$，分母至少为 $1/2$。所以 $r^2\\leq8$；由 $r\\geq0$，得 $r\\leq2\\sqrt{2}$。因此陈述 II 为真。\n   ※ 所比较的是距离 $r$，不能直接使用平方距离 $r^2$。\n4. 当 $x\\geq0$ 时，边界为 $x^2-xy+y^2=4$；当 $x\\leq0$ 时，另一半为其关于 $y$ 轴的反射。完整椭圆 $x^2-xy+y^2\\leq4$ 的二次型行列式为 $3/4$，面积为 $4\\pi/\\sqrt{3/4}=8\\pi/\\sqrt{3}$。取其右半，再补上反射的左半，得到总面积 $8\\pi/\\sqrt{3}>12$。因此陈述 III 为假。\n   ※ 二次型先给出完整椭圆；原曲线取其右半，并关于 $y$ 轴反射以补全区域。\n5. I 真、II 真、III 假，恰好只有 I 和 II 成立，对应选项 E。\n\n验证:\n- 代入验证上述六个点，穷举 $u=0,1,2$ 后无其他整点。\n- 当 $|\\cos\\theta|=|\\sin\\theta|=1/\\sqrt{2}$ 且 $\\sin\\theta>0$ 时可取等号，因此 $r^2\\leq8$ 是精确上界。\n- 八种陈述组合中，只有 E 对应 $(\\mathrm{true},\\mathrm{true},\\mathrm{false})$。\n\n选项核对:\n- E：正确，I、II 为真而 III 为假，恰好只有 I 和 II 成立。\n- A：漏掉反射的 $x$ 值，即在使用 $u=|x|$ 后未还原符号，又将平方距离上界 $8$ 与距离 $2\\sqrt{2}$ 直接比较，误将 I、II 判假，而正确地将 III 判假。\n- B：得到 $r^2\\leq8$ 后将 $8$ 当作距离，误将 II 判假；正确推论应为 $r\\leq2\\sqrt{2}$。\n- C：将 $u=|x|$ 的每个非零解只数一次，漏掉横坐标符号相反的反射点，误将 I 判假。\n- D：同时漏掉 $x$ 符号相反的反射整点、将 $r^2$ 与距离混淆，并将 $x\\geq0$ 的半区域当作总面积，使三个真假值全部颠倒。\n- F：整点计数正确，但将 $r^2\\leq8$ 用作距离比较，且面积未乘对称倍数，误将 II 判假、III 判真。\n- G：整点计数漏掉 $x$ 的另一符号，且只使用 $x\\geq0$ 的半区域面积；虽然半径界正确，仍误将 I 判假、III 判真。\n- H：整点与半径判断正确，但只报告 $x\\geq0$ 的半区域面积，误将 III 判真。\n\n结论:\n因此答案为 E。",
+        "content.blocks.1.text": "I. \\(C\\) 恰好经过六个横、纵坐标均为整数的点。",
+        "content.blocks.2.text": "II. \\(C\\) 上每个点到原点的距离均不超过 \\(2\\sqrt2\\)。",
+        "content.blocks.3.text": "III. 曲线围成的面积小于 \\(12\\)。",
+        "content.blocks.4.text": "哪些陈述为真？",
+        "content.options.0.text": "都不成立",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III 均成立",
+        "solution.examFocus": "含绝对值隐式曲线的整点穷举、极坐标半径界与对称椭圆面积",
+        "solution.reviewGuidance": "三条陈述要独立闭合：整点分支恢复 $|x|$ 隐去的符号，距离分支从 $r^2$ 回到 $r$，面积分支把两个对称半区域拼成完整区域。遇到“含绝对值的曲线 + 多条陈述”时，先按绝对值分段，再分别检查离散解、径向边界和全域面积，最后才组合真值。最大半径只能判断距离界，不能代替面积计算；半平面内的二次曲线面积也不能直接当作原曲线的总面积。",
+        "solution.commonErrorCauses.0": "在 $u=|x|$ 后没有把 $u=2$ 还原为 $x=\\pm2$，\n同时把 $r^2\\leq8$ 中的 $8$ 直接与距离 $2\\sqrt{2}$ 比较，因而把 I、II 都误判为假。",
+        "solution.commonErrorCauses.1": "已经得到 $r^2\\leq8$，\n却把平方距离 $8$ 当成距离与 $2\\sqrt{2}$ 比较，于是只把 II 误判为假。",
+        "solution.commonErrorCauses.2": "令 $u=|x|$ 后只把每个非零 $u$ 计作一个 $x$ 值，\n漏掉反射点，因而没有数出六个整点。",
+        "solution.commonErrorCauses.3": "整点分支漏还原 $x$ 的正负号，半径分支混淆 $r^2$ 与 $r$，面积分支又把 $x\\geq0$ 的半区域当成总区域，\n导致三条陈述全部反判。",
+        "solution.commonErrorCauses.4": "整点计数正确，\n但把 $r^2\\leq8$ 当作距离结论，并且漏掉面积的对称倍数，所以把 II 判假、III 判真。",
+        "solution.commonErrorCauses.5": "整点计数漏掉 $x$ 的反射点，\n同时面积计算只保留 $x\\geq0$ 的一半；虽然半径判断正确，却把 I 判假、III 判真。",
+        "solution.commonErrorCauses.6": "只计算 $x\\geq0$ 的半椭圆面积就当作曲线的总封闭面积，\n因此得到小于 $12$ 的结果并误判 III 为真。"
+      },
+      "en": {
+        "solution.examFocus": "Enumerate integer-coordinate points of an implicit curve with an absolute value, bound its polar radius, and calculate its area using reflected half-ellipses.",
+        "solution.reviewGuidance": "Complete three independent arguments: restore the signs hidden by $|x|$ for lattice points, convert $r^2$ to $r$ for distance, and assemble the whole region from two half-regions for area. For an absolute-value curve with several statements, split by sign and check discrete solutions, radial bounds and total area before combining truth values. A radius bound cannot replace an area calculation, and a half-plane area is not the total enclosed area.",
+        "solution.commonErrorCauses.0": "After $u=|x|$, failing to restore $u=2$ to $x=\\pm2$, and treating $r^2\\leq8$ as a distance bound by comparing $8$ directly with $2\\sqrt{2}$, wrongly rejects both I and II.",
+        "solution.commonErrorCauses.1": "After obtaining $r^2\\leq8$, treating the squared distance $8$ as a distance and comparing it with $2\\sqrt{2}$ wrongly rejects II.",
+        "solution.commonErrorCauses.2": "After $u=|x|$, counting each non-zero $u$ as only one $x$ omits reflected points and misses the six-point count.",
+        "solution.commonErrorCauses.3": "Omitting the signs of $x$, confusing $r^2$ with $r$, and using the $x\\geq0$ half-region as the whole region reverses all three truth values.",
+        "solution.commonErrorCauses.4": "Counting lattice points correctly but treating $r^2\\leq8$ as a distance result and failing to double the area rejects II and accepts III.",
+        "solution.commonErrorCauses.5": "Omitting reflected $x$ values and using only the $x\\geq0$ half-area, despite a correct radial bound, rejects I and accepts III.",
+        "solution.commonErrorCauses.6": "Treating the $x\\geq0$ half-ellipse as the whole enclosed area gives a value below $12$ and wrongly accepts III.",
+        "solution.correctSolution": "Given:\n- The curve is defined by $x^2+y^2=4+|x|y$.\n- Statement I claims that the curve contains exactly six integer-coordinate points.\n- Statement II claims that every point of the curve is at distance at most $2\\sqrt{2}$ from the origin.\n- Statement III claims that the enclosed area is less than $12$.\n\nSolution:\n1. Put $u=|x|$. The equation becomes $u^2+y^2-uy=4$. The radial bound established below gives $u\\in\\{0,1,2\\}$. For $u=0$, $y=\\pm2$; for $u=1$, $y^2-y-3=0$ has no integer root; for $u=2$, $y=0$ or $y=2$. Restoring $x=\\pm2$ when $u=2$ gives $(0,2)$, $(0,-2)$, $(2,0)$, $(-2,0)$, $(2,2)$ and $(-2,2)$. Therefore statement I is true.\n   ※ The substitution $u=|x|$ hides the sign; for $u>0$, restore both values of $x$.\n2. Write $x=r\\cos\\theta$ and $y=r\\sin\\theta$. Then the curve equation is $r^2(1-|\\cos\\theta|\\sin\\theta)=4$, so $r^2=4/(1-|\\cos\\theta|\\sin\\theta)$.\n3. Since $|\\cos\\theta|\\sin\\theta\\leq |\\cos\\theta||\\sin\\theta|\\leq 1/2$, the denominator is at least $1/2$. Hence $r^2\\leq8$ and, because $r\\geq0$, $r\\leq2\\sqrt{2}$. Therefore statement II is true.\n   ※ The statement concerns the distance $r$, not the squared distance $r^2$.\n4. For $x\\geq0$, the boundary is $x^2-xy+y^2=4$; for $x\\leq0$, the other half is its reflection in the $y$-axis. The full ellipse $x^2-xy+y^2\\leq4$ has quadratic-form determinant $3/4$, so its area is $4\\pi/\\sqrt{3/4}=8\\pi/\\sqrt{3}$. The right half of this ellipse and its reflected left half therefore enclose total area $8\\pi/\\sqrt{3}>12$. Thus statement III is false.\n   ※ The quadratic form describes a full ellipse; use its right half and its reflection in the $y$-axis for the original region.\n5. The truth values are I true, II true and III false. The exact truth set is therefore I and II only, which is option E.\n\nVerification:\n- Substitution verifies all six listed points, and the exhaustive cases $u=0,1,2$ give no additional integer solutions.\n- Equality is attainable when $|\\cos\\theta|=|\\sin\\theta|=1/\\sqrt{2}$ with $\\sin\\theta>0$, so the bound $r^2\\leq8$ is sharp.\n- Among the eight subsets displayed, only option E represents the truth pattern $(\\mathrm{true},\\mathrm{true},\\mathrm{false})$.\n\nChecking the options:\n- E: correct — Statements I and II are true, while statement III is false; the exact truth set is I and II only.\n- A: omits the reflected $x$-values after using $u=|x|$ and compares the squared-distance bound $8$ directly with the distance $2\\sqrt{2}$, incorrectly rejecting both I and II while correctly rejecting III.\n- B: obtains $r^2\\leq8$ but treats $8$ as a distance, so it rejects statement II even though the correct implication is $r\\leq2\\sqrt{2}$.\n- C: counts each nonzero solution for $u=|x|$ only once, omitting the reflected points with the opposite sign of $x$ and therefore incorrectly rejecting statement I.\n- D: combines three separate breaks: it omits the reflected lattice points, compares $r^2$ with a distance, and reports the $x\\geq0$ half-area as the total, reversing all three statement values.\n- F: keeps the six-point count but treats $r^2\\leq8$ as a distance comparison and fails to double the half-region area, so it wrongly rejects II and accepts III.\n- G: omits the opposite signs of $x$ in the lattice count and also uses only the $x\\geq0$ half-area, while retaining the correct radial bound; the resulting truth set rejects I and accepts III.\n- H: counts the lattice points and bounds the radius correctly but reports only the $x\\geq0$ half-region as the enclosed area, making statement III appear true.\n\nConclusion:\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P2-Q002",
+      "sourceHash": "4ad9f4487b0093a2f90ae9ba26b4bcadd8e05e9a356c131cd54edae2f8e719b8",
+      "cn": {
+        "content.title": "计算 \\(\\sqrt{29+12\\sqrt5}-\\sqrt{9-4\\sqrt5}\\)。",
+        "content.blocks.0.text": "计算 \\(\\sqrt{29+12\\sqrt5}-\\sqrt{9-4\\sqrt5}\\)。",
+        "solution.correctSolution": "已知条件:\n- 表达式为 $\\sqrt{29+12\\sqrt5}-\\sqrt{9-4\\sqrt5}$。\n\n解题步骤:\n1. 由于 $(3+2\\sqrt5)^2=9+20+12\\sqrt5=29+12\\sqrt5$，得 $\\sqrt{29+12\\sqrt5}=3+2\\sqrt5$。\n2. 由于 $(\\sqrt5-2)^2=5+4-4\\sqrt5=9-4\\sqrt5$ 且 $\\sqrt5-2>0$，得 $\\sqrt{9-4\\sqrt5}=\\sqrt5-2$。\n   ※ 第二个根式为 $\\sqrt5-2$ 而非 $2-\\sqrt5$，因为算术平方根必须非负。\n3. 原式为 $(3+2\\sqrt5)-(\\sqrt5-2)=5+\\sqrt5$。\n\n验证:\n- 将化简后的两个根式分别平方，恰好恢复原来的被开方数。\n\n选项核对:\n- C：正确，两个根式为 $3+2\\sqrt5$ 和 $\\sqrt5-2$，差为 $5+\\sqrt5$。\n- A：有理部分为 $3$，而正确的有理部分为 $3-(-2)=5$。\n- B：剩余的 $\\sqrt5$ 项符号错误。\n- D：有理项和根式项的系数均与已验证的平方恒等式不符。\n- E：结果为负，但第一个根式大于第二个。\n- F：丢掉了非零的 $\\sqrt5$ 项。\n- G：丢掉有理部分 $5$，并将根式部分加倍。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Complete squares inside nested radicals and choose non-negative principal square roots.",
+        "solution.reviewGuidance": "Express each radicand as $(m+n\\sqrt5)^2$ and use the non-negativity of the principal square root to choose the sign. Then combine the rational and surd parts separately; in particular, $\\sqrt{9-4\\sqrt5}=\\sqrt5-2$, not $2-\\sqrt5$.",
+        "solution.commonErrorCauses.0": "Omitting the cross term when expanding $(a+b\\sqrt5)^2$.",
+        "solution.commonErrorCauses.1": "Failing to use the non-negative principal square root to establish $\\sqrt{9-4\\sqrt5}=\\sqrt5-2$.",
+        "solution.correctSolution": "Given:\n- The expression is $\\sqrt{29+12\\sqrt5}-\\sqrt{9-4\\sqrt5}$.\n\nSolution:\n1. $(3+2\\sqrt5)^2=9+20+12\\sqrt5=29+12\\sqrt5$, so $\\sqrt{29+12\\sqrt5}=3+2\\sqrt5$.\n2. $(\\sqrt5-2)^2=5+4-4\\sqrt5=9-4\\sqrt5$, and $\\sqrt5-2>0$, so $\\sqrt{9-4\\sqrt5}=\\sqrt5-2$.\n   ※ The second radical is $\\sqrt5-2$, not $2-\\sqrt5$, because a square root must be non-negative.\n3. The expression is $(3+2\\sqrt5)-(\\sqrt5-2)=5+\\sqrt5$.\n\nVerification:\n- Squaring the two simplified radicals recovers the two original radicands exactly.\n\nChecking the options:\n- C: is correct: the radicals are $3+2\\sqrt5$ and $\\sqrt5-2$, whose difference is $5+\\sqrt5$.\n- A: has rational part $3$ rather than the exact rational difference $3-(-2)=5$.\n- B: uses the wrong sign for the surviving $\\sqrt5$ term.\n- D: has both rational and surd coefficients inconsistent with the two verified square identities.\n- E: is negative, whereas the first radical is larger than the second.\n- F: drops the non-zero surviving term $\\sqrt5$.\n- G: drops the rational contribution $5$ and doubles the surd contribution.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P2-Q004",
+      "sourceHash": "67b32e0295336595da552389a6f85aa12ebc9059a264793420e70f1ae7b1095f",
+      "cn": {
+        "content.title": "在 \\(\\left(3x^4+x^{-2}\\right)^{10}\\) 的展开式中，哪个项的系数最大？",
+        "content.blocks.0.text": "在 \\(\\left(3x^4+x^{-2}\\right)^{10}\\) 的展开式中，哪个项的系数最大？",
+        "solution.correctSolution": "已知条件:\n- 展开式为 $(3x^4+x^{-2})^{10}$。\n\n解题步骤:\n1. 恰好选取 $x^{-2}$ 共 $k$ 次时，系数为 $\\binom{10}{k}3^{10-k}$，指数为 $4(10-k)-2k=40-6k$。\n   ※ $k$ 同时改变系数和 $x$ 的指数，必须使用同一下标配对。\n2. 从 $k$ 到 $k+1$ 的相邻系数比为 $(10-k)/(3(k+1))$；大于 $1$ 的情形为 $k=0,1$，小于 $1$ 从 $k=2$ 开始。\n3. 当 $k=2$ 时，系数为 $\\binom{10}{2}3^8=45\\times6561=295245$，指数为 $40-12=28$。\n\n验证:\n- 所得系数与指数恰好对应选项 B。\n\n选项核对:\n- B：正确。$r=2$ 时，系数为 $\\binom{10}{2}3^8=295245$，指数为 $40-6r=28$。\n- A：不是实际的 $r=1$ 项，实际项为 $196830x^{34}$。\n- C：是有效的 $r=3$ 项，但系数 $262440$ 小于 $295245$。\n- D：不是实际的 $r=4$ 项，实际项为 $153090x^{16}$。\n- E：将 $r=4$ 对应的系数 $153090$ 与 $r=2$ 对应的指数 $28$ 拼接，不属于展开式中的任何一项。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Locate the greatest coefficient in a binomial expansion and match it to the correct power.",
+        "solution.reviewGuidance": "Write the general term in $k$, then compare adjacent coefficients. For a greatest-coefficient question, compare the full coefficients rather than the binomial coefficients alone. The ratio $(10-k)/(3(k+1))$ changes from above $1$ to below $1$ at the maximum, giving $k=2$. For a highest-degree or specified-power question, use exponent matching instead.",
+        "solution.commonErrorCauses.0": "Omitting the factor $3^{10-r}$ when comparing coefficients.",
+        "solution.commonErrorCauses.1": "Combining the coefficient from one index with the exponent from another.",
+        "solution.correctSolution": "Given:\n- The expansion is $(3x^4+x^{-2})^{10}$.\n\nSolution:\n1. Choosing $x^{-2}$ exactly $k$ times gives coefficient $\\binom{10}{k}3^{10-k}$ and exponent $4(10-k)-2k=40-6k$.\n   ※ The index $k$ changes both the coefficient and the exponent of $x$, so these must be matched using the same index.\n2. The coefficient ratio from $k$ to $k+1$ is $(10-k)/(3(k+1))$; it is greater than $1$ for $k=0,1$ and less than $1$ at $k=2$.\n3. At $k=2$, the coefficient is $\\binom{10}{2}3^8=45\\times6561=295245$ and the exponent is $40-12=28$.\n\nVerification:\n- The computed coefficient and exponent exactly match option B.\n\nChecking the options:\n- B: is correct: for $r=2$ the coefficient is $\\binom{10}{2}3^8=295245$ and the exponent is $40-6r=28$.\n- A: does not equal the actual $r=1$ term, which is $196830x^{34}$.\n- C: is the valid $r=3$ term but its coefficient $262440$ is smaller than $295245$.\n- D: does not equal the actual $r=4$ term, which is $153090x^{16}$.\n- E: pairs the $r=4$ coefficient $153090$ with the $r=2$ exponent $28$, so it is not any term in the expansion.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P2-Q006",
+      "sourceHash": "46f8b382b71af1c3b067d627600dacba52716ad1e29df0e3840c3d6c06a2c232",
+      "cn": {
+        "content.title": "设 \\(f(1)=4\\)。对每个正整数 \\(n\\)，定义",
+        "content.blocks.0.text": "设 \\(f(1)=4\\)。对每个正整数 \\(n\\)，定义",
+        "solution.correctSolution": "已知条件:\n- $f(1)=4$；递推式为 $f(n+1)=3f(n)+1$（当 $f(n)$ 为奇数），或 $f(n+1)=f(n)/2$（当 $f(n)$ 为偶数）。\n- 所求和为 $\\sum_{r=1}^{100}r f(r)$。\n\n解题步骤:\n1. 数值依次为 $4,2,1,4$，所以 $f(r)$ 以 $3$ 为周期重复 $4,2,1$。\n2. 对 $r\\equiv1\\pmod3$，下标为 $1,4,\\ldots,100$，和为 $1717$，贡献为 $4(1717)=6868$。\n   ※ 带权和不能只乘周期和，各余数类的下标和不同。\n3. 对 $r\\equiv2\\pmod3$，下标为 $2,5,\\ldots,98$，和为 $1650$，贡献为 $2(1650)=3300$。\n4. 对 $r\\equiv0\\pmod3$，下标为 $3,6,\\ldots,99$，和为 $1683$，贡献为 $1683$。总和为 $11851$。\n\n验证:\n- 三项贡献相加为 $6868+3300+1683=11851$。\n\n选项核对:\n- D：正确，为 $11851$。\n- A：不等于所求带权和。只累加至 $r=99$ 会漏掉 $100f(100)=400$，但也不会得到该选项值。\n- B：不等于正确总和。末项贡献不能只取 $100$，否则相当于误用 $f(100)=1$ 而非 $4$；该算法也不能得到此选项值。\n- C：不等于正确总和；将末项取为 $300$ 相当于误用 $f(100)=3$，该算法也不能得到此选项值。\n- E：不等于正确总和；将末项取为 $600$ 相当于误用 $f(100)=6$，该算法也不能得到此选项值。\n- F：不等于所求总和。无权和 $\\sum_{r=1}^{100}f(r)$ 回答的是不同问题，不能用于支持该选项，权重 $r$ 不可省略。\n- G：不等于三个已验证余数类贡献的总和。\n- H：不等于正确总和；将末项取为 $800$ 相当于误用 $f(100)=8$，该算法也不能得到此选项值。\n\n结论:\n因此答案为 D。",
+        "content.blocks.2.text": "求 \\(\\sum_{r=1}^{100}r f(r)\\)。"
+      },
+      "en": {
+        "solution.examFocus": "Identify a periodic recurrence and calculate a weighted sum by residue classes.",
+        "solution.reviewGuidance": "First establish the three-term cycle $4,2,1$, then group the weighted terms by index modulo three. The weights do not repeat, so multiplying a cycle sum by the number of cycles is insufficient; calculate the index sum of each residue class separately.",
+        "solution.commonErrorCauses.0": "After finding the $4,2,1$ cycle, using an ordinary periodic sum and omitting the weight $r$.",
+        "solution.commonErrorCauses.1": "There are 34 indices congruent to one and 33 in each other residue class; do not use the same count for all three.",
+        "solution.correctSolution": "Given:\n- $f(1)=4$ and $f(n+1)=3f(n)+1$ for odd $f(n)$, while $f(n+1)=f(n)/2$ for even $f(n)$.\n- The required sum is $\\sum_{r=1}^{100}r f(r)$.\n\nSolution:\n1. The values begin $4,2,1,4$, so $f(r)$ repeats with period $3$ as $4,2,1$.\n2. For $r\\equiv1\\pmod3$, the indices are $1,4,\\ldots,100$ and sum to $1717$, contributing $4(1717)=6868$.\n   ※ A weighted sum cannot be found by multiplying the cycle sum alone; the index sums differ between residue classes.\n3. For $r\\equiv2\\pmod3$, the indices are $2,5,\\ldots,98$ and sum to $1650$, contributing $2(1650)=3300$.\n4. For $r\\equiv0\\pmod3$, the indices are $3,6,\\ldots,99$ and sum to $1683$, contributing $1683$. Hence the total is $11851$.\n\nVerification:\n- The three contributions give $6868+3300+1683=11851$.\n\nChecking the options:\n- D: correct — $11851$.\n- A: does not match the required weighted sum. Stopping at $r=99$ would omit $100f(100)=400$, but would not produce this candidate either.\n- B: is not the exact sum. The final contribution cannot be just $100$, since that would assume $f(100)=1$ instead of $4$; this mistake also does not yield the displayed candidate.\n- C: differs from the exact sum; adding $300$ at the final index would assume $f(100)=3$ and does not yield this candidate.\n- E: differs from the exact sum; adding $600$ at the final index would assume $f(100)=6$ and does not yield this candidate.\n- F: does not equal the required sum. The unweighted sum $\\sum_{r=1}^{100}f(r)$ answers a different question and cannot justify this candidate; the factor $r$ is essential.\n- G: does not equal the sum of the three verified residue-class contributions.\n- H: differs from the exact sum; adding $800$ at the final index would assume $f(100)=8$ and does not yield this candidate.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P2-Q007",
+      "sourceHash": "dcc04ac16f7c0f2eef82d5f2d93837a73dd676dcf764d0d5a4cd94ef8a8b46e2",
+      "cn": {
+        "content.title": "联立方程 \\(3^{2x}-9\\cdot3^{2y}+7=0\\) 和 \\(3^x+3\\cdot3^y=7\\) 的解为 \\((x,y)=(a,b)\\)。求 \\(a+b\\)。",
+        "content.blocks.0.text": "联立方程 \\(3^{2x}-9\\cdot3^{2y}+7=0\\) 和 \\(3^x+3\\cdot3^y=7\\) 的解为 \\((x,y)=(a,b)\\)。求 \\(a+b\\)。",
+        "solution.correctSolution": "已知条件:\n- 方程为 $3^{2x}-9\\cdot3^{2y}+7=0$ 和 $3^x+3\\cdot3^y=7$。\n- 解为 $(x,y)=(a,b)$，目标为 $a+b$。\n\n解题步骤:\n1. 令 $u=3^x>0$ 和 $v=3^y>0$，则 $u+3v=7$。\n2. 第一式变为 $(u-3v)(u+3v)+7=0$；代入 $u+3v=7$，得 $u-3v=-1$。\n3. 联立 $u+3v=7$ 与 $u-3v=-1$，得 $u=3$、$v=4/3$。\n4. 因此 $a+b=\\log_3u+\\log_3v=\\log_3(uv)=\\log_3 4$。\n5. $\\log_3 4$ 对应选项 C。\n\n选项核对:\n- C：正确，为 $\\log_3 4$。\n- A：只使用 $u=3$ 得到 $a=1$，遗漏因子 $v=4/3$。\n- B：只使用 $v=4/3$，返回 $\\log_3(4/3)$ 而非所求和。\n- D：将两个换元变量都当作指数为一，报告 $1+1=2$，未正确使用 $v=4/3$。\n- E：把和式右侧的七误当作 $uv$，得到 $\\log_3 7$。\n- F：计算了差 $a-b=\\log_3(u/v)=\\log_3(9/4)$，而非所求和 $a+b$。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Solve simultaneous exponential equations by substitution and combine logarithms.",
+        "solution.reviewGuidance": "Replace the exponential expressions with positive variables, solve the resulting system, and relate the required sum to their product. For simultaneous exponentials with a common base, positive-variable substitution followed by the logarithm product rule is useful when the target is the sum of the original variables.",
+        "solution.commonErrorCauses.0": "Using only $u=3$ to get $a=1$ and failing to include $v=4/3$ in $uv$.",
+        "solution.commonErrorCauses.1": "Using only $v=4/3$ to get $\\log_3(4/3)$ and omitting $u=3$.",
+        "solution.commonErrorCauses.2": "Treating both transformed variables as $3^1$ and reporting $1+1=2$.",
+        "solution.commonErrorCauses.3": "Treating the right-hand value seven as the product $uv$ gives $\\log_3 7$.",
+        "solution.commonErrorCauses.4": "Replacing the required sum by the difference $a-b=\\log_3(u/v)=\\log_3(9/4)$.",
+        "solution.correctSolution": "Given:\n- The equations are $3^{2x}-9\\cdot3^{2y}+7=0$ and $3^x+3\\cdot3^y=7$.\n- The solution is $(x,y)=(a,b)$ and the target is $a+b$.\n\nSolution:\n1. Let $u=3^x>0$ and $v=3^y>0$. Then $u+3v=7$.\n2. The first equation becomes $(u-3v)(u+3v)+7=0$, so using $u+3v=7$ gives $u-3v=-1$.\n3. Solving $u+3v=7$ and $u-3v=-1$ gives $u=3$ and $v=4/3$.\n4. Therefore $a+b=\\log_3u+\\log_3v=\\log_3(uv)=\\log_3 4$.\n5. The expression $\\log_3 4$ is option C.\n\nChecking the options:\n- C: correct — $\\log_3 4$.\n- A: uses only $u=3$, giving $a=1$, and omits the factor $v=4/3$.\n- B: uses only $v=4/3$, returning $\\log_3(4/3)$ rather than the sum.\n- D: treats both transformed variables as if they gave exponent 1, reporting $1+1=2$ instead of using $v=4/3$.\n- E: uses the sum-side value 7 as if it were $uv$, producing $\\log_3 7$.\n- F: computes the difference $a-b=\\log_3(u/v)=\\log_3(9/4)$ instead of the requested sum $a+b$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P2-Q008",
+      "sourceHash": "3c6b7de56565033b92492451859c5f7ce865647dc59402ab98508169250bcdcd",
+      "cn": {
+        "content.title": "\\(\\left(4\\sin^2x-3\\cos^2x-14\\sin x+13\\right)^2\\) 的最小值是多少？",
+        "content.blocks.0.text": "\\(\\left(4\\sin^2x-3\\cos^2x-14\\sin x+13\\right)^2\\) 的最小值是多少？",
+        "solution.correctSolution": "已知条件:\n- 表达式为 $(4\\sin^2x-3\\cos^2x-14\\sin x+13)^2$。\n\n解题步骤:\n1. 令 $s=\\sin x$，使用 $\\cos^2x=1-s^2$，内层表达式变为 $7s^2-14s+10$。\n2. 由于 $7s^2-14s+10=7(s-1)^2+3$，且 $-1\\le s\\le1$，内层最小值为三。\n3. 平方后的最小值为 $3^2=9$。\n4. 最小值九对应选项 C。\n\n选项核对:\n- C：正确。令 $s=\\sin x$，内层为 $7(s-1)^2+3\\ge3$，故最小平方值为 $9$。\n- A：要求内层为 $\\pm1$，但其下界为 $3$，不可能成立。\n- B：要求内层绝对值为 $2$，同样低于精确下界。\n- D：内层为 $7$ 时可以取得该平方值，但它并非最小值。\n- E：是最大值 $31^2$（在 $s=-1$ 时取得），并非最小值。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Reduce the trigonometric expression to a quadratic in one variable before minimizing its square.",
+        "solution.reviewGuidance": "Determine the range of the inner expression before handling the outer square. When $\\sin^2x$, $\\cos^2x$ and $\\sin x$ occur together, rewrite them as a quadratic in $\\sin x$. This applies to extrema problems reducible to one trigonometric variable by an identity.",
+        "solution.commonErrorCauses.0": "Ignoring $s\\in[-1,1]$ after completing the square, or not checking whether the vertex is attainable.",
+        "solution.commonErrorCauses.1": "Squaring the maximum inner value and reporting it as the minimum.",
+        "solution.correctSolution": "Given:\n- The expression is $(4\\sin^2x-3\\cos^2x-14\\sin x+13)^2$.\n\nSolution:\n1. Let $s=\\sin x$ and use $\\cos^2x=1-s^2$. The inner expression becomes $7s^2-14s+10$.\n2. Since $7s^2-14s+10=7(s-1)^2+3$ on $-1\\le s\\le1$, its least value is 3.\n3. The least possible square is $3^2=9$.\n4. The least value 9 is option C.\n\nChecking the options:\n- C: is correct: with $s=\\sin x$, the inner expression is $7(s-1)^2+3\\ge3$, so the least square is $9$.\n- A: would require the inner expression to be $\\pm1$, impossible under the lower bound $3$.\n- B: would require inner magnitude $2$, also below the exact lower bound.\n- D: is attained when the inner expression is $7$, but it is not the least attainable square.\n- E: is the maximum $31^2$ at $s=-1$, not the minimum.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P2-Q010",
+      "sourceHash": "3f8df6ac7a1082dc36a7f3359c3db4aff048a580189ab1076dc3f5dbff599c38",
+      "cn": {
+        "content.title": "设 \\(f(1)=1\\)、\\(f(2)=-1\\)、\\(f(3)=1\\)，且当 \\(n\\ge2\\) 时，\\(f(2n)=f(n)^{n+1}\\)，\\(f(2n+1)=f(n)^n\\)。",
+        "content.blocks.0.text": "设 \\(f(1)=1\\)、\\(f(2)=-1\\)、\\(f(3)=1\\)，且当 \\(n\\ge2\\) 时，\\(f(2n)=f(n)^{n+1}\\)，\\(f(2n+1)=f(n)^n\\)。",
+        "solution.correctSolution": "已知条件:\n- $f(1)=1,f(2)=-1,f(3)=1$，递推式将较早的函数值取 $n$ 次幂或 $n+1$ 次幂。\n- 目标为 $\\sum_{r=1}^{150}r f(r)$。\n\n解题步骤:\n1. 所有函数值均为 $\\pm1$。若偶数下标 $n$ 处为负，则 $f(2n)=-1$、$f(2n+1)=1$；若奇数下标处为负，则负号会传递至奇数子下标。\n2. 从唯一的负初值 $f(2)$ 出发，归纳可得一百五十以内的负值下标恰为 $2,4,8,16,32,64,128$。\n3. 若所有项均为正，带权和为 $1+2+\\cdots+150=11325$。\n4. 下标为某值的负项，将贡献由 $+r$ 改为 $-r$，减少 $2r$。负下标之和为 $254$，因此结果为 $11325-2(254)=10817$。\n   ※ 带权和中每个负号的影响取决于下标，不能只统计负项个数。\n\n验证:\n- $2+4+8+16+32+64+128=254$，且 $11325-508=10817$。\n\n选项核对:\n- C：正确，为 10817。\n- A：从全正和中减去 762，相当于错误地使用负下标加权总和 381。\n- B：比准确结果大二，与已核验的带权和不符。\n- D：只减去 252，未正确计入完整的倍增链。\n- E：将所有函数值当作正数，返回三角数 11325。\n\n结论:\n因此答案为 C。",
+        "content.blocks.1.text": "求 \\(\\sum_{r=1}^{150}r f(r)\\)。"
+      },
+      "en": {
+        "solution.examFocus": "Track signs through a recurrence, identify powers-of-two indices, and calculate a weighted sum.",
+        "solution.reviewGuidance": "Every value is plus or minus one, so identify the negative terms. When a recurrence takes powers of $\\pm1$, track the indices where the negative sign survives. This applies to sign-valued recurrences and finite sums.",
+        "solution.commonErrorCauses.0": "Using positive-term count minus negative-term count as for an unweighted sum, ignoring the weight $r$.",
+        "solution.commonErrorCauses.1": "After identifying powers-of-two negative indices, subtracting their index sum only once instead of accounting for the doubled change from positive to negative.",
+        "solution.correctSolution": "Given:\n- $f(1)=1,f(2)=-1,f(3)=1$, and the recurrence raises an earlier value to exponent $n$ or $n+1$.\n- The target is $\\sum_{r=1}^{150}r f(r)$.\n\nSolution:\n1. All values are $\\pm1$. A negative value at an even index $n$ makes $f(2n)=-1$ and $f(2n+1)=1$; a negative value at an odd index would instead propagate to the odd child.\n2. Starting from the sole negative base value $f(2)$, induction shows that the negative indices are exactly $2,4,8,16,32,64,128$ up to 150.\n3. If all terms were positive, the weighted sum would be $1+2+\\cdots+150=11325$.\n4. Each negative term at index r changes its contribution from $+r$ to $-r$, a reduction of $2r$. The negative indices sum to $254$, so the answer is $11325-2(254)=10817$.\n   ※ In a weighted sum, the effect of a negative sign depends on its index, so counting negative terms alone is insufficient.\n\nVerification:\n- $2+4+8+16+32+64+128=254$ and $11325-508=10817$.\n\nChecking the options:\n- C: correct — 10817.\n- A: subtracts 762 from the all-positive sum, equivalent to using an incorrect weighted negative-index total 381.\n- B: is two greater than the exact result and does not match the verified weighted sum.\n- D: subtracts only 252, omitting much of the doubling chain.\n- E: treats every f(r) as positive and returns the triangular number 11325.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P2-Q012",
+      "sourceHash": "3d0d621a0a7522276d67021e1fcbc3107c9bce0920f6f70afc41698727b088e3",
+      "cn": {
+        "content.title": "正实数 \\(x,y,z\\) 满足 \\(9\\log_zx=y\\)、\\(\\log_xz=y\\) 和 \\(x+\\log_yz=0\\)。共有多少组解？",
+        "content.blocks.0.text": "正实数 \\(x,y,z\\) 满足 \\(9\\log_zx=y\\)、\\(\\log_xz=y\\) 和 \\(x+\\log_yz=0\\)。共有多少组解？",
+        "solution.correctSolution": "已知条件:\n- 正实数 $x,y,z$ 满足 $9\\log_zx=y$、$\\log_xz=y$ 和 $x+\\log_yz=0$。\n\n解题步骤:\n1. 令 $A=\\log_zx$，则 $\\log_xz=1/A$。\n2. 前两式给出 $9A=1/A=y$。\n3. 由 $y>0$，取 $A=1/3$，所以 $y=3$、$z=x^3$。\n4. 代入最后一式，得 $x+3\\log_3x=0$，其中 $x>0$。\n5. 函数 $x+3\\log_3x$ 在 $x>0$ 上严格递增，趋于 $-\\infty$ 的极限发生在 $x\\to0^+$ 时，且在 $x=1$ 时为正。因此恰有一个根，唯一确定一组解。\n\n选项核对:\n- B：正确，恰有一组解。\n- A：化简后的连续函数变号且严格递增，因此不能判为无解。\n- C：严格递增的函数不能有两个零点。\n- D：不能用方程个数代替联立系统的解数。\n- E：只判断有限还不够，单调性给出恰有一组解。\n- F：$y=3$、$z=x^3$ 且最后的方程仅有一个根，没有仍可自由选择的变量。\n\n结论:\n因此答案为 B。",
+        "content.options.0.text": "无解",
+        "content.options.1.text": "恰有一组解",
+        "content.options.2.text": "恰有两组解",
+        "content.options.3.text": "恰有三组解",
+        "content.options.4.text": "解的组数有限，但多于三组",
+        "content.options.5.text": "无穷多组解"
+      },
+      "en": {
+        "solution.examFocus": "Reduce the system using reciprocal logarithms and prove that the solution triple is unique.",
+        "solution.reviewGuidance": "Use the first two logarithmic equations to fix the variable relations, leaving one monotonic equation. When $\\log_zx$ and $\\log_xz$ appear together, use their reciprocal relation first. This applies to existence and uniqueness for systems in positive real variables.",
+        "solution.commonErrorCauses.0": "Concluding there is no intersection after an incomplete sign check near an endpoint.",
+        "solution.commonErrorCauses.1": "Counting two algebraic rewritings as two roots instead of counting crossings of the same monotonic function.",
+        "solution.commonErrorCauses.2": "Counting three equations as three independently selectable solutions, overlooking that all constrain the same variables.",
+        "solution.commonErrorCauses.3": "Stopping at finiteness without completing the exact root count.",
+        "solution.commonErrorCauses.4": "Treating $y$ or $z$ as free after the first two equations have fixed their relation.",
+        "solution.correctSolution": "Given:\n- Positive real numbers $x,y,z$ satisfy $9\\log_zx=y$, $\\log_xz=y$, and $x+\\log_yz=0$.\n\nSolution:\n1. Let $A=\\log_zx$. Then $\\log_xz=1/A$.\n2. The first two equations give $9A=1/A=y$.\n3. Because $y>0$, take $A=1/3$; hence $y=3$ and $z=x^3$.\n4. Substitute into the last equation to obtain $x+3\\log_3x=0$ for $x>0$.\n5. The function $x+3\\log_3x$ is strictly increasing on $x>0$, tends to $-\\infty$ as $x\\to0^+$, and is positive at $x=1$. It therefore has exactly one root, which fixes one triple.\n\nChecking the options:\n- B: correct — Exactly one solution.\n- A: claims no solution even though the reduced continuous function changes sign and is strictly increasing.\n- C: claims two solutions without producing two crossings of the strictly increasing reduced function.\n- D: claims three solutions by counting equations rather than roots of the linked system.\n- E: stops at finiteness instead of using monotonicity to obtain the exact count of one.\n- F: leaves a dependent variable free although $y=3$, $z=x^3$, and the final equation has one root.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P2-Q013",
+      "sourceHash": "e6ad30407e575c4da719bd110d77184b4199aec8a2991a93210760c7fa396b5e",
+      "cn": {
+        "content.title": "对实数 \\(t\\)，记 \\(\\lfloor t\\rfloor\\) 为不大于 \\(t\\) 的最大整数。设 \\(f(x)=x+\\lfloor x/3\\rfloor\\)。求 \\(\\int_0^6 f(x)\\,dx\\)。",
+        "content.blocks.0.text": "对实数 \\(t\\)，记 \\(\\lfloor t\\rfloor\\) 为不大于 \\(t\\) 的最大整数。设 \\(f(x)=x+\\lfloor x/3\\rfloor\\)。求 \\(\\int_0^6 f(x)\\,dx\\)。",
+        "solution.correctSolution": "已知条件:\n- 函数为 $f(x)=x+\\lfloor x/3\\rfloor$，区间为 $0\\le x\\le6$。\n- $\\lfloor t\\rfloor$ 是不大于 $t$ 的最大整数。\n\n解题步骤:\n1. 连续部分贡献为 $\\int_0^6 x\\,dx=18$。\n2. 下取整项在 $[0,3)$ 上为零，在 $[3,6)$ 上为一，因此积分为三。\n3. 跳点没有宽度，不影响积分，总和为 $18+3=21$。\n4. 数值二十一对应选项 C。\n\n选项核对:\n- C：正确，为二十一。\n- A：忽略下取整项，只保留 $x$ 的积分。\n- B：只计入两个单位的阶梯面积，得到 $18+2=20$。\n- D：将下取整项的贡献误取为六，而非分段面积三。\n- E：将下取整项面积误取为九，相当于给跳点赋予了正宽度等错误处理。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Integrate a floor-function step term by splitting the interval at its jumps.",
+        "solution.reviewGuidance": "Separate the linear term from the step term, whose area is its value times interval length. When a floor function appears in an integral, list its constant value on each half-open interval before integrating.",
+        "solution.commonErrorCauses.0": "Ignoring the step term and calculating only $\\int_0^6x\\,dx=18$.",
+        "solution.commonErrorCauses.1": "Assigning only two units of area to the step term gives $18+2=20$.",
+        "solution.commonErrorCauses.2": "Taking the floor-term integral as six gives 24.",
+        "solution.commonErrorCauses.3": "Giving jump points positive width or shifting the step levels incorrectly yields nine units of floor-term area.",
+        "solution.correctSolution": "Given:\n- The function is $f(x)=x+\\lfloor x/3\\rfloor$ on $0\\le x\\le6$.\n- $\\lfloor t\\rfloor$ is the greatest integer less than or equal to $t$.\n\nSolution:\n1. The continuous part contributes $\\int_0^6 x\\,dx=18$.\n2. The floor term is 0 on $[0,3)$ and 1 on $[3,6)$, so its integral is 3.\n3. Jump-point values have zero width, so the total is $18+3=21$.\n4. The value 21 is option C.\n\nChecking the options:\n- C: correct — 21.\n- A: ignores the floor contribution and keeps only the integral of $x$.\n- B: counts only 2 units of floor-function area, producing $18+2=20$.\n- D: uses a floor contribution of 6 instead of the piecewise area 3.\n- E: assigns 9 units of area to the floor term, as if endpoint jumps had positive width.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P2-Q014",
+      "sourceHash": "1f8e8c9e8d4acdf1e6df808e5b705d2c2c3e94d60bcf160f86e08a133a256d25",
+      "cn": {
+        "content.title": "一条曲线为 \\(y=-x^2+2ax-a^2+2a+6\\)，另一条为 \\(y=-x^2+(6-4a)x-4a^2+11a-7\\)。当 \\(a\\) 为何值时，两曲线的最大值点相距最近？",
+        "content.blocks.0.text": "一条曲线为 \\(y=-x^2+2ax-a^2+2a+6\\)，另一条为 \\(y=-x^2+(6-4a)x-4a^2+11a-7\\)。当 \\(a\\) 为何值时，两曲线的最大值点相距最近？",
+        "solution.correctSolution": "已知条件:\n- 第一条曲线为 $y=-x^2+2ax-a^2+2a+6$。\n- 第二条曲线为 $y=-x^2+(6-4a)x-4a^2+11a-7$。\n- 求参数 $a$ 的值，使两条曲线的最大值点相距最近。\n\n解题步骤:\n1. 第一条曲线可写成 $y=-(x-a)^2+2a+6$，最大值点为 $(a,2a+6)$。\n2. 第二条曲线可写成 $y=-(x+2a-3)^2+2-a$，最大值点为 $(3-2a,2-a)$。\n3. 平方距离为 $(a-(3-2a))^2+((2a+6)-(2-a))^2=(3a-3)^2+(3a+4)^2$。\n4. 展开得 $18a^2+6a+25$，导数为 $36a+6$，所以唯一最小值在 $a=-1/6$ 时取得。\n5. $-1/6$ 对应选项 B。\n\n选项核对:\n- B：正确，$a=-1/6$。\n- A：只令两个最大高度相等，得到 $a=-4/3$，忽略水平距离。\n- C：取 $a=0$ 时，平方距离为二十五，并非最小值 $49/2$。\n- D：只令横坐标相等，得到 $a=1$，忽略纵向差。\n- E：导数符号错误，相当于误将驻点取为 $a=1/6$。\n- F：从纵向差中漏掉常数四，误得最小点 $a=1/2$。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Express the two vertices in terms of the parameter and minimize their squared distance.",
+        "solution.reviewGuidance": "The maximum points of downward-opening parabolas are their vertices. Find both coordinate differences before minimizing the squared distance; matching only one coordinate is insufficient. This applies to optimization combining quadratic vertices and geometric distance.",
+        "solution.commonErrorCauses.0": "Equating only the maximum heights solves $2a+6=2-a$ to get $a=-4/3$ but ignores horizontal distance.",
+        "solution.commonErrorCauses.1": "Stopping after testing $a=0$, where the squared distance is 25 rather than its minimum.",
+        "solution.commonErrorCauses.2": "Equating only the horizontal coordinates solves $a=3-2a$ to get $a=1$ but ignores vertical separation.",
+        "solution.commonErrorCauses.3": "Changing the sign in the derivative of $18a^2+6a+25$ leads to $a=1/6$.",
+        "solution.commonErrorCauses.4": "Omitting the constant four from $3a+4$ gives the incorrect stationary point $a=1/2$.",
+        "solution.correctSolution": "Given:\n- The first curve is $y=-x^2+2ax-a^2+2a+6$.\n- The second curve is $y=-x^2+(6-4a)x-4a^2+11a-7$.\n- The task asks for the value of $a$ for which their maximum points are closest.\n\nSolution:\n1. The first curve is $y=-(x-a)^2+2a+6$, so its maximum point is $(a,2a+6)$.\n2. The second curve is $y=-(x+2a-3)^2+2-a$, so its maximum point is $(3-2a,2-a)$.\n3. The squared distance is $(a-(3-2a))^2+((2a+6)-(2-a))^2=(3a-3)^2+(3a+4)^2$.\n4. Expanding gives $18a^2+6a+25$. Its derivative is $36a+6$, so the unique minimum occurs at $a=-1/6$.\n5. The value $-1/6$ is option B.\n\nChecking the options:\n- B: correct — $a=-1/6$.\n- A: equates only the two maximum heights, giving $a=-4/3$, and ignores horizontal separation.\n- C: tests $a=0$, but the squared distance is 25 rather than the minimum $49/2$.\n- D: equates only the x-coordinates, giving $a=1$, without including vertical separation.\n- E: changes the derivative sign and solves as if the stationary point were $a=1/6$.\n- F: drops the constant 4 from the vertical difference, leading to minimiser $a=1/2$.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P2-Q016",
+      "sourceHash": "dafd5c6c86835b64018f12124e8257f0ec9d34c66b1311b4bbdacac4c93a1ad1",
+      "cn": {
+        "content.title": "在区间 \\(0\\le\\theta\\le2\\pi\\) 中，使 \\((\\cos\\theta-\\sin\\theta)(\\tfrac12+\\cos(\\theta/2))(\\cos^2\\theta-1)\\le0\\) 成立的部分占整个区间的几分之几？",
+        "content.blocks.0.text": "在区间 \\(0\\le\\theta\\le2\\pi\\) 中，使 \\((\\cos\\theta-\\sin\\theta)(\\tfrac12+\\cos(\\theta/2))(\\cos^2\\theta-1)\\le0\\) 成立的部分占整个区间的几分之几？",
+        "solution.correctSolution": "已知条件:\n- 区间为 $0\\le\\theta\\le2\\pi$。\n- 不等式为 $(\\cos\\theta-\\sin\\theta)(1/2+\\cos(\\theta/2))(\\cos^2\\theta-1)\\le0$。\n\n解题步骤:\n1. 最后一个因子为 $\\cos^2\\theta-1=-\\sin^2\\theta\\le0$；除其零点外，前两个因子必须同号。\n2. 半角因子在 $4\\pi/3$ 之前非负。因子 $\\cos\\theta-\\sin\\theta$ 在 $[0,\\pi/4]$ 和 $[5\\pi/4,2\\pi]$ 上非负。\n3. 满足条件的区间总长为 $\\pi/4+\\pi/12=\\pi/3$。\n4. 所求比例为 $(\\pi/3)/(2\\pi)=1/6$。\n5. $1/6$ 对应选项 A。\n\n选项核对:\n- A：正确，为 $1/6$。\n- B：候选总长 $\\pi/2$ 不等于实际的π/3，因此对应的比例 $1/4$ 不成立。\n- C：候选总长 $2\\pi/3$ 不等于按符号表得到的实际总长π/3。\n- D：候选总长 $5\\pi/6$ 不等于按符号表得到的实际总长π/3。\n- E：二分之一对应的总长为π，与实际总长π/3不符。\n- F：将满足条件的区间总长误算为 $4\\pi/3$，得到 $2/3$，与实际区间不符。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "将满足条件的总长误算为 $\\pi/2$，未与正确符号表给出的π/3核对，\n因此错误选择 $1/4$。",
+        "solution.commonErrorCauses.1": "误将满足条件的总长取为 $2\\pi/3$，未与正确符号表给出的π/3核对。",
+        "solution.commonErrorCauses.2": "误将满足条件的总长取为 $5\\pi/6$，未与正确符号表给出的π/3核对。",
+        "solution.commonErrorCauses.3": "误选二分之一，对应总长π，与正确符号表给出的π/3不符。",
+        "solution.commonErrorCauses.4": "将满足条件的区间总长误算为 $4\\pi/3$，未按符号表核对。"
+      },
+      "en": {
+        "solution.examFocus": "Use an ordered sign table to calculate the interval fraction satisfying a trigonometric inequality.",
+        "solution.reviewGuidance": "Determine any factor with a fixed sign first, then split the interval at the remaining critical angles. For a product of trigonometric factors and an interval fraction, organize the signs in one table before adding interval lengths.",
+        "solution.commonErrorCauses.0": "Miscomputing the satisfying length as $\\pi/2$ instead of π/3 leads to the incorrect fraction $1/4$.",
+        "solution.commonErrorCauses.1": "Miscomputing the satisfying length as $2\\pi/3$ instead of π/3.",
+        "solution.commonErrorCauses.2": "Miscomputing the satisfying length as $5\\pi/6$ instead of π/3.",
+        "solution.commonErrorCauses.3": "Choosing one half assumes a length of π, inconsistent with the actual length π/3.",
+        "solution.commonErrorCauses.4": "Miscomputing the total length of the satisfying intervals as $4\\pi/3$.",
+        "solution.correctSolution": "Given:\n- The interval is $0\\le\\theta\\le2\\pi$.\n- The inequality is $(\\cos\\theta-\\sin\\theta)(1/2+\\cos(\\theta/2))(\\cos^2\\theta-1)\\le0$.\n\nSolution:\n1. The last factor is $\\cos^2\\theta-1=-\\sin^2\\theta\\le0$, so away from its zeros the first two factors must have the same sign.\n2. The half-angle factor is non-negative up to $4\\pi/3$. The factor $\\cos\\theta-\\sin\\theta$ is non-negative on $[0,\\pi/4]$ and $[5\\pi/4,2\\pi]$.\n3. The satisfying intervals have total length $\\pi/4+\\pi/12=\\pi/3$.\n4. The required fraction is $(\\pi/3)/(2\\pi)=1/6$.\n5. The fraction $1/6$ is option A.\n\nChecking the options:\n- A: correct — $1/6$.\n- B: the proposed length $\\pi/2$ differs from the actual length π/3, so the corresponding fraction $1/4$ is incorrect.\n- C: the proposed length $2\\pi/3$ differs from the actual length π/3 obtained from the sign table.\n- D: the proposed length $5\\pi/6$ differs from the actual length π/3 obtained from the sign table.\n- E: a fraction of one half corresponds to length π, which differs from the actual length π/3.\n- F: uses the incorrect total length $4\\pi/3$, giving $2/3$, which does not match the satisfying intervals.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P2-Q017",
+      "sourceHash": "e9fc6a0ba272c578d0bc12c608ec649078e6b6bf494ad23224cf3aff69396dfb",
+      "cn": {
+        "content.title": "对正整数 \\(n\\)，考虑方程 \\(\\sin^{2n}x+\\cos^n x=0\\)，其中 \\(-180^\\circ\\le x\\le180^\\circ\\)。",
+        "content.blocks.0.text": "对正整数 \\(n\\)，考虑方程 \\(\\sin^{2n}x+\\cos^n x=0\\)，其中 \\(-180^\\circ\\le x\\le180^\\circ\\)。",
+        "solution.correctSolution": "已知条件:\n- 对正整数 $n$，方程为 $\\sin^{2n}x+\\cos^n x=0$，区间为 $-180^\\circ\\le x\\le180^\\circ$。\n- 求方程的解数。\n\n解题步骤:\n1. 当 $n$ 为偶数时，两项均非负，且不能同时为零，因此无解。\n2. 当 $n$ 为奇数时，令 $t=-\\cos x$，其中 $0<t\\le1$。方程变为 $(1-t^2)^n=t^n$。\n3. 因此 $1-t^2=t$，即 $t^2+t-1=0$，恰有一个符合范围的正数 $t$。\n4. 对该数值，$\\cos x=-t$ 在所给区间内对应两个角。\n5. 仅当 $n$ 为奇数时有两个解，对应 C。\n\n选项核对:\n- C：正确，仅奇数 $n$ 有两个解。\n- A：声称每个 $n$ 有一个解，忽略偶数 $n$ 无解、奇数 $n$ 有两个解。\n- B：将奇数 $n$ 的两个解推广至偶数 $n$，但偶数时两项均非负。\n- D：奇偶计数错误；偶数 $n$ 无解，奇数 $n$ 有两个解。\n- E：错误地排除全部解；奇数 $n$ 有一个有效的 $t$，对应两个角。\n\n结论:\n因此答案为 C。",
+        "content.blocks.1.text": "该方程有多少个解？",
+        "content.options.0.text": "对所有正整数 n 均有一个解",
+        "content.options.1.text": "对所有正整数 n 均有两个解",
+        "content.options.2.text": "仅当 n 为奇数时有两个解",
+        "content.options.3.text": "n 为偶数时有两个解，为奇数时有一个解",
+        "content.options.4.text": "对所有正整数 n 均无解"
+      },
+      "en": {
+        "solution.examFocus": "Split by the parity of the exponent to determine signs and count trigonometric solutions.",
+        "solution.reviewGuidance": "For an even exponent, use non-negativity first. For an odd exponent, a negative cosine term can cancel the sine term. When a positive integer parameter appears as a trigonometric exponent, separate even and odd cases before counting angles.",
+        "solution.commonErrorCauses.0": "Assuming every $n$ gives one root misses both symmetric angles for odd values and fails to exclude even values.",
+        "solution.commonErrorCauses.1": "Extending the two-root result for odd $n$ to every exponent overlooks non-negativity of both terms for even values.",
+        "solution.commonErrorCauses.2": "Reversing the parity conclusions and claiming two roots for even values but only one for odd values.",
+        "solution.commonErrorCauses.3": "Claiming there are no roots overlooks that $\\cos^n x$ can be negative for odd exponents and cancel the first term.",
+        "solution.correctSolution": "Given:\n- For a positive integer $n$, the equation is $\\sin^{2n}x+\\cos^n x=0$ on $-180^\\circ\\le x\\le180^\\circ$.\n- The task asks how many solutions the equation has.\n\nSolution:\n1. If $n$ is even, both terms are non-negative and cannot both be zero, so there are no solutions.\n2. If $n$ is odd, set $t=-\\cos x$ with $0<t\\le1$. The equation becomes $(1-t^2)^n=t^n$.\n3. Thus $1-t^2=t$, so $t^2+t-1=0$, giving one admissible positive $t$.\n4. For that value, $\\cos x=-t$ gives two angles in the stated interval.\n5. There are two solutions only when $n$ is odd, which is option C.\n\nChecking the options:\n- C: correct — two solutions for odd $n$ only.\n- A: claims one solution for every $n$, ignoring even $n$ has none and odd $n$ gives two.\n- B: extends the odd-$n$ two-angle result to even $n$, where both terms are non-negative.\n- D: reverses the parity count: even $n$ has no solution, while odd $n$ has two.\n- E: rejects all solutions, but odd $n$ gives one admissible $t$ and two angles.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "TMUA-DIRECT-R12-P2-Q018",
+      "sourceHash": "d9d52bb6408de00dee81920ca69d86b25563c2ae8f7e37af8e0326148bbd5fc3",
+      "cn": {
+        "content.title": "正实数 \\(p\\)、\\(q\\)、\\(r\\) 满足 \\(p<q\\) 和 \\(r\\ne1\\)。比较 \\(p^{\\log_rq}\\) 与 \\(q^{\\log_rp}\\) 的大小。",
+        "content.blocks.0.text": "正实数 \\(p\\)、\\(q\\)、\\(r\\) 满足 \\(p<q\\) 和 \\(r\\ne1\\)。比较 \\(p^{\\log_rq}\\) 与 \\(q^{\\log_rp}\\) 的大小。",
+        "solution.correctSolution": "已知条件:\n- 正实数 $p,q,r$ 满足 $p<q$ 和 $r\\ne1$。\n- 比较 $p^{\\log_rq}$ 和 $q^{\\log_rp}$。\n\n解题步骤:\n1. 用自然对数换底，得 $p^{\\log_rq}=\\exp((\\ln p)(\\ln q)/\\ln r)$。\n2. 同理，$q^{\\log_rp}=\\exp((\\ln q)(\\ln p)/\\ln r)$。\n3. 由乘法交换律，两个指数完全相同，因此两者相等。\n\n选项核对:\n- C：正确，两者相等。\n- A：将 $p<q$ 直接用于底数比较，忽略指数的对称结构。\n- B：按小于一的对数底数反向比较，但完整的两个幂实际相同。\n- D：两边指数相同后，无须再对 $r$ 分类。\n\n结论:\n因此答案为 C。",
+        "content.options.0.text": "第一个较小",
+        "content.options.1.text": "第一个较大",
+        "content.options.2.text": "两者相等",
+        "content.options.3.text": "大小关系取决于 \\(r>1\\) 是否成立"
+      },
+      "en": {
+        "solution.examFocus": "Use change of base to prove equality of two symmetric logarithmic powers.",
+        "solution.reviewGuidance": "Do not compare the bases alone; the exponents have a symmetric structure. For $a^{\\log_cb}$ and $b^{\\log_ca}$, apply change of base. Taking natural logarithms gives $(\\ln p)(\\ln q)/\\ln r$ on both sides. This applies when the power bases are positive and the logarithm base is valid.",
+        "solution.commonErrorCauses.0": "Using $p<q$ as a direct comparison of the bases ignores the symmetric change in the exponents.",
+        "solution.commonErrorCauses.1": "Reversing a comparison by logarithmic monotonicity for $r<1$ overlooks that the complete powers are identical.",
+        "solution.commonErrorCauses.2": "Splitting into $r>1$ and $r<1$ cases without first observing that both logarithmic exponents are identical.",
+        "solution.correctSolution": "Given:\n- Positive real numbers $p,q,r$ satisfy $p<q$ and $r\\ne1$.\n- The quantities to compare are $p^{\\log_rq}$ and $q^{\\log_rp}$.\n\nSolution:\n1. Using natural logs, $p^{\\log_rq}=\\exp((\\ln p)(\\ln q)/\\ln r)$.\n2. Similarly, $q^{\\log_rp}=\\exp((\\ln q)(\\ln p)/\\ln r)$.\n3. The exponents are identical by commutativity of multiplication, so the two quantities are equal.\n\nChecking the options:\n- C: correct — They are equal.\n- A: treats $p<q$ as a direct base comparison and ignores the symmetric exponents.\n- B: reverses a logarithmic comparison for base below 1, although the full powers are identical.\n- D: introduces an unnecessary case split in $r$ after both sides have the same exponent.\n\nConclusion:\nTherefore the answer is C."
+      }
+    }
+  ]
+}

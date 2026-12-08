@@ -21,7 +21,7 @@
         <div class="panel-heading">
           <div>
             <h3>真实支付明细</h3>
-            <p>仅统计未封禁用户的月卡和季卡成功支付；赠送日卡、邀请奖励等内部权益不计入营收。</p>
+            <p>统计未封禁用户的年卡及历史月卡、季卡成功支付；赠送日卡、邀请奖励等内部权益不计入营收。</p>
           </div>
           <el-tag type="success" effect="light">净营收已扣除退款</el-tag>
         </div>
@@ -275,6 +275,7 @@ import {
 import AdminDataTable from '@/components/admin/AdminDataTable.vue'
 import UserDetailDrawer from '@/views/admin/userManagement/UserDetailDrawer.vue'
 import { paymentChannelLabel } from '@/utils/paymentChannel'
+import { ANNUAL_PLAN_LABELS } from '@/constants/annualMembership'
 import {
   REVENUE_COST_CATEGORY,
   REVENUE_COST_CATEGORY_OPTIONS,
@@ -333,6 +334,9 @@ const paymentOverview = reactive<RevenuePaymentOverview>({
   costExcludingReimbursedCents: 0,
   monthlyOrderCount: 0,
   quarterlyOrderCount: 0,
+  annualPracticeOrderCount: 0,
+  annualLearningOrderCount: 0,
+  annualBundleOrderCount: 0,
 })
 const paymentPagination = reactive({
   page: 1,
@@ -392,7 +396,7 @@ const overviewCards = computed(() => [
     key: 'paidUsers',
     label: '真实付费用户',
     value: `${paymentOverview.paidUserCount} 人`,
-    note: `真实支付订单 ${paymentOverview.paidOrderCount} 笔 · 月卡 ${paymentOverview.monthlyOrderCount} 笔 · 季卡 ${paymentOverview.quarterlyOrderCount} 笔`,
+    note: `真实支付订单 ${paymentOverview.paidOrderCount} 笔 · 年卡 ${paymentOverview.annualPracticeOrderCount + paymentOverview.annualLearningOrderCount + paymentOverview.annualBundleOrderCount} 笔 · 月卡 ${paymentOverview.monthlyOrderCount} 笔 · 季卡 ${paymentOverview.quarterlyOrderCount} 笔`,
   },
   {
     key: 'costExcludingReimbursed',
@@ -477,9 +481,14 @@ function formatDateTime(value: string): string {
   return new Date(value).toLocaleString('zh-CN', { hour12: false })
 }
 
-// 当前真实支付商品只有月卡和季卡。
+// 新年卡复用统一商品名称，历史月卡、季卡仍按原名称展示。
 function paymentPlanLabel(plan: RevenuePaymentItem['plan']): string {
-  return plan === 'quarterly' ? '季卡' : '月卡'
+  const labels: Record<RevenuePaymentItem['plan'], string> = {
+    monthly: '月卡',
+    quarterly: '季卡',
+    ...ANNUAL_PLAN_LABELS,
+  }
+  return labels[plan] || plan
 }
 
 // 一笔订单可以同时购买多个考试的权益，表格按斜杠合并显示。
@@ -564,6 +573,9 @@ async function loadRevenuePayments(): Promise<void> {
       costExcludingReimbursedCents: 0,
       monthlyOrderCount: 0,
       quarterlyOrderCount: 0,
+      annualPracticeOrderCount: 0,
+      annualLearningOrderCount: 0,
+      annualBundleOrderCount: 0,
     })
     paymentPagination.total = 0
   } finally {

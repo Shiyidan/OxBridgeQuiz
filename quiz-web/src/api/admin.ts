@@ -1,7 +1,5 @@
-import type { AnnualPricing } from '@/constants/annualMembership'
-/**
- * 管理后台 相关 API
- */
+// 管理后台 API：集中定义营收、用户、支付和审计数据类型及请求。
+import type { AnnualPlan, AnnualPricing } from '@/constants/annualMembership'
 import { callApi } from '@/utils/request'
 
 export interface RevenueItem {
@@ -28,14 +26,17 @@ export interface RevenuePaymentOverview {
   costExcludingReimbursedCents: number
   monthlyOrderCount: number
   quarterlyOrderCount: number
+  annualPracticeOrderCount: number
+  annualLearningOrderCount: number
+  annualBundleOrderCount: number
 }
 
 export interface RevenuePaymentItem {
   id: string
   orderNo: string
   examTypes: string[]
-  plan: 'monthly' | 'quarterly'
-  priceType: 'monthly' | 'quarterly'
+  plan: AnnualPlan | 'monthly' | 'quarterly'
+  priceType: AnnualPlan | 'monthly' | 'quarterly'
   amountCents: number
   refundedAmountCents: number
   currency: string

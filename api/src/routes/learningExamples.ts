@@ -11,7 +11,7 @@ import { getMathematics2LearningExample } from "../services/mathematics2Learning
 import { getPhysicsLearningExample } from "../services/physicsLearning.js";
 import { getTmuaLearningExample } from "../services/tmuaLearning.js";
 import { prisma } from "../services/prisma.js";
-import { getQuestionAnswer, solutionToLearningAnalysis } from "../utils/questionDocument.js";
+import { getQuestionAnswer, resolveQuestionLanguage, solutionToLearningAnalysis } from "../utils/questionDocument.js";
 import { learningExampleAnalysisSources } from "../constants/learningExampleAnalysisSources.js";
 import { getLearningPatternExample, getLearningPatternSources } from "../services/learningPatternSources.js";
 import { learningPatternExamples } from "../constants/learningPatternExamples.js";
@@ -63,7 +63,7 @@ learningExamplesRouter.get("/:subject/examples/:sourceCode/analysis", optionalAu
     res.status(404).json(fail("题目原解析暂不可用", "LEARNING_ANALYSIS_UNAVAILABLE"));
     return;
   }
-  res.json(success({ sourceCode, answer: getQuestionAnswer(row), analysis: solutionToLearningAnalysis(row.solution) }));
+  res.json(success({ sourceCode, answer: getQuestionAnswer(row), analysis: solutionToLearningAnalysis(resolveQuestionLanguage(row.solution, 'solution')) }));
 });
 
 // 考法例题仅从已建立的年度题源映射读取，答题前不返回解析。

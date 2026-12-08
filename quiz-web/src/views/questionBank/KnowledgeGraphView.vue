@@ -153,7 +153,7 @@
         >
       </section>
       <details v-if="neighbours.length" class="kg-neighbours">
-        <summary>直接关联的知识点 · {{ neighbours.length }}</summary>
+        <summary>推荐学习知识点 · {{ neighbours.length }}</summary>
         <AppButton
           v-for="item in neighbours"
           :key="item.node.code"
@@ -539,9 +539,6 @@ onActivated(() => {
   color: var(--color-ink-muted);
   line-height: 1.7;
 }
-.kg-create {
-  margin-top: 12px;
-}
 .kg-neighbours {
   margin-top: 24px;
   border-top: 1px solid var(--color-line);
@@ -594,6 +591,7 @@ onActivated(() => {
 }
 .kg-create.app-button.el-button {
   width: 100%;
+  margin-top: 12px;
 }
 @media (max-width: 1400px) {
   .kg-workspace.has-selection {

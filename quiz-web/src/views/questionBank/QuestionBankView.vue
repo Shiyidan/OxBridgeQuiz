@@ -276,19 +276,18 @@ async function retryQuestionSummary(): Promise<void> {
   if (workspace.syllabusError) await workspace.loadSyllabus(true).catch(() => undefined)
   else await loadQuestionSummary()
 }
-// 可见任务、考试、范围或账号变化时清理冻结的练习意图，并令旧请求失效。
+// 分别比较上下文值，仅真实切换时清理练习意图；同账号会员刷新不能中断确认或日卡续接。
 watch(
-  () =>
-    [
-      isActive.value,
-      ready.value,
-      scopeLoading.value,
-      activeExamType.value,
-      selectedNodeCode.value,
-      auth.isLoggedIn,
-      auth.user?.id,
-      workspace.syllabusError,
-    ] as const,
+  [
+    () => isActive.value,
+    () => ready.value,
+    () => scopeLoading.value,
+    () => activeExamType.value,
+    () => selectedNodeCode.value,
+    () => auth.isLoggedIn,
+    () => auth.user?.id,
+    () => workspace.syllabusError,
+  ],
   () => {
     practiceContextVersion += 1
     summaryLoadSequence += 1

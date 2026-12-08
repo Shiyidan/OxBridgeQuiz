@@ -15,6 +15,18 @@ export function questionObject(value: unknown, field: string): Record<string, an
   return value as Record<string, any>
 }
 
+// 仅在展示边界选择语言：题面优先英文、解析优先中文，缺失时回退原文并兼容平铺数据。
+export function resolveQuestionLanguage(raw: unknown, field: 'content' | 'solution'): Record<string, any> {
+  const value = questionObject(raw, field)
+  const languages = field === 'content' ? ['en', 'original', 'cn'] : ['cn', 'original', 'en']
+  const localized = languages.map((language) => value[language]).find((candidate) =>
+    candidate && typeof candidate === 'object' && !Array.isArray(candidate) && Object.keys(candidate).length,
+  )
+  if (!localized) return value
+  const { cn: _cn, en: _en, original: _original, ...shared } = value
+  return { ...shared, ...localized }
+}
+
 // 判分始终读取 solution，缺失或坏答案必须暴露错误，不能静默将所有题判错。
 export function getQuestionAnswer(row: { solution: unknown }): string[] {
   const solution = questionObject(row.solution, 'solution')

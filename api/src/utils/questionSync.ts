@@ -10,7 +10,7 @@ import { prisma } from '../services/prisma.js'
 import { parseJsonArray } from './jsonField.js'
 import { createQuestionUniqueCode } from './id.js'
 import { questionJsonArray } from './questionMeta.js'
-import { buildQuestionStorage, questionObject, getQuestionAnswer, solutionToLearningAnalysis } from './questionDocument.js'
+import { buildQuestionStorage, questionObject, getQuestionAnswer, resolveQuestionLanguage, solutionToLearningAnalysis } from './questionDocument.js'
 
 // 仅缺失值和标准 unknown 可落为空；其他非三档难度直接拒绝，不兼容旧难度枚举。
 function normalizeDifficulty(value: unknown): QuestionDifficulty | null {
@@ -159,12 +159,12 @@ export function getPaperQuestions(paperId: string) {
 // 将唯一题目源中的 content、solution 和 meta 映射为既有题卡 DTO，避免业务页面自行兼容字段。
 export function formatQuestionRow(row: any): Record<string, any> {
   const meta = questionObject(row.meta, 'meta')
-  const content = questionObject(row.content, 'content')
+  const content = resolveQuestionLanguage(row.content, 'content')
   const source = questionObject(meta.source ?? {}, 'meta.source')
   return {
     content_blocks: content.blocks,
     images: content.images,
-    learning_analysis: solutionToLearningAnalysis(row.solution),
+    learning_analysis: solutionToLearningAnalysis(resolveQuestionLanguage(row.solution, 'solution')),
     source_examType: source.examType,
     year: source.year,
     is_ai_generated: meta.is_ai_generated,
@@ -178,7 +178,7 @@ export function formatQuestionRow(row: any): Record<string, any> {
     module_code: row.moduleCode,
     module_order: row.moduleOrder,
     module_question_number: row.moduleQuestionNumber,
-    title: row.title,
+    title: content.title ?? row.title,
     options: questionJsonArray(content.options, 'content.options'),
     answer: getQuestionAnswer(row),
     subject: row.subject,

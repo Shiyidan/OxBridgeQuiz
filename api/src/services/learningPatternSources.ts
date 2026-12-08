@@ -24,7 +24,7 @@ export async function getLearningPatternSources(examType: 'ESAT' | 'TMUA', codes
       paper: { examType, paperType: PAPER_TYPE.REAL_PAPER, assemblyType: DIAGNOSTIC_ASSEMBLY.ANNUAL, status: QUESTION_STATUS.PUBLISHED },
     },
     select: { sourceQuestionCode: true, meta: true, moduleCode: true, moduleQuestionNumber: true, paper: { select: { title: true, year: true } } },
-    orderBy: [{ paper: { year: 'asc' } }, { moduleQuestionNumber: 'asc' }],
+    orderBy: [{ paper: { year: 'desc' } }, { moduleQuestionNumber: 'asc' }],
   })
   return rows.flatMap((row) => {
     if (!row.sourceQuestionCode || !row.paper || !row.moduleCode || !row.moduleQuestionNumber) return []

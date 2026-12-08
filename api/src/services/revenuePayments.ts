@@ -1,6 +1,7 @@
 // 真实支付营收服务：统一排除赠送权益，并汇总付费用户、订单和退款后的净营收。
 import type { Prisma } from '@prisma/client'
 import { MEMBERSHIP_PLAN, MEMBERSHIP_STATUS, PAYMENT_ORDER_STATUS, PAYMENT_PRICE_TYPE } from '../constants/domain.js'
+import { ANNUAL_PLAN } from '../constants/annualMembership.js'
 import { prisma } from './prisma.js'
 import { parseJsonArray } from '../utils/jsonField.js'
 import { analyticsUserWhere } from './analyticsScope.js'
@@ -14,6 +15,7 @@ export const REAL_PAYMENT_STATUSES = [
 export const REAL_PAYMENT_PRICE_TYPES = [
   PAYMENT_PRICE_TYPE.MONTHLY,
   PAYMENT_PRICE_TYPE.QUARTERLY,
+  ...Object.values(ANNUAL_PLAN),
 ] as const
 
 export const REVENUE_DETAIL_PAYMENT_STATUSES = [
@@ -39,9 +41,12 @@ export interface RevenuePaymentOverview {
   costExcludingReimbursedCents: number
   monthlyOrderCount: number
   quarterlyOrderCount: number
+  annualPracticeOrderCount: number
+  annualLearningOrderCount: number
+  annualBundleOrderCount: number
 }
 
-// 月卡和季卡是当前唯一真实付费商品，内部赠送日卡与邀请奖励不进入营收口径。
+// 年卡与历史月卡、季卡统一计入真实支付，内部赠送日卡与邀请奖励不进入营收口径。
 export function realPaymentOrderWhere(): Prisma.PaymentOrderWhereInput {
   return {
     priceType: { in: [...REAL_PAYMENT_PRICE_TYPES] },
@@ -156,6 +161,9 @@ export async function getRevenuePayments(input: { page: number; pageSize: number
     ),
     monthlyOrderCount: orderCountForPlan(MEMBERSHIP_PLAN.MONTHLY),
     quarterlyOrderCount: orderCountForPlan(MEMBERSHIP_PLAN.QUARTERLY),
+    annualPracticeOrderCount: orderCountForPlan(ANNUAL_PLAN.PRACTICE),
+    annualLearningOrderCount: orderCountForPlan(ANNUAL_PLAN.LEARNING),
+    annualBundleOrderCount: orderCountForPlan(ANNUAL_PLAN.BUNDLE),
   }
 
   return {

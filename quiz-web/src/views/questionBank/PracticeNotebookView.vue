@@ -347,10 +347,12 @@ const relatedLabel = computed(
       .find((item) => item.code === relatedCode.value)?.label ||
     '所选知识点',
 )
-// 相关入口只筛选保存范围中包含该知识点的练习册。
+// 章节相关入口按其全部小节匹配，单个知识点沿用原有筛选范围。
 const displayRows = computed<DisplayRow[]>(() =>
   notebooks.value
-    .filter((book) => !relatedCode.value || book.knowledgePointCodes.includes(relatedCode.value))
+    .filter((book) => !relatedCode.value || book.knowledgePointCodes.some((code) =>
+      (workspace.index.get(relatedCode.value)?.leaves || [relatedCode.value]).includes(code),
+    ))
     .map(formatNotebookRow),
 )
 // 清除范围后恢复所有练习册，保留真实历史与进行中的练习。

@@ -2,16 +2,15 @@
 import { prisma } from './prisma.js'
 import { ANSWER_RECORD_STATE, EXAM_RECORD_STATUS, QUESTION_BANK_PAPER_TYPES } from '../constants/domain.js'
 
-// 关联表的题目/知识点唯一键配合 some，重复练习不累加；归档题仍保留已完成的历史贡献。
+// 同一题在知识点及各级章节内均只计一次；归档题保留已完成的历史贡献。
 export async function getCompletedQuestionCounts(userId: string, examType: string) {
-  const [nodes, groups] = await Promise.all([
+  const [nodes, links] = await Promise.all([
     prisma.syllabusNode.findMany({
       where: { examType },
-      select: { id: true, code: true },
+      select: { id: true, code: true, parentCode: true },
       orderBy: { code: 'asc' },
     }),
-    prisma.questionKnowledgePoint.groupBy({
-      by: ['syllabusNodeId'],
+    prisma.questionKnowledgePoint.findMany({
       where: {
         syllabusNode: { examType },
         question: {
@@ -32,9 +31,18 @@ export async function getCompletedQuestionCounts(userId: string, examType: strin
           },
         },
       },
-      _count: { questionId: true },
+      select: { questionId: true, syllabusNodeId: true },
     }),
   ])
-  const byId = new Map(groups.map(group => [group.syllabusNodeId, group._count.questionId]))
-  return Object.fromEntries(nodes.map(node => [node.code, byId.get(node.id) ?? 0]))
+  const byId = new Map(nodes.map(node => [node.id, node]))
+  const byCode = new Map(nodes.map(node => [node.code, node]))
+  const completed = new Map(nodes.map(node => [node.code, new Set<string>()]))
+  for (const link of links) {
+    let node = byId.get(link.syllabusNodeId)
+    while (node) {
+      completed.get(node.code)!.add(link.questionId)
+      node = node.parentCode ? byCode.get(node.parentCode) : undefined
+    }
+  }
+  return Object.fromEntries(nodes.map(node => [node.code, completed.get(node.code)!.size]))
 }

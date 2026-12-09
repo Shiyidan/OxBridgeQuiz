@@ -430,6 +430,13 @@ onMounted(async () => {
 .learning-body.has-tree {
   grid-template-columns: clamp(218px, 15.25vw, 244px) minmax(0, 1fr);
 }
+/* 桌面端学习总览、知识学习与题库练习的整体边界对齐顶部导航和平台标签栏。 */
+@media (min-width: 861px) {
+  .learning-body.has-tree {
+    width: var(--fluid-shell-width);
+    margin-inline: auto;
+  }
+}
 .learning-body.tree-collapsed.has-tree {
   grid-template-columns: 42px minmax(0, 1fr);
 }
@@ -492,6 +499,22 @@ onMounted(async () => {
 }
 .learning-tree-item :deep(.learning-light) {
   flex: 0 0 32px;
+}
+/* 桌面目录减少右侧留白，滚动条靠近边框，灯泡按钮紧邻滚动区域。 */
+@media (min-width: 861px) {
+  .learning-tree-scroll {
+    margin-right: -6px;
+  }
+  .learning-tree-scroll :deep(.el-tree-node__content) {
+    padding-right: 0;
+  }
+  .learning-tree-item :deep(.learning-light) {
+    flex-basis: 28px;
+  }
+  .learning-tree-item :deep(.learning-light .app-button--mini) {
+    min-width: 28px;
+    padding-inline: 4px;
+  }
 }
 .learning-tree-scroll :deep(.el-tree-node.is-current > .el-tree-node__content .learning-tree-item) {
   font-weight: 600;

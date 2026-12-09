@@ -76,32 +76,33 @@
         >
       </div>
     </section>
-    <aside v-if="selectedTopic" class="kg-detail" aria-label="当前知识点">
-      <p class="kg-eyebrow">当前知识点</p>
-      <h2>{{ selectedTopic.cn_label }}</h2>
-      <p class="kg-english">{{ selectedTopic.en_label }}</p>
-      <p class="kg-path">
-        {{ workspace.subject?.cn_label
-        }}<template v-if="parentTitle"> / {{ parentTitle }}</template>
-      </p>
-      <LearningLightButton
-        :label="selectedTopic.cn_label"
-        :active="workspace.completionState(selectedTopic.code).active"
-        :partial="workspace.completionState(selectedTopic.code).partial"
-        :disabled="
-          workspace.completionDisabled || workspace.lockedCodes.includes(selectedTopic.code)
-        "
-        :busy="workspace.completionSavingCode === selectedTopic.code"
-        @toggle="workspace.toggleCompletion(selectedTopic.code)"
-      />
-      <p class="kg-count">{{ nodeQuestionCount(selectedTopic.code) }}</p>
+    <aside v-if="selectedTopic" class="kg-detail" :aria-label="detailLabel">
+      <p class="kg-eyebrow">{{ detailLabel }}</p>
+      <h2>{{ isEnglish ? selectedTopic.en_label : selectedTopic.cn_label }}</h2>
+      <div class="kg-topic-meta">
+        <p class="kg-path">
+          {{ workspace.subject?.cn_label
+          }}<template v-if="parentTitle"> / {{ parentTitle }}</template>
+        </p>
+        <LearningLightButton
+          :label="selectedTopic.cn_label"
+          :active="workspace.completionState(selectedTopic.code).active"
+          :partial="workspace.completionState(selectedTopic.code).partial"
+          :disabled="
+            workspace.completionDisabled || workspace.lockedCodes.includes(selectedTopic.code)
+          "
+          :busy="workspace.completionSavingCode === selectedTopic.code"
+          @toggle="workspace.toggleCompletion(selectedTopic.code)"
+        />
+      </div>
+      <p class="kg-count">{{ selectedQuestionCount }}</p>
       <div class="kg-actions">
         <AppButton
           v-if="auth.activeExamType === 'ESAT'"
           :icon="ArrowRight"
           icon-position="right"
           @click="openKnowledge('learning')"
-          >学习知识点</AppButton
+          >{{ isChapter ? '学习本章' : '学习知识点' }}</AppButton
         >
         <AppButton
           type="secondary"
@@ -126,20 +127,20 @@
             :key="book.id"
             class="kg-notebook"
           >
-            <strong><Reading aria-hidden="true" />{{ book.name }}</strong>
-            <p>
-              涵盖 {{ book.knowledgePointCodes.length }} 个知识点 · 每次 {{ book.questionCount }} 题
+            <strong><Reading aria-hidden="true" /><span>{{ book.name }}</span></strong>
+            <p class="kg-notebook-meta">
+              <span>{{ book.knowledgePointCodes.length }} 个知识点</span>
+              <span>每次 {{ book.questionCount }} 题</span>
             </p>
-            <AppButton type="text" size="small" @click="openNotebook(book.id)"
+            <AppButton class="kg-notebook-open" type="text" size="small" :icon="ArrowRight" icon-position="right" @click="openNotebook(book.id)"
               >{{
                 workspace.activePractice?.practiceNotebookId === book.id
                   ? '继续练习'
                   : '查看练习册'
-              }}<ArrowRight
-            /></AppButton>
+              }}</AppButton>
           </article>
-          <AppButton type="text" size="mini" @click="viewRelatedNotebooks"
-            >查看全部相关练习册</AppButton
+          <AppButton class="kg-notebooks-all" type="text" size="mini" :icon="ArrowRight" icon-position="right" @click="viewRelatedNotebooks"
+            >查看全部</AppButton
           >
         </template>
         <p v-else class="kg-muted">还没有包含这个知识点的练习册</p>
@@ -149,10 +150,10 @@
           :icon="Plus"
           class="kg-create"
           @click="createNotebook"
-          >创建专题练习册</AppButton
+          >创建练习册</AppButton
         >
       </section>
-      <details v-if="neighbours.length" class="kg-neighbours">
+      <details v-if="neighbours.length" :key="detailCode" class="kg-neighbours" open>
         <summary>推荐学习知识点 · {{ neighbours.length }}</summary>
         <AppButton
           v-for="item in neighbours"
@@ -188,6 +189,9 @@ import {
 import type { KnowledgeGraphNode, KnowledgeLabelLanguage } from '@/content/knowledgeGraph/types'
 import { knowledgeLabel } from '@/content/knowledgeGraph/labels'
 import { createLoginRequiredRouteLocation } from '@/utils/authRedirect'
+import { getQuestionSummaryData } from '@/api/questionBank'
+import { useSiteLocale } from '@/locales'
+const { isEnglish } = useSiteLocale()
 const auth = useAuthStore()
 const workspace = useLearningWorkspaceStore()
 const router = useRouter()
@@ -213,14 +217,53 @@ const graph = computed(() => graphDefinition.value?.graph)
 const graphReady = computed(() => Boolean(graph.value))
 // 局部图只从人工确认的关系中取邻接网络。
 const selected = computed(() => graph.value?.nodes.find((node) => node.code === selectedCode.value))
-// 其他科目虽无图谱，考纲叶子仍可进入学习与练习。
+// 详情承接章节或小节选择；图谱自身仍用末级节点控制局部关联。
+const detailCode = computed(() => selectedCode.value ||
+  (workspace.selectedCode !== workspace.subjectCode ? workspace.selectedCode : ''))
+// 详情读取考纲原节点，章节保留子节点信息以提供整章入口。
 const selectedTopic = computed(() => {
-  const node = workspace.index.get(selectedCode.value)?.node
-  return node && !node.children?.length ? node : undefined
+  return workspace.index.get(detailCode.value)?.node
+})
+// 含子节点的范围显示章节语义，末级节点保持原有知识点文案。
+const isChapter = computed(() => Boolean(selectedTopic.value?.children?.length))
+// 标题与可访问名称使用一致的当前范围。
+const detailLabel = computed(() => isChapter.value ? '当前章节' : '当前知识点')
+const selectedQuestionTotal = ref<number | null>(null)
+const questionTotalLoading = ref(false)
+const questionTotalError = ref(false)
+// 当前范围沿用题库练习的已发布题量统计，切换知识点后丢弃旧响应。
+watch(
+  () => [selectedTopic.value?.code, auth.activeExamType, auth.isLoggedIn] as const,
+  async ([code, examType, loggedIn], _previous, onCleanup) => {
+    let active = true
+    onCleanup(() => { active = false })
+    selectedQuestionTotal.value = null
+    questionTotalError.value = false
+    questionTotalLoading.value = false
+    if (!code || !loggedIn) return
+    questionTotalLoading.value = true
+    try {
+      const summary = await getQuestionSummaryData(code, examType)
+      if (active) selectedQuestionTotal.value = summary.total
+    } catch {
+      if (active) questionTotalError.value = true
+    } finally {
+      if (active) questionTotalLoading.value = false
+    }
+  },
+  { immediate: true },
+)
+// 已完成数与总数均指向右侧当前选中的知识点，加载失败不显示为零。
+const selectedQuestionCount = computed(() => {
+  if (!auth.isLoggedIn) return '登录后查看完成题数'
+  if (workspace.countsLoading || questionTotalLoading.value) return '题库已完成：加载中…'
+  if (workspace.countsError || questionTotalError.value || selectedQuestionTotal.value === null)
+    return '题库已完成：暂未加载'
+  return `题库已完成：${workspace.counts[selectedTopic.value!.code] ?? 0}/${selectedQuestionTotal.value} 题`
 })
 // 路径只展示当前科目下的直接上级，避免重复科目名。
 const parentTitle = computed(() => {
-  const parent = workspace.index.get(selectedCode.value)?.parents.at(-1)
+  const parent = workspace.index.get(detailCode.value)?.parents.at(-1)
   return parent && parent !== workspace.subjectCode
     ? workspace.index.get(parent)?.node.cn_label
     : ''
@@ -317,12 +360,12 @@ function openOverview(): void {
 function openKnowledge(mode: 'learning' | 'practice'): void {
   void router.push({
     path: '/question-bank',
-    query: { code: selectedCode.value || chapterCode.value || workspace.subjectCode, mode },
+    query: { code: detailCode.value || workspace.subjectCode, mode },
   })
 }
 // 相关筛选是显式入口，一级练习册导航始终显示全部。
 function viewRelatedNotebooks(): void {
-  void router.push({ path: '/practice-notebook', query: { knowledgeCode: selectedCode.value } })
+  void router.push({ path: '/practice-notebook', query: { knowledgeCode: detailCode.value } })
 }
 // 有进行中答卷时继续，否则打开现有管理页查看完整规则和历史。
 function openNotebook(id: string): void {
@@ -335,10 +378,10 @@ function openNotebook(id: string): void {
   else
     void router.push({
       path: '/practice-notebook',
-      query: { knowledgeCode: selectedCode.value, notebookId: id },
+      query: { knowledgeCode: detailCode.value, notebookId: id },
     })
 }
-// 创建仅预填当前知识点范围，不自动保存或开始练习。
+// 章节展开为全部末级知识点，创建只预填范围，不自动保存或开始练习。
 function createNotebook(): void {
   if (!selectedTopic.value) return
   const target = router.resolve({
@@ -347,7 +390,7 @@ function createNotebook(): void {
       source: 'knowledge-graph',
       examType: auth.activeExamType,
       name: `${selectedTopic.value.cn_label}专项练习`,
-      knowledgePointCodes: selectedTopic.value.code,
+      knowledgePointCodes: workspace.index.get(selectedTopic.value.code)!.leaves.join(','),
       returnTo: router.resolve({
         path: '/knowledge-graph',
         query: { code: selectedTopic.value.code },
@@ -489,11 +532,38 @@ onActivated(() => {
   font-size: 23px;
   line-height: 1.45;
 }
-.kg-english {
-  color: var(--color-ink-soft);
-  font-size: 14px;
-  line-height: 1.5;
-  margin: 0 0 16px;
+.kg-topic-meta {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.kg-topic-meta .kg-path {
+  min-width: 0;
+  margin: 0;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.kg-topic-meta :deep(.learning-light) {
+  margin-left: auto;
+}
+.kg-topic-meta :deep(.learning-light .app-button.el-button) {
+  min-width: 0;
+  min-height: 28px;
+  padding: 0;
+  font-size: 12px;
+}
+.kg-topic-meta :deep(.learning-light .app-button > span) {
+  gap: 2px;
+}
+.kg-topic-meta :deep(.learning-light .app-button__label) {
+  white-space: nowrap;
+}
+.kg-topic-meta :deep(.learning-light .el-icon) {
+  width: 16px;
+  height: 16px;
+  font-size: 16px;
 }
 .kg-count {
   font-size: 14px;
@@ -593,6 +663,9 @@ onActivated(() => {
   width: 100%;
   margin-top: 12px;
 }
+.kg-detail .kg-create :deep(.app-button__label) {
+  white-space: nowrap;
+}
 @media (max-width: 1400px) {
   .kg-workspace.has-selection {
     grid-template-columns: minmax(0, 1fr) 245px;
@@ -602,6 +675,164 @@ onActivated(() => {
   }
   .kg-map-controls {
     gap: 4px;
+  }
+}
+/* 桌面端详情栏缩为原宽度一半，腾出的空间用于知识图谱。 */
+@media (min-width: 861px) {
+  .kg-workspace.has-selection {
+    grid-template-columns: minmax(0, 1fr) 139px;
+  }
+  .kg-detail {
+    padding-top: 0;
+    padding-left: 12px;
+    overflow-wrap: anywhere;
+    scrollbar-width: none;
+  }
+  /* 隐藏窄栏内的滚动条，仍保留滚轮、触控板和键盘聚焦时的滚动。 */
+  .kg-detail::-webkit-scrollbar {
+    display: none;
+  }
+  /* 与图谱工具栏共用首行高度，让范围标签和“科目总览”垂直居中对齐。 */
+  .kg-eyebrow {
+    display: flex;
+    align-items: center;
+    min-height: var(--height-button-mini);
+    margin-bottom: 8px;
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  .kg-detail h2 {
+    margin-bottom: 10px;
+    font-size: 20px;
+    line-height: 1.4;
+    text-wrap: balance;
+  }
+  .kg-count {
+    margin: 8px 0 16px;
+    color: var(--color-ink-soft);
+    font-size: 12px;
+    line-height: 1.6;
+    font-variant-numeric: tabular-nums;
+  }
+  .kg-actions {
+    gap: 8px;
+  }
+  .kg-notebooks {
+    margin-top: 20px;
+    padding-top: 16px;
+  }
+  .kg-notebooks h3 {
+    margin-bottom: 10px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .kg-notebook {
+    margin-bottom: 12px;
+  }
+  .kg-notebook + .kg-notebook {
+    border-top: 1px solid var(--color-line);
+    padding-top: 12px;
+  }
+  .kg-notebook strong {
+    align-items: flex-start;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+  .kg-notebook strong > span {
+    min-width: 0;
+  }
+  .kg-notebook strong > svg {
+    width: 15px;
+    height: 15px;
+    margin-top: 2px;
+  }
+  .kg-notebook-meta {
+    display: grid;
+    gap: 2px;
+    margin: 6px 0 4px;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+  .kg-muted {
+    margin: 0;
+    font-size: 12px;
+    line-height: 1.65;
+  }
+  .kg-neighbours {
+    margin-top: 20px;
+    padding-top: 14px;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+  .kg-detail :deep(.app-button) {
+    height: auto;
+    min-height: 32px;
+    padding-block: 6px;
+  }
+  .kg-detail :deep(.app-button > span) {
+    max-width: 100%;
+  }
+  .kg-detail :deep(.app-button__label) {
+    white-space: normal;
+  }
+  .kg-actions :deep(.app-button),
+  .kg-create.app-button.el-button {
+    padding-inline: 6px;
+    font-size: 13px;
+  }
+  .kg-notebooks .kg-notebook-open.app-button.el-button,
+  .kg-notebooks .kg-notebooks-all.app-button.el-button {
+    width: 100%;
+    min-width: 0;
+    min-height: 28px;
+    margin-left: 0;
+    padding: 4px 0;
+    justify-content: flex-start;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.5;
+  }
+  .kg-notebooks .kg-notebook-open.app-button.el-button {
+    --app-button-color: #2854d9;
+  }
+  .kg-notebooks .kg-notebooks-all.app-button.el-button {
+    --app-button-color: var(--color-ink-soft);
+  }
+  .kg-notebooks :deep(.app-button--text > span) {
+    min-width: 0;
+    justify-content: flex-start;
+    gap: 4px;
+  }
+  /* 推荐条目受窄栏宽度约束，完整名称自然换行，不使用按钮默认的内容宽度。 */
+  .kg-neighbours :deep(.app-button.el-button) {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    justify-content: flex-start;
+    min-height: 28px;
+    margin-top: 2px;
+    padding: 4px 6px;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 1.6;
+  }
+  .kg-neighbours :deep(.app-button > span) {
+    min-width: 0;
+    width: 100%;
+    justify-content: flex-start;
+  }
+  .kg-neighbours :deep(.app-button__label) {
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    text-align: left;
+  }
+}
+@media (min-width: 861px) and (max-width: 1400px) {
+  .kg-workspace.has-selection {
+    grid-template-columns: minmax(0, 1fr) 122.5px;
   }
 }
 </style>

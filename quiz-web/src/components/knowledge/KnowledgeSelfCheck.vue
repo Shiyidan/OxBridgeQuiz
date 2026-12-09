@@ -84,14 +84,6 @@
             </div>
             <p v-if="!hasSolution" class="knowledge-self-check__prose">当前题目暂无推理解析。</p>
           </template>
-          <div v-if="analysis?.common_error_causes?.length" class="knowledge-self-check__notes">
-            <h6>容易错在哪里</h6>
-            <ul>
-              <li v-for="(cause, index) in analysis.common_error_causes" :key="index">
-                <KnowledgeText :text="cause" />
-              </li>
-            </ul>
-          </div>
           <p
             v-if="analysis?.review_guidance || result.reason"
             class="knowledge-self-check__takeaway"

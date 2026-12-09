@@ -280,36 +280,41 @@
           <h5 ref="examplesHeadingRef" tabindex="-1">{{ patternHeading }}</h5>
         </div>
         <section
-          v-if="displayPatterns.length"
+          v-if="exampleEntries.length"
           class="exam-patterns"
-          aria-label="本知识点历年真题考法"
+          aria-label="本知识点考法与例题"
         >
           <dl class="exam-patterns__list">
             <div
-              v-for="(pattern, index) in displayPatterns"
-              :key="pattern.form"
+              v-for="(entry, index) in exampleEntries"
+              :key="entry.key"
               class="exam-patterns__row"
-              :class="{ 'is-active': getPatternExampleIndex(pattern) === exampleIndex && getPatternExampleIndex(pattern) >= 0 }"
-              @click="selectPattern(pattern)"
+              :class="{ 'is-active': entry.exampleIndex === exampleIndex, 'is-available': entry.exampleIndex >= 0 && !patternSourcesLoading }"
+              @click="selectExample(entry.exampleIndex)"
             >
               <dt>
                 <span class="exam-patterns__number">{{ String(index + 1).padStart(2, '0') }}</span>
                 <button
                   type="button"
                   class="exam-patterns__title"
-                  :disabled="patternSourcesLoading || getPatternExampleIndex(pattern) < 0"
-                  :aria-pressed="getPatternExampleIndex(pattern) === exampleIndex && getPatternExampleIndex(pattern) >= 0"
+                  :disabled="patternSourcesLoading || entry.exampleIndex < 0"
+                  :aria-pressed="entry.exampleIndex === exampleIndex"
                   aria-controls="exam-worked-example"
-                  @click.stop="selectPattern(pattern)"
-                >{{ pattern.form }}</button>
-                <span v-if="getPatternExampleIndex(pattern) === exampleIndex && getPatternExampleIndex(pattern) >= 0" class="exam-patterns__selected">当前例题</span>
+                  @click.stop="selectExample(entry.exampleIndex)"
+                >
+                  <span class="exam-patterns__name">{{ entry.title }}</span>
+                  <span class="exam-patterns__kind">{{ entry.kind }}</span>
+                  <span v-if="entry.exampleIndex >= 0" class="exam-patterns__action" :class="{ 'is-selected': entry.exampleIndex === exampleIndex }">
+                    {{ entry.exampleIndex === exampleIndex ? '当前例题' : '查看例题' }}
+                  </span>
+                </button>
               </dt>
-              <dd>
-                <p><KnowledgeText :text="pattern.description" /></p>
-                <div class="exam-patterns__source">
+              <dd v-if="entry.description || entry.pattern">
+                <p v-if="entry.description"><KnowledgeText :text="entry.description" /></p>
+                <div v-if="entry.pattern" class="exam-patterns__source">
                   <span class="exam-patterns__source-label">题目来源</span>
                   <div class="exam-patterns__source-items">
-                    <span v-for="item in getPatternSourceLabels(pattern)" :key="item.key" class="exam-patterns__source-item">
+                    <span v-for="item in getPatternSourceLabels(entry.pattern)" :key="item.key" class="exam-patterns__source-item">
                       <RouterLink
                         v-if="item.source?.year && item.source.paperTitle"
                         class="exam-patterns__link"
@@ -325,32 +330,11 @@
           </dl>
         </section>
         <p v-if="patternSourcesError" role="status">部分考法对应的真题暂时无法加载，请稍后重试。</p>
-        <div v-if="otherExamples.length" class="exam-example-picker" role="group" aria-label="其他例题">
-          <span class="exam-example-picker__label">其他例题</span>
-          <AppButton
-            v-for="item in otherExamples"
-            :key="item.index"
-            type="secondary"
-            size="small"
-            :class="{ 'is-selected': exampleIndex === item.index }"
-            :aria-pressed="exampleIndex === item.index"
-            :disabled="patternSourcesLoading"
-            @click="selectExample(item.index)"
-            >{{ getExampleTitle(item.example) }}</AppButton
-          >
-        </div>
         <article v-if="example && !patternSourcesLoading" id="exam-worked-example" :key="exampleIndex" class="exam-worked-example">
           <div ref="exampleCardRef" class="exam-question-card" :class="{ 'exam-question-card--paper': example.source }" :style="{ minHeight: reservedExampleHeight ? `${reservedExampleHeight}px` : undefined }">
             <div class="exam-card-title exam-card-title--inline">
               <span
-                >{{
-                  example.source?.kind === 'bank'
-                    ? '题库例题'
-                    : example.source
-                      ? '真题例题'
-                      : '专项例题'
-                }}
-                {{ exampleIndex + 1 }}</span
+                >{{ getExampleKind(example) }} {{ exampleNumber }}</span
               >
               <h6>{{ getExampleTitle(example) }}</h6>
             </div>
@@ -410,31 +394,6 @@
             <p v-if="example.takeaway" class="exam-takeaway">
               <strong>下次遇到类似题，记住这一点</strong><KnowledgeText :text="example.takeaway" />
             </p>
-          </div>
-          <div v-if="exampleReady && example.variant" class="exam-variant">
-            <div class="exam-card-title">
-              <span>原创改编变式 · 换一个条件（非原卷真题）</span>
-              <h6>这次结论还成立吗？</h6>
-            </div>
-            <p><KnowledgeText :text="example.variant.question" /></p>
-            <AppButton
-              class="exam-variant-button"
-              type="secondary"
-              size="small"
-              :aria-expanded="revealedVariants.includes(exampleIndex)"
-              @click="toggleVariant"
-              >{{
-                revealedVariants.includes(exampleIndex) ? '收起变式答案' : '核对变式答案'
-              }}</AppButton
-            >
-            <div
-              v-if="revealedVariants.includes(exampleIndex)"
-              class="exam-variant-answer"
-              role="status"
-            >
-              <strong><KnowledgeText :text="example.variant.answer" /></strong>
-              <p><KnowledgeText :text="example.variant.explanation" /></p>
-            </div>
           </div>
         </article>
         <div class="exam-next-step">
@@ -572,7 +531,6 @@ const patternSourcesError = ref(false)
 const patternSourcesLoading = ref(false)
 const originalAnswer = ref('')
 const revealedExamples = ref<number[]>([])
-const revealedVariants = ref<number[]>([])
 const examplesHeadingRef = ref<HTMLElement>()
 const checkHeadingRef = ref<HTMLElement>()
 
@@ -657,7 +615,6 @@ onDeactivated(() => {
   activeTab.value = 'summary'
 })
 
-// 同一知识点中只展开当前选定的一道例题，减少长篇讲解的阅读负担。
 // 旧讲义缺少历年归纳时，只从标明真题来源的精选例题提取考法，不冒充全量统计。
 const displayPatterns = computed(() => {
   if (props.focus.pastPaperPatterns?.length) return props.focus.pastPaperPatterns
@@ -670,16 +627,11 @@ const displayPatterns = computed(() => {
       sourceCodes: [item.source!.questionCode],
     }))
 })
-// 区分历年归纳和例题线索，避免让学生误认为单题代表完整考查范围。
-const patternHeading = computed(() =>
-  props.focus.pastPaperPatterns?.length ? '真题怎么考' : displayPatterns.value.length ? '精选真题怎么考' : '例题拆解',
-)
-// 每个考法优先沿用已有拆解；缺失时展示已关联的真题及其原始解析。
+// 各科每节最多保留两道拆解题，优先已有精选题，再补充关联考法的真题。
 const displayExamples = computed<KnowledgeExamFocus['examples']>(() => {
-  if (!props.focus.pastPaperPatterns?.length) return props.focus.examples
   const used = new Set<KnowledgeExamFocus['examples'][number]>()
   const examples: KnowledgeExamFocus['examples'] = []
-  for (const pattern of props.focus.pastPaperPatterns) {
+  for (const pattern of props.focus.pastPaperPatterns || []) {
     const existing = props.focus.examples.find((item) => item.source && pattern.sourceCodes?.includes(item.source.questionCode))
     if (existing) {
       used.add(existing)
@@ -691,7 +643,16 @@ const displayExamples = computed<KnowledgeExamFocus['examples']>(() => {
       examples.push({ title: pattern.form, source: { questionCode: source.code, subject: 'pattern', kind: 'annual', why: pattern.description }, question: '', answer: '', steps: [], takeaway: '' })
     }
   }
-  return [...examples, ...props.focus.examples.filter((item) => !used.has(item))]
+  // 独立配置的教学例题先于关联考法，静电等知识点优先进入直接讲解本点的题。
+  const candidates = [...props.focus.examples.filter((item) => !used.has(item)), ...examples]
+  // 优先保留已有完整拆解的精选题，再补不同考法；同一来源只占一个名额。
+  const curatedCodes = new Set(props.focus.examples.map((item) => item.source?.questionCode))
+  const selected = [...candidates].sort((a, b) =>
+    Number(curatedCodes.has(b.source?.questionCode)) - Number(curatedCodes.has(a.source?.questionCode)),
+  ).filter((item, index, items) =>
+    items.findIndex((candidate) => candidate.source?.questionCode === item.source?.questionCode) === index,
+  )
+  return selected.slice(0, 2)
 })
 // 已选择的例题随考法列表读取，切换知识点时按既有流程恢复第一题。
 const example = computed(() => displayExamples.value[exampleIndex.value])
@@ -706,24 +667,59 @@ function getPatternExampleIndex(pattern: { form: string; sourceCodes?: string[] 
   const exact = displayExamples.value.findIndex((item) => item.title === pattern.form && item.source && codes.includes(item.source.questionCode))
   return exact >= 0 ? exact : displayExamples.value.findIndex((item) => item.source && codes.includes(item.source.questionCode))
 }
-// 不属于任何已展示考法的例题保留独立入口，避免原有例题无法访问。
+// 找出未归入考法的教学例题，随后与真题考法共用一个选择列表。
 const otherExamples = computed(() => {
   const linked = new Set(displayPatterns.value.map(getPatternExampleIndex).filter((index) => index >= 0))
   return displayExamples.value.map((item, index) => ({ example: item, index })).filter((item) => !linked.has(item.index))
 })
+
+// 列表与题卡使用同一来源标签，题库题和专项题不冒充历年真题。
+function getExampleKind(item: KnowledgeExamFocus['examples'][number]): string {
+  return item.source?.kind === 'bank' ? '题库例题' : item.source ? '真题例题' : '专项例题'
+}
+
+// 独立例题和考法统一为列表行，直接教学例题在前，考法仍保留原有顺序及来源。
+const exampleEntries = computed(() => {
+  const standaloneEntries = otherExamples.value.map(({ example, index }) => ({
+    key: `example:${index}`,
+    title: getExampleTitle(example),
+    description: example.source?.why,
+    kind: getExampleKind(example),
+    exampleIndex: index,
+    pattern: undefined,
+  }))
+  const patternEntries = displayPatterns.value.map((pattern) => {
+    const index = getPatternExampleIndex(pattern)
+    return {
+      key: `pattern:${pattern.form}`,
+      title: pattern.form,
+      description: pattern.description,
+      kind: index >= 0 ? getExampleKind(displayExamples.value[index]!) : '真题考法',
+      exampleIndex: index,
+      pattern,
+    }
+  })
+  const entries = [...standaloneEntries, ...patternEntries]
+  // 仅显示入选两题对应的入口，去除已移除题目的禁用行及同题重复入口。
+  return entries.filter((entry) => entry.exampleIndex >= 0 &&
+    (!entry.pattern || entry.title === displayExamples.value[entry.exampleIndex]?.title),
+  ).sort((a, b) => a.exampleIndex - b.exampleIndex)
+})
+
+// 混合题源使用中性标题，纯真题列表继续沿用原有考法标题。
+const patternHeading = computed(() => {
+  if (otherExamples.value.length) return displayPatterns.value.length ? '考法与例题' : '例题拆解'
+  return props.focus.pastPaperPatterns?.length ? '真题怎么考' : displayPatterns.value.length ? '精选真题怎么考' : '例题拆解'
+})
+
+// 题卡编号始终与保留例题的列表顺序一致。
+const exampleNumber = computed(() => exampleEntries.value.findIndex((entry) => entry.exampleIndex === exampleIndex.value) + 1)
 // 更换例题时清除上题原始答案，解析展开后再读取当前题答案。
 watch(() => example.value?.source?.questionCode, () => { originalAnswer.value = '' })
 
-// 考法行负责选择对应例题，来源链接仍单独处理诊断卷导航。
-function selectPattern(pattern: { form: string; sourceCodes?: string[] }): void {
-  if (patternSourcesLoading.value) return
-  const index = getPatternExampleIndex(pattern)
-  if (index >= 0) selectExample(index)
-}
-
 // 切题时保留适度题卡高度，避免加载占位导致页面先收缩再撑开。
 function selectExample(index: number): void {
-  if (index === exampleIndex.value) return
+  if (patternSourcesLoading.value || index < 0 || index === exampleIndex.value) return
   reservedExampleHeight.value = Math.min(exampleCardRef.value?.offsetHeight || 0, 420)
   exampleIndex.value = index
 }
@@ -791,7 +787,7 @@ const sourceInPattern = computed(() =>
     pattern.sourceCodes?.includes(exampleSourceInfo.value!.code),
   )),
 )
-// 原题尚未加载时不展示脱离题干的解析或变式，旧请求不能解锁另一道题。
+// 原题尚未加载时不展示脱离题干的解析，旧请求不能解锁另一道题。
 const exampleReady = computed(
   () => !example.value?.source || loadedSource.value === example.value.source.questionCode,
 )
@@ -811,18 +807,11 @@ async function goToTab(tab: 'examples' | 'check'): Promise<void> {
   heading?.focus({ preventScroll: true })
 }
 
-// 各例题独立保留解析展开状态，方便在原题和变式之间来回核对。
+// 各例题独立保留解析展开状态，方便切题后继续核对推理。
 function toggleExample(): void {
   revealedExamples.value = revealedExamples.value.includes(exampleIndex.value)
     ? revealedExamples.value.filter((index) => index !== exampleIndex.value)
     : [...revealedExamples.value, exampleIndex.value]
-}
-
-// 变式答案与原题解析分别揭示，避免查看原题时提前看到变式结论。
-function toggleVariant(): void {
-  revealedVariants.value = revealedVariants.value.includes(exampleIndex.value)
-    ? revealedVariants.value.filter((index) => index !== exampleIndex.value)
-    : [...revealedVariants.value, exampleIndex.value]
 }
 </script>
 
@@ -843,7 +832,12 @@ function toggleVariant(): void {
   padding: 12px 14px;
   border-bottom: 1px solid var(--color-line);
   border-left: 3px solid transparent;
+}
+.exam-patterns__row.is-available {
   cursor: pointer;
+}
+.exam-patterns__row.is-available:not(.is-active):hover {
+  background: var(--color-learning-teal-soft);
 }
 .exam-patterns__row.is-active {
   border-left-color: var(--color-learning-teal);
@@ -872,6 +866,12 @@ function toggleVariant(): void {
   font-variant-numeric: tabular-nums;
 }
 .exam-patterns__title {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 10px;
+  min-width: 0;
   padding: 0;
   border: 0;
   background: transparent;
@@ -888,11 +888,25 @@ function toggleVariant(): void {
 .exam-patterns__title:disabled {
   cursor: default;
 }
-.exam-patterns__selected {
-  color: var(--color-learning-teal);
+.exam-patterns__name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.exam-patterns__kind,
+.exam-patterns__action {
   font-size: 12px;
   font-weight: 500;
   white-space: nowrap;
+}
+.exam-patterns__kind {
+  color: var(--color-ink-muted);
+}
+.exam-patterns__action {
+  margin-left: auto;
+  color: var(--color-learning-blue);
+}
+.exam-patterns__action.is-selected {
+  color: var(--color-learning-teal);
 }
 .exam-patterns__source {
   display: flex;
@@ -1180,8 +1194,7 @@ function toggleVariant(): void {
   margin: 0;
   font-size: var(--text-sm);
 }
-.exam-knowledge .app-button.exam-button,
-.exam-knowledge .exam-example-picker .app-button.is-selected {
+.exam-knowledge .app-button.exam-button {
   --app-button-bg: var(--color-learning-teal-soft);
   --app-button-color: var(--color-learning-teal);
   --app-button-border: var(--color-learning-teal-line);
@@ -1189,32 +1202,6 @@ function toggleVariant(): void {
   --app-button-hover-border: var(--color-learning-teal);
   --app-button-active-bg: var(--color-learning-teal-line);
   --app-button-active-border: var(--color-learning-teal);
-}
-.exam-example-picker {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin: 16px 0 20px;
-}
-.exam-example-picker__label {
-  align-self: center;
-  color: var(--color-ink-muted);
-  font-size: var(--text-sm);
-}
-.exam-example-picker :deep(.app-button) {
-  max-width: 100%;
-  min-height: 38px;
-  height: auto;
-  padding: 9px 12px;
-  line-height: 1.6;
-  white-space: normal;
-  text-align: left;
-}
-.exam-example-picker .is-selected {
-  box-shadow: inset 0 0 0 1px var(--color-learning-teal);
-}
-.exam-example-picker :deep(.app-button.el-button:active:not(:disabled)) {
-  transform: none;
 }
 .exam-question-card {
   box-sizing: border-box;
@@ -1378,42 +1365,6 @@ function toggleVariant(): void {
 .exam-takeaway strong {
   color: var(--color-learning-teal);
 }
-.exam-variant {
-  margin-top: 18px;
-  padding: 22px;
-  border: 1px solid var(--color-learning-violet-line);
-  border-radius: var(--radius-lg);
-  background: var(--color-learning-violet-soft);
-}
-.exam-variant .exam-card-title > span {
-  color: var(--color-learning-violet);
-}
-.exam-variant > p,
-.exam-variant-answer p {
-  line-height: 1.9;
-}
-.exam-knowledge .app-button.exam-variant-button {
-  --app-button-bg: var(--color-surface);
-  --app-button-color: var(--color-learning-violet);
-  --app-button-border: var(--color-learning-violet-line);
-  --app-button-hover-bg: var(--color-learning-violet-line);
-  --app-button-hover-border: var(--color-learning-violet);
-  --app-button-active-bg: var(--color-learning-violet-line);
-  --app-button-active-border: var(--color-learning-violet);
-}
-.exam-variant-answer {
-  margin-top: 16px;
-  padding-top: 16px;
-  border-top: 1px solid var(--color-learning-violet-line);
-  line-height: 1.8;
-}
-.exam-variant-answer strong {
-  color: var(--color-learning-violet);
-  font-weight: var(--weight-semi);
-}
-.exam-variant-answer p:last-child {
-  margin-bottom: 0;
-}
 .exam-pitfalls {
   padding: 4px 20px 16px;
   border: 1px solid var(--color-learning-amber-line);
@@ -1549,7 +1500,6 @@ function toggleVariant(): void {
     font-size: var(--text-sm);
   }
   .exam-question-card,
-  .exam-variant,
   .exam-check {
     padding: 16px;
   }

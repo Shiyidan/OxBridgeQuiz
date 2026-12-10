@@ -1,0 +1,47 @@
+{
+  "examType": "TMUA",
+  "subjectCode": "220000",
+  "questions": [
+    {
+      "code": "TMUA-2025-P1-Q19-LR1",
+      "sourceHash": "06003ad721d85647b706a944a429f2bfd049873bb26821be5703ed77e100730d",
+      "cn": {
+        "content.title": "一个等比数列的公比为 $q^2-4q+2$，且该数列收敛。",
+        "content.blocks.0.text": "一个等比数列的公比为 $q^2-4q+2$，且该数列收敛。",
+        "content.blocks.1.text": "求 $q$ 的取值范围。",
+        "content.options.0.text": "$q<2-\\sqrt3$ 或 $q>2+\\sqrt3$",
+        "content.options.2.text": "$2-\\sqrt3<q<1$ 或 $3<q<2+\\sqrt3$",
+        "content.options.3.text": "$q<1$ 或 $q>3$",
+        "content.options.5.text": "$2-\\sqrt3\\le q\\le1$ 或 $3\\le q\\le2+\\sqrt3$",
+        "solution.correctSolution": "已知条件:\n- 一个等比数列的公比为 $q^2-4q+2$，且该数列收敛。求 $q$ 的取值范围。\n\n解题步骤:\n1. 等比数列只有在公比的绝对值小于 $1$ 时才收敛，所以 $|q^2-4q+2|<1$。\n2. 这等价于 $-1<q^2-4q+2<1$。\n3. 由 $q^2-4q+2>-1$ 得 $(q-1)(q-3)>0$，所以 $q<1$ 或 $q>3$。\n4. 由 $q^2-4q+2<1$ 得 $q^2-4q+1<0$，所以 $2-\\sqrt3<q<2+\\sqrt3$。\n5. 将两个解集取交集，得到 $2-\\sqrt3<q<1$ 或 $3<q<2+\\sqrt3$，因此选 C。\n\n验证:\n- 在每个保留区间内选一个值代入，都满足 $|q^2-4q+2|<1$；而 $q=2$ 时公比为 $-2$，必须排除。\n\n选项核对:\n- C：正确，即 $2-\\sqrt3<q<1$ 或 $3<q<2+\\sqrt3$。\n- A：取了上界方程两根外侧的范围，不满足 $q^2-4q+1<0$。\n- B：只解了上界不等式，包含 $q=2$；此时公比为 $-2$，数列不收敛。\n- D：只解了 $(q-1)(q-3)>0$，遗漏了附加边界 $2\\pm\\sqrt3$。\n- E：当 $1<q<3$ 时，下界不等式不成立；例如 $q=2$ 时公比为 $-2$。\n- F：所列各端点处，公比的绝对值都恰为 $1$，因此不收敛。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: recollections of the 2025 exam)",
+        "solution.examFocus": "Strict inequalities for the common ratio of a convergent geometric sequence",
+        "solution.reviewGuidance": "A convergent geometric sequence requires its common ratio to satisfy the strict inequality $|q^2-4q+2|<1$. Solve both sides of the compound inequality and take their intersection. All endpoints arising from equality must be excluded.",
+        "solution.commonErrorCauses.0": "Option A: finding the roots but reversing the direction of the inequality for a quadratic that opens upwards.",
+        "solution.commonErrorCauses.1": "Option B: failing to intersect with the solution set of the lower bound $r>-1$.",
+        "solution.commonErrorCauses.2": "Option D: handling only one side of the compound inequality for the absolute value.",
+        "solution.commonErrorCauses.3": "Option E: incorrectly taking the interval between the roots instead of the exterior intervals for the lower quadratic inequality.",
+        "solution.commonErrorCauses.4": "Option F: incorrectly including equality in the strict convergence condition.",
+        "solution.correctSolution": "Given:\n- A geometric sequence has common ratio $q^2-4q+2$ and is convergent. Find the range of $q$.\n\nSolution steps:\n1. A geometric sequence converges only when its common ratio has modulus below $1$, so $|q^2-4q+2|<1$.\n2. This is equivalent to $-1<q^2-4q+2<1$.\n3. $q^2-4q+2>-1$ gives $(q-1)(q-3)>0$, hence $q<1$ or $q>3$.\n4. $q^2-4q+2<1$ gives $q^2-4q+1<0$, hence $2-\\sqrt3<q<2+\\sqrt3$.\n5. Intersecting the two sets gives $2-\\sqrt3<q<1$ or $3<q<2+\\sqrt3$, selecting C.\n\nVerification:\n- A test value from each retained interval gives $|q^2-4q+2|<1$, while $q=2$ gives ratio $-2$ and must be excluded.\n\nChecking the options:\n- C: correct — $2-\\sqrt3<q<1$ or $3<q<2+\\sqrt3$.\n- A: This is the exterior of the upper-bound roots and violates $q^2-4q+1<0$.\n- B: This solves only the upper inequality; it includes $q=2$, whose ratio is $-2$ and does not converge.\n- D: This solves only $(q-1)(q-3)>0$ and omits the additional bounds $2\\pm\\sqrt3$.\n- E: For $1<q<3$, the lower inequality fails; for example $q=2$ gives common ratio $-2$.\n- F: At every listed endpoint the common ratio has modulus exactly $1$, so convergence fails.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "TMUA-REMAINING-R4-DIRECT-009",
+      "sourceHash": "60c0c5eee7c47512e7a8d532743c0a7c79428c92394361f82afba28dfaf9f4c4",
+      "cn": {
+        "content.title": "在 $(1+x)^n$ 的展开式中，$x^4$ 的系数是 $x^3$ 系数的四倍。求 $n$。",
+        "content.blocks.0.text": "在 $(1+x)^n$ 的展开式中，$x^4$ 的系数是 $x^3$ 系数的四倍。求 $n$。",
+        "solution.correctSolution": "已知条件:\n- 在 $(1+x)^n$ 的展开式中，$x^4$ 的系数是 $x^3$ 系数的四倍。求 $n$。\n\n解题步骤:\n1. 题设条件为 $\\binom n4=4\\binom n3$。\n2. 利用 $\\binom n4/\\binom n3=(n-3)/4$，得到 $(n-3)/4=4$。\n3. 因此 $n=19$。\n\n验证:\n- 因此 $n=19$。\n\n选项核对:\n- D：正确。由 $\\binom n4/\\binom n3=(n-3)/4=4$ 得 $n=19$。\n- A：系数比为 $13/4$，而不是 $4$。\n- B：系数比为 $14/4$，而不是 $4$。\n- C：系数比为 $15/4$，而不是 $4$。\n- E：系数比为 $17/4$，而不是 $4$。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Binomial coefficients and the ratio of adjacent combination numbers",
+        "solution.reviewGuidance": "Do not expand the factorials of adjacent binomial coefficients separately. Use $\\binom n4/\\binom n3=(n-3)/4$ directly and compare it with the stated multiplier. After cancelling, still check that $n$ is an allowed integer and that $n\\ge4$.",
+        "solution.commonErrorCauses.0": "Writing $n-3$ as $n$ when cancelling adjacent binomial coefficients.",
+        "solution.commonErrorCauses.1": "Making an error of one when rearranging the linear equation.",
+        "solution.correctSolution": "Given:\n- In the expansion of $(1+x)^n$, the coefficient of $x^4$ is four times the coefficient of $x^3$. Find $n$.\n\nSolution steps:\n1. The condition is $\\binom n4=4\\binom n3$.\n2. Using $\\binom n4/\\binom n3=(n-3)/4$ gives $(n-3)/4=4$.\n3. Hence $n=19$.\n\nVerification:\n- Hence $n=19$.\n\nChecking the options:\n- D: is correct: $\\binom n4/\\binom n3=(n-3)/4=4$ gives $n=19$.\n- A: gives coefficient ratio $13/4$, not $4$.\n- B: gives ratio $14/4$, not $4$.\n- C: gives ratio $15/4$, not $4$.\n- E: gives ratio $17/4$, not $4$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    }
+  ]
+}

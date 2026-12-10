@@ -1,0 +1,29 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "120000",
+  "questions": [
+    {
+      "code": "ESAT-M2-AI-V3-C650D53744AA",
+      "cn": {
+        "content.title": "在 \\((1+2x)^n\\) 的展开式中，\\(x^3\\) 的系数是 \\(x^2\\) 系数的四倍，其中 \\(n\\) 为正整数。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- $x^2$的系数为$4\\binom n2$，$x^3$的系数为$8\\binom n3$。\n- 后一个系数是前一个的四倍，因此$8\\binom n3=4\\left(4\\binom n2\\right)$。\n\n解题步骤:\n1. 约去公因子，得$\\binom n3=2\\binom n2$。关键检查：比较相邻组合数时，取比值通常比展开两个阶乘更简便。\n2. 由于$\\binom n3/\\binom n2=(n-2)/3$，故$(n-2)/3=2$，从而$n=8$。\n3. 因此，$x^4$的系数为$2^4\\binom84=16\\times70=1120$。\n4. 复核推导出的方程、允许取值范围以及题目实际所求的量。最终所求值为 $1120$，对应选项 D。\n\n选项核对:\n- A ($70$)：只计算$\\binom84$。\n- B ($560$)：漏乘或多乘了一个$2$的幂因子。\n- C ($2240$)：漏乘或多乘了一个$2$的幂因子。\n- D ($1120$)：正确。与独立推导的结果一致，且满足全部题设条件。\n- E ($4480$)：将题目给出的四倍关系又使用了一次。\n\n结论:\n因此答案为 D ($1120$)。",
+        "content.blocks.0.text": "在 \\((1+2x)^n\\) 的展开式中，\\(x^3\\) 的系数是 \\(x^2\\) 系数的四倍，其中 \\(n\\) 为正整数。",
+        "content.blocks.1.text": "\\(x^4\\) 的系数是多少？",
+        "solution.commonErrorCauses.0": "选项 A ($70$)：只计算$\\binom84$。\n修正：二项展开中先把目标项写成 $\\binom nr a^{n-r}b^r$。若给出相邻系数关系，用组合数比值先确定 $n$，再回到真正要求的项，避免把中间系数当答案。",
+        "solution.commonErrorCauses.1": "选项 B ($560$)：漏乘或多乘了一个$2$的幂因子。\n修正：二项展开中先把目标项写成 $\\binom nr a^{n-r}b^r$。若给出相邻系数关系，用组合数比值先确定 $n$，再回到真正要求的项，避免把中间系数当答案。",
+        "solution.commonErrorCauses.2": "选项 C ($2240$)：漏乘或多乘了一个$2$的幂因子。\n修正：二项展开中先把目标项写成 $\\binom nr a^{n-r}b^r$。若给出相邻系数关系，用组合数比值先确定 $n$，再回到真正要求的项，避免把中间系数当答案。",
+        "solution.commonErrorCauses.3": "选项 E ($4480$)：将题目给出的四倍关系又使用了一次。\n修正：先统一单位和数量级，再代入题干对应公式；最后用量纲与数量级同时复核。"
+      },
+      "en": {
+        "solution.examFocus": "Relationships between binomial coefficients and finding the exponent",
+        "solution.reviewGuidance": "In a binomial expansion, first write the target term as  $\\binom nr a^{n-r}b^r$ . If a relationship between adjacent coefficients is given, use the ratio of binomial coefficients to determine  $n$ , then return to the term actually requested rather than reporting an intermediate coefficient.",
+        "solution.correctSolution": "Question explanation\nGiven:\n- The coefficient of $x^2$ is $4\\binom n2$ , and the coefficient of $x^3$ is $8\\binom n3$ .\n- The second coefficient is four times the first, so $8\\binom n3=4\\left(4\\binom n2\\right)$ .\n\nSolution steps:\n1. Cancelling common factors gives $\\binom n3=2\\binom n2$ . Key check: Comparing adjacent binomial coefficients by taking their ratio is usually shorter than expanding two factorials.\n2. Since $\\binom n3/\\binom n2=(n-2)/3$ , $(n-2)/3=2$ and hence $n=8$ .\n3. Therefore, the coefficient of $x^4$ is $2^4\\binom84=16\\times70=1120$ .\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is  $1120$ , which matches option D.\n\nChecking the options:\n- A ( $70$ ): calculates only $\\binom84$ .\n- B ( $560$ ): omit or add an extra power of $2$ .\n- C ( $2240$ ): omit or add an extra power of $2$ .\n- D ( $1120$ ): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- E ( $4480$ ): applies the factor of four from the question a second time.\n\nConclusion:\nTherefore the answer is D ( $1120$ ).",
+        "solution.commonErrorCauses.0": "Option A ( $70$ ): calculates only $\\binom84$ .\nCorrection: In a binomial expansion, first write the target term as  $\\binom nr a^{n-r}b^r$ . If a relationship between adjacent coefficients is given, use the ratio of binomial coefficients to determine  $n$ , then return to the term actually requested rather than reporting an intermediate coefficient.",
+        "solution.commonErrorCauses.1": "Option B ( $560$ ): omit or add an extra power of $2$ .\nCorrection: In a binomial expansion, first write the target term as  $\\binom nr a^{n-r}b^r$ . If a relationship between adjacent coefficients is given, use the ratio of binomial coefficients to determine  $n$ , then return to the term actually requested rather than reporting an intermediate coefficient.",
+        "solution.commonErrorCauses.2": "Option C ( $2240$ ): omit or add an extra power of $2$ .\nCorrection: In a binomial expansion, first write the target term as  $\\binom nr a^{n-r}b^r$ . If a relationship between adjacent coefficients is given, use the ratio of binomial coefficients to determine  $n$ , then return to the term actually requested rather than reporting an intermediate coefficient.",
+        "solution.commonErrorCauses.3": "Option E ( $4480$ ): applies the factor of four from the question a second time.\nCorrection: First make the units and orders of magnitude consistent, then substitute into the relevant formula from the question; finally check both the dimensions and order of magnitude."
+      },
+      "sourceHash": "ab1bf64480debfe1d3e762233e287a53fcdf4b5aba6b7a973253837b0e4bad25"
+    }
+  ]
+}

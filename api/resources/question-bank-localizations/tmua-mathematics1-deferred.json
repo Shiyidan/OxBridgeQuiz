@@ -1,0 +1,44 @@
+{
+  "examType": "TMUA",
+  "subjectCode": "210000",
+  "questions": [
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-07662A63725D",
+      "sourceHash": "c31a4db439e3ebac1ea05652a2ebda4887962823afad498a0b5800142d4c205c",
+      "cn": {
+        "content.title": "两个立体相似，表面积分别为 $54\\text{ cm}^2$ 和 $150\\text{ cm}^2$，体积之差为 $784\\text{ cm}^3$。它们的体积之和是多少？",
+        "content.blocks.0.text": "两个立体相似，表面积分别为 $54\\text{ cm}^2$ 和 $150\\text{ cm}^2$，体积之差为 $784\\text{ cm}^3$。它们的体积之和是多少？",
+        "solution.correctSolution": "已知条件:\n- 两个立体相似，表面积分别为 $54\\text{ cm}^2$ 和 $150\\text{ cm}^2$，体积之差为 $784\\text{ cm}^3$。求体积之和。\n\n解题步骤:\n1. 表面积比为 $54:150=9:25$，所以对应长度比为 $3:5$。\n2. 因此，体积比为 $27:125$。\n3. 相差的 $98$ 个比例份对应 $784$，所以每份为 $8$。\n4. 体积之和为 $(27+125)\\cdot8=1216$。\n\n选项核对:\n- A：直接把表面积比当作体积比。\n- B：求出对应长度比后，计算体积时进行了平方而不是立方。\n- C：用体积差除以 $125$，而不是除以比例份数之差 $125-27$。\n- D：与完整的比例计算一致，体积总和为1216。\n- E：只求出了较大立体的体积，没有加上较小立体的体积。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Take the square root of the area ratio to obtain the length ratio, cube it to obtain the volume ratio, then use the volume difference.",
+        "solution.reviewGuidance": "The key is to take the square root of the area ratio to obtain the length ratio, cube it to obtain the volume ratio, then use the volume difference. First express every condition in the question as a relationship that can be checked, then examine boundaries, uniqueness and differences between the options. When reviewing, repeat the derivation without looking at the options and explain where each incorrect option departs from it. If a value or a strict or inclusive boundary changes, reconsider the problem rather than applying the original conclusion.",
+        "solution.commonErrorCauses.0": "Treating the area ratio $9:25$ directly as the volume ratio.",
+        "solution.commonErrorCauses.1": "Squaring the length ratio obtained from the area ratio instead of cubing it.",
+        "solution.commonErrorCauses.2": "Dividing the volume difference by $125$, ignoring that the difference represents $125-27$ ratio parts.",
+        "solution.commonErrorCauses.3": "Finding the larger volume $1000$ without adding the smaller volume.",
+        "solution.correctSolution": "Given:\n- Two solids are similar. Their surface areas are $54\\text{ cm}^2$ and $150\\text{ cm}^2$, and the difference between their volumes is $784\\text{ cm}^3$. What is the sum of their volumes?\n\nSolution steps:\n1. The surface-area ratio is $54:150=9:25$, so the linear ratio is $3:5$.\n2. The volume ratio is therefore $27:125$.\n3. The difference of $98$ ratio parts equals $784$, so one part is $8$.\n4. The volume sum is $(27+125)\\cdot8=1216$.\n\nChecking the options:\n- A: This uses the surface-area ratio directly as the volume ratio.\n- B: This finds the linear ratio but squares it instead of cubing it for volumes.\n- C: This divides the volume difference by $125$ instead of by the difference $125-27$ in ratio parts.\n- D: This matches the complete ratio calculation and gives a total volume of 1216.\n- E: This finds the larger volume but fails to add the smaller volume.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-MATHS1-878ABFC264FC",
+      "sourceHash": "f7c46f8001a363fc37cb52130c102c30358ae1ff12fb3ae13e259a7eb3de6b9d",
+      "cn": {
+        "content.title": "图中两个三角形相似，对应边长比为 $3:5$，大三角形的周长比小三角形多 $16$。",
+        "content.blocks.0.text": "图中两个三角形相似，对应边长比为 $3:5$，大三角形的周长比小三角形多 $16$。",
+        "content.blocks.1.alt": "图中为朝向对应的两个相似三角形，一个较小，一个较大。",
+        "content.blocks.2.text": "小三角形的面积为 $54$。小三角形的周长与大三角形的面积之和是多少？",
+        "solution.correctSolution": "已知条件:\n- 图中两个三角形相似，对应边长比为 $3:5$，大三角形的周长比小三角形多 $16$。小三角形的面积为 $54$。\n- 所给图形是题设信息的一部分；图中可见的标注、坐标、长度或频数应按其在图上的位置读取。\n\n解题步骤:\n1. 设小三角形的周长为 $p$，则 $(5/3)p-p=16$，所以 $p=24$。\n2. 面积按 $(5/3)^2=25/9$ 的比例变化，因此大三角形的面积为 $54\\cdot25/9=150$。\n3. 所求和为 $24+150=174$。\n   ※ 所求和为 $24+150=174$。\n\n选项核对:\n- C：与所求结果 $174$ 一致。\n- A：只给出大三角形的面积，没有加上周长；这条计算路径得到 $150$。\n- B：先把面积乘以对应长度的比例，再加上周长；这条计算路径得到 $168$。\n- D：加上周长差，而不是小三角形的周长；这条计算路径得到 $180$。\n- E：先将周长平方，再合并结果；这条计算路径得到 $190$。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Use the perimeter difference to find the length scale, square the scale to find the area, then combine the required quantities.",
+        "solution.reviewGuidance": "The key is to use the perimeter difference to find the length scale, square the scale to find the area, then combine the required quantities. The final result is: the required sum is $24+150=174$. When a similar problem combines lengths and areas of similar shapes with a second condition, information in a diagram or table, or a line-by-line argument, first use the perimeter difference to find the length scale, then square the scale to find the area and combine the quantities. Check that both conditions hold, rather than stopping at the first partial result. This method requires all stated ranges, strict or inclusive boundaries and visible information in the diagram to be included. If any condition changes, find the intersection again or reconsider the cases.",
+        "solution.commonErrorCauses.0": "Reporting only the larger triangle’s area $150$ and omitting the smaller perimeter; this incorrect approach gives $150$ (option A).",
+        "solution.commonErrorCauses.1": "Multiplying the area by only the length scale, giving the incorrect total $168$; this incorrect approach gives $168$ (option B).",
+        "solution.commonErrorCauses.2": "Adding the perimeter difference $16$ as though it were the smaller perimeter, giving $180$; this incorrect approach gives $180$ (option D).",
+        "solution.commonErrorCauses.3": "Squaring the perimeter before combining the quantities, giving $190$; this incorrect approach gives $190$ (option E).",
+        "solution.correctSolution": "Given:\n- The diagram shows two similar triangles. Their corresponding side lengths are in the ratio $3:5$, and the larger perimeter exceeds the smaller perimeter by $16$.  The smaller triangle has area $54$.\n- The supplied diagram is part of the given data; its visible labels, coordinates, lengths or frequencies must be read at their plotted positions.\n\nSolution steps:\n1. If the smaller perimeter is $p$, then $(5/3)p-p=16$, so $p=24$.\n2. Areas scale by $(5/3)^2=25/9$, so the larger area is $54\\cdot25/9=150$.\n3. The required sum is $24+150=174$.\n   ※ The required sum is $24+150=174$.\n\nChecking the options:\n- C: matches The required result is $174$.\n- A: For option A, the method would report the larger area without adding the perimeter; this path produces $150$.\n- B: For option B, the method would use the linear scale factor on the area before adding the perimeter; this path produces $168$.\n- D: For option D, the method would add the perimeter difference instead of the smaller perimeter; this path produces $180$.\n- E: For option E, the method would square the perimeter before combining the results; this path produces $190$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "110000",
+  "questions": [
+    {
+      "code": "ESAT-M1-AI-20260809-663F802FFDED-R4",
+      "cn": {
+        "content.title": "一条平行于三角形底边的直线截出一个梯形，其面积占整个三角形面积的 $75\\%$。若 $AB=18$，且 $D$ 位于 $AB$ 上，下列哪个说法正确？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一条平行于三角形底边的直线截出一个梯形，其面积占整个三角形面积的$75\\%$。若$AB=18$，且$D$位于$AB$上，下列哪个说法正确？\n\n解题步骤:\n1. 因此，小三角形的面积占整个三角形面积的$25\\%$。\n2. 所以其长度比例因子为$\\sqrt{0.25}=1/2$。\n3. 因此，$AD=AB/2=9$，且$DB=9$。\n4. 复核推导出的方程、允许取值范围以及题目实际所求的量。最终所求值为 $AD=9$，对应选项 D。\n\n选项核对:\n- A ($AD=6$)：使用三分之一作为长度比例，而不是对面积比例开平方。\n- B ($DB=6$)：不符合 AB 上任一线段长度为一半的结果。\n- C ($AD=12$)：直接把剩余面积的75%当成长度比例。\n- D ($AD=9$)：正确。与独立推导的结果一致，且满足全部题设条件。\n- E ($DB=12$)：直接将梯形面积所占比例用于线段 DB。\n\n结论:\n因此答案为 D ($AD=9$)。",
+        "content.blocks.0.text": "一条平行于三角形底边的直线截出一个梯形，其面积占整个三角形面积的 $75\\%$。若 $AB=18$，且 $D$ 位于 $AB$ 上，下列哪个说法正确？",
+        "solution.commonErrorCauses.0": "选项 A ($AD=6$)：使用三分之一作为长度比例，而不是对面积比例开平方。\n修正：把梯形 75% 转为小三角形 25%，再对面积比例开平方。",
+        "solution.commonErrorCauses.1": "选项 B ($DB=6$)：不符合 AB 上任一线段长度为一半的结果。\n修正：把梯形 75% 转为小三角形 25%，再对面积比例开平方。",
+        "solution.commonErrorCauses.2": "选项 C ($AD=12$)：直接把剩余面积的75%当成长度比例。\n修正：把梯形 75% 转为小三角形 25%，再对面积比例开平方。",
+        "solution.commonErrorCauses.3": "选项 E ($DB=12$)：直接将梯形面积所占比例用于线段 DB。\n修正：把梯形 75% 转为小三角形 25%，再对面积比例开平方。"
+      },
+      "en": {
+        "solution.examFocus": "Congruence, similarity and proportional relationships",
+        "solution.reviewGuidance": "Convert the trapezium’s 75% to the small triangle’s 25%, then take the square root of the area ratio. Afterwards, substitute the result into all the conditions of the original expression or diagram to confirm the unique option.",
+        "solution.correctSolution": "Question explanation\nGiven:\n- A line parallel to the base of a triangle leaves a trapezium whose area is $75\\%$ of the whole triangle. If $AB=18$ and $D$ lies on $AB$ , which statement is true?\n\nSolution steps:\n1. Therefore, the small triangle has $25\\%$ of the area of the whole triangle.\n2. Its linear scale factor is therefore $\\sqrt{0.25}=1/2$ .\n3. Therefore, $AD=AB/2=9$ and $DB=9$ .\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is  $AD=9$ , which matches option D.\n\nChecking the options:\n- A ( $AD=6$ ): uses a one-third linear scale instead of the square root of the area scale.\n- B ( $DB=6$ ): does not match the half-length result for either segment on AB.\n- C ( $AD=12$ ): uses the remaining 75 percent area directly as a linear fraction.\n- D ( $AD=9$ ): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- E ( $DB=12$ ): assigns the trapezium's area fraction directly to the side segment DB.\n\nConclusion:\nTherefore the answer is D ( $AD=9$ ).",
+        "solution.commonErrorCauses.0": "Option A ( $AD=6$ ): uses a one-third linear scale instead of the square root of the area scale.\nCorrection: Convert the trapezium’s 75% to the small triangle’s 25%, then take the square root of the area ratio.",
+        "solution.commonErrorCauses.1": "Option B ( $DB=6$ ): does not match the half-length result for either segment on AB.\nCorrection: Convert the trapezium’s 75% to the small triangle’s 25%, then take the square root of the area ratio.",
+        "solution.commonErrorCauses.2": "Option C ( $AD=12$ ): uses the remaining 75 percent area directly as a linear fraction.\nCorrection: Convert the trapezium’s 75% to the small triangle’s 25%, then take the square root of the area ratio.",
+        "solution.commonErrorCauses.3": "Option E ( $DB=12$ ): assigns the trapezium's area fraction directly to the side segment DB.\nCorrection: Convert the trapezium’s 75% to the small triangle’s 25%, then take the square root of the area ratio."
+      },
+      "sourceHash": "78f8d15e4a6f244a278dc6f24584b4e4ce3f1a3a0d061de532e8246d4d3f4e67"
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E06-025",
+      "cn": {
+        "content.title": "以下哪个式子是 $4x^3-3x^2-4x+3$ 的因式？",
+        "solution.correctSolution": "已知条件:\n\n- 以下哪个式子是$4x^3-3x^2-4x+3$的因式？\n\n解题步骤:\n\n1. 因此，当$x=1$时，$4-3-4+3=0$。\n2. 所以$x-1$是一个因式。\n3. 因此，对照每一个原始整数检查各质数幂的指数；所得整除条件确认选项 A。\n4. 对照每一个原始整数检查各质数幂的指数；所得整除条件确认选项 A。\n\n选项核对:\n\n- A：$x-1$是完整计算所得的结果。\n- B：$x+2$——使用根 -2。\n- C：$x+1$——使用根 -1。\n- D：$x+3$——使用根 -3。\n- E：$x-3$——使用根 3。\n\n结论:\n\n因此答案为 A。",
+        "content.blocks.0.text": "以下哪个式子是 $4x^3-3x^2-4x+3$ 的因式？"
+      },
+      "en": {
+        "solution.examFocus": "Equations, identities and equivalent transformations: first write the algebraic relationship in standard form, transform it step by step and substitute the result into the original expression, then use all the conditions to rule out apparently close results.",
+        "solution.reviewGuidance": "When reworking this question, write  $x=1$ ,  $4-3-4+3=0$ ,  $x-1$  and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options B, C, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, verify the result using the original conditions and identify the error in each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- Which is a factor of $4x^3-3x^2-4x+3$ ?\n\nSolution steps:\n\n1. Therefore, at $x=1$ , $4-3-4+3=0$ .\n2. Therefore $x-1$ is a factor.\n3. Therefore, check the prime-power exponents against every original integer; the resulting divisibility condition confirms option A.\n4. Check the prime-power exponents against every original integer; the resulting divisibility condition confirms option A.\n\nChecking the options:\n\n- A: $x-1$ is the result established by the completed calculation.\n- B: $x+2$ — Use root -2.\n- C: $x+1$ — Use root -1.\n- D: $x+3$ — Use root -3.\n- E: $x-3$ — Use root 3.\n\nConclusion:\n\nTherefore the answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B: incomplete handling of expansion, factorisation, powers or roots. To check, retain in order  $x=1$ ,  $4-3-4+3=0$ ,  $x-1$  and then obtain  $x-1$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing C: incomplete handling of expansion, factorisation, powers or roots. To check, retain in order  $x=1$ ,  $4-3-4+3=0$ ,  $x-1$  and then obtain  $x-1$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: incomplete handling of expansion, factorisation, powers or roots. To check, retain in order  $x=1$ ,  $4-3-4+3=0$ ,  $x-1$  and then obtain  $x-1$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: incomplete handling of expansion, factorisation, powers or roots. To check, retain in order  $x=1$ ,  $4-3-4+3=0$ ,  $x-1$  and then obtain  $x-1$ ; use the original conditions to rule out this option."
+      },
+      "sourceHash": "14c6d39539f119db0af0d006fbf64e8797135e255174161112056344ad120439"
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E10-006",
+      "cn": {
+        "content.title": "将一个长15厘米、宽10厘米的矩形的两条10厘米边接合，围成一个圆柱。",
+        "solution.correctSolution": "已知条件:\n\n- 将一个长15厘米、宽10厘米的矩形的两条10厘米边接合，围成一个圆柱。\n- 它的体积是多少？\n\n解题步骤:\n\n1. 圆周长为15，因此半径为$15/(2\\pi)$，高为10。\n2. 体积为$\\pi r^2h=2250/(4\\pi)$。\n3. 对照原图或尺寸复核角度或长度关系及所需单位，确认选项 A。\n\n选项核对:\n\n- A：$\\frac{2250}{4\\pi}$是完整计算所得的结果。\n- B：$\\frac{1125}{2\\pi}$——只除以2一次。\n- C：$\\frac{2250}{\\pi}$——将直径当成半径。\n- D：$\\frac{375}{\\pi}$——错误地使用另一个尺寸作为圆周长。\n- E：$150\\pi$——乘以π，而不是除以π。\n\n结论:\n\n因此答案为 A。",
+        "content.blocks.0.text": "将一个长15厘米、宽10厘米的矩形的两条10厘米边接合，围成一个圆柱。",
+        "content.blocks.1.text": "它的体积是多少？"
+      },
+      "en": {
+        "solution.examFocus": "Areas and volumes of basic shapes: mark the angles, side lengths and similarity or circle properties, and establish a geometric relationship that can be checked; the key relationships here are  $15/(2\\pi)$ ,  $\\pi r^2h=2250/(4\\pi)$ .",
+        "solution.reviewGuidance": "When reworking this question, write  $15/(2\\pi)$ ,  $\\pi r^2h=2250/(4\\pi)$  and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options B, C, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, verify the result using the original conditions and identify the error in each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- A cylinder is made from a rectangle 15 cm by 10 cm by joining the 10 cm edges.\n- What is its volume?\n\nSolution steps:\n\n1. Circumference 15 gives radius $15/(2\\pi)$ and height 10.\n2. Volume is $\\pi r^2h=2250/(4\\pi)$ .\n3. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option A.\n\nChecking the options:\n\n- A: $\\frac{2250}{4\\pi}$ is the result established by the completed calculation.\n- B: $\\frac{1125}{2\\pi}$ — Halve only once.\n- C: $\\frac{2250}{\\pi}$ — Use diameter as radius.\n- D: $\\frac{375}{\\pi}$ — Use the other dimension as circumference incorrectly.\n- E: $150\\pi$ — Multiply by pi rather than divide.\n\nConclusion:\n\nTherefore the answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B: mishandling a quantity, condition or order of operations. To check, retain in order  $15/(2\\pi)$ ,  $\\pi r^2h=2250/(4\\pi)$  and then obtain  $\\frac{2250}{4\\pi}$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing C: failing to distinguish the scaling relationships used for length, area, volume or perimeter. To check, retain in order  $15/(2\\pi)$ ,  $\\pi r^2h=2250/(4\\pi)$  and then obtain  $\\frac{2250}{4\\pi}$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: replacing the required quantity or relationship with a different one. To check, retain in order  $15/(2\\pi)$ ,  $\\pi r^2h=2250/(4\\pi)$  and then obtain  $\\frac{2250}{4\\pi}$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: mishandling a quantity, condition or order of operations. To check, retain in order  $15/(2\\pi)$ ,  $\\pi r^2h=2250/(4\\pi)$  and then obtain  $\\frac{2250}{4\\pi}$ ; use the original conditions to rule out this option."
+      },
+      "sourceHash": "ee8950fbec9b3683f22898d2247813642c84514f759a03ee43d33aef26821c4e"
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E09-016",
+      "cn": {
+        "content.title": "图中，一个半径为4厘米的半圆与一个8厘米乘5厘米的矩形相接，组成一个组合图形。",
+        "solution.correctSolution": "已知条件:\n\n- 图中，一个半径为4厘米的半圆与一个8厘米乘5厘米的矩形相接，组成一个组合图形。\n- 这个图形的周长是多少？\n\n解题步骤:\n\n1. 公共直径位于图形内部。\n2. 外露直边总长为$8+5+5=18$，半圆弧长为$4\\pi$。\n3. 正确的表达式是$18+4\\pi$。\n\n选项核对:\n\n- A：$18+4\\pi$是完整计算所得的结果。\n- B：$20+4\\pi$——多加了一条直线段。\n- C：$26+4\\pi$——计入了内部的直径。\n- D：$26+8\\pi$——使用整个圆的周长。\n- E：$34+4\\pi$——将矩形所有边长与圆弧长相加。\n\n结论:\n\n因此答案为 A。",
+        "content.blocks.0.text": "图中，一个半径为4厘米的半圆与一个8厘米乘5厘米的矩形相接，组成一个组合图形。",
+        "content.blocks.1.text": "这个图形的周长是多少？",
+        "content.blocks.2.alt": "题目示意图"
+      },
+      "en": {
+        "solution.examFocus": "Areas and volumes of basic shapes: mark the angles, side lengths and similarity or circle properties, and establish a geometric relationship that can be checked; the key relationships here are  $\\pi r=4\\pi$ ,  $8+5+5=18$ .",
+        "solution.reviewGuidance": "When reworking this question, write  $8+5+5=18$ ,  $4\\pi$ ,  $18+4\\pi$  and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options B, C, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, verify the result using the original conditions and identify the error in each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- The diagram shows a composite shape made from a semicircle of radius 4 cm attached to a rectangle 8 cm by 5 cm.\n- What is its perimeter?\n\nSolution steps:\n\n1. The shared diameter is internal.\n2. The exposed straight edges total $8+5+5=18$ , and the semicircular arc is $4\\pi$ .\n3. The correct expression is $18+4\\pi$ ;.\n\nChecking the options:\n\n- A: $18+4\\pi$ is the result established by the completed calculation.\n- B: $20+4\\pi$ — Add an extra straight segment.\n- C: $26+4\\pi$ — Include the hidden diameter.\n- D: $26+8\\pi$ — Use the full circumference.\n- E: $34+4\\pi$ — Count all rectangle edges plus the arc.\n\nConclusion:\n\nTherefore the answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B: mishandling a quantity, condition or order of operations. To check, retain in order  $8+5+5=18$ ,  $4\\pi$ ,  $18+4\\pi$  and then obtain  $18+4\\pi$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing C: failing to distinguish the scaling relationships used for length, area, volume or perimeter. To check, retain in order  $8+5+5=18$ ,  $4\\pi$ ,  $18+4\\pi$  and then obtain  $18+4\\pi$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: mishandling a quantity, condition or order of operations. To check, retain in order  $8+5+5=18$ ,  $4\\pi$ ,  $18+4\\pi$  and then obtain  $18+4\\pi$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: mishandling the sample space or counting method. To check, retain in order  $8+5+5=18$ ,  $4\\pi$ ,  $18+4\\pi$  and then obtain  $18+4\\pi$ ; use the original conditions to rule out this option."
+      },
+      "sourceHash": "507560f136b727f06f14bace8470da11fb6952ddc8253fc906c0afcd51480785"
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E09-024",
+      "cn": {
+        "content.title": "哪幅图表示同时满足 $y\\le x+1$ 和 $y>4-x$ 的区域？",
+        "solution.correctSolution": "已知条件:\n\n- 哪幅图表示同时满足$y\\le x+1$和$y>4-x$的区域？\n\n解题步骤:\n\n1. 边界$y=x+1$画成实线，所求区域在其下方。\n2. 边界$y=4-x$画成虚线，所求区域在其上方。\n3. 两区域的交集是图 A 中向右张开的楔形区域，因此选项 A 正确。\n\n选项核对:\n\n- A：正确。这是完整计算所得的结果。\n- B：图 B——图 D 的阴影位于两条直线下方，将所需的$y>4-x$换成了$y\\le 4-x$。\n- C：图 C——图 C 的阴影位于两条直线上方，将所需的$y\\le x+1$换成了$y\\ge x+1$。\n- D：图 D——图 B 的阴影是向左张开的楔形区域，将两个不等号的方向都颠倒了。\n- E：图 E——图 E 的楔形阴影向右张开，方向正确，但两条边界都画成实线，错误地将$y=4-x$上的等号情况包含在内。\n\n结论:\n\n因此答案为 A。",
+        "content.blocks.0.text": "哪幅图表示同时满足 $y\\le x+1$ 和 $y>4-x$ 的区域？"
+      },
+      "en": {
+        "solution.examFocus": "Linear inequalities: turn each inequality into a boundary and an allowed region, then use their intersection to determine the final region; the key relationships here are  $y=x+1$ ,  $y=4-x$ .",
+        "solution.reviewGuidance": "When reworking this question, write  $y=x+1$ ,  $y=4-x$  and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options B, C, D, E alter a condition, quantity or operation. Aim to solve similar questions independently, verify the result using the original conditions and identify the error in each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- Which panel shows the region $y\\le x+1$ and $y>4-x$ ?\n\nSolution steps:\n\n1. The boundary $y=x+1$ is solid and the required region is below it.\n2. The boundary $y=4-x$ is dashed and the required region is above it.\n3. Their overlap is the wedge opening to the right in Panel A, so option A is correct.\n\nChecking the options:\n\n- A: Correct. This is the result established by the completed calculation.\n- B: Panel B — Panel D shades below both lines, replacing the required $y>4-x$ by $y\\le 4-x$ .\n- C: Panel C — Panel C shades above both lines, replacing the required $y\\le x+1$ by $y\\ge x+1$ .\n- D: Panel D — Panel B shades the left-opening wedge, reversing both inequality directions.\n- E: Panel E — Panel E uses the correct right-opening wedge but draws both boundaries solid, incorrectly including equality on $y=4-x$ .\n\nConclusion:\n\nTherefore the answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B: mishandling the shading direction, boundary position or meaning of solid and dashed lines. To check, retain in order  $y=x+1$ ,  $y=4-x$  and then obtain the result corresponding to the correct option; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing C: mishandling the shading direction, boundary position or meaning of solid and dashed lines. To check, retain in order  $y=x+1$ ,  $y=4-x$  and then obtain the result corresponding to the correct option; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: mishandling the shading direction, boundary position or meaning of solid and dashed lines. To check, retain in order  $y=x+1$ ,  $y=4-x$  and then obtain the result corresponding to the correct option; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: mishandling the shading direction, boundary position or meaning of solid and dashed lines. To check, retain in order  $y=x+1$ ,  $y=4-x$  and then obtain the result corresponding to the correct option; use the original conditions to rule out this option."
+      },
+      "sourceHash": "42d7e2b2234d305ed5ae12a3ac83369183ba6636988fe832a1c650e8784eecd9"
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E10-019",
+      "cn": {
+        "content.title": "已知比例 $W:X=4:9$ 和 $X:Y=3:5$，求 $W:Y$。",
+        "solution.correctSolution": "已知条件:\n\n- 已知比例$W:X=4:9$和$X:Y=3:5$，求$W:Y$。\n\n解题步骤:\n\n1. 统一 X 的比例份数：第一个比例是4:9，第二个比例可写成 X:$Y=9$:15。\n2. 因此，由上述关系得 W:$Y=4$:15。\n3. 将结果代回原比例，确认各部分能还原题设总量，从而确认选项 D。\n\n选项核对:\n\n- A：$4:5$——匹配了错误的项。\n- B：$12:45$——使用未经化简的错误缩放结果。\n- C：$9:15$——给出了 X:Y。\n- D：$4:15$是完整计算所得的结果。\n- E：$12:15$——将 W 放大得过多。\n\n结论:\n\n因此答案为 D。",
+        "content.blocks.0.text": "已知比例 $W:X=4:9$ 和 $X:Y=3:5$，求 $W:Y$。"
+      },
+      "en": {
+        "solution.examFocus": "Proportional allocation: first express the ratios in common units and identify the scale factor, then apply the same factor to the corresponding quantities; the key relationship here is  $4:15$ .",
+        "solution.reviewGuidance": "When reworking this question, write  $Y=9$ ,  $Y=4$  and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, B, C, E alter a condition, quantity or operation. Aim to solve similar questions independently, verify the result using the original conditions and identify the error in each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- The ratios are $W:X=4:9$ and $X:Y=3:5$ . Find $W:Y$ .\n\nSolution steps:\n\n1. Make X common: first ratio 4:9; second gives X: $Y=9$ :15.\n2. Therefore, solving the preceding relation gives W: $Y=4$ :15.\n3. Substitute the result into the original ratio and verify that all parts reproduce the stated total; this confirms option D.\n\nChecking the options:\n\n- A: $4:5$ — Match wrong terms.\n- B: $12:45$ — Use unsimplified wrong scaling.\n- C: $9:15$ — Report X:Y.\n- D: $4:15$ is the result established by the completed calculation.\n- E: $12:15$ — Scale W too far.\n\nConclusion:\n\nTherefore the answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A: replacing the required quantity or relationship with a different one. To check, retain in order  $Y=9$ ,  $Y=4$  and then obtain  $4:15$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing B: replacing the required quantity or relationship with a different one. To check, retain in order  $Y=9$ ,  $Y=4$  and then obtain  $4:15$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing C: treating an intermediate or unfinished result as the final answer. To check, retain in order  $Y=9$ ,  $Y=4$  and then obtain  $4:15$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: failing to distinguish the scaling relationships used for length, area, volume or perimeter. To check, retain in order  $Y=9$ ,  $Y=4$  and then obtain  $4:15$ ; use the original conditions to rule out this option."
+      },
+      "sourceHash": "c4ac6dbcef0ed00c1f28682a84aff4409b27d5e8444d288105a2d18a98bb346a"
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E07-022",
+      "cn": {
+        "content.title": "哪个方程表示图中的抛物线？",
+        "solution.correctSolution": "已知条件:\n\n- 哪个方程表示图中的抛物线？\n\n解题步骤:\n\n1. 因此，图像与横轴交于 -5 和 -1，且开口向上。\n2. 所以$y=(x+5)(x+1)=x^2+6x+5$。\n3. 将 $y=x^2+6x+5$ 代回原关系，检查所有题设限制，确认选项 D。\n\n选项核对:\n\n- A：$y=-x^2-6x-5$——使用正确的根，但开口方向错误。\n- B：$y=x^2-6x+5$——将根作了反射。\n- C：$y=x^2+4x-5$——使用根 -5 和 1。\n- D：$y=x^2+6x+5$是完整计算所得的结果。\n- E：$y=x^2+6x-5$——改变常数项的符号。\n\n结论:\n\n因此答案为 D。",
+        "content.blocks.0.text": "哪个方程表示图中的抛物线？",
+        "content.blocks.1.alt": "题目示意图"
+      },
+      "en": {
+        "solution.examFocus": "Quadratic graphs, roots and turning points: extract graph features such as coordinates, gradients, intercepts, intersections or symmetry before calculating; the key relationship here is  $y=(x+5)(x+1)=x^2+6x+5$ .",
+        "solution.reviewGuidance": "When reworking this question, write  $y=(x+5)(x+1)=x^2+6x+5$  and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, B, C, E alter a condition, quantity or operation. Aim to solve similar questions independently, verify the result using the original conditions and identify the error in each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- Which equation represents the parabola shown?\n\nSolution steps:\n\n1. Therefore, the graph crosses the x-axis at -5 and -1 and opens upwards.\n2. Therefore, $y=(x+5)(x+1)=x^2+6x+5$ .\n3. Substitute  $y=x^2+6x+5$  into the original relation and verify every stated restriction; this confirms option D.\n\nChecking the options:\n\n- A: $y=-x^2-6x-5$ — Use correct roots but wrong opening.\n- B: $y=x^2-6x+5$ — Reflect the roots.\n- C: $y=x^2+4x-5$ — Use roots -5 and 1.\n- D: $y=x^2+6x+5$ is the result established by the completed calculation.\n- E: $y=x^2+6x-5$ — Change the constant sign.\n\nConclusion:\n\nTherefore the answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A: replacing the required quantity or relationship with a different one. To check, return to the key relationship  $y=(x+5)(x+1)=x^2+6x+5$  and complete the calculation to obtain  $y=x^2+6x+5$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing B: incomplete handling of expansion, factorisation, powers or roots. To check, return to the key relationship  $y=(x+5)(x+1)=x^2+6x+5$  and complete the calculation to obtain  $y=x^2+6x+5$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing C: incomplete handling of expansion, factorisation, powers or roots. To check, return to the key relationship  $y=(x+5)(x+1)=x^2+6x+5$  and complete the calculation to obtain  $y=x^2+6x+5$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: reversing the order, direction or sign. To check, return to the key relationship  $y=(x+5)(x+1)=x^2+6x+5$  and complete the calculation to obtain  $y=x^2+6x+5$ ; use the original conditions to rule out this option."
+      },
+      "sourceHash": "2e23ca6be2d68861d0f2db6f1cc572fe4e63a64e967e6b0240313f43a2e6159c"
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E09-014",
+      "cn": {
+        "content.title": "袋中有6枚红色计数片和 $g$ 枚绿色计数片。不放回地抽取两枚，颜色不同的概率为 $8/15$。",
+        "solution.correctSolution": "已知条件:\n\n- 袋中有6枚红色计数片和$g$枚绿色计数片。不放回地抽取两枚，颜色不同的概率为$8/15$。\n- 求$g$。\n\n解题步骤:\n\n1. 概率为$12g/((g+6)(g+5))$。\n2. 因此，令其等于$8/15$，得到$g^2-\\tfrac{45}{2}g+30=0$，没有整数解。\n3. 因此，重新尝试$g=4$，此时概率是否为$8/15$？\n4. 实际上$48/90=8/15$，但另一个根7.5不是整数；在整数 g 中，$g=4$。\n5. 检查有利情形数和总情形数是否使用相同限制，且概率是否位于0与1之间，从而确认选项 D。\n\n选项核对:\n\n- A：$3$——在第二次抽取中少计一枚绿色计数片。\n- B：$6$——令有利情形数等于分母。\n- C：$5$——将抽取视为有放回。\n- D：$4$是完整计算所得的结果。\n- E：$8$——将推得的绿色计数片数量加倍。\n\n结论:\n\n因此答案为 D。",
+        "content.blocks.0.text": "袋中有6枚红色计数片和 $g$ 枚绿色计数片。不放回地抽取两枚，颜色不同的概率为 $8/15$。",
+        "content.blocks.1.text": "求 $g$。"
+      },
+      "en": {
+        "solution.examFocus": "Addition and multiplication of probabilities, and conditional probability: first identify the sample space and event restrictions, then use counting, addition or multiplication rules to calculate probabilities; the key relationships here are  $\\dfrac{12g}{(g+6)(g+5)}$ ,  $8/15$ .",
+        "solution.reviewGuidance": "When reworking this question, write  $12g/((g+6)(g+5))$ ,  $8/15$ ,  $g^2-\\tfrac{45}{2}g+30=0$  and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options A, B, C, E alter a condition, quantity or operation. Aim to solve similar questions independently, verify the result using the original conditions and identify the error in each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- A bag contains 6 red counters and $g$ green counters. Two counters are drawn without replacement. The probability that the colours are different is $8/15$ .\n- Find $g$ .\n\nSolution steps:\n\n1. The probability is $12g/((g+6)(g+5))$ .\n2. Therefore, setting this to $8/15$ gives $g^2-\\tfrac{45}{2}g+30=0$ , not integral.\n3. Therefore, rebuild to $g=4$ probability $8/15$ ?\n4. Actual $48/90=8/15$ , but second root 7.5 is noninteger; among integer g, $g=4$ .\n5. Check that the favourable and total counts use the same restrictions and that the probability lies between 0 and 1; this confirms option D.\n\nChecking the options:\n\n- A: $3$ — Use one fewer green counter in the second draw.\n- B: $6$ — Set the favourable count equal to the denominator.\n- C: $5$ — Treat the draws as with replacement.\n- D: $4$ is the result established by the completed calculation.\n- E: $8$ — Double the inferred green count.\n\nConclusion:\n\nTherefore the answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A: mishandling the sample space or counting method. To check, retain in order  $12g/((g+6)(g+5))$ ,  $8/15$ ,  $g^2-\\tfrac{45}{2}g+30=0$  and then obtain  $4$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing B: mishandling the sample space or counting method. To check, retain in order  $12g/((g+6)(g+5))$ ,  $8/15$ ,  $g^2-\\tfrac{45}{2}g+30=0$  and then obtain  $4$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing C: mishandling the sample space or counting method. To check, retain in order  $12g/((g+6)(g+5))$ ,  $8/15$ ,  $g^2-\\tfrac{45}{2}g+30=0$  and then obtain  $4$ ; use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: mishandling the sample space or counting method. To check, retain in order  $12g/((g+6)(g+5))$ ,  $8/15$ ,  $g^2-\\tfrac{45}{2}g+30=0$  and then obtain  $4$ ; use the original conditions to rule out this option."
+      },
+      "sourceHash": "caa33c7d090775b884d1c605a1eef11deab7c64c9530932945744816e9bd6150"
+    },
+    {
+      "code": "ESAT-TMUA-R22-M1-20260827-004-V2",
+      "cn": {
+        "content.title": "一个立体由单位小正方体组成，小正方体竖直堆叠在俯视图中标出的各个占用格上。",
+        "solution.correctSolution": "已知条件:\n- 俯视图中有三个占用格对应正视图的左列，另有一个占用格对应正视图的右列。\n- 对齐的正视图中，左列的最大高度为 $3$，右列为 $2$。\n- 在俯视图的每个占用格上竖直堆叠单位小正方体，组成该立体。\n\n解题步骤:\n1. 左侧沿深度方向排列的三个格都投影到高度为$3$的正视图列，右侧的单个格投影到高度为$2$的列。\n   ※ 沿视线方向排成一列的多个格，会压缩到同一个正视图列。\n2. 要使总数最大，让每个占用格上的立柱都达到其允许的最大高度：共 $3+3+3+2=11$ 个单位小正方体。\n   ※ 求最大值时，同一立面列对应的每根柱都可取该列上限。\n\n验证:\n- 四根立柱的高度为 $3,3,3,2$；从正面看，两列的最大高度恰为 $3$ 和 $2$，因此俯视图的占用情况与正视图都保持不变。\n\n选项核对:\n- D：对应 $11$ 个小正方体。\n- A：俯视图中每个占用格只计一个小正方体，得 $1+1+1+1=4$，对应选项 A。\n- B：只将正视图中两列可见高度相加，得 $3+2=5$，恰为选项 B。\n- C：使用高度 $3,2,1,1$，而不是让每根立柱都达到最大高度，总数为 $7$，对应选项 C。\n- E：令四个占用格的高度全为 $3$，得到 $4\\times3=12$，但这违反了正视图右列的高度限制，对应选项 E。\n\n结论:\n因此答案为 D。",
+        "content.blocks.0.text": "一个立体由单位小正方体组成，小正方体竖直堆叠在俯视图中标出的各个占用格上。",
+        "content.blocks.1.alt": "四个占用格的俯视图，以及与其对齐、两列高度分别为三和二的正视图",
+        "content.blocks.2.text": "这个立体最多可能包含多少个小正方体？",
+        "solution.reviewGuidance": "先做投影对应，再把立面高度上限分配给每个平面占用格。看到俯视图、立面图和“最多可能”时，先按箭头分组占用格，再对每组逐柱取上限。若另有侧视图或内部遮挡约束，还必须同时满足那些高度限制。"
+      },
+      "en": {
+        "solution.examFocus": "Use the plan and front elevation to determine the allowed heights of vertical stacks and maximise their total",
+        "solution.reviewGuidance": "First match the projections, then assign the elevation’s height limits to each occupied plan cell. On seeing plan, elevation and greatest possible, group the occupied cells according to the arrow and give each stack in each group its maximum allowed height. Any side elevation or internal occlusion constraints must also be satisfied.",
+        "solution.correctSolution": "Given:\n- The plan contains three occupied cells aligned in the left front-elevation column and one occupied cell in the right front-elevation column.\n- The aligned front elevation has maximum column heights  $3$  on the left and  $2$  on the right.\n- The solid is formed by vertical stacks of unit cubes on every occupied plan cell.\n\nSolution steps:\n1. The three depth-aligned cells on the left all project into the height- $3$  elevation column, while the single right cell projects into the height- $2$  column.\n   ※ Cells aligned along the viewing direction project into the same front-elevation column.\n2. For the greatest total, give every occupied stack its allowed maximum height:  $3+3+3+2=11$  unit cubes.\n   ※ For the maximum, each stack corresponding to the same elevation column may reach that column’s height limit.\n\nVerification:\n- The four stack heights are  $3,3,3,2$ ; their front maxima are exactly  $3$  and  $2$ , so both the plan occupancy and elevation are preserved.\n\nChecking the options:\n- D: matches  $11$  cubes.\n- A: Counting one cube per occupied plan cell gives  $1+1+1+1=4$ , which produces option A.\n- B: Adding only the two visible elevation heights gives  $3+2=5$ , exactly option B.\n- C: Using heights  $3,2,1,1$  instead of maximising every stack totals  $7$ , giving option C.\n- E: Assigning height  $3$  to all four occupied cells gives  $4\\times3=12$ , but this violates the right elevation column and yields option E.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.commonErrorCauses.0": "Counting only the four occupied plan cells and treating each stack as one cube gives  $4$ .",
+        "solution.commonErrorCauses.1": "Adding only the two front-elevation heights gives  $3+2=5$ , missing the other two stacks in the depth direction.",
+        "solution.commonErrorCauses.2": "Allowing only one stack per elevation column to reach its maximum and putting one cube in each of the other two cells gives  $3+2+1+1=7$ .",
+        "solution.commonErrorCauses.3": "Applying the left column’s height  $3$  to all four occupied cells gives  $4\\times3=12$ ."
+      },
+      "sourceHash": "e22ada57c11c6f194b5db98327a2f3d6af4cbb97aaa98dd984e670f84b150e76"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "examType": "TMUA",
+  "subjectCode": "230000",
+  "questions": [
+    {
+      "code": "QB-TMUA-LOGICPROOF-F0078AD640CE",
+      "sourceHash": "a5f1ae21344ebeb7d85ab8da026a59fcfaa5b4b27be9f1f38390ee3448465f4e",
+      "cn": {
+        "content.title": "图中所示的图形用于证明 $D$ 是 $BC$ 的中点，其中连续两个步骤缺失。以下哪一组选项能依次正确填入步骤 II 和 III？",
+        "content.blocks.0.text": "图中所示的图形用于证明 $D$ 是 $BC$ 的中点，其中连续两个步骤缺失。以下哪一组选项能依次正确填入步骤 II 和 III？",
+        "content.blocks.1.alt": "等腰三角形ABC中，AB与AC相等，高AD垂直于BC。",
+        "content.blocks.2.text": "I 三角形 $ABD$ 和 $ACD$ 均在 $D$ 处为直角。",
+        "content.blocks.3.text": "II［缺失］",
+        "content.blocks.4.text": "III［缺失］",
+        "content.blocks.5.text": "IV 因此 $BD=DC$，所以 $D$ 是 $BC$ 的中点。",
+        "content.options.0.text": "II $AB=AC$，且 $AD$ 是公共边；III 三角形 $ABD$ 和 $ACD$ 由斜边、直角边判定全等（RHS）。",
+        "content.options.1.text": "II $\\angle BAD=\\angle DAC$；III 三角形 $ABD$ 和 $ACD$ 由角边角判定全等（ASA）。",
+        "content.options.2.text": "II $BD=DC$；III 三角形 $ABD$ 和 $ACD$ 由边边边判定全等（SSS）。",
+        "content.options.3.text": "II 三角形 $ABD$ 和 $ACD$ 由角角判定相似（AA）；III $AB=AC$。",
+        "content.options.4.text": "II $AB=AC$；III 三角形 $ABD$ 和 $ACD$ 由角角角判定全等（AAA）。",
+        "solution.correctSolution": "已知条件:\n- 题干给出了完整的数学条件及任务：图中所示的图形用于证明 $D$ 是 $BC$ 的中点，其中连续两个步骤缺失。哪一组能依次正确填入步骤 II 和 III？I 三角形 $ABD$ 和 $ACD$ 均在 $D$ 处为直角。II［缺失］III［缺失］IV 因此 $BD=DC$，所以 $D$ 是 $BC$ 的中点。\n- 图形提供了所需的直观信息：等腰三角形ABC中，AB与AC相等，高AD垂直于BC。\n\n解题步骤:\n1. 步骤 I 给出了两个直角三角形，图中标出 $AB=AC$，且 $AD$ 是两个三角形的公共边。\n   ※ 这一步的关键关系是 $AD$；后续结论必须同时保留这里的条件。\n2. 因此，这两个直角三角形由斜边、直角边判定全等（RHS）。\n   ※ 这一步完成了证明步骤排序中的关键判断，后续推理只能使用已经得到的结论。\n3. 这正是选项 A 给出的有序步骤，随后可由对应边相等得到 $BD=DC$。\n   ※ 这一步的关键关系是 $BD=DC$；后续结论必须同时保留这里的条件。\n\n选项核对:\n- A：与以下步骤一致：II $AB=AC$，且 $AD$ 是公共边；III 三角形 $ABD$ 和 $ACD$ 由斜边、直角边判定全等（RHS）。\n- B：假定了尚未证明的角平分线结论。\n- C：把要证明的结论 $BD=DC$ 用作前提。\n- D：仅凭同一个直角不能推出相似，且步骤次序颠倒。\n- E：角角角（AAA）只能证明相似，不能证明全等。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "在证明步骤排序判断中，把选项 B（II $\\angle BAD=\\angle DAC$；III 三角形 $ABD$ 和 $ACD$ 由角边角判定全等（ASA）。）当作结论，具体错误是没有保持证明前提到结论的依赖次序。",
+        "solution.commonErrorCauses.1": "在证明步骤排序判断中，把选项 C（II $BD=DC$；III 三角形 $ABD$ 和 $ACD$ 由边边边判定全等（SSS）。）当作结论，具体错误是没有保持证明前提到结论的依赖次序。",
+        "solution.commonErrorCauses.2": "在证明步骤排序判断中，把选项 D（II 三角形 $ABD$ 和 $ACD$ 由角角判定相似（AA）；III $AB=AC$。）当作结论，具体错误是没有保持证明前提到结论的依赖次序。",
+        "solution.commonErrorCauses.3": "在证明步骤排序判断中，把选项 E（II $AB=AC$；III 三角形 $ABD$ 和 $ACD$ 由角角角判定全等（AAA）。）当作结论，具体错误是没有保持证明前提到结论的依赖次序。"
+      },
+      "en": {
+        "solution.examFocus": "Ordering proof steps according to the dependency of each conclusion on its premises",
+        "solution.reviewGuidance": "First organise the proof steps to reduce the given information to relationships that can be checked, then follow an independent derivation to the unique conclusion. In similar questions about ordering proof steps by the dependencies between premises and conclusions, identify the premises that determine the conclusion before considering the options. This method applies to questions whose key approach is ordering proof steps and whose answer format remains the same. If the domain or quantifiers change, recheck the direction of the reasoning.",
+        "solution.commonErrorCauses.0": "In judging the order of the proof steps, taking option B (II $\\angle BAD=\\angle DAC$; III triangles $ABD$ and $ACD$ are congruent by ASA.) as the conclusion fails to preserve the dependency order from premises to conclusion.",
+        "solution.commonErrorCauses.1": "In judging the order of the proof steps, taking option C (II $BD=DC$; III triangles $ABD$ and $ACD$ are congruent by SSS.) as the conclusion fails to preserve the dependency order from premises to conclusion.",
+        "solution.commonErrorCauses.2": "In judging the order of the proof steps, taking option D (II triangles $ABD$ and $ACD$ are similar by AA; III $AB=AC$.) as the conclusion fails to preserve the dependency order from premises to conclusion.",
+        "solution.commonErrorCauses.3": "In judging the order of the proof steps, taking option E (II $AB=AC$; III triangles $ABD$ and $ACD$ are congruent by AAA.) as the conclusion fails to preserve the dependency order from premises to conclusion.",
+        "solution.correctSolution": "Given:\n- The stem supplies the complete mathematical conditions and requested task: The diagram is used in a proof that $D$ is the midpoint of $BC$. Two consecutive steps are missing. Which ordered pair correctly fills steps II and III? I Triangles $ABD$ and $ACD$ are right-angled at $D$. II [missing] III [missing] IV Therefore $BD=DC$, so $D$ is the midpoint of $BC$.\n- The diagram supplies required visual evidence: Isosceles triangle ABC with equal sides AB and AC and altitude AD perpendicular to BC.\n\nSolution steps:\n1. Step I gives two right triangles, and the diagram marks $AB=AC$ while $AD$ is common to both triangles.\n   ※ The key relationship in this step is $AD$; subsequent conclusions must retain the conditions established here.\n2. Thus the two right triangles are congruent by RHS.\n   ※ This step makes the key judgement in ordering the proof; subsequent reasoning may use only conclusions already established.\n3. This is exactly the ordered pair in option A, after which corresponding sides give $BD=DC$.\n   ※ The key relationship in this step is $BD=DC$; subsequent conclusions must retain the conditions established here.\n\nChecking the options:\n- A: matches II $AB=AC$ and $AD$ is common; III triangles $ABD$ and $ACD$ are congruent by RHS..\n- B: Assumes the angle-bisector conclusion that has not been established.\n- C: Uses the desired conclusion $BD=DC$ as a premise.\n- D: Similarity does not follow from the single shared right angle, and the order is reversed.\n- E: AAA proves similarity, not congruence.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-43CBABB9EBD5",
+      "sourceHash": "f54693d1239a2853ebeeb1652e40bb9a91a1d12e0831daa4146ef3473c03986f",
+      "cn": {
+        "content.title": "一名学生由 $a^2=b^2$ 推出 $a=b$。遗漏的哪种情形使这个结论不成立？",
+        "content.blocks.0.text": "一名学生由 $a^2=b^2$ 推出 $a=b$。遗漏的哪种情形使这个结论不成立？",
+        "content.options.0.text": "仅 $a=0$",
+        "content.options.4.text": "$a$ 和 $b$ 是整数",
+        "solution.correctSolution": "已知条件:\n- 一名学生由 $a^2=b^2$ 推出 $a=b$。遗漏的哪种情形使这个结论不成立？\n\n解题步骤:\n1. 因式分解得 $a^2-b^2=(a-b)(a+b)=0$。\n2. 由零乘积法则得 $a=b$ 或 $a=-b$；第二个分支被遗漏了。\n   ※ 最终解集的两个符号分支都必须回代。\n\n选项核对:\n- B：与 $a=-b$ 一致。\n- A：把单向蕴含关系反过来使用，只得到 $a=0$，但题目并未给出逆命题。\n- C：把必要条件当作充分条件，沿没有依据的方向使用蕴含关系，得到 $a>b$。\n- D：遗漏了会影响答案的边界、符号或互斥情形，因此得到 $b=1$。\n- E：在合并最后一条限制条件之前就停止，因而认定 $a$ 和 $b$ 是整数。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A 时把单向关系反过来使用；题目没有给出逆命题，因此这一方向的结论缺乏依据。这是对逆命题的处理错误，会得到仅 $a=0$ 的结论。",
+        "solution.commonErrorCauses.1": "选择 C 时把必要条件当作充分条件，沿题目没有支持的方向作出推断。这是对必要条件的处理错误，会得到 $a>b$。",
+        "solution.commonErrorCauses.2": "选择 D 时漏掉了会改变结论的边界、符号或互斥分支，因而只保留了不完整的情形。这是对边界情形的处理错误，会得到 $b=1$。",
+        "solution.commonErrorCauses.3": "选择 E 时停在中间结论，没有继续合并最后一条影响答案的条件。这是对最终限制条件的处理错误，会得到 $a$ 和 $b$ 是整数的结论。"
+      },
+      "en": {
+        "solution.examFocus": "The omitted branch when factorising an equality of squares",
+        "solution.reviewGuidance": "Equality of squares determines only equality of absolute values. A zero product gives two branches, so do not retain only the positive-sign branch. When working backwards from squares, absolute values or even powers, check both sign branches and the zero boundary.",
+        "solution.commonErrorCauses.0": "Choosing A reverses a one-way implication. Since the converse is not given, the conclusion in that direction lacks justification. This is an error in handling the converse and gives $a=0$ only.",
+        "solution.commonErrorCauses.1": "Choosing C treats a necessary condition as sufficient, reasoning in a direction not supported by the question. This is an error in handling a necessary condition and gives $a>b$.",
+        "solution.commonErrorCauses.2": "Choosing D omits a boundary, sign or mutually exclusive branch that would change the conclusion, retaining only an incomplete set of cases. This is an error in handling a boundary case and gives $b=1$.",
+        "solution.commonErrorCauses.3": "Choosing E stops at an intermediate conclusion without combining the final answer-critical condition. This is an error in handling the final constraint and concludes that $a$ and $b$ are integers.",
+        "solution.correctSolution": "Given:\n- A student reasons from $a^2=b^2$ that $a=b$. Which omitted case invalidates the conclusion?\n\nSolution steps:\n1. Factor $a^2-b^2=(a-b)(a+b)=0$.\n2. The zero-product rule gives $a=b$ or $a=-b$; the second branch was omitted.\n   ※ Both sign branches of the final solution set must be substituted back.\n\nChecking the options:\n- B: matches $a=-b$.\n- A: Reverses a one-way implication and obtains $a=0$ only, although the converse is not stated.\n- C: Treats a necessary condition as sufficient and obtains $a>b$, using the implication in an unsupported direction.\n- D: Drops an answer-critical boundary, sign, or exclusivity case and therefore obtains $b=1$.\n- E: Stops before the final constraint is combined and therefore settles on $a$ and $b$ are integers.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-A5E4EBA2ED1D",
+      "sourceHash": "a90810aaa93cf5c7d0f3d9fa02a4a9ded5dd38cde596956e3b42c3879cc910a0",
+      "cn": {
+        "content.title": "设 $f:\\mathbb R\\to\\mathbb R$ 是单射。以下哪个陈述与 $f(a)=f(b)$ 等价？",
+        "content.blocks.0.text": "设 $f:\\mathbb R\\to\\mathbb R$ 是单射。以下哪个陈述与 $f(a)=f(b)$ 等价？",
+        "content.options.4.text": "$f(a)=0$ 且 $f(b)=0$",
+        "solution.correctSolution": "已知条件:\n- 设 $f:\\mathbb R\\to\\mathbb R$ 是单射。\n以下哪个陈述与 $f(a)=f(b)$ 等价？\n\n解题步骤:\n1. 由单射性质得 $f(a)=f(b)\\Rightarrow a=b$，而 $a=b$ 可直接推出函数值相等。\n2. 将所得结果与选项对应，选择 D。\n\n选项核对:\n- A：套用了偶函数的对称性质，得到 $a=-b$。\n- B：把 $f$ 当作线性函数，得到 $f(a-b)=0$。\n- C：将反函数用于错误的量，得到 $f^{-1}(a)=f^{-1}(b)$。\n- D：与 $a=b$ 一致。\n- E：增加了函数值为零的条件，得到 $f(a)=0$ 且 $f(b)=0$。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Necessary and sufficient conditions: express statements with clear logical directions, then use contrapositives, counterexamples or the order of quantifiers to assess the conclusion.",
+        "solution.reviewGuidance": "First rewrite each statement using implication arrows or quantifiers, then decide one by one whether it can be used in reverse. When a conclusion is claimed to hold necessarily, rule out an unsupported direction with a counterexample before choosing the corresponding row.",
+        "solution.commonErrorCauses.0": "Reversing the directions of sufficient and necessary conditions. Write the implication arrows first, then decide whether the converse or contrapositive can be used.",
+        "solution.commonErrorCauses.1": "Eliminating combined options without assessing each statement separately. Establish the complete truth table first, then choose the corresponding row.",
+        "solution.correctSolution": "Given:\n- Let $f:\\mathbb R\\to\\mathbb R$ be injective.\nWhich statement is equivalent to $f(a)=f(b)$?\n\nSolution steps:\n1. Injectivity gives $f(a)=f(b)\\Rightarrow a=b$, while $a=b$ immediately gives equal function values.\n2. Match the derived result to option D.\n\nChecking the options:\n- A: imports an even-function symmetry, giving $a=-b$.\n- B: treats $f$ as linear, giving $f(a-b)=0$.\n- C: applies the inverse to the wrong quantities, giving $f^{-1}(a)=f^{-1}(b)$.\n- D: matches $a=b$.\n- E: adds a zero-value condition, giving $f(a)=0$ and $f(b)=0$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-C6377A91E0A0",
+      "sourceHash": "817540394b6c0fb8daa0fecc2dff1bcd08d1cc37c48348e49bfcd844191a0cd3",
+      "cn": {
+        "content.title": "已知 $P\\Rightarrow Q$、$Q\\Rightarrow R$ 和 $\\neg R$。考虑以下陈述：\nI 能推出 $\\neg Q$。\nII 能推出 $\\neg P$。\nIII 能由给定的蕴含关系推出 $\\neg P\\Rightarrow\\neg R$。\n哪一行正确给出了陈述 I、II 和 III 的真假？",
+        "content.blocks.0.text": "已知 $P\\Rightarrow Q$、$Q\\Rightarrow R$ 和 $\\neg R$。考虑以下陈述：\nI 能推出 $\\neg Q$。\nII 能推出 $\\neg P$。\nIII 能由给定的蕴含关系推出 $\\neg P\\Rightarrow\\neg R$。\n哪一行正确给出了陈述 I、II 和 III 的真假？",
+        "content.blocks.1.alt": "A至H各行列出陈述I、II、III的是、否判断。",
+        "content.options.0.text": "I：是；II：是；III：是",
+        "content.options.1.text": "I：是；II：是；III：否",
+        "content.options.2.text": "I：是；II：否；III：是",
+        "content.options.3.text": "I：是；II：否；III：否",
+        "content.options.4.text": "I：否；II：是；III：是",
+        "content.options.5.text": "I：否；II：是；III：否",
+        "content.options.6.text": "I：否；II：否；III：是",
+        "content.options.7.text": "I：否；II：否；III：否",
+        "solution.correctSolution": "已知条件:\n- 已知 $P\\Rightarrow Q$、$Q\\Rightarrow R$ 和 $\\neg R$。考虑以下陈述：\nI 能推出 $\\neg Q$。\nII 能推出 $\\neg P$。\nIII 能由给定的蕴含关系推出 $\\neg P\\Rightarrow\\neg R$。\n哪一行正确给出了陈述 I、II 和 III 的真假？\n\n解题步骤:\n1. 由 $Q\\Rightarrow R$ 和 $\\neg R$ 推出 $\\neg Q$，再由 $P\\Rightarrow Q$ 推出 $\\neg P$；陈述 III 不能推出。\n2. 因此，陈述 I、II、III 的判断依次为是、是、否。\n\n选项核对:\n- A（I：是；II：是；III：是）：与陈述 III 已得到的判断不一致。\n- B（I：是；II：是；III：否）：与已得到的判断一致。\n- C（I：是；II：否；III：是）：与陈述 II、III 已得到的判断不一致。\n- D（I：是；II：否；III：否）：与陈述 II 已得到的判断不一致。\n- E（I：否；II：是；III：是）：与陈述 I、III 已得到的判断不一致。\n- F（I：否；II：是；III：否）：与陈述 I 已得到的判断不一致。\n- G（I：否；II：否；III：是）：与陈述 I、II、III 已得到的判断不一致。\n- H（I：否；II：否；III：否）：与陈述 I、II 已得到的判断不一致。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Deductive reasoning: derive conclusions step by step from the given conditions, and identify whether contrapositives, converses and intermediate conclusions are valid.",
+        "solution.reviewGuidance": "Represent the conditions as a chain of implication arrows and work step by step from what is known. When reasoning backwards, use only the contrapositive. Write down each intermediate conclusion, then check the combined answer rows.",
+        "solution.commonErrorCauses.0": "Skipping a necessary intermediate conclusion in the reasoning chain. Write each implication arrow in order, then follow the chain step by step.",
+        "solution.commonErrorCauses.1": "Using an implication backwards without taking its contrapositive. Only $P\\Rightarrow Q$ and $\\neg Q\\Rightarrow\\neg P$ are equivalent.",
+        "solution.correctSolution": "Given:\n- It is known that $P\\Rightarrow Q$, $Q\\Rightarrow R$, and $\\neg R$. Consider the statements:\nI  $\\neg Q$ follows.\nII  $\\neg P$ follows.\nIII  $\\neg P\\Rightarrow\\neg R$ follows from the given implications.\nWhich row gives the correct truth values for statements I, II and III?\n\nSolution steps:\n1. From $Q\\Rightarrow R$ and $\\neg R$ infer $\\neg Q$, then from $P\\Rightarrow Q$ infer $\\neg P$; statement III does not follow.\n2. The truth values of statements I, II, III are therefore Yes, Yes, No.\n\nChecking the options:\n- A (I: Yes; II: Yes; III: Yes): disagrees with the established result for statement III.\n- B (I: Yes; II: Yes; III: No): matches the established truth values.\n- C (I: Yes; II: No; III: Yes): disagrees with the established result for statements II, III.\n- D (I: Yes; II: No; III: No): disagrees with the established result for statement II.\n- E (I: No; II: Yes; III: Yes): disagrees with the established result for statements I, III.\n- F (I: No; II: Yes; III: No): disagrees with the established result for statement I.\n- G (I: No; II: No; III: Yes): disagrees with the established result for statements I, II, III.\n- H (I: No; II: No; III: No): disagrees with the established result for statements I, II.\n\nConclusion:\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "QB-TMUA-TMUA-LOGICPROOF-ED1E06862BBF",
+      "sourceHash": "91a95705fb966faca69e8b5d90b8e862b4869483aa0d097c017addc8b3050a7b",
+      "cn": {
+        "content.title": "函数 $f$ 在 $[0,4]$ 上连续，且只有一个驻点 $x=1$，此处 $f(1)=3$。\n要判断 $3$ 是否为绝对最大值，还必须检查哪些函数值？",
+        "content.blocks.0.text": "函数 $f$ 在 $[0,4]$ 上连续，且只有一个驻点 $x=1$，此处 $f(1)=3$。\n要判断 $3$ 是否为绝对最大值，还必须检查哪些函数值？",
+        "content.options.0.text": "$f(0)$ 和 $f(4)$",
+        "content.options.1.text": "仅 $f(0)$",
+        "content.options.2.text": "$f(2)$ 和 $f(3)$",
+        "content.options.3.text": "仅 $f(4)$",
+        "content.options.4.text": "不需要检查其他值",
+        "solution.correctSolution": "已知条件:\n- 函数 $f$ 在 $[0,4]$ 上连续，且只有一个驻点 $x=1$，此处 $f(1)=3$。\n要判断 $3$ 是否为绝对最大值，还必须检查哪些函数值？\n\n解题步骤:\n1. 闭区间上的绝对极值可能出现在驻点或任一端点，因此还必须检查 $f(0)$ 和 $f(4)$。\n2. 将所得结果与选项对应，选择 A。\n\n选项核对:\n- A：与 $f(0)$ 和 $f(4)$ 一致。\n- B：遗漏了右端点，只检查 $f(0)$。\n- C：取了区间内部的非临界点作为样本，检查 $f(2)$ 和 $f(3)$。\n- D：遗漏了左端点，只检查 $f(4)$。\n- E：把驻点处的局部取值直接当作绝对极值，认为不需要检查其他值。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Complex reasoning chains: derive conclusions step by step from the given conditions, and identify whether contrapositives, converses and intermediate conclusions are valid.",
+        "solution.reviewGuidance": "Represent the conditions as a chain of implication arrows and work step by step from what is known. When reasoning backwards, use only the contrapositive. Write down each intermediate conclusion, then check the combined answer rows.",
+        "solution.commonErrorCauses.0": "Skipping a necessary intermediate conclusion in the reasoning chain. Write each implication arrow in order, then follow the chain step by step.",
+        "solution.commonErrorCauses.1": "Using an implication backwards without taking its contrapositive. Only $P\\Rightarrow Q$ and $\\neg Q\\Rightarrow\\neg P$ are equivalent.",
+        "solution.correctSolution": "Given:\n- A continuous function $f$ on $[0,4]$ has a single stationary point at $x=1$, where $f(1)=3$.\nWhich additional values must be checked before concluding that $3$ is the absolute maximum?\n\nSolution steps:\n1. An absolute extremum on a closed interval can occur at a stationary point or either endpoint, so $f(0)$ and $f(4)$ must also be checked.\n2. Match the derived result to option A.\n\nChecking the options:\n- A: matches $f(0)$ and $f(4)$.\n- B: omits the right endpoint, giving $f(0)$ only.\n- C: samples interior non-critical points, giving $f(2)$ and $f(3)$.\n- D: omits the left endpoint, giving $f(4)$ only.\n- E: treats a local stationary value as automatically absolute, giving No additional values.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "TMUA-STARLIGHT-R4-DIRECT-031",
+      "sourceHash": "80f9268bd82f33f0fadc55e82d95fc098d17ac474fc94499e54c416e5c7a3c8f",
+      "cn": {
+        "content.title": "对于整数 $m,n$，设 $P$ 表示“$m^2+n^2$ 是 $4$ 的倍数”，$Q$ 表示“$m$ 和 $n$ 都是偶数”。以下哪一项正确描述了 $P$ 与 $Q$ 的关系？",
+        "content.blocks.0.text": "对于整数 $m,n$，设 $P$ 表示“$m^2+n^2$ 是 $4$ 的倍数”，$Q$ 表示“$m$ 和 $n$ 都是偶数”。以下哪一项正确描述了 $P$ 与 $Q$ 的关系？",
+        "content.options.0.text": "$P$ 是 $Q$ 的充要条件。",
+        "content.options.1.text": "$P$ 是 $Q$ 的充分不必要条件。",
+        "content.options.2.text": "$P$ 是 $Q$ 的必要不充分条件。",
+        "content.options.3.text": "$P$ 是 $Q$ 的既不充分也不必要条件。",
+        "solution.correctSolution": "已知条件:\n- $P$：两个整数都是偶数。\n- $Q$：它们的乘积是 $4$ 的倍数；例子 $4\\times9=36$ 满足 $Q$，但不满足 $P$。\n\n解题步骤:\n1. 如果两个整数都是偶数，将它们写成 $2a$ 和 $2b$，其乘积为 $4ab$，所以 $P$ 可推出 $Q$。\n2. 例子中的 $4$ 和 $9$ 的乘积为 $36$，是 $4$ 的倍数，但 $9$ 为奇数；因此 $Q$ 不能推出 $P$。\n3. 所以 $P$ 是 $Q$ 的充分不必要条件。\n\n验证:\n- 这个例子仅针对逆命题，并未推翻已经证明的P推出Q的蕴含关系。\n\n选项核对:\n- A：与以下结果一致：P是Q的充分不必要条件。\n- B：把成立的蕴含关系反过来使用，与给定反例矛盾。\n- C：声称两个方向都成立，但该例子否定了Q推出P。\n- D：忽略了通过直接因式分解得到的P推出Q的关系。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "How counterexamples affect converses, and the relationships of necessity and sufficiency",
+        "solution.reviewGuidance": "Modulo $4$, an integer square has remainder $0$ or $1$. If a sum of squares is divisible by $4$, both terms must have remainder $0$, so both integers are even. For the reverse direction, write the even integers as $2a,2b$ and verify it. The relationship is necessary and sufficient only if both directions hold.",
+        "solution.commonErrorCauses.0": "Mistakenly treating one counterexample as disproving both the original implication and its converse.",
+        "solution.commonErrorCauses.1": "Failing to express the directions of necessary and sufficient conditions as implication arrows first.",
+        "solution.correctSolution": "Given:\n- $P$: both integers are even.\n- $Q$: their product is a multiple of $4$; the example $4\\times9=36$ satisfies $Q$ but not $P$.\n\nSolution steps:\n1. If both integers are even, write them as $2a$ and $2b$; their product is $4ab$, so $P$ implies $Q$.\n2. The example $4$ and $9$ has product $36$, a multiple of $4$, while $9$ is odd; therefore $Q$ does not imply $P$.\n3. Hence $P$ is sufficient but not necessary for $Q$.\n\nVerification:\n- The example attacks only the converse; it does not invalidate the proved implication from P to Q.\n\nChecking the options:\n- A: matches: P is sufficient but not necessary for Q.\n- B: reverses the valid implication and contradicts the given counterexample.\n- C: claims both directions, but the example disproves Q implies P.\n- D: ignores the direct factorisation showing P implies Q.\n\nConclusion:\nTherefore the answer is A."
+      }
+    }
+  ]
+}

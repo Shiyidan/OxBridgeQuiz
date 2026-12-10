@@ -1,0 +1,296 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "110000",
+  "questions": [
+    {
+      "code": "ESAT-M1-DIRECT-036-LR3",
+      "sourceHash": "32fb4d239989433159d74ee60fadc3c1f8d548aa0274dff43a740431858c8aaf",
+      "cn": {
+        "content.title": "化简 $(m-a)(m+b)(m-c)(m+d)\\cdots(m-z)$，其中正负号按字母表顺序交替出现。",
+        "content.blocks.0.text": "化简 $(m-a)(m+b)(m-c)(m+d)\\cdots(m-z)$，其中正负号按字母表顺序交替出现。",
+        "content.options.5.text": "以上都不是",
+        "solution.correctSolution": "已知条件:\n- 化简 $(m-a)(m+b)(m-c)(m+d)\\cdots(m-z)$，其中正负号按字母表顺序交替出现。\n\n解题步骤:\n1. 展开之前先检查乘积中是否有零因子；交替出现的字母中包含 $m$。\n2. 乘积依次包含从 $a$ 到 $z$ 的所有字母，符号正负交替。\n3. 当字母到达 $m$ 时，对应的因子为 $(m-m)$；题设的交替规律表明 $m$ 对应减号。\n4. 该因子等于 $0$。\n5. 含有零因子的乘积为 $0$。\n\n验证:\n- 仅由因子 $(m-m)=0$，就能确定整个乘积为 $0$。\n\n选项核对:\n- A：与 $0$ 一致。\n- B：乘积不可能是 $m^{26}$，因为第十三个因子是 $m-m=0$。\n- C：这不是 $26$ 个因子乘积的有效展开式；无论如何，只要一个因子为零，展开后的结果也必须为零。\n- D：把所有字母乘到 $m^{26}$ 上，忽略了正负交替的二项式因子，也忽略了字母 $m$ 处的零因子。\n- E：这把二项式的乘积变成了和，两者在代数上不等价，也没有体现零因子的作用。\n- F：“以上都不是”不成立，因为由明确的因子 $(m-m)=0$ 就能得到选项 A。\n\n结论:\n因此答案为 A。",
+        "solution.examFocus": "长乘积中的零因子识别",
+        "solution.reviewGuidance": "看到连续字母或连续整数的乘积，先检查变量本身是否出现在因子中；一个零因子即可结束计算。在长乘积中先扫描是否存在零因子，再考虑展开、次数或符号。",
+        "solution.commonErrorCauses.0": "选项 B：只看最高次项，\n忽略乘积中实际出现零因子 $m-m$。",
+        "solution.commonErrorCauses.1": "选项 C：把乘积误写成最高次项乘字母和；零因子已经使所有展开项为零。",
+        "solution.commonErrorCauses.2": "选项 D：把二项式乘积误当成字母连乘，\n并漏掉 $(m-m)$。",
+        "solution.commonErrorCauses.3": "选项 E：把连续乘积改成交错和，\n运算结构已经改变。",
+        "solution.commonErrorCauses.4": "选项 F：已有选项 A 精确给出零乘积，\n因此不能选择“以上都不是”。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Simplify $(m-a)(m+b)(m-c)(m+d)\\cdots(m-z)$, where the alternating pattern continues through the alphabet.\n\nSolution steps:\n1. Inspect the product for a zero factor before attempting any expansion; the letter $m$ occurs in the alternating sequence.\n2. The product continues through every letter from $a$ to $z$ with alternating signs.\n3. When the letter $m$ is reached, the corresponding factor is either $(m-m)$; the stated alternating pattern shows the $m$ factor is subtractive.\n4. That factor equals $0$.\n5. A product containing a zero factor is $0$.\n\nVerification:\n- The single factor $(m-m)=0$ forces the whole product to be $0$.\n\nChecking the options:\n- A: matches $0$.\n- B: The product cannot be $m^{26}$ because its thirteenth factor is $m-m=0$.\n- C: This is not a valid expansion of a $26$-factor product and, in any case, every expansion must vanish because one factor is zero.\n- D: Multiplying all letters into $m^{26}$ ignores the alternating binomial factors and the zero factor at the letter $m$.\n- E: This changes a product of binomials into a sum; it is not algebraically equivalent and does not reflect the zero factor.\n- F: 'None' is false because option A exactly follows from the explicit factor $(m-m)=0$.\n\nConclusion:\nTherefore the answer is A.",
+        "solution.examFocus": "Identifying a zero factor in a long product",
+        "solution.reviewGuidance": "When a product involves consecutive letters or integers, first check whether the variable itself appears in one of the factors; one zero factor is enough to finish the calculation. Scan a long product for a zero factor before considering expansion, degree or signs.",
+        "solution.commonErrorCauses.0": "Option B: considering only the leading term,\nwhile ignoring the zero factor $m-m$ actually present in the product.",
+        "solution.commonErrorCauses.1": "Option C: incorrectly writing the product as the leading term multiplied by the sum of the letters; the zero factor already makes every expanded term zero.",
+        "solution.commonErrorCauses.2": "Option D: treating a product of binomials as a product of the letters,\nand missing $(m-m)$.",
+        "solution.commonErrorCauses.3": "Option E: changing the consecutive product to an alternating sum,\nwhich changes the structure of the operation.",
+        "solution.commonErrorCauses.4": "Option F: option A already gives the zero product exactly,\nso “None of the above” cannot be chosen."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-20260809-F3D1AF6681B2-R4",
+      "sourceHash": "5e2b13bf6e0e7015974464731ef8961d6ebf2ffa5d28badcc7b5c01cd8f0fca0",
+      "cn": {
+        "content.title": "图中矩形的面积占圆面积的几分之几？",
+        "content.blocks.0.text": "图中矩形的面积占圆面积的几分之几？",
+        "content.blocks.1.alt": "包含解题所需测量数据的数学示意图。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个边长比为 $1:2$ 的矩形内接于圆。矩形面积占圆面积的几分之几？\n\n解题步骤:\n1. 设矩形两边长为 $k$ 和 $2k$。其对角线等于圆的直径 $2r$。\n2. 因此 $5k^2=4r^2$，所以矩形面积为 $2k^2=8r^2/5$。\n3. 因此，除以圆的面积 $\\pi r^2$，得到所求比例 $8/(5\\pi)$。\n4. 重新核对所得方程、允许取值范围和实际所求的量。最终所求为 $8/(5\\pi)$，对应选项 C。\n\n选项核对:\n- A（$4/(5\\pi)$）：先将矩形面积减半，再除以圆面积。\n- B（$2/\\pi$）：在建立对角线与半径的关系时，漏掉了边长比 1:2 的条件。\n- C（$8/(5\\pi)$）：正确。它与独立推导的结果一致，并满足题设全部条件。\n- D（$4/\\pi$）：使用直径或半径的尺度，却没有建立面积比。\n- E（$16/(5\\pi)$）：把矩形面积与圆面积之比加倍。\n\n结论:\n因此答案为 C（$8/(5\\pi)$）。",
+        "solution.commonErrorCauses.0": "选项 A（$4/(5\\pi)$）：先将矩形面积减半，再除以圆面积。\n修正：用矩形边比和对角线建立 k、r 的关系，再除以圆面积。",
+        "solution.commonErrorCauses.1": "选项 B（$2/\\pi$）：在建立对角线与半径的关系时，漏掉了边长比 1:2 的条件。\n修正：用矩形边比和对角线建立 k、r 的关系，再除以圆面积。",
+        "solution.commonErrorCauses.2": "选项 D（$4/\\pi$）：使用直径或半径的尺度，却没有建立面积比。\n修正：用矩形边比和对角线建立 k、r 的关系，再除以圆面积。",
+        "solution.commonErrorCauses.3": "选项 E（$16/(5\\pi)$）：把矩形面积与圆面积之比加倍。\n修正：用矩形边比和对角线建立 k、r 的关系，再除以圆面积。",
+        "solution.examFocus": "基础图形面积与体积",
+        "solution.reviewGuidance": "用矩形边比和对角线建立 k、r 的关系，再除以圆面积。 完成后把结果代回原式或原图全部条件，确认唯一选项。"
+      },
+      "en": {
+        "solution.correctSolution": "Question explanation\nGiven:\n- A rectangle with side lengths in the ratio$1:2$is inscribed in a circle. What fraction of the circle's area is occupied by the rectangle?\n\nSolution steps:\n1. Let the rectangle sides be$k$and$2k$. Its diagonal is the circle diameter$2r$.\n2. Thus$5k^2=4r^2$, so the rectangle area is$2k^2=8r^2/5$.\n3. Therefore, dividing by the circle area$\\pi r^2$gives the fraction$8/(5\\pi)$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $8/(5\\pi)$, which matches option C.\n\nChecking the options:\n- A ($4/(5\\pi)$): halves the rectangle area before dividing by the circle area.\n- B ($2/\\pi$): drops the 1:2 side-ratio constraint when relating the diagonal to the radius.\n- C ($8/(5\\pi)$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($4/\\pi$): uses the diameter or radius scale without forming the area ratio.\n- E ($16/(5\\pi)$): doubles the rectangle-to-circle area ratio.\n\nConclusion:\nTherefore the answer is C ($8/(5\\pi)$).",
+        "solution.examFocus": "Areas and volumes of basic shapes",
+        "solution.reviewGuidance": "Use the rectangle’s side ratio and diagonal to relate k and r, then divide by the circle’s area. Afterwards, substitute the result into the original expression or check all conditions in the original diagram to confirm the unique option.",
+        "solution.commonErrorCauses.0": "Option A ($4/(5\\pi)$): halves the rectangle area before dividing by the circle area.\nCorrection: Use the rectangle’s side ratio and diagonal to relate k and r, then divide by the circle’s area.",
+        "solution.commonErrorCauses.1": "Option B ($2/\\pi$): drops the 1:2 side-ratio constraint when relating the diagonal to the radius.\nCorrection: Use the rectangle’s side ratio and diagonal to relate k and r, then divide by the circle’s area.",
+        "solution.commonErrorCauses.2": "Option D ($4/\\pi$): uses the diameter or radius scale without forming the area ratio.\nCorrection: Use the rectangle’s side ratio and diagonal to relate k and r, then divide by the circle’s area.",
+        "solution.commonErrorCauses.3": "Option E ($16/(5\\pi)$): doubles the rectangle-to-circle area ratio.\nCorrection: Use the rectangle’s side ratio and diagonal to relate k and r, then divide by the circle’s area."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-043-LR3",
+      "sourceHash": "828771b0b35d634d759bd72003cf306efe828654b41aa7d99a082658b34f021c",
+      "cn": {
+        "content.title": "化简方程 $p=\\sqrt{\\dfrac{20ab^4c^6}{5a^5b^2c^2}}-p$。",
+        "content.blocks.0.text": "化简方程 $p=\\sqrt{\\dfrac{20ab^4c^6}{5a^5b^2c^2}}-p$。",
+        "solution.correctSolution": "已知条件:\n- 化简方程 $p=\\sqrt{\\dfrac{20ab^4c^6}{5a^5b^2c^2}}-p$。\n\n解题步骤:\n1. 先利用指数运算法则化简被开方数，再在等号两边加上 $p$，之后才考虑是否平方。\n2. 化简被开方数：$\\dfrac{20ab^4c^6}{5a^5b^2c^2}=4a^{-4}b^2c^4=\\dfrac{4b^2c^4}{a^4}$。\n3. 方程为 $p=\\sqrt{\\dfrac{4b^2c^4}{a^4}}-p$。\n4. 两边同时加上 $p$，得到 $2p=\\sqrt{\\dfrac{4b^2c^4}{a^4}}$。\n\n验证:\n- 在最终等式两边同时减去 $p$，即可恢复原方程。\n\n选项核对:\n- C：与 $2p=\\sqrt{\\dfrac{4b^2c^4}{a^4}}$ 一致。\n- A：这只化简了被开方数，仍在等号两边保留 $p$，没有按要求合并为关于 $p$ 的单一关系式。\n- B：这只将左边的 $p$ 平方，同时将根式变成被开方数；若要将方程平方，必须将整个右边 $(\\sqrt R-p)^2$ 平方。\n- D：由 $2p=\\sqrt R$ 平方得到 $4p^2=R$，不是 $2p^2=R$。\n- E：虽然对 $2p=\\sqrt R$ 平方能得到该式，但它漏掉了必要条件 $p\\ge0$，会引入多余的负根；单独使用该式并不等价。\n\n结论:\n因此答案为 C。",
+        "solution.examFocus": "代数式指数化简与含同一变量方程的移项",
+        "solution.reviewGuidance": "含根式方程不要自动平方；若仅需化简关系，先完成线性移项能避免额外条件。先用指数律化简根号内，再把 $-p$ 移项；只有题目要求时才继续平方。",
+        "solution.commonErrorCauses.0": "选项 A：只化简了根号内，\n却仍把 $p$ 留在等号两边，没有完成合并同类项。",
+        "solution.commonErrorCauses.1": "选项 B：只平方左边并去掉根号，\n没有把整个右边 $(\\sqrt R-p)$ 平方，破坏等价性。",
+        "solution.commonErrorCauses.2": "选项 D：平方 $2p$ 应得到 $4p^2$，\n不是 $2p^2$。",
+        "solution.commonErrorCauses.3": "选项 E：平方后漏掉 $p\\ge0$ 的符号条件，\n会额外引入负根，因此不能单独作为等价简化式。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Simplify the equation $p=\\sqrt{\\dfrac{20ab^4c^6}{5a^5b^2c^2}}-p$.\n\nSolution steps:\n1. Simplify the radicand by exponent laws, then add $p$ to both sides before considering any squaring.\n2. Simplify the radicand: $\\dfrac{20ab^4c^6}{5a^5b^2c^2}=4a^{-4}b^2c^4=\\dfrac{4b^2c^4}{a^4}$.\n3. The equation is $p=\\sqrt{\\dfrac{4b^2c^4}{a^4}}-p$.\n4. Add $p$ to both sides to obtain $2p=\\sqrt{\\dfrac{4b^2c^4}{a^4}}$.\n\nVerification:\n- Subtracting $p$ from both sides of the final relation recovers the original equation.\n\nChecking the options:\n- C: matches $2p=\\sqrt{\\dfrac{4b^2c^4}{a^4}}$.\n- A: This only simplifies the radicand and leaves $p$ on both sides; it has not completed the requested collection to a single relation for $p$.\n- B: It squares only the left-hand $p$ while changing the radical to its radicand; squaring an equation would require squaring the entire right-hand side $(\\sqrt R-p)^2$.\n- D: From $2p=\\sqrt R$, squaring gives $4p^2=R$, not $2p^2=R$.\n- E: Although squaring $2p=\\sqrt R$ yields this equation, it loses the required condition $p\\ge0$ and admits the extraneous negative root; it is not equivalent by itself.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.examFocus": "Simplifying exponents in algebraic expressions and rearranging equations containing the same variable",
+        "solution.reviewGuidance": "Do not automatically square an equation containing a radical; if the task is only to simplify the relationship, rearranging its linear terms first can avoid extra conditions. First simplify the radicand using index laws, then move $-p$ to the other side; square only if the question asks for it.",
+        "solution.commonErrorCauses.0": "Option A: simplifying only the radicand,\nwhile leaving $p$ on both sides of the equation without collecting like terms.",
+        "solution.commonErrorCauses.1": "Option B: squaring only the left-hand side and removing the radical,\nwithout squaring the entire right-hand side $(\\sqrt R-p)$, which breaks equivalence.",
+        "solution.commonErrorCauses.2": "Option D: squaring $2p$ should give $4p^2$,\nnot $2p^2$.",
+        "solution.commonErrorCauses.3": "Option E: omitting the sign condition $p\\ge0$ after squaring\nintroduces an extra negative root, so the squared equation alone is not an equivalent simplified form."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-20260809-029F05AEB674-R4",
+      "sourceHash": "aaa44c0e227c8dad1b86f8ba7f61925af890adf4933f87189680ad3203b36498",
+      "cn": {
+        "content.title": "图中的两个圆柱由同一张尺寸为 $12\\pi$ 和 $10$ 的矩形沿不同方向卷成。",
+        "content.blocks.0.text": "图中的两个圆柱由同一张尺寸为 $12\\pi$ 和 $10$ 的矩形沿不同方向卷成。",
+        "content.blocks.1.text": "$V_{\\mathrm{hollow}}:V_{\\mathrm{solid}}$ 是多少？",
+        "content.blocks.2.alt": "包含解题所需测量数据的数学示意图。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 将一张长为 $12\\pi$、宽为 $10$ 的矩形卷成空心圆柱，其高为 $10$、外圆周长为 $12\\pi$、内半径为 $2$。将同一张矩形沿另一方向卷成实心圆柱，其高为 $12\\pi$、周长为 $10$。体积比 $V_{\\mathrm{hollow}}:V_{\\mathrm{solid}}$ 是多少？\n\n解题步骤:\n1. 空心圆柱的体积为 $\\pi(6^2-2^2)\\times10=320\\pi$。\n2. 实心圆柱的半径为 $5/\\pi$，高为 $12\\pi$，所以体积为 $\\pi(5/\\pi)^2(12\\pi)=300$。\n3. 因此，体积比为 $V_{\\mathrm{hollow}}:V_{\\mathrm{solid}}=320\\pi:300=16\\pi:15$。\n4. 重新核对所得方程、允许取值范围和实际所求的量。最终所求为 $16\\pi:15$，对应选项 C。\n\n选项核对:\n- A（$8\\pi:15$）：使用了错误的圆环面积，或在约去共同尺寸时处理不一致。\n- B（$32\\pi:25$）：将长为 10 的边卷成圆周时，使用了错误的半径。\n- C（$16\\pi:15$）：正确。它与独立推导的结果一致，并满足题设全部条件。\n- D（$6\\pi:5$）：比较两个体积时漏掉了 π 因子或高度。\n- E（$15:16\\pi$）：将所求的空心圆柱与实心圆柱体积比颠倒，同时放错了 π 因子的位置。\n\n结论:\n因此答案为 C（$16\\pi:15$）。",
+        "solution.commonErrorCauses.0": "选项 A（$8\\pi:15$）：使用了错误的圆环面积，或在约去共同尺寸时处理不一致。\n修正：分别计算空心与实心圆柱体积，保持半径、周长和高度对应正确。",
+        "solution.commonErrorCauses.1": "选项 B（$32\\pi:25$）：将长为 10 的边卷成圆周时，使用了错误的半径。\n修正：分别计算空心与实心圆柱体积，保持半径、周长和高度对应正确。",
+        "solution.commonErrorCauses.2": "选项 D（$6\\pi:5$）：比较两个体积时漏掉了 π 因子或高度。\n修正：分别计算空心与实心圆柱体积，保持半径、周长和高度对应正确。",
+        "solution.commonErrorCauses.3": "选项 E（$15:16\\pi$）：将所求的空心圆柱与实心圆柱体积比颠倒，同时放错了 π 因子的位置。\n修正：分别计算空心与实心圆柱体积，保持半径、周长和高度对应正确。",
+        "solution.examFocus": "圆、圆柱与复合立体",
+        "solution.reviewGuidance": "分别计算空心与实心圆柱体积，保持半径、周长和高度对应正确。 完成后把结果代回原式或原图全部条件，确认唯一选项。"
+      },
+      "en": {
+        "solution.correctSolution": "Question explanation\nGiven:\n- A rectangle$12\\pi$by$10$is rolled to make a hollow cylinder of height$10$, outer circumference$12\\pi$and inner radius$2$. The same rectangle is rolled the other way to make a solid cylinder of height$12\\pi$and circumference$10$. What is the volume ratio$V_{\\mathrm{hollow}}:V_{\\mathrm{solid}}$?\n\nSolution steps:\n1. The hollow cylinder volume is$\\pi(6^2-2^2)\\times10=320\\pi$.\n2. The solid cylinder has radius$5/\\pi$and height$12\\pi$, so its volume is$\\pi(5/\\pi)^2(12\\pi)=300$.\n3. The volume ratio is therefore$V_{\\mathrm{hollow}}:V_{\\mathrm{solid}}=320\\pi:300=16\\pi:15$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $16\\pi:15$, which matches option C.\n\nChecking the options:\n- A ($8\\pi:15$): uses an incorrect annular area or cancels the common dimensions inconsistently.\n- B ($32\\pi:25$): uses the wrong radius when rolling the 10-unit edge into a circumference.\n- C ($16\\pi:15$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($6\\pi:5$): drops a factor of pi or a height when comparing the two volumes.\n- E ($15:16\\pi$): inverts the required hollow-to-solid volume ratio and also misplaces the pi factor.\n\nConclusion:\nTherefore the answer is C ($16\\pi:15$).",
+        "solution.examFocus": "Circles, cylinders and composite solids",
+        "solution.reviewGuidance": "Calculate the volumes of the hollow and solid cylinders separately, matching the radius, circumference and height correctly. Afterwards, substitute the result into the original expression or check all conditions in the original diagram to confirm the unique option.",
+        "solution.commonErrorCauses.0": "Option A ($8\\pi:15$): uses an incorrect annular area or cancels the common dimensions inconsistently.\nCorrection: Calculate the volumes of the hollow and solid cylinders separately, matching the radius, circumference and height correctly.",
+        "solution.commonErrorCauses.1": "Option B ($32\\pi:25$): uses the wrong radius when rolling the 10-unit edge into a circumference.\nCorrection: Calculate the volumes of the hollow and solid cylinders separately, matching the radius, circumference and height correctly.",
+        "solution.commonErrorCauses.2": "Option D ($6\\pi:5$): drops a factor of pi or a height when comparing the two volumes.\nCorrection: Calculate the volumes of the hollow and solid cylinders separately, matching the radius, circumference and height correctly.",
+        "solution.commonErrorCauses.3": "Option E ($15:16\\pi$): inverts the required hollow-to-solid volume ratio and also misplaces the pi factor.\nCorrection: Calculate the volumes of the hollow and solid cylinders separately, matching the radius, circumference and height correctly."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-20260809-09CC22EBA75D-R4",
+      "sourceHash": "8d6ffa30c8b8120b24fba2ace546077db659ac71918dd7f4849180c7004cfd5e",
+      "cn": {
+        "content.title": "图中正方形的面积为 $50$。要确定圆内、正方形外区域的面积，还需要哪个额外的测量值？",
+        "content.blocks.0.text": "图中正方形的面积为 $50$。要确定圆内、正方形外区域的面积，还需要哪个额外的测量值？",
+        "content.blocks.1.alt": "包含解题所需测量数据的数学示意图。",
+        "content.options.0.text": "正方形的边长",
+        "content.options.1.text": "无需额外测量",
+        "content.options.2.text": "正方形的对角线长",
+        "content.options.3.text": "圆的半径",
+        "content.options.4.text": "正方形的周长",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个面积为 50 的正方形内接于圆。要确定圆内、正方形外区域的面积，还需要哪个额外的测量值？\n\n解题步骤:\n1. 正方形的面积确定了其边长为 $\\sqrt{50}$。\n2. 它的对角线长为 10，等于圆的直径，所以半径为 5。\n3. 所需面积都已确定，无需额外测量。\n4. 重新核对所得方程、允许取值范围和实际所求的量。最终结论为无需额外测量，对应选项 B。\n\n选项核对:\n- A（正方形的边长）：已知面积已经确定边长，该选项却再次要求提供边长。\n- B（无需额外测量）：正确。它与独立推导的结果一致，并满足题设全部条件。\n- C（正方形的对角线长）：已知边长即可求出对角线，该选项却要求提供对角线长。\n- D（圆的半径）：正方形的对角线等于圆的直径，该选项却要求提供圆的半径。\n- E（正方形的周长）：面积也已确定了正方形周长，该选项却要求提供周长。\n\n结论:\n因此答案为 B（无需额外测量）。",
+        "solution.commonErrorCauses.0": "选项 A（正方形的边长）：已知面积已经确定边长，该选项却再次要求提供边长。\n修正：由正方形面积依次求边长、对角线和圆半径，确认无需额外数据。",
+        "solution.commonErrorCauses.1": "选项 C（正方形的对角线长）：已知边长即可求出对角线，该选项却要求提供对角线长。\n修正：由正方形面积依次求边长、对角线和圆半径，确认无需额外数据。",
+        "solution.commonErrorCauses.2": "选项 D（圆的半径）：正方形的对角线等于圆的直径，该选项却要求提供圆的半径。\n修正：由正方形面积依次求边长、对角线和圆半径，确认无需额外数据。",
+        "solution.commonErrorCauses.3": "选项 E（正方形的周长）：面积也已确定了正方形周长，该选项却要求提供周长。\n修正：由正方形面积依次求边长、对角线和圆半径，确认无需额外数据。",
+        "solution.examFocus": "圆、圆柱与复合立体",
+        "solution.reviewGuidance": "由正方形面积依次求边长、对角线和圆半径，确认无需额外数据。 完成后把结果代回原式或原图全部条件，确认唯一选项。"
+      },
+      "en": {
+        "solution.correctSolution": "Question explanation\nGiven:\n- A square of area 50 is inscribed in a circle. Which additional measurement is needed to determine the area inside the circle but outside the square?\n\nSolution steps:\n1. The square area fixes its side as$\\sqrt{50}$.\n2. Its diagonal is then 10, which is the circle diameter, so the radius is 5.\n3. All required areas are already determined; no further measurement is needed.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is No additional measurement, which matches option B.\n\nChecking the options:\n- A (The square side): asks again for the square side even though the given area already determines it.\n- B (No additional measurement): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C (The square diagonal): asks for the square diagonal even though it follows from the known side.\n- D (The circle radius): asks for the circle radius even though the square diagonal is the circle diameter.\n- E (The square perimeter): asks for the square perimeter, which is also already determined by its area.\n\nConclusion:\nTherefore the answer is B (No additional measurement).",
+        "solution.examFocus": "Circles, cylinders and composite solids",
+        "solution.reviewGuidance": "Use the square’s area to find its side, diagonal and the circle’s radius in turn, confirming that no extra data are needed. Afterwards, substitute the result into the original expression or check all conditions in the original diagram to confirm the unique option.",
+        "solution.commonErrorCauses.0": "Option A (The square side): asks again for the square side even though the given area already determines it.\nCorrection: Use the square’s area to find its side, diagonal and the circle’s radius in turn, confirming that no extra data are needed.",
+        "solution.commonErrorCauses.1": "Option C (The square diagonal): asks for the square diagonal even though it follows from the known side.\nCorrection: Use the square’s area to find its side, diagonal and the circle’s radius in turn, confirming that no extra data are needed.",
+        "solution.commonErrorCauses.2": "Option D (The circle radius): asks for the circle radius even though the square diagonal is the circle diameter.\nCorrection: Use the square’s area to find its side, diagonal and the circle’s radius in turn, confirming that no extra data are needed.",
+        "solution.commonErrorCauses.3": "Option E (The square perimeter): asks for the square perimeter, which is also already determined by its area.\nCorrection: Use the square’s area to find its side, diagonal and the circle’s radius in turn, confirming that no extra data are needed."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-20260809-12722E9D5AEE-R4",
+      "sourceHash": "4c3e61294c9d274d7e8b714d8a0308b9f2d8b67ae7c7b97dc17fc95fffa72c62",
+      "cn": {
+        "content.title": "图中矩形的面积为 $48$。它的周长是多少？",
+        "content.blocks.0.text": "图中矩形的面积为 $48$。它的周长是多少？",
+        "content.blocks.1.alt": "包含解题所需测量数据的数学示意图。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个面积为 48 的矩形内接于直径为 10 的圆。矩形的周长是多少？\n\n解题步骤:\n1. 因此，若边长为 $a$ 和 $b$，则 $a^2+b^2=100$ 且 $ab=48$。\n2. 因此，$(a+b)^2=100+2ab=196$，所以 $a+b=14$。\n3. 周长为 $2(a+b)=28$。\n4. 重新核对所得方程、允许取值范围和实际所求的量。最终所求为 $28$，对应选项 A。\n\n选项核对:\n- A（$28$）：正确。它与独立推导的结果一致，并满足题设全部条件。\n- B（$14$）：停在半周长 a+$b=14$，没有将其加倍。\n- C（$20$）：没有从 (a+$b)^2$ 推导，而是使用了没有依据的边长和。\n- D（$24$）：将面积 48 与和周长相关的数值混淆。\n- E（$32$）：结合对角线和面积条件时，求错了 a+b 的值。\n\n结论:\n因此答案为 A（$28$）。",
+        "solution.commonErrorCauses.0": "选项 B（$14$）：停在半周长 a+$b=14$，没有将其加倍。\n修正：由对角线和面积求 (a+$b)^2$，再把 a+b 加倍得到周长。",
+        "solution.commonErrorCauses.1": "选项 C（$20$）：没有从 (a+$b)^2$ 推导，而是使用了没有依据的边长和。\n修正：由对角线和面积求 (a+$b)^2$，再把 a+b 加倍得到周长。",
+        "solution.commonErrorCauses.2": "选项 D（$24$）：将面积 48 与和周长相关的数值混淆。\n修正：由对角线和面积求 (a+$b)^2$，再把 a+b 加倍得到周长。",
+        "solution.commonErrorCauses.3": "选项 E（$32$）：结合对角线和面积条件时，求错了 a+b 的值。\n修正：由对角线和面积求 (a+$b)^2$，再把 a+b 加倍得到周长。",
+        "solution.examFocus": "基础图形面积与体积",
+        "solution.reviewGuidance": "由对角线和面积求 (a+$b)^2$，再把 a+b 加倍得到周长。 完成后把结果代回原式或原图全部条件，确认唯一选项。"
+      },
+      "en": {
+        "solution.correctSolution": "Question explanation\nGiven:\n- A rectangle of area 48 is inscribed in a circle of diameter 10. What is the perimeter of the rectangle?\n\nSolution steps:\n1. Therefore, if the side lengths are$a$and$b$, then$a^2+b^2=100$and$ab=48$.\n2. Therefore,$(a+b)^2=100+2ab=196$, so$a+b=14$.\n3. The perimeter is$2(a+b)=28$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $28$, which matches option A.\n\nChecking the options:\n- A ($28$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- B ($14$): stops at the semiperimeter a+$b=14$ instead of doubling it.\n- C ($20$): uses an unsupported side sum rather than deriving it from (a+$b)^2$.\n- D ($24$): confuses the area 48 with a perimeter-related value.\n- E ($32$): uses an incorrect value of a+b after combining the diagonal and area data.\n\nConclusion:\nTherefore the answer is A ($28$).",
+        "solution.examFocus": "Areas and volumes of basic shapes",
+        "solution.reviewGuidance": "Use the diagonal and area to find (a+$b)^2$, then double a+b to obtain the perimeter. Afterwards, substitute the result into the original expression or check all conditions in the original diagram to confirm the unique option.",
+        "solution.commonErrorCauses.0": "Option B ($14$): stops at the semiperimeter a+$b=14$ instead of doubling it.\nCorrection: Use the diagonal and area to find (a+$b)^2$, then double a+b to obtain the perimeter.",
+        "solution.commonErrorCauses.1": "Option C ($20$): uses an unsupported side sum rather than deriving it from (a+$b)^2$.\nCorrection: Use the diagonal and area to find (a+$b)^2$, then double a+b to obtain the perimeter.",
+        "solution.commonErrorCauses.2": "Option D ($24$): confuses the area 48 with a perimeter-related value.\nCorrection: Use the diagonal and area to find (a+$b)^2$, then double a+b to obtain the perimeter.",
+        "solution.commonErrorCauses.3": "Option E ($32$): uses an incorrect value of a+b after combining the diagonal and area data.\nCorrection: Use the diagonal and area to find (a+$b)^2$, then double a+b to obtain the perimeter."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-20260809-3E974D54E54A-R3",
+      "sourceHash": "ef964131709eed71292066d3d67f60f507680414e6551522d51b4091e3e61b61",
+      "cn": {
+        "content.title": "三角形 $ADE$ 与 $ABC$ 相似，且 $DE$ 平行于 $BC$。它们的面积比为 $9:25$，且 $AD=6$。$DB$ 是多少？",
+        "content.blocks.0.text": "三角形 $ADE$ 与 $ABC$ 相似，且 $DE$ 平行于 $BC$。它们的面积比为 $9:25$，且 $AD=6$。$DB$ 是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 三角形 $ADE$ 与 $ABC$ 相似，$DE$ 平行于 $BC$。它们的面积比为 $9:25$，且 $AD=6$。$DB$ 是多少？\n\n解题步骤:\n1. 线性比例因子为 $\\sqrt{9/25}=3/5$。\n2. 因此，$AD/AB=3/5$。由于 $AD=6$，所以 $AB=10$。\n3. 因此，$DB=AB-AD=4$。\n4. 重新核对所得方程、允许取值范围和实际所求的量。最终所求为 $4$，对应选项 D。\n\n选项核对:\n- A（$2$）：把面积比当作线性比例因子。\n- B（$6$）：没有使用相似关系，直接假定下方线段 DB 等于 AD。\n- C（$10$）：将整条边 AB 与线段 DB 混淆。\n- D（$4$）：正确。它与独立推导的结果一致，并满足题设全部条件。\n- E（$8$）：错误地使用倒数，或使用未经平方处理的面积比例。\n\n结论:\n因此答案为 D（$4$）。",
+        "solution.commonErrorCauses.0": "选项 A（$2$）：把面积比当作线性比例因子。\n修正：面积比先开平方得到线性比，再由 AB-AD 求 DB。",
+        "solution.commonErrorCauses.1": "选项 B（$6$）：没有使用相似关系，直接假定下方线段 DB 等于 AD。\n修正：面积比先开平方得到线性比，再由 AB-AD 求 DB。",
+        "solution.commonErrorCauses.2": "选项 C（$10$）：将整条边 AB 与线段 DB 混淆。\n修正：面积比先开平方得到线性比，再由 AB-AD 求 DB。",
+        "solution.commonErrorCauses.3": "选项 E（$8$）：错误地使用倒数，或使用未经平方处理的面积比例。\n修正：面积比先开平方得到线性比，再由 AB-AD 求 DB。",
+        "solution.examFocus": "全等、相似与比例关系",
+        "solution.reviewGuidance": "面积比先开平方得到线性比，再由 AB-AD 求 DB。 完成后把结果代回原式或原图全部条件，确认唯一选项。"
+      },
+      "en": {
+        "solution.correctSolution": "Question explanation\nGiven:\n- Triangles$ADE$and$ABC$are similar with$DE$parallel to$BC$. Their areas are in the ratio$9:25$and$AD=6$. What is$DB$?\n\nSolution steps:\n1. The linear scale factor is$\\sqrt{9/25}=3/5$.\n2. Therefore,$AD/AB=3/5$. Since$AD=6$,$AB=10$.\n3. Therefore,$DB=AB-AD=4$.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $4$, which matches option D.\n\nChecking the options:\n- A ($2$): uses the area ratio as though it were the linear scale factor.\n- B ($6$): assumes the lower segment DB equals AD without using similarity.\n- C ($10$): confuses the full side AB with the segment DB.\n- D ($4$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- E ($8$): uses the reciprocal or an un-squared area scale incorrectly.\n\nConclusion:\nTherefore the answer is D ($4$).",
+        "solution.examFocus": "Congruence, similarity and proportional relationships",
+        "solution.reviewGuidance": "Take the square root of the area ratio to obtain the linear ratio, then find DB from AB-AD. Afterwards, substitute the result into the original expression or check all conditions in the original diagram to confirm the unique option.",
+        "solution.commonErrorCauses.0": "Option A ($2$): uses the area ratio as though it were the linear scale factor.\nCorrection: Take the square root of the area ratio to obtain the linear ratio, then find DB from AB-AD.",
+        "solution.commonErrorCauses.1": "Option B ($6$): assumes the lower segment DB equals AD without using similarity.\nCorrection: Take the square root of the area ratio to obtain the linear ratio, then find DB from AB-AD.",
+        "solution.commonErrorCauses.2": "Option C ($10$): confuses the full side AB with the segment DB.\nCorrection: Take the square root of the area ratio to obtain the linear ratio, then find DB from AB-AD.",
+        "solution.commonErrorCauses.3": "Option E ($8$): uses the reciprocal or an un-squared area scale incorrectly.\nCorrection: Take the square root of the area ratio to obtain the linear ratio, then find DB from AB-AD."
+      }
+    },
+    {
+      "code": "ESAT-M1-MOCK-ADAPT-E02-021",
+      "sourceHash": "6ab25dec20dfee5dc40cd392d8d15a63e24ae8a6f58e6ca717c3a2f7e3d7d683",
+      "cn": {
+        "content.title": "已知 $(b^9)^{-2/3}=\\dfrac{1}{b^m}$，其中 $b\\ne0$ 且 $b\\ne1$，$m$ 的值是多少？",
+        "content.blocks.0.text": "已知 $(b^9)^{-2/3}=\\dfrac{1}{b^m}$，其中 $b\\ne0$ 且 $b\\ne1$，$m$ 的值是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 已知 $(b^9)^{-2/3}=\\dfrac{1}{b^m}$，其中 $b\\ne0$ 且 $b\\ne1$，$m$ 的值是多少？\n\n解题步骤:\n\n1. 计算得 $(b^9)^{-2/3}=b^{-6}=1/b^6$。\n2. 根据题设条件，因此 $m=6$。\n3. 将 $6$ 代回原关系，验证题设的每个限制条件，确认选项 A。\n\n选项核对:\n\n- A：$6$ 是完整计算所得的结果。\n- B：$4$——将指数的各组成部分相减。\n- C：$3$——只将 9 乘以 $1/3$。\n- D：$9$——忽略外层指数。\n- E：$12$——乘以 2，却没有正确除以 3。\n\n结论:\n\n因此答案为 A。",
+        "solution.examFocus": "代数指数律：先把各项化为同底数或同幂结构，再按乘除和乘方规则处理指数，再用题干全部条件排除看似接近的结果。",
+        "solution.reviewGuidance": "重做时写出 $(b^9)^{-2/3}=b^{-6}=1/b^6$、$m=6$，并把每一步的对象、符号和适用条件说明清楚。完成计算后，分别解释选项 B、C、D、E 是在哪一步改变了条件、对象或运算。达标标准：能够独立完成同类题，用原条件验证结果，并能准确指出每个错项对应的错误步骤。",
+        "solution.commonErrorCauses.0": "选择 B：运算对象、条件或运算顺序处理错误。核对时应依次保留 $(b^9)^{-2/3}=b^{-6}=1/b^6$、$m=6$，再得到$6$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.1": "选择 C：运算对象、条件或运算顺序处理错误。核对时应依次保留 $(b^9)^{-2/3}=b^{-6}=1/b^6$、$m=6$，再得到$6$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.2": "选择 D：漏掉题干中的一个条件、项或运算因子。核对时应依次保留 $(b^9)^{-2/3}=b^{-6}=1/b^6$、$m=6$，再得到$6$，并用原条件排除该选项。",
+        "solution.commonErrorCauses.3": "选择 E：运算对象、条件或运算顺序处理错误。核对时应依次保留 $(b^9)^{-2/3}=b^{-6}=1/b^6$、$m=6$，再得到$6$，并用原条件排除该选项。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- Given$(b^9)^{-2/3}=\\dfrac{1}{b^m}$, where$b\\ne0$and$b\\ne1$, what is the value of$m$?\n\nSolution steps:\n\n1. Calculate to obtain$(b^9)^{-2/3}=b^{-6}=1/b^6$.\n2. From the stated conditions, thus$m=6$.\n3. Substitute $6$ into the original relation and verify every stated restriction; this confirms option A.\n\nChecking the options:\n\n- A:$6$is the result established by the completed calculation.\n- B:$4$— Subtract the index components.\n- C:$3$— Multiply 9 by$1/3$only.\n- D:$9$— Ignore the outer exponent.\n- E:$12$— Multiply by 2 but not divide by 3 correctly.\n\nConclusion:\n\nTherefore the answer is A.",
+        "solution.examFocus": "Algebraic index laws: first express the terms with a common base or common power structure, then apply the index rules for multiplication, division and powers, and use all the given conditions to rule out seemingly close results.",
+        "solution.reviewGuidance": "When reworking this question, write $(b^9)^{-2/3}=b^{-6}=1/b^6$, $m=6$ and explain the quantities, signs and applicable conditions at each step. After calculating, explain where options B, C, D, E change a condition, quantity or operation. Aim to solve similar questions independently, check the result against the original conditions and accurately identify the error in each incorrect option.",
+        "solution.commonErrorCauses.0": "Choosing B: mishandling a quantity, condition or order of operations. To check, retain $(b^9)^{-2/3}=b^{-6}=1/b^6$, $m=6$ in order before obtaining $6$, and use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.1": "Choosing C: mishandling a quantity, condition or order of operations. To check, retain $(b^9)^{-2/3}=b^{-6}=1/b^6$, $m=6$ in order before obtaining $6$, and use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.2": "Choosing D: missing a condition, term or factor from the question. To check, retain $(b^9)^{-2/3}=b^{-6}=1/b^6$, $m=6$ in order before obtaining $6$, and use the original conditions to rule out this option.",
+        "solution.commonErrorCauses.3": "Choosing E: mishandling a quantity, condition or order of operations. To check, retain $(b^9)^{-2/3}=b^{-6}=1/b^6$, $m=6$ in order before obtaining $6$, and use the original conditions to rule out this option."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-20260809-A0CCEDE6B73C-R4",
+      "sourceHash": "ec3473ad3bafd3c933bf74291232e6c93407164dac855fd12660ee56a4e8ddba",
+      "cn": {
+        "content.title": "一名学生将图中空心圆柱的体积算成 $\\pi(5-3)^2\\times10$。正确的体积是多少？",
+        "content.blocks.0.text": "一名学生将图中空心圆柱的体积算成 $\\pi(5-3)^2\\times10$。正确的体积是多少？",
+        "content.blocks.1.alt": "包含解题所需测量数据的数学示意图。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个空心圆柱的外半径为 5、内半径为 3、高为 10。一名学生将其体积算成 $\\pi(5-3)^2\\times10$。正确的体积是多少？\n\n解题步骤:\n1. 横截面积为 $\\pi(5^2-3^2)$，不是 $\\pi(5-3)^2$。\n2. 乘以高度，得到 $\\pi(25-9)\\times10=160\\pi$。\n3. 将所用关系应用到题设的数值或几何数据中，明确保留每个符号、单位和定义域限制。\n4. 重新核对所得方程、允许取值范围和实际所求的量。最终所求为 $160\\pi$，对应选项 E。\n\n选项核对:\n- A（$40\\pi$）：先求两半径之差再平方，重复了学生的错误方法。\n- B（$80\\pi$）：使用了不完整的圆环面积，或错误的高度因子。\n- C（$250\\pi$）：只计算外圆柱体积，没有减去中空部分。\n- D（$320\\pi$）：算出两个圆柱的体积后，减去内部体积时出错。\n- E（$160\\pi$）：正确。它与独立推导的结果一致，并满足题设全部条件。\n\n结论:\n因此答案为 E（$160\\pi$）。",
+        "solution.commonErrorCauses.0": "选项 A（$40\\pi$）：先求两半径之差再平方，重复了学生的错误方法。\n修正：空心截面积必须用 π($R^2-r$^2)，再乘圆柱高度。",
+        "solution.commonErrorCauses.1": "选项 B（$80\\pi$）：使用了不完整的圆环面积，或错误的高度因子。\n修正：空心截面积必须用 π($R^2-r$^2)，再乘圆柱高度。",
+        "solution.commonErrorCauses.2": "选项 C（$250\\pi$）：只计算外圆柱体积，没有减去中空部分。\n修正：空心截面积必须用 π($R^2-r$^2)，再乘圆柱高度。",
+        "solution.commonErrorCauses.3": "选项 D（$320\\pi$）：算出两个圆柱的体积后，减去内部体积时出错。\n修正：空心截面积必须用 π($R^2-r$^2)，再乘圆柱高度。",
+        "solution.examFocus": "圆、圆柱与复合立体",
+        "solution.reviewGuidance": "空心截面积必须用 π($R^2-r$^2)，再乘圆柱高度。 完成后把结果代回原式或原图全部条件，确认唯一选项。"
+      },
+      "en": {
+        "solution.correctSolution": "Question explanation\nGiven:\n- A hollow cylinder has outer radius 5, inner radius 3 and height 10. A student calculates its volume as$\\pi(5-3)^2\\times10$. What is the correct volume?\n\nSolution steps:\n1. The cross-sectional area is$\\pi(5^2-3^2)$, not$\\pi(5-3)^2$.\n2. Multiplying by the height gives$\\pi(25-9)\\times10=160\\pi$.\n3. Apply the governing relation to the stated numerical or geometric data, keeping every sign, unit and domain restriction visible.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is $160\\pi$, which matches option E.\n\nChecking the options:\n- A ($40\\pi$): squares the difference of the radii, reproducing the student's incorrect method.\n- B ($80\\pi$): uses an incomplete annular area or an incorrect height factor.\n- C ($250\\pi$): uses only the outer cylinder volume and does not remove the hollow core.\n- D ($320\\pi$): subtracts the inner volume incorrectly after forming the two cylinder volumes.\n- E ($160\\pi$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion:\nTherefore the answer is E ($160\\pi$).",
+        "solution.examFocus": "Circles, cylinders and composite solids",
+        "solution.reviewGuidance": "The hollow cross-sectional area must be π($R^2-r$^2), then multiplied by the cylinder’s height. Afterwards, substitute the result into the original expression or check all conditions in the original diagram to confirm the unique option.",
+        "solution.commonErrorCauses.0": "Option A ($40\\pi$): squares the difference of the radii, reproducing the student's incorrect method.\nCorrection: The hollow cross-sectional area must be π($R^2-r$^2), then multiplied by the cylinder’s height.",
+        "solution.commonErrorCauses.1": "Option B ($80\\pi$): uses an incomplete annular area or an incorrect height factor.\nCorrection: The hollow cross-sectional area must be π($R^2-r$^2), then multiplied by the cylinder’s height.",
+        "solution.commonErrorCauses.2": "Option C ($250\\pi$): uses only the outer cylinder volume and does not remove the hollow core.\nCorrection: The hollow cross-sectional area must be π($R^2-r$^2), then multiplied by the cylinder’s height.",
+        "solution.commonErrorCauses.3": "Option D ($320\\pi$): subtracts the inner volume incorrectly after forming the two cylinder volumes.\nCorrection: The hollow cross-sectional area must be π($R^2-r$^2), then multiplied by the cylinder’s height."
+      }
+    },
+    {
+      "code": "ESAT-M1-DIRECT-033-LR3",
+      "sourceHash": "e9dfc1f7af66ccfa00beb28ba8f44b7911fe4081b5060b4e3c0fd456f902c473",
+      "cn": {
+        "content.title": "一条截线与两条平行线相交，与每条平行线所成的锐角均为 $62^\\circ$。第二条直线只与其中一条平行线相交，与它所成的角为 $q$。",
+        "content.blocks.0.text": "一条截线与两条平行线相交，与每条平行线所成的锐角均为 $62^\\circ$。第二条直线只与其中一条平行线相交，与它所成的角为 $q$。",
+        "content.blocks.1.text": "若 $p$ 是第一条截线与平行线所成的钝角，以下哪个陈述正确？",
+        "content.options.0.text": "$p=118^\\circ$ 且 $q=62^\\circ$",
+        "content.options.1.text": "$p=118^\\circ$ 且 $q=118^\\circ$",
+        "content.options.2.text": "$p=62^\\circ$ 且 $q=118^\\circ$",
+        "content.options.3.text": "$p=62^\\circ$ 且 $q=62^\\circ$",
+        "content.options.4.text": "需要更多信息",
+        "solution.correctSolution": "已知条件:\n- 一条截线与两条平行线相交，与每条平行线所成的锐角均为 $62^\\circ$。第二条直线只与其中一条平行线相交，与它所成的角为 $q$。若 $p$ 是第一条截线与平行线所成的钝角，以下哪个陈述正确。\n\n解题步骤:\n1. 区分由平行线几何关系确定的 $p$，以及由第二条直线未受限制的方向决定的 $q$。\n2. 与 $62^\\circ$ 互补的钝角为 $p=180^\\circ-62^\\circ=118^\\circ$。\n3. 第一条截线和平行线确定了 $p$，但题目没有说明第二条直线的方向与第一条截线之间的关系。\n4. 当平行线和第一条截线的所有已知条件保持不变时，角 $q$ 仍可以变化。\n5. 因此 $q$ 无法确定，还需要更多信息。\n\n验证:\n- 旋转第二条直线会改变 $q$，但两条平行线、第一条截线以及 $p=118^\\circ$ 都保持不变。\n\n选项核对:\n- E：与“需要更多信息”一致。\n- A：$p=118^\\circ$ 已确定，但 $q=62^\\circ$ 未确定：旋转第二条直线会改变 $q$，却不影响任何已知条件。\n- B：$p$ 的值正确，但没有理由认为独立的角 $q$ 等于钝角 $118^\\circ$。\n- C：这将锐角 $62^\\circ$ 标成钝角 $p$，还给 $q$ 指定了没有依据的值。\n- D：$p$ 明确是钝角，不可能为 $62^\\circ$；$q=62^\\circ$ 同样无法确定。\n\n结论:\n因此答案为 E。",
+        "solution.examFocus": "平行线角关系中的充分信息与自由变量",
+        "solution.reviewGuidance": "几何信息判断题要问：若保持全部已知不变，目标角还能否变化？能变化就不能从图形外观赋值。先区分能由平行线定理确定的 $p$ 与完全由第二条直线方向控制的 $q$；用旋转第二条线作反例。",
+        "solution.commonErrorCauses.0": "选项 A：$p$ 正确，\n但擅自把 $q$ 设为 $62^\\circ$；第二条线可旋转，题设未固定其方向。",
+        "solution.commonErrorCauses.1": "选项 B：把不相关的钝角关系套给 $q$；第二条线不同时横截两条平行线。",
+        "solution.commonErrorCauses.2": "选项 C：既把钝角 $p$ 错写成 $62^\\circ$，\n又无依据地确定 $q$。",
+        "solution.commonErrorCauses.3": "选项 D：$p$ 明确是钝角却取 $62^\\circ$；同时 $q$ 仍缺少约束。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Two parallel lines are cut by a transversal that makes an acute angle of $62^\\circ$ with each line. A second line crosses only one of the parallels and makes an angle $q$ with it. If $p$ is the obtuse angle made by the transversal and a parallel, which statement is correct.\n\nSolution steps:\n1. Separate what parallel-line geometry fixes for $p$ from the unconstrained orientation of the second line that determines $q$.\n2. The obtuse angle supplementary to $62^\\circ$ is $p=180^\\circ-62^\\circ=118^\\circ$.\n3. The first transversal and the parallel lines determine $p$, but the second line's direction has not been related to that transversal.\n4. The angle $q$ can vary while all stated facts about the parallel lines and first transversal remain true.\n5. Therefore $q$ is undetermined and more information is needed.\n\nVerification:\n- Rotating the second line changes $q$ but leaves the two parallels, the first transversal and $p=118^\\circ$ unchanged.\n\nChecking the options:\n- E: matches More information is needed.\n- A: $p=118^\\circ$ is fixed, but $q=62^\\circ$ is not: rotating the second line changes $q$ without affecting any stated condition.\n- B: The value of $p$ is correct, but there is no reason for the independent angle $q$ to equal the obtuse angle $118^\\circ$.\n- C: This labels the acute $62^\\circ$ angle as the obtuse angle $p$, and it also assigns an unsupported value to $q$.\n- D: $p$ cannot be $62^\\circ$ because it is explicitly obtuse; $q=62^\\circ$ is also not determined.\n\nConclusion:\nTherefore the answer is E.",
+        "solution.examFocus": "Sufficient information and free variables in parallel-line angle relationships",
+        "solution.reviewGuidance": "In a geometry question about whether the information is sufficient, ask: can the target angle still change while all the given conditions stay fixed? If it can, do not assign a value based on the appearance of the figure. First distinguish $p$, which is fixed by parallel-line theorems, from $q$, which is controlled entirely by the direction of the second line; rotate the second line to construct a counterexample.",
+        "solution.commonErrorCauses.0": "Option A: $p$ is correct,\nbut $q$ is arbitrarily set to $62^\\circ$; the second line can rotate, and the question does not fix its direction.",
+        "solution.commonErrorCauses.1": "Option B: applying an unrelated obtuse-angle relationship to $q$; the second line does not cross both parallel lines.",
+        "solution.commonErrorCauses.2": "Option C: incorrectly writing the obtuse angle $p$ as $62^\\circ$,\nand determining $q$ without justification.",
+        "solution.commonErrorCauses.3": "Option D: $p$ is explicitly obtuse but is assigned $62^\\circ$; $q$ also remains unconstrained."
+      }
+    },
+    {
+      "code": "ESAT-M1-AI-20260809-DB887CE4EC23-R3",
+      "sourceHash": "6d6d1e9a3cbc88e4aee360936bd0d424832a4cdf703f27310958b4212d5dec19",
+      "cn": {
+        "content.title": "两个矩形的面积分别为 $24\\,\\mathrm{cm^2}$ 和 $40\\,\\mathrm{cm^2}$，共用一条长为 $h$ 的完整边。",
+        "content.blocks.0.text": "两个矩形的面积分别为 $24\\,\\mathrm{cm^2}$ 和 $40\\,\\mathrm{cm^2}$，共用一条长为 $h$ 的完整边。",
+        "content.blocks.1.text": "以下哪个附加条件足以唯一确定 h？",
+        "content.options.0.text": "它们的总面积为 64 $\\mathrm{cm^{2}}$",
+        "content.options.1.text": "第一个矩形的宽为 $6\\,\\mathrm{cm}$",
+        "content.options.2.text": "它们的宽度比为 $3:5$",
+        "content.options.3.text": "它们的高度相同",
+        "content.options.4.text": "第一个矩形的对角线长为 $5\\,\\mathrm{cm}$",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 两个矩形的面积分别为 $24\\,\\mathrm{cm^2}$ 和 $40\\,\\mathrm{cm^2}$，共用一条长为 $h$ 的完整边。以下哪个附加条件足以唯一确定 h？\n\n解题步骤:\n1. 因此，总面积和宽度比只是重复了两个面积与共同高度已经隐含的信息。\n2. 若第一个矩形的宽为 $6\\,\\mathrm{cm}$，则 $6h=24$，所以 $h=4\\,\\mathrm{cm}$。\n3. 因此，这唯一确定了共同高度，也就唯一确定了所有尺寸。\n4. 重新核对所得方程、允许取值范围和实际所求的量。最终所需条件是第一个矩形的宽为 $6\\,\\mathrm{cm}$，对应选项 B。\n\n选项核对:\n- A（它们的总面积为 64 $\\mathrm{cm^{2}}$）：重复了两个已知面积的和，没有提供新的尺寸。\n- B（第一个矩形的宽为 $6\\,\\mathrm{cm}$）：正确。它与独立推导的结果一致，并满足题设全部条件。\n- C（它们的宽度比为 $3:5$）：重复了由面积和共同高度已经确定的宽度比 24:40=3:5。\n- D（它们的高度相同）：重复了两矩形共用相同高度的条件，没有增加测量值。\n- E（第一个矩形的对角线长为 $5\\,\\mathrm{cm}$）：第一个矩形的两边可以互换，所以共同高度不唯一。\n\n结论:\n因此答案为 B（第一个矩形的宽为 $6\\,\\mathrm{cm}$）。",
+        "solution.commonErrorCauses.0": "选项 A（它们的总面积为 64 $\\mathrm{cm^{2}}$）：重复了两个已知面积的和，没有提供新的尺寸。\n修正：区分已由面积和公共边推出的信息与真正能唯一固定公共边的新增测量。",
+        "solution.commonErrorCauses.1": "选项 C（它们的宽度比为 $3:5$）：重复了由面积和共同高度已经确定的宽度比 24:40=3:5。\n修正：区分已由面积和公共边推出的信息与真正能唯一固定公共边的新增测量。",
+        "solution.commonErrorCauses.2": "选项 D（它们的高度相同）：重复了两矩形共用相同高度的条件，没有增加测量值。\n修正：区分已由面积和公共边推出的信息与真正能唯一固定公共边的新增测量。",
+        "solution.commonErrorCauses.3": "选项 E（第一个矩形的对角线长为 $5\\,\\mathrm{cm}$）：第一个矩形的两边可以互换，所以共同高度不唯一。\n修正：区分已由面积和公共边推出的信息与真正能唯一固定公共边的新增测量。",
+        "solution.examFocus": "几何变换与平移向量",
+        "solution.reviewGuidance": "区分已由面积和公共边推出的信息与真正能唯一固定公共边的新增测量。 完成后把结果代回原式或原图全部条件，确认唯一选项。"
+      },
+      "en": {
+        "solution.correctSolution": "Question explanation\nGiven:\n- Two rectangles have areas$24\\,\\mathrm{cm^2}$and$40\\,\\mathrm{cm^2}$and share a full side of length$h$. Which additional statement is sufficient to determine h uniquely?\n\nSolution steps:\n1. Therefore, the total area and width ratio repeat information already implied by the two areas and common height.\n2. If the first width is$6\\,\\mathrm{cm}$, then$6h=24$, so$h=4\\,\\mathrm{cm}$.\n3. Therefore, this fixes the common height and therefore all dimensions uniquely.\n4. Recheck the derived equation, admissible set and the quantity actually requested. The final requested value is The width of the first rectangle is $6\\,\\mathrm{cm}$, which matches option B.\n\nChecking the options:\n- A (Their total area is 64 $\\mathrm{cm^{2}}$): repeats the already known sum of the two areas and supplies no new dimension.\n- B (The width of the first rectangle is $6\\,\\mathrm{cm}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C (Their widths are in the ratio $3:5$): repeats the width ratio 24:40=3:5 already implied by the areas and common height.\n- D (They have the same height): restates that the rectangles share the same height and therefore adds no measurement.\n- E (The diagonal of the first rectangle is $5\\,\\mathrm{cm}$): allows two interchanged side assignments for the first rectangle, so the common height is not unique.\n\nConclusion:\nTherefore the answer is B (The width of the first rectangle is $6\\,\\mathrm{cm}$).",
+        "solution.examFocus": "Geometric transformations and translation vectors",
+        "solution.reviewGuidance": "Distinguish information already implied by the areas and common side from a new measurement that can uniquely fix the common side. Afterwards, substitute the result into the original expression or check all conditions in the original diagram to confirm the unique option.",
+        "solution.commonErrorCauses.0": "Option A (Their total area is 64 $\\mathrm{cm^{2}}$): repeats the already known sum of the two areas and supplies no new dimension.\nCorrection: Distinguish information already implied by the areas and common side from a new measurement that can uniquely fix the common side.",
+        "solution.commonErrorCauses.1": "Option C (Their widths are in the ratio $3:5$): repeats the width ratio 24:40=3:5 already implied by the areas and common height.\nCorrection: Distinguish information already implied by the areas and common side from a new measurement that can uniquely fix the common side.",
+        "solution.commonErrorCauses.2": "Option D (They have the same height): restates that the rectangles share the same height and therefore adds no measurement.\nCorrection: Distinguish information already implied by the areas and common side from a new measurement that can uniquely fix the common side.",
+        "solution.commonErrorCauses.3": "Option E (The diagonal of the first rectangle is $5\\,\\mathrm{cm}$): allows two interchanged side assignments for the first rectangle, so the common height is not unique.\nCorrection: Distinguish information already implied by the areas and common side from a new measurement that can uniquely fix the common side."
+      }
+    }
+  ]
+}

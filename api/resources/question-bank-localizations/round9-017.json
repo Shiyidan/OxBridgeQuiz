@@ -1,0 +1,496 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "130000",
+  "questions": [
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-007",
+      "sourceHash": "9d23bfd39475e2ccc9b32c21c392691023192fd91b7a4298d3d086dcf22dbd5c",
+      "cn": {
+        "content.title": "在地球上，$g=9.8\\,\\text{m s}^{-2}$。将物体提升$2.0\\,\\text{m}$，其重力势能增加$1.96\\,\\text{J}$。",
+        "content.blocks.0.text": "在地球上，$g=9.8\\,\\text{m s}^{-2}$。将物体提升$2.0\\,\\text{m}$，其重力势能增加$1.96\\,\\text{J}$。",
+        "content.blocks.1.text": "在月球上，$g=1.6\\,\\text{m s}^{-2}$。将同一物体提升$3.0\\,\\text{m}$，其重力势能增加多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 在地球上，$g=9.8\\,\\text{m s}^{-2}$。将物体提升$2.0\\,\\text{m}$，其重力势能增加$1.96\\,\\text{J}$。\n- 在月球上，$g=1.6\\,\\text{m s}^{-2}$。将同一物体提升$3.0\\,\\text{m}$，其重力势能增加多少？\n\n解题步骤:\n1. 明确能量转移过程，根据所求量使用能量守恒、$W=Fs$或$P=E/t$。\n2. 在月球上，$\\Delta U=mgh=0.10\\times1.6\\times3.0=0.48\\,\\mathrm{J}$。\n3. 检查各项是否为相应的能量转移量或转移速率，单位分别为焦耳或瓦特，并确认没有重复计算损耗或效率因子。因此，只有“$0.48\\,\\text{J}$”与结果一致。\n\n选项核对:\n- A（$0.16\\,\\text{J}$）：$0.16\\,\\mathrm{J}$只计入了提升一米的情况。重新按正负号核算力、力矩、动量或能量平衡，得月球上$\\Delta U=mgh=0.10\\times1.6\\times3.0=0.48\\,\\mathrm{J}$。\n- B（$0.48\\,\\text{J}$）：正确。$0.48\\,\\mathrm{J}$符合推算出的质量和月球上的提升高度。\n- C（$0.32\\,\\text{J}$）：$0.32\\,\\mathrm{J}$对应在月球上提升两米。\n- D（$2.94\\,\\text{J}$）：$2.94\\,\\mathrm{J}$只按高度缩放了地球上的能量。\n- E（$4.80\\,\\text{J}$）：$4.80\\,\\mathrm{J}$大了十倍。这种量级错误源于单位换算或计算因子错误。代入题给量得月球上$\\Delta U=mgh=0.10\\times1.6\\times3.0=0.48\\,\\mathrm{J}$。\n\n结论:\n因此答案为 B（$0.48\\,\\text{J}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Work, power, efficiency and quantitative energy conversions. To solve this problem, set up equations, combine the constraints, calculate the result, then match your independent result to option B ($0.48\\,\\text{J}$).",
+        "solution.reviewGuidance": "Draw the input, losses and useful output. Multiply efficiency and percentage loss factors in order. Check power, work and distance using units. Retry without the options, reproducing the 2 essential steps to obtain $0.48\\,\\text{J}$. Identify the wrong relation, direction, unit or intermediate value in each of the other 4 options.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- On Earth, where $g=9.8\\,\\text{m s}^{-2}$, lifting an object by $2.0\\,\\text{m}$ increases its gravitational potential energy by $1.96\\,\\text{J}$.\n- On the Moon, where $g=1.6\\,\\text{m s}^{-2}$, how much gravitational potential energy does lifting the same object by $3.0\\,\\text{m}$ add?\n\nSteps:\n1. Identify the energy transfers and apply conservation of energy, $W=Fs$ or $P=E/t$ as required by the requested quantity.\n2. On the Moon, $\\Delta U=mgh=0.10\\times1.6\\times3.0=0.48\\,\\mathrm{J}$.\n3. Check that every term is an energy transfer or a rate of transfer as appropriate, with units of joules or watts, and that no loss or efficiency factor has been counted twice. This leaves $0.48\\,\\text{J}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($0.16\\,\\text{J}$): $0.16\\,\\mathrm{J}$ uses only one metre of lift. Reapplying the signed force, moment, momentum or energy balance gives On the Moon, $\\Delta U=mgh=0.10\\times1.6\\times3.0=0.48\\,\\mathrm{J}$.\n- B ($0.48\\,\\text{J}$): Correct. $0.48\\,\\mathrm{J}$ is correct for the inferred mass and lunar lift.\n- C ($0.32\\,\\text{J}$): $0.32\\,\\mathrm{J}$ corresponds to two metres on the Moon.\n- D ($2.94\\,\\text{J}$): $2.94\\,\\mathrm{J}$ scales the Earth energy by height only.\n- E ($4.80\\,\\text{J}$): $4.80\\,\\mathrm{J}$ is ten times too large. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives On the Moon, $\\Delta U=mgh=0.10\\times1.6\\times3.0=0.48\\,\\mathrm{J}$.\n\nConclusion:\nThe answer is B ($0.48\\,\\text{J}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($0.16\\,\\text{J}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.1": "Choosing C ($0.32\\,\\text{J}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.2": "Choosing D ($2.94\\,\\text{J}$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.3": "Choosing E ($4.80\\,\\text{J}$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-008",
+      "sourceHash": "9271963d4a41cdf4d41e643e05bdf39b570a984f00c096558c58e309679ba3b2",
+      "cn": {
+        "content.title": "一名质量为$75\\,\\text{kg}$的跳伞者刚打开降落伞。图示瞬间，向上的空气阻力为$1200\\,\\text{N}$，向下的重力为$750\\,\\text{N}$。",
+        "content.blocks.0.text": "一名质量为$75\\,\\text{kg}$的跳伞者刚打开降落伞。图示瞬间，向上的空气阻力为$1200\\,\\text{N}$，向下的重力为$750\\,\\text{N}$。",
+        "content.blocks.1.text": "此时的加速度是多少？",
+        "content.blocks.2.alt": "题图",
+        "content.options.0.text": "$6.0\\,\\text{m s}^{-2}$，向下",
+        "content.options.1.text": "$10\\,\\text{m s}^{-2}$，向下",
+        "content.options.2.text": "$6.0\\,\\text{m s}^{-2}$，向上",
+        "content.options.3.text": "$16\\,\\text{m s}^{-2}$，向上",
+        "content.options.4.text": "$10\\,\\text{m s}^{-2}$，向上",
+        "solution.examFocus": "牛顿运动定律与作用力、加速度和相互作用力的辨析；本题实际需要完成读取图像或数据、建立关系式、定量计算，并把独立结果匹配到选项 C（$6.0\\,\\text{m s}^{-2}$，向上）。",
+        "solution.reviewGuidance": "每个物体单独画受力图并使用 $F=ma$；作用力与反作用力大小相等、方向相反，但作用在不同物体上。 本题复做时应在不看选项的情况下重现 2 个必要步骤，并最终得到 $6.0\\,\\text{m s}^{-2}$，向上；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一名质量为$75\\,\\text{kg}$的跳伞者刚打开降落伞。图示瞬间，向上的空气阻力为$1200\\,\\text{N}$，向下的重力为$750\\,\\text{N}$。\n- 此时的加速度是多少？\n\n解题步骤:\n1. 对相关元件应用$V=IR$，先依据串并联的电流和电势差规律确定关系，再合并计算。\n2. $a=F/m=450/75=6.0\\,\\mathrm{m\\,s^{-2}}$，向上。\n3. 检查各元件电流和电压是否符合题给串并联关系及电源电压限制，必要时核对基尔霍夫定律。保留题给电学单位。因此，只有“$6.0\\,\\text{m s}^{-2}$，向上”与结果一致。\n\n选项核对:\n- A（$6.0\\,\\text{m s}^{-2}$，向下）：大小正确，但方向相反。\n- B（$10\\,\\text{m s}^{-2}$，向下）：阻力大于重力，却采用了向下的加速度$g$。\n- C（$6.0\\,\\text{m s}^{-2}$，向上）：正确。根据合力得$6.0\\,\\mathrm{m\\,s^{-2}}$，方向向上。\n- D（$16\\,\\text{m s}^{-2}$，向上）：$16$错误地将两个力的作用相加，没有求合力。\n- E（$10\\,\\text{m s}^{-2}$，向上）：$10$是重力加速度，而非合加速度。\n\n结论:\n因此答案为 C（$6.0\\,\\text{m s}^{-2}$，向上）。",
+        "solution.commonErrorCauses.0": "选择 A（$6.0\\,\\text{m s}^{-2}$，向下）：方向或正负号取反，导致结果与题干规定的方向、变化趋势或矢量关系不一致。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.1": "选择 B（$10\\,\\text{m s}^{-2}$，向下）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.2": "选择 D（$16\\,\\text{m s}^{-2}$，向上）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.3": "选择 E（$10\\,\\text{m s}^{-2}$，向上）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。"
+      },
+      "en": {
+        "solution.examFocus": "Newton’s laws, forces, acceleration and interaction pairs. To solve this problem, read the diagram or data, set up equations, calculate the result, then match your independent result to option C ($6.0\\,\\text{m s}^{-2}$ upward).",
+        "solution.reviewGuidance": "Draw a force diagram for each body and use $F=ma$. Action and reaction are equal and opposite but act on different bodies. Retry without the options, reproducing the 2 essential steps to obtain $6.0\\,\\text{m s}^{-2}$ upward. Identify the wrong relation, direction, unit or intermediate value in each of the other 4 options.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A $75\\,\\text{kg}$ parachutist has just opened a parachute. At the instant shown, air resistance is $1200\\,\\text{N}$ upward and weight is $750\\,\\text{N}$ downward.\n- What is the acceleration at that instant?\n\nSteps:\n1. Apply $V=IR$ to the relevant component and use the stated series/parallel current and potential-difference rules before combining values.\n2. $a=F/m=450/75=6.0\\,\\mathrm{m\\,s^{-2}}$ upward.\n3. Check that the component currents and potential differences obey the stated series/parallel topology, Kirchhoff's rules where needed, and the supply-voltage limit; retain the stated electrical units. This leaves $6.0\\,\\text{m s}^{-2}$ upward as the only option consistent with the result.\n\nChecking the options:\n- A ($6.0\\,\\text{m s}^{-2}$ downward): The magnitude is correct but the direction is reversed.\n- B ($10\\,\\text{m s}^{-2}$ downward): This uses $g$ downward despite drag exceeding weight.\n- C ($6.0\\,\\text{m s}^{-2}$ upward): Correct. $6.0\\,\\mathrm{m\\,s^{-2}}$ upward follows from the net force.\n- D ($16\\,\\text{m s}^{-2}$ upward): $16$ incorrectly adds force effects rather than taking the net.\n- E ($10\\,\\text{m s}^{-2}$ upward): $10$ is gravitational acceleration, not the net acceleration.\n\nConclusion:\nThe answer is C ($6.0\\,\\text{m s}^{-2}$ upward).",
+        "solution.commonErrorCauses.0": "Choosing A ($6.0\\,\\text{m s}^{-2}$ downward): Reversing a direction or sign conflicts with the given direction, trend or vector relation.\nCorrection: Mark series and parallel junctions, write the current, voltage and resistance relationships separately, then substitute.",
+        "solution.commonErrorCauses.1": "Choosing B ($10\\,\\text{m s}^{-2}$ downward): Using a circuit rule inconsistent with the actual series and parallel connections gives incorrect currents and voltages.\nCorrection: Mark series and parallel junctions, write the current, voltage and resistance relationships separately, then substitute.",
+        "solution.commonErrorCauses.2": "Choosing D ($16\\,\\text{m s}^{-2}$ upward): Using a circuit rule inconsistent with the actual series and parallel connections gives incorrect currents and voltages.\nCorrection: Mark series and parallel junctions, write the current, voltage and resistance relationships separately, then substitute.",
+        "solution.commonErrorCauses.3": "Choosing E ($10\\,\\text{m s}^{-2}$ upward): Using a circuit rule inconsistent with the actual series and parallel connections gives incorrect currents and voltages.\nCorrection: Mark series and parallel junctions, write the current, voltage and resistance relationships separately, then substitute."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-009",
+      "sourceHash": "79b5ff50a95f833dfbddb255ed18e4d7376866edecb2a608140f6297ea671986",
+      "cn": {
+        "content.title": "一根长$0.20\\,\\text{m}$的直导线垂直于匀强磁场，电流为$5.0\\,\\text{A}$。测得磁力等于质量为$5.0\\,\\text{g}$的物体所受的重力。取$g=9.8\\,\\text{N kg}^{-1}$。",
+        "content.blocks.0.text": "一根长$0.20\\,\\text{m}$的直导线垂直于匀强磁场，电流为$5.0\\,\\text{A}$。测得磁力等于质量为$5.0\\,\\text{g}$的物体所受的重力。取$g=9.8\\,\\text{N kg}^{-1}$。",
+        "content.blocks.1.text": "磁感应强度是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一根长$0.20\\,\\text{m}$的直导线垂直于匀强磁场，电流为$5.0\\,\\text{A}$。测得磁力等于质量为$5.0\\,\\text{g}$的物体所受的重力。取$g=9.8\\,\\text{N kg}^{-1}$。\n- 磁感应强度是多少？\n\n解题步骤:\n1. 测得的磁力等于重力$0.0050\\times9.8=0.049\\,\\mathrm{N}$。\n2. 导线与磁场垂直时，$F=BIL$，所以$B=0.049/(5.0\\times0.20)=0.049\\,\\mathrm{T}$。\n3. 检查结果的正负号、方向、量纲和极限情况，确认力、力矩、动量或能量满足相应的平衡关系。因此，只有“$0.049\\,\\text{T}$”与结果一致。\n\n选项核对:\n- A（$0.0049\\,\\text{T}$）：只有正确值的十分之一。这种量级错误源于单位换算或计算因子错误。代入题给量，导线与磁场垂直时$F=BIL$，所以$B=0.049/(5.0\\times0.20)=0.049\\,\\mathrm{T}$。\n- B（$0.0098\\,\\text{T}$）：只有正确值的五分之一。这种量级错误源于单位换算或计算因子错误。代入题给量，导线与磁场垂直时$F=BIL$，所以$B=0.049/(5.0\\times0.20)=0.049\\,\\mathrm{T}$。\n- C（$0.098\\,\\text{T}$）：是正确磁感应强度的两倍。相应关系式中没有额外的因子 2。导线与磁场垂直时，$F=BIL$，所以$B=0.049/(5.0\\times0.20)=0.049\\,\\mathrm{T}$。\n- D（$0.049\\,\\text{T}$）：正确。$0.049\\,\\mathrm{T}$满足$F=BIL$。\n- E（$0.49\\,\\text{T}$）：是正确值的十倍。这种量级错误源于单位换算或计算因子错误。代入题给量，导线与磁场垂直时$F=BIL$，所以$B=0.049/(5.0\\times0.20)=0.049\\,\\mathrm{T}$。\n\n结论:\n因此答案为 D（$0.049\\,\\text{T}$）。"
+      },
+      "en": {
+        "solution.examFocus": "The motor effect, magnetic force direction and $F=BIL\\sin\\theta$. To solve this problem, combine the constraints, calculate the result, then match your independent result to option D ($0.049\\,\\text{T}$).",
+        "solution.reviewGuidance": "Mark current, field and force directions. Check with the left-hand rule or cross product. For magnitude, check $B$, $I$, $L$ and $\\sin\\theta$. Retry without the options, reproducing the 2 essential steps to obtain $0.049\\,\\text{T}$. Identify the wrong relation, direction, unit or intermediate value in each of the other 4 options.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A straight $0.20\\,\\text{m}$ wire carries $5.0\\,\\text{A}$ perpendicular to a uniform magnetic field. The force is measured as the weight of a $5.0\\,\\text{g}$ mass. Take $g=9.8\\,\\text{N kg}^{-1}$.\n- What is the magnetic flux density?\n\nSteps:\n1. The measured magnetic force equals the weight $0.0050\\times9.8=0.049\\,\\mathrm{N}$.\n2. For a perpendicular wire, $F=BIL$, so $B=0.049/(5.0\\times0.20)=0.049\\,\\mathrm{T}$.\n3. Check the sign, direction, dimensions and limiting case of the result, and verify that the force, moment, momentum or energy balance closes. This leaves $0.049\\,\\text{T}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($0.0049\\,\\text{T}$): This is ten times too small. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives For a perpendicular wire, $F=BIL$, so $B=0.049/(5.0\\times0.20)=0.049\\,\\mathrm{T}$.\n- B ($0.0098\\,\\text{T}$): This is five times too small. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives For a perpendicular wire, $F=BIL$, so $B=0.049/(5.0\\times0.20)=0.049\\,\\mathrm{T}$.\n- C ($0.098\\,\\text{T}$): This is twice the correct field. The extra factor of two is not present in the governing relation; the correct evaluation is For a perpendicular wire, $F=BIL$, so $B=0.049/(5.0\\times0.20)=0.049\\,\\mathrm{T}$.\n- D ($0.049\\,\\text{T}$): Correct. $0.049\\,\\mathrm{T}$ satisfies $F=BIL$.\n- E ($0.49\\,\\text{T}$): This is ten times too large. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives For a perpendicular wire, $F=BIL$, so $B=0.049/(5.0\\times0.20)=0.049\\,\\mathrm{T}$.\n\nConclusion:\nThe answer is D ($0.049\\,\\text{T}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($0.0049\\,\\text{T}$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.1": "Choosing B ($0.0098\\,\\text{T}$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.2": "Choosing C ($0.098\\,\\text{T}$): An extra factor of two counts the same stage or quantity twice.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.3": "Choosing E ($0.49\\,\\text{T}$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-010",
+      "sourceHash": "a7921ea08442b5903d6a15a82b4597bb31f22f04cb06c4e7483fb5b3896b582f",
+      "cn": {
+        "content.title": "图中为一列横向水波。哪两个标注的长度分别表示波长和振幅？",
+        "content.blocks.0.text": "图中为一列横向水波。哪两个标注的长度分别表示波长和振幅？",
+        "content.blocks.1.alt": "题图",
+        "content.options.0.text": "$Q$和$P$",
+        "content.options.1.text": "$R$和$Q$",
+        "content.options.2.text": "$P$和$R$",
+        "content.options.3.text": "$S$和$Q$",
+        "content.options.4.text": "$P$和$Q$",
+        "solution.examFocus": "波长、频率、振幅、波速及波形图的读取；本题实际需要完成读取图像或数据、选择物理模型、转换表征、逐项判断，并把独立结果匹配到选项 E（$P$ and $Q$）。",
+        "solution.reviewGuidance": "在波形图上先标平衡位置；波长取同相位点间距，振幅取平衡位置到极值，波速用 $v=f\\lambda$。 本题复做时应在不看选项的情况下重现 3 个必要步骤，并最终得到 $P$ and $Q$；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 图中为一列横向水波。哪两个标注的长度分别表示波长和振幅？\n\n解题步骤:\n1. 波长是相邻两个同相位点间的水平距离。图中 P 从一个波峰延伸至下一个波峰，因此 P 表示一个波长。\n2. 振幅是偏离虚线所示平衡位置的最大位移大小。Q 从平衡线竖直延伸到波峰，因此 Q 表示振幅。\n3. R 从波峰高度延伸到波谷高度，为振幅的两倍；S 只跨越半个周期。所以波长和振幅依次为 P 和 Q，选 E。\n\n选项核对:\n- A（$Q$和$P$）：错误。Q 是竖直方向的振幅，P 是水平方向的波长，顺序反了。\n- B（$R$和$Q$）：错误。R 是波峰到波谷的高度差，为振幅的两倍，并非波长。\n- C（$P$和$R$）：错误。P 是波长，但 R 是振幅的两倍。\n- D（$S$和$Q$）：错误。Q 是振幅，但 S 只跨越半个周期，不是波长。\n- E（$P$和$Q$）：正确。P 是相邻波峰间的波长，Q 是从平衡位置到波峰的振幅。\n\n结论:\n因此答案为 E（$P$和$Q$）。",
+        "solution.commonErrorCauses.0": "选择 A（$Q$和$P$）：方向或正负号取反，导致结果与题干规定的方向、变化趋势或矢量关系不一致。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。",
+        "solution.commonErrorCauses.1": "选择 B（$R$和$Q$）：多乘了一个二倍系数，重复计算了同一段过程或同一个物理量。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。",
+        "solution.commonErrorCauses.2": "选择 C（$P$和$R$）：多乘了一个二倍系数，重复计算了同一段过程或同一个物理量。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。",
+        "solution.commonErrorCauses.3": "选择 D（$S$和$Q$）：少计了一个二倍系数，常见于把总过程误当成一半或遗漏一段等量贡献。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。"
+      },
+      "en": {
+        "solution.examFocus": "Reading wavelength, frequency, amplitude and speed from waves. To solve this problem, read the diagram or data, select a physical model, convert between representations, assess each option, then match your independent result to option E ($P$ and $Q$).",
+        "solution.reviewGuidance": "Mark equilibrium first. Measure wavelength between corresponding points in phase and amplitude from equilibrium to an extreme. Use $v=f\\lambda$ for speed. Retry without the options, reproducing the 3 essential steps to obtain $P$ and $Q$. Identify the wrong relation, direction, unit or intermediate value in each of the other 4 options.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- The diagram shows a transverse water wave. Which labelled dimensions represent wavelength and amplitude, respectively?\n\nSteps:\n1. A wavelength is the horizontal distance between two consecutive points in the same phase. In the diagram, P runs from one crest to the next, so P is one wavelength.\n2. An amplitude is the maximum displacement from the dashed equilibrium line. Q runs vertically from the equilibrium line to a crest, so Q is the amplitude.\n3. R runs from crest level to trough level and is therefore twice the amplitude, while S spans only half a cycle. Hence the ordered pair wavelength, amplitude is P and Q, option E.\n\nChecking the options:\n- A ($Q$ and $P$): Incorrect: Q is vertical amplitude and P is horizontal wavelength, so this reverses the requested order.\n- B ($R$ and $Q$): Incorrect: R is the crest-to-trough height, equal to twice the amplitude, and is not a wavelength.\n- C ($P$ and $R$): Incorrect: P is the wavelength, but R is twice the amplitude rather than the amplitude.\n- D ($S$ and $Q$): Incorrect: Q is the amplitude, but S covers only half a cycle and is not the wavelength.\n- E ($P$ and $Q$): Correct: P is crest-to-crest wavelength and Q is equilibrium-to-crest amplitude.\n\nConclusion:\nThe answer is E ($P$ and $Q$).",
+        "solution.commonErrorCauses.0": "Choosing A ($Q$ and $P$): Reversing a direction or sign conflicts with the given direction, trend or vector relation.\nCorrection: Identify directions and known quantities from the diagram, choose the relevant wave or optics equation and check units.",
+        "solution.commonErrorCauses.1": "Choosing B ($R$ and $Q$): An extra factor of two counts the same stage or quantity twice.\nCorrection: Identify directions and known quantities from the diagram, choose the relevant wave or optics equation and check units.",
+        "solution.commonErrorCauses.2": "Choosing C ($P$ and $R$): An extra factor of two counts the same stage or quantity twice.\nCorrection: Identify directions and known quantities from the diagram, choose the relevant wave or optics equation and check units.",
+        "solution.commonErrorCauses.3": "Choosing D ($S$ and $Q$): A factor of two was missed, often by considering only half the process or omitting an equal contribution.\nCorrection: Identify directions and known quantities from the diagram, choose the relevant wave or optics equation and check units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-011-R44",
+      "sourceHash": "33d0d30c7faaa9c17661eafc20a26642e401c38c5fcaf20302edd81a00f1c789",
+      "cn": {
+        "content.title": "一盏灯以$12\\,\\text{W}$的恒定速率传递能量。",
+        "content.blocks.0.text": "一盏灯以$12\\,\\text{W}$的恒定速率传递能量。",
+        "content.blocks.1.text": "在$30\\,\\text{s}$内它传递多少能量？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一盏灯以$12\\,\\text{W}$的恒定速率传递能量。\n- 在$30\\,\\text{s}$内它传递多少能量？\n\n解题步骤:\n1. 功率是单位时间内传递的能量。\n2. $E=Pt=12\\times30=360\\,\\text{J}$，选 A。\n3. 用$P=VI$或$P=I^2R$及串并联电流规律核对结果，各元件功率也应与电源提供的功率相符。因此，只有“$360\\,\\text{J}$”与结果一致。\n\n选项核对:\n- A（$360\\,\\text{J}$）：正确。与独立推导的结果一致。\n- B（$40\\,\\text{J}$）：“$40\\,\\text{J}$”与题给电路连接方式及相应的电流或电压规律不符。应用该规律可得：$E=Pt=12\\times30=360\\,\\text{J}$，选 A。\n- C（$0.40\\,\\text{J}$）：“$0.40\\,\\text{J}$”与题给电路连接方式及相应的电流或电压规律不符。应用该规律可得：$E=Pt=12\\times30=360\\,\\text{J}$，选 A。\n- D（$3.6\\times10^3\\,\\text{J}$）：“$3.6\\times10^3\\,\\text{J}$”与题给电路连接方式及相应的电流或电压规律不符。应用该规律可得：$E=Pt=12\\times30=360\\,\\text{J}$，选 A。\n- E（$2.5\\,\\text{J}$）：“$2.5\\,\\text{J}$”与题给电路连接方式及相应的电流或电压规律不符。应用该规律可得：$E=Pt=12\\times30=360\\,\\text{J}$，选 A。\n\n结论:\n因此答案为 A（$360\\,\\text{J}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Power and energy transfer",
+        "solution.reviewGuidance": "When reviewing power and energy transfer, list the directions, units, connections or diagram features, choose the relevant law and solve independently. Check all five options. Move on to mixed practice once you can consistently identify and explain the key relationships.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A lamp transfers energy at a constant rate of $12\\,\\text{W}$.\n- How much energy does it transfer in $30\\,\\text{s}$?\n\nSteps:\n1. Power is energy transferred per unit time.\n2. $E=Pt=12\\times30=360\\,\\text{J}$, option A.\n3. Check the result with $P=VI$ or $P=I^2R$ and with the series/parallel current rule; the component powers must also be consistent with the supply. This leaves $360\\,\\text{J}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($360\\,\\text{J}$): Correct. matches the independently derived result.\n- B ($40\\,\\text{J}$): $40\\,\\text{J}$ is inconsistent with the stated circuit topology and the corresponding current or potential-difference rule; applying that rule gives $E=Pt=12\\times30=360\\,\\text{J}$, option A.\n- C ($0.40\\,\\text{J}$): $0.40\\,\\text{J}$ is inconsistent with the stated circuit topology and the corresponding current or potential-difference rule; applying that rule gives $E=Pt=12\\times30=360\\,\\text{J}$, option A.\n- D ($3.6\\times10^3\\,\\text{J}$): $3.6\\times10^3\\,\\text{J}$ is inconsistent with the stated circuit topology and the corresponding current or potential-difference rule; applying that rule gives $E=Pt=12\\times30=360\\,\\text{J}$, option A.\n- E ($2.5\\,\\text{J}$): $2.5\\,\\text{J}$ is inconsistent with the stated circuit topology and the corresponding current or potential-difference rule; applying that rule gives $E=Pt=12\\times30=360\\,\\text{J}$, option A.\n\nConclusion:\nThe answer is A ($360\\,\\text{J}$).",
+        "solution.commonErrorCauses.0": "Choosing B ($40\\,\\text{J}$): Using a circuit rule inconsistent with the actual series and parallel connections gives incorrect currents and voltages.\nCorrection: Mark series and parallel junctions, write the current, voltage and resistance relationships separately, then substitute.",
+        "solution.commonErrorCauses.1": "Choosing C ($0.40\\,\\text{J}$): Using a circuit rule inconsistent with the actual series and parallel connections gives incorrect currents and voltages.\nCorrection: Mark series and parallel junctions, write the current, voltage and resistance relationships separately, then substitute.",
+        "solution.commonErrorCauses.2": "Choosing D ($3.6\\times10^3\\,\\text{J}$): Using a circuit rule inconsistent with the actual series and parallel connections gives incorrect currents and voltages.\nCorrection: Mark series and parallel junctions, write the current, voltage and resistance relationships separately, then substitute.",
+        "solution.commonErrorCauses.3": "Choosing E ($2.5\\,\\text{J}$): Using a circuit rule inconsistent with the actual series and parallel connections gives incorrect currents and voltages.\nCorrection: Mark series and parallel junctions, write the current, voltage and resistance relationships separately, then substitute."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-012",
+      "sourceHash": "34f1c2148c42f5549dc4dd7f13165d75a875f33adb79e88ed40dd78e9c1c1dda",
+      "cn": {
+        "content.title": "考虑以下有关弹性形变的说法：1. 卸载后物体恢复原来的尺寸。2. 卸载后存在永久应变。3. 卸载后粒子回到平衡位置。4. 撤去力后形变消失。",
+        "content.blocks.0.text": "考虑以下有关弹性形变的说法：1. 卸载后物体恢复原来的尺寸。2. 卸载后存在永久应变。3. 卸载后粒子回到平衡位置。4. 撤去力后形变消失。",
+        "content.blocks.1.text": "哪些说法正确？",
+        "content.options.0.text": "仅 1 和 2",
+        "content.options.1.text": "仅 1、3 和 4",
+        "content.options.2.text": "仅 2 和 4",
+        "content.options.3.text": "仅 2 和 3",
+        "content.options.4.text": "1、2、3 和 4",
+        "solution.examFocus": "胡克定律、弹性形变、弹性势能及力—伸长图像；本题实际需要完成逐项判断、联立约束，并把独立结果匹配到选项 B（仅 1、3 和 4）。",
+        "solution.reviewGuidance": "先确认是否仍在胡克定律线性区，再用 $F=kx$；能量题必须考虑力—伸长图下的面积而非末端力直接乘伸长。 本题复做时应在不看选项的情况下重现 2 个必要步骤，并最终得到 仅 1、3 和 4；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 考虑以下有关弹性形变的说法：1. 卸载后物体恢复原来的尺寸。2. 卸载后存在永久应变。3. 卸载后粒子回到平衡位置。4. 撤去力后形变消失。\n- 哪些说法正确？\n\n解题步骤:\n1. 弹性形变可逆，物体恢复原来的尺寸，粒子回到平衡位置，形变消失。\n2. 因此说法 1、3 和 4 正确，关于永久应变的说法 2 错误。\n3. 检查绕所选支点的顺时针和逆时针力矩是否平衡，并确认水平和竖直方向的合力均为零。摩擦因数必须为正且无量纲。因此，只有“仅 1、3 和 4”与结果一致。\n\n选项核对:\n- A（仅 1 和 2）：误选了永久应变，又漏掉两项正确说法。\n- B（仅 1、3 和 4）：正确。恰好包含说法 1、3 和 4。\n- C（仅 2 和 4）：所选两项都与弹性恢复不符。\n- D（仅 2 和 3）：说法 2 错误，还漏掉说法 1 和 4。\n- E（1、2、3 和 4）：不应包含说法 2。\n\n结论:\n因此答案为 B（仅 1、3 和 4）。",
+        "solution.commonErrorCauses.0": "选择 A（仅 1 和 2）：漏掉题干中的一个必要量、一个过程阶段或一个约束条件。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.1": "选择 C（仅 2 和 4）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.2": "选择 D（仅 2 和 3）：漏掉题干中的一个必要量、一个过程阶段或一个约束条件。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.3": "选择 E（1、2、3 和 4）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。"
+      },
+      "en": {
+        "solution.examFocus": "Hooke’s law, elastic deformation, elastic energy and force–extension graphs. To solve this problem, assess each option, combine the constraints, then match your independent result to option B (1, 3 and 4 only).",
+        "solution.reviewGuidance": "Check the linear range of Hooke’s law before using $F=kx$. Use the area under the force–extension graph for energy, not the final force times extension. Retry without the options, reproducing the 2 essential steps to obtain 1, 3 and 4 only. Identify the wrong relation, direction, unit or intermediate value in each of the other 4 options.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- Consider these statements about elastic deformation: 1. The object regains its original dimensions after unloading. 2. A permanent strain remains after unloading. 3. Particles return to their equilibrium positions after unloading. 4. The deformation disappears when the force is removed.\n- Which statements are correct?\n\nSteps:\n1. Elastic deformation is reversible: original dimensions return, particles return to equilibrium, and deformation disappears.\n2. Statements 1, 3 and 4 are therefore true; permanent strain statement 2 is false.\n3. Verify that clockwise and anticlockwise moments balance about the chosen pivot and that the horizontal and vertical force balances close; the coefficient of friction must be dimensionless and positive. This leaves 1, 3 and 4 only as the only option consistent with the result.\n\nChecking the options:\n- A (1 and 2 only): It wrongly includes permanent strain and omits two true statements.\n- B (1, 3 and 4 only): Correct. It contains exactly statements 1, 3 and 4.\n- C (2 and 4 only): Both included statements conflict with elastic recovery.\n- D (2 and 3 only): Statement 2 is false while statement 1 and 4 are omitted.\n- E (1, 2, 3 and 4): Including statement 2 is incorrect.\n\nConclusion:\nThe answer is B (1, 3 and 4 only).",
+        "solution.commonErrorCauses.0": "Choosing A (1 and 2 only): Omitting a necessary quantity, stage or constraint in the question.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.1": "Choosing C (2 and 4 only): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.2": "Choosing D (2 and 3 only): Omitting a necessary quantity, stage or constraint in the question.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.3": "Choosing E (1, 2, 3 and 4): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-013",
+      "sourceHash": "dca10a1a6652782f951791e90f436c2015b22e2bc2f6b116e4af7bb33b087288",
+      "cn": {
+        "content.title": "考虑以下有关塑性形变的说法：1. 卸载后形状仍有永久变化。2. 一些粒子稳定在新的相对位置。3. 卸载后全部应变消失。4. 所做的功都能以弹性势能的形式回收。",
+        "content.blocks.0.text": "考虑以下有关塑性形变的说法：1. 卸载后形状仍有永久变化。2. 一些粒子稳定在新的相对位置。3. 卸载后全部应变消失。4. 所做的功都能以弹性势能的形式回收。",
+        "content.blocks.1.text": "哪些说法正确？",
+        "content.options.0.text": "仅 1",
+        "content.options.1.text": "仅 2 和 3",
+        "content.options.2.text": "仅 1 和 2",
+        "content.options.3.text": "仅 1、3 和 4",
+        "content.options.4.text": "仅 2、3 和 4",
+        "solution.examFocus": "胡克定律、弹性形变、弹性势能及力—伸长图像；本题实际需要完成逐项判断、联立约束，并把独立结果匹配到选项 C（仅 1 和 2）。",
+        "solution.reviewGuidance": "先确认是否仍在胡克定律线性区，再用 $F=kx$；能量题必须考虑力—伸长图下的面积而非末端力直接乘伸长。 本题复做时应在不看选项的情况下重现 2 个必要步骤，并最终得到 仅 1 和 2；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 考虑以下有关塑性形变的说法：1. 卸载后形状仍有永久变化。2. 一些粒子稳定在新的相对位置。3. 卸载后全部应变消失。4. 所做的功都能以弹性势能的形式回收。\n- 哪些说法正确？\n\n解题步骤:\n1. 塑性形变使形状发生永久变化，粒子停留在新的相对位置。\n2. 所以说法 1 和 2 正确；应变不会全部消失，所做的功也不能全部回收。\n3. 检查各项是否为相应的能量转移量或转移速率，单位分别为焦耳或瓦特，并确认没有重复计算损耗或效率因子。因此，只有“仅 1 和 2”与结果一致。\n\n选项核对:\n- A（仅 1）：说法 2 也正确。重新按正负号核算力、力矩、动量或能量平衡，可知说法 1 和 2 正确；应变不会全部消失，所做的功也不能全部回收。\n- B（仅 2 和 3）：说法 3 错误。重新按正负号核算力、力矩、动量或能量平衡，可知说法 1 和 2 正确；应变不会全部消失，所做的功也不能全部回收。\n- C（仅 1 和 2）：正确。只有说法 1 和 2 正确。\n- D（仅 1、3 和 4）：说法 3 和 4 错误。重新按正负号核算力、力矩、动量或能量平衡，可知说法 1 和 2 正确；应变不会全部消失，所做的功也不能全部回收。\n- E（仅 2、3 和 4）：说法 3 和 4 错误。重新按正负号核算力、力矩、动量或能量平衡，可知说法 1 和 2 正确；应变不会全部消失，所做的功也不能全部回收。\n\n结论:\n因此答案为 C（仅 1 和 2）。",
+        "solution.commonErrorCauses.0": "选择 A（仅 1）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.1": "选择 B（仅 2 和 3）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.2": "选择 D（仅 1、3 和 4）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.3": "选择 E（仅 2、3 和 4）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。"
+      },
+      "en": {
+        "solution.examFocus": "Hooke’s law, elastic deformation, elastic energy and force–extension graphs. To solve this problem, assess each option, combine the constraints, then match your independent result to option C (1 and 2 only).",
+        "solution.reviewGuidance": "Check the linear range of Hooke’s law before using $F=kx$. Use the area under the force–extension graph for energy, not the final force times extension. Retry without the options, reproducing the 2 essential steps to obtain 1 and 2 only. Identify the wrong relation, direction, unit or intermediate value in each of the other 4 options.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- Consider these statements about plastic deformation: 1. A permanent change in shape remains after unloading. 2. Some particles settle into new relative positions. 3. All strain disappears after unloading. 4. All work done is recoverable as elastic energy.\n- Which statements are correct?\n\nSteps:\n1. Plastic deformation leaves a permanent shape change and particles in new relative positions.\n2. Thus statements 1 and 2 are true; strain does not all disappear and not all work is recoverable.\n3. Check that every term is an energy transfer or a rate of transfer as appropriate, with units of joules or watts, and that no loss or efficiency factor has been counted twice. This leaves 1 and 2 only as the only option consistent with the result.\n\nChecking the options:\n- A (1 only): Statement 2 is also true. Reapplying the signed force, moment, momentum or energy balance gives Thus statements 1 and 2 are true; strain does not all disappear and not all work is recoverable.\n- B (2 and 3 only): Statement 3 is false. Reapplying the signed force, moment, momentum or energy balance gives Thus statements 1 and 2 are true; strain does not all disappear and not all work is recoverable.\n- C (1 and 2 only): Correct. Statements 1 and 2 only are correct.\n- D (1, 3 and 4 only): Statements 3 and 4 are false. Reapplying the signed force, moment, momentum or energy balance gives Thus statements 1 and 2 are true; strain does not all disappear and not all work is recoverable.\n- E (2, 3 and 4 only): Statements 3 and 4 are false. Reapplying the signed force, moment, momentum or energy balance gives Thus statements 1 and 2 are true; strain does not all disappear and not all work is recoverable.\n\nConclusion:\nThe answer is C (1 and 2 only).",
+        "solution.commonErrorCauses.0": "Choosing A (1 only): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.1": "Choosing B (2 and 3 only): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.2": "Choosing D (1, 3 and 4 only): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.3": "Choosing E (2, 3 and 4 only): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-014",
+      "sourceHash": "f83d04fac6f4c6224065470ad20f2be654204dc623a4b98826e93b99eb3bdd32",
+      "cn": {
+        "content.title": "考虑以下关于 α 辐射的说法：1. 它由氦核组成。2. 每个粒子的电荷为$+2e$。3. 它的电离能力弱。4. 一张纸即可将其挡住。",
+        "content.blocks.0.text": "考虑以下关于 α 辐射的说法：1. 它由氦核组成。2. 每个粒子的电荷为$+2e$。3. 它的电离能力弱。4. 一张纸即可将其挡住。",
+        "content.blocks.1.text": "哪些说法正确？",
+        "content.options.0.text": "仅 1 和 2",
+        "content.options.1.text": "仅 1 和 3",
+        "content.options.2.text": "仅 2 和 4",
+        "content.options.3.text": "仅 1、2 和 4",
+        "content.options.4.text": "仅 1、3 和 4",
+        "solution.examFocus": "电离辐射的穿透性、电离能力、检测与安全；本题实际需要完成逐项判断、联立约束，并把独立结果匹配到选项 D（仅 1、2 和 4）。",
+        "solution.reviewGuidance": "把电离能力与穿透能力分开比较；安全和检测题要结合辐射种类、屏蔽材料、距离和暴露时间。 本题复做时应在不看选项的情况下重现 3 个必要步骤，并最终得到 仅 1、2 和 4；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 考虑以下关于 α 辐射的说法：1. 它由氦核组成。2. 每个粒子的电荷为$+2e$。3. 它的电离能力弱。4. 一张纸即可将其挡住。\n- 哪些说法正确？\n\n解题步骤:\n1. α 粒子是带有$+2e$电荷的氦核。\n2. α 辐射电离能力强、穿透能力弱，因此纸可以挡住它。\n3. 说法 1、2 和 4 正确。\n\n选项核对:\n- A（仅 1 和 2）：漏掉了正确的说法 4。补回遗漏的部分或项后可知，说法 1、2 和 4 正确。\n- B（仅 1 和 3）：说法 3 错误，说法 2 正确。\n- C（仅 2 和 4）：说法 1 也正确。重新应用衰变规律或核子数和电荷守恒可知，说法 1、2 和 4 正确。\n- D（仅 1、2 和 4）：正确。恰好包含全部正确说法 1、2 和 4。\n- E（仅 1、3 和 4）：说法 3 错误，且漏掉了说法 2。\n\n结论:\n因此答案为 D（仅 1、2 和 4）。",
+        "solution.commonErrorCauses.0": "选择 A（仅 1 和 2）：漏掉题干中的一个必要量、一个过程阶段或一个约束条件。\n修正：逐步列出每次核变化，并同时核对质量数、电荷数或剩余比例。",
+        "solution.commonErrorCauses.1": "选择 B（仅 1 和 3）：没有同时核对衰变规律以及核子数、电荷数守恒，只匹配了局部变化。\n修正：逐步列出每次核变化，并同时核对质量数、电荷数或剩余比例。",
+        "solution.commonErrorCauses.2": "选择 C（仅 2 和 4）：没有同时核对衰变规律以及核子数、电荷数守恒，只匹配了局部变化。\n修正：逐步列出每次核变化，并同时核对质量数、电荷数或剩余比例。",
+        "solution.commonErrorCauses.3": "选择 E（仅 1、3 和 4）：漏掉题干中的一个必要量、一个过程阶段或一个约束条件。\n修正：逐步列出每次核变化，并同时核对质量数、电荷数或剩余比例。"
+      },
+      "en": {
+        "solution.examFocus": "Penetration, ionisation, detection and radiation safety. To solve this problem, assess each option, combine the constraints, then match your independent result to option D (1, 2 and 4 only).",
+        "solution.reviewGuidance": "Compare ionisation and penetration separately. Consider radiation type, shielding, distance and exposure time for safety and detection. Retry without the options, reproducing the 3 essential steps to obtain 1, 2 and 4 only. Identify the wrong relation, direction, unit or intermediate value in each of the other 4 options.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- Consider the statements about alpha radiation: 1. It consists of helium nuclei. 2. Each particle has charge $+2e$. 3. It is weakly ionising. 4. It is stopped by a sheet of paper.\n- Which statements are correct?\n\nSteps:\n1. An alpha particle is a helium nucleus with charge $+2e$.\n2. Alpha radiation is strongly ionising and weakly penetrating, so paper stops it.\n3. Statements 1, 2 and 4 are correct.\n\nChecking the options:\n- A (1 and 2 only): It omits true statement 4. Restoring the omitted component or term changes the result to Statements 1, 2 and 4 are correct.\n- B (1 and 3 only): Statement 3 is false and statement 2 is true.\n- C (2 and 4 only): Statement 1 is also true. Reapplying the decay law or conserving nucleon number and charge gives Statements 1, 2 and 4 are correct.\n- D (1, 2 and 4 only): Correct. It includes exactly the true statements 1, 2 and 4.\n- E (1, 3 and 4 only): Statement 3 is false and statement 2 is omitted.\n\nConclusion:\nThe answer is D (1, 2 and 4 only).",
+        "solution.commonErrorCauses.0": "Choosing A (1 and 2 only): Omitting a necessary quantity, stage or constraint in the question.\nCorrection: List each nuclear change in turn and check mass number, charge number or fraction remaining.",
+        "solution.commonErrorCauses.1": "Choosing B (1 and 3 only): Considering only part of the change without checking the decay law and conservation of nucleon number and charge together.\nCorrection: List each nuclear change in turn and check mass number, charge number or fraction remaining.",
+        "solution.commonErrorCauses.2": "Choosing C (2 and 4 only): Considering only part of the change without checking the decay law and conservation of nucleon number and charge together.\nCorrection: List each nuclear change in turn and check mass number, charge number or fraction remaining.",
+        "solution.commonErrorCauses.3": "Choosing E (1, 3 and 4 only): Omitting a necessary quantity, stage or constraint in the question.\nCorrection: List each nuclear change in turn and check mass number, charge number or fraction remaining."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-015-V2",
+      "sourceHash": "159b1fe1ff637e8011946b2e1d4f1d6353d9e00d074ce3ec3b18b8971abc809d",
+      "cn": {
+        "content.title": "一定质量的气体体积为\\(300\\,\\mathrm{cm^3}\\)，压强为\\(120\\,\\mathrm{kPa}\\)。",
+        "content.blocks.0.text": "一定质量的气体体积为\\(300\\,\\mathrm{cm^3}\\)，压强为\\(120\\,\\mathrm{kPa}\\)。",
+        "content.blocks.1.text": "保持温度不变，将气体压缩至\\(200\\,\\mathrm{cm^3}\\)。",
+        "content.blocks.2.text": "新的压强是多少？",
+        "solution.correctSolution": "已知条件:\n- 气体的质量和温度保持不变。\n- 体积从$300\\,\\mathrm{cm^3}$变为$200\\,\\mathrm{cm^3}$。\n\n解题步骤:\n1. 气体的质量和温度不变，因此压强与体积的乘积恒定。\n2. 写出初末状态的关系式$p_1V_1=p_2V_2$。\n3. 整理并代入得$p_2=120\\times300/200=180\\,\\mathrm{kPa}$。\n4. 气体被压缩，算出的压强大于 120 kPa，符合反比关系。\n   ※ 先用反比关系预测方向，再用$pV$常量计算。\n\n验证：\n- 利用压强与体积的反比关系得到$180\\,\\mathrm{kPa}$，只有选项 E 符合。\n\n选项核对:\n- E: 与$180\\,\\mathrm{kPa}$相符。\n- A: 直接用体积差作为压强的变化尺度，会得到“$160\\,\\mathrm{kPa}$”。\n- B: 假定压缩后压强不变，会得到“$120\\,\\mathrm{kPa}$”。\n- C: 体积反比关系中的比值顺序弄反，会得到“$240\\,\\mathrm{kPa}$”。\n- D: 将压强与体积视为正比，会得到“$80\\,\\mathrm{kPa}$”。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "用体积差100 cm³直接缩放压强，\n得到160 kPa。",
+        "solution.commonErrorCauses.1": "把体积变化忽略，\n认为压强仍为120 kPa。",
+        "solution.commonErrorCauses.2": "把体积比的使用方向或倍数处理错误，\n得到240 kPa。",
+        "solution.commonErrorCauses.3": "把压强与体积误设为正比，\n压缩后得到80 kPa。"
+      },
+      "en": {
+        "solution.examFocus": "Inverse pressure–volume relationship for a fixed mass of gas at constant temperature",
+        "solution.reviewGuidance": "For fixed mass and temperature, keep $pV$ constant and use the initial-to-final volume ratio to find the new pressure. Pressure increases by the factor by which volume decreases. This applies to pressure and volume changes at fixed mass and temperature.",
+        "solution.correctSolution": "Given:\n- The mass and temperature of the gas remain constant.\n- The volume changes from $300\\,\\mathrm{cm^3}$ to $200\\,\\mathrm{cm^3}$.\n\nSteps:\n1. The mass of gas and its temperature are constant, so the pressure-volume product is constant.\n2. Write the initial-final relation $p_1V_1=p_2V_2$.\n3. Rearrange and substitute: $p_2=120\\times300/200=180\\,\\mathrm{kPa}$.\n4. The gas is compressed, so the calculated pressure being greater than 120 kPa is consistent with the inverse relationship.\n   ※ Use inverse proportionality to predict the direction, then calculate with constant $pV$.\n\nVerification:\n- The inverse pressure-volume calculation gives $180\\,\\mathrm{kPa}$, which appears only in option E.\n\nChecking the options:\n- E: matches $180\\,\\mathrm{kPa}$.\n- A: Using the volume difference as a direct pressure scale would give the response \"$160\\,\\mathrm{kPa}$\".\n- B: Assuming compression leaves pressure unchanged would give the response \"$120\\,\\mathrm{kPa}$\".\n- C: Using the inverse volume ratio in the wrong order would give the response \"$240\\,\\mathrm{kPa}$\".\n- D: Making pressure directly proportional to volume would give the response \"$80\\,\\mathrm{kPa}$\".\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Scaling pressure directly by the volume difference of 100 cm³ gives 160 kPa.",
+        "solution.commonErrorCauses.1": "Ignoring the volume change leaves the pressure at 120 kPa.",
+        "solution.commonErrorCauses.2": "Using the volume ratio in the wrong direction or by the wrong factor gives 240 kPa.",
+        "solution.commonErrorCauses.3": "Assuming direct proportionality between pressure and volume gives 80 kPa after compression."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-016",
+      "sourceHash": "b09647387f76ba7a68a0c0ead63baa5b4c07e7e0af31cc8b0e3338c108f08a43",
+      "cn": {
+        "content.title": "质量为$m$的物块静止在与水平面成$45^\\circ$角的光滑斜面上。如图，水平力$F$向右作用。",
+        "content.blocks.0.text": "质量为$m$的物块静止在与水平面成$45^\\circ$角的光滑斜面上。如图，水平力$F$向右作用。",
+        "content.blocks.1.text": "$F$取何值能使物块保持平衡？",
+        "content.blocks.2.alt": "题图",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 质量为$m$的物块静止在与水平面成$45^\\circ$角的光滑斜面上。如图，水平力$F$向右作用。\n- $F$取何值能使物块保持平衡？\n\n解题步骤:\n1. 沿倾角为 $45^\\circ$ 的光滑斜面分解力。\n2. 水平力沿斜面向上的分力为 $F\\cos45^\\circ$，重力沿斜面向下的分力为 $mg\\sin45^\\circ$。\n3. 根据平衡条件可得 $F\\cos45^\\circ=mg\\sin45^\\circ$，因此 $F=mg$。\n\n选项核对:\n- A（$mg$）：正确。$mg$ 满足分力平衡条件。\n- B（$mg/\\sqrt2$）：遗漏了两个相等的三角函数因子。补上遗漏的分力或项后，根据平衡条件可得 $F\\cos45^\\circ=mg\\sin45^\\circ$，因此 $F=mg$。\n- C（$mg/2$）：该值仅为所需值的一半。\n- D（$\\sqrt2mg$）：该值偏大，偏大的倍数为 $\\sqrt2$。这是单位换算或运算中的倍数错误。代入题给数据，根据平衡条件可得 $F\\cos45^\\circ=mg\\sin45^\\circ$，因此 $F=mg$。\n- E（$2mg$）：该值是所需力的两倍。所用关系式中没有额外的因子 2，根据平衡条件可得 $F\\cos45^\\circ=mg\\sin45^\\circ$，因此 $F=mg$。\n\n结论:\n因此答案为 A（$mg$）。"
+      },
+      "en": {
+        "solution.examFocus": "Forces, equilibrium, moments and vector addition. To solve this problem, read the diagram or data, set up equations, rearrange algebraically, then match your independent result to option A ($mg$).",
+        "solution.reviewGuidance": "Draw a force diagram and choose directions for resolution. Check net force and moment separately for equilibrium. Do not simply add vector magnitudes. Retry without the options, reproducing the 3 essential steps to obtain $mg$. Identify the wrong relation, direction, unit or intermediate value in each of the other 4 options.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A block of mass $m$ rests on a smooth plane inclined at $45^\\circ$ to the horizontal. A horizontal force $F$ acts to the right as shown.\n- What value of $F$ keeps the block in equilibrium?\n\nSteps:\n1. Resolve forces along the smooth $45^\\circ$ plane.\n2. The horizontal force has upslope component $F\\cos45^\\circ$ and weight has downslope component $mg\\sin45^\\circ$.\n3. Equilibrium gives $F\\cos45^\\circ=mg\\sin45^\\circ$, hence $F=mg$.\n\nChecking the options:\n- A ($mg$): Correct. $mg$ satisfies the component balance.\n- B ($mg/\\sqrt2$): This omits the equal trigonometric factors. Restoring the omitted component or term changes the result to Equilibrium gives $F\\cos45^\\circ=mg\\sin45^\\circ$, hence $F=mg$.\n- C ($mg/2$): This is too small by a factor of two.\n- D ($\\sqrt2mg$): This is too large by $\\sqrt2$. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives Equilibrium gives $F\\cos45^\\circ=mg\\sin45^\\circ$, hence $F=mg$.\n- E ($2mg$): This is twice the required force. The extra factor of two is not present in the governing relation; the correct evaluation is Equilibrium gives $F\\cos45^\\circ=mg\\sin45^\\circ$, hence $F=mg$.\n\nConclusion:\nThe answer is A ($mg$).",
+        "solution.commonErrorCauses.0": "Choosing B ($mg/\\sqrt2$): Omitting a necessary quantity, stage or constraint in the question.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.1": "Choosing C ($mg/2$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.2": "Choosing D ($\\sqrt2mg$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.3": "Choosing E ($2mg$): An extra factor of two counts the same stage or quantity twice.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-017-V2",
+      "sourceHash": "ad7773a2bd226900ddc1e1395d03613a96e61483af0290ef8b5ab86642a0944a",
+      "cn": {
+        "content.title": "绞车将一个质量为 \\(800\\,\\mathrm{kg}\\) 的救援舱从静止提升到图示的上层位置。",
+        "content.blocks.0.text": "绞车将一个质量为 \\(800\\,\\mathrm{kg}\\) 的救援舱从静止提升到图示的上层位置。",
+        "content.blocks.1.text": "救援舱到达上层时的速率为 \\(4.0\\,\\mathrm{m\\,s^{-1}}\\)。整个提升过程的输入能量为 \\(36\\,\\mathrm{kJ}\\)，电动机的效率为 \\(75\\%\\)。",
+        "content.blocks.2.alt": "救援舱提升装置示意图。图中画有绞车、连续的绳索和滑轮，标出了救援舱的上下两个参考位置以及标有 2.0 m 的竖直位移。图中未标注能量、效率、速率或方程，也未提示答案。",
+        "content.blocks.3.text": "取 \\(g=10\\,\\mathrm{N\\,kg^{-1}}\\)。整个提升过程中，其他有用能量储备均无变化。",
+        "content.blocks.4.text": "整个提升过程中，共有多少能量转移到周围环境中？",
+        "solution.reviewGuidance": "考虑整个过程，从总输入能量中减去最终储存在救援舱中的全部机械能。题目提到“总计”“整个过程”或“所有原因”时，先确定所考虑的整体范围，再列出互不重叠的能量项。若题目说明还有其他有用能量储备发生变化，也要将其计入保留的能量。",
+        "solution.correctSolution": "已知条件:\n- 质量为 $800\\,\\mathrm{kg}$ 的救援舱从静止开始运动，最终速率达到 $4.0\\,\\mathrm{m\\,s^{-1}}$，整个提升过程的输入能量为 $36\\,\\mathrm{kJ}$。\n- 图中所示的竖直上升高度为 $2.0\\,\\mathrm{m}$。\n- 重力场强度为 $10\\,\\mathrm{N\\,kg^{-1}}$，其他有用能量储备均无变化。\n\n解题步骤:\n1. 从装置图中读出竖直上升高度为 $h=2.0\\,\\mathrm{m}$。\n2. 对整个过程列出能量平衡关系。输入能量等于救援舱增加的重力势能和动能，再加上转移到周围环境的能量。\n   ※ “完整过程”决定边界，电动机阶段损耗和后续损耗都属于环境转移。\n3. 重力势能的增加量为 $mgh=800(10)(2.0)=16.0\\,\\mathrm{kJ}$。\n4. 动能的增加量为 $\\tfrac12mv^2=\\tfrac12(800)(4.0)^2=6.4\\,\\mathrm{kJ}$。\n5. 保留的有用能量为 $16.0+6.4=22.4\\,\\mathrm{kJ}$。\n   ※ 重力势能与动能是并列的最终保留能量，二者都要从总输入中扣除。\n6. 因此，整个过程中转移到周围环境的能量为 $36.0-22.4=13.6\\,\\mathrm{kJ}$。\n\n验证：\n- 由于 $16.0+6.4+13.6=36.0\\,\\mathrm{kJ}$，能量收支平衡。\n\n选项核对:\n- D: 与$13.6\\,\\mathrm{kJ}$相符。\n- A: 只给出了电动机内部的能量损耗 $(1-0.75)(36)=9.0\\,\\mathrm{kJ}$。\n- B: 只考虑电动机输出端之后的能量平衡，得到 $4.6\\,\\mathrm{kJ}$，遗漏了电动机内部的损耗。\n- C: 只算出了重力势能的增加量 $16.0\\,\\mathrm{kJ}$，没有完成能量平衡计算。\n- E: 给出的是电动机的输出能量 $27.0\\,\\mathrm{kJ}$，而题目要求整个过程中转移到周围环境的能量。\n- F: 把电动机的输出能量和后续两项能量增量相加，重复计算了能量，得到 $49.4\\,\\mathrm{kJ}$。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Gravitational potential energy, kinetic energy and energy transferred to the surroundings during a complete lift",
+        "solution.reviewGuidance": "Consider the complete process and subtract all the mechanical energy retained by the module at the end from the total input. When a question mentions “total”, “complete process” or “all causes”, first establish the scope of the energy balance, then list the energy terms without double-counting. Include changes in any other useful energy stores specified in the question.",
+        "solution.correctSolution": "Given:\n- An $800\\,\\mathrm{kg}$ module starts from rest and reaches $4.0\\,\\mathrm{m\\,s^{-1}}$ after receiving $36\\,\\mathrm{kJ}$ during the complete lift.\n- The diagram shows a vertical rise of $2.0\\,\\mathrm{m}$.\n- The gravitational field strength is $10\\,\\mathrm{N\\,kg^{-1}}$, and no other useful energy store changes.\n\nSteps:\n1. Read the vertical rise from the apparatus as $h=2.0\\,\\mathrm{m}$.\n2. Choose a whole-process energy balance: input energy becomes the module's gravitational and kinetic energy gains plus the transfer to the surroundings.\n   ※ The phrase “complete process” sets the scope of the calculation. Both motor losses and subsequent losses count as energy transferred to the surroundings.\n3. The gravitational potential-energy gain is $mgh=800(10)(2.0)=16.0\\,\\mathrm{kJ}$.\n4. The kinetic-energy gain is $\\tfrac12mv^2=\\tfrac12(800)(4.0)^2=6.4\\,\\mathrm{kJ}$.\n5. The retained useful energy is $16.0+6.4=22.4\\,\\mathrm{kJ}$.\n   ※ Gravitational potential energy and kinetic energy are both retained at the end. Subtract both gains from the total input.\n6. Therefore the complete-process transfer to the surroundings is $36.0-22.4=13.6\\,\\mathrm{kJ}$.\n\nVerification:\n- The balance closes because $16.0+6.4+13.6=36.0\\,\\mathrm{kJ}$.\n\nChecking the options:\n- D: matches $13.6\\,\\mathrm{kJ}$.\n- A: reports only the motor's internal loss, $(1-0.75)(36)=9.0\\,\\mathrm{kJ}$.\n- B: balances only the post-motor subsystem and obtains $4.6\\,\\mathrm{kJ}$, excluding the motor loss.\n- C: stops at the gravitational potential-energy gain $16.0\\,\\mathrm{kJ}$ instead of completing the balance.\n- E: reports the motor output $27.0\\,\\mathrm{kJ}$ rather than the complete-process surroundings transfer.\n- F: double-counts energy by adding the motor output to both downstream gains, producing $49.4\\,\\mathrm{kJ}$.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Counts only the motor’s internal losses,\nusing $(1-0.75)(36)=9.0\\,\\mathrm{kJ}$ and overlooking energy transferred to the surroundings after the motor stage.",
+        "solution.commonErrorCauses.1": "Balances energy only after the motor stage,\ncalculating $0.75(36)-16.0-6.4=4.6\\,\\mathrm{kJ}$ and omitting the motor’s internal losses.",
+        "solution.commonErrorCauses.2": "Stops after finding $mgh=16.0\\,\\mathrm{kJ}$,\nmistaking the gain in gravitational potential energy for the energy transferred to the surroundings.",
+        "solution.commonErrorCauses.3": "Mistakes the motor output $0.75(36)=27.0\\,\\mathrm{kJ}$ for the energy transferred to the surroundings during the complete process.",
+        "solution.commonErrorCauses.4": "Adds the motor output to the two subsequent mechanical energy gains, counting the same energy twice\nand obtaining $27.0+16.0+6.4=49.4\\,\\mathrm{kJ}$."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-018-V2",
+      "sourceHash": "8e587ec6c6ab01d047654d0f185a9c6790524ecd18d5ba26edac07777e735e4c",
+      "cn": {
+        "content.title": "某物体的速度—时间图像是一条直线，速度从 $12\\,\\mathrm{m\\,s^{-1}}$（时刻为 $0\\,\\mathrm{s}$）变为 $-6\\,\\mathrm{m\\,s^{-1}}$（时刻为 $9\\,\\mathrm{s}$）。",
+        "content.blocks.0.text": "某物体的速度—时间图像是一条直线，速度从 $12\\,\\mathrm{m\\,s^{-1}}$（时刻为 $0\\,\\mathrm{s}$）变为 $-6\\,\\mathrm{m\\,s^{-1}}$（时刻为 $9\\,\\mathrm{s}$）。",
+        "content.blocks.1.text": "下列哪项正确描述了该物体的运动？",
+        "content.blocks.2.alt": "速度—时间图像为一条直线，速度从 0 s 时的 12 m/s 降至 9 s 时的 −6 m/s，在 6 s 时经过零点。",
+        "content.options.0.text": "物体的加速度恒定且为正，在 6 s 后反向运动。",
+        "content.options.1.text": "物体匀减速运动，在 9 s 时静止，运动方向没有改变。",
+        "content.options.2.text": "物体的加速度恒定且为负，在 6 s 后反向运动。",
+        "content.options.3.text": "物体的速度变号，因此加速度也发生变化。",
+        "content.options.4.text": "图像为直线，因此物体做匀速运动。",
+        "solution.reviewGuidance": "先根据图线的斜率判断加速度，再单独检查速度何时过零以及过零后的符号。直线并不一定表示匀速运动。速度—时间图像中的水平线表示匀速运动，斜直线表示加速度恒定，图线穿过时间轴表示运动方向改变。若题目给出的是速率—时间图像，速率不会为负，不能根据过零后的负值判断方向。",
+        "solution.correctSolution": "已知条件:\n- 速度从 0 s 时的 $12\\,\\mathrm{m\\,s^{-1}}$ 线性减小到 9 s 时的 $-6\\,\\mathrm{m\\,s^{-1}}$。\n\n解题步骤:\n1. 直线的斜率为 $(-6-12)/(9-0)=-2\\,\\mathrm{m\\,s^{-2}}$，因此加速度恒定且为负。\n2. 令 $v=12-2t=0$，可知物体在 6 s 时瞬间静止。\n   ※ 整条速度—时间图是同一条下降直线，速度过零只表示换向，不表示加速度改变。\n3. 6 s 后速度为负，说明物体已经反向运动。\n\n验证：\n- 只有选项 C 符合独立推导出的结论，即物体的加速度恒定且为负，在 6 s 后反向运动。\n\n选项核对:\n- C: 与物体的加速度恒定且为负，在 6 s 后反向运动。相符。\n- A: 取了斜率的大小，却弄错了符号。\n- B: 把末速度 $-6\\,\\mathrm{m\\,s^{-1}}$ 当成了零。\n- D: 把速度变号与图线斜率变化混为一谈。\n- E: 认为只要速度—时间图像是直线，速度就恒定。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Interpreting motion from the gradient and zero crossing of a velocity–time graph",
+        "solution.reviewGuidance": "Use the gradient to determine the acceleration, then check when the velocity crosses zero and what sign it has afterwards. A straight line need not indicate constant velocity. On a velocity–time graph a horizontal line indicates constant velocity, a sloping straight line indicates constant acceleration, and crossing the time axis indicates a reversal of direction. On a speed–time graph, speed cannot be negative, so negative values after a zero crossing cannot be used to infer direction.",
+        "solution.correctSolution": "Given:\n- Velocity decreases linearly from $12\\,\\mathrm{m\\,s^{-1}}$ at 0 s to $-6\\,\\mathrm{m\\,s^{-1}}$ at 9 s.\n\nSteps:\n1. The straight-line gradient is $(-6-12)/(9-0)=-2\\,\\mathrm{m\\,s^{-2}}$, so acceleration is constant and negative.\n2. Set $v=12-2t=0$ to find that the object is momentarily at rest at 6 s.\n   ※ The entire velocity–time graph is a single downward-sloping straight line. The velocity crossing zero indicates a reversal of direction without a change in acceleration.\n3. After 6 s the velocity is negative, so the object has reversed direction.\n\nVerification:\n- Only option C matches the independently derived conclusion The object has constant negative acceleration and reverses direction after 6 s..\n\nChecking the options:\n- C: matches The object has constant negative acceleration and reverses direction after 6 s..\n- A: Use the magnitude of the slope but give it the wrong sign.\n- B: Treat the final velocity $-6\\,\\mathrm{m\\,s^{-1}}$ as zero.\n- D: Confuse a change in velocity sign with a change in graph gradient.\n- E: Treat any straight velocity–time graph as constant velocity.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Uses only the magnitude of the gradient\nand loses the minus sign.",
+        "solution.commonErrorCauses.1": "Treats the final velocity $-6\\,\\mathrm{m\\,s^{-1}}$ as zero.",
+        "solution.commonErrorCauses.2": "Mistakes a change in the sign of the velocity for a change in the gradient.",
+        "solution.commonErrorCauses.3": "Assumes that any straight line on a velocity–time graph indicates constant velocity."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-019",
+      "sourceHash": "5e3a79b064854c15faeb9780b215fc4f1d333ebc52b44ae88e3dc79d19099c53",
+      "cn": {
+        "content.title": "一个物体从静止释放，做自由落体运动，已知 $g=10\\,\\text{m s}^{-2}$。",
+        "content.blocks.0.text": "一个物体从静止释放，做自由落体运动，已知 $g=10\\,\\text{m s}^{-2}$。",
+        "content.blocks.1.text": "释放后的第 4 秒内，物体运动了多远？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个物体从静止释放，做自由落体运动，已知 $g=10\\,\\text{m s}^{-2}$。\n- 释放后的第 4 秒内，物体运动了多远？\n\n解题步骤:\n1. 先准确写出所考查的物理定义或原理，再与各选项的表述进行比较。\n2. 第 4 秒内的路程为 $s(4)-s(3)=5(16-9)=35\\,\\mathrm{m}$。\n3. 根据完整定义及其必要条件检验所选说法，排除只描述某个推论或遗漏必要条件的选项。因此，只有“$35\\,\\text{m}$”与结果一致。\n\n选项核对:\n- A（$20\\,\\text{m}$）：$20\\,\\mathrm{m}$ 并非第 4 秒末和第 4 秒初的累计路程之差。\n- B（$25\\,\\text{m}$）：$25\\,\\mathrm{m}$ 是第 3 秒内的路程。根据完整的物理定义及其必要条件，第 4 秒内的路程为 $s(4)-s(3)=5(16-9)=35\\,\\mathrm{m}$。\n- C（$30\\,\\text{m}$）：$30\\,\\mathrm{m}$ 的平均速度计算方法有误。\n- D（$35\\,\\text{m}$）：正确。$35\\,\\mathrm{m}$ 是 $s(4)-s(3)$。\n- E（$40\\,\\text{m}$）：$40\\,\\mathrm{m}$ 把第 4 秒末的速率直接当成了这 1 秒内的路程。\n\n结论:\n因此答案为 D（$35\\,\\text{m}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Describing motion using displacement, velocity, acceleration and their graphs or equations. To solve this problem, select a physical model, calculate the result, then match your independent result to option D ($35\\,\\text{m}$).",
+        "solution.reviewGuidance": "Check the vertical variable, position and slope separately. Choose a positive direction and use consistent signs for displacement, velocity and acceleration. Retry without the options, reproducing the 2 essential steps to obtain $35\\,\\text{m}$. Identify the wrong relation, direction, unit or intermediate value in each of the other 4 options.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- An object is dropped from rest and falls freely with $g=10\\,\\text{m s}^{-2}$.\n- How far does it travel during the fourth second after release?\n\nSteps:\n1. State the exact physical definition or principle being tested before comparing it with the wording of the alternatives.\n2. Distance in the fourth second is $s(4)-s(3)=5(16-9)=35\\,\\mathrm{m}$.\n3. Test the chosen statement against the complete definition, including its necessary conditions; reject alternatives that state only a consequence or omit a required condition. This leaves $35\\,\\text{m}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($20\\,\\text{m}$): $20\\,\\mathrm{m}$ is not the fourth-second difference.\n- B ($25\\,\\text{m}$): $25\\,\\mathrm{m}$ is the third-second distance. Applying the complete physical definition, including its necessary conditions, gives Distance in the fourth second is $s(4)-s(3)=5(16-9)=35\\,\\mathrm{m}$.\n- C ($30\\,\\text{m}$): $30\\,\\mathrm{m}$ averages velocities incorrectly.\n- D ($35\\,\\text{m}$): Correct. $35\\,\\mathrm{m}$ is $s(4)-s(3)$.\n- E ($40\\,\\text{m}$): $40\\,\\mathrm{m}$ uses the speed at four seconds as a one-second distance.\n\nConclusion:\nThe answer is D ($35\\,\\text{m}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($20\\,\\text{m}$): Uses only part of the definition, omits a necessary condition or confuses sufficient and necessary conditions.\nCorrection: Write out the full definition and check each necessary condition in turn.",
+        "solution.commonErrorCauses.1": "Choosing B ($25\\,\\text{m}$): Uses only part of the definition, omits a necessary condition or confuses sufficient and necessary conditions.\nCorrection: Write out the full definition and check each necessary condition in turn.",
+        "solution.commonErrorCauses.2": "Choosing C ($30\\,\\text{m}$): Uses only part of the definition, omits a necessary condition or confuses sufficient and necessary conditions.\nCorrection: Write out the full definition and check each necessary condition in turn.",
+        "solution.commonErrorCauses.3": "Choosing E ($40\\,\\text{m}$): Uses only part of the definition, omits a necessary condition or confuses sufficient and necessary conditions.\nCorrection: Write out the full definition and check each necessary condition in turn."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-020",
+      "sourceHash": "6ad9aa1f59a9b45aba0e0511b0fef0593ccf5165e67eb19cba3a6460e487c213",
+      "cn": {
+        "content.title": "一个质量为 $0.50\\,\\text{kg}$ 的球从离地 $18\\,\\text{m}$ 处由静止释放。球与地面发生非弹性碰撞后反弹至 $6.0\\,\\text{m}$ 的高度。取 $g=10\\,\\text{m s}^{-2}$。",
+        "content.blocks.0.text": "一个质量为 $0.50\\,\\text{kg}$ 的球从离地 $18\\,\\text{m}$ 处由静止释放。球与地面发生非弹性碰撞后反弹至 $6.0\\,\\text{m}$ 的高度。取 $g=10\\,\\text{m s}^{-2}$。",
+        "content.blocks.1.text": "碰撞过程中耗散了多少机械能？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个质量为 $0.50\\,\\text{kg}$ 的球从离地 $18\\,\\text{m}$ 处由静止释放。球与地面发生非弹性碰撞后反弹至 $6.0\\,\\text{m}$ 的高度。取 $g=10\\,\\text{m s}^{-2}$。\n- 碰撞过程中耗散了多少机械能？\n\n解题步骤:\n1. 碰撞前一瞬间的机械能等于初始重力势能 $0.50\\times10\\times18=90\\,\\mathrm{J}$。\n2. 碰撞结束时，使球上升至 $6.0\\,\\mathrm{m}$ 高度的能量为 $0.50\\times10\\times6=30\\,\\mathrm{J}$。\n3. 碰撞耗散的能量为 $90-30=60\\,\\mathrm{J}$。\n\n选项核对:\n- A（$30\\,\\text{J}$）：$30\\,\\mathrm{J}$ 是反弹后的机械能。\n- B（$150\\,\\text{J}$）：$150\\,\\mathrm{J}$ 将两项能量相加了，应该相减。\n- C（$90\\,\\text{J}$）：$90\\,\\mathrm{J}$ 是碰撞前的能量。根据完整的物理定义及其必要条件，碰撞耗散的能量为 $90-30=60\\,\\mathrm{J}$。\n- D（$120\\,\\text{J}$）：$120\\,\\mathrm{J}$ 是两项能量之和。根据完整的物理定义及其必要条件，碰撞耗散的能量为 $90-30=60\\,\\mathrm{J}$。\n- E（$60\\,\\text{J}$）：正确。$60\\,\\mathrm{J}$ 是碰撞中损失的能量。\n\n结论:\n因此答案为 E（$60\\,\\text{J}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Work, power, efficiency and quantitative energy conversions. To solve this problem, apply conservation laws, combine the constraints, calculate the result, then match your independent result to option E ($60\\,\\text{J}$).",
+        "solution.reviewGuidance": "Draw the input, losses and useful output. Multiply efficiency and percentage loss factors in order. Check power, work and distance using units. Retry without the options, reproducing the 3 essential steps to obtain $60\\,\\text{J}$. Identify the wrong relation, direction, unit or intermediate value in each of the other 4 options.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A $0.50\\,\\text{kg}$ ball is released from rest $18\\,\\text{m}$ above the ground. After an inelastic bounce it rises to $6.0\\,\\text{m}$. Take $g=10\\,\\text{m s}^{-2}$.\n- How much mechanical energy is dissipated in the collision?\n\nSteps:\n1. Just before impact the mechanical energy is the initial potential energy $0.50\\times10\\times18=90\\,\\mathrm{J}$.\n2. Just after the collision, the energy that carries the ball to $6.0\\,\\mathrm{m}$ is $0.50\\times10\\times6=30\\,\\mathrm{J}$.\n3. The collision dissipates $90-30=60\\,\\mathrm{J}$.\n\nChecking the options:\n- A ($30\\,\\text{J}$): $30\\,\\mathrm{J}$ is the post-bounce mechanical energy.\n- B ($150\\,\\text{J}$): $150\\,\\mathrm{J}$ adds rather than subtracts energies.\n- C ($90\\,\\text{J}$): $90\\,\\mathrm{J}$ is the pre-collision energy. Applying the complete physical definition, including its necessary conditions, gives The collision dissipates $90-30=60\\,\\mathrm{J}$.\n- D ($120\\,\\text{J}$): $120\\,\\mathrm{J}$ is their sum. Applying the complete physical definition, including its necessary conditions, gives The collision dissipates $90-30=60\\,\\mathrm{J}$.\n- E ($60\\,\\text{J}$): Correct. $60\\,\\mathrm{J}$ is the energy lost in the collision.\n\nConclusion:\nThe answer is E ($60\\,\\text{J}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($30\\,\\text{J}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.1": "Choosing B ($150\\,\\text{J}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.2": "Choosing C ($90\\,\\text{J}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.3": "Choosing D ($120\\,\\text{J}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-021",
+      "sourceHash": "bc3043b09782f4e4f940d6097f152c321178ca41d9f93471b0344bfe0c97c421",
+      "cn": {
+        "content.title": "一个原子序数为 $Z$ 的原子核先发生一次 α 衰变，再发生一次 β⁻ 衰变。",
+        "content.blocks.0.text": "一个原子序数为 $Z$ 的原子核先发生一次 α 衰变，再发生一次 β⁻ 衰变。",
+        "content.blocks.1.text": "最终得到的原子核的原子序数是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个原子序数为 $Z$ 的原子核先发生一次 α 衰变，再发生一次 β⁻ 衰变。\n- 最终得到的原子核的原子序数是多少？\n\n解题步骤:\n1. α 衰变使原子序数减小 2，得到 $Z-2$。\n2. 随后，β⁻ 衰变使原子序数增加 1，得到 $Z-1$。\n3. 将经过的时间代回衰变因子，并检查极限情况下的变化趋势。放射性活度或剩余原子核数必须为正，且随时间减小。因此，只有“$Z-1$”与结果一致。\n\n选项核对:\n- A（$Z-1$）：正确。$Z-1$ 是两次衰变的综合变化结果。\n- B（$Z-2$）：只考虑了 α 衰变。完整应用相关物理关系式中的每一项可知，随后 β⁻ 衰变使原子序数增加 1，得到 $Z-1$。\n- C（$Z-3$）：把 β 衰变引起的变化量减去了，应该加上。\n- D（$Z+1$）：忽略了 α 衰变使原子序数减小的幅度更大。\n- E（$Z+2$）：把净变化的方向弄反了。\n\n结论:\n因此答案为 A（$Z-1$）。"
+      },
+      "en": {
+        "solution.examFocus": "Conservation of mass and proton numbers in nuclear decay. To solve this problem, trace cause and effect, calculate the result, then match your independent result to option A ($Z-1$).",
+        "solution.reviewGuidance": "Track mass and proton numbers separately in each decay, then balance both indices. For $\\alpha$, distinguish mass number $4$ from proton number $2$. Retry without the options, reproducing the 2 essential steps to obtain $Z-1$. Identify the wrong relation, direction, unit or intermediate value in each of the other 4 options.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A nucleus with atomic number $Z$ undergoes one alpha decay followed by one beta-minus decay.\n- What is the atomic number of the final nucleus?\n\nSteps:\n1. Alpha decay reduces atomic number by two, giving $Z-2$.\n2. Beta-minus decay then increases atomic number by one, giving $Z-1$.\n3. Substitute the elapsed time back into the decay factor and check the limiting behaviour: the activity or number remaining must be positive and must decrease with time. This leaves $Z-1$ as the only option consistent with the result.\n\nChecking the options:\n- A ($Z-1$): Correct. $Z-1$ is the combined change.\n- B ($Z-2$): This accounts for alpha decay only. Applying every term in the governing physical relation instead gives Beta-minus decay then increases atomic number by one, giving $Z-1$.\n- C ($Z-3$): This subtracts the beta change instead of adding it.\n- D ($Z+1$): This ignores the larger alpha decrease.\n- E ($Z+2$): This reverses the net direction.\n\nConclusion:\nThe answer is A ($Z-1$).",
+        "solution.commonErrorCauses.0": "Choosing B ($Z-2$): Considering only part of the change without checking the decay law and conservation of nucleon number and charge together.\nCorrection: List each nuclear change in turn and check mass number, charge number or fraction remaining.",
+        "solution.commonErrorCauses.1": "Choosing C ($Z-3$): Considering only part of the change without checking the decay law and conservation of nucleon number and charge together.\nCorrection: List each nuclear change in turn and check mass number, charge number or fraction remaining.",
+        "solution.commonErrorCauses.2": "Choosing D ($Z+1$): Omitting a necessary quantity, stage or constraint in the question.\nCorrection: List each nuclear change in turn and check mass number, charge number or fraction remaining.",
+        "solution.commonErrorCauses.3": "Choosing E ($Z+2$): Reversing a direction or sign conflicts with the given direction, trend or vector relation.\nCorrection: List each nuclear change in turn and check mass number, charge number or fraction remaining."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-022",
+      "sourceHash": "4fd823239dd46e6d651be25cdc0dd91243b0994f5e795009d6e0795e196379f7",
+      "cn": {
+        "content.title": "在倾斜的光滑平面上，一个质量为 $20\\,\\text{kg}$ 的物块与劲度系数为 $k$ 的弹簧相连，斜面倾角为 $30^\\circ$。物块静止，弹簧沿斜面方向伸长。",
+        "content.blocks.0.text": "在倾斜的光滑平面上，一个质量为 $20\\,\\text{kg}$ 的物块与劲度系数为 $k$ 的弹簧相连，斜面倾角为 $30^\\circ$。物块静止，弹簧沿斜面方向伸长。",
+        "content.blocks.1.text": "弹簧中储存的能量是多少？",
+        "content.blocks.2.alt": "题图",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 在倾斜的光滑平面上，一个质量为 $20\\,\\text{kg}$ 的物块与劲度系数为 $k$ 的弹簧相连，斜面倾角为 $30^\\circ$。物块静止，弹簧沿斜面方向伸长。\n- 弹簧中储存的能量是多少？\n\n解题步骤:\n1. 沿光滑斜面方向，根据平衡条件可得弹簧的弹力为 $kx=mg\\sin30^\\circ=20g/2=10g$。\n2. 因此 $x=10g/k$，储存的能量为 $ frac12kx^2= frac12k(100g^2/k^2)=50g^2/k$。\n3. 根据完整定义及其必要条件检验所选说法，排除只描述某个推论或遗漏必要条件的选项。因此，只有“$50g^2/k$”与结果一致。\n\n选项核对:\n- A（$25g^2/k$）：该值只有正确弹性势能的一半。\n- B（$50g^2/k$）：正确。$50g^2/k$ 可由平衡时的伸长量和 $ frac12kx^2$ 得出。\n- C（$40g^2/k$）：使用了错误的分力，或用错了二分之一这个系数。\n- D（$100g^2/k$）：遗漏了弹性势能公式中的系数 $1/2$。\n- E（$200g^2/k$）：该值是正确值的四倍。这是单位换算或运算中的倍数错误。代入题给数据可得 $x=10g/k$，储存的能量为 $ frac12kx^2= frac12k(100g^2/k^2)=50g^2/k$。\n\n结论:\n因此答案为 B（$50g^2/k$）。"
+      },
+      "en": {
+        "solution.examFocus": "Hooke’s law, elastic deformation, elastic energy and force–extension graphs. To solve this problem, read the diagram or data, combine the constraints, calculate the result, then match your independent result to option B ($50g^2/k$).",
+        "solution.reviewGuidance": "Check the linear range of Hooke’s law before using $F=kx$. Use the area under the force–extension graph for energy, not the final force times extension. Retry without the options, reproducing the 2 essential steps to obtain $50g^2/k$. Identify the wrong relation, direction, unit or intermediate value in each of the other 4 options.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A $20\\,\\text{kg}$ block is attached to a spring of constant $k$ on a smooth plane inclined at $30^\\circ$. The block is at rest with the spring stretched along the plane.\n- What energy is stored in the spring?\n\nSteps:\n1. Along the smooth plane, equilibrium gives spring force $kx=mg\\sin30^\\circ=20g/2=10g$.\n2. Thus $x=10g/k$ and stored energy is $ frac12kx^2= frac12k(100g^2/k^2)=50g^2/k$.\n3. Test the chosen statement against the complete definition, including its necessary conditions; reject alternatives that state only a consequence or omit a required condition. This leaves $50g^2/k$ as the only option consistent with the result.\n\nChecking the options:\n- A ($25g^2/k$): This is half the correct spring energy.\n- B ($50g^2/k$): Correct. $50g^2/k$ follows from equilibrium extension and $ frac12kx^2$.\n- C ($40g^2/k$): This uses an incorrect component or half factor.\n- D ($100g^2/k$): This omits the factor $1/2$ in spring energy.\n- E ($200g^2/k$): This is four times too large. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives Thus $x=10g/k$ and stored energy is $ frac12kx^2= frac12k(100g^2/k^2)=50g^2/k$.\n\nConclusion:\nThe answer is B ($50g^2/k$).",
+        "solution.commonErrorCauses.0": "Choosing A ($25g^2/k$): A factor of two was missed, often by considering only half the process or omitting an equal contribution.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.1": "Choosing C ($40g^2/k$): A factor of two was missed, often by considering only half the process or omitting an equal contribution.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.2": "Choosing D ($100g^2/k$): Omitting a necessary quantity, stage or constraint in the question.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units.",
+        "solution.commonErrorCauses.3": "Choosing E ($200g^2/k$): The result is four times the required value, usually because the same factor was counted twice or a linear relationship was mistakenly treated as quadratic.\nCorrection: Choose a positive direction, write the complete equation for force, work, energy, momentum or power and check the units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-023",
+      "sourceHash": "0286e3be85a3d144a826f29014daa7fb97bf4d76e7e308b66e46cadb0079d96e",
+      "cn": {
+        "content.title": "大小为 $0.24\\,\\text{A}$ 的电流流经某点，持续时间为 $5.0\\,\\text{s}$。",
+        "content.blocks.0.text": "大小为 $0.24\\,\\text{A}$ 的电流流经某点，持续时间为 $5.0\\,\\text{s}$。",
+        "content.blocks.1.text": "约有多少个电子经过该点？请用最接近的 10 的整数次幂表示。取 $e=1.6\\times10^{-19}\\,\\text{C}$。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 大小为 $0.24\\,\\text{A}$ 的电流流经某点，持续时间为 $5.0\\,\\text{s}$。\n- 约有多少个电子经过该点？请用最接近的 10 的整数次幂表示。取 $e=1.6\\times10^{-19}\\,\\text{C}$。\n\n解题步骤:\n1. 对相关元件应用$V=IR$，先依据串并联的电流和电势差规律确定关系，再合并计算。\n2. 最接近的 10 的整数次幂为 $10^{19}$。\n3. 检查各元件电流和电压是否符合题给串并联关系及电源电压限制，必要时核对基尔霍夫定律。保留题给电学单位。因此，只有“$10^{19}$”与结果一致。\n\n选项核对:\n- A（$10^{15}$）：“$10^{15}$”小了四个数量级。这是单位换算或运算中的倍数错误。代入题给数据可得最接近的 10 的整数次幂为 $10^{19}$。\n- B（$10^{17}$）：“$10^{17}$”约小了两个数量级。根据题给的串并联结构和相应的电流与电压关系重新计算可得最接近的 10 的整数次幂为 $10^{19}$。\n- C（$10^{19}$）：正确。$10^{19}$ 是最接近 $7.5\\times10^{18}$ 的 10 的整数次幂。\n- D（$10^{18}$）：在对数尺度上比较 10 的整数次幂时，$10^{18}$ 与所求值的距离更大。\n- E（$10^{20}$）：“$10^{20}$”大了一个数量级以上。根据题给的串并联结构和相应的电流与电压关系重新计算可得最接近的 10 的整数次幂为 $10^{19}$。\n\n结论:\n因此答案为 C（$10^{19}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Applying series and parallel rules, Ohm’s law, potential and current division or Kirchhoff’s laws to circuits. To solve this problem, set up equations, calculate the result, interpret the result, then match your independent result to option C ($10^{19}$).",
+        "solution.reviewGuidance": "Label junctions and branches before identifying series, parallel or potential divider arrangements. Check current conservation, voltage sums or the equivalent resistance range after each calculation. Retry without the options, reproducing the 3 essential steps to obtain $10^{19}$. Identify the wrong relation, direction, unit or intermediate value in each of the other 4 options.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A current of $0.24\\,\\text{A}$ flows past a point for $5.0\\,\\text{s}$.\n- Approximately how many electrons pass the point, to the nearest power of ten? Use $e=1.6\\times10^{-19}\\,\\text{C}$.\n\nSteps:\n1. Apply $V=IR$ to the relevant component and use the stated series/parallel current and potential-difference rules before combining values.\n2. To the nearest power of ten this is $10^{19}$.\n3. Check that the component currents and potential differences obey the stated series/parallel topology, Kirchhoff's rules where needed, and the supply-voltage limit; retain the stated electrical units. This leaves $10^{19}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($10^{15}$): $10^{15}$ is four orders too small. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives To the nearest power of ten this is $10^{19}$.\n- B ($10^{17}$): $10^{17}$ is about two orders too small. Reapplying the stated series/parallel topology and the relevant current–voltage relation gives To the nearest power of ten this is $10^{19}$.\n- C ($10^{19}$): Correct. $10^{19}$ is the nearest power of ten to $7.5\\times10^{18}$.\n- D ($10^{18}$): $10^{18}$ is less close on a logarithmic nearest-power comparison.\n- E ($10^{20}$): $10^{20}$ is over an order too large. Reapplying the stated series/parallel topology and the relevant current–voltage relation gives To the nearest power of ten this is $10^{19}$.\n\nConclusion:\nThe answer is C ($10^{19}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($10^{15}$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Mark series and parallel junctions, write the current, voltage and resistance relationships separately, then substitute.",
+        "solution.commonErrorCauses.1": "Choosing B ($10^{17}$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Mark series and parallel junctions, write the current, voltage and resistance relationships separately, then substitute.",
+        "solution.commonErrorCauses.2": "Choosing D ($10^{18}$): Using a circuit rule inconsistent with the actual series and parallel connections gives incorrect currents and voltages.\nCorrection: Mark series and parallel junctions, write the current, voltage and resistance relationships separately, then substitute.",
+        "solution.commonErrorCauses.3": "Choosing E ($10^{20}$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Mark series and parallel junctions, write the current, voltage and resistance relationships separately, then substitute."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-024",
+      "sourceHash": "03de0a064b7d9be83bc49343c35adce7ce1114d07b24b79db55c70eefa33cb15",
+      "cn": {
+        "content.title": "风以恒定速率 $30\\,\\text{m s}^{-1}$ 向东吹。一架飞机相对于空气的速率为 $V\\,\\text{m s}^{-1}$，其中 $V>30$。飞机先向西飞行 $L$，再向东飞行 $L$。",
+        "content.blocks.0.text": "风以恒定速率 $30\\,\\text{m s}^{-1}$ 向东吹。一架飞机相对于空气的速率为 $V\\,\\text{m s}^{-1}$，其中 $V>30$。飞机先向西飞行 $L$，再向东飞行 $L$。",
+        "content.blocks.1.text": "总飞行时间是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 风以恒定速率 $30\\,\\text{m s}^{-1}$ 向东吹。一架飞机相对于空气的速率为 $V\\,\\text{m s}^{-1}$，其中 $V>30$。飞机先向西飞行 $L$，再向东飞行 $L$。\n- 总飞行时间是多少？\n\n解题步骤:\n1. 向西逆风飞行时，飞机向西的对地速率为 $V-30$，向东顺风飞行时，对地速率为 $V+30$。\n2. 两段航程的飞行时间分别为 $L/(V-30)$ 和 $L/(V+30)$，需要将二者相加。\n3. 检查结果的正负号、方向、量纲和极限情况，确认力、力矩、动量或能量满足相应的平衡关系。因此，只有“$L/(V-30)+L/(V+30)$”与结果一致。\n\n选项核对:\n- A（$2L/V$）：忽略了风对两段航程的影响不同。\n- B（$2L/(V-30)$）：两段航程都使用了逆风飞行时的速率。\n- C（$2L/(V+30)$）：两段航程都使用了顺风飞行时的速率。\n- D（$L/(V-30)+L/(V+30)$）：正确。正确地将两段航程各自的飞行时间相加。\n- E（$L/(V-30)-L/(V+30)$）：各段所用的时间应相加，不能相减。\n\n结论:\n因此答案为 D（$L/(V-30)+L/(V+30)$）。"
+      },
+      "en": {
+        "solution.examFocus": "Describing motion using displacement, velocity, acceleration and their graphs or equations. To solve this problem, convert between representations, set up equations, then match your independent result to option D ($L/(V-30)+L/(V+30)$).",
+        "solution.reviewGuidance": "Check the vertical variable, position and slope separately. Choose a positive direction and use consistent signs for displacement, velocity and acceleration. Retry without the options, reproducing the 2 essential steps to obtain $L/(V-30)+L/(V+30)$. Identify the wrong relation, direction, unit or intermediate value in each of the other 4 options.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A steady wind blows east at speed $30\\,\\text{m s}^{-1}$. An aircraft's speed relative to the air is $V\\,\\text{m s}^{-1}$, where $V>30$. It flies a distance $L$ west and then $L$ east.\n- What is the total flight time?\n\nSteps:\n1. Flying west into an east wind gives westward ground-speed magnitude $V-30$; flying east with the wind gives $V+30$.\n2. The two leg times are $L/(V-30)$ and $L/(V+30)$, which must be added.\n3. Check the sign, direction, dimensions and limiting case of the result, and verify that the force, moment, momentum or energy balance closes. This leaves $L/(V-30)+L/(V+30)$ as the only option consistent with the result.\n\nChecking the options:\n- A ($2L/V$): This ignores the wind's unequal effects on the two legs.\n- B ($2L/(V-30)$): It uses the headwind speed for both legs.\n- C ($2L/(V+30)$): It uses the tailwind speed for both legs.\n- D ($L/(V-30)+L/(V+30)$): Correct. This correctly sums the two distinct leg times.\n- E ($L/(V-30)-L/(V+30)$): Elapsed times add; they do not subtract.\n\nConclusion:\nThe answer is D ($L/(V-30)+L/(V+30)$).",
+        "solution.commonErrorCauses.0": "Choosing A ($2L/V$): Omitting a necessary quantity, stage or constraint in the question.\nCorrection: Identify directions and known quantities from the diagram, choose the relevant wave or optics equation and check units.",
+        "solution.commonErrorCauses.1": "Choosing B ($2L/(V-30)$): Confuses wave speed, frequency, wavelength, phase or ray direction and fails to relate them to the labels in the diagram.\nCorrection: Identify directions and known quantities from the diagram, choose the relevant wave or optics equation and check units.",
+        "solution.commonErrorCauses.2": "Choosing C ($2L/(V+30)$): Confuses wave speed, frequency, wavelength, phase or ray direction and fails to relate them to the labels in the diagram.\nCorrection: Identify directions and known quantities from the diagram, choose the relevant wave or optics equation and check units.",
+        "solution.commonErrorCauses.3": "Choosing E ($L/(V-30)-L/(V+30)$): Confuses wave speed, frequency, wavelength, phase or ray direction and fails to relate them to the labels in the diagram.\nCorrection: Identify directions and known quantities from the diagram, choose the relevant wave or optics equation and check units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-025",
+      "sourceHash": "2ab5f3bfe1a21d92aa8aa290a638cd4ba83b06901e306979522522372475daae",
+      "cn": {
+        "content.title": "五根金属丝的力—伸长量图像如图所示。每条直线的终点对应这根金属丝断裂的时刻。五根金属丝共用同一组坐标轴，各轴的刻度对所有金属丝都相同。",
+        "content.blocks.0.text": "五根金属丝的力—伸长量图像如图所示。每条直线的终点对应这根金属丝断裂的时刻。五根金属丝共用同一组坐标轴，各轴的刻度对所有金属丝都相同。",
+        "content.blocks.1.text": "哪根金属丝断裂前，外力对它做的功最多？",
+        "content.blocks.2.alt": "题图",
+        "content.options.0.text": "金属丝 A",
+        "content.options.1.text": "金属丝 B",
+        "content.options.2.text": "金属丝 C",
+        "content.options.3.text": "金属丝 D",
+        "content.options.4.text": "金属丝 E",
+        "solution.examFocus": "胡克定律、弹性形变、弹性势能及力—伸长图像；本题实际需要完成读取图像或数据、转换表征、逐项判断，并把独立结果匹配到选项 E（导线 E）。",
+        "solution.reviewGuidance": "先确认是否仍在胡克定律线性区，再用 $F=kx$；能量题必须考虑力—伸长图下的面积而非末端力直接乘伸长。 本题复做时应在不看选项的情况下重现 3 个必要步骤，并最终得到 导线 E；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 五根金属丝的力—伸长量图像如图所示。每条直线的终点对应这根金属丝断裂的时刻。五根金属丝共用同一组坐标轴，各轴的刻度对所有金属丝都相同。\n- 哪根金属丝断裂前，外力对它做的功最多？\n\n解题步骤:\n1. 断裂前外力做的功等于力—伸长量图像中各直线下方的三角形面积，即 $ frac12F_\\text{break}x_\\text{break}$。\n2. 在相同的坐标刻度下，比较各终点横、纵坐标的乘积，即相应矩形的面积。E 的伸长量远大于其他金属丝，断裂时的拉力也很大。\n3. 因此，金属丝 E 对应的三角形面积最大。\n\n选项核对:\n- A（金属丝 A）：A 断裂时的拉力很大，但伸长量小得多，因此面积较小。\n- B（金属丝 B）：B 的拉力与伸长量的乘积远小于 E。\n- C（金属丝 C）：C 更容易伸长，但拉力较小，因此面积仍远小于 E。\n- D（金属丝 D）：D 的伸长量大，但断裂时的拉力小，因此面积也小于 E。\n- E（金属丝 E）：正确。E 断裂时的拉力与伸长量的乘积最大，因此外力做的功最多。\n\n结论:\n因此答案为 E（金属丝 E）。",
+        "solution.commonErrorCauses.0": "选择 A（金属丝 A）：只按曲线外形选图，未同时核对坐标轴、截距、斜率、面积或边界条件。\n修正：逐项检查坐标轴、关键点、斜率、面积、实虚边界与阴影方向。",
+        "solution.commonErrorCauses.1": "选择 B（金属丝 B）：只按曲线外形选图，未同时核对坐标轴、截距、斜率、面积或边界条件。\n修正：逐项检查坐标轴、关键点、斜率、面积、实虚边界与阴影方向。",
+        "solution.commonErrorCauses.2": "选择 C（金属丝 C）：只按曲线外形选图，未同时核对坐标轴、截距、斜率、面积或边界条件。\n修正：逐项检查坐标轴、关键点、斜率、面积、实虚边界与阴影方向。",
+        "solution.commonErrorCauses.3": "选择 D（金属丝 D）：只按曲线外形选图，未同时核对坐标轴、截距、斜率、面积或边界条件。\n修正：逐项检查坐标轴、关键点、斜率、面积、实虚边界与阴影方向。"
+      },
+      "en": {
+        "solution.examFocus": "Hooke’s law, elastic deformation, elastic energy and force–extension graphs. To solve this problem, read the diagram or data, convert between representations, assess each option, then match your independent result to option E (Wire E).",
+        "solution.reviewGuidance": "Check the linear range of Hooke’s law before using $F=kx$. Use the area under the force–extension graph for energy, not the final force times extension. Retry without the options, reproducing the 3 essential steps to obtain Wire E. Identify the wrong relation, direction, unit or intermediate value in each of the other 4 options.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- Five wires have the force–extension graphs shown. Each straight line ends when that wire breaks. The common axes use the same scales for every wire.\n- Which wire has the greatest work done on it before breaking?\n\nSteps:\n1. Work before breaking is the area under each straight force-extension line, a triangle of area $ frac12F_\\text{break}x_\\text{break}$.\n2. On the common scales, compare endpoint rectangle products: E combines by far the largest extension with a large breaking force.\n3. Therefore wire E has the greatest triangular area.\n\nChecking the options:\n- A (Wire A): A has high breaking force but much smaller extension, giving less area.\n- B (Wire B): B's force-extension product is far below E's.\n- C (Wire C): C is more extensible but its lower force still gives much less area than E.\n- D (Wire D): D has large extension but low breaking force, again below E.\n- E (Wire E): Correct. E has the greatest product of breaking force and extension, hence greatest work.\n\nConclusion:\nThe answer is E (Wire E).",
+        "solution.commonErrorCauses.0": "Choosing A (Wire A): Chooses a graph by its shape alone without also checking the axes, intercepts, gradient, area or boundary conditions.\nCorrection: Check the axes, key points, gradient, area, solid or dashed boundaries and the side that is shaded, one by one.",
+        "solution.commonErrorCauses.1": "Choosing B (Wire B): Chooses a graph by its shape alone without also checking the axes, intercepts, gradient, area or boundary conditions.\nCorrection: Check the axes, key points, gradient, area, solid or dashed boundaries and the side that is shaded, one by one.",
+        "solution.commonErrorCauses.2": "Choosing C (Wire C): Chooses a graph by its shape alone without also checking the axes, intercepts, gradient, area or boundary conditions.\nCorrection: Check the axes, key points, gradient, area, solid or dashed boundaries and the side that is shaded, one by one.",
+        "solution.commonErrorCauses.3": "Choosing D (Wire D): Chooses a graph by its shape alone without also checking the axes, intercepts, gradient, area or boundary conditions.\nCorrection: Check the axes, key points, gradient, area, solid or dashed boundaries and the side that is shaded, one by one."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-026-V2",
+      "sourceHash": "e7a23b8bc68eab32b5c3203ff600d2163c80a38d3c4c4d672a0df703d6d62509",
+      "cn": {
+        "content.title": "一台直流电动机匀速提升图示重物。",
+        "content.blocks.0.text": "一台直流电动机匀速提升图示重物。",
+        "content.blocks.1.text": "重物的质量为 \\(35\\,\\mathrm{kg}\\)，提升所用的时间为 \\(5.0\\,\\mathrm{s}\\)。整个提升系统的效率为 \\(80\\%\\)，电源电压为 \\(15\\,\\mathrm{V}\\)。",
+        "content.blocks.2.alt": "装卸区起重装置示意图，图中画有直流电动机、滑轮、连续的绳索以及重物的上下两个位置。竖直位移标为 3.0 m。图中未标注质量、时间、电压、效率、功率、电流或方程，也未提示答案。",
+        "content.blocks.3.text": "取 \\(g=10\\,\\mathrm{N\\,kg^{-1}}\\)。",
+        "content.blocks.4.text": "供给电动机的电流是多少？",
+        "solution.correctSolution": "已知条件:\n- 质量为 $35\\,\\mathrm{kg}$ 的重物在 $5.0\\,\\mathrm{s}$ 内被匀速提升。提升系统的效率为 $80\\%$，电源电压为 $15\\,\\mathrm{V}$。\n- 图中所示的竖直上升高度为 $3.0\\,\\mathrm{m}$。\n- 重力场强度为 $10\\,\\mathrm{N\\,kg^{-1}}$。\n\n解题步骤:\n1. 读出竖直上升高度为 $h=3.0\\,\\mathrm{m}$。\n2. 用于提升重物的有用功率为 $P_{\\mathrm{useful}}=mgh/t=35(10)(3.0)/5.0=210\\,\\mathrm{W}$。\n3. 效率等于有用功率除以输入功率，因此 $P_{\\mathrm{input}}=210/0.80=262.5\\,\\mathrm{W}$。\n   ※ 效率小于一，输入功率必须大于有用功率，因此应除以效率。\n4. 根据 $P=VI$，可得电流为 $I=262.5/15=17.5\\,\\mathrm{A}$。\n   ※ 最后使用的是电输入功率，不是未经换算的机械功率。\n\n验证：\n- 由于效率小于 1，输入功率 $262.5\\,\\mathrm{W}$ 确实应大于有用功率 $210\\,\\mathrm{W}$。\n\n选项核对:\n- F: 与$17.5\\,\\mathrm{A}$相符。\n- A: 使用 $g=1\\,\\mathrm{N\\,kg^{-1}}$，又将有用功率乘以效率，得到 $1.12\\,\\mathrm{A}$。\n- B: 使用 $g=1\\,\\mathrm{N\\,kg^{-1}}$，并忽略效率，得到 $1.4\\,\\mathrm{A}$。\n- C: 使用 $g=1\\,\\mathrm{N\\,kg^{-1}}$，其余步骤中对效率和电压的处理均正确，得到 $1.75\\,\\mathrm{A}$。\n- D: 将有用功率乘以效率，本应除以效率，得到 $11.2\\,\\mathrm{A}$。\n- E: 忽略效率，把 $210\\,\\mathrm{W}$ 当作电输入功率，得到 $14\\,\\mathrm{A}$。\n\n结论:\n因此答案为 F。"
+      },
+      "en": {
+        "solution.examFocus": "Finding current from the power needed to lift a load against gravity, the efficiency conversion and electrical power",
+        "solution.reviewGuidance": "Break the calculation into three stages involving useful mechanical power, conversion using efficiency and electrical input. When a motor question gives mass, height, time, efficiency and voltage, find the useful power, then the input power and finally the current. This relationship applies when efficiency is defined as useful output power divided by input power for the system considered.",
+        "solution.correctSolution": "Given:\n- A $35\\,\\mathrm{kg}$ load is raised at constant speed in $5.0\\,\\mathrm{s}$ by an $80\\%$ efficient system supplied at $15\\,\\mathrm{V}$.\n- The diagram shows a vertical rise of $3.0\\,\\mathrm{m}$.\n- The gravitational field strength is $10\\,\\mathrm{N\\,kg^{-1}}$.\n\nSteps:\n1. Read the vertical rise as $h=3.0\\,\\mathrm{m}$.\n2. Useful lifting power is $P_{\\mathrm{useful}}=mgh/t=35(10)(3.0)/5.0=210\\,\\mathrm{W}$.\n3. Since efficiency is useful power divided by input power, $P_{\\mathrm{input}}=210/0.80=262.5\\,\\mathrm{W}$.\n   ※ Since the efficiency is less than one, the input power must exceed the useful power. Divide by the efficiency to obtain the input power.\n4. Using $P=VI$, the current is $I=262.5/15=17.5\\,\\mathrm{A}$.\n   ※ Use the electrical input power in the final step. The mechanical power must first be converted.\n\nVerification:\n- Because efficiency is below one, the input power $262.5\\,\\mathrm{W}$ is correctly greater than the useful power $210\\,\\mathrm{W}$.\n\nChecking the options:\n- F: matches $17.5\\,\\mathrm{A}$.\n- A: uses $g=1\\,\\mathrm{N\\,kg^{-1}}$ and multiplies useful power by efficiency, producing $1.12\\,\\mathrm{A}$.\n- B: uses $g=1\\,\\mathrm{N\\,kg^{-1}}$ and omits efficiency, giving $1.4\\,\\mathrm{A}$.\n- C: uses $g=1\\,\\mathrm{N\\,kg^{-1}}$ but otherwise applies efficiency and voltage correctly, yielding $1.75\\,\\mathrm{A}$.\n- D: multiplies useful power by efficiency instead of dividing, giving $11.2\\,\\mathrm{A}$.\n- E: ignores efficiency and treats $210\\,\\mathrm{W}$ as electrical input power, giving $14\\,\\mathrm{A}$.\n\nConclusion:\nThe answer is F.",
+        "solution.commonErrorCauses.0": "Mistakes $g$ for $1\\,\\mathrm{N\\,kg^{-1}}$,\nthen multiplies the useful power by the efficiency to obtain $1.12\\,\\mathrm{A}$.",
+        "solution.commonErrorCauses.1": "Mistakes $g$ for $1\\,\\mathrm{N\\,kg^{-1}}$ and ignores efficiency,\nobtaining $1.4\\,\\mathrm{A}$.",
+        "solution.commonErrorCauses.2": "Handles efficiency and voltage correctly,\nbut mistakes $g$ for $1\\,\\mathrm{N\\,kg^{-1}}$ and obtains $1.75\\,\\mathrm{A}$.",
+        "solution.commonErrorCauses.3": "Multiplies $210\\,\\mathrm{W}$ by $0.80$ instead of dividing,\nobtaining $168\\,\\mathrm{W}$ and $11.2\\,\\mathrm{A}$.",
+        "solution.commonErrorCauses.4": "Ignores efficiency\nand treats the useful lifting power $210\\,\\mathrm{W}$ as the electrical input power, obtaining $14\\,\\mathrm{A}$."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E17-027",
+      "sourceHash": "faf8c7451123d2cadc27ea836543d0098ff6db034e15208e79ea20b9d8a55194",
+      "cn": {
+        "content.title": "一个镭原子核按 $^{224}_{88}\\mathrm{Ra}\\rightarrow{}^{x}_{87}\\mathrm{Fr}+\\alpha+\\beta^-$ 发生衰变。假设放出一个 α 粒子和一个 β⁻ 粒子。",
+        "content.blocks.0.text": "一个镭原子核按 $^{224}_{88}\\mathrm{Ra}\\rightarrow{}^{x}_{87}\\mathrm{Fr}+\\alpha+\\beta^-$ 发生衰变。假设放出一个 α 粒子和一个 β⁻ 粒子。",
+        "content.blocks.1.text": "$x$ 的值是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个镭原子核按 $^{224}_{88}\\mathrm{Ra}\\rightarrow{}^{x}_{87}\\mathrm{Fr}+\\alpha+\\beta^-$ 发生衰变。假设放出一个 α 粒子和一个 β⁻ 粒子。\n- $x$ 的值是多少？\n\n解题步骤:\n1. 逐次追踪每次发射粒子时核子数和质子数的变化，再对整个过程应用核子数守恒和电荷守恒。\n2. 质子数也满足守恒关系，88 = 87 + 2 − 1。因此，唯一符合条件的是选项 B。\n3. 将经过的时间代回衰变因子，并检查极限情况下的变化趋势。放射性活度或剩余原子核数必须为正，且随时间减小。因此，只有“220”与结果一致。\n\n选项核对:\n- A（216）：错误。得到 216 是因为对放出的两个粒子各减去了 4，但放出 β⁻ 粒子不会使核子数减少。\n- B（220）：正确。$224 - 4 - 0 = 220$。\n- C（218）：错误。得到 218 是因为减法步骤有误，相当于认为放出 α 粒子后核子数总共只减少了 6。\n- D（222）：错误。得到 222 是因为只减去了 2，混淆了 α 粒子的质子数和核子数。\n- E（224）：错误。得到 224 是因为忽略了放出 α 粒子会使核子数减少 4。\n\n结论:\n因此答案为 B（220）。"
+      },
+      "en": {
+        "solution.examFocus": "Conservation of mass and proton numbers in nuclear decay. To solve this problem, select a physical model, apply conservation laws, set up equations, calculate the result, assess each option, then match your independent result to option B (220).",
+        "solution.reviewGuidance": "Track mass and proton numbers separately in each decay, then balance both indices. For $\\alpha$, distinguish mass number $4$ from proton number $2$. Retry without the options, reproducing the 3 essential steps to obtain 220. Identify the wrong relation, direction, unit or intermediate value in each of the other 4 options.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A radium nucleus decays according to $^{224}_{88}\\mathrm{Ra}\\rightarrow{}^{x}_{87}\\mathrm{Fr}+\\alpha+\\beta^-$. Assume one alpha particle and one beta-minus particle are emitted.\n- What is $x$?\n\nSteps:\n1. Track nucleon number and proton number through each stated emission, then impose conservation of nucleon number and charge on the full sequence.\n2. The proton numbers are also consistent: 88 = 87 + 2 - 1. Thus the unique matching option is B.\n3. Substitute the elapsed time back into the decay factor and check the limiting behaviour: the activity or number remaining must be positive and must decrease with time. This leaves 220 as the only option consistent with the result.\n\nChecking the options:\n- A (216): Incorrect: 216 would subtract 4 for both emitted particles, but beta-minus emission removes no nucleons.\n- B (220): Correct: $224 - 4 - 0 = 220$.\n- C (218): Incorrect: 218 treats the alpha particle as if it removed only 6 nucleon-number units in total through an invalid partial subtraction.\n- D (222): Incorrect: 222 subtracts only 2, confusing the alpha particle's proton number with its nucleon number.\n- E (224): Incorrect: 224 ignores the loss of four nucleons in alpha emission.\n\nConclusion:\nThe answer is B (220).",
+        "solution.commonErrorCauses.0": "Choosing A (216): Considering only part of the change without checking the decay law and conservation of nucleon number and charge together.\nCorrection: List each nuclear change in turn and check mass number, charge number or fraction remaining.",
+        "solution.commonErrorCauses.1": "Choosing C (218): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: List each nuclear change in turn and check mass number, charge number or fraction remaining.",
+        "solution.commonErrorCauses.2": "Choosing D (222): Considering only part of the change without checking the decay law and conservation of nucleon number and charge together.\nCorrection: List each nuclear change in turn and check mass number, charge number or fraction remaining.",
+        "solution.commonErrorCauses.3": "Choosing E (224): Omitting a necessary quantity, stage or constraint in the question.\nCorrection: List each nuclear change in turn and check mass number, charge number or fraction remaining."
+      }
+    }
+  ]
+}

@@ -1,0 +1,602 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "130000",
+  "questions": [
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E02-022",
+      "sourceHash": "884361bcb28a2006fac12364364fc0f47cbbd4f39744950adb69f52a9531ec50",
+      "cn": {
+        "content.blocks.0.text": "一种放射性核素的半衰期为$40\\,\\text{s}$。",
+        "content.blocks.1.text": "经过$100\\,\\text{s}$后，最初的原子核约有百分之多少已经衰变？",
+        "content.title": "一种放射性核素的半衰期为$40\\,\\text{s}$。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一种放射性核素的半衰期为$40\\,\\text{s}$。\n- 经过$100\\,\\text{s}$后，最初的原子核约有百分之多少已经衰变？\n\n解题步骤:\n1. 用$N=N_0(1/2)^{t/T_{1/2}}$表示剩余活度或数量，若剩余比例恰为2的整数次幂，也可直接数出经过的半衰期数。\n2. 已衰变的比例约为$1-0.177=0.823$，即$82\\%$。\n3. 将经过的时间代回衰减因子，检查极限情况。活度或剩余数量必须为正且随时间减少。只有“$82\\%$”与结果一致。\n\n选项核对:\n- A（$18\\%$）：这是剩余百分比，非已衰变百分比。\n- B（$82\\%$）：正确。与82%相符。\n- C（$65\\%$）：衰变比例错误。计入物理关系式中的每一项后可得：已衰变的比例约为$1-0.177=0.823$，即$82\\%$。\n- D（$50\\%$）：一个半衰期。相关公式中没有这个额外的因数2。正确的计算为：已衰变的比例约为$1-0.177=0.823$，即$82\\%$。\n- E（$94\\%$）：$94\\%$大于独立计算的结果，不符合已衰变比例约为$1-0.177=0.823$，即$82\\%$这一结果。\n\n结论:\n因此答案为 B（$82\\%$）。"
+      },
+      "en": {
+        "solution.examFocus": "Fraction decayed over a non-integer number of half-lives",
+        "solution.reviewGuidance": "When revising “Fraction decayed over a non-integer number of half-lives”, extract directions, units and constraints, then write down the relevant physical relation and derive the result independently. Finally substitute each option or check the definition to ensure only one satisfies all conditions.",
+        "solution.correctSolution": "Solution\nGiven:\n- A radionuclide has half-life $40\\,\\text{s}$.\n- Approximately what percentage of the original nuclei have decayed after $100\\,\\text{s}$?\n\nSteps:\n1. Model the remaining activity or number with $N=N_0(1/2)^{t/T_{1/2}}$, or count the number of elapsed half-lives when the fraction is an exact power of two.\n2. The decayed fraction is about $1-0.177=0.823$, or $82\\%$.\n3. Substitute the elapsed time back into the decay factor and check the limiting behaviour: the activity or number remaining must be positive and must decrease with time. This leaves $82\\%$ as the only option consistent with the result.\n\nChecking the options:\n- A ($18\\%$): Remaining percentage, not decayed.\n- B ($82\\%$): Correct. matches 82%.\n- C ($65\\%$): wrong decay fraction. Applying every term in the governing physical relation instead gives The decayed fraction is about $1-0.177=0.823$, or $82\\%$.\n- D ($50\\%$): one half-life. The extra factor of two is not present in the governing relation; the correct evaluation is The decayed fraction is about $1-0.177=0.823$, or $82\\%$.\n- E ($94\\%$): $94\\%$ is too large compared with the independently calculated value; it cannot satisfy The decayed fraction is about $1-0.177=0.823$, or $82\\%$.\n\nConclusion:\nTherefore the answer is B ($82\\%$).",
+        "solution.commonErrorCauses.0": "Choosing A ($18\\%$): Only a partial change was matched without checking the decay rule and conservation of nucleon and charge numbers together.\nCorrection: Write out each nuclear change in sequence. Check the mass number, charge number or fraction remaining at every step.",
+        "solution.commonErrorCauses.1": "Choosing C ($65\\%$): Only a partial change was matched without checking the decay rule and conservation of nucleon and charge numbers together.\nCorrection: Write out each nuclear change in sequence. Check the mass number, charge number or fraction remaining at every step.",
+        "solution.commonErrorCauses.2": "Choosing D ($50\\%$): A factor of two is missing, often because only half the process or one of two equal contributions was counted.\nCorrection: Write out each nuclear change in sequence. Check the mass number, charge number or fraction remaining at every step.",
+        "solution.commonErrorCauses.3": "Choosing E ($94\\%$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Write out each nuclear change in sequence. Check the mass number, charge number or fraction remaining at every step."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E02-023",
+      "sourceHash": "13955cb1c10a67ce290e28406884ec241dc35b12efed9a2366bfdcde315dd729",
+      "cn": {
+        "content.blocks.0.text": "一条位移–时间曲线被分为若干标注区间。只考虑标记1到标记2之间的部分。",
+        "content.blocks.1.text": "哪一项正确解释了这段曲线的斜率？",
+        "content.blocks.2.alt": "题图",
+        "content.options.0.text": "物体的速度为负。",
+        "content.options.1.text": "物体的速度为正且恒定。",
+        "content.options.2.text": "物体的速度为正且不断变化。",
+        "content.options.3.text": "物体的速度沿负方向增大。",
+        "content.options.4.text": "物体的加速度为零。",
+        "content.title": "一条位移–时间曲线被分为若干标注区间。只考虑标记1到标记2之间的部分。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一条位移–时间曲线被分为若干标注区间。只考虑标记1到标记2之间的部分。\n\n解题步骤:\n1. 先读出坐标轴上的物理量、刻度和方向，再判断所求量由读数、斜率、面积还是曲线形状表示。\n2. 从标记1到标记2，位移–时间曲线上升，但斜率发生变化，因此速度为正且不断变化。\n3. 逐一核对所选图像中标注的坐标轴、截距、斜率、边界和方向，不能只看整体外形。只有“物体的速度为正且不断变化”与结果一致。\n\n选项核对:\n- A（物体的速度为负）：斜率不为负。逐一核对标注的坐标轴、截距、斜率、边界和曲线方向后可得：从标记1到标记2，位移–时间曲线上升，但斜率发生变化，因此速度为正且不断变化。\n- B（物体的速度为正且恒定）：曲线不是直线。逐一核对标注的坐标轴、截距、斜率、边界和曲线方向后可得：从标记1到标记2，位移–时间曲线上升，但斜率发生变化，因此速度为正且不断变化。\n- C（物体的速度为正且不断变化）：正确。与斜率为正且变化相符。\n- D（物体的速度沿负方向增大）：不能描述整个区间。\n- E（物体的加速度为零）：加速度并非始终为零。\n\n结论:\n因此答案为 C（物体的速度为正且不断变化）。",
+        "solution.commonErrorCauses.0": "选择 A（物体的速度为负）：只按曲线外形选图，未同时核对坐标轴、截距、斜率、面积或边界条件。\n修正：逐项检查坐标轴、关键点、斜率、面积、实虚边界与阴影方向。",
+        "solution.commonErrorCauses.1": "选择 B（物体的速度为正且恒定）：只按曲线外形选图，未同时核对坐标轴、截距、斜率、面积或边界条件。\n修正：逐项检查坐标轴、关键点、斜率、面积、实虚边界与阴影方向。",
+        "solution.commonErrorCauses.2": "选择 D（物体的速度沿负方向增大）：只按曲线外形选图，未同时核对坐标轴、截距、斜率、面积或边界条件。\n修正：逐项检查坐标轴、关键点、斜率、面积、实虚边界与阴影方向。",
+        "solution.commonErrorCauses.3": "选择 E（物体的加速度为零）：只按曲线外形选图，未同时核对坐标轴、截距、斜率、面积或边界条件。\n修正：逐项检查坐标轴、关键点、斜率、面积、实虚边界与阴影方向。"
+      },
+      "en": {
+        "solution.examFocus": "Interpreting the gradient of a displacement–time graph",
+        "solution.reviewGuidance": "When revising “Interpreting the gradient of a displacement–time graph”, extract directions, units and constraints, then write down the relevant physical relation and derive the result independently. Finally substitute each option or check the definition to ensure only one satisfies all conditions.",
+        "solution.correctSolution": "Solution\nGiven:\n- A displacement-time trace is divided into labelled intervals. Focus only on the segment from marker 1 to marker 2.\n\nSteps:\n1. Read the axis quantities, scale and direction first; then decide whether the required physical quantity is represented by a value, gradient, area or curve shape.\n2. From marker 1 to marker 2 the displacement-time curve rises but its gradient changes, so velocity is positive and varying.\n3. Check the selected graph against every labelled axis, intercept, gradient, boundary and direction rather than matching only its general appearance. This leaves The velocity of the object is positive and varying. as the only option consistent with the result.\n\nChecking the options:\n- A (The velocity of the object is negative.): Gradient is not negative. Checking every labelled axis, intercept, gradient, boundary and curve direction gives From marker 1 to marker 2 the displacement-time curve rises but its gradient changes, so velocity is positive and varying.\n- B (The velocity of the object is positive and constant.): Curve is not straight. Checking every labelled axis, intercept, gradient, boundary and curve direction gives From marker 1 to marker 2 the displacement-time curve rises but its gradient changes, so velocity is positive and varying.\n- C (The velocity of the object is positive and varying.): Correct. matches positive varying gradient.\n- D (The velocity of the object is increasing in the negative direction.): Does not describe the whole interval.\n- E (The acceleration of the object is zero.): Acceleration is not zero throughout.\n\nConclusion:\nTherefore the answer is C (The velocity of the object is positive and varying.).",
+        "solution.commonErrorCauses.0": "Choosing A (The velocity of the object is negative.): The graph was selected by shape alone without checking the axes, intercepts, gradients, areas or boundary conditions together.\nCorrection: Check the axes, key points, gradients, areas, solid or dashed boundaries and direction of shading individually.",
+        "solution.commonErrorCauses.1": "Choosing B (The velocity of the object is positive and constant.): The graph was selected by shape alone without checking the axes, intercepts, gradients, areas or boundary conditions together.\nCorrection: Check the axes, key points, gradients, areas, solid or dashed boundaries and direction of shading individually.",
+        "solution.commonErrorCauses.2": "Choosing D (The velocity of the object is increasing in the negative direction.): The graph was selected by shape alone without checking the axes, intercepts, gradients, areas or boundary conditions together.\nCorrection: Check the axes, key points, gradients, areas, solid or dashed boundaries and direction of shading individually.",
+        "solution.commonErrorCauses.3": "Choosing E (The acceleration of the object is zero.): The graph was selected by shape alone without checking the axes, intercepts, gradients, areas or boundary conditions together.\nCorrection: Check the axes, key points, gradients, areas, solid or dashed boundaries and direction of shading individually."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E02-024",
+      "sourceHash": "4d1c9e72d60ce9da8af885d68bcaeb140009b29efa6f8cb2a2874fef585237b9",
+      "cn": {
+        "content.blocks.0.text": "在绝热容器中，让质量为$10\\,\\text{g}$、温度为$100^\\circ\\text{C}$的水蒸气与质量为$50\\,\\text{g}$、温度为$0^\\circ\\text{C}$的冰接触。",
+        "content.blocks.1.text": "取$L_f=334\\,\\text{J g}^{-1}$、$L_v=2260\\,\\text{J g}^{-1}$和$c=4.2\\,\\text{J g}^{-1}\\,{}^\\circ\\text{C}^{-1}$，确定最终物态和温度范围。",
+        "content.options.0.text": "全部为低于0$^\\circ$C的冰。",
+        "content.options.1.text": "100$^\\circ$C的水和水蒸气混合物。",
+        "content.options.2.text": "全部为温度在0$^\\circ$C至25$^\\circ$C之间的水。",
+        "content.options.3.text": "全部为温度在25$^\\circ$C至50$^\\circ$C之间的水。",
+        "content.options.4.text": "0$^\\circ$C的冰水混合物。",
+        "content.title": "在绝热容器中，让质量为$10\\,\\text{g}$、温度为$100^\\circ\\text{C}$的水蒸气与质量为$50\\,\\text{g}$、温度为$0^\\circ\\text{C}$的冰接触。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 在绝热容器中，让质量为$10\\,\\text{g}$、温度为$100^\\circ\\text{C}$的水蒸气与质量为$50\\,\\text{g}$、温度为$0^\\circ\\text{C}$的冰接触。\n- 取$L_f=334\\,\\text{J g}^{-1}$、$L_v=2260\\,\\text{J g}^{-1}$和$c=4.2\\,\\text{J g}^{-1}\\,{}^\\circ\\text{C}^{-1}$，确定最终物态和温度范围。\n\n解题步骤:\n1. 先准确写出所考查的物理定义或原理，再与各选项的表述比较。\n2. 将给定值代入关系式，得出最终状态为温度在25$^\\circ$C至50$^\\circ$C之间的水。\n3. 对照完整定义及必要条件核验所选说法，排除只陈述结果或遗漏必要条件的选项。只有“全部为温度在25$^\\circ$C至50$^\\circ$C之间的水”与结果一致。\n\n选项核对:\n- A（全部为低于0$^\\circ$C的冰）：温度不低于冰点。根据完整的物理定义及其必要条件，将给定值代入关系式，得出最终状态为温度在25$^\\circ$C至50$^\\circ$C之间的水。\n- B（100$^\\circ$C的水和水蒸气混合物）：没有水蒸气剩余。根据完整的物理定义及其必要条件，将给定值代入关系式，得出最终状态为温度在25$^\\circ$C至50$^\\circ$C之间的水。\n- C（全部为温度在0$^\\circ$C至25$^\\circ$C之间的水）：全部为温度在0$^\\circ$C至25$^\\circ$C之间的水，不符合上述完整定义。关键条件是：将给定值代入关系式，得出最终状态为温度在25$^\\circ$C至50$^\\circ$C之间的水。\n- D（全部为温度在25$^\\circ$C至50$^\\circ$C之间的水）：正确。与下列计算结果相符。将给定值代入关系式，得出最终状态为温度在25$^\\circ$C至50$^\\circ$C之间的水。\n- E（0$^\\circ$C的冰水混合物）：冰全部熔化。根据完整的物理定义及其必要条件，将给定值代入关系式，得出最终状态为温度在25$^\\circ$C至50$^\\circ$C之间的水。\n\n结论:\n因此答案为 D（全部为温度在25$^\\circ$C至50$^\\circ$C之间的水）。",
+        "solution.commonErrorCauses.0": "选择 A（全部为低于0$^\\circ$C的冰）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.1": "选择 B（100$^\\circ$C的水和水蒸气混合物）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.2": "选择 C（全部为温度在0$^\\circ$C至25$^\\circ$C之间的水）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.3": "选择 E（0$^\\circ$C的冰水混合物）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。"
+      },
+      "en": {
+        "solution.examFocus": "Energy conservation in phase changes and thermal equilibrium",
+        "solution.reviewGuidance": "When revising “Energy conservation in phase changes and thermal equilibrium”, extract directions, units and constraints, then write down the relevant physical relation and derive the result independently. Finally substitute each option or check the definition to ensure only one satisfies all conditions.",
+        "solution.correctSolution": "Solution\nGiven:\n- Inside an insulated container, $10\\,\\text{g}$ of steam at $100^\\circ\\text{C}$ is brought into contact with $50\\,\\text{g}$ of ice at $0^\\circ\\text{C}$.\n- Use $L_f=334\\,\\text{J g}^{-1}$, $L_v=2260\\,\\text{J g}^{-1}$ and $c=4.2\\,\\text{J g}^{-1}\\,{}^\\circ\\text{C}^{-1}$ to identify the final state and temperature range.\n\nSteps:\n1. State the exact physical definition or principle being tested before comparing it with the wording of the alternatives.\n2. Substitute the stated values into this relation and solve for the requested quantity; the result is All water at a temperature between 25$^\\circ$C and 50$^\\circ$C.\n3. Test the chosen statement against the complete definition, including its necessary conditions; reject alternatives that state only a consequence or omit a required condition. This leaves All water at a temperature between 25$^\\circ$C and 50$^\\circ$C. as the only option consistent with the result.\n\nChecking the options:\n- A (All ice at a temperature below 0$^\\circ$C.): Not below freezing. Applying the complete physical definition, including its necessary conditions, gives Substitute the stated values into this relation and solve for the requested quantity; the result is All water at a temperature between 25$^\\circ$C and 50$^\\circ$C.\n- B (A mixture of water and steam at 100$^\\circ$C.): No steam remains. Applying the complete physical definition, including its necessary conditions, gives Substitute the stated values into this relation and solve for the requested quantity; the result is All water at a temperature between 25$^\\circ$C and 50$^\\circ$C.\n- C (All water at a temperature between 0$^\\circ$C and 25$^\\circ$C.): All water at a temperature between 0$^\\circ$C and 25$^\\circ$C. does not meet the complete defining criterion established above; the decisive condition is Substitute the stated values into this relation and solve for the requested quantity; the result is All water at a temperature between 25$^\\circ$C and 50$^\\circ$C.\n- D (All water at a temperature between 25$^\\circ$C and 50$^\\circ$C.): Correct. It matches the result established by Substitute the stated values into this relation and solve for the requested quantity; the result is All water at a temperature between 25$^\\circ$C and 50$^\\circ$C.\n- E (A mixture of ice and water at 0$^\\circ$C.): All ice melts. Applying the complete physical definition, including its necessary conditions, gives Substitute the stated values into this relation and solve for the requested quantity; the result is All water at a temperature between 25$^\\circ$C and 50$^\\circ$C.\n\nConclusion:\nTherefore the answer is D (All water at a temperature between 25$^\\circ$C and 50$^\\circ$C.).",
+        "solution.commonErrorCauses.0": "Choosing A (All ice at a temperature below 0$^\\circ$C.): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase transition.\nCorrection: Identify any phase change, then consider temperature change, potential energy change and conservation of total energy separately.",
+        "solution.commonErrorCauses.1": "Choosing B (A mixture of water and steam at 100$^\\circ$C.): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase transition.\nCorrection: Identify any phase change, then consider temperature change, potential energy change and conservation of total energy separately.",
+        "solution.commonErrorCauses.2": "Choosing C (All water at a temperature between 0$^\\circ$C and 25$^\\circ$C.): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase transition.\nCorrection: Identify any phase change, then consider temperature change, potential energy change and conservation of total energy separately.",
+        "solution.commonErrorCauses.3": "Choosing E (A mixture of ice and water at 0$^\\circ$C.): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase transition.\nCorrection: Identify any phase change, then consider temperature change, potential energy change and conservation of total energy separately."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E02-025-V2",
+      "sourceHash": "abaad7a29bb63ac66e336e7a4585f2aab7a4836fca7419fd408c55637dea44fc",
+      "cn": {
+        "content.blocks.0.text": "一列单色波可沿法线方向通过空气或透明平板。它在平板中的速率是在空气中的\\(0.75\\)倍，在空气中的波长为\\(L\\)。",
+        "content.blocks.1.text": "在相同的厚度\\(d\\)内，平板中比空气中多容纳六个完整波长。波在界面处的频率不变。",
+        "content.blocks.2.text": "\\(d\\)是多少？",
+        "content.title": "一列单色波可沿法线方向通过空气或透明平板。它在平板中的速率是在空气中的\\(0.75\\)倍，在空气中的波长为\\(L\\)。",
+        "solution.correctSolution": "已知条件:\n- 波在平板中的速率是空气中的$0.75$倍，在空气中的波长为$L$。\n- 在相同厚度$d$内，平板中比空气中多六个完整波长。\n\n解题步骤:\n1. 界面处频率不变，所以$\\lambda_{\\mathrm{plate}}=0.75L$。\n   ※ 过界频率不变，因此波长与波速按同一倍率变化。\n2. 波长数之差为\n   \\[\\frac{d}{0.75L}-\\frac{d}{L}=\\frac{d}{3L}.\\]\n3. 因此$d/(3L)=6$，得到$d=18L$。\n\n验证：\n- 厚度$18L$内，空气中有$18$个波长，平板中有$18/0.75=24$个波长，恰好多六个。\n\n选项核对:\n- A: 只计入平板中的六个波长，没有减去相同厚度空气内的波长数。\n- B: 把厚度直接设为六个空气波长，没有使用波长数之差。\n- C: 用了速率比的倒数，却没有减去空气中的波长数。\n- D: 将波长因子$0.75$计入了两次。\n- E: $18L$对应平板中24个波长、空气中18个波长。\n- F: 把速率差$0.25$当作波长倒数之差。\n\n结论:\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": "Wavelength ratio at constant frequency across media and the difference in wavelength counts over a fixed thickness",
+        "solution.reviewGuidance": "Frequency stays constant at the boundary, so wavelength is proportional to wave speed. Find the wavelength $0.75L$ in the slab, then compare the counts $d/\\lambda$ over the same thickness. Six is the difference between the counts in the two media.",
+        "solution.correctSolution": "Given:\n- In the plate, the wave speed is $0.75$ of its speed in air; the air wavelength is $L$.\n- Over the same thickness $d$, the plate contains six more complete wavelengths than air.\n\nSteps:\n1. Frequency is unchanged at the boundary, so $\\lambda_{\\mathrm{plate}}=0.75L$.\n   ※ Frequency is unchanged across the boundary, so wavelength and speed change by the same factor.\n2. The difference in wavelength counts is\n   \\[\\frac{d}{0.75L}-\\frac{d}{L}=\\frac{d}{3L}.\\]\n3. Hence $d/(3L)=6$, giving $d=18L$.\n\nVerification:\n- A thickness $18L$ contains $18$ air wavelengths and $18/0.75=24$ plate wavelengths; the excess is exactly six.\n\nChecking the options:\n- A: counts six plate wavelengths but does not subtract the air count over the same thickness.\n- B: sets the thickness equal to six air wavelengths instead of using a wavelength-count difference.\n- C: uses the reciprocal speed ratio without subtracting the air count.\n- D: includes the $0.75$ wavelength factor twice.\n- E: $18L$ gives 24 wavelengths in the plate and 18 in air.\n- F: treats the speed difference $0.25$ as a difference of reciprocal wavelengths.\n\nConclusion:\nTherefore the answer is E.",
+        "solution.commonErrorCauses.0": "Counting six wavelengths in glass without subtracting the count in the same distance of air.",
+        "solution.commonErrorCauses.1": "Setting thickness equal to six air wavelengths, overlooking that six is the difference in counts.",
+        "solution.commonErrorCauses.2": "Using the reciprocal speed ratio without comparing wavelength counts over the same thickness.",
+        "solution.commonErrorCauses.3": "Multiplying again by the slab-to-air speed ratio after finding the difference in counts.",
+        "solution.commonErrorCauses.4": "Taking a speed difference of 0.25 as the difference in reciprocal wavelengths. Over a fixed distance the cycle count is inversely proportional to wavelength."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E02-027",
+      "sourceHash": "1cf5cb683d2587b9ec25def71de8e9583ea6921effbf9e4c456a85ea62c07ab7",
+      "cn": {
+        "content.blocks.0.text": "一个空心箱和内部封闭空气的总质量为$5.0\\,\\text{kg}$，仅箱体材料的质量为$4.8\\,\\text{kg}$。空腔装满水时，总质量为$9.8\\,\\text{kg}$。",
+        "content.blocks.1.text": "已知$\\rho_{water}=1000\\,\\text{kg m}^{-3}$，求原来空气的密度。",
+        "content.options.0.text": "40 kg m^{-3}",
+        "content.options.1.text": "20 kg m^{-3}",
+        "content.options.2.text": "160 kg m^{-3}",
+        "content.options.3.text": "80 kg m^{-3}",
+        "content.options.4.text": "10 kg m^{-3}",
+        "content.title": "一个空心箱和内部封闭空气的总质量为$5.0\\,\\text{kg}$，仅箱体材料的质量为$4.8\\,\\text{kg}$。空腔装满水时，总质量为$9.8\\,\\text{kg}$。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个空心箱和内部封闭空气的总质量为$5.0\\,\\text{kg}$，仅箱体材料的质量为$4.8\\,\\text{kg}$。空腔装满水时，总质量为$9.8\\,\\text{kg}$。\n- 已知$\\rho_{water}=1000\\,\\text{kg m}^{-3}$，求原来空气的密度。\n\n解题步骤:\n1. 先准确写出所考查的物理定义或原理，再与各选项的表述比较。\n2. 将给定值代入关系式，解得所求量为40 kg m^{-3}。\n3. 对照完整定义及必要条件核验所选说法，排除只陈述结果或遗漏必要条件的选项。只有“40 kg m^{-3}”与结果一致。\n\n选项核对:\n- A（40 kg m^{-3}）：正确。与40相符。\n- B（20 kg m^{-3}）：结果的一半。相关公式中没有这个额外的因数2。正确做法是将给定值代入关系式，解得所求量为40 kg m^{-3}。\n- C（160 kg m^{-3}）：结果的四倍。根据完整的物理定义及其必要条件，将给定值代入关系式，解得所求量为40 kg m^{-3}。\n- D（80 kg m^{-3}）：结果的两倍。相关公式中没有这个额外的因数2。正确做法是将给定值代入关系式，解得所求量为40 kg m^{-3}。\n- E（10 kg m^{-3}）：结果的四分之一。根据完整的物理定义及其必要条件，将给定值代入关系式，解得所求量为40 kg m^{-3}。\n\n结论:\n因此答案为 A（40 kg m^{-3}）。",
+        "solution.commonErrorCauses.0": "选择 B（20 kg m^{-3}）：少计了一个二倍系数，常见于把总过程误当成一半或遗漏一段等量贡献。\n修正：把完整定义写出，并逐项检查每个必要条件是否成立。",
+        "solution.commonErrorCauses.1": "选择 C（160 kg m^{-3}）：把应有结果放大为四倍，通常是重复计入同一系数或把平方关系误用于一次关系。\n修正：把完整定义写出，并逐项检查每个必要条件是否成立。",
+        "solution.commonErrorCauses.2": "选择 D（80 kg m^{-3}）：多乘了一个二倍系数，重复计算了同一段过程或同一个物理量。\n修正：把完整定义写出，并逐项检查每个必要条件是否成立。",
+        "solution.commonErrorCauses.3": "选择 E（10 kg m^{-3}）：把应有结果额外缩小为四分之一，通常是重复除以时间、距离或换算系数。\n修正：把完整定义写出，并逐项检查每个必要条件是否成立。"
+      },
+      "en": {
+        "solution.examFocus": "Density, mass difference and volume",
+        "solution.reviewGuidance": "When revising “Density, mass difference and volume”, extract directions, units and constraints, then write down the relevant physical relation and derive the result independently. Finally substitute each option or check the definition to ensure only one satisfies all conditions.",
+        "solution.correctSolution": "Solution\nGiven:\n- A hollow crate and its trapped air have total mass $5.0\\,\\text{kg}$; the crate material alone has mass $4.8\\,\\text{kg}$. When the cavity is filled with water, the total mass is $9.8\\,\\text{kg}$.\n- Given $\\rho_{water}=1000\\,\\text{kg m}^{-3}$, determine the original air density.\n\nSteps:\n1. State the exact physical definition or principle being tested before comparing it with the wording of the alternatives.\n2. Substitute the stated values into this relation and solve for the requested quantity; the result is 40 kg m^{-3}.\n3. Test the chosen statement against the complete definition, including its necessary conditions; reject alternatives that state only a consequence or omit a required condition. This leaves 40 kg m^{-3} as the only option consistent with the result.\n\nChecking the options:\n- A (40 kg m^{-3}): Correct. matches 40.\n- B (20 kg m^{-3}): half result. The extra factor of two is not present in the governing relation; the correct evaluation is Substitute the stated values into this relation and solve for the requested quantity; the result is 40 kg m^{-3}.\n- C (160 kg m^{-3}): Four times result. Applying the complete physical definition, including its necessary conditions, gives Substitute the stated values into this relation and solve for the requested quantity; the result is 40 kg m^{-3}.\n- D (80 kg m^{-3}): twice result. The extra factor of two is not present in the governing relation; the correct evaluation is Substitute the stated values into this relation and solve for the requested quantity; the result is 40 kg m^{-3}.\n- E (10 kg m^{-3}): Quarter result. Applying the complete physical definition, including its necessary conditions, gives Substitute the stated values into this relation and solve for the requested quantity; the result is 40 kg m^{-3}.\n\nConclusion:\nTherefore the answer is A (40 kg m^{-3}).",
+        "solution.commonErrorCauses.0": "Choosing B (20 kg m^{-3}): A factor of two is missing, often because only half the process or one of two equal contributions was counted.\nCorrection: Write out the full definition and check each necessary condition.",
+        "solution.commonErrorCauses.1": "Choosing C (160 kg m^{-3}): The result is four times too large, often from counting a factor twice or squaring a linear relation.\nCorrection: Write out the full definition and check each necessary condition.",
+        "solution.commonErrorCauses.2": "Choosing D (80 kg m^{-3}): An extra factor of two counts the same stage or quantity twice.\nCorrection: Write out the full definition and check each necessary condition.",
+        "solution.commonErrorCauses.3": "Choosing E (10 kg m^{-3}): The result is a quarter of the required value, often from dividing twice by time, distance or a conversion factor.\nCorrection: Write out the full definition and check each necessary condition."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-002",
+      "sourceHash": "1e0c7f509e4c0aa34ad75c6eba6033ec9856b47e2085b17ee4da99f988725f7c",
+      "cn": {
+        "content.blocks.0.text": "用一个旋转的铜线圈发电。考虑四种改变：加入铁芯、使用更强的磁场、增加线圈匝数和提高转速。",
+        "content.blocks.1.text": "上述哪些改变会增大感应电动势？",
+        "content.options.1.text": "以上全部",
+        "content.title": "用一个旋转的铜线圈发电。考虑四种改变：加入铁芯、使用更强的磁场、增加线圈匝数和提高转速。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 用一个旋转的铜线圈发电。考虑四种改变：加入铁芯、使用更强的磁场、增加线圈匝数和提高转速。\n\n解题步骤:\n1. 发电机电动势的振幅与NBAω成正比。\n2. 铁芯会增大有效磁感应强度，增强磁场、增加匝数和提高转速也会增大电动势，因此四种改变都有效。\n3. 对照完整定义及必要条件核验所选说法，排除只陈述结果或遗漏必要条件的选项。只有“以上全部”与结果一致。\n\n选项核对:\n- A（1 2 3）：漏掉了提高转速。补回遗漏的分量或项后可得：铁芯会增大有效磁感应强度，增强磁场、增加匝数和提高转速也会增大电动势，因此四种改变都有效。\n- B（以上全部）：正确。四项都正确。\n- C（1 2）：漏掉了增加匝数和提高转速。补回遗漏的分量或项后可得：铁芯会增大有效磁感应强度，增强磁场、增加匝数和提高转速也会增大电动势，因此四种改变都有效。\n- D（2 3 4）：漏掉了加入铁芯。补回遗漏的分量或项后可得：铁芯会增大有效磁感应强度，增强磁场、增加匝数和提高转速也会增大电动势，因此四种改变都有效。\n- E（3 4）：漏掉了增强磁场和加入铁芯。补回遗漏的分量或项后可得：铁芯会增大有效磁感应强度，增强磁场、增加匝数和提高转速也会增大电动势，因此四种改变都有效。\n\n结论:\n因此答案为 B（以上全部）。"
+      },
+      "en": {
+        "solution.examFocus": "Factors affecting induced emf in electromagnetic induction",
+        "solution.reviewGuidance": "When revising “Factors affecting induced emf in electromagnetic induction”, extract directions, units and constraints, then write down the relevant physical relation and derive the result independently. Finally substitute each option or check the definition to ensure only one satisfies all conditions.",
+        "solution.correctSolution": "Solution\nGiven:\n- A rotating copper coil is used as a generator. Consider four possible changes: adding an iron core, using a stronger field, increasing the turn count and rotating faster.\n\nSteps:\n1. Generator emf amplitude is proportional to NBAω.\n2. An iron core increases effective flux density; stronger field, more turns and faster rotation also increase emf, so all four changes do.\n3. Test the chosen statement against the complete definition, including its necessary conditions; reject alternatives that state only a consequence or omit a required condition. This leaves All of the above as the only option consistent with the result.\n\nChecking the options:\n- A (1 2 3): omits faster rotation. Restoring the omitted component or term changes the result to An iron core increases effective flux density; stronger field, more turns and faster rotation also increase emf, so all four changes do.\n- B (All of the above): Correct. all four correct.\n- C (1 2): omits turns and speed. Restoring the omitted component or term changes the result to An iron core increases effective flux density; stronger field, more turns and faster rotation also increase emf, so all four changes do.\n- D (2 3 4): omits iron core. Restoring the omitted component or term changes the result to An iron core increases effective flux density; stronger field, more turns and faster rotation also increase emf, so all four changes do.\n- E (3 4): omits field/core. Restoring the omitted component or term changes the result to An iron core increases effective flux density; stronger field, more turns and faster rotation also increase emf, so all four changes do.\n\nConclusion:\nTherefore the answer is B (All of the above).",
+        "solution.commonErrorCauses.0": "Choosing A (1 2 3): A required quantity, stage or constraint was omitted.\nCorrection: Mark the nodes defining series and parallel connections. Write down the current, potential difference and resistance relations before substituting.",
+        "solution.commonErrorCauses.1": "Choosing C (1 2): A required quantity, stage or constraint was omitted.\nCorrection: Mark the nodes defining series and parallel connections. Write down the current, potential difference and resistance relations before substituting.",
+        "solution.commonErrorCauses.2": "Choosing D (2 3 4): A required quantity, stage or constraint was omitted.\nCorrection: Mark the nodes defining series and parallel connections. Write down the current, potential difference and resistance relations before substituting.",
+        "solution.commonErrorCauses.3": "Choosing E (3 4): A required quantity, stage or constraint was omitted.\nCorrection: Mark the nodes defining series and parallel connections. Write down the current, potential difference and resistance relations before substituting."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-003-V2",
+      "sourceHash": "2af3d2b02ac6263636414ee74c87aafdd169182484b1cb6d807e1a0511df24c8",
+      "cn": {
+        "content.blocks.0.text": "三个长空心螺线管P、Q和R分别连接不同的直流电源。",
+        "content.blocks.1.text": "螺线管P有450匝，长\\(0.30\\,\\mathrm{m}\\)。其两端电势差为\\(6.0\\,\\mathrm{V}\\)，电阻为\\(15\\,\\Omega\\)。",
+        "content.blocks.2.text": "螺线管Q有320匝，长\\(0.20\\,\\mathrm{m}\\)。当它每秒转移\\(2.7\\,\\mathrm{J}\\)的电能时，两端电势差为\\(9.0\\,\\mathrm{V}\\)。",
+        "content.blocks.3.text": "螺线管R有600匝，长\\(0.50\\,\\mathrm{m}\\)。通过它的电荷量为\\(44\\,\\mathrm{C}\\)，用时\\(80\\,\\mathrm{s}\\)。",
+        "content.blocks.4.text": "每个螺线管的磁场强度都与\\(IN/L\\)成正比，其中\\(I\\)为电流，\\(N\\)为匝数，\\(L\\)为长度。",
+        "content.blocks.5.text": "哪一项依次给出了P、Q、R的\\(IN/L\\)值，单位为\\(\\mathrm{A\\,m^{-1}}\\)？",
+        "content.title": "三个长空心螺线管P、Q和R分别连接不同的直流电源。",
+        "solution.correctSolution": "已知条件:\n- 对P用$I=V/R$，对Q用$P=VI$，对R用$Q=It$。\n- 每个螺线管的磁场强度都与$IN/L$成正比。\n\n解题步骤:\n1. 对螺线管P，$I_P=V/R=6.0/15=0.40\\,\\mathrm{A}$。\n2. 对螺线管Q，$I_Q=P/V=2.7/9.0=0.30\\,\\mathrm{A}$。\n3. 对螺线管R，$I_R=Q/t=44/80=0.55\\,\\mathrm{A}$。\n4. 计算与磁场强度成正比的量$IN/L$，P得$600$，Q得$480$，R得$660$。\n5. 按要求的P、Q、R顺序得到有序三元组$(600,480,660)$。\n   ※ 先统一为电流，再把每组电流与各自的单位长度匝数配对。\n\n验证：\n- 分别换算三个电流后再分别计算$IN/L$，得$600,\\ 480,\\ 660$，只出现在选项A。\n\n选项核对:\n- A: 与$600,\\ 480,\\ 660$相符。\n- B: 只用单位长度匝数，漏掉电流，会得到“$1500,\\ 1600,\\ 1200$”。\n- C: 只使用三个电流，未结合单位长度匝数，会得到“$0.40,\\ 0.30,\\ 0.55$”。\n- D: 直接用总匝数作为三个磁场的比较值，会得到“$450,\\ 320,\\ 600$”。\n- E: 用电流乘以匝数，忽略长度，会得到“$180,\\ 96,\\ 330$”。\n- F: 用电流除以长度，忽略匝数，会得到“$1.33,\\ 1.50,\\ 1.10$”。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Finding currents from three kinds of electrical data and comparing current times turns per unit length for solenoids",
+        "solution.reviewGuidance": "Identify the current relation for each data set, then calculate $I(N/L)$ for all three. Do not skip current conversion. When a quantity is given in different forms, convert each to a common quantity before comparing. This applies to long solenoids where field strength is explicitly proportional to $I(N/L)$ and basic circuit relations give the current.",
+        "solution.correctSolution": "Given:\n- For P, use $I=V/R$; for Q, use $P=VI$; for R, use $Q=It$.\n- For each solenoid, magnetic field strength is proportional to $IN/L$.\n\nSteps:\n1. For solenoid P, $I_P=V/R=6.0/15=0.40\\,\\mathrm{A}$.\n2. For solenoid Q, $I_Q=P/V=2.7/9.0=0.30\\,\\mathrm{A}$.\n3. For solenoid R, $I_R=Q/t=44/80=0.55\\,\\mathrm{A}$.\n4. Evaluate the proportional field quantity $IN/L$: P gives $600$, Q gives $480$, and R gives $660$.\n5. Keeping the required P, Q, R order gives the ordered triple $(600,480,660)$.\n   ※ Convert each data set to current first, then pair each current with the corresponding turns per unit length.\n\nVerification:\n- The three current conversions followed by the three $IN/L$ calculations give $600,\\ 480,\\ 660$, which appears only in option A.\n\nChecking the options:\n- A: matches $600,\\ 480,\\ 660$.\n- B: Using turns per unit length but omitting current would give the response \"$1500,\\ 1600,\\ 1200$\".\n- C: Using the three currents without combining them with turns per unit length would give the response \"$0.40,\\ 0.30,\\ 0.55$\".\n- D: Using the total turn counts as the three field comparison values would give the response \"$450,\\ 320,\\ 600$\".\n- E: Using current multiplied by turns but omitting length would give the response \"$180,\\ 96,\\ 330$\".\n- F: Using current divided by length but omitting the number of turns would give the response \"$1.33,\\ 1.50,\\ 1.10$\".\n\nConclusion:\nTherefore the answer is A.",
+        "solution.commonErrorCauses.0": "Calculating only turns per unit length, omitting current.",
+        "solution.commonErrorCauses.1": "Listing only the three currents without including turns per unit length.",
+        "solution.commonErrorCauses.2": "Using the total turns directly, omitting current and length.",
+        "solution.commonErrorCauses.3": "Multiplying current by the total turns without dividing by length.",
+        "solution.commonErrorCauses.4": "Calculating only current divided by length, omitting turns."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-004",
+      "sourceHash": "3dd895bfc5fdce38d2b2b407efad600c8344e4fe361eb6261cd7e328f86f0e6f",
+      "cn": {
+        "content.blocks.0.text": "电荷通过某元件时转移了$720\\,\\text{J}$的能量，元件两端的电势差为$30\\,\\text{V}$。",
+        "content.blocks.1.text": "通过元件的电荷量是多少？",
+        "content.title": "电荷通过某元件时转移了$720\\,\\text{J}$的能量，元件两端的电势差为$30\\,\\text{V}$。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 电荷通过某元件时转移了$720\\,\\text{J}$的能量，元件两端的电势差为$30\\,\\text{V}$。\n- 通过元件的电荷量是多少？\n\n解题步骤:\n1. 电能满足$E=QV$。\n2. 代入已知数值计算得$Q=720/30=24\\,\\text{C}$ .\n3. 检查各元件的电流和电势差是否符合给定的串并联关系、必要时用到的基尔霍夫定律以及电源电压的限制，保留题给电学单位。只有“$24\\,\\text{C}$”与结果一致。\n\n选项核对:\n- A（$0.042\\,\\text{C}$）：类似取倒数的错误。重新应用题给串并联关系和相应的电流–电压关系，代入已知数值计算得$Q=720/30=24\\,\\text{C}$ .\n- B（$4.0\\,\\text{C}$）：仅为正确值的六分之一。数量级有误，原因是单位换算或计算系数有误。按给定量计算代入已知数值计算得$Q=720/30=24\\,\\text{C}$ .\n- C（$690\\,\\text{C}$）：将数值相减。重新应用题给串并联关系和相应的电流–电压关系，代入已知数值计算得$Q=720/30=24\\,\\text{C}$ .\n- D（$24\\,\\text{C}$）：正确。与24 C相符。\n- E（$2.16\\times10^4\\,\\text{C}$）：本应相除却用了相乘。重新应用题给串并联关系和相应的电流–电压关系，代入已知数值计算得$Q=720/30=24\\,\\text{C}$ .\n\n结论:\n因此答案为 D（$24\\,\\text{C}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Potential difference and energy transferred by charge",
+        "solution.reviewGuidance": "When revising “Potential difference and energy transferred by charge”, extract directions, units and constraints, then write down the relevant physical relation and derive the result independently. Finally substitute each option or check the definition to ensure only one satisfies all conditions.",
+        "solution.correctSolution": "Solution\nGiven:\n- A component transfers $720\\,\\text{J}$ when charge passes through a potential difference of $30\\,\\text{V}$.\n- How much charge passes through the component?\n\nSteps:\n1. Electrical energy satisfies $E=QV$.\n2. Substitute the stated values and carry out the calculation: $Q=720/30=24\\,\\text{C}$ .\n3. Check that the component currents and potential differences obey the stated series/parallel topology, Kirchhoff's rules where needed, and the supply-voltage limit; retain the stated electrical units. This leaves $24\\,\\text{C}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($0.042\\,\\text{C}$): Reciprocal-like error. Reapplying the stated series/parallel topology and the relevant current–voltage relation gives Substitute the stated values and carry out the calculation: $Q=720/30=24\\,\\text{C}$ .\n- B ($4.0\\,\\text{C}$): sixfold too small. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives Substitute the stated values and carry out the calculation: $Q=720/30=24\\,\\text{C}$ .\n- C ($690\\,\\text{C}$): Subtracts values. Reapplying the stated series/parallel topology and the relevant current–voltage relation gives Substitute the stated values and carry out the calculation: $Q=720/30=24\\,\\text{C}$ .\n- D ($24\\,\\text{C}$): Correct. matches 24 C.\n- E ($2.16\\times10^4\\,\\text{C}$): Multiplies instead of divides. Reapplying the stated series/parallel topology and the relevant current–voltage relation gives Substitute the stated values and carry out the calculation: $Q=720/30=24\\,\\text{C}$ .\n\nConclusion:\nTherefore the answer is D ($24\\,\\text{C}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($0.042\\,\\text{C}$): The circuit relation used does not match how the actual series and parallel connections distribute current and potential difference.\nCorrection: Mark the nodes defining series and parallel connections. Write down the current, potential difference and resistance relations before substituting.",
+        "solution.commonErrorCauses.1": "Choosing B ($4.0\\,\\text{C}$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Mark the nodes defining series and parallel connections. Write down the current, potential difference and resistance relations before substituting.",
+        "solution.commonErrorCauses.2": "Choosing C ($690\\,\\text{C}$): The circuit relation used does not match how the actual series and parallel connections distribute current and potential difference.\nCorrection: Mark the nodes defining series and parallel connections. Write down the current, potential difference and resistance relations before substituting.",
+        "solution.commonErrorCauses.3": "Choosing E ($2.16\\times10^4\\,\\text{C}$): The circuit relation used does not match how the actual series and parallel connections distribute current and potential difference.\nCorrection: Mark the nodes defining series and parallel connections. Write down the current, potential difference and resistance relations before substituting."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-005",
+      "sourceHash": "828f65d0a149e78439891f769b6db8ff5f9e562a274fb8ff15cff5742d9840bf",
+      "cn": {
+        "content.blocks.0.text": "一名质量为$72\\,\\text{kg}$的登山者站在高出所选零势能面$12\\,\\text{m}$的岩架上。",
+        "content.blocks.1.text": "取$g=10\\,\\text{N kg}^{-1}$。登山者的重力势能是多少？",
+        "content.title": "一名质量为$72\\,\\text{kg}$的登山者站在高出所选零势能面$12\\,\\text{m}$的岩架上。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一名质量为$72\\,\\text{kg}$的登山者站在高出所选零势能面$12\\,\\text{m}$的岩架上。\n- 取$g=10\\,\\text{N kg}^{-1}$。登山者的重力势能是多少？\n\n解题步骤:\n1. 代入已知数值计算得$E_p=mgh=72\\times10\\times12=8640\\,\\text{J}$ .\n2. 因此$E_p=8.64\\,\\text{kJ}$。\n3. 对照完整定义及必要条件核验所选说法，排除只陈述结果或遗漏必要条件的选项。只有“$8.64\\,\\text{kJ}$”与结果一致。\n\n选项核对:\n- A（$60\\,\\text{J}$）：数值过小。数量级有误，原因是单位换算或计算系数有误。按给定量计算可得：因此$E_p=8.64\\,\\text{kJ}$。\n- B（$720\\,\\text{J}$）：漏掉高度。补回遗漏的分量或项后可得：因此$E_p=8.64\\,\\text{kJ}$。\n- C（$864\\,\\text{J}$）：漏掉g。补回遗漏的分量或项后可得：因此$E_p=8.64\\,\\text{kJ}$。\n- D（$86.4\\,\\text{kJ}$）：是正确值的10倍。数量级有误，原因是单位换算或计算系数有误。按给定量计算可得：因此$E_p=8.64\\,\\text{kJ}$。\n- E（$8.64\\,\\text{kJ}$）：正确。与计算结果相符。\n\n结论:\n因此答案为 E（$8.64\\,\\text{kJ}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Calculating gravitational potential energy",
+        "solution.reviewGuidance": "When revising “Calculating gravitational potential energy”, extract directions, units and constraints, then write down the relevant physical relation and derive the result independently. Finally substitute each option or check the definition to ensure only one satisfies all conditions.",
+        "solution.correctSolution": "Solution\nGiven:\n- A climber of mass $72\\,\\text{kg}$ stands on a ledge $12\\,\\text{m}$ above the chosen zero level.\n- Take $g=10\\,\\text{N kg}^{-1}$. What is the climber's gravitational potential energy?\n\nSteps:\n1. Substitute the stated values and carry out the calculation: $E_p=mgh=72\\times10\\times12=8640\\,\\text{J}$ .\n2. Thus $E_p=8.64\\,\\text{kJ}$.\n3. Test the chosen statement against the complete definition, including its necessary conditions; reject alternatives that state only a consequence or omit a required condition. This leaves $8.64\\,\\text{kJ}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($60\\,\\text{J}$): far too small. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives Thus $E_p=8.64\\,\\text{kJ}$.\n- B ($720\\,\\text{J}$): omits height. Restoring the omitted component or term changes the result to Thus $E_p=8.64\\,\\text{kJ}$.\n- C ($864\\,\\text{J}$): omits g. Restoring the omitted component or term changes the result to Thus $E_p=8.64\\,\\text{kJ}$.\n- D ($86.4\\,\\text{kJ}$): ten times too large. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives Thus $E_p=8.64\\,\\text{kJ}$.\n- E ($8.64\\,\\text{kJ}$): Correct. matches calculation.\n\nConclusion:\nTherefore the answer is E ($8.64\\,\\text{kJ}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($60\\,\\text{J}$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.1": "Choosing B ($720\\,\\text{J}$): A required quantity, stage or constraint was omitted.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.2": "Choosing C ($864\\,\\text{J}$): A required quantity, stage or constraint was omitted.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.3": "Choosing D ($86.4\\,\\text{kJ}$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-006-V2",
+      "sourceHash": "af9345f5a7d4eff9937198944d2b9a8087afff21c1b16df64394398cecc615ca",
+      "cn": {
+        "content.blocks.0.text": "元件S和一个\\(16\\,\\Omega\\)的电阻串联在直流电源两端。",
+        "content.blocks.1.alt": "串联电路含直流电源、元件S和一个16 Ω电阻。",
+        "content.blocks.2.text": "电源提供的总功率为\\(5.0\\,\\mathrm{W}\\)。S两端的电势差为\\(2.0\\,\\mathrm{V}\\)。",
+        "content.blocks.3.text": "电路中的电流是多少？",
+        "content.title": "元件S和一个\\(16\\,\\Omega\\)的电阻串联在直流电源两端。",
+        "solution.correctSolution": "已知条件:\n- 元件S与16 Ω电阻串联，电流相同。\n- S两端电势差为2.0 V。\n- 电源提供的总功率为5.0 W。\n\n解题步骤:\n1. 设电流为$I$，则电阻上的电压降为$16I$，所以电源电压为$V_s=16I+2.0$。\n2. 由$P=IV_s$得$I(16I+2.0)=5.0$，因此$16I^2+2I-5=0$。\n   ※ 总功率对应电源电压与回路电流的乘积，而不是只对应16欧姆电阻。\n3. 将方程因式分解为$(2I-1)(8I+5)=0$。\n4. 两个根为$I=0.50\\,\\mathrm{A}$和$I=-0.625\\,\\mathrm{A}$，符合物理意义的电流为$0.50\\,\\mathrm{A}$。\n   ※ 负根是代数解，但不符合图示电源方向下的电流。\n\n验证：\n- 代入得$0.50(16\\times0.50+2.0)=5.0\\,\\mathrm{W}$，与给定的电源功率一致。\n- 选项B为$1/2\\,\\mathrm{A}$。\n\n选项核对:\n- B: 与$0.50\\,\\mathrm{A}$相符。\n- A: 将S上标出的电势差与R上标出的电阻当成同一元件的数据，再应用$V=IR$。\n- C: 假设两个串联元件两端的电势差相等，推得总电压是S标注值的两倍，再用总功率除以该电压。\n- D: 列总功率方程时把S的功率项符号写反。\n- E: 忽略S的电势差标注，假设S与R电阻相等。\n- F: 计算功率时漏掉S，把电源提供的全部功率分给R。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Summing series voltages, modelling total power and selecting the physical root of a quadratic",
+        "solution.reviewGuidance": "The diagram identifies components and their series connection. Combine this with total power to form and solve a single current equation. Given one component's voltage, another's resistance and total power, first write down total voltage and then form a current equation using power. Choose between algebraic roots using current direction and the physical meaning of the quantities.",
+        "solution.correctSolution": "Given:\n- Component S and the 16 ohm resistor carry the same series current.\n- The potential difference across S is 2.0 V.\n- The total power supplied by the source is 5.0 W.\n\nSteps:\n1. For current $I$, the resistor drop is $16I$, so the source voltage is $V_s=16I+2.0$.\n2. Using $P=IV_s$ gives $I(16I+2.0)=5.0$, hence $16I^2+2I-5=0$.\n   ※ Total power is supply voltage times circuit current. It is not the power of the 16 ohm resistor alone.\n3. Factor the equation as $(2I-1)(8I+5)=0$.\n4. The roots are $I=0.50\\,\\mathrm{A}$ and $I=-0.625\\,\\mathrm{A}$; the physical current is $0.50\\,\\mathrm{A}$.\n   ※ The negative root is an algebraic solution but is inconsistent with the current for the supply polarity shown.\n\nVerification:\n- Substitution gives $0.50(16\\times0.50+2.0)=5.0\\,\\mathrm{W}$, matching the stated source power.\n- Option B is $1/2\\,\\mathrm{A}$.\n\nChecking the options:\n- B: matches $0.50\\,\\mathrm{A}$.\n- A: combines the potential-difference label on S with the resistance label on R as though they described one component, then applies $V=IR$.\n- C: assume the two series components have equal potential differences, infer a total of twice S's labelled value, and use total power divided by that voltage.\n- D: give S's power contribution the opposite sign when forming the total-power equation.\n- E: discard S's potential-difference label and assume that S has the same resistance as R.\n- F: omit S from the power boundary and assign all stated supply power to R.\n\nConclusion:\nTherefore the answer is B.",
+        "solution.commonErrorCauses.0": "Taking S's 2.0 V and R's 16 ohms as belonging to one component and applying Ohm's law directly.",
+        "solution.commonErrorCauses.1": "Assuming equal voltages across both series components and setting the supply voltage to 4.0 V.",
+        "solution.commonErrorCauses.2": "Giving S's power a negative sign in the total power equation.",
+        "solution.commonErrorCauses.3": "Ignoring S's 2.0 V label and assuming S has the same resistance as the 16 ohm resistor.",
+        "solution.commonErrorCauses.4": "Assigning all 5.0 W to the 16 ohm resistor, omitting S's power."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-008-R44",
+      "sourceHash": "ecd0624c264e17b6850e7e3b6eeadc1b45409404189b619997b4afb1531f6076",
+      "cn": {
+        "content.blocks.0.text": "玻璃棒与丝绸摩擦后，玻璃棒带正电。",
+        "content.blocks.1.text": "哪项关于粒子转移的描述符合电荷守恒？",
+        "content.options.0.text": "电子从丝绸转移到玻璃棒。",
+        "content.options.1.text": "电子从玻璃棒转移到丝绸。",
+        "content.options.2.text": "中子从丝绸转移到玻璃棒。",
+        "content.options.3.text": "质子从玻璃棒转移到丝绸。",
+        "content.options.4.text": "质子从丝绸转移到玻璃棒。",
+        "content.title": "玻璃棒与丝绸摩擦后，玻璃棒带正电。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 玻璃棒与丝绸摩擦后，玻璃棒带正电。\n- 哪项关于粒子转移的描述符合电荷守恒？\n\n解题步骤:\n1. 玻璃棒带正电，说明它失去了电子。\n2. 因此电子从玻璃棒转移到丝绸，选B。\n3. 对照完整定义及必要条件核验所选说法，排除只陈述结果或遗漏必要条件的选项。只有“电子从玻璃棒转移到丝绸”与结果一致。\n\n选项核对:\n- A（电子从丝绸转移到玻璃棒）：电子从丝绸转移到玻璃棒，不符合上述完整定义。关键在于，电子从玻璃棒转移到丝绸，选B。\n- B（电子从玻璃棒转移到丝绸）：正确。与独立推导的结果一致。\n- C（中子从丝绸转移到玻璃棒）：中子从丝绸转移到玻璃棒，不符合上述完整定义。关键在于，电子从玻璃棒转移到丝绸，选B。\n- D（质子从玻璃棒转移到丝绸）：质子从玻璃棒转移到丝绸，不符合上述完整定义。关键在于，电子从玻璃棒转移到丝绸，选B。\n- E（质子从丝绸转移到玻璃棒）：质子从丝绸转移到玻璃棒，不符合上述完整定义。关键在于，电子从玻璃棒转移到丝绸，选B。\n\n结论:\n因此答案为 B（电子从玻璃棒转移到丝绸）。",
+        "solution.commonErrorCauses.0": "选择 A（电子从丝绸转移到玻璃棒）：只使用了定义的一部分，遗漏必要条件或把充分条件与必要条件混淆。\n修正：把完整定义写出，并逐项检查每个必要条件是否成立。",
+        "solution.commonErrorCauses.1": "选择 C（中子从丝绸转移到玻璃棒）：只使用了定义的一部分，遗漏必要条件或把充分条件与必要条件混淆。\n修正：把完整定义写出，并逐项检查每个必要条件是否成立。",
+        "solution.commonErrorCauses.2": "选择 D（质子从玻璃棒转移到丝绸）：只使用了定义的一部分，遗漏必要条件或把充分条件与必要条件混淆。\n修正：把完整定义写出，并逐项检查每个必要条件是否成立。",
+        "solution.commonErrorCauses.3": "选择 E（质子从丝绸转移到玻璃棒）：只使用了定义的一部分，遗漏必要条件或把充分条件与必要条件混淆。\n修正：把完整定义写出，并逐项检查每个必要条件是否成立。"
+      },
+      "en": {
+        "solution.examFocus": "Electron transfer during charging by friction",
+        "solution.reviewGuidance": "When revising “Electron transfer during charging by friction”, first identify directions, units, connections or graph features as explicit conditions. Choose the relevant law and solve independently, then check all five options. Move on to mixed practice once you can consistently identify the key relations and explain their physical meaning.",
+        "solution.correctSolution": "Solution\nGiven:\n- After a glass rod is rubbed with silk, the glass rod is positively charged.\n- Which description of particle transfer is consistent with charge conservation?\n\nSteps:\n1. A positive glass rod has lost electrons.\n2. Electrons therefore move from the glass rod to the silk, option B.\n3. Test the chosen statement against the complete definition, including its necessary conditions; reject alternatives that state only a consequence or omit a required condition. This leaves Electrons move from the glass rod to the silk. as the only option consistent with the result.\n\nChecking the options:\n- A (Electrons move from the silk to the glass rod.): Electrons move from the silk to the glass rod. does not meet the complete defining criterion established above; the decisive condition is Electrons therefore move from the glass rod to the silk, option B.\n- B (Electrons move from the glass rod to the silk.): Correct. matches the independently derived result.\n- C (Neutrons move from the silk to the glass rod.): Neutrons move from the silk to the glass rod. does not meet the complete defining criterion established above; the decisive condition is Electrons therefore move from the glass rod to the silk, option B.\n- D (Protons move from the glass rod to the silk.): Protons move from the glass rod to the silk. does not meet the complete defining criterion established above; the decisive condition is Electrons therefore move from the glass rod to the silk, option B.\n- E (Protons move from the silk to the glass rod.): Protons move from the silk to the glass rod. does not meet the complete defining criterion established above; the decisive condition is Electrons therefore move from the glass rod to the silk, option B.\n\nConclusion:\nTherefore the answer is B (Electrons move from the glass rod to the silk.).",
+        "solution.commonErrorCauses.0": "Choosing A (Electrons move from the silk to the glass rod.): Only part of the definition was used, omitting a necessary condition or confusing necessary and sufficient conditions.\nCorrection: Write out the full definition and check each necessary condition.",
+        "solution.commonErrorCauses.1": "Choosing C (Neutrons move from the silk to the glass rod.): Only part of the definition was used, omitting a necessary condition or confusing necessary and sufficient conditions.\nCorrection: Write out the full definition and check each necessary condition.",
+        "solution.commonErrorCauses.2": "Choosing D (Protons move from the glass rod to the silk.): Only part of the definition was used, omitting a necessary condition or confusing necessary and sufficient conditions.\nCorrection: Write out the full definition and check each necessary condition.",
+        "solution.commonErrorCauses.3": "Choosing E (Protons move from the silk to the glass rod.): Only part of the definition was used, omitting a necessary condition or confusing necessary and sufficient conditions.\nCorrection: Write out the full definition and check each necessary condition."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-009-V2",
+      "sourceHash": "c4c88d4b2605f9a978754ed6829858bab1c72071d734441e91ad2e7f14949cea",
+      "cn": {
+        "content.blocks.0.text": "一个长方体上有一个沿厚度方向完全贯穿的孔。",
+        "content.blocks.1.alt": "标有尺寸的长方体，矩形孔沿厚度方向贯穿整个长方体。",
+        "content.blocks.2.text": "孔内为空。该物体的重量为$33.6\\,\\mathrm{N}$。取$g=10\\,\\mathrm{N\\,kg^{-1}}$。",
+        "content.blocks.3.text": "材料的密度是多少？",
+        "content.title": "一个长方体上有一个沿厚度方向完全贯穿的孔。",
+        "solution.correctSolution": "已知条件:\n- 一个长方体上有一个沿厚度方向完全贯穿的孔。\n- 孔内为空。该物体的重量为$33.6\\,\\mathrm{N}$。取$g=10\\,\\mathrm{N\\,kg^{-1}}$。\n\n解题步骤:\n1. 长方体外部尺寸为$12.0\\times8.0\\times5.0\\,\\mathrm{cm}$，通孔尺寸为$4.0\\times3.0\\times5.0\\,\\mathrm{cm}$。\n2. 材料体积为$480-60=420\\,\\mathrm{cm^3}=4.20\\times10^{-4}\\,\\mathrm{m^3}$。\n   ※ 通孔贯穿全厚度，必须先用外体积减去孔体积，再进行单位换算。\n3. 质量为$m=W/g=33.6/10=3.36\\,\\mathrm{kg}$。\n4. 因此$\\rho=m/V=3.36/(4.20\\times10^{-4})=8.00\\times10^3\\,\\mathrm{kg\\,m^{-3}}$。\n\n验证：\n- 材料体积为$480-60=420\\,\\mathrm{cm^3}$。利用$8.00\\,\\mathrm{g\\,cm^{-3}}$得$3360\\,\\mathrm{g}=3.36\\,\\mathrm{kg}$，所以重量为$33.6\\,\\mathrm{N}$。\n\n选项核对:\n- H: 与$8.00\\times10^3\\,\\mathrm{kg\\,m^{-3}}$相符。\n- A: 使用外部总体积，没有扣除空洞。\n- B: 把质量除以体积的顺序颠倒。\n- C: 千克与克之间的换算方向错误。\n- D: 把孔的体积当成材料体积。\n- E: 把给定重量当作质量。\n- F: 从外部总体积中扣除了两次孔的体积。\n- G: 减去了一个长度而非孔的体积。\n\n结论:\n因此答案为 H。"
+      },
+      "en": {
+        "solution.examFocus": "Net volume and density of a solid with a through hole",
+        "solution.reviewGuidance": "Find the external volume and the volume of the hole separately and subtract to obtain the net material volume. Find mass from weight and convert to SI units to calculate density.",
+        "solution.correctSolution": "Given:\n- A rectangular solid contains a tunnel through its full thickness.\n- The tunnel is empty. The weight of the solid is $33.6\\,\\mathrm{N}$. Take $g=10\\,\\mathrm{N\\,kg^{-1}}$.\n\nSteps:\n1. The outer solid is $12.0\\times8.0\\times5.0\\,\\mathrm{cm}$ and the tunnel is $4.0\\times3.0\\times5.0\\,\\mathrm{cm}$.\n2. The material volume is $480-60=420\\,\\mathrm{cm^3}=4.20\\times10^{-4}\\,\\mathrm{m^3}$.\n   ※ The hole runs through the entire thickness. Subtract its volume from the outer volume before converting units.\n3. The mass is $m=W/g=33.6/10=3.36\\,\\mathrm{kg}$.\n4. Therefore $\\rho=m/V=3.36/(4.20\\times10^{-4})=8.00\\times10^3\\,\\mathrm{kg\\,m^{-3}}$.\n\nVerification:\n- The material volume is $480-60=420\\,\\mathrm{cm^3}$. Using $8.00\\,\\mathrm{g\\,cm^{-3}}$ gives $3360\\,\\mathrm{g}=3.36\\,\\mathrm{kg}$ and hence weight $33.6\\,\\mathrm{N}$.\n\nChecking the options:\n- H: matches $8.00\\times10^3\\,\\mathrm{kg\\,m^{-3}}$.\n- A: Use the outer volume without removing the void.\n- B: Invert mass divided by volume.\n- C: Convert kilograms and grams in the wrong direction.\n- D: Use the void volume as if it were the material volume.\n- E: Treat the stated weight as the mass.\n- F: Remove the void twice from the outer volume.\n- G: Subtract a linear dimension rather than the void volume.\n\nConclusion:\nTherefore the answer is H.",
+        "solution.commonErrorCauses.0": "Using the full external volume without subtracting the hole.",
+        "solution.commonErrorCauses.1": "Reversing the division of mass by volume in the density equation.",
+        "solution.commonErrorCauses.2": "Converting between grams and kilograms in the wrong direction.",
+        "solution.commonErrorCauses.3": "Using the volume of the hole as the volume of material.",
+        "solution.commonErrorCauses.4": "Taking the given weight value directly as the mass.",
+        "solution.commonErrorCauses.5": "Subtracting the volume of the hole twice from the external volume.",
+        "solution.commonErrorCauses.6": "Subtracting the hole width from one edge instead of finding and subtracting the hole volume."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-011",
+      "sourceHash": "c444df6ae3c420d1919a9e21718d5ca512c11ac6a1ab3fae21940f8b7fcbec57",
+      "cn": {
+        "content.blocks.0.text": "哪一项最准确地定义了做功？",
+        "content.options.0.text": "当能量转移给物体时，就对物体做了功",
+        "content.options.1.text": "物体速率的变化",
+        "content.options.2.text": "物体发生运动就意味着做了功",
+        "content.options.3.text": "当力使物体发生位移时，力对物体做功，能量转移给物体",
+        "content.options.4.text": "作用在物体上的力",
+        "content.title": "哪一项最准确地定义了做功？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 哪一项最准确地定义了做功？\n\n解题步骤:\n1. 先准确写出所考查的物理定义或原理，再与各选项的表述比较。\n2. 机械功是力使物体发生位移时转移的能量。D同时包含力和位移这两个要素。\n3. 对照完整定义及必要条件核验所选说法，排除只陈述结果或遗漏必要条件的选项。只有“当力使物体发生位移时，力对物体做功，能量转移给物体”与结果一致。\n\n选项核对:\n- A（当能量转移给物体时，就对物体做了功）：范围过宽，能量转移可以不涉及做功。\n- B（物体速率的变化）：这不是定义。根据完整的物理定义及其必要条件可得：机械功是力使物体发生位移时转移的能量。D同时包含力和位移这两个要素。\n- C（物体发生运动就意味着做了功）：仅有运动并不足够。根据完整的物理定义及其必要条件可得：机械功是力使物体发生位移时转移的能量。D同时包含力和位移这两个要素。\n- D（当力使物体发生位移时，力对物体做功，能量转移给物体）：正确。所列定义中最准确的一项。\n- E（作用在物体上的力）：有力而无位移时不做功。\n\n结论:\n因此答案为 D（当力使物体发生位移时，力对物体做功，能量转移给物体）。",
+        "solution.commonErrorCauses.0": "选择 A（当能量转移给物体时，就对物体做了功）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.1": "选择 B（物体速率的变化）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.2": "选择 C（物体发生运动就意味着做了功）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.3": "选择 E（作用在物体上的力）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。"
+      },
+      "en": {
+        "solution.examFocus": "Physical definition of mechanical work",
+        "solution.reviewGuidance": "When revising “Physical definition of mechanical work”, extract directions, units and constraints, then write down the relevant physical relation and derive the result independently. Finally substitute each option or check the definition to ensure only one satisfies all conditions.",
+        "solution.correctSolution": "Solution\nGiven:\n- Select the statement that gives the most precise definition of work done?\n\nSteps:\n1. State the exact physical definition or principle being tested before comparing it with the wording of the alternatives.\n2. Mechanical work is energy transferred when a force causes displacement; D includes both the force and displacement mechanism.\n3. Test the chosen statement against the complete definition, including its necessary conditions; reject alternatives that state only a consequence or omit a required condition. This leaves When a force moves an object it does work on the object and energy is transferred to the object as the only option consistent with the result.\n\nChecking the options:\n- A (Work is done when energy is transferred to the object): Too broad; energy can transfer without work.\n- B (Change in speed of an object): Not a definition. Applying the complete physical definition, including its necessary conditions, gives Mechanical work is energy transferred when a force causes displacement; D includes both the force and displacement mechanism.\n- C (Motion of an object equates to work done): Motion alone is insufficient. Applying the complete physical definition, including its necessary conditions, gives Mechanical work is energy transferred when a force causes displacement; D includes both the force and displacement mechanism.\n- D (When a force moves an object it does work on the object and energy is transferred to the object): Correct. most precise listed definition.\n- E (Force applied to an object): Force without displacement does no work.\n\nConclusion:\nTherefore the answer is D (When a force moves an object it does work on the object and energy is transferred to the object).",
+        "solution.commonErrorCauses.0": "Choosing A (Work is done when energy is transferred to the object): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.1": "Choosing B (Change in speed of an object): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.2": "Choosing C (Motion of an object equates to work done): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.3": "Choosing E (Force applied to an object): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-012",
+      "sourceHash": "d78eb26884b743859193cd9b9e4782951bfcb28c8eb1327f467209aa5a9f799e",
+      "cn": {
+        "content.blocks.0.text": "在月球表面上方的真空中，同时释放一个金属球和一片树叶。",
+        "content.blocks.1.text": "下落过程中，两者的加速度有何关系？",
+        "content.options.0.text": "由于在真空中释放，树叶和金属球的加速度都为零。",
+        "content.options.1.text": "树叶的加速度比金属球大。",
+        "content.options.2.text": "由于在月球上释放，树叶和金属球的加速度都为零。",
+        "content.options.3.text": "金属球的加速度比树叶大。",
+        "content.options.4.text": "树叶和金属球的加速度相同，且都不为零。",
+        "content.title": "在月球表面上方的真空中，同时释放一个金属球和一片树叶。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 在月球表面上方的真空中，同时释放一个金属球和一片树叶。\n- 下落过程中，两者的加速度有何关系？\n\n解题步骤:\n1. 先准确写出所考查的物理定义或原理，再与各选项的表述比较。\n2. 真空中没有阻力，因此两物体的重力加速度相同，在月球附近该加速度不为零。\n3. 对照完整定义及必要条件核验所选说法，排除只陈述结果或遗漏必要条件的选项。只有“树叶和金属球的加速度相同，且都不为零”与结果一致。\n\n选项核对:\n- A（由于在真空中释放，树叶和金属球的加速度都为零）：仍有重力作用。根据完整的物理定义及其必要条件可得：真空中没有阻力，因此两物体的重力加速度相同，在月球附近该加速度不为零。\n- B（树叶的加速度比金属球大）：质量不影响自由落体加速度。\n- C（由于在月球上释放，树叶和金属球的加速度都为零）：月球上的重力不为零。根据完整的物理定义及其必要条件可得：真空中没有阻力，因此两物体的重力加速度相同，在月球附近该加速度不为零。\n- D（金属球的加速度比树叶大）：不存在阻力差异。根据完整的物理定义及其必要条件可得：真空中没有阻力，因此两物体的重力加速度相同，在月球附近该加速度不为零。\n- E（树叶和金属球的加速度相同，且都不为零）：正确。\n\n结论:\n因此答案为 E（树叶和金属球的加速度相同，且都不为零）。",
+        "solution.commonErrorCauses.0": "选择 A（由于在真空中释放，树叶和金属球的加速度都为零）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.1": "选择 B（树叶的加速度比金属球大）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.2": "选择 C（由于在月球上释放，树叶和金属球的加速度都为零）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.3": "选择 D（金属球的加速度比树叶大）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。"
+      },
+      "en": {
+        "solution.examFocus": "Free fall in a vacuum",
+        "solution.reviewGuidance": "When revising “Free fall in a vacuum”, extract directions, units and constraints, then write down the relevant physical relation and derive the result independently. Finally substitute each option or check the definition to ensure only one satisfies all conditions.",
+        "solution.correctSolution": "Solution\nGiven:\n- A metal sphere and a leaf are released together in a vacuum above the Moon's surface.\n- How do their accelerations compare while they fall?\n\nSteps:\n1. State the exact physical definition or principle being tested before comparing it with the wording of the alternatives.\n2. In vacuum there is no drag, so both objects undergo the same gravitational acceleration, which is nonzero near the Moon.\n3. Test the chosen statement against the complete definition, including its necessary conditions; reject alternatives that state only a consequence or omit a required condition. This leaves The leaf and the metal ball have the same acceleration, but not equal to zero. as the only option consistent with the result.\n\nChecking the options:\n- A (Both the leaf and the metal ball have zero acceleration, since they are released in vacuum.): Gravity still acts. Applying the complete physical definition, including its necessary conditions, gives In vacuum there is no drag, so both objects undergo the same gravitational acceleration, which is nonzero near the Moon.\n- B (The leaf has a greater acceleration than the metal ball.): Mass does not change free-fall acceleration.\n- C (Both the leaf and the metal ball have zero acceleration, because they are released on the Moon.): Moon gravity is nonzero. Applying the complete physical definition, including its necessary conditions, gives In vacuum there is no drag, so both objects undergo the same gravitational acceleration, which is nonzero near the Moon.\n- D (The metal ball has a greater acceleration than the leaf.): No drag difference exists. Applying the complete physical definition, including its necessary conditions, gives In vacuum there is no drag, so both objects undergo the same gravitational acceleration, which is nonzero near the Moon.\n- E (The leaf and the metal ball have the same acceleration, but not equal to zero.): correct.\n\nConclusion:\nTherefore the answer is E (The leaf and the metal ball have the same acceleration, but not equal to zero.).",
+        "solution.commonErrorCauses.0": "Choosing A (Both the leaf and the metal ball have zero acceleration, since they are released in vacuum.): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.1": "Choosing B (The leaf has a greater acceleration than the metal ball.): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.2": "Choosing C (Both the leaf and the metal ball have zero acceleration, because they are released on the Moon.): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.3": "Choosing D (The metal ball has a greater acceleration than the leaf.): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-013",
+      "sourceHash": "8cb866a38604c2f5a621f27382563cbe07a81374fa738057812b3881386fc88e",
+      "cn": {
+        "content.blocks.0.text": "哪一项准确地定义了加速度？",
+        "content.options.0.text": "速度随时间的变化率",
+        "content.options.1.text": "减速",
+        "content.options.2.text": "速度的变化量",
+        "content.options.3.text": "位置随时间的变化率",
+        "content.options.4.text": "加速",
+        "content.title": "哪一项准确地定义了加速度？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 哪一项准确地定义了加速度？\n\n解题步骤:\n1. 先选定符号约定，找出所有力、距离或能量变化，再列出相应方程。\n2. 加速度是速度随时间的变化率。\n3. 核对结果的符号、方向、量纲和极限情况，并检查力、力矩、动量或能量是否平衡。只有“速度随时间的变化率”与结果一致。\n\n选项核对:\n- A（速度随时间的变化率）：定义正确。\n- B（减速）：只是一种可能的表现。计入物理关系式中的每一项后可得：加速度是速度随时间的变化率。\n- C（速度的变化量）：漏掉了除以时间这一步。补回遗漏的分量或项后可得：加速度是速度随时间的变化率。\n- D（位置随时间的变化率）：这是速度的定义。重新列出带符号的力、力矩、动量或能量平衡式，可得：加速度是速度随时间的变化率。\n- E（加速）：只是一种可能的表现。计入物理关系式中的每一项后可得：加速度是速度随时间的变化率。\n\n结论:\n因此答案为 A（速度随时间的变化率）。",
+        "solution.commonErrorCauses.0": "选择 B（减速）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.1": "选择 C（速度的变化量）：漏掉题干中的一个必要量、一个过程阶段或一个约束条件。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.2": "选择 D（位置随时间的变化率）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.3": "选择 E（加速）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。"
+      },
+      "en": {
+        "solution.examFocus": "Definition of acceleration",
+        "solution.reviewGuidance": "When revising “Definition of acceleration”, extract directions, units and constraints, then write down the relevant physical relation and derive the result independently. Finally substitute each option or check the definition to ensure only one satisfies all conditions.",
+        "solution.correctSolution": "Solution\nGiven:\n- Select the option that accurately defines acceleration?\n\nSteps:\n1. Choose a sign convention and identify all forces, distances or energy changes before writing the governing equation.\n2. Acceleration is the rate of change of velocity with time.\n3. Check the sign, direction, dimensions and limiting case of the result, and verify that the force, moment, momentum or energy balance closes. This leaves rate of change of velocity with respect to time as the only option consistent with the result.\n\nChecking the options:\n- A (rate of change of velocity with respect to time): correct definition.\n- B (slowing down): only one possible effect. Applying every term in the governing physical relation instead gives Acceleration is the rate of change of velocity with time.\n- C (change of velocity): omits division by time. Restoring the omitted component or term changes the result to Acceleration is the rate of change of velocity with time.\n- D (rate of change of position with respect to time): Defines velocity. Reapplying the signed force, moment, momentum or energy balance gives Acceleration is the rate of change of velocity with time.\n- E (speeding up): only one possible effect. Applying every term in the governing physical relation instead gives Acceleration is the rate of change of velocity with time.\n\nConclusion:\nTherefore the answer is A (rate of change of velocity with respect to time).",
+        "solution.commonErrorCauses.0": "Choosing B (slowing down): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.1": "Choosing C (change of velocity): A required quantity, stage or constraint was omitted.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.2": "Choosing D (rate of change of position with respect to time): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.3": "Choosing E (speeding up): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-015-R44",
+      "sourceHash": "bcf325ce19daf1c1e69b892a7242bf97624505aea22163b467aaee0c7175f48a",
+      "cn": {
+        "content.blocks.0.text": "两面平面镜相交成$90^\\circ$角。如图，一束激光与平面镜1成$36^\\circ$角，依次经两面镜子反射。",
+        "content.blocks.1.text": "求最后射出的光线与平面镜2之间标出的夹角$D$。",
+        "content.blocks.2.alt": "题图",
+        "content.title": "两面平面镜相交成$90^\\circ$角。如图，一束激光与平面镜1成$36^\\circ$角，依次经两面镜子反射。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 两面平面镜相交成$90^\\circ$角。如图，一束激光与平面镜1成$36^\\circ$角，依次经两面镜子反射。\n- 求最后射出的光线与平面镜2之间标出的夹角$D$。\n\n解题步骤:\n1. 所有角均从法线量起，根据标出的光路使用相应的反射、折射或薄透镜关系式。\n2. 由于两面镜子互相垂直，与平面镜2所成的标注角为$54^\\circ$，选B。\n3. 核对单位和实际方向或图像形状，结果应与标出的波长、频率、相位或光路一致。只有“$54^\\circ$”与结果一致。\n\n选项核对:\n- A（$13.5^\\circ$）：$13.5^\\circ$与所标波动量、相位或光路几何关系不符。根据相关规律，两面镜子互相垂直，因此与平面镜2所成的标注角为$54^\\circ$，选B。\n- B（$54^\\circ$）：正确。与独立推导的结果一致。\n- C（$108^\\circ$）：$108^\\circ$与所标波动量、相位或光路几何关系不符。根据相关规律，两面镜子互相垂直，因此与平面镜2所成的标注角为$54^\\circ$，选B。\n- D（$27^\\circ$）：$27^\\circ$与所标波动量、相位或光路几何关系不符。根据相关规律，两面镜子互相垂直，因此与平面镜2所成的标注角为$54^\\circ$，选B。\n- E（$216^\\circ$）：$216^\\circ$与所标波动量、相位或光路几何关系不符。根据相关规律，两面镜子互相垂直，因此与平面镜2所成的标注角为$54^\\circ$，选B。\n\n结论:\n因此答案为 B（$54^\\circ$）。"
+      },
+      "en": {
+        "solution.examFocus": "Angles in plane mirror reflection",
+        "solution.reviewGuidance": "When revising “Angles in plane mirror reflection”, first identify directions, units, connections or graph features as explicit conditions. Choose the relevant law and solve independently, then check all five options. Move on to mixed practice once you can consistently identify the key relations and explain their physical meaning.",
+        "solution.correctSolution": "Solution\nGiven:\n- Two plane mirrors meet at $90^\\circ$. A laser ray makes $36^\\circ$ with mirror 1 and reflects successively from both mirrors, as shown.\n- Determine the marked angle $D$ between the final ray and mirror 2.\n\nSteps:\n1. Read all angles from the normal and apply the relevant reflection, refraction or thin-lens relation to the labelled ray path.\n2. Because the mirrors are perpendicular, the marked angle to mirror 2 is $54^\\circ$, option B.\n3. Check the units and the physical direction or graph shape; the result must be consistent with the labelled wavelength, frequency, phase or ray path. This leaves $54^\\circ$ as the only option consistent with the result.\n\nChecking the options:\n- A ($13.5^\\circ$): $13.5^\\circ$ is inconsistent with the labelled wave quantities, phase or ray geometry; the governing relation gives Because the mirrors are perpendicular, the marked angle to mirror 2 is $54^\\circ$, option B.\n- B ($54^\\circ$): Correct. matches the independently derived result.\n- C ($108^\\circ$): $108^\\circ$ is inconsistent with the labelled wave quantities, phase or ray geometry; the governing relation gives Because the mirrors are perpendicular, the marked angle to mirror 2 is $54^\\circ$, option B.\n- D ($27^\\circ$): $27^\\circ$ is inconsistent with the labelled wave quantities, phase or ray geometry; the governing relation gives Because the mirrors are perpendicular, the marked angle to mirror 2 is $54^\\circ$, option B.\n- E ($216^\\circ$): $216^\\circ$ is inconsistent with the labelled wave quantities, phase or ray geometry; the governing relation gives Because the mirrors are perpendicular, the marked angle to mirror 2 is $54^\\circ$, option B.\n\nConclusion:\nTherefore the answer is B ($54^\\circ$).",
+        "solution.commonErrorCauses.0": "Choosing A ($13.5^\\circ$): Wave speed, frequency, wavelength, phase or ray direction has been confused by overlooking labels in the diagram.\nCorrection: Read the directions and known quantities from the diagram, then apply the appropriate wave or optics relation and check units.",
+        "solution.commonErrorCauses.1": "Choosing C ($108^\\circ$): Wave speed, frequency, wavelength, phase or ray direction has been confused by overlooking labels in the diagram.\nCorrection: Read the directions and known quantities from the diagram, then apply the appropriate wave or optics relation and check units.",
+        "solution.commonErrorCauses.2": "Choosing D ($27^\\circ$): Wave speed, frequency, wavelength, phase or ray direction has been confused by overlooking labels in the diagram.\nCorrection: Read the directions and known quantities from the diagram, then apply the appropriate wave or optics relation and check units.",
+        "solution.commonErrorCauses.3": "Choosing E ($216^\\circ$): Wave speed, frequency, wavelength, phase or ray direction has been confused by overlooking labels in the diagram.\nCorrection: Read the directions and known quantities from the diagram, then apply the appropriate wave or optics relation and check units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-016",
+      "sourceHash": "18e03894b2ad61f4ab44bd2edd64c17af2225b8c17e6da6e703673f58d86d602",
+      "cn": {
+        "content.blocks.0.text": "一台理想升压变压器的原线圈有$150$匝，副线圈有$2400$匝。原线圈两端的电势差为$18\\,\\text{V}$。",
+        "content.blocks.1.text": "求副线圈两端的电势差。",
+        "content.title": "一台理想升压变压器的原线圈有$150$匝，副线圈有$2400$匝。原线圈两端的电势差为$18\\,\\text{V}$。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一台理想升压变压器的原线圈有$150$匝，副线圈有$2400$匝。原线圈两端的电势差为$18\\,\\text{V}$。\n\n解题步骤:\n1. 对理想变压器，有$V_s/V_p=N_s/N_p=2400/150=16$。\n2. 代入已知数值计算得$V_s=18\\times16=288\\,\\text{V}$ .\n3. 对照完整定义及必要条件核验所选说法，排除只陈述结果或遗漏必要条件的选项。只有“$288\\,\\text{V}$”与结果一致。\n\n选项核对:\n- A（$1.125\\,\\text{V}$）：比例取反。根据完整的物理定义及其必要条件代入已知数值计算得$V_s=18\\times16=288\\,\\text{V}$ .\n- B（$108\\,\\text{V}$）：仅为正确值的1/2.67。数量级有误，原因是单位换算或计算系数有误。按给定量计算代入已知数值计算得$V_s=18\\times16=288\\,\\text{V}$ .\n- C（$288\\,\\text{V}$）：正确。与288 V相符。\n- D（$432\\,\\text{V}$）：是正确值的1.5倍。数量级有误，原因是单位换算或计算系数有误。按给定量计算代入已知数值计算得$V_s=18\\times16=288\\,\\text{V}$ .\n- E（$2.40\\,\\text{kV}$）：数量级错误。计入物理关系式中的每一项后代入已知数值计算得$V_s=18\\times16=288\\,\\text{V}$ .\n\n结论:\n因此答案为 C（$288\\,\\text{V}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Voltage and turns ratios in an ideal transformer",
+        "solution.reviewGuidance": "When revising “Voltage and turns ratios in an ideal transformer”, extract directions, units and constraints, then write down the relevant physical relation and derive the result independently. Finally substitute each option or check the definition to ensure only one satisfies all conditions.",
+        "solution.correctSolution": "Solution\nGiven:\n- An ideal step-up transformer has $150$ turns on its primary and $2400$ turns on its secondary. The primary p.d. is $18\\,\\text{V}$.\n\nSteps:\n1. For an ideal transformer, $V_s/V_p=N_s/N_p=2400/150=16$.\n2. Substitute the stated values and carry out the calculation: $V_s=18\\times16=288\\,\\text{V}$ .\n3. Test the chosen statement against the complete definition, including its necessary conditions; reject alternatives that state only a consequence or omit a required condition. This leaves $288\\,\\text{V}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($1.125\\,\\text{V}$): Inverse ratio. Applying the complete physical definition, including its necessary conditions, gives Substitute the stated values and carry out the calculation: $V_s=18\\times16=288\\,\\text{V}$ .\n- B ($108\\,\\text{V}$): factor 2.67 too small. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives Substitute the stated values and carry out the calculation: $V_s=18\\times16=288\\,\\text{V}$ .\n- C ($288\\,\\text{V}$): Correct. matches 288 V.\n- D ($432\\,\\text{V}$): factor 1.5 too large. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives Substitute the stated values and carry out the calculation: $V_s=18\\times16=288\\,\\text{V}$ .\n- E ($2.40\\,\\text{kV}$): wrong scale. Applying every term in the governing physical relation instead gives Substitute the stated values and carry out the calculation: $V_s=18\\times16=288\\,\\text{V}$ .\n\nConclusion:\nTherefore the answer is C ($288\\,\\text{V}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($1.125\\,\\text{V}$): Only part of the definition was used, omitting a necessary condition or confusing necessary and sufficient conditions.\nCorrection: Write out the full definition and check each necessary condition.",
+        "solution.commonErrorCauses.1": "Choosing B ($108\\,\\text{V}$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Write out the full definition and check each necessary condition.",
+        "solution.commonErrorCauses.2": "Choosing D ($432\\,\\text{V}$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Write out the full definition and check each necessary condition.",
+        "solution.commonErrorCauses.3": "Choosing E ($2.40\\,\\text{kV}$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Write out the full definition and check each necessary condition."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-017-V2",
+      "sourceHash": "78ba561ee0e6207511c4d21439dc27398460858b611a018184cbd2aed66550dd",
+      "cn": {
+        "content.blocks.0.text": "哪项最准确地描述了液体中的粒子？",
+        "content.options.0.text": "它们组成连续的物质，粒子间没有空隙。",
+        "content.options.1.text": "它们相距很远，沿随机方向自由运动。",
+        "content.options.2.text": "它们靠得很近，只在固定位置附近振动。",
+        "content.options.3.text": "它们靠得很近，沿随机方向运动，能彼此滑过。",
+        "content.options.4.text": "除非液体沸腾，否则它们静止不动。",
+        "content.title": "哪项最准确地描述了液体中的粒子？",
+        "solution.correctSolution": "已知条件:\n- 题目要求同时描述液体中粒子的排列和运动。\n\n解题步骤:\n1. 液体粒子彼此靠近，不像气体粒子那样相距很远。\n2. 与固体中的粒子不同，液体中的粒子并不固定在规则排列的位置上。\n3. 粒子随机运动，彼此滑过，所以液体可以流动。这样就完整描述了粒子的排列和运动。\n   ※ 液体的关键区别是粒子接近但可以换位。\n\n验证：\n- 只有选项D说明液体粒子靠得很近又能彼此滑过。\n\n选项核对:\n- D: 符合粒子彼此靠近、沿随机方向运动并能彼此滑过的特征。\n- A: 若用连续介质的描述代替粒子模型，就会得到“它们组成连续的物质，粒子间没有空隙”。\n- B: 若套用气体粒子的排列，就会得到“它们相距很远，沿随机方向自由运动”。\n- C: 若套用固体粒子的运动方式，就会得到“它们靠得很近，只在固定位置附近振动”。\n- E: 若以为液体中的粒子不运动，就会得到“除非液体沸腾，否则它们静止不动”。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Arrangement and motion of liquid particles",
+        "solution.reviewGuidance": "Check particle spacing, whether positions are fixed and how particles move. Identify states by both arrangement and motion, not spacing alone. This applies to the basic particle models of solids, liquids and gases.",
+        "solution.correctSolution": "Given:\n- The question asks for both particle arrangement and particle motion in a liquid.\n\nSteps:\n1. A liquid has particles that remain close together, unlike the widely separated particles of a gas.\n2. The particles are not fixed in a regular arrangement, unlike particles in a solid.\n3. They move randomly and pass one another, so the liquid can flow; this completes the required arrangement-and-motion description.\n   ※ The key distinction is that liquid particles are close together but can change places.\n\nVerification:\n- Only option D describes liquid particles as close together yet able to move past one another.\n\nChecking the options:\n- D: matches particles are close together and move past one another in random directions.\n- A: Replacing the particle model with a continuous-medium description would give the response \"They form one continuous substance with no spaces between particles\".\n- B: Using the particle arrangement of a gas would give the response \"They are far apart and move freely in random directions\".\n- C: Using the particle motion of a solid would give the response \"They are close together and vibrate only about fixed positions\".\n- E: Assuming particles in a liquid do not move would give the response \"They are stationary unless the liquid is boiling\".\n\nConclusion:\nTherefore the answer is D.",
+        "solution.commonErrorCauses.0": "Abandoning the particle model and treating a liquid as continuous matter with no gaps.",
+        "solution.commonErrorCauses.1": "Applying the description of widely spaced, freely moving gas particles.",
+        "solution.commonErrorCauses.2": "Applying the description of solid particles vibrating about fixed positions.",
+        "solution.commonErrorCauses.3": "Assuming particles in a liquid remain stationary until boiling."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-019",
+      "sourceHash": "77f2289b324f97df46f0e54fb3d5074af9565a67b31caedc1eb022382d44a03b",
+      "cn": {
+        "content.blocks.0.text": "冲量与线动量的变化量具有相同的量纲。",
+        "content.blocks.1.text": "用国际单位制基本单位表示这个量，并选择相符的选项。",
+        "content.options.1.text": "以上都不是",
+        "content.title": "冲量与线动量的变化量具有相同的量纲。",
+        "solution.examFocus": "冲量和动量的 SI 基本单位",
+        "solution.reviewGuidance": "复习“冲量和动量的 SI 基本单位”时，要先从题干提取方向、单位和约束，再写出决定答案的物理关系并完成独立推导。最后逐项代回或核对定义，确认只有一个选项同时满足全部条件。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 冲量与线动量的变化量具有相同的量纲。\n- 用国际单位制基本单位表示这个量，并选择相符的选项。\n\n解题步骤:\n1. 选取合适的支点，使顺时针和逆时针力矩平衡，再利用水平和竖直方向的力平衡。\n2. 将给定值代入关系式，解得所求量为$kg ms^{-1}$.\n3. 检查绕所选支点的顺时针和逆时针力矩是否平衡，水平和竖直方向的力是否平衡。摩擦因数应为无量纲的正数。只有“$kg ms^{-1}$”与结果一致。\n\n选项核对:\n- A（$Ns$）：等价的导出单位，但没有写成基本单位的形式。\n- B（以上都不是）：选项E符合。重新列出带符号的力、力矩、动量或能量平衡式，将给定值代入关系式，解得所求量为$kg ms^{-1}$.\n- C（$kg ms^{-2}$）：力的单位。重新列出带符号的力、力矩、动量或能量平衡式，将给定值代入关系式，解得所求量为$kg ms^{-1}$.\n- D（$kg ms^{2}$）：时间的指数错误。计入物理关系式中的每一项后，将给定值代入关系式，解得所求量为$kg ms^{-1}$.\n- E（$kg ms^{-1}$）：基本单位形式正确。\n\n结论:\n因此答案为 E（$kg ms^{-1}$）。",
+        "solution.commonErrorCauses.1": "选择 B（以上都不是）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。"
+      },
+      "en": {
+        "solution.examFocus": "SI base units of impulse and momentum",
+        "solution.reviewGuidance": "When revising “SI base units of impulse and momentum”, extract directions, units and constraints, then write down the relevant physical relation and derive the result independently. Finally substitute each option or check the definition to ensure only one satisfies all conditions.",
+        "solution.correctSolution": "Solution\nGiven:\n- Impulse has the same dimensions as a change in linear momentum.\n- Write this quantity using SI base units and select the matching option.\n\nSteps:\n1. Choose a convenient pivot, balance clockwise and anticlockwise moments, and then use horizontal and vertical force equilibrium.\n2. Substitute the stated values into this relation and solve for the requested quantity; the result is $kg ms^{-1}$.\n3. Verify that clockwise and anticlockwise moments balance about the chosen pivot and that the horizontal and vertical force balances close; the coefficient of friction must be dimensionless and positive. This leaves $kg ms^{-1}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($Ns$): Equivalent derived units but not written in base units.\n- B (None of the above): E is present. Reapplying the signed force, moment, momentum or energy balance gives Substitute the stated values into this relation and solve for the requested quantity; the result is $kg ms^{-1}$.\n- C ($kg ms^{-2}$): Units of force. Reapplying the signed force, moment, momentum or energy balance gives Substitute the stated values into this relation and solve for the requested quantity; the result is $kg ms^{-1}$.\n- D ($kg ms^{2}$): wrong time exponent. Applying every term in the governing physical relation instead gives Substitute the stated values into this relation and solve for the requested quantity; the result is $kg ms^{-1}$.\n- E ($kg ms^{-1}$): correct base-unit form.\n\nConclusion:\nTherefore the answer is E ($kg ms^{-1}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($Ns$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.1": "Choosing B (None of the above): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.2": "Choosing C ($kg ms^{-2}$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.3": "Choosing D ($kg ms^{2}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-020-R44",
+      "sourceHash": "916697b1e4c21c19b84b2b96cd0da670f6b6234f366400257aa15a4eb5b77fa6",
+      "cn": {
+        "content.blocks.0.text": "相对于公园入口，一座火山位于向东$8\\,\\text{km}$、向北$6\\,\\text{km}$处。一行人先向东步行$4\\,\\text{km}$，再向北步行$3\\,\\text{km}$，然后乘吉普车以$30\\,\\text{km h}^{-1}$的速率直达火山。",
+        "content.blocks.1.text": "吉普车在中午12:10到达。吉普车何时出发？",
+        "content.options.0.text": "中午12:00",
+        "content.options.1.text": "上午11:50",
+        "content.options.2.text": "上午11:55",
+        "content.options.3.text": "中午12:05",
+        "content.options.4.text": "中午12:20",
+        "content.title": "相对于公园入口，一座火山位于向东$8\\,\\text{km}$、向北$6\\,\\text{km}$处。一行人先向东步行$4\\,\\text{km}$，再向北步行$3\\,\\text{km}$，然后乘吉普车以$30\\,\\text{km h}^{-1}$的速率直达火山。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 相对于公园入口，一座火山位于向东$8\\,\\text{km}$、向北$6\\,\\text{km}$处。一行人先向东步行$4\\,\\text{km}$，再向北步行$3\\,\\text{km}$，然后乘吉普车以$30\\,\\text{km h}^{-1}$的速率直达火山。\n- 吉普车在中午12:10到达。吉普车何时出发？\n\n解题步骤:\n1. 剩余位移为$\\sqrt{4^2+3^2}=5\\,\\text{km}$。\n2. 以$30\\,\\text{km h}^{-1}$的速率行驶需10分钟，所以中午12:00出发，选A。\n3. 对照完整定义及必要条件核验所选说法，排除只陈述结果或遗漏必要条件的选项。只有“中午12:00”与结果一致。\n\n选项核对:\n- A（中午12:00）：正确。与独立推导的结果一致。\n- B（上午11:50）：上午11:50不符合上述完整定义。关键条件是：以$30\\,\\text{km h}^{-1}$的速率行驶需10分钟，所以中午12:00出发，选A。\n- C（上午11:55）：上午11:55不符合上述完整定义。关键条件是：以$30\\,\\text{km h}^{-1}$的速率行驶需10分钟，所以中午12:00出发，选A。\n- D（中午12:05）：中午12:05不符合上述完整定义。关键条件是：以$30\\,\\text{km h}^{-1}$的速率行驶需10分钟，所以中午12:00出发，选A。\n- E（中午12:20）：中午12:20不符合上述完整定义。关键条件是：以$30\\,\\text{km h}^{-1}$的速率行驶需10分钟，所以中午12:00出发，选A。\n\n结论:\n因此答案为 A（中午12:00）。",
+        "solution.commonErrorCauses.0": "选择 B（上午11:50）：只使用了定义的一部分，遗漏必要条件或把充分条件与必要条件混淆。\n修正：把完整定义写出，并逐项检查每个必要条件是否成立。",
+        "solution.commonErrorCauses.1": "选择 C（上午11:55）：只使用了定义的一部分，遗漏必要条件或把充分条件与必要条件混淆。\n修正：把完整定义写出，并逐项检查每个必要条件是否成立。",
+        "solution.commonErrorCauses.2": "选择 D（中午12:05）：只使用了定义的一部分，遗漏必要条件或把充分条件与必要条件混淆。\n修正：把完整定义写出，并逐项检查每个必要条件是否成立。",
+        "solution.commonErrorCauses.3": "选择 E（中午12:20）：只使用了定义的一部分，遗漏必要条件或把充分条件与必要条件混淆。\n修正：把完整定义写出，并逐项检查每个必要条件是否成立。"
+      },
+      "en": {
+        "solution.examFocus": "Displacement, speed and journey time",
+        "solution.reviewGuidance": "When revising “Displacement, speed and journey time”, first identify directions, units, connections or graph features as explicit conditions. Choose the relevant law and solve independently, then check all five options. Move on to mixed practice once you can consistently identify the key relations and explain their physical meaning.",
+        "solution.correctSolution": "Solution\nGiven:\n- Relative to a park entrance, a volcano is $8\\,\\text{km}$ east and $6\\,\\text{km}$ north. A group first walks $4\\,\\text{km}$ east and $3\\,\\text{km}$ north, then travels directly to the volcano by jeep at $30\\,\\text{km h}^{-1}$.\n- The jeep arrives at 12:10 pm. When did the jeep journey begin?\n\nSteps:\n1. The remaining displacement is $\\sqrt{4^2+3^2}=5\\,\\text{km}$.\n2. At $30\\,\\text{km h}^{-1}$ this takes 10 minutes, so the journey began at 12:00 pm, option A.\n3. Test the chosen statement against the complete definition, including its necessary conditions; reject alternatives that state only a consequence or omit a required condition. This leaves 12:00 pm as the only option consistent with the result.\n\nChecking the options:\n- A (12:00 pm): Correct. matches the independently derived result.\n- B (11:50 am): 11:50 am does not meet the complete defining criterion established above; the decisive condition is At $30\\,\\text{km h}^{-1}$ this takes 10 minutes, so the journey began at 12:00 pm, option A.\n- C (11:55 am): 11:55 am does not meet the complete defining criterion established above; the decisive condition is At $30\\,\\text{km h}^{-1}$ this takes 10 minutes, so the journey began at 12:00 pm, option A.\n- D (12:05 pm): 12:05 pm does not meet the complete defining criterion established above; the decisive condition is At $30\\,\\text{km h}^{-1}$ this takes 10 minutes, so the journey began at 12:00 pm, option A.\n- E (12:20 pm): 12:20 pm does not meet the complete defining criterion established above; the decisive condition is At $30\\,\\text{km h}^{-1}$ this takes 10 minutes, so the journey began at 12:00 pm, option A.\n\nConclusion:\nTherefore the answer is A (12:00 pm).",
+        "solution.commonErrorCauses.0": "Choosing B (11:50 am): Only part of the definition was used, omitting a necessary condition or confusing necessary and sufficient conditions.\nCorrection: Write out the full definition and check each necessary condition.",
+        "solution.commonErrorCauses.1": "Choosing C (11:55 am): Only part of the definition was used, omitting a necessary condition or confusing necessary and sufficient conditions.\nCorrection: Write out the full definition and check each necessary condition.",
+        "solution.commonErrorCauses.2": "Choosing D (12:05 pm): Only part of the definition was used, omitting a necessary condition or confusing necessary and sufficient conditions.\nCorrection: Write out the full definition and check each necessary condition.",
+        "solution.commonErrorCauses.3": "Choosing E (12:20 pm): Only part of the definition was used, omitting a necessary condition or confusing necessary and sufficient conditions.\nCorrection: Write out the full definition and check each necessary condition."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-021-V2",
+      "sourceHash": "81e7f1f28c8c02f654582686ec4251bcfa80bdea6288cd565f586d6d43dc5f9d",
+      "cn": {
+        "content.blocks.0.text": "一台探测器丢失了一条短放射性衰变链的逐次事件记录。",
+        "content.blocks.1.text": "已确认该衰变链始于\\({}^{226}_{88}\\mathrm{Ra}\\)，终于\\({}^{222}_{88}\\mathrm{Ra}\\)，期间只发生了α和β⁻发射。",
+        "content.blocks.2.text": "哪一组恢复出的发射序列与起始和终止原子核都相符？",
+        "content.options.0.text": "α、α、β⁻",
+        "content.options.1.text": "α、β⁻",
+        "content.options.2.text": "α、α、β⁻、β⁻",
+        "content.options.3.text": "α、β⁻、β⁻",
+        "content.options.4.text": "β⁻、β⁻、β⁻、β⁻",
+        "content.title": "一台探测器丢失了一条短放射性衰变链的逐次事件记录。",
+        "solution.examFocus": "α/β⁻ 衰变链的双守恒配平",
+        "solution.correctSolution": "已知条件:\n- 衰变链始于$^{226}_{88}\\mathrm{Ra}$，终于$^{222}_{88}\\mathrm{Ra}$。\n- 只发生了α和β⁻发射。\n\n解题步骤:\n1. 质量数减少$226-222=4$。每次α发射使质量数减少4，所以发生了一次α发射。\n   ※ β⁻ 不改质量数，因此先用质量数锁定 α。\n2. 一次α发射使原子序数从88降到86。\n3. 每次β⁻发射使原子序数增加1，质量数不变。从86回到88需要两次。\n   ※ β⁻ 使原子序数增加 1。\n4. 序列为一次α发射后接两次β⁻发射，与D相符。\n\n验证：\n- 代入得质量数变化为-4，原子序数变化为-2+2=0，与两端核素一致。\n- 只有D恰好包含一次α发射和两次β⁻发射。\n\n选项核对:\n- D: 符合α、β⁻、β⁻的顺序。\n- A: 含有两次α发射，因此质量数与终点不符。\n- B: α发射次数正确，但原子序数只回升了1。\n- C: 两次α发射使质量数从226降至218，而非所需的222。\n- E: 只使用β⁻发射，但它不改变质量数。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "多放一次 α，\n导致质量数下降 8 而不是 4。",
+        "solution.commonErrorCauses.1": "完成一次 α 后只补一个 β⁻，\n原子序数停在 87。",
+        "solution.commonErrorCauses.2": "保留两次 α，\n再用 β⁻ 尝试修补原子序数，质量数仍无法修复。",
+        "solution.commonErrorCauses.3": "让 β⁻ 承担质量数下降，\n忽略其质量数不变。"
+      },
+      "en": {
+        "solution.examFocus": "Balancing alpha and beta-minus decay chains using two conservation laws",
+        "solution.reviewGuidance": "Find the number of alpha decays from the mass number change, then beta-minus decays from the proton number change. With known endpoints and restricted decay types, write the two conservation equations separately.",
+        "solution.correctSolution": "Given:\n- The chain begins at $^{226}_{88}\\mathrm{Ra}$ and ends at $^{222}_{88}\\mathrm{Ra}$.\n- Only alpha and beta-minus emissions occurred.\n\nSteps:\n1. The mass number decreases by $226-222=4$. Each alpha emission lowers mass number by 4, so one alpha emission occurred.\n   ※ Beta-minus emission leaves mass number unchanged, so use mass number to determine the alpha count first.\n2. One alpha emission lowers atomic number from 88 to 86.\n3. Each beta-minus emission raises atomic number by 1 without changing mass number. Two are needed to return from 86 to 88.\n   ※ Beta-minus emission increases atomic number by 1.\n4. The sequence contains one alpha followed by two beta-minus emissions, matching D.\n\nVerification:\n- Substitution gives a mass-number change of -4 and atomic-number change of -2+2=0, reproducing both endpoints.\n- Only D contains exactly one alpha and two beta-minus emissions.\n\nChecking the options:\n- D: matches alpha, beta-minus, beta-minus.\n- A: contains two alpha emissions and therefore fails the mass-number endpoint.\n- B: has the correct alpha count but restores only one atomic-number unit.\n- C: two alpha emissions change mass number from 226 to 218, not the required 222.\n- E: uses beta-minus emissions alone even though they do not change mass number.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.commonErrorCauses.0": "Adding one extra alpha decay reduces mass number by 8 instead of 4.",
+        "solution.commonErrorCauses.1": "Following one alpha decay with only one beta-minus decay leaves the atomic number at 87.",
+        "solution.commonErrorCauses.2": "Keeping two alpha decays and trying to correct atomic number with beta-minus decays cannot repair the mass number.",
+        "solution.commonErrorCauses.3": "Attributing the mass number decrease to beta-minus decay, ignoring that it leaves mass number unchanged."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-022",
+      "sourceHash": "eb976df9c15c7c836f509e4ba32273c28bd537933d719bead5ccb537a2462b39",
+      "cn": {
+        "content.blocks.0.text": "两辆小车同时从静止开始以相同的恒定加速度运动。小车P加速时间为$T$，小车Q加速时间为$3T$。",
+        "content.blocks.1.text": "若P行驶了$x$，则Q行驶了多远？",
+        "content.title": "两辆小车同时从静止开始以相同的恒定加速度运动。小车P加速时间为$T$，小车Q加速时间为$3T$。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 两辆小车同时从静止开始以相同的恒定加速度运动。小车P加速时间为$T$，小车Q加速时间为$3T$。\n- 若P行驶了$x$，则Q行驶了多远？\n\n解题步骤:\n1. 从静止开始做匀加速运动时，$s= frac12at^2$。\n2. 时间变为原来的三倍，路程变为原来的$3^2=9$倍，所以Q行驶$9x$。\n3. 核对结果的符号、方向、量纲和极限情况，并检查力、力矩、动量或能量是否平衡。只有“$9x$”与结果一致。\n\n选项核对:\n- A（$3x$）：误认为路程与时间成正比。重新列出带符号的力、力矩、动量或能量平衡式，可得：时间变为原来的三倍，路程变为原来的$3^2=9$倍，所以Q行驶$9x$。\n- B（$6x$）：系数错误。数量级有误，原因是单位换算或计算系数有误。按给定量计算可得：时间变为原来的三倍，路程变为原来的$3^2=9$倍，所以Q行驶$9x$。\n- C（$9x$）：正确。符合路程与时间平方成正比的关系。\n- D（$8x$）：系数错误。数量级有误，原因是单位换算或计算系数有误。按给定量计算可得：时间变为原来的三倍，路程变为原来的$3^2=9$倍，所以Q行驶$9x$。\n- E（$12x$）：系数错误。数量级有误，原因是单位换算或计算系数有误。按给定量计算可得：时间变为原来的三倍，路程变为原来的$3^2=9$倍，所以Q行驶$9x$。\n\n结论:\n因此答案为 C（$9x$）。"
+      },
+      "en": {
+        "solution.examFocus": "Time-squared relation for uniformly accelerated linear motion",
+        "solution.reviewGuidance": "When revising “Time-squared relation for uniformly accelerated linear motion”, extract directions, units and constraints, then write down the relevant physical relation and derive the result independently. Finally substitute each option or check the definition to ensure only one satisfies all conditions.",
+        "solution.correctSolution": "Solution\nGiven:\n- Two trolleys start together from rest with the same constant acceleration. Trolley P accelerates for time $T$ and trolley Q for time $3T$.\n- If P travels distance $x$, how far does Q travel?\n\nSteps:\n1. From rest at constant acceleration, $s= frac12at^2$.\n2. Tripling the time multiplies the distance by $3^2=9$, so Q travels $9x$.\n3. Check the sign, direction, dimensions and limiting case of the result, and verify that the force, moment, momentum or energy balance closes. This leaves $9x$ as the only option consistent with the result.\n\nChecking the options:\n- A ($3x$): Linear-time error. Reapplying the signed force, moment, momentum or energy balance gives Tripling the time multiplies the distance by $3^2=9$, so Q travels $9x$.\n- B ($6x$): wrong factor. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives Tripling the time multiplies the distance by $3^2=9$, so Q travels $9x$.\n- C ($9x$): Correct. matches square-time scaling.\n- D ($8x$): wrong factor. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives Tripling the time multiplies the distance by $3^2=9$, so Q travels $9x$.\n- E ($12x$): wrong factor. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives Tripling the time multiplies the distance by $3^2=9$, so Q travels $9x$.\n\nConclusion:\nTherefore the answer is C ($9x$).",
+        "solution.commonErrorCauses.0": "Choosing A ($3x$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.1": "Choosing B ($6x$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.2": "Choosing D ($8x$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.3": "Choosing E ($12x$): A unit conversion or scale factor error gives a magnitude inconsistent with the data.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-023-R44",
+      "sourceHash": "786435c6988fd76f8a76e6c2623f2fb53f838f5e831bc442bf8b91434423b01c",
+      "cn": {
+        "content.blocks.0.text": "一名质量为$M$的跳伞者受到重力$Mg$和大小随速率变化、方向向上的阻力$Av^2$。",
+        "content.blocks.1.text": "哪个表达式给出了她的终端速率？",
+        "content.title": "一名质量为$M$的跳伞者受到重力$Mg$和大小随速率变化、方向向上的阻力$Av^2$。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一名质量为$M$的跳伞者受到重力$Mg$和大小随速率变化、方向向上的阻力$Av^2$。\n- 哪个表达式给出了她的终端速率？\n\n解题步骤:\n1. 先选定符号约定，沿相关方向分解力，再应用相应的运动学关系或牛顿运动定律。\n2. 因此$v=\\sqrt{Mg/A}$，选D。\n3. 核对结果的符号、方向、量纲和极限情况，并检查力、力矩、动量或能量是否平衡。只有“$\\sqrt{Mg/A}$”与结果一致。\n\n选项核对:\n- A（$\\sqrt{2Mg/A}$）：$\\sqrt{2Mg/A}$不满足题给的力、力矩、动量或能量平衡。独立列式可得：因此$v=\\sqrt{Mg/A}$，选D。\n- B（$2\\sqrt{Mg/A}$）：$2\\sqrt{Mg/A}$不满足题给的力、力矩、动量或能量平衡。独立列式可得：因此$v=\\sqrt{Mg/A}$，选D。\n- C（$2Mg$）：$2Mg$不满足题给的力、力矩、动量或能量平衡。独立列式可得：因此$v=\\sqrt{Mg/A}$，选D。\n- D（$\\sqrt{Mg/A}$）：正确。与独立推导的结果一致。\n- E（$\\sqrt{Mg/(2A)}$）：$\\sqrt{Mg/(2A)}$不满足题给的力、力矩、动量或能量平衡。独立列式可得：因此$v=\\sqrt{Mg/A}$，选D。\n\n结论:\n因此答案为 D（$\\sqrt{Mg/A}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Terminal speed under quadratic drag",
+        "solution.reviewGuidance": "When revising “Terminal speed under quadratic drag”, first identify directions, units, connections or graph features as explicit conditions. Choose the relevant law and solve independently, then check all five options. Move on to mixed practice once you can consistently identify the key relations and explain their physical meaning.",
+        "solution.correctSolution": "Solution\nGiven:\n- A skydiver of mass $M$ experiences weight $Mg$ and a speed-dependent upward drag $Av^2$.\n- Which expression gives the magnitude of her terminal speed?\n\nSteps:\n1. Choose a sign convention, resolve forces along the relevant direction, and apply the appropriate kinematic or Newton's-law relation.\n2. Thus $v=\\sqrt{Mg/A}$, option D.\n3. Check the sign, direction, dimensions and limiting case of the result, and verify that the force, moment, momentum or energy balance closes. This leaves $\\sqrt{Mg/A}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($\\sqrt{2Mg/A}$): $\\sqrt{2Mg/A}$ does not close the stated force, moment, momentum or energy balance; the independent balance gives Thus $v=\\sqrt{Mg/A}$, option D.\n- B ($2\\sqrt{Mg/A}$): $2\\sqrt{Mg/A}$ does not close the stated force, moment, momentum or energy balance; the independent balance gives Thus $v=\\sqrt{Mg/A}$, option D.\n- C ($2Mg$): $2Mg$ does not close the stated force, moment, momentum or energy balance; the independent balance gives Thus $v=\\sqrt{Mg/A}$, option D.\n- D ($\\sqrt{Mg/A}$): Correct. matches the independently derived result.\n- E ($\\sqrt{Mg/(2A)}$): $\\sqrt{Mg/(2A)}$ does not close the stated force, moment, momentum or energy balance; the independent balance gives Thus $v=\\sqrt{Mg/A}$, option D.\n\nConclusion:\nTherefore the answer is D ($\\sqrt{Mg/A}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($\\sqrt{2Mg/A}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.1": "Choosing B ($2\\sqrt{Mg/A}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.2": "Choosing C ($2Mg$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units.",
+        "solution.commonErrorCauses.3": "Choosing E ($\\sqrt{Mg/(2A)}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relation is missing.\nCorrection: Choose a positive direction, write the full force, work, energy, momentum or power equation, then check units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-024",
+      "sourceHash": "ebfffa3f0f7bb861c6a55712bab08d72034413331f9cac1aa88b77d3260a1e28",
+      "cn": {
+        "content.blocks.0.text": "一份密封样品从气态开始冷却。它的温度–时间曲线上有一段标为$x$的水平线。",
+        "content.blocks.1.text": "在这段温度不变的时间内，发生了哪种物态变化？",
+        "content.blocks.2.alt": "题图",
+        "content.options.0.text": "蒸发",
+        "content.options.1.text": "沸腾",
+        "content.options.2.text": "汽化",
+        "content.options.3.text": "凝固",
+        "content.options.4.text": "液化",
+        "content.title": "一份密封样品从气态开始冷却。它的温度–时间曲线上有一段标为$x$的水平线。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一份密封样品从气态开始冷却。它的温度–时间曲线上有一段标为$x$的水平线。\n\n解题步骤:\n1. 样品从气态开始冷却，即在恒温相变阶段由气体变为液体。\n2. 符合这一物理条件的是液化。\n3. 核对能量的正负号、单位和物理变化趋势。理想相变时温度不变，传递的能量会改变内能。只有“液化”与结果一致。\n\n选项核对:\n- A（蒸发）：方向相反。重新应用热量平衡和物态或温度条件，可知符合这一物理条件的是液化。\n- B（沸腾）：液态变为气态。重新应用热量平衡和物态或温度条件，可知符合这一物理条件的是液化。\n- C（汽化）：液态变为气态。重新应用热量平衡和物态或温度条件，可知符合这一物理条件的是液化。\n- D（凝固）：液态变为固态。重新应用热量平衡和物态或温度条件，可知符合这一物理条件的是液化。\n- E（液化）：正确。\n\n结论:\n因此答案为 E（液化）。",
+        "solution.commonErrorCauses.0": "选择 A（蒸发）：方向或正负号取反，导致结果与题干规定的方向、变化趋势或矢量关系不一致。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.1": "选择 B（沸腾）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.2": "选择 C（汽化）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.3": "选择 D（凝固）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。"
+      },
+      "en": {
+        "solution.examFocus": "Phase-change plateaux on cooling curves",
+        "solution.reviewGuidance": "When revising “Phase-change plateaux on cooling curves”, extract directions, units and constraints, then write down the relevant physical relation and derive the result independently. Finally substitute each option or check the definition to ensure only one satisfies all conditions.",
+        "solution.correctSolution": "Solution\nGiven:\n- A sealed sample cools from the gas phase. Its temperature-time trace contains a horizontal section marked $x$.\n\nSteps:\n1. The sample is cooling from gas; a constant-temperature phase-change interval is gas turning to liquid, i.e.\n2. Apply this physical condition explicitly: condensation.\n3. Check the energy sign, units and physical trend: temperature is constant during an ideal phase change, while transferred energy changes the internal energy. This leaves Condensation as the only option consistent with the result.\n\nChecking the options:\n- A (Evaporation): Opposite direction. Reapplying the thermal-energy balance and the phase/temperature condition gives Apply this physical condition explicitly: condensation.\n- B (Boiling): Liquid-to-gas. Reapplying the thermal-energy balance and the phase/temperature condition gives Apply this physical condition explicitly: condensation.\n- C (Vaporisation): Liquid-to-gas. Reapplying the thermal-energy balance and the phase/temperature condition gives Apply this physical condition explicitly: condensation.\n- D (Solidification): Liquid-to-solid. Reapplying the thermal-energy balance and the phase/temperature condition gives Apply this physical condition explicitly: condensation.\n- E (Condensation): correct.\n\nConclusion:\nTherefore the answer is E (Condensation).",
+        "solution.commonErrorCauses.0": "Choosing A (Evaporation): The direction or sign is reversed, contradicting the specified direction, trend or vector relation.\nCorrection: Identify any phase change, then consider temperature change, potential energy change and conservation of total energy separately.",
+        "solution.commonErrorCauses.1": "Choosing B (Boiling): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase transition.\nCorrection: Identify any phase change, then consider temperature change, potential energy change and conservation of total energy separately.",
+        "solution.commonErrorCauses.2": "Choosing C (Vaporisation): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase transition.\nCorrection: Identify any phase change, then consider temperature change, potential energy change and conservation of total energy separately.",
+        "solution.commonErrorCauses.3": "Choosing D (Solidification): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase transition.\nCorrection: Identify any phase change, then consider temperature change, potential energy change and conservation of total energy separately."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E03-025-R44-V2",
+      "sourceHash": "cbd739e5ffdf0e5dd32dc15daaea634bd88ba3a57623a6b47b0d5a4f56b4da5b",
+      "cn": {
+        "content.blocks.0.text": "用两个串联电路测试同一个白炽灯泡。",
+        "content.blocks.1.text": "测试1中，灯泡与一个10 Ω电阻串联在10.0 V直流电源两端。50 s内通过灯泡的电荷量为15 C。",
+        "content.blocks.2.text": "测试2中，灯泡与一个20 Ω电阻串联在7.8 V直流电源两端。电阻在25 s内转移20 J能量。",
+        "content.blocks.3.text": "选项给出六幅电势差随电流变化的图像。",
+        "content.blocks.4.text": "哪幅图可能是该灯泡的伏安特性曲线？",
+        "content.title": "用两个串联电路测试同一个白炽灯泡。",
+        "solution.correctSolution": "已知条件:\n- 测试1中，10 Ω电阻与10.0 V电源串联，50 s内通过的电荷量为15 C。\n- 测试2中，20 Ω电阻与灯泡串联在7.8 V电源两端，电阻在25 s内转移20 J能量。\n- 所求为白炽灯泡两端的电势差随电流变化的图像。\n\n解题步骤:\n1. 测试1中，$I_1=Q/t=15/50=0.30\\,\\mathrm{A}$。\n2. 因此电阻两端的电势差为$V_{R1}=I_1R_1=0.30\\times10=3.0\\,\\mathrm{V}$，所以$V_{L1}=10.0-3.0=7.0\\,\\mathrm{V}$。\n3. 测试2中，电阻的功率为$P_R=E/t=20/25=0.80\\,\\mathrm{W}$。由于$P_R=I_2^2R_2$，得$I_2=\\sqrt{0.80/20}=0.20\\,\\mathrm{A}$。\n4. 所以$V_{R2}=I_2R_2=4.0\\,\\mathrm{V}$，$V_{L2}=7.8-4.0=3.8\\,\\mathrm{V}$。\n   ※ 两组数据给电流的方式不同；第二组不能用 $I=E/(Rt)$，必须先由功率关系求电流。\n5. 图线必须同时经过$(0.20\\,\\mathrm{A},3.8\\,\\mathrm{V})$和$(0.30\\,\\mathrm{A},7.0\\,\\mathrm{V})$。\n6. 灯丝电流和温度升高时，电阻增大。因此在以电流为横轴、电势差为纵轴的图中，曲线逐渐变陡。\n7. 只有图E同时符合两个工作点和白炽灯的曲线形状。\n\n验证：\n- 在每个标出的电流值下，灯泡与串联电阻两端的电势差之和等于给定的电源电压。\n- 图E的斜率随电流增大而增大，符合灯丝升温时的特性。\n\n选项核对:\n- E: 经过算出的两个工作点且逐渐变陡。\n- A: 两次测试的灯泡电压均不正确，弯曲方向也不对。\n- B: 在0.30 A时为7.0 V，但未经过3.8 V的工作点，弯曲方向也不对。\n- C: 分给灯泡的电压过大，弯曲方向也不对。\n- D: 7.0 V的工作点和弯曲方向正确，但0.20 A时为4.4 V而非3.8 V。\n- F: 弯曲方向正确，但标出的工作点不符合两个串联电路的条件。\n\n结论:\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": "Combining charge and current, energy and power, series voltage division and filament voltage–current characteristics",
+        "solution.reviewGuidance": "Identify the measurements in each experiment. In the first use Q/t for current. In the second use E/t for power, then P=I²R for current. Divide the series voltage in each case, plot both lamp operating points on the V–I axes and check whether the filament curve's gradient increases with current.",
+        "solution.correctSolution": "Given:\n- In test 1, 15 C passes in 50 s through a 10 Ω series resistor and a 10.0 V supply.\n- In test 2, a 20 Ω series resistor transfers 20 J in 25 s while connected with the lamp to a 7.8 V supply.\n- The required record is a graph of potential difference against current for an incandescent filament lamp.\n\nSteps:\n1. In test 1, $I_1=Q/t=15/50=0.30\\,\\mathrm{A}$.\n2. The resistor potential difference is therefore $V_{R1}=I_1R_1=0.30\\times10=3.0\\,\\mathrm{V}$, so $V_{L1}=10.0-3.0=7.0\\,\\mathrm{V}$.\n3. In test 2, the resistor power is $P_R=E/t=20/25=0.80\\,\\mathrm{W}$. Since $P_R=I_2^2R_2$, $I_2=\\sqrt{0.80/20}=0.20\\,\\mathrm{A}$.\n4. Hence $V_{R2}=I_2R_2=4.0\\,\\mathrm{V}$ and $V_{L2}=7.8-4.0=3.8\\,\\mathrm{V}$.\n   ※ The data give current in two different ways. In the second test, do not use $I=E/(Rt)$. Find the current from power first.\n5. The graph must pass through both $(0.20\\,\\mathrm{A},3.8\\,\\mathrm{V})$ and $(0.30\\,\\mathrm{A},7.0\\,\\mathrm{V})$.\n6. As the filament current and temperature rise, its resistance rises; on potential-difference-against-current axes the curve becomes progressively steeper.\n7. Graph E is the only option satisfying both operating points and the filament-lamp shape.\n\nVerification:\n- At each marked current, the lamp and series-resistor potential differences add to the stated supply potential difference.\n- The gradient of graph E increases with current, as required for a heating filament.\n\nChecking the options:\n- E: passes through both calculated operating points and becomes progressively steeper.\n- A: assigns an incorrect lamp potential difference in both tests and has the wrong curvature.\n- B: has 7.0 V at 0.30 A but misses the 3.8 V operating point and has the wrong curvature.\n- C: assigns too much potential difference to the lamp and has the wrong curvature.\n- D: has the correct 7.0 V point and curvature, but gives 4.4 V rather than 3.8 V at 0.20 A.\n- F: has the correct curvature, but its marked operating points do not satisfy the two series circuits.\n\nConclusion:\nTherefore the answer is E.",
+        "solution.commonErrorCauses.0": "Checking only the first operating point without deriving the other from the second energy measurement.",
+        "solution.commonErrorCauses.1": "Using 20 J directly in a voltage or current relation in the second experiment instead of dividing by time for power first.",
+        "solution.commonErrorCauses.2": "Finding both operating points correctly but reversing the direction of curvature on the V against I graph as the filament heats.",
+        "solution.commonErrorCauses.3": "Plotting the supply voltage directly on the lamp curve and ignoring voltage division by the series resistor.",
+        "solution.commonErrorCauses.4": "Selecting by shape alone without checking each operating point."
+      }
+    }
+  ]
+}

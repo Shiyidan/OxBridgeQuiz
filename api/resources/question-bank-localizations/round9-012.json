@@ -1,0 +1,326 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "140000",
+  "questions": [
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q009-20260824-V11",
+      "sourceHash": "2b35a5a1f98063d24d4fe7c1a9cdc978d18d29cdf0bd0f2570a994b45fdc25a7",
+      "cn": {
+        "content.title": "将$2.10\\,\\mathrm{g}$的碳酸镁样品加入$30.0\\,\\mathrm{cm^3}$浓度为$1.00\\,\\mathrm{mol\\,dm^{-3}}$的硝酸中。",
+        "content.blocks.0.text": "将$2.10\\,\\mathrm{g}$的碳酸镁样品加入$30.0\\,\\mathrm{cm^3}$浓度为$1.00\\,\\mathrm{mol\\,dm^{-3}}$的硝酸中。",
+        "content.blocks.1.text": "$M_r(\\mathrm{MgCO_3})=84.0$。室温条件下气体摩尔体积为$24.0\\,\\mathrm{dm^3\\,mol^{-1}}$。",
+        "content.blocks.2.text": "在室温条件下生成多少体积的二氧化碳？",
+        "solution.correctSolution": "已知条件:\n- 将$2.10\\,\\mathrm{g}$的$\\mathrm{MgCO_3}$加入$30.0\\,\\mathrm{cm^3}$浓度为$1.00\\,\\mathrm{mol\\,dm^{-3}}$的硝酸中。\n- $M_r(\\mathrm{MgCO_3})=84.0$，室温条件下气体摩尔体积为$24.0\\,\\mathrm{dm^3\\,mol^{-1}}$。\n\n解题步骤:\n1. 将两种反应物换算为物质的量，得到$n(\\mathrm{MgCO_3})=2.10/84.0=0.0250\\,\\mathrm{mol}$和$n(\\mathrm{HNO_3})=0.0300\\times1.00=0.0300\\,\\mathrm{mol}$。\n2. 配平反应方程式得$\\mathrm{MgCO_3+2HNO_3\\to Mg(NO_3)_2+CO_2+H_2O}$。\n3. 要使$0.0250\\,\\mathrm{mol}$的$\\mathrm{MgCO_3}$完全反应，需要$0.0500\\,\\mathrm{mol}$的$\\mathrm{HNO_3}$。由于只有$0.0300\\,\\mathrm{mol}$，硝酸是限量试剂。\n   ※ 需酸量只用于比较，实际产物必须由较少的现有酸决定。\n4. 利用酸与二氧化碳的物质的量之比$2:1$，得到$n(\\mathrm{CO_2})=0.0300/2=0.0150\\,\\mathrm{mol}$。\n   ※ 酸与二氧化碳的系数比是$2:1$，因此限制酸量要除以$2$。\n5. 将物质的量换算为体积，得到$V(\\mathrm{CO_2})=0.0150\\times24.0=0.360\\,\\mathrm{dm^3}$。\n\n验证：\n- $0.0150\\,\\mathrm{mol}\\times24.0\\,\\mathrm{dm^3\\,mol^{-1}}=0.360\\,\\mathrm{dm^3}$.\n\n选项核对:\n- B: 与$0.360\\,\\mathrm{dm^3}$相符。\n- A: 假定全部$0.0250\\,\\mathrm{mol}$的$\\mathrm{MgCO_3}$都反应，将其直接换算成$0.600\\,\\mathrm{dm^3}$的$\\mathrm{CO_2}$，忽略了酸不足。\n- C: 将酸与二氧化碳的比例误取为$1:1$，直接将$0.0300\\,\\mathrm{mol}$换算为$0.720\\,\\mathrm{dm^3}$。\n- D: 把算出的需酸量$0.0500\\,\\mathrm{mol}$当成二氧化碳的物质的量，得到$1.20\\,\\mathrm{dm^3}$。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Identifying the limiting reagent in an acid–carbonate reaction and converting to gas volume",
+        "solution.reviewGuidance": "Compare the acid needed to consume all carbonate with the available amount, then use the limiting acid to find carbon dioxide. Convert the given mass, volume and concentration to moles before comparing requirements with supplies. Use the solid amount directly only if sufficient acid is available.",
+        "solution.correctSolution": "Given:\n- $2.10\\,\\mathrm{g}$ of $\\mathrm{MgCO_3}$ is added to $30.0\\,\\mathrm{cm^3}$ of $1.00\\,\\mathrm{mol\\,dm^{-3}}$ nitric acid.\n- $M_r(\\mathrm{MgCO_3})=84.0$ and the room-condition molar gas volume is $24.0\\,\\mathrm{dm^3\\,mol^{-1}}$.\n\nSteps:\n1. Convert both reactants to amounts: $n(\\mathrm{MgCO_3})=2.10/84.0=0.0250\\,\\mathrm{mol}$ and $n(\\mathrm{HNO_3})=0.0300\\times1.00=0.0300\\,\\mathrm{mol}$.\n2. Write the balanced reaction: $\\mathrm{MgCO_3+2HNO_3\\to Mg(NO_3)_2+CO_2+H_2O}$.\n3. Complete reaction of $0.0250\\,\\mathrm{mol}$ of $\\mathrm{MgCO_3}$ would require $0.0500\\,\\mathrm{mol}$ of $\\mathrm{HNO_3}$. Since only $0.0300\\,\\mathrm{mol}$ is available, nitric acid is limiting.\n   ※ Use the acid requirement only for comparison. The smaller available acid amount determines actual production.\n4. Use the $2:1$ acid-to-carbon-dioxide ratio: $n(\\mathrm{CO_2})=0.0300/2=0.0150\\,\\mathrm{mol}$.\n   ※ The acid-to-carbon-dioxide coefficient ratio is $2:1$, so divide the limiting acid amount by $2$.\n5. Convert amount to volume: $V(\\mathrm{CO_2})=0.0150\\times24.0=0.360\\,\\mathrm{dm^3}$.\n\nVerification:\n- $0.0150\\,\\mathrm{mol}\\times24.0\\,\\mathrm{dm^3\\,mol^{-1}}=0.360\\,\\mathrm{dm^3}$.\n\nChecking the options:\n- B: matches $0.360\\,\\mathrm{dm^3}$.\n- A: assumes all $0.0250\\,\\mathrm{mol}$ of $\\mathrm{MgCO_3}$ reacts and converts it directly to $0.600\\,\\mathrm{dm^3}$ of $\\mathrm{CO_2}$, ignoring the acid shortage.\n- C: uses a false $1:1$ acid-to-carbon-dioxide ratio, converting $0.0300\\,\\mathrm{mol}$ directly to $0.720\\,\\mathrm{dm^3}$.\n- D: treats the calculated $0.0500\\,\\mathrm{mol}$ acid requirement as the carbon-dioxide amount and obtains $1.20\\,\\mathrm{dm^3}$.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Assuming all magnesium carbonate reacts and directly converting $0.0250\\,\\mathrm{mol}$ into the same amount of carbon dioxide gives $0.600\\,\\mathrm{dm^3}$.",
+        "solution.commonErrorCauses.1": "Using the incorrect nitric acid to carbon dioxide ratio $1:1$ and $0.0300\\,\\mathrm{mol}$ of carbon dioxide gives $0.720\\,\\mathrm{dm^3}$.",
+        "solution.commonErrorCauses.2": "Taking the $0.0500\\,\\mathrm{mol}$ of acid needed to consume all magnesium carbonate as the actual carbon dioxide amount gives $1.20\\,\\mathrm{dm^3}$."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q010-20260824-V10",
+      "sourceHash": "b5d24bf6b9e441eaa205dc5ec8811d1ad107aa77a5b25da8da577404271c69d5",
+      "cn": {
+        "content.title": "$8.0\\,\\mathrm{cm^3}$丙烷在$48.0\\,\\mathrm{cm^3}$氧气中完全燃烧。最终混合物的温度为$180\\,^{\\circ}\\mathrm{C}$，因此水以水蒸气形式存在。",
+        "content.blocks.0.text": "$8.0\\,\\mathrm{cm^3}$丙烷在$48.0\\,\\mathrm{cm^3}$氧气中完全燃烧。最终混合物的温度为$180\\,^{\\circ}\\mathrm{C}$，因此水以水蒸气形式存在。",
+        "content.blocks.1.text": "在与初始气体相同的温度和压强下测量，反应后气体总体积是多少？",
+        "solution.reviewGuidance": "方程给出各气体体积变化，最终总量必须包含产物和未反应气体。问“反应后的总体积”时，先逐项列最终气体，再相加，不能只看产物。体积系数法要求所有比较体积处于相同温度和压强。",
+        "solution.correctSolution": "已知条件:\n- 8.0 cm³ 丙烷在 48.0 cm³ 氧气中完全燃烧。\n- 最终混合物的温度为 180 ℃，水以水蒸气形式存在。所有体积均在相同温度和压强下比较。\n\n解题步骤:\n1. 配平燃烧方程式得$\\mathrm{C_3H_8+5O_2\\to3CO_2+4H_2O}$。\n2. $8.0\\,\\mathrm{cm^3}$丙烷消耗$5\\times8.0=40.0\\,\\mathrm{cm^3}$氧气，剩余$48.0-40.0=8.0\\,\\mathrm{cm^3}$氧气。\n3. 反应生成$3\\times8.0=24.0\\,\\mathrm{cm^3}$二氧化碳和$4\\times8.0=32.0\\,\\mathrm{cm^3}$水蒸气，水蒸气在 180 ℃ 下仍为气态。\n   ※ 180 °C使水保留为蒸汽；若冷却到室温，气体总量会不同。\n4. 最终气体总体积为$8.0+24.0+32.0=64.0\\,\\mathrm{cm^3}$。\n\n验证：\n- 最终气体全部列出为$8.0\\,\\mathrm{cm^3}$氧气、$24.0\\,\\mathrm{cm^3}$二氧化碳和$32.0\\,\\mathrm{cm^3}$水蒸气。\n\n选项核对:\n- D: 与$64\\,\\mathrm{cm^3}$相符。\n- A: 只计入$3\\times8.0=24.0\\,\\mathrm{cm^3}$二氧化碳，漏掉水蒸气和过量氧气。\n- B: 只计入$4\\times8.0=32.0\\,\\mathrm{cm^3}$水蒸气，漏掉二氧化碳和剩余氧气。\n- C: 只将产物气体相加得到$24+32=56\\,\\mathrm{cm^3}$，漏掉燃烧后剩余的$8\\,\\mathrm{cm^3}$氧气。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "只把24 cm³二氧化碳当作最终气体，\n漏掉蒸汽与剩余氧气。",
+        "solution.commonErrorCauses.1": "只记录32 cm³水蒸气，\n遗漏二氧化碳和未反应氧气。",
+        "solution.commonErrorCauses.2": "把24 cm³二氧化碳与32 cm³蒸汽相加得到56 cm³，\n但忘记氧气原有48 cm³而只消耗40 cm³。"
+      },
+      "en": {
+        "solution.examFocus": "Combustion gas volume ratios and the final gas inventory at high temperature",
+        "solution.reviewGuidance": "The equation gives volume changes. The final total includes products and unreacted gases. For “total volume after reaction”, list all final gases before adding them. Volume ratios from coefficients require equal temperatures and pressures.",
+        "solution.correctSolution": "Given:\n- 8.0 cm³ of propane burns completely in 48.0 cm³ of oxygen.\n- The final mixture is at 180 °C, so water is steam, and all volumes are compared at the same temperature and pressure.\n\nSteps:\n1. Balance combustion: $\\mathrm{C_3H_8+5O_2\\to3CO_2+4H_2O}$.\n2. $8.0\\,\\mathrm{cm^3}$ propane consumes $5\\times8.0=40.0\\,\\mathrm{cm^3}$ oxygen, leaving $48.0-40.0=8.0\\,\\mathrm{cm^3}$ oxygen.\n3. The reaction forms $3\\times8.0=24.0\\,\\mathrm{cm^3}$ carbon dioxide and $4\\times8.0=32.0\\,\\mathrm{cm^3}$ steam; the steam remains gaseous at 180 °C.\n   ※ At 180 °C water remains steam. Cooling to room temperature would change the total gas volume.\n4. Total final gas volume is $8.0+24.0+32.0=64.0\\,\\mathrm{cm^3}$.\n\nVerification:\n- The final gas inventory is exhaustive: $8.0\\,\\mathrm{cm^3}$ oxygen, $24.0\\,\\mathrm{cm^3}$ carbon dioxide and $32.0\\,\\mathrm{cm^3}$ steam.\n\nChecking the options:\n- D: matches $64\\,\\mathrm{cm^3}$.\n- A: counts only the $3\\times8.0=24.0\\,\\mathrm{cm^3}$ carbon dioxide and omits both steam and excess oxygen.\n- B: counts only the $4\\times8.0=32.0\\,\\mathrm{cm^3}$ steam and omits carbon dioxide and residual oxygen.\n- C: adds only the product gases, $24+32=56\\,\\mathrm{cm^3}$, and omits the $8\\,\\mathrm{cm^3}$ oxygen left after combustion.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Counting only 24 cm³ of carbon dioxide omits steam and residual oxygen.",
+        "solution.commonErrorCauses.1": "Recording only 32 cm³ of steam omits carbon dioxide and unreacted oxygen.",
+        "solution.commonErrorCauses.2": "Adding 24 cm³ of carbon dioxide and 32 cm³ of steam gives 56 cm³, overlooking that only 40 cm³ of the initial 48 cm³ of oxygen reacted."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q011-20260824-V10",
+      "sourceHash": "2b945bf6ed3dc055efbab324d9ef58a63a139017e51c96e44cf7bc4e47c88eb7",
+      "cn": {
+        "content.title": "五氯化磷与三氯化磷和氯气处于化学平衡。",
+        "content.blocks.0.text": "五氯化磷与三氯化磷和氯气处于化学平衡。",
+        "content.blocks.2.text": "哪些条件使平衡时$\\mathrm{PCl_5(g)}$的百分含量最大？",
+        "content.options.0.text": "低压、高温",
+        "content.options.1.text": "高压、低温",
+        "content.options.2.text": "低压、低温",
+        "content.options.3.text": "高压、高温",
+        "solution.correctSolution": "已知条件:\n- $\\mathrm{PCl_5(g)\\rightleftharpoons PCl_3(g)+Cl_2(g)}$中，左侧有一摩尔气体，右侧有两摩尔气体。\n- 正向解离反应的焓变为正，是吸热反应。\n\n解题步骤:\n1. 增大压强有利于气体分子数较少的一侧，所以平衡左移，趋向生成$\\mathrm{PCl_5}$。\n2. 正向解离吸热，降温有利于放热的逆反应，生成更多$\\mathrm{PCl_5}$。\n   ※ ΔH为正说明正向吸热；要促进反向生成PCl₅，应降低温度。\n3. 因此高压和低温都有利于生成$\\mathrm{PCl_5}$。\n\n验证：\n- 只有选项 B 同时满足高压和低温。\n\n选项核对:\n- B: 与高压、低温相符。\n- A: 低压有利于气体分子数为二的一侧，高温有利于吸热解离，两者都使$\\mathrm{PCl_5}$减少。\n- C: 低温的作用判断正确，但低压使平衡移向有两摩尔气体的产物侧，而非$\\mathrm{PCl_5}$一侧。\n- D: 高压的作用判断正确，但高温有利于吸热的正向解离，使$\\mathrm{PCl_5}$减少。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "低压和高温都把平衡推向PCl₃与Cl₂，\n恰好同时降低PCl₅比例。",
+        "solution.commonErrorCauses.1": "低温方向正确，\n但误认为低压有利于气体物质的量较少的PCl₅一侧。",
+        "solution.commonErrorCauses.2": "高压方向正确，\n但把高温误判为促进PCl₅；高温实际促进吸热分解。"
+      },
+      "en": {
+        "solution.examFocus": "Combined effects of pressure and temperature under Le Chatelier’s principle",
+        "solution.reviewGuidance": "Assess pressure using gas mole counts and temperature using heat absorption or release, then combine the effects. To maximise the equilibrium percentage, check that each factor favours the target side. A catalyst changes the rate of equilibration but not the equilibrium composition.",
+        "solution.correctSolution": "Given:\n- $\\mathrm{PCl_5(g)\\rightleftharpoons PCl_3(g)+Cl_2(g)}$ has one gaseous mole on the left and two on the right.\n- The forward dissociation has positive enthalpy change and is endothermic.\n\nSteps:\n1. Higher pressure favours the side with fewer gas molecules, so it shifts equilibrium left towards $\\mathrm{PCl_5}$.\n2. Because forward dissociation is endothermic, lowering temperature favours the exothermic reverse direction and forms more $\\mathrm{PCl_5}$.\n   ※ Positive ΔH means forward dissociation is endothermic. Lower the temperature to favour the reverse formation of PCl₅.\n3. High pressure and low temperature therefore both favour $\\mathrm{PCl_5}$.\n\nVerification:\n- Only option B combines high pressure with low temperature.\n\nChecking the options:\n- B: matches high pressure; low temperature.\n- A: uses low pressure, favouring two gas molecules, and high temperature, favouring endothermic dissociation; both changes reduce $\\mathrm{PCl_5}$.\n- C: gets the low-temperature effect right but uses low pressure, which shifts equilibrium toward the two-mole product side rather than $\\mathrm{PCl_5}$.\n- D: gets the high-pressure effect right but uses high temperature, which favours the endothermic forward dissociation and lowers $\\mathrm{PCl_5}$.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Low pressure and high temperature both favour PCl₃ and Cl₂, reducing the proportion of PCl₅.",
+        "solution.commonErrorCauses.1": "Low temperature is correct, but low pressure does not favour the PCl₅ side with fewer gas moles.",
+        "solution.commonErrorCauses.2": "High pressure is correct, but high temperature favours endothermic decomposition rather than PCl₅ formation."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q012-20260824-V10",
+      "sourceHash": "dffb323fc3ba5905b7d194e271218538f95fae2bf59e211bb1a1239b9763a6bd",
+      "cn": {
+        "content.title": "二氧化硫和氧气发生可逆反应，生成三氧化硫。",
+        "content.blocks.0.text": "二氧化硫和氧气发生可逆反应，生成三氧化硫。",
+        "content.blocks.2.text": "各图中粗线代表 350 ℃，细线代表 450 ℃。哪幅图正确表示了压强和温度对平衡时三氧化硫百分含量的影响？",
+        "content.options.0.text": "图 A",
+        "content.options.1.text": "图 B",
+        "content.options.2.text": "图 C",
+        "content.options.3.text": "图 D",
+        "solution.correctSolution": "已知条件:\n- 平衡反应$\\mathrm{2SO_2(g)+O_2(g)\\rightleftharpoons2SO_3(g)}$放热，气体由三摩尔变为两摩尔。\n- 粗线表示 350 ℃，细线表示 450 ℃。\n- 四幅备选图的区别在于随压强变化的斜率和两条温度曲线的上下顺序。\n\n解题步骤:\n1. 增压有利于含两摩尔气体的产物侧，因此平衡时$\\mathrm{SO_3}$的百分含量必须随压强增大而升高。\n2. 降温有利于放热的正反应，因此 350 ℃ 粗线必须位于 450 ℃ 细线上方。\n3. 只有图 A 的两条曲线均随压强增大而升高，且 350 ℃ 粗线在 450 ℃ 细线上方。\n   ※ 先确定两个独立特征再看图，可以避免只核对其中一个。\n4. 因此图 A 正确表示了两种因素对平衡的影响。\n\n验证：\n- 只有图 A 同时满足随压强上升和 350 ℃ 曲线在 450 ℃ 曲线上方这两个条件。\n\n选项核对:\n- A: 与图 A相符。\n- B: 随压强升高而上升的趋势正确，但将 450 ℃ 细线置于 350 ℃ 粗线上方，颠倒了放热反应的温度效应。\n- C: 350 ℃ 曲线在 450 ℃ 曲线上方，但两条曲线均随压强增大而下降，与气体由三摩尔变为两摩尔的趋势相悖。\n- D: 曲线随压强增大而下降，且 450 ℃ 曲线在 350 ℃ 曲线上方，两种趋势都反了。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.1": "温度曲线上下顺序正确，\n却让SO₃百分比随压力降低，错误地偏向气体摩尔数较多的一侧。"
+      },
+      "en": {
+        "solution.examFocus": "Predicting equilibrium curve slopes and temperature order from gas mole counts and heat of reaction",
+        "solution.reviewGuidance": "Pressure determines the slope and reaction heat determines the vertical order of the temperature curves. For two curves, assess both independent effects and combine the criteria. These predict equilibrium composition, not necessarily faster reaction at higher pressure or lower temperature.",
+        "solution.correctSolution": "Given:\n- The equilibrium $\\mathrm{2SO_2(g)+O_2(g)\\rightleftharpoons2SO_3(g)}$ is exothermic and changes three gas moles into two.\n- The thick curve denotes 350 °C and the thin curve denotes 450 °C.\n- The four response graphs vary the pressure slope and the vertical ordering of the two temperature curves.\n\nSteps:\n1. Increasing pressure favours the two-mole product side, so the equilibrium percentage of $\\mathrm{SO_3}$ must increase with pressure.\n2. Lower temperature favours the exothermic forward reaction, so the 350 °C thick curve must lie above the 450 °C thin curve.\n3. Graph A alone shows both curves rising with pressure and the thick 350 °C curve above the thin 450 °C curve.\n   ※ Establish both features independently before inspecting the graphs to avoid checking only one.\n4. Therefore graph A represents both equilibrium effects correctly.\n\nVerification:\n- Graph A uniquely has a positive pressure trend and the 350 °C curve above the 450 °C curve.\n\nChecking the options:\n- A: matches graph A.\n- B: shows the correct rise with pressure but places the thin 450 °C curve above the thick 350 °C curve, reversing the exothermic temperature effect.\n- C: places the 350 °C curve above the 450 °C curve but makes both curves fall with pressure, contrary to the shift from three gas moles to two.\n- D: makes the curves fall with pressure and also places the 450 °C curve above the 350 °C curve, reversing both required trends.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "The pressure trend is correct, but placing the thin 450 °C curve above the thick 350 °C curve reverses the temperature effect for an exothermic reaction.",
+        "solution.commonErrorCauses.1": "The temperature order is correct, but decreasing the SO₃ percentage as pressure rises incorrectly favours the side with more gas moles.",
+        "solution.commonErrorCauses.2": "Reversing both trends by showing falling curves with pressure and 450 °C above 350 °C."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q013-20260824-V11",
+      "sourceHash": "246d7410f4920c097295931b143ca51db4a9f6975a8d6e1ce95c51c442fd7f22",
+      "cn": {
+        "content.title": "氧化锌与稀硝酸按下列方程式反应：",
+        "content.blocks.0.text": "氧化锌与稀硝酸按下列方程式反应：",
+        "content.blocks.2.text": "该反应的离子方程式是什么？",
+        "solution.correctSolution": "已知条件:\n- 固态氧化锌与稀硝酸反应，生成硝酸锌水溶液和液态水。\n- 硝酸和硝酸锌是水溶液中的强电解质，氧化锌则为难溶固体。\n\n解题步骤:\n1. 将硝酸拆为氢离子和硝酸根离子，硝酸锌拆为二价锌离子和硝酸根离子，保留$\\mathrm{ZnO(s)}$不拆。\n   ※ ZnO是固体，不能像水溶强电解质那样拆成自由离子。\n2. 两侧的硝酸根离子没有变化，将其约去。\n3. 净离子方程式为$\\mathrm{ZnO(s)+2H^+(aq)\\to Zn^{2+}(aq)+H_2O(l)}$，原子数和电荷均守恒。\n\n验证：\n- 两侧净电荷均为$2+$，Zn、O 和 H 的原子数分别相等。\n\n选项核对:\n- C: 与$\\mathrm{ZnO(s)+2H^+(aq)\\to Zn^{2+}(aq)+H_2O(l)}$相符。\n- A: 照抄完整分子方程式，未消去$\\mathrm{HNO_3}$和$\\mathrm{Zn(NO_3)_2}$中的旁观硝酸根离子。\n- B: 将难溶的$\\mathrm{ZnO(s)}$当作游离的$\\mathrm{O^{2-}(aq)}$，因此漏掉了固体溶解生成的二价锌离子。\n- D: 使用$\\mathrm{Zn^+}$和一个$\\mathrm{H^+}$，导致左侧只有一个氢原子，而$\\mathrm{H_2O}$中有两个。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.1": "把固体ZnO错误拆成水溶液中的O²⁻，\n并因此漏掉生成的Zn²⁺。",
+        "solution.commonErrorCauses.2": "把锌离子写成Zn⁺并只用1个H⁺，\n导致水中的两个氢无法守恒。"
+      },
+      "en": {
+        "solution.examFocus": "Net ionic equations for dissolving solid metal oxides in acid",
+        "solution.reviewGuidance": "Split aqueous strong electrolytes, retain solids and cancel unchanged spectator ions. Use physical state to decide which species to split. Weak acids, weak bases, precipitates and water usually retain their formulae rather than being split into ions.",
+        "solution.correctSolution": "Given:\n- Solid zinc oxide reacts with dilute nitric acid to form aqueous zinc nitrate and liquid water.\n- Nitric acid and zinc nitrate are aqueous strong electrolytes, while zinc oxide is an insoluble solid.\n\nSteps:\n1. Write aqueous nitric acid as hydrogen and nitrate ions and aqueous zinc nitrate as zinc(II) and nitrate ions; keep $\\mathrm{ZnO(s)}$ intact.\n   ※ Solid ZnO cannot be split into free ions like an aqueous strong electrolyte.\n2. Cancel nitrate ions because they occur unchanged on both sides.\n3. The net equation is $\\mathrm{ZnO(s)+2H^+(aq)\\to Zn^{2+}(aq)+H_2O(l)}$, balanced for atoms and charge.\n\nVerification:\n- The net charge is $2+$ on each side and the Zn, O and H atom counts are equal.\n\nChecking the options:\n- C: matches $\\mathrm{ZnO(s)+2H^+(aq)\\to Zn^{2+}(aq)+H_2O(l)}$.\n- A: repeats the full molecular equation and leaves nitrate spectators embedded in $\\mathrm{HNO_3}$ and $\\mathrm{Zn(NO_3)_2}$.\n- B: treats insoluble $\\mathrm{ZnO(s)}$ as free $\\mathrm{O^{2-}(aq)}$ and consequently omits the zinc(II) ion formed when the solid dissolves.\n- D: uses $\\mathrm{Zn^+}$ and one $\\mathrm{H^+}$; the equation then has only one hydrogen atom on the left but two in $\\mathrm{H_2O}$.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Copying the molecular equation without splitting aqueous strong electrolytes or cancelling spectator nitrate ions.",
+        "solution.commonErrorCauses.1": "Splitting solid ZnO into aqueous O²⁻ leads to omission of the Zn²⁺ produced.",
+        "solution.commonErrorCauses.2": "Writing Zn⁺ and using only one H⁺ fails to balance the two hydrogen atoms in water."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q014-20260824-V10",
+      "sourceHash": "eba2231c3bd4ac2c48331691e44f9480458178913c956c4cb443e33d8aedebfa",
+      "cn": {
+        "content.title": "氯化钙和碳酸钠的水溶液发生反应，离子方程式是什么？",
+        "content.blocks.0.text": "氯化钙和碳酸钠的水溶液发生反应，离子方程式是什么？",
+        "solution.correctSolution": "已知条件:\n- 将氯化钙水溶液与碳酸钠水溶液混合。\n- 碳酸钙难溶，钠离子和氯离子留在溶液中。\n\n解题步骤:\n1. 难溶产物是$\\mathrm{CaCO_3(s)}$，钠离子和氯离子仍是溶液中的旁观离子。\n2. 只保留形成沉淀的离子，即$\\mathrm{Ca^{2+}(aq)}$和$\\mathrm{CO_3^{2-}(aq)}$。\n3. 净离子方程式为$\\mathrm{Ca^{2+}(aq)+CO_3^{2-}(aq)\\to CaCO_3(s)}$。\n   ※ 钙离子与碳酸根离子电荷大小相等、符号相反，因此按一比一组成中性沉淀。\n\n验证：\n- 一个$\\mathrm{Ca^{2+}}$和一个$\\mathrm{CO_3^{2-}}$的总电荷为零，按$1:1$形成化学式$\\mathrm{CaCO_3}$。\n\n选项核对:\n- D: 与$\\mathrm{Ca^{2+}(aq)+CO_3^{2-}(aq)\\to CaCO_3(s)}$相符。\n- A: 认为旁观离子能生成$\\mathrm{NaCl}$沉淀，但氯化钠在混合溶液中仍可溶。\n- B: 使用虚构的$\\mathrm{Ca^+}$离子和$\\mathrm{Ca_2CO_3}$，没有将$\\mathrm{Ca^{2+}}$和$\\mathrm{CO_3^{2-}}$按$1:1$的比例结合。\n- C: 将钠离子改成$\\mathrm{Na^{2+}}$并生成碳酸钠沉淀，既不符合钠的电荷数，也不符合钠盐的溶解性。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "把Na⁺和Cl⁻这对旁观离子误判为生成NaCl沉淀，但NaCl在水中可溶。",
+        "solution.commonErrorCauses.1": "把钙离子写成Ca⁺并据此编出Ca₂CO₃，\n既不符合钙的+2价也不符合碳酸钙式。",
+        "solution.commonErrorCauses.2": "把钠写成Na²⁺并让其与碳酸根沉淀，\n错误改变钠的电荷且忽略钠盐可溶。"
+      },
+      "en": {
+        "solution.examFocus": "Solubility, ionic charges and formulae in precipitation reactions",
+        "solution.reviewGuidance": "Identify the insoluble product first, then use the actual ionic charges to write the simplest net ionic equation. Cross-pair the ions from both solutions and use solubility to identify the precipitate. If all possible products are soluble there is no net precipitation reaction.",
+        "solution.correctSolution": "Given:\n- Aqueous calcium chloride is mixed with aqueous sodium carbonate.\n- Calcium carbonate is insoluble, whereas sodium and chloride ions remain in solution.\n\nSteps:\n1. The insoluble product is $\\mathrm{CaCO_3(s)}$; sodium and chloride ions remain aqueous spectators.\n2. Retain only the ions that form the precipitate: $\\mathrm{Ca^{2+}(aq)}$ and $\\mathrm{CO_3^{2-}(aq)}$.\n3. The net ionic equation is $\\mathrm{Ca^{2+}(aq)+CO_3^{2-}(aq)\\to CaCO_3(s)}$.\n   ※ Calcium and carbonate ions have equal and opposite charges, so they form a neutral precipitate in a one-to-one ratio.\n\nVerification:\n- One $\\mathrm{Ca^{2+}}$ and one $\\mathrm{CO_3^{2-}}$ give zero total charge and the $1:1$ formula $\\mathrm{CaCO_3}$.\n\nChecking the options:\n- D: matches $\\mathrm{Ca^{2+}(aq)+CO_3^{2-}(aq)\\to CaCO_3(s)}$.\n- A: precipitates $\\mathrm{NaCl}$ from spectator ions even though sodium chloride remains soluble in the aqueous mixture.\n- B: uses fictitious $\\mathrm{Ca^+}$ ions and $\\mathrm{Ca_2CO_3}$ instead of combining $\\mathrm{Ca^{2+}}$ and $\\mathrm{CO_3^{2-}}$ in a $1:1$ ratio.\n- C: changes sodium to $\\mathrm{Na^{2+}}$ and forms a sodium carbonate precipitate, contradicting both sodium's charge and the solubility of sodium salts.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Treating spectator ions Na⁺ and Cl⁻ as forming a NaCl precipitate overlooks that NaCl is water-soluble.",
+        "solution.commonErrorCauses.1": "Writing Ca⁺ and hence Ca₂CO₃ conflicts both with calcium's +2 charge and with the formula of calcium carbonate.",
+        "solution.commonErrorCauses.2": "Writing Na²⁺ and precipitating it with carbonate changes sodium's charge and ignores the solubility of sodium salts."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q015-20260824-V10",
+      "sourceHash": "df371aa24830daa86516575bbcfb7f32f174b48a05337c890a4e0bba93cd6484",
+      "cn": {
+        "content.title": "某一元弱酸的化学式为$\\mathrm{HA}$。用氢氧化钾水溶液中和该酸。",
+        "content.blocks.0.text": "某一元弱酸的化学式为$\\mathrm{HA}$。用氢氧化钾水溶液中和该酸。",
+        "content.blocks.1.text": "哪个离子方程式表示这一反应？",
+        "solution.reviewGuidance": "先决定哪些物种拆分，再消去旁观离子，最后写弱酸向氢氧根转移质子的净反应。净离子方程题出现弱酸与强碱时，保留弱酸、拆强碱、消阳离子。若酸是强酸，才可把酸写成$\\mathrm{H^+}$；本题的弱酸条件决定了不同写法。",
+        "solution.correctSolution": "已知条件:\n- $\\mathrm{HA}$是一元弱酸，用氢氧化钾水溶液中和。\n\n解题步骤:\n1. 由于$\\mathrm{HA}$是弱酸，在净离子方程式中应写成未电离的$\\mathrm{HA(aq)}$，不能写成$\\mathrm{H^++A^-}$。\n   ※ 弱酸不能像强酸一样完全拆成离子。\n2. $\\mathrm{KOH}$水溶液提供$\\mathrm{K^+(aq)}$和$\\mathrm{OH^-(aq)}$。钾离子在两侧不变，因此约去旁观离子$\\mathrm{K^+}$。\n   ※ 钾离子在反应前后不变，只有它被消去，氢氧根仍参与反应。\n3. $\\mathrm{OH^-}$接受来自$\\mathrm{HA}$的酸性质子，形成$\\mathrm{H_2O}$，剩下$\\mathrm{A^-}$。\n4. 写出$\\mathrm{HA(aq)+OH^-(aq)\\to A^-(aq)+H_2O(l)}$。原子守恒，两侧总电荷均为$-1$。\n\n验证：\n- 方程式保留了弱酸$\\mathrm{HA}$，消去了旁观离子$\\mathrm{K^+}$，两侧总电荷均为$-1$。\n\n选项核对:\n- B: 与$\\mathrm{HA(aq)+OH^-(aq)\\to A^-(aq)+H_2O(l)}$相符。\n- A: 将弱酸完全电离，写出强酸的方程式$\\mathrm{H^++OH^-\\to H_2O}$，从反应物种中漏掉了$\\mathrm{HA}$。\n- C: 将$\\mathrm{KOH}$和$\\mathrm{KA}$保留为未解离的水溶物种，未消去旁观离子$\\mathrm{K^+}$，所以不是净离子方程式。\n- D: 把中和当成生成氢气的反应，写成$\\mathrm{H_2}$，实际上$\\mathrm{OH^-}$接受质子后生成水。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Dissociation, spectator ion cancellation and the net ionic equation for weak acid neutralisation",
+        "solution.reviewGuidance": "Decide which species to dissociate, cancel spectator ions, then write the net proton transfer from the weak acid to hydroxide. Keep the weak acid intact, split the strong alkali and cancel the cation. Only a strong acid can be written as $\\mathrm{H^+}$ here. The weak acid requires a different form.",
+        "solution.correctSolution": "Given:\n- $\\mathrm{HA}$ is a weak monoprotic acid neutralised by aqueous potassium hydroxide.\n\nSteps:\n1. Because $\\mathrm{HA}$ is weak, write it as undissociated $\\mathrm{HA(aq)}$ in the net ionic equation rather than as $\\mathrm{H^++A^-}$.\n   ※ Weak acids cannot be split fully into ions like strong acids.\n2. Aqueous $\\mathrm{KOH}$ supplies $\\mathrm{K^+(aq)}$ and $\\mathrm{OH^-(aq)}$. Potassium ions are unchanged on both sides, so remove $\\mathrm{K^+}$ as a spectator ion.\n   ※ Potassium ions are unchanged and are the only species cancelled. Hydroxide still reacts.\n3. $\\mathrm{OH^-}$ accepts the acidic proton from $\\mathrm{HA}$, forming $\\mathrm{H_2O}$ and leaving $\\mathrm{A^-}$.\n4. Write $\\mathrm{HA(aq)+OH^-(aq)\\to A^-(aq)+H_2O(l)}$. Atoms are conserved and the total charge is $-1$ on each side.\n\nVerification:\n- The equation retains weak $\\mathrm{HA}$, excludes spectator $\\mathrm{K^+}$, and has total charge $-1$ on both sides.\n\nChecking the options:\n- B: matches $\\mathrm{HA(aq)+OH^-(aq)\\to A^-(aq)+H_2O(l)}$.\n- A: fully dissociates the weak acid and writes the strong-acid equation $\\mathrm{H^++OH^-\\to H_2O}$, omitting $\\mathrm{HA}$ from the reacting species.\n- C: keeps $\\mathrm{KOH}$ and $\\mathrm{KA}$ as undissociated aqueous species, so spectator $\\mathrm{K^+}$ is not removed and the expression is not a net ionic equation.\n- D: treats neutralisation as hydrogen-gas formation and writes $\\mathrm{H_2}$ instead of the water formed when $\\mathrm{OH^-}$ accepts a proton.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Splitting weak $\\mathrm{HA}$ completely into $\\mathrm{H^+}$ and $\\mathrm{A^-}$ gives the general strong-acid net ionic equation.",
+        "solution.commonErrorCauses.1": "Retaining intact $\\mathrm{KOH}$ and the supposed $\\mathrm{KA}$ fails to split strong electrolytes and cancel unchanged $\\mathrm{K^+}$.",
+        "solution.commonErrorCauses.2": "Mistaking neutralisation for metal–acid hydrogen evolution gives $\\mathrm{H_2}$ instead of water from $\\mathrm{OH^-}$ accepting a proton."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q016-20260824-V10",
+      "sourceHash": "d04c9888e0cac1f77871c65872de2b3f6f29cf07747de4f2801c3079ed814871",
+      "cn": {
+        "content.title": "质谱图显示了某元素样品中的全部同位素。",
+        "content.blocks.0.text": "质谱图显示了某元素样品中的全部同位素。",
+        "content.blocks.1.alt": "质谱中质荷比 m/z 为 24、25 和 26 的同位素峰相对丰度分别为 100、12 和 14",
+        "content.blocks.2.text": "该样品的相对原子质量是多少？",
+        "solution.correctSolution": "已知条件:\n- 质谱图中有质量数为 24、25 和 26 的同位素峰。\n- 对应的相对丰度分别为 100、12 和 14。\n\n解题步骤:\n1. 将每个质量数与其丰度配对，得到$(24,100)$、$(25,12)$和$(26,14)$。\n2. 使用加权平均公式$A_r=(24\\times100+25\\times12+26\\times14)/(100+12+14)$。\n   ※ 相对强度不一定已经归一到总和100，分母要实际求和。\n3. 分子为$3064$，总丰度为$126$，所以$A_r=3064/126=24.317\\ldots$，四舍五入得$24.32$。\n\n验证：\n- 加权平均值$24.32$介于 24 与 26 之间且接近 24，与质量数为 24 的峰占主导相符。\n\n选项核对:\n- B: 与$24.32$相符。\n- A: 采用未加权的平均值$(24+25+26)/3=25.00$，忽略同位素丰度不同。\n- C: 误将强度当成总和为 100 的百分数，计算$3064/100=30.64$而未除以 126。\n- D: 只取最高峰对应的$24.00$，忽略质量数 25 和 26 的同位素的非零贡献。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Calculating weighted relative atomic mass from mass spectral peak masses and relative intensities",
+        "solution.reviewGuidance": "Weight each mass number by isotopic abundance. Multiply each mass number by its peak intensity, sum and divide by total intensity. Intensities must represent relative abundances. Apply any given correction factors first.",
+        "solution.correctSolution": "Given:\n- The spectrum contains isotope peaks at mass numbers 24, 25 and 26.\n- Their relative abundances are 100, 12 and 14 respectively.\n\nSteps:\n1. Pair each mass with its abundance: $(24,100)$, $(25,12)$ and $(26,14)$.\n2. Use the weighted mean $A_r=(24\\times100+25\\times12+26\\times14)/(100+12+14)$.\n   ※ Relative intensities may not sum to 100. Use their actual sum as the denominator.\n3. The numerator is $3064$ and the total abundance is $126$, so $A_r=3064/126=24.317\\ldots$, which rounds to $24.32$.\n\nVerification:\n- The weighted mean $24.32$ lies between 24 and 26 and close to 24, as required by the dominant mass-24 peak.\n\nChecking the options:\n- B: matches $24.32$.\n- A: takes the unweighted mean $(24+25+26)/3=25.00$ and ignores that the isotope abundances are unequal.\n- C: treats the intensities as percentages already summing to 100 and calculates $3064/100=30.64$ instead of dividing by 126.\n- D: reports $24.00$ from the tallest peak alone and discards the non-zero mass-25 and mass-26 isotope contributions.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Ignoring intensities and taking the arithmetic mean of 24, 25 and 26 gives 25.00.",
+        "solution.commonErrorCauses.1": "Treating 100, 12 and 14 as percentages summing to 100 and dividing 3064 by 100 gives 30.64.",
+        "solution.commonErrorCauses.2": "Taking only the tallest peak at 24.00 confuses the most abundant isotope's mass with the sample's relative atomic mass."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q017-20260824-V10",
+      "sourceHash": "fec060ea0d1e4fc9b491f86bad48be00d94c1adceb903815695548adfe4475e9",
+      "cn": {
+        "content.title": "关于相对质量，哪项说法正确？",
+        "content.blocks.0.text": "关于相对质量，哪项说法正确？",
+        "content.options.0.text": "镁的相对同位素质量为 24.3。",
+        "content.options.1.text": "$\\mathrm{CO_2}$的相对分子质量为 44.0。",
+        "content.options.2.text": "$\\mathrm{O_2}$的相对分子质量为 16.0。",
+        "content.options.3.text": "$\\mathrm{KBr}$的相对分子质量为 119.0。",
+        "solution.reviewGuidance": "每项都要判断两次：先算数值，再检查术语是否符合粒子类型。当选项混用同位素、原子、分子和式量等概念时，不能只看加和结果。相对分子质量只用于独立分子，离子晶格用相对式量。",
+        "solution.correctSolution": "已知条件:\n- 要求找出相对质量数值和术语均正确的唯一说法。\n\n解题步骤:\n1. 对于分子$\\mathrm{CO_2}$，$M_r=12.0+2(16.0)=44.0$，所以其相对分子质量的说法正确。\n2. $24.3$是镁的加权相对原子质量，不是某个特定同位素的相对同位素质量。\n   ※ $24.3$是天然镁同位素加权后的相对原子质量，不代表某一个同位素。\n3. 一个氧分子含两个氧原子，因此为$M_r(\\mathrm{O_2})=2(16.0)=32.0$，而非$16.0$。\n4. $\\mathrm{KBr}$是离子化合物，没有独立分子。$39.1+79.9=119.0$是其相对式量，不能称为相对分子质量。\n   ※ 离子化合物没有独立分子，即使数值相同也必须称相对式量。\n5. 只有关于$\\mathrm{CO_2}$的说法数值和术语均正确，因此选 B。\n\n验证：\n- 分别核对四项后，只有 B 的数值与术语都正确。\n\n选项核对:\n- B: 与$\\mathrm{CO_2}$的相对分子质量为$44.0$相符。\n- A: 未指明单一同位素，却把镁的加权相对原子质量$24.3$称为相对同位素质量。\n- C: 采用单个氧原子的相对原子质量，没有为$\\mathrm{O_2}$乘以二，其相对分子质量应为$32.0$。\n- D: 总和$119.0$正确，却将其称为相对分子质量。离子化合物$\\mathrm{KBr}$应使用相对式量。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.2": "虽然算得$\\mathrm{KBr}$的总相对质量$119.0$，却把离子晶体称作分子并使用相对分子质量。"
+      },
+      "en": {
+        "solution.examFocus": "Checking values and terminology for relative atomic, isotopic, molecular and formula masses",
+        "solution.reviewGuidance": "Check each statement twice. Calculate the value and match the term to the particle type. If isotopic, atomic, molecular and formula masses are mixed, the sum alone is insufficient. Relative molecular mass applies to discrete molecules. Use relative formula mass for ionic lattices.",
+        "solution.correctSolution": "Given:\n- The task is to identify the one statement whose relative-mass value and terminology are both correct.\n\nSteps:\n1. For molecular $\\mathrm{CO_2}$, $M_r=12.0+2(16.0)=44.0$, so the statement about its relative molecular mass is correct.\n2. The value $24.3$ is magnesium's weighted relative atomic mass, not the relative isotopic mass of one specified isotope.\n   ※ $24.3$ is the weighted relative atomic mass of natural magnesium, not the mass of a single isotope.\n3. An oxygen molecule contains two oxygen atoms, so $M_r(\\mathrm{O_2})=2(16.0)=32.0$, not $16.0$.\n4. $\\mathrm{KBr}$ is ionic and has no discrete molecules; $39.1+79.9=119.0$ is its relative formula mass, not a relative molecular mass.\n   ※ Ionic compounds lack discrete molecules, so use relative formula mass even if the value is the same.\n5. Only the $\\mathrm{CO_2}$ statement has both the correct numerical value and the correct term, so select B.\n\nVerification:\n- The four independent audits leave only option B with both a correct value and correct terminology.\n\nChecking the options:\n- B: matches $\\mathrm{CO_2}$ has relative molecular mass $44.0$.\n- A: calls magnesium's weighted relative atomic mass $24.3$ a relative isotopic mass, although no single isotope is specified.\n- C: uses the relative atomic mass of one oxygen atom and fails to multiply by two for $\\mathrm{O_2}$, whose relative molecular mass is $32.0$.\n- D: uses the correct sum $119.0$ but calls it a relative molecular mass; ionic $\\mathrm{KBr}$ is described by relative formula mass.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Calling magnesium's periodic table value $24.3$ a relative isotopic mass confuses a natural weighted average with one isotope's mass.",
+        "solution.commonErrorCauses.1": "Taking one oxygen atom's relative atomic mass $16.0$ as the relative molecular mass of diatomic $\\mathrm{O_2}$.",
+        "solution.commonErrorCauses.2": "Despite finding the total relative mass of $\\mathrm{KBr}$ as $119.0$, the ionic crystal was treated as molecular and described using relative molecular mass."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q018-20260824-V10",
+      "sourceHash": "aa184cee4b76e09c3b300faed0fcafe89d47696981cde25b186f59b421cd52a9",
+      "cn": {
+        "content.title": "某元素样品仅含质量数为 85 和 89 的两种同位素。",
+        "content.blocks.0.text": "某元素样品仅含质量数为 85 和 89 的两种同位素。",
+        "content.blocks.1.text": "样品的相对原子质量为 86.80，其中质量数为 85 的同位素更丰富。",
+        "content.blocks.2.text": "质量数为 89 的同位素的百分丰度是多少？",
+        "solution.correctSolution": "已知条件:\n- 样品仅含质量数为 85 和 89 的同位素。\n- 相对原子质量为 86.80，质量数为 85 的同位素更丰富。\n\n解题步骤:\n1. 设质量数为 89 的同位素所占比例为$p$，则质量数为 85 的同位素占$1-p$，且$85(1-p)+89p=86.80$。\n2. 化简得$85+4p=86.80$，所以$4p=1.80$，$p=0.45$。\n   ※ 平均值从85向89移动1.80，而完整间隔是4；两段距离的比值就是重同位素分数。\n3. 因此质量数为 89 的同位素丰度为$45\\%$，质量数为 85 的丰度为$55\\%$，符合后者更丰富的条件。\n\n验证：\n- $0.55(85)+0.45(89)=86.80$，且$55\\%>45\\%$证实质量数为 85 的同位素更丰富。\n\n选项核对:\n- B: 与$45\\%$相符。\n- A: 将偏移量$86.80-85=1.80$直接写为$1.8\\%$，未除以两种同位素间的四个质量单位。\n- C: 给出质量数 85 对应的互补丰度$55\\%$，而题目要求质量数 89 对应的丰度$45\\%$。\n- D: 未列加权平均方程就假设质量数 89 的丰度为$95\\%$，这会使其更丰富，平均值接近$88.8$而非$86.80$。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Finding a specified isotope's abundance from a two-isotope weighted mean",
+        "solution.reviewGuidance": "Use p and its complement for abundances so they sum to 100%. With two isotopes, use a weighted equation or compare the mean's displacement from the lighter endpoint with the full mass gap. The heavy fraction is the displacement divided by that gap. This shortcut applies directly only to two isotopes.",
+        "solution.correctSolution": "Given:\n- The sample contains only isotopes of mass numbers 85 and 89.\n- Its relative atomic mass is 86.80, and mass 85 is more abundant.\n\nSteps:\n1. Let $p$ be the fraction of mass-89 isotope. Then the mass-85 fraction is $1-p$ and $85(1-p)+89p=86.80$.\n2. Simplifying gives $85+4p=86.80$, so $4p=1.80$ and $p=0.45$.\n   ※ The mean moves 1.80 from 85 towards 89 over a full gap of 4. Their ratio gives the heavy isotope fraction.\n3. Thus the mass-89 isotope has $45\\%$ abundance and mass 85 has $55\\%$, consistent with mass 85 being more abundant.\n\nVerification:\n- $0.55(85)+0.45(89)=86.80$, and $55\\%>45\\%$ confirms that mass 85 is more abundant.\n\nChecking the options:\n- B: matches $45\\%$.\n- A: reports the displacement $86.80-85=1.80$ directly as $1.8\\%$ instead of dividing by the four-unit isotope separation.\n- C: reports the complementary $55\\%$ abundance of mass 85 instead of the requested $45\\%$ abundance of mass 89.\n- D: assumes a $95\\%$ mass-89 abundance without forming the weighted-mean equation; it would make mass 89 more abundant and give an average near $88.8$, not $86.80$.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Using the 1.80 difference above 85 as a percentage without dividing by the 4-unit isotope gap.",
+        "solution.commonErrorCauses.1": "Finding 45% and 55% correctly but reporting the 55% for mass 85 when mass 89 is requested.",
+        "solution.commonErrorCauses.2": "Assuming 95% mass 89 from the abundance clue without weighting also contradicts mass 85 being more abundant."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q019-20260824-V10",
+      "sourceHash": "be4a47d482961bc914bc2f88b0d0b25e947b9c86aab2571d81274710ae834871",
+      "cn": {
+        "content.title": "样品只含硒-80 以及氯的两种同位素氯-35 和氯-37。",
+        "content.blocks.0.text": "样品只含硒-80 以及氯的两种同位素氯-35 和氯-37。",
+        "content.blocks.1.text": "$\\mathrm{SeCl_2^{+}}$能产生多少个不同的完整分子离子峰？",
+        "content.options.0.text": "两个峰",
+        "content.options.1.text": "三个峰",
+        "content.options.2.text": "四个峰",
+        "content.options.3.text": "五个峰",
+        "solution.correctSolution": "已知条件:\n- 硒固定为硒-80，氯只有氯-35 和氯-37。\n- 完整离子为$\\mathrm{SeCl_2^+}$，有两个等价的氯原子位置。\n\n解题步骤:\n1. 两个氯原子可以是$35/35$、$35/37$或$37/37$。排列$35/37$和$37/35$的总质量相同。\n   ※ 峰位置只由总质量决定，35/37与37/35不会分成两个峰。\n2. 计入硒-80 后，总质量分别为$80+35+35=150$、$80+35+37=152$和$80+37+37=154$。\n3. 三个不同的总质量产生三个完整分子离子峰。\n\n验证：\n- 氯-37 的原子数只能是 0、1 或 2，因此三种质量已列全。\n\n选项核对:\n- B: 与三个峰相符。\n- A: 只数氯的两种同位素，未组合两个氯原子，得到两个峰而非三个。\n- C: 将$35/37$和$37/35$当成两个峰，按四个有序排列计数，尽管它们总质量均为 152。\n- D: 在三个完整$\\mathrm{SeCl_2^+}$的质量峰上又加两个氯原子离子峰，得到五个峰，但题目只问完整分子离子。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.2": "把两个氯原子的原子离子峰也加到三个SeCl₂⁺峰中，得到五个；题目只问完整分子离子。"
+      },
+      "en": {
+        "solution.examFocus": "Counting intact molecular ion peaks for two atoms with two isotopes",
+        "solution.reviewGuidance": "Group unordered combinations by the number of heavy isotopes, then calculate each total mass. For equivalent sites, count isotopes rather than permutations. With two sites and two isotopes, the heavy count is 0, 1 or 2. Merge peaks if different compositions have the same total mass.",
+        "solution.correctSolution": "Given:\n- Selenium is fixed as selenium-80 and chlorine occurs only as chlorine-35 or chlorine-37.\n- The ion is intact $\\mathrm{SeCl_2^+}$ and contains two equivalent chlorine positions.\n\nSteps:\n1. The two chlorine atoms can be $35/35$, $35/37$ or $37/37$. The arrangements $35/37$ and $37/35$ have the same total mass.\n   ※ Peak position depends only on total mass. The 35/37 and 37/35 arrangements give a single peak.\n2. With selenium-80, the total masses are $80+35+35=150$, $80+35+37=152$ and $80+37+37=154$.\n3. Three distinct total masses produce three intact molecular-ion peaks.\n\nVerification:\n- The count of chlorine-37 atoms can only be 0, 1 or 2, so the list of three masses is exhaustive.\n\nChecking the options:\n- B: matches three peaks.\n- A: counts the two chlorine isotope types rather than the isotope compositions of two chlorine atoms, giving two instead of three peaks.\n- C: treats $35/37$ and $37/35$ as separate peaks, although both have total mass 152, and therefore counts four ordered arrangements.\n- D: adds two chlorine atomic-ion peaks to the three intact $\\mathrm{SeCl_2^+}$ masses, giving five despite the question restricting the count to intact molecular ions.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Counting just the two chlorine isotopes 35 and 37 gives two peaks without combining the two atoms.",
+        "solution.commonErrorCauses.1": "Counting 35/37 and 37/35 separately gives four ordered arrangements. Their equal masses make them coincide.",
+        "solution.commonErrorCauses.2": "Adding two chlorine atomic ion peaks to the three SeCl₂⁺ peaks gives five, but only intact molecular ions were requested."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q020-20260824-V10",
+      "sourceHash": "543881f10107bdef28307d84c9f75f44837cf39c11d3e63f5002c6a054e8fd5f",
+      "cn": {
+        "content.title": "某分子离子的化学式为$^{12}\\mathrm{CH_2Cl_2^{+}}$。",
+        "content.blocks.0.text": "某分子离子的化学式为$^{12}\\mathrm{CH_2Cl_2^{+}}$。",
+        "content.blocks.1.text": "样品中的氯只有氯-35 和氯-37。",
+        "content.blocks.2.text": "可能出现多少个不同的完整分子离子峰？忽略碎片离子。",
+        "content.options.0.text": "两个峰",
+        "content.options.1.text": "三个峰",
+        "content.options.2.text": "四个峰",
+        "content.options.3.text": "六个峰",
+        "solution.correctSolution": "已知条件:\n- 完整分子离子为$^{12}\\mathrm{CH_2Cl_2^+}$，碳和氢的质量固定。\n- 氯只有氯-35 和氯-37，忽略碎片离子。\n\n解题步骤:\n1. 两个氯原子的组合为$35/35$、$35/37$或$37/37$，互换位置不会改变总质量。\n   ※ 原子位置互换不改变m/z，不能把排列数当峰数。\n2. 完整离子对应的质量为$12+2+70=84$、$12+2+72=86$和$12+2+74=88$。\n3. 因此有三个不同的完整分子离子峰。\n\n验证：\n- 含零个、一个或两个氯-37 原子，对应全部可能的完整离子质量 84、86 和 88。\n\n选项核对:\n- B: 与三个峰相符。\n- A: 只计两种同位素便得出两个峰，漏掉了混合的$35/37$分子离子。\n- C: 将$35/37$和$37/35$分别计数，得到四个有序排列，但两种混合排列均给出$m/z=86$。\n- D: 将三种同位素组成乘以两个氯原子位置得到六个峰，重复计算了等价位置。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Avoiding duplicate isotope peaks for two equivalent chlorine atoms in a molecular ion",
+        "solution.reviewGuidance": "Count distinct masses rather than permutations at equivalent sites. For two sites and two isotopes, group by 0, 1 or 2 heavy atoms. If fragments or different charge states are included, enumerate them separately instead of assuming three peaks.",
+        "solution.correctSolution": "Given:\n- The intact molecular ion is $^{12}\\mathrm{CH_2Cl_2^+}$, so carbon and hydrogen masses are fixed.\n- Chlorine occurs only as chlorine-35 and chlorine-37, and fragment ions are ignored.\n\nSteps:\n1. The chlorine pair can be $35/35$, $35/37$ or $37/37$; exchanging the two chlorine atoms does not change total mass.\n   ※ Exchanging sites leaves m/z unchanged. Do not count permutations as peaks.\n2. The corresponding intact-ion masses are $12+2+70=84$, $12+2+72=86$ and $12+2+74=88$.\n3. Therefore there are three distinct intact molecular-ion peaks.\n\nVerification:\n- Zero, one or two chlorine-37 atoms give all possible intact-ion masses 84, 86 and 88.\n\nChecking the options:\n- B: matches three peaks.\n- A: counts two isotope types and stops at two peaks, without forming the mixed $35/37$ molecular ion.\n- C: counts $35/37$ and $37/35$ separately, producing four ordered arrangements although both mixed arrangements give $m/z=86$.\n- D: multiplies the three isotope compositions by two chlorine positions to claim six peaks, double-counting equivalent atom positions.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Equating two chlorine isotopes with two molecular peaks without combining both atoms.",
+        "solution.commonErrorCauses.1": "Counting 35/37 and 37/35 as different m/z values gives four arrangements although both have mass 86.",
+        "solution.commonErrorCauses.2": "Multiplying three compositions by two chlorine sites gives six peaks and counts equivalent sites twice."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q021-20260824-V10",
+      "sourceHash": "d11b07480a5274941bfe9b128a608e34a9dd1e92f591fa7a648876b5a62bae7f",
+      "cn": {
+        "content.title": "该质谱图显示了某元素的特征原子离子峰和双原子分子离子峰。",
+        "content.blocks.0.text": "该质谱图显示了某元素的特征原子离子峰和双原子分子离子峰。",
+        "content.blocks.1.alt": "质谱图中，原子峰在 m/z 79 和 81 附近，分子峰在 158、160 和 162 附近",
+        "content.blocks.2.text": "哪种元素会产生这种图谱？",
+        "content.options.0.text": "氪",
+        "content.options.1.text": "溴",
+        "content.options.2.text": "硒",
+        "content.options.3.text": "铷",
+        "solution.correctSolution": "已知条件:\n- 质谱图中原子离子峰在$m/z=79$和$m/z=81$附近。\n- 双原子分子离子峰还出现在$m/z=158$、$160$和$162$附近。\n\n解题步骤:\n1. 原子峰表明存在质量数为 79 和 81 的同位素。\n2. 双原子分子给出$79+79=158$、$79+81=160$和$81+81=162$，恰好与分子离子峰组吻合。\n   ※ 三条高质量峰不是独立同位素，而是两个原子峰的三种无序组合。\n3. 具有特征同位素对$79/81$且形成双原子分子的元素是溴，以$\\mathrm{Br_2}$存在。\n\n验证：\n- 溴-79 和溴-81 的无序组合可重现观测到的全部三种分子质量。\n\n选项核对:\n- B: 与溴相符。\n- A: 根据大致的原子质量范围选择氪，但氪不能同时给出$79/81$这对原子峰和$158/160/162$这组三个双原子分子峰。\n- C: 根据平均质量选择硒，但硒的多同位素谱图无法简化成观察到的两个原子峰和三个两两相加的质量峰。\n- D: 仅因铷有两种常见同位素便选铷，但它们的质量数为 85 和 87 而非 79 和 81，也无法解释图示双原子分子峰。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "仅因氪的质量范围接近 80 就选择氪，忽略了图中 79/81 双峰与 158/160/162 双原子分子峰间严格的两两相加关系。",
+        "solution.commonErrorCauses.2": "把铷的双同位素性质泛化到本图；铷的主要同位素是85和87，\n且不形成题示Br₂型分子峰组。"
+      },
+      "en": {
+        "solution.examFocus": "Identifying bromine's isotope pattern from atomic peaks and pairwise mass sums",
+        "solution.reviewGuidance": "One isotope pair gives two atomic peaks and three sums for diatomic molecules. If high m/z peaks are near twice the low m/z values, add isotope masses in pairs to test the diatomic assignment. Other molecular forms or more abundant isotopes change the peak pattern.",
+        "solution.correctSolution": "Given:\n- The spectrum has atomic-ion peaks near $m/z=79$ and $m/z=81$.\n- It also has diatomic molecular-ion peaks near $m/z=158$, $160$ and $162$.\n\nSteps:\n1. The atomic peaks indicate isotopes of mass 79 and 81.\n2. A diatomic molecule gives $79+79=158$, $79+81=160$ and $81+81=162$, exactly matching the molecular-ion group.\n   ※ The three high-mass peaks are unordered combinations of the two atomic peaks, not separate isotopes.\n3. The element with the characteristic $79/81$ isotope pair and a diatomic molecule is bromine, present as $\\mathrm{Br_2}$.\n\nVerification:\n- All three observed molecular masses are reproduced by the unordered pairs of bromine-79 and bromine-81.\n\nChecking the options:\n- B: matches bromine.\n- A: selects krypton from an approximate atomic-mass region, but krypton does not give the exact $79/81$ atomic pair plus the $158/160/162$ diatomic trio.\n- C: chooses selenium from its average mass, but selenium's multiple-isotope pattern does not reduce to the observed two atomic peaks and three pairwise sums.\n- D: uses rubidium merely because it has two common isotopes; their masses are 85 and 87, not 79 and 81, and they do not explain the displayed diatomic peaks.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing krypton simply because its mass is near 80 ignores the exact pairwise sums linking 79/81 to 158/160/162.",
+        "solution.commonErrorCauses.1": "Matching selenium's relative atomic mass near 79 fails to explain just two atomic peaks and three corresponding diatomic peaks.",
+        "solution.commonErrorCauses.2": "Applying rubidium's two-isotope pattern here ignores its principal masses of 85 and 87 and the absence of the Br₂-type molecular peaks shown."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q022-20260824-V10",
+      "sourceHash": "0b9c3fe3aae3ccfaa62f315967a5248ac2d8c7486a671dd5dad9049253d58aad",
+      "cn": {
+        "content.title": "元素 X 有质量数为 35、36 和 37 的同位素。每个 X 离子带一个或两个单位电荷。本题中，$m/z$是质量数除以电荷数。",
+        "content.blocks.0.text": "元素 X 有质量数为 35、36 和 37 的同位素。每个 X 离子带一个或两个单位电荷。本题中，$m/z$是质量数除以电荷数。",
+        "content.blocks.1.text": "探测器有两种可能的工作模式。双电荷 X 离子的响应与单电荷 X 离子的响应相同，或为其两倍。设置标签无法辨认。某校准标准样中$^{35}X^+$与$^{35}X^{2+}$离子数相同，测得峰强度为$10$（位置$m/z=35$）和$20$（位置$m/z=17.5$）。",
+        "content.blocks.2.text": "各信号按显示的强度单位相加。某样品在$m/z=17.5,18.0,18.5,35,36,37$处的峰强度依次为$14,28,4,60,30,20$。",
+        "content.blocks.3.text": "空白测量只在一个位置贡献强度$6$，单位同上，该位置为$m/z=18.0$。",
+        "content.blocks.4.text": "考虑空白校正、响应校准和所有电荷态后，样品中 X 的相对原子质量是多少？结果保留两位小数。",
+        "solution.correctSolution": "已知条件:\n- X 有质量数为 35、36 和 37 的同位素，均可以单电荷或双电荷离子形式检出。\n- 等量的质量数为 35 的单电荷和双电荷离子产生的强度为 10 和 20，因此每个双电荷离子的响应是单电荷离子的两倍。\n- 样品在半质量位置 17.5、18.0 和 18.5 处的强度为 14、28 和 4，在整数质量位置 35、36 和 37 处的强度为 60、30 和 20。\n- 强度为 6 的空白只出现在$m/z=18.0$处。\n\n解题步骤:\n1. 校准比$20/10=2$表明每个双电荷离子的强度贡献是单电荷离子的两倍。\n2. 换算响应前扣除空白，校正后的半质量峰强度为$14$、$28-6=22$和$4$。\n   ※ 先扣空白再除响应倍数；交换顺序会把空白也错误缩放。\n3. 将这些强度除以 2，得到质量数 35、36、37 对应的双电荷离子计数单位分别为$7$、$11$和$2$。\n4. 加上单电荷离子的计数后，质量数 35 对应$60+7=67$，36 对应$30+11=41$，37 对应$20+2=22$个计数单位。\n   ※ 半质量峰和整数质量峰要按同一同位素合并，而不是把六个峰当六种同位素。\n5. 相对原子质量为$(35\\times67+36\\times41+37\\times22)/(67+41+22)=4635/130=35.6538\\ldots$。\n6. 保留两位小数得$35.65$。\n\n验证：\n- 相对于质量数 35，多出的质量为$(41+2\\times22)/130=85/130=0.6538\\ldots$，得到$35+0.6538\\ldots=35.6538\\ldots$。\n\n选项核对:\n- C: 与$35.65$相符。\n- A: 漏扣空白，将半质量峰强度换算为$7,14,2$，合并计数得$67,44,22$，算出$4743/133=35.661\\ldots$，四舍五入为$35.66$。\n- B: 将校正后的半质量峰强度$14,22,4$直接当作离子数，未除以 2，合计得到$74,52,24$，算出$5350/150=35.666\\ldots$，四舍五入为$35.67$。\n- D: 将$36\\times41$误算成$1474$而非$1476$，使分子变为$4633$，得到$4633/130=35.638\\ldots$，四舍五入为$35.64$。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Response calibration, blank subtraction and isotope weighting for mass spectra with multiple charge states",
+        "solution.reviewGuidance": "Convert intensities to ion counts before combining charge states and calculating relative atomic mass. Subtract the blank, divide by the response, group by mass and weight. As a check, add the contributions of masses 36 and 37 above 35 to a baseline of 35. Direct scaling requires a calibration showing linear addition of responses with ion number.",
+        "solution.correctSolution": "Given:\n- X has isotopes of mass 35, 36 and 37, each detected as singly or doubly charged ions.\n- Equal numbers of mass-35 singly and doubly charged ions give intensities 10 and 20, so a doubly charged ion has twice the response per ion.\n- Sample intensities at half-mass positions 17.5, 18.0 and 18.5 are 14, 28 and 4, while full-mass intensities 35, 36 and 37 are 60, 30 and 20.\n- A blank intensity of 6 occurs only at $m/z=18.0$.\n\nSteps:\n1. The calibration ratio $20/10=2$ shows that each doubly charged ion contributes twice the intensity of a singly charged ion.\n2. Subtract the blank before response conversion: the corrected half-mass intensities are $14$, $28-6=22$ and $4$.\n   ※ Subtract the blank before dividing by the response factor. Reversing the order also scales the blank incorrectly.\n3. Divide these intensities by 2 to obtain doubly charged ion-count units $7$, $11$ and $2$ for masses 35, 36 and 37.\n4. Add the singly charged counts: mass 35 has $60+7=67$, mass 36 has $30+11=41$, and mass 37 has $20+2=22$ count units.\n   ※ Combine half-mass and whole-mass peaks for the same isotope rather than treating six peaks as six isotopes.\n5. The relative atomic mass is $(35\\times67+36\\times41+37\\times22)/(67+41+22)=4635/130=35.6538\\ldots$.\n6. Rounding to two decimal places gives $35.65$.\n\nVerification:\n- Relative to mass 35, the excess mass is $(41+2\\times22)/130=85/130=0.6538\\ldots$, giving $35+0.6538\\ldots=35.6538\\ldots$.\n\nChecking the options:\n- C: matches $35.65$.\n- A: omits the blank subtraction, converts half-mass intensities to $7,14,2$, combines counts as $67,44,22$, and obtains $4743/133=35.661\\ldots$, which rounds to $35.66$.\n- B: uses corrected half-mass intensities $14,22,4$ directly as ion counts instead of dividing by 2, giving totals $74,52,24$ and $5350/150=35.666\\ldots$, which rounds to $35.67$.\n- D: miscalculates $36\\times41$ as $1474$ rather than $1476$, so the numerator becomes $4633$ and $4633/130=35.638\\ldots$, which rounds to $35.64$.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Failing to subtract the blank of 6 at m/z 18.0 and dividing 28 by the response factor of two gives 14 doubly charged ions and a result of 35.66.",
+        "solution.commonErrorCauses.1": "After blank subtraction, using 14, 22 and 4 as counts without dividing by 2 gives 35.67.",
+        "solution.commonErrorCauses.2": "Calculating 36 times 41 as 1474 instead of 1476 makes the weighted numerator 4633 and gives 35.64."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q023-20260824-V10",
+      "sourceHash": "60727f13802bacdbfdabe8dcad7b1d8ea02455a88612b37e45b25e8d3689fb7f",
+      "cn": {
+        "content.title": "某质谱只含两种电荷态$1+$和$2+$的离子，来自同位素$^{36}\\mathrm{X}$和$^{37}\\mathrm{X}$。探测器响应与离子数成正比。",
+        "content.blocks.0.text": "某质谱只含两种电荷态$1+$和$2+$的离子，来自同位素$^{36}\\mathrm{X}$和$^{37}\\mathrm{X}$。探测器响应与离子数成正比。",
+        "content.blocks.1.text": "$m/z=18.0,18.5,36.0,37.0$处的峰强度分别为$12,8,30,20$。",
+        "content.blocks.2.text": "质谱中有百分之多少的 X 离子来自$^{37}\\mathrm{X}$？",
+        "solution.correctSolution": "已知条件:\n- 只存在同位素 36 和 37 的$1+$和$2+$离子，响应与离子数成正比。\n- 在$m/z=18.0,18.5,36.0,37.0$处的强度分别为$12,8,30,20$。\n\n解题步骤:\n1. $18.0$和$36.0$处的峰均属于同位素 36，$18.5$和$37.0$处的峰均属于同位素 37。\n   ※ 十八点五不是质量数，而是质量三十七的二价离子质荷比。\n2. 质量数 37 的离子数为$8+20=28$，质量数 36 的离子数为$12+30=42$。\n3. X 离子总数为$28+42=70$，所以质量数 37 的百分比为$28/70\\times100\\%=40\\%$。\n   ※ 分子要包含目标同位素的全部电荷态，分母要包含全部 X 离子。\n\n验证：\n- 同位素计数比为$42:28=3:2$，所以质量数 37 的离子占全部离子的$2/(3+2)=40\\%$。\n\n选项核对:\n- C: 与$40\\%$相符。\n- A: 将强度$20$（位于$m/z=37.0$）直接当成$20\\%$，未合并电荷态并归一化。\n- B: 只使用质量数 37 的$1+$峰，得到$20/70=28.6\\%$，取近似值$30\\%$，漏掉了$2+$峰。\n- D: 给出互补的质量数 36 的占比$42/70=60\\%$，而题目要求质量数 37 的占比。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Grouping peaks by isotope across charge states and normalising by total ion count",
+        "solution.reviewGuidance": "Charge changes peak positions but not isotope identity. Group by mass number and divide the target count by the total. Pair singly and doubly charged peaks when both integer and half-integer values occur. A common proportional response across charge states, as specified here, allows intensities to represent counts directly.",
+        "solution.correctSolution": "Given:\n- Only $1+$ and $2+$ ions of isotopes 36 and 37 are present, and response is proportional to ion number.\n- The intensities at $m/z=18.0,18.5,36.0,37.0$ are $12,8,30,20$ respectively.\n\nSteps:\n1. The peaks at $18.0$ and $36.0$ both belong to isotope 36, while $18.5$ and $37.0$ both belong to isotope 37.\n   ※ 18.5 is the mass-to-charge ratio of a doubly charged mass-37 ion, not a mass number.\n2. The mass-37 count is $8+20=28$ ions, and the mass-36 count is $12+30=42$ ions.\n3. The total X-ion count is $28+42=70$, so the mass-37 percentage is $28/70\\times100\\%=40\\%$.\n   ※ Include all charge states of the target isotope in the numerator and all X ions in the denominator.\n\nVerification:\n- The isotope counts are in the ratio $42:28=3:2$, so mass 37 forms $2/(3+2)=40\\%$ of all ions.\n\nChecking the options:\n- C: matches $40\\%$.\n- A: reads the intensity $20$ at $m/z=37.0$ directly as $20\\%$ instead of combining charge states and normalising.\n- B: uses only the mass-37 $1+$ peak: $20/70=28.6\\%$, rounded to $30\\%$, and omits the $2+$ peak.\n- D: reports the complementary mass-36 fraction $42/70=60\\%$ rather than the requested mass-37 fraction.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Taking the singly charged mass-37 intensity of 20 as a percentage skips both the doubly charged peak and normalisation.",
+        "solution.commonErrorCauses.1": "Dividing only the singly charged mass-37 intensity 20 by the total 70 and rounding to 30% omits the doubly charged peak of 8.",
+        "solution.commonErrorCauses.2": "Combining the peaks correctly but reporting mass 36 at 42 out of 70, or 60%."
+      }
+    }
+  ]
+}

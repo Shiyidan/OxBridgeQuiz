@@ -649,10 +649,27 @@ model WrongQuestionSummary {
   user     User                   @relation(fields: [userId], references: [id], onDelete: Cascade)
   question Question               @relation(fields: [questionId], references: [id], onDelete: Cascade)
   attempts WrongQuestionAttempt[]
+  redos    MistakeRedo[]
 
   @@unique([userId, questionId])
   @@index([userId, examType, removedAt, latestWrongAt, id])
   @@index([questionId])
+}
+
+model MistakeRedo {
+  id              String   @id @default(uuid()) @db.VarChar(191)
+  summaryId       String   @db.VarChar(191)
+  requestId       String   @db.VarChar(64)
+  examRecordId    String   @db.VarChar(191)
+  selectedAnswer  String   @db.VarChar(64)
+  isCorrect       Boolean
+  durationSeconds Int
+  submittedAt     DateTime @default(now())
+
+  summary WrongQuestionSummary @relation(fields: [summaryId], references: [id], onDelete: Cascade)
+
+  @@unique([summaryId, requestId])
+  @@index([summaryId, submittedAt])
 }
 
 model WrongQuestionAttempt {

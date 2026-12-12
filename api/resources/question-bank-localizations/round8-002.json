@@ -1,0 +1,540 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "130000",
+  "questions": [
+    {
+      "code": "ESAT-2026-CN-RECALL-PHY-Q26",
+      "sourceHash": "d5b79bef7c1360d9aff61287b9f70a17f59a0d8d061d185631939c5e8349a58a",
+      "cn": {
+        "content.blocks.0.text": "电路由一个 $9.0\\,\\mathrm{V}$ 的理想电源、一个理想电流表、一个电阻 $X$ 和两个并联的相同电阻 $R$ 组成。",
+        "content.blocks.1.alt": "9.0 V 电源给电路供电，电流表、电阻 X 和两个相同电阻 R 组成的并联部分依次串联，电压表接在 X 两端。",
+        "content.blocks.2.text": "电流表示数为 $0.60\\,\\mathrm{A}$，接在 $X$ 两端的理想电压表示数为 $6.0\\,\\mathrm{V}$。流过任一个电阻 $R$ 的电流是多少？",
+        "content.title": "电路由一个 $9.0\\,\\mathrm{V}$ 的理想电源、一个理想电流表、一个电阻 $X$ 和两个并联的相同电阻 $R$ 组成。",
+        "solution.correctSolution": "已知条件\n- 电流表测量分流前的总电流。\n- 两个并联电阻相同。\n- 理想电压表中没有电流。\n\n方法\n利用节点处电流守恒以及两个相同并联支路的对称性。\n\n解题步骤\n1. 串联部分的电流 $0.60\\,\\mathrm{A}$ 流入并联部分。\n2. 相同的并联电阻两端电压相同，因此支路电流相等。\n※ 只有并联且阻值相同的两个支路才均分电流。串联电阻 $X$ 与理想电压表都不算第三条分流支路。\n3. 每条支路的电流为 $0.60/2=0.30\\,\\mathrm{A}$。\n\n复核\n支路电流之和为 $0.60\\,\\mathrm{A}$。并联部分两端电压为 $9.0-6.0=3.0\\,\\mathrm{V}$，故每个电阻满足 $R=3.0/0.30=10\\,\\Omega$，由 $X=6.0/0.60=10\\,\\Omega$ 得总电阻 $15\\,\\Omega$、电流 $9.0/15=0.60\\,\\mathrm{A}$。\n\n选项核对\n- A: 若两支路电流均为 $0.10\\,\\mathrm{A}$，总电流仅为 $0.20\\,\\mathrm{A}$，与实测值 $0.60\\,\\mathrm{A}$ 不符。\n- B: 将串联电阻 $X$ 也算作一条支路，把电流分成三等份。\n- C: 理想电压表不分流，两个相同的并联支路平分 $0.60\\,\\mathrm{A}$，各为 $0.30\\,\\mathrm{A}$。\n- D: 使两个相同的并联支路中的电流不相等。\n- E: 将全部电流分配给每条支路，违反了节点处电流守恒。\n\n结论\n因此答案为 C。"
+      },
+      "en": {
+        "content.blocks.3.text": "(Source: 2026 recalled question)",
+        "solution.examFocus": "Junction currents and ideal meters in series–parallel circuits.",
+        "solution.reviewGuidance": "Identify where the current divides. The series resistor $X$ is not a third branch and an ideal voltmeter draws no current. Equal sharing requires equal resistances and equal voltages. Use the voltages to work back to the resistances and check the circuit if desired. The branch current can be found without first calculating the resistances.",
+        "solution.correctSolution": "Given\n- The ammeter measures the total current before it splits.\n- The two parallel resistors are identical.\n- The voltmeter is ideal and draws no current.\n\nMethod\nUse current conservation at the junction and symmetry of the identical parallel branches.\n\nWorking\n1. The $0.60\\,\\mathrm{A}$ series current enters the parallel combination.\n2. Identical parallel resistors have the same potential difference and therefore equal branch currents.\n※ Only the two equal parallel branches share the current equally. Neither the series resistor $X$ nor the ideal voltmeter forms a third current path.\n3. Each branch carries $0.60/2=0.30\\,\\mathrm{A}$.\n\nVerification\nThe branch currents add to $0.60\\,\\mathrm{A}$. Also, the parallel combination has $9.0-6.0=3.0\\,\\mathrm{V}$ across it, so each $R=3.0/0.30=10\\,\\Omega$; $X=6.0/0.60=10\\,\\Omega$ gives total $15\\,\\Omega$ and current $9.0/15=0.60\\,\\mathrm{A}$.\n\nOption check\n- A: Two branches carrying $0.10\\,\\mathrm{A}$ each would total only $0.20\\,\\mathrm{A}$, not the measured $0.60\\,\\mathrm{A}$.\n- B: This splits the current into three equal parts by counting the series resistor $X$ as another branch.\n- C: The ideal voltmeter draws no current, so the two identical parallel branches share $0.60\\,\\mathrm{A}$ equally: $0.30\\,\\mathrm{A}$ each.\n- D: This leaves unequal currents in two identical parallel branches.\n- E: This assigns the entire current to each branch, violating current conservation at the junction.\n\nConclusion\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Counting the series resistor $X$ as another parallel branch.",
+        "solution.commonErrorCauses.1": "Assuming each parallel branch carries the full supply current.",
+        "solution.commonErrorCauses.2": "A: Add the currents in the two identical branches. This value gives only $0.20\\,\\mathrm{A}$, inconsistent with the ammeter reading."
+      }
+    },
+    {
+      "code": "ESAT-2026-CN-RECALL-PHY-Q27",
+      "sourceHash": "694594aa3ef568923a12eab05407e4dcc2bc777a8f02bc2fe29a8bcff1a122cc",
+      "cn": {
+        "content.blocks.0.text": "正电子发射断层成像（PET）是一种通过注射放射性示踪剂进行的医学成像检查。",
+        "content.blocks.1.text": "哪一项正确给出了所用的衰变方式和该放射性同位素的典型半衰期？",
+        "content.options.0.text": "$\\beta^+$ 衰变，随后正电子湮灭产生伽马光子，数秒",
+        "content.options.1.text": "$\\beta^+$ 衰变，随后正电子湮灭产生伽马光子，几小时",
+        "content.options.2.text": "$\\beta^+$ 衰变，随后正电子湮灭产生伽马光子，一年以上",
+        "content.options.3.text": "$\\alpha$ 衰变，随后产生伽马辐射，数秒",
+        "content.options.4.text": "$\\alpha$ 衰变，随后产生伽马辐射，几小时",
+        "content.options.5.text": "$\\alpha$ 衰变，随后产生伽马辐射，一年以上",
+        "content.title": "正电子发射断层成像（PET）是一种通过注射放射性示踪剂进行的医学成像检查。",
+        "solution.examFocus": "考查 PET 中正电子发射、湮灭伽马光子与医用示踪剂半衰期。",
+        "solution.reviewGuidance": "PET 的识别信号是正电子发射，以及之后与电子湮灭产生的成对光子；不要把这两个阶段合写成原子核同时发生两种衰变。半衰期并非所有 PET 核素都相同，氟-18 约 $110$ 分钟只是常见例子，能支持本题宽泛时间档的选择。",
+        "solution.correctSolution": "已知条件\n- PET 示踪剂通过 $\\beta^+$ 衰变发射正电子。\n- 正电子与电子湮灭产生两个伽马光子。\n- 医用示踪剂的半衰期要短，但也要满足实际使用需要。\n\n方法\n先判断核过程，再选择临床上实用的半衰期范围。\n\n解题步骤\n1. PET 示踪剂通过 $\\beta^+$ 衰变发射正电子，发射 α 粒子是另一种核过程。\n2. 发射出的正电子遇到电子后发生湮灭，通常产生两个沿相反方向传播的伽马光子，通过符合探测记录。\n※ 正电子发射与湮灭是前后两个过程；PET 检测的成对伽马光子来自后者，不是阿尔法衰变。\n3. 常用的氟-18 半衰期约为 $110$ 分钟。在所给的大致范围中，属于几小时，而非几秒或几年。\n4. 因此 B 同时正确描述了正电子发射与湮灭过程，并给出了典型的小时级半衰期。\n\n复核\n氟-18 的例子可以验证时间尺度。这里的伽马光子来自 β⁺ 衰变后的湮灭过程，并非来自 α 衰变，也未必来自原子核直接退激发。\n\n选项核对\n- A: 辐射过程判断正确，但按题给的时间范围，半衰期过短，难以满足常规制备和扫描需要。\n- B: 正电子发射提供正电子，湮灭产生探测到的伽马光子。常用示踪剂氟-18 的半衰期约为两小时。\n- C: 半衰期超过一年会使患者受辐射时间远超所需，不符合典型 PET 示踪剂的特点。\n- D: PET 利用正电子发射而非 α 衰变，且所给的半衰期也过短。\n- E: 半衰期范围合理，但衰变方式错误，α 粒子不会产生 PET 所需的成对湮灭光子。\n- F: α 衰变和以年计的半衰期都不符合 PET 示踪剂的特点。\n\n结论\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "把 PET 与阿尔法治疗核素混淆。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2026 recalled question)",
+        "solution.examFocus": "Positron emission, annihilation gamma photons and the half-life of medical tracers in PET.",
+        "solution.reviewGuidance": "Look for positron emission followed by a photon pair from annihilation with an electron. These are successive processes, not two simultaneous nuclear decays. PET isotopes have different half-lives. Fluorine-18, at about $110$ minutes, is a common example that helps distinguish the broad time ranges here.",
+        "solution.correctSolution": "Given\n- PET tracers emit positrons by $\\beta^+$ decay.\n- Positron-electron annihilation produces two gamma photons.\n- Medical tracers require a short but usable half-life.\n\nMethod\nIdentify the nuclear process and then select the clinically practical lifetime range.\n\nWorking\n1. A PET tracer emits a positron through $\\beta^+$ decay; alpha emission is a different nuclear process.\n2. The emitted positron meets an electron and annihilates, normally producing two gamma photons that travel in opposite directions and are detected in coincidence.\n※ Positron emission precedes annihilation. PET detects paired gamma photons from annihilation, not alpha decay.\n3. A common example, fluorine-18, has a half-life of about $110$ minutes. Among the broad choices, this is on the scale of a few hours, not seconds or years.\n4. Thus B combines the appropriate positron-and-annihilation process with the typical hour-scale example.\n\nVerification\nFluorine-18 provides a concrete check of the time scale. The gamma photons here arise from annihilation after the beta-plus decay, not from an alpha decay or necessarily from direct nuclear gamma de-excitation.\n\nOption check\n- A: It identifies the radiation process but makes the lifetime too short for typical preparation and scanning in the stated broad categories.\n- B: Positron emission supplies the positron; its annihilation produces the detected gamma photons. For the common fluorine-18 tracer the half-life is about two hours.\n- C: A lifetime over one year would expose the patient for far longer than required and is not typical of PET tracers.\n- D: PET uses positron emission, not alpha decay, and the stated lifetime is also too short.\n- E: The lifetime range is plausible but the decay mode is wrong because alpha particles do not produce the PET annihilation-photon pair.\n- F: Both the alpha-decay identification and the year-scale lifetime are inconsistent with PET tracer use.\n\nConclusion\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Confusing PET tracers with isotopes used in alpha therapy.",
+        "solution.commonErrorCauses.1": "Judging half-life from radiation intensity alone and ignoring preparation time, scan time and dose."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q001",
+      "sourceHash": "b5ca31ff7ebd0cfa6f5fd204cdcccea09de4a5f5140397cb0b21e84aa7133bb5",
+      "cn": {
+        "content.blocks.0.text": "一辆汽车以恒定速率沿半径为 $12\\,\\mathrm{m}$ 的水平圆形道路逆时针行驶。如图，从 P 到 Q 用时 $4.0\\,\\mathrm{s}$。",
+        "content.blocks.1.alt": "圆形道路半径为 12 m，P 在右侧，Q 在底部，汽车逆时针行驶。",
+        "content.blocks.2.text": "从 P 到 Q 的过程中，汽车的平均速度和平均加速度的大小分别是多少？",
+        "content.title": "一辆汽车以恒定速率沿半径为 $12\\,\\mathrm{m}$ 的水平圆形道路逆时针行驶。如图，从 P 到 Q 用时 $4.0\\,\\mathrm{s}$。",
+        "solution.correctSolution": "已知条件\n- 从 P 到 Q 的位移对应四分之一圆弧的弦，两个相互垂直的分量大小均为 12 m。\n- 从 P 到 Q 逆时针行驶的路程为圆周长的四分之三。\n- 初、末速度矢量大小相等，方向互相垂直。\n\n解题步骤\n1. 位移大小为 $\\sqrt{12^2+12^2}=12\\sqrt2\\,\\mathrm{m}$，故平均速度大小为 $12\\sqrt2/4.0=4.24\\,\\mathrm{m\\,s^{-1}}$。\n2. 速率为 $(3/4)(2\\pi\\times12)/4.0=4.5\\pi\\,\\mathrm{m\\,s^{-1}}$，约为 $14 \\mathrm{m} \\mathrm{s}^{-1}$。\n3. 初、末速度互相垂直，因此速度变化量的大小为 $v\\sqrt2$，除以 $4.0\\,\\mathrm{s}$ 得约 $4.9 \\mathrm{m} \\mathrm{s}^{-2}$。\n※ 平均速度由位移决定，平均加速度由速度矢量的变化决定。\n\n选项核对\n- A: 两个结果分别由弦对应的位移和相互垂直的初、末速度之差得到。\n- B: $16.3 \\mathrm{m} \\mathrm{s}^{-2}$ 近似为 $v^{2}$/r，即瞬时向心加速度，题目求的是 $|\\Delta v|/\\Delta t$，约为 $4.9 \\mathrm{m} \\mathrm{s}^{-2}$。\n- C: $6.0 \\mathrm{m} \\mathrm{s}^{-1}$ 是将直径 24 m 当作位移算出的，实际从 P 到 Q 的位移大小为弦长 $12\\sqrt2\\,\\mathrm{m}$。\n- D: 同时采用了 C 中错误的 24 m 位移和 B 中的瞬时向心加速度。\n- E: 用沿路行驶的速率 $14 \\mathrm{m} \\mathrm{s}^{-1}$ 代替平均速度大小，而平均速度应按位移 $12\\sqrt2\\,\\mathrm{m}$ 计算。\n- F: 将沿路行驶的速率当作平均速度大小，将 $v^{2}$/r 当作平均加速度大小，混淆了两个平均矢量与瞬时标量。\n\n结论\n因此答案为 A，对应结果为 $4.2 \\mathrm{m} \\mathrm{s}^{-1}$ 和 $4.9 \\mathrm{m} \\mathrm{s}^{-2}$。"
+      },
+      "en": {
+        "solution.examFocus": "Distinguishing distance, displacement, average velocity and average acceleration in circular motion.",
+        "solution.reviewGuidance": "For averages in curved motion, draw the displacement vector and the initial and final velocity vectors. Average velocity depends on endpoint displacement and average acceleration on the velocity vector difference. Distance and speed cannot directly replace these quantities.",
+        "solution.correctSolution": "Given\n- The displacement from P to Q is the chord of a quarter circle, with perpendicular components 12 m and 12 m.\n- The anticlockwise path from P to Q covers three quarters of the circumference.\n- The initial and final velocity vectors have equal magnitude and perpendicular directions.\n\nWorking\n1. The displacement magnitude is $\\sqrt{12^2+12^2}=12\\sqrt2\\,\\mathrm{m}$, so the average-velocity magnitude is $12\\sqrt2/4.0=4.24\\,\\mathrm{m\\,s^{-1}}$.\n2. The speed is $(3/4)(2\\pi\\times12)/4.0=4.5\\pi\\,\\mathrm{m\\,s^{-1}}$, approximately $14 \\mathrm{m} \\mathrm{s}^{-1}$.\n3. The initial and final velocities are perpendicular, so the change in velocity has magnitude $v\\sqrt2$; dividing by $4.0\\,\\mathrm{s}$ gives approximately $4.9 \\mathrm{m} \\mathrm{s}^{-2}$.\n※ Displacement determines average velocity and the change in the velocity vector determines average acceleration.\n\nOption check\n- A: Both values follow from the chord displacement and the perpendicular change in velocity.\n- B: The $16.3 \\mathrm{m} \\mathrm{s}^{-2}$ value is approximately $v^{2}$/r, the instantaneous centripetal acceleration; the question asks for $|\\Delta v|/\\Delta t$, which is about $4.9 \\mathrm{m} \\mathrm{s}^{-2}$.\n- C: The $6.0 \\mathrm{m} \\mathrm{s}^{-1}$ value comes from treating a 24 m diameter as the displacement; the actual P-to-Q displacement is the chord $12\\sqrt2\\,\\mathrm{m}$.\n- D: It combines the false 24 m displacement used in option C with the instantaneous centripetal acceleration used in option B.\n- E: It substitutes the $14 \\mathrm{m} \\mathrm{s}^{-1}$ path speed for average velocity, although average velocity uses the $12\\sqrt2\\,\\mathrm{m}$ displacement.\n- F: It combines the path speed as average velocity with $v^{2}$/r as average acceleration, confusing both requested average vector quantities with instantaneous scalar quantities.\n\nConclusion\nThe answer is A, with values $4.2 \\mathrm{m} \\mathrm{s}^{-1}$ and $4.9 \\mathrm{m} \\mathrm{s}^{-2}$.",
+        "solution.commonErrorCauses.0": "Taking average speed as the magnitude of average velocity.",
+        "solution.commonErrorCauses.1": "Comparing speeds alone and ignoring the different initial and final velocity directions.",
+        "solution.commonErrorCauses.2": "Taking a quarter circle as the actual path."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q002",
+      "sourceHash": "307b9af9f60d03fb2f449740ffc4c182e004f296ecee1f7649ddfd7306909b2b",
+      "cn": {
+        "content.blocks.0.text": "一名质量为 $20\\,\\mathrm{kg}$ 的儿童站在质量为 $40\\,\\mathrm{kg}$ 的雪橇的粗糙表面上。雪橇在光滑水平面上运动。一根水平绳的一端系在雪橇上，绳子绕过一根固定的光滑柱子，另一端由儿童握住。",
+        "content.blocks.1.alt": "儿童站在雪橇上，水平绳绕过固定的柱子。",
+        "content.blocks.2.text": "儿童以 $12\\,\\mathrm{N}$ 的水平力拉绳。儿童与雪橇以相同的加速度向柱子运动。儿童与雪橇间的摩擦力大小是多少？",
+        "content.title": "一名质量为 $20\\,\\mathrm{kg}$ 的儿童站在质量为 $40\\,\\mathrm{kg}$ 的雪橇的粗糙表面上。雪橇在光滑水平面上运动。一根水平绳的一端系在雪橇上，绳子绕过一根固定的光滑柱子，另一端由儿童握住。",
+        "solution.correctSolution": "已知条件\n- 绳子对儿童和雪橇的拉力均为 12 N。\n- 儿童和雪橇的总质量为 60 kg。\n- 绳子对整体的两个拉力均指向柱子。\n\n解题步骤\n1. 整体所受水平合外力为 $12+12=24\\,\\mathrm{N}$，故共同加速度为 $24/60 = 0.40 m s^{-2}$。\n2. 儿童所需的合力为 $20 \\times 0.40 = 8.0$ N，指向柱子。\n3. 绳子以 12 N 的力将儿童拉向柱子，故摩擦力必须为 $12 - 8.0 = 4.0$ N，方向相反。\n※ 先对整体求加速度，再隔离儿童求摩擦力。\n\n选项核对\n- A: 4.0 N 的摩擦力抵消了儿童所受 12 N 拉力的一部分，使合力为所需的 8.0 N。\n- B: 若摩擦力为 6.0 N，儿童所受合力为 $12 - 6 = 6$ N，加速度为 $0.30 \\mathrm{m} \\mathrm{s}^{-2}$，与整体的加速度 $0.40 \\mathrm{m} \\mathrm{s}^{-2}$ 不同。\n- C: 8.0 N 是儿童所需的合力 ma，从绳子拉力 12 N 中减去该值得摩擦力 4.0 N。\n- D: 12 N 为绳子拉力。若摩擦力也是 12 N，儿童的合力和加速度均为零，而雪橇在加速。\n- E: 与绳子拉力相反的 16 N 摩擦力会使儿童受到远离柱子的 4 N 合力，与题给的共同运动方向矛盾。\n- F: 20 是儿童以千克计的质量，需乘以加速度才能得到力。两个受力方程均不能得出 20 N。\n\n结论\n因此答案为 A，对应结果为 4.0 N。"
+      },
+      "en": {
+        "solution.examFocus": "Forces on a system of bodies and on an isolated body.",
+        "solution.reviewGuidance": "Find the common acceleration by treating the connected bodies as a system, then apply Newton’s second law to one body. Determine friction direction from the relative sliding that would occur without friction.",
+        "solution.correctSolution": "Given\n- The rope tension is 12 N on both the child and the sledge.\n- The total mass of child and sledge is 60 kg.\n- Both rope forces on the combined system act towards the pole.\n\nWorking\n1. The combined external horizontal force is $12+12=24\\,\\mathrm{N}$, so the common acceleration is $24/60 = 0.40 m s^{-2}$.\n2. The child needs a resultant force of $20 \\times 0.40 = 8.0$ N towards the pole.\n3. The rope pulls the child with 12 N towards the pole, so friction must be $12 - 8.0 = 4.0$ N in the opposite direction.\n※ Find the acceleration of the system first, then isolate the child to find friction.\n\nOption check\n- A: The 4.0 N friction reduces the child's 12 N rope force to the required 8.0 N resultant.\n- B: With 6.0 N friction the child would have resultant $12 - 6 = 6$ N and acceleration $0.30 \\mathrm{m} \\mathrm{s}^{-2}$, not the system value $0.40 \\mathrm{m} \\mathrm{s}^{-2}$.\n- C: 8.0 N is the child's required resultant ma; subtracting it from the 12 N rope force gives the 4.0 N friction.\n- D: 12 N is the rope tension. If friction were also 12 N, the child's resultant and acceleration would be zero while the sledge accelerates.\n- E: A 16 N friction opposite the rope would give the child a 4 N resultant away from the pole, contrary to the stated common direction.\n- F: 20 is the child's mass in kilograms; converting it into a force requires multiplication by an acceleration, so 20 N is not obtained from either free-body equation.\n\nConclusion\nThe answer is A, corresponding to 4.0 N.",
+        "solution.commonErrorCauses.0": "Counting only the pull on the sledge and omitting the pull on the child.",
+        "solution.commonErrorCauses.1": "Taking the child’s required resultant of 8 N as friction.",
+        "solution.commonErrorCauses.2": "Failing to establish the direction of friction first."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q003",
+      "sourceHash": "3686680313551c373c19c934093b2d79c19180ea214a8bbede3a306d92d94b1e",
+      "cn": {
+        "content.blocks.0.text": "一辆质量为 $2.0\\,\\mathrm{kg}$ 的小车以 $6.0\\,\\mathrm{m\\,s^{-1}}$ 的速率向右运动，与另一辆质量为 $1.0\\,\\mathrm{kg}$、以 $3.0\\,\\mathrm{m\\,s^{-1}}$ 的速率向左运动的小车迎面相撞，两车粘在一起。",
+        "content.blocks.1.text": "随后，一个大小为 $3.0\\,\\mathrm{N}$ 的水平恒力向左作用于粘在一起的两车，两车向右移动 $2.5\\,\\mathrm{m}$。就在两车与一辆静止的、质量为 $1.0\\,\\mathrm{kg}$ 的小车相撞前，撤去该力。",
+        "content.blocks.2.text": "第二次碰撞刚结束时，原先静止的小车以 $3.0\\,\\mathrm{m\\,s^{-1}}$ 的速率向右运动，未与另外两车粘在一起。没有其他水平力作用。第二次碰撞刚结束时，原先粘在一起的两车速度是多少？",
+        "content.options.0.text": "$3.0\\,\\mathrm{m\\,s^{-1}}$，向右",
+        "content.options.1.text": "$2.0\\,\\mathrm{m\\,s^{-1}}$，向右",
+        "content.options.2.text": "$1.0\\,\\mathrm{m\\,s^{-1}}$，向右",
+        "content.options.3.text": "$0.75\\,\\mathrm{m\\,s^{-1}}$，向右",
+        "content.options.4.text": "$0.50\\,\\mathrm{m\\,s^{-1}}$，向左",
+        "content.options.5.text": "$1.0\\,\\mathrm{m\\,s^{-1}}$，向左",
+        "content.title": "一辆质量为 $2.0\\,\\mathrm{kg}$ 的小车以 $6.0\\,\\mathrm{m\\,s^{-1}}$ 的速率向右运动，与另一辆质量为 $1.0\\,\\mathrm{kg}$、以 $3.0\\,\\mathrm{m\\,s^{-1}}$ 的速率向左运动的小车迎面相撞，两车粘在一起。",
+        "solution.correctSolution": "已知条件\n- 取向右为正。前两辆小车的初始数据用国际单位制表示为 $(m,u)=(2.0,+6.0)$ 和 $(1.0,-3.0)$，碰撞后两车粘在一起。\n- 随后，$3.0\\,\\mathrm{N}$ 的力向左作用，两车一起向右移动 $2.5\\,\\mathrm{m}$。\n- 第二次碰撞中，静止的 $1.0\\,\\mathrm{kg}$ 小车以 $+3.0\\,\\mathrm{m\\,s^{-1}}$ 的速度离开。\n\n解题步骤\n1. 第一次碰撞中，考虑方向并应用动量守恒。\n$2(6)+1(-3)=3v_1$，故速度为 $v_1=3.0\\,\\mathrm{m\\,s^{-1}}$，向右。\n   ※ 迎面运动必须先规定正方向；向左速度应带负号。\n2. 受力阶段未给时间，但已知位移，故用动能定理。两车最初的动能为\n   $E_{k1}=\\frac12(3)(3^2)=13.5\\,\\mathrm{J}$.\n向左的力做功 $W=-Fs=-3(2.5)=-7.5\\,\\mathrm{J}$。\n3. 因此第二次碰撞前的动能为 $6.0\\,\\mathrm{J}$。\n$\\frac12(3)v_2^2=6.0$，得到速度为 $v_2=2.0\\,\\mathrm{m\\,s^{-1}}$，向右。\n   ※ 题目给力和位移而不给时间，是选择功—能关系而不是冲量关系的关键信号。\n4. 重新确定碰撞系统。第二次碰撞前总动量为 $3(2)+1(0)=6$，碰撞后第三辆车的动量为 $1(3)=3$。\n5. 若原先粘在一起的两车末速度为 $v$，则 $3v+3=6$，故速度为 $v=1.0\\,\\mathrm{m\\,s^{-1}}$，向右，选 C。\n\n复核\n- 阻力做负功使两车向右运动的动能减小，但未减至零。\n- 短暂的第二次碰撞前动量为 $6$，碰撞后为 $3(1)+1(3)=6$。\n\n选项核对\n- A: 将第一次碰撞后的速率沿用到后两个阶段。\n- B: 给出的是第二次碰撞前的速率。\n- C: 正确划分了两次碰撞的系统，并用动能定理计算了中间阶段的变化。\n- D: 尽管第三辆车单独离开，仍将剩余动量除以全部四千克的质量。\n- E: 将力与距离的乘积当作冲量，误得向左的速度。\n- F: 大小正确，但把剩余动量的符号弄反了。\n\n结论\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "System boundaries for two collisions, signed momentum conservation, negative work by a constant force and the change in kinetic energy.",
+        "solution.reviewGuidance": "Draw a timeline and redefine the system for each collision. Conserve momentum during each collision. Between collisions, use work and energy to update the speed when force and displacement are given. After the last collision, group the momentum terms according to which bodies remain joined.",
+        "solution.correctSolution": "Given\n- Take right as positive. The first two trolleys have $(m,u)=(2.0,+6.0)$ and $(1.0,-3.0)$ in SI units and stick together.\n- A $3.0\\,\\mathrm{N}$ force then acts left while the joined pair moves $2.5\\,\\mathrm{m}$ right.\n- In the second collision a stationary $1.0\\,\\mathrm{kg}$ trolley leaves at $+3.0\\,\\mathrm{m\\,s^{-1}}$.\n\nWorking\n1. Conserve signed momentum in the first collision:\n   $2(6)+1(-3)=3v_1$, so $v_1=3.0\\,\\mathrm{m\\,s^{-1}}$ to the right.\n   ※ Set a positive direction before handling head-on motion. Leftward velocities are negative here.\n2. During the force stage, time is not given but displacement is, so use work-energy. The pair initially has\n   $E_{k1}=\\frac12(3)(3^2)=13.5\\,\\mathrm{J}$.\n   The leftward force does work $W=-Fs=-3(2.5)=-7.5\\,\\mathrm{J}$.\n3. Hence the kinetic energy immediately before the second collision is $6.0\\,\\mathrm{J}$:\n   $\\frac12(3)v_2^2=6.0$, giving $v_2=2.0\\,\\mathrm{m\\,s^{-1}}$ to the right.\n   ※ Force and displacement without time indicate that the work–energy relation is needed rather than impulse.\n4. Reset the collision system boundary. Before the second collision the total momentum is $3(2)+1(0)=6$. After it, the third trolley carries momentum $1(3)=3$.\n5. If the original joined pair has final velocity $v$, then $3v+3=6$, so $v=1.0\\,\\mathrm{m\\,s^{-1}}$ to the right, option C.\n\nVerification\n- The opposing work reduces, but does not eliminate, the pair's rightward kinetic energy.\n- Momentum in the second brief collision is $6$ before and $3(1)+1(3)=6$ after.\n\nOption check\n- A: carries the first post-collision speed through both later stages.\n- B: reports the speed just before the second collision.\n- C: correctly combines both collision boundaries with the intervening work-energy update.\n- D: divides the remaining momentum by all four kilograms although the third trolley leaves separately.\n- E: treats force multiplied by distance as though it were an impulse; this gives a spurious leftward value.\n- F: keeps the correct magnitude but reverses the sign of the remaining momentum.\n\nConclusion\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Applying momentum conservation across all three stages and ignoring work by the external force between collisions.",
+        "solution.commonErrorCauses.1": "Using impulse just because the force is constant despite the absence of a duration. Start with $W=Fs$.",
+        "solution.commonErrorCauses.2": "Dividing the remaining momentum by the total mass of all three trolleys after the second collision, overlooking their separation."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q004",
+      "sourceHash": "35b057d6fe9d28cf6265142be6ff532f63e0dedb27d1bc7e6a17d4f4073bdc3d",
+      "cn": {
+        "content.blocks.0.text": "一辆货车的发动机向车轮提供恒定功率 $125\\,\\mathrm{kW}$。货车在水平路面上以 $25\\,\\mathrm{m\\,s^{-1}}$ 匀速行驶时，阻力与驱动力平衡。货车质量为 $500\\,\\mathrm{kg}$，阻力保持不变。当速率为 $20\\,\\mathrm{m\\,s^{-1}}$ 时，货车的加速度是多少？",
+        "content.title": "一辆货车的发动机向车轮提供恒定功率 $125\\,\\mathrm{kW}$。货车在水平路面上以 $25\\,\\mathrm{m\\,s^{-1}}$ 匀速行驶时，阻力与驱动力平衡。货车质量为 $500\\,\\mathrm{kg}$，阻力保持不变。当速率为 $20\\,\\mathrm{m\\,s^{-1}}$ 时，货车的加速度是多少？",
+        "solution.examFocus": "恒功率驱动中的 P=Fv 与牛顿第二定律",
+        "solution.correctSolution": "已知条件\n- 速率为 $25 \\mathrm{m} \\mathrm{s}^{-1}$ 时，货车受力平衡。\n- 功率等于驱动力与速率的乘积。\n- 速率为 $20 \\mathrm{m} \\mathrm{s}^{-1}$ 时阻力不变。\n\n解题步骤\n1. 速率为 $25 \\mathrm{m} \\mathrm{s}^{-1}$ 时，驱动力与阻力均为 $125000/25 = 5000$ N。\n2. 速率为 $20 \\mathrm{m} \\mathrm{s}^{-1}$ 时，驱动力为 $125000/20 = 6250$ N。\n3. 合力为 $6250 - 5000 = 1250$ N，故 $a = 1250/500 = 2.5 m s^{-2}$。\n※ 恒功率条件下，速度降低时驱动力增大。\n\n选项核对\n- A: 加速度为 $1.5 \\mathrm{m} \\mathrm{s}^{-2}$ 意味着合力仅为 750 N，比 $6250 - 5000 = 1250$ N 小 500 N。\n- B: 由 1250 N 的合力作用于 500 kg 的货车得到。\n- C: 加速度为 $3.5 \\mathrm{m} \\mathrm{s}^{-2}$ 意味着合力为 1750 N，比受力分析所得值大 500 N。\n- D: 加速度为 $4.5 \\mathrm{m} \\mathrm{s}^{-2}$ 意味着合力为 2250 N，这要求只扣除 4000 N 的阻力，而初始匀速状态确定的阻力为 5000 N。\n- E: $5.2 \\mathrm{m} \\mathrm{s}^{-2}$ 接近于在未给时间间隔时把速率变化 $5 \\mathrm{m} \\mathrm{s}^{-1}$ 直接当作加速度的结果，也意味着合力为缺乏依据的 2600 N。\n- F: $6.4 \\mathrm{m} \\mathrm{s}^{-2}$ 意味着合力为 3200 N，但分别在两个速率下使用 P/v 得合力仅为 1250 N。\n- G: $7.5 \\mathrm{m} \\mathrm{s}^{-2}$ 意味着合力为 3750 N，是已核实的 1250 N 的三倍，无法同时满足功率恒定和阻力不变。\n\n结论\n因此答案为 B，对应结果为 $2.5 \\mathrm{m} \\mathrm{s}^{-2}$。"
+      },
+      "en": {
+        "solution.examFocus": "P=Fv and Newton’s second law for constant-power motion.",
+        "solution.reviewGuidance": "Use $F=P/v$ at each speed to find the driving force. If motion is steady at one speed, find resistance from force balance there and then find the resultant at other speeds.",
+        "solution.correctSolution": "Given\n- At $25 \\mathrm{m} \\mathrm{s}^{-1}$ the lorry is in force balance.\n- Power equals driving force multiplied by speed.\n- The resistive force is unchanged when the speed is $20 \\mathrm{m} \\mathrm{s}^{-1}$.\n\nWorking\n1. At $25 \\mathrm{m} \\mathrm{s}^{-1}$, the driving and resistive forces are both $125000/25 = 5000$ N.\n2. At $20 \\mathrm{m} \\mathrm{s}^{-1}$, the driving force is $125000/20 = 6250$ N.\n3. The resultant force is $6250 - 5000 = 1250$ N, so $a = 1250/500 = 2.5 m s^{-2}$.\n※ At constant power, driving force increases as speed decreases.\n\nOption check\n- A: An acceleration of $1.5 \\mathrm{m} \\mathrm{s}^{-2}$ implies only 750 N resultant, 500 N less than $6250 - 5000 = 1250$ N.\n- B: It follows from the 1250 N resultant acting on 500 kg.\n- C: An acceleration of $3.5 \\mathrm{m} \\mathrm{s}^{-2}$ implies 1750 N resultant, 500 N more than the force balance permits.\n- D: An acceleration of $4.5 \\mathrm{m} \\mathrm{s}^{-2}$ implies 2250 N resultant; this would require subtracting only 4000 N resistance instead of the 5000 N fixed by the initial steady state.\n- E: The $5.2 \\mathrm{m} \\mathrm{s}^{-2}$ value is close to treating the $5 \\mathrm{m} \\mathrm{s}^{-1}$ change of speed as an acceleration without a time interval; it also implies an unsupported 2600 N resultant.\n- F: The $6.4 \\mathrm{m} \\mathrm{s}^{-2}$ value implies 3200 N resultant, whereas applying P/v at both speeds gives only 1250 N unbalanced force.\n- G: The $7.5 \\mathrm{m} \\mathrm{s}^{-2}$ value implies 3750 N resultant, three times the verified 1250 N; it cannot satisfy the stated constant power and unchanged resistance together.\n\nConclusion\nThe answer is B, corresponding to $2.5 \\mathrm{m} \\mathrm{s}^{-2}$.",
+        "solution.commonErrorCauses.0": "Confusing constant power with constant driving force.",
+        "solution.commonErrorCauses.1": "Failing to use the steady state to find resistance.",
+        "solution.commonErrorCauses.2": "Dividing the driving force by mass without subtracting resistance."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q005",
+      "sourceHash": "9b06bbf73007913f0d1b8fa980410a24948cb908ca26449a031b6043b25b9b77",
+      "cn": {
+        "content.blocks.0.text": "在盖革–马斯登 α 粒子散射实验中，记录不同偏转角下单位时间内探测到的 α 粒子数 $n$，偏转角记为 $\\theta$。",
+        "content.blocks.1.alt": "α 粒子散射装置的探测器可移动至偏转角 θ 处。旁图显示计数率 n 随 θ 从 −90° 到 +90° 的变化，n 在 0° 处有很尖的峰，在正负大角度处均很小但非零。",
+        "content.blocks.2.text": "下列哪种说法正确？",
+        "content.options.0.text": "大多数 α 粒子几乎沿直线穿过薄箔，说明电子在原子内占据的体积可忽略。",
+        "content.options.1.text": "大多数 α 粒子几乎沿直线穿过薄箔，说明中子占据的空间极小。",
+        "content.options.2.text": "大多数 α 粒子直穿薄箔，说明原子内部绝大部分是空的。",
+        "content.options.3.text": "极少数 α 粒子发生大角度偏转，说明原子中心有微小而致密的中子。",
+        "content.options.4.text": "少数粒子发生大角度散射，说明电子的质量很小。",
+        "content.options.5.text": "以上均不符合。",
+        "content.title": "在盖革–马斯登 α 粒子散射实验中，记录不同偏转角下单位时间内探测到的 α 粒子数 $n$，偏转角记为 $\\theta$。",
+        "solution.correctSolution": "已知条件\n- 大多数 α 粒子穿过薄箔时几乎不偏转或完全不偏转。\n- 极少数发生大角度散射。\n- α 粒子带正电。\n\n解题步骤\n1. 若物质和正电荷充满原子的大部分空间，偏转就会频繁发生。\n2. 大多数 α 粒子沿直线穿过，说明原子的大部分空间内物质极少。\n3. 大角度散射则为小而致密、带正电的原子核提供了证据。\n※ 直穿现象说明原子大部分空间为空，大角散射说明存在小而致密的原子核。\n\n选项核对\n- A: 这一现象反映的是整个原子的结构，不能单独说明电子占据的体积。\n- B: 由大多数粒子直穿这一结果推不出关于中子的结论。\n- C: 这正是高比例直穿现象所支持的卢瑟福模型的结论。\n- D: 大角度偏转说明存在紧凑的带正电原子核，不能简单认定其为中子团。\n- E: 大角度散射反映正电荷和质量集中分布，不能说明电子质量小。\n- F: 实验支持 C，故“以上均不符合”错误。\n\n结论\n因此答案为 C，即原子内部绝大部分是空的。"
+      },
+      "en": {
+        "solution.examFocus": "Alpha scattering evidence and Rutherford’s atomic model.",
+        "solution.reviewGuidance": "Match each observation to its conclusion. Most particles pass straight through because atoms are largely empty. Rare large deflections show that positive charge and most of the mass are concentrated in a tiny nucleus.",
+        "solution.correctSolution": "Given\n- Most alpha particles pass through with little or no deflection.\n- A very small fraction undergo large-angle scattering.\n- Alpha particles are positively charged.\n\nWorking\n1. If matter and positive charge filled most of the atom, frequent deflections would occur.\n2. Because most alpha particles pass straight through, most atomic volume contains very little matter.\n3. Large-angle scattering instead provides evidence for a small, dense, positively charged nucleus.\n※ Straight-through motion reveals mostly empty space. Large-angle scattering reveals a small, dense nucleus.\n\nOption check\n- A: The observation concerns the atom as a whole, not the volume occupied specifically by electrons.\n- B: Neutrons were not the conclusion drawn from the dominant straight-through result.\n- C: This is the Rutherford-model conclusion supported by the high straight-through fraction.\n- D: Large deflections indicate a compact positively charged nucleus, not a cluster identified merely as neutrons.\n- E: Large-angle scattering concerns concentrated positive charge and mass, not the low mass of electrons.\n- F: Option C is supported, so 'none of the above' is false.\n\nConclusion\nThe answer is C. Most of an atom’s volume is empty space.",
+        "solution.commonErrorCauses.0": "Equating the high fraction passing straight through directly with electron volume.",
+        "solution.commonErrorCauses.1": "Attributing large deflections to neutrons while ignoring positive charge.",
+        "solution.commonErrorCauses.2": "Confusing the conclusions supported by the two observations."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q006",
+      "sourceHash": "55068449826862888ae09d0b79b4b2c590a96b9c8eab03a1d4288a2988f18c6d",
+      "cn": {
+        "content.blocks.0.text": "一个刚性容器内气体的初始压强为 $5.0\\times10^5\\,\\mathrm{Pa}$。真空泵每循环一次，抽走容器内剩余气体的 $50\\%$。",
+        "content.blocks.1.text": "容器体积和温度保持不变。在这些条件下，气体压强与剩余气体的量成正比。",
+        "content.blocks.2.text": "要将压强降至约 $100\\,\\mathrm{Pa}$ 或更低，至少需要多少个完整的抽气循环？",
+        "content.title": "一个刚性容器内气体的初始压强为 $5.0\\times10^5\\,\\mathrm{Pa}$。真空泵每循环一次，抽走容器内剩余气体的 $50\\%$。",
+        "solution.correctSolution": "已知条件\n- 容器内的初始压强为 $5.0\\times10^5\\,\\mathrm{Pa}$。\n- 题目指出，体积和温度恒定时，压强与剩余气体的量成正比。\n- 每次循环抽走当时气体的 $50\\%$，目标压强为 $100\\,\\mathrm{Pa}$ 或更低。\n\n解题步骤\n1. 每次循环后剩余气体的比例为 $0.5$，根据题给的正比关系，压强也变为原来的 $0.5$。\n2. 循环 $n$ 次后，$P_n=(5.0\\times10^5)(0.5)^n\\,\\mathrm{Pa}$。\n3. 循环十二次后，$P_{12}\\approx122\\,\\mathrm{Pa}$，高于目标值。\n4. 循环十三次后，$P_{13}\\approx61\\,\\mathrm{Pa}$，不高于目标值。\n5. 因此，十三次是首次达到要求的完整循环次数。\n   ※ 求“最少”次数时，须同时验证前一次未达标、本次已达标。\n\n复核\n- 十二次不足，十三次达标，故最少为 $13$ 次。\n\n选项核对\n- D: 与最少需要 $13$ 个完整循环一致。\n- A: 五次循环后的压强约为 $1.6\\times10^4\\,\\mathrm{Pa}$。\n- B: 八次循环后的压强约为 $2.0\\times10^3\\,\\mathrm{Pa}$。\n- C: 十次循环后的压强约为 $488\\,\\mathrm{Pa}$。\n- E: 十五次循环可以达标，但多了两次。\n- F: 十七次循环多了四次。\n- G: 二十次循环远超所需的最少次数。\n\n结论\n因此答案为 D，最少需要 $13$ 个完整循环。"
+      },
+      "en": {
+        "solution.examFocus": "Modelling successive pressure reductions from the given proportionality and finding the minimum cycle count.",
+        "solution.reviewGuidance": "Since pressure is proportional to the amount of gas left, retaining $50\\%$ each cycle multiplies the pressure by $0.5$. For the minimum number of complete cycles, check that the previous count fails and the proposed count succeeds.",
+        "solution.correctSolution": "Given\n- The container initially has pressure $5.0\\times10^5\\,\\mathrm{Pa}$.\n- The stem states that, at constant volume and temperature, pressure is directly proportional to the amount of gas remaining.\n- Each pumping cycle removes $50\\%$ of the gas then present, and the target pressure is $100\\,\\mathrm{Pa}$ or below.\n\nWorking\n1. Each cycle leaves a fraction $0.5$ of the gas, so the stated proportionality also leaves a fraction $0.5$ of the pressure.\n2. After $n$ cycles, $P_n=(5.0\\times10^5)(0.5)^n\\,\\mathrm{Pa}$.\n3. At twelve cycles, $P_{12}\\approx122\\,\\mathrm{Pa}$, which is above the target.\n4. At thirteen cycles, $P_{13}\\approx61\\,\\mathrm{Pa}$, which is at or below the target.\n5. Therefore thirteen is the first complete-cycle count that works.\n   ※ For a minimum, verify both that the preceding cycle fails and that the current one succeeds.\n\nVerification\n- Twelve cycles are insufficient and thirteen cycles are sufficient, so the minimum is $13$.\n\nOption check\n- D: matches the minimum of $13$ complete cycles.\n- A: Five cycles leave about $1.6\\times10^4\\,\\mathrm{Pa}$.\n- B: Eight cycles leave about $2.0\\times10^3\\,\\mathrm{Pa}$.\n- C: Ten cycles leave about $488\\,\\mathrm{Pa}$.\n- E: Fifteen cycles reach the target but include two unnecessary cycles.\n- F: Seventeen cycles include four unnecessary cycles.\n- G: Twenty cycles greatly exceed the minimum required count.\n\nConclusion\nThe answer is D. At least $13$ complete cycles are required.",
+        "solution.commonErrorCauses.0": "Interpreting 50% removal per cycle as a fixed pressure drop.",
+        "solution.commonErrorCauses.1": "Rounding down the continuous logarithmic result.",
+        "solution.commonErrorCauses.2": "Failing to check the minimum number of complete cycles."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q007",
+      "sourceHash": "4702be8e526776a07166fd92fde925cdc0dc1859bc6f2211f5436b1e7a42e078",
+      "cn": {
+        "content.blocks.0.text": "列车 X 以 $60\\,\\mathrm{m\\,s^{-1}}$ 的速率行驶，落后列车 Y 一段距离 $100\\,\\mathrm{m}$。列车 Y 以 $30\\,\\mathrm{m\\,s^{-1}}$ 的恒定速率同向行驶。列车 X 开始匀减速。要避免相撞，减速度的大小至少为多少？",
+        "content.title": "列车 X 以 $60\\,\\mathrm{m\\,s^{-1}}$ 的速率行驶，落后列车 Y 一段距离 $100\\,\\mathrm{m}$。列车 Y 以 $30\\,\\mathrm{m\\,s^{-1}}$ 的恒定速率同向行驶。列车 X 开始匀减速。要避免相撞，减速度的大小至少为多少？",
+        "solution.correctSolution": "已知条件\n- 初始接近速率为 $60 - 30 = 30 m s^{-1}$。\n- 初始间距为 100 m。\n- 在安全的临界情况下，间距恰好减为零时相对速度也降为零。\n\n解题步骤\n1. 在列车 Y 的参考系中，列车 X 以 $30 \\mathrm{m} \\mathrm{s}^{-1}$ 的初速度在 100 m 内减速。\n2. 使用 $v^{2} = u^{2} + 2$as，取相对末速度为零，得 $0 = 30^{2} - 2a(100)$。\n3. 因此 $a = 900/200 = 4.5 m s^{-2}$。\n※ 临界安全状态是相对速度恰好在100 m内降到零。\n\n选项核对\n- A: 当减速度大小为 $40.5 \\mathrm{m} \\mathrm{s}^{-2}$ 时，接近速率 $30 \\mathrm{m} \\mathrm{s}^{-1}$ 仅需 $30^{2}$/(2 × 40.5) 即约 11 m 就降为零，因此该值远大于 100 m 内所需的最小值。\n- B: 当减速度大小为 $4.1 \\mathrm{m} \\mathrm{s}^{-2}$ 时，$v_{\\mathrm{rel}}^{2} = 30^{2} - 2(4.1)(100) = 80$，故间距耗尽时列车 X 仍以正的速率接近。\n- C: 取 $3.3 \\mathrm{m} \\mathrm{s}^{-2}$ 相当于认为制动距离与速率成正比，正确关系中含有平方项 $30^{2}$。\n- D: $33 \\mathrm{m} \\mathrm{s}^{-2}$ 把接近速率 $30 \\mathrm{m} \\mathrm{s}^{-1}$ 当成加速度的量级，相对运动会在约 14 m 内停止。\n- E: 它使相对速率恰好在用完 100 m 间距时降至零，故为临界最小值。\n- F: $45 \\mathrm{m} \\mathrm{s}^{-2}$ 是临界值的十倍，只需 10 m 便能使接近速率降为零。\n- G: 选项 E 满足临界条件，故“以上均不符合”错误。\n\n结论\n因此答案为 E，对应结果为 $4.5 \\mathrm{m} \\mathrm{s}^{-2}$。",
+        "solution.commonErrorCauses.1": "把 100 m 当作列车 X 的绝对制动距离。"
+      },
+      "en": {
+        "solution.examFocus": "Relative motion and minimum braking acceleration in pursuit along the same direction.",
+        "solution.reviewGuidance": "Work in the leading train’s frame. Use the speed difference as the initial velocity and the initial gap as displacement. Minimum braking corresponds to the limit where relative speed just reaches zero.",
+        "solution.correctSolution": "Given\n- The initial closing speed is $60 - 30 = 30 m s^{-1}$.\n- The initial separation is 100 m.\n- At the limiting safe case, the relative speed reaches zero exactly as the separation closes.\n\nWorking\n1. In Train Y's frame, Train X starts at $30 \\mathrm{m} \\mathrm{s}^{-1}$ and decelerates over 100 m.\n2. Using $v^{2} = u^{2} + 2$as with final relative speed zero gives $0 = 30^{2} - 2a(100)$.\n3. Thus $a = 900/200 = 4.5 m s^{-2}$.\n※ At the safety limit the relative speed falls to zero in exactly 100 m.\n\nOption check\n- A: At $40.5 \\mathrm{m} \\mathrm{s}^{-2}$ the $30 \\mathrm{m} \\mathrm{s}^{-1}$ closing speed would fall to zero after only $30^{2}$/(2 x 40.5) about 11 m, so it is far above the minimum needed over 100 m.\n- B: At $4.1 \\mathrm{m} \\mathrm{s}^{-2}$, $v_{\\mathrm{rel}}^{2} = 30^{2} - 2(4.1)(100) = 80$, so Train X still has positive closing speed when the gap is used up.\n- C: Using $3.3 \\mathrm{m} \\mathrm{s}^{-2}$ effectively treats stopping distance as proportional to speed; the correct relation contains the square $30^{2}$.\n- D: The $33 \\mathrm{m} \\mathrm{s}^{-2}$ value treats the $30 \\mathrm{m} \\mathrm{s}^{-1}$ closing speed as though it were an acceleration scale and would stop the relative motion within about 14 m.\n- E: It makes the relative speed exactly zero after the full 100 m separation, so it is the limiting minimum.\n- F: The $45 \\mathrm{m} \\mathrm{s}^{-2}$ value is ten times the limiting value and would remove the closing speed in only 10 m.\n- G: A listed value, option E, satisfies the limiting condition, so 'None of the above' is false.\n\nConclusion\nThe answer is E, corresponding to $4.5 \\mathrm{m} \\mathrm{s}^{-2}$.",
+        "solution.commonErrorCauses.0": "Using 60 m/s directly instead of the relative speed of 30 m/s.",
+        "solution.commonErrorCauses.1": "Taking 100 m as the absolute braking distance of Train X.",
+        "solution.commonErrorCauses.2": "Forgetting that the minimum corresponds to just reaching the limiting condition rather than stopping early."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q008",
+      "sourceHash": "67b561c2965b274abd464dcfbe87a31e4489af29e65a69161277d76f71816740",
+      "cn": {
+        "content.blocks.0.text": "一个质量为 $m$ 的物体在水平桌面上受到拉力 $F$，拉力与水平面成 $\\theta$ 角，斜向上。物体水平移动距离 $S$。动摩擦因数为 $\\mu_k$。",
+        "content.blocks.1.text": "物体始终与桌面接触。该表面上的滑动摩擦力大小为 $f=\\mu_k R$，其中 $R$ 是支持力。",
+        "content.blocks.2.alt": "质量为 m 的物块放在粗糙水平桌面上，拉力 F 斜向上，与水平面成 θ 角。",
+        "content.blocks.3.text": "在这段距离内克服摩擦力做的功是多少？",
+        "content.title": "一个质量为 $m$ 的物体在水平桌面上受到拉力 $F$，拉力与水平面成 $\\theta$ 角，斜向上。物体水平移动距离 $S$。动摩擦因数为 $\\mu_k$。",
+        "solution.correctSolution": "已知条件\n- 物体始终与水平桌面接触，拉力向上的分量为 $F\\sin\\theta$。\n- 题给关系式为 $f=\\mu_kR$，其中 $R$ 是支持力。\n- 位移沿水平方向，大小为 $S$。\n\n解题步骤\n1. 竖直方向加速度为零，故 $R+F\\sin\\theta=mg$，因此 $R=mg-F\\sin\\theta$。\n2. 由题给摩擦力关系式得 $f=\\mu_kR=\\mu_k(mg-F\\sin\\theta)$。\n3. 克服摩擦力做的功为 $W=fS$，故 $W=\\mu_k(mg-F\\sin\\theta)S$。\n4. 题中未说明水平受力平衡，不能用 $F\\cos\\theta$ 代替摩擦力。\n   ※ 向上的拉力分量会减小支持力；先求 $R$，再使用题面给出的摩擦关系。\n\n复核\n- 结果为摩擦力乘以水平距离，拉力向上的分量增大时，结果减小。\n\n选项核对\n- F: 与 $W=\\mu_k(mg-F\\sin\\theta)S$ 一致。\n- A: 直接将 $\\mu_kmgS$ 乘以 $\\sin\\theta$，未先求支持力。\n- B: 误用水平分量 $F\\cos\\theta$ 代替改变 $R$ 的向上分量。\n- C: 假设 $R=mg$，忽略了拉力向上的分量。\n- D: 将拉力的竖直分量当作摩擦力。\n- E: 给出的是拉力水平分量做的功，题目没有说明物体匀速运动。\n- G: 将拉力的竖直分量视为向下，使 $R$ 增大而非减小。\n\n结论\n因此答案为 F，对应结果为 $\\mu_k(mg-F\\sin\\theta)S$。"
+      },
+      "en": {
+        "solution.examFocus": "Finding work against friction from the supplied friction law and the vertical component of an inclined pull.",
+        "solution.reviewGuidance": "Find the normal force from vertical equilibrium first. The upward pull component makes $R$ smaller than $mg$. Apply the given $f=\\mu_kR$, then calculate work using $W=fS$. Horizontal force balance can replace this step only if constant speed is specified.",
+        "solution.correctSolution": "Given\n- The object remains in contact with a horizontal table while the pulling force has upward component $F\\sin\\theta$.\n- The stem supplies the relation $f=\\mu_kR$, where $R$ is the normal contact force.\n- The displacement is horizontal and has length $S$.\n\nWorking\n1. The vertical acceleration is zero, so $R+F\\sin\\theta=mg$ and therefore $R=mg-F\\sin\\theta$.\n2. Use the supplied friction relation: $f=\\mu_kR=\\mu_k(mg-F\\sin\\theta)$.\n3. Work done against friction is $W=fS$, so $W=\\mu_k(mg-F\\sin\\theta)S$.\n4. No horizontal force balance is stated, so $F\\cos\\theta$ cannot be substituted for the friction force.\n   ※ The upward component reduces the normal force. Find $R$ before applying the given friction relation.\n\nVerification\n- The result has the form friction force multiplied by horizontal distance and decreases when the upward component of the pull increases.\n\nOption check\n- F: matches $W=\\mu_k(mg-F\\sin\\theta)S$.\n- A: It multiplies $\\mu_kmgS$ by $\\sin\\theta$ instead of first calculating the normal contact force.\n- B: It uses the horizontal component $F\\cos\\theta$ in place of the upward component that changes $R$.\n- C: It assumes $R=mg$ and ignores the upward component of the pull.\n- D: It uses the vertical component of the pulling force as though it were the friction force.\n- E: It gives the work done by the horizontal component of the pulling force; constant speed is not stated.\n- G: It treats the pull as having a downward component and therefore increases rather than decreases $R$.\n\nConclusion\nThe answer is F, corresponding to $\\mu_k(mg-F\\sin\\theta)S$.",
+        "solution.commonErrorCauses.0": "Assuming the normal force is simply $mg$.",
+        "solution.commonErrorCauses.1": "Mistakenly taking $F\\cos\\theta$ as the vertical component.",
+        "solution.commonErrorCauses.2": "Confusing the work of the pull with energy dissipated by friction."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q009",
+      "sourceHash": "7f2ad4af7dae85634d8df50f832a3b87ec60d26c0ce30db84a0aea4ab7f8bb9f",
+      "cn": {
+        "content.blocks.0.text": "图中给出了灯泡 X 的伏安特性曲线。",
+        "content.blocks.1.alt": "灯泡 X 的电流 I 随电压 V 变化的图线经过原点，约经过 (4.0 V, 3.3 A) 和 (6.0 V, 4.0 A)，随 V 的绝对值增大而变缓。",
+        "content.blocks.2.text": "灯泡 X、定值电阻 R 与 $9.0\\,\\mathrm{V}$ 的电池串联。电池提供的功率为 $36\\,\\mathrm{W}$。随后将灯泡 X、两个相同的电阻 R 与同一电池串联。电池内阻忽略不计。此时电池提供的功率是多少？",
+        "content.title": "图中给出了灯泡 X 的伏安特性曲线。",
+        "solution.correctSolution": "已知条件\n- 最初电池电流为 $P/V = 36/9.0 = 4.0 A$。\n- 由图读出 4.0 A 时灯泡电压约为 6 V。\n- 增加第二个相同的定值电阻后，外电路的定值电阻总阻值加倍。\n\n解题步骤\n1. 4.0 A 时图示灯泡电压接近 6 V，故 R 约为 $(9.0 - 6.0)/4.0 = 0.75$ 欧姆。\n2. 使用两个电阻时，负载线方程为 $V_{\\mathrm{lamp}} = 9.0 - 1.5I$。\n3. 其与灯泡曲线的交点对应约 3.3 A，故电池功率约为 $9.0 \\times 3.3 = 30 W$。\n※ 非欧姆灯泡必须用图像与负载线的交点确定工作点。\n\n选项核对\n- A: 20 W 对应 $I = 2.22 A$，故 $V_{\\mathrm{lamp}} = 9.0 - 1.5I = 5.67 V$，但 2.22 A 时图示灯泡电压远低于此值。\n- B: 25 W 对应 $I = 2.78 A$ 和 $V_{\\mathrm{lamp}} = 4.83 V$，该点不在灯泡特性曲线上。\n- C: 特性曲线与负载线的交点对应约 3.3 A，故功率约为 30 W。\n- D: 35 W 对应 $I = 3.89 A$，灯泡两端仅剩 3.17 V，而该电流对应的图示电压高得多。\n- E: 40 W 对应 $I = 4.44 A$，灯泡电压仅剩 2.33 V，与伏安特性曲线的上升趋势相反，不可能是交点。\n- F: 45 W 对应 $I = 5.00 A$，两个电阻分去 7.50 V，灯泡仅剩 1.50 V，与图上 5 A 时的电压相差很大。\n\n结论\n因此答案为 C，对应结果为 30 W。"
+      },
+      "en": {
+        "solution.examFocus": "Non-ohmic current–voltage curves and the load-line operating point.",
+        "solution.reviewGuidance": "A nonlinear component cannot be described by a single resistance at every operating point. Use the known point to find the fixed resistance, write the load line $V=E-IR$ and locate its intersection with the characteristic curve.",
+        "solution.correctSolution": "Given\n- Initially the battery current is $P/V = 36/9.0 = 4.0 A$.\n- The lamp voltage at 4.0 A is read from the graph as about 6 V.\n- Adding a second identical fixed resistor doubles the external fixed resistance.\n\nWorking\n1. At 4.0 A the graph gives a lamp voltage close to 6 V, so R is approximately $(9.0 - 6.0)/4.0 = 0.75$ ohm.\n2. With two resistors, the load-line relation is $V_{\\mathrm{lamp}} = 9.0 - 1.5I$.\n3. Its intersection with the lamp curve is at about 3.3 A, so the battery power is about $9.0 \\times 3.3 = 30 W$.\n※ For a non-ohmic lamp the operating point is where its characteristic meets the load line.\n\nOption check\n- A: 20 W gives $I = 2.22 A$ and hence $V_{\\mathrm{lamp}} = 9.0 - 1.5I = 5.67 V$, but the lamp curve at 2.22 A is well below this voltage.\n- B: 25 W gives $I = 2.78 A$ and $V_{\\mathrm{lamp}} = 4.83 V$; this point is not on the plotted lamp characteristic.\n- C: The graph/load-line intersection gives about 3.3 A and hence about 30 W.\n- D: 35 W gives $I = 3.89 A$ and leaves only 3.17 V across the lamp, whereas the graph requires a substantially higher lamp voltage at that current.\n- E: 40 W gives $I = 4.44 A$ and leaves only 2.33 V across the lamp; this reverses the rising I-V characteristic and cannot be the intersection.\n- F: 45 W gives $I = 5.00 A$, so the two resistors drop 7.50 V and leave 1.50 V for the lamp, far from the plotted lamp voltage at 5 A.\n\nConclusion\nThe answer is C, corresponding to 30 W.",
+        "solution.commonErrorCauses.0": "Treating the lamp as a fixed resistor.",
+        "solution.commonErrorCauses.1": "Retaining the original current of 4 A after adding the second resistor.",
+        "solution.commonErrorCauses.2": "Reading the graph without satisfying the total voltage of 9 V."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q010",
+      "sourceHash": "636e439cdf744039ce6b22d78deb26743850a44f19d3994a9b556a7794bf16fe",
+      "cn": {
+        "content.blocks.0.text": "一种放射性示踪剂的初始活度为 $8.0\\times10^7\\,\\mathrm{counts\\,min^{-1}}$，半衰期为 $20\\,\\mathrm{days}$。将其均匀混入水库中。经过 $100\\,\\mathrm{days}$ 后，体积为 $1.0\\,\\mathrm{m^3}$ 的水样活度为 $10\\,\\mathrm{counts\\,min^{-1}}$。水库中的水总体积是多少？",
+        "content.title": "一种放射性示踪剂的初始活度为 $8.0\\times10^7\\,\\mathrm{counts\\,min^{-1}}$，半衰期为 $20\\,\\mathrm{days}$。将其均匀混入水库中。经过 $100\\,\\mathrm{days}$ 后，体积为 $1.0\\,\\mathrm{m^3}$ 的水样活度为 $10\\,\\mathrm{counts\\,min^{-1}}$。水库中的水总体积是多少？",
+        "solution.correctSolution": "已知条件\n- 一百天相当于五个半衰期。\n- 混合后每立方米水的活度相同。\n- 样品每立方米的计数率为每分钟 10 次。\n\n解题步骤\n1. 经过五个半衰期，总活度为每分钟 $8.0 \\times 10^{7} / 2^{5} = 2.5 \\times 10^{6}$ 次计数。\n2. 实测每立方米每分钟计数 10 次。\n3. 体积为 $2.5 \\times 10^{6} / 10 = 2.5 \\times 10^{5} m^{3}$。\n※ 先修正总活度的衰变，再用单位体积活度求总体积。\n\n选项核对\n- A: $4.0 \\times 10^{5}$ $m^{3}$ 是将初始活度除以半衰期个数 5 后再利用浓度计算所得，而应先乘以 $(1/2)^5$。\n- B: 该值是正确体积的十六倍，相当于只减半一次，而实际经过了五个半衰期。\n- C: 该值是正确值的 160 倍，既不符合五个半衰期后的活度，也不符合题给的浓度 10 次计数 $\\mathrm{min^{-1}}$ $m^{-3}$。\n- D: 将五个半衰期后的活度 $2.5 \\times 10^{6}$ 次计数 $\\mathrm{min^{-1}}$ 与每立方米 10 次计数 $\\mathrm{min^{-1}}$ 结合计算。\n- E: 直接将衰变后的总活度 $2.5 \\times 10^{6}$ 次计数 $\\mathrm{min^{-1}}$ 写成体积，漏除了实测活度浓度。\n- F: 该值是正确体积的一百倍，相当于对样品的 10 次计数 $\\mathrm{min^{-1}}$ 使用乘以 10 而非除以 10。\n- G: 该值为正确体积的两倍，相当于只计入了四个半衰期。\n- H: 该值是正确体积的二十倍，既只计入四个半衰期，又漏掉最后除以 10 的步骤。\n- I: 该值是正确体积的二百倍，五个半衰期的衰减因子和除以浓度两步均有误。\n\n结论\n因此答案为 D，对应结果为 $2.5 \\times 10^{5}$ $m^{3}$。"
+      },
+      "en": {
+        "solution.examFocus": "Half-life decay and finding volume from tracer concentration.",
+        "solution.reviewGuidance": "First adjust the total activity for the elapsed half-lives. Then use activity per unit volume after uniform mixing to find total volume.",
+        "solution.correctSolution": "Given\n- One hundred days is five half-lives.\n- After mixing, activity per cubic metre is uniform.\n- The sample activity is 10 counts per minute per cubic metre.\n\nWorking\n1. After five half-lives, the total activity is $8.0 \\times 10^{7} / 2^{5} = 2.5 \\times 10^{6}$ counts per minute.\n2. The measured concentration is 10 counts per minute in each cubic metre.\n3. The volume is $2.5 \\times 10^{6} / 10 = 2.5 \\times 10^{5} m^{3}$.\n※ Correct total activity for decay before using activity per unit volume to find total volume.\n\nOption check\n- A: The $4.0 \\times 10^{5}$ $m^{3}$ value comes from dividing the initial activity by the number of half-lives, 5, instead of multiplying by $(1/2)^5$ before using the concentration.\n- B: It is sixteen times the correct volume, equivalent to applying only one halving instead of the five elapsed half-lives.\n- C: It exceeds the correct value by a factor of 160 and cannot result from either the five-half-life activity or the stated 10 counts $\\mathrm{min^{-1}}$ $m^{-3}$ concentration.\n- D: It combines the five-half-life activity $2.5 \\times 10^{6}$ counts $\\mathrm{min^{-1}}$ with 10 counts $\\mathrm{min^{-1}}$ per cubic metre.\n- E: It is the decayed total activity $2.5 \\times 10^{6}$ counts $\\mathrm{min^{-1}}$ written as a volume, omitting division by the measured activity concentration.\n- F: It is one hundred times the correct volume, as though the 10 counts $\\mathrm{min^{-1}}$ sample value introduced a factor 10 rather than division by 10.\n- G: It is twice the correct volume, consistent with applying only four half-lives.\n- H: It is twenty times the correct volume, combining the four-half-life error with omitting the final division by 10.\n- I: It is two hundred times the correct volume and fails both the five-half-life decay factor and the concentration division.\n\nConclusion\nThe answer is D, corresponding to $2.5 \\times 10^{5}$ $m^{3}$.",
+        "solution.commonErrorCauses.0": "Dividing 100 days by 20 days but failing to halve the activity five times.",
+        "solution.commonErrorCauses.1": "Mistaking sample activity for total activity.",
+        "solution.commonErrorCauses.2": "Confusing the decay correction and division by concentration."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q011",
+      "sourceHash": "653399c75f63e857a41fa5e02363bec50b532cd1d960d3473436549f8be324a3",
+      "cn": {
+        "content.blocks.0.text": "哪一行正确匹配了电磁波的波长、用途及其所属的电磁波谱区域？",
+        "content.options.0.text": "$5.4\\times10^{-6}\\,\\mathrm{m}$ — 光纤 — 可见光",
+        "content.options.1.text": "$3.0\\,\\mathrm{m}$ — 微波炉 — 微波",
+        "content.options.2.text": "$2.0\\times10^{-9}\\,\\mathrm{m}$ — 骨折成像 — X 射线",
+        "content.options.3.text": "$3.6\\times10^{-5}\\,\\mathrm{m}$ — 电视遥控器 — 紫外线",
+        "content.options.4.text": "$2.0\\times10^{-11}\\,\\mathrm{m}$ — 水和空气消毒 — 伽马射线",
+        "content.options.5.text": "$0.012\\,\\mathrm{m}$ — 无线电广播 — 无线电波",
+        "content.title": "哪一行正确匹配了电磁波的波长、用途及其所属的电磁波谱区域？",
+        "solution.correctSolution": "已知条件\n- 可见光波长的数量级为 $10^{-7}$ m。\n- X 射线波长约为 $10^{-8}$ m 至 $10^{-12}$ m，可用于医学成像。\n- 电视遥控器使用红外线。\n\n解题步骤\n1. 波长为 $2.0 \\times 10^{-9}$ m 的电磁波属于 X 射线。\n2. 骨骼比软组织更强烈地吸收 X 射线，故可用 X 射线拍摄骨骼。\n3. 其他各行均存在波长分类或用途错误。\n※ 表格判断题必须同时核对波段和用途，不能只看其中一列。\n\n选项核对\n- A: 5.4 微米对应红外线，而非可见光。\n- B: 波长 3.0 m 不在微波炉常用波段内，归入无线电波更合适。\n- C: 纳米量级的波长和骨骼成像的用途均符合 X 射线。\n- D: 电视遥控器使用红外线，36 微米也属于红外线而非紫外线。\n- E: 该波长可对应高能 X 射线或伽马射线，但水和空气消毒通常使用紫外线。\n- F: 0.012 m 属于微波波段，不属于该行所列的常规广播波段。\n\n结论\n因此答案为 C，即 $2.0 \\times 10^{-9}$ m — 骨折成像 — X 射线。"
+      },
+      "en": {
+        "solution.examFocus": "Orders of magnitude, regions and typical uses of the electromagnetic spectrum.",
+        "solution.reviewGuidance": "Start with visible light at about 10^-7 m and order the regions towards longer and shorter wavelengths. Check both scale and application in each row. Either mismatch rules out a row.",
+        "solution.correctSolution": "Given\n- Visible wavelengths are of order $10^{-7}$ m.\n- X-rays span wavelengths around $10^{-8}$ m to $10^{-12}$ m and are used in medical imaging.\n- Television remotes use infrared radiation.\n\nWorking\n1. A wavelength of $2.0 \\times 10^{-9}$ m lies in the X-ray region.\n2. X-rays are used to image bones because they are absorbed more strongly by bone than soft tissue.\n3. The other rows contain either a wavelength classification error or an application error.\n※ Check both the spectral region and the application in each row.\n\nOption check\n- A: 5.4 micrometres is infrared, not visible light.\n- B: A wavelength of 3.0 m is outside the usual microwave-oven band and is better classified as radio frequency.\n- C: Both the nanometre-scale wavelength and the bone-imaging application match X-rays.\n- D: Television remote controls use infrared, and 36 micrometres is also infrared rather than ultraviolet.\n- E: The wavelength is compatible with high-energy X-ray or gamma radiation, but the stated water-and-air disinfection use is normally associated with ultraviolet.\n- F: A wavelength of 0.012 m lies in the microwave region, not the conventional broadcasting row stated.\n\nConclusion\nThe answer is C, corresponding to $2.0 \\times 10^{-9}$ m — imaging a broken bone — X-ray.",
+        "solution.commonErrorCauses.0": "Selecting by application without checking wavelength.",
+        "solution.commonErrorCauses.1": "Classifying micrometre radiation as visible or ultraviolet.",
+        "solution.commonErrorCauses.2": "Confusing the wavelength scales of microwaves and radio waves."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q012",
+      "sourceHash": "5288ea793af2cccb8f7f8b1fc8e9d1a8c216158efbbc5e7e5267a8b28a955da7",
+      "cn": {
+        "content.blocks.0.text": "一根弹簧在 $9.0\\,\\mathrm{mm}$ 的伸长量下承受的载荷为 $60\\,\\mathrm{N}$。将它截成等长的三段后并联。在相同的 $60\\,\\mathrm{N}$ 载荷作用下，新系统储存的弹性势能是多少？",
+        "content.title": "一根弹簧在 $9.0\\,\\mathrm{mm}$ 的伸长量下承受的载荷为 $60\\,\\mathrm{N}$。将它截成等长的三段后并联。在相同的 $60\\,\\mathrm{N}$ 载荷作用下，新系统储存的弹性势能是多少？",
+        "solution.reviewGuidance": "均匀弹簧的劲度系数与长度成反比；并联时劲度系数直接相加。先求新伸长量，再用 $E=1/2$Fx，可避免多次代换造成错误。",
+        "solution.correctSolution": "已知条件\n- 原弹簧的劲度系数为 60/$0.009 \\mathrm{N} \\mathrm{m}^{-1}$。\n- 均匀弹簧截短至原长的三分之一，劲度系数变为三倍。\n- 三个相同的小段并联时，劲度系数相加。\n\n解题步骤\n1. 每段长度为原来的三分之一，劲度系数为 3k。\n2. 三段并联的等效劲度系数为 9k，故 60 N 下的伸长量为 $0.009/9 = 0.001 m$。\n3. 储存的能量为 ($1/2$)Fx $= 0.5 \\times 60 \\times 0.001 = 0.030$ J。\n※ 弹簧截短会增大劲度系数，并联还会继续相加。\n\n选项核对\n- A: 若为 0.010 J，则 $x = 2E/F = 0.333$ mm，意味着 $k_{\\mathrm{eq}}=27k$。实际只有截短和并联各带来的一个三倍因子，故 $k_{\\mathrm{eq}}=9k$。\n- B: 若为 0.020 J，则 $x = 0.667$ mm 且 $k_{\\mathrm{eq}}=13.5k$，无法由两次精确的三倍劲度变化得到。\n- C: 等于二分之一乘以 60 N 再乘以新的伸长量 1.0 mm。\n- D: 使用 Fx $= 60 \\times 0.001 = 0.060$ J，漏掉了弹性势能中的二分之一。\n- E: 对应 $x = 3.0$ mm，相当于只计入两次劲度增至三倍中的一次。\n- F: 将原弹簧的能量 0.270 J 仅除以 1.5，未按劲度增至九倍除以 9，也未使用新伸长量 1.0 mm。\n\n结论\n因此答案为 C，对应结果为 0.030 J。",
+        "solution.commonErrorCauses.2": "用 Fx 代替 1/2Fx。"
+      },
+      "en": {
+        "solution.examFocus": "Spring length, equivalent stiffness in parallel and elastic potential energy.",
+        "solution.reviewGuidance": "For a uniform spring, stiffness is inversely proportional to length. Parallel spring constants add. Find the new extension before using $E=1/2$Fx to avoid repeated substitution errors.",
+        "solution.correctSolution": "Given\n- The original spring constant is 60/$0.009 \\mathrm{N} \\mathrm{m}^{-1}$.\n- Cutting a uniform spring to one third of its length triples its spring constant.\n- Three identical pieces in parallel add their spring constants.\n\nWorking\n1. Each one-third-length piece has spring constant 3k.\n2. Three such pieces in parallel have equivalent spring constant 9k, so the extension under 60 N is $0.009/9 = 0.001 m$.\n3. The stored energy is ($1/2$)Fx $= 0.5 \\times 60 \\times 0.001 = 0.030$ J.\n※ Shortening the spring increases its stiffness, and the stiffnesses then add in parallel.\n\nOption check\n- A: For 0.010 J, $x = 2E/F = 0.333$ mm, implying $k_{\\mathrm{eq}}=27k$; the two genuine factors are only 3 from cutting and 3 from parallel connection, so $k_{\\mathrm{eq}}=9k$.\n- B: For 0.020 J, $x = 0.667$ mm and $k_{\\mathrm{eq}}=13.5k$, which cannot be obtained from the two exact factor-of-three stiffness changes.\n- C: It equals one half times 60 N times the new 1.0 mm extension.\n- D: It uses Fx $= 60 \\times 0.001 = 0.060$ J and omits the factor one half in elastic potential energy.\n- E: It corresponds to $x = 3.0$ mm, as though only one of the two factor-of-three stiffness increases had been applied.\n- F: It is the original spring energy 0.270 J divided by only 1.5 rather than by the ninefold stiffness increase; it does not use the new 1.0 mm extension.\n\nConclusion\nThe answer is C, corresponding to 0.030 J.",
+        "solution.commonErrorCauses.0": "Assuming each of the three pieces retains the original stiffness.",
+        "solution.commonErrorCauses.1": "Adding reciprocals for springs in parallel.",
+        "solution.commonErrorCauses.2": "Using Fx in place of 1/2Fx."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q013",
+      "sourceHash": "88bd452017c350b9447e16515cc6fc4e9b0b5c85a873d21aba7f74ee94eb82a5",
+      "cn": {
+        "content.blocks.0.text": "粗糙水平面上有一个质量为 $8.0\\,\\mathrm{kg}$ 的箱子，通过绕过光滑滑轮的轻绳与质量为 $2.0\\,\\mathrm{kg}$ 的悬挂物相连。箱子受到的摩擦力为 $5.0\\,\\mathrm{N}$。取 $g=10\\,\\mathrm{N\\,kg^{-1}}$。",
+        "content.blocks.1.alt": "粗糙水平桌面上有一个 8.0 kg 的箱子，水平绳段绕过光滑滑轮，竖直绳段悬挂 2.0 kg 的物体。",
+        "content.blocks.2.text": "绳子对滑轮的合力大小是多少？",
+        "content.title": "粗糙水平面上有一个质量为 $8.0\\,\\mathrm{kg}$ 的箱子，通过绕过光滑滑轮的轻绳与质量为 $2.0\\,\\mathrm{kg}$ 的悬挂物相连。箱子受到的摩擦力为 $5.0\\,\\mathrm{N}$。取 $g=10\\,\\mathrm{N\\,kg^{-1}}$。",
+        "solution.correctSolution": "已知条件\n- 两物体加速度大小相同。\n- 系统的驱动力为 20 N − 5 N。\n- 两段绳以大小相等、方向互相垂直的拉力作用于滑轮。\n\n解题步骤\n1. 加速度为 $(20 - 5)/(8 + 2) = 1.5 m s^{-2}$。\n2. 对于悬挂物，$20 - T = 2 \\times 1.5$，故 $T = 17$ N。\n3. 滑轮受到两个互相垂直的 17 N 拉力，合力为 $\\sqrt{17^2+17^2}=17\\sqrt2$ N。\n※ 滑轮所受的是两段绳张力的矢量和，不是简单标量相加。\n\n选项核对\n- A: 把 5 N 的摩擦力当作两段互相垂直的绳子的张力，得 $5\\sqrt2\\,\\mathrm{N}$。\n- B: 若合力为 10 N，则每段绳的张力应为 $10/\\sqrt2$，约 7.1 N，与由悬挂物得到的 $T = 17$ N 矛盾。\n- C: 假设 $T = 7$ N，则 $20 - T = 13$ N 的力使 2 kg 物体产生的加速度为 $6.5 \\mathrm{m} \\mathrm{s}^{-2}$，而非系统的 $1.5 \\mathrm{m} \\mathrm{s}^{-2}$。\n- D: 若合力为 14 N，需 $T = 14/\\sqrt{2}$，约为 9.9 N，而非核实所得的 17 N。\n- E: 矢量相加前取 $T = 14$ N，该张力使悬挂物加速度为 $(20 - 14)/2 = 3.0 m s^{-2}$，与整体不符。\n- F: 17 N 是一段绳的张力，并非滑轮所受两个垂直力的合力。\n- G: 等于两个互相垂直的 17 N 拉力的矢量和。\n- H: 34 N 是把两个张力当作同一直线上的标量相加，忽略了方向互相垂直。\n- I: $34\\sqrt2\\,\\mathrm{N}$ 将每段绳的张力加倍至 34 N 后再合成，两个拉力都重复计算了一次。\n\n结论\n因此答案为 G，对应结果为 $17\\sqrt2\\,\\mathrm{N}$。"
+      },
+      "en": {
+        "solution.examFocus": "Connected bodies, string tension and vector addition of forces on a pulley.",
+        "solution.reviewGuidance": "Find the acceleration of both bodies as a system, then isolate one body to find tension. Finally draw a free-body diagram of the pulley and add the tensions along the actual string directions.",
+        "solution.correctSolution": "Given\n- The two masses share one acceleration.\n- The driving force on the system is 20 N - 5 N.\n- The two string segments pull the pulley with equal tensions at right angles.\n\nWorking\n1. The acceleration is $(20 - 5)/(8 + 2) = 1.5 m s^{-2}$.\n2. For the hanging mass, $20 - T = 2 \\times 1.5$, so $T = 17$ N.\n3. The pulley is pulled by two perpendicular 17 N tensions, giving resultant $\\sqrt{17^2+17^2}=17\\sqrt2$ N.\n※ The force on the pulley is the vector sum of the two tensions, not a simple scalar sum.\n\nOption check\n- A: It uses the 5 N friction as though it were the tension in each perpendicular string segment, giving $5\\sqrt2\\,\\mathrm{N}$.\n- B: A 10 N resultant would require each perpendicular tension to be $10/\\sqrt2$, about 7.1 N, contradicting $T = 17$ N from the hanging mass.\n- C: It assumes $T = 7$ N; then $20 - T = 13$ N would accelerate the 2 kg mass at $6.5 \\mathrm{m} \\mathrm{s}^{-2}$, not the system value $1.5 \\mathrm{m} \\mathrm{s}^{-2}$.\n- D: A 14 N resultant would require $T = 14/\\sqrt{2}$ about 9.9 N rather than the verified 17 N.\n- E: It uses $T = 14$ N before vector addition; that tension would give the hanging mass acceleration $(20 - 14)/2 = 3.0 m s^{-2}$, inconsistent with the whole system.\n- F: 17 N is the tension in one segment, not the resultant of the two perpendicular forces on the pulley.\n- G: It is the vector sum of two perpendicular 17 N tensions.\n- H: 34 N adds the two tensions as collinear scalars instead of resolving their right-angle directions.\n- I: $34\\sqrt2\\,\\mathrm{N}$ doubles each segment tension to 34 N and then combines them, counting both string forces twice.\n\nConclusion\nThe answer is G, corresponding to $17\\sqrt2\\,\\mathrm{N}$.",
+        "solution.commonErrorCauses.0": "Using the hanging weight of 20 N as tension.",
+        "solution.commonErrorCauses.1": "Adding two perpendicular tensions as scalars.",
+        "solution.commonErrorCauses.2": "Ignoring friction when finding the system acceleration."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q014",
+      "sourceHash": "53caf9fae0a8623b1559e48e5d547b201025b5dac9f7ade1588d0eb873a0d021",
+      "cn": {
+        "content.blocks.0.text": "一个点波源在区域 A 中产生水波，安装在质量为 $4.0\\,\\mathrm{kg}$ 的装置上，沿入射线方向向远处的平面分界面运动。波源每隔 $0.50\\,\\mathrm{s}$ 发出一个波峰。发出某一波峰时，它向界面运动的速率为 $2.0\\,\\mathrm{m\\,s^{-1}}$。在发出下一个波峰前，装置受到指向界面的 $20\\,\\mathrm{N}$ 的驱动力和方向相反的 $4.0\\,\\mathrm{N}$ 的恒定阻力。波在 A 中的传播速率为 $10\\,\\mathrm{m\\,s^{-1}}$。",
+        "content.blocks.1.text": "波斜穿过静止界面进入区域 B，波速为 $8.0\\,\\mathrm{m\\,s^{-1}}$，随后到达与第一界面平行的第二界面，另一侧为区域 C，波在其中的速率为 $12\\,\\mathrm{m\\,s^{-1}}$。",
+        "content.blocks.2.text": "对于这两个相邻的波峰，设 $\\lambda_B$ 为它们在 B 中的间距，$f_C$ 为它们到达 C 的时间间隔的倒数。哪一行正确给出了 $\\lambda_B$、$f_C$ 及波在 B 与 C 的分界面处的偏折方向？",
+        "content.options.0.text": "A 行",
+        "content.options.1.text": "B 行",
+        "content.options.2.text": "C 行",
+        "content.options.3.text": "D 行",
+        "content.options.4.text": "E 行",
+        "content.options.5.text": "F 行",
+        "content.options.6.text": "G 行",
+        "content.options.7.text": "H 行",
+        "content.title": "一个点波源在区域 A 中产生水波，安装在质量为 $4.0\\,\\mathrm{kg}$ 的装置上，沿入射线方向向远处的平面分界面运动。波源每隔 $0.50\\,\\mathrm{s}$ 发出一个波峰。发出某一波峰时，它向界面运动的速率为 $2.0\\,\\mathrm{m\\,s^{-1}}$。在发出下一个波峰前，装置受到指向界面的 $20\\,\\mathrm{N}$ 的驱动力和方向相反的 $4.0\\,\\mathrm{N}$ 的恒定阻力。波在 A 中的传播速率为 $10\\,\\mathrm{m\\,s^{-1}}$。",
+        "solution.correctSolution": "已知条件\n- 波源装置的质量为 $4.0\\,\\mathrm{kg}$。在指定的 $0.50\\,\\mathrm{s}$ 内，大小为 $20\\,\\mathrm{N}$ 的驱动力指向界面，大小为 $4.0\\,\\mathrm{N}$ 的阻力方向相反。第一次发射时装置的速率为 $2.0\\,\\mathrm{m\\,s^{-1}}$。\n- A、B、C 中的波速分别为 $10$、$8.0$ 和 $12\\,\\mathrm{m\\,s^{-1}}$，两个界面均静止且互相平行。\n- 对于这两个波峰，$\\lambda_B$ 为在 B 中的间距，$f_C$ 为在 C 中到达时间间隔的倒数。\n\n解题步骤\n1. 指向界面的合力为 $20-4.0=16\\,\\mathrm{N}$，故波源加速度为 $a=F/m=16/4.0=4.0\\,\\mathrm{m\\,s^{-2}}$。\n   ※ 驱动力和阻力方向相反，必须先求合力；不能直接把二十牛作为合力。\n2. 该时段内波源位移为 $s=ut+\\tfrac12at^2=2.0\\times0.50+\\tfrac12\\times4.0\\times0.50^2=1.5\\,\\mathrm{m}$。\n   ※ 波源在加速，不能把第一次或第二次发射时的瞬时速度当作整段时间的恒定速度。\n3. 同一时段内，先发出的波峰传播了 $10\\times0.50=5.0\\,\\mathrm{m}$。因此 A 中波源前方两个波峰的间距为 $5.0-1.5=3.5\\,\\mathrm{m}$。\n4. 两波峰到达第一个静止界面的时间间隔为 $3.5/10=0.35\\,\\mathrm{s}$。静止界面不改变这一间隔，故 $f_C=1/0.35=20/7\\,\\mathrm{Hz}\\approx2.86\\,\\mathrm{Hz}$。\n   ※ 先由实际波峰间距得到边界到达周期，再跨越静止界面传递；不能直接使用发射周期的倒数。\n5. 在 B 中，间距为 $\\lambda_B=v_B\\Delta t=8.0\\times0.35=2.8\\,\\mathrm{m}$。\n6. 从 B 到 C 波速增大，故斜入射时波线偏离法线。\n   ※ 此处只需判断折射方向，不需要斯涅尔定律、临界角或全反射知识。\n7. $2.8\\,\\mathrm{m}$、$2.86\\,\\mathrm{Hz}$ 和偏离法线这一组合对应 A 行。\n\n复核\n- 使用未舍入的数值得 $f_C\\lambda_B=(20/7)\\times2.8=8.0\\,\\mathrm{m\\,s^{-1}}$，与题给 B 中的波速一致。\n- 波源速率由 $2.0$ 增至 $4.0\\,\\mathrm{m\\,s^{-1}}$，故该时段内平均速率为 $3.0\\,\\mathrm{m\\,s^{-1}}$，由此也可算得位移 $3.0\\times0.50=1.5\\,\\mathrm{m}$。\n\n选项核对\n- A: 使用了合力、加速波源的位移、波峰到达静止界面的时间间隔及正确的折射方向。\n- B: 两个数值正确，但波进入波速更大的 C 时偏折方向写反了。\n- C: 将第一次发射时的速率 $2.0\\,\\mathrm{m\\,s^{-1}}$ 视为恒定值，得到波源位移 $1.0\\,\\mathrm{m}$、$f_C=2.5\\,\\mathrm{Hz}$ 和 $\\lambda_B=3.2\\,\\mathrm{m}$。\n- D: 与 C 行一样误用恒定初速，还弄反了折射方向。\n- E: 将第二次发射时的速率 $4.0\\,\\mathrm{m\\,s^{-1}}$ 视为恒定值，得到波源位移 $2.0\\,\\mathrm{m}$、$f_C=10/3\\,\\mathrm{Hz}\\approx3.33\\,\\mathrm{Hz}$ 和 $\\lambda_B=2.4\\,\\mathrm{m}$。\n- F: 与 E 行一样误用恒定末速，还弄反了折射方向。\n- G: 将驱动力 $20\\,\\mathrm{N}$ 当作合力，得到 $a=5.0\\,\\mathrm{m\\,s^{-2}}$、波源位移 $1.625\\,\\mathrm{m}$、$\\lambda_B=2.7\\,\\mathrm{m}$ 和 $f_C\\approx2.96\\,\\mathrm{Hz}$。\n- H: 与 G 行一样弄错了合力，还弄反了折射方向。\n\n结论\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Find source acceleration from the opposing forces and mass. Use uniformly accelerated displacement to obtain the crest spacing and arrival interval. Apply period conservation at stationary boundaries, $v=f\\lambda$ and the change in wave speed to determine refraction.",
+        "solution.reviewGuidance": "Subtract resistance from the driving force along the motion and use the mass to find acceleration. Between the two emissions, find the source displacement under uniform acceleration and the earlier crest’s travel distance. Subtract to find spacing in A. Divide by the wave speed in A for the arrival interval. This interval is unchanged at stationary boundaries. Use the speed in B to find the spacing there. The increase in speed from B to C means bending away from the normal.",
+        "solution.correctSolution": "Given\n- The source assembly has mass $4.0\\,\\mathrm{kg}$. During the specified $0.50\\,\\mathrm{s}$ interval, a $20\\,\\mathrm{N}$ driving force acts towards the boundary and a $4.0\\,\\mathrm{N}$ resistive force acts oppositely. Its speed at the first emission is $2.0\\,\\mathrm{m\\,s^{-1}}$.\n- Wave speeds in A, B and C are $10$, $8.0$ and $12\\,\\mathrm{m\\,s^{-1}}$; both boundaries are stationary and parallel.\n- For this pair, $\\lambda_B$ is their separation in B and $f_C$ is the reciprocal of their arrival-time separation in C.\n\nWorking\n1. The resultant force towards the boundary is $20-4.0=16\\,\\mathrm{N}$, so the source acceleration is $a=F/m=16/4.0=4.0\\,\\mathrm{m\\,s^{-2}}$.\n   ※ Driving force and resistance oppose each other. Find the resultant first rather than using 20 N directly.\n2. Over this interval, the source displacement is $s=ut+\\tfrac12at^2=2.0\\times0.50+\\tfrac12\\times4.0\\times0.50^2=1.5\\,\\mathrm{m}$.\n   ※ The source accelerates, so neither instantaneous emission speed applies throughout the interval.\n3. In the same interval, the earlier crest travels $10\\times0.50=5.0\\,\\mathrm{m}$. The separation of the two crests ahead of the source in A is therefore $5.0-1.5=3.5\\,\\mathrm{m}$.\n4. Their arrival-time separation at the first stationary boundary is $3.5/10=0.35\\,\\mathrm{s}$. A stationary boundary preserves this arrival interval, so $f_C=1/0.35=20/7\\,\\mathrm{Hz}\\approx2.86\\,\\mathrm{Hz}$.\n   ※ Use actual crest spacing to find the arrival interval and carry it across stationary boundaries. Do not simply invert the emission period.\n5. In B, the separation is $\\lambda_B=v_B\\Delta t=8.0\\times0.35=2.8\\,\\mathrm{m}$.\n6. The wave speed increases from B to C. At oblique incidence the ray therefore bends away from the normal.\n   ※ Only the refraction direction is needed here. Snell’s law, critical angles and total internal reflection are unnecessary.\n7. The triple $2.8\\,\\mathrm{m}$, $2.86\\,\\mathrm{Hz}$ and away from the normal is row A.\n\nVerification\n- Using the unrounded value, $f_C\\lambda_B=(20/7)\\times2.8=8.0\\,\\mathrm{m\\,s^{-1}}$, reproducing the stated speed in B.\n- The source speed rises from $2.0$ to $4.0\\,\\mathrm{m\\,s^{-1}}$, so its average speed during the interval is $3.0\\,\\mathrm{m\\,s^{-1}}$ and its displacement is independently $3.0\\times0.50=1.5\\,\\mathrm{m}$.\n\nOption check\n- A: uses the resultant force, accelerated-source displacement, stationary-boundary arrival interval and correct refraction direction.\n- B: has the correct numerical pair but reverses the direction when the wave enters the faster region C.\n- C: treats the first-emission speed $2.0\\,\\mathrm{m\\,s^{-1}}$ as constant, giving source displacement $1.0\\,\\mathrm{m}$, $f_C=2.5\\,\\mathrm{Hz}$ and $\\lambda_B=3.2\\,\\mathrm{m}$.\n- D: makes the row-C constant-initial-speed error and also reverses the refraction direction.\n- E: treats the second-emission speed $4.0\\,\\mathrm{m\\,s^{-1}}$ as constant, giving source displacement $2.0\\,\\mathrm{m}$, $f_C=10/3\\,\\mathrm{Hz}\\approx3.33\\,\\mathrm{Hz}$ and $\\lambda_B=2.4\\,\\mathrm{m}$.\n- F: makes the row-E constant-final-speed error and also reverses the refraction direction.\n- G: uses the $20\\,\\mathrm{N}$ driving force as the resultant, giving $a=5.0\\,\\mathrm{m\\,s^{-2}}$, source displacement $1.625\\,\\mathrm{m}$, $\\lambda_B=2.7\\,\\mathrm{m}$ and $f_C\\approx2.96\\,\\mathrm{Hz}$.\n- H: makes the row-G force-balance error and also reverses the refraction direction.\n\nConclusion\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Using the 20 N driving force as the resultant without subtracting the opposing 4 N resistance.",
+        "solution.commonErrorCauses.1": "Using the first emission speed of 2 m/s throughout and missing the extra 0.5 m from acceleration.",
+        "solution.commonErrorCauses.2": "Applying the second emission speed of 4 m/s throughout and overestimating displacement in 0.5 s.",
+        "solution.commonErrorCauses.3": "Reversing the bending direction on entering a faster medium and overlooking that higher speed means bending away from the normal."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q015",
+      "sourceHash": "bae96d7814e6d0e00ea7bc5510946efa305c5d4120651c071afff4224191dee3",
+      "cn": {
+        "content.blocks.0.text": "一份质量为 $0.30\\,\\mathrm{kg}$ 的植物油以恒定速率放热冷却，温度变化如图。",
+        "content.blocks.1.alt": "温度随时间从第 0 分钟的 290 K 线性降至第 30 分钟的 250 K，随后保持 250 K 直至第 60 分钟。",
+        "content.blocks.2.text": "熔化比潜热为 $108\\,\\mathrm{kJ\\,kg^{-1}}$，能量传递速率为 $15\\,\\mathrm{W}$。油的比热容是多少？经过 $60\\,\\mathrm{min}$ 后仍为液态的油质量是多少？",
+        "content.title": "一份质量为 $0.30\\,\\mathrm{kg}$ 的植物油以恒定速率放热冷却，温度变化如图。",
+        "solution.correctSolution": "已知条件\n- 前 30 分钟温度由 290 K 降至 250 K。\n- 接下来的 30 分钟内油凝固，温度保持 250 K。\n- 能量传递速率恒为 15 W。\n\n解题步骤\n1. 降温阶段，$Q = 15 \\times 1800 = 27000$ J，故 $c = 27000/(0.30 \\times 40) = 2250$ $\\mathrm{J\\,kg^{-1}\\,K^{-1}}$。\n2. 平台阶段又放出 27000 J 的热量，有 $27000/108000 = 0.25$ kg 油凝固。\n3. 仍为液态的质量为 $0.30 - 0.25 = 0.05$ kg。\n※ 斜线段改变温度，平台段对应潜热和物态变化。\n\n选项核对\n- A: $37.5 \\mathrm{J} \\mathrm{kg}^{-1}$ $K^{-1}$ 将 30 分钟当成 30 秒，漏乘了 60。0.25 kg 是凝固质量，并非剩余液体质量。\n- B: $375 \\mathrm{J} \\mathrm{kg}^{-1}$ $K^{-1}$ 仅为正确值的六分之一，0.25 kg 也把凝固质量当成了剩余液体质量。\n- C: 比热容正确，但 0.25 kg 是平台阶段凝固的质量，剩余液体质量为 $0.30 - 0.25 = 0.05$ kg。\n- D: 剩余质量正确，但 $37.5 \\mathrm{J} \\mathrm{kg}^{-1}$ $K^{-1}$ 是将 30 分钟当成 30 秒得到的。\n- E: 剩余质量正确，但 $375 \\mathrm{J} \\mathrm{kg}^{-1}$ $K^{-1}$ 只用了所需降温时间 1800 s 的六分之一。\n- F: 斜线段的比热容计算和平台段的质量平衡均正确。\n\n结论\n因此答案为 F，对应结果为 $2250 \\mathrm{J} \\mathrm{kg}^{-1}$ $K^{-1}$ 和 0.05 kg。",
+        "solution.commonErrorCauses.2": "在平台段仍使用 mcΔT。"
+      },
+      "en": {
+        "solution.examFocus": "Cooling curves, specific heat capacity, latent heat and mass remaining in one phase.",
+        "solution.reviewGuidance": "Divide the curve into sections. Use $Q=mc\\Delta T$ where temperature changes and $Q=mL$ on the plateau. Find energy from power times time for each section and finish with mass conservation.",
+        "solution.correctSolution": "Given\n- The temperature falls from 290 K to 250 K in the first 30 minutes.\n- The temperature remains at 250 K for the next 30 minutes while oil freezes.\n- The energy-transfer rate is constant at 15 W.\n\nWorking\n1. During cooling, $Q = 15 \\times 1800 = 27000$ J, so $c = 27000/(0.30 \\times 40) = 2250$ $\\mathrm{J\\,kg^{-1}\\,K^{-1}}$.\n2. During the plateau, another 27000 J is removed, freezing mass $27000/108000 = 0.25$ kg.\n3. The mass still liquid is $0.30 - 0.25 = 0.05$ kg.\n※ Temperature changes along the slope. The plateau represents latent heat and a phase change.\n\nOption check\n- A: The $37.5 \\mathrm{J} \\mathrm{kg}^{-1}$ $K^{-1}$ value treats 30 minutes as 30 seconds, losing a factor of 60; 0.25 kg is the mass frozen, not the mass remaining liquid.\n- B: The $375 \\mathrm{J} \\mathrm{kg}^{-1}$ $K^{-1}$ value is too small by a factor of six, while 0.25 kg again reports the frozen mass instead of the liquid remainder.\n- C: The heat capacity is correct, but 0.25 kg is the mass frozen during the plateau; the remaining liquid mass is $0.30 - 0.25 = 0.05$ kg.\n- D: The remaining mass is correct, but $37.5 \\mathrm{J} \\mathrm{kg}^{-1}$ $K^{-1}$ results from treating 30 minutes as 30 seconds.\n- E: The remaining mass is correct, but $375 \\mathrm{J} \\mathrm{kg}^{-1}$ $K^{-1}$ uses only one sixth of the required 1800 s cooling interval.\n- F: Both the sloping-section heat-capacity calculation and the plateau mass balance are correct.\n\nConclusion\nThe answer is F, corresponding to $2250 \\mathrm{J} \\mathrm{kg}^{-1}$ $K^{-1}$ and 0.05 kg.",
+        "solution.commonErrorCauses.0": "Failing to convert minutes to seconds.",
+        "solution.commonErrorCauses.1": "Confusing the mass frozen on the plateau with the liquid mass remaining.",
+        "solution.commonErrorCauses.2": "Still applying mcΔT on the plateau."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q016",
+      "sourceHash": "27b323e7fc6b2489075a5e4f96fa00a25568090c6e7b5b514d29799efe3f4022",
+      "cn": {
+        "content.blocks.0.text": "哪一项估计不符合实际？",
+        "content.options.0.text": "笔记本电脑的功率为 $50\\,\\mathrm{W}$。",
+        "content.options.1.text": "汽车的动能为 $10\\,\\mathrm{MJ}$。",
+        "content.options.2.text": "一张 A4 纸的质量为 $5\\,\\mathrm{g}$。",
+        "content.options.3.text": "电熨斗的发热元件温度为 $500\\,\\mathrm{K}$。",
+        "content.options.4.text": "篮球的半径为 $0.5\\,\\mathrm{m}$。",
+        "content.title": "哪一项估计不符合实际？",
+        "solution.reviewGuidance": "估算时可参考常见数值，如一张 A4 纸约几克、篮球直径约 24 厘米、家电功率几十到上千瓦。把给定量换成日常单位后再比较。",
+        "solution.correctSolution": "已知条件\n- 本题考查数量级判断，无需精确计算。\n- 标准篮球的直径约为 $0.24\\,\\mathrm{m}$，故半径约为 $0.12\\,\\mathrm{m}$。\n\n解题步骤\n1. 笔记本电脑的工作功率约为 $50\\,\\mathrm{W}$，符合几十瓦的常见范围。\n2. 汽车动能可达兆焦量级，一张 A4 纸的质量通常为几克。\n3. $500\\,\\mathrm{K}$ 约为 $227\\,^{\\circ}\\mathrm{C}$，作为发热元件的温度是合理的。\n4. 篮球半径若为 $0.5\\,\\mathrm{m}$，则直径为 $1.0\\,\\mathrm{m}$，是正常尺寸的数倍。\n5. 因此只有篮球的估计值明显不合理。\n※ 估算题应把半径换成直观的直径，再与熟悉物体比较。\n\n选项核对\n- E: 半径为 $0.5\\,\\mathrm{m}$ 意味着篮球直径达一米，不符合实际。\n- A: $50\\,\\mathrm{W}$ 是合理的笔记本电脑功率。\n- B: 质量较大的汽车以足够高的速率运动时，动能可达 $10\\,\\mathrm{MJ}$。\n- C: $5\\,\\mathrm{g}$ 是一张普通 A4 纸的合理质量。\n- D: $500\\,\\mathrm{K}$ 是电熨斗发热元件的合理工作温度。\n\n结论\n因此答案为 E，不合理的是篮球半径 $0.5\\,\\mathrm{m}$。"
+      },
+      "en": {
+        "solution.examFocus": "Estimating orders of magnitude and judging realistic physical scales.",
+        "solution.reviewGuidance": "Use familiar benchmarks. A sheet of A4 paper weighs a few grams, a basketball is about 24 cm across and domestic appliances draw tens to over a thousand watts. Convert to everyday units before comparing.",
+        "solution.correctSolution": "Given\n- The task is an order-of-magnitude check rather than an exact calculation.\n- A standard basketball is about $0.24\\,\\mathrm{m}$ in diameter, so its radius is about $0.12\\,\\mathrm{m}$.\n\nWorking\n1. A laptop operating power of about $50\\,\\mathrm{W}$ is in the expected tens-of-watts range.\n2. A car can have kinetic energy in the megajoule range, and one sheet of A4 paper commonly has a mass of a few grams.\n3. A temperature of $500\\,\\mathrm{K}$ is about $227\\,^{\\circ}\\mathrm{C}$, which is plausible for a heating element.\n4. A basketball radius of $0.5\\,\\mathrm{m}$ would mean a diameter of $1.0\\,\\mathrm{m}$, several times the normal size.\n5. The basketball estimate is therefore the only clearly unrealistic one.\n※ Convert radius to a more intuitive diameter and compare it with familiar objects.\n\nOption check\n- E: A $0.5\\,\\mathrm{m}$ radius implies a one-metre-wide basketball and is unrealistic.\n- A: $50\\,\\mathrm{W}$ is a realistic laptop power.\n- B: $10\\,\\mathrm{MJ}$ is possible for a massive car at sufficiently high speed.\n- C: $5\\,\\mathrm{g}$ is a realistic mass for one sheet of ordinary A4 paper.\n- D: $500\\,\\mathrm{K}$ is a plausible operating temperature for an iron’s heating element.\n\nConclusion\nThe answer is E. A basketball radius of $0.5\\,\\mathrm{m}$ is unrealistic.",
+        "solution.commonErrorCauses.0": "Judging by unfamiliarity without converting units.",
+        "solution.commonErrorCauses.1": "Misreading a radius of 0.5 m as the diameter.",
+        "solution.commonErrorCauses.2": "Underestimating the possible scale of a car’s kinetic energy."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q017",
+      "sourceHash": "225bcce28785963920b195c413c2b7dbd049c5f07ca663df7799f2de69f389a9",
+      "cn": {
+        "content.blocks.0.text": "骑车人与自行车总质量为 $80.0\\,\\mathrm{kg}$，沿光滑的 $5^\\circ$ 斜坡以 $1.4\\,\\mathrm{m\\,s^{-1}}$ 的恒定速率滑下。空气阻力与速率成正比。",
+        "content.blocks.1.alt": "骑车人与自行车在五度下坡路面上，两车轮均与斜面相切。",
+        "content.blocks.2.text": "要沿同一斜坡以 $5.5\\,\\mathrm{m\\,s^{-1}}$ 的恒定速率下行，骑车人还需施加多大的沿坡向下的力？",
+        "content.title": "骑车人与自行车总质量为 $80.0\\,\\mathrm{kg}$，沿光滑的 $5^\\circ$ 斜坡以 $1.4\\,\\mathrm{m\\,s^{-1}}$ 的恒定速率滑下。空气阻力与速率成正比。",
+        "solution.correctSolution": "已知条件\n- 速率为 $1.4 \\mathrm{m} \\mathrm{s}^{-1}$ 时，重力沿坡向下的分量与空气阻力平衡。\n- 空气阻力与速率成正比。\n- 质量为 80.0 kg，坡角为 5 度。\n\n解题步骤\n1. 重力沿斜面向下的分量为 80g sin(5°)，约 68 N，因此速率为 $1.4 \\mathrm{m} \\mathrm{s}^{-1}$ 时空气阻力约为 68 N。\n2. 速率为 $5.5 \\mathrm{m} \\mathrm{s}^{-1}$ 时，阻力为 68 × ($5.5/1.4$)，约为 268 N。\n3. 额外的下坡力为 268 − 68，约 200 N。\n※ 两个速度都是匀速，分别满足沿斜面方向合力为零。\n\n选项核对\n- A: 等于两种匀速状态之间空气阻力的增量。\n- B: 约 280 N 是高速时总阻力的近似值，但骑车人只需补足超出恒定的 68 N 下坡重力分量的部分。\n- C: 将 68 N 的下坡重力分量与 268 N 的高速阻力相加，而求额外力应相减。\n- D: 额外施力 2200 N 要求高速阻力约为 2268 N，超过按题给线性关系所得 268 N 的八倍。\n- E: 额外施力 3800 N 要求高速阻力约为 3868 N，而由速率 $1.4 \\mathrm{m} \\mathrm{s}^{-1}$ 的匀速状态标定仅得约 268 N。\n\n结论\n因此答案为 A，对应结果为 200 N。",
+        "solution.commonErrorCauses.2": "把 mg 而非 mg sinθ 作为沿斜面的重力分量。"
+      },
+      "en": {
+        "solution.examFocus": "Steady force balance on a slope and calibration of proportional drag.",
+        "solution.reviewGuidance": "When only proportionality is known, use one steady state to determine the constant. Forces also balance in the second steady state, so the extra force equals the increase in resistance.",
+        "solution.correctSolution": "Given\n- At $1.4 \\mathrm{m} \\mathrm{s}^{-1}$ the downhill component of weight balances air resistance.\n- Air resistance is proportional to speed.\n- The mass is 80.0 kg and the slope angle is 5 degrees.\n\nWorking\n1. The downhill weight component is 80g sin(5 degrees), approximately 68 N, so the air resistance at $1.4 \\mathrm{m} \\mathrm{s}^{-1}$ is about 68 N.\n2. At $5.5 \\mathrm{m} \\mathrm{s}^{-1}$, the resistance is 68 x ($5.5/1.4$), approximately 268 N.\n3. The extra downhill force is 268 - 68, approximately 200 N.\n※ Both speeds are steady, so the resultant along the slope is zero in each case.\n\nOption check\n- A: It is the increase in air resistance required between the two steady speeds.\n- B: About 280 N is the total high-speed resistance after rounding, but the cyclist supplies only the increase above the unchanged 68 N downhill weight component.\n- C: It adds the 68 N downhill weight component to the 268 N high-speed resistance instead of subtracting it to find the extra applied force.\n- D: A 2200 N extra force would require high-speed resistance about 2268 N, more than eight times the 268 N obtained by the stated linear speed scaling.\n- E: A 3800 N extra force would require high-speed resistance about 3868 N, whereas calibrating from the $1.4 \\mathrm{m} \\mathrm{s}^{-1}$ steady state gives only about 268 N.\n\nConclusion\nThe answer is A, corresponding to 200 N.",
+        "solution.commonErrorCauses.0": "Taking the entire high-speed resistance as the extra force.",
+        "solution.commonErrorCauses.1": "Failing to calibrate the proportionality constant from the slower steady state.",
+        "solution.commonErrorCauses.2": "Using mg instead of mg sinθ along the slope."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q018",
+      "sourceHash": "a3c22352a593f3eb51bcc28e83957e2e5d19d15bf5089d4ce214e7a0291fc393",
+      "cn": {
+        "content.blocks.0.text": "一块质量为 $50\\,\\mathrm{g}$ 的木块与旁边质量为 $100\\,\\mathrm{g}$ 的钢棒温度相同。钢棒与相隔一段距离、质量为 $5.0\\,\\mathrm{g}$ 的纸处于热平衡。学生触摸三者时觉得钢棒比另外两者冷。下列哪项一定正确？",
+        "content.options.0.text": "木块与钢棒内能相同。",
+        "content.options.1.text": "木块与纸之间没有热量交换。",
+        "content.options.2.text": "钢棒的温度低于另外两个物体。",
+        "content.options.3.text": "纸与钢棒之间没有净热量交换。",
+        "content.title": "一块质量为 $50\\,\\mathrm{g}$ 的木块与旁边质量为 $100\\,\\mathrm{g}$ 的钢棒温度相同。钢棒与相隔一段距离、质量为 $5.0\\,\\mathrm{g}$ 的纸处于热平衡。学生触摸三者时觉得钢棒比另外两者冷。下列哪项一定正确？",
+        "solution.reviewGuidance": "判断热平衡时只看温度是否相同；触感差异通常来自导热率。题目问“一定正确”时，要警惕“相同内能”或“完全没有能量交换”等过强表述。",
+        "solution.correctSolution": "已知条件\n- 三个物体温度均相同。\n- 热平衡意味着物体之间没有净热量传递。\n- 冷的感觉取决于传热速率，并非只取决于温度。\n\n解题步骤\n1. 温度相同意味着纸与钢棒处于热平衡。\n2. 平衡时两个方向仍可能有微观能量传递，但没有净传递。\n3. 钢棒摸起来更冷是因为它更快地从手上导走热量，并非温度更低。\n※ 触感反映传热速率，不直接等于物体温度。\n\n选项核对\n- A: 温度相同不代表内能相同，尤其是在质量和材料不同时。\n- B: 完全没有交换的说法过于绝对，热平衡只能保证没有净交换。\n- C: 题设温度相同，钢棒导热率更高，所以感觉更冷。\n- D: 相同的温度保证纸与钢棒之间无净热量传递。\n\n结论\n因此答案为 D，即纸与钢棒之间没有净热量交换。"
+      },
+      "en": {
+        "solution.examFocus": "Thermal equilibrium, net heat transfer and the sensation of thermal conduction.",
+        "solution.reviewGuidance": "Use equal temperature to judge thermal equilibrium. Differences in sensation usually reflect conductivity. When asked what is always correct, beware of strong claims such as equal internal energy or no energy exchange whatsoever.",
+        "solution.correctSolution": "Given\n- All three objects are at the same temperature.\n- Thermal equilibrium means no net thermal-energy transfer between objects.\n- The sensation of cold depends on the rate of heat transfer, not only temperature.\n\nWorking\n1. Equal temperature means the paper and steel are in thermal equilibrium.\n2. At equilibrium, microscopic transfers may occur in both directions, but there is no net transfer.\n3. Steel feels colder because it conducts energy away from the hand faster, not because its temperature is lower.\n※ Touch reflects the rate of heat transfer rather than directly measuring temperature.\n\nOption check\n- A: Equal temperature does not imply equal internal energy, especially for different masses and materials.\n- B: The absolute claim of no exchange is stronger than thermal equilibrium, which guarantees only no net exchange.\n- C: The stem states equal temperature; steel feels colder because of higher thermal conductivity.\n- D: Equal temperature guarantees no net thermal-energy transfer between paper and steel.\n\nConclusion\nThe answer is D. There is no net exchange of thermal energy between the paper and the steel.",
+        "solution.commonErrorCauses.0": "Equating a colder sensation with a lower temperature.",
+        "solution.commonErrorCauses.1": "Assuming equal temperature implies equal internal energy.",
+        "solution.commonErrorCauses.2": "Overlooking the difference between no net exchange and no microscopic exchange at all."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MIXED-19-Q019",
+      "sourceHash": "484195f0d94aada9f27e07c4c0144493535636ac15733832e427548d7c3f7cb9",
+      "cn": {
+        "content.blocks.0.text": "一列火车从静止开始，以 $0.20\\,\\mathrm{m\\,s^{-2}}$ 的加速度匀加速至 $20\\,\\mathrm{m\\,s^{-1}}$。随后以该速率匀速行驶一段时间，再以 $0.40\\,\\mathrm{m\\,s^{-2}}$ 的减速度匀减速至在下一站停下。两站相距 $3000\\,\\mathrm{m}$。全程用时多少？",
+        "content.title": "一列火车从静止开始，以 $0.20\\,\\mathrm{m\\,s^{-2}}$ 的加速度匀加速至 $20\\,\\mathrm{m\\,s^{-1}}$。随后以该速率匀速行驶一段时间，再以 $0.40\\,\\mathrm{m\\,s^{-2}}$ 的减速度匀减速至在下一站停下。两站相距 $3000\\,\\mathrm{m}$。全程用时多少？",
+        "solution.correctSolution": "已知条件\n- 列车从静止加速至 $20\\,\\mathrm{m\\,s^{-1}}$，加速度为 $0.20\\,\\mathrm{m\\,s^{-2}}$。\n- 随后以 $0.40\\,\\mathrm{m\\,s^{-2}}$ 的减速度减速至静止。\n- 两站总间距为 $3000\\,\\mathrm{m}$。\n\n解题步骤\n1. 加速时间为 $t_1=20/0.20=100\\,\\mathrm{s}$，平均速率为 $10\\,\\mathrm{m\\,s^{-1}}$，故路程为 $s_1=1000\\,\\mathrm{m}$。\n2. 减速时间为 $t_3=20/0.40=50\\,\\mathrm{s}$，用相同的平均速率得 $s_3=500\\,\\mathrm{m}$。\n3. 匀速行驶路程为 $s_2=3000-1000-500=1500\\,\\mathrm{m}$。\n4. 速率为 $20\\,\\mathrm{m\\,s^{-1}}$ 时，匀速行驶时间为 $t_2=1500/20=75\\,\\mathrm{s}$。\n5. 总时间为 $t_1+t_2+t_3=100+75+50=225\\,\\mathrm{s}$。\n6. 复核得平均速率为 $3000/225\\approx13.3\\,\\mathrm{m\\,s^{-1}}$，低于最高速率，合理。\n※ 三段运动的时间和路程必须分别核算，不能把全程都按最高速度处理。\n\n选项核对\n- D: $225\\,\\mathrm{s}$ 包含加速、匀速和减速三个阶段。\n- A: $75\\,\\mathrm{s}$ 仅为匀速阶段用时。\n- B: $150\\,\\mathrm{s}$ 为加速与减速时间之和，漏了匀速阶段。\n- C: $175\\,\\mathrm{s}$ 包含加速和匀速阶段，漏了 $50\\,\\mathrm{s}$ 的减速时间。\n- E: $300\\,\\mathrm{s}$ 在 $3000/20$ 的基础上加上变速阶段用时，却未扣除加速和制动时已行驶的路程。\n\n结论\n因此答案为 D，总行程时间为 $225\\,\\mathrm{s}$。"
+      },
+      "en": {
+        "solution.examFocus": "Combining times and distances in piecewise uniformly accelerated motion.",
+        "solution.reviewGuidance": "Sketch a velocity–time graph. Acceleration and braking give triangles and cruising gives a rectangle. Find the times and areas of the triangles first, then use the remaining area for the cruising time.",
+        "solution.correctSolution": "Given\n- The train accelerates from rest to $20\\,\\mathrm{m\\,s^{-1}}$ at $0.20\\,\\mathrm{m\\,s^{-2}}$.\n- It later decelerates to rest at $0.40\\,\\mathrm{m\\,s^{-2}}$.\n- The total station separation is $3000\\,\\mathrm{m}$.\n\nWorking\n1. Acceleration time is $t_1=20/0.20=100\\,\\mathrm{s}$; its average speed is $10\\,\\mathrm{m\\,s^{-1}}$, so the distance is $s_1=1000\\,\\mathrm{m}$.\n2. Deceleration time is $t_3=20/0.40=50\\,\\mathrm{s}$; the same average speed gives $s_3=500\\,\\mathrm{m}$.\n3. The cruise distance is $s_2=3000-1000-500=1500\\,\\mathrm{m}$.\n4. At $20\\,\\mathrm{m\\,s^{-1}}$, the cruise time is $t_2=1500/20=75\\,\\mathrm{s}$.\n5. Total time is $t_1+t_2+t_3=100+75+50=225\\,\\mathrm{s}$.\n6. The average speed check gives $3000/225\\approx13.3\\,\\mathrm{m\\,s^{-1}}$, sensibly below the maximum speed.\n※ Calculate time and distance separately for each stage. The train does not cover the whole journey at top speed.\n\nOption check\n- D: $225\\,\\mathrm{s}$ includes the acceleration, cruise and deceleration stages.\n- A: $75\\,\\mathrm{s}$ is only the constant-speed stage.\n- B: $150\\,\\mathrm{s}$ is the sum of acceleration and deceleration times and omits cruising.\n- C: $175\\,\\mathrm{s}$ includes acceleration and cruising but omits the $50\\,\\mathrm{s}$ deceleration.\n- E: $300\\,\\mathrm{s}$ starts from $3000/20$ and then adds acceleration times without removing the distances already travelled during acceleration and braking.\n\nConclusion\nThe answer is D. The total journey time is $225\\,\\mathrm{s}$.",
+        "solution.commonErrorCauses.0": "Calculating the time for all 3000 m at 20 m/s and then simply adding the other times.",
+        "solution.commonErrorCauses.1": "Adding only acceleration and braking times and omitting cruising.",
+        "solution.commonErrorCauses.2": "Failing to subtract both triangular areas when finding the cruising distance."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q001",
+      "sourceHash": "d672a5aadbe7d283724b6fb8fe1f39847123e81331c3b16e519a3c56e7d6d213",
+      "cn": {
+        "content.blocks.0.text": "一辆汽车沿水平道路直线行驶。图中给出了这段行程中一部分的速度–时间图像。",
+        "content.blocks.1.alt": "速度在前 20 s 内从 0 线性增至 30 m s−1，保持 30 m s−1 至 90 s，随后线性减小，在 150 s 时降至 0。",
+        "content.blocks.2.text": "在图示行程中，汽车减速时行驶的总路程是多少？",
+        "content.title": "一辆汽车沿水平道路直线行驶。图中给出了这段行程中一部分的速度–时间图像。",
+        "solution.correctSolution": "已知条件\n- 速度–时间图像中需考虑从 $t=90\\,\\mathrm{s}$ 到 $t=150\\,\\mathrm{s}$ 的部分。\n- 这段时间内，速度从 $30\\,\\mathrm{m\\,s^{-1}}$ 均匀减小至零。\n- 图线与时间轴之间的面积表示路程。\n\n解题步骤\n1. 只取题目要求的减速阶段，时长为 $150-90=60\\,\\mathrm{s}$。\n2. 由于速度线性减至零，该区间图线下方为三角形而非长方形。\n3. 面积为 $\\tfrac12\\times60\\times30=900\\,\\mathrm{m}$。\n4. 复核时，匀减速过程的平均速度为 $15\\,\\mathrm{m\\,s^{-1}}$，用 $15\\times60=900\\,\\mathrm{m}$ 得到相同路程。\n※ 必须只取减速段，并把图下面积识别为三角形。\n\n选项核对\n- F: $900\\,\\mathrm{m}$ 为图线下从 $90\\,\\mathrm{s}$ 到 $150\\,\\mathrm{s}$ 的三角形面积。\n- A: 在题给初速度下，$400\\,\\mathrm{m}$ 要求三角形底边仅约为 $26.7\\,\\mathrm{s}$。\n- B: $500\\,\\mathrm{m}$ 对应的底边约为 $33.3\\,\\mathrm{s}$，图中没有依据。\n- C: $550\\,\\mathrm{m}$ 要求减速时间约为 $36.7\\,\\mathrm{s}$，而图示为 $60\\,\\mathrm{s}$。\n- D: $600\\,\\mathrm{m}$ 所用底边为 $40\\,\\mathrm{s}$，过早结束了该区间。\n- E: $750\\,\\mathrm{m}$ 使用了 $50\\,\\mathrm{s}$，未取完整区间。\n- G: $1400\\,\\mathrm{m}$ 计入了另一阶段的路程。\n- H: $1800\\,\\mathrm{m}$ 等于 $60\\times30$，将三角形区域当作了长方形。\n\n结论\n因此答案为 F，对应距离为 $900\\,\\mathrm{m}$。"
+      },
+      "en": {
+        "solution.examFocus": "Distance as area under a velocity–time graph and the triangular area of uniform deceleration.",
+        "solution.reviewGuidance": "Identify the stage in question and interpret the area under that section as distance. When asked for distance in one stage of a velocity–time graph, use the time endpoints for the base, then choose the area of a triangle, rectangle or trapezium. For a linear decrease to zero, multiply the mean of the endpoint velocities by time. The vertical axis must show velocity rather than displacement or acceleration. If the curve goes below the time axis, distinguish signed area for displacement from the sum of absolute areas for distance.",
+        "solution.correctSolution": "Given\n- The relevant part of the velocity–time graph runs from $t=90\\,\\mathrm{s}$ to $t=150\\,\\mathrm{s}$.\n- During this interval the velocity falls uniformly from $30\\,\\mathrm{m\\,s^{-1}}$ to zero.\n- Distance travelled is represented by the area between the graph and the time axis.\n\nWorking\n1. Isolate the requested deceleration interval; its duration is $150-90=60\\,\\mathrm{s}$.\n2. The graph over this interval is a triangle, not a rectangle, because the velocity decreases linearly to zero.\n3. Its area is $\\tfrac12\\times60\\times30=900\\,\\mathrm{m}$.\n4. As a check, the average velocity during uniform deceleration is $15\\,\\mathrm{m\\,s^{-1}}$, and $15\\times60=900\\,\\mathrm{m}$ gives the same distance.\n※ Use only the deceleration stage and identify the area as a triangle.\n\nOption check\n- F: $900\\,\\mathrm{m}$ is the triangular area under the graph from $90\\,\\mathrm{s}$ to $150\\,\\mathrm{s}$.\n- A: $400\\,\\mathrm{m}$ would require a triangular base of only about $26.7\\,\\mathrm{s}$ at the stated initial velocity.\n- B: $500\\,\\mathrm{m}$ corresponds to an unsupported base of about $33.3\\,\\mathrm{s}$.\n- C: $550\\,\\mathrm{m}$ would require about $36.7\\,\\mathrm{s}$ of deceleration, not the shown $60\\,\\mathrm{s}$.\n- D: $600\\,\\mathrm{m}$ uses a $40\\,\\mathrm{s}$ base and ends the interval too early.\n- E: $750\\,\\mathrm{m}$ uses $50\\,\\mathrm{s}$ rather than the complete interval.\n- G: $1400\\,\\mathrm{m}$ includes distance from another stage of the journey.\n- H: $1800\\,\\mathrm{m}$ is $60\\times30$ and treats the triangular region as a rectangle.\n\nConclusion\nThe answer is F, corresponding to a distance of $900\\,\\mathrm{m}$.",
+        "solution.commonErrorCauses.0": "Reading another time mark or a smaller velocity, giving a base or height below 60 s or 30 m $s^{-1}$.",
+        "solution.commonErrorCauses.1": "Including part of another stage without accounting for its complete shape.",
+        "solution.commonErrorCauses.2": "Treating the deceleration area as a rectangle and missing the factor 1/2."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q002",
+      "sourceHash": "fcd25e629cce5fe58a39fc03ab275e77985a45c817b1c78e2033560b18a9888a",
+      "cn": {
+        "content.blocks.0.text": "宇宙学家有时会模拟一个正在收缩而非膨胀的假想宇宙。在这样的宇宙中，原本充满整个空间的低频无线电辐射会随宇宙收缩而逐渐被压缩成波长更短的辐射。表中哪一行描述了宇宙收缩对辐射频率和波长的影响？",
+        "content.options.0.text": "频率降低，波长减小",
+        "content.options.1.text": "频率降低，波长增大",
+        "content.options.2.text": "频率升高，波长减小",
+        "content.options.3.text": "频率升高，波长增大",
+        "content.options.4.text": "频率不变，波长减小",
+        "content.options.5.text": "频率不变，波长增大",
+        "content.title": "宇宙学家有时会模拟一个正在收缩而非膨胀的假想宇宙。在这样的宇宙中，原本充满整个空间的低频无线电辐射会随宇宙收缩而逐渐被压缩成波长更短的辐射。表中哪一行描述了宇宙收缩对辐射频率和波长的影响？",
+        "solution.correctSolution": "已知条件\n- 宇宙收缩使辐射受到压缩，波长变短。\n- 电磁辐射满足 $c=f\\lambda$，该模型中其传播速度不变。\n\n解题步骤\n1. “被压缩成波长更短的辐射”直接说明 $\\lambda$ 减小。\n2. 将波动方程改写为 $f=c/\\lambda$。\n3. 当 $c$ 固定时，$\\lambda$ 减小使 $f$ 增大。\n4. 因此两者变化方向相反，频率升高，波长减小。\n※ 不能把“空间收缩”机械地理解成频率和波长同时减小；两者受 $c=f\\lambda$ 约束。\n\n选项核对\n- C: 符合频率升高、波长减小的要求。\n- A: 若频率和波长均减小，乘积 $f\\lambda$ 就会减小，但波速固定。\n- B: 将题给的波长变化方向弄反，频率变化方向也错误。\n- D: 频率变化方向正确，但波长增大与题给的压缩过程矛盾。\n- E: 若频率不变而波长减小，$f\\lambda$ 及波速都会改变。\n- F: 波长增大且频率不变，与题意及波动方程均矛盾。\n\n结论\n因此答案为 C，频率升高，波长减小。"
+      },
+      "en": {
+        "solution.examFocus": "Electromagnetic wave speed, frequency and wavelength, and how compression changes them.",
+        "solution.reviewGuidance": "Separate the given change from the inferred one. A shorter wavelength is given and a higher frequency follows. In a single medium use $c=f\\lambda$. At fixed speed, frequency and wavelength vary inversely. If changing medium changes wave speed, first establish whether the source keeps the frequency fixed, then find the new wavelength.",
+        "solution.correctSolution": "Given\n- Contraction compresses the radiation, so its wavelength becomes shorter.\n- Electromagnetic radiation obeys $c=f\\lambda$, and its propagation speed is unchanged in the model.\n\nWorking\n1. Translate “compressed into shorter-wavelength radiation” directly as a decrease in $\\lambda$.\n2. Rearrange the wave equation to $f=c/\\lambda$.\n3. With $c$ fixed, decreasing $\\lambda$ makes $f$ increase.\n4. The two changes are therefore opposite: frequency increases while wavelength decreases.\n※ Do not assume that contracting space reduces both frequency and wavelength. The two must satisfy $c=f\\lambda$.\n\nOption check\n- C: It gives the required increase in frequency and decrease in wavelength.\n- A: If both frequency and wavelength decreased, the product $f\\lambda$ would decrease although the wave speed is fixed.\n- B: It reverses the stated wavelength change and also gives the wrong frequency direction.\n- D: It gives the correct frequency direction but contradicts the stated compression by increasing wavelength.\n- E: Holding frequency fixed while wavelength decreases would change $f\\lambda$ and hence the wave speed.\n- F: It both lengthens the wavelength and leaves the frequency unchanged, contradicting the stem and the wave equation.\n\nConclusion\nThe answer is C. Frequency increases and wavelength decreases.",
+        "solution.commonErrorCauses.0": "Assuming compression reduces both frequency and wavelength, violating the fixed-speed relation $c=f\\lambda$.",
+        "solution.commonErrorCauses.1": "Reading the stated shorter wavelength as an increase and reversing the frequency change as well.",
+        "solution.commonErrorCauses.2": "Recognising higher frequency but overlooking the stated compression to shorter wavelengths.",
+        "solution.commonErrorCauses.3": "Holding frequency independent of wavelength without maintaining $c=f\\lambda$.",
+        "solution.commonErrorCauses.4": "Ignoring both the direction of compression and the inverse relation between frequency and wavelength."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q003",
+      "sourceHash": "1122096f8a1d5cd246810a7b2a6da424b1b677064cf284bc35d554ab16046219",
+      "cn": {
+        "content.blocks.0.text": "不稳定的原子核 X 经过一系列衰变成为稳定的原子核 Y，期间共发射了 5 个 α 粒子和 4 个 β（$\\beta^-$）粒子。原子核 Y 比原子核 X 少几个质子？",
+        "content.title": "不稳定的原子核 X 经过一系列衰变成为稳定的原子核 Y，期间共发射了 5 个 α 粒子和 4 个 β（$\\beta^-$）粒子。原子核 Y 比原子核 X 少几个质子？",
+        "solution.examFocus": "α 与 β⁻ 衰变引起的原子序数变化方向和累计净变化",
+        "solution.reviewGuidance": "连续衰变题应分别记录质量数和原子序数。本题只问质子数，只需累计原子序数的变化，α 衰变每次 −2，β⁻ 衰变每次 +1。先写出带符号的变化量再求和，可避免将粒子电荷的符号直接当成原子序数变化方向。若还问质量数，则另计 α 衰变每次 −4，β⁻ 衰变不改变质量数。",
+        "solution.correctSolution": "已知条件\n- 共发射了五个 α 粒子和四个 β⁻ 粒子。\n- 每次 α 衰变使质子数减少 2。\n- 每次 β⁻ 衰变使质子数增加 1。\n\n解题步骤\n1. 五次 α 衰变使质子数变化 $5 \\times (-2) = -10$。\n2. 四次 β⁻ 衰变使质子数变化 $4 \\times (+1) = +4$。\n   ※ β⁻ 衰变把中子变成质子，因此原子序数增加 1。\n3. 净变化量为 $-10 + 4 = -6$，故 Y 比 X 少 6 个质子。\n\n选项核对\n- A: 符合质子数净减少量 $10 - 4 = 6$。\n- B: 四次 β⁻ 衰变只计了两次，得到 $10 - 2 = 8$。\n- C: 只计五次 α 衰变，忽略全部四次 β⁻ 衰变，得到减少 10。\n- D: 若减少 12，则四次 β⁻ 衰变合计贡献 −2，而非 +4。\n- E: 减少 14 是将每次 β⁻ 衰变计为 −1，再计算 10 + 4。\n- F: 减少 16 是在 α 衰变引起的减少量上又无依据地加了 6。\n- G: 若减少 18，则 β⁻ 发射合计贡献 −8。\n- H: 减少 20 混淆了 α 衰变引起的质量数变化 4 与质子数变化 2。\n\n结论\n因此答案为 A，即少 6 个质子。",
+        "solution.commonErrorCauses.0": "只计入两次 β⁻ 衰变，漏掉另外两次原子序数增加。",
+        "solution.commonErrorCauses.1": "只计算 α 衰变造成的 −10，完全漏掉 β⁻ 衰变。",
+        "solution.commonErrorCauses.2": "误认为 β⁻ 衰变使原子序数下降，使净减少量超过单由 α 衰变造成的 10。"
+      },
+      "en": {
+        "solution.examFocus": "Direction and cumulative net change in atomic number in alpha and beta-minus decay.",
+        "solution.reviewGuidance": "Track mass number and atomic number separately. Only proton number is asked for, so add changes in atomic number alone: −2 per alpha decay and +1 per beta-minus decay. Write signed changes before adding them to avoid confusing particle charge with the direction of atomic number change. If mass number is also required, count −4 per alpha decay and no change for beta-minus decay separately.",
+        "solution.correctSolution": "Given\n- Five alpha particles and four beta-minus particles are emitted.\n- Each alpha decay decreases proton number by 2.\n- Each beta-minus decay increases proton number by 1.\n\nWorking\n1. Five alpha decays change the proton number by $5 \\times (-2) = -10$.\n2. Four beta-minus decays change the proton number by $4 \\times (+1) = +4$.\n   ※ Beta-minus decay turns a neutron into a proton, increasing the atomic number by 1.\n3. The net change is $-10 + 4 = -6$, so Y has 6 fewer protons than X.\n\nOption check\n- A: It matches the net proton-number decrease $10 - 4 = 6$.\n- B: It credits only two of the four beta-minus decays, giving $10 - 2 = 8$.\n- C: It includes the five alpha decays but ignores all four beta-minus decays, leaving a decrease of 10.\n- D: A decrease of 12 would make the four beta-minus decays contribute -2 in total rather than +4.\n- E: A decrease of 14 assigns -1 to each beta-minus decay and calculates 10 + 4.\n- F: A decrease of 16 adds an unsupported decrease of 6 to the alpha-only change.\n- G: A decrease of 18 would make the beta-minus emissions contribute -8 in total.\n- H: A decrease of 20 confuses the alpha mass-number change of 4 with its proton-number change of 2.\n\nConclusion\nThe answer is A, six fewer protons.",
+        "solution.commonErrorCauses.0": "Counting only two beta-minus decays and missing two increases in atomic number.",
+        "solution.commonErrorCauses.1": "Counting only the −10 from alpha decays and ignoring beta-minus decays.",
+        "solution.commonErrorCauses.2": "Treating beta-minus decay as a decrease in atomic number, giving a net decrease greater than 10 from alpha decay alone."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q004",
+      "sourceHash": "bb6d314171af31998a850ec32e40e3bf067bbb781d7701f33312a22a41722a12",
+      "cn": {
+        "content.blocks.0.text": "从下方加热一壶水时，水中形成对流并传递热量。以下是关于水受热时的三条说法。",
+        "content.blocks.1.text": "1. 固定体积的水质量增大。",
+        "content.blocks.2.text": "2. 固定质量的水密度减小。",
+        "content.blocks.3.text": "3. 固定质量的水体积增大。",
+        "content.blocks.4.text": "哪些说法有助于解释对流的形成？",
+        "content.options.0.text": "均不符合",
+        "content.options.1.text": "仅 1",
+        "content.options.2.text": "仅 2",
+        "content.options.3.text": "仅 3",
+        "content.options.4.text": "仅 1 和 2",
+        "content.options.5.text": "仅 1 和 3",
+        "content.options.6.text": "仅 2 和 3",
+        "content.options.7.text": "1、2 和 3",
+        "content.title": "从下方加热一壶水时，水中形成对流并传递热量。以下是关于水受热时的三条说法。",
+        "solution.correctSolution": "已知条件\n- 固定质量的水受热时会膨胀。\n- 膨胀使这一固定质量的水体积增大。\n- 密度等于质量除以体积。\n- 较热、密度较小的水上升，较冷、密度较大的水下沉。\n\n解题步骤\n1. 质量固定时，加热使体积增大，故说法 3 正确。\n2. 质量固定而体积增大时，密度减小，故说法 2 正确。\n3. 受热后水的密度减小，相同体积的水质量减小而非增大，故说法 1 错误。\n   ※ 固定质量与固定体积是两种不同条件，不能混用。\n4. 说法 2 和 3 解释了热水为何上升并形成对流。\n\n选项核对\n- A: 否定了引起浮升的体积增大与密度减小。\n- B: 接受了错误的说法 1，漏掉了正确的说法 2 和 3。\n- C: 认识到密度减小，却漏掉了造成这一变化的固定质量的水体积增大。\n- D: 认识到膨胀，却漏掉了直接导致水上升的密度减小。\n- E: 选了错误的 1 和正确的 2，漏掉了正确的 3，即固定质量的水膨胀。\n- F: 选了错误的 1 和正确的 3，漏掉了正确的 2，即促使水浮升的密度减小。\n- G: 选出了正确的膨胀和密度说法，排除了固定体积下质量变化的错误说法。\n- H: 正确地选了 2 和 3，却也选了错误的 1。密度减小意味着相同体积的水质量减小而非增大。\n\n结论\n因此答案为 G，即仅说法 2 和 3。"
+      },
+      "en": {
+        "solution.examFocus": "How thermal expansion and density changes cause convection, distinguishing fixed mass from fixed volume.",
+        "solution.reviewGuidance": "Go beyond memorising that warm water rises. A fixed mass expands on heating, increasing its volume and reducing its density. It rises and surrounding cooler water replaces it. Look for questions linking heating with density or fluid motion. When mass or volume is fixed, write $\\rho=m/V$ and identify the constant quantity first. This approximation applies to liquid expansion in ordinary temperature ranges. For the anomalous expansion of water near 4°C, reconsider the direction using the stated temperature range.",
+        "solution.correctSolution": "Given\n- Heating a fixed mass of water makes it expand.\n- Expansion increases the volume of that fixed mass.\n- Density equals mass divided by volume.\n- Warmer, less-dense water rises and cooler, denser water sinks.\n\nWorking\n1. For a fixed mass, heating increases volume, so statement 3 is true.\n2. With mass fixed and volume increased, density decreases, so statement 2 is true.\n3. A fixed volume of the heated, less-dense water contains less mass, not more, so statement 1 is false.\n   ※ Fixed mass and fixed volume are distinct conditions and must not be interchanged.\n4. Statements 2 and 3 explain why the heated water rises and a convection current forms.\n\nOption check\n- A: It rejects both the volume increase and the density decrease that produce buoyant motion.\n- B: It accepts the false statement 1 and omits both true statements 2 and 3.\n- C: It recognises the density decrease but omits the volume increase of the fixed mass that causes it.\n- D: It recognises expansion but omits the lower density that directly determines the upward motion.\n- E: It includes false statement 1 and true statement 2 but omits true statement 3, the expansion of a fixed mass.\n- F: It includes false statement 1 and true statement 3 but omits true statement 2, the density decrease that produces buoyancy.\n- G: It selects the true expansion and density statements while excluding the false fixed-volume mass statement.\n- H: It correctly includes statements 2 and 3 but also accepts false statement 1; lower density means a fixed volume contains less mass, not more.\n\nConclusion\nThe answer is G, statements 2 and 3 only.",
+        "solution.commonErrorCauses.0": "Rejecting both expansion and decreasing density, leaving no explanation for the rise of heated water.",
+        "solution.commonErrorCauses.1": "Assuming mass in a fixed volume increases and overlooking expansion and decreasing density.",
+        "solution.commonErrorCauses.2": "Selecting only the density decrease and omitting the expansion of a fixed mass that causes it.",
+        "solution.commonErrorCauses.3": "Selecting only the volume increase and missing the density decrease that drives the rise.",
+        "solution.commonErrorCauses.4": "Reversing the change in mass at fixed volume and incorrectly retaining statement 1."
+      }
+    }
+  ]
+}

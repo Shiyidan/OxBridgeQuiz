@@ -1,0 +1,624 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "150000",
+  "questions": [
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-D6822B3800FC",
+      "sourceHash": "46ed2e5c704bab213b00223572fa25c22732cc92b08affa3d47c2a8e1aa53e80",
+      "cn": {
+        "content.title": "一个细胞在 G1 期有 8 条染色体。到 S 期结束时，会发生哪种变化？",
+        "content.blocks.0.text": "一个细胞在 G1 期有 8 条染色体。到 S 期结束时，会发生哪种变化？",
+        "content.blocks.1.alt": "从 G1 期到 S 期结束的细胞周期示意图，标出了染色体结构发生变化的阶段。",
+        "content.options.0.text": "染色体增至 16 条，DNA 含量不变",
+        "content.options.1.text": "染色体仍为 8 条，DNA 含量加倍",
+        "content.options.2.text": "染色体减至 4 条，DNA 含量加倍",
+        "content.options.3.text": "染色体数和 DNA 含量均减半",
+        "content.options.4.text": "染色体组数永久加倍",
+        "solution.reviewGuidance": "复习任务：在题目指定的细胞阶段，按着丝粒数计算染色体，按复制后的 DNA 分子数计算染色单体。达标标准：能根据 DNA 复制、同源染色体分离和姐妹染色单体分离切换正确的计数规则。",
+        "solution.correctSolution": "已知条件:\n- 一个细胞在 G1 期有 8 条染色体。到 S 期结束时，会发生哪种变化？\n\n解题步骤:\n1. S 期每条染色体的 DNA 复制，形成两条姐妹染色单体。\n2. 着丝粒数没有增加，因此染色体仍为 8 条。\n3. DNA 含量加倍，染色体数不变。\n\n选项核对:\n- A: 着丝粒尚未分离，就把姐妹染色单体当成独立的染色体计数。\n- B: 符合染色体仍为 8 条、DNA 含量加倍的情况。\n- C: 认为 S 期染色体数减半，但 DNA 复制不会使着丝粒或同源染色体分离。\n- D: 认为 DNA 含量减少，实际上复制使其加倍。\n- E: 认为复制使同源染色体组数永久加倍，进而使倍性永久加倍。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A（染色体增至 16 条，DNA 含量不变）：把姐妹染色单体误计为独立染色体。\n修正：区分三个量：染色体数看着丝粒，染色单体数看复制后的两条臂，DNA 含量在 S 期加倍但倍性不变。",
+        "solution.commonErrorCauses.1": "选择 C（染色体减至 4 条，DNA 含量加倍）：S 期不会使染色体数减半。\n修正：区分三个量：染色体数看着丝粒，染色单体数看复制后的两条臂，DNA 含量在 S 期加倍但倍性不变。",
+        "solution.commonErrorCauses.2": "选择 D（染色体数和 DNA 含量均减半）：DNA 复制使 DNA 增加而非减半。\n修正：区分三个量：染色体数看着丝粒，染色单体数看复制后的两条臂，DNA 含量在 S 期加倍但倍性不变。",
+        "solution.commonErrorCauses.3": "选择 E（染色体组数永久加倍）：复制不改变同源染色体组数，倍性不永久加倍。\n修正：区分三个量：染色体数看着丝粒，染色单体数看复制后的两条臂，DNA 含量在 S 期加倍但倍性不变。"
+      },
+      "en": {
+        "solution.examFocus": "The cell cycle, meiosis and counting chromosomes",
+        "solution.reviewGuidance": "Review: At the specified stage, count chromosomes by centromeres and chromatids by DNA molecules after replication. Aim to apply the appropriate counting rule as DNA replicates, homologous chromosomes separate and sister chromatids separate.",
+        "solution.correctSolution": "Given:\n- A cell has 8 chromosomes in G1. Which change occurs by the end of S phase?\n\nSteps:\n1. During S phase, the DNA of each chromosome is replicated to form two sister chromatids.\n2. The number of centromeres does not increase, so the chromosome count remains 8.\n3. The DNA content has doubled while chromosome number is unchanged.\n\nChecking the options:\n- A: counts sister chromatids as separate chromosomes before their centromeres have separated.\n- B: matches chromosomes remain 8 and DNA amount doubles.\n- C: halves the chromosome number during S phase even though DNA replication does not separate centromeres or homologous chromosomes.\n- D: claims DNA content decreases even though DNA replication doubles it.\n- E: treats replication as a permanent doubling of homologous chromosome sets and therefore of ploidy.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A (chromosomes rise to 16 and DNA is unchanged): Sister chromatids were counted as separate chromosomes.\nCorrection: Distinguish three quantities. Count chromosomes by centromeres and chromatids by the two arms after replication. DNA content doubles in S phase, but ploidy stays the same.",
+        "solution.commonErrorCauses.1": "Choosing C (chromosomes fall to 4 and DNA doubles): S phase does not halve the chromosome number.\nCorrection: Distinguish three quantities. Count chromosomes by centromeres and chromatids by the two arms after replication. DNA content doubles in S phase, but ploidy stays the same.",
+        "solution.commonErrorCauses.2": "Choosing D (chromosomes and DNA both fall by half): DNA replication increases DNA content rather than halving it.\nCorrection: Distinguish three quantities. Count chromosomes by centromeres and chromatids by the two arms after replication. DNA content doubles in S phase, but ploidy stays the same.",
+        "solution.commonErrorCauses.3": "Choosing E (ploidy doubles permanently): Replication does not change the number of homologous chromosome sets, so ploidy does not permanently double.\nCorrection: Distinguish three quantities. Count chromosomes by centromeres and chromatids by the two arms after replication. DNA content doubles in S phase, but ploidy stays the same."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-DC22E2F4A00F",
+      "sourceHash": "1aa9c7ef90a81b9bdeaaeb32f7e80f9a701df1d3a193f4f457d46a5fa458d03b",
+      "cn": {
+        "content.title": "差速离心时，细胞核在 600 g 时沉淀，线粒体在 10,000 g 时沉淀，更小的颗粒在 100,000 g 时沉淀。琥珀酸脱氢酶的活性主要集中在哪一份沉淀中？",
+        "content.blocks.0.text": "差速离心时，细胞核在 600 g 时沉淀，线粒体在 10,000 g 时沉淀，更小的颗粒在 100,000 g 时沉淀。琥珀酸脱氢酶的活性主要集中在哪一份沉淀中？",
+        "content.options.3.text": "最后的上清液",
+        "content.options.4.text": "各份沉淀中的活性相同",
+        "solution.correctSolution": "已知条件:\n- 差速离心时，细胞核在 600 g 时沉淀，线粒体在 10,000 g 时沉淀，更小的颗粒在 100,000 g 时沉淀。琥珀酸脱氢酶的活性主要集中在哪一份沉淀中？\n\n解题步骤:\n1. 琥珀酸脱氢酶是线粒体的标志酶。\n2. 去除细胞核后，线粒体集中在 10,000 g 时形成的沉淀中。\n3. 因此这份沉淀具有该酶的活性。\n\n选项核对:\n- A: 对应 10,000 g。\n- B: 直接选择最高转速，因而选了 600 g。但去除细胞核后，线粒体集中在 10,000 g 的沉淀中。\n- C: 忽略了各组分依次被分离，因而选了 100,000 g。但去除细胞核后，线粒体集中在 10,000 g 的沉淀中。\n- D: 只根据酶名判断细胞器，因而选了最后的上清液。但去除细胞核后，线粒体集中在 10,000 g 的沉淀中。\n- E: 将局部看似合理的说法拼在一起，没有核对完整的生物学机制，因而认为各份沉淀中的活性相同。但去除细胞核后，线粒体集中在 10,000 g 的沉淀中。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B（600 g）：把一个局部成立的关系直接当成最终结论。\n修正：琥珀酸脱氢酶位于线粒体内膜，因此应出现在富含线粒体的沉淀中。先用标志酶确定细胞器，再根据差速离心给出的转速顺序选择相应沉淀。",
+        "solution.commonErrorCauses.1": "选择 C（100,000 g）：漏掉一个仍然有效的条件。\n修正：琥珀酸脱氢酶位于线粒体内膜，因此应出现在富含线粒体的沉淀中。先用标志酶确定细胞器，再根据差速离心给出的转速顺序选择相应沉淀。",
+        "solution.commonErrorCauses.2": "选择 D（最后的上清液）：把一个局部成立的关系直接当成最终结论。\n修正：琥珀酸脱氢酶位于线粒体内膜，因此应出现在富含线粒体的沉淀中。先用标志酶确定细胞器，再根据差速离心给出的转速顺序选择相应沉淀。",
+        "solution.commonErrorCauses.3": "选择 E（各份沉淀中的活性相同）：把两个局部成立的步骤直接拼成结论。\n修正：琥珀酸脱氢酶位于线粒体内膜，因此应出现在富含线粒体的沉淀中。先用标志酶确定细胞器，再根据差速离心给出的转速顺序选择相应沉淀。"
+      },
+      "en": {
+        "solution.examFocus": "Organelle structure, function and transport pathways",
+        "solution.reviewGuidance": "Review: Trace the movement of matter or energy between the listed organelles in sequence. Aim to explain each step using the known structure and function of the relevant organelle.",
+        "solution.correctSolution": "Given:\n- During differential centrifugation, nuclei pellet at 600 g, mitochondria at 10,000 g, and smaller particles at 100,000 g. Succinate dehydrogenase activity is found mainly in one pellet. Which pellet is it?\n\nSteps:\n1. Succinate dehydrogenase is a mitochondrial marker enzyme.\n2. Mitochondria are collected in the 10,000 g pellet after nuclei have been removed.\n3. Therefore that pellet has the activity.\n\nChecking the options:\n- A: matches 10,000 g.\n- B: This option would choose highest speed automatically. It therefore gives 600 g, but mitochondria are collected in the 10,000 g pellet after nuclei have been removed.\n- C: This option would ignore sequential removal. It therefore gives 100,000 g, but mitochondria are collected in the 10,000 g pellet after nuclei have been removed.\n- D: This option would match organelle by enzyme name alone. It therefore gives the final supernatant, but mitochondria are collected in the 10,000 g pellet after nuclei have been removed.\n- E: This option would combines locally plausible statements without checking them against the complete biological mechanism. It therefore gives all pellets equally, but mitochondria are collected in the 10,000 g pellet after nuclei have been removed.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B (600 g): Choosing a conclusion based on only part of the relationship leads to 600 g.\nCorrection: Succinate dehydrogenase is in the inner mitochondrial membrane, so it should be in the mitochondria-rich pellet. Identify the organelle from the marker enzyme, then match it to the given sequence of centrifugation speeds.",
+        "solution.commonErrorCauses.1": "Choosing C (100,000 g): Ignoring a condition that still applies leads to 100,000 g.\nCorrection: Succinate dehydrogenase is in the inner mitochondrial membrane, so it should be in the mitochondria-rich pellet. Identify the organelle from the marker enzyme, then match it to the given sequence of centrifugation speeds.",
+        "solution.commonErrorCauses.2": "Choosing D (the final supernatant): Matching only part of the relationship and taking it as conclusive leads to the final supernatant.\nCorrection: Succinate dehydrogenase is in the inner mitochondrial membrane, so it should be in the mitochondria-rich pellet. Identify the organelle from the marker enzyme, then match it to the given sequence of centrifugation speeds.",
+        "solution.commonErrorCauses.3": "Choosing E (all pellets equally): Combining two individually plausible steps without further checks leads to equal activity in all pellets.\nCorrection: Succinate dehydrogenase is in the inner mitochondrial membrane, so it should be in the mitochondria-rich pellet. Identify the organelle from the marker enzyme, then match it to the given sequence of centrifugation speeds."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-EBA7C25C28D9",
+      "sourceHash": "e2048e1c401b97485db7e285432b57d4173ba61be4a1fc0843de577a28dcce4a",
+      "cn": {
+        "content.title": "将一种酶置于 pH 3 或 pH 11 的环境中 5 分钟，再恢复至 pH 7。经 pH 3 处理后酶活性恢复，经 pH 11 处理后却未恢复。结果支持哪项结论？",
+        "content.blocks.0.text": "将一种酶置于 pH 3 或 pH 11 的环境中 5 分钟，再恢复至 pH 7。经 pH 3 处理后酶活性恢复，经 pH 11 处理后却未恢复。结果支持哪项结论？",
+        "content.blocks.1.alt": "酶在 pH 3 或 pH 11 环境中以及恢复至 pH 7 后的活性。",
+        "content.options.0.text": "pH 3 不可逆地破坏了活性位点",
+        "content.options.1.text": "pH 对酶的结构没有影响",
+        "content.options.2.text": "底物呈酸性",
+        "content.options.3.text": "酶在 pH 11 时活性最高",
+        "content.options.4.text": "pH 11 使酶不可逆地丧失了发挥功能所需的空间结构",
+        "solution.correctSolution": "已知条件:\n- 将一种酶置于 pH 3 或 pH 11 的环境中 5 分钟，再恢复至 pH 7。经 pH 3 处理后酶活性恢复，经 pH 11 处理后却未恢复。结果支持哪项结论？\n\n解题步骤:\n1. 两份酶样品都恢复至 pH 7，因此恢复条件相同。\n2. 经 pH 3 处理后，活性恢复，说明影响基本可逆。经 pH 11 处理后，活性未恢复，表明结构发生了不可逆变化。\n3. 因此，pH 11 处理使酶不可逆地丧失了发挥功能所需的空间结构。\n\n选项核对:\n- A: 活性已经恢复，却认为 pH 3 不可逆地破坏了活性位点。\n- B: 两组的恢复情况不同，却认为 pH 不影响酶的结构或功能。\n- C: 推断了底物的酸性，但没有证据支持。\n- D: 把 pH 11 当作最适 pH，但结果只表明经该处理后活性未能恢复。\n- E: 符合 pH 11 使酶不可逆地丧失功能所需空间结构的结论。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A（pH 3 不可逆地破坏了活性位点）：pH 3 组活性能够恢复，不支持活性位点被不可逆破坏。\n修正：处理后恢复实验要比较“回到同一条件后能否恢复”。能恢复支持可逆影响，不能恢复才支持不可逆结构变化。",
+        "solution.commonErrorCauses.1": "选择 B（pH 对酶的结构没有影响）：两种处理后的恢复差异说明 pH 会影响酶结构或功能。\n修正：处理后恢复实验要比较“回到同一条件后能否恢复”。能恢复支持可逆影响，不能恢复才支持不可逆结构变化。",
+        "solution.commonErrorCauses.2": "选择 C（底物呈酸性）：没有提供底物酸碱性的证据。\n修正：处理后恢复实验要比较“回到同一条件后能否恢复”。能恢复支持可逆影响，不能恢复才支持不可逆结构变化。",
+        "solution.commonErrorCauses.3": "选择 D（酶在 pH 11 时活性最高）：题目只说明 pH 11 处理后不能恢复，并非最适 pH。\n修正：处理后恢复实验要比较“回到同一条件后能否恢复”。能恢复支持可逆影响，不能恢复才支持不可逆结构变化。"
+      },
+      "en": {
+        "solution.examFocus": "Interpreting enzyme activity curves and evidence of inhibition and denaturation",
+        "solution.reviewGuidance": "Review: Compare reaction rates, maximum rates and recovery before and after treatment, then identify the type of inhibition or denaturation. Aim to link every conclusion to a specific observable result.",
+        "solution.correctSolution": "Given:\n- An enzyme is exposed for 5 minutes to pH 3 or pH 11, then returned to pH 7. Activity recovers after pH 3 but not after pH 11. Which conclusion is supported?\n\nSteps:\n1. Both enzyme samples are returned to pH 7, so their recovery conditions are the same.\n2. Activity recovers after pH 3 treatment, showing a largely reversible effect, whereas it does not recover after pH 11 treatment, showing an irreversible structural change.\n3. The pH 11 treatment therefore causes irreversible loss of the enzyme's functional shape.\n\nChecking the options:\n- A: claims pH 3 irreversibly damages the active site even though activity recovers.\n- B: claims pH has no effect on enzyme structure or function despite the different recovery outcomes.\n- C: infers a property of substrate acidity for which no evidence is provided.\n- D: identifies pH 11 as the optimum even though the result only shows failure to recover after that treatment.\n- E: matches pH 11 caused an irreversible loss of functional shape.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A (pH 3 destroyed the active site irreversibly): Activity recovered in the pH 3 group, so irreversible active-site damage is not supported.\nCorrection: Compare recovery after both samples return to the same conditions. Recovery supports a reversible effect. Failure to recover supports an irreversible structural change.",
+        "solution.commonErrorCauses.1": "Choosing B (pH has no effect on enzyme structure): Different recovery outcomes show that pH affects enzyme structure or function.\nCorrection: Compare recovery after both samples return to the same conditions. Recovery supports a reversible effect. Failure to recover supports an irreversible structural change.",
+        "solution.commonErrorCauses.2": "Choosing C (the substrate is acidic): There is no evidence about the substrate's acidity or alkalinity.\nCorrection: Compare recovery after both samples return to the same conditions. Recovery supports a reversible effect. Failure to recover supports an irreversible structural change.",
+        "solution.commonErrorCauses.3": "Choosing D (the enzyme works best at pH 11): The result shows a lack of recovery after pH 11 treatment. It does not identify the optimum pH.\nCorrection: Compare recovery after both samples return to the same conditions. Recovery supports a reversible effect. Failure to recover supports an irreversible structural change."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-EDC0AF04B6CC",
+      "sourceHash": "7f8a0525fd67a65b0627657a2ae74b2d8290116091155c5a4bd8c551d14206ca",
+      "cn": {
+        "content.title": "向细胞中加入抑制剂后，ATP 浓度在 1 分钟内下降，蛋白质分泌量在 8 分钟后下降，而核糖体仍完好无损。哪种细胞器最可能是抑制剂最先作用的靶点？",
+        "content.blocks.0.text": "向细胞中加入抑制剂后，ATP 浓度在 1 分钟内下降，蛋白质分泌量在 8 分钟后下降，而核糖体仍完好无损。哪种细胞器最可能是抑制剂最先作用的靶点？",
+        "content.options.0.text": "高尔基体",
+        "content.options.1.text": "核糖体",
+        "content.options.2.text": "线粒体",
+        "content.options.3.text": "细胞核",
+        "content.options.4.text": "溶酶体",
+        "solution.correctSolution": "已知条件:\n- 向细胞中加入抑制剂后，ATP 浓度在 1 分钟内下降，蛋白质分泌量在 8 分钟后下降，而核糖体仍完好无损。哪种细胞器最可能是抑制剂最先作用的靶点？\n\n解题步骤:\n1. 最早测得的变化是 ATP 减少。\n2. 分泌量下降是能量不足随后引起的结果。\n3. 因此，线粒体是首要靶点。\n\n选项核对:\n- A: 只凭蛋白质减少就认定核糖体受影响，进而选择了高尔基体。但分泌减少是能量不足的继发效应。\n- B: 把相关性当成直接抑制，因而选择核糖体。但分泌减少是能量不足的继发效应。\n- C: 与线粒体相符。\n- D: 忽略 ATP 下降的时间，因而选择细胞核。但分泌减少是能量不足的继发效应。\n- E: 将局部看似合理的说法拼在一起，没有核对完整的生物学机制，因而选择溶酶体。但分泌减少是能量不足的继发效应。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A（高尔基体）：把一个局部成立的关系直接当成最终结论。\n修正：ATP 在一分钟内先下降，说明能量供应环节首先受损；蛋白分泌在数分钟后下降是继发效应。时间序列题应优先定位最早变化的环节，再解释后续过程为何受到影响。",
+        "solution.commonErrorCauses.1": "选择 B（核糖体）：把局部关系当成了充分条件。\n修正：ATP 在一分钟内先下降，说明能量供应环节首先受损；蛋白分泌在数分钟后下降是继发效应。时间序列题应优先定位最早变化的环节，再解释后续过程为何受到影响。",
+        "solution.commonErrorCauses.2": "选择 D（细胞核）：漏掉一个仍然有效的条件。\n修正：ATP 在一分钟内先下降，说明能量供应环节首先受损；蛋白分泌在数分钟后下降是继发效应。时间序列题应优先定位最早变化的环节，再解释后续过程为何受到影响。",
+        "solution.commonErrorCauses.3": "选择 E（溶酶体）：把两个局部成立的步骤直接拼成结论。\n修正：ATP 在一分钟内先下降，说明能量供应环节首先受损；蛋白分泌在数分钟后下降是继发效应。时间序列题应优先定位最早变化的环节，再解释后续过程为何受到影响。"
+      },
+      "en": {
+        "solution.examFocus": "Organelle structure, function and transport pathways",
+        "solution.reviewGuidance": "Review: Trace the movement of matter or energy between the listed organelles in sequence. Aim to explain each step using the known structure and function of the relevant organelle.",
+        "solution.correctSolution": "Given:\n- After an inhibitor is added to cells, ATP concentration falls within 1 minute; protein secretion falls after 8 minutes, while ribosomes remain intact. Which organelle is the most likely primary target?\n\nSteps:\n1. The earliest measured effect is loss of ATP.\n2. Reduced secretion is a later consequence of energy shortage.\n3. Mitochondria are therefore the primary target.\n\nChecking the options:\n- A: This option would choose ribosome from protein fall alone. It therefore gives Golgi apparatus, but reduced secretion is a later consequence of energy shortage.\n- B: This option would treat correlation as direct inhibition. It therefore gives ribosome, but reduced secretion is a later consequence of energy shortage.\n- C: matches mitochondrion.\n- D: This option would ignore ATP timing. It therefore gives nucleus, but reduced secretion is a later consequence of energy shortage.\n- E: This option would combines locally plausible statements without checking them against the complete biological mechanism. It therefore gives lysosome, but reduced secretion is a later consequence of energy shortage.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A (Golgi apparatus): Choosing a conclusion based on only part of the relationship leads to the Golgi apparatus.\nCorrection: ATP falls first, within one minute, indicating that energy supply is affected first. The fall in protein secretion several minutes later is secondary. For a time sequence, identify the earliest change and explain its effects on later events.",
+        "solution.commonErrorCauses.1": "Choosing B (ribosome): Treating a partial relationship as sufficient leads to the ribosome.\nCorrection: ATP falls first, within one minute, indicating that energy supply is affected first. The fall in protein secretion several minutes later is secondary. For a time sequence, identify the earliest change and explain its effects on later events.",
+        "solution.commonErrorCauses.2": "Choosing D (nucleus): Ignoring a condition that still applies leads to the nucleus.\nCorrection: ATP falls first, within one minute, indicating that energy supply is affected first. The fall in protein secretion several minutes later is secondary. For a time sequence, identify the earliest change and explain its effects on later events.",
+        "solution.commonErrorCauses.3": "Choosing E (lysosome): Combining two individually plausible steps without checking the whole process leads to the lysosome.\nCorrection: ATP falls first, within one minute, indicating that energy supply is affected first. The fall in protein secretion several minutes later is secondary. For a time sequence, identify the earliest change and explain its effects on later events."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-F0EC17CA22D2",
+      "sourceHash": "37782ecfedea94ffaf4c4781f3227f14aeecc02fa23116d6b13fec40a75f4c34",
+      "cn": {
+        "content.title": "肺量计记录显示，运动时潮气量从 0.5 L 增至 1.2 L，呼吸频率从每分钟 12 次增至 25 次。运动时的每分钟通气量是原来的多少倍？",
+        "content.blocks.0.text": "肺量计记录显示，运动时潮气量从 0.5 L 增至 1.2 L，呼吸频率从每分钟 12 次增至 25 次。运动时的每分钟通气量是原来的多少倍？",
+        "content.blocks.1.alt": "肺量计记录曲线显示从平静呼吸到运动时的变化，并标出相应的潮气量和呼吸频率。",
+        "solution.correctSolution": "已知条件:\n- 肺量计记录显示，运动时潮气量从 0.5 L 增至 1.2 L，呼吸频率从每分钟 12 次增至 25 次。运动时的每分钟通气量是原来的多少倍？\n\n解题步骤:\n1. 运动前，每分钟通气量为$0.5\\times12=6\\,\\mathrm{L\\,min^{-1}}$。\n2. 运动时，每分钟通气量为$1.2\\times25=30\\,\\mathrm{L\\,min^{-1}}$。\n3. 运动时是原来的$30/6=5.0$。\n\n选项核对:\n- A: 只比较潮气量的大致变化，漏掉了呼吸频率的变化。\n- B: 与 5.0 相符。\n- C: 只用了呼吸频率之比$25/12$，忽略潮气量同时从$0.5$增至$1.2\\,\\mathrm{L}$。\n- D: 粗略合并了两项变化，没有将潮气量乘以呼吸频率求出每分钟通气量。\n- E: 把最初的每分钟通气量$6\\,\\mathrm{L\\,min^{-1}}$当作变化倍数。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Evidence for relationships between respiratory and circulatory variables",
+        "solution.reviewGuidance": "Review: Hold the driving conditions fixed, identify changes in the measured physiological variables and infer the direction of changes in resistance or substance transfer. Aim to use one complete causal chain to explain the correct option and eliminate each of the four alternatives.",
+        "solution.correctSolution": "Given:\n- A spirometer trace shows tidal volume rising from 0.5 L to 1.2 L and breathing frequency rising from 12 to 25 breaths per minute during exercise. By what factor does minute ventilation increase?\n\nSteps:\n1. Before exercise, minute ventilation is $0.5\\times12=6\\,\\mathrm{L\\,min^{-1}}$.\n2. During exercise, minute ventilation is $1.2\\times25=30\\,\\mathrm{L\\,min^{-1}}$.\n3. The factor increase is $30/6=5.0$.\n\nChecking the options:\n- A: compares only the approximate change in tidal volume and omits the change in breathing rate.\n- B: matches 5.0.\n- C: uses only the frequency ratio $25/12$ and ignores the simultaneous increase in tidal volume from $0.5$ to $1.2\\,\\mathrm{L}$.\n- D: combines the two changes by approximation instead of calculating minute ventilation as tidal volume multiplied by breathing frequency.\n- E: uses the initial minute ventilation of $6\\,\\mathrm{L\\,min^{-1}}$ as though it were the factor increase.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A (2.0): Comparing only the approximate tidal volume ratio overlooks the change in breathing rate.\nCorrection: Minute ventilation is $\\text{潮气量}\\times\\text{每分钟呼吸次数}$. Calculate it before and during exercise and divide the latter by the former. Comparing just tidal volume or breathing rate misses the other simultaneous change.",
+        "solution.commonErrorCauses.1": "Choosing C (2.5): Using only $25/12$ to compare frequencies.\nCorrection: Minute ventilation is $\\text{潮气量}\\times\\text{每分钟呼吸次数}$. Calculate it before and during exercise and divide the latter by the former. Comparing just tidal volume or breathing rate misses the other simultaneous change.",
+        "solution.commonErrorCauses.2": "Choosing D (4.0): Approximating the two factors incorrectly.\nCorrection: Minute ventilation is $\\text{潮气量}\\times\\text{每分钟呼吸次数}$. Calculate it before and during exercise and divide the latter by the former. Comparing just tidal volume or breathing rate misses the other simultaneous change.",
+        "solution.commonErrorCauses.3": "Choosing E (6.0): Mistaking the initial minute ventilation $6$ for the factor of increase.\nCorrection: Minute ventilation is $\\text{潮气量}\\times\\text{每分钟呼吸次数}$. Calculate it before and during exercise and divide the latter by the former. Comparing just tidal volume or breathing rate misses the other simultaneous change."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-F1873F87CFDC",
+      "sourceHash": "4ad31f2fc4d0ea369bf97f3509e17515a8fe124afca645bc898ee52de67a7186",
+      "cn": {
+        "content.title": "一个进行减数分裂的二倍体细胞有 12 条染色体。DNA 刚完成复制、尚未进入减数第一次分裂时，细胞中分别有多少条染色体和染色单体？",
+        "content.blocks.0.text": "一个进行减数分裂的二倍体细胞有 12 条染色体。DNA 刚完成复制、尚未进入减数第一次分裂时，细胞中分别有多少条染色体和染色单体？",
+        "content.blocks.1.alt": "DNA 复制后的二倍体细胞中有 12 条已复制的染色体，每条都画成两条姐妹染色单体。",
+        "content.options.0.text": "12 条染色体和 12 条染色单体",
+        "content.options.1.text": "24 条染色体和 24 条染色单体",
+        "content.options.2.text": "6 条染色体和 12 条染色单体",
+        "content.options.3.text": "12 条染色体和 24 条染色单体",
+        "content.options.4.text": "24 条染色体和 12 条染色单体",
+        "solution.reviewGuidance": "复习任务：在题目指定的细胞阶段，按着丝粒数计算染色体，按复制后的 DNA 分子数计算染色单体。达标标准：能根据 DNA 复制、同源染色体分离和姐妹染色单体分离切换正确的计数规则。",
+        "solution.correctSolution": "已知条件:\n- 一个进行减数分裂的二倍体细胞有 12 条染色体。DNA 刚完成复制、尚未进入减数第一次分裂时，细胞中分别有多少条染色体和染色单体？\n\n解题步骤:\n1. 该细胞的二倍体染色体数为 12。\n2. DNA 复制后，每条染色体由两条姐妹染色单体组成，但着丝粒尚未分离。\n3. 因此，该细胞有 12 条染色体和 24 条染色单体。\n\n选项核对:\n- A: 忽略了每条已复制的染色体包含两条染色单体。\n- B: 在着丝粒分离前就把所有染色单体当作独立的染色体。\n- C: 在减数第一次分裂使同源染色体分离之前，就把染色体数减半了。\n- D: 符合 12 条染色体和 24 条染色单体的情况。\n- E: 混淆了染色体和染色单体的计数规则。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A（12 条染色体和 12 条染色单体）：忽略了 DNA 复制后每条染色体含两条染色单体。\n修正：DNA 复制后着丝粒数量不变，所以染色体数不变；每条染色体有两条染色单体，因此染色单体数加倍。",
+        "solution.commonErrorCauses.1": "选择 B（24 条染色体和 24 条染色单体）：把染色单体数同时当成染色体数。\n修正：DNA 复制后着丝粒数量不变，所以染色体数不变；每条染色体有两条染色单体，因此染色单体数加倍。",
+        "solution.commonErrorCauses.2": "选择 C（6 条染色体和 12 条染色单体）：错误地在减数第一次分裂前就把染色体数减半。\n修正：DNA 复制后着丝粒数量不变，所以染色体数不变；每条染色体有两条染色单体，因此染色单体数加倍。",
+        "solution.commonErrorCauses.3": "选择 E（24 条染色体和 12 条染色单体）：交换了染色体与染色单体的计数规则。\n修正：DNA 复制后着丝粒数量不变，所以染色体数不变；每条染色体有两条染色单体，因此染色单体数加倍。"
+      },
+      "en": {
+        "solution.examFocus": "The cell cycle, meiosis and counting chromosomes",
+        "solution.reviewGuidance": "Review: At the specified stage, count chromosomes by centromeres and chromatids by DNA molecules after replication. Aim to apply the appropriate counting rule as DNA replicates, homologous chromosomes separate and sister chromatids separate.",
+        "solution.correctSolution": "Given:\n- During meiosis, a diploid cell has chromosome number 12. Immediately after DNA replication but before meiosis I, how many chromosomes and chromatids does it contain?\n\nSteps:\n1. The diploid chromosome number of the cell is 12.\n2. After DNA replication, each chromosome consists of two sister chromatids, but the centromeres have not separated.\n3. The cell therefore has 12 chromosomes and 24 chromatids.\n\nChecking the options:\n- A: ignores that each replicated chromosome contains two chromatids.\n- B: counts all chromatids as separate chromosomes before centromere separation.\n- C: halves the chromosome number before meiosis I has separated homologous chromosomes.\n- D: matches 12 chromosomes and 24 chromatids.\n- E: interchanges the counting rules for chromosomes and chromatids.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A (12 chromosomes and 12 chromatids): Overlooking the two chromatids in each chromosome after DNA replication.\nCorrection: DNA replication leaves the centromere count unchanged, so chromosome number stays the same. Each chromosome has two chromatids, doubling the chromatid count.",
+        "solution.commonErrorCauses.1": "Choosing B (24 chromosomes and 24 chromatids): Counting chromatids as chromosomes as well.\nCorrection: DNA replication leaves the centromere count unchanged, so chromosome number stays the same. Each chromosome has two chromatids, doubling the chromatid count.",
+        "solution.commonErrorCauses.2": "Choosing C (6 chromosomes and 12 chromatids): Halving the chromosome number before meiosis I.\nCorrection: DNA replication leaves the centromere count unchanged, so chromosome number stays the same. Each chromosome has two chromatids, doubling the chromatid count.",
+        "solution.commonErrorCauses.3": "Choosing E (24 chromosomes and 12 chromatids): Swapping the counting rules for chromosomes and chromatids.\nCorrection: DNA replication leaves the centromere count unchanged, so chromosome number stays the same. Each chromosome has two chromatids, doubling the chromatid count."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-F941E2B07268",
+      "sourceHash": "7ccd0dca3f0904656bb2ab94d5d92151d804beacc032bd173dad06aa0c085004",
+      "cn": {
+        "content.title": "当光照强度为 20 时，一片叶的二氧化碳净交换量为 -3 个单位；当光照强度为 40 时，净交换量为 +1 个单位。假设两点之间为直线，光补偿点对应的光照强度是多少？",
+        "content.blocks.0.text": "当光照强度为 20 时，一片叶的二氧化碳净交换量为 -3 个单位；当光照强度为 40 时，净交换量为 +1 个单位。假设两点之间为直线，光补偿点对应的光照强度是多少？",
+        "content.blocks.1.alt": "直线经过光照强度为 20 和 40 时的二氧化碳净交换量对应的两点，图中标出了净交换量为零的坐标轴。",
+        "solution.correctSolution": "已知条件:\n- 当光照强度为 20 时，一片叶的二氧化碳净交换量为 -3 个单位；当光照强度为 40 时，净交换量为 +1 个单位。假设两点之间为直线，光补偿点对应的光照强度是多少？\n\n解题步骤:\n1. 二氧化碳净交换量从$-3$（光照强度为$20$）线性升至$+1$（光照强度为$40$）。\n2. 达到零需要增加$3$，总变化量为$4$，相应的光照强度变化占比为$\\frac34$，整个光照强度区间的跨度为$20$。\n3. 因此光补偿点对应的光照强度为$20+\\frac34\\times20=35$。\n\n选项核对:\n- A: 只移动了净交换量从$-3$增至$0$所需区间的一小部分。\n- B: 把零点放在线段中点，忽略了零点到两端的变化量不同。\n- C: 将净交换量已为正值的端点当作补偿点。\n- D: 在线性区间之外沿错误方向外推。\n- E: 与 35 相符。\n\n结论:\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": "Photosynthesis, respiration and net exchange",
+        "solution.reviewGuidance": "Review: Calculate or compare photosynthesis and respiration separately, then identify the direction of net exchange or the compensation point. Aim to explain precisely what zero, positive and negative net exchange mean.",
+        "solution.correctSolution": "Given:\n- Net carbon dioxide exchange by a leaf is -3 units at light intensity 20 and +1 unit at intensity 40. Assuming a straight line between these points, what is the light compensation intensity?\n\nSteps:\n1. Net carbon dioxide exchange rises linearly from $-3$ at light intensity $20$ to $+1$ at light intensity $40$.\n2. Reaching zero requires $3$ of the total change of $4$, corresponding to $\\frac34$ of the light-intensity interval of $20$.\n3. The compensation light intensity is therefore $20+\\frac34\\times20=35$.\n\nChecking the options:\n- A: moves through only a small fraction of the interval needed to raise exchange from $-3$ to $0$.\n- B: places the zero at the midpoint of the line segment instead of using the unequal changes to either endpoint.\n- C: uses the endpoint where exchange is already positive as the compensation point.\n- D: extrapolates beyond the linear interval and in the wrong direction.\n- E: matches 35.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A (25): Moving only a small fraction of the interval needed to get from $-3$ to 0.\nCorrection: The compensation point is the horizontal coordinate where net exchange is zero. On a straight line, apply the fraction of the vertical change to the horizontal interval. Do not assume zero lies halfway.",
+        "solution.commonErrorCauses.1": "Choosing B (30): Putting zero at the midpoint of the segment.\nCorrection: The compensation point is the horizontal coordinate where net exchange is zero. On a straight line, apply the fraction of the vertical change to the horizontal interval. Do not assume zero lies halfway.",
+        "solution.commonErrorCauses.2": "Choosing C (40): Taking the light intensity at the positive endpoint as the compensation point.\nCorrection: The compensation point is the horizontal coordinate where net exchange is zero. On a straight line, apply the fraction of the vertical change to the horizontal interval. Do not assume zero lies halfway.",
+        "solution.commonErrorCauses.3": "Choosing D (60): Extrapolating beyond the linear interval in the wrong direction.\nCorrection: The compensation point is the horizontal coordinate where net exchange is zero. On a straight line, apply the fraction of the vertical change to the horizontal interval. Do not assume zero lies halfway."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-001",
+      "sourceHash": "678930563b5444811059148d360ed71e27efcde39f7944a1110e823d6dd9a3c6",
+      "cn": {
+        "content.title": "伤口边缘的细胞通过分裂替换受损的皮肤细胞。",
+        "content.blocks.0.text": "伤口边缘的细胞通过分裂替换受损的皮肤细胞。",
+        "content.blocks.1.text": "这种分裂的哪一特点使它适合组织修复？",
+        "content.options.0.text": "产生两个遗传上相似的二倍体子细胞。",
+        "content.options.1.text": "使染色体数减半。",
+        "content.options.2.text": "使同源染色体配对。",
+        "content.options.3.text": "产生四个遗传上不同的细胞。",
+        "content.options.4.text": "形成配子。",
+        "solution.correctSolution": "已知条件:\n- 伤口边缘的细胞通过分裂替换受损的皮肤细胞。\n\n解题步骤:\n1. 组织修复需要替换体细胞，因此这里发生的是有丝分裂，而非减数分裂。\n2. 一次有丝分裂保持二倍体染色体数不变，产生两个遗传上相似的子细胞，正好符合选项 A。\n   ※ “两个子细胞”和“保持二倍体”必须同时满足，不能只凭某个分裂术语作答。\n\n验证：\n- 只有选项 A 同时满足产生两个子细胞并保持二倍体状态，其余选项描述的是减数分裂或配子形成。\n\n选项核对:\n- A: 符合产生两个遗传上相似的二倍体子细胞的情况。\n- B: 把修复中的分裂当成减数分裂，因而认为染色体数减半，这样就不能替换二倍体皮肤细胞。\n- C: 套用了减数第一次分裂前期同源染色体配对的特点，但修复中的有丝分裂不形成二价体。\n- D: 把两次减数分裂产生四个遗传上不同的细胞这一结果，当成了有丝分裂产生两个细胞的结果。\n- E: 认为替换皮肤体细胞的分裂会形成配子。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Identifying mitosis in tissue repair and excluding meiotic features using daughter cell number and ploidy",
+        "solution.reviewGuidance": "Wound repair involves somatic cell proliferation. Match it to one division producing two diploid daughter cells. For growth, repair or asexual reproduction, check the number of mitotic products and their chromosome numbers. Synapsis, halving, four cells or gametes point to meiosis. This applies to normal somatic cell replacement. Analyse gamete formation in germ cells separately using meiosis.",
+        "solution.correctSolution": "Given:\n- Cells at the edge of a cut divide to replace damaged skin cells.\n\nSteps:\n1. Tissue repair requires somatic cells to be replaced, so the relevant division is mitosis rather than meiosis.\n2. One mitotic division preserves the diploid chromosome number and produces two genetically similar daughter cells; this is exactly the description in option A.\n   ※ Both conditions must hold: two daughter cells and retention of diploidy. A division term alone is insufficient.\n\nVerification:\n- Only option A combines two daughter cells with retention of the diploid state; every other option describes meiosis or gamete production.\n\nChecking the options:\n- A: matches two genetically similar diploid daughter cells.\n- B: treats repair as a reduction division and therefore predicts that the chromosome number is halved, which would not replace diploid skin cells.\n- C: imports homologous-chromosome pairing from prophase I of meiosis, although mitotic repair does not form bivalents.\n- D: uses the outcome of the two meiotic divisions—four genetically different cells—in place of the two-cell mitotic outcome.\n- E: assigns gamete formation to a division whose stated role is replacing somatic skin cells.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Mistaking tissue repair for meiosis leads to choosing a halved chromosome number, which would not maintain diploid skin cells.",
+        "solution.commonErrorCauses.1": "Applying synapsis of homologous chromosomes, a feature of meiosis I, to normal somatic repair.",
+        "solution.commonErrorCauses.2": "Mistaking the four different cells produced in two meiotic divisions for the result of one repair division.",
+        "solution.commonErrorCauses.3": "Confusing the purpose of somatic cell proliferation at a wound with reproductive cell formation."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-002",
+      "sourceHash": "3d295bca9003a10902a516d1257f4eb967c6675a9e2e4ee509db9cf13e4b10c0",
+      "cn": {
+        "content.title": "在相同放大倍数下拍摄了两个细胞。细胞 X 有细胞核和线粒体，但没有细胞壁或叶绿体。细胞 Y 含有环状染色体 DNA 和质粒，但没有细胞核。",
+        "content.blocks.0.text": "在相同放大倍数下拍摄了两个细胞。细胞 X 有细胞核和线粒体，但没有细胞壁或叶绿体。细胞 Y 含有环状染色体 DNA 和质粒，但没有细胞核。",
+        "content.blocks.2.text": "将两个细胞均视为球体。哪一行正确判断了细胞类型，给出了 Y 的实际直径，并比较了两者的表面积与体积之比？",
+        "content.options.0.text": "A 行",
+        "content.options.1.text": "B 行",
+        "content.options.2.text": "C 行",
+        "content.options.3.text": "D 行",
+        "content.options.4.text": "E 行",
+        "content.options.5.text": "F 行",
+        "solution.correctSolution": "已知条件:\n- X 有细胞核和线粒体，但没有细胞壁或叶绿体。\n- Y 有环状染色体 DNA 和质粒，但没有细胞核。\n- 两张图的放大倍数相同。X 在显微图中的直径为$45\\,\\mathrm{mm}$，实际直径为$30\\,\\mu\\mathrm{m}$，Y 在显微图中的直径为$6.0\\,\\mathrm{mm}$。两者均视为球体。\n\n解题步骤:\n1. X 有细胞核和线粒体，属于真核细胞。它既没有细胞壁，也没有叶绿体，因此在所列选项中属于动物真核细胞。\n2. Y 没有细胞核，含有环状染色体 DNA 和质粒，属于原核细胞。\n   ※ 细胞分类先用细胞核区分真核与原核，再用其他结构证据细分；不能只抓住单一结构。\n3. 共同的放大倍数为\n   $\\dfrac{45\\,\\mathrm{mm}}{30\\,\\mu\\mathrm{m}}=\\dfrac{45000\\,\\mu\\mathrm{m}}{30\\,\\mu\\mathrm{m}}=1500$.\n4. 因此 Y 的实际直径为$6.0\\,\\mathrm{mm}/1500=6000\\,\\mu\\mathrm{m}/1500=4.0\\,\\mu\\mathrm{m}$。\n   ※ 两个图像同倍率才允许把 X 的比例尺迁移到 Y；毫米与微米必须先统一单位。\n5. 对于球体，$SA:V=6/d$，所以 Y 的表面积体积比与 X 的表面积体积比之比为\n   $(6/4)/(6/30)=30/4=7.5$。因此 Y 的表面积体积比是 X 的 7.5 倍。\n6. 唯一符合的是 A 行。\n\n验证：\n- Y 比 X 小，因此其表面积体积比应更大。\n- 直接用相同比例尺也得到直径比$30:4=7.5:1$，即$SA:V$的倒数。\n\n选项核对:\n- A: 两类细胞的判断、推算出的直径$4.0\\,\\mu\\mathrm{m}$以及按直径反比得出的比较结果都相符。\n- B: 颠倒了表面积体积比的大小关系。\n- C: 将直径比平方，相当于比较面积而非$SA:V$。\n- D: 把 X 误判为植物细胞。\n- E: 把无细胞核的 Y 误判为植物真核细胞。\n- F: 分类和比例正确，却未换算单位，把$0.004\\,\\mathrm{mm}$当成了$0.004\\,\\mu\\mathrm{m}$。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Evidence for eukaryotic and prokaryotic structure, common magnification, unit conversion and surface area to volume ratios of spherical cells",
+        "solution.reviewGuidance": "Check three columns independently: structural classification, scale and geometric ratio. For spheres, remember $SA:V=6/d$, so use the inverse ratio of diameters. Then identify the only row satisfying all three columns.",
+        "solution.correctSolution": "Given:\n- X has a nucleus and mitochondria but no cell wall or chloroplasts.\n- Y has circular chromosomal DNA and plasmids but no nucleus.\n- Both were imaged at the same magnification; X is $45\\,\\mathrm{mm}$ in the micrograph and $30\\,\\mu\\mathrm{m}$ in reality, while Y is $6.0\\,\\mathrm{mm}$ in the micrograph. Both are modelled as spheres.\n\nSteps:\n1. X is a eukaryote because it has a nucleus and mitochondria. The absence of both a cell wall and chloroplasts identifies it as an animal eukaryote among the listed choices.\n2. Y is a prokaryote because it has no nucleus and has circular chromosomal DNA and plasmids.\n   ※ Use the nucleus to distinguish eukaryotes from prokaryotes, then use other structural evidence for finer classification. Do not rely on a single feature.\n3. The common magnification is\n   $\\dfrac{45\\,\\mathrm{mm}}{30\\,\\mu\\mathrm{m}}=\\dfrac{45000\\,\\mu\\mathrm{m}}{30\\,\\mu\\mathrm{m}}=1500$.\n4. Therefore Y's actual diameter is $6.0\\,\\mathrm{mm}/1500=6000\\,\\mu\\mathrm{m}/1500=4.0\\,\\mu\\mathrm{m}$.\n   ※ X's scale applies to Y only at the same magnification. Convert millimetres and micrometres to the same unit first.\n5. For a sphere, $SA:V=6/d$, so the ratio for Y compared with X is\n   $(6/4)/(6/30)=30/4=7.5$. Thus Y has 7.5 times X's surface-area-to-volume ratio.\n6. The unique matching row is A.\n\nVerification:\n- Y is smaller than X, so it should have the larger surface-area-to-volume ratio.\n- Directly using the common scale also gives the diameter ratio $30:4=7.5:1$, the inverse ratio of $SA:V$.\n\nChecking the options:\n- A: matches both classifications, the inferred $4.0\\,\\mu\\mathrm{m}$ diameter and the inverse-diameter comparison.\n- B: reverses the surface-area-to-volume comparison.\n- C: squares the diameter ratio as though comparing areas rather than $SA:V$.\n- D: misclassifies X as a plant cell.\n- E: misclassifies nucleus-free Y as a plant eukaryote.\n- F: keeps the classifications and ratio but treats $0.004\\,\\mathrm{mm}$ as $0.004\\,\\mu\\mathrm{m}$ instead of converting units.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Taking the millimetre reading on the micrograph as actual size or missing a factor of a thousand between millimetres and micrometres.",
+        "solution.commonErrorCauses.1": "Assuming the surface area to volume ratio increases with diameter gives the larger cell the larger ratio.",
+        "solution.commonErrorCauses.2": "Using the squared diameter ratio to compare $SA:V$ confuses the area ratio with the surface area to volume ratio."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-003",
+      "sourceHash": "2a93a8943270b641f267d9c81614d36d423d833f866bf12e5b96a22685507e82",
+      "cn": {
+        "content.title": "将马铃薯圆柱块分别放在两种蔗糖溶液中相同时间。在浓度为$0.30\\,\\mathrm{mol\\,dm^{-3}}$的溶液中，平均质量从$4.00\\,\\mathrm{g}$变为$4.12\\,\\mathrm{g}$；在浓度为$0.45\\,\\mathrm{mol\\,dm^{-3}}$的溶液中，平均质量从$5.00\\,\\mathrm{g}$变为$4.90\\,\\mathrm{g}$。",
+        "content.blocks.0.text": "将马铃薯圆柱块分别放在两种蔗糖溶液中相同时间。在浓度为$0.30\\,\\mathrm{mol\\,dm^{-3}}$的溶液中，平均质量从$4.00\\,\\mathrm{g}$变为$4.12\\,\\mathrm{g}$；在浓度为$0.45\\,\\mathrm{mol\\,dm^{-3}}$的溶液中，平均质量从$5.00\\,\\mathrm{g}$变为$4.90\\,\\mathrm{g}$。",
+        "content.blocks.1.text": "假设平均质量变化百分比在这两个浓度之间呈线性变化，哪一浓度的蔗糖溶液与马铃薯组织的水势相同？",
+        "solution.correctSolution": "已知条件:\n- 浓度为$0.30\\,\\mathrm{mol\\,dm^{-3}}$时，平均质量从$4.00\\,\\mathrm{g}$变为$4.12\\,\\mathrm{g}$。\n- 浓度为$0.45\\,\\mathrm{mol\\,dm^{-3}}$时，平均质量从$5.00\\,\\mathrm{g}$变为$4.90\\,\\mathrm{g}$。\n- 假设平均质量变化百分比呈线性变化，质量变化百分比为零时水势相等。\n\n解题步骤:\n1. 浓度为$0.30\\,\\mathrm{mol\\,dm^{-3}}$时，质量变化百分比为\n   $100\\times(4.12-4.00)/4.00=+3.0\\%$.\n2. 浓度为$0.45\\,\\mathrm{mol\\,dm^{-3}}$时，变化百分比为\n   $100\\times(4.90-5.00)/5.00=-2.0\\%$.\n   ※ 两组初始质量不同，必须分别用各自的初始质量作分母，不能直接比较克数变化。\n3. 从低浓度端算起，零点到该端的距离占整个区间的$3.0/(3.0+2.0)=0.60$。\n   ※ 正负变化之间的总幅度是五个百分点；从正三降到零需要走其中三个百分点。\n4. 浓度区间的跨度为$0.45-0.30=0.15\\,\\mathrm{mol\\,dm^{-3}}$，因此等渗浓度为\n   $0.30+0.60\\times0.15=0.39\\,\\mathrm{mol\\,dm^{-3}}$.\n\n验证：\n- 斜率为$(-2.0-3.0)/0.15=-33.33\\ldots$个百分点每$\\mathrm{mol\\,dm^{-3}}$；移动$0.09$（起点为$0.30$），响应值变化$-3.0$个百分点，恰好达到零。\n\n选项核对:\n- C: 与$0.39\\,\\mathrm{mol\\,dm^{-3}}$相符。\n- A: 从低浓度端出发时用了负值一侧的变化幅度$2/(3+2)=0.40$，得到$0.30+0.40\\times0.15=0.36$。\n- B: 直接取浓度区间中点$0.375$，相当于假定两端百分比变化的绝对值相等。\n- D: 取了互补比例$1-|3-2|/(3+2)=4/5$，而非所需的距离$3/(3+2)$（从$+3\\%$到零），得到$0.30+(4/5)\\times0.15=0.42$。\n- E: 选了已测量的高浓度端，但该处的平均质量变化百分比是$-2.0\\%$，并非零。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Calculating percentage changes from different starting masses and using signed linear interpolation to find the zero change at equal water potential",
+        "solution.reviewGuidance": "Use each group's own initial mass to calculate its percentage change. No net water movement means zero percentage change. When the endpoint responses have opposite signs and the relationship is stated to be linear, locate zero using the signed changes and map it back to concentration. The same change in grams gives different percentages for different starting masses, so normalise first.",
+        "solution.correctSolution": "Given:\n- At $0.30\\,\\mathrm{mol\\,dm^{-3}}$, the mean mass changes from $4.00\\,\\mathrm{g}$ to $4.12\\,\\mathrm{g}$.\n- At $0.45\\,\\mathrm{mol\\,dm^{-3}}$, the mean mass changes from $5.00\\,\\mathrm{g}$ to $4.90\\,\\mathrm{g}$.\n- Mean percentage mass change is assumed to vary linearly, and zero percentage mass change identifies equal water potential.\n\nSteps:\n1. At $0.30\\,\\mathrm{mol\\,dm^{-3}}$, the percentage mass change is\n   $100\\times(4.12-4.00)/4.00=+3.0\\%$.\n2. At $0.45\\,\\mathrm{mol\\,dm^{-3}}$, it is\n   $100\\times(4.90-5.00)/5.00=-2.0\\%$.\n   ※ The starting masses differ. Use each group's own initial mass as the denominator rather than comparing changes in grams.\n3. Starting from the lower concentration, zero lies a fraction $3.0/(3.0+2.0)=0.60$ of the way across the interval.\n   ※ The total span is five percentage points. Going from plus three to zero covers three of them.\n4. The concentration interval is $0.45-0.30=0.15\\,\\mathrm{mol\\,dm^{-3}}$, so the isotonic concentration is\n   $0.30+0.60\\times0.15=0.39\\,\\mathrm{mol\\,dm^{-3}}$.\n\nVerification:\n- The slope is $(-2.0-3.0)/0.15=-33.33\\ldots$ percentage points per $\\mathrm{mol\\,dm^{-3}}$; moving $0.09$ from $0.30$ changes the response by $-3.0$ percentage points, reaching zero.\n\nChecking the options:\n- C: matches $0.39\\,\\mathrm{mol\\,dm^{-3}}$.\n- A: uses the negative-side magnitude $2/(3+2)=0.40$ from the lower endpoint, giving $0.30+0.40\\times0.15=0.36$.\n- B: takes the midpoint of the concentration interval, $0.375$, as though the two percentage changes had equal magnitude.\n- D: takes the complement $1-|3-2|/(3+2)=4/5$ instead of the required distance $3/(3+2)$ from $+3\\%$ to zero, giving $0.30+(4/5)\\times0.15=0.42$.\n- E: selects the measured high-concentration endpoint even though its mean percentage mass change is $-2.0\\%$, not zero.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Ignoring the different starting masses and using changes in grams instead of percentages.",
+        "solution.commonErrorCauses.1": "Using the absolute negative change of two as the numerator of the fraction measured from the lower concentration gives 0.36.",
+        "solution.commonErrorCauses.2": "Choosing the concentration midpoint of 0.375 just because the two values straddle zero overlooks their different magnitudes.",
+        "solution.commonErrorCauses.3": "Taking the difference in endpoint magnitudes as one, then using the complementary fraction of one minus one fifth, or four fifths, gives 0.42 from the lower end. The numerator should be three, the fall from plus three to zero.",
+        "solution.commonErrorCauses.4": "Choosing the higher concentration where the measured change was negative without finding the zero percentage change."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-004",
+      "sourceHash": "ceaba3cfc323bb0597d6723358d79931d656a170365c4472a30690349aee8db2",
+      "cn": {
+        "content.title": "多次测量某酶促反应的初始速率。",
+        "content.blocks.0.text": "多次测量某酶促反应的初始速率。",
+        "content.blocks.1.text": "下列哪项改变最不可能影响初始速率？",
+        "content.options.0.text": "将 pH 降低两个单位。",
+        "content.options.1.text": "将温度升高$20\\,^{\\circ}\\mathrm{C}$。",
+        "content.options.2.text": "将酶浓度减半。",
+        "content.options.3.text": "当底物浓度为限制因素时，将其减半。",
+        "content.options.4.text": "用化学性质相同的碳-14 标记底物替换微量原底物。",
+        "solution.reviewGuidance": "E之所以最稳定，不只是因为碳-14标记物与原底物化学等价，还因为它只替换微量底物，使有效底物浓度基本不变。遇到“哪项最不影响酶初速”时，先检查pH、温度、酶浓度和限制性底物浓度，再对示踪替换分别检查化学性质与总有效浓度。该判断依赖题目明确给出化学等价且仅为微量替换；若标记改变分子化学行为或替换量足以改变浓度，就不能直接判为惰性。",
+        "solution.correctSolution": "已知条件:\n- 比较同一酶促反应在各项改变后的初始速率。\n- 题目要求找出最不可能改变初始速率的一项。\n\n解题步骤:\n1. pH、温度、酶浓度和起限制作用的底物浓度都能改变酶活性或酶与底物有效碰撞的频率。因此 A 至 D 都可能改变初始速率。\n   ※ 先把四个常见初速变量一次筛完，避免只盯着某一个选项。\n2. 碳-14 标记改变了碳的同位素，但题目说明底物的化学性质不变。因此酶接触的底物结构和化学性质都相同。\n3. 只有微量未标记的底物被标记底物替换，因此有效底物总浓度基本不变，没有明显增减。\n   ※ “微量替换”说明总量基本不变，这与“化学等价”是两个独立理由。\n4. E 保持底物的化学性质和有效浓度不变，而其他选项均改变了影响速率的因素。因此 E 最不可能改变初始速率。\n\n验证：\n- 只有 E 保持所考察的两项速率相关性质都不变，A 至 D 各改变了其中一项。\n\n选项核对:\n- E: 与 E 相符，即用化学性质相同的碳-14 标记底物替换微量原底物。\n- A: 认为 pH 降低两个单位与酶的化学性质无关，忽略了它对活性位点电离状态和酶活性的影响。\n- B: 只注意到反应物种类不变，忽略了升温 20 ℃ 会改变碰撞频率，还可能改变酶的结构。\n- C: 认为底物不变就足以维持速率，忽略了酶浓度减半会减少可用活性位点。\n- D: 忽略了题给的限制条件，认为底物浓度减半后仍过量。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "把降低两个pH单位当成只改变溶液标签而不影响酶，\n漏掉pH会改变活性部位相关基团的电离状态和酶活性。"
+      },
+      "en": {
+        "solution.examFocus": "Factors affecting initial enzyme reaction rates and the effects of radioactive tracers on substrate properties and concentration",
+        "solution.reviewGuidance": "E gives the most stable rate because the carbon-14-labelled substrate is chemically equivalent and replaces only a trace amount, leaving effective substrate concentration nearly unchanged. For questions about the smallest effect on initial rate, check pH, temperature, enzyme concentration and limiting substrate concentration, then consider the tracer's chemistry and the total effective concentration separately. This requires explicit chemical equivalence and trace substitution. If labelling alters chemical behaviour or the amount changes the concentration appreciably, the tracer cannot be assumed inert.",
+        "solution.correctSolution": "Given:\n- The initial rate of the same enzyme-controlled reaction is compared after each proposed change.\n- The question asks which proposed change is least likely to alter that initial rate.\n\nSteps:\n1. pH, temperature, enzyme concentration and limiting substrate concentration can each change enzyme activity or the frequency of productive enzyme-substrate encounters. Therefore changes A-D can each alter the initial rate.\n   ※ Check all four common factors affecting initial rate before focusing on one option.\n2. Carbon-14 labelling changes the isotope of carbon but, as stated, leaves the substrate chemically equivalent. The enzyme therefore encounters the same substrate structure and chemistry.\n3. Only a trace amount of unlabelled substrate is replaced by the labelled form, so the total effective substrate concentration is essentially preserved rather than increased or decreased.\n   ※ Trace replacement keeps the total amount nearly constant. This is independent of chemical equivalence.\n4. E preserves both substrate chemistry and effective concentration, whereas every other option changes a rate determinant. E is therefore least likely to alter the initial rate.\n\nVerification:\n- Only E leaves both of the screened rate-relevant properties unchanged; A-D each alter one of them.\n\nChecking the options:\n- E: matches E: trace replacement by the chemically equivalent carbon-14-labelled substrate.\n- A: treats a two-unit pH decrease as chemically irrelevant to the enzyme and therefore overlooks its effect on active-site ionisation and activity.\n- B: focuses only on unchanged reactant identity and ignores that a rise of 20 degrees Celsius changes collision frequency and may alter enzyme structure.\n- C: assumes unchanged substrate is sufficient to preserve the rate, while halving enzyme concentration reduces the number of available active sites.\n- D: ignores the stated limiting condition and treats the substrate as if it remained in excess after its concentration was halved.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Treating a two-unit pH drop as a mere label change overlooks how pH affects ionisation of active-site groups and enzyme activity.",
+        "solution.commonErrorCauses.1": "Assuming an unchanged rate because heating leaves the reactants the same overlooks changes in collision frequency and possible changes to enzyme structure.",
+        "solution.commonErrorCauses.2": "Assuming unchanged substrate maintains the initial rate overlooks the loss of available active sites when enzyme concentration halves.",
+        "solution.commonErrorCauses.3": "Ignoring the stated substrate limitation and assuming excess substrate remains after its concentration halves."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-005",
+      "sourceHash": "15720f603fcb6cfef321c2bd4f7e6b9cefbd64a7cf1395ec81fcf01243bb6c85",
+      "cn": {
+        "content.title": "图中显示了运动期间肌肉的需氧量和供氧量。",
+        "content.blocks.0.text": "图中显示了运动期间肌肉的需氧量和供氧量。",
+        "content.blocks.1.alt": "图中时间为 0 至 10 分钟。两条曲线在第 0 和第 10 分钟均为零；第 1 至第 9 分钟，供氧量为正，需氧曲线位于供氧曲线上方。",
+        "content.blocks.2.text": "哪一项最准确地描述了第$1$至第$9$分钟内肌肉的呼吸作用？",
+        "content.options.0.text": "只进行无氧呼吸。",
+        "content.options.1.text": "只进行有氧呼吸。",
+        "content.options.2.text": "需氧量一超过供氧量，有氧呼吸就停止。",
+        "content.options.3.text": "有氧呼吸仍在进行，无氧呼吸满足部分能量需求。",
+        "content.options.4.text": "既不进行有氧呼吸，也不进行无氧呼吸。",
+        "solution.correctSolution": "已知条件:\n- 图中比较了运动时肌肉的需氧量和供氧量。\n- 第 1 至第 9 分钟，供氧曲线高于零，低于需氧曲线。\n\n解题步骤:\n1. 第 1 至第 9 分钟供氧曲线始终高于零，说明这段时间内肌肉一直得到氧气。\n   ※ 供氧不足不等于没有供氧；先看曲线是否高于零。\n2. 有氧气供应，有氧呼吸就能继续，肌肉并非只靠无氧呼吸供能。\n3. 同一时段内，需氧量高于供氧量。两条曲线的纵向差距代表仅靠有氧呼吸无法满足的能量需求。\n   ※ 两条曲线的差值代表有氧途径尚未满足的需求。\n4. 有氧呼吸提供一部分能量，无氧呼吸补足因供氧不足而缺少的部分。D 描述了这两点。\n\n验证：\n- 只有 D 既根据供氧量为正保留了有氧呼吸，又考虑了无氧呼吸补足缺口。\n\n选项核对:\n- D: 符合 D，即有氧呼吸仍在进行，无氧呼吸满足部分需求。\n- A: 把供氧不足当成供氧为零，因此完全排除了有氧呼吸。\n- B: 仅凭供氧量为正就认为有氧呼吸满足全部需求，没有比较位置更高的需氧曲线与供氧曲线。\n- C: 认为需求一超过供应，有氧呼吸就停止，但图中供氧量仍为正。\n- E: 把两条曲线不重合误认为两种呼吸都没有发生，忽视了供氧量和能量需求均为正。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Using oxygen supply and demand curves to identify aerobic and anaerobic contributions in muscle",
+        "solution.reviewGuidance": "Positive oxygen supply means aerobic respiration continues. Demand above supply means anaerobic respiration makes up part of the shortfall. Ask two separate questions in order: Is supply zero? Does supply meet demand? Infer both pathways only when supply is positive but below demand. If supply meets demand, the graph alone does not support anaerobic compensation.",
+        "solution.correctSolution": "Given:\n- The graph compares oxygen demand with oxygen supplied to a muscle during exercise.\n- Between 1 and 9 minutes, the oxygen-supplied curve is above zero and below the oxygen-demand curve.\n\nSteps:\n1. From 1 to 9 minutes, the oxygen-supplied curve remains above zero, so oxygen is reaching the muscle throughout the interval.\n   ※ A shortfall is not zero supply. Check whether the curve is above zero first.\n2. Because oxygen is supplied, aerobic respiration can continue; the muscle is not relying on anaerobic respiration alone.\n3. Over the same interval, oxygen demand is greater than oxygen supplied. The vertical gap represents an energy demand that oxygen-supported respiration alone cannot meet.\n   ※ The gap between the curves represents demand unmet by aerobic respiration.\n4. Aerobic respiration supplies some energy, while anaerobic respiration supplies the part associated with the oxygen shortfall. This combined description is D.\n\nVerification:\n- D is the only option that simultaneously preserves aerobic respiration from the positive supply and adds anaerobic respiration for the shortfall.\n\nChecking the options:\n- D: matches D: aerobic respiration occurs and anaerobic respiration supplies part of the demand.\n- A: converts an oxygen shortfall into zero oxygen supply and therefore incorrectly removes aerobic respiration altogether.\n- B: uses the positive oxygen supply to infer that aerobic respiration meets all demand, without comparing the higher demand curve with the supply curve.\n- C: treats demand exceeding supply as a switch that stops aerobic respiration, even though the graph still shows a positive oxygen supply.\n- E: misreads the unequal curves as absence of both pathways, despite positive oxygen supply and a positive energy demand.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Inferring fully anaerobic respiration from demand exceeding supply confuses insufficient oxygen with no oxygen.",
+        "solution.commonErrorCauses.1": "Assuming positive supply meets all energy demand aerobically without comparing the curves.",
+        "solution.commonErrorCauses.2": "Treating demand above supply as an immediate stop to aerobic respiration ignores the continuing oxygen supply.",
+        "solution.commonErrorCauses.3": "Taking the separate curves to mean neither pathway operates overlooks both positive oxygen supply and ongoing energy demand."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-006",
+      "sourceHash": "ea740d1620b0e74199cc7ed84fb1996d3a689acf7aec23346b5a726278f6ed0a",
+      "cn": {
+        "content.title": "让番茄植株的一片成熟叶接触含碳-14 的二氧化碳。随后在根部的蔗糖中检测到碳-14。",
+        "content.blocks.0.text": "让番茄植株的一片成熟叶接触含碳-14 的二氧化碳。随后在根部的蔗糖中检测到碳-14。",
+        "content.blocks.1.text": "哪条路径最能解释这一现象？",
+        "content.options.0.text": "标记的二氧化碳经木质部进入根部，在那里被固定。",
+        "content.options.1.text": "叶片固定标记的碳，标记的蔗糖经韧皮部运至根部。",
+        "content.options.2.text": "叶片固定标记的碳，标记的蔗糖经木质部运至根部。",
+        "content.options.3.text": "标记的二氧化碳先经韧皮部运至根部，再被固定。",
+        "content.options.4.text": "标记的二氧化碳先经木质部运至根部，再被固定。",
+        "solution.correctSolution": "已知条件:\n- 一片成熟叶接触含碳-14 的二氧化碳。\n- 随后在根部的蔗糖中检测到碳-14。\n\n解题步骤:\n1. 接触标记气体的成熟叶进行光合作用，固定标记二氧化碳中的碳-14。\n2. 固定的碳先进入碳水化合物，随后进入蔗糖。因此，离开叶片的标记物是标记的蔗糖，而非未发生变化的二氧化碳。\n   ※ 检测的是蔗糖中的碳-14，说明标记碳已经先被固定并进入有机物。\n3. 进行光合作用的成熟叶输出同化物，是源；根接收并利用或储存同化物，是库。\n4. 蔗糖经韧皮部从源运往库，因此标记的蔗糖通过韧皮部从叶片运至根部，对应路径 B。\n   ※ 选择运输组织要依据运输物是蔗糖，而不是只看它向根移动。\n\n验证：\n- 只有 B 同时说明碳在接触标记气体的叶片中固定，标记物转变为蔗糖，且由韧皮部完成源到库的运输。\n\n选项核对:\n- B: 符合 B，先在叶片中固碳，再由韧皮部将标记的蔗糖运至根部。\n- A: 把最终检测到标记的位置当成固碳位置，认为标记的二氧化碳经木质部运至根部后才被固定。\n- C: 正确判断叶片中形成了标记蔗糖，却误认为蔗糖由木质部而非韧皮部运输。\n- D: 选对了韧皮部，却弄错了运输物质，认为二氧化碳先运至根部再被固定，而非固碳后运输蔗糖。\n- E: 仅凭物质向根部移动就选择木质部，并认为标记一直以二氧化碳的形式存在，直至到达根部才被固定。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Carbon isotope tracing through fixation, sucrose formation and source-to-sink phloem transport",
+        "solution.reviewGuidance": "Carbon-14 is fixed in the illuminated mature leaf and incorporated into sucrose. This organic assimilate then travels via the phloem from source to root sink. When a tracer appears in a different substance in another organ, track the chemical change first, identify source and sink, then select the transport tissue. This applies to mature photosynthetic leaves exporting sucrose to organs that use or store it. Movement towards roots alone does not imply xylem transport.",
+        "solution.correctSolution": "Given:\n- A mature leaf is exposed to carbon dioxide containing carbon-14.\n- Carbon-14 is later detected in sucrose in the roots.\n\nSteps:\n1. The exposed mature leaf carries out photosynthesis and fixes carbon-14 from the labelled carbon dioxide.\n2. The fixed carbon is incorporated into carbohydrate and then into sucrose. Therefore the labelled material that leaves the leaf is labelled sucrose, not unchanged carbon dioxide.\n   ※ Carbon-14 in sucrose shows that labelled carbon was first fixed and incorporated into organic matter.\n3. A mature photosynthesising leaf exports assimilates and is a source, while the roots receive and use or store them and are a sink.\n4. Sucrose is translocated from source to sink in phloem, so labelled sucrose moves from the leaf to the roots through phloem. This is pathway B.\n   ※ Choose the tissue based on the transport of sucrose, not just the direction towards the roots.\n\nVerification:\n- B alone places fixation in the exposed leaf, changes the labelled chemical identity to sucrose, and assigns source-to-sink transport to phloem.\n\nChecking the options:\n- B: matches B: fixation in the leaf followed by transport of labelled sucrose to the roots in phloem.\n- A: uses the final detection site as the fixation site, sending labelled carbon dioxide through xylem to be fixed in the roots.\n- C: correctly forms labelled sucrose in the leaf but then assigns sucrose translocation to xylem instead of phloem.\n- D: selects phloem but transports the wrong chemical species, moving carbon dioxide to the root before fixation rather than moving sucrose after fixation.\n- E: chooses xylem solely because movement is towards the roots and keeps the label as carbon dioxide until fixation at the destination.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Assuming that detection in the roots means fixation occurred there and that carbon dioxide entered through the xylem first.",
+        "solution.commonErrorCauses.1": "Correctly identifying fixation and sucrose formation in the leaf but assigning long-distance sucrose transport to xylem.",
+        "solution.commonErrorCauses.2": "Taking unfixed carbon dioxide as the phloem cargo and placing fixation in the roots.",
+        "solution.commonErrorCauses.3": "Choosing xylem solely because movement is towards the roots and assuming that unfixed carbon dioxide travels there before fixation."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-007",
+      "sourceHash": "a080a3a08384f2fbf7c8f59fe9b0f9f3aa8ce25eb7a5d422e28e6f5717e78b71",
+      "cn": {
+        "content.title": "一个二倍体皮肤细胞经历分裂间期，随后完成有丝分裂和胞质分裂。",
+        "content.blocks.0.text": "一个二倍体皮肤细胞经历分裂间期，随后完成有丝分裂和胞质分裂。",
+        "content.blocks.1.text": "哪一行正确列出了间期发生的事件以及有丝分裂和胞质分裂完成后的结果？",
+        "content.options.0.text": "A 行",
+        "content.options.1.text": "B 行",
+        "content.options.2.text": "C 行",
+        "content.options.3.text": "D 行",
+        "content.options.4.text": "E 行",
+        "solution.examFocus": "间期的 DNA 复制与有丝分裂产生两个遗传上相同的子细胞",
+        "solution.reviewGuidance": "把细胞周期看成‘准备—分配’：间期完成生长和 DNA 复制，有丝分裂把复制后的遗传物质分到两个细胞。正常有丝分裂保持染色体数，并服务于生长、修复和细胞替换。",
+        "solution.correctSolution": "已知条件:\n- 一个二倍体皮肤细胞先完成间期，再进行有丝分裂和胞质分裂。\n- 表中每行将一种可能的间期事件与一种可能的分裂结果配对。\n\n解题步骤:\n1. 间期细胞生长并复制 DNA，为分裂做准备。\n   ※ DNA 复制发生在有丝分裂开始之前；有丝分裂负责把已经复制的遗传物质等量分开。\n2. 有丝分裂和随后的胞质分裂产生两个子细胞，其染色体数与母细胞相同。\n3. 若不发生突变，两个二倍体子细胞彼此及与母细胞在遗传上都相同。\n4. 这两点与 B 行相符。\n\n验证：\n- 皮肤生长和修复需要同类细胞进行替换，这与产生两个遗传上相同的二倍体子细胞相符。\n\n选项核对:\n- A: A 行正确判断了 DNA 复制的时期，却认为有四个子细胞。一次有丝分裂和随后的胞质分裂产生两个子细胞。\n- B: B 行将间期 DNA 复制与分裂后产生两个遗传上相同的二倍体细胞正确配对。\n- C: C 行套用了减数分裂的模式。间期染色体数不会减半，普通有丝分裂也不会产生单倍体细胞。\n- D: D 行的子细胞结果正确，却把细胞核分裂放在间期。细胞核分裂发生在有丝分裂期。\n- E: E 行正确判断了 DNA 复制的时期，却错误地认为正常有丝分裂产生遗传上不同的子细胞。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "对应 A 行：记住间期会复制 DNA，却把一次有丝分裂后的子细胞数误写成四个；一次有丝分裂和胞质分裂只产生两个子细胞。",
+        "solution.commonErrorCauses.1": "对应 C 行：把有丝分裂混同为减数分裂，误认为染色体数减半并产生单倍体细胞；普通有丝分裂保持二倍体染色体数。",
+        "solution.commonErrorCauses.2": "对应 D 行：把细胞核分裂放进间期；间期完成生长和 DNA 复制，细胞核分裂发生在随后的有丝分裂期。",
+        "solution.commonErrorCauses.3": "对应 E 行：认为正常有丝分裂会产生遗传上不同的子细胞；若不发生突变，两个二倍体子细胞遗传上相同。"
+      },
+      "en": {
+        "solution.examFocus": "DNA replication in interphase and the production of two genetically identical daughter cells by mitosis",
+        "solution.reviewGuidance": "Think of the cell cycle as preparation followed by distribution. Growth and DNA replication occur in interphase. Mitosis distributes the copied genetic material between two cells. Normal mitosis maintains chromosome number and supports growth, repair and cell replacement.",
+        "solution.correctSolution": "Given:\n- A diploid skin cell completes interphase before mitosis and cytokinesis.\n- Each table row pairs one proposed interphase event with one proposed result after division.\n\nSteps:\n1. During interphase the cell grows and replicates its DNA in preparation for division.\n   ※ DNA replication precedes mitosis. Mitosis divides the replicated genetic material equally.\n2. Mitosis followed by cytokinesis produces two daughter cells with the same chromosome number as the parent cell.\n3. In the absence of mutation, the two diploid daughter cells are genetically identical to each other and to the parent cell.\n4. These two facts match row B.\n\nVerification:\n- Skin growth and repair require replacement cells of the same cell type, which is consistent with two diploid, genetically identical daughters.\n\nChecking the options:\n- A: Row A places DNA replication correctly but counts four daughter cells; one mitotic division followed by cytokinesis produces two.\n- B: Row B correctly pairs DNA replication in interphase with two genetically identical diploid cells after division.\n- C: Row C substitutes a reduction-division model: chromosome number is not halved in interphase and ordinary mitosis does not make haploid cells.\n- D: Row D gives the correct daughter-cell result but places nuclear division in interphase; nuclear division occurs during mitosis.\n- E: Row E places DNA replication correctly but incorrectly predicts genetically non-identical daughter cells after normal mitosis.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Row A: DNA replication is correctly placed in interphase, but four daughters are predicted. One mitotic division and cytokinesis produce only two.",
+        "solution.commonErrorCauses.1": "Row C: Confusing mitosis with meiosis leads to halving the chromosome number and producing haploid cells. Ordinary mitosis preserves the diploid number.",
+        "solution.commonErrorCauses.2": "Row D: Nuclear division is placed in interphase. Growth and DNA replication occur then, with nuclear division in the following mitosis.",
+        "solution.commonErrorCauses.3": "Row E: Normal mitosis is assumed to produce genetically different daughters. Without mutation, the two diploid daughters are genetically identical."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-008",
+      "sourceHash": "ec7a2d4aa7969f6e159e66024e0ec9a80c6779933bbfbd85b3ad507f87264637",
+      "cn": {
+        "content.title": "家系图显示一种罕见的常染色体隐性遗传病。实心符号代表患者。",
+        "content.blocks.0.text": "家系图显示一种罕见的常染色体隐性遗传病。实心符号代表患者。",
+        "content.blocks.1.alt": "两代家系图，双亲均未患病，三个子女中一个患病。",
+        "content.blocks.2.text": "图中最多可能有多少名杂合子？",
+        "solution.correctSolution": "已知条件:\n- 该病为常染色体隐性遗传病，实心符号所示的子女患病。\n- 图中双亲都未患病，三个子女中一人患病，两人未患病。\n\n解题步骤:\n1. 常染色体隐性遗传病患者的基因型为$aa$。未患病的双亲各提供了一个$a$等位基因，因此两人的基因型都必须是$Aa$。这就确定了两名杂合子。\n   ※ 未患病双亲生出$aa$子代，说明两人都必须提供$a$，所以均为$Aa$。\n2. 患病子女的基因型为$aa$，不是杂合子。为求最大值，可令两名未患病的同胞均为$Aa$，这样可再增加两名杂合子。\n3. 按人数而非等位基因数计数，双亲均为杂合子，再加两名可能为杂合子的同胞，得到$2+2=4$。因此最多四人，选 C。\n   ※ 题目数的是杂合个体，不是$a$等位基因的总数。\n\n验证：\n- 五个人分别是两名基因型为$Aa$的双亲、至多两名基因型为$Aa$的未患病同胞和一名基因型为$aa$的患病子女，最多恰有四名杂合子。\n\n选项核对:\n- C: 与 C 相符，共$4$名杂合子。\n- A: 只算了基因型必为$Aa$的双亲，并将两名未患病同胞都限定为$AA$，得到$2$。\n- B: 只允许一名未患病同胞为$Aa$，把另一名限定为$AA$，得到$2+1=3$。\n- D: 把患病的$aa$子女当作$Aa$，将五人全算成了杂合子，得到$5$。\n- E: 先算入两名$Aa$双亲和两名可能为$Aa$的同胞，又把患病子女的两个隐性等位基因当成另外两名杂合子，得到$2+2+2=6$。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Inferring genotypes and the maximum number of heterozygotes in an autosomal recessive pedigree",
+        "solution.reviewGuidance": "Both parents must be $Aa$. For the maximum, allow both unaffected siblings to be $Aa$. The affected individual $aa$ is not heterozygous. Identify definite genotypes first, then maximise the number among uncertain individuals. Count people, not alleles. This assumes confirmed parentage and autosomal recessive inheritance. The two recessive alleles of one affected person cannot count as two heterozygotes.",
+        "solution.correctSolution": "Given:\n- The condition is autosomal recessive, and the filled child is affected.\n- The pedigree shows two unaffected parents and three children: one affected and two unaffected.\n\nSteps:\n1. An affected individual with an autosomal recessive condition has genotype $aa$. Each unaffected parent must have supplied an $a$ allele, so each parent must be $Aa$. This gives two obligate heterozygous individuals.\n   ※ Unaffected parents with an $aa$ child must each contribute $a$, so both are $Aa$.\n2. The affected child is $aa$, not heterozygous. For the maximum, each of the two unaffected siblings may be $Aa$, so they can add two more heterozygous individuals.\n3. Count individuals, not alleles: two heterozygous parents plus two possible heterozygous siblings gives $2+2=4$. Therefore the maximum is four, which is option C.\n   ※ Count heterozygous individuals, not the total number of $a$ alleles.\n\nVerification:\n- The five individuals are exhausted as two $Aa$ parents, up to two $Aa$ unaffected siblings, and one $aa$ affected child, giving exactly four possible heterozygotes.\n\nChecking the options:\n- C: matches C: $4$ heterozygous individuals.\n- A: counts only the two obligate $Aa$ parents and forces both unaffected siblings to be $AA$, producing $2$.\n- B: allows only one of the two unaffected siblings to be $Aa$ and fixes the other as $AA$, giving $2+1=3$.\n- D: counts all five people as heterozygous by treating the affected $aa$ child as $Aa$, producing $5$.\n- E: counts two $Aa$ parents and two possible $Aa$ siblings, then treats the affected child's two recessive alleles as two additional heterozygous individuals, giving $2+2+2=6$.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Counting only the two parents who must be $Aa$ and assuming both unaffected siblings must be $AA$ gives 2.",
+        "solution.commonErrorCauses.1": "Allowing only one unaffected sibling to be $Aa$ and fixing the other as $AA$ gives 3 from $2+1$.",
+        "solution.commonErrorCauses.2": "Counting all five individuals as heterozygotes by treating the affected $aa$ child as $Aa$ gives 5.",
+        "solution.commonErrorCauses.3": "Counting 2 heterozygous parents and 2 possible heterozygous siblings, then treating each recessive allele in the affected child as 1 additional person, gives 6 from $2+2+2$."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-009",
+      "sourceHash": "66310264bc0ff35fd974324247fdb17142433af46e7cc9b200311b867170c160",
+      "cn": {
+        "content.title": "在小鼠中，黑毛等位基因$B$对白毛等位基因$b$为显性。两只黑色雄鼠各与一只基因型为$bb$的白色雌鼠交配，两只雄鼠的后代数量相等。",
+        "content.blocks.0.text": "在小鼠中，黑毛等位基因$B$对白毛等位基因$b$为显性。两只黑色雄鼠各与一只基因型为$bb$的白色雌鼠交配，两只雄鼠的后代数量相等。",
+        "content.blocks.1.text": "若两只雄鼠都是杂合子，以及若只有一只雄鼠是杂合子，预计全部后代中白色个体的比例分别是多少？",
+        "content.options.0.text": "$0.25$和$0.50$",
+        "content.options.1.text": "$0.25$和$1.00$",
+        "content.options.2.text": "$0.50$和$0.25$",
+        "content.options.3.text": "$0.50$和$1.00$",
+        "content.options.4.text": "$1.00$和$0.25$",
+        "solution.correctSolution": "已知条件:\n- 黑毛等位基因$B$对白毛等位基因$b$为显性，每只白色雌鼠的基因型均为$bb$。\n- 两只黑色雄鼠产生的后代数量相等。\n\n解题步骤:\n1. 杂合子的测交$Bb\\times bb$产生$1/2$的$Bb$黑色后代和$1/2$的$bb$白色后代。\n2. 若两只雄鼠都是杂合子，两窝大小相同，白色后代比例均为$1/2$，所以总体比例为$1/2$。\n3. 若只有一只黑色雄鼠是杂合子，另一只为$BB$，其白色后代比例为$0$，与其交配的雌鼠为$bb$。两窝数量相等，故总体比例为$(1/2+0)/2=1/4$。\n   ※ “两窝数量相等”表示两窝比例取平均；只报杂合雄鼠那一窝会高估总体白色比例。\n\n验证：\n- 假设两窝各有四只后代，第一种情形下八只中有四只白色，第二种情形下八只中有两只白色。\n\n选项核对:\n- C: 与$0.50$和$0.25$相符。\n- A: 第一种情形将两窝均为$1/2$的比例又除了一次，得到$0.25$；第二种情形只报杂合雄鼠那一窝的比例$0.50$，得到 A 所列的两个值。\n- B: 将第一种情形的正确比例$0.50$再除以雄鼠数量二，得到$0.25$。第二种情形将另一只黑色雄鼠误判为$bb$，舍去杂合雄鼠数量相同的那一窝，只按假想的$bb\\times bb$一窝计算，得到$1.00$。\n- D: 第一种情形的后代比例$0.50$正确，第二种情形却把所求的白色后代比例换成了题设“仅一只雄鼠是杂合子”的确定程度，因而写成$1.00$。\n- E: 假定母鼠为$bb$就一定使全部后代为白色，因此两只雄鼠均为杂合子时比例为$1.00$，第二种情形仍保留了正确的加权结果$0.25$。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Finding test-cross probabilities and weighting the overall proportion of white offspring by litter size",
+        "solution.reviewGuidance": "Consider each male's test cross with a $bb$ female separately, then combine by litter size. In the second case the other black male must be $BB$. When several parents contribute to an overall proportion, find each group's conditional probability first and weight by sample size. One group's probability cannot represent the whole. Use an arithmetic mean only for equal litter sizes. Otherwise weight by numbers.",
+        "solution.correctSolution": "Given:\n- Black allele $B$ is dominant to white allele $b$, and each white female has genotype $bb$.\n- The two black males produce equal numbers of offspring.\n\nSteps:\n1. A heterozygous test cross $Bb\\times bb$ produces $1/2$ $Bb$ black offspring and $1/2$ $bb$ white offspring.\n2. If both males are heterozygous, both equal-sized families have white proportion $1/2$, so the combined proportion is $1/2$.\n3. If only one black male is heterozygous, the other is $BB$ and gives white proportion $0$ with a $bb$ female; equal family sizes give $(1/2+0)/2=1/4$ overall.\n   ※ Equal litter sizes mean averaging the two proportions. Reporting only the heterozygous male's litter overestimates the overall white proportion.\n\nVerification:\n- Using two equal families of four offspring, the first case gives four white out of eight, while the second gives two white out of eight.\n\nChecking the options:\n- C: matches $0.50$ and $0.25$.\n- A: divides the two $1/2$ family proportions again to get $0.25$ in the first case, but reports the heterozygous family alone as $0.50$ in the second, producing A's ordered pair.\n- B: divides the correct $0.50$ first-case proportion by the two males to obtain $0.25$; for the second entry, it mislabels the other black male as $bb$ and discards the heterozygous male's equal-sized family, so the invented $bb\\times bb$ family alone gives $1.00$.\n- D: keeps the correct $0.50$ offspring proportion for the first case, but switches the target in the second entry from white-offspring proportion to the certainty of the stipulated condition 'only one male is heterozygous', and therefore writes $1.00$.\n- E: assumes a $bb$ mother forces every offspring to be white, making the both-heterozygous case $1.00$, while retaining the correctly weighted $0.25$ second entry.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "For the first case, dividing the two equal litters' common proportion $1/2$ by two again gives $0.25$. For the second, reporting only $0.50$ from the heterozygous male's litter ignores weighting.",
+        "solution.commonErrorCauses.1": "Dividing the correct first proportion $0.50$ by two gives $0.25$. In the second case, the other black male is misclassified as $bb$ and the heterozygous male's equally large litter ignored. Counting only the invented $bb\\times bb$ litter gives $1.00$.",
+        "solution.commonErrorCauses.2": "The first overall white proportion $0.50$ is correct. The second entry switches from the proportion of white offspring to whether only one male is heterozygous. Since this is given, $1.00$ is entered.",
+        "solution.commonErrorCauses.3": "Assuming that a white $bb$ mother guarantees all white offspring gives $1.00$ for two heterozygous males. The second entry $0.25$ happens to be correctly weighted."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-010",
+      "sourceHash": "26bc0d50ea879ae95cdcd97994b72f8638618350fd0f6f14fc6b5b1d8ca81c5a",
+      "cn": {
+        "content.title": "DNA 复制过程中，后随链上的 RNA 引物被移除并由 DNA 替代。",
+        "content.blocks.0.text": "DNA 复制过程中，后随链上的 RNA 引物被移除并由 DNA 替代。",
+        "content.blocks.1.text": "哪种酶能封闭糖—磷酸骨架上剩余的缺口？",
+        "content.options.0.text": "DNA 解旋酶",
+        "content.options.1.text": "DNA 连接酶",
+        "content.options.2.text": "DNA 聚合酶",
+        "content.options.3.text": "RNA 聚合酶",
+        "content.options.4.text": "引物酶",
+        "solution.examFocus": "按复制阶段区分 DNA 聚合酶补链与 DNA 连接酶封闭磷酸二酯骨架切口",
+        "solution.reviewGuidance": "先识别结构缺陷，再匹配酶：已有 DNA 片段之间缺一个磷酸二酯键时由 DNA 连接酶封口。复制题出现“引物已移除并替换”“片段之间仍有切口”时，应从合成阶段切换到连接阶段。连接酶负责连接已有 DNA 端点；若题目问解旋、引物合成或核苷酸延伸，则应选择对应的其他酶。",
+        "solution.correctSolution": "已知条件:\n- 后随链上的 RNA 引物已被移除并由 DNA 替代。\n- 替换引物后，糖—磷酸骨架上仍有缺口。\n\n解题步骤:\n1. 引物序列被替换后，核苷酸已补齐，但相邻 DNA 片段间的糖—磷酸骨架仍有缺口。\n   ※ 引物已被 DNA 替换说明碱基序列已补齐，剩下的是相邻片段之间的骨架切口。\n2. DNA 连接酶通过形成缺失的磷酸二酯键连接相邻片段，从而封闭各个缺口。\n\n验证：\n- 只有 DNA 连接酶能封闭已合成的 DNA 片段之间的缺口。\n\n选项核对:\n- B: 与 DNA 连接酶相符。\n- A: 选择 DNA 解旋酶来封闭骨架缺口，但解旋酶分开模板链，不连接相邻 DNA 片段。\n- C: 只考虑 DNA 聚合酶添加核苷酸的作用，未封闭已合成片段间最后的磷酸二酯键缺口。\n- D: 因提到 RNA 引物就选 RNA 聚合酶，但它合成 RNA，不封闭 DNA 骨架。\n- E: 回到了引物酶合成 RNA 引物的早期阶段，而引物已经被移除并替换。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "看到 DNA 复制就选择解旋酶，\n忽略题目阶段已进入片段封口；解旋酶只负责分开双链。",
+        "solution.commonErrorCauses.1": "把替换引物时延伸 DNA 的聚合步骤与之后封闭片段间切口混为同一步。",
+        "solution.commonErrorCauses.2": "因题干出现 RNA 引物就选 RNA 聚合酶，\n误把转录酶当成复制骨架修复酶。",
+        "solution.commonErrorCauses.3": "回到复制起始阶段选择引物酶，\n尽管题目明确说 RNA 引物已经被移除和替换。"
+      },
+      "en": {
+        "solution.examFocus": "Distinguishing DNA polymerase filling gaps from DNA ligase sealing backbone nicks at different replication stages",
+        "solution.reviewGuidance": "Identify the structural gap before choosing the enzyme. DNA ligase seals a missing phosphodiester bond between existing DNA fragments. Once primers have been replaced and only nicks remain, the question concerns joining rather than synthesis. Ligase joins existing DNA ends. Unwinding, primer synthesis and nucleotide addition each involve a different enzyme.",
+        "solution.correctSolution": "Given:\n- RNA primers on the lagging strand have been removed and replaced with DNA.\n- Breaks remain in the sugar-phosphate backbone after primer replacement.\n\nSteps:\n1. After the primer sequence has been replaced, the nucleotides are present but adjacent DNA fragments still have nicks in their sugar-phosphate backbone.\n   ※ Replacement with DNA means that the base sequence is complete. Only nicks between adjacent fragments remain.\n2. DNA ligase joins the adjacent fragments by forming the missing phosphodiester bond, so it seals each nick.\n\nVerification:\n- Only DNA ligase has the stated role of sealing a nick between already synthesised DNA sections.\n\nChecking the options:\n- B: matches DNA ligase.\n- A: chooses DNA helicase for a backbone nick, although helicase separates the template strands and does not join adjacent DNA fragments.\n- C: stops at DNA polymerase's nucleotide-addition role and leaves the final phosphodiester discontinuity between completed fragments unsealed.\n- D: selects RNA polymerase because an RNA primer was mentioned, but RNA polymerase synthesises RNA and does not seal a DNA backbone.\n- E: returns to primase's earlier role of making RNA primers even though the primers have already been removed and replaced.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing helicase simply because DNA replication is mentioned overlooks the joining stage. Helicase separates the strands.",
+        "solution.commonErrorCauses.1": "Confusing polymerase-driven extension during primer replacement with subsequent sealing of nicks between fragments.",
+        "solution.commonErrorCauses.2": "Choosing RNA polymerase because RNA primers appear in the question confuses a transcription enzyme with one that repairs the DNA backbone during replication.",
+        "solution.commonErrorCauses.3": "Choosing primase from the initiation stage despite the explicit removal and replacement of RNA primers."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-011",
+      "sourceHash": "3cd87589b7ef066c60358fee2842724afff5f9f33f6f7d3fdee29e8359c8ad0d",
+      "cn": {
+        "content.title": "基因碱基序列的改变最终可能使多肽的氨基酸序列发生变化。",
+        "content.blocks.0.text": "基因碱基序列的改变最终可能使多肽的氨基酸序列发生变化。",
+        "content.blocks.1.text": "下列哪种顺序表示这一过程中的信息传递路径？",
+        "content.options.0.text": "DNA $\\rightarrow$ RNA $\\rightarrow$ 多肽",
+        "content.options.1.text": "DNA $\\rightarrow$ 多肽 $\\rightarrow$ RNA",
+        "content.options.2.text": "RNA $\\rightarrow$ DNA $\\rightarrow$ 多肽",
+        "content.options.3.text": "多肽 $\\rightarrow$ RNA $\\rightarrow$ DNA",
+        "content.options.4.text": "RNA $\\rightarrow$ 多肽 $\\rightarrow$ DNA",
+        "solution.reviewGuidance": "基因表达的信息流由 DNA 经转录到 RNA，再经翻译到多肽。题目把基因突变与氨基酸变化连接起来时，可在两者之间固定插入“转录得到 RNA、翻译得到多肽”两步。本题讨论细胞中常规基因表达，不把特殊病毒中的逆转录当作普通路径。",
+        "solution.correctSolution": "已知条件:\n- 基因的 DNA 碱基序列改变可能使多肽的氨基酸序列发生变化。\n\n解题步骤:\n1. 基因的 DNA 碱基序列被转录成 RNA 序列。\n2. 随后，RNA 上的密码子序列经翻译决定多肽的氨基酸序列。\n   ※ 翻译读取的是 RNA 上的密码子，因此 RNA 必须位于 DNA 与多肽之间。\n3. 因此信息传递路径是 DNA $\\rightarrow$ RNA $\\rightarrow$ 多肽，对应选项 A。\n\n验证：\n- 只有 A 把转录放在翻译之前，并以多肽为最终产物。\n\n选项核对:\n- A: 符合 DNA $\\rightarrow$ RNA $\\rightarrow$ 多肽的顺序。\n- B: 把多肽放在 RNA 之前，意味着 DNA 直接产生多肽，随后才生成 RNA。\n- C: 以 RNA 逆转录成 DNA 为起点，随后跳过了翻译合成多肽所需的 RNA 模板。\n- D: 将路径颠倒为多肽 $\\rightarrow$ RNA $\\rightarrow$ DNA，常规基因表达并不按这个方向进行。\n- E: 正确地把 RNA 放在多肽之前，却又让多肽产生 DNA，把翻译产物当成核酸模板。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "把多肽放在 RNA 之前，\n相当于让 DNA 直接产生多肽后再生成 RNA，颠倒转录与翻译。",
+        "solution.commonErrorCauses.1": "把普通基因表达起点改成 RNA 逆转录到 DNA，\n且随后让 DNA 直接形成多肽。",
+        "solution.commonErrorCauses.2": "把信息流完全倒置为多肽到 RNA 再到 DNA，\n假定蛋白质序列可常规回写核酸。",
+        "solution.commonErrorCauses.3": "虽先写 RNA 到多肽，\n却又让多肽产生 DNA，把产物错误当成核酸模板。"
+      },
+      "en": {
+        "solution.examFocus": "Tracing how a change in a gene reaches a polypeptide through transcription followed by translation",
+        "solution.reviewGuidance": "In gene expression, DNA is transcribed into RNA, which is translated into a polypeptide. To link a gene mutation to an amino acid change, insert these two stages between them. This question concerns ordinary cellular gene expression, not reverse transcription in certain viruses.",
+        "solution.correctSolution": "Given:\n- A change in a gene's DNA base sequence may alter the amino acid sequence of a polypeptide.\n\nSteps:\n1. The gene's DNA base sequence is transcribed into an RNA sequence.\n2. The RNA codon sequence is then translated to determine the amino acid sequence of a polypeptide.\n   ※ Translation reads RNA codons, so RNA must lie between DNA and the polypeptide.\n3. Therefore the required information pathway is DNA $\\rightarrow$ RNA $\\rightarrow$ polypeptide, which is option A.\n\nVerification:\n- Option A alone places transcription before translation and keeps polypeptide as the final product.\n\nChecking the options:\n- A: matches DNA $\\rightarrow$ RNA $\\rightarrow$ polypeptide.\n- B: places polypeptide before RNA, implying direct DNA-to-polypeptide transfer followed by RNA production.\n- C: starts with RNA-to-DNA reverse transcription and then skips the RNA template required for translation into polypeptide.\n- D: reverses the pathway to polypeptide $\\rightarrow$ RNA $\\rightarrow$ DNA, a direction not used for ordinary gene expression.\n- E: correctly places RNA before polypeptide but then makes polypeptide generate DNA, treating the translation product as a nucleic-acid template.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Putting polypeptide before RNA implies direct production of a polypeptide from DNA followed by RNA synthesis, reversing transcription and translation.",
+        "solution.commonErrorCauses.1": "Starting ordinary gene expression with reverse transcription of RNA to DNA, then having DNA form a polypeptide directly.",
+        "solution.commonErrorCauses.2": "Reversing the flow to polypeptide, RNA and DNA assumes protein sequences can routinely be copied back into nucleic acids.",
+        "solution.commonErrorCauses.3": "Starting with RNA to polypeptide but then using the polypeptide to make DNA wrongly treats a product as a nucleic acid template."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-012",
+      "sourceHash": "d38f2d0ac9282b4603531ea20cb6def773f05b02223ef4d8512a7d6a726dce47",
+      "cn": {
+        "content.title": "某基因中两个相邻的 DNA 三联体为$\\mathrm{TCA-AGG}$。",
+        "content.blocks.0.text": "某基因中两个相邻的 DNA 三联体为$\\mathrm{TCA-AGG}$。",
+        "content.blocks.1.text": "发生两次碱基替换后，三联体变为$\\mathrm{TCG-AAG}$。相关编码关系为：$\\mathrm{TCA}\\rightarrow$编码丝氨酸，$\\mathrm{TCG}\\rightarrow$编码丝氨酸，$\\mathrm{AGG}\\rightarrow$编码精氨酸，$\\mathrm{AAG}\\rightarrow$编码赖氨酸。",
+        "content.blocks.2.text": "哪一项正确指出了这段多肽中发生改变的氨基酸数目，以及这些替换是否必然改变生物的表型？",
+        "content.options.0.text": "$0$个氨基酸改变；是，表型必然改变",
+        "content.options.1.text": "$0$个氨基酸改变；否，表型未必改变",
+        "content.options.2.text": "$1$个氨基酸改变；是，表型必然改变",
+        "content.options.3.text": "$1$个氨基酸改变；否，表型未必改变",
+        "content.options.4.text": "$2$个氨基酸改变；是，表型必然改变",
+        "content.options.5.text": "$2$个氨基酸改变；否，表型未必改变",
+        "solution.correctSolution": "已知条件:\n- 两个相邻的 DNA 三联体从$\\mathrm{TCA-AGG}$变为$\\mathrm{TCG-AAG}$。\n- 题给编码关系中，$\\mathrm{TCA}$和$\\mathrm{TCG}$都编码丝氨酸，$\\mathrm{AGG}$编码精氨酸，$\\mathrm{AAG}$编码赖氨酸。\n- 题目既问有几个氨基酸改变，也问表型是否一定改变。\n\n解题步骤:\n1. 比较第一个三联体替换前后的情况。$\\mathrm{TCA}$和$\\mathrm{TCG}$都编码丝氨酸，因此第一个氨基酸不变。\n   ※ 碱基发生替换不等于氨基酸一定改变；必须查完三联体对应关系再判断。\n2. 再比较第二个三联体。$\\mathrm{AGG}$编码精氨酸，$\\mathrm{AAG}$编码赖氨酸，因此第二个氨基酸改变。这段多肽中恰有一个氨基酸改变。\n3. 氨基酸序列改变可能影响蛋白质，但不一定改变生物可观察到的表型。因此，合乎逻辑的表述是表型未必改变。\n   ※ 题干问的是“必然改变”。由“氨基酸改变”只能推出“可能影响蛋白质”，不能推出“表型必然改变”。\n\n验证：\n- 替换前编码的是丝氨酸和精氨酸，替换后是丝氨酸和赖氨酸。直接比较可知改变了一个氨基酸，并非零个或两个。\n\n选项核对:\n- D: 指出一个氨基酸改变，也正确地避免断言表型必然改变。\n- A: 认为没有氨基酸改变，还在缺乏依据的情况下断言表型必然改变。\n- B: 正确地没有断言表型必然改变，却漏掉了精氨酸变为赖氨酸。\n- C: 氨基酸改变的数目正确，却将可能影响表型误判为必然改变表型。\n- E: 把两个 DNA 三联体的改变都计为氨基酸改变，还断言表型一定改变。\n- F: 没有断言表型必然改变，这一点正确，但把丝氨酸仍为丝氨酸误算成一次氨基酸变化。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "看到两个 DNA 三联体都有碱基替换，\n就误以为两个氨基酸都会改变。",
+        "solution.commonErrorCauses.1": "只注意 TCA 与 TCG 都编码丝氨酸，\n却漏掉 AGG 到 AAG 使精氨酸变为赖氨酸。"
+      },
+      "en": {
+        "solution.examFocus": "Comparing each triplet's coding outcome before and after mutation and distinguishing an amino acid change from an inevitable phenotype change",
+        "solution.reviewGuidance": "For each triplet, record the amino acid encoded before and after mutation and whether it changes. Do not equate the number of altered bases with the number of altered amino acids. Check how strong a conclusion is justified. An amino acid change may affect protein structure or function, but without further evidence it does not establish that phenotype must change.",
+        "solution.correctSolution": "Given:\n- Two adjacent DNA triplets change from $\\mathrm{TCA-AGG}$ to $\\mathrm{TCG-AAG}$.\n- The supplied code maps $\\mathrm{TCA}$ and $\\mathrm{TCG}$ to serine, $\\mathrm{AGG}$ to arginine and $\\mathrm{AAG}$ to lysine.\n- The question asks both how many amino acids change and whether a phenotype change is necessary.\n\nSteps:\n1. Compare the first triplet before and after the substitution. Both $\\mathrm{TCA}$ and $\\mathrm{TCG}$ code for serine, so the first amino acid does not change.\n   ※ A base substitution need not change an amino acid. Check the triplet mapping first.\n2. Compare the second triplet. $\\mathrm{AGG}$ codes for arginine, whereas $\\mathrm{AAG}$ codes for lysine, so the second amino acid changes. Exactly one amino acid therefore changes in this section of the polypeptide.\n3. A change in an amino-acid sequence can affect a protein, but it does not guarantee a change in the organism's observable phenotype. The correct logical statement is therefore that the phenotype need not change.\n   ※ The question asks whether the substitutions “must alter” the phenotype. An amino acid change may affect the protein but does not imply an inevitable phenotype change.\n\nVerification:\n- Before the substitutions the encoded pair is serine-arginine; afterwards it is serine-lysine. The direct comparison confirms one, not zero or two, amino-acid changes.\n\nChecking the options:\n- D: gives one amino-acid change and correctly avoids claiming that the phenotype must change.\n- A: counts zero changes and also makes an unjustified necessary-phenotype claim.\n- B: correctly avoids the phenotype claim but overlooks the arginine-to-lysine change.\n- C: counts the amino-acid change correctly but incorrectly turns a possible phenotype effect into a necessary one.\n- E: counts both altered DNA triplets as amino-acid changes and also claims a phenotype change is compulsory.\n- F: correctly avoids the compulsory-phenotype claim but incorrectly counts the serine-to-serine substitution as an amino-acid change.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Assuming two amino acids must change because both DNA triplets have substitutions.",
+        "solution.commonErrorCauses.1": "Noticing that TCA and TCG both encode serine but missing the change from arginine to lysine when AGG becomes AAG.",
+        "solution.commonErrorCauses.2": "Correctly identifying one changed amino acid but turning a possible protein effect into a necessary phenotype change.",
+        "solution.commonErrorCauses.3": "Counting both substitutions as amino acid changes and equating a molecular change directly with a phenotype change.",
+        "solution.commonErrorCauses.4": "Recognising the phenotype may stay the same but counting serine to serine as an amino acid change."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-013",
+      "sourceHash": "a5aca000690af82febebd0915a68449cae77e2766a5b71241a60ac0a936043c4",
+      "cn": {
+        "content.title": "测试期间，三份样品的细胞总能量需求相同。提供的呼吸底物只有葡萄糖。",
+        "content.blocks.0.text": "测试期间，三份样品的细胞总能量需求相同。提供的呼吸底物只有葡萄糖。",
+        "content.blocks.1.text": "P 的全部能量由一种呼吸途径提供，Q 的全部能量由另一种途径提供。R 中 40% 的能量来自有氧呼吸，60% 来自无氧呼吸。对同一种途径，每毫克葡萄糖释放的能量恒定。",
+        "content.blocks.2.text": "样品 P 吸收氧气，不产生乳酸，消耗$2.0\\,\\mathrm{mg}$葡萄糖。样品 Q 不吸收氧气，产生乳酸，消耗$30\\,\\mathrm{mg}$葡萄糖。样品 R 吸收氧气并产生乳酸，未给出葡萄糖消耗量。",
+        "content.blocks.3.text": "哪一行正确判断了 P 和 Q 的呼吸途径，并预测了 R 消耗的葡萄糖质量？",
+        "content.options.0.text": "A 行",
+        "content.options.1.text": "B 行",
+        "content.options.2.text": "C 行",
+        "content.options.3.text": "D 行",
+        "content.options.4.text": "E 行",
+        "content.options.5.text": "F 行",
+        "solution.correctSolution": "已知条件:\n- 测试期间 P、Q 和 R 的细胞总能量需求相同，唯一的底物是葡萄糖。\n- P 和 Q 各自由一种途径提供全部能量。P 消耗氧气且没有乳酸产生，Q 不消耗氧气但产生乳酸。\n- P 消耗$2.0\\,\\mathrm{mg}$葡萄糖，Q 消耗$30\\,\\mathrm{mg}$，R 的能量有 40% 来自有氧呼吸，60% 来自无氧呼吸。\n\n解题步骤:\n1. P 吸收氧气且不产生乳酸，进行有氧呼吸。Q 不吸收氧气而产生乳酸，进行无氧呼吸。\n2. 由于总能量需求相同，完全靠有氧呼吸供能需要$2.0\\,\\mathrm{mg}$葡萄糖，而完全靠无氧呼吸供能需要$30\\,\\mathrm{mg}$葡萄糖。\n   ※ 这两个质量是各自完成‘全部共同能量需求’的标定值，不是可以直接相加的两份样品质量。\n3. 对 R 而言，有氧呼吸部分需要$0.40(2.0)=0.8\\,\\mathrm{mg}$葡萄糖。\n4. 无氧呼吸部分需要$0.60(30)=18\\,\\mathrm{mg}$葡萄糖。\n5. R 消耗的葡萄糖总量为$0.8+18=18.8\\,\\mathrm{mg}$，因此 A 行正确。\n   ※ 百分数描述的是能量份额；必须分别乘各路径的‘每个完整需求所需葡萄糖’，不能把百分数直接当葡萄糖质量份额。\n\n验证：\n- 结果在$2.0$与$30\\,\\mathrm{mg}$之间，更接近$30\\,\\mathrm{mg}$，因为 60% 的能量由葡萄糖利用效率低得多的无氧呼吸提供。\n\n选项核对:\n- A: 正确判断了呼吸途径，并按 40:60 的能量比例加权。\n- B: 颠倒了两个百分比权重。\n- C: 对两条途径分别独立供能时所需的葡萄糖质量直接取平均，没有加权。\n- D: 计算正确，但把 P 和 Q 弄反了。\n- E: 把两条途径各自满足全部需求时的质量直接相加，没有考虑各自的供能比例。\n- F: 把两个能量百分数直接当成以毫克计的质量。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Identifying respiratory pathways, calibrating energy demand with single-pathway samples and weighting glucose use by energy share",
+        "solution.reviewGuidance": "Identify each single pathway from the biological evidence and use its sample as a reference for the same total energy demand. For each pathway in the mixed sample, multiply its energy share by the glucose mass needed if it supplied all the energy. Add the masses and check the order of magnitude.",
+        "solution.correctSolution": "Given:\n- P, Q and R have the same total cellular energy demand over the test period, and glucose is the only substrate.\n- P and Q each obtain all energy from one pathway; P uses oxygen and no lactate, while Q uses no oxygen and produces lactate.\n- P uses $2.0\\,\\mathrm{mg}$ glucose, Q uses $30\\,\\mathrm{mg}$, and R receives 40% of its energy aerobically and 60% anaerobically.\n\nSteps:\n1. P is aerobic because oxygen is taken up and no lactic acid is produced. Q is anaerobic because no oxygen is taken up and lactic acid is produced.\n2. Since the total energy demand is the same, $2.0\\,\\mathrm{mg}$ is the glucose needed to supply one whole demand aerobically, whereas $30\\,\\mathrm{mg}$ supplies one whole demand anaerobically.\n   ※ These masses each represent the full common energy demand for one pathway. They are not sample masses to add directly.\n3. For R, the aerobic share requires $0.40(2.0)=0.8\\,\\mathrm{mg}$ glucose.\n4. The anaerobic share requires $0.60(30)=18\\,\\mathrm{mg}$ glucose.\n5. Total glucose used by R is $0.8+18=18.8\\,\\mathrm{mg}$. Therefore row A is correct.\n   ※ The percentages describe energy shares. Multiply each by the glucose needed for the full demand via that pathway. They are not direct shares of glucose mass.\n\nVerification:\n- The result lies between $2.0$ and $30\\,\\mathrm{mg}$ and is closer to $30\\,\\mathrm{mg}$ because 60% of the energy is supplied by the much less glucose-efficient anaerobic pathway.\n\nChecking the options:\n- A: correctly identifies the pathways and applies the 40:60 energy weighting.\n- B: reverses the two percentage weights.\n- C: takes an unweighted average of the two pure-pathway glucose masses.\n- D: has the right calculation but reverses P and Q.\n- E: adds both full-demand masses without applying either energy share.\n- F: treats the two energy percentages as if they were direct milligram contributions.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Treating 40% and 60% as shares of glucose mass rather than shares of the total energy demand.",
+        "solution.commonErrorCauses.1": "Calculating $(2+30)/2$ directly ignores that the two pathways do not supply equal shares of R's energy.",
+        "solution.commonErrorCauses.2": "Guessing the pathway from glucose consumption without first using the oxygen and lactic acid evidence."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-014",
+      "sourceHash": "9a17f71183fcdfedcef6d155c64d132aa7a71ebf822e0308966d5353324f2da1",
+      "cn": {
+        "content.title": "健康气体交换面的面积为$80\\,\\mathrm{m^2}$，扩散距离为$d$。受损交换面的面积为$40\\,\\mathrm{m^2}$，扩散距离为$2d$。两个交换面两侧的氧气浓度差相同。",
+        "content.blocks.0.text": "健康气体交换面的面积为$80\\,\\mathrm{m^2}$，扩散距离为$d$。受损交换面的面积为$40\\,\\mathrm{m^2}$，扩散距离为$2d$。两个交换面两侧的氧气浓度差相同。",
+        "content.blocks.1.text": "假设扩散速率与表面积成正比，与扩散距离成反比。通过受损交换面的扩散速率是通过健康交换面时的几分之几？",
+        "solution.correctSolution": "已知条件:\n- 健康交换面：面积为$80\\,\\mathrm{m^2}$，扩散距离为$d$。\n- 受损交换面：面积为$40\\,\\mathrm{m^2}$，扩散距离为$2d$。\n- 浓度差不变，题给模型为速率$\\propto$面积/距离。\n\n解题步骤:\n1. 比较受损与健康交换面的面积，得到$40/80=1/2$。单独这一变化就使扩散速率减半。\n2. 比较扩散距离，受损后的距离变为两倍。由于速率与距离成反比，还需乘以$1/2$。\n   ※ 表面积减半和扩散距离加倍都会降低速率，两个独立比例因子要相乘。\n3. 因此\n   $\\dfrac{R_{damaged}}{R_{healthy}}=\\dfrac12\\times\\dfrac12=\\dfrac14$.\n4. 受损交换面的扩散速率为健康交换面的四分之一，所以选 B。\n\n验证：\n- 直接代入得$(40/(2d))/(80/d)=40d/(160d)=1/4$。\n- 结果必须小于$1/2$，因为两项变化均使扩散减慢，不会相互抵消。\n\n选项核对:\n- A: $1/8$多减半了一次，题给变化不支持这一步。\n- B: $1/4$正确结合了面积减半与距离加倍的影响。\n- C: $1/2$只考虑了两项变化中的一项。\n- D: $1$误以为两项不利变化相互抵消。\n- E: $2$颠倒了扩散距离增加的影响，预测速率会增大。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Combined effects of surface area and diffusion distance on gas exchange",
+        "solution.reviewGuidance": "List the concentration difference, surface area and diffusion distance for each surface. Use the given direct and inverse proportions to write the relative rate as $(A_2/A_1)\\times(d_1/d_2)$, then check its magnitude.",
+        "solution.correctSolution": "Given:\n- Healthy surface: area $80\\,\\mathrm{m^2}$ and diffusion distance $d$.\n- Damaged surface: area $40\\,\\mathrm{m^2}$ and diffusion distance $2d$.\n- The concentration difference is unchanged, and the stated model is rate $\\propto$ area/distance.\n\nSteps:\n1. Compare damaged area with healthy area: $40/80=1/2$. This change alone halves the diffusion rate.\n2. Compare diffusion distances: the damaged distance is doubled. Because rate is inversely proportional to distance, this contributes another factor of $1/2$.\n   ※ Halving area and doubling diffusion distance both reduce the rate. Multiply the two independent factors.\n3. Therefore\n   $\\dfrac{R_{damaged}}{R_{healthy}}=\\dfrac12\\times\\dfrac12=\\dfrac14$.\n4. The damaged surface has one quarter of the healthy diffusion rate, so the answer is B.\n\nVerification:\n- Direct substitution gives $(40/(2d))/(80/d)=40d/(160d)=1/4$.\n- The result must be below $1/2$ because both stated changes reduce diffusion rather than one compensating for the other.\n\nChecking the options:\n- A: $1/8$ applies an extra halving that is not supported by any stated change.\n- B: $1/4$ correctly combines half the area with twice the distance.\n- C: $1/2$ accounts for only one of the two changes.\n- D: $1$ incorrectly assumes the two harmful changes cancel.\n- E: $2$ reverses the effect of increased diffusion distance and predicts an increase.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Accounting for only one of the changes gives $1/2$.",
+        "solution.commonErrorCauses.1": "Treating double the distance as double the rate ignores the inverse relationship.",
+        "solution.commonErrorCauses.2": "Adding the two factors instead of multiplying gives an implausible zero or another incorrect result."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-015",
+      "sourceHash": "974e97ae1c60048b79e3293c6a67216c7452422bc3f48eeda014c0f9babdf440",
+      "cn": {
+        "content.title": "某人接受了一种无害抗原的注射，随后产生了特异性记忆细胞。",
+        "content.blocks.0.text": "某人接受了一种无害抗原的注射，随后产生了特异性记忆细胞。",
+        "content.blocks.1.text": "由自身免疫系统产生应答的称为主动免疫，接受现成抗体的称为被动免疫。未经医疗干预而发生接触的称为自然免疫，通过医疗干预接触的称为人工免疫。先天免疫不具有特异性，也不产生针对特定抗原的记忆细胞。",
+        "content.blocks.2.text": "此人获得了哪种免疫？",
+        "content.options.0.text": "人工主动免疫",
+        "content.options.1.text": "自然主动免疫",
+        "content.options.2.text": "人工被动免疫",
+        "content.options.3.text": "自然被动免疫",
+        "content.options.4.text": "先天免疫",
+        "solution.correctSolution": "已知条件:\n- 通过注射引入无害抗原，属于医疗干预。\n- 此人自身的免疫系统产生了特异性记忆细胞。\n- 题干定义了主动与被动、自然与人工以及先天免疫。\n\n解题步骤:\n1. 记忆细胞由此人自身的免疫应答产生，因此是主动免疫，而非被动免疫。\n2. 抗原通过有意进行的医疗注射引入，因此是人工免疫，而非自然免疫。\n3. 结合两项判断，得到人工主动免疫。\n   ※ 先分别判断主动/被动和自然/人工，再组合两个分类结果。\n\n验证：\n- 只有 A 同时符合主动应答与人工接触。\n\n选项核对:\n- A: 与人工主动免疫相符。\n- B: 正确识别为主动应答，却把医疗注射误判为自然接触。\n- C: 把注射当作被动免疫，但此人接受的是抗原，免疫应答由自身产生。\n- D: 把医疗接触误判为自然接触，又把自身产生的应答误判为被动免疫。\n- E: 产生了特异性记忆细胞，与题干对先天免疫的定义不符。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Classifying immunity by the source of the response and the route of exposure using the given definitions",
+        "solution.reviewGuidance": "Assess both criteria separately. Producing one's own specific memory cells means active immunity. Medical injection of an antigen means artificial exposure. If ready-made antibodies are administered instead, exposure remains artificial but immunity becomes passive.",
+        "solution.correctSolution": "Given:\n- A harmless antigen is introduced by injection, which is a medical intervention.\n- The person's own immune system produces specific memory cells.\n- The stem defines the active/passive, natural/artificial and innate classifications.\n\nSteps:\n1. The person's own immune response produces memory cells, so the immunity is active rather than passive.\n2. The antigen is introduced by a deliberate medical injection, so the immunity is artificial rather than natural.\n3. Combining the two classifications gives active artificial immunity.\n   ※ Decide active or passive and natural or artificial separately, then combine the two decisions.\n\nVerification:\n- Only option A combines an active response with artificial exposure.\n\nChecking the options:\n- A: matches active artificial immunity.\n- B: It identifies the response as active but incorrectly treats medical injection as natural exposure.\n- C: It treats the injection as passive even though the person receives an antigen and produces their own response.\n- D: It incorrectly classifies both the medical exposure as natural and the self-produced response as passive.\n- E: It conflicts with the stem's definition of innate immunity because specific memory cells are produced.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Identifying active immunity correctly but treating deliberate antigen injection as natural exposure through infection.",
+        "solution.commonErrorCauses.1": "Assuming injection means passive immunity overlooks that an antigen was injected and the body produced its own memory cells.",
+        "solution.commonErrorCauses.2": "Calling an injection natural exposure and self-produced memory passive acquisition reverses both criteria.",
+        "solution.commonErrorCauses.3": "Mistaking an acquired antigen-specific response involving memory cells for non-specific innate immunity present at birth."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-016",
+      "sourceHash": "8d27f01ae951a6d480a54824c40218865cced880a494b360c7d7cb5fc176118b",
+      "cn": {
+        "content.title": "在成熟叶中，蔗糖被主动装载到韧皮部。随后水从附近的木质部进入筛管。",
+        "content.blocks.0.text": "在成熟叶中，蔗糖被主动装载到韧皮部。随后水从附近的木质部进入筛管。",
+        "content.blocks.1.text": "在生长中的根部，蔗糖被卸载，水离开韧皮部。水进入韧皮部时静水压升高，水离开时静水压降低。在这一模型中，韧皮部汁液从静水压高处流向静水压低处。",
+        "content.blocks.2.text": "哪种变化推动同化物向生长中的根运输？",
+        "content.options.0.text": "源处的静水压低于根部",
+        "content.options.1.text": "源处的静水压高于根部",
+        "content.options.2.text": "只作用于韧皮部内的蒸腾拉力",
+        "content.options.3.text": "蔗糖通过已死亡的木质部导管扩散",
+        "content.options.4.text": "蔗糖从根部蒸发",
+        "solution.correctSolution": "已知条件:\n- 在作为源的叶片，蔗糖被装载，水进入韧皮部。\n- 在作为库的生长中的根部，蔗糖被卸载，水离开韧皮部。\n- 题目说明，水进入时静水压升高，水流出时静水压降低，韧皮部汁液由高压处流向低压处。\n\n解题步骤:\n1. 水在叶片处进入，使源端韧皮部的静水压升高。\n2. 水在生长中的根部流出，使库端韧皮部的静水压降低。\n3. 因此源端静水压高于根部，形成推动汁液沿题给方向流动的压差。\n   ※ 要分别追踪源端进水和库端失水，再比较两端压强。\n\n验证：\n- 推得汁液从高压的叶片源端流向低压的根部库端。\n\n选项核对:\n- B: 符合源端静水压高于根部的情况。\n- A: 将压差方向颠倒了，这会使汁液流向源端。\n- C: 用蒸腾拉力替代了题给的韧皮部汁液压差。\n- D: 将蔗糖放在已死亡的木质部导管中，而非活的韧皮部组织中。\n- E: 引入了蔗糖蒸发这一过程，题给的源到库模型并不包含它。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Comparing phloem hydrostatic pressures at source and sink using the given pressure-flow model",
+        "solution.reviewGuidance": "Trace both ends separately. Water enters at the source and raises hydrostatic pressure. Water leaves at the sink and lowers it. Phloem sap moves from high to low pressure. Do not substitute xylem transpiration pull or long-distance sucrose diffusion for the stated pressure difference.",
+        "solution.correctSolution": "Given:\n- At the leaf source, sucrose is loaded and water enters the phloem.\n- At the growing-root sink, sucrose is unloaded and water leaves the phloem.\n- The stem states that water entry raises hydrostatic pressure, water loss lowers it, and phloem sap moves from higher to lower pressure.\n\nSteps:\n1. Water entering at the leaf raises the hydrostatic pressure in the source phloem.\n2. Water leaving at the growing root lowers the hydrostatic pressure in the sink phloem.\n3. The source therefore has a higher hydrostatic pressure than the root, producing the pressure difference in the stated direction of flow.\n   ※ Trace water entry at the source and water loss at the sink separately before comparing pressures.\n\nVerification:\n- The derived direction is from the higher-pressure leaf source to the lower-pressure root sink.\n\nChecking the options:\n- B: matches a higher hydrostatic pressure at the source than at the root.\n- A: It reverses the pressure difference and would drive flow towards the source.\n- C: It substitutes transpiration pull for the pressure difference stated for phloem sap.\n- D: It places sucrose in dead xylem vessels instead of living phloem tissue.\n- E: It introduces evaporation of sucrose, which is not part of the stated source-to-sink model.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Reversing the relationship between bulk flow and the pressure gradient, assuming sap flows from low pressure at the source to high pressure at the root.",
+        "solution.commonErrorCauses.1": "Applying xylem transpiration pull to phloem and claiming it acts only in phloem.",
+        "solution.commonErrorCauses.2": "Choosing dead xylem vessels for sucrose transport and mistaking bulk flow for long-distance diffusion of sucrose molecules.",
+        "solution.commonErrorCauses.3": "Attributing lower pressure at the root sink to sucrose evaporation ignores sucrose unloading and water leaving the phloem."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-017",
+      "sourceHash": "fe11c9ca6847af00488e06cfd083acb8f60185cd522eff6ab2687a688ed94d7e",
+      "cn": {
+        "content.title": "某人处于寒冷环境中。$t_1$时，其核心体温低于设定值，身体正在战栗，皮肤小动脉也在收缩。",
+        "content.blocks.0.text": "某人处于寒冷环境中。$t_1$时，其核心体温低于设定值，身体正在战栗，皮肤小动脉也在收缩。",
+        "content.blocks.1.text": "随后，一种药物只阻断了传向皮肤小动脉的血管收缩信号。$t_2$时的核心体温比$t_1$时更低。温度感受器、下丘脑和骨骼肌均正常工作。核心体温低于设定值的幅度越大，未受阻断的效应器反应就越强。",
+        "content.blocks.2.text": "与$t_1$时相比，$t_2$时战栗产热量和皮肤散热量分别如何变化？",
+        "content.options.0.text": "产热减少，散热减少",
+        "content.options.1.text": "产热减少，散热增加",
+        "content.options.2.text": "产热不变，散热增加",
+        "content.options.3.text": "产热增加，散热不变",
+        "content.options.4.text": "产热增加，散热增加",
+        "solution.correctSolution": "已知条件:\n- $t_1$时，核心体温低于设定值，身体正在战栗，皮肤小动脉也在收缩。\n- 药物只阻断血管收缩信号。$t_2$时，核心体温进一步降低，温度感受器、下丘脑和骨骼肌仍正常工作。\n- 核心体温低于设定值的幅度越大，未受阻断的效应器反应越强。\n\n解题步骤:\n1. $t_2$时体温低于设定值的幅度更大，下丘脑对未受阻断的战栗通路的刺激增强，因此战栗加剧，产热增加。\n   ※ “药物没有阻断战栗”不等于战栗不变；体温偏差更大时，未阻断路径会进一步增强。\n2. $t_1$时，血管收缩使皮肤血流量减少。阻断该信号后，这一保温反应消失，更多温热的血液流向皮肤，散热增加。\n   ※ 比较基准是给药前的血管收缩状态，解除收缩会增加皮肤血流和散热。\n3. 综合两条独立的效应器通路，$t_2$时的产热量和散热量均高于$t_1$时。\n\n验证：\n- 产热减少需要战栗功能受损，散热不变需要血管收缩仍然有效，两者均与题给条件矛盾。\n\n选项核对:\n- E: 符合产热增加、散热增加的情况。\n- A: 把两条通路都判反了。偏差增大使战栗增强，血管收缩消失则使皮肤散热增加而非减少。\n- B: 散热变化方向正确，却在体温偏差增大、肌肉通路正常的情况下认为战栗减弱。\n- C: 认为产热不变，忽略核心体温更低时未受阻断的战栗反应会增强。\n- D: 战栗反应判断正确，却认为起保温作用的血管收缩消失后散热仍不变。\n\n结论:\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": "Tracing heat production and loss separately in temperature feedback under selective blockade",
+        "solution.reviewGuidance": "The drug blocks one effector pathway. Other pathways continue responding to the new temperature deviation. Identify the variable controlled directly by each effector, then update unblocked responses using the new deviation. Use the simplified negative feedback model given without assuming additional effects on the set point or other organs.",
+        "solution.correctSolution": "Given:\n- At time $t_1$, core temperature is below the set point, and both shivering and skin-arteriole constriction are active.\n- The drug blocks only vasoconstrictor signals; at time $t_2$ core temperature is still lower, while thermoreceptors, the hypothalamus and skeletal muscles function normally.\n- An unblocked effector response becomes stronger as the deviation below the set point increases.\n\nSteps:\n1. The larger fall below the set point at $t_2$ increases hypothalamic drive to the unblocked shivering pathway, so shivering becomes stronger and heat production increases.\n   ※ Unblocked shivering need not stay constant. A larger temperature deviation strengthens the unblocked response.\n2. At $t_1$ vasoconstriction was reducing skin blood flow. Blocking that signal removes this heat-conserving response, so more warm blood reaches the skin and heat loss increases.\n   ※ Compare with vasoconstriction before the drug was given. Removing it increases skin blood flow and heat loss.\n3. Combining the two independent effector paths, both heat production and heat loss are higher at $t_2$ than at $t_1$.\n\nVerification:\n- A decrease in heat production would require impaired shivering, and unchanged heat loss would require vasoconstriction to remain effective; both contradict the visible conditions.\n\nChecking the options:\n- E: matches heat production increases; heat loss increases.\n- A: reverses both paths: the larger deviation strengthens shivering, while loss of vasoconstriction increases rather than decreases skin heat loss.\n- B: gets the heat-loss direction right but treats shivering as weaker despite the larger deviation and intact muscle pathway.\n- C: keeps heat production unchanged and overlooks that the unblocked shivering response becomes stronger at the lower core temperature.\n- D: gets the shivering response right but leaves heat loss unchanged after the heat-conserving vasoconstriction has been removed.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Assuming a larger temperature deficit weakens shivering and blocking vasoconstriction reduces heat loss.",
+        "solution.commonErrorCauses.1": "Correctly predicting greater heat loss but overlooking stronger unblocked shivering as temperature falls further.",
+        "solution.commonErrorCauses.2": "Assuming shivering stays constant because the drug does not affect it directly.",
+        "solution.commonErrorCauses.3": "Correctly predicting increased heat production but assuming that blocking vasoconstriction leaves skin heat loss unchanged."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-018",
+      "sourceHash": "2a4245ab83faf3fd135f7138e07e808eccfd208843c0a5bc7fc1eadc4a4a4bec",
+      "cn": {
+        "content.title": "某人每天产生$180\\,\\mathrm{dm^3}$肾小球滤液，其中葡萄糖浓度为$5.0\\,\\mathrm{mmol\\,dm^{-3}}$。每天产生$2.0\\,\\mathrm{dm^3}$尿液，其中葡萄糖浓度为$15\\,\\mathrm{mmol\\,dm^{-3}}$。",
+        "content.blocks.0.text": "某人每天产生$180\\,\\mathrm{dm^3}$肾小球滤液，其中葡萄糖浓度为$5.0\\,\\mathrm{mmol\\,dm^{-3}}$。每天产生$2.0\\,\\mathrm{dm^3}$尿液，其中葡萄糖浓度为$15\\,\\mathrm{mmol\\,dm^{-3}}$。",
+        "content.blocks.1.text": "假设没有葡萄糖分泌到肾单位中，滤过的葡萄糖有百分之多少被选择性重吸收？",
+        "solution.correctSolution": "已知条件:\n- 每日滤液体积为$180\\,\\mathrm{dm^3}$，葡萄糖浓度为$5.0\\,\\mathrm{mmol\\,dm^{-3}}$。\n- 每日尿液体积为$2.0\\,\\mathrm{dm^3}$，葡萄糖浓度为$15\\,\\mathrm{mmol\\,dm^{-3}}$。\n- 没有葡萄糖分泌到肾单位中。\n\n解题步骤:\n1. 每日滤过的葡萄糖为$180\\times5.0=900\\,\\mathrm{mmol}$。\n2. 每日排出的葡萄糖为$2.0\\times15=30\\,\\mathrm{mmol}$。\n   ※ 浓度高不代表排出总量一定大；先乘尿液体积，单位中的立方分米会约掉。\n3. 无分泌时，滤过量等于重吸收量加排出量，因此重吸收的葡萄糖为$900-30=870\\,\\mathrm{mmol}$。\n   ※ “不分泌”使收支闭合为滤过量等于重吸收量加排出量。\n4. 重吸收的百分比为$870/900\\times100\\%=96.7\\%$。\n\n验证：\n- 两次相乘时，$\\mathrm{dm^3}$与$\\mathrm{dm^{-3}}$约去，剩下的单位为每天$\\mathrm{mmol}$。\n- 重吸收比例为$96.7\\%$时，剩余比例为$3.3\\%$，对应的滤过总量为$900\\,\\mathrm{mmol}$，算出的排出量与观测到的$30\\,\\mathrm{mmol}$一致。\n\n选项核对:\n- D: 与$96.7\\%$相符。\n- A: 混用滤液浓度和排出量，求出了量纲不成立的补数$1-5/30=83.3\\%$。\n- B: 用$2/(5+15)=0.10$表示排出比例，将一个体积与两个浓度混用，得到$90.0\\%$。\n- C: 将尿液中损失的量从$30$加倍至$60\\,\\mathrm{mmol}$，得到$(900-60)/900=93.3\\%$。\n- E: 将尿液浓度$15\\,\\mathrm{mmol\\,dm^{-3}}$当作排出量$15\\,\\mathrm{mmol}$，得到$(900-15)/900=98.3\\%$。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Calculating daily glucose amounts in filtrate and urine and balancing glucose under the no-secretion assumption",
+        "solution.reviewGuidance": "Express glucose as an amount per day and balance filtration, reabsorption and excretion. When both concentration and volume are given, find the flow rate or total amount first, then identify the direction of transfer and denominator for the percentage. If tubular secretion occurs, include it in the balance instead of simply subtracting excretion from filtration.",
+        "solution.correctSolution": "Given:\n- The daily filtrate volume is $180\\,\\mathrm{dm^3}$ with glucose concentration $5.0\\,\\mathrm{mmol\\,dm^{-3}}$.\n- The daily urine volume is $2.0\\,\\mathrm{dm^3}$ with glucose concentration $15\\,\\mathrm{mmol\\,dm^{-3}}$.\n- Glucose is not secreted into the nephron.\n\nSteps:\n1. Filtered glucose per day is $180\\times5.0=900\\,\\mathrm{mmol}$.\n2. Excreted glucose per day is $2.0\\times15=30\\,\\mathrm{mmol}$.\n   ※ A higher concentration need not mean a larger total excretion. Multiply by urine volume first so the cubic decimetres cancel.\n3. With no secretion, filtered amount equals reabsorbed amount plus excreted amount, so reabsorbed glucose is $900-30=870\\,\\mathrm{mmol}$.\n   ※ With no secretion, filtered amount equals reabsorbed amount plus excreted amount.\n4. The percentage reabsorbed is $870/900\\times100\\%=96.7\\%$.\n\nVerification:\n- In both products, $\\mathrm{dm^3}$ cancels $\\mathrm{dm^{-3}}$, leaving $\\mathrm{mmol}$ per day.\n- A reabsorbed fraction of $96.7\\%$ leaves $3.3\\%$ of $900\\,\\mathrm{mmol}$, which is the observed $30\\,\\mathrm{mmol}$ excreted.\n\nChecking the options:\n- D: matches $96.7\\%$.\n- A: forms the dimensionally invalid complement $1-5/30=83.3\\%$ by mixing filtered concentration with excreted amount.\n- B: uses $2/(5+15)=0.10$ as an excreted fraction, combining a volume with two concentrations and therefore reporting $90.0\\%$.\n- C: doubles the urinary loss from $30$ to $60\\,\\mathrm{mmol}$, giving $(900-60)/900=93.3\\%$.\n- E: treats the urine concentration $15\\,\\mathrm{mmol\\,dm^{-3}}$ as $15\\,\\mathrm{mmol}$ excreted, giving $(900-15)/900=98.3\\%$.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Dividing the filtrate concentration of five by the total excreted amount of thirty and subtracting the ratio from one mixes dimensions.",
+        "solution.commonErrorCauses.1": "Dividing the urine volume of two by the sum of the concentrations, twenty, gives an incorrect excreted fraction of ten percent.",
+        "solution.commonErrorCauses.2": "Counting the excreted amount of thirty twice as sixty underestimates the reabsorbed fraction.",
+        "solution.commonErrorCauses.3": "Treating the urine glucose concentration of fifteen as a daily excretion of fifteen millimoles ignores urine volume."
+      }
+    }
+  ]
+}

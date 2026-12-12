@@ -1,0 +1,613 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "130000",
+  "questions": [
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E13-010",
+      "sourceHash": "f5a25515fe6ad5ee2fe73a5b998602dc58844485950f3f9b2017da52896b62cd",
+      "cn": {
+        "content.title": "图中有五幅速度—时间图，横轴表示速度为零。",
+        "content.blocks.0.text": "图中有五幅速度—时间图，横轴表示速度为零。",
+        "content.blocks.1.text": "哪幅图表示物体以恒定的非零速度沿负方向运动？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 图中有五幅速度—时间图，横轴表示速度为零。\n\n解题步骤:\n1. 速度恒定在速度—时间图上表现为水平线。\n2. 负速度位于零速度横轴下方，图 IV 是该轴下方的水平线。\n3. 逐一核对所选图像的各坐标轴、截距、斜率、边界和方向，不能只看整体外形。因此，只有“图 B”与结果一致。\n\n选项核对:\n- A（图 A）：图 I 的速度为正且随时间增大。\n- B（图 B）：正确。图 IV 是零线下方的水平线，因此速度恒定、非零且为负。\n- C（图 C）：图 III 的速度为正且逐渐减小至零。\n- D（图 D）：图 II 的速度恒定，但位于零线上方，因此为正。\n- E（图 E）：图 V 的速度为正且不断变化。\n\n结论:\n因此答案为 B（图 B）。",
+        "solution.commonErrorCauses.0": "选择 A（图 A）：只按曲线外形选图，未同时核对坐标轴、截距、斜率、面积或边界条件。\n修正：逐项检查坐标轴、关键点、斜率、面积、实虚边界与阴影方向。",
+        "solution.commonErrorCauses.1": "选择 C（图 C）：只按曲线外形选图，未同时核对坐标轴、截距、斜率、面积或边界条件。\n修正：逐项检查坐标轴、关键点、斜率、面积、实虚边界与阴影方向。",
+        "solution.commonErrorCauses.2": "选择 D（图 D）：只按曲线外形选图，未同时核对坐标轴、截距、斜率、面积或边界条件。\n修正：逐项检查坐标轴、关键点、斜率、面积、实虚边界与阴影方向。",
+        "solution.commonErrorCauses.3": "选择 E（图 E）：只按曲线外形选图，未同时核对坐标轴、截距、斜率、面积或边界条件。\n修正：逐项检查坐标轴、关键点、斜率、面积、实虚边界与阴影方向。"
+      },
+      "en": {
+        "solution.examFocus": "Reading velocity sign and acceleration from the position and gradient of a velocity–time graph",
+        "solution.reviewGuidance": "Use the position relative to zero to find the sign, then check whether the line is horizontal for constant velocity. A downward slope does not imply negative velocity.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- Five velocity–time graphs are shown. The horizontal axis is the zero-velocity line.\n\nSteps:\n1. Constant velocity is a horizontal line on a velocity-time graph.\n2. A negative velocity lies below the zero-velocity horizontal axis; graph IV is horizontal below it.\n3. Check the selected graph against every labelled axis, intercept, gradient, boundary and direction rather than matching only its general appearance. This leaves diagram B as the only option consistent with the result.\n\nChecking the options:\n- A (diagram A): Graph I has positive velocity that increases with time.\n- B (diagram B): Correct. Graph IV is horizontal below zero, so velocity is constant, non-zero and negative.\n- C (diagram C): Graph III is positive and decreases towards zero.\n- D (diagram D): Graph II is constant but lies above zero, so it is positive.\n- E (diagram E): Graph V is a changing positive velocity.\n\nConclusion:\nThe answer is B (diagram B).",
+        "solution.commonErrorCauses.0": "Choosing A (diagram A): The graph was chosen by shape alone without checking axes, intercepts, gradients, areas or boundary conditions.\nCheck the axes, key points, gradients, areas, solid or dashed boundaries and direction of shading in turn.",
+        "solution.commonErrorCauses.1": "Choosing C (diagram C): The graph was chosen by shape alone without checking axes, intercepts, gradients, areas or boundary conditions.\nCheck the axes, key points, gradients, areas, solid or dashed boundaries and direction of shading in turn.",
+        "solution.commonErrorCauses.2": "Choosing D (diagram D): The graph was chosen by shape alone without checking axes, intercepts, gradients, areas or boundary conditions.\nCheck the axes, key points, gradients, areas, solid or dashed boundaries and direction of shading in turn.",
+        "solution.commonErrorCauses.3": "Choosing E (diagram E): The graph was chosen by shape alone without checking axes, intercepts, gradients, areas or boundary conditions.\nCheck the axes, key points, gradients, areas, solid or dashed boundaries and direction of shading in turn."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E13-011",
+      "sourceHash": "50875721c13504c4d8697742e225555b9ed49f37edd8e541b0f35e5a9edeb9e0",
+      "cn": {
+        "content.title": "一台泵传递了$84\\,\\text{kJ}$的能量，用时$7.0\\,\\text{minutes}$。",
+        "content.blocks.0.text": "一台泵传递了$84\\,\\text{kJ}$的能量，用时$7.0\\,\\text{minutes}$。",
+        "content.blocks.1.text": "它的平均功率是多少？",
+        "solution.examFocus": "功率 $P=E/t$ 与千焦、分钟到 SI 单位的转换。",
+        "solution.reviewGuidance": "功率单位瓦特等于焦耳每秒，因此看到 kJ 和 min 必须先分别换成 J 和 s。数量级自检：约 $8.4\\times10^4/4.2\\times10^2=2\\times10^2\\,\\text{W}$。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一台泵传递了$84\\,\\text{kJ}$的能量，用时$7.0\\,\\text{minutes}$。\n- 它的平均功率是多少？\n\n解题步骤:\n1. 确定能量的转移过程，根据所求量应用能量守恒、$W=Fs$或$P=E/t$。\n2. 代入已知量，计算得$P=E/t=84000/420=200\\,\\mathrm{W}$。\n3. 逐项检查各量是否按要求表示能量转移量或转移速率，单位是否相应为焦耳或瓦特，并确认没有重复计算损耗或效率因子。因此，只有“$200\\,\\text{W}$”与结果一致。\n\n选项核对:\n- A（$20\\,\\text{W}$）：结果仅为应有值的十分之一。\n- B（$700\\,\\text{W}$）：这是时间换算错误的结果。\n- C（$200\\,\\text{W}$）：正确。$200\\,\\mathrm{W}$等于$84\\,\\mathrm{kJ}$除以$420\\,\\mathrm{s}$。\n- D（$1200\\,\\text{W}$）：直接除以分钟数，未统一单位。\n- E（$12\\,000\\,\\text{W}$）：这是$84\\,000/7$，把分钟当成了秒。\n\n结论:\n因此答案为 C（$200\\,\\text{W}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Power $P=E/t$ and conversion of kilojoules and minutes to SI units",
+        "solution.reviewGuidance": "A watt is a joule per second. Convert kJ to J and min to s first. Check the scale of the result against approximately $8.4\\times10^4/4.2\\times10^2=2\\times10^2\\,\\text{W}$.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A pump transfers $84\\,\\text{kJ}$ of energy in $7.0\\,\\text{minutes}$.\n- What is its average power?\n\nSteps:\n1. Identify the energy transfers and apply conservation of energy, $W=Fs$ or $P=E/t$ as required by the requested quantity.\n2. Substitute the given quantities and calculate: $P=E/t=84000/420=200\\,\\mathrm{W}$ .\n3. Check that every term is an energy transfer or a rate of transfer as appropriate, with units of joules or watts, and that no loss or efficiency factor has been counted twice. This leaves $200\\,\\text{W}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($20\\,\\text{W}$): This is a factor of ten too small.\n- B ($700\\,\\text{W}$): This follows from an incorrect time conversion.\n- C ($200\\,\\text{W}$): Correct. $200\\,\\mathrm{W}$ is $84\\,\\mathrm{kJ}$ divided by $420\\,\\mathrm{s}$.\n- D ($1200\\,\\text{W}$): This divides by minutes without a consistent conversion.\n- E ($12\\,000\\,\\text{W}$): This is $84\\,000/7$ and treats minutes as seconds.\n\nConclusion:\nThe answer is C ($200\\,\\text{W}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($20\\,\\text{W}$): A unit conversion or scale factor error makes the result inconsistent with the data.\nChoose a positive direction, write the full force, work, energy, momentum or power equation and check units.",
+        "solution.commonErrorCauses.1": "Choosing B ($700\\,\\text{W}$): A unit conversion or scale factor error makes the result inconsistent with the data.\nChoose a positive direction, write the full force, work, energy, momentum or power equation and check units.",
+        "solution.commonErrorCauses.2": "Choosing D ($1200\\,\\text{W}$): A unit conversion or scale factor error makes the result inconsistent with the data.\nChoose a positive direction, write the full force, work, energy, momentum or power equation and check units.",
+        "solution.commonErrorCauses.3": "Choosing E ($12\\,000\\,\\text{W}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was overlooked.\nChoose a positive direction, write the full equation for force, work, energy, momentum or power, then check the units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E13-012",
+      "sourceHash": "20550f32dcc650a5de89c5a38174096db82818fd15569f51b14d1d66184fe342",
+      "cn": {
+        "content.title": "电路中的三个电阻串联。",
+        "content.blocks.0.text": "电路中的三个电阻串联。",
+        "content.blocks.1.text": "总电阻是多少？",
+        "content.blocks.2.alt": "题图",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 电路中的三个电阻串联。\n- 总电阻是多少？\n- 带有标注的图是已知条件的一部分，须结合文字阅读。\n\n解题步骤:\n1. 读出三个串联电阻的阻值分别为$6\\,\\Omega$、$4\\,\\Omega$和$9\\,\\Omega$。\n2. 串联电阻的阻值相加，得到$R=6+4+9=19\\,\\Omega$。\n3. 根据题给串并联关系检查各元件的电流和电势差，必要时使用基尔霍夫定律，并核对电源电压的限制。保留题给电学单位。因此，只有“$19\\,\\Omega$”与结果一致。\n\n选项核对:\n- A（$7\\,\\Omega$）：$7\\,\\Omega$不是三者之和，似乎误用了倒数关系。\n- B（$13\\,\\Omega$）：“$13\\,\\Omega$”漏掉了阻值为$6\\,\\Omega$的电阻。补上遗漏的元件或项后得到串联电阻的阻值相加，得到$R=6+4+9=19\\,\\Omega$。\n- C（$24\\,\\Omega$）：“$24\\,\\Omega$”是计算时多算了。按题给串并联连接方式重新应用相应的电流与电压关系，得到串联电阻的阻值相加，得到$R=6+4+9=19\\,\\Omega$。\n- D（$19\\,\\Omega$）：正确。$19\\,\\Omega$是三个串联电阻的阻值之和。\n- E（$216\\,\\Omega$）：$216$是乘积，并非串联等效电阻。\n\n结论:\n因此答案为 D（$19\\,\\Omega$）。"
+      },
+      "en": {
+        "solution.examFocus": "Adding resistances in series",
+        "solution.reviewGuidance": "Check that all components lie on a single unbranched path before adding. The equivalent resistance should exceed each individual resistance.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- The three resistors in the circuit are connected in series.\n- What is the total resistance?\n- The labelled diagram is part of the given information and must be read together with the text.\n\nSteps:\n1. Read the three series resistances as $6\\,\\Omega$, $4\\,\\Omega$ and $9\\,\\Omega$.\n2. Series resistances add: $R=6+4+9=19\\,\\Omega$.\n3. Check that the component currents and potential differences obey the stated series/parallel topology, Kirchhoff's rules where needed, and the supply-voltage limit; retain the stated electrical units. This leaves $19\\,\\Omega$ as the only option consistent with the result.\n\nChecking the options:\n- A ($7\\,\\Omega$): $7\\,\\Omega$ is not the sum and resembles an invalid reciprocal treatment.\n- B ($13\\,\\Omega$): $13\\,\\Omega$ omits the $6\\,\\Omega$ resistor. Restoring the omitted component or term changes the result to Series resistances add: $R=6+4+9=19\\,\\Omega$.\n- C ($24\\,\\Omega$): $24\\,\\Omega$ is an arithmetic overcount. Reapplying the stated series/parallel topology and the relevant current–voltage relation gives Series resistances add: $R=6+4+9=19\\,\\Omega$.\n- D ($19\\,\\Omega$): Correct. $19\\,\\Omega$ is the sum of all three series resistors.\n- E ($216\\,\\Omega$): $216$ is the product, not the series equivalent.\n\nConclusion:\nThe answer is D ($19\\,\\Omega$).",
+        "solution.commonErrorCauses.0": "Choosing A ($7\\,\\Omega$): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values.",
+        "solution.commonErrorCauses.1": "Choosing B ($13\\,\\Omega$): A required quantity, stage or constraint was omitted.\nMark the junctions, write the current, voltage and resistance relationships separately, then substitute.",
+        "solution.commonErrorCauses.2": "Choosing C ($24\\,\\Omega$): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values.",
+        "solution.commonErrorCauses.3": "Choosing E ($216\\,\\Omega$): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E13-013",
+      "sourceHash": "85be243cf1f9af4104e64028625a4a63e39a88415cb9dbcb54540549a81b7815",
+      "cn": {
+        "content.title": "一份放射性样品的半衰期为$6.0\\,\\text{h}$，最初含有$960\\,\\text{mg}$的该同位素。",
+        "content.blocks.0.text": "一份放射性样品的半衰期为$6.0\\,\\text{h}$，最初含有$960\\,\\text{mg}$的该同位素。",
+        "content.blocks.1.text": "经过$24\\,\\text{h}$后，该同位素还剩多少质量？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一份放射性样品的半衰期为$6.0\\,\\text{h}$，最初含有$960\\,\\text{mg}$的该同位素。\n- 经过$24\\,\\text{h}$后，该同位素还剩多少质量？\n\n解题步骤:\n1. $24\\,\\mathrm{h}$包含$24/6=4$个半衰期。\n2. 剩余质量为$960(1/2)^4=60\\,\\mathrm{mg}$。\n3. 将经过的时间代回衰变因子，检查极限情况。活度或剩余核数必须为正，并随时间减少。因此，只有“$60\\,\\text{mg}$”与结果一致。\n\n选项核对:\n- A（$30\\,\\text{mg}$）：$30\\,\\mathrm{mg}$是经过五个半衰期后的值。关系式中没有多出的因子 2，正确计算得剩余质量为$960(1/2)^4=60\\,\\mathrm{mg}$。\n- B（$45\\,\\text{mg}$）：反复减半不会得到这个值。\n- C（$120\\,\\text{mg}$）：$120\\,\\mathrm{mg}$是经过三个半衰期后的值。关系式中没有多出的因子 2，正确计算得剩余质量为$960(1/2)^4=60\\,\\mathrm{mg}$。\n- D（$240\\,\\text{mg}$）：$240\\,\\mathrm{mg}$是经过两个半衰期后的值。关系式中没有多出的因子 2，正确计算得剩余质量为$960(1/2)^4=60\\,\\mathrm{mg}$。\n- E（$60\\,\\text{mg}$）：正确。减半四次后剩下$60\\,\\mathrm{mg}$。\n\n结论:\n因此答案为 E（$60\\,\\text{mg}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Counting half-lives and applying repeated halving",
+        "solution.reviewGuidance": "Count complete half-lives first, then write $m=m_0(1/2)^n$. You can also list $960\rightarrow480\rightarrow240\rightarrow120\rightarrow60$ to check the count.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A radioactive sample has a half-life of $6.0\\,\\text{h}$. It initially contains $960\\,\\text{mg}$ of the isotope.\n- What mass of the isotope remains after $24\\,\\text{h}$?\n\nSteps:\n1. $24\\,\\mathrm{h}$ contains $24/6=4$ half-lives.\n2. Remaining mass is $960(1/2)^4=60\\,\\mathrm{mg}$.\n3. Substitute the elapsed time back into the decay factor and check the limiting behaviour: the activity or number remaining must be positive and must decrease with time. This leaves $60\\,\\text{mg}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($30\\,\\text{mg}$): $30\\,\\mathrm{mg}$ would be after five half-lives. The extra factor of two is not present in the governing relation; the correct evaluation is Remaining mass is $960(1/2)^4=60\\,\\mathrm{mg}$.\n- B ($45\\,\\text{mg}$): This is not produced by repeated halving.\n- C ($120\\,\\text{mg}$): $120\\,\\mathrm{mg}$ is after three half-lives. The extra factor of two is not present in the governing relation; the correct evaluation is Remaining mass is $960(1/2)^4=60\\,\\mathrm{mg}$.\n- D ($240\\,\\text{mg}$): $240\\,\\mathrm{mg}$ is after two half-lives. The extra factor of two is not present in the governing relation; the correct evaluation is Remaining mass is $960(1/2)^4=60\\,\\mathrm{mg}$.\n- E ($60\\,\\text{mg}$): Correct. Four halvings leave $60\\,\\mathrm{mg}$.\n\nConclusion:\nThe answer is E ($60\\,\\text{mg}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($30\\,\\text{mg}$): A factor of two was missed, often by considering only half the process or omitting an equal contribution.\nList each nuclear change in turn and check the mass number, charge number or fraction remaining.",
+        "solution.commonErrorCauses.1": "Choosing B ($45\\,\\text{mg}$): Only part of the change was considered, without checking the decay law and conservation of both nucleon number and charge.\nList each nuclear change in turn and check the mass number, charge number or fraction remaining at each step.",
+        "solution.commonErrorCauses.2": "Choosing C ($120\\,\\text{mg}$): A factor of two was missed, often by considering only half the process or omitting an equal contribution.\nList each nuclear change in turn and check the mass number, charge number or fraction remaining.",
+        "solution.commonErrorCauses.3": "Choosing D ($240\\,\\text{mg}$): A factor of two was missed, often by considering only half the process or omitting an equal contribution.\nList each nuclear change in turn and check the mass number, charge number or fraction remaining."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E13-014",
+      "sourceHash": "3043164e064bf568745a47231c54511dcfb2dcb1c3eb25e8163a0f9cf18e4deb",
+      "cn": {
+        "content.title": "一个简单的电磁铁由绕在软铁芯上的绝缘导线构成。电流保持恒定。",
+        "content.blocks.0.text": "一个简单的电磁铁由绕在软铁芯上的绝缘导线构成。电流保持恒定。",
+        "content.blocks.1.text": "哪项改变可以增强线圈内部的磁场？",
+        "content.options.0.text": "增加单位长度的匝数",
+        "content.options.1.text": "用木棒替换软铁芯",
+        "content.options.2.text": "断开电路",
+        "content.options.3.text": "保持电流不变，改用更粗的导线并减少匝数",
+        "content.options.4.text": "将电源移到离线圈更远的位置",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个简单的电磁铁由绕在软铁芯上的绝缘导线构成。电流保持恒定。\n\n解题步骤:\n1. 电流恒定时，增加单位长度的匝数或使用高磁导率的芯材都能增强螺线管的磁场。\n2. 在题给条件下，只有增加单位长度的匝数能增强磁场。\n3. 根据题给串并联关系检查各元件的电流和电势差，必要时使用基尔霍夫定律，并核对电源电压的限制。保留题给电学单位。因此，只有“增加单位长度的匝数”与结果一致。\n\n选项核对:\n- A（增加单位长度的匝数）：正确。单位长度的匝数越多，螺线管的磁场越强。\n- B（用木棒替换软铁芯）：换成木棒就失去了软铁芯的增强作用，磁场变弱。\n- C（断开电路）：断开电路后电流和磁场都消失。\n- D（保持电流不变，改用更粗的导线并减少匝数）：题目明确电流不变，减少匝数会使磁场变弱。\n- E（将电源移到离线圈更远的位置）：电流不变时，电源位置没有直接影响。\n\n结论:\n因此答案为 A（增加单位长度的匝数）。",
+        "solution.commonErrorCauses.0": "选择 B（用木棒替换软铁芯）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.1": "选择 C（断开电路）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.2": "选择 D（保持电流不变，改用更粗的导线并减少匝数）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.3": "选择 E（将电源移到离线圈更远的位置）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。"
+      },
+      "en": {
+        "solution.examFocus": "How a solenoid's magnetic field depends on turns per unit length, current and core material",
+        "solution.reviewGuidance": "Remember that field strength depends on $nI$ and core permeability. If current is fixed, do not infer that a thicker wire increases it by lowering resistance.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A simple electromagnet consists of insulated wire wound around a soft-iron core. The current is kept constant.\n\nSteps:\n1. For a solenoid at fixed current, field strength increases with turns per unit length and with a high-permeability core.\n2. Only increasing turns per unit length strengthens the field under the stated conditions.\n3. Check that the component currents and potential differences obey the stated series/parallel topology, Kirchhoff's rules where needed, and the supply-voltage limit; retain the stated electrical units. This leaves Increase the number of turns per unit length as the only option consistent with the result.\n\nChecking the options:\n- A (Increase the number of turns per unit length): Correct. More turns per unit length increases the solenoid field.\n- B (Replace the soft-iron core with a wooden rod): Wood removes the soft-iron enhancement and weakens the field.\n- C (Open the circuit): Opening the circuit makes the current and field vanish.\n- D (Use fewer turns of thicker wire while keeping the same current): Fewer turns reduces the field when current is explicitly held fixed.\n- E (Move the power supply farther from the coil): Supply position has no direct effect when current is kept constant.\n\nConclusion:\nThe answer is A (Increase the number of turns per unit length).",
+        "solution.commonErrorCauses.0": "Choosing B (Replace the soft-iron core with a wooden rod): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values.",
+        "solution.commonErrorCauses.1": "Choosing C (Open the circuit): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values.",
+        "solution.commonErrorCauses.2": "Choosing D (Use fewer turns of thicker wire while keeping the same current): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values.",
+        "solution.commonErrorCauses.3": "Choosing E (Move the power supply farther from the coil): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E13-015",
+      "sourceHash": "853d5541ab250fc612cf82a1908f62f1ed75880d5d85723a4aae10ce375271b7",
+      "cn": {
+        "content.title": "一架滑翔机在向跑道下降的过程中逐渐减速。传递给周围环境的能量主要表现为热和声音。",
+        "content.blocks.0.text": "一架滑翔机在向跑道下降的过程中逐渐减速。传递给周围环境的能量主要表现为热和声音。",
+        "content.blocks.1.text": "下降时，滑翔机的哪两种能量都在减少？",
+        "content.options.0.text": "动能和化学能",
+        "content.options.1.text": "动能和重力势能",
+        "content.options.2.text": "重力势能和弹性势能",
+        "content.options.3.text": "热能和重力势能",
+        "content.options.4.text": "动能和核能",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一架滑翔机在向跑道下降的过程中逐渐减速。传递给周围环境的能量主要表现为热和声音。\n\n解题步骤:\n1. 滑翔机下降时高度降低，因此重力势能减少。\n2. 速率也在减小，因此动能减少。\n3. 检查$v=f\\lambda$中的单位换算和量纲。$\\text{Hz}\\times\\text{m}$得到$\\text{m s}^{-1}$，数值的数量级应与标出的频率和波长相符。因此，只有“动能和重力势能”与结果一致。\n\n选项核对:\n- A（动能和化学能）：动能虽减少，但仅凭滑翔不能断定化学能减少。\n- B（动能和重力势能）：正确。动能和重力势能都减少。\n- C（重力势能和弹性势能）：题中未提及弹性储能。按图示波动或光学关系及其方向或相位约定重新分析，速率也减小，因此动能减少。\n- D（热能和重力势能）：向环境传热并不意味着滑翔机的热能一定减少。\n- E（动能和核能）：核能没有变化。按图示波动或光学关系及其方向或相位约定重新分析，速率也减小，因此动能减少。\n\n结论:\n因此答案为 B（动能和重力势能）。",
+        "solution.commonErrorCauses.0": "选择 A（动能和化学能）：混淆了波速、频率、波长、相位或光线方向，未按图中标注建立对应关系。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。",
+        "solution.commonErrorCauses.1": "选择 C（重力势能和弹性势能）：混淆了波速、频率、波长、相位或光线方向，未按图中标注建立对应关系。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。",
+        "solution.commonErrorCauses.2": "选择 D（热能和重力势能）：混淆了波速、频率、波长、相位或光线方向，未按图中标注建立对应关系。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。",
+        "solution.commonErrorCauses.3": "选择 E（动能和核能）：混淆了波速、频率、波长、相位或光线方向，未按图中标注建立对应关系。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。"
+      },
+      "en": {
+        "solution.examFocus": "Identifying changes in energy stores from changes in height and speed",
+        "solution.reviewGuidance": "Link speed to kinetic energy and height to gravitational potential energy. Heat and sound are transfer pathways. Neither automatically implies a decrease in a particular internal store.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A glider descends towards a runway while its speed decreases. Energy transferred to the surroundings is mainly thermal energy and sound.\n\nSteps:\n1. Descending lowers the glider's height, so its gravitational potential store decreases.\n2. Its speed also decreases, so its kinetic store decreases.\n3. Check the SI conversions and dimensions in $v=f\\lambda$: $\\text{Hz}\\times\\text{m}$ gives $\\text{m s}^{-1}$, and the numerical scale must match the labelled frequency and wavelength. This leaves Its kinetic and gravitational potential energy stores as the only option consistent with the result.\n\nChecking the options:\n- A (Its kinetic and chemical energy stores): No chemical-store decrease follows merely from gliding, though kinetic energy decreases.\n- B (Its kinetic and gravitational potential energy stores): Correct. Both kinetic and gravitational potential stores decrease.\n- C (Its gravitational potential and elastic energy stores): No elastic store is identified. Reapplying the labelled wave/optical relation and its direction or phase convention gives Its speed also decreases, so its kinetic store decreases.\n- D (Its thermal and gravitational potential energy stores): Energy transferred thermally to surroundings does not imply the glider's thermal store decreases.\n- E (Its kinetic and nuclear energy stores): No nuclear-store change occurs. Reapplying the labelled wave/optical relation and its direction or phase convention gives Its speed also decreases, so its kinetic store decreases.\n\nConclusion:\nThe answer is B (Its kinetic and gravitational potential energy stores).",
+        "solution.commonErrorCauses.0": "Choosing A (Its kinetic and chemical energy stores): Wave speed, frequency, wavelength, phase or ray direction was confused because the diagram labels were not matched to the relevant quantities.\nIdentify directions and known quantities from the diagram, choose the appropriate wave or optics equation and check the units.",
+        "solution.commonErrorCauses.1": "Choosing C (Its gravitational potential and elastic energy stores): Wave speed, frequency, wavelength, phase or ray direction was confused because the diagram labels were not matched to the relevant quantities.\nIdentify directions and known quantities from the diagram, choose the appropriate wave or optics equation and check the units.",
+        "solution.commonErrorCauses.2": "Choosing D (Its thermal and gravitational potential energy stores): Wave speed, frequency, wavelength, phase or ray direction was confused because the diagram labels were not matched to the relevant quantities.\nIdentify directions and known quantities from the diagram, choose the appropriate wave or optics equation and check the units.",
+        "solution.commonErrorCauses.3": "Choosing E (Its kinetic and nuclear energy stores): Wave speed, frequency, wavelength, phase or ray direction was confused because the diagram labels were not matched to the relevant quantities.\nIdentify directions and known quantities from the diagram, choose the appropriate wave or optics equation and check the units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E13-016",
+      "sourceHash": "025958cee3227db9513ce826fd35be4c22cde2ddc14a9a5d3ea7c68be4e9a0b8",
+      "cn": {
+        "content.title": "一名潜水员位于海面下$18\\,\\text{m}$处，一艘潜水器位于同一海面下$270\\,\\text{m}$处。",
+        "content.blocks.0.text": "一名潜水员位于海面下$18\\,\\text{m}$处，一艘潜水器位于同一海面下$270\\,\\text{m}$处。",
+        "content.blocks.1.text": "忽略大气压，假设海水密度均匀，比值$p_{\\text{diver}}:p_{\\text{submersible}}$是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一名潜水员位于海面下$18\\,\\text{m}$处，一艘潜水器位于同一海面下$270\\,\\text{m}$处。\n- 忽略大气压，假设海水密度均匀，比值$p_{\\text{diver}}:p_{\\text{submersible}}$是多少？\n\n解题步骤:\n1. 均匀液体中的表压为$p=\\rho gh$。\n2. $\\rho$和$g$相同时，压强比就是深度比$18:270=1:15$。\n3. 根据完整定义及其必要条件核对所选说法，排除只描述结果或遗漏必要条件的选项。因此，只有“$1:15$”与结果一致。\n\n选项核对:\n- A（$1:9$）：“$1:9$”与深度比不符。按完整物理定义及其必要条件可得：$\\rho$和$g$相同时，压强比就是深度比$18:270=1:15$。\n- B（$2:15$）：$2:15$对于潜水员所在处的压强而言过大。\n- C（$1:15$）：正确。$1:15$恰好等于$18:270$。\n- D（$3:10$）：$3:10$与深度不成正比。\n- E（$15:1$）：比值颠倒了。按完整物理定义及其必要条件，当$\\rho$和$g$相同时，比值等于深度比$18:270=1:15$。\n\n结论:\n因此答案为 C（$1:15$）。"
+      },
+      "en": {
+        "solution.examFocus": "Proportional reasoning with hydrostatic pressure $p=\\rho gh$ in a uniform liquid",
+        "solution.reviewGuidance": "For gauge pressures in the same liquid and gravitational field, cancel $\\rho g$ and compare depths. If atmospheric pressure is included, the ratio of total pressures need not equal the depth ratio.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A diver is $18\\,\\text{m}$ below the surface of seawater and a submersible is $270\\,\\text{m}$ below the same surface.\n- Ignoring atmospheric pressure and taking the water density as uniform, what is the ratio $p_{\\text{diver}}:p_{\\text{submersible}}$?\n\nSteps:\n1. Gauge pressure in a uniform liquid is $p=\\rho gh$.\n2. With the same $\\rho$ and $g$, the ratio is the depth ratio $18:270=1:15$.\n3. Test the chosen statement against the complete definition, including its necessary conditions; reject alternatives that state only a consequence or omit a required condition. This leaves $1:15$ as the only option consistent with the result.\n\nChecking the options:\n- A ($1:9$): $1:9$ does not match the depth ratio. Applying the complete physical definition, including its necessary conditions, gives With the same $\\rho$ and $g$, the ratio is the depth ratio $18:270=1:15$.\n- B ($2:15$): $2:15$ is too large for the diver pressure.\n- C ($1:15$): Correct. $1:15$ is exactly $18:270$.\n- D ($3:10$): $3:10$ is not proportional to the depths.\n- E ($15:1$): This reverses the ratio. Applying the complete physical definition, including its necessary conditions, gives With the same $\\rho$ and $g$, the ratio is the depth ratio $18:270=1:15$.\n\nConclusion:\nThe answer is C ($1:15$).",
+        "solution.commonErrorCauses.0": "Choosing A ($1:9$): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or the temperature was incorrectly assumed to change during a phase change.\nIdentify any phase change first, then consider temperature change, potential energy change and conservation of total energy separately.",
+        "solution.commonErrorCauses.1": "Choosing B ($2:15$): A unit or scale factor error gives a value inconsistent with the data.\nIdentify any phase change, then consider temperature, potential energy and energy conservation separately.",
+        "solution.commonErrorCauses.2": "Choosing D ($3:10$): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or the temperature was incorrectly assumed to change during a phase change.\nIdentify any phase change first, then consider temperature change, potential energy change and conservation of total energy separately.",
+        "solution.commonErrorCauses.3": "Choosing E ($15:1$): Reversing a direction or sign contradicts the stated direction, trend or vector relationship.\nIdentify any phase change, then consider temperature, potential energy and energy conservation separately."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E13-017",
+      "sourceHash": "65cc39d4b7f700728c874b5ecf13a798f4121631fce5693458100e1e0debec88",
+      "cn": {
+        "content.title": "图中给出了质量一定的理想气体在恒温下压强$p$随体积的倒数$1/V$变化的四幅可能图像。",
+        "content.blocks.0.text": "图中给出了质量一定的理想气体在恒温下压强$p$随体积的倒数$1/V$变化的四幅可能图像。",
+        "content.blocks.1.text": "哪幅图正确？",
+        "content.options.4.text": "均不正确",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 图中给出了质量一定的理想气体在恒温下压强$p$随体积的倒数$1/V$变化的四幅可能图像。\n\n解题步骤:\n1. 质量一定的气体在恒温下满足$pV=\\text{constant}$。\n2. 因此$p=k(1/V)$，是一条过原点的直线，对应图 II。\n3. 检查能量的正负号、单位和变化趋势。理想相变过程中温度不变，传递的能量会改变内能。因此，只有“图 D”与结果一致。\n\n选项核对:\n- A（图 A）：图 I 是曲线，但$p$与$1/V$成线性关系。\n- B（图 B）：图 IV 随$1/V$增大而下降，与玻意耳定律不符。\n- C（图 C）：图 III 表示压强恒定。\n- D（图 D）：正确。图 II 是过原点且斜率为正的直线。\n- E（均不正确）：图 II 符合所求关系。\n\n结论:\n因此答案为 D（图 D）。",
+        "solution.commonErrorCauses.0": "选择 A（图 A）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.1": "选择 B（图 B）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.2": "选择 C（图 C）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.3": "选择 E（均不正确）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。"
+      },
+      "en": {
+        "solution.examFocus": "Converting Boyle’s inverse $p$–$V$ graph to a directly proportional $p$–$1/V$ graph",
+        "solution.reviewGuidance": "Write the equation first. Treat the horizontal variable as $x=1/V$ to obtain $p=kx$ immediately. Do not assume the familiar $p$–$V$ hyperbola still applies.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- For a fixed mass of ideal gas at constant temperature, four possible graphs of pressure $p$ against reciprocal volume $1/V$ are shown.\n\nSteps:\n1. At constant temperature for fixed gas mass, $pV=\\text{constant}$.\n2. Therefore $p=k(1/V)$, a straight line through the origin, which is graph II.\n3. Check the energy sign, units and physical trend: temperature is constant during an ideal phase change, while transferred energy changes the internal energy. This leaves diagram D as the only option consistent with the result.\n\nChecking the options:\n- A (diagram A): Graph I is curved, but $p$ is linear in $1/V$.\n- B (diagram B): Graph IV decreases as $1/V$ increases, contrary to Boyle's law.\n- C (diagram C): Graph III shows constant pressure.\n- D (diagram D): Correct. Graph II is a straight positive line through the origin.\n- E (None of the graphs): Graph II provides the required relation.\n\nConclusion:\nThe answer is D (diagram D).",
+        "solution.commonErrorCauses.0": "Choosing A (diagram A): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or the temperature was incorrectly assumed to change during a phase change.\nIdentify any phase change first, then consider temperature change, potential energy change and conservation of total energy separately.",
+        "solution.commonErrorCauses.1": "Choosing B (diagram B): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or the temperature was incorrectly assumed to change during a phase change.\nIdentify any phase change first, then consider temperature change, potential energy change and conservation of total energy separately.",
+        "solution.commonErrorCauses.2": "Choosing C (diagram C): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or the temperature was incorrectly assumed to change during a phase change.\nIdentify any phase change first, then consider temperature change, potential energy change and conservation of total energy separately.",
+        "solution.commonErrorCauses.3": "Choosing E (None of the graphs): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or the temperature was incorrectly assumed to change during a phase change.\nIdentify any phase change first, then consider temperature change, potential energy change and conservation of total energy separately."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E13-018",
+      "sourceHash": "0da6e4b8ab886bc3ec16689ace86a904f4af1b288960a3a0951a0969b32e4eed",
+      "cn": {
+        "content.title": "一个离子的电荷为$-1e$，含有$12$个电子。随后原子核发射一个 α 粒子。",
+        "content.blocks.0.text": "一个离子的电荷为$-1e$，含有$12$个电子。随后原子核发射一个 α 粒子。",
+        "content.blocks.1.text": "子核中有多少个质子？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个离子的电荷为$-1e$，含有$12$个电子。随后原子核发射一个 α 粒子。\n- 子核中有多少个质子？\n\n解题步骤:\n1. 发射前，电荷为$-e$且有 12 个电子，意味着$Z-12=-1$，所以核内有 11 个质子。\n2. 发射 α 粒子使质子数减少 2，剩下$11-2=9$个质子。\n3. 根据核子数和电荷守恒，或根据衰变规律在初始时刻和很长时间后的极限情况，核对结果。因此，只有“9”与结果一致。\n\n选项核对:\n- A（7）：得到 7 是因为先算错了母核电荷，又减去了四个而非两个质子。\n- B（8）：“8”少了一个。单位换算或算术因子有误，代入题给量计算得发射 α 粒子使质子数减少 2，剩下$11-2=9$个质子。\n- C（10）：10 对应只减去一个质子。\n- D（13）：13 表示质子数增加，与 α 衰变相反。\n- E（9）：正确。子核有 9 个质子。\n\n结论:\n因此答案为 E（9）。"
+      },
+      "en": {
+        "solution.examFocus": "Inferring proton number from net ionic charge and applying the proton number change in $\\alpha$ decay",
+        "solution.reviewGuidance": "Subtract electron count from proton count to find the charge number: $Z-N_e=q/e$. Handle nuclear decay separately to avoid using electron count as atomic number.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- An ion has charge $-1e$ and contains $12$ electrons. Its nucleus then emits one alpha particle.\n- How many protons are in the daughter nucleus?\n\nSteps:\n1. Before emission, charge $-e$ with 12 electrons means $Z-12=-1$, so the nucleus has 11 protons.\n2. Alpha emission lowers proton number by 2, leaving $11-2=9$ protons.\n3. Check the result against nucleon-number and charge conservation, or against the limiting behaviour of the decay law at zero and long times. This leaves 9 as the only option consistent with the result.\n\nChecking the options:\n- A (7): 7 subtracts four protons rather than two after mis-finding the parent charge.\n- B (8): 8 is one too small. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives Alpha emission lowers proton number by 2, leaving $11-2=9$ protons.\n- C (10): 10 corresponds to subtracting only one proton.\n- D (13): 13 increases the proton number, opposite to alpha emission.\n- E (9): Correct. The daughter has 9 protons.\n\nConclusion:\nThe answer is E (9).",
+        "solution.commonErrorCauses.0": "Choosing A (7): Only part of the change was considered, without checking the decay law and conservation of both nucleon number and charge.\nList each nuclear change in turn and check the mass number, charge number or fraction remaining at each step.",
+        "solution.commonErrorCauses.1": "Choosing B (8): A unit conversion or scale factor error gives a value inconsistent with the data.\nList each nuclear change in turn and check mass number, charge number or fraction remaining.",
+        "solution.commonErrorCauses.2": "Choosing C (10): Only part of the change was considered, without checking the decay law and conservation of both nucleon number and charge.\nList each nuclear change in turn and check the mass number, charge number or fraction remaining at each step.",
+        "solution.commonErrorCauses.3": "Choosing D (13): Only part of the change was considered, without checking the decay law and conservation of both nucleon number and charge.\nList each nuclear change in turn and check the mass number, charge number or fraction remaining at each step."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E13-019",
+      "sourceHash": "b080e3a63bcd675168b58a1052bb90fe1e0cad2e24c7908a83032a6f49e69f0d",
+      "cn": {
+        "content.title": "一块平板稳定导热，其厚度、面积、导热率和两面温差均可单独改变。",
+        "content.blocks.0.text": "一块平板稳定导热，其厚度、面积、导热率和两面温差均可单独改变。",
+        "content.blocks.1.text": "在标准平板导热模型中，哪种改变对导热速率没有直接影响？",
+        "content.options.0.text": "改变外表面颜色",
+        "content.options.1.text": "将温差加倍",
+        "content.options.2.text": "将面积加倍",
+        "content.options.3.text": "将厚度加倍",
+        "content.options.4.text": "换用导热率更低的材料",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一块平板稳定导热，其厚度、面积、导热率和两面温差均可单独改变。\n\n解题步骤:\n1. 标准平板导热速率为$P=kA\\Delta T/L$。\n2. 这个导热模型中没有表面颜色这一变量。\n3. 检查能量的正负号、单位和变化趋势。理想相变过程中温度不变，传递的能量会改变内能。因此，只有“改变外表面颜色”与结果一致。\n\n选项核对:\n- A（改变外表面颜色）：正确。颜色影响辐射特性，不直接影响该模型中的平板导热速率。\n- B（将温差加倍）：$\\Delta T$加倍，导热速率也加倍。\n- C（将面积加倍）：面积加倍会使速率加倍。结合热能平衡及物态、温度条件重新分析可知，表面颜色不在该导热模型中。\n- D（将厚度加倍）：厚度加倍使导热速率减半。\n- E（换用导热率更低的材料）：$k$降低使速率减小。结合热能平衡及物态、温度条件重新分析可知，表面颜色不在该导热模型中。\n\n结论:\n因此答案为 A（改变外表面颜色）。",
+        "solution.commonErrorCauses.0": "选择 B（将温差加倍）：多乘了一个二倍系数，重复计算了同一段过程或同一个物理量。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.1": "选择 C（将面积加倍）：多乘了一个二倍系数，重复计算了同一段过程或同一个物理量。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.2": "选择 D（将厚度加倍）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.3": "选择 E（换用导热率更低的材料）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。"
+      },
+      "en": {
+        "solution.examFocus": "Variables affecting steady conduction through a slab, $P=kA\\Delta T/L$",
+        "solution.reviewGuidance": "Check each variable in the formula. Increasing a numerator increases the rate, while increasing thickness in the denominator reduces it. Colour is absent and relates to radiation.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A flat slab conducts thermal energy steadily. Its thickness, area, thermal conductivity and temperature difference can be changed separately.\n\nSteps:\n1. The standard slab conduction rate is $P=kA\\Delta T/L$.\n2. Surface colour does not appear in this conduction model.\n3. Check the energy sign, units and physical trend: temperature is constant during an ideal phase change, while transferred energy changes the internal energy. This leaves Changing the colour of the outer surface as the only option consistent with the result.\n\nChecking the options:\n- A (Changing the colour of the outer surface): Correct. Colour affects radiation properties, not the direct slab-conduction rate in this model.\n- B (Doubling the temperature difference): Doubling $\\Delta T$ doubles the conduction rate.\n- C (Doubling the area): Doubling area doubles the rate. Reapplying the thermal-energy balance and the phase/temperature condition gives Surface colour does not appear in this conduction model.\n- D (Doubling the thickness): Doubling thickness halves the rate.\n- E (Using a material with lower thermal conductivity): Lower $k$ lowers the rate. Reapplying the thermal-energy balance and the phase/temperature condition gives Surface colour does not appear in this conduction model.\n\nConclusion:\nThe answer is A (Changing the colour of the outer surface).",
+        "solution.commonErrorCauses.0": "Choosing B (Doubling the temperature difference): An extra factor of two counts the same stage or quantity twice.\nIdentify any phase change, then consider temperature, potential energy and energy conservation separately.",
+        "solution.commonErrorCauses.1": "Choosing C (Doubling the area): An extra factor of two counts the same stage or quantity twice.\nIdentify any phase change, then consider temperature, potential energy and energy conservation separately.",
+        "solution.commonErrorCauses.2": "Choosing D (Doubling the thickness): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or the temperature was incorrectly assumed to change during a phase change.\nIdentify any phase change first, then consider temperature change, potential energy change and conservation of total energy separately.",
+        "solution.commonErrorCauses.3": "Choosing E (Using a material with lower thermal conductivity): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or the temperature was incorrectly assumed to change during a phase change.\nIdentify any phase change first, then consider temperature change, potential energy change and conservation of total energy separately."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E13-020",
+      "sourceHash": "637befb2705bec5d6e6eca44b32aacdffc2b81373a7d7583e48b220c6067cf26",
+      "cn": {
+        "content.title": "一个负温度系数（NTC）热敏电阻与一个定值电阻串联在恒压电源两端。热敏电阻在上方，输出电压测自下方定值电阻的两端。",
+        "content.blocks.0.text": "一个负温度系数（NTC）热敏电阻与一个定值电阻串联在恒压电源两端。热敏电阻在上方，输出电压测自下方定值电阻的两端。",
+        "content.blocks.1.text": "哪种改变会使输出电压升高？",
+        "content.options.0.text": "降低电源电压",
+        "content.options.1.text": "加热热敏电阻",
+        "content.options.2.text": "冷却热敏电阻",
+        "content.options.3.text": "在定值电阻两端并联一个相同的电阻",
+        "content.options.4.text": "换用阻值更小的定值电阻",
+        "solution.examFocus": "NTC 热敏电阻的负温度系数与串联分压器输出方向。",
+        "solution.reviewGuidance": "先标明输出跨在哪个元件上，再写该元件电阻占总串联电阻的比例。NTC 的关键方向是“温度升高，电阻降低”。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个负温度系数（NTC）热敏电阻与一个定值电阻串联在恒压电源两端。热敏电阻在上方，输出电压测自下方定值电阻的两端。\n\n解题步骤:\n1. 在该分压器中，下方定值电阻两端的电压为$V_\\text{out}=V_sR_f/(R_T+R_f)$。\n2. 加热 NTC 热敏电阻使$R_T$减小，分母变小，输出电压升高。\n3. 根据题给串并联关系检查各元件的电流和电势差，必要时使用基尔霍夫定律，并核对电源电压的限制。保留题给电学单位。因此，只有“加热热敏电阻”与结果一致。\n\n选项核对:\n- A（降低电源电压）：电源电压降低，输出电压也降低。\n- B（加热热敏电阻）：正确。升温使 NTC 热敏电阻的阻值减小，定值电阻分得的电压比例增大。\n- C（冷却热敏电阻）：降温使热敏电阻的阻值增大，输出电压降低。\n- D（在定值电阻两端并联一个相同的电阻）：并联电阻使下方的等效电阻减小，分得的电压比例降低。\n- E（换用阻值更小的定值电阻）：定值电阻变小，输出电压所占比例降低。\n\n结论:\n因此答案为 B（加热热敏电阻）。",
+        "solution.commonErrorCauses.0": "选择 A（降低电源电压）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.1": "选择 C（冷却热敏电阻）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.2": "选择 D（在定值电阻两端并联一个相同的电阻）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.3": "选择 E（换用阻值更小的定值电阻）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。"
+      },
+      "en": {
+        "solution.examFocus": "Negative temperature coefficient of an NTC thermistor and output changes in a series potential divider",
+        "solution.reviewGuidance": "Identify which component the output is measured across, then find its share of total resistance. NTC resistance falls as temperature rises.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- An NTC thermistor and a fixed resistor are connected in series across a constant-voltage supply. The thermistor is the upper component and the output voltage is measured across the lower fixed resistor.\n\nSteps:\n1. For the divider, $V_\\text{out}=V_sR_f/(R_T+R_f)$ across the lower fixed resistor.\n2. Warming an NTC thermistor lowers $R_T$, reducing the denominator and increasing the output.\n3. Check that the component currents and potential differences obey the stated series/parallel topology, Kirchhoff's rules where needed, and the supply-voltage limit; retain the stated electrical units. This leaves Warm the thermistor as the only option consistent with the result.\n\nChecking the options:\n- A (Decrease the supply voltage): Lower supply voltage lowers the output.\n- B (Warm the thermistor): Correct. Warming lowers the NTC resistance and raises the fixed-resistor share of the supply voltage.\n- C (Cool the thermistor): Cooling raises thermistor resistance and lowers the output.\n- D (Connect an identical resistor in parallel with the fixed resistor): A parallel resistor lowers the effective lower resistance and lowers its voltage share.\n- E (Replace the fixed resistor with a smaller resistance): A smaller fixed resistance lowers the output share.\n\nConclusion:\nThe answer is B (Warm the thermistor).",
+        "solution.commonErrorCauses.0": "Choosing A (Decrease the supply voltage): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values.",
+        "solution.commonErrorCauses.1": "Choosing C (Cool the thermistor): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values.",
+        "solution.commonErrorCauses.2": "Choosing D (Connect an identical resistor in parallel with the fixed resistor): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values.",
+        "solution.commonErrorCauses.3": "Choosing E (Replace the fixed resistor with a smaller resistance): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E13-021",
+      "sourceHash": "7a081426d3d6c7da3132db784c3eb73da3a9468a6118110a7cd3db5383617e33",
+      "cn": {
+        "content.title": "图中给出了质量恒定的物体的四幅动量—时间图。",
+        "content.blocks.0.text": "图中给出了质量恒定的物体的四幅动量—时间图。",
+        "content.blocks.1.text": "哪幅图表示物体以恒定且非零的加速度运动？",
+        "content.options.4.text": "均不正确",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 图中给出了质量恒定的物体的四幅动量—时间图。\n\n解题步骤:\n1. 质量恒定时，$F=dp/dt=ma$。\n2. 加速度恒定且非零时，动量必须随时间线性变化且斜率非零，图 II 符合。\n3. 逐一核对所选图像的各坐标轴、截距、斜率、边界和方向，不能只看整体外形。因此，只有“图 C”与结果一致。\n\n选项核对:\n- A（图 A）：图 I 的斜率变化，加速度不恒定。\n- B（图 B）：图 III 是水平线，加速度为零。\n- C（图 C）：正确。图 II 是斜率恒定且非零的直线。\n- D（图 D）：图 IV 的斜率变化。逐一核对坐标轴、截距、斜率、边界和曲线走向可知，加速度恒定且非零要求动量随时间线性变化且斜率非零，图 II 符合。\n- E（均不正确）：图 II 满足条件。\n\n结论:\n因此答案为 C（图 C）。",
+        "solution.commonErrorCauses.0": "选择 A（图 A）：只按曲线外形选图，未同时核对坐标轴、截距、斜率、面积或边界条件。\n修正：逐项检查坐标轴、关键点、斜率、面积、实虚边界与阴影方向。",
+        "solution.commonErrorCauses.1": "选择 B（图 B）：只按曲线外形选图，未同时核对坐标轴、截距、斜率、面积或边界条件。\n修正：逐项检查坐标轴、关键点、斜率、面积、实虚边界与阴影方向。",
+        "solution.commonErrorCauses.2": "选择 D（图 D）：只按曲线外形选图，未同时核对坐标轴、截距、斜率、面积或边界条件。\n修正：逐项检查坐标轴、关键点、斜率、面积、实虚边界与阴影方向。",
+        "solution.commonErrorCauses.3": "选择 E（均不正确）：只按曲线外形选图，未同时核对坐标轴、截距、斜率、面积或边界条件。\n修正：逐项检查坐标轴、关键点、斜率、面积、实虚边界与阴影方向。"
+      },
+      "en": {
+        "solution.examFocus": "Linking the gradient of a momentum–time graph to resultant force and acceleration at constant mass",
+        "solution.reviewGuidance": "The gradient gives resultant force and is proportional to acceleration for constant mass. Check whether the line is straight, then whether its gradient is zero.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- Four momentum–time graphs are shown for objects of constant mass.\n\nSteps:\n1. For constant mass, $F=dp/dt=ma$.\n2. Constant non-zero acceleration therefore requires momentum to change linearly with time with non-zero slope; graph II does this.\n3. Check the selected graph against every labelled axis, intercept, gradient, boundary and direction rather than matching only its general appearance. This leaves diagram C as the only option consistent with the result.\n\nChecking the options:\n- A (diagram A): Graph I has changing gradient, so acceleration is not constant.\n- B (diagram B): Graph III is horizontal, so acceleration is zero.\n- C (diagram C): Correct. Graph II is a straight line with non-zero constant gradient.\n- D (diagram D): Graph IV has changing gradient. Checking every labelled axis, intercept, gradient, boundary and curve direction gives Constant non-zero acceleration therefore requires momentum to change linearly with time with non-zero slope; graph II does this.\n- E (None of the graphs): Graph II satisfies the condition.\n\nConclusion:\nThe answer is C (diagram C).",
+        "solution.commonErrorCauses.0": "Choosing A (diagram A): The graph was chosen by shape alone without checking axes, intercepts, gradients, areas or boundary conditions.\nCheck the axes, key points, gradients, areas, solid or dashed boundaries and direction of shading in turn.",
+        "solution.commonErrorCauses.1": "Choosing B (diagram B): The graph was chosen by shape alone without checking axes, intercepts, gradients, areas or boundary conditions.\nCheck the axes, key points, gradients, areas, solid or dashed boundaries and direction of shading in turn.",
+        "solution.commonErrorCauses.2": "Choosing D (diagram D): The graph was chosen by shape alone without checking axes, intercepts, gradients, areas or boundary conditions.\nCheck the axes, key points, gradients, areas, solid or dashed boundaries and direction of shading in turn.",
+        "solution.commonErrorCauses.3": "Choosing E (None of the graphs): The graph was chosen by shape alone without checking axes, intercepts, gradients, areas or boundary conditions.\nCheck the axes, key points, gradients, areas, solid or dashed boundaries and direction of shading in turn."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E13-022",
+      "sourceHash": "3ceb64277eac6a4bc0ce9e7da7500cedcb8dc17ea985e1f02a8d5bf5fa933155",
+      "cn": {
+        "content.title": "一根直导线在匀强磁场中通有电流$I$。它在磁场中的长度及其与磁场的夹角固定。",
+        "content.blocks.0.text": "一根直导线在匀强磁场中通有电流$I$。它在磁场中的长度及其与磁场的夹角固定。",
+        "content.blocks.1.text": "保持$I$不变，单独进行哪项改变不会影响磁力大小？",
+        "content.options.0.text": "增大磁感应强度",
+        "content.options.1.text": "增加导线在磁场中的长度",
+        "content.options.2.text": "转动导线，使其与磁场的夹角趋近$90^\\circ$",
+        "content.options.3.text": "将铜换成铝",
+        "content.options.4.text": "减小电流",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一根直导线在匀强磁场中通有电流$I$。它在磁场中的长度及其与磁场的夹角固定。\n\n解题步骤:\n1. 磁力为$F=BIL\\sin\\theta$。\n2. 当$I$固定时，表达式中没有导体材料这一项，但改变$B$、$L$、$\\theta$或$I$都会改变磁力。\n3. 根据题给串并联关系检查各元件的电流和电势差，必要时使用基尔霍夫定律，并核对电源电压的限制。保留题给电学单位。因此，只有“将铜换成铝”与结果一致。\n\n选项核对:\n- A（增大磁感应强度）：磁感应强度增大，磁力增大。\n- B（增加导线在磁场中的长度）：导线在磁场中的长度增加，磁力增大。\n- C（转动导线，使其与磁场的夹角趋近$90^\\circ$）：夹角趋近$90^\\circ$时，$\\sin\\theta$通常增大，磁力也增大。\n- D（将铜换成铝）：正确。电流固定时，将铜换成铝不会直接改变磁力。\n- E（减小电流）：减小电流会使磁力减小，也违反电流不变的条件。\n\n结论:\n因此答案为 D（将铜换成铝）。",
+        "solution.commonErrorCauses.0": "选择 A（增大磁感应强度）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.1": "选择 B（增加导线在磁场中的长度）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.2": "选择 C（转动导线，使其与磁场的夹角趋近$90^\\circ$）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.3": "选择 E（减小电流）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。"
+      },
+      "en": {
+        "solution.examFocus": "Identifying and controlling variables in the force $F=BIL\\sin\\theta$ on a current-carrying wire",
+        "solution.reviewGuidance": "Match the four factors to the question. Material can act indirectly through resistance only if it changes the current, which is fixed here.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A straight wire carries current $I$ through a uniform magnetic field. Its length in the field and its angle to the field are fixed.\n\nSteps:\n1. Magnetic force is $F=BIL\\sin\\theta$.\n2. At fixed $I$, the conductor material is absent from this expression, whereas changing $B$, $L$, $\\theta$ or $I$ changes the force.\n3. Check that the component currents and potential differences obey the stated series/parallel topology, Kirchhoff's rules where needed, and the supply-voltage limit; retain the stated electrical units. This leaves Replace copper with aluminium as the only option consistent with the result.\n\nChecking the options:\n- A (Increase the magnetic flux density): Increasing flux density increases force.\n- B (Increase the length of wire in the field): Increasing length in the field increases force.\n- C (Rotate the wire towards $90^\\circ$ to the field): Moving the angle towards $90^\\circ$ generally increases $\\sin\\theta$ and the force.\n- D (Replace copper with aluminium): Correct. Changing copper to aluminium does not directly change force when current is held fixed.\n- E (Decrease the current): Decreasing current decreases force and also violates the stated unchanged-current condition.\n\nConclusion:\nThe answer is D (Replace copper with aluminium).",
+        "solution.commonErrorCauses.0": "Choosing A (Increase the magnetic flux density): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values.",
+        "solution.commonErrorCauses.1": "Choosing B (Increase the length of wire in the field): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values.",
+        "solution.commonErrorCauses.2": "Choosing C (Rotate the wire towards $90^\\circ$ to the field): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values.",
+        "solution.commonErrorCauses.3": "Choosing E (Decrease the current): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E13-023-V2",
+      "sourceHash": "0d7db08b2ea12996b40a0d7a3ae5c17c46214a1486b5d9fd219e76d3f9044df4",
+      "cn": {
+        "content.title": "图中显示了手推车最初受到的各个水平力。",
+        "content.blocks.0.text": "图中显示了手推车最初受到的各个水平力。",
+        "content.blocks.1.alt": "手推车的初始受力图，不提示答案。标为 14 N 和 9 N 的两个水平箭头指向右，标为 17 N 和 6 N 的两个水平箭头指向左。图中未给出合力、分方向的总力、平衡提示或箭头长度比例尺。",
+        "content.blocks.2.text": "随后，向右的\\(14\\,\\mathrm{N}\\)的力增加了初始值的一半。同时，向左的\\(6\\,\\mathrm{N}\\)的力减少了初始值的三分之一。",
+        "content.blocks.3.text": "另外两个力不变，手推车不受其他水平力作用。",
+        "content.blocks.4.text": "变化后手推车所受合力的大小是多少？",
+        "solution.correctSolution": "已知条件:\n- 最初向右的力为 14 N 和 9 N，向左的力为 17 N 和 6 N。\n- 向右的 14 N 的力增加了初始值的一半，向左的 6 N 的力减少了初始值的三分之一。\n- 9 N 和 17 N 的力不变，手推车不受其他水平力作用。\n\n解题步骤:\n1. 读图可知，初始状态下 14 N 和 9 N 的力向右，17 N 和 6 N 的力向左。\n2. 14 N 的一半是 7 N，所以变化后的这个向右的力为$14+7=21\\,\\mathrm{N}$，最终向右的总力为$21+9=30\\,\\mathrm{N}$。\n   ※ “增加一半”中的一半以初始力为基准，不是增加固定的零点五牛。\n3. 6 N 的三分之一是 2 N，所以变化后的这个向左的力为$6-2=4\\,\\mathrm{N}$，最终向左的总力为$17+4=21\\,\\mathrm{N}$。\n   ※ “减少三分之一”表示减去原值的三分之一，并非把最终值设为原值的三分之一。\n4. 两组力方向相反，因此合力大小为$|30-21|=9\\,\\mathrm{N}$。\n   ※ 相反方向先作代数差；题目问大小，所以最后取绝对值。\n\n验证：\n- 只有选项 C 给出的合力大小为$9\\,\\mathrm{N}$。\n\n选项核对:\n- C: 与$9\\,\\mathrm{N}$一致。\n- A: 选项 A 把 6 N 减至初始值的三分之一，即 2 N，而非减去三分之一，因此最终的差为$11\\,\\mathrm{N}$。\n- B: 选项 B 只给 14 N 增加了 0.5 N，没有增加 14 N 的一半，因此两方向的总力最终相差$2.5\\,\\mathrm{N}$。\n- D: 选项 D 正确算出了向右的总力 30 N 和向左的总力 21 N，却将方向相反的力相加，得到$51\\,\\mathrm{N}$。\n- E: 选项 E 把图示初始状态当成最终状态，忽略两处变化，两个方向的总力仍均为 23 N，合力为零。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Reading collinear forces, applying different fractional changes and combining forces by direction",
+        "solution.reviewGuidance": "Update the diagram using the stated changes, total the forces in each direction and take the absolute difference. When changes follow a force diagram, list the final values before finding the resultant. This works for collinear forces. Resolve non-collinear forces into components before adding vectors.",
+        "solution.correctSolution": "Given:\n- The initial rightward forces are 14 N and 9 N, while the initial leftward forces are 17 N and 6 N.\n- The 14 N rightward force increases by one half of its initial value, and the 6 N leftward force decreases by one third of its initial value.\n- The 9 N and 17 N forces do not change, and no other horizontal force acts on the trolley.\n\nSteps:\n1. Read 14 N and 9 N as rightward forces and 17 N and 6 N as leftward forces in the initial state.\n2. Half of 14 N is 7 N, so the changed rightward force is $14+7=21\\,\\mathrm{N}$ and the final rightward total is $21+9=30\\,\\mathrm{N}$.\n   ※ An increase by half means half the initial force, not a fixed 0.5 N.\n3. One third of 6 N is 2 N, so the changed leftward force is $6-2=4\\,\\mathrm{N}$ and the final leftward total is $17+4=21\\,\\mathrm{N}$.\n   ※ A decrease by one third means subtracting a third of the original value, not setting the final value to one third.\n4. The forces act in opposite directions, so the resultant magnitude is $|30-21|=9\\,\\mathrm{N}$.\n   ※ Subtract opposite forces and take the absolute value for the magnitude.\n\nVerification:\n- Only option C gives the resultant magnitude $9\\,\\mathrm{N}$.\n\nChecking the options:\n- C: matches $9\\,\\mathrm{N}$.\n- A: Option A reduces the 6 N force to one third of its initial value, 2 N, rather than subtracting one third, which makes the final difference $11\\,\\mathrm{N}$.\n- B: Option B adds only 0.5 N to the 14 N force instead of adding half of 14 N, so the two final directional totals differ by $2.5\\,\\mathrm{N}$.\n- D: Option D adds the correctly found 30 N rightward total and 21 N leftward total despite their opposite directions, producing $51\\,\\mathrm{N}$.\n- E: Option E uses the diagrammed initial state as the final state and ignores both updates, leaving equal 23 N totals and a zero resultant.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Reading “decrease by a third” as “decrease to a third” changes $6\\,\\mathrm{N}$ to $2\\,\\mathrm{N}$, giving $11\\,\\mathrm{N}$.",
+        "solution.commonErrorCauses.1": "Adding only $0.5\\,\\mathrm{N}$ instead of half the initial force makes the rightward total $23.5\\,\\mathrm{N}$, giving $2.5\\,\\mathrm{N}$.",
+        "solution.commonErrorCauses.2": "Adding the opposing forces $30\\,\\mathrm{N}$ and $21\\,\\mathrm{N}$ directly gives the incorrect result $51\\,\\mathrm{N}$.",
+        "solution.commonErrorCauses.3": "Using the initial forces as final values ignores both controller adjustments, leaving $23\\,\\mathrm{N}$ in each direction."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E13-024",
+      "sourceHash": "5924e7db7f69855d3d4815832be6cef16f5fb4cc3497ba6da4007c462f86add1",
+      "cn": {
+        "content.title": "两名骑行者分别沿两条同心圆跑道骑行一圈。P 沿半径为$35\\,\\text{m}$的跑道骑行，用时$210\\,\\text{s}$。Q 沿半径为$42\\,\\text{m}$的跑道骑行，用时$240\\,\\text{s}$。",
+        "content.blocks.0.text": "两名骑行者分别沿两条同心圆跑道骑行一圈。P 沿半径为$35\\,\\text{m}$的跑道骑行，用时$210\\,\\text{s}$。Q 沿半径为$42\\,\\text{m}$的跑道骑行，用时$240\\,\\text{s}$。",
+        "content.blocks.1.text": "P 与 Q 的平均速率之比是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 两名骑行者分别沿两条同心圆跑道骑行一圈。P 沿半径为$35\\,\\text{m}$的跑道骑行，用时$210\\,\\text{s}$。Q 沿半径为$42\\,\\text{m}$的跑道骑行，用时$240\\,\\text{s}$。\n- P 与 Q 的平均速率之比是多少？\n\n解题步骤:\n1. 一圈的平均速率等于周长除以用时。\n2. 代入已知数值，计算得$v_P/v_Q=(35/210)/(42/240)=35\\times240/(210\\times42)=20/21$。\n3. 根据完整定义及其必要条件核对所选说法，排除只描述结果或遗漏必要条件的选项。因此，只有“$20:21$”与结果一致。\n\n选项核对:\n- A（$20:21$）：正确。$20:21$是两人骑完一圈的平均速率之比化简后的结果。\n- B（$6:7$）：$6:7$考虑了半径，却没有正确计入时间。\n- C（$5:6$）：$5:6$没有正确结合半径比与时间比。\n- D（$21:20$）：“$21:20$”颠倒了两人的顺序。按完整物理定义及其必要条件可得：代入已知数值，计算得$v_P/v_Q=(35/210)/(42/240)=35\\times240/(210\\times42)=20/21$。\n- E（$7:8$）：“$7:8$”只使用了部分数据。按完整物理定义及其必要条件可得：代入已知数值，计算得$v_P/v_Q=(35/210)/(42/240)=35\\times240/(210\\times42)=20/21$。\n\n结论:\n因此答案为 A（$20:21$）。"
+      },
+      "en": {
+        "solution.examFocus": "How average speed over one lap depends on both radius and time",
+        "solution.reviewGuidance": "Both riders complete one lap, so $2\\pi$ cancels. Keep both radius and time: $v_P/v_Q=(r_P/r_Q)(t_Q/t_P)$.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- Two cyclists complete one lap of concentric circular tracks. Cyclist P rides on a track of radius $35\\,\\text{m}$ in $210\\,\\text{s}$. Cyclist Q rides on a track of radius $42\\,\\text{m}$ in $240\\,\\text{s}$.\n- What is the ratio of P's average speed to Q's average speed?\n\nSteps:\n1. Average lap speed is circumference divided by time.\n2. Substitute the stated values and carry out the calculation: $v_P/v_Q=(35/210)/(42/240)=35\\times240/(210\\times42)=20/21$ .\n3. Test the chosen statement against the complete definition, including its necessary conditions; reject alternatives that state only a consequence or omit a required condition. This leaves $20:21$ as the only option consistent with the result.\n\nChecking the options:\n- A ($20:21$): Correct. $20:21$ is the reduced ratio of the two lap speeds.\n- B ($6:7$): $6:7$ uses radii without correctly including times.\n- C ($5:6$): $5:6$ is not the combined radius-time ratio.\n- D ($21:20$): $21:20$ reverses the cyclist order. Applying the complete physical definition, including its necessary conditions, gives Substitute the stated values and carry out the calculation: $v_P/v_Q=(35/210)/(42/240)=35\\times240/(210\\times42)=20/21$ .\n- E ($7:8$): $7:8$ uses only part of the data. Applying the complete physical definition, including its necessary conditions, gives Substitute the stated values and carry out the calculation: $v_P/v_Q=(35/210)/(42/240)=35\\times240/(210\\times42)=20/21$ .\n\nConclusion:\nThe answer is A ($20:21$).",
+        "solution.commonErrorCauses.0": "Choosing B ($6:7$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was overlooked.\nChoose a positive direction, write the full equation for force, work, energy, momentum or power, then check the units.",
+        "solution.commonErrorCauses.1": "Choosing C ($5:6$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was overlooked.\nChoose a positive direction, write the full equation for force, work, energy, momentum or power, then check the units.",
+        "solution.commonErrorCauses.2": "Choosing D ($21:20$): Reversing a direction or sign makes the result inconsistent with the stated direction, trend or vector relationship.\nChoose a positive direction, write the complete equation for force, work, energy, momentum or power, then check the units.",
+        "solution.commonErrorCauses.3": "Choosing E ($7:8$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was overlooked.\nChoose a positive direction, write the full equation for force, work, energy, momentum or power, then check the units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E13-025-V2",
+      "sourceHash": "7b03d1ea452f6ed3a4def660f147ae7b77dd333eddd1811144af88885f36f9f7",
+      "cn": {
+        "content.title": "在三种不同情况下称量同一容器。",
+        "content.blocks.0.text": "在三种不同情况下称量同一容器。",
+        "content.blocks.1.text": "空容器质量为$2.40\\,\\mathrm{kg}$。将充满容器内部的气体密封后，总质量为$2.44\\,\\mathrm{kg}$。",
+        "content.blocks.2.text": "抽出气体，注入密度为$800\\,\\mathrm{kg\\,m^{-3}}$的液体，直至液体占容器容积的$80\\%$。此时总质量为$5.60\\,\\mathrm{kg}$。",
+        "content.blocks.3.text": "原来气体的密度是多少？",
+        "solution.correctSolution": "已知条件:\n- 在三种不同情况下称量同一容器。\n- 空容器质量为$2.40\\,\\mathrm{kg}$。将充满容器内部的气体密封后，总质量为$2.44\\,\\mathrm{kg}$。\n- 抽出气体，注入密度为$800\\,\\mathrm{kg\\,m^{-3}}$的液体，直至液体占容器容积的$80\\%$。此时总质量为$5.60\\,\\mathrm{kg}$。\n\n解题步骤:\n1. 气体质量为$2.44-2.40=0.040\\,\\mathrm{kg}$。\n2. 液体质量为$5.60-2.40=3.20\\,\\mathrm{kg}$，所以体积为$3.20/800=4.00\\times10^{-3}\\,\\mathrm{m^3}$。\n   ※ 液体只占容器的 $80\\%$，由液体质量求出的体积还必须除以填充分数。\n3. 这占容器容积的$80\\%$，因此容器容积为$(4.00\\times10^{-3})/0.80=5.00\\times10^{-3}\\,\\mathrm{m^3}$。\n4. 气体密度为$0.040/(5.00\\times10^{-3})=8.00\\,\\mathrm{kg\\,m^{-3}}$。\n\n验证：\n- 容积为$5.00\\times10^{-3}\\,\\mathrm{m^3}$的容器中装有$0.80\\times5.00\\times10^{-3}\\times800=3.20\\,\\mathrm{kg}$的液体，总质量为$5.60\\,\\mathrm{kg}$。当气体密度为$8.00\\,\\mathrm{kg\\,m^{-3}}$时，充满容器的气体质量为$0.040\\,\\mathrm{kg}$，总质量为$2.44\\,\\mathrm{kg}$。\n\n选项核对:\n- A: 与$8.00\\,\\mathrm{kg\\,m^{-3}}$一致。\n- B: 将总质量$5.60\\,\\mathrm{kg}$当作液体质量，算得容器容积为$5.60/(800\\times0.80)=8.75\\times10^{-3}\\,\\mathrm{m^3}$，进而得到$0.040/(8.75\\times10^{-3})=4.57\\,\\mathrm{kg\\,m^{-3}}$。\n- C: 把液体质量$3.20\\,\\mathrm{kg}$当作气体质量，得到$3.20/(5.00\\times10^{-3})=640\\,\\mathrm{kg\\,m^{-3}}$。\n- D: 把液体体积$4.00\\times10^{-3}\\,\\mathrm{m^3}$当成容器总容积，漏掉了$80\\%$的修正，得到$0.040/(4.00\\times10^{-3})=10.0\\,\\mathrm{kg\\,m^{-3}}$。\n- E: 最后计算密度时把比值颠倒，使用$V/m=(5.00\\times10^{-3})/0.040=0.125$却保留了密度单位。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "把装液后的5.60 kg总质量直接当成液体质量，得到过大的容器容积和 $4.57\\,\\mathrm{kg\\,m^{-3}}$。",
+        "solution.commonErrorCauses.1": "把3.20 kg液体质量误当成气体质量，得到640 kg m⁻³。",
+        "solution.commonErrorCauses.2": "把80%装液体积误当成容器总容积，得到10.0 kg m⁻³。",
+        "solution.commonErrorCauses.3": "把密度关系写成V/m，并错误保留密度单位，得到0.125 kg m⁻³。"
+      },
+      "en": {
+        "solution.examFocus": "Finding gas density from three weighings",
+        "solution.reviewGuidance": "Subtract masses to find the gas and liquid masses separately. Use the liquid density and filling fraction to recover the full volume, then find gas density.",
+        "solution.correctSolution": "Given:\n- A vessel is weighed in three different conditions.\n- The empty vessel has mass $2.40\\,\\mathrm{kg}$. When sealed with a gas that fills its internal volume, the total mass is $2.44\\,\\mathrm{kg}$.\n- The gas is removed. A liquid of density $800\\,\\mathrm{kg\\,m^{-3}}$ is added until it occupies $80\\%$ of the internal volume. The total mass is then $5.60\\,\\mathrm{kg}$.\n\nSteps:\n1. The gas mass is $2.44-2.40=0.040\\,\\mathrm{kg}$.\n2. The liquid mass is $5.60-2.40=3.20\\,\\mathrm{kg}$, so its volume is $3.20/800=4.00\\times10^{-3}\\,\\mathrm{m^3}$.\n   ※ The liquid fills only $80\\%$ of the vessel. Divide the volume found from its mass by the filling fraction.\n3. This is $80\\%$ of the vessel, so the internal volume is $(4.00\\times10^{-3})/0.80=5.00\\times10^{-3}\\,\\mathrm{m^3}$.\n4. The gas density is $0.040/(5.00\\times10^{-3})=8.00\\,\\mathrm{kg\\,m^{-3}}$.\n\nVerification:\n- An internal volume of $5.00\\times10^{-3}\\,\\mathrm{m^3}$ contains $0.80\\times5.00\\times10^{-3}\\times800=3.20\\,\\mathrm{kg}$ of liquid, giving total mass $5.60\\,\\mathrm{kg}$. At $8.00\\,\\mathrm{kg\\,m^{-3}}$, the full gas volume contains $0.040\\,\\mathrm{kg}$, giving total mass $2.44\\,\\mathrm{kg}$.\n\nChecking the options:\n- A: matches $8.00\\,\\mathrm{kg\\,m^{-3}}$.\n- B: uses the gross $5.60\\,\\mathrm{kg}$ as the liquid mass. This gives an internal volume of $5.60/(800\\times0.80)=8.75\\times10^{-3}\\,\\mathrm{m^3}$ and hence $0.040/(8.75\\times10^{-3})=4.57\\,\\mathrm{kg\\,m^{-3}}$.\n- C: uses the $3.20\\,\\mathrm{kg}$ liquid mass as the gas mass, giving $3.20/(5.00\\times10^{-3})=640\\,\\mathrm{kg\\,m^{-3}}$.\n- D: treats the liquid volume $4.00\\times10^{-3}\\,\\mathrm{m^3}$ as the full vessel volume, omitting the $80\\%$ correction and giving $0.040/(4.00\\times10^{-3})=10.0\\,\\mathrm{kg\\,m^{-3}}$.\n- E: inverts the final density calculation, using $V/m=(5.00\\times10^{-3})/0.040=0.125$ but retaining density units.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Using the full 5.60 kg as liquid mass overestimates the vessel volume and gives $4.57\\,\\mathrm{kg\\,m^{-3}}$.",
+        "solution.commonErrorCauses.1": "Using the 3.20 kg of liquid as gas mass gives 640 kg m⁻³.",
+        "solution.commonErrorCauses.2": "Treating the 80% filled volume as the entire volume gives 10.0 kg m⁻³.",
+        "solution.commonErrorCauses.3": "Writing density as V/m while retaining density units gives 0.125 kg m⁻³."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E14-001",
+      "sourceHash": "afe22058b1d79fec5cd096877604b5404d1b6c61531d3d25a142a73f5fcef12e",
+      "cn": {
+        "content.title": "一个声脉冲先在空气中传播$48\\,\\text{m}$，速率为$320\\,\\text{m s}^{-1}$，再在钢中传播$255\\,\\text{m}$，速率为$5100\\,\\text{m s}^{-1}$。",
+        "content.blocks.0.text": "一个声脉冲先在空气中传播$48\\,\\text{m}$，速率为$320\\,\\text{m s}^{-1}$，再在钢中传播$255\\,\\text{m}$，速率为$5100\\,\\text{m s}^{-1}$。",
+        "content.blocks.1.text": "声脉冲通过这两段共需多长时间？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个声脉冲先在空气中传播$48\\,\\text{m}$，速率为$320\\,\\text{m s}^{-1}$，再在钢中传播$255\\,\\text{m}$，速率为$5100\\,\\text{m s}^{-1}$。\n- 声脉冲通过这两段共需多长时间？\n\n解题步骤:\n1. 用$t=d/v$分别计算在两种介质中的传播时间。\n2. 空气中用时$48/320=0.15\\,\\mathrm{s}$，钢中用时$255/5100=0.050\\,\\mathrm{s}$，总时间为$0.20\\,\\mathrm{s}$。\n3. 检查$v=f\\lambda$中的单位换算和量纲。$\\text{Hz}\\times\\text{m}$得到$\\text{m s}^{-1}$，数值的数量级应与标出的频率和波长相符。因此，只有“$0.20\\,\\text{s}$”与结果一致。\n\n选项核对:\n- A（$0.050\\,\\text{s}$）：这只是通过钢的时间。完整计算得空气中用时$48/320=0.15\\,\\mathrm{s}$，钢中用时$255/5100=0.050\\,\\mathrm{s}$，总时间为$0.20\\,\\mathrm{s}$。\n- B（$0.15\\,\\text{s}$）：这只是通过空气的时间。完整计算得空气中用时$48/320=0.15\\,\\mathrm{s}$，钢中用时$255/5100=0.050\\,\\mathrm{s}$，总时间为$0.20\\,\\mathrm{s}$。\n- C（$0.20\\,\\text{s}$）：正确。$0.20\\,\\mathrm{s}$是两段时间之和。\n- D（$0.80\\,\\text{s}$）：这是正确总时间的四倍。\n- E（$1.25\\,\\text{s}$）：时间过长，没有正确使用题给速率。\n\n结论:\n因此答案为 C（$0.20\\,\\text{s}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Sound generation, propagation, frequency and speed. Required steps: select a physical model, calculate the required quantities, combine constraints. Match the independently derived result to option C ($0.20\\,\\text{s}$).",
+        "solution.reviewGuidance": "Distinguish frequency, amplitude and speed. Changing the medium usually changes speed and wavelength while the source frequency stays fixed. Redo the 2 essential steps without looking at the options to obtain $0.20\\,\\text{s}$. For each of the other 4 options, identify the incorrect relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A sound pulse travels through $48\\,\\text{m}$ of air at $320\\,\\text{m s}^{-1}$ and then through $255\\,\\text{m}$ of steel at $5100\\,\\text{m s}^{-1}$.\n- How long does the pulse take to travel through both sections?\n\nSteps:\n1. Calculate the travel time in each material separately using $t=d/v$.\n2. Air: $48/320=0.15\\,\\mathrm{s}$; steel: $255/5100=0.050\\,\\mathrm{s}$; total $0.20\\,\\mathrm{s}$.\n3. Check the SI conversions and dimensions in $v=f\\lambda$: $\\text{Hz}\\times\\text{m}$ gives $\\text{m s}^{-1}$, and the numerical scale must match the labelled frequency and wavelength. This leaves $0.20\\,\\text{s}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($0.050\\,\\text{s}$): This is only the steel-section time. Applying every term in the governing physical relation instead gives Air: $48/320=0.15\\,\\mathrm{s}$; steel: $255/5100=0.050\\,\\mathrm{s}$; total $0.20\\,\\mathrm{s}$.\n- B ($0.15\\,\\text{s}$): This is only the air-section time. Applying every term in the governing physical relation instead gives Air: $48/320=0.15\\,\\mathrm{s}$; steel: $255/5100=0.050\\,\\mathrm{s}$; total $0.20\\,\\mathrm{s}$.\n- C ($0.20\\,\\text{s}$): Correct. $0.20\\,\\mathrm{s}$ is the sum of both section times.\n- D ($0.80\\,\\text{s}$): This is four times the correct total.\n- E ($1.25\\,\\text{s}$): This is much too long and does not use the stated speeds correctly.\n\nConclusion:\nThe answer is C ($0.20\\,\\text{s}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($0.050\\,\\text{s}$): Wave speed, frequency, wavelength, phase or ray direction was confused because the diagram labels were not matched to the relevant quantities.\nIdentify directions and known quantities from the diagram, choose the appropriate wave or optics equation and check the units.",
+        "solution.commonErrorCauses.1": "Choosing B ($0.15\\,\\text{s}$): Wave speed, frequency, wavelength, phase or ray direction was confused because the diagram labels were not matched to the relevant quantities.\nIdentify directions and known quantities from the diagram, choose the appropriate wave or optics equation and check the units.",
+        "solution.commonErrorCauses.2": "Choosing D ($0.80\\,\\text{s}$): A result four times too large often comes from counting a factor twice or squaring a linear term.\nIdentify directions and known values from the diagram, choose the wave or optics relation and check units.",
+        "solution.commonErrorCauses.3": "Choosing E ($1.25\\,\\text{s}$): Wave speed, frequency, wavelength, phase or ray direction was confused because the diagram labels were not matched to the relevant quantities.\nIdentify directions and known quantities from the diagram, choose the appropriate wave or optics equation and check the units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E14-002",
+      "sourceHash": "309cbfeacebbac59bd38f1b605250df0d05ebf71f8831bedb95a347820fe8240",
+      "cn": {
+        "content.title": "骑行者的速率从$4.0\\,\\text{m s}^{-1}$均匀增至$16.0\\,\\text{m s}^{-1}$，用时$8.0\\,\\text{s}$。",
+        "content.blocks.0.text": "骑行者的速率从$4.0\\,\\text{m s}^{-1}$均匀增至$16.0\\,\\text{m s}^{-1}$，用时$8.0\\,\\text{s}$。",
+        "content.blocks.1.text": "加速度是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 骑行者的速率从$4.0\\,\\text{m s}^{-1}$均匀增至$16.0\\,\\text{m s}^{-1}$，用时$8.0\\,\\text{s}$。\n- 加速度是多少？\n\n解题步骤:\n1. 匀加速时，加速度等于速率变化量除以所用时间。\n2. 代入已知数值，计算得$a=(16.0-4.0)/8.0=1.5\\,\\mathrm{m\\,s^{-2}}$。\n3. 检查结果的正负号、方向、量纲和极限情况，确认力或力矩平衡，或动量、能量的收支相符。因此，只有“$1.5\\,\\text{m s}^{-2}$”与结果一致。\n\n选项核对:\n- A（$0.50\\,\\text{m s}^{-2}$）：用初速率除以时间。\n- B（$1.0\\,\\text{m s}^{-2}$）：低估了大小为$12\\,\\mathrm{m\\,s^{-1}}$的速率变化量。\n- C（$1.25\\,\\text{m s}^{-2}$）：误将速率变化量取为$10\\,\\mathrm{m\\,s^{-1}}$。\n- D（$1.5\\,\\text{m s}^{-2}$）：正确。$1.5\\,\\mathrm{m\\,s^{-2}}$是正确的恒定加速度。\n- E（$2.5\\,\\text{m s}^{-2}$）：使用了平均速率而非速率变化量。\n\n结论:\n因此答案为 D（$1.5\\,\\text{m s}^{-2}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Describing motion through displacement, velocity, acceleration, graphs and equations. Required steps: select a physical model, calculate the required quantities. Match the independently derived result to option D ($1.5\\,\\text{m s}^{-2}$).",
+        "solution.reviewGuidance": "Check the vertical quantity, graph position and gradient separately. For calculations, choose a positive direction and use consistent signs for displacement, velocity and acceleration. Redo the 2 essential steps without looking at the options to obtain $1.5\\,\\text{m s}^{-2}$. For each of the other 4 options, identify the incorrect relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A cyclist's speed increases uniformly from $4.0\\,\\text{m s}^{-1}$ to $16.0\\,\\text{m s}^{-1}$ in $8.0\\,\\text{s}$.\n- What is the acceleration?\n\nSteps:\n1. Uniform acceleration is change in speed divided by elapsed time.\n2. Substitute the stated values and carry out the calculation: $a=(16.0-4.0)/8.0=1.5\\,\\mathrm{m\\,s^{-2}}$ .\n3. Check the sign, direction, dimensions and limiting case of the result, and verify that the force, moment, momentum or energy balance closes. This leaves $1.5\\,\\text{m s}^{-2}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($0.50\\,\\text{m s}^{-2}$): This divides the initial speed by time.\n- B ($1.0\\,\\text{m s}^{-2}$): This underestimates the $12\\,\\mathrm{m\\,s^{-1}}$ speed change.\n- C ($1.25\\,\\text{m s}^{-2}$): This uses an incorrect speed change of $10\\,\\mathrm{m\\,s^{-1}}$.\n- D ($1.5\\,\\text{m s}^{-2}$): Correct. $1.5\\,\\mathrm{m\\,s^{-2}}$ is the correct uniform acceleration.\n- E ($2.5\\,\\text{m s}^{-2}$): This uses average speed rather than change in speed.\n\nConclusion:\nThe answer is D ($1.5\\,\\text{m s}^{-2}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($0.50\\,\\text{m s}^{-2}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was overlooked.\nChoose a positive direction, write the full equation for force, work, energy, momentum or power, then check the units.",
+        "solution.commonErrorCauses.1": "Choosing B ($1.0\\,\\text{m s}^{-2}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was overlooked.\nChoose a positive direction, write the full equation for force, work, energy, momentum or power, then check the units.",
+        "solution.commonErrorCauses.2": "Choosing C ($1.25\\,\\text{m s}^{-2}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was overlooked.\nChoose a positive direction, write the full equation for force, work, energy, momentum or power, then check the units.",
+        "solution.commonErrorCauses.3": "Choosing E ($2.5\\,\\text{m s}^{-2}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was overlooked.\nChoose a positive direction, write the full equation for force, work, energy, momentum or power, then check the units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E14-003",
+      "sourceHash": "2f83628278a08cdfdee213c6ab0c623ffb0bc7dab58a04820f0a0f04b702cf9c",
+      "cn": {
+        "content.title": "一个电加热器稳定工作时传递$540\\,\\text{kJ}$的能量，用时$15\\,\\text{min}$。随后使用该加热器$2.5\\,\\text{h}$。",
+        "content.blocks.0.text": "一个电加热器稳定工作时传递$540\\,\\text{kJ}$的能量，用时$15\\,\\text{min}$。随后使用该加热器$2.5\\,\\text{h}$。",
+        "content.blocks.1.text": "每千瓦时电费为$28\\,\\text{p}$。这次使用的电费是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个电加热器稳定工作时传递$540\\,\\text{kJ}$的能量，用时$15\\,\\text{min}$。随后使用该加热器$2.5\\,\\text{h}$。\n- 每千瓦时电费为$28\\,\\text{p}$。这次使用的电费是多少？\n\n解题步骤:\n1. 列出题给热学过程的能量平衡式，分别考虑加热、做功和可能发生的物态变化。\n2. 电费为$1.5\\times28=42\\,\\mathrm{p}$。\n3. 检查能量的正负号、单位和变化趋势。理想相变过程中温度不变，传递的能量会改变内能。因此，只有“$42\\,\\text{p}$”与结果一致。\n\n选项核对:\n- A（$4.2\\,\\text{p}$）：这只有正确值的十分之一。\n- B（$15\\,\\text{p}$）：混淆了以千瓦时计的能量和电费。\n- C（$28\\,\\text{p}$）：这是$1\\,\\mathrm{kWh}$的费用，而非$1.5\\,\\mathrm{kWh}$的费用。根据热能平衡和物态、温度条件重新计算，电费为$1.5\\times28=42\\,\\mathrm{p}$。\n- D（$35\\,\\text{p}$）：这对应$1.25\\,\\mathrm{kWh}$。根据热能平衡和物态、温度条件重新计算，电费为$1.5\\times28=42\\,\\mathrm{p}$。\n- E（$42\\,\\text{p}$）：正确。$42\\,\\mathrm{p}$是$1.5\\,\\mathrm{kWh}$的费用。\n\n结论:\n因此答案为 E（$42\\,\\text{p}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Quantitative relationships between work, power, efficiency and energy stores. Required steps: rearrange equations, calculate the required quantities, combine constraints. Match the independently derived result to option E ($42\\,\\text{p}$).",
+        "solution.reviewGuidance": "Sketch the chain from energy input through losses to useful output. Apply efficiency and percentage loss factors in sequence and check the units of power, work and distance. Redo the 3 essential steps without looking at the options to obtain $42\\,\\text{p}$. For each of the other 4 options, identify the incorrect relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- An electric heater transfers $540\\,\\text{kJ}$ in $15\\,\\text{min}$ while operating steadily. It is then used for $2.5\\,\\text{h}$.\n- Electricity costs $28\\,\\text{p}$ per kWh. What is the cost of this use?\n\nSteps:\n1. Write an energy balance for the stated thermal process, separating heating, work and any change of state.\n2. Cost is $1.5\\times28=42\\,\\mathrm{p}$.\n3. Check the energy sign, units and physical trend: temperature is constant during an ideal phase change, while transferred energy changes the internal energy. This leaves $42\\,\\text{p}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($4.2\\,\\text{p}$): This is smaller by a factor of ten.\n- B ($15\\,\\text{p}$): This confuses the energy in kWh with the price.\n- C ($28\\,\\text{p}$): This is the cost of $1\\,\\mathrm{kWh}$, not $1.5\\,\\mathrm{kWh}$. Reapplying the thermal-energy balance and the phase/temperature condition gives Cost is $1.5\\times28=42\\,\\mathrm{p}$.\n- D ($35\\,\\text{p}$): This corresponds to $1.25\\,\\mathrm{kWh}$. Reapplying the thermal-energy balance and the phase/temperature condition gives Cost is $1.5\\times28=42\\,\\mathrm{p}$.\n- E ($42\\,\\text{p}$): Correct. $42\\,\\mathrm{p}$ is the cost of $1.5\\,\\mathrm{kWh}$.\n\nConclusion:\nThe answer is E ($42\\,\\text{p}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($4.2\\,\\text{p}$): A unit or scale factor error gives a value inconsistent with the data.\nIdentify any phase change, then consider temperature, potential energy and energy conservation separately.",
+        "solution.commonErrorCauses.1": "Choosing B ($15\\,\\text{p}$): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or the temperature was incorrectly assumed to change during a phase change.\nIdentify any phase change first, then consider temperature change, potential energy change and conservation of total energy separately.",
+        "solution.commonErrorCauses.2": "Choosing C ($28\\,\\text{p}$): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or the temperature was incorrectly assumed to change during a phase change.\nIdentify any phase change first, then consider temperature change, potential energy change and conservation of total energy separately.",
+        "solution.commonErrorCauses.3": "Choosing D ($35\\,\\text{p}$): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or the temperature was incorrectly assumed to change during a phase change.\nIdentify any phase change first, then consider temperature change, potential energy change and conservation of total energy separately."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E14-004",
+      "sourceHash": "f6ebfc1ca6bf0af474dfb783b541ced3d80f6ec6c3c989e58cbdec495fc4447d",
+      "cn": {
+        "content.title": "五个物体的质量和速率用$M$和$v$表示。",
+        "content.blocks.0.text": "五个物体的质量和速率用$M$和$v$表示。",
+        "content.blocks.1.text": "哪个物体的动能最小？",
+        "content.options.0.text": "质量$3M$，速率$v/3$",
+        "content.options.1.text": "质量$M$，速率$v$",
+        "content.options.2.text": "质量$2M$，速率$v/2$",
+        "content.options.3.text": "质量$M/2$，速率$2v$",
+        "content.options.4.text": "质量$4M$，速率$v/2$",
+        "solution.examFocus": "功、功率、效率和不同能量储量之间的定量转化；本题实际需要完成建立关系式、逐项判断、定量计算，并把独立结果匹配到选项 A（质量$3M$，速率$v/3$）。",
+        "solution.reviewGuidance": "画出“输入能量—损耗—有用输出”的能量链；效率和百分比损耗按发生顺序相乘，并用单位检查功率、功和距离。 本题复做时应在不看选项的情况下重现 2 个必要步骤，并最终得到 质量$3M$，速率$v/3$；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 五个物体的质量和速率用$M$和$v$表示。\n- 哪个物体的动能最小？\n\n解题步骤:\n1. 提取公因子$ frac12Mv^2$后比较动能。\n2. 各选项的$mv^2$相对系数为 A $=1/3$、B $=1$、C $=1/2$、D $=2$、E $=1$，其中 A 最小。\n3. 检查结果的正负号、方向、量纲和极限情况，确认力或力矩平衡，或动量、能量的收支相符。因此，只有“质量$3M$，速率$v/3$”与结果一致。\n\n选项核对:\n- A（质量$3M$，速率$v/3$）：正确。$3M(v/3)^2$对应的相对系数为$1/3$，是最小值。\n- B（质量$M$，速率$v$）：其相对系数为$1$。数量级错误源于单位换算或算术因子有误。代入已知量得到的$mv^2$相对系数为 A $=1/3$、B $=1$、C $=1/2$、D $=2$、E $=1$，其中 A 最小。\n- C（质量$2M$，速率$v/2$）：其相对系数为$2(1/2)^2=1/2$，大于 A。\n- D（质量$M/2$，速率$2v$）：其相对系数为$(1/2)(2)^2=2$。数量级错误源于单位换算或算术因子有误。代入已知量得到的$mv^2$相对系数为 A $=1/3$、B $=1$、C $=1/2$、D $=2$、E $=1$，其中 A 最小。\n- E（质量$4M$，速率$v/2$）：其相对系数为$4(1/2)^2=1$。数量级错误源于单位换算或算术因子有误。代入已知量得到的$mv^2$相对系数为 A $=1/3$、B $=1$、C $=1/2$、D $=2$、E $=1$，其中 A 最小。\n\n结论:\n因此答案为 A（质量$3M$，速率$v/3$）。",
+        "solution.commonErrorCauses.0": "选择 B（质量$M$，速率$v$）：单位换算或比例系数处理错误，使数值尺度与题干数据不一致。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.1": "选择 C（质量$2M$，速率$v/2$）：单位换算或比例系数处理错误，使数值尺度与题干数据不一致。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.2": "选择 D（质量$M/2$，速率$2v$）：单位换算或比例系数处理错误，使数值尺度与题干数据不一致。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.3": "选择 E（质量$4M$，速率$v/2$）：单位换算或比例系数处理错误，使数值尺度与题干数据不一致。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。"
+      },
+      "en": {
+        "solution.examFocus": "Quantitative relationships between work, power, efficiency and energy stores. Required steps: set up equations, assess each item, calculate the required quantities. Match the independently derived result to option A (Mass $3M$, speed $v/3$).",
+        "solution.reviewGuidance": "Sketch the chain from energy input through losses to useful output. Apply efficiency and percentage loss factors in sequence and check the units of power, work and distance. Redo the 2 essential steps without looking at the options to obtain Mass $3M$, speed $v/3$. For each of the other 4 options, identify the incorrect relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- Five objects have masses and speeds expressed in terms of $M$ and $v$.\n- Which object has the least kinetic energy?\n\nSteps:\n1. Compare kinetic energies through the common factor $ frac12Mv^2$.\n2. The relative $mv^2$ factors are A $=1/3$, B $=1$, C $=1/2$, D $=2$, E $=1$; A is least.\n3. Check the sign, direction, dimensions and limiting case of the result, and verify that the force, moment, momentum or energy balance closes. This leaves Mass $3M$, speed $v/3$ as the only option consistent with the result.\n\nChecking the options:\n- A (Mass $3M$, speed $v/3$): Correct. $3M(v/3)^2$ gives relative factor $1/3$, the minimum.\n- B (Mass $M$, speed $v$): Its relative factor is $1$. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives The relative $mv^2$ factors are A $=1/3$, B $=1$, C $=1/2$, D $=2$, E $=1$; A is least.\n- C (Mass $2M$, speed $v/2$): Its relative factor is $2(1/2)^2=1/2$, greater than A.\n- D (Mass $M/2$, speed $2v$): Its relative factor is $(1/2)(2)^2=2$. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives The relative $mv^2$ factors are A $=1/3$, B $=1$, C $=1/2$, D $=2$, E $=1$; A is least.\n- E (Mass $4M$, speed $v/2$): Its relative factor is $4(1/2)^2=1$. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives The relative $mv^2$ factors are A $=1/3$, B $=1$, C $=1/2$, D $=2$, E $=1$; A is least.\n\nConclusion:\nThe answer is A (Mass $3M$, speed $v/3$).",
+        "solution.commonErrorCauses.0": "Choosing B (Mass $M$, speed $v$): A unit conversion or scale factor error makes the result inconsistent with the data.\nChoose a positive direction, write the full force, work, energy, momentum or power equation and check units.",
+        "solution.commonErrorCauses.1": "Choosing C (Mass $2M$, speed $v/2$): A unit conversion or scale factor error makes the result inconsistent with the data.\nChoose a positive direction, write the full force, work, energy, momentum or power equation and check units.",
+        "solution.commonErrorCauses.2": "Choosing D (Mass $M/2$, speed $2v$): A unit conversion or scale factor error makes the result inconsistent with the data.\nChoose a positive direction, write the full force, work, energy, momentum or power equation and check units.",
+        "solution.commonErrorCauses.3": "Choosing E (Mass $4M$, speed $v/2$): A unit conversion or scale factor error makes the result inconsistent with the data.\nChoose a positive direction, write the full force, work, energy, momentum or power equation and check units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E14-005",
+      "sourceHash": "5fd1781b96bfa9a24492c17acafb3071b2790707c25050a29ab3e7e7d11c6806",
+      "cn": {
+        "content.title": "图中三个电阻串联在$12\\,\\text{V}$的电源两端。",
+        "content.blocks.0.text": "图中三个电阻串联在$12\\,\\text{V}$的电源两端。",
+        "content.blocks.1.text": "考虑以下说法：1. 三个电阻中的电流相同。2. 总电阻为$12\\,\\Omega$。3. $R_3$两端的电势差最大。4. $R_2$两端的电势差最大。",
+        "content.blocks.2.text": "哪些说法正确？",
+        "content.blocks.3.alt": "题图",
+        "content.options.0.text": "仅 1 和 3",
+        "content.options.1.text": "仅 1、2 和 4",
+        "content.options.2.text": "仅 1 和 2",
+        "content.options.3.text": "仅 2 和 3",
+        "content.options.4.text": "仅 2 和 4",
+        "solution.examFocus": "串并联关系、欧姆定律、分压分流或基尔霍夫定律在具体电路中的应用；本题实际需要完成读取图像或数据、联立约束、逐项判断，并把独立结果匹配到选项 B（仅 1、2 和 4）。",
+        "solution.reviewGuidance": "先在图上标出节点和支路，再确定串联、并联或分压结构；每次计算后用电流守恒、电压和或等效电阻范围复核。 本题复做时应在不看选项的情况下重现 3 个必要步骤，并最终得到 仅 1、2 和 4；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 图中三个电阻串联在$12\\,\\text{V}$的电源两端。\n- 考虑以下说法：1. 三个电阻中的电流相同。2. 总电阻为$12\\,\\Omega$。3. $R_3$两端的电势差最大。4. $R_2$两端的电势差最大。\n- 哪些说法正确？\n\n解题步骤:\n1. 图中三个串联电阻的阻值分别为$2\\,\\Omega$、$6\\,\\Omega$和$4\\,\\Omega$。\n2. 串联电流相同，总电阻为$2+6+4=12\\,\\Omega$。电流相同时，$R_2=6\\,\\Omega$两端的电压最大。\n3. 因此说法 1、2 和 4 正确。\n\n选项核对:\n- A（仅 1 和 3）：$R_3$的阻值不是最大的，因此说法 3 错误。此外还漏掉了说法 2。\n- B（仅 1、2 和 4）：正确。恰好包含所有正确说法 1、2 和 4。\n- C（仅 1 和 2）：漏掉了正确的说法 4。补上遗漏项后，正确的是 1、2 和 4。\n- D（仅 2 和 3）：漏掉了说法 1，误选了说法 3。\n- E（仅 2 和 4）：漏掉了正确的说法 1。补上遗漏项后，正确的是 1、2 和 4。\n\n结论:\n因此答案为 B（仅 1、2 和 4）。",
+        "solution.commonErrorCauses.0": "选择 A（仅 1 和 3）：漏掉题干中的一个必要量、一个过程阶段或一个约束条件。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.1": "选择 C（仅 1 和 2）：漏掉题干中的一个必要量、一个过程阶段或一个约束条件。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.2": "选择 D（仅 2 和 3）：漏掉题干中的一个必要量、一个过程阶段或一个约束条件。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.3": "选择 E（仅 2 和 4）：漏掉题干中的一个必要量、一个过程阶段或一个约束条件。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。"
+      },
+      "en": {
+        "solution.examFocus": "Applying series and parallel rules, Ohm’s law, voltage or current division and Kirchhoff’s laws to circuits. Required steps: read graphs or data, combine constraints, assess each item. Match the independently derived result to option B (1, 2 and 4 only).",
+        "solution.reviewGuidance": "Mark junctions and branches, then identify series, parallel or potential divider arrangements. Check each calculation using current conservation, voltage sums or bounds on equivalent resistance. Redo the 3 essential steps without looking at the options to obtain 1, 2 and 4 only. For each of the other 4 options, identify the incorrect relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- The diagram shows three resistors in series across a $12\\,\\text{V}$ supply.\n- Consider the statements: 1. The current is the same in all three resistors. 2. The total resistance is $12\\,\\Omega$. 3. The potential difference is greatest across $R_3$. 4. The potential difference is greatest across $R_2$.\n- Which statements are correct?\n\nSteps:\n1. The diagram gives series resistances $2\\,\\Omega$, $6\\,\\Omega$ and $4\\,\\Omega$.\n2. Series current is common and total resistance is $2+6+4=12\\,\\Omega$; with common current, the largest voltage is across $R_2=6\\,\\Omega$.\n3. Thus statements 1, 2 and 4 are correct.\n\nChecking the options:\n- A (1 and 3 only): Statement 3 is false because $R_3$ is not the largest resistance; statement 2 is omitted.\n- B (1, 2 and 4 only): Correct. It contains exactly the true statements 1, 2 and 4.\n- C (1 and 2 only): It omits true statement 4. Restoring the omitted component or term changes the result to Thus statements 1, 2 and 4 are correct.\n- D (2 and 3 only): It omits statement 1 and wrongly includes statement 3.\n- E (2 and 4 only): It omits true statement 1. Restoring the omitted component or term changes the result to Thus statements 1, 2 and 4 are correct.\n\nConclusion:\nThe answer is B (1, 2 and 4 only).",
+        "solution.commonErrorCauses.0": "Choosing A (1 and 3 only): A required quantity, stage or constraint was omitted.\nMark the junctions, write the current, voltage and resistance relationships separately, then substitute.",
+        "solution.commonErrorCauses.1": "Choosing C (1 and 2 only): A required quantity, stage or constraint was omitted.\nMark the junctions, write the current, voltage and resistance relationships separately, then substitute.",
+        "solution.commonErrorCauses.2": "Choosing D (2 and 3 only): A required quantity, stage or constraint was omitted.\nMark the junctions, write the current, voltage and resistance relationships separately, then substitute.",
+        "solution.commonErrorCauses.3": "Choosing E (2 and 4 only): A required quantity, stage or constraint was omitted.\nMark the junctions, write the current, voltage and resistance relationships separately, then substitute."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E14-006",
+      "sourceHash": "85e55e06e1490d0360cd910c45651e21640ed5a44290cad2c1ea35b750f845fb",
+      "cn": {
+        "content.title": "一种未知核辐射能穿过纸和薄铝板，但通过厚铅板时明显衰减。它在电场或磁场中均不偏转。",
+        "content.blocks.0.text": "一种未知核辐射能穿过纸和薄铝板，但通过厚铅板时明显衰减。它在电场或磁场中均不偏转。",
+        "content.blocks.1.text": "这是哪种辐射？",
+        "content.options.0.text": "α 粒子",
+        "content.options.1.text": "β 粒子",
+        "content.options.2.text": "γ 射线",
+        "content.options.3.text": "中子",
+        "content.options.4.text": "质子",
+        "solution.examFocus": "电离辐射的穿透性、电离能力、检测与安全；本题实际需要完成联立约束、逐项判断，并把独立结果匹配到选项 C（γ 射线）。",
+        "solution.reviewGuidance": "把电离能力与穿透能力分开比较；安全和检测题要结合辐射种类、屏蔽材料、距离和暴露时间。 本题复做时应在不看选项的情况下重现 2 个必要步骤，并最终得到 γ 射线；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一种未知核辐射能穿过纸和薄铝板，但通过厚铅板时明显衰减。它在电场或磁场中均不偏转。\n- 这是哪种辐射？\n\n解题步骤:\n1. 能穿过纸和薄铝板，排除了 α 粒子和普通 β 粒子。\n2. 电场和磁场中均不偏转说明辐射不带电，厚铅板能使其显著衰减则是 γ 射线的典型特征。\n3. 根据核子数和电荷守恒，或根据衰变规律在初始时刻和很长时间后的极限情况，核对结果。因此，只有“γ 射线”与结果一致。\n\n选项核对:\n- A（α 粒子）：α 粒子带电，纸就能将其挡住。\n- B（β 粒子）：薄铝板能使 β 射线衰减，它在电场和磁场中会偏转。\n- C（γ 射线）：正确。γ 射线不带电，穿透力强，厚铅板能使其衰减。\n- D（中子）：中子不带电，但通常屏蔽中子最有效的材料并非厚铅板，而是富氢材料。\n- E（质子）：质子带电，容易偏转。\n\n结论:\n因此答案为 C（γ 射线）。",
+        "solution.commonErrorCauses.0": "选择 A（α 粒子）：没有同时核对衰变规律以及核子数、电荷数守恒，只匹配了局部变化。\n修正：逐步列出每次核变化，并同时核对质量数、电荷数或剩余比例。",
+        "solution.commonErrorCauses.1": "选择 B（β 粒子）：没有同时核对衰变规律以及核子数、电荷数守恒，只匹配了局部变化。\n修正：逐步列出每次核变化，并同时核对质量数、电荷数或剩余比例。",
+        "solution.commonErrorCauses.2": "选择 D（中子）：没有同时核对衰变规律以及核子数、电荷数守恒，只匹配了局部变化。\n修正：逐步列出每次核变化，并同时核对质量数、电荷数或剩余比例。",
+        "solution.commonErrorCauses.3": "选择 E（质子）：没有同时核对衰变规律以及核子数、电荷数守恒，只匹配了局部变化。\n修正：逐步列出每次核变化，并同时核对质量数、电荷数或剩余比例。"
+      },
+      "en": {
+        "solution.examFocus": "Penetration, ionising ability, detection and safety of ionising radiation. Required steps: combine constraints, assess each item. Match the independently derived result to option C (Gamma radiation).",
+        "solution.reviewGuidance": "Compare ionising ability and penetration separately. For safety and detection, consider radiation type, shielding material, distance and exposure time. Redo the 2 essential steps without looking at the options to obtain Gamma radiation. For each of the other 4 options, identify the incorrect relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- An unknown nuclear radiation passes through paper and thin aluminium but is strongly attenuated by thick lead. It is not deflected by electric or magnetic fields.\n- What is the radiation?\n\nSteps:\n1. Passing through paper and thin aluminium rules out alpha and ordinary beta particles.\n2. No electric or magnetic deflection shows the radiation is uncharged, and strong attenuation by thick lead is the standard signature of gamma radiation.\n3. Check the result against nucleon-number and charge conservation, or against the limiting behaviour of the decay law at zero and long times. This leaves Gamma radiation as the only option consistent with the result.\n\nChecking the options:\n- A (Alpha particles): Alpha is stopped by paper and is charged.\n- B (Beta particles): Beta is attenuated by thin aluminium and is deflected by fields.\n- C (Gamma radiation): Correct. Gamma is uncharged, penetrating and attenuated by thick lead.\n- D (Neutrons): Neutrons are uncharged but are not conventionally shielded most effectively by thick lead; hydrogen-rich material is used.\n- E (Protons): Protons are charged and readily deflected.\n\nConclusion:\nThe answer is C (Gamma radiation).",
+        "solution.commonErrorCauses.0": "Choosing A (Alpha particles): Only part of the change was considered, without checking the decay law and conservation of both nucleon number and charge.\nList each nuclear change in turn and check the mass number, charge number or fraction remaining at each step.",
+        "solution.commonErrorCauses.1": "Choosing B (Beta particles): Only part of the change was considered, without checking the decay law and conservation of both nucleon number and charge.\nList each nuclear change in turn and check the mass number, charge number or fraction remaining at each step.",
+        "solution.commonErrorCauses.2": "Choosing D (Neutrons): Only part of the change was considered, without checking the decay law and conservation of both nucleon number and charge.\nList each nuclear change in turn and check the mass number, charge number or fraction remaining at each step.",
+        "solution.commonErrorCauses.3": "Choosing E (Protons): Only part of the change was considered, without checking the decay law and conservation of both nucleon number and charge.\nList each nuclear change in turn and check the mass number, charge number or fraction remaining at each step."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E14-007",
+      "sourceHash": "841776a7c803c0e63a344177b071328535d8064ca80f24ba8e1b080a70f868ce",
+      "cn": {
+        "content.title": "在抽成真空的容器中，将一个钢球和一根羽毛同时从静止释放。",
+        "content.blocks.0.text": "在抽成真空的容器中，将一个钢球和一根羽毛同时从静止释放。",
+        "content.blocks.1.text": "它们在地球表面附近下落时，加速度相比如何？",
+        "content.options.0.text": "钢球的加速度较大。",
+        "content.options.1.text": "两者的加速度均为零。",
+        "content.options.2.text": "羽毛的加速度较大。",
+        "content.options.3.text": "两者的加速度相等且不为零。",
+        "content.options.4.text": "只有速率相等时，两者的加速度才相等。",
+        "solution.examFocus": "牛顿运动定律与作用力、加速度和相互作用力的辨析；本题实际需要完成选择物理模型、追踪因果链，并把独立结果匹配到选项 D（两者的加速度相等且不为零。）。",
+        "solution.reviewGuidance": "每个物体单独画受力图并使用 $F=ma$；作用力与反作用力大小相等、方向相反，但作用在不同物体上。 本题复做时应在不看选项的情况下重现 2 个必要步骤，并最终得到 两者的加速度相等且不为零。；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 在抽成真空的容器中，将一个钢球和一根羽毛同时从静止释放。\n- 它们在地球表面附近下落时，加速度相比如何？\n\n解题步骤:\n1. 真空中没有空气阻力，下落时唯一不可忽略的力是重力。\n2. 地球表面附近的重力加速度与物体质量无关，因此两者具有相同的非零加速度$g$。\n3. 检查结果的正负号、方向、量纲和极限情况，确认力或力矩平衡，或动量、能量的收支相符。因此，只有“两者的加速度相等且不为零。”与结果一致。\n\n选项核对:\n- A（钢球的加速度较大。）：钢球的重力更大，惯性也按相同比例增大。\n- B（两者的加速度均为零。）：重力产生非零加速度。\n- C（羽毛的加速度较大。）：在真空中，羽毛的加速度不会更大。\n- D（两者的加速度相等且不为零。）：正确。两者的加速度均为$g$。\n- E（只有速率相等时，两者的加速度才相等。）：加速度是否相等与它们的瞬时速率无关。\n\n结论:\n因此答案为 D（两者的加速度相等且不为零。）。",
+        "solution.commonErrorCauses.0": "选择 A（钢球的加速度较大。）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.1": "选择 B（两者的加速度均为零。）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.2": "选择 C（羽毛的加速度较大。）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.3": "选择 E（只有速率相等时，两者的加速度才相等。）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。"
+      },
+      "en": {
+        "solution.examFocus": "Newton’s laws, forces, acceleration and interaction pairs. Required steps: select a physical model, trace cause and effect. Match the independently derived result to option D (They have equal, non-zero accelerations.).",
+        "solution.reviewGuidance": "Draw a separate force diagram for each body and apply $F=ma$. Action and reaction forces are equal and opposite but act on different bodies. Redo the 2 essential steps without looking at the options to obtain They have equal, non-zero accelerations.. For each of the other 4 options, identify the incorrect relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A steel ball and a feather are released from rest at the same instant in an evacuated chamber.\n- How do their accelerations compare while they are falling near Earth's surface?\n\nSteps:\n1. In a vacuum there is no drag, so the only significant falling force is gravity.\n2. Gravitational acceleration near Earth's surface is independent of object mass, so both have the same non-zero acceleration $g$.\n3. Check the sign, direction, dimensions and limiting case of the result, and verify that the force, moment, momentum or energy balance closes. This leaves They have equal, non-zero accelerations. as the only option consistent with the result.\n\nChecking the options:\n- A (The ball has the greater acceleration.): The ball's greater weight is accompanied by proportionally greater inertia.\n- B (Both accelerations are zero.): Gravity gives a non-zero acceleration.\n- C (The feather has the greater acceleration.): The feather does not accelerate faster in vacuum.\n- D (They have equal, non-zero accelerations.): Correct. Both have equal acceleration $g$.\n- E (Their accelerations are equal only when their speeds are equal.): Equality does not depend on their instantaneous speeds.\n\nConclusion:\nThe answer is D (They have equal, non-zero accelerations.).",
+        "solution.commonErrorCauses.0": "Choosing A (The ball has the greater acceleration.): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was overlooked.\nChoose a positive direction, write the full equation for force, work, energy, momentum or power, then check the units.",
+        "solution.commonErrorCauses.1": "Choosing B (Both accelerations are zero.): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was overlooked.\nChoose a positive direction, write the full equation for force, work, energy, momentum or power, then check the units.",
+        "solution.commonErrorCauses.2": "Choosing C (The feather has the greater acceleration.): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was overlooked.\nChoose a positive direction, write the full equation for force, work, energy, momentum or power, then check the units.",
+        "solution.commonErrorCauses.3": "Choosing E (Their accelerations are equal only when their speeds are equal.): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was overlooked.\nChoose a positive direction, write the full equation for force, work, energy, momentum or power, then check the units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E14-008",
+      "sourceHash": "4bec66cbce6d6e2d6df4df35729a9509fe376a26f575d1511f091e62b3c71e75",
+      "cn": {
+        "content.title": "一台理想变压器的原线圈有$1200$匝，接在$230\\,\\text{V}$的交流电源上。副线圈电压为$11.5\\,\\text{V}$。",
+        "content.blocks.0.text": "一台理想变压器的原线圈有$1200$匝，接在$230\\,\\text{V}$的交流电源上。副线圈电压为$11.5\\,\\text{V}$。",
+        "content.blocks.1.text": "副线圈有多少匝？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一台理想变压器的原线圈有$1200$匝，接在$230\\,\\text{V}$的交流电源上。副线圈电压为$11.5\\,\\text{V}$。\n- 副线圈有多少匝？\n\n解题步骤:\n1. 对相应元件应用$V=IR$，根据题给串并联关系确定电流和电势差的关系，再合并计算。\n2. $N_s=1200(11.5/230)=60$匝。\n3. 根据题给串并联关系检查各元件的电流和电势差，必要时使用基尔霍夫定律，并核对电源电压的限制。保留题给电学单位。因此，只有“60”与结果一致。\n\n选项核对:\n- A（24 000）：把电压比颠倒了。\n- B（115）：115 与题给电压比$1:20$不成比例。\n- C（120）：“120”会得到$23\\,\\mathrm{V}$。按题给串并联结构重新应用相应的电流与电压关系得$N_s=1200(11.5/230)=60$匝。\n- D（240）：“240”会得到$46\\,\\mathrm{V}$。按题给串并联结构重新应用相应的电流与电压关系得$N_s=1200(11.5/230)=60$匝。\n- E（60）：正确。60 匝对应$11.5\\,\\mathrm{V}$。\n\n结论:\n因此答案为 E（60）。"
+      },
+      "en": {
+        "solution.examFocus": "Voltage, turns and current ratios and conservation of power in an ideal transformer. Required steps: select a physical model, calculate the required quantities. Match the independently derived result to option E (60).",
+        "solution.reviewGuidance": "Decide whether the transformer steps voltage up or down, then write $V_s/V_p=N_s/N_p$. For currents, use conservation of power and check that a higher voltage corresponds to a lower current. Redo the 2 essential steps without looking at the options to obtain 60. For each of the other 4 options, identify the incorrect relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- An ideal transformer has $1200$ turns on the primary and is connected to $230\\,\\text{V}$ a.c. The secondary voltage is $11.5\\,\\text{V}$.\n- How many turns are on the secondary?\n\nSteps:\n1. Apply $V=IR$ to the relevant component and use the stated series/parallel current and potential-difference rules before combining values.\n2. $N_s=1200(11.5/230)=60$ turns.\n3. Check that the component currents and potential differences obey the stated series/parallel topology, Kirchhoff's rules where needed, and the supply-voltage limit; retain the stated electrical units. This leaves 60 as the only option consistent with the result.\n\nChecking the options:\n- A (24 000): This reverses the voltage ratio.\n- B (115): 115 is not proportional to the stated $1:20$ voltage ratio.\n- C (120): 120 would give $23\\,\\mathrm{V}$. Reapplying the stated series/parallel topology and the relevant current–voltage relation gives $N_s=1200(11.5/230)=60$ turns.\n- D (240): 240 would give $46\\,\\mathrm{V}$. Reapplying the stated series/parallel topology and the relevant current–voltage relation gives $N_s=1200(11.5/230)=60$ turns.\n- E (60): Correct. 60 turns gives $11.5\\,\\mathrm{V}$.\n\nConclusion:\nThe answer is E (60).",
+        "solution.commonErrorCauses.0": "Choosing A (24 000): Reversing a direction or sign contradicts the stated direction, trend or vector relationship.\nMark series and parallel junctions, then write the current, voltage and resistance relationships before substituting.",
+        "solution.commonErrorCauses.1": "Choosing B (115): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values.",
+        "solution.commonErrorCauses.2": "Choosing C (120): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values.",
+        "solution.commonErrorCauses.3": "Choosing D (240): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E14-009",
+      "sourceHash": "47acb2b1ae26fa88156398463e55354c50d56f96212613772cbac06240e9c3f8",
+      "cn": {
+        "content.title": "三个电阻并联在同一电源两端。",
+        "content.blocks.0.text": "三个电阻并联在同一电源两端。",
+        "content.blocks.1.text": "考虑以下说法：1. 三个电阻两端的电势差相同。2. $R_2$中的电流最大。3. $R_3$中的电流最大。4. 三条支路中的电流相同。",
+        "content.blocks.2.text": "哪些说法正确？",
+        "content.blocks.3.alt": "题图",
+        "content.options.0.text": "仅 1 和 2",
+        "content.options.1.text": "仅 2",
+        "content.options.2.text": "仅 1",
+        "content.options.3.text": "仅 1 和 3",
+        "content.options.4.text": "仅 1 和 4",
+        "solution.examFocus": "串并联关系、欧姆定律、分压分流或基尔霍夫定律在具体电路中的应用；本题实际需要完成读取图像或数据、选择物理模型、逐项判断，并把独立结果匹配到选项 A（仅 1 和 2）。",
+        "solution.reviewGuidance": "先在图上标出节点和支路，再确定串联、并联或分压结构；每次计算后用电流守恒、电压和或等效电阻范围复核。 本题复做时应在不看选项的情况下重现 3 个必要步骤，并最终得到 仅 1 和 2；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 三个电阻并联在同一电源两端。\n- 考虑以下说法：1. 三个电阻两端的电势差相同。2. $R_2$中的电流最大。3. $R_3$中的电流最大。4. 三条支路中的电流相同。\n- 哪些说法正确？\n\n解题步骤:\n1. 所有并联支路的电势差相同，所以说法 1 正确。\n2. 电压相同时，$I=V/R$。$3\\,\\Omega$支路$R_2$中的电流最大。\n3. 只有说法 1 和 2 正确。\n\n选项核对:\n- A（仅 1 和 2）：正确。正确的两项恰好是说法 1 和 2。\n- B（仅 2）：说法 1 也正确，因此只选 2 不完整。\n- C（仅 1）：说法 2 也正确。按题给串并联结构重新应用相应的电流与电压关系可知，只有说法 1 和 2 正确。\n- D（仅 1 和 3）：$R_3=12\\,\\Omega$中的电流最小，并非最大。\n- E（仅 1 和 4）：各支路电阻不同，因此电流不同。\n\n结论:\n因此答案为 A（仅 1 和 2）。",
+        "solution.commonErrorCauses.0": "选择 B（仅 2）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.1": "选择 C（仅 1）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.2": "选择 D（仅 1 和 3）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.3": "选择 E（仅 1 和 4）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。"
+      },
+      "en": {
+        "solution.examFocus": "Applying series and parallel rules, Ohm’s law, voltage or current division and Kirchhoff’s laws to circuits. Required steps: read graphs or data, select a physical model, assess each item. Match the independently derived result to option A (1 and 2 only).",
+        "solution.reviewGuidance": "Mark junctions and branches, then identify series, parallel or potential divider arrangements. Check each calculation using current conservation, voltage sums or bounds on equivalent resistance. Redo the 3 essential steps without looking at the options to obtain 1 and 2 only. For each of the other 4 options, identify the incorrect relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- The three resistors are connected in parallel across the same supply.\n- Consider the statements: 1. The potential difference is the same across all three resistors. 2. The current is greatest in $R_2$. 3. The current is greatest in $R_3$. 4. The current is the same in all three branches.\n- Which statements are correct?\n\nSteps:\n1. All parallel branches share the same potential difference, so statement 1 is true.\n2. With equal voltage, $I=V/R$; the $3\\,\\Omega$ branch $R_2$ has the greatest current.\n3. Only statements 1 and 2 are correct.\n\nChecking the options:\n- A (1 and 2 only): Correct. Statements 1 and 2 are exactly the true pair.\n- B (2 only): Statement 1 is also true, so 2 only is incomplete.\n- C (1 only): Statement 2 is also true. Reapplying the stated series/parallel topology and the relevant current–voltage relation gives Only statements 1 and 2 are correct.\n- D (1 and 3 only): $R_3=12\\,\\Omega$ has the smallest, not greatest, current.\n- E (1 and 4 only): Unequal resistances mean unequal branch currents.\n\nConclusion:\nThe answer is A (1 and 2 only).",
+        "solution.commonErrorCauses.0": "Choosing B (2 only): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values.",
+        "solution.commonErrorCauses.1": "Choosing C (1 only): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values.",
+        "solution.commonErrorCauses.2": "Choosing D (1 and 3 only): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values.",
+        "solution.commonErrorCauses.3": "Choosing E (1 and 4 only): Currents and potential differences were assigned using a rule that does not apply to the actual series and parallel connections.\nMark the junctions first, write down the current, potential difference and resistance relationships separately, then substitute the values."
+      }
+    }
+  ]
+}

@@ -330,7 +330,6 @@ export const homeEnglish: Record<string, string> = {
     'Answer real questions, understand your report and find your own path forward.',
   '诊断流程卡片，聚焦后暂停，可使用左右方向键浏览':
     'Diagnostic stages. Focus to pause; use the arrow keys to browse',
-  页面演示: 'Product preview',
   诊断的三个阶段: 'Three diagnostic stages',
   '学习平台 · 不仅是 Knowledge，更是 Know-how。': 'Build knowledge. Develop know-how.',
   '从概念与图解，到真题推理与即时自测。':
@@ -446,7 +445,6 @@ export const homeEnglish: Record<string, string> = {
   题: 'questions',
   '选卷，开始模考': 'Choose a paper and begin',
   '数学1 + 两门选考科目': 'Mathematics 1 + two optional subjects',
-  '{p0} 模拟卷 No.{p1}': '{p0} Mock Paper No.{p1}',
   '{p0} 分钟': '{p0} min',
   '{p0} 小时 {p1} 分钟': '{p0} hr {p1} min',
   '{p0} 小时': '{p0} hr',

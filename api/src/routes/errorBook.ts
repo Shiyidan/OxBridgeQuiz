@@ -265,6 +265,11 @@ errorBookRouter.get('/error-book', requireAuth, async (req, res) => {
         latestAnsweredAt: true,
         latestPaperType: true,
         latestPaperTitle: true,
+        redos: {
+          where: { isCorrect: false, ...(hasTimeFilter ? { submittedAt: wrongTimeWhere } : {}) },
+          orderBy: { submittedAt: 'asc' },
+          select: { selectedAnswer: true, examRecordId: true },
+        },
         question: {
           select: {
             examType: true,
@@ -342,7 +347,11 @@ errorBookRouter.get('/error-book', requireAuth, async (req, res) => {
       const latestExamRecord = latestAttempt
         ? examRecordMap.get(latestAttempt.examRecordId)
         : undefined
-      const selectedAnswers = [...matchingAttempts].reverse().reduce<string[]>((answers, attempt) => {
+      // 重做错误补入历史次数和错选项，原答卷仍作为题目来源和解析入口。
+      const wrongRedos = summary.redos.filter((redo) =>
+        !paperTypes.length || matchingAttempts.some((attempt) => attempt.examRecordId === redo.examRecordId),
+      )
+      const selectedAnswers = [...matchingAttempts.slice().reverse(), ...wrongRedos].reduce<string[]>((answers, attempt) => {
         const selectedAnswer = attempt.selectedAnswer?.trim()
         if (selectedAnswer && !answers.includes(selectedAnswer)) answers.push(selectedAnswer)
         return answers
@@ -370,7 +379,7 @@ errorBookRouter.get('/error-book', requireAuth, async (req, res) => {
           ? selectedAnswers.join(', ') || latestAttempt?.selectedAnswer || null
           : summary.latestSelectedAnswer,
         selectedAnswers,
-        wrongCount: matchingAttempts.length || summary.wrongCount,
+        wrongCount: (matchingAttempts.length || summary.wrongCount) + wrongRedos.length,
         isCorrect: false,
         durationSeconds: matchingAttempts.length
           ? latestAnswerRecord?.durationSeconds || 0
@@ -411,7 +420,7 @@ errorBookRouter.get('/error-book', requireAuth, async (req, res) => {
   }
 })
 
-// 单题错误历史按最近提交优先返回，并从答卷与练习快照补齐每次错误的来源名称。
+// 单题轨迹合并原错误记录和每次重做，最近提交优先。
 errorBookRouter.get('/error-book/:questionId/attempts', requireAuth, async (req, res) => {
   try {
     const questionId = String(req.params.questionId || '').trim()
@@ -427,7 +436,13 @@ errorBookRouter.get('/error-book/:questionId/attempts', requireAuth, async (req,
           questionId,
         },
       },
-      select: { id: true },
+      select: {
+        id: true,
+        redos: {
+          orderBy: [{ submittedAt: 'desc' }, { id: 'desc' }],
+          select: { id: true, examRecordId: true, submittedAt: true, selectedAnswer: true, durationSeconds: true, isCorrect: true },
+        },
+      },
     })
     if (!summary) {
       res.status(404).json(fail('未找到该题的错题记录', 'WRONG_QUESTION_NOT_FOUND'))
@@ -477,34 +492,41 @@ errorBookRouter.get('/error-book/:questionId/attempts', requireAuth, async (req,
     const answerRecordMap = new Map(answerRecords.map((answer) => [answer.id, answer]))
     const examRecordMap = new Map(examRecords.map((record) => [record.id, record]))
 
-    res.json(success({
-      questionId,
-      total: attempts.length,
-      list: attempts.map((attempt) => {
-        const answerRecord = answerRecordMap.get(attempt.answerRecordId)
-        const source = resolveWrongAttemptSource(
-          examRecordMap.get(attempt.examRecordId),
-          attempt.paperType,
-        )
-        const answerState = answerRecord && isAnswerRecordState(answerRecord.answerState)
-          ? answerRecord.answerState
-          : attempt.selectedAnswer
-            ? ANSWER_RECORD_STATE.ANSWERED
-            : ANSWER_RECORD_STATE.UNSEEN
-        return {
-          id: attempt.id,
-          examRecordId: attempt.examRecordId,
-          submittedAt: attempt.submittedAt,
-          answeredAt: answerRecord?.answeredAt || null,
-          selectedAnswer: attempt.selectedAnswer,
-          answerState,
-          durationSeconds: answerRecord?.durationSeconds || 0,
-          sourceType: source.type,
-          sourceLabel: source.label,
-          sourceTitle: source.title,
-        }
-      }),
+    const originalAttempts = attempts.map((attempt) => {
+      const answerRecord = answerRecordMap.get(attempt.answerRecordId)
+      const source = resolveWrongAttemptSource(
+        examRecordMap.get(attempt.examRecordId),
+        attempt.paperType,
+      )
+      const answerState = answerRecord && isAnswerRecordState(answerRecord.answerState)
+        ? answerRecord.answerState
+        : attempt.selectedAnswer
+          ? ANSWER_RECORD_STATE.ANSWERED
+          : ANSWER_RECORD_STATE.UNSEEN
+      return {
+        id: attempt.id,
+        isCorrect: false,
+        examRecordId: attempt.examRecordId,
+        submittedAt: attempt.submittedAt,
+        answeredAt: answerRecord?.answeredAt || null,
+        selectedAnswer: attempt.selectedAnswer,
+        answerState,
+        durationSeconds: answerRecord?.durationSeconds || 0,
+        sourceType: source.type,
+        sourceLabel: source.label,
+        sourceTitle: source.title,
+      }
+    })
+    const redos = summary.redos.map((redo) => ({
+      ...redo,
+      answeredAt: redo.submittedAt,
+      answerState: ANSWER_RECORD_STATE.ANSWERED,
+      sourceType: 'redo',
+      sourceLabel: '重做',
+      sourceTitle: '错题本',
     }))
+    const list = [...redos, ...originalAttempts].sort((a, b) => b.submittedAt.getTime() - a.submittedAt.getTime())
+    res.json(success({ questionId, total: list.length, list }))
   } catch (e: any) {
     logRuntimeError('error_book.attempt_history_failed', e)
     res.status(500).json(fail(e.message || '获取错题历史失败'))

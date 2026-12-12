@@ -718,6 +718,114 @@
     "false": {
       "cn": "假",
       "en": "false"
+    },
+    "None of the above": {
+      "cn": "以上均不正确",
+      "en": "None of the above"
+    },
+    "signal": {
+      "cn": "信号",
+      "en": "signal"
+    },
+    "maximum reading": {
+      "cn": "最大读数",
+      "en": "maximum reading"
+    },
+    "minimum reading": {
+      "cn": "最小读数",
+      "en": "minimum reading"
+    },
+    "direct sound": {
+      "cn": "直达声",
+      "en": "direct sound"
+    },
+    "echo": {
+      "cn": "回声",
+      "en": "echo"
+    },
+    "region": {
+      "cn": "波段",
+      "en": "region"
+    },
+    "vacuum wavelength": {
+      "cn": "真空中的波长",
+      "en": "vacuum wavelength"
+    },
+    "microwave": {
+      "cn": "微波",
+      "en": "microwave"
+    },
+    "infrared": {
+      "cn": "红外线",
+      "en": "infrared"
+    },
+    "visible": {
+      "cn": "可见光",
+      "en": "visible"
+    },
+    "ultraviolet": {
+      "cn": "紫外线",
+      "en": "ultraviolet"
+    },
+    "efficiency": {
+      "cn": "效率",
+      "en": "efficiency"
+    },
+    "useful output": {
+      "cn": "有用输出",
+      "en": "useful output"
+    },
+    "input": {
+      "cn": "输入",
+      "en": "input"
+    },
+    "wave": {
+      "cn": "波",
+      "en": "wave"
+    },
+    "speed /": {
+      "cn": "速率 /",
+      "en": "speed /"
+    },
+    "wavelength": {
+      "cn": "波长",
+      "en": "wavelength"
+    },
+    "yield": {
+      "cn": "产率",
+      "en": "yield"
+    },
+    "distance moved by spot": {
+      "cn": "斑点移动的距离",
+      "en": "distance moved by spot"
+    },
+    "distance moved by solvent front": {
+      "cn": "溶剂前沿移动的距离",
+      "en": "distance moved by solvent front"
+    },
+    "bonds broken": {
+      "cn": "断裂的化学键",
+      "en": "bonds broken"
+    },
+    "bonds formed": {
+      "cn": "形成的化学键",
+      "en": "bonds formed"
+    },
+    "product": {
+      "cn": "产物",
+      "en": "product"
+    },
+    "glutamate": {
+      "cn": "谷氨酸",
+      "en": "glutamate"
+    },
+    "valine": {
+      "cn": "缬氨酸",
+      "en": "valine"
+    },
+    "two unaffected": {
+      "cn": "两个孩子均未患病",
+      "en": "two unaffected"
     }
   }
 }

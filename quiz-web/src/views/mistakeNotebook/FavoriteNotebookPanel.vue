@@ -13,7 +13,7 @@
             v-for="subject in summary?.subjects || []"
             :key="subject.subjectCode"
             :value="subject.subjectCode"
-            :label="t(subject.subject || subject.subjectCode)"
+            :label="notebookLabel(subject.subject || subject.subjectCode)"
           />
         </el-select>
       </label>
@@ -166,10 +166,10 @@
             <h3><LatexText :text="item.question.title" /></h3>
           </div>
           <div class="favorite-item__meta">
-            <span v-if="item.question.subject">{{ t(item.question.subject) }}</span>
+            <span v-if="item.question.subject">{{ notebookLabel(item.question.subject) }}</span>
             <QuestionDifficultyTag :difficulty="item.question.difficulty" />
             <span v-if="item.question.topic">{{
-              t('知识点：{p0}', { p0: item.question.topic })
+              t('知识点：{p0}', { p0: notebookLabel(item.question.topic) })
             }}</span>
             <span>{{ t('收藏于 {p0}', { p0: t(formatDate(item.createdAt)) }) }}</span>
           </div>
@@ -231,6 +231,7 @@
 </template>
 <script setup lang="ts">
 import { i18n, t, translateInterfaceError } from '@/locales'
+import { notebookLabel } from './notebookLabel'
 import { computed, nextTick, onBeforeUnmount, reactive, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { ArrowDown, FolderOpened, Star } from '@element-plus/icons-vue'

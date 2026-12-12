@@ -1,0 +1,705 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "140000",
+  "questions": [
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-010-R8-FINAL-20260818",
+      "sourceHash": "f90627a9c373b30704fe2bab6ea9d79e5fe7203d4a92cbcc0d194760c7afbd40",
+      "cn": {
+        "content.title": "铝与过量盐酸完全反应：",
+        "content.blocks.0.text": "铝与过量盐酸完全反应：",
+        "content.blocks.2.text": "所用铝的质量为$1.80\\,\\mathrm{g}$。在给定条件下，1 摩尔气体的体积为$24.0\\,\\mathrm{dm^3}$。取$A_r(\\mathrm{Al})=27.0$。",
+        "content.blocks.3.alt": "题图",
+        "content.blocks.4.text": "生成的氢气体积是多少？",
+        "solution.correctSolution": "已知条件：\n- 铝与过量盐酸完全反应：\n- $\\mathrm{2Al + 6HCl \\rightarrow 2AlCl_{3} + 3H_{2}}$.\n- 所用铝的质量为$1.80\\,\\mathrm{g}$。在给定条件下，1 摩尔气体的体积为$24.0\\,\\mathrm{dm^3}$。取$A_r(\\mathrm{Al})=27.0$。\n- 生成的氢气体积是多少？\n\n必要推理：\n1. $n(\\mathrm{Al})=1.80/27.0=0.0667\\,\\mathrm{mol}$.\n2. 由$2:3$的比例可得$n(\\mathrm{H_{2}})=0.0667(3/2)=0.100\\,\\mathrm{mol}$。\n3. $V(\\mathrm{H_{2}})=0.100(24.0)=2.40\\,\\mathrm{dm^3}$.\n\n逐项核对：\n选项 A：$0.800\\,\\mathrm{dm^3}$ — 系数比错误：求氢气的物质的量时误乘倒数$2/3$。结果为$0.0667(2/3)(24)=1.07\\,\\mathrm{dm^3}$，向该干扰项取近似值。\n选项 B：$1.20\\,\\mathrm{dm^3}$ — 系数比错误：将铝的物质的量减半作为氢气的物质的量，得到$0.0333(24)=0.800\\,\\mathrm{dm^3}$，随后又一次计算失误，错选了相邻选项。\n选项 C：$1.60\\,\\mathrm{dm^3}$ — 忽略系数：假设铝和氢气的物质的量之比为$1:1$，得到$0.0667(24)=1.60\\,\\mathrm{dm^3}$。\n选项 D：$2.40\\,\\mathrm{dm^3}$ — 正确。只有 D 同时使用了化学计量因子$3/2$和题给的气体摩尔体积。\n选项 E：$3.60\\,\\mathrm{dm^3}$ — 重复使用系数：按每两摩尔铝生成三摩尔氢气换算后，又乘了一次$3/2$，得到$2.40(3/2)=3.60\\,\\mathrm{dm^3}$。\n\n结论：\n正确答案是 D：$2.40\\,\\mathrm{dm^3}$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：系数比错误：求氢气的物质的量时误乘倒数$2/3$。结果为$0.0667(2/3)(24)=1.07\\,\\mathrm{dm^3}$，向该干扰项取近似值。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：系数比错误：将铝的物质的量减半作为氢气的物质的量，得到$0.0333(24)=0.800\\,\\mathrm{dm^3}$，随后又一次计算失误，错选了相邻选项。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：忽略系数：假设铝和氢气的物质的量之比为$1:1$，得到$0.0667(24)=1.60\\,\\mathrm{dm^3}$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：重复使用系数：按每两摩尔铝生成三摩尔氢气换算后，又乘了一次$3/2$，得到$2.40(3/2)=3.60\\,\\mathrm{dm^3}$。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: converting moles of metal to gas volume using the coefficient ratio.",
+        "solution.reviewGuidance": "Convert mass to moles, apply the $2:3$ coefficient ratio of aluminium to hydrogen, then use the molar gas volume. Keep units at every step to avoid missing the factor of $3/2$.",
+        "solution.correctSolution": "Given information:\n- Aluminium reacts completely with excess hydrochloric acid:\n- $\\mathrm{2Al + 6HCl \\rightarrow 2AlCl_{3} + 3H_{2}}$.\n- $1.80\\,\\mathrm{g}$ of aluminium is used. At the stated conditions, one mole of gas occupies $24.0\\,\\mathrm{dm^3}$. Use $A_r(\\mathrm{Al})=27.0$.\n- What volume of hydrogen is produced?\n\nNecessary reasoning:\n1. $n(\\mathrm{Al})=1.80/27.0=0.0667\\,\\mathrm{mol}$.\n2. The $2:3$ ratio gives $n(\\mathrm{H_{2}})=0.0667(3/2)=0.100\\,\\mathrm{mol}$.\n3. $V(\\mathrm{H_{2}})=0.100(24.0)=2.40\\,\\mathrm{dm^3}$.\n\nOption-by-option check:\nOption A: $0.800\\,\\mathrm{dm^3}$ — coefficient ratio: Uses the inverse $2/3$ multiplier for hydrogen moles. Result: $0.0667(2/3)(24)=1.07\\,\\mathrm{dm^3}$, rounded toward the distractor\nOption B: $1.20\\,\\mathrm{dm^3}$ — coefficient ratio: Halves aluminium moles to obtain hydrogen moles. Result: $0.0333(24)=0.800\\,\\mathrm{dm^3}$; then shifts one option through a second arithmetic error\nOption C: $1.60\\,\\mathrm{dm^3}$ — ignore coefficients: Assumes a $1:1$ mole ratio between aluminium and hydrogen. Result: $0.0667(24)=1.60\\,\\mathrm{dm^3}$\nOption D: $2.40\\,\\mathrm{dm^3}$ — Correct. Only D applies both the $3/2$ stoichiometric multiplier and the stated molar gas volume.\nOption E: $3.60\\,\\mathrm{dm^3}$ — apply coefficient twice: Uses three moles of hydrogen per two moles of aluminium and then multiplies by $3/2$ again. Result: $2.40(3/2)=3.60\\,\\mathrm{dm^3}$\n\nConclusion:\nThe correct answer is D: $2.40\\,\\mathrm{dm^3}$.",
+        "solution.commonErrorCauses.0": "Error in option A: coefficient ratio: Uses the inverse $2/3$ multiplier for hydrogen moles. Result: $0.0667(2/3)(24)=1.07\\,\\mathrm{dm^3}$, rounded toward the distractor",
+        "solution.commonErrorCauses.1": "Error in option B: coefficient ratio: Halves aluminium moles to obtain hydrogen moles. Result: $0.0333(24)=0.800\\,\\mathrm{dm^3}$; then shifts one option through a second arithmetic error",
+        "solution.commonErrorCauses.2": "Error in option C: ignore coefficients: Assumes a $1:1$ mole ratio between aluminium and hydrogen. Result: $0.0667(24)=1.60\\,\\mathrm{dm^3}$",
+        "solution.commonErrorCauses.3": "Error in option E: apply coefficient twice: Uses three moles of hydrogen per two moles of aluminium and then multiplies by $3/2$ again. Result: $2.40(3/2)=3.60\\,\\mathrm{dm^3}$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-011-R8-FINAL-20260818",
+      "sourceHash": "1a1f737b96c82916068816e6ba0293fe16273ea25426215b3c347124f4fc7845",
+      "cn": {
+        "content.title": "用最简整数系数配平方程式$\\mathrm{Al_{2}(SO_{4})_{3} + aCa(OH)_{2} \\rightarrow bAl(OH)_{3} + cCaSO_{4}}$。",
+        "content.blocks.0.text": "用最简整数系数配平方程式$\\mathrm{Al_{2}(SO_{4})_{3} + aCa(OH)_{2} \\rightarrow bAl(OH)_{3} + cCaSO_{4}}$。",
+        "content.blocks.1.text": "有序数组$(a,b,c)$是什么？",
+        "solution.correctSolution": "已知条件：\n- 用最简整数系数配平方程式$\\mathrm{Al_{2}(SO_{4})_{3} + aCa(OH)_{2} \\rightarrow bAl(OH)_{3} + cCaSO_{4}}$。\n- 有序数组$(a,b,c)$是什么？\n\n必要推理：\n1. 左侧有三个硫酸根离子，要求$c=3$，因此需要三个钙离子，得到$a=3$。\n2. 两个铝原子要求$b=2$。\n3. 当$a=3$时，左侧有六个氢氧根离子，$b=2$也使右侧有六个氢氧根离子。\n4. 因此$(a,b,c)=(3,2,3)$。\n\n逐项核对：\n选项 A：$(2,2,3)$ — 硫酸根计数错误：有三个硫酸根，却只用了两个氢氧化钙化学式单位，得到$(2,2,3)$。\n选项 B：$(3,1,3)$ — 铝原子计数错误：钙和硫酸根已配平，但左侧有两个铝原子，右侧只有一个，得到$(3,1,3)$。\n选项 C：$(3,2,3)$ — 正确。只有 C 以最简整数比使铝、钙和两种完整的多原子离子都守恒。\n选项 D：$(3,2,6)$ — 钙与硫酸根配对错误：将硫酸钙的系数加倍，却未提供六个钙离子，得到$(3,2,6)$。\n选项 E：$(6,4,6)$ — 系数未化简：所用系数能配平，但不是最简整数比，得到$(6,4,6)$。\n\n结论：\n正确答案是 C：$(3,2,3)$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：硫酸根计数错误：有三个硫酸根，却只用了两个氢氧化钙化学式单位，得到$(2,2,3)$。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：铝原子计数错误：钙和硫酸根已配平，但左侧有两个铝原子，右侧只有一个，得到$(3,1,3)$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：钙与硫酸根配对错误：将硫酸钙的系数加倍，却未提供六个钙离子，得到$(3,2,6)$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：系数未化简：所用系数能配平，但不是最简整数比，得到$(6,4,6)$。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: using conservation of atoms to find the smallest whole-number coefficients.",
+        "solution.reviewGuidance": "Use sulfate ions and aluminium atoms to set the coefficients of the calcium salt and aluminium hydroxide respectively, then check hydroxide ions. Balance the intact polyatomic ions as well as the metals.",
+        "solution.correctSolution": "Given information:\n- The equation $\\mathrm{Al_{2}(SO_{4})_{3} + aCa(OH)_{2} \\rightarrow bAl(OH)_{3} + cCaSO_{4}}$ is balanced using the smallest whole-number coefficients.\n- What is the tuple $(a,b,c)$?\n\nNecessary reasoning:\n1. Three sulfate ions on the left require $c=3$, so three calcium ions are required and $a=3$.\n2. Two aluminium atoms require $b=2$.\n3. With $a=3$, six hydroxide ions appear on the left; $b=2$ also gives six hydroxide ions on the right.\n4. Thus $(a,b,c)=(3,2,3)$.\n\nOption-by-option check:\nOption A: $(2,2,3)$ — sulfate count: Uses only two calcium hydroxide units despite three sulfate groups. Result: $(2,2,3)$\nOption B: $(3,1,3)$ — aluminium count: Balances calcium and sulfate but leaves two aluminium atoms on the left and one on the right. Result: $(3,1,3)$\nOption C: $(3,2,3)$ — Correct. Only C conserves aluminium, calcium and both intact polyatomic ions in the lowest ratio.\nOption D: $(3,2,6)$ — calcium-sulfate pairing: Doubles calcium sulfate without supplying six calcium ions. Result: $(3,2,6)$\nOption E: $(6,4,6)$ — smallest coefficients: Uses coefficients that balance but are not in the smallest whole-number ratio. Result: $(6,4,6)$\n\nConclusion:\nThe correct answer is C: $(3,2,3)$.",
+        "solution.commonErrorCauses.0": "Error in option A: sulfate count: Uses only two calcium hydroxide units despite three sulfate groups. Result: $(2,2,3)$",
+        "solution.commonErrorCauses.1": "Error in option B: aluminium count: Balances calcium and sulfate but leaves two aluminium atoms on the left and one on the right. Result: $(3,1,3)$",
+        "solution.commonErrorCauses.2": "Error in option D: calcium-sulfate pairing: Doubles calcium sulfate without supplying six calcium ions. Result: $(3,2,6)$",
+        "solution.commonErrorCauses.3": "Error in option E: smallest coefficients: Uses coefficients that balance but are not in the smallest whole-number ratio. Result: $(6,4,6)$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-012-R8-FINAL-20260818",
+      "sourceHash": "4be3506fb178ade4140966912997b2d7f0f4cee3614c84f631049786f34bfc35",
+      "cn": {
+        "content.title": "哪个方程式表示氧化还原反应？",
+        "content.blocks.0.text": "哪个方程式表示氧化还原反应？",
+        "solution.correctSolution": "已知条件：\n- 哪个方程式表示氧化还原反应？\n\n\n必要推理：\n1. 在 B 中，锌的氧化数由$0$变为$+2$，铜的氧化数由$+2$变为$0$。\n2. 这两处氧化数变化表明电子从锌转移到铜离子。\n3. 其余方程式中没有氧化数变化。\n\n逐项核对：\n选项 A：$\\mathrm{CaO + H_{2}O \\rightarrow Ca(OH)_{2}}$ — 混淆化合反应与氧化还原反应：误把生成氢氧化物看成氧化还原反应，但钙仍为$+2$，氧仍为$-2$，氧化数没有变化。\n选项 B：$\\mathrm{Zn + CuSO_{4} \\rightarrow ZnSO_{4} + Cu}$ — 正确。只有 B 中一种物质被氧化，另一种物质被还原。\n选项 C：$\\mathrm{BaCl_{2} + Na_{2}SO_{4} \\rightarrow BaSO_{4} + 2NaCl}$ — 沉淀反应：误把生成难溶的硫酸钡看成电子转移。实际上各离子的氧化数均不变。\n选项 D：$\\mathrm{NH_{3} + HCl \\rightarrow NH_{4}Cl}$ — 质子转移：将酸碱反应中的质子转移与电子转移混淆。氮仍为$-3$，氯仍为$-1$。\n选项 E：$\\mathrm{Na_{2}CO_{3} + 2HNO_{3} \\rightarrow 2NaNO_{3} + H_{2}O + CO_{2}}$ — 气体生成：看到生成二氧化碳就判断为氧化还原反应，但碳的氧化数仍为$+4$。这是不涉及氧化还原的酸与碳酸盐的反应。\n\n结论：\n正确答案是 B：$\\mathrm{Zn + CuSO_{4} \\rightarrow ZnSO_{4} + Cu}$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：混淆化合反应与氧化还原反应：误把生成氢氧化物看成氧化还原反应，但钙仍为$+2$，氧仍为$-2$，氧化数没有变化。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：沉淀反应：误把生成难溶的硫酸钡看成电子转移。实际上各离子的氧化数均不变。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：质子转移：将酸碱反应中的质子转移与电子转移混淆。氮仍为$-3$，氯仍为$-1$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：气体生成：看到生成二氧化碳就判断为氧化还原反应，但碳的氧化数仍为$+4$。这是不涉及氧化还原的酸与碳酸盐的反应。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: identifying electron transfer in displacement reactions from changes in oxidation numbers.",
+        "solution.reviewGuidance": "Compare oxidation numbers before and after each reaction. Zinc goes from 0 to +2 and copper from +2 to 0. Together these changes demonstrate oxidation and reduction.",
+        "solution.correctSolution": "Given information:\n- Which equation represents a redox reaction?\n\n\nNecessary reasoning:\n1. In B, zinc changes from $0$ to $+2$ and copper changes from $+2$ to $0$.\n2. The two oxidation-state changes show electron transfer from zinc to copper ions.\n3. The remaining equations involve no oxidation-state change.\n\nOption-by-option check:\nOption A: $\\mathrm{CaO + H_{2}O \\rightarrow Ca(OH)_{2}}$ — combination versus redox: Treats formation of hydroxide as redox although calcium remains $+2$ and oxygen remains $-2$. Result: No oxidation-state change.\nOption B: $\\mathrm{Zn + CuSO_{4} \\rightarrow ZnSO_{4} + Cu}$ — Correct. Only B contains one species oxidised and another reduced.\nOption C: $\\mathrm{BaCl_{2} + Na_{2}SO_{4} \\rightarrow BaSO_{4} + 2NaCl}$ — precipitation: Treats formation of insoluble barium sulfate as electron transfer. Result: All ion oxidation states are unchanged.\nOption D: $\\mathrm{NH_{3} + HCl \\rightarrow NH_{4}Cl}$ — proton transfer: Confuses acid-base proton transfer with electron transfer. Result: Nitrogen remains $-3$ and chlorine remains $-1$.\nOption E: $\\mathrm{Na_{2}CO_{3} + 2HNO_{3} \\rightarrow 2NaNO_{3} + H_{2}O + CO_{2}}$ — gas evolution: Uses carbon dioxide formation as a visual cue for redox even though carbon remains at oxidation state $+4$. Result: Acid-carbonate reaction without redox.\n\nConclusion:\nThe correct answer is B: $\\mathrm{Zn + CuSO_{4} \\rightarrow ZnSO_{4} + Cu}$.",
+        "solution.commonErrorCauses.0": "Error in option A: combination versus redox: Treats formation of hydroxide as redox although calcium remains $+2$ and oxygen remains $-2$. Result: No oxidation-state change.",
+        "solution.commonErrorCauses.1": "Error in option C: precipitation: Treats formation of insoluble barium sulfate as electron transfer. Result: All ion oxidation states are unchanged.",
+        "solution.commonErrorCauses.2": "Error in option D: proton transfer: Confuses acid-base proton transfer with electron transfer. Result: Nitrogen remains $-3$ and chlorine remains $-1$.",
+        "solution.commonErrorCauses.3": "Error in option E: gas evolution: Uses carbon dioxide formation as a visual cue for redox even though carbon remains at oxidation state $+4$. Result: Acid-carbonate reaction without redox."
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-013-R8-FINAL-20260818",
+      "sourceHash": "0f98e20d246a9017c4e7a254b76c97e5e7ef56b4a098899aaebcc76afddc4535",
+      "cn": {
+        "content.title": "一份质量为$0.600\\,\\mathrm{g}$的镁样品纯度为$80.0\\%$，与过量稀盐酸反应：",
+        "content.blocks.0.text": "一份质量为$0.600\\,\\mathrm{g}$的镁样品纯度为$80.0\\%$，与过量稀盐酸反应：",
+        "content.blocks.2.text": "在室温条件下，1 摩尔气体的体积为$24{,}000\\,\\mathrm{cm^3}$。取$A_r(\\mathrm{Mg})=24.0$。",
+        "content.blocks.3.alt": "题图",
+        "content.blocks.4.text": "生成的氢气体积是多少？",
+        "solution.correctSolution": "已知条件：\n- 一份质量为$0.600\\,\\mathrm{g}$的镁样品纯度为$80.0\\%$，与过量稀盐酸反应：\n- $\\mathrm{Mg + 2HCl \\rightarrow MgCl_{2} + H_{2}}$.\n- 在室温条件下，1 摩尔气体的体积为$24{,}000\\,\\mathrm{cm^3}$。取$A_r(\\mathrm{Mg})=24.0$。\n- 生成的氢气体积是多少？\n\n必要推理：\n1. 纯镁质量为$0.600(0.800)=0.480\\,\\mathrm{g}$。\n2. $n(\\mathrm{Mg})=0.480/24.0=0.0200\\,\\mathrm{mol}$.\n3. 镁与氢气的物质的量之比为$1:1$，所以$V=0.0200(24000)=480\\,\\mathrm{cm^3}$。\n\n逐项核对：\n选项 A：$240\\,\\mathrm{cm^3}$ — 气体系数错误：镁与氢气的物质的量之比为$1:1$，却将氢气的物质的量减半，得到$240\\,\\mathrm{cm^3}$。\n选项 B：$384\\,\\mathrm{cm^3}$ — 纯度换算错误：重复乘了两次纯度因子$80\\%$，得到$480(0.8)=384\\,\\mathrm{cm^3}$。\n选项 C：$480\\,\\mathrm{cm^3}$ — 正确。只有 C 先考虑纯度，再将质量换算为物质的量，最后求气体体积。\n选项 D：$600\\,\\mathrm{cm^3}$ — 忽略纯度：将质量为$0.600\\,\\mathrm{g}$的样品全部当成镁，得到$(0.600/24)(24000)=600\\,\\mathrm{cm^3}$。\n选项 E：$960\\,\\mathrm{cm^3}$ — 方程式系数错误：因酸的系数为 2，就以为每摩尔镁能生成两摩尔氢气，得到$960\\,\\mathrm{cm^3}$。\n\n结论：\n正确答案是 C：$480\\,\\mathrm{cm^3}$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：气体系数错误：镁与氢气的物质的量之比为$1:1$，却将氢气的物质的量减半，得到$240\\,\\mathrm{cm^3}$。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：纯度换算错误：重复乘了两次纯度因子$80\\%$，得到$480(0.8)=384\\,\\mathrm{cm^3}$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：忽略纯度：将质量为$0.600\\,\\mathrm{g}$的样品全部当成镁，得到$(0.600/24)(24000)=600\\,\\mathrm{cm^3}$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：方程式系数错误：因酸的系数为 2，就以为每摩尔镁能生成两摩尔氢气，得到$960\\,\\mathrm{cm^3}$。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: correcting for sample purity before gas stoichiometry calculations.",
+        "solution.reviewGuidance": "Use $80.0\\%$ to find the mass of pure magnesium, apply the one-to-one ratio for hydrogen and convert to volume. Using the full sample mass would count impurities as magnesium.",
+        "solution.correctSolution": "Given information:\n- A $0.600\\,\\mathrm{g}$ sample of magnesium is $80.0\\%$ pure. It reacts with excess dilute hydrochloric acid:\n- $\\mathrm{Mg + 2HCl \\rightarrow MgCl_{2} + H_{2}}$.\n- At room conditions, one mole of gas occupies $24{,}000\\,\\mathrm{cm^3}$. Use $A_r(\\mathrm{Mg})=24.0$.\n- What volume of hydrogen is produced?\n\nNecessary reasoning:\n1. Pure magnesium mass is $0.600(0.800)=0.480\\,\\mathrm{g}$.\n2. $n(\\mathrm{Mg})=0.480/24.0=0.0200\\,\\mathrm{mol}$.\n3. The mole ratio to hydrogen is $1:1$, so $V=0.0200(24000)=480\\,\\mathrm{cm^3}$.\n\nOption-by-option check:\nOption A: $240\\,\\mathrm{cm^3}$ — gas coefficient: Halves the hydrogen amount despite the $1:1$ magnesium-to-hydrogen ratio. Result: $240\\,\\mathrm{cm^3}$\nOption B: $384\\,\\mathrm{cm^3}$ — purity application: Applies the $80\\%$ purity factor twice. Result: $480(0.8)=384\\,\\mathrm{cm^3}$\nOption C: $480\\,\\mathrm{cm^3}$ — Correct. Only C applies purity before converting mass to moles and then gas volume.\nOption D: $600\\,\\mathrm{cm^3}$ — ignore purity: Treats the whole $0.600\\,\\mathrm{g}$ sample as magnesium. Result: $(0.600/24)(24000)=600\\,\\mathrm{cm^3}$\nOption E: $960\\,\\mathrm{cm^3}$ — equation coefficient: Uses two moles of hydrogen per mole of magnesium because the acid coefficient is 2. Result: $960\\,\\mathrm{cm^3}$\n\nConclusion:\nThe correct answer is C: $480\\,\\mathrm{cm^3}$.",
+        "solution.commonErrorCauses.0": "Error in option A: gas coefficient: Halves the hydrogen amount despite the $1:1$ magnesium-to-hydrogen ratio. Result: $240\\,\\mathrm{cm^3}$",
+        "solution.commonErrorCauses.1": "Error in option B: purity application: Applies the $80\\%$ purity factor twice. Result: $480(0.8)=384\\,\\mathrm{cm^3}$",
+        "solution.commonErrorCauses.2": "Error in option D: ignore purity: Treats the whole $0.600\\,\\mathrm{g}$ sample as magnesium. Result: $(0.600/24)(24000)=600\\,\\mathrm{cm^3}$",
+        "solution.commonErrorCauses.3": "Error in option E: equation coefficient: Uses two moles of hydrogen per mole of magnesium because the acid coefficient is 2. Result: $960\\,\\mathrm{cm^3}$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-014-R8-FINAL-20260818",
+      "sourceHash": "d7afd0d53610355c0961a34cc808a5400a0f96c13a1e10a254f93c9f69ec2e90",
+      "cn": {
+        "content.title": "考虑二氧化硫$\\mathrm{SO_{2}}$。",
+        "content.blocks.0.text": "考虑二氧化硫$\\mathrm{SO_{2}}$。",
+        "content.blocks.1.text": "I 分子呈折线形。",
+        "content.blocks.2.text": "II 每个$\\mathrm{S-O}$键都是极性键。",
+        "content.blocks.3.text": "III 两个键偶极矩完全抵消。",
+        "content.blocks.4.alt": "题图",
+        "content.blocks.5.text": "哪些说法正确？",
+        "content.options.0.text": "I、II、III 均不正确",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.correctSolution": "已知条件：\n- 考虑二氧化硫$\\mathrm{SO_{2}}$。\n- I 分子呈折线形。\n- II 每个$\\mathrm{S-O}$键都是极性键。\n- III 两个键偶极矩完全抵消。\n- 哪些说法正确？\n\n必要推理：\n1. 二氧化硫中，硫原子周围有两个成键区域和一对孤电子，因此分子呈折线形。\n2. 氧的电负性比硫大，因此每个$\\mathrm{S-O}$键都是极性键。\n3. 由于两个键的方向并非正好相反，键偶极矩不能完全抵消。\n4. 因此只有 I 和 II 正确。\n\n逐项核对：\n选项 A：均不正确 — 形状与电负性：否定折线形结构，也否定硫氧键的极性，认为三项都不正确。\n选项 B：仅 I — 键的极性：识别出分子形状，却因元素数量相等就认为键无极性，只选 I。\n选项 C：仅 II — 分子形状：知道键有极性，却认为分子呈直线形，只选 II。\n选项 D：仅 III — 偶极矩抵消：断言偶极矩抵消，却否定了讨论抵消所需的几何和键极性条件，只选 III。\n选项 E：仅 I 和 II — 正确。只有 E 对应正确、正确、错误这一组合。\n选项 F：仅 I 和 III — 键极性与抵消：认为分子呈折线形，却又声称非极性键能产生相互抵消的偶极矩，只选 I 和 III。\n选项 G：仅 II 和 III — 假设为直线形：认为二氧化硫呈直线形，极性键的偶极矩因而抵消，只选 II 和 III。\n选项 H：I、II 和 III — 矢量相加：能识别形状和键的极性，却误以为折线形结构中的偶极矩能抵消，选了 I、II 和 III。\n\n结论：\n正确答案是 E：仅 I 和 II。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：形状与电负性：否定折线形结构，也否定硫氧键的极性，认为三项都不正确。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：键的极性：识别出分子形状，却因元素数量相等就认为键无极性，只选 I。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：分子形状：知道键有极性，却认为分子呈直线形，只选 II。",
+        "solution.commonErrorCauses.3": "选项 D 的错误原因：偶极矩抵消：断言偶极矩抵消，却否定了讨论抵消所需的几何和键极性条件，只选 III。",
+        "solution.commonErrorCauses.4": "选项 F 的错误原因：键极性与抵消：认为分子呈折线形，却又声称非极性键能产生相互抵消的偶极矩，只选 I 和 III。",
+        "solution.commonErrorCauses.5": "选项 G 的错误原因：假设为直线形：认为二氧化硫呈直线形，极性键的偶极矩因而抵消，只选 II 和 III。",
+        "solution.commonErrorCauses.6": "选项 H 的错误原因：矢量相加：能识别形状和键的极性，却误以为折线形结构中的偶极矩能抵消，选了 I、II 和 III。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: determining the polarity of sulfur dioxide from molecular shape and bond dipoles.",
+        "solution.reviewGuidance": "First confirm that each sulfur–oxygen bond has a dipole. The bent shape prevents the dipoles from pointing in opposite directions and cancelling. Two identical bonds alone do not establish a non-polar molecule.",
+        "solution.correctSolution": "Given information:\n- Consider sulfur dioxide, $\\mathrm{SO_{2}}$.\n- I  The molecule is bent.\n- II Each $\\mathrm{S-O}$ bond is polar.\n- III  The two bond dipoles cancel completely.\n- Which statements are correct?\n\nNecessary reasoning:\n1. Sulfur dioxide has two bonding regions and a lone-pair contribution around sulfur, giving a bent molecular shape.\n2. Oxygen is more electronegative than sulfur, so each $\\mathrm{S-O}$ bond is polar.\n3. Because the bonds are not opposite, their dipoles do not cancel completely.\n4. Therefore I and II only are correct.\n\nOption-by-option check:\nOption A: none — shape and electronegativity: Rejects both the bent geometry and the polar sulfur-oxygen bonds. Result: none\nOption B: I only — bond polarity: Recognises the shape but treats equal element counts as non-polar bonds. Result: I only\nOption C: II only — molecular shape: Recognises polar bonds but assumes a linear molecule. Result: II only\nOption D: III only — dipole cancellation: Claims cancellation while rejecting the geometric and bond-polarity conditions needed to discuss it. Result: III only\nOption E: I and II only — Correct. The truth pattern true, true, false appears only in E.\nOption F: I and III only — bond polarity and cancellation: Calls the molecule bent but says non-polar bonds somehow create cancelling dipoles. Result: I and III only\nOption G: II and III only — linear assumption: Treats sulfur dioxide as linear so that polar bond dipoles cancel. Result: II and III only\nOption H: I, II and III — vector addition: Recognises shape and bond polarity but incorrectly cancels dipoles in a bent geometry. Result: I, II and III\n\nConclusion:\nThe correct answer is E: I and II only.",
+        "solution.commonErrorCauses.0": "Error in option A: shape and electronegativity: Rejects both the bent geometry and the polar sulfur-oxygen bonds. Result: none",
+        "solution.commonErrorCauses.1": "Error in option B: bond polarity: Recognises the shape but treats equal element counts as non-polar bonds. Result: I only",
+        "solution.commonErrorCauses.2": "Error in option C: molecular shape: Recognises polar bonds but assumes a linear molecule. Result: II only",
+        "solution.commonErrorCauses.3": "Error in option D: dipole cancellation: Claims cancellation while rejecting the geometric and bond-polarity conditions needed to discuss it. Result: III only",
+        "solution.commonErrorCauses.4": "Error in option F: bond polarity and cancellation: Calls the molecule bent but says non-polar bonds somehow create cancelling dipoles. Result: I and III only",
+        "solution.commonErrorCauses.5": "Error in option G: linear assumption: Treats sulfur dioxide as linear so that polar bond dipoles cancel. Result: II and III only",
+        "solution.commonErrorCauses.6": "Error in option H: vector addition: Recognises shape and bond polarity but incorrectly cancels dipoles in a bent geometry. Result: I, II and III"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-015-R8-FINAL-20260818",
+      "sourceHash": "aae4ea15eb00e9391a275c617fe25e5df25f5f278297d83036f8d0d871a5ba1a",
+      "cn": {
+        "content.title": "样品$P$的焰色为深红色，样品$Q$的焰色为蓝绿色。",
+        "content.blocks.0.text": "样品$P$的焰色为深红色，样品$Q$的焰色为蓝绿色。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪一行正确列出了$P$和$Q$中的金属离子？",
+        "solution.correctSolution": "已知条件：\n- 样品$P$的焰色为深红色，样品$Q$的焰色为蓝绿色。\n- 哪一行正确列出了$P$和$Q$中的金属离子？\n\n必要推理：\n1. 锂离子的焰色为深红色。\n2. 铜离子的焰色为蓝绿色。\n3. 因此$P$含有$\\mathrm{Li^{+}}$，$Q$含有$\\mathrm{Cu^{2+}}$。\n\n逐项核对：\n选项 A：$P$: $\\mathrm{Li^{+}}$; $Q$: $\\mathrm{Cu^{2+}}$ — 正确。只有 A 同时符合观察到的两种颜色。\n选项 B：$P$: $\\mathrm{K^{+}}$; $Q$: $\\mathrm{Na^{+}}$ — 焰色对应错误：把呈淡紫色的钾和呈黄色的钠分别与深红色和蓝绿色对应，得到$\\mathrm{K^{+}}$和$\\mathrm{Na^{+}}$。\n选项 C：$P$: $\\mathrm{Ca^{2+}}$; $Q$: $\\mathrm{Li^{+}}$ — 混淆钙和锂的焰色：将深红色样品判为焰色橙红的钙，将蓝绿色样品判为焰色深红的锂，得到$\\mathrm{Ca^{2+}}$和$\\mathrm{Li^{+}}$。\n选项 D：$P$: $\\mathrm{Na^{+}}$; $Q$: $\\mathrm{Cu^{2+}}$ — 识别 P 错误：正确识别出 Q 中的铜，却把钠的黄色焰色对应到 P，得到$\\mathrm{Na^{+}}$和$\\mathrm{Cu^{2+}}$。\n选项 E：$P$: $\\mathrm{Li^{+}}$; $Q$: $\\mathrm{K^{+}}$ — 识别 Q 错误：正确识别出 P 中的锂，却把钾的淡紫色焰色对应到 Q，得到$\\mathrm{Li^{+}}$和$\\mathrm{K^{+}}$。\n\n结论：\n正确答案是 A：$P$: $\\mathrm{Li^{+}}$; $Q$: $\\mathrm{Cu^{2+}}$。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：焰色对应错误：把呈淡紫色的钾和呈黄色的钠分别与深红色和蓝绿色对应，得到$\\mathrm{K^{+}}$和$\\mathrm{Na^{+}}$。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：混淆钙和锂的焰色：将深红色样品判为焰色橙红的钙，将蓝绿色样品判为焰色深红的锂，得到$\\mathrm{Ca^{2+}}$和$\\mathrm{Li^{+}}$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：识别 P 错误：正确识别出 Q 中的铜，却把钠的黄色焰色对应到 P，得到$\\mathrm{Na^{+}}$和$\\mathrm{Cu^{2+}}$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：识别 Q 错误：正确识别出 P 中的锂，却把钾的淡紫色焰色对应到 Q，得到$\\mathrm{Li^{+}}$和$\\mathrm{K^{+}}$。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: identifying two metal ions by their characteristic flame colours.",
+        "solution.reviewGuidance": "Match crimson red to lithium ions and blue-green to copper ions before choosing a whole row. Check both colours before answering.",
+        "solution.correctSolution": "Given information:\n- Sample $P$ gives a crimson-red flame. Sample $Q$ gives a blue-green flame.\n- Which row identifies the metal ions in $P$ and $Q$?\n\nNecessary reasoning:\n1. Lithium ions give a crimson-red flame.\n2. Copper ions give a blue-green flame.\n3. Therefore $P$ contains $\\mathrm{Li^{+}}$ and $Q$ contains $\\mathrm{Cu^{2+}}$.\n\nOption-by-option check:\nOption A: $P$: $\\mathrm{Li^{+}}$; $Q$: $\\mathrm{Cu^{2+}}$ — Correct. Only A matches both observed colours.\nOption B: $P$: $\\mathrm{K^{+}}$; $Q$: $\\mathrm{Na^{+}}$ — colour mapping: Maps lilac potassium and yellow sodium to crimson and blue-green observations. Result: $\\mathrm{K^{+}}$ and $\\mathrm{Na^{+}}$\nOption C: $P$: $\\mathrm{Ca^{2+}}$; $Q$: $\\mathrm{Li^{+}}$ — calcium and lithium colours: Uses orange-red calcium for the crimson sample and crimson lithium for the blue-green sample. Result: $\\mathrm{Ca^{2+}}$ and $\\mathrm{Li^{+}}$\nOption D: $P$: $\\mathrm{Na^{+}}$; $Q$: $\\mathrm{Cu^{2+}}$ — identify P: Identifies copper correctly for Q but assigns sodium's yellow flame to P. Result: $\\mathrm{Na^{+}}$ and $\\mathrm{Cu^{2+}}$\nOption E: $P$: $\\mathrm{Li^{+}}$; $Q$: $\\mathrm{K^{+}}$ — identify Q: Identifies lithium correctly for P but assigns potassium's lilac flame to Q. Result: $\\mathrm{Li^{+}}$ and $\\mathrm{K^{+}}$\n\nConclusion:\nThe correct answer is A: $P$: $\\mathrm{Li^{+}}$; $Q$: $\\mathrm{Cu^{2+}}$.",
+        "solution.commonErrorCauses.0": "Error in option B: colour mapping: Maps lilac potassium and yellow sodium to crimson and blue-green observations. Result: $\\mathrm{K^{+}}$ and $\\mathrm{Na^{+}}$",
+        "solution.commonErrorCauses.1": "Error in option C: calcium and lithium colours: Uses orange-red calcium for the crimson sample and crimson lithium for the blue-green sample. Result: $\\mathrm{Ca^{2+}}$ and $\\mathrm{Li^{+}}$",
+        "solution.commonErrorCauses.2": "Error in option D: identify P: Identifies copper correctly for Q but assigns sodium's yellow flame to P. Result: $\\mathrm{Na^{+}}$ and $\\mathrm{Cu^{2+}}$",
+        "solution.commonErrorCauses.3": "Error in option E: identify Q: Identifies lithium correctly for P but assigns potassium's lilac flame to Q. Result: $\\mathrm{Li^{+}}$ and $\\mathrm{K^{+}}$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-016-R8-FINAL-20260818",
+      "sourceHash": "851e6f94479e735578bac084bb49c2ae9e7c16bedfcee0ccac5e251141765927",
+      "cn": {
+        "content.title": "第 2 族元素的碳酸盐从上到下热稳定性逐渐增强。",
+        "content.blocks.0.text": "第 2 族元素的碳酸盐从上到下热稳定性逐渐增强。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪一条因果链最能解释这一趋势？",
+        "content.options.0.text": "阳离子半径增大$\\rightarrow$极化能力减弱$\\rightarrow$碳酸根离子畸变减小$\\rightarrow$稳定性增强",
+        "content.options.1.text": "阳离子半径增大$\\rightarrow$极化能力增强$\\rightarrow$碳酸根离子畸变增大$\\rightarrow$稳定性增强",
+        "content.options.2.text": "阳离子半径减小$\\rightarrow$极化能力减弱$\\rightarrow$碳酸根离子畸变减小$\\rightarrow$稳定性增强",
+        "content.options.3.text": "阳离子电荷量减小$\\rightarrow$极化能力减弱$\\rightarrow$碳酸根离子畸变减小$\\rightarrow$稳定性增强",
+        "content.options.4.text": "阳离子半径增大$\\rightarrow$极化能力减弱$\\rightarrow$碳酸根离子畸变增大$\\rightarrow$稳定性减弱",
+        "solution.correctSolution": "已知条件：\n- 第 2 族元素的碳酸盐从上到下热稳定性逐渐增强。\n- 哪一条因果链最能解释这一趋势？\n\n\n必要推理：\n1. 第 2 族阳离子的电荷始终为$2+$，但离子半径从上到下逐渐增大。\n2. 相同的电荷分布在更大的离子上，电荷密度降低，极化能力减弱。\n3. 碳酸根离子畸变减小，更难分解，因此热稳定性增强。\n\n逐项核对：\n选项 A：阳离子半径增大$\\rightarrow$极化能力减弱$\\rightarrow$碳酸根离子畸变减小$\\rightarrow$稳定性增强 — 正确。只有 A 保持电荷不变，并正确描述了半径、极化能力、畸变和稳定性的变化方向。\n选项 B：阳离子半径增大$\\rightarrow$极化能力增强$\\rightarrow$碳酸根离子畸变增大$\\rightarrow$稳定性增强 — 半径与极化能力：较大的离子电荷密度较低，却被认为极化能力更强，第二环节错误。\n选项 C：阳离子半径减小$\\rightarrow$极化能力减弱$\\rightarrow$碳酸根离子畸变减小$\\rightarrow$稳定性增强 — 周期性趋势：认为第 2 族阳离子从上到下逐渐变小，第一环节错误。\n选项 D：阳离子电荷量减小$\\rightarrow$极化能力减弱$\\rightarrow$碳酸根离子畸变减小$\\rightarrow$稳定性增强 — 同族离子电荷：用阳离子电荷的变化解释趋势，但第 2 族离子的电荷均为$2+$，前提错误。\n选项 E：阳离子半径增大$\\rightarrow$极化能力减弱$\\rightarrow$碳酸根离子畸变增大$\\rightarrow$稳定性减弱 — 畸变变化：正确判断了极化能力减弱，却认为畸变增大，并颠倒了观察到的稳定性趋势，最后两个环节错误。\n\n结论：\n正确答案是 A：阳离子半径增大$\\rightarrow$极化能力减弱$\\rightarrow$碳酸根离子畸变减小$\\rightarrow$稳定性增强。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：半径与极化能力：较大的离子电荷密度较低，却被认为极化能力更强，第二环节错误。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：周期性趋势：认为第 2 族阳离子从上到下逐渐变小，第一环节错误。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：同族离子电荷：用阳离子电荷的变化解释趋势，但第 2 族离子的电荷均为$2+$，前提错误。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：畸变变化：正确判断了极化能力减弱，却认为畸变增大，并颠倒了观察到的稳定性趋势，最后两个环节错误。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: explaining carbonate thermal stability using ionic radius, polarising power and anion distortion.",
+        "solution.reviewGuidance": "All the cations have charge +2. Trace how increasing radius down the group lowers charge density and polarising power, reducing carbonate distortion and increasing stability.",
+        "solution.correctSolution": "Given information:\n- The thermal stability of Group 2 carbonates increases down the group.\n- Which causal chain best explains this trend?\n\n\nNecessary reasoning:\n1. Group 2 cations retain charge $2+$ but their ionic radius increases down the group.\n2. The same charge spread over a larger ion gives lower charge density and weaker polarising power.\n3. The carbonate ion is distorted less, so it is less readily decomposed and thermal stability increases.\n\nOption-by-option check:\nOption A: cation radius increases $\\rightarrow$ polarising power decreases $\\rightarrow$ carbonate distortion decreases $\\rightarrow$ stability increases — Correct. Only A preserves the constant charge and gives the correct direction for radius, polarising power, distortion and stability.\nOption B: cation radius increases $\\rightarrow$ polarising power increases $\\rightarrow$ carbonate distortion increases $\\rightarrow$ stability increases — radius versus polarising power: Makes a larger ion more polarising despite its lower charge density. Result: Wrong second link.\nOption C: cation radius decreases $\\rightarrow$ polarising power decreases $\\rightarrow$ carbonate distortion decreases $\\rightarrow$ stability increases — periodic trend: States that Group 2 cations become smaller down the group. Result: Wrong first link.\nOption D: cation charge decreases $\\rightarrow$ polarising power decreases $\\rightarrow$ carbonate distortion decreases $\\rightarrow$ stability increases — group ion charge: Explains the trend by changing the cation charge even though every Group 2 ion is $2+$. Result: False charge premise.\nOption E: cation radius increases $\\rightarrow$ polarising power decreases $\\rightarrow$ carbonate distortion increases $\\rightarrow$ stability decreases — distortion response: Correctly lowers polarising power but then increases distortion and reverses the observed stability trend. Result: Wrong final two links.\n\nConclusion:\nThe correct answer is A: cation radius increases $\\rightarrow$ polarising power decreases $\\rightarrow$ carbonate distortion decreases $\\rightarrow$ stability increases.",
+        "solution.commonErrorCauses.0": "Error in option B: radius versus polarising power: Makes a larger ion more polarising despite its lower charge density. Result: Wrong second link.",
+        "solution.commonErrorCauses.1": "Error in option C: periodic trend: States that Group 2 cations become smaller down the group. Result: Wrong first link.",
+        "solution.commonErrorCauses.2": "Error in option D: group ion charge: Explains the trend by changing the cation charge even though every Group 2 ion is $2+$. Result: False charge premise.",
+        "solution.commonErrorCauses.3": "Error in option E: distortion response: Correctly lowers polarising power but then increases distortion and reverses the observed stability trend. Result: Wrong final two links."
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-017-R8-FINAL-20260818",
+      "sourceHash": "001c12208bfb56ffd82521500934bd2529b9e15dd5b53b1c95119c236e312fce",
+      "cn": {
+        "content.title": "四种金属$P$、$Q$、$R$和$S$具有以下性质。",
+        "content.blocks.0.text": "四种金属$P$、$Q$、$R$和$S$具有以下性质。",
+        "content.blocks.1.text": "$R$与冷水反应，而$P$不反应。",
+        "content.blocks.2.text": "$P$能从$S$的盐溶液中置换出$S$。氢气能还原加热的$Q$的氧化物，但不能还原加热的$S$的氧化物。",
+        "content.blocks.3.alt": "题图",
+        "content.blocks.4.text": "哪种按金属活动性由强到弱排列的顺序符合全部证据？",
+        "solution.correctSolution": "已知条件：\n- 四种金属$P$、$Q$、$R$和$S$具有以下性质。\n- $R$与冷水反应，而$P$不反应。\n- $P$能从$S$的盐溶液中置换出$S$。氢气能还原加热的$Q$的氧化物，但不能还原加热的$S$的氧化物。\n- 哪种按金属活动性由强到弱排列的顺序符合全部证据？\n\n必要推理：\n1. $R$与冷水反应而$P$不反应，说明$R>P$。\n2. $P$能置换出$S$，说明$P>S$。\n3. 氢气不能还原$S$的氧化物，所以$S$排在氢之前；氢气能还原$Q$的氧化物，所以$Q$排在氢之后。因此$S>Q$。\n4. 合并这些不等式得$R>P>S>Q$。\n\n逐项核对：\n选项 A：$R>P>S>Q$ — 正确。只有 A 同时满足$R>P$、$P>S$和$S>Q$。\n选项 B：$P>R>S>Q$ — 冷水反应：将$P$排在$R$之前，但只有$R$与冷水反应，得到$P>R>S>Q$。\n选项 C：$R>S>P>Q$ — 置换反应：将$S$排在$P$之前，尽管$P$能置换出$S$离子对应的金属，得到$R>S>P>Q$。\n选项 D：$R>P>Q>S$ — 氢气还原：将$Q$排在$S$之前，尽管只有$Q$的氧化物能被氢气还原，得到$R>P>Q>S$。\n选项 E：$Q>S>P>R$ — 综合条件：颠倒了实验确定的三组大小关系，得到$Q>S>P>R$。\n\n结论：\n正确答案是 A：$R>P>S>Q$。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：冷水反应：将$P$排在$R$之前，但只有$R$与冷水反应，得到$P>R>S>Q$。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：置换反应：将$S$排在$P$之前，尽管$P$能置换出$S$离子对应的金属，得到$R>S>P>Q$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：氢气还原：将$Q$排在$S$之前，尽管只有$Q$的氧化物能被氢气还原，得到$R>P>Q>S$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：综合条件：颠倒了实验确定的三组大小关系，得到$Q>S>P>R$。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: combining evidence from reactions with water, displacement and oxide reduction to rank reactivity.",
+        "solution.reviewGuidance": "Each experiment yields a partial inequality. Write $R>P$, $P>S$ and $S>Q$ first, then link them into a complete order. Include the evidence about which oxides hydrogen can reduce.",
+        "solution.correctSolution": "Given information:\n- Four metals $P$, $Q$, $R$ and $S$ have the following properties.\n- $R$ reacts with cold water, but $P$ does not.\n- $P$ displaces $S$ from a solution of an $S$ salt. Hydrogen reduces the heated oxide of $Q$, but does not reduce the heated oxide of $S$.\n- Which order of decreasing reactivity is consistent with all the evidence?\n\nNecessary reasoning:\n1. $R$ reacting with cold water while $P$ does not gives $R>P$.\n2. $P$ displacing $S$ gives $P>S$.\n3. Hydrogen cannot reduce the oxide of $S$, so $S$ is above hydrogen; it can reduce the oxide of $Q$, so $Q$ is below hydrogen. Thus $S>Q$.\n4. Combining the inequalities gives $R>P>S>Q$.\n\nOption-by-option check:\nOption A: $R>P>S>Q$ — Correct. Only A satisfies $R>P$, $P>S$ and $S>Q$ simultaneously.\nOption B: $P>R>S>Q$ — cold-water evidence: Places $P$ above $R$ despite only $R$ reacting with cold water. Result: $P>R>S>Q$\nOption C: $R>S>P>Q$ — displacement: Places $S$ above $P$ despite $P$ displacing $S$ ions. Result: $R>S>P>Q$\nOption D: $R>P>Q>S$ — hydrogen reduction: Places $Q$ above $S$ although only $Q$ oxide is reduced by hydrogen. Result: $R>P>Q>S$\nOption E: $Q>S>P>R$ — combine constraints: Reverses all three experimentally established comparisons. Result: $Q>S>P>R$\n\nConclusion:\nThe correct answer is A: $R>P>S>Q$.",
+        "solution.commonErrorCauses.0": "Error in option B: cold-water evidence: Places $P$ above $R$ despite only $R$ reacting with cold water. Result: $P>R>S>Q$",
+        "solution.commonErrorCauses.1": "Error in option C: displacement: Places $S$ above $P$ despite $P$ displacing $S$ ions. Result: $R>S>P>Q$",
+        "solution.commonErrorCauses.2": "Error in option D: hydrogen reduction: Places $Q$ above $S$ although only $Q$ oxide is reduced by hydrogen. Result: $R>P>Q>S$",
+        "solution.commonErrorCauses.3": "Error in option E: combine constraints: Reverses all three experimentally established comparisons. Result: $Q>S>P>R$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-018-R8-FINAL-20260818",
+      "sourceHash": "bbb2d49cf606fded26d45e3ea2c06d6569accbbeee85cca5c178300c7f27bcec",
+      "cn": {
+        "content.title": "已建立平衡$\\mathrm{2CrO_{4}^{2-}(aq) + 2H^{+}(aq) \\rightleftharpoons Cr_{2}O_{7}^{2-}(aq) + H_{2}O(l)}$。铬酸根离子为黄色，重铬酸根离子为橙色。",
+        "content.blocks.0.text": "已建立平衡$\\mathrm{2CrO_{4}^{2-}(aq) + 2H^{+}(aq) \\rightleftharpoons Cr_{2}O_{7}^{2-}(aq) + H_{2}O(l)}$。铬酸根离子为黄色，重铬酸根离子为橙色。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "加入少量氢氧化钠溶液。达到新的平衡时，颜色如何变化？",
+        "content.options.0.text": "更偏黄色。",
+        "content.options.1.text": "更偏橙色。",
+        "content.options.2.text": "变为无色。",
+        "content.options.3.text": "钠离子是旁观离子，因此颜色不变。",
+        "content.options.4.text": "生成绿色沉淀。",
+        "solution.correctSolution": "已知条件：\n- 已建立平衡$\\mathrm{2CrO_{4}^{2-}(aq) + 2H^{+}(aq) \\rightleftharpoons Cr_{2}O_{7}^{2-}(aq) + H_{2}O(l)}$。铬酸根离子为黄色，重铬酸根离子为橙色。\n- 加入少量氢氧化钠溶液。达到新的平衡时，颜色如何变化？\n\n必要推理：\n1. 氢氧根离子与$\\mathrm{H^{+}}$反应，使其浓度降低。\n2. 平衡左移，补充一部分被消耗的$\\mathrm{H^{+}}$。\n3. 铬酸根的比例增大，混合液更偏黄色。\n\n逐项核对：\n选项 A：更偏黄色。 — 正确。只有 A 结合题给平衡关系和离子颜色，正确分析了移去一种反应物的影响。\n选项 B：更偏橙色。 — 平衡方向：认为消耗$\\mathrm{H^{+}}$会使反应右移，得到更多橙色重铬酸根。\n选项 C：变为无色。 — 物种颜色：认为中和会除去两种有色的含铬物种，得到无色溶液。\n选项 D：钠离子是旁观离子，因此颜色不变。 — 起作用的离子：只关注旁观离子钠离子，忽略氢氧根消耗$\\mathrm{H^{+}}$，认为颜色不变。\n选项 E：生成绿色沉淀。 — 反应类型：引入题给平衡和颜色信息中没有的沉淀反应，认为生成绿色沉淀。\n\n结论：\n正确答案是 A：更偏黄色。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：平衡方向：认为消耗$\\mathrm{H^{+}}$会使反应右移，得到更多橙色重铬酸根。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：物种颜色：认为中和会除去两种有色的含铬物种，得到无色溶液。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：起作用的离子：只关注旁观离子钠离子，忽略氢氧根消耗$\\mathrm{H^{+}}$，认为颜色不变。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：反应类型：引入题给平衡和颜色信息中没有的沉淀反应，认为生成绿色沉淀。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: using Le Chatelier’s principle to predict the colour of a chromate equilibrium after adding acid or alkali.",
+        "solution.reviewGuidance": "Hydroxide removes hydrogen ions, so the equilibrium shifts left to replace them. The proportion of yellow chromate increases. Adding alkali does more than dilute the solution.",
+        "solution.correctSolution": "Given information:\n- The equilibrium $\\mathrm{2CrO_{4}^{2-}(aq) + 2H^{+}(aq) \\rightleftharpoons Cr_{2}O_{7}^{2-}(aq) + H_{2}O(l)}$ is established. Chromate ions are yellow and dichromate ions are orange.\n- A small amount of aqueous sodium hydroxide is added. What happens to the colour at the new equilibrium?\n\nNecessary reasoning:\n1. Hydroxide ions react with $\\mathrm{H^{+}}$, decreasing its concentration.\n2. The equilibrium shifts left to replace some removed $\\mathrm{H^{+}}$.\n3. The chromate proportion increases, so the mixture becomes more yellow.\n\nOption-by-option check:\nOption A: It becomes more yellow. — Correct. Only A follows removal of a reactant through the stated equilibrium and the supplied ion colours.\nOption B: It becomes more orange. — equilibrium direction: Treats removal of $\\mathrm{H^{+}}$ as driving the reaction to the right. Result: More orange dichromate.\nOption C: It becomes colourless. — species colours: Assumes neutralisation removes both coloured chromium species. Result: Colourless solution.\nOption D: There is no change because sodium ions are spectators. — active ion: Focuses on spectator sodium ions and ignores hydroxide removing $\\mathrm{H^{+}}$. Result: No change.\nOption E: A green precipitate forms. — reaction type: Introduces a precipitation process not present in the equilibrium or colour information. Result: Green precipitate.\n\nConclusion:\nThe correct answer is A: It becomes more yellow..",
+        "solution.commonErrorCauses.0": "Error in option B: equilibrium direction: Treats removal of $\\mathrm{H^{+}}$ as driving the reaction to the right. Result: More orange dichromate.",
+        "solution.commonErrorCauses.1": "Error in option C: species colours: Assumes neutralisation removes both coloured chromium species. Result: Colourless solution.",
+        "solution.commonErrorCauses.2": "Error in option D: active ion: Focuses on spectator sodium ions and ignores hydroxide removing $\\mathrm{H^{+}}$. Result: No change.",
+        "solution.commonErrorCauses.3": "Error in option E: reaction type: Introduces a precipitation process not present in the equilibrium or colour information. Result: Green precipitate."
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-019-R8-FINAL-20260818",
+      "sourceHash": "44694a944f48c65d647ebac2a48f0cbab9b6b9146869aea7be7d22e1bd7a62d9",
+      "cn": {
+        "content.title": "元素$P$形成$\\mathrm{P^{3+}}$离子，元素$Q$形成$\\mathrm{Q^{2-}}$离子。",
+        "content.blocks.0.text": "元素$P$形成$\\mathrm{P^{3+}}$离子，元素$Q$形成$\\mathrm{Q^{2-}}$离子。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪一行正确描述了$P$和$Q$形成的化合物？",
+        "content.options.0.text": "$\\mathrm{P_{2}Q_{3}}$；离子化合物；固态不导电，熔融态导电",
+        "content.options.1.text": "$\\mathrm{P_{3}Q_{2}}$；离子化合物；固态不导电，熔融态导电",
+        "content.options.2.text": "$\\mathrm{P_{2}Q_{3}}$；共价化合物；固态和熔融态均不导电",
+        "content.options.3.text": "$\\mathrm{PQ}$；离子化合物；固态和熔融态均导电",
+        "content.options.4.text": "$\\mathrm{P_{2}Q_{3}}$；离子化合物；固态和熔融态均不导电",
+        "solution.correctSolution": "已知条件：\n- 元素$P$形成$\\mathrm{P^{3+}}$离子，元素$Q$形成$\\mathrm{Q^{2-}}$离子。\n- 哪一行正确描述了$P$和$Q$形成的化合物？\n\n必要推理：\n1. 每幅图中都有两个$\\mathrm{P^{3+}}$离子和三个$\\mathrm{Q^{2-}}$离子。\n2. 净电荷为$2(+3)+3(-2)=0$，所以电中性化学式为$\\mathrm{P_{2}Q_{3}}$。\n3. 带相反电荷的离子形成离子晶格。\n4. 固态图中离子位置固定，因此不导电；熔融态图中离子可移动，因此能导电。\n\n逐项核对：\n选项 A：$\\mathrm{P_{2}Q_{3}}$；离子化合物；固态不导电，熔融态导电 — 正确。只有 A 同时符合独立推导出的电中性配比 2:3、离子键和从固态$solid/mobile$熔融态的导电性证据。\n选项 B：$\\mathrm{P_{3}Q_{2}}$；离子化合物；固态不导电，熔融态导电 — 电荷平衡：直接把各离子的电荷数作为自身下标，没有交叉写到另一离子下方，得到$\\mathrm{P_{3}Q_{2}}$。\n选项 C：$\\mathrm{P_{2}Q_{3}}$；共价化合物；固态和熔融态均不导电 — 成键类型：电荷配平正确，却将离子间的吸引归为共价键，得到$\\mathrm{P_{2}Q_{3}}$，共价，不导电。\n选项 D：$\\mathrm{PQ}$；离子化合物；固态和熔融态均导电 — 配比与载流子移动性：使用 1:1 的配比，并认为固定在晶格中的离子也能导电，得到$\\mathrm{PQ}$，固态和熔融态都导电。\n选项 E：$\\mathrm{P_{2}Q_{3}}$；离子化合物；固态和熔融态均不导电 — 熔融态移动性：认为晶格熔化后离子仍无法移动，得到$\\mathrm{P_{2}Q_{3}}$，离子化合物，始终不导电。\n\n结论：\n正确答案是 A：$\\mathrm{P_{2}Q_{3}}$；离子化合物；固态不导电，熔融态导电。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：电荷平衡：直接把各离子的电荷数作为自身下标，没有交叉写到另一离子下方，得到$\\mathrm{P_{3}Q_{2}}$。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：成键类型：电荷配平正确，却将离子间的吸引归为共价键，得到$\\mathrm{P_{2}Q_{3}}$，共价，不导电。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：配比与载流子移动性：使用 1:1 的配比，并认为固定在晶格中的离子也能导电，得到$\\mathrm{PQ}$，固态和熔融态都导电。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：熔融态移动性：认为晶格熔化后离子仍无法移动，得到$\\mathrm{P_{2}Q_{3}}$，离子化合物，始终不导电。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: predicting compound properties from ionic charge balance, bonding and particle mobility.",
+        "solution.reviewGuidance": "Use $2(+3)+3(-2)=0$ to find the simplest formula. Distinguish fixed ions in the solid from mobile ions in the melt. The change in conductivity is due to mobility, not loss of charge.",
+        "solution.correctSolution": "Given information:\n- Element $P$ forms $\\mathrm{P^{3+}}$ ions and element $Q$ forms $\\mathrm{Q^{2-}}$ ions.\n- Which row correctly describes the compound formed from $P$ and $Q$?\n\nNecessary reasoning:\n1. Each panel shows two $\\mathrm{P^{3+}}$ ions and three $\\mathrm{Q^{2-}}$ ions.\n2. The net charge is $2(+3)+3(-2)=0$, so the neutral formula is $\\mathrm{P_{2}Q_{3}}$.\n3. Oppositely charged ions form an ionic lattice.\n4. The solid panel shows fixed ions, so the solid does not conduct; the molten panel shows mobile ions, so the molten compound conducts.\n\nOption-by-option check:\nOption A: $\\mathrm{P_{2}Q_{3}}$; ionic; does not conduct when solid but conducts when molten — Correct. Only A matches the independently derived neutral 2:3 ratio, ionic bonding, and the fixed-$solid/mobile$-molten conductivity evidence.\nOption B: $\\mathrm{P_{3}Q_{2}}$; ionic; does not conduct when solid but conducts when molten — charge balance: Uses charge numbers directly as same-species subscripts instead of crossing them to the opposite ion. Result: $\\mathrm{P_{3}Q_{2}}$\nOption C: $\\mathrm{P_{2}Q_{3}}$; covalent; does not conduct when solid or molten — bonding classification: Balances charges correctly but classifies attraction between ions as covalent bonding. Result: $\\mathrm{P_{2}Q_{3}}$; covalent; non-conducting\nOption D: $\\mathrm{PQ}$; ionic; conducts when solid and when molten — ratio and charge-carrier mobility: Uses a 1:1 ratio and assumes ions conduct while fixed in a solid lattice. Result: $\\mathrm{PQ}$; conducts solid and molten\nOption E: $\\mathrm{P_{2}Q_{3}}$; ionic; does not conduct when solid or molten — molten mobility: Treats ions as immobile even after the lattice melts. Result: $\\mathrm{P_{2}Q_{3}}$; ionic; never conducts\n\nConclusion:\nThe correct answer is A: $\\mathrm{P_{2}Q_{3}}$; ionic; does not conduct when solid but conducts when molten.",
+        "solution.commonErrorCauses.0": "Error in option B: charge balance: Uses charge numbers directly as same-species subscripts instead of crossing them to the opposite ion. Result: $\\mathrm{P_{3}Q_{2}}$",
+        "solution.commonErrorCauses.1": "Error in option C: bonding classification: Balances charges correctly but classifies attraction between ions as covalent bonding. Result: $\\mathrm{P_{2}Q_{3}}$; covalent; non-conducting",
+        "solution.commonErrorCauses.2": "Error in option D: ratio and charge-carrier mobility: Uses a 1:1 ratio and assumes ions conduct while fixed in a solid lattice. Result: $\\mathrm{PQ}$; conducts solid and molten",
+        "solution.commonErrorCauses.3": "Error in option E: molten mobility: Treats ions as immobile even after the lattice melts. Result: $\\mathrm{P_{2}Q_{3}}$; ionic; never conducts"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-020-R8-FINAL-20260818",
+      "sourceHash": "915d4979d6efc954fcd18f6477edd416ace68f28260d4f49721b694836d2b15d",
+      "cn": {
+        "content.title": "图中在简化的元素周期表上标出了$P$、$Q$、$R$和$S$四个位置。",
+        "content.blocks.0.text": "图中在简化的元素周期表上标出了$P$、$Q$、$R$和$S$四个位置。",
+        "content.blocks.1.text": "某元素能形成具有不同氧化态的离子，并用作一种工业过程的催化剂。",
+        "content.blocks.2.alt": "题图",
+        "content.blocks.3.text": "哪个标记位置最符合该元素的性质？",
+        "content.options.4.text": "信息不足，无法判断位置。",
+        "solution.correctSolution": "已知条件：\n- 图中在简化的元素周期表上标出了$P$、$Q$、$R$和$S$四个位置。\n- 某元素能形成具有不同氧化态的离子，并用作一种工业过程的催化剂。\n- 哪个标记位置最符合该元素的性质？\n\n必要推理：\n1. 可变氧化态和催化活性是过渡金属的典型性质。\n2. 过渡金属位于中央的 d 区。\n3. 图中标在 d 区的位置是$Q$。\n\n逐项核对：\n选项 A：$P$ — 区块识别：将金属的剧烈反应与过渡金属的催化行为联系起来，选择了左侧 s 区，得到$P$。\n选项 B：$Q$ — 正确。只有 Q 位于 d 区，P、R 和 S 都位于主族区域。\n选项 C：$R$ — 金属与非金属区域：因某些 p 区化合物参与反应就选择右侧 p 区，忽略了离子价态可变的线索，得到$R$。\n选项 D：$S$ — 稀有气体区域：将化学惰性当作催化条件下的稳定性，选择最右侧，得到$S$。\n选项 E：信息不足，无法判断位置。 — 综合性质：没有结合可变氧化态和催化活性定位 d 区，认为信息不足。\n\n结论：\n正确答案是 B：$Q$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：区块识别：将金属的剧烈反应与过渡金属的催化行为联系起来，选择了左侧 s 区，得到$P$。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：金属与非金属区域：因某些 p 区化合物参与反应就选择右侧 p 区，忽略了离子价态可变的线索，得到$R$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：稀有气体区域：将化学惰性当作催化条件下的稳定性，选择最右侧，得到$S$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：综合性质：没有结合可变氧化态和催化活性定位 d 区，认为信息不足。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: locating a transition metal using variable oxidation states and catalytic activity.",
+        "solution.reviewGuidance": "Variable oxidation states and industrial catalysis point to the central transition block. Identify the block by properties rather than guessing from its position on the left or right.",
+        "solution.correctSolution": "Given information:\n- The diagram marks four positions $P$, $Q$, $R$ and $S$ in a simplified periodic table.\n- An element forms ions in more than one oxidation state and is used as a catalyst in an industrial process.\n- Which labelled position is the best match for the element?\n\nNecessary reasoning:\n1. Variable oxidation states and catalytic activity are characteristic transition-metal properties.\n2. Transition metals occupy the central d block.\n3. In the diagram, $Q$ is the labelled d-block position.\n\nOption-by-option check:\nOption A: $P$ — block identification: Associates vigorous metallic reactivity with catalytic transition-metal behaviour and chooses the left s block. Result: $P$\nOption B: $Q$ — Correct. Only Q lies in the d block; P, R and S lie in main-group regions.\nOption C: $R$ — metal versus non-metal region: Chooses the right p block because some p-block compounds are used in reactions, ignoring the variable-ion clue. Result: $R$\nOption D: $S$ — noble-gas region: Treats chemical inertness as stability under catalytic conditions and chooses the far-right position. Result: $S$\nOption E: The information is insufficient to choose a position. — combine properties: Fails to use the conjunction of variable oxidation states and catalytic activity to localise the d block. Result: insufficient information\n\nConclusion:\nThe correct answer is B: $Q$.",
+        "solution.commonErrorCauses.0": "Error in option A: block identification: Associates vigorous metallic reactivity with catalytic transition-metal behaviour and chooses the left s block. Result: $P$",
+        "solution.commonErrorCauses.1": "Error in option C: metal versus non-metal region: Chooses the right p block because some p-block compounds are used in reactions, ignoring the variable-ion clue. Result: $R$",
+        "solution.commonErrorCauses.2": "Error in option D: noble-gas region: Treats chemical inertness as stability under catalytic conditions and chooses the far-right position. Result: $S$",
+        "solution.commonErrorCauses.3": "Error in option E: combine properties: Fails to use the conjunction of variable oxidation states and catalytic activity to localise the d block. Result: insufficient information"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-021-R8-FINAL-20260818",
+      "sourceHash": "4afaa090ac23e053f391deaa0d340cdf27a00d447fa3ebc7e6aaf18efb3079f4",
+      "cn": {
+        "content.title": "元素$X$的原子形成离子时失去两个电子。元素$Y$的原子形成离子时得到三个电子。",
+        "content.blocks.0.text": "元素$X$的原子形成离子时失去两个电子。元素$Y$的原子形成离子时得到三个电子。",
+        "content.blocks.1.text": "$X$和$Y$形成的化合物的最简式是什么？",
+        "solution.correctSolution": "已知条件：\n- 元素$X$的原子形成离子时失去两个电子。元素$Y$的原子形成离子时得到三个电子。\n- $X$和$Y$形成的化合物的最简式是什么？\n\n必要推理：\n1. $X$形成$\\mathrm{X^{2+}}$，$Y$形成$\\mathrm{Y^{3-}}$。\n2. 2 和 3 的最小公倍数为 6，需要三个$X$离子和两个$Y$离子。\n3. 最简式为$\\mathrm{X_{3}Y_{2}}$。\n\n逐项核对：\n选项 A：$\\mathrm{XY}$ — 电中性：认为异号离子总是按 1:1 结合，得到$\\mathrm{XY}$。\n选项 B：$\\mathrm{X_{2}Y_{3}}$ — 下标方向：将每个离子自身的电荷数作为其下标，得到$\\mathrm{X_{2}Y_{3}}$。\n选项 C：$\\mathrm{X_{2}Y}$ — 最小公倍数：只用两个带两个正电荷的离子近似平衡一个带三个负电荷的离子，得到$\\mathrm{X_{2}Y}$。\n选项 D：$\\mathrm{X_{3}Y_{2}}$ — 正确。只有 D 表示电中性所需的最简整数比$3(+2)+2(-3)=0$。\n选项 E：$\\mathrm{X^{2+}Y^{3-}}$ — 化学式写法：写出孤立离子的电荷，没有写出电中性的最简式，得到$\\mathrm{X^{2+}Y^{3-}}$。\n\n结论：\n正确答案是 D：$\\mathrm{X_{3}Y_{2}}$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：电中性：认为异号离子总是按 1:1 结合，得到$\\mathrm{XY}$。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：下标方向：将每个离子自身的电荷数作为其下标，得到$\\mathrm{X_{2}Y_{3}}$。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：最小公倍数：只用两个带两个正电荷的离子近似平衡一个带三个负电荷的离子，得到$\\mathrm{X_{2}Y}$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：化学式写法：写出孤立离子的电荷，没有写出电中性的最简式，得到$\\mathrm{X^{2+}Y^{3-}}$。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: finding the empirical formula using the least common multiple of ionic charge magnitudes.",
+        "solution.reviewGuidance": "Losing two electrons gives a charge of +2 and gaining three gives −3. The least common multiple is six, requiring three cations and two anions.",
+        "solution.correctSolution": "Given information:\n- An atom of element $X$ loses two electrons when it forms an ion. An atom of element $Y$ gains three electrons when it forms an ion.\n- What is the empirical formula of the compound formed from $X$ and $Y$?\n\nNecessary reasoning:\n1. $X$ forms $\\mathrm{X^{2+}}$ and $Y$ forms $\\mathrm{Y^{3-}}$.\n2. The least common multiple of 2 and 3 is 6, requiring three $X$ ions and two $Y$ ions.\n3. The empirical formula is $\\mathrm{X_{3}Y_{2}}$.\n\nOption-by-option check:\nOption A: $\\mathrm{XY}$ — charge neutrality: Assumes unlike ions always combine in a 1:1 ratio. Result: $\\mathrm{XY}$\nOption B: $\\mathrm{X_{2}Y_{3}}$ — subscript direction: Writes each ion's own charge magnitude as its subscript. Result: $\\mathrm{X_{2}Y_{3}}$\nOption C: $\\mathrm{X_{2}Y}$ — least common multiple: Balances only one 3- ion approximately with two 2+ ions. Result: $\\mathrm{X_{2}Y}$\nOption D: $\\mathrm{X_{3}Y_{2}}$ — Correct. Only D represents the smallest neutral whole-number ratio $3(+2)+2(-3)=0$.\nOption E: $\\mathrm{X^{2+}Y^{3-}}$ — formula notation: Writes isolated ionic charges instead of a neutral empirical formula. Result: $\\mathrm{X^{2+}Y^{3-}}$\n\nConclusion:\nThe correct answer is D: $\\mathrm{X_{3}Y_{2}}$.",
+        "solution.commonErrorCauses.0": "Error in option A: charge neutrality: Assumes unlike ions always combine in a 1:1 ratio. Result: $\\mathrm{XY}$",
+        "solution.commonErrorCauses.1": "Error in option B: subscript direction: Writes each ion's own charge magnitude as its subscript. Result: $\\mathrm{X_{2}Y_{3}}$",
+        "solution.commonErrorCauses.2": "Error in option C: least common multiple: Balances only one 3- ion approximately with two 2+ ions. Result: $\\mathrm{X_{2}Y}$",
+        "solution.commonErrorCauses.3": "Error in option E: formula notation: Writes isolated ionic charges instead of a neutral empirical formula. Result: $\\mathrm{X^{2+}Y^{3-}}$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-022-R8-FINAL-20260818",
+      "sourceHash": "e3a158974e74a36cbc65ee1f278ba5ac0c686e09b861399f44a8a743691628ab",
+      "cn": {
+        "content.title": "哪个方程式表示硫的第一电子亲和能对应的过程？",
+        "content.blocks.0.text": "哪个方程式表示硫的第一电子亲和能对应的过程？",
+        "solution.correctSolution": "已知条件：\n- 哪个方程式表示硫的第一电子亲和能对应的过程？\n\n\n必要推理：\n1. 第一电子亲和能对应一摩尔气态原子得到一摩尔电子的过程。\n2. 产物为一摩尔带一个负电荷的气态离子。\n3. 即$\\mathrm{S(g) + e^{-} \\rightarrow S^{-}(g)}$。\n\n逐项核对：\n选项 A：$\\mathrm{S_{2}(g) + 2e^{-} \\rightarrow 2S^{-}(g)}$ — 粒子种类：用了双原子气体分子而非气态原子，得到$\\mathrm{S_{2}(g) + 2e^{-} \\rightarrow 2S^{-}(g)}$。\n选项 B：$\\mathrm{S(g) \\rightarrow S^{+}(g) + e^{-}}$ — 电子转移方向：移去电子，写成了第一电离过程而非电子亲和过程，得到$\\mathrm{S(g) \\rightarrow S^{+}(g) + e^{-}}$。\n选项 C：$\\mathrm{S^{-}(g) + e^{-} \\rightarrow S^{2-}(g)}$ — 电子亲和能的级次：向一价阴离子再加入一个电子，表示第二电子亲和能，得到$\\mathrm{S^{-}(g) + e^{-} \\rightarrow S^{2-}(g)}$。\n选项 D：$\\mathrm{S(g) + e^{-} \\rightarrow S^{-}(g)}$ — 正确。只有 D 从气态原子出发，每个原子得到第一个电子后形成一价气态阴离子。\n选项 E：$\\mathrm{S(s) + e^{-} \\rightarrow S^{-}(g)}$ — 物态：从固态硫出发，额外包含了原子化过程，得到$\\mathrm{S(s) + e^{-} \\rightarrow S^{-}(g)}$。\n\n结论：\n正确答案是 D：$\\mathrm{S(g) + e^{-} \\rightarrow S^{-}(g)}$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：粒子种类：用了双原子气体分子而非气态原子，得到$\\mathrm{S_{2}(g) + 2e^{-} \\rightarrow 2S^{-}(g)}$。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：电子转移方向：移去电子，写成了第一电离过程而非电子亲和过程，得到$\\mathrm{S(g) \\rightarrow S^{+}(g) + e^{-}}$。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：电子亲和能的级次：向一价阴离子再加入一个电子，表示第二电子亲和能，得到$\\mathrm{S^{-}(g) + e^{-} \\rightarrow S^{2-}(g)}$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：物态：从固态硫出发，额外包含了原子化过程，得到$\\mathrm{S(s) + e^{-} \\rightarrow S^{-}(g)}$。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: identifying the gaseous species equation defining first electron affinity.",
+        "solution.reviewGuidance": "Start with a neutral gaseous atom, add one electron and end with a singly charged gaseous anion. Molecules, solids and a second electron gain do not fit this definition.",
+        "solution.correctSolution": "Given information:\n- Which equation represents the first electron affinity of sulfur?\n\n\nNecessary reasoning:\n1. First electron affinity is defined for one mole of gaseous atoms gaining one mole of electrons.\n2. The products are one mole of gaseous singly negative ions.\n3. This is $\\mathrm{S(g) + e^{-} \\rightarrow S^{-}(g)}$.\n\nOption-by-option check:\nOption A: $\\mathrm{S_{2}(g) + 2e^{-} \\rightarrow 2S^{-}(g)}$ — atomic species: Uses a diatomic gaseous molecule rather than gaseous atoms. Result: $\\mathrm{S_{2}(g) + 2e^{-} \\rightarrow 2S^{-}(g)}$\nOption B: $\\mathrm{S(g) \\rightarrow S^{+}(g) + e^{-}}$ — electron direction: Removes an electron and writes first ionisation instead of electron affinity. Result: $\\mathrm{S(g) \\rightarrow S^{+}(g) + e^{-}}$\nOption C: $\\mathrm{S^{-}(g) + e^{-} \\rightarrow S^{2-}(g)}$ — affinity number: Adds an electron to a singly charged anion, representing second electron affinity. Result: $\\mathrm{S^{-}(g) + e^{-} \\rightarrow S^{2-}(g)}$\nOption D: $\\mathrm{S(g) + e^{-} \\rightarrow S^{-}(g)}$ — Correct. Only D begins with gaseous atoms, adds the first electron and forms singly charged gaseous anions on a one-atom basis.\nOption E: $\\mathrm{S(s) + e^{-} \\rightarrow S^{-}(g)}$ — physical state: Starts from solid sulfur and silently includes atomisation. Result: $\\mathrm{S(s) + e^{-} \\rightarrow S^{-}(g)}$\n\nConclusion:\nThe correct answer is D: $\\mathrm{S(g) + e^{-} \\rightarrow S^{-}(g)}$.",
+        "solution.commonErrorCauses.0": "Error in option A: atomic species: Uses a diatomic gaseous molecule rather than gaseous atoms. Result: $\\mathrm{S_{2}(g) + 2e^{-} \\rightarrow 2S^{-}(g)}$",
+        "solution.commonErrorCauses.1": "Error in option B: electron direction: Removes an electron and writes first ionisation instead of electron affinity. Result: $\\mathrm{S(g) \\rightarrow S^{+}(g) + e^{-}}$",
+        "solution.commonErrorCauses.2": "Error in option C: affinity number: Adds an electron to a singly charged anion, representing second electron affinity. Result: $\\mathrm{S^{-}(g) + e^{-} \\rightarrow S^{2-}(g)}$",
+        "solution.commonErrorCauses.3": "Error in option E: physical state: Starts from solid sulfur and silently includes atomisation. Result: $\\mathrm{S(s) + e^{-} \\rightarrow S^{-}(g)}$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-023-R8-FINAL-20260818",
+      "sourceHash": "bd16c1a08444a8b1f45358d5b20610994f55b65784868d04ae2fc314e8ef0a92",
+      "cn": {
+        "content.title": "考虑下列关于过渡金属的说法。",
+        "content.blocks.0.text": "考虑下列关于过渡金属的说法。",
+        "content.blocks.1.text": "I 它们的化合物可能有颜色。",
+        "content.blocks.2.text": "II 同一种元素可以形成电荷不同的稳定离子。",
+        "content.blocks.3.text": "III 它们与冷水的反应通常比第 1 族金属更剧烈。",
+        "content.blocks.4.text": "哪些说法正确？",
+        "content.options.0.text": "I、II、III 均不正确",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.correctSolution": "已知条件：\n- 考虑下列关于过渡金属的说法。\n- I 它们的化合物可能有颜色。\n- II 同一种元素可以形成电荷不同的稳定离子。\n- III 它们与冷水的反应通常比第 1 族金属更剧烈。\n- 哪些说法正确？\n\n\n必要推理：\n1. 许多过渡金属的典型性质是能形成有色化合物，所以 I 正确。\n2. 可变氧化态使元素能形成带不同电荷的稳定离子，所以 II 正确。\n3. 第 1 族金属与冷水的反应通常比过渡金属剧烈得多，因此 III 错误。\n4. 正确组合为仅 I 和 II。\n\n逐项核对：\n选项 A：均不正确 — 典型性质：同时否定有色化合物和可变氧化态，认为均不正确。\n选项 B：仅 I — 可变氧化态：接受有色化合物，却认为每种过渡元素都只能形成一种离子，只选 I。\n选项 C：仅 II — 有色化合物：接受离子电荷可变，却认为所有化合物都无色，只选 II。\n选项 D：仅 III — 反应性比较：只选了与第 1 族比较时说反的那一项，即仅 III。\n选项 E：仅 I 和 II — 正确。在全部组合中，只有 E 对应正确、正确、错误。\n选项 F：仅 I 和 III — 离子电荷与反应性：接受有色化合物和颠倒的反应性说法，否定离子电荷可变，只选 I 和 III。\n选项 G：仅 II 和 III — 颜色与反应性：接受离子电荷可变和颠倒的反应性说法，否定有色化合物，只选 II 和 III。\n选项 H：I、II 和 III — 与第 1 族比较：正确接受 I 和 II，却颠倒了与冷水反应的剧烈程度，选了 I、II 和 III。\n\n结论：\n正确答案是 E：仅 I 和 II。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：典型性质：同时否定有色化合物和可变氧化态，认为均不正确。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：可变氧化态：接受有色化合物，却认为每种过渡元素都只能形成一种离子，只选 I。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：有色化合物：接受离子电荷可变，却认为所有化合物都无色，只选 II。",
+        "solution.commonErrorCauses.3": "选项 D 的错误原因：反应性比较：只选了与第 1 族比较时说反的那一项，即仅 III。",
+        "solution.commonErrorCauses.4": "选项 F 的错误原因：离子电荷与反应性：接受有色化合物和颠倒的反应性说法，否定离子电荷可变，只选 I 和 III。",
+        "solution.commonErrorCauses.5": "选项 G 的错误原因：颜色与反应性：接受离子电荷可变和颠倒的反应性说法，否定有色化合物，只选 II 和 III。",
+        "solution.commonErrorCauses.6": "选项 H 的错误原因：与第 1 族比较：正确接受 I 和 II，却颠倒了与冷水反应的剧烈程度，选了 I、II 和 III。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: evaluating claims about colour, variable oxidation states and reactivity of transition metals.",
+        "solution.reviewGuidance": "Coloured compounds and variable oxidation states are characteristic. Rule out III because Group 1 metals react more vigorously with cold water. Judge each statement before selecting the combination.",
+        "solution.correctSolution": "Given information:\n- Consider the following statements about transition metals.\n- I  Their compounds may be coloured.\n- II  An element may form stable ions with different charges.\n- III  They are generally more reactive with cold water than Group 1 metals.\n- Which statements are correct?\n\n\nNecessary reasoning:\n1. Coloured compounds are a characteristic property of many transition metals, so I is true.\n2. Variable oxidation states give stable ions with different charges, so II is true.\n3. Group 1 metals are generally much more reactive with cold water than transition metals, so III is false.\n4. The correct combination is I and II only.\n\nOption-by-option check:\nOption A: none — characteristic properties: Rejects both colour and variable oxidation states. Result: none\nOption B: I only — variable oxidation states: Accepts colour but assumes every transition element forms only one ion. Result: I only\nOption C: II only — coloured compounds: Accepts variable ions but assumes all compounds are colourless. Result: II only\nOption D: III only — reactivity comparison: Selects only the reversed Group 1 comparison. Result: III only\nOption E: I and II only — Correct. The truth pattern true, true, false maps only to E in the complete subset list.\nOption F: I and III only — ion charges and reactivity: Accepts colour and the reversed reactivity claim while rejecting variable ions. Result: I and III only\nOption G: II and III only — colour and reactivity: Accepts variable ions and the reversed reactivity claim but rejects coloured compounds. Result: II and III only\nOption H: I, II and III — Group 1 comparison: Correctly accepts I and II but reverses the relative reactivity with cold water. Result: I, II and III\n\nConclusion:\nThe correct answer is E: I and II only.",
+        "solution.commonErrorCauses.0": "Error in option A: characteristic properties: Rejects both colour and variable oxidation states. Result: none",
+        "solution.commonErrorCauses.1": "Error in option B: variable oxidation states: Accepts colour but assumes every transition element forms only one ion. Result: I only",
+        "solution.commonErrorCauses.2": "Error in option C: coloured compounds: Accepts variable ions but assumes all compounds are colourless. Result: II only",
+        "solution.commonErrorCauses.3": "Error in option D: reactivity comparison: Selects only the reversed Group 1 comparison. Result: III only",
+        "solution.commonErrorCauses.4": "Error in option F: ion charges and reactivity: Accepts colour and the reversed reactivity claim while rejecting variable ions. Result: I and III only",
+        "solution.commonErrorCauses.5": "Error in option G: colour and reactivity: Accepts variable ions and the reversed reactivity claim but rejects coloured compounds. Result: II and III only",
+        "solution.commonErrorCauses.6": "Error in option H: Group 1 comparison: Correctly accepts I and II but reverses the relative reactivity with cold water. Result: I, II and III"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-024-R8-FINAL-20260818",
+      "sourceHash": "0db7ec0afe01a62a3378a3b86ce6f1ef2b76c7f37268c8ed7692ca7036b369dd",
+      "cn": {
+        "content.title": "能量图表示一个分两步进行的反应。水平线分别表示反应物、中间体和产物的能级。",
+        "content.blocks.0.text": "能量图表示一个分两步进行的反应。水平线分别表示反应物、中间体和产物的能级。",
+        "content.blocks.1.text": "I 第 1 步的活化能大于第 2 步。",
+        "content.blocks.2.text": "II 总反应放热。",
+        "content.blocks.3.text": "III 催化剂可以降低两步的活化能垒，同时不改变反应物与产物的能量差。",
+        "content.blocks.4.alt": "题图",
+        "content.blocks.5.text": "哪些说法正确？",
+        "content.options.0.text": "I、II、III 均不正确",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.correctSolution": "已知条件：\n- 能量图表示一个分两步进行的反应。水平线分别表示反应物、中间体和产物的能级。\n- I 第 1 步的活化能大于第 2 步。\n- II 总反应放热。\n- III 催化剂可以降低两步的活化能垒，同时不改变反应物与产物的能量差。\n- 哪些说法正确？\n\n\n必要推理：\n1. 从反应物能级到第一个峰顶，能量上升了$110-40=70$个单位。\n2. 从中间体能级到第二个峰顶，能量上升了$95-65=30$个单位，所以 I 正确。\n3. 产物能量为 20 个单位，低于反应物的 40 个单位，因此反应放热，II 正确。\n4. 催化剂改变活化能，不改变反应物或产物的能量，所以 III 正确。\n\n逐项核对：\n选项 A：均不正确 — 综合读图：否定能垒比较和产物能级提供的证据，认为均不正确。\n选项 B：仅 I — 产物能级与催化剂：读出了能垒，却忽略了产物能级较低以及催化剂不改变能量差，只选 I。\n选项 C：仅 II — 活化能垒与催化剂：只读出能量变化的正负，只选 II。\n选项 D：仅 III — 读图：记得催化剂的作用，却没有读出两项定量比较，只选 III。\n选项 E：仅 I 和 II — 催化剂的影响：读出了图中的两项比较，却认为催化剂会改变总能量差，只选 I 和 II。\n选项 F：仅 I 和 III — 放热方向：接受能垒和催化剂的说法，却颠倒了产物与反应物的能级高低，只选 I 和 III。\n选项 G：仅 II 和 III — 活化能参考能级：从同一基准线量两个峰，忽略第 2 步从中间体开始，只选 II 和 III。\n选项 H：I、II 和 III — 正确。给定能量图的不同特征分别支持三个说法，唯一对应 H。\n\n结论：\n正确答案是 H：I、II 和 III。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：综合读图：否定能垒比较和产物能级提供的证据，认为均不正确。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：产物能级与催化剂：读出了能垒，却忽略了产物能级较低以及催化剂不改变能量差，只选 I。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：活化能垒与催化剂：只读出能量变化的正负，只选 II。",
+        "solution.commonErrorCauses.3": "选项 D 的错误原因：读图：记得催化剂的作用，却没有读出两项定量比较，只选 III。",
+        "solution.commonErrorCauses.4": "选项 E 的错误原因：催化剂的影响：读出了图中的两项比较，却认为催化剂会改变总能量差，只选 I 和 II。",
+        "solution.commonErrorCauses.5": "选项 F 的错误原因：放热方向：接受能垒和催化剂的说法，却颠倒了产物与反应物的能级高低，只选 I 和 III。",
+        "solution.commonErrorCauses.6": "选项 G 的错误原因：活化能参考能级：从同一基准线量两个峰，忽略第 2 步从中间体开始，只选 II 和 III。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: reading individual activation energies, overall enthalpy change and catalyst effects from a two-step energy profile.",
+        "solution.reviewGuidance": "Measure each activation energy from that step's starting level to its peak. Lower products indicate an exothermic reaction. A catalyst lowers barriers without changing the energy difference between the endpoints.",
+        "solution.correctSolution": "Given information:\n- The energy profile shows a two-step reaction. The horizontal levels represent reactants, an intermediate and products.\n- I  The activation energy for step 1 is greater than that for step 2.\n- II  The overall reaction is exothermic.\n- III  A catalyst could lower both activation barriers without changing the energy difference between reactants and products.\n- Which statements are correct?\n\n\nNecessary reasoning:\n1. From the reactant level to the first peak, the rise is $110-40=70$ energy units.\n2. From the intermediate level to the second peak, the rise is $95-65=30$ units, so I is true.\n3. Products are at 20 units, below reactants at 40 units, so the reaction is exothermic and II is true.\n4. A catalyst changes activation energies but not reactant or product energies, so III is true.\n\nOption-by-option check:\nOption A: none — read all profile features: Rejects both barrier comparisons and the product-level evidence. Result: none\nOption B: I only — product level and catalyst: Reads the barriers but ignores the lower products and catalyst invariance. Result: I only\nOption C: II only — activation barriers and catalyst: Reads only the sign of the energy change. Result: II only\nOption D: III only — profile reading: Recalls catalyst behaviour but does not read either quantitative comparison. Result: III only\nOption E: I and II only — catalyst invariance: Reads both graph comparisons but assumes a catalyst changes the overall energy difference. Result: I and II only\nOption F: I and III only — exothermic direction: Accepts barrier and catalyst claims but reverses the lower product level. Result: I and III only\nOption G: II and III only — activation-energy reference level: Measures both peaks from the same baseline and misses that step 2 begins at the intermediate. Result: II and III only\nOption H: I, II and III — Correct. All three statements are supported by distinct features of the frozen profile, mapping uniquely to H.\n\nConclusion:\nThe correct answer is H: I, II and III.",
+        "solution.commonErrorCauses.0": "Error in option A: read all profile features: Rejects both barrier comparisons and the product-level evidence. Result: none",
+        "solution.commonErrorCauses.1": "Error in option B: product level and catalyst: Reads the barriers but ignores the lower products and catalyst invariance. Result: I only",
+        "solution.commonErrorCauses.2": "Error in option C: activation barriers and catalyst: Reads only the sign of the energy change. Result: II only",
+        "solution.commonErrorCauses.3": "Error in option D: profile reading: Recalls catalyst behaviour but does not read either quantitative comparison. Result: III only",
+        "solution.commonErrorCauses.4": "Error in option E: catalyst invariance: Reads both graph comparisons but assumes a catalyst changes the overall energy difference. Result: I and II only",
+        "solution.commonErrorCauses.5": "Error in option F: exothermic direction: Accepts barrier and catalyst claims but reverses the lower product level. Result: I and III only",
+        "solution.commonErrorCauses.6": "Error in option G: activation-energy reference level: Measures both peaks from the same baseline and misses that step 2 begins at the intermediate. Result: II and III only"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-025-R8-FINAL-20260818",
+      "sourceHash": "6f096975937b4d10231d720a97874705d350fc0ab69422c3a2dae1ac7ca5a1fd",
+      "cn": {
+        "content.title": "图中表示镁与氯气反应时的电子转移。",
+        "content.blocks.0.text": "图中表示镁与氯气反应时的电子转移。",
+        "content.blocks.1.text": "I 镁原子形成$\\mathrm{Mg^{2+}}$离子。",
+        "content.blocks.2.text": "II 每个氯原子形成$\\mathrm{Cl^{-}}$离子。",
+        "content.blocks.3.text": "III 固态氯化镁能导电，因为离子可在晶格中移动。",
+        "content.blocks.4.alt": "题图",
+        "content.blocks.5.text": "哪些说法正确？",
+        "content.options.0.text": "I、II、III 均不正确",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.correctSolution": "已知条件：\n- 图中表示镁与氯气反应时的电子转移。\n- I 镁原子形成$\\mathrm{Mg^{2+}}$离子。\n- II 每个氯原子形成$\\mathrm{Cl^{-}}$离子。\n- III 固态氯化镁能导电，因为离子可在晶格中移动。\n- 哪些说法正确？\n\n必要推理：\n1. 镁失去两个电子形成$\\mathrm{Mg^{2+}}$，所以 I 正确。\n2. 每个氯原子得到一个电子形成$\\mathrm{Cl^{-}}$，所以 II 正确。\n3. 固态离子晶格中的离子位置固定，所以固态氯化镁不导电，III 错误。\n4. 正确组合为仅 I 和 II。\n\n逐项核对：\n选项 A：均不正确 — 电子转移：未根据两个转移箭头确定离子电荷，认为均不正确。\n选项 B：仅 I — 氯离子电荷：知道镁被氧化，却认为氯原子仍呈电中性，只选 I。\n选项 C：仅 II — 镁离子电荷：知道生成氯离子，却把镁离子电荷写错或认为镁不带电，只选 II。\n选项 D：仅 III — 固态导电：否定两种离子的电荷，却因有离子存在就认为固态能导电，只选 III。\n选项 E：仅 I 和 II — 正确。图示证实 I 和 II，固态离子的移动性排除了 III，只有 E 符合这一组合。\n选项 F：仅 I 和 III — 氯离子与晶格中的移动性：认可镁离子的电荷，误以为固态离子能移动，又否定氯离子的形成，只选 I 和 III。\n选项 G：仅 II 和 III — 镁与晶格中的移动性：接受氯离子形成和固态导电，却遗漏与之对应的镁氧化过程，只选 II 和 III。\n选项 H：I、II 和 III — 晶格中的移动性：正确读出两种电荷，却认为离子能在固态晶格中自由移动，选了 I、II 和 III。\n\n结论：\n正确答案是 E：仅 I 和 II。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：电子转移：未根据两个转移箭头确定离子电荷，认为均不正确。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：氯离子电荷：知道镁被氧化，却认为氯原子仍呈电中性，只选 I。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：镁离子电荷：知道生成氯离子，却把镁离子电荷写错或认为镁不带电，只选 II。",
+        "solution.commonErrorCauses.3": "选项 D 的错误原因：固态导电：否定两种离子的电荷，却因有离子存在就认为固态能导电，只选 III。",
+        "solution.commonErrorCauses.4": "选项 F 的错误原因：氯离子与晶格中的移动性：认可镁离子的电荷，误以为固态离子能移动，又否定氯离子的形成，只选 I 和 III。",
+        "solution.commonErrorCauses.5": "选项 G 的错误原因：镁与晶格中的移动性：接受氯离子形成和固态导电，却遗漏与之对应的镁氧化过程，只选 II 和 III。",
+        "solution.commonErrorCauses.6": "选项 H 的错误原因：晶格中的移动性：正确读出两种电荷，却认为离子能在固态晶格中自由移动，选了 I、II 和 III。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: identifying magnesium chloride ions from electron transfer and assessing solid conductivity.",
+        "solution.reviewGuidance": "Magnesium loses two electrons and each of two chlorine atoms gains one. Forming ions alone does not make a solid conductive. Ions must be mobile to carry current.",
+        "solution.correctSolution": "Given information:\n- The diagram represents electron transfer when magnesium reacts with chlorine.\n- I The magnesium atom forms a $\\mathrm{Mg^{2+}}$ ion.\n- II Each chlorine atom forms a $\\mathrm{Cl^{-}}$ ion.\n- III  Solid magnesium chloride conducts electricity because its ions move through the lattice.\n- Which statements are correct?\n\nNecessary reasoning:\n1. Magnesium loses two electrons, so it forms $\\mathrm{Mg^{2+}}$ and I is true.\n2. One electron is transferred to each chlorine atom, so each forms $\\mathrm{Cl^{-}}$ and II is true.\n3. In the solid ionic lattice the ions are fixed, so solid magnesium chloride does not conduct; III is false.\n4. The correct combination is I and II only.\n\nOption-by-option check:\nOption A: none — electron transfer: Does not convert the two transfer arrows into ionic charges. Result: none\nOption B: I only — chloride charge: Recognises magnesium oxidation but treats chlorine atoms as remaining neutral. Result: I only\nOption C: II only — magnesium charge: Recognises chloride formation but gives magnesium the wrong or no charge. Result: II only\nOption D: III only — solid-state conduction: Rejects both ion charges but asserts solid conduction merely because ions are present. Result: III only\nOption E: I and II only — Correct. The diagram closes I and II, while the solid-state mobility rule rejects III; only E has this truth pattern.\nOption F: I and III only — chloride and lattice mobility: Accepts magnesium charge and incorrectly assumes solid ions move, while rejecting chloride formation. Result: I and III only\nOption G: II and III only — magnesium and lattice mobility: Accepts chloride ions and solid conduction but misses the paired magnesium oxidation. Result: II and III only\nOption H: I, II and III — lattice mobility: Correctly reads both charges but assumes ions move freely in the solid lattice. Result: I, II and III\n\nConclusion:\nThe correct answer is E: I and II only.",
+        "solution.commonErrorCauses.0": "Error in option A: electron transfer: Does not convert the two transfer arrows into ionic charges. Result: none",
+        "solution.commonErrorCauses.1": "Error in option B: chloride charge: Recognises magnesium oxidation but treats chlorine atoms as remaining neutral. Result: I only",
+        "solution.commonErrorCauses.2": "Error in option C: magnesium charge: Recognises chloride formation but gives magnesium the wrong or no charge. Result: II only",
+        "solution.commonErrorCauses.3": "Error in option D: solid-state conduction: Rejects both ion charges but asserts solid conduction merely because ions are present. Result: III only",
+        "solution.commonErrorCauses.4": "Error in option F: chloride and lattice mobility: Accepts magnesium charge and incorrectly assumes solid ions move, while rejecting chloride formation. Result: I and III only",
+        "solution.commonErrorCauses.5": "Error in option G: magnesium and lattice mobility: Accepts chloride ions and solid conduction but misses the paired magnesium oxidation. Result: II and III only",
+        "solution.commonErrorCauses.6": "Error in option H: lattice mobility: Correctly reads both charges but assumes ions move freely in the solid lattice. Result: I, II and III"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-026-R8-FINAL-20260818",
+      "sourceHash": "103b3e33b64bea4595c888d1448160efc575cf164a11657679438c9e6e9a9e09",
+      "cn": {
+        "content.title": "使用光程相同的比色皿测得硫酸铜(II)水溶液的校准曲线。",
+        "content.blocks.0.text": "使用光程相同的比色皿测得硫酸铜(II)水溶液的校准曲线。",
+        "content.blocks.1.text": "在相同条件下，一份未知溶液的吸光度为$0.420$。",
+        "content.blocks.2.alt": "题图",
+        "content.blocks.3.text": "未知溶液的浓度是多少？",
+        "solution.correctSolution": "已知条件：\n- 使用光程相同的比色皿测得硫酸铜(II)水溶液的校准曲线。\n- 在相同条件下，一份未知溶液的吸光度为$0.420$。\n- 未知溶液的浓度是多少？\n\n必要推理：\n1. 各标准点落在一条过原点的直线上，吸光度$=1.20\\times$浓度。\n2. 吸光度为 0.420 时，浓度$=0.420/1.20=0.350\\,\\mathrm{mol\\,dm^{-3}}$。\n3. 该值位于标准浓度 0.300 与 0.400 的正中间，与插值结果相符。\n\n逐项核对：\n选项 A：$0.200\\,\\mathrm{mol\\,dm^{-3}}$ — 图线刻度：读取吸光度 0.420 时用错主刻度间隔，选了偏低的标准浓度，得到$0.200\\,\\mathrm{mol\\,dm^{-3}}$。\n选项 B：$0.300\\,\\mathrm{mol\\,dm^{-3}}$ — 插值：向下取最接近的标准点，没有沿直线插值，得到$0.300\\,\\mathrm{mol\\,dm^{-3}}$。\n选项 C：$0.350\\,\\mathrm{mol\\,dm^{-3}}$ — 正确。只有 C 对应校准线吸光度达到 0.420 时的横坐标。\n选项 D：$0.420\\,\\mathrm{mol\\,dm^{-3}}$ — 坐标轴含义：直接把吸光度的数值当成浓度，得到$0.420\\,\\mathrm{mol\\,dm^{-3}}$。\n选项 E：$0.500\\,\\mathrm{mol\\,dm^{-3}}$ — 坐标轴颠倒：采用了吸光度为 0.600 对应的高浓度标准点，得到$0.500\\,\\mathrm{mol\\,dm^{-3}}$。\n\n结论：\n正确答案是 C：$0.350\\,\\mathrm{mol\\,dm^{-3}}$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：图线刻度：读取吸光度 0.420 时用错主刻度间隔，选了偏低的标准浓度，得到$0.200\\,\\mathrm{mol\\,dm^{-3}}$。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：插值：向下取最接近的标准点，没有沿直线插值，得到$0.300\\,\\mathrm{mol\\,dm^{-3}}$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：坐标轴含义：直接把吸光度的数值当成浓度，得到$0.420\\,\\mathrm{mol\\,dm^{-3}}$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：坐标轴颠倒：采用了吸光度为 0.600 对应的高浓度标准点，得到$0.500\\,\\mathrm{mol\\,dm^{-3}}$。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: interpolating an unknown concentration from a straight calibration line through the origin.",
+        "solution.reviewGuidance": "Find the slope of absorbance against concentration from the standards, then calculate $0.420/1.20$. The result should lie between the standards $0.300$ and $0.400$.",
+        "solution.correctSolution": "Given information:\n- A calibration graph is obtained for aqueous copper(II) sulfate using cells of the same path length.\n- An unknown solution has an absorbance of $0.420$ under the same conditions.\n- What is the concentration of the unknown solution?\n\nNecessary reasoning:\n1. The plotted standards follow a straight line through the origin with absorbance $=1.20\\times$ concentration.\n2. For absorbance 0.420, concentration $=0.420/1.20=0.350\\,\\mathrm{mol\\,dm^{-3}}$.\n3. This lies midway between the 0.300 and 0.400 standards, consistent with interpolation.\n\nOption-by-option check:\nOption A: $0.200\\,\\mathrm{mol\\,dm^{-3}}$ — graph scale: Reads the absorbance 0.420 against the wrong major tick interval and selects a low standard. Result: $0.200\\,\\mathrm{mol\\,dm^{-3}}$\nOption B: $0.300\\,\\mathrm{mol\\,dm^{-3}}$ — interpolation: Rounds down to the nearest plotted standard rather than interpolating along the line. Result: $0.300\\,\\mathrm{mol\\,dm^{-3}}$\nOption C: $0.350\\,\\mathrm{mol\\,dm^{-3}}$ — Correct. Only C lies at the horizontal coordinate where the calibration line reaches absorbance 0.420.\nOption D: $0.420\\,\\mathrm{mol\\,dm^{-3}}$ — axis ontology: Copies the absorbance value as though it were a concentration. Result: $0.420\\,\\mathrm{mol\\,dm^{-3}}$\nOption E: $0.500\\,\\mathrm{mol\\,dm^{-3}}$ — axis reversal: Uses the high-concentration standard associated with absorbance 0.600. Result: $0.500\\,\\mathrm{mol\\,dm^{-3}}$\n\nConclusion:\nThe correct answer is C: $0.350\\,\\mathrm{mol\\,dm^{-3}}$.",
+        "solution.commonErrorCauses.0": "Error in option A: graph scale: Reads the absorbance 0.420 against the wrong major tick interval and selects a low standard. Result: $0.200\\,\\mathrm{mol\\,dm^{-3}}$",
+        "solution.commonErrorCauses.1": "Error in option B: interpolation: Rounds down to the nearest plotted standard rather than interpolating along the line. Result: $0.300\\,\\mathrm{mol\\,dm^{-3}}$",
+        "solution.commonErrorCauses.2": "Error in option D: axis ontology: Copies the absorbance value as though it were a concentration. Result: $0.420\\,\\mathrm{mol\\,dm^{-3}}$",
+        "solution.commonErrorCauses.3": "Error in option E: axis reversal: Uses the high-concentration standard associated with absorbance 0.600. Result: $0.500\\,\\mathrm{mol\\,dm^{-3}}$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E04-027-R8-FINAL-20260818",
+      "sourceHash": "ea181aaa589d2892f60f5901f0ff41f1fc183af69737f73a27414245077de9fb",
+      "cn": {
+        "content.title": "在不同试管中分别混合下列各组等体积的水溶液。",
+        "content.blocks.0.text": "在不同试管中分别混合下列各组等体积的水溶液。",
+        "content.blocks.1.text": "I 硝酸银和氯化钠生成沉淀。",
+        "content.blocks.2.text": "II 氯化钡和硫酸钠生成沉淀。",
+        "content.blocks.3.text": "III 硝酸钠和氯化钾生成沉淀。",
+        "content.blocks.4.alt": "题图",
+        "content.blocks.5.text": "哪些说法正确？",
+        "content.options.0.text": "I、II、III 均不正确",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.correctSolution": "已知条件：\n- 在不同试管中分别混合下列各组等体积的水溶液。\n- I 硝酸银和氯化钠生成沉淀。\n- II 氯化钡和硫酸钠生成沉淀。\n- III 硝酸钠和氯化钾生成沉淀。\n- 哪些说法正确？\n\n\n必要推理：\n1. $\\mathrm{Ag^{+}}$和$\\mathrm{Cl^{-}}$生成难溶的$\\mathrm{AgCl}$，因此 I 正确。\n2. $\\mathrm{Ba^{2+}}$和$\\mathrm{SO_{4}^{2-}}$生成难溶的$\\mathrm{BaSO_{4}}$，因此 II 正确。\n3. 第三组中的硝酸盐和第 1 族金属盐均可溶，因此 III 错误。\n4. 正确组合为仅 I 和 II。\n\n逐项核对：\n选项 A：均不正确 — 难溶产物：认为所列各盐混合后都保持溶解，均不选。\n选项 B：仅 I — 硫酸盐例外：识别出氯化银，却忽略了难溶的硫酸钡，只选 I。\n选项 C：仅 II — 氯化物例外：识别出硫酸钡，却忽略了难溶的氯化银，只选 II。\n选项 D：仅 III — 第 1 族盐和硝酸盐规则：误以为全部可溶的第三组会生成沉淀，却遗漏两种实际生成的沉淀，只选 III。\n选项 E：仅 I 和 II — 正确。只有 E 对应正确、正确、错误这一组合。\n选项 F：仅 I 和 III — 硫酸盐与可溶混合物：认可氯化银，误以为第三组有沉淀，却否定硫酸钡，只选 I 和 III。\n选项 G：仅 II 和 III — 氯化物与可溶混合物：认可硫酸钡，误以为第三组有沉淀，却否定氯化银，只选 II 和 III。\n选项 H：I、II 和 III — 旁观离子：正确判断了 I 和 II，却以为任何离子交换都必然生成沉淀，选了 I、II 和 III。\n\n结论：\n正确答案是 E：仅 I 和 II。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：难溶产物：认为所列各盐混合后都保持溶解，均不选。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：硫酸盐例外：识别出氯化银，却忽略了难溶的硫酸钡，只选 I。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：氯化物例外：识别出硫酸钡，却忽略了难溶的氯化银，只选 II。",
+        "solution.commonErrorCauses.3": "选项 D 的错误原因：第 1 族盐和硝酸盐规则：误以为全部可溶的第三组会生成沉淀，却遗漏两种实际生成的沉淀，只选 III。",
+        "solution.commonErrorCauses.4": "选项 F 的错误原因：硫酸盐与可溶混合物：认可氯化银，误以为第三组有沉淀，却否定硫酸钡，只选 I 和 III。",
+        "solution.commonErrorCauses.5": "选项 G 的错误原因：氯化物与可溶混合物：认可硫酸钡，误以为第三组有沉淀，却否定氯化银，只选 II 和 III。",
+        "solution.commonErrorCauses.6": "选项 H 的错误原因：旁观离子：正确判断了 I 和 II，却以为任何离子交换都必然生成沉淀，选了 I、II 和 III。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: using solubility rules to predict precipitation on mixing solutions.",
+        "solution.reviewGuidance": "Check for the insoluble combinations of silver with chloride and barium with sulfate. Rule out the third mixture because all nitrates and Group 1 salts are soluble.",
+        "solution.correctSolution": "Given information:\n- Equal volumes of the named aqueous solutions are mixed in separate test tubes.\n- I  Silver nitrate and sodium chloride form a precipitate.\n- II  Barium chloride and sodium sulfate form a precipitate.\n- III  Sodium nitrate and potassium chloride form a precipitate.\n- Which statements are correct?\n\n\nNecessary reasoning:\n1. $\\mathrm{Ag^{+}}$ and $\\mathrm{Cl^{-}}$ form insoluble $\\mathrm{AgCl}$, so I is true.\n2. $\\mathrm{Ba^{2+}}$ and $\\mathrm{SO_{4}^{2-}}$ form insoluble $\\mathrm{BaSO_{4}}$, so II is true.\n3. All nitrates and all Group 1 salts in the third mixture remain soluble, so III is false.\n4. The correct combination is I and II only.\n\nOption-by-option check:\nOption A: none — insoluble products: Treats all named salts as remaining soluble after mixing. Result: none\nOption B: I only — sulfate exception: Recognises silver chloride but overlooks insoluble barium sulfate. Result: I only\nOption C: II only — chloride exception: Recognises barium sulfate but overlooks insoluble silver chloride. Result: II only\nOption D: III only — Group 1 and nitrate rules: Invents a precipitate in the all-soluble third mixture while missing both genuine precipitates. Result: III only\nOption E: I and II only — Correct. The truth pattern true, true, false appears only in E.\nOption F: I and III only — sulfate and soluble mixture: Accepts silver chloride and invents the third precipitate but rejects barium sulfate. Result: I and III only\nOption G: II and III only — chloride and soluble mixture: Accepts barium sulfate and invents the third precipitate but rejects silver chloride. Result: II and III only\nOption H: I, II and III — spectator ions: Correctly identifies I and II but assumes any ion exchange must produce a precipitate. Result: I, II and III\n\nConclusion:\nThe correct answer is E: I and II only.",
+        "solution.commonErrorCauses.0": "Error in option A: insoluble products: Treats all named salts as remaining soluble after mixing. Result: none",
+        "solution.commonErrorCauses.1": "Error in option B: sulfate exception: Recognises silver chloride but overlooks insoluble barium sulfate. Result: I only",
+        "solution.commonErrorCauses.2": "Error in option C: chloride exception: Recognises barium sulfate but overlooks insoluble silver chloride. Result: II only",
+        "solution.commonErrorCauses.3": "Error in option D: Group 1 and nitrate rules: Invents a precipitate in the all-soluble third mixture while missing both genuine precipitates. Result: III only",
+        "solution.commonErrorCauses.4": "Error in option F: sulfate and soluble mixture: Accepts silver chloride and invents the third precipitate but rejects barium sulfate. Result: I and III only",
+        "solution.commonErrorCauses.5": "Error in option G: chloride and soluble mixture: Accepts barium sulfate and invents the third precipitate but rejects silver chloride. Result: II and III only",
+        "solution.commonErrorCauses.6": "Error in option H: spectator ions: Correctly identifies I and II but assumes any ion exchange must produce a precipitate. Result: I, II and III"
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-00F53B407A16-R4",
+      "sourceHash": "bbc9ded5679d3122fe78df2c88991048cc0638ce7e0e87a2b683e931851efa95",
+      "cn": {
+        "content.title": "一份质量为$2.00\\,\\mathrm{g}$的合金含镁和铜。加入过量酸后生成$0.800\\,\\mathrm{dm^{3}}\\,\\mathrm{H}_{2}$，在此条件下每摩尔气体的体积为$24.0\\,\\mathrm{dm^{3}}$。铜不溶解。",
+        "content.blocks.0.text": "一份质量为$2.00\\,\\mathrm{g}$的合金含镁和铜。加入过量酸后生成$0.800\\,\\mathrm{dm^{3}}\\,\\mathrm{H}_{2}$，在此条件下每摩尔气体的体积为$24.0\\,\\mathrm{dm^{3}}$。铜不溶解。",
+        "content.blocks.1.text": "合金中原有多少质量的镁？取$A_r(\\mathrm{Mg})=24.3$。",
+        "solution.correctSolution": "已知条件:\n- 一份质量为$2.00\\,\\mathrm{g}$的合金含镁和铜。加入过量酸后生成$0.800\\,\\mathrm{dm^{3}}\\,\\mathrm{H}_{2}$，在此条件下每摩尔气体的体积为$24.0\\,\\mathrm{dm^{3}}$。铜不溶解。合金中镁的质量是多少？取$A_r(\\mathrm{Mg})=24.3$。\n\n解题步骤:\n1. 氢气的物质的量为$0.800/24.0=0.0333$ mol。\n2. 根据$\\mathrm{Mg}+2\\mathrm{H^+}\\rightarrow\\mathrm{Mg^{2+}}+\\mathrm{H_2}$，每摩尔镁生成一摩尔$\\mathrm{H_2}$，所以镁的物质的量也是$0.0333\\,\\mathrm{mol}$。\n3. 质量为$0.0333\\times24.3=0.810\\,\\mathrm{g}$。\n\n选项核对:\n- A: 与$0.810\\,\\mathrm{g}$相符。\n- B: 在镁与氢气的物质的量之比$1:1$中额外引入了因子 2。\n- C: 换算$0.800\\,\\mathrm{dm^3}$时用了错误的气体摩尔体积。\n- D: 从合金质量中减去了算出的镁质量，给出了铜的质量。\n- E: 未利用测得的氢气体积，就将合金的大部分视为镁。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Titration, back titration and mole balance",
+        "solution.reviewGuidance": "Review task: find the unreacted amount by back titration, subtract it from the initial amount and compare with the precipitation stoichiometry. Aim to reconcile the initial, remaining and reacted amounts.",
+        "solution.correctSolution": "Given:\n- A $2.00\\,\\mathrm{g}$ alloy contains magnesium and copper. Excess acid produces $0.800\\,\\mathrm{dm^{3}}\\,\\mathrm{H}_{2}$ at conditions where one mole of gas occupies $24.0\\,\\mathrm{dm^{3}}$. Copper is insoluble. What mass of magnesium was present? Use $A_r(\\mathrm{Mg})=24.3$.\n\nSteps:\n1. Hydrogen amount is $0.800/24.0=0.0333$ mol.\n2. $\\mathrm{Mg}+2\\mathrm{H^+}\\rightarrow\\mathrm{Mg^{2+}}+\\mathrm{H_2}$ produces one mole of $\\mathrm{H_2}$ per mole of Mg, so the magnesium amount is also $0.0333\\,\\mathrm{mol}$.\n3. Its mass is $0.0333\\times24.3=0.810\\,\\mathrm{g}$.\n\nChecking the options:\n- A: matches $0.810\\,\\mathrm{g}$.\n- B: introduces an extra factor of two into the $1:1$ magnesium-to-hydrogen mole ratio.\n- C: uses an incorrect molar gas-volume conversion for $0.800\\,\\mathrm{dm^3}$.\n- D: subtracts the calculated magnesium mass from the alloy mass and reports the copper mass.\n- E: treats most of the alloy as magnesium without using the measured hydrogen volume.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B ($0.405\\,\\mathrm{g}$): Introducing an extra factor of 2 into the $1:1$ mole ratio of magnesium to hydrogen.\nCorrection: $\\mathrm{Mg}+2\\mathrm{H^+}\\rightarrow\\mathrm{Mg^{2+}}+\\mathrm{H_2}$ shows the magnesium-to-hydrogen ratio is $1:1$, so the amount of magnesium is also $0.0333\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.1": "Choosing C ($0.648\\,\\mathrm{g}$): Using the wrong molar volume to convert $0.800\\,\\mathrm{dm^3}$ into moles of gas.\nCorrection: $\\mathrm{Mg}+2\\mathrm{H^+}\\rightarrow\\mathrm{Mg^{2+}}+\\mathrm{H_2}$ shows the magnesium-to-hydrogen ratio is $1:1$, so the amount of magnesium is also $0.0333\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.2": "Choosing D ($1.19\\,\\mathrm{g}$): Subtracting magnesium mass from total alloy mass gives the mass of copper.\nCorrection: $\\mathrm{Mg}+2\\mathrm{H^+}\\rightarrow\\mathrm{Mg^{2+}}+\\mathrm{H_2}$ shows the magnesium-to-hydrogen ratio is $1:1$, so the amount of magnesium is also $0.0333\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.3": "Choosing E ($1.60\\,\\mathrm{g}$): Assuming most of the alloy is magnesium without using the measured hydrogen volume.\nCorrection: $\\mathrm{Mg}+2\\mathrm{H^+}\\rightarrow\\mathrm{Mg^{2+}}+\\mathrm{H_2}$ shows the magnesium-to-hydrogen ratio is $1:1$, so the amount of magnesium is also $0.0333\\,\\mathrm{mol}$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-012EC828F018-R4",
+      "sourceHash": "c6b67543dd0f52e758c76b92f0ee077234c8e9cc3367225d5f94b4dda0c89372",
+      "cn": {
+        "content.title": "取图示物质的两份样品，每份$1\\,\\mathrm{mol}$，一份与金属钠完全反应，另一份与过量碳酸钠完全反应。",
+        "content.blocks.0.text": "取图示物质的两份样品，每份$1\\,\\mathrm{mol}$，一份与金属钠完全反应，另一份与过量碳酸钠完全反应。",
+        "content.blocks.1.text": "分别生成多少摩尔的$\\mathrm{H_2}$和$\\mathrm{CO_2}$？",
+        "content.blocks.2.alt": "显示题目所需装置、结构或数据的化学示意图。",
+        "content.options.0.text": "$1.0\\,\\mathrm{mol}\\,\\mathrm{H_2}$和$1.0\\,\\mathrm{mol}\\,\\mathrm{CO_2}$",
+        "content.options.1.text": "$1.5\\,\\mathrm{mol}\\,\\mathrm{H_2}$和$1.0\\,\\mathrm{mol}\\,\\mathrm{CO_2}$",
+        "content.options.2.text": "$3.0\\,\\mathrm{mol}\\,\\mathrm{H_2}$和$0.5\\,\\mathrm{mol}\\,\\mathrm{CO_2}$",
+        "content.options.3.text": "$3.0\\,\\mathrm{mol}\\,\\mathrm{H_2}$和$1.0\\,\\mathrm{mol}\\,\\mathrm{CO_2}$",
+        "content.options.4.text": "$1.5\\,\\mathrm{mol}\\,\\mathrm{H_2}$和$0.5\\,\\mathrm{mol}\\,\\mathrm{CO_2}$",
+        "solution.correctSolution": "已知条件:\n- 取两份各$1\\,\\mathrm{mol}$的样品，每个分子含两个醇羟基$-\\mathrm{OH}$和一个羧基$-\\mathrm{COOH}$，一份与金属钠完全反应，另一份与过量碳酸钠完全反应。分别生成多少摩尔的$\\mathrm{H}_{2}$和$\\mathrm{CO_2}$？\n\n解题步骤:\n1. 有三个酸性的$\\mathrm{O-H}$氢原子。与钠反应时，每摩尔相关基团生成半摩尔$\\mathrm{H}_{2}$，以每摩尔$\\mathrm{O-H}$计，得到$1.5\\,\\mathrm{mol}\\,\\mathrm{H}_{2}$。\n2. 只有羧基与碳酸盐反应，两个醇羟基不释放二氧化碳。\n3. 因此在单独的碳酸盐反应中，一个$-\\mathrm{COOH}$基团生成$0.5\\,\\mathrm{mol}\\,\\mathrm{CO_2}$。\n\n选项核对:\n- A: 三个酸性的$\\mathrm{O-H}$氢原子只计了两个，又认为每个酸性基团能生成一摩尔二氧化碳。\n- B: 计算氢气时计入三个$\\mathrm{O-H}$位点，却将酸与碳酸盐的比例取为一比一而非二比一。\n- C: 认为每个$\\mathrm{O-H}$键生成一摩尔氢气，而非半摩尔。\n- D: 将每个$\\mathrm{O-H}$位点的氢气产量和碳酸盐反应的二氧化碳产量都加倍。\n- E: 与$1.5\\,\\mathrm{mol}\\,\\mathrm{H_2}$和$0.5\\,\\mathrm{mol}\\,\\mathrm{CO_2}$相符。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A（$1.0\\,\\mathrm{mol}\\,\\mathrm{H_2}$和$1.0\\,\\mathrm{mol}\\,\\mathrm{CO_2}$）：氢气只计两个酸性 $\\mathrm{O-H}$，同时又误认为每个酸性基团都生成一摩尔二氧化碳。\n修正：只有羧基与碳酸盐反应；两个醇羟基不释放二氧化碳。",
+        "solution.commonErrorCauses.1": "选择 B（$1.5\\,\\mathrm{mol}\\,\\mathrm{H_2}$和$1.0\\,\\mathrm{mol}\\,\\mathrm{CO_2}$）：氢气计入三个 $\\mathrm{O-H}$ 位点，但酸与碳酸盐错误采用 $1:1$ 而非 $2:1$。\n修正：只有羧基与碳酸盐反应；两个醇羟基不释放二氧化碳。",
+        "solution.commonErrorCauses.2": "选择 C（$3.0\\,\\mathrm{mol}\\,\\mathrm{H_2}$和$0.5\\,\\mathrm{mol}\\,\\mathrm{CO_2}$）：误认为每个 $\\mathrm{O-H}$ 键都生成一摩尔氢气，而实际只能生成半摩尔。\n修正：只有羧基与碳酸盐反应；两个醇羟基不释放二氧化碳。",
+        "solution.commonErrorCauses.3": "选择 D（$3.0\\,\\mathrm{mol}\\,\\mathrm{H_2}$和$1.0\\,\\mathrm{mol}\\,\\mathrm{CO_2}$）：把每个 $\\mathrm{O-H}$ 位点的氢气产量和碳酸盐的二氧化碳产量都加倍。\n修正：只有羧基与碳酸盐反应；两个醇羟基不释放二氧化碳。"
+      },
+      "en": {
+        "solution.examFocus": "Alkene reactions and functional group stoichiometry",
+        "solution.reviewGuidance": "Review task: count the functional groups that actually react, then apply stoichiometry only to the converted fraction. Aim to distinguish reaction sites, molecule counts and percentage conversion.",
+        "solution.correctSolution": "Given:\n- Separate $1\\,\\mathrm{mol}$ samples of a molecule containing two alcohol $-\\mathrm{OH}$ groups and one carboxylic acid $-\\mathrm{COOH}$ group react completely: one sample with sodium metal and the other with excess sodium carbonate. How many moles of $\\mathrm{H}_{2}$ and $\\mathrm{CO_2}$ are formed, respectively?\n\nSteps:\n1. There are three acidic $\\mathrm{O-H}$ hydrogens; sodium produces half a mole of $\\mathrm{H}_{2}$ per mole of $\\mathrm{O-H}$, giving $1.5\\,\\mathrm{mol}\\,\\mathrm{H}_{2}$.\n2. Only the carboxylic acid group reacts with carbonate; the two alcohol groups do not release carbon dioxide.\n3. One $-\\mathrm{COOH}$ group therefore produces $0.5\\,\\mathrm{mol}\\,\\mathrm{CO_2}$ in the separate carbonate reaction.\n\nChecking the options:\n- A: counts only two of the three acidic $\\mathrm{O-H}$ hydrogens and also assigns one mole of carbon dioxide per acid group.\n- B: counts all three $\\mathrm{O-H}$ sites for hydrogen but uses a one-to-one rather than two-to-one acid–carbonate ratio.\n- C: produces one mole of hydrogen from every $\\mathrm{O-H}$ bond instead of one half mole.\n- D: doubles the hydrogen yield per $\\mathrm{O-H}$ site and also doubles the carbonate carbon-dioxide yield.\n- E: matches $1.5\\,\\mathrm{mol}\\,\\mathrm{H_2}$ and $0.5\\,\\mathrm{mol}\\,\\mathrm{CO_2}$.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A ($1.0\\,\\mathrm{mol}\\,\\mathrm{H_2}$ and $1.0\\,\\mathrm{mol}\\,\\mathrm{CO_2}$): Counting only two acidic $\\mathrm{O-H}$ sites for hydrogen and assuming one mole of carbon dioxide per acidic group.\nCorrection: Only the carboxyl group reacts with carbonate. The two alcohol groups do not release carbon dioxide.",
+        "solution.commonErrorCauses.1": "Choosing B ($1.5\\,\\mathrm{mol}\\,\\mathrm{H_2}$ and $1.0\\,\\mathrm{mol}\\,\\mathrm{CO_2}$): Counting all three $\\mathrm{O-H}$ sites for hydrogen but using $1:1$ instead of $2:1$ for the acid-to-carbonate ratio.\nCorrection: Only the carboxyl group reacts with carbonate. The two alcohol groups do not release carbon dioxide.",
+        "solution.commonErrorCauses.2": "Choosing C ($3.0\\,\\mathrm{mol}\\,\\mathrm{H_2}$ and $0.5\\,\\mathrm{mol}\\,\\mathrm{CO_2}$): Assuming each $\\mathrm{O-H}$ bond yields one mole of hydrogen when it yields only half a mole.\nCorrection: Only the carboxyl group reacts with carbonate. The two alcohol groups do not release carbon dioxide.",
+        "solution.commonErrorCauses.3": "Choosing D ($3.0\\,\\mathrm{mol}\\,\\mathrm{H_2}$ and $1.0\\,\\mathrm{mol}\\,\\mathrm{CO_2}$): Doubling both the hydrogen yield per $\\mathrm{O-H}$ site and the carbon dioxide yield from carbonate.\nCorrection: Only the carboxyl group reacts with carbonate. The two alcohol groups do not release carbon dioxide."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-0AA7A6A1FCDD-R4",
+      "sourceHash": "ede06095227a49649902228a770995774b62c106e3b1b9d431986f2f236acfaf",
+      "cn": {
+        "content.title": "电流通过含金属离子的水溶液。计算金属析出量时假定全部电荷都用于金属析出，但观察到阴极也有氢气生成。",
+        "content.blocks.0.text": "电流通过含金属离子的水溶液。计算金属析出量时假定全部电荷都用于金属析出，但观察到阴极也有氢气生成。",
+        "content.blocks.1.text": "这对预测的金属质量有何影响？",
+        "content.options.0.text": "预测值偏低，因为氢气提供了额外的电子",
+        "content.options.1.text": "预测值准确，因为总电荷守恒",
+        "content.options.2.text": "只有阳极为惰性电极时预测值才偏高",
+        "content.options.3.text": "无法判断偏差方向",
+        "content.options.4.text": "预测值偏高，因为部分电流用于生成氢气",
+        "solution.correctSolution": "已知条件:\n- 电流通过含金属离子的水溶液。计算金属析出量时假定全部电荷都用于金属析出，但观察到阴极也有氢气生成。这对预测的金属质量有何影响？\n\n解题步骤:\n1. 总电荷对应所有阴极过程消耗的电子。\n2. 如果部分电子用于还原$\\mathrm{H}^{+}$或水生成氢气，可供还原金属离子的电子就会减少。\n3. 因此，将全部电荷都计入金属析出会高估析出质量。\n\n选项核对:\n- A: 认为竞争性的析氢反应会增加金属析出量，实际上它消耗了原本可还原金属离子的电子。\n- B: 由总电荷守恒就认为每个电子都用于金属还原半反应。\n- C: 认为是否高估取决于阳极，但竞争反应发生在阴极。\n- D: 认为偏差方向不确定，但阴极电荷被分流只会使金属析出量低于全部用于析出时的预测值。\n- E: 与预测值偏高，因为部分电流用于生成氢气相符。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A（预测值偏低，因为氢气提供了额外的电子）：认为竞争性析氢会增加金属沉积，但析氢消耗了原本可还原金属离子的电子。\n修正：若部分电子用于还原 $\\mathrm{H^+}$ 或水生成氢气，可用于还原金属离子的电子就会减少。",
+        "solution.commonErrorCauses.1": "选择 B（预测值准确，因为总电荷守恒）：以总电荷守恒为由，错误假定所有电子都进入金属还原半反应。\n修正：若部分电子用于还原 $\\mathrm{H^+}$ 或水生成氢气，可用于还原金属离子的电子就会减少。",
+        "solution.commonErrorCauses.2": "选择 C（只有阳极为惰性电极时预测值才偏高）：把过高预测归因于阳极，但竞争反应明确发生在阴极。\n修正：若部分电子用于还原 $\\mathrm{H^+}$ 或水生成氢气，可用于还原金属离子的电子就会减少。",
+        "solution.commonErrorCauses.3": "选择 D（无法判断偏差方向）：认为偏差方向不确定；阴极电荷被分流只会使金属质量低于全用于沉积的预测。\n修正：若部分电子用于还原 $\\mathrm{H^+}$ 或水生成氢气，可用于还原金属离子的电子就会减少。"
+      },
+      "en": {
+        "solution.examFocus": "Stoichiometric limits in acid–carbonate reactions",
+        "solution.reviewGuidance": "Review task: write separate ionic equations for carbonate and hydrogencarbonate in excess acid, then count the carbon atoms ending up in $\\mathrm{CO_2}$. Aim to apply the excess-acid condition consistently with the stoichiometry of gas formation.",
+        "solution.correctSolution": "Given:\n- A current passes through an aqueous metal-ion solution. A calculation uses all charge to predict metal deposition, but hydrogen is also observed at the cathode. What is the effect on the predicted metal mass?\n\nSteps:\n1. Total charge counts electrons used by all cathode processes.\n2. If some electrons reduce $\\mathrm{H}^{+}$ or water to hydrogen, fewer remain for metal-ion reduction.\n3. Assigning all charge to metal therefore overpredicts deposited mass.\n\nChecking the options:\n- A: claims the competing hydrogen reaction increases metal deposition even though it consumes electrons that would otherwise reduce metal ions.\n- B: uses conservation of total charge to assume every electron is assigned to the metal half-reaction.\n- C: makes the overprediction depend on the anode, although the competing process is observed at the cathode.\n- D: calls the sign indeterminate even though diverting cathodic charge can only reduce the metal amount below the all-metal prediction.\n- E: matches It is too high because some current produces hydrogen.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A (It is too low because hydrogen adds electrons): Assuming competing hydrogen evolution increases deposition, although it consumes electrons otherwise available to reduce metal ions.\nCorrection: If some electrons reduce $\\mathrm{H^+}$ or water to hydrogen, fewer remain to reduce metal ions.",
+        "solution.commonErrorCauses.1": "Choosing B (It is exact because total charge is conserved): Using conservation of charge to assume all electrons go to the metal reduction half-reaction.\nCorrection: If some electrons reduce $\\mathrm{H^+}$ or water to hydrogen, fewer remain to reduce metal ions.",
+        "solution.commonErrorCauses.2": "Choosing C (It is too high only if the anode is inert): Attributing the overestimate to the anode despite the competing reaction being at the cathode.\nCorrection: If some electrons reduce $\\mathrm{H^+}$ or water to hydrogen, fewer remain to reduce metal ions.",
+        "solution.commonErrorCauses.3": "Choosing D (The sign cannot be determined): Treating the bias as uncertain. Diverting cathodic charge can only reduce the mass below the all-metal prediction.\nCorrection: If some electrons reduce $\\mathrm{H^+}$ or water to hydrogen, fewer remain to reduce metal ions."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-0DC21D59CD31-R4",
+      "sourceHash": "e21104a97f1d82f142b6095fafd7f6a2fac3f1cd22415c33c85e0f5f423ecc95",
+      "cn": {
+        "content.title": "仅根据观察到的样品斑点分布，能得出哪项结论？",
+        "content.blocks.0.text": "仅根据观察到的样品斑点分布，能得出哪项结论？",
+        "content.blocks.1.alt": "显示题目所需装置、结构或数据的化学示意图。",
+        "content.options.0.text": "样品恰好含有四种纯化合物",
+        "content.options.1.text": "每个斑点一定代表同一种化合物",
+        "content.options.2.text": "现在已知样品的全部组成",
+        "content.options.3.text": "在这些色谱条件下至少检出了四种组分",
+        "content.options.4.text": "样品在任何溶剂体系中都会出现四个斑点",
+        "solution.correctSolution": "已知条件:\n- 图示二维色谱图中，样品产生了四个分离的斑点。仅凭这一结果能得出哪项结论？\n\n解题步骤:\n1. 在这些条件下，每个分离的斑点表明至少检出了一种组分。\n2. 共同迁移可能掩盖其他组分，因此不能证明恰好有四种组分。\n3. 能得出的结论是至少检出了四种组分。\n\n选项核对:\n- A: 将四个斑点等同于恰好四种纯化合物，忽略了共同迁移或存在杂质的可能。\n- B: 虽然各斑点的二维位置不同，却认为它们代表同一种化合物。\n- C: 认为已知全部组成，但一对溶剂未必能分离所有组分。\n- D: 与在这些色谱条件下至少检出了四种组分相符。\n- E: 将四个斑点的结果推广到所有溶剂体系，忽略了分离效果取决于与溶剂的相互作用。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A（样品恰好含有四种纯化合物）：把四个检出斑点等同于恰好四种纯物质，忽略共同迁移和杂质的可能。\n修正：共同迁移可能掩盖其他组分，因此四个斑点不能证明样品恰有四种物质。",
+        "solution.commonErrorCauses.1": "选择 B（每个斑点一定代表同一种化合物）：斑点二维位置不同，却声称它们代表同一物质。\n修正：共同迁移可能掩盖其他组分，因此四个斑点不能证明样品恰有四种物质。",
+        "solution.commonErrorCauses.2": "选择 C（现在已知样品的全部组成）：声称组成已完全确定，但一组溶剂未必能分开所有组分。\n修正：共同迁移可能掩盖其他组分，因此四个斑点不能证明样品恰有四种物质。",
+        "solution.commonErrorCauses.3": "选择 E（样品在任何溶剂体系中都会出现四个斑点）：把四斑点结果推广到所有溶剂体系，忽略分离取决于溶剂相互作用。\n修正：共同迁移可能掩盖其他组分，因此四个斑点不能证明样品恰有四种物质。"
+      },
+      "en": {
+        "solution.examFocus": "Coordinates, co-migration and component identification in two-dimensional chromatography",
+        "solution.reviewGuidance": "Review task: treat the two solvent developments as independent coordinates and determine overlap or separation along each axis. Aim to distinguish co-migration, separation after decomposition and changes caused by reversing an axis.",
+        "solution.correctSolution": "Given:\n- A sample gives four separated spots on the shown two-dimensional chromatogram. Which claim is justified by this result alone?\n\nSteps:\n1. Each separated spot is evidence for at least one detected component under these conditions.\n2. Co-migration can hide additional components, so the result does not prove that there are exactly four.\n3. The justified conclusion is that at least four components were detected.\n\nChecking the options:\n- A: turns four detected spots into exactly four pure compounds, ignoring possible co-migration or impurities.\n- B: claims separated spots represent the same compound despite their different two-dimensional positions.\n- C: claims complete composition is known even though chromatography under one solvent pair may not resolve every component.\n- D: matches At least four components were detected under these chromatographic conditions.\n- E: generalises the four-spot pattern to every solvent system, although separation depends on solvent interactions.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A (The sample contains exactly four pure compounds): Equating four detected spots with exactly four pure substances overlooks co-migration and impurities.\nCorrection: Co-migration can conceal components, so four spots do not prove there are exactly four substances.",
+        "solution.commonErrorCauses.1": "Choosing B (Each spot must represent the same compound): Claiming spots at different two-dimensional positions represent the same substance.\nCorrection: Co-migration can conceal components, so four spots do not prove there are exactly four substances.",
+        "solution.commonErrorCauses.2": "Choosing C (The complete composition of the sample is now known): Claiming the full composition is known although one solvent pair may not separate all components.\nCorrection: Co-migration can conceal components, so four spots do not prove there are exactly four substances.",
+        "solution.commonErrorCauses.3": "Choosing E (The sample will give four spots in every solvent system): Extending the four-spot result to all solvents ignores the role of solvent interactions in separation.\nCorrection: Co-migration can conceal components, so four spots do not prove there are exactly four substances."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-13062DE0DDA6-R4",
+      "sourceHash": "b1a1879f57f1551a79631c36d0899bcca0cebc6d0b905455d95944f24c26c029",
+      "cn": {
+        "content.title": "加热$0.100\\,\\mathrm{mol}$的$\\mathrm{Na_2CO_3\\cdot10H_2O}$时，失去了其中$40\\%$的水分子，但碳酸钠没有损失。",
+        "content.blocks.0.text": "加热$0.100\\,\\mathrm{mol}$的$\\mathrm{Na_2CO_3\\cdot10H_2O}$时，失去了其中$40\\%$的水分子，但碳酸钠没有损失。",
+        "content.blocks.1.text": "剩余固体中有多少个离子？取$N_A=6.02\\times10^{23}\\,\\mathrm{mol^{-1}}$。",
+        "solution.correctSolution": "已知条件:\n- 加热$0.100\\,\\mathrm{mol}$的$\\mathrm{Na_2CO_3\\cdot10H_2O}$时，失去了其中$40\\%$的水分子，但碳酸钠没有损失。剩余固体中有多少个离子？取$N_A=6.02\\times10^{23}\\,\\mathrm{mol^{-1}}$。\n\n解题步骤:\n1. 除去结晶水不改变碳酸钠的化学式单位数。\n2. 每个$\\mathrm{Na_2CO_3}$化学式单位对应三个离子，因此$0.100\\,\\mathrm{mol}$对应$0.300\\,\\mathrm{mol}$的离子。\n3. 离子数为$0.300N_A=1.806\\times10^{23}$。\n\n选项核对:\n- A: 与$1.81 \\times 10^{23}$相符。\n- B: 每个化学式单位计入的离子不足一个，忽略了它解离为两个钠离子和一个碳酸根离子。\n- C: 每个化学式单位只计两个离子，漏掉了$\\mathrm{Na_2CO_3}\\rightarrow2\\mathrm{Na^+}+\\mathrm{CO_3^{2-}}$产生的三个离子之一。\n- D: 计成五个粒子，或把保留的水分子当成离子。\n- E: 将十个结晶水分子当作离子数，忽略了失水不会改变盐的化学式单位数。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Chemical equations, gas volumes and stoichiometry",
+        "solution.reviewGuidance": "Review task: balance the equation first, then compare gas volumes or particle counts under the stated conditions. Aim to account for all species remaining gaseous after heating, cooling and condensation in line with the coefficients.",
+        "solution.correctSolution": "Given:\n- $0.100\\,\\mathrm{mol}$ of $\\mathrm{Na_2CO_3\\cdot10H_2O}$ loses $40\\%$ of its water molecules on heating but no sodium carbonate. How many ions are present in the remaining solid? Use $N_A=6.02\\times10^{23}\\,\\mathrm{mol^{-1}}$.\n\nSteps:\n1. Removing water of crystallisation does not change the number of sodium carbonate formula units.\n2. Each $\\mathrm{Na_2CO_3}$ formula unit gives three ions, so $0.100\\,\\mathrm{mol}$ gives $0.300\\,\\mathrm{mol}$ of ions.\n3. The number of ions is $0.300N_A=1.806\\times10^{23}$.\n\nChecking the options:\n- A: matches $1.81 \\times 10^{23}$.\n- B: counts fewer than one ion per formula unit and ignores the dissociation into two sodium ions plus one carbonate ion.\n- C: counts only two ions per formula unit, omitting one of the three ions produced by $\\mathrm{Na_2CO_3}\\rightarrow2\\mathrm{Na^+}+\\mathrm{CO_3^{2-}}$.\n- D: counts five particles or includes retained water molecules as ions.\n- E: uses ten waters of crystallisation as the ionic count and ignores that water loss does not change the salt formula-unit amount.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B ($6.02 \\times 10^{22}$): Counting fewer than one ion per formula unit ignores dissociation into two sodium ions and one carbonate ion.\nCorrection: Each $\\mathrm{Na_2CO_3}$ formula unit gives three ions, so $0.100\\,\\mathrm{mol}$ gives $0.300\\,\\mathrm{mol}$ of ions.",
+        "solution.commonErrorCauses.1": "Choosing C ($1.20 \\times 10^{23}$): Counting only two ions per formula unit instead of three.\nCorrection: Each $\\mathrm{Na_2CO_3}$ formula unit gives three ions, so $0.100\\,\\mathrm{mol}$ gives $0.300\\,\\mathrm{mol}$ of ions.",
+        "solution.commonErrorCauses.2": "Choosing D ($3.01 \\times 10^{23}$): Counting five particles or including retained water molecules as ions.\nCorrection: Each $\\mathrm{Na_2CO_3}$ formula unit gives three ions, so $0.100\\,\\mathrm{mol}$ gives $0.300\\,\\mathrm{mol}$ of ions.",
+        "solution.commonErrorCauses.3": "Choosing E ($6.02 \\times 10^{23}$): Counting the ten waters of crystallisation as ions. Water loss leaves the amount of salt formula units unchanged.\nCorrection: Each $\\mathrm{Na_2CO_3}$ formula unit gives three ions, so $0.100\\,\\mathrm{mol}$ gives $0.300\\,\\mathrm{mol}$ of ions."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-2676394030CB-R4-V2",
+      "sourceHash": "1fd3577f85903d95bb0536f63d4113272deaeca6f4ba2b3e373bc653c8dff61a",
+      "cn": {
+        "content.title": "图中装置使用惰性电极电解稀硫酸。",
+        "content.blocks.0.text": "图中装置使用惰性电极电解稀硫酸。",
+        "content.blocks.1.text": "在不改变直流电源接线的情况下，单独作出哪项改变能使阴极析出固态金属？",
+        "content.blocks.2.alt": "用连接直流电源的惰性电极电解稀硫酸。",
+        "content.options.0.text": "提高直流电源电压。",
+        "content.options.1.text": "将电解液换成硫酸铜(II)水溶液。",
+        "content.options.2.text": "只把惰性阳极换成铜电极。",
+        "content.options.3.text": "加水进一步稀释硫酸。",
+        "content.options.4.text": "缩短两电极间的距离。",
+        "solution.correctSolution": "已知条件:\n- 初始电解液是稀硫酸，两个电极都为惰性电极。\n- 直流电源的接线必须保持不变。\n\n解题步骤:\n1. 阳离子在阴极得到电子，因此要析出金属，电解液中必须有金属离子。\n2. 硫酸铜(II)水溶液提供二价铜离子，它们在惰性阴极上被还原为铜。\n   ※ 阴极能否析出金属取决于电解质中是否存在可优先还原的金属离子，而不是电压大小。\n3. 其他改动会影响电流或阳极，但不能在阴极提供合适的金属离子。\n\n验证：\n- 只有选项 B 与独立推导的结论一致，即将电解液换成硫酸铜(II)水溶液。\n\n选项核对:\n- B: 与将电解液换成硫酸铜(II)水溶液。相符。\n- A: 认为增大电势差会改变放电的离子种类。\n- C: 改变了阳极材料，却没有为阴极提供可还原的金属离子。\n- D: 认为稀释会产生可还原的金属离子。\n- E: 将电阻减小、电流增大与阴极产物改变混淆。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Predicting cathode products from the ions in the electrolyte",
+        "solution.reviewGuidance": "List the cations in the electrolyte and identify which species gains electrons at the cathode. To change the electrode product, check the ions first. Voltage and electrode spacing usually change only the current. This assumes an aqueous solution and inert electrodes. For reactive electrodes, also consider the electrode material.",
+        "solution.correctSolution": "Given:\n- The starting electrolyte is dilute sulfuric acid and both electrodes are inert.\n- The d.c. connections must remain unchanged.\n\nSteps:\n1. At the cathode, positive ions gain electrons, so a metal deposit requires metal ions in the electrolyte.\n2. Aqueous copper(II) sulfate supplies copper(II) ions, which are reduced to copper at an inert cathode.\n   ※ Metal deposition depends on whether the electrolyte contains metal ions that are preferentially reduced at the cathode, rather than on the voltage.\n3. The other changes affect current or the anode but do not supply a suitable metal ion at the cathode.\n\nVerification:\n- Only option B matches the independently derived conclusion Replace the electrolyte with aqueous copper(II) sulfate..\n\nChecking the options:\n- B: matches Replace the electrolyte with aqueous copper(II) sulfate..\n- A: Treat a larger potential difference as changing which ions are discharged.\n- C: Change the anode material while leaving no metal ions available for reduction at the cathode.\n- D: Assume dilution creates a reducible metal ion.\n- E: Confuse lower resistance and greater current with a different cathode product.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Assuming a higher voltage changes which ions discharge at the cathode.",
+        "solution.commonErrorCauses.1": "Changing only the anode material without supplying metal ions for deposition at the cathode.",
+        "solution.commonErrorCauses.2": "Mistaking dilution for a process that creates reducible metal ions.",
+        "solution.commonErrorCauses.3": "Confusing increased current with a change of cathode product."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-2B4ED07101C9-R4",
+      "sourceHash": "d62d33244b00e1df435d53ae7833befc583388fce8f1f9df306a68a9f402aa98",
+      "cn": {
+        "content.title": "图中形成了一条线性聚酯链，没有环状产物。共脱去多少个水分子？",
+        "content.blocks.0.text": "图中形成了一条线性聚酯链，没有环状产物。共脱去多少个水分子？",
+        "content.blocks.1.alt": "显示题目所需装置、结构或数据的化学示意图。",
+        "solution.correctSolution": "已知条件:\n- 20 个二元醇分子和 20 个二元羧酸分子形成一条线性聚酯链，没有环状产物。共脱去多少个水分子？\n\n解题步骤:\n1. 需要将 40 个单体分子连接成一条链。\n2. 将 N 个独立分子连接成一条无环链需要$N-1$个连接。\n3. 每形成一个酯键脱去一个水分子，因此生成 39 个水分子。\n\n选项核对:\n- A: 只计算一组 20 个单体内部的连接，忽略第二种单体。\n- B: 将一种单体的分子数当成整条链的连接数。\n- C: 用 38 个连接将 40 个分子相连，仍留下两条独立的链。\n- D: 与$39$相符。\n- E: 按每个起始分子一个连接计数，忘了由$N$个分子构成的无环链有$N-1$个连接。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Polymer repeat units, end groups and condensation stoichiometry",
+        "solution.reviewGuidance": "Review task: count monomer residues, links and end groups separately. Aim to explain why a linear chain of $N$ residues has $N-1$ links and account for end groups when calculating the degree of polymerisation.",
+        "solution.correctSolution": "Given:\n- A single linear polyester chain is formed from 20 molecules of a diol and 20 molecules of a dicarboxylic acid, with no cyclic product. How many water molecules are eliminated?\n\nSteps:\n1. Forty monomer molecules must be joined into one chain.\n2. Joining N separate molecules into one acyclic chain requires $N-1$ links.\n3. Each ester link eliminates one water molecule, so 39 waters are formed.\n\nChecking the options:\n- A: counts links within only one set of 20 monomers and ignores the second monomer type.\n- B: uses the number of molecules of one monomer as the number of links in the combined chain.\n- C: joins 40 molecules using only 38 links and leaves two separate chains.\n- D: matches $39$.\n- E: uses one link per starting molecule and forgets that an acyclic chain of $N$ molecules has $N-1$ links.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A ($19$): Counting links within one group of 20 monomers and ignoring the second type.\nCorrection: Joining $N$ separate molecules into one acyclic chain requires $N-1$ links.",
+        "solution.commonErrorCauses.1": "Choosing B ($20$): Using the number of molecules of one monomer as the link count for the entire mixed chain.\nCorrection: Joining $N$ separate molecules into one acyclic chain requires $N-1$ links.",
+        "solution.commonErrorCauses.2": "Choosing C ($38$): Using only 38 bonds to join 40 molecules leaves two separate chains.\nCorrection: Joining $N$ separate molecules into one acyclic chain requires $N-1$ links.",
+        "solution.commonErrorCauses.3": "Choosing E ($40$): Counting one link per starting molecule overlooks that $N$ molecules in an acyclic chain require only $N-1$ links.\nCorrection: Joining $N$ separate molecules into one acyclic chain requires $N-1$ links."
+      }
+    }
+  ]
+}

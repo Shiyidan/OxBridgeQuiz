@@ -1,0 +1,278 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "120000",
+  "questions": [
+    {
+      "code": "ESAT-TMUA-R22-M2-20260827-011-V3",
+      "sourceHash": "ac3df86d47368dc23f45c3a3f3118a1aebba7c2ecc1a44672e02fc3dafd0d173",
+      "cn": {
+        "content.blocks.0.text": "当 $p\\ne0$ 时，设 $A(x)=(1+px^2)^7$ 和 $B(x)=(x+p)^{10}$。",
+        "content.title": "当 $p\\ne0$ 时，设 $A(x)=(1+px^2)^7$ 和 $B(x)=(x+p)^{10}$。",
+        "solution.correctSolution": "已知条件:\n- 参数满足 $p\\ne0$，且 $A(x)=(1+px^2)^7$ 和 $B(x)=(x+p)^{10}$。\n- $x^6$ 在 $A(x)$ 中的系数等于 $x^6$ 在 $B(x)$ 中的系数。\n\n解题步骤:\n1. 在 $A(x)$ 中，得到 $x^6$ 需要选择三次 $px^2$，因此系数为 $\\binom{7}{3}p^3=35p^3$。\n   ※ 每取一次 $px^2$，$x$ 的指数增加 2，因此 $x^6$ 对应选择 3 次。\n2. 在 $B(x)$ 中，选出六个 $x$ 因子，剩下四个 $p$ 因子，因此系数为 $\\binom{10}{6}p^4=210p^4$。\n   ※ 选出 6 个 $x$ 后，剩余的 4 个因子必须提供 $p$。\n3. 令两系数相等，得 $35p^3=210p^4$。\n4. 由于 $p\\ne0$，方程两侧除以 $35p^3$，得 $1=6p$。\n   ※ 只有先使用 $p\\ne0$，才能安全约去 $p^3$，并排除零分支。\n5. 解一次方程得 $p=\\dfrac16$，对应选项 E。\n\n验证:\n- 当 $p=\\dfrac16$ 时，两系数分别为 $35(\\dfrac16)^3=\\dfrac{35}{216}$ 和 $210(\\dfrac16)^4=\\dfrac{35}{216}$，因此原等式成立。\n- $p=\\dfrac16$ 不为零，因此满足给定的定义域条件。\n\n选项核对:\n- E：与 $p=\\dfrac16$ 一致。\n- A：约分后颠倒系数比，计算 $p=\\dfrac{210}{35}=6$。\n- B：使用 $7p^3$ 而非 $\\binom73p^3$ 作为第一个系数，因而得到 $p=\\dfrac1{30}$。\n- C：漏掉两个二项式系数，在非零分支上化简 $p^3=p^4$，得到 $p=1$。\n- D：使用 $210p^6$ 而非互补幂 $210p^4$，导致 $p^3=\\dfrac16$，因此得到 $p=\\sqrt[3]{\\dfrac16}$。\n\n结论:\n因此答案为 E。",
+        "content.blocks.1.text": "$x^6$ 在 $A(x)$ 中的系数等于 $x^6$ 在 $B(x)$ 中的系数。",
+        "content.blocks.2.text": "$p$ 的值是多少？",
+        "solution.examFocus": "二项式展开中指定幂系数的提取、系数方程建立与非零参数约分",
+        "solution.reviewGuidance": "先分别定位两个展开式中产生目标幂的唯一项，写出包含组合数的完整系数，再利用相等关系和参数定义域求解。看到两个二项式的指定幂系数相等并要求参数时，统一检查选择次数与互补指数，建立完整系数方程，再处理定义域。若同一目标幂可由多个项共同产生，必须把所有贡献相加，不能只保留其中一项。",
+        "solution.commonErrorCauses.0": "由系数方程隔离参数时把比值颠倒，\n写成 $p=\\dfrac{210}{35}=6$，因此落入选项 A。",
+        "solution.commonErrorCauses.1": "提取 $A(x)$ 中 $x^6$ 的系数时，把展开式外层指数 $7$ 直接当成选择三个因子的组合数，写成 $7p^3$，\n从而得到 $p=\\dfrac1{30}$。",
+        "solution.commonErrorCauses.2": "建立系数方程时漏掉两个组合数，\n只比较 $p^3=p^4$，在非零分支上得到 $p=1$。",
+        "solution.commonErrorCauses.3": "在 $B(x)$ 中把目标的 $x$ 指数误当成 $p$ 的指数，\n使用 $210p^6$，于是得到 $p^3=\\dfrac16$。"
+      },
+      "en": {
+        "solution.examFocus": "Extracting coefficients of specified powers in binomial expansions, forming a coefficient equation, and cancelling non-zero parameters",
+        "solution.reviewGuidance": "First identify the unique term producing the target power in each expansion and write the complete coefficient, including the binomial coefficient. Then use the equality and the parameter domain to solve. When coefficients of specified powers in two binomials are equal and a parameter is required, check the number of selections and complementary exponent, set up the complete coefficient equation, then handle the domain. If several terms contribute to the same target power, add all contributions rather than retaining only one.",
+        "solution.commonErrorCauses.0": "Reversing the ratio when isolating the parameter in the coefficient equation,\nwriting $p=\\dfrac{210}{35}=6$ and therefore choosing option A.",
+        "solution.commonErrorCauses.1": "When extracting the coefficient in $A(x)$ for $x^6$, using the outer exponent $7$ directly as the binomial coefficient for selecting three factors, writing $7p^3$,\nand therefore obtaining $p=\\dfrac1{30}$.",
+        "solution.commonErrorCauses.2": "Omitting both binomial coefficients when forming the coefficient equation,\ncomparing only $p^3=p^4$ and obtaining $p=1$ on the non-zero branch.",
+        "solution.commonErrorCauses.3": "In $B(x)$, mistaking the target exponent of $x$ for the exponent of $p$,\nusing $210p^6$ and therefore obtaining $p^3=\\dfrac16$.",
+        "solution.correctSolution": "Given:\n- The parameter satisfies $p\\ne0$, with $A(x)=(1+px^2)^7$ and $B(x)=(x+p)^{10}$.\n- The coefficient of $x^6$ in $A(x)$ is equal to the coefficient of $x^6$ in $B(x)$.\n\nSolution steps:\n1. In $A(x)$, obtaining $x^6$ requires choosing $px^2$ three times, so the coefficient is $\\binom{7}{3}p^3=35p^3$.\n   ※ Each selection of $px^2$ increases the exponent of $x$ by 2, so $x^6$ requires three selections.\n2. In $B(x)$, choosing six factors of $x$ leaves four factors of $p$, so the coefficient is $\\binom{10}{6}p^4=210p^4$.\n   ※ After selecting six factors of $x$, the four remaining factors must supply $p$.\n3. Equating the two coefficients gives $35p^3=210p^4$.\n4. Because $p\\ne0$, divide the equation by $35p^3$ to obtain $1=6p$.\n   ※ Only after using $p\\ne0$ can $p^3$ be safely cancelled and the zero branch excluded.\n5. Solving the linear equation gives $p=\\dfrac16$, which is option E.\n\nVerification:\n- For $p=\\dfrac16$, the two coefficients are $35(\\dfrac16)^3=\\dfrac{35}{216}$ and $210(\\dfrac16)^4=\\dfrac{35}{216}$, so the original equality holds.\n- The value $p=\\dfrac16$ is non-zero, so the stated domain condition is satisfied.\n\nChecking the options:\n- E: matches $p=\\dfrac16$.\n- A: reverses the coefficient ratio after cancellation and calculates $p=\\dfrac{210}{35}=6$.\n- B: uses $7p^3$ instead of $\\binom73p^3$ for the first coefficient and consequently obtains $p=\\dfrac1{30}$.\n- C: omits both binomial coefficients, reduces $p^3=p^4$ on the non-zero branch, and obtains $p=1$.\n- D: uses $210p^6$ instead of the complementary power $210p^4$, leading to $p^3=\\dfrac16$ and hence $p=\\sqrt[3]{\\dfrac16}$.\n\nConclusion:\nTherefore, the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-TMUA-R22-M2-20260827-012-V2",
+      "sourceHash": "c04f6a3daca90147adbcb706412a53a3fe68ee7cb3f7c09919175756c450c3e5",
+      "cn": {
+        "content.blocks.0.text": "对于正整数 $N$，记 $(1+y)^N=a_0+a_1y+\\cdots+a_Ny^N$。",
+        "content.title": "对于正整数 $N$，记 $(1+y)^N=a_0+a_1y+\\cdots+a_Ny^N$。",
+        "solution.correctSolution": "已知条件:\n- $N$ 为正整数，且 $(1+y)^N=a_0+a_1y+···+a_Ny^N$。\n- 在二项展开中，$y^r$ 的系数为 $a_r=\\binom{N}{r}$。\n- $y^2$ 的系数是 $y$ 系数的两倍，所以 $a_2=2a_1$。\n\n解题步骤:\n1. 使用 $a_1=\\binom{N}{1}=N$ 和 $a_2=\\binom{N}{2}=N(N-1)/2$。因此，条件 $a_2=2a_1$ 给出 $N(N-1)/2=2N$。\n   ※ 先把“谁是几倍”写成等式，再取比，可避免把倍数关系倒置。\n2. 由于 $N>0$，两侧除以 $N$，得 $(N-1)/2=2$。\n   ※ 正整数条件保证 $N$ 非零，因此这里可以约去 $N$。\n3. 乘以 $2$，再加上 $1$：$N-1=4$，所以 $N=5$。\n\n验证:\n- 当 $N=5$ 时，两系数为 $a_1=5$ 和 $a_2=10$，因此给定关系 $a_2=2a_1$ 成立。\n\n选项核对:\n- C：与 $N=5$ 一致，因为 $a_1=5$ 且 $a_2=10=2a_1$。\n- A：颠倒系数比较方向，求解 $\\binom{N}{2}/\\binom{N}{1}=1/2$，得 $N=2$。\n- B：使用 $1$ 而非 $2$ 作为相邻系数比的分母，得到 $N-1=2$，因此 $N=3$。\n- D：在分子使用 $N-2$，因此 $(N-2)/2=2$ 导致 $N=6$。\n- E：将上方下标再次加一，并使用分母 $3$，因此 $(N-1)/3=2$ 得到 $N=7$。\n\n结论:\n因此答案为 C。",
+        "content.blocks.1.text": "$y^2$ 的系数是 $y$ 系数的两倍。",
+        "content.blocks.2.text": "$N$ 的值是多少？",
+        "solution.examFocus": "相邻二项式系数比、倍数关系方向与指标偏移的准确处理",
+        "solution.reviewGuidance": "相邻二项式系数不必分别展开完整阶乘；按题意固定比值方向后，直接用相邻比化成一次关系。遇到同一二项展开中相邻两项系数的倍数、相等或比例关系时，先标出较低下标 $r$，再使用 $\\binom{N}{r+1}/\\binom{N}{r}=(N-r)/(r+1)$。巧解：本题取 $r=1$，相邻比立即是 $(N-1)/2$，无需写出展开式的其他项。只有在分母系数非零时才能直接取比；本题的正整数条件保证 $\\binom{N}{1}=N>0$。",
+        "solution.commonErrorCauses.0": "建立关系时把“$y^2$ 的系数是 $y$ 的系数两倍”反向写成比值 $1/2$，\n因而得到 $N=2$。",
+        "solution.commonErrorCauses.1": "化简相邻系数比时把分母误写成下标 $1$，\n于是由 $N-1=2$ 得到 $N=3$。",
+        "solution.commonErrorCauses.2": "把相邻系数比的分子写成 $N-2$ 而不是 $N-1$，\n所以解出 $N=6$。",
+        "solution.commonErrorCauses.3": "已经取到上方下标 $2$ 后又多加一次 $1$，把比值分母写成 $3$，\n从而得到 $N=7$。"
+      },
+      "en": {
+        "solution.examFocus": "Ratios of adjacent binomial coefficients, the direction of a multiplicative relation, and accurate index offsets",
+        "solution.reviewGuidance": "There is no need to expand the full factorials for adjacent binomial coefficients. Fix the ratio direction from the wording, then use the adjacent-coefficient ratio to obtain a linear relation directly. When adjacent coefficients in the same binomial expansion are multiples, equal, or in a stated ratio, first identify the lower index $r$, then use $\\binom{N}{r+1}/\\binom{N}{r}=(N-r)/(r+1)$. Shortcut: here take $r=1$, so the adjacent ratio is immediately $(N-1)/2$, with no need to write the other terms. A ratio can be taken directly only when the denominator coefficient is non-zero; the positive-integer condition here guarantees $\\binom{N}{1}=N>0$.",
+        "solution.commonErrorCauses.0": "Reversing “the coefficient of $y^2$ is twice the coefficient of $y$” when forming the relation, writing the ratio $1/2$,\nand therefore obtaining $N=2$.",
+        "solution.commonErrorCauses.1": "When simplifying the adjacent-coefficient ratio, incorrectly using the index $1$ as the denominator,\nso $N-1=2$ gives $N=3$.",
+        "solution.commonErrorCauses.2": "Writing the numerator of the adjacent-coefficient ratio as $N-2$ rather than $N-1$,\nand therefore solving to obtain $N=6$.",
+        "solution.commonErrorCauses.3": "After already reaching the upper index $2$, adding $1$ once more and writing the denominator of the ratio as $3$,\nand therefore obtaining $N=7$.",
+        "solution.correctSolution": "Given:\n- $N$ is a positive integer and $(1+y)^N=a_0+a_1y+···+a_Ny^N$.\n- In the binomial expansion, the coefficient of $y^r$ is $a_r=\\binom{N}{r}$.\n- The coefficient of $y^2$ is twice the coefficient of $y$, so $a_2=2a_1$.\n\nSolution steps:\n1. Use $a_1=\\binom{N}{1}=N$ and $a_2=\\binom{N}{2}=N(N-1)/2$. The condition $a_2=2a_1$ therefore gives $N(N-1)/2=2N$.\n   ※ First write the multiplicative relationship as an equation, then take the ratio to avoid reversing the relationship.\n2. Since $N>0$, divide by $N$ to obtain $(N-1)/2=2$.\n   ※ The positive-integer condition guarantees that $N$ is non-zero, so $N$ can be cancelled here.\n3. Multiply by $2$ and add $1$: $N-1=4$, so $N=5$.\n\nVerification:\n- For $N=5$, the two coefficients are $a_1=5$ and $a_2=10$, so the stated relation $a_2=2a_1$ holds.\n\nChecking the options:\n- C: matches $N=5$, since $a_1=5$ and $a_2=10=2a_1$.\n- A: reverses the coefficient comparison and solves $\\binom{N}{2}/\\binom{N}{1}=1/2$, which gives $N=2$.\n- B: uses $1$ instead of $2$ as the denominator of the adjacent-coefficient ratio, producing $N-1=2$ and hence $N=3$.\n- D: uses $N-2$ in the numerator, so $(N-2)/2=2$ leads to $N=6$.\n- E: increments the upper index a second time and uses denominator $3$, so $(N-1)/3=2$ gives $N=7$.\n\nConclusion:\nTherefore, the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-TMUA-R22-M2-20260827-013-V2",
+      "sourceHash": "846849a81d8ab26f65d5cdb99f02c1b6048f0f69525769c41fa1ecba798bb8ea",
+      "cn": {
+        "content.blocks.0.text": "图中给出了 $h(x)=x^2+px+r$ 的部分图像，其中 $p$ 和 $r$ 为常数。",
+        "content.title": "图中给出了 $h(x)=x^2+px+r$ 的部分图像，其中 $p$ 和 $r$ 为常数。",
+        "solution.correctSolution": "已知条件:\n- 图像对应首项系数为 1 的二次函数 $h(x)=x^2+px+r$。\n- 其对称轴为 $x=4$。\n- 点 $(1,-2)$ 在图像上。\n\n解题步骤:\n1. 对 $x^2+px+r$，对称轴为 $x=-\\frac{p}{2}$。因此 $-\\frac{p}{2}=4$ 且 $p=-8$。\n   ※ 首项系数为 $1$ 时，对称轴是 $x=-\\frac{p}{2}$。\n2. 代入 $(1,-2)$：$-2=1^2-8(1)+r$，所以 $r=5$。\n   ※ 图上点代入时，横纵坐标的正负号都要保留。\n\n验证:\n- 当 $p=-8$ 且 $r=5$ 时，$h(1)=1-8+5=-2$，对称轴为 $x=-(-8)/2=4$。\n\n选项核对:\n- B：与 $r=5$ 一致。\n- A：将曲线写为 $h(x)=(x-4)^2-11$，却将竖直平移量 $-11$ 当作 $r$，得到选项 A。\n- C：漏掉 $1^2$ 项，得 $-2=-8+r$，因此 $r=6$，对应选项 C。\n- D：使用 $(1,2)$ 代替 $(1,-2)$，得 $2=1-8+r$ 和 $r=9$，对应选项 D。\n- E：将标出的值 $-2$ 当作顶点高度，得 $h(0)=(0-4)^2-2=14$，对应选项 E。\n\n结论:\n因此答案为 B。",
+        "content.blocks.1.alt": "首项系数为 1 的二次函数图像，标有点（一，负二），竖直对称轴为 x 等于四。",
+        "content.blocks.2.text": "$r$ 的值是多少？",
+        "solution.examFocus": "由二次函数对称轴确定一次项系数，再用图上点求常数项",
+        "solution.reviewGuidance": "对称轴提供一个系数关系，图上点再提供一个函数值方程。看到二次函数、对称轴和一点坐标时，先用轴公式减少未知量，再代点。顶点纵坐标只有在图中明确标出顶点时才能直接读取。",
+        "solution.commonErrorCauses.0": "把顶点式 $h(x)=(x-4)^2-11$ 中的顶点纵坐标 $-11$ 当成常数项 $r$。",
+        "solution.commonErrorCauses.1": "代入 $(1,-2)$ 时漏掉 $1^2$，\n使用 $-2=-8+r$ 得到 $r=6$。",
+        "solution.commonErrorCauses.2": "把图上纵坐标 $-2$ 抄成 $+2$，\n由 $2=1-8+r$ 求得 $r=9$。",
+        "solution.commonErrorCauses.3": "误把图上点的纵坐标 $-2$ 当作顶点纵坐标，写成 $h(x)=(x-4)^2-2$，\n从而 $h(0)=14$。"
+      },
+      "en": {
+        "solution.examFocus": "Determining a quadratic’s linear coefficient from its symmetry axis, then using a plotted point to find its constant term",
+        "solution.reviewGuidance": "The symmetry axis gives one relation between the coefficients, and the plotted point gives a function-value equation. When a quadratic, its symmetry axis, and a point are given, first use the axis formula to reduce the number of unknowns, then substitute the point. Read the vertex’s vertical coordinate directly only when the vertex is explicitly marked.",
+        "solution.commonErrorCauses.0": "In the vertex form $h(x)=(x-4)^2-11$, mistaking the vertex’s vertical coordinate $-11$ for the constant term $r$.",
+        "solution.commonErrorCauses.1": "When substituting $(1,-2)$, omitting $1^2$,\nusing $-2=-8+r$ to obtain $r=6$.",
+        "solution.commonErrorCauses.2": "Copying the plotted vertical coordinate $-2$ as $+2$,\nthen using $2=1-8+r$ to find $r=9$.",
+        "solution.commonErrorCauses.3": "Mistaking the plotted point’s vertical coordinate $-2$ for the vertex’s vertical coordinate and writing $h(x)=(x-4)^2-2$,\nso $h(0)=14$.",
+        "solution.correctSolution": "Given:\n- The graph is the monic quadratic $h(x)=x^2+px+r$.\n- Its axis of symmetry is $x=4$.\n- The point $(1,-2)$ lies on the graph.\n\nSolution steps:\n1. For $x^2+px+r$, the symmetry axis is $x=-\\frac{p}{2}$. Hence $-\\frac{p}{2}=4$ and $p=-8$.\n   ※ With leading coefficient $1$, the symmetry axis is $x=-\\frac{p}{2}$.\n2. Substitute $(1,-2)$: $-2=1^2-8(1)+r$, so $r=5$.\n   ※ Preserve the signs of both coordinates when substituting a plotted point.\n\nVerification:\n- With $p=-8$ and $r=5$, $h(1)=1-8+5=-2$ and the axis is $x=-(-8)/2=4$.\n\nChecking the options:\n- B: matches $r=5$.\n- A: Writing the curve as $h(x)=(x-4)^2-11$ but reporting the vertical shift $-11$ as $r$ produces option A.\n- C: Omitting the $1^2$ term gives $-2=-8+r$, hence $r=6$, which is option C.\n- D: Using $(1,2)$ instead of $(1,-2)$ gives $2=1-8+r$ and $r=9$, option D.\n- E: Treating the marked value $-2$ as the vertex height gives $h(0)=(0-4)^2-2=14$, which is option E.\n\nConclusion:\nTherefore, the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-TMUA-R22-M2-20260827-014-V2",
+      "sourceHash": "032f5fa0bf29674bbd0d378340f7c3d1a675385cac6372688619acccc36a418a",
+      "cn": {
+        "content.blocks.0.text": "变量 $x$ 为正实数。",
+        "content.title": "变量 $x$ 为正实数。",
+        "solution.correctSolution": "已知条件:\n- 变量 $x$ 限定为正实数。\n- 三个条件为 $P:|\\log_3x|<1$、$Q:x+1/x<10/3$ 和 $R:(3x-1)(x-3)\\leq0$。\n\n解题步骤:\n1. 由于以 $3$ 为底的指数函数递增，由 $|\\log_3x|<1$ 得 $-1<\\log_3x<1$，所以 $1/3<x<3$。因此 $P$ 的解集为 $(1/3,3)$。\n2. 由于 $x>0$，将 $x+1/x<10/3$ 乘以 $3x$，不改变不等号方向：$3x^2-10x+3<0$，即 $(3x-1)(x-3)<0$。因此 $Q$ 的解集也为 $(1/3,3)$。\n   ※ 清分母前先用 $x>0$ 确认乘数为正，且严格不等号必须保留。\n3. 乘积 $(3x-1)(x-3)$ 在两根之间非正，包括等号情形，因此 $R$ 的解集为 $[1/3,3]$。\n4. $P$ 与 $Q$ 的解集相同，且各自都是 $R$ 解集的真子集。\n5. 因此 $P$ 与 $Q$ 等价，且各自蕴含 $R$。反过来，$x=1/3$ 或 $x=3$ 满足 $R$，却既不满足 $P$ 也不满足 $Q$。\n   ※ 条件的解集越小，条件越强；反向蕴含可直接用闭区间端点反驳。\n\n验证:\n- 在 $x=1/3$ 和 $x=3$ 处，条件 $R$ 取等号成立，而严格条件 $P$ 和 $Q$ 不成立。\n- 这一完整关系仅出现一次，即选项 E。\n\n选项核对:\n- E：与 $P\\Leftrightarrow Q$ 一致；两者均蕴含 $R$，而两个逆向蕴含均不成立。\n- A：将 $R$ 当作严格不等式，删去两个端点，因此断定三个条件等价，得到选项 A。\n- B：颠倒集合包含与逻辑蕴含的方向，声称较大的闭区间条件 $R$ 蕴含开区间条件，得到选项 B。\n- C：将严格的对数不等式改为非严格不等式，错误地令 $P$ 与 $R$ 等价，得到选项 C。\n- D：将严格的倒数不等式改成非严格二次不等式，错误地令 $Q$ 与 $R$ 等价，得到选项 D。\n\n结论:\n因此答案为 E。",
+        "content.blocks.1.text": "$P$ 表示条件 $|\\log_3 x|<1$，$Q$ 表示条件 $x+\\frac{1}{x}<\\frac{10}{3}$，$R$ 表示条件 $(3x-1)(x-3)\\leq0$。",
+        "content.blocks.2.text": "以下哪项正确描述 $P$、$Q$ 和 $R$ 之间的逻辑关系？",
+        "content.options.0.text": "$P$、$Q$ 和 $R$ 等价。",
+        "content.options.1.text": "$P$ 和 $Q$ 等价；$R$ 蕴含两者，但两者均不蕴含 $R$。",
+        "content.options.2.text": "$P$ 和 $R$ 等价；两者各自蕴含 $Q$，但 $Q$ 不蕴含其中任何一个。",
+        "content.options.3.text": "$Q$ 和 $R$ 等价；两者各自蕴含 $P$，但 $P$ 不蕴含其中任何一个。",
+        "content.options.4.text": "$P$ 和 $Q$ 等价；两者各自蕴含 $R$，但 $R$ 不蕴含其中任何一个。",
+        "solution.examFocus": "不等式解集的统一表示、端点开闭与逻辑蕴含",
+        "solution.reviewGuidance": "先把不同表示化成同一域上的解集，再用集合相等和真包含关系读取逻辑关系。看到多个条件要求比较“等价”或“蕴含”时，优先统一成集合或区间，并特别核对端点。清分母时必须先确定乘数符号；若定义域跨越零点，则需要分情况，不能直接乘以变量。",
+        "solution.commonErrorCauses.0": "把 $R$ 中的 $\\leq$ 错看成严格小于，\n删除两个端点，于是误判三条件等价。",
+        "solution.commonErrorCauses.1": "把集合包含方向与逻辑蕴含方向颠倒，\n认为较大的闭区间条件 $R$ 更强。",
+        "solution.commonErrorCauses.2": "把 $|\\log_3x|<1$ 误写为 $|\\log_3x|\\leq1$，\n错误地把 $P$ 变成闭区间。",
+        "solution.commonErrorCauses.3": "清分母后把 $Q$ 的严格小于误写成非严格不等式，\n错误地包含两个根。"
+      },
+      "en": {
+        "solution.examFocus": "Expressing inequality solution sets consistently, open and closed endpoints, and logical implication",
+        "solution.reviewGuidance": "First convert the different expressions into solution sets on the same domain, then read the logical relationships from set equality and proper inclusion. When comparing whether conditions are “equivalent” or one “implies” another, first use sets or intervals consistently and check the endpoints carefully. Before clearing denominators, determine the sign of the multiplier; if the domain crosses zero, split into cases rather than multiplying by the variable directly.",
+        "solution.commonErrorCauses.0": "In $R$, mistaking $\\leq$ for a strict less-than sign,\ndeleting both endpoints and therefore incorrectly judging the three conditions equivalent.",
+        "solution.commonErrorCauses.1": "Reversing the direction of set inclusion and logical implication,\nconsidering the larger closed-interval condition $R$ stronger.",
+        "solution.commonErrorCauses.2": "Miswriting $|\\log_3x|<1$ as $|\\log_3x|\\leq1$,\nand incorrectly turning $P$ into a closed interval.",
+        "solution.commonErrorCauses.3": "After clearing denominators, miswriting the strict less-than relation in $Q$ as a non-strict inequality,\nand incorrectly including both roots.",
+        "solution.correctSolution": "Given:\n- The variable $x$ is restricted to positive real values.\n- The conditions are $P:|\\log_3x|<1$, $Q:x+1/x<10/3$ and $R:(3x-1)(x-3)\\leq0$.\n\nSolution steps:\n1. Because base $3$ is increasing, $|\\log_3x|<1$ gives $-1<\\log_3x<1$, so $1/3<x<3$. Thus $P$ has solution set $(1/3,3)$.\n2. Since $x>0$, multiply $x+1/x<10/3$ by $3x$ without reversing the sign: $3x^2-10x+3<0$, or $(3x-1)(x-3)<0$. Hence $Q$ also has solution set $(1/3,3)$.\n   ※ Before clearing denominators, use $x>0$ to confirm that the multiplier is positive, and retain the strict inequality.\n3. The product $(3x-1)(x-3)$ is non-positive between its roots, including equality, so $R$ has solution set $[1/3,3]$.\n4. The sets for $P$ and $Q$ are identical, while each is a proper subset of the set for $R$.\n5. Therefore $P$ and $Q$ are equivalent, and each implies $R$. Conversely, $x=1/3$ or $x=3$ satisfies $R$ but satisfies neither $P$ nor $Q$.\n   ※ A smaller solution set means a stronger condition; the closed-interval endpoints directly disprove the reverse implication.\n\nVerification:\n- At $x=1/3$ and $x=3$, condition $R$ holds with equality, whereas the strict conditions $P$ and $Q$ fail.\n- This complete relationship appears exactly once, as option E.\n\nChecking the options:\n- E: matches $P\\Leftrightarrow Q$; both imply $R$, and neither converse holds.\n- A: Treats $R$ as a strict inequality, drops both endpoints and therefore declares all three conditions equivalent, producing option A.\n- B: Reverses implication for set inclusion and claims that the larger closed-interval condition $R$ implies the open-interval conditions, producing option B.\n- C: Changes the strict logarithmic inequality to a non-strict one, making $P$ incorrectly equivalent to $R$ and producing option C.\n- D: Changes the strict reciprocal inequality into a non-strict quadratic inequality, making $Q$ incorrectly equivalent to $R$ and producing option D.\n\nConclusion:\nTherefore, the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-TMUA-R22-M2-20260827-015-V2",
+      "sourceHash": "c4638a602e43448fc0d118bc55b3bea5ba985ff1f48596566f23f3f3341a817b",
+      "cn": {
+        "content.blocks.0.text": "设 $f(x)=x^2-2x$。",
+        "content.title": "设 $f(x)=x^2-2x$。",
+        "solution.correctSolution": "已知条件:\n- 原图像为 $y=f(x)$，其中 $f(x)=x^2-2x$。\n- 图像先绕原点旋转 $180^\\circ$，将 $(u,v)$ 映射为 $(-u,-v)$。\n- 再将旋转后的图像按向量 $(2,0)$ 平移，即向右移动两个单位。\n\n解题步骤:\n1. 点 $(u,f(u))$ 先变为 $(-u,-f(u))$，再变为 $(2-u,-f(u))$。若最终横坐标为 $x$，则 $u=2-x$，因此所得函数为 $g(x)=-f(2-x)$。\n   ※ 半周旋转让两个坐标同时取反；“随后”表示平移必须接在旋转之后。\n2. 代入 $f(t)=t^2-2t$：$g(x)=-((2-x)^2-2(2-x))=-x^2+2x$。\n\n验证:\n- 原来的点 $(0,0)$ 先旋转到 $(0,0)$，再移动至 $(2,0)$；所得函数给出 $g(2)=0$，验证了这个映射点。\n\n选项核对:\n- A：与 $y=-x^2+2x$ 一致，这是从 $g(x)=-f(2-x)$ 经半周旋转再向右平移得到的。\n- B：停在旋转后的图像 $y=-x^2-2x$，漏掉随后按向量 $(2,0)$ 的平移。\n- C：使用 $f(x-2)=x^2-6x+8$，将原图像向右平移，漏掉半周旋转。\n- D：颠倒两个变换的顺序：先将原图像向右平移，再旋转，得到 $y=-x^2-6x-8$。\n- E：半周旋转时只将输入坐标取反；平移后得到未改变的函数 $y=x^2-2x$。\n\n结论:\n因此答案为 A。",
+        "content.blocks.1.text": "将 $y=f(x)$ 的图像绕原点旋转 $180^\\circ$。",
+        "content.blocks.2.text": "再将旋转后的图像按向量 $(2,0)$ 平移。",
+        "content.blocks.3.text": "哪个函数表示所得图像？",
+        "solution.examFocus": "半周旋转与后续水平平移的有序复合，以及点映射到函数式的转换",
+        "solution.reviewGuidance": "先追踪一般点完成两次变换，再用最终横坐标反解原横坐标；这样自然得到 $g(x)=-f(2-x)$。图像题同时给出旋转、反射或平移且强调先后顺序时，先写点映射链，再把原坐标改写成最终坐标的函数。巧解：半周旋转后再右移 $2$，一般公式直接写成 $g(x)=-f(2-x)$，但仍要检查外部负号来自纵坐标取反。不同顺序的变换一般不等价；只有经过单独证明可交换时，才能调换复合顺序。",
+        "solution.commonErrorCauses.0": "只做到半周旋转便停止，\n把中间函数 $-x^2-2x$ 当成最终结果，漏掉随后向右平移。",
+        "solution.commonErrorCauses.1": "直接把原函数向右平移，\n得到 $f(x-2)=x^2-6x+8$，完全漏掉半周旋转。",
+        "solution.commonErrorCauses.2": "把顺序颠倒为先平移原图像、再绕原点半周旋转，\n因此得到 $-x^2-6x-8$。",
+        "solution.commonErrorCauses.3": "半周旋转时只改变横坐标符号而没有改变纵坐标符号，\n随后平移后又回到原函数 $x^2-2x$。"
+      },
+      "en": {
+        "solution.examFocus": "Ordered composition of a half-turn and a horizontal translation, and converting a point mapping into a function expression",
+        "solution.reviewGuidance": "First track a general point through both transformations, then solve for the original horizontal coordinate in terms of the final one; this naturally gives $g(x)=-f(2-x)$. When a graph question specifies an order of rotations, reflections, or translations, first write the point-mapping chain, then express the original coordinates as functions of the final coordinates. Shortcut: after a half-turn followed by a right translation of $2$, the general formula is directly $g(x)=-f(2-x)$, but still check that the external minus sign comes from negating the vertical coordinate. Transformations in different orders are generally not equivalent; change the composition order only after separately proving that the transformations commute.",
+        "solution.commonErrorCauses.0": "Stopping after the half-turn,\ntaking the intermediate function $-x^2-2x$ as the final result and omitting the subsequent right translation.",
+        "solution.commonErrorCauses.1": "Translating the original function directly to the right,\nobtaining $f(x-2)=x^2-6x+8$ and omitting the half-turn entirely.",
+        "solution.commonErrorCauses.2": "Reversing the order: first translating the original graph, then rotating it through a half-turn about the origin,\ntherefore obtaining $-x^2-6x-8$.",
+        "solution.commonErrorCauses.3": "Changing only the horizontal coordinate’s sign during the half-turn, without changing the vertical coordinate’s sign,\nthen returning to the original function $x^2-2x$ after the translation.",
+        "solution.correctSolution": "Given:\n- The original graph is $y=f(x)$, where $f(x)=x^2-2x$.\n- The graph is first rotated through $180^\\circ$ about the origin, mapping $(u,v)$ to $(-u,-v)$.\n- The rotated graph is then translated by vector $(2,0)$, two units to the right.\n\nSolution steps:\n1. A point $(u,f(u))$ first becomes $(-u,-f(u))$ and then $(2-u,-f(u))$. If the final horizontal coordinate is $x$, then $u=2-x$, so the resulting function is $g(x)=-f(2-x)$.\n   ※ A half-turn negates both coordinates; “then” means that the translation must follow the rotation.\n2. Substitute $f(t)=t^2-2t$: $g(x)=-((2-x)^2-2(2-x))=-x^2+2x$.\n\nVerification:\n- The original point $(0,0)$ rotates to $(0,0)$ and then moves to $(2,0)$; the derived function gives $g(2)=0$, confirming this mapped point.\n\nChecking the options:\n- A: matches $y=-x^2+2x$, obtained from $g(x)=-f(2-x)$ after the half-turn and then the right translation.\n- B: stops at the rotated graph $y=-x^2-2x$ and omits the subsequent translation by vector $(2,0)$.\n- C: uses $f(x-2)=x^2-6x+8$, translating the original graph to the right while omitting the half-turn.\n- D: reverses the two transformations: rotating the right-translated original graph gives $y=-x^2-6x-8$.\n- E: negates only the input coordinate during the half-turn; after the translation this gives the unchanged function $y=x^2-2x$.\n\nConclusion:\nTherefore, the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-TMUA-R22-M2-20260827-016-V2",
+      "sourceHash": "66cf01feb69756309b5e0b8603827d4f2325b01fe4e03bd97cfd63a803ea4748",
+      "cn": {
+        "content.blocks.0.text": "一个等差数列的首项为 $a$，公差为 $d$。",
+        "content.title": "一个等差数列的首项为 $a$，公差为 $d$。",
+        "solution.correctSolution": "已知条件:\n- 等差数列的首项为 $a$，公差为 $d$，通项为 $u_k$，部分和为 $S_k$。\n- 部分和满足 $S_{2n}=3S_n$。\n- $\\frac{u_{2n}}{u_n}=\\frac{12}{7}$，且 $n$ 为正整数。\n\n解题步骤:\n1. 将 $S_k=\\frac{k}{2}\\left(2a+(k-1)d\\right)$ 用于 $S_{2n}=3S_n$，得 $n\\left(2a+(2n-1)d\\right)=\\frac{3n}{2}\\left(2a+(n-1)d\\right)$，因此 $2a=(n+1)d$。\n   ※ 通项末尾是 $(k-1)d$，常数偏移会决定最终的 $n$。\n2. 于是 $u_n=a+(n-1)d=\\frac{(3n-1)d}{2}$ 且 $u_{2n}=a+(2n-1)d=\\frac{(5n-1)d}{2}$。\n3. 因此 $\\frac{5n-1}{3n-1}=\\frac{12}{7}$。交叉相乘得 $35n-7=36n-12$，所以 $n=5$。\n   ※ 先消去公共因子 $\\frac d2$，再交叉相乘。\n\n验证:\n- 当 $n=5$ 时，$2a=6d$，所以 $u_5=7d$ 且 $u_{10}=12d$；两者之比为 $12/7$。\n\n选项核对:\n- A：与 $n=5$ 一致。\n- B：使用 $2a=nd$ 得 $7(5n-2)=12(3n-2)$，因此 $n=10$，对应选项 B。\n- C：使用错误关系 $2a=(n-1)d$，由 $7(5n-3)=12(3n-3)$ 得 $n=15$，对应选项 C。\n- D：关系 $2a=(n-2)d$ 导致 $\\frac{5n-4}{3n-4}=\\frac{12}{7}$ 和 $n=20$，对应选项 D。\n- E：使用 $2a=(n-3)d$ 得 $7(5n-5)=12(3n-5)$，所以 $n=25$，正是选项 E。\n\n结论:\n因此答案为 A。",
+        "content.blocks.1.text": "其第 $k$ 项为 $u_k$，前 $k$ 项和为 $S_k$。",
+        "content.blocks.2.text": "$S_{2n}=3S_n$ 且 $\\dfrac{u_{2n}}{u_n}=\\dfrac{12}{7}$，其中 $n$ 为正整数。",
+        "content.blocks.3.text": "$n$ 的值是多少？",
+        "solution.examFocus": "联立等差数列前项和与通项比，消去首项和公差求索引",
+        "solution.reviewGuidance": "和式先提供 $a,d,n$ 的线性关系，项比再把 $a$ 与 $d$ 一并消去。同题同时出现 $S_{cn}$ 和 $u_{cn}$ 的比值时，先用和式降维，再处理通项比。若公差为零导致项比条件另有含义，应在约去 $d$ 前单独检查；本题比值与和式排除了该情形。",
+        "solution.commonErrorCauses.0": "化简和式时漏掉末项偏移的 $+d$，\n误得 $2a=nd$；于是项比变成 $\\frac{5n-2}{3n-2}=\\frac{12}{7}$。",
+        "solution.commonErrorCauses.1": "把和式常数项向错误方向移动两格，\n写成 $2a=(n-1)d$，得到项比 $\\frac{5n-3}{3n-3}$。",
+        "solution.commonErrorCauses.2": "把 $2a$ 错写成 $(n-2)d$，\n使两项分别带 $5n-4$ 与 $3n-4$。",
+        "solution.commonErrorCauses.3": "进一步把和式关系误写成 $2a=(n-3)d$，\n得到项比 $\\frac{5n-5}{3n-5}$。"
+      },
+      "en": {
+        "solution.examFocus": "Combining arithmetic partial sums and a term ratio to eliminate the first term and common difference and find the index",
+        "solution.reviewGuidance": "The sum relation first gives a linear relation for $a,d,n$; the term ratio then eliminates both $a$ and $d$. When ratios involving both $S_{cn}$ and $u_{cn}$ occur in the same question, first reduce the unknowns using the sums, then handle the term ratio. If a zero common difference changes the meaning of the ratio condition, check that case separately before cancelling $d$; here the ratio and sum conditions exclude it.",
+        "solution.commonErrorCauses.0": "When simplifying the sum relation, omitting $+d$ from the last-term offset,\nincorrectly obtaining $2a=nd$; the term ratio then becomes $\\frac{5n-2}{3n-2}=\\frac{12}{7}$.",
+        "solution.commonErrorCauses.1": "Moving the constant term in the sum relation two places in the wrong direction,\nwriting $2a=(n-1)d$ and obtaining the term ratio $\\frac{5n-3}{3n-3}$.",
+        "solution.commonErrorCauses.2": "Miswriting $2a$ as $(n-2)d$,\nso the two terms contain $5n-4$ and $3n-4$ respectively.",
+        "solution.commonErrorCauses.3": "Further miswriting the sum relation as $2a=(n-3)d$,\nobtaining the term ratio $\\frac{5n-5}{3n-5}$.",
+        "solution.correctSolution": "Given:\n- The arithmetic progression has first term $a$, common difference $d$, term $u_k$, and partial sum $S_k$.\n- The partial sums satisfy $S_{2n}=3S_n$.\n- $\\frac{u_{2n}}{u_n}=\\frac{12}{7}$ and $n$ is a positive integer.\n\nSolution steps:\n1. Using $S_k=\\frac{k}{2}\\left(2a+(k-1)d\\right)$ in $S_{2n}=3S_n$ gives $n\\left(2a+(2n-1)d\\right)=\\frac{3n}{2}\\left(2a+(n-1)d\\right)$, hence $2a=(n+1)d$.\n   ※ The general term ends in $(k-1)d$; the constant offset determines the final $n$.\n2. Then $u_n=a+(n-1)d=\\frac{(3n-1)d}{2}$ and $u_{2n}=a+(2n-1)d=\\frac{(5n-1)d}{2}$.\n3. Therefore $\\frac{5n-1}{3n-1}=\\frac{12}{7}$. Cross-multiplication gives $35n-7=36n-12$, so $n=5$.\n   ※ Cancel the common factor $\\frac d2$ before cross-multiplying.\n\nVerification:\n- For $n=5$, $2a=6d$, so $u_5=7d$ and $u_{10}=12d$; their ratio is $12/7$.\n\nChecking the options:\n- A: matches $n=5$.\n- B: Using $2a=nd$ gives $7(5n-2)=12(3n-2)$, hence $n=10$, which is option B.\n- C: With the incorrect relation $2a=(n-1)d$, $7(5n-3)=12(3n-3)$ gives $n=15$, option C.\n- D: The relation $2a=(n-2)d$ leads to $\\frac{5n-4}{3n-4}=\\frac{12}{7}$ and $n=20$, which is option D.\n- E: Using $2a=(n-3)d$ gives $7(5n-5)=12(3n-5)$, so $n=25$, exactly option E.\n\nConclusion:\nTherefore, the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-TMUA-R22-M2-20260827-017-V2",
+      "sourceHash": "4690030337c73a18387733c31db297a2e55bdc39b86f606a0b6180ca75f675ed",
+      "cn": {
+        "content.blocks.0.text": "函数 $f$ 满足 $f''(x)=a$，对所有实数 $x$ 均成立，其中 $a$ 为常数。",
+        "content.title": "函数 $f$ 满足 $f''(x)=a$，对所有实数 $x$ 均成立，其中 $a$ 为常数。",
+        "solution.correctSolution": "已知条件:\n- $f''(x)=a$ 对所有实数 $x$ 均成立，其中 $a$ 为常数。\n- $f(0)=2$ 且 $f(1)=5$。\n- 带符号定积分满足 $\\int_0^1 f(x)\\,dx=\\frac{5}{2}$。\n\n解题步骤:\n1. 积分两次，保留两个积分项：$f'(x)=ax+b$ 和 $f(x)=\\frac{a}{2}x^2+bx+c$。\n   ※ 二阶导数积分两次会产生线性项和常数项，二次项系数还要带 $1/2$。\n2. 利用 $f(0)=2$ 得 $c=2$。\n3. 利用 $f(1)=5$：$\\frac{a}{2}+b+2=5$，所以 $a+2b=6$。\n4. 在 $[0,1]$ 上逐项积分：$\\int_0^1 f(x)\\,dx=\\frac{a}{6}+\\frac{b}{2}+2=\\frac{5}{2}$。因此 $a+3b=3$。\n   ※ 定积分是对整个函数逐项积分，已确定的常数项不能丢失。\n5. 将 $a+2b=6$ 从 $a+3b=3$ 中减去，得 $b=-3$。代入 $a+2b=6$ 后得 $a=12$。\n\n验证:\n- 当 $a=12$、$b=-3$ 且 $c=2$ 时，$f(x)=6x^2-3x+2$ 给出 $f(0)=2$、$f(1)=5$ 和 $\\int_0^1 f(x)\\,dx=2-\\frac{3}{2}+2=\\frac{5}{2}$。\n\n选项核对:\n- E：与 $a=12$ 一致，因为端点关系和积分关系给出 $b=-3$，进而 $a=12$。\n- A：定积分中漏掉常数项 $2$，得到 $a+3b=15$，因此 $a=-12$。\n- B：漏掉一次项的贡献 $b/2$，因此由 $a/6+2=5/2$ 得 $a=3$。\n- C：写成 $f(x)=ax^2+bx+c$ 而非 $f(x)=\\frac{a}{2}x^2+bx+c$；所得关系导致 $a=6$。\n- D：将 $3b-2b$ 当作 $2b$，得 $b=-3/2$，进而 $a=9$。\n\n结论:\n因此答案为 E。",
+        "content.blocks.1.text": "$f(0)=2$ 且 $f(1)=5$。",
+        "content.blocks.3.text": "$a$ 的值是多少？",
+        "solution.examFocus": "连续积分时保留积分常数，并联立端点值与定积分约束确定参数",
+        "solution.reviewGuidance": "先把导数信息恢复为含全部积分常数的函数，再让端点值和定积分分别提供独立方程，最后消元。题目同时给出高阶导数、若干函数值和定积分时，按“积分还原函数—逐条形成系数关系—联立消元”的顺序处理。巧解：把端点关系和积分关系都乘到整数系数后直接相减，可避免在分数式中消元。定积分在这里是带符号的函数积分，不应擅自改成图像与坐标轴之间的无符号面积。",
+        "solution.commonErrorCauses.0": "计算定积分时漏掉已经由 $f(0)$ 确定的常数项 $2$，\n把第二条关系误写成 $a+3b=15$，最终得到 $a=-12$。",
+        "solution.commonErrorCauses.1": "建立积分关系时删去线性项 $bx$ 的贡献，\n只解 $a/6+2=5/2$，因而得到 $a=3$。",
+        "solution.commonErrorCauses.2": "连续积分两次后把二次项写成 $ax^2$，\n漏掉系数 $1/2$；用这个错误二次式联立后得到 $a=6$。",
+        "solution.commonErrorCauses.3": "消去 $a$ 时把 $3b-2b$ 错算成 $2b$，\n于是得到 $b=-3/2$，再算出 $a=9$。"
+      },
+      "en": {
+        "solution.examFocus": "Retaining integration constants through successive integrations and determining parameters from endpoint values and a definite integral",
+        "solution.reviewGuidance": "First recover the function from its derivative information, retaining all integration constants. Then let the endpoint values and definite integral provide independent equations and eliminate the unknowns. When higher derivatives, function values, and a definite integral are given together, integrate to recover the function, form coefficient relations one by one, and eliminate simultaneously. Shortcut: multiply the endpoint and integral relations to obtain integer coefficients, then subtract directly to avoid eliminating within fractions. The definite integral here is signed; do not replace it with the unsigned area between the graph and an axis.",
+        "solution.commonErrorCauses.0": "When evaluating the definite integral, omitting the constant term determined by $f(0)$, namely $2$,\nmiswriting the second relation as $a+3b=15$ and finally obtaining $a=-12$.",
+        "solution.commonErrorCauses.1": "Dropping the contribution of the linear term $bx$ when forming the integral relation,\nsolving only $a/6+2=5/2$ and therefore obtaining $a=3$.",
+        "solution.commonErrorCauses.2": "After integrating twice, writing the quadratic term as $ax^2$,\nomitting the coefficient $1/2$; solving with this incorrect quadratic gives $a=6$.",
+        "solution.commonErrorCauses.3": "When eliminating $a$, miscalculating $3b-2b$ as $2b$,\ntherefore obtaining $b=-3/2$ and then $a=9$.",
+        "solution.correctSolution": "Given:\n- $f''(x)=a$ for all real $x$, where $a$ is constant.\n- $f(0)=2$ and $f(1)=5$.\n- The signed definite integral satisfies $\\int_0^1 f(x)\\,dx=\\frac{5}{2}$.\n\nSolution steps:\n1. Integrate twice, retaining both integration terms: $f'(x)=ax+b$ and $f(x)=\\frac{a}{2}x^2+bx+c$.\n   ※ Integrating the second derivative twice introduces a linear term and a constant term; the quadratic coefficient must also include $1/2$.\n2. Use $f(0)=2$ to obtain $c=2$.\n3. Use $f(1)=5$: $\\frac{a}{2}+b+2=5$, so $a+2b=6$.\n4. Integrate every term on $[0,1]$: $\\int_0^1 f(x)\\,dx=\\frac{a}{6}+\\frac{b}{2}+2=\\frac{5}{2}$. Hence $a+3b=3$.\n   ※ Integrate the entire function term by term; do not omit the constant term that has already been determined.\n5. Subtract $a+2b=6$ from $a+3b=3$ to get $b=-3$. Substitution into $a+2b=6$ then gives $a=12$.\n\nVerification:\n- With $a=12$, $b=-3$ and $c=2$, $f(x)=6x^2-3x+2$ gives $f(0)=2$, $f(1)=5$ and $\\int_0^1 f(x)\\,dx=2-\\frac{3}{2}+2=\\frac{5}{2}$.\n\nChecking the options:\n- E: matches $a=12$, because the endpoint and integral relations give $b=-3$ and then $a=12$.\n- A: omits the constant term $2$ from the definite integral, producing $a+3b=15$ and hence $a=-12$.\n- B: drops the linear-term contribution $b/2$, so $a/6+2=5/2$ gives $a=3$.\n- C: writes $f(x)=ax^2+bx+c$ instead of $f(x)=\\frac{a}{2}x^2+bx+c$; the resulting relations lead to $a=6$.\n- D: treats $3b-2b$ as $2b$, giving $b=-3/2$ and then $a=9$.\n\nConclusion:\nTherefore, the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-TMUA-R22-M2-20260827-020-V2",
+      "sourceHash": "2817c03185a31354962d6a4dcdfbfb05a254f3433fb9cb5828d15d6dd624252e",
+      "cn": {
+        "content.blocks.0.text": "下图给出了三次函数 $f$ 的图像。",
+        "content.title": "下图给出了三次函数 $f$ 的图像。",
+        "solution.correctSolution": "已知条件:\n- 图像在 $(-3,41)$ 和 $(3,-31)$ 处有驻点。\n- $f'(x)$ 是首项系数为正的二次函数。\n\n解题步骤:\n1. 由于 $x=-3$ 和 $x=3$ 是二次导函数的零点，写成 $f'(x)=k(x+3)(x-3)=k(x^2-9)$，其中 $k>0$。\n2. 标出的函数值给出 $f(3)-f(-3)=-31-41=-72$，因此微积分基本定理给出 $\\int_{-3}^{3}k(x^2-9)\\,dx=-72$。\n   ※ 函数值差必须写成终值减初值，即 $f(3)-f(-3)$。\n3. 明确计算积分：$k\\left[\\dfrac{x^3}{3}-9x\\right]_{-3}^{3}=k\\left[(-18)-(18)\\right]=-36k$。\n   ※ 上下限都要代入原函数，负下限处的符号尤其容易漏。\n4. 令 $f$ 的变化量的两个表达式相等，得 $-36k=-72$，因此 $k=2$。\n5. 将 $x=1$ 和 $k=2$ 代入导函数：$f'(1)=2(1^2-9)=-16$。\n\n验证:\n- 当 $k=2$ 时，导函数的积分为 $-36(2)=-72$，恰好等于图示变化量 $f(3)-f(-3)$。\n- 值 $-16$ 仅出现在选项 B 中。\n\n选项核对:\n- B：与 $f'(1)=-16$ 一致。\n- A：代入 $x=0$，而非所求的 $x=1$，得到 $f'(0)=-18$。\n- C：将 $\\int_{-3}^{3}x^2\\,dx$ 误算为 $6$，得 $-48k=-72$、$k=\\dfrac{3}{2}$，最终 $f'(1)=-12$。\n- D：将实际变化量 $-31-41=-72$ 减半为 $-36$，导致 $k=1$ 和 $f'(1)=-8$。\n- E：最后代入时，将 $x^2-9$ 颠倒为 $9-x^2$，得到 $16$ 而非 $-16$。\n\n结论:\n因此答案为 B。",
+        "content.blocks.1.alt": "连续三次函数的图像，驻点标为 (−3, 41) 和 (3, −31)，两点均以曲线上的实心点表示。",
+        "content.blocks.2.text": "$f'(x)$ 是首项系数为正的二次函数。",
+        "content.blocks.3.text": "$f'(1)$ 的值是多少？",
+        "solution.examFocus": "由驻点恢复导函数的因式结构，再用函数值差对应的定积分确定比例因子并求指定点导数",
+        "solution.reviewGuidance": "两个驻点只确定了导函数的两个零点；比例因子要靠区间内的函数值变化来确定。把 $f(3)-f(-3)$ 与 $\\int_{-3}^{3}f'(x)\\,dx$ 对应后，必须展开原函数的上下限求值。看到三次函数的两个驻点坐标、导函数首项符号和两个驻点的函数值时，先写二次导函数的因式形式，再用微积分基本定理求比例因子，最后代入所问横坐标。只有驻点横坐标时只能确定导函数到一个比例因子；还需要函数值差或等价积分信息才能确定具体导数值。",
+        "solution.commonErrorCauses.0": "确定 $k=2$ 后把代入点误写成 $x=0$，\n于是算得 $f'(0)=2(0^2-9)=-18$。",
+        "solution.commonErrorCauses.1": "端点求值时把 $\\int_{-3}^{3}x^2\\,dx$ 误算成 $6$，\n从而得到积分 $-48k$、$k=\\dfrac{3}{2}$，最后算出 $-12$。",
+        "solution.commonErrorCauses.2": "把图上的纵向变化 $-31-41=-72$ 无故减半为 $-36$，\n于是由 $-36k=-36$ 得到 $k=1$ 和 $f'(1)=-8$。",
+        "solution.commonErrorCauses.3": "最后代入时把因式 $x^2-9$ 的次序反写成 $9-x^2$，\n把正确的负斜率变成 $16$。"
+      },
+      "en": {
+        "solution.examFocus": "Recovering the factored derivative from stationary points, finding its scale factor from the definite integral representing the change in function values, and evaluating the derivative at a specified point",
+        "solution.reviewGuidance": "The two stationary points determine only the two zeros of the derivative; its scale factor must be determined from the change in function values over the interval. After relating $f(3)-f(-3)$ to $\\int_{-3}^{3}f'(x)\\,dx$, explicitly evaluate the antiderivative at both limits. When a cubic’s two stationary points, the sign of the derivative’s leading coefficient, and the function values at both stationary points are given, first write the quadratic derivative in factored form, use the Fundamental Theorem of Calculus to find the scale factor, then substitute the requested horizontal coordinate. Stationary-point horizontal coordinates alone determine the derivative only up to a scale factor; the function-value difference or equivalent integral information is also needed to determine a specific derivative value.",
+        "solution.commonErrorCauses.0": "After finding $k=2$, miswriting the substitution point as $x=0$,\ntherefore calculating $f'(0)=2(0^2-9)=-18$.",
+        "solution.commonErrorCauses.1": "When evaluating endpoints, miscalculating $\\int_{-3}^{3}x^2\\,dx$ as $6$,\ntherefore obtaining the integral $-48k$, $k=\\dfrac{3}{2}$, and finally $-12$.",
+        "solution.commonErrorCauses.2": "Halving the plotted vertical change $-31-41=-72$ to $-36$ without justification,\nthen using $-36k=-36$ to obtain $k=1$ and $f'(1)=-8$.",
+        "solution.commonErrorCauses.3": "At the final substitution, reversing the order in the factor $x^2-9$ to give $9-x^2$,\nturning the correct negative gradient into $16$.",
+        "solution.correctSolution": "Given:\n- The graph has stationary points at $(-3,41)$ and $(3,-31)$.\n- $f'(x)$ is a quadratic with positive leading coefficient.\n\nSolution steps:\n1. Because $x=-3$ and $x=3$ are the zeros of the quadratic derivative, write $f'(x)=k(x+3)(x-3)=k(x^2-9)$, where $k>0$.\n2. The labelled values give $f(3)-f(-3)=-31-41=-72$, so the Fundamental Theorem of Calculus gives $\\int_{-3}^{3}k(x^2-9)\\,dx=-72$.\n   ※ The change in function values must be final minus initial, namely $f(3)-f(-3)$.\n3. Evaluate the integral explicitly: $k\\left[\\dfrac{x^3}{3}-9x\\right]_{-3}^{3}=k\\left[(-18)-(18)\\right]=-36k$.\n   ※ Evaluate the antiderivative at both limits; the sign at a negative lower limit is particularly easy to miss.\n4. Equating the two expressions for the change in $f$ gives $-36k=-72$, hence $k=2$.\n5. Substitute $x=1$ and $k=2$ into the derivative: $f'(1)=2(1^2-9)=-16$.\n\nVerification:\n- With $k=2$, the derivative integral is $-36(2)=-72$, exactly the plotted change $f(3)-f(-3)$.\n- The value $-16$ appears only in option B.\n\nChecking the options:\n- B: matches $f'(1)=-16$.\n- A: substitutes $x=0$ instead of the requested $x=1$, producing $f'(0)=-18$.\n- C: mis-evaluates $\\int_{-3}^{3}x^2\\,dx$ as $6$, giving $-48k=-72$, $k=\\dfrac{3}{2}$ and then $f'(1)=-12$.\n- D: halves the actual change $-31-41=-72$ to $-36$, leading to $k=1$ and $f'(1)=-8$.\n- E: reverses $x^2-9$ to $9-x^2$ at the final substitution and obtains $16$ instead of $-16$.\n\nConclusion:\nTherefore, the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-TMUA-R22-M2-20260827-021-V2",
+      "sourceHash": "7f5ab2b5c77338b1b546bb2f2ca2a47abc507f2d08433417332b92ba17ed7114",
+      "cn": {
+        "content.blocks.0.text": "实数 $a$ 是下列方程中的参数",
+        "content.title": "实数 $a$ 是下列方程中的参数",
+        "solution.correctSolution": "已知条件:\n- $a$ 为实数，且 $(x-a)(x^2-3x+a)=0$。\n- 方程必须恰有两个不同实根。\n\n解题步骤:\n1. 一次因式给出 $x=a$。恰有两个不同根的情形有两种：二次式有一个实重根，或二次式有两个实根且其中一个等于 $a$。\n   ※ 次数之和不等于不同根个数，重复根或共根都会减少计数。\n2. 二次式有重根时，其判别式为 $9-4a=0$，所以 $a=\\frac94$。根为 $x=\\frac32$ 和 $x=\\frac94$，两者不同。\n3. 对于共根，将 $x=a$ 代入二次式：$a^2-3a+a=a(a-2)=0$。因此 $a=0$ 或 $a=2$；这两种情形下，二次式均有两个实根。\n   ※ 检验共根最直接的方法是把线性因式给出的根代入二次式。\n4. 有效参数值为 $0$、$2$ 和 $\\frac94$，因此共有 $3$ 个值。\n\n验证:\n- 根集分别为 $\\{0,3\\}$，对应 $a=0$；$\\{1,2\\}$，对应 $a=2$；以及 $\\left\\{\\frac32,\\frac94\\right\\}$，对应 $a=\\frac94$，每个集合均包含两个值。\n\n选项核对:\n- D：与 $3$ 个 $a$ 值一致。\n- A：假设因式次数始终产生三个不同根，得到 $0$ 个参数值，对应选项 A。\n- B：只考虑 $9-4a=0$，找到唯一值 $a=\\frac94$，因此得到选项 B。\n- C：只计算共根参数 $a=0$ 和 $a=2$，得 $2$，正是选项 C。\n- E：将无效值 $a=3$ 加入 $0,2,\\frac94$，得 $4$，对应选项 E；当 $a=3$ 时，二次式无实根，因此只剩 $x=3$。\n\n结论:\n因此答案为 D。",
+        "content.blocks.2.text": "$a$ 有多少个取值，使方程恰有两个不同实根？",
+        "solution.examFocus": "通过判别式重根与因式共根两种机制计数不同实根",
+        "solution.reviewGuidance": "把“恰有两个不同根”拆成二次式内部合并和两个因式之间合并。乘积方程的参数根数题出现 “恰有若干个不同根” 时，先列每个因式的根，再系统检查重复来源。二次判别式小于零时只剩线性实根，不能产生本题要求的两个实根。",
+        "solution.commonErrorCauses.0": "认为一次因式加二次因式必然给三个不同根，\n完全忽略重根和共根，回答 $0$ 个参数。",
+        "solution.commonErrorCauses.1": "只检查判别式为零，\n得到唯一的 $a=\\frac94$，漏掉两因式共根。",
+        "solution.commonErrorCauses.2": "只代入 $x=a$ 求得 $a=0,2$，\n漏掉二次因式自身为重根的情形。",
+        "solution.commonErrorCauses.3": "除 $0,2,\\frac94$ 外，\n又把二次根和 $a$ 的根和条件 $a=3$ 当作共根条件，计成四个值。"
+      },
+      "en": {
+        "solution.examFocus": "Counting distinct real roots through repeated quadratic roots and common roots of factors",
+        "solution.reviewGuidance": "Split “exactly two distinct roots” into roots merging within the quadratic and roots shared between the two factors. For parameter questions about the number of roots of a product equation using “exactly distinct”, first list the roots of each factor, then systematically check how repetitions arise. A negative quadratic discriminant leaves only the linear real root and cannot produce the two real roots required here.",
+        "solution.commonErrorCauses.0": "Assuming a linear factor and quadratic factor necessarily give three distinct roots,\nignoring repeated and shared roots entirely and answering $0$ parameter values.",
+        "solution.commonErrorCauses.1": "Checking only for a zero discriminant,\nfinding the single value $a=\\frac94$ and omitting common roots of the two factors.",
+        "solution.commonErrorCauses.2": "Only substituting $x=a$ to find $a=0,2$,\nomitting the case where the quadratic factor itself has a repeated root.",
+        "solution.commonErrorCauses.3": "Besides $0,2,\\frac94$,\nalso treating the sum-of-roots condition involving the quadratic roots and $a$, namely $a=3$, as a common-root condition and counting four values.",
+        "solution.correctSolution": "Given:\n- $a$ is real and $(x-a)(x^2-3x+a)=0$.\n- The equation must have exactly two distinct real roots.\n\nSolution steps:\n1. The linear factor gives $x=a$. Exactly two distinct roots occur either when the quadratic has one repeated real root, or when it has two real roots and one equals $a$.\n   ※ The sum of the degrees is not the number of distinct roots; repeated or shared roots reduce the count.\n2. For a repeated quadratic root, its discriminant is $9-4a=0$, so $a=\\frac94$. The roots are $x=\\frac32$ and $x=\\frac94$, which are distinct.\n3. For overlap, substitute $x=a$ into the quadratic: $a^2-3a+a=a(a-2)=0$. Thus $a=0$ or $a=2$; in each case the quadratic has two real roots.\n   ※ The most direct way to check for a common root is to substitute the root from the linear factor into the quadratic.\n4. The valid parameter values are $0$, $2$, and $\\frac94$, so there are $3$ values.\n\nVerification:\n- The root sets are $\\{0,3\\}$ for $a=0$, $\\{1,2\\}$ for $a=2$, and $\\left\\{\\frac32,\\frac94\\right\\}$ for $a=\\frac94$, each containing exactly two values.\n\nChecking the options:\n- D: matches $3$ values of $a$.\n- A: Assuming the factor degrees always produce three distinct roots leaves $0$ parameter values, which is option A.\n- B: Considering only $9-4a=0$ finds one value, $a=\\frac94$, and therefore produces option B.\n- C: Counting only the overlap values $a=0$ and $a=2$ gives $2$, exactly option C.\n- E: Adding the spurious value $a=3$ to $0,2,\\frac94$ gives $4$, option E; at $a=3$ the quadratic has no real roots, so only $x=3$ remains.\n\nConclusion:\nTherefore, the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-TMUA-R22-M2-20260827-022-V2",
+      "sourceHash": "db9f065ab8993c263b76fc46a0ed6392a22394552749722785aea139eeb1f8e3",
+      "cn": {
+        "content.blocks.0.text": "设 $f$ 为实系数非常数多项式，并定义",
+        "content.title": "设 $f$ 为实系数非常数多项式，并定义",
+        "solution.correctSolution": "已知条件:\n- 多项式 $f$ 为实系数非常数多项式，且 $g(x)=(x-2)f'(x)$。\n- $M$ 和 $N$ 分别为 $f$ 和 $g$ 的不同实根个数。\n- 各比较 $M<N$、$M=N$ 和 $M>N$ 分别询问是否存在某个允许的多项式 $f$ 使其成立。\n\n解题步骤:\n1. 对于 $M<N$，取 $f(x)=x^2+1$，它没有实根。\n   ※ “存在某个多项式使其可能成立”允许三条比较使用不同见证，不需要寻找一个同时满足全部比较的多项式。\n2. 于是 $f'(x)=2x$ 且 $g(x)=2x(x-2)$。\n3. 此时 $M=0$ 且 $N=2$，因此 $M<N$ 可能成立。\n4. 对于 $M=N$，取一次多项式 $f(x)=x$。\n5. 此时 $f'(x)=1$ 且 $g(x)=x-2$；每个多项式均有一个不同实根，所以 $M=N=1$。\n6. 对于 $M>N$，取 $f(x)=(x-1)(x-3)$，它有两个不同实根。\n7. 此时 $f'(x)=2(x-2)$ 且 $g(x)=2(x-2)^2$，后者只有一个不同实根。因此 $M=2>N=1$。\n   ※ 重复因子只贡献一个不同实根；题目不按代数重数计数。\n8. 三个独立例子说明 $M<N$、$M=N$ 和 $M>N$ 都可能成立。\n\n验证:\n- 三个例子均为实系数非常数多项式，直接因式分解可得根数对 $(0,2)$、$(1,1)$ 和 $(2,1)$。\n- 全部可能的组合仅出现一次，即选项 E。\n\n选项核对:\n- E：与三个比较都可能成立一致。\n- A：将每个存在性可能误读为全称命题，否定所有三个比较，得到选项 A。\n- B：漏掉无实根的例子 $f=x^2+1$，因此错误地否定 $M<N$，得到选项 B。\n- C：漏掉允许的一次多项式例子 $f=x$，因此错误地否定 $M=N$，得到选项 C。\n- D：将 $g=2(x-2)^2$ 的重根计算两次，而未计算不同实根，因此否定 $M>N$，得到选项 D。\n\n结论:\n因此答案为 E。",
+        "content.blocks.2.text": "设 $M$ 和 $N$ 分别为 $f$ 和 $g$ 的不同实根个数。",
+        "content.blocks.3.text": "对于每个比较，是否存在某个多项式 $f$ 使其成立？哪个选项的判断正确？",
+        "content.options.0.text": "$M<N$： 不可能； $M=N$： 不可能； $M>N$： 不可能",
+        "content.options.1.text": "$M<N$： 不可能； $M=N$： 可能； $M>N$： 可能",
+        "content.options.2.text": "$M<N$： 可能； $M=N$： 不可能； $M>N$： 可能",
+        "content.options.3.text": "$M<N$： 可能； $M=N$： 可能； $M>N$： 不可能",
+        "content.options.4.text": "$M<N$： 可能； $M=N$： 可能； $M>N$： 可能",
+        "solution.examFocus": "存在性命题的多项式见证构造与不同实根计数",
+        "solution.reviewGuidance": "存在性命题用一个具体见证即可证明；先设计目标根数，再选择最简单的低次多项式。看到 “可能”或“存在某个” 且要比较对象数量时，优先构造例子而不是试图证明一条对所有对象成立的定理。这种见证法证明“可能”非常有效，但不能用单个例子证明“不可能”；否定存在性仍需要一般论证。",
+        "solution.commonErrorCauses.0": "把“对某个多项式可能”误读成“对所有多项式都成立”，\n因此错误否定三种比较。",
+        "solution.commonErrorCauses.1": "只在有实根的多项式中寻找例子，\n未想到用 $f=x^2+1$ 使 $M=0$。",
+        "solution.commonErrorCauses.2": "只搜索二次及更高次多项式，\n遗漏最简单的线性见证 $f=x$。",
+        "solution.commonErrorCauses.3": "把 $g=2(x-2)^2$ 的重根按重数计为两个根，\n误以为 $N=2$。"
+      },
+      "en": {
+        "solution.examFocus": "Constructing polynomial examples for existence statements and counting distinct real roots",
+        "solution.reviewGuidance": "One concrete example is enough to prove an existence statement. First design the desired root counts, then choose the simplest low-degree polynomial. When “possible” or “for some” appears in a comparison of counts, first construct examples rather than trying to prove a theorem for every object. Such examples are very effective for proving possibility, but a single example cannot prove impossibility; denying existence still requires a general argument.",
+        "solution.commonErrorCauses.0": "Misreading “possible for some polynomial” as “true for every polynomial”,\nand therefore incorrectly rejecting all three comparisons.",
+        "solution.commonErrorCauses.1": "Looking for examples only among polynomials with real roots,\nnot considering $f=x^2+1$ to obtain $M=0$.",
+        "solution.commonErrorCauses.2": "Searching only quadratic and higher-degree polynomials,\nomitting the simplest linear example $f=x$.",
+        "solution.commonErrorCauses.3": "Counting the repeated root of $g=2(x-2)^2$ twice by multiplicity,\nand incorrectly believing $N=2$.",
+        "solution.correctSolution": "Given:\n- The polynomial $f$ is non-constant with real coefficients, and $g(x)=(x-2)f'(x)$.\n- $M$ and $N$ are the numbers of distinct real roots of $f$ and $g$, respectively.\n- Each comparison $M<N$, $M=N$ and $M>N$ asks whether it is possible for some permitted polynomial $f$.\n\nSolution steps:\n1. For $M<N$, choose $f(x)=x^2+1$, which has no real roots.\n   ※ “Possible for some polynomial” allows the three comparisons to use different examples; one polynomial satisfying all comparisons simultaneously is not required.\n2. Then $f'(x)=2x$ and $g(x)=2x(x-2)$.\n3. Here $M=0$ and $N=2$, so $M<N$ is possible.\n4. For $M=N$, choose the linear polynomial $f(x)=x$.\n5. Now $f'(x)=1$ and $g(x)=x-2$; each polynomial has one distinct real root, so $M=N=1$.\n6. For $M>N$, choose $f(x)=(x-1)(x-3)$, which has two distinct real roots.\n7. Here $f'(x)=2(x-2)$ and $g(x)=2(x-2)^2$, which has only one distinct real root. Thus $M=2>N=1$.\n   ※ A repeated factor contributes only one distinct real root; the question does not count algebraic multiplicity.\n8. The three separate witnesses show that $M<N$, $M=N$ and $M>N$ are all possible.\n\nVerification:\n- The three witnesses are all non-constant real polynomials, and direct factorisation gives root-count pairs $(0,2)$, $(1,1)$ and $(2,1)$.\n- The all-possible pattern appears exactly once, as option E.\n\nChecking the options:\n- E: matches All three comparisons are possible.\n- A: Reads each existential possibility as a universal statement and rejects all three comparisons, producing option A.\n- B: Misses the no-real-root witness $f=x^2+1$ and therefore incorrectly rejects $M<N$, producing option B.\n- C: Omits the permitted linear witness $f=x$ and therefore incorrectly rejects $M=N$, producing option C.\n- D: Counts the repeated root of $g=2(x-2)^2$ twice instead of counting distinct real roots, so it rejects $M>N$ and produces option D.\n\nConclusion:\nTherefore, the answer is E."
+      }
+    }
+  ]
+}

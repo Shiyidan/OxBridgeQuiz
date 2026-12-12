@@ -1,6 +1,6 @@
-<!-- 错题解析右侧历史时间轴：倒序展示同一道题历次错误的提交时间、来源与回答状态。 -->
+<!-- 错题解析右侧时间轴：倒序展示原错误记录及每次重做的结果。 -->
 <template>
-  <aside class="attempt-timeline" :aria-label="t('历次错误记录')">
+  <aside class="attempt-timeline" :aria-label="t('答题轨迹')">
     <header class="attempt-timeline__header">
       <span>{{ t('答题轨迹') }}</span>
       <p>{{ t('共 {p0} 次记录，最近一次优先', { p0: t(total) }) }}</p>
@@ -21,7 +21,7 @@
         v-for="(item, index) in items"
         :key="item.id"
         :timestamp="formatAttemptTime(item.submittedAt)"
-        :type="isAnsweredAttempt(item) ? 'warning' : 'info'"
+        :type="item.isCorrect ? 'success' : isAnsweredAttempt(item) ? 'danger' : 'info'"
         placement="top"
       >
         <article class="attempt-card">
@@ -32,8 +32,8 @@
             <span>{{ t(attemptSequenceLabel(index)) }}</span>
           </div>
           <h3 :title="t(attemptSourceTitle(item))">{{ t(attemptSourceTitle(item)) }}</h3>
-          <p :class="{ 'attempt-card__answer--empty': !isAnsweredAttempt(item) }">
-            {{ t(attemptAnswerLabel(item)) }}
+          <p :class="{ 'attempt-card__answer--empty': !isAnsweredAttempt(item), 'attempt-card__answer--correct': item.isCorrect }">
+            {{ attemptAnswerLabel(item) }}
           </p>
           <small v-if="item.durationSeconds > 0"
             >{{ t('本题用时 {p0}', { p0: t(formatDuration(item.durationSeconds)) }) }}
@@ -46,6 +46,7 @@
 
 <script setup lang="ts">
 import { i18n, t } from '@/locales'
+import { notebookLabel } from './notebookLabel'
 
 import type { MistakeAttemptHistoryItem } from '@/api/exam'
 import AppButton from '@/components/AppButton.vue'
@@ -76,7 +77,8 @@ const attemptTimeFormatter = new Intl.DateTimeFormat(
 
 // 来源标题与当前题目模块合并展示，减少轨迹卡片中的重复说明行。
 function attemptSourceTitle(item: MistakeAttemptHistoryItem): string {
-  return props.moduleLabel ? `${item.sourceTitle} - ${props.moduleLabel}` : item.sourceTitle
+  const title = t(item.sourceTitle)
+  return props.moduleLabel ? `${title} - ${notebookLabel(props.moduleLabel)}` : title
 }
 
 // 时间轴以服务端保存的交卷时间展示，避免把保存时间误称为精确点击答案的时刻。
@@ -90,14 +92,15 @@ function isAnsweredAttempt(item: MistakeAttemptHistoryItem): boolean {
   return item.answerState === 'answered' && Boolean(item.selectedAnswer)
 }
 
-// 倒序列表仍标记其在完整错误历史中的次数，最新一条额外给出明确提示。
+// 按合并后的轨迹编号，最新一条额外给出明确提示。
 function attemptSequenceLabel(index: number): string {
   return index === 0 ? '最近一次' : `第 ${props.total - index} 次`
 }
 
-// 未回答和错误选择使用不同文案，避免把跳过题目误解为选择了空答案。
+// 未作答单独展示，已选答案标明此次判分。
 function attemptAnswerLabel(item: MistakeAttemptHistoryItem): string {
-  return isAnsweredAttempt(item) ? `回答：${item.selectedAnswer}` : '本次未作答'
+  if (!isAnsweredAttempt(item)) return t('本次未作答')
+  return t(item.isCorrect ? '回答：{p0} · 正确' : '回答：{p0} · 错误', { p0: item.selectedAnswer })
 }
 
 // 单题用时采用紧凑分秒格式，适配窄侧栏展示。
@@ -222,9 +225,13 @@ function formatDuration(seconds: number): string {
 
 .attempt-card p {
   margin: 0;
-  color: var(--color-report-orange);
+  color: var(--color-danger);
   font-size: 13px;
   font-weight: var(--weight-semi);
+}
+
+.attempt-card .attempt-card__answer--correct {
+  color: var(--color-success);
 }
 
 .attempt-card .attempt-card__answer--empty {

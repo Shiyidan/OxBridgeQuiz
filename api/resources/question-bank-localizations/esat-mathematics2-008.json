@@ -1,0 +1,622 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "120000",
+  "questions": [
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-009-V2",
+      "sourceHash": "fb33d7fd846fa26c24d9f8731f898b679cc12842fa7405aa8dd7d8e72f22f990",
+      "cn": {
+        "content.blocks.0.text": "已知 $a=\\log_5 2$ 和 $b=\\log_{10}20$，设 $c=\\log_{5^b}\\left(2^{1/b}\\right)$。",
+        "content.title": "已知 $a=\\log_5 2$ 和 $b=\\log_{10}20$，设 $c=\\log_{5^b}\\left(2^{1/b}\\right)$。",
+        "solution.correctSolution": "已知条件:\n- $a=\\log_5 2$、$b=\\log_{10}20$ 和 $c=\\log_{5^b}(2^{1/b})$。\n- 目标式引入了第四个对数，其底数和真数都含有 $c$。\n\n解题步骤:\n1. 根据对数定义，$2=5^a$。因此\n   $10=2\\cdot5=5^{a+1}$，且 $20=4\\cdot5=5^{2a+1}$。\n2. 由于 $10^b=20$，\n   $(5^{a+1})^b=5^{2a+1}$，\n   所以 $b=\\dfrac{2a+1}{a+1}$。\n3. 由 $(5^b)^c=2^{1/b}=(5^a)^{1/b}$，比较指数可得\n   $c=\\dfrac{a}{b^2}$。\n4. 设 $d=\\log_{10^c}(20^{1/c})$。根据定义，\n   $(10^c)^d=20^{1/c}$。\n   利用第 1 步中以 $5$ 为底的幂，可得\n   $5^{c(a+1)d}=5^{(2a+1)/c}$。\n5. 因此\n   $d=\\dfrac{2a+1}{c^2(a+1)}$。\n   由于 $c=a/b^2$，\n   $d=\\dfrac{(2a+1)b^4}{a^2(a+1)}$。\n6. 代入 $b=\\dfrac{2a+1}{a+1}$：\n   $d=\\dfrac{(2a+1)^5}{a^2(a+1)^5}$。\n\n验证:\n- 这里 $a,b,c>0$，因此底数 $5^b$ 和 $10^c$ 均为正数且不等于 $1$，所有分母也均不为零。\n\n选项核对:\n- B：保留了 $1/c$ 的两个因子和 $b$ 的全部四个因子，这是代入 $c=a/b^2$ 后的结果。\n- A：使用 $d=(2a+1)/(c(a+1))$，漏掉了一个 $1/c$ 因子。\n- C：取了正确最终表达式的倒数。\n- D：漏掉外部因子 $(2a+1)/(a+1)$，只计算了 $1/c^2$。\n- E：停在 $1/c=b^2/a$，未完成目标对数的方程。\n\n结论:\n因此答案为 B。",
+        "content.blocks.1.text": "将 $\\log_{10^c}\\left(20^{1/c}\\right)$ 用 $a$ 表示。",
+        "solution.commonErrorCauses.0": "选项 A：过早约去一个 $c$。\n修正：由 $c(a+1)d=(2a+1)/c$ 解得分母含 $c^2$。",
+        "solution.commonErrorCauses.1": "选项 C：在最后一个对数中颠倒了底数与真数的角色。\n修正：始终按 $(10^c)^d=20^{1/c}$ 写定义。",
+        "solution.commonErrorCauses.2": "选项 D：只代入 $1/c^2$，漏掉剩余的指数比。\n修正：保留 $d=(2a+1)/(c^2(a+1))$ 整体。",
+        "solution.commonErrorCauses.3": "选项 E：求出 $1/c$ 后便停止计算。\n修正：继续建立并解出最终变量 $d$。",
+        "solution.examFocus": "四个对数定义的连续衔接、两层中间变量消元与同底指数比较；不使用换底公式",
+        "solution.reviewGuidance": "给每个新对数依次设指数关系，先求 $b$、再求 $c$、最后求目标 $d$；全过程保留符号式，到末步才把中间变量消去。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- $a=\\log_5 2$, $b=\\log_{10}20$ and $c=\\log_{5^b}(2^{1/b})$.\n- The target introduces a fourth logarithm whose base and argument both contain $c$.\n\nSolution steps:\n1. From the logarithm definition, $2=5^a$. Therefore\n   $10=2\\cdot5=5^{a+1}$ and $20=4\\cdot5=5^{2a+1}$.\n2. Since $10^b=20$,\n   $(5^{a+1})^b=5^{2a+1}$,\n   so $b=\\dfrac{2a+1}{a+1}$.\n3. From $(5^b)^c=2^{1/b}=(5^a)^{1/b}$, equating exponents gives\n   $c=\\dfrac{a}{b^2}$.\n4. Let $d=\\log_{10^c}(20^{1/c})$. By definition,\n   $(10^c)^d=20^{1/c}$.\n   Using the powers of $5$ from step 1 gives\n   $5^{c(a+1)d}=5^{(2a+1)/c}$.\n5. Hence\n   $d=\\dfrac{2a+1}{c^2(a+1)}$.\n   Since $c=a/b^2$,\n   $d=\\dfrac{(2a+1)b^4}{a^2(a+1)}$.\n6. Substitute $b=\\dfrac{2a+1}{a+1}$:\n   $d=\\dfrac{(2a+1)^5}{a^2(a+1)^5}$.\n\nVerification:\n- Here $a,b,c>0$, so the bases $5^b$ and $10^c$ are positive and not $1$, and all denominators are non-zero.\n\nChecking the options:\n- B: keeps both factors of $1/c$ and all four factors of $b$ after $c=a/b^2$.\n- A: uses $d=(2a+1)/(c(a+1))$ and loses one factor of $1/c$.\n- C: takes the reciprocal of the correct final expression.\n- D: omits the outer factor $(2a+1)/(a+1)$ after computing $1/c^2$.\n- E: stops at $1/c=b^2/a$ and does not complete the target logarithm equation.\n\nConclusion:\nTherefore, the answer is B.",
+        "solution.commonErrorCauses.0": "Option A: one occurrence of $c$ is cancelled too early.\nCorrection: From $c(a+1)d=(2a+1)/c$ the denominator contains $c^2$.",
+        "solution.commonErrorCauses.1": "Option C: base and argument roles are reversed at the final logarithm.\nCorrection: Always use $(10^c)^d=20^{1/c}$ to write the definition.",
+        "solution.commonErrorCauses.2": "Option D: only $1/c^2$ is substituted and the remaining exponent ratio is lost.\nCorrection: Keep $d=(2a+1)/(c^2(a+1))$ as a whole.",
+        "solution.commonErrorCauses.3": "Option E: the calculation stops after finding $1/c$.\nCorrection: Continue by setting up the equation for and solving for the final variable $d$.",
+        "solution.examFocus": "Chaining four logarithm definitions, eliminating two intermediate variables, and comparing powers with a common base without using the change-of-base formula",
+        "solution.reviewGuidance": "Write an exponential relation for each new logarithm in turn: first find $b$, then $c$, and finally the target $d$. Keep symbolic expressions throughout and eliminate the intermediate variables only at the last step."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-010",
+      "sourceHash": "06351d87b80193bde933f46f6317d09e2d96e855530973fb0caa09bd7d478cd2",
+      "cn": {
+        "content.blocks.0.text": "给 $5$、$14$ 和 $32$ 各加上哪个数，才能使所得三个数按此顺序组成等比数列？",
+        "content.title": "给 $5$、$14$ 和 $32$ 各加上哪个数，才能使所得三个数按此顺序组成等比数列？",
+        "solution.correctSolution": "已知条件:\n\n- 给 $5$、$14$ 和 $32$ 各加上哪个数，才能使所得三个数按此顺序组成等比数列？\n\n解题步骤:\n\n1. 对连续三项等比数列，中间项的平方等于两端项的乘积。\n2. 因此，$(14+k)^2=(5+k)(32+k)$。\n3. 展开得 $196+28k=160+37k$，所以 $k=4$。\n4. 将 $4$ 代回原关系式并验证所有已知限制；由此确认选项 D。\n\n选项核对:\n\n- A：$2$——用相邻差相等代替比值相等。\n- B：$3$——展开乘积时漏掉一个 $k$ 项。\n- C：$5$——沿用原题形式的偏移量，而没有求解新方程。\n- D：$4$——与第 3 步的最终结果一致。\n- E：$6$——先开平方，再令相加的各部分相等。\n\n结论:\n\n因此答案为 D。",
+        "solution.examFocus": "三项等比判定与一元方程",
+        "solution.reviewGuidance": "复习“三项等比判定与一元方程”时，先独立完成推导，完整写出 $(14+k)^2=(5+k)(32+k)$、$196+28k=160+37k$、$k=4$，再逐步算到最终结果。完成后分别说明选项 A、B、C、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：改变了题干指定的对象、关系或运算步骤，因而得到 $2$；应重新核对 $(14+k)^2=(5+k)(32+k)$、$196+28k=160+37k$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：代数变形、系数、代入或运算因子处理错误，因而得到 $3$；应重新核对 $k$、$(14+k)^2=(5+k)(32+k)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 C：代数变形、系数、代入或运算因子处理错误，因而得到 $5$；应重新核对 $(14+k)^2=(5+k)(32+k)$、$196+28k=160+37k$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：幂、指数、根式或对数关系处理错误，因而得到 $6$；应重新核对 $(14+k)^2=(5+k)(32+k)$、$196+28k=160+37k$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- What number must be added to each of$5$,$14$and$32$so that the resulting three numbers, in that order, form a geometric progression?\n\nSolution steps:\n\n1. For three consecutive geometric terms, the middle square equals the product of the outer terms.\n2. Therefore,$(14+k)^2=(5+k)(32+k)$.\n3. Expanding gives$196+28k=160+37k$, so$k=4$.\n4. Substitute $4$ into the original relation and verify every stated restriction; this confirms option D.\n\nChecking the options:\n\n- A:$2$— use equality of consecutive differences instead of ratios.\n- B:$3$— lose one$k$term when expanding the product.\n- C:$5$— reuse the source-style offset rather than solve the new equation.\n- D:$4$— matches the final result established in step 3.\n- E:$6$— take a square root before expanding and equate additive parts.\n\nConclusion:\n\nTherefore, the answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A: the object, relation, or calculation specified in the question was changed; this gives $2$; recheck the derivation steps involving $(14+k)^2=(5+k)(32+k)$, $196+28k=160+37k$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing B: an error was made in algebraic manipulation, coefficients, substitution, or calculation factors; this gives $3$; recheck the derivation steps involving $k$, $(14+k)^2=(5+k)(32+k)$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing C: an error was made in algebraic manipulation, coefficients, substitution, or calculation factors; this gives $5$; recheck the derivation steps involving $(14+k)^2=(5+k)(32+k)$, $196+28k=160+37k$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $6$; recheck the derivation steps involving $(14+k)^2=(5+k)(32+k)$, $196+28k=160+37k$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Testing three terms of a geometric progression and solving an equation in one unknown",
+        "solution.reviewGuidance": "When reviewing “Testing three terms of a geometric progression and solving an equation in one unknown”, first derive the result independently, writing out $(14+k)^2=(5+k)(32+k)$, $196+28k=160+37k$, $k=4$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, C, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-012",
+      "sourceHash": "183ade7665153238a12e0b823141b11a773df74952b5d4a0d84c97ac2431ff16",
+      "cn": {
+        "content.blocks.0.text": "已知 $\\log_3 2=a$ 和 $\\log_3 5=b$，求 $\\log_3(540\\sqrt2)$。",
+        "content.title": "已知 $\\log_3 2=a$ 和 $\\log_3 5=b$，求 $\\log_3(540\\sqrt2)$。",
+        "solution.correctSolution": "已知条件:\n\n- 已知 $\\log_3 2=a$ 和 $\\log_3 5=b$，求 $\\log_3(540\\sqrt2)$。\n\n解题步骤:\n\n1. 由于 $540=2^2\\cdot3^3\\cdot5$，乘以 $\\sqrt2$ 后得 $2^{5/2}3^3 5$。\n2. 取以 $3$ 为底的对数，得 $(5/2)\\log_3 2+3+\\log_3 5=(5/2)a+b+3$。\n3. 将 $\\dfrac52a+b+3$ 代回原关系式并验证所有已知限制；由此确认选项 A。\n\n选项核对:\n\n- A：$\\dfrac52a+b+3$——与第 2 步的最终结果一致。\n- B：$2a+b+3$——忽略额外的因子 $\\sqrt2$。\n- C：$\\dfrac32a+b+3$——将 $2$ 的二分之一次幂减去，而非加上。\n- D：$5a+2b+3$——将所有质因数的指数加倍。\n- E：$\\dfrac52a+b+1$——将 $3^3$ 的贡献当作 $1$。\n\n结论:\n\n因此答案为 A。",
+        "solution.examFocus": "质因数分解与对数幂法则",
+        "solution.reviewGuidance": "复习“质因数分解与对数幂法则”时，先独立完成推导，完整写出 $540=2^2\\cdot3^3\\cdot5$、$\\sqrt2$、$2^{5/2}3^3 5$，再逐步算到最终结果。完成后分别说明选项 B、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 B：正负号、加减方向或运算次序处理错误，因而得到 $2a+b+3$；应重新核对 $540=2^2\\cdot3^3\\cdot5$、$\\sqrt2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：幂、指数、根式或对数关系处理错误，因而得到 $\\dfrac32a+b+3$；应重新核对 $2$、$540=2^2\\cdot3^3\\cdot5$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：幂、指数、根式或对数关系处理错误，因而得到 $5a+2b+3$；应重新核对 $540=2^2\\cdot3^3\\cdot5$、$\\sqrt2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：改变了题干指定的对象、关系或运算步骤，因而得到 $\\dfrac52a+b+1$；应重新核对 $3^3$、$1$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- Given$\\log_3 2=a$and$\\log_3 5=b$, find$\\log_3(540\\sqrt2)$.\n\nSolution steps:\n\n1. Since$540=2^2\\cdot3^3\\cdot5$, multiplying by$\\sqrt2$gives$2^{5/2}3^3 5$.\n2. Taking the base-$3$logarithm gives$(5/2)\\log_3 2+3+\\log_3 5=(5/2)a+b+3$.\n3. Substitute $\\dfrac52a+b+3$ into the original relation and verify every stated restriction; this confirms option A.\n\nChecking the options:\n\n- A:$\\dfrac52a+b+3$— matches the final result established in step 2.\n- B:$2a+b+3$— ignore the additional factor$\\sqrt2$.\n- C:$\\dfrac32a+b+3$— subtract rather than add the half-power of$2$.\n- D:$5a+2b+3$— double all prime exponents.\n- E:$\\dfrac52a+b+1$— treat$3^3$as contributing$1$.\n\nConclusion:\n\nTherefore, the answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B: an error was made in signs, addition or subtraction, or the order of operations; this gives $2a+b+3$; recheck the derivation steps involving $540=2^2\\cdot3^3\\cdot5$, $\\sqrt2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing C: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $\\dfrac32a+b+3$; recheck the derivation steps involving $2$, $540=2^2\\cdot3^3\\cdot5$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $5a+2b+3$; recheck the derivation steps involving $540=2^2\\cdot3^3\\cdot5$, $\\sqrt2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: the object, relation, or calculation specified in the question was changed; this gives $\\dfrac52a+b+1$; recheck the derivation steps involving $3^3$, $1$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Prime factorisation and the logarithm power rule",
+        "solution.reviewGuidance": "When reviewing “Prime factorisation and the logarithm power rule”, first derive the result independently, writing out $540=2^2\\cdot3^3\\cdot5$, $\\sqrt2$, $2^{5/2}3^3 5$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options B, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-013",
+      "sourceHash": "7a4ee0dedfbc72e09ce1e5f41fe93a24a4ac70b5ba750860be6466b484e5938a",
+      "cn": {
+        "content.blocks.0.text": "等概率选取整数 $n$，其取值来自 $\\{1,2,3,4,5,6\\}$。$3^n<5n+4$ 成立的概率是多少？",
+        "content.title": "等概率选取整数 $n$，其取值来自 $\\{1,2,3,4,5,6\\}$。$3^n<5n+4$ 成立的概率是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 等概率选取整数 $n$，其取值来自 $\\{1,2,3,4,5,6\\}$。$3^n<5n+4$ 成立的概率是多少？\n\n解题步骤:\n\n1. 检验六个取值，$n=1$ 和 $n=2$ 满足条件：$3<9$ 且 $9<14$。\n2. 因此，在 $n=3$ 时，$27>19$，此后指数一侧增长更快，后续取值均不满足条件。\n3. 所以概率为 $2/6=1/3$。\n4. 检查有利结果数与总结果数是否采用相同限制，且概率是否介于 0 和 1 之间；由此确认选项 B。\n\n选项核对:\n\n- A：$\\dfrac16$——只计入 $n=1$。\n- B：$\\dfrac13$——与第 3 步的最终结果一致。\n- C：$\\dfrac12$——将 $n=3$ 计入，原因是比较了 $3n$ 与 $5n+4$。\n- D：$\\dfrac23$——假设前四个整数均满足不等式。\n- E：$\\dfrac56$——认为只有最大取值不满足条件。\n\n结论:\n\n因此答案为 B。",
+        "solution.examFocus": "有限样本枚举与指数不等式",
+        "solution.reviewGuidance": "复习“有限样本枚举与指数不等式”时，先独立完成推导，完整写出 $n=1$、$n=2$、$3<9$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：样本空间、组合数或计数范围处理错误，因而得到 $\\dfrac16$；应重新核对 $n=1$、$n=2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：改变了题干指定的对象、关系或运算步骤，因而得到 $\\dfrac12$；应重新核对 $n=3$、$3n$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：改变了题干指定的对象、关系或运算步骤，因而得到 $\\dfrac23$；应重新核对 $n=1$、$n=2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：漏掉题干条件、必要项或另一组有效结果，因而得到 $\\dfrac56$；应重新核对 $n=1$、$n=2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- An integer$n$is chosen uniformly from$\\{1,2,3,4,5,6\\}$. What is the probability that$3^n<5n+4$?\n\nSolution steps:\n\n1. Testing the six values gives true for$n=1$and$n=2$:$3<9$and$9<14$.\n2. Therefore, at$n=3$,$27>19$, and the exponential side then grows faster, so no later value works.\n3. Thus the probability is$2/6=1/3$.\n4. Check that the favourable and total counts use the same restrictions and that the probability lies between 0 and 1; this confirms option B.\n\nChecking the options:\n\n- A:$\\dfrac16$— count only$n=1$.\n- B:$\\dfrac13$— matches the final result established in step 3.\n- C:$\\dfrac12$— include$n=3$by comparing$3n$with$5n+4$.\n- D:$\\dfrac23$— assume the inequality holds for the first four integers.\n- E:$\\dfrac56$— treat only the largest value as failing.\n\nConclusion:\n\nTherefore, the answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A: an error was made in the sample space, combinations, or counting range; this gives $\\dfrac16$; recheck the derivation steps involving $n=1$, $n=2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing C: the object, relation, or calculation specified in the question was changed; this gives $\\dfrac12$; recheck the derivation steps involving $n=3$, $3n$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: the object, relation, or calculation specified in the question was changed; this gives $\\dfrac23$; recheck the derivation steps involving $n=1$, $n=2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: a stated condition, a necessary term, or another set of valid results was omitted; this gives $\\dfrac56$; recheck the derivation steps involving $n=1$, $n=2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Enumerating a finite sample space and exponential inequalities",
+        "solution.reviewGuidance": "When reviewing “Enumerating a finite sample space and exponential inequalities”, first derive the result independently, writing out $n=1$, $n=2$, $3<9$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-014",
+      "sourceHash": "a71d8f542978435cccedd646a33d644d9538fe9b0f2e054c02307baac3b6f119",
+      "cn": {
+        "content.blocks.0.text": "在所列 $x$ 的取值中，哪一个使 $(9\\cos^2x-6\\sin x+10)^2$ 最小？",
+        "content.title": "在所列 $x$ 的取值中，哪一个使 $(9\\cos^2x-6\\sin x+10)^2$ 最小？",
+        "solution.correctSolution": "已知条件:\n\n- 在所列 $x$ 的取值中，哪一个使 $(9\\cos^2x-6\\sin x+10)^2$ 最小？\n\n解题步骤:\n\n1. 设 $s=\\sin x$。括号内的表达式为 $9(1-s^2)-6s+10=19-6s-9s^2$。\n2. 这个开口向下的二次式在 $[-1,1]$ 上的最小值位于端点：值为 $4$ 时对应 $s=1$，值为 $16$ 时对应 $s=-1$。\n3. 因此，它始终为正，平方后大小关系不变。最小值出现在 $\\sin x=1$ 时，对应选项中的 $x=\\pi/2$。\n4. 将 $\\dfrac{\\pi}{2}$ 代回原关系式并验证所有已知限制；由此确认选项 C。\n\n选项核对:\n\n- A：$0$——假设 $\\cos x=1$ 必定使表达式最小。\n- B：$\\pi$——令 $\\sin x=0$，却没有检查端点值。\n- C：$\\dfrac{\\pi}{2}$——与第 3 步的最终结果一致。\n- D：$\\dfrac{3\\pi}{2}$——选择 $\\sin x=-1$，颠倒了线性项的符号。\n- E：$2\\pi$——认为终边相同的端点自然就是最优取值。\n\n结论:\n\n因此答案为 C。",
+        "solution.examFocus": "特殊角代入与有限候选比较",
+        "solution.reviewGuidance": "复习“特殊角代入与有限候选比较”时，先独立完成推导，完整写出 $s=\\sin x$、$9(1-s^2)-6s+10=19-6s-9s^2$、$[-1,1]$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：改变了题干指定的对象、关系或运算步骤，因而得到 $0$；应重新核对 $\\cos x=1$、$s=\\sin x$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：改变了题干指定的对象、关系或运算步骤，因而得到 $\\pi$；应重新核对 $\\sin x=0$、$s=\\sin x$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：正负号、加减方向或运算次序处理错误，因而得到 $\\dfrac{3\\pi}{2}$；应重新核对 $\\sin x=-1$、$s=\\sin x$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：代数变形、系数、代入或运算因子处理错误，因而得到 $2\\pi$；应重新核对 $s=\\sin x$、$9(1-s^2)-6s+10=19-6s-9s^2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- For which listed value of$x$is$(9\\cos^2x-6\\sin x+10)^2$minimized?\n\nSolution steps:\n\n1. Let$s=\\sin x$. The inner expression is$9(1-s^2)-6s+10=19-6s-9s^2$.\n2. This concave quadratic has its minimum on$[-1,1]$at an endpoint: it is$4$at$s=1$and$16$at$s=-1$.\n3. Therefore, it remains positive, so squaring preserves the comparison. The minimum occurs when$\\sin x=1$, namely$x=\\pi/2$among the options.\n4. Substitute $\\dfrac{\\pi}{2}$ into the original relation and verify every stated restriction; this confirms option C.\n\nChecking the options:\n\n- A:$0$— assume$\\cos x=1$must minimize the expression.\n- B:$\\pi$— set$\\sin x=0$without checking the endpoint values.\n- C:$\\dfrac{\\pi}{2}$— matches the final result established in step 3.\n- D:$\\dfrac{3\\pi}{2}$— choose$\\sin x=-1$, reversing the sign of the linear term.\n- E:$2\\pi$— treat coterminal endpoints as automatically optimal.\n\nConclusion:\n\nTherefore, the answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A: the object, relation, or calculation specified in the question was changed; this gives $0$; recheck the derivation steps involving $\\cos x=1$, $s=\\sin x$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing B: the object, relation, or calculation specified in the question was changed; this gives $\\pi$; recheck the derivation steps involving $\\sin x=0$, $s=\\sin x$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: an error was made in signs, addition or subtraction, or the order of operations; this gives $\\dfrac{3\\pi}{2}$; recheck the derivation steps involving $\\sin x=-1$, $s=\\sin x$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in algebraic manipulation, coefficients, substitution, or calculation factors; this gives $2\\pi$; recheck the derivation steps involving $s=\\sin x$, $9(1-s^2)-6s+10=19-6s-9s^2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Substituting special angles and comparing a finite set of candidates",
+        "solution.reviewGuidance": "When reviewing “Substituting special angles and comparing a finite set of candidates”, first derive the result independently, writing out $s=\\sin x$, $9(1-s^2)-6s+10=19-6s-9s^2$, $[-1,1]$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-015",
+      "sourceHash": "2af691ad6be5f8953eea09bf334cb8ebb2001eefc19d8f2cda896622afd94a95",
+      "cn": {
+        "content.blocks.0.text": "图中给出了函数 $g$ 的图像。哪幅选项图可能表示 $g'$？",
+        "content.title": "图中给出了函数 $g$ 的图像。哪幅选项图可能表示 $g'$？",
+        "solution.correctSolution": "已知条件:\n\n- 图中给出了函数 $g$ 的图像。哪幅选项图可能表示 $g'$？\n\n解题步骤:\n\n1. 题干图像的驻点位于 $x=-1,0,1$。\n2. 因此，它在连续四个区间上依次递减、递增、递减、递增，所以 $g'$ 的符号依次为 $-,+,-,+$，且在这三个点处为零。\n3. 只有图 A 是具有上述根和符号分布、并穿过横轴的三次函数图像。\n4. 将每幅图与推导出的边界、方向、截距或尺度条件比较；只有选项 D 满足全部条件。\n\n选项核对:\n\n- A：选项 A 的图——照搬 $g$ 的四次函数形状，没有降低次数。\n- B：选项 B 的图——选择导函数的相反数，颠倒了每个单调区间。\n- C：选项 C 的图——使用只有两次符号变化的二次函数，仿佛题干是三次函数。\n- D：选项 D 的图——与第 3 步的最终结果一致。\n\n结论:\n\n因此答案为 D。",
+        "content.blocks.1.alt": "题目示意图",
+        "solution.examFocus": "原函数增减与导函数符号图像",
+        "solution.reviewGuidance": "复习“原函数增减与导函数符号图像”时，先独立完成推导，完整写出 $x=-1,0,1$，再逐步算到最终结果。完成后分别说明选项 A、B、C 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：改变了题干指定的对象、关系或运算步骤；应重新核对 $g$、$x=-1,0,1$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：正负号、加减方向或运算次序处理错误；应重新核对 $x=-1,0,1$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 C：正负号、加减方向或运算次序处理错误；应重新核对 $x=-1,0,1$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- The graph of a function$g$is shown. Which option diagram could represent$g'$?\n\nSolution steps:\n\n1. The stem graph has stationary points at$x=-1,0,1$.\n2. Therefore, it decreases, increases, decreases and increases across the four successive intervals, so$g'$has signs$-,+,-,+$and zeros at those three points.\n3. Only Diagram A is a cubic crossing the axis with that root and sign pattern.\n4. Compare every diagram with the derived boundary, direction, intercept or scale conditions; only option D satisfies all of them.\n\nChecking the options:\n\n- A: the diagram in option A — copy the quartic shape of$g$instead of lowering the degree.\n- B: the diagram in option B — choose the negative of the derivative, reversing every monotonicity interval.\n- C: the diagram in option C — use a quadratic with only two sign changes, as though differentiating a cubic stem.\n- D: the diagram in option D — matches the final result established in step 3.\n\nConclusion:\n\nTherefore, the answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A: the object, relation, or calculation specified in the question was changed; recheck the derivation steps involving $g$, $x=-1,0,1$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing B: an error was made in signs, addition or subtraction, or the order of operations; recheck the derivation steps involving $x=-1,0,1$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing C: an error was made in signs, addition or subtraction, or the order of operations; recheck the derivation steps involving $x=-1,0,1$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Increasing and decreasing intervals of a function and the sign graph of its derivative",
+        "solution.reviewGuidance": "When reviewing “Increasing and decreasing intervals of a function and the sign graph of its derivative”, first derive the result independently, writing out $x=-1,0,1$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, C. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-016",
+      "sourceHash": "1a60ce054e897f427b7bc8f50ec40c565113336fc4d6c4b8b5c6ba67e970a773",
+      "cn": {
+        "content.blocks.0.text": "一次研讨会结束时，每位参与者与其余每人各握手一次。共握手 $45$ 次。共有多少位参与者？",
+        "content.title": "一次研讨会结束时，每位参与者与其余每人各握手一次。共握手 $45$ 次。共有多少位参与者？",
+        "solution.correctSolution": "已知条件:\n\n- 一次研讨会结束时，每位参与者与其余每人各握手一次。共握手 $45$ 次。共有多少位参与者？\n\n解题步骤:\n\n1. 若有 $n$ 位参与者，无序配对数为 $n(n-1)/2$。\n2. 因此，求解 $n(n-1)/2=45$ 得 $n^2-n-90=0=(n-10)(n+9)$。\n3. 正解为 $n=10$。\n4. 将 $10$ 代回原关系式并验证所有已知限制；由此确认选项 E。\n\n选项核对:\n\n- A：$9$——使用 $n(n+1)/2=45$。\n- B：$90$——把握手次数加倍后直接作为答案，没有解二次方程。\n- C：$11$——已计入配对后又加一。\n- D：$45$——直接将人数等同于握手次数。\n- E：$10$——与第 3 步的最终结果一致。\n\n结论:\n\n因此答案为 E。",
+        "solution.examFocus": "组合计数与二次方程",
+        "solution.reviewGuidance": "复习“组合计数与二次方程”时，先独立完成推导，完整写出 $n(n-1)/2$、$n(n-1)/2=45$、$n^2-n-90=0=(n-10)(n+9)$，再逐步算到最终结果。完成后分别说明选项 A、B、C、D 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：改变了题干指定的对象、关系或运算步骤，因而得到 $9$；应重新核对 $n(n+1)/2=45$、$n(n-1)/2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：样本空间、组合数或计数范围处理错误，因而得到 $90$；应重新核对 $n(n-1)/2$、$n(n-1)/2=45$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 C：样本空间、组合数或计数范围处理错误，因而得到 $11$；应重新核对 $n(n-1)/2$、$n(n-1)/2=45$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 D：改变了题干指定的对象、关系或运算步骤，因而得到 $45$；应重新核对 $n(n-1)/2$、$n(n-1)/2=45$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- At the end of a workshop, every participant shakes hands once with every other participant. There are$45$handshakes. How many participants are there?\n\nSolution steps:\n\n1. With$n$participants, the number of unordered pairs is$n(n-1)/2$.\n2. Therefore, solving$n(n-1)/2=45$gives$n^2-n-90=0=(n-10)(n+9)$.\n3. The positive solution is$n=10$.\n4. Substitute $10$ into the original relation and verify every stated restriction; this confirms option E.\n\nChecking the options:\n\n- A:$9$— use$n(n+1)/2=45$.\n- B:$90$— double the handshake count and report it without solving the quadratic.\n- C:$11$— add one after already accounting for pairs.\n- D:$45$— equate participants directly with handshakes.\n- E:$10$— matches the final result established in step 3.\n\nConclusion:\n\nTherefore, the answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A: the object, relation, or calculation specified in the question was changed; this gives $9$; recheck the derivation steps involving $n(n+1)/2=45$, $n(n-1)/2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing B: an error was made in the sample space, combinations, or counting range; this gives $90$; recheck the derivation steps involving $n(n-1)/2$, $n(n-1)/2=45$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing C: an error was made in the sample space, combinations, or counting range; this gives $11$; recheck the derivation steps involving $n(n-1)/2$, $n(n-1)/2=45$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing D: the object, relation, or calculation specified in the question was changed; this gives $45$; recheck the derivation steps involving $n(n-1)/2$, $n(n-1)/2=45$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Combinatorial counting and quadratic equations",
+        "solution.reviewGuidance": "When reviewing “Combinatorial counting and quadratic equations”, first derive the result independently, writing out $n(n-1)/2$, $n(n-1)/2=45$, $n^2-n-90=0=(n-10)(n+9)$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, C, D. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-018",
+      "sourceHash": "3ed72e9ed632289b8bdc82ba57474f429946bd959ba2edc19fcec11454a7f6b2",
+      "cn": {
+        "content.blocks.0.text": "联立方程为",
+        "content.title": "联立方程为",
+        "solution.correctSolution": "已知条件:\n\n- 联立方程为\n- $y(x+2)=x^2,\\qquad x+y=\\beta,$\n- 其中 $\\beta$ 为实数。$\\beta$ 取何值时，$x$ 有两个不同的实数解？\n\n解题步骤:\n\n1. 因此，将 $y=\\beta-x$ 代入 $y(x+2)=x^2$。\n2. 得到 $2x^2+(2-\\beta)x-2\\beta=0$。\n3. 因此，要有两个不同实根，判别式须满足 $(2-\\beta)^2+16\\beta=\\beta^2+12\\beta+4>0$。\n4. 边界根为 $-6\\pm4\\sqrt2$，开口向上的二次式在两根外侧为正。\n5. 展开因式，并将求出的根代回原方程；由此确认选项 B。\n\n选项核对:\n\n- A：$-6-4\\sqrt2<\\beta<-6+4\\sqrt2$——选取判别式为负的区间。\n- B：$\\beta<-6-4\\sqrt2$ 或 $\\beta>-6+4\\sqrt2$——与第 4 步的最终结果一致。\n- C：$\\beta<-6+4\\sqrt2$——只保留下界一侧的分支。\n- D：$\\beta>-6-4\\sqrt2$——只保留上界一侧的分支。\n- E：$\\beta$ 的所有实数取值——假设平方项使判别式对每个参数值都为正。\n\n结论:\n\n因此答案为 B。",
+        "content.blocks.2.text": "其中 $\\beta$ 为实数。$\\beta$ 取何值时，$x$ 有两个不同的实数解？",
+        "content.options.1.text": "$\\beta<-6-4\\sqrt2$ 或 $\\beta>-6+4\\sqrt2$",
+        "content.options.4.text": "$\\beta$ 的所有实数取值",
+        "solution.examFocus": "消元、判别式和参数二次不等式",
+        "solution.reviewGuidance": "复习“消元、判别式和参数二次不等式”时，先独立完成推导，完整写出 $y=\\beta-x$、$y(x+2)=x^2$、$2x^2+(2-\\beta)x-2\\beta=0$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：正负号、加减方向或运算次序处理错误，因而得到 $-6-4\\sqrt2<\\beta<-6+4\\sqrt2$；应重新核对 $y=\\beta-x$、$y(x+2)=x^2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：漏掉题干条件、必要项或另一组有效结果，因而得到 $\\beta<-6+4\\sqrt2$；应重新核对 $y=\\beta-x$、$y(x+2)=x^2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：漏掉题干条件、必要项或另一组有效结果，因而得到 $\\beta>-6-4\\sqrt2$；应重新核对 $y=\\beta-x$、$y(x+2)=x^2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：幂、指数、根式或对数关系处理错误；应重新核对 $y=\\beta-x$、$y(x+2)=x^2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- The simultaneous equations are\n-$y(x+2)=x^2,\\qquad x+y=\\beta,$\n- where$\\beta$is real. For which values of$\\beta$are there two distinct real solutions for$x$?\n\nSolution steps:\n\n1. Therefore, substitute$y=\\beta-x$into$y(x+2)=x^2$.\n2. This gives$2x^2+(2-\\beta)x-2\\beta=0$.\n3. Therefore, two distinct real roots require discriminant$(2-\\beta)^2+16\\beta=\\beta^2+12\\beta+4>0$.\n4. The boundary roots are$-6\\pm4\\sqrt2$, and the upward-opening quadratic is positive outside them.\n5. Expand the factors and substitute the resulting root values into the original equation; this confirms option B.\n\nChecking the options:\n\n- A:$-6-4\\sqrt2<\\beta<-6+4\\sqrt2$— choose the interval where the discriminant is negative.\n- B:$\\beta<-6-4\\sqrt2$or$\\beta>-6+4\\sqrt2$— matches the final result established in step 4.\n- C:$\\beta<-6+4\\sqrt2$— keep only the lower-bound branch.\n- D:$\\beta>-6-4\\sqrt2$— keep only the upper-bound branch.\n- E: All real values of$\\beta$— assume the squared term makes the discriminant positive for every parameter.\n\nConclusion:\n\nTherefore, the answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A: an error was made in signs, addition or subtraction, or the order of operations; this gives $-6-4\\sqrt2<\\beta<-6+4\\sqrt2$; recheck the derivation steps involving $y=\\beta-x$, $y(x+2)=x^2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing C: a stated condition, a necessary term, or another set of valid results was omitted; this gives $\\beta<-6+4\\sqrt2$; recheck the derivation steps involving $y=\\beta-x$, $y(x+2)=x^2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: a stated condition, a necessary term, or another set of valid results was omitted; this gives $\\beta>-6-4\\sqrt2$; recheck the derivation steps involving $y=\\beta-x$, $y(x+2)=x^2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in powers, exponents, radicals, or logarithmic relations; recheck the derivation steps involving $y=\\beta-x$, $y(x+2)=x^2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Elimination, discriminants, and quadratic inequalities involving a parameter",
+        "solution.reviewGuidance": "When reviewing “Elimination, discriminants, and quadratic inequalities involving a parameter”, first derive the result independently, writing out $y=\\beta-x$, $y(x+2)=x^2$, $2x^2+(2-\\beta)x-2\\beta=0$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-019",
+      "sourceHash": "0e201858775c7755568ee9b9ccfc3931c253766b9c2090a032ec6868d0a46918",
+      "cn": {
+        "content.blocks.0.text": "一个等差数列的首项为 $26$，前 $12$ 项和为 $510$。其公差是多少？",
+        "content.title": "一个等差数列的首项为 $26$，前 $12$ 项和为 $510$。其公差是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 一个等差数列的首项为 $26$，前 $12$ 项和为 $510$。其公差是多少？\n\n解题步骤:\n\n1. 使用 $S_n=n[2a+(n-1)d]/2$。\n2. 接下来的关系式化简为 $510=6[52+11d]=312+66d$。\n3. 因此，$66d=198$ 且 $d=3$。\n4. 将结果代回给定的通项或求和关系式，验证相邻项的差或比值；由此确认选项 C。\n\n选项核对:\n\n- A：$2$——在首因子和末项的偏移量中都使用 $n=11$。\n- B：$\\dfrac52$——将剩余量除以 $n(n-1)/2$ 时出错。\n- C：$3$——与第 3 步的最终结果一致。\n- D：$\\dfrac72$——使用 $2a=50$，代替 $52$。\n- E：$4$——漏掉求和公式中的因子 $1/2$，之后补偿不完整。\n\n结论:\n\n因此答案为 C。",
+        "solution.examFocus": "等差数列前$n$项和",
+        "solution.reviewGuidance": "复习“等差数列前$n$项和”时，先独立完成推导，完整写出 $S_n=n[2a+(n-1)d]/2$、$510=6[52+11d]=312+66d$、$66d=198$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：代数变形、系数、代入或运算因子处理错误，因而得到 $2$；应重新核对 $n=11$、$S_n=n[2a+(n-1)d]/2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：代数变形、系数、代入或运算因子处理错误，因而得到 $\\dfrac52$；应重新核对 $n(n-1)/2$、$S_n=n[2a+(n-1)d]/2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：改变了题干指定的对象、关系或运算步骤，因而得到 $\\dfrac72$；应重新核对 $2a=50$、$52$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：漏掉题干条件、必要项或另一组有效结果，因而得到 $4$；应重新核对 $1/2$、$S_n=n[2a+(n-1)d]/2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- An arithmetic progression has first term$26$and sum of its first$12$terms equal to$510$. What is the common difference?\n\nSolution steps:\n\n1. Use$S_n=n[2a+(n-1)d]/2$.\n2. The next relation simplifies to $510=6[52+11d]=312+66d$.\n3. Therefore,$66d=198$and$d=3$.\n4. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio; this confirms option C.\n\nChecking the options:\n\n- A:$2$— use$n=11$in both the leading factor and final-term offset.\n- B:$\\dfrac52$— divide the residual by$n(n-1)/2$incorrectly.\n- C:$3$— matches the final result established in step 3.\n- D:$\\dfrac72$— use$2a=50$rather than$52$.\n- E:$4$— omit the factor$1/2$in the sum formula and then compensate incompletely.\n\nConclusion:\n\nTherefore, the answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A: an error was made in algebraic manipulation, coefficients, substitution, or calculation factors; this gives $2$; recheck the derivation steps involving $n=11$, $S_n=n[2a+(n-1)d]/2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing B: an error was made in algebraic manipulation, coefficients, substitution, or calculation factors; this gives $\\dfrac52$; recheck the derivation steps involving $n(n-1)/2$, $S_n=n[2a+(n-1)d]/2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: the object, relation, or calculation specified in the question was changed; this gives $\\dfrac72$; recheck the derivation steps involving $2a=50$, $52$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: a stated condition, a necessary term, or another set of valid results was omitted; this gives $4$; recheck the derivation steps involving $1/2$, $S_n=n[2a+(n-1)d]/2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Sum of the first $n$ terms of an arithmetic progression",
+        "solution.reviewGuidance": "When reviewing “Sum of the first $n$ terms of an arithmetic progression”, first derive the result independently, writing out $S_n=n[2a+(n-1)d]/2$, $510=6[52+11d]=312+66d$, $66d=198$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-021-V2",
+      "sourceHash": "091dfd07926b74274d4052bde197f375de7f92eab5ef4b5ba31a5eef9f6d5419",
+      "cn": {
+        "content.blocks.0.text": "在三角形 $PQR$ 中，$S$ 在 $PQ$ 上，$T$ 在 $PR$ 上。$ST$ 平行于 $QR$。已知 $PS=4$、$SQ=6$，且三角形 $PQR$ 的面积为 $75$。",
+        "content.title": "在三角形 $PQR$ 中，$S$ 在 $PQ$ 上，$T$ 在 $PR$ 上。$ST$ 平行于 $QR$。已知 $PS=4$、$SQ=6$，且三角形 $PQR$ 的面积为 $75$。",
+        "solution.correctSolution": "已知条件:\n- ST 平行于 QR，S 在 PQ 上，T 在 PR 上。\n- $PS=4$、$SQ=6$，且三角形 $PQR$ 的面积为 $75$。\n\n解题步骤:\n1. 由于 ST 平行于 QR，三角形 PST 与 PQR 相似。\n2. 线性比例为 $PS/PQ=4/(4+6)=2/5$。\n   ※ 小三角形的线性比应取上段边长占完整对应边的比例，面积比还要把该比例平方。\n3. 面积按线性比例的平方变化，因此所求面积为 $75(2/5)^2=12$。\n\n验证:\n- 只有选项 D 与独立推导的结论 $12$ 一致。\n\n选项核对:\n- D：与 $12$ 一致。\n- A：将线性比例 $4/10$ 直接用于面积。\n- B：将下段所占比例 $6/10$ 用作上方三角形的线性比例。\n- C：从总面积中减去较小边所占的比例。\n- E：将正确面积比的补数当作小三角形的面积。\n\n结论:\n因此答案为 D。",
+        "content.blocks.1.text": "三角形 $PST$ 的面积是多少？",
+        "content.blocks.2.alt": "三角形 PQR 中，S 在 PQ 上，T 在 PR 上，ST 平行于 QR；PS 和 SQ 分别标为 4 和 6。",
+        "solution.examFocus": "用相似三角形的线性比平方求面积",
+        "solution.reviewGuidance": "先由平行线建立对应三角形相似，再写出正确方向的线性比。面积题出现相似三角形时，长度比要平方后才能用于面积；先标明小三角形与大三角形的对应边。平方关系只适用于相似图形；没有相似条件时不能直接套用。",
+        "solution.commonErrorCauses.0": "把边长比 $4/10$ 直接当成面积比。",
+        "solution.commonErrorCauses.1": "错用下段长度 $6/10$ 作为小三角形的线性比例。",
+        "solution.commonErrorCauses.2": "用总面积减去一个长度比例，\n混合了不同量纲。",
+        "solution.commonErrorCauses.3": "求成了剩余梯形的面积比例。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- ST is parallel to QR, with S on PQ and T on PR.\n- $PS=4$, $SQ=6$ and the area of triangle $PQR$ is $75$.\n\nSolution steps:\n1. Since ST is parallel to QR, triangles PST and PQR are similar.\n2. The linear scale factor is $PS/PQ=4/(4+6)=2/5$.\n   ※ For the small triangle, the linear scale factor is the upper side segment divided by the complete corresponding side; square this ratio to obtain the area ratio.\n3. Areas scale with the square of the linear factor, so the required area is $75(2/5)^2=12$.\n\nVerification:\n- Only option D matches the independently derived conclusion $12$.\n\nChecking the options:\n- D: matches $12$.\n- A: Apply the linear scale factor $4/10$ directly to area.\n- B: Use the lower segment fraction $6/10$ as the linear scale factor for the upper triangle.\n- C: Subtract the smaller side fraction from the total area.\n- E: Use the complement of the correct area ratio as the area of the small triangle.\n\nConclusion:\nTherefore, the answer is D.",
+        "solution.commonErrorCauses.0": "Mistaking the side-length ratio $4/10$ directly for the area ratio.",
+        "solution.commonErrorCauses.1": "Incorrectly using the lower segment length $6/10$ as the linear scale factor for the small triangle.",
+        "solution.commonErrorCauses.2": "Subtracting a length ratio from the total area,\nmixing different dimensions.",
+        "solution.commonErrorCauses.3": "Finding the area ratio of the remaining trapezium instead.",
+        "solution.examFocus": "Using the square of the linear scale factor to find areas of similar triangles",
+        "solution.reviewGuidance": "First use the parallel lines to establish similarity of the corresponding triangles, then write the linear scale factor in the correct direction. For area questions involving similar triangles, square the length ratio before applying it to areas; first identify corresponding sides of the small and large triangles. This square relation applies only to similar figures and cannot be used directly without similarity."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-022",
+      "sourceHash": "7d8fe663e701bbf6964d70cf7486eca5e7e3710f37225ed37668f2421cb600d2",
+      "cn": {
+        "content.blocks.0.text": "两个圆的半径均为 $r$，圆心之间的距离也为 $r$。阴影重叠部分的面积是多少？",
+        "content.title": "两个圆的半径均为 $r$，圆心之间的距离也为 $r$。阴影重叠部分的面积是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 两个圆的半径均为 $r$，圆心之间的距离也为 $r$。阴影重叠部分的面积是多少？\n- 带标注的图是已知信息的一部分，须结合文字阅读。\n\n解题步骤:\n\n1. 将两个圆心与一个交点连接，形成等边三角形，因此透镜形区域内每个扇形的圆心角为 $2\\pi/3$。\n2. 一个弓形的面积为 $\\tfrac12r^2(2\\pi/3)-\\tfrac12r^2\\sin(2\\pi/3)=\\pi r^2/3-\\sqrt3r^2/4$。\n3. 加倍得 $(2\\pi/3-\\sqrt3/2)r^2=(4\\pi-3\\sqrt3)r^2/6$。\n\n选项核对:\n\n- A：$\\dfrac{\\pi-\\sqrt3}{2}r^2$——使用半圆扇形代替 $120^\\circ$ 扇形。\n- B：$\\dfrac{2\\pi-\\sqrt3}{3}r^2$——从两个扇形中只减去一个三角形。\n- C：$\\dfrac{\\pi}{3}r^2$——保留一个扇形的面积，漏掉两项三角形面积的扣除。\n- D：$\\dfrac{2\\pi-3\\sqrt3}{6}r^2$——两个弓形均采用 $60^\\circ$ 扇形。\n- E：$\\dfrac{4\\pi-3\\sqrt3}{6}r^2$——与第 3 步的最终结果一致。\n\n结论:\n\n因此答案为 E。",
+        "content.blocks.1.alt": "题目示意图",
+        "solution.examFocus": "两圆相交透镜、扇形减三角形",
+        "solution.reviewGuidance": "复习“两圆相交透镜、扇形减三角形”时，先独立完成推导，完整写出 $2\\pi/3$、$\\tfrac12r^2(2\\pi/3)-\\tfrac12r^2\\sin(2\\pi/3)=\\pi r^2/3-\\sqrt3r^2/4$、$(2\\pi/3-\\sqrt3/2)r^2=(4\\pi-3\\sqrt3)r^2/6$，再逐步算到最终结果。完成后分别说明选项 A、B、C、D 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：改变了题干指定的对象、关系或运算步骤，因而得到 $\\dfrac{\\pi-\\sqrt3}{2}r^2$；应重新核对 $120^\\circ$、$2\\pi/3$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：正负号、加减方向或运算次序处理错误，因而得到 $\\dfrac{2\\pi-\\sqrt3}{3}r^2$；应重新核对 $2\\pi/3$、$\\tfrac12r^2(2\\pi/3)-\\tfrac12r^2\\sin(2\\pi/3)=\\pi r^2/3-\\sqrt3r^2/4$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 C：长度、面积、体积或相似尺度关系使用错误，因而得到 $\\dfrac{\\pi}{3}r^2$；应重新核对 $2\\pi/3$、$\\tfrac12r^2(2\\pi/3)-\\tfrac12r^2\\sin(2\\pi/3)=\\pi r^2/3-\\sqrt3r^2/4$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 D：改变了题干指定的对象、关系或运算步骤，因而得到 $\\dfrac{2\\pi-3\\sqrt3}{6}r^2$；应重新核对 $60^\\circ$、$2\\pi/3$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- Two circles each have radius$r$, and the distance between their centres is also$r$. What is the area of their shaded overlap?\n- The labelled diagram is part of the given information and must be read together with the text.\n\nSolution steps:\n\n1. Joining the two centres to an intersection point forms an equilateral triangle, so each sector angle in the lens is$2\\pi/3$.\n2. One circular segment has area$\\tfrac12r^2(2\\pi/3)-\\tfrac12r^2\\sin(2\\pi/3)=\\pi r^2/3-\\sqrt3r^2/4$.\n3. Doubling gives$(2\\pi/3-\\sqrt3/2)r^2=(4\\pi-3\\sqrt3)r^2/6$.\n\nChecking the options:\n\n- A:$\\dfrac{\\pi-\\sqrt3}{2}r^2$— use semicircular sectors instead of$120^\\circ$sectors.\n- B:$\\dfrac{2\\pi-\\sqrt3}{3}r^2$— subtract only one triangle from two sectors.\n- C:$\\dfrac{\\pi}{3}r^2$— keep one sector area and omit both triangular corrections.\n- D:$\\dfrac{2\\pi-3\\sqrt3}{6}r^2$— use$60^\\circ$sectors for both circle segments.\n- E:$\\dfrac{4\\pi-3\\sqrt3}{6}r^2$— matches the final result established in step 3.\n\nConclusion:\n\nTherefore, the answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A: the object, relation, or calculation specified in the question was changed; this gives $\\dfrac{\\pi-\\sqrt3}{2}r^2$; recheck the derivation steps involving $120^\\circ$, $2\\pi/3$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing B: an error was made in signs, addition or subtraction, or the order of operations; this gives $\\dfrac{2\\pi-\\sqrt3}{3}r^2$; recheck the derivation steps involving $2\\pi/3$, $\\tfrac12r^2(2\\pi/3)-\\tfrac12r^2\\sin(2\\pi/3)=\\pi r^2/3-\\sqrt3r^2/4$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing C: an incorrect relation was used for length, area, volume, or the scale factor of similar figures; this gives $\\dfrac{\\pi}{3}r^2$; recheck the derivation steps involving $2\\pi/3$, $\\tfrac12r^2(2\\pi/3)-\\tfrac12r^2\\sin(2\\pi/3)=\\pi r^2/3-\\sqrt3r^2/4$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing D: the object, relation, or calculation specified in the question was changed; this gives $\\dfrac{2\\pi-3\\sqrt3}{6}r^2$; recheck the derivation steps involving $60^\\circ$, $2\\pi/3$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Lens-shaped overlap of two circles and subtracting triangle areas from sectors",
+        "solution.reviewGuidance": "When reviewing “Lens-shaped overlap of two circles and subtracting triangle areas from sectors”, first derive the result independently, writing out $2\\pi/3$, $\\tfrac12r^2(2\\pi/3)-\\tfrac12r^2\\sin(2\\pi/3)=\\pi r^2/3-\\sqrt3r^2/4$, $(2\\pi/3-\\sqrt3/2)r^2=(4\\pi-3\\sqrt3)r^2/6$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, C, D. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-023",
+      "sourceHash": "dc4cb4f4432cc24d7c6f20d4a98f32d35bb2c386cb45458542a84c3c36d6115a",
+      "cn": {
+        "content.blocks.0.text": "哪幅图可能表示 $y=e^{x^2+2x-3}$？",
+        "content.title": "哪幅图可能表示 $y=e^{x^2+2x-3}$？",
+        "solution.correctSolution": "已知条件:\n\n- 哪幅图可能表示 $y=e^{x^2+2x-3}$？\n\n解题步骤:\n\n1. 配方：$x^2+2x-3=(x+1)^2-4$。\n2. 函数始终为正，关于 $x=-1$ 对称，并在此处取得最小值 $e^{-4}$。\n3. 函数值等于 $1$ 时，分别对应 $x=-3$ 和 $x=1$。只有图 B 具备这些特征。\n\n选项核对:\n\n- A：选项 A 的图——与第 3 步的最终结果一致。\n- B：选项 B 的图——将对称轴放在 $x=1$，使用了 $(x-1)^2$。\n- C：选项 C 的图——将二次式的指数函数误认为有最大值，且两端趋近于零。\n- D：选项 D 的图——允许图像穿过 $x$ 轴，尽管指数函数恒为正。\n\n结论:\n\n因此答案为 A。",
+        "solution.examFocus": "指数复合函数、配方和图像不变量",
+        "solution.reviewGuidance": "复习“指数复合函数、配方和图像不变量”时，先独立完成推导，完整写出 $x^2+2x-3=(x+1)^2-4$、$x=-1$、$e^{-4}$，再逐步算到最终结果。完成后分别说明选项 B、C、D 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 B：改变了题干指定的对象、关系或运算步骤；应重新核对 $x=1$、$(x-1)^2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：幂、指数、根式或对数关系处理错误；应重新核对 $x^2+2x-3=(x+1)^2-4$、$x=-1$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：图像的平移、反射、边界性质、关键点或阴影区域判断错误；应重新核对 $x$、$x^2+2x-3=(x+1)^2-4$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- Which diagram could represent$y=e^{x^2+2x-3}$?\n\nSolution steps:\n\n1. Complete the square:$x^2+2x-3=(x+1)^2-4$.\n2. The function is always positive, is symmetric about$x=-1$, and has minimum value$e^{-4}$there.\n3. It equals$1$at$x=-3$and$x=1$. Only Diagram B has these features.\n\nChecking the options:\n\n- A: the diagram in option A — matches the final result established in step 3.\n- B: the diagram in option B — place the symmetry axis at$x=1$by using$(x-1)^2$.\n- C: the diagram in option C — treat the exponential of the quadratic as having a maximum and approaching zero at both ends.\n- D: the diagram in option D — allow the graph to cross the$x$-axis even though an exponential is positive.\n\nConclusion:\n\nTherefore, the answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B: the object, relation, or calculation specified in the question was changed; recheck the derivation steps involving $x=1$, $(x-1)^2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing C: an error was made in powers, exponents, radicals, or logarithmic relations; recheck the derivation steps involving $x^2+2x-3=(x+1)^2-4$, $x=-1$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: an error was made in interpreting a graph translation, reflection, boundary property, key point, or shaded region; recheck the derivation steps involving $x$, $x^2+2x-3=(x+1)^2-4$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Composite exponential functions, completing the square, and graph invariants",
+        "solution.reviewGuidance": "When reviewing “Composite exponential functions, completing the square, and graph invariants”, first derive the result independently, writing out $x^2+2x-3=(x+1)^2-4$, $x=-1$, $e^{-4}$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options B, C, D. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-024",
+      "sourceHash": "918b0ee3cb5319241f17a9407c305a71a13b31f30dc743f46e9cd4ec363a4ae3",
+      "cn": {
+        "content.blocks.0.text": "方程 $4x^3-7x^2+2x-3=0$ 的根之和是多少？",
+        "content.title": "方程 $4x^3-7x^2+2x-3=0$ 的根之和是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 方程 $4x^3-7x^2+2x-3=0$ 的根之和是多少？\n\n解题步骤:\n\n1. 对于 $ax^3+bx^2+cx+d$，根之和为 $-b/a$。\n2. 本题中为 $-(-7)/4=7/4$。\n3. 将 $\\dfrac74$ 代回原关系式并验证所有已知限制；由此确认选项 B。\n\n选项核对:\n\n- A：$-\\dfrac74$——漏掉韦达 $s$ 公式中的负号。\n- B：$\\dfrac74$——与第 2 步的最终结果一致。\n- C：$0$——使用另一种三次方程形式中可见的因子 $x$ 模式。\n- D：$\\dfrac47$——将正确的系数比取倒数。\n- E：$-\\dfrac47$——将系数比取倒数且符号错误。\n\n结论:\n\n因此答案为 B。",
+        "solution.examFocus": "三次方程韦达定理",
+        "solution.reviewGuidance": "复习“三次方程韦达定理”时，先独立完成推导，完整写出 $ax^3+bx^2+cx+d$、$-(-7)/4=7/4$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：正负号、加减方向或运算次序处理错误，因而得到 $-\\dfrac74$；应重新核对 $s$、$ax^3+bx^2+cx+d$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：代数变形、系数、代入或运算因子处理错误，因而得到 $0$；应重新核对 $x$、$ax^3+bx^2+cx+d$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：代数变形、系数、代入或运算因子处理错误，因而得到 $\\dfrac47$；应重新核对 $ax^3+bx^2+cx+d$、$-(-7)/4=7/4$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：正负号、加减方向或运算次序处理错误，因而得到 $-\\dfrac47$；应重新核对 $ax^3+bx^2+cx+d$、$-(-7)/4=7/4$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- What is the sum of the roots of$4x^3-7x^2+2x-3=0$?\n\nSolution steps:\n\n1. For$ax^3+bx^2+cx+d$, the sum of the roots is$-b/a$.\n2. Here this is$-(-7)/4=7/4$.\n3. Substitute $\\dfrac74$ into the original relation and verify every stated restriction; this confirms option B.\n\nChecking the options:\n\n- A:$-\\dfrac74$— forget the minus sign in Vieta'$s$formula.\n- B:$\\dfrac74$— matches the final result established in step 2.\n- C:$0$— use the visible factor$x$pattern from a different cubic form.\n- D:$\\dfrac47$— invert the correct coefficient ratio.\n- E:$-\\dfrac47$— invert the coefficient ratio and use the wrong sign.\n\nConclusion:\n\nTherefore, the answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A: an error was made in signs, addition or subtraction, or the order of operations; this gives $-\\dfrac74$; recheck the derivation steps involving $s$, $ax^3+bx^2+cx+d$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing C: an error was made in algebraic manipulation, coefficients, substitution, or calculation factors; this gives $0$; recheck the derivation steps involving $x$, $ax^3+bx^2+cx+d$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: an error was made in algebraic manipulation, coefficients, substitution, or calculation factors; this gives $\\dfrac47$; recheck the derivation steps involving $ax^3+bx^2+cx+d$, $-(-7)/4=7/4$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in signs, addition or subtraction, or the order of operations; this gives $-\\dfrac47$; recheck the derivation steps involving $ax^3+bx^2+cx+d$, $-(-7)/4=7/4$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Vieta’s formula for cubic equations",
+        "solution.reviewGuidance": "When reviewing “Vieta’s formula for cubic equations”, first derive the result independently, writing out $ax^3+bx^2+cx+d$, $-(-7)/4=7/4$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-025",
+      "sourceHash": "4430dda6790d81aaee9d5af79ff7518fe08d6e42f743bdbb096de474dec13eee",
+      "cn": {
+        "content.blocks.0.text": "正变量 $a$ 和 $b$ 满足",
+        "content.title": "正变量 $a$ 和 $b$ 满足",
+        "solution.correctSolution": "已知条件:\n\n- 正变量 $a$ 和 $b$ 满足\n- $2-2\\log_3a=\\log_3b-\\log_39.$\n- 将 $a$ 用 $b$ 表示。\n\n解题步骤:\n\n1. 由于 $2=\\log_39$，方程变为 $\\log_39-2\\log_3a=\\log_3b-\\log_39$。\n2. 因此，$\\log_3(81/a^2)=\\log_3b$，所以 $81/a^2=b$。\n3. 因此，由于 $a>0$，得 $a=9/\\sqrt b$。\n4. 将 $a=\\dfrac9{\\sqrt b}$ 代回原关系式并验证所有已知限制；由此确认选项 C。\n\n选项核对:\n\n- A：$a=\\dfrac9b$——将系数 $2$ 用作线性乘数，而非指数。\n- B：$a=\\dfrac3{\\sqrt b}$——仅使用常数产生的两个 $9$ 因子中的一个。\n- C：$a=\\dfrac9{\\sqrt b}$——与第 3 步的最终结果一致。\n- D：$a=9\\sqrt b$——将 $b$ 移至分子，以求解 $a$。\n- E：$a=\\sqrt{\\dfrac9b}$——使用 $9$ 而非 $81$，然后开平方。\n\n结论:\n\n因此答案为 C。",
+        "content.blocks.2.text": "将 $a$ 用 $b$ 表示。",
+        "solution.examFocus": "对数移项、合并与正根",
+        "solution.reviewGuidance": "复习“对数移项、合并与正根”时，先独立完成推导，完整写出 $2=\\log_39$、$\\log_39-2\\log_3a=\\log_3b-\\log_39$、$\\log_3(81/a^2)=\\log_3b$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：幂、指数、根式或对数关系处理错误，因而得到 $a=\\dfrac9b$；应重新核对 $2$、$2=\\log_39$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：漏掉题干条件、必要项或另一组有效结果，因而得到 $a=\\dfrac3{\\sqrt b}$；应重新核对 $9$、$2=\\log_39$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：改变了题干指定的对象、关系或运算步骤，因而得到 $a=9\\sqrt b$；应重新核对 $b$、$a$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：幂、指数、根式或对数关系处理错误，因而得到 $a=\\sqrt{\\dfrac9b}$；应重新核对 $9$、$81$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- Positive variables$a$and$b$satisfy\n-$2-2\\log_3a=\\log_3b-\\log_39.$\n- Express$a$in terms of$b$.\n\nSolution steps:\n\n1. Since$2=\\log_39$, the equation becomes$\\log_39-2\\log_3a=\\log_3b-\\log_39$.\n2. Therefore,$\\log_3(81/a^2)=\\log_3b$, so$81/a^2=b$.\n3. Therefore, as$a>0$,$a=9/\\sqrt b$.\n4. Substitute $a=\\dfrac9{\\sqrt b}$ into the original relation and verify every stated restriction; this confirms option C.\n\nChecking the options:\n\n- A:$a=\\dfrac9b$— apply the coefficient$2$as a linear multiplier rather than an exponent.\n- B:$a=\\dfrac3{\\sqrt b}$— use only one of the two factors$9$created by the constants.\n- C:$a=\\dfrac9{\\sqrt b}$— matches the final result established in step 3.\n- D:$a=9\\sqrt b$— move$b$to the numerator when solving for$a$.\n- E:$a=\\sqrt{\\dfrac9b}$— use$9$rather than$81$before taking the square root.\n\nConclusion:\n\nTherefore, the answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $a=\\dfrac9b$; recheck the derivation steps involving $2$, $2=\\log_39$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing B: a stated condition, a necessary term, or another set of valid results was omitted; this gives $a=\\dfrac3{\\sqrt b}$; recheck the derivation steps involving $9$, $2=\\log_39$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: the object, relation, or calculation specified in the question was changed; this gives $a=9\\sqrt b$; recheck the derivation steps involving $b$, $a$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $a=\\sqrt{\\dfrac9b}$; recheck the derivation steps involving $9$, $81$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Rearranging and combining logarithms and selecting the positive root",
+        "solution.reviewGuidance": "When reviewing “Rearranging and combining logarithms and selecting the positive root”, first derive the result independently, writing out $2=\\log_39$, $\\log_39-2\\log_3a=\\log_3b-\\log_39$, $\\log_3(81/a^2)=\\log_3b$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-026",
+      "sourceHash": "9bd4d22757cee7392da43f1dcc21516508c2d2bc8f0bce835ec44634b7beef21",
+      "cn": {
+        "content.blocks.0.text": "一个体育场形围栏由两段长度为 $x$ 的直线段和两个共同直径为 $y$ 的半圆组成，周长为 $300$ 米。",
+        "content.title": "一个体育场形围栏由两段长度为 $x$ 的直线段和两个共同直径为 $y$ 的半圆组成，周长为 $300$ 米。",
+        "solution.correctSolution": "已知条件:\n\n- 一个体育场形围栏由两段长度为 $x$ 的直线段和两个共同直径为 $y$ 的半圆组成，周长为 $300$ 米。\n- $x$ 和 $y$ 取何值可使面积最大，允许 $x=0$？\n- 带标注的图是已知信息的一部分，须结合文字阅读。\n\n解题步骤:\n\n1. 周长约束为 $2x+\\pi y=300$，所以 $x=(300-\\pi y)/2$。\n2. 面积为 $xy+\\pi y^2/4=150y-\\pi y^2/4$。\n3. 求导得 $150-\\pi y/2=0$，因此 $y=300/\\pi$，进而 $x=0$。该二次式开口向下，因此这是最大值。\n\n选项核对:\n\n- A：$x=75,\\quad y=\\dfrac{150}{\\pi}$——未进行优化，直接将周长平分给直线部分和曲线部分。\n- B：$x=\\dfrac{150}{\\pi+2},\\quad y=\\dfrac{300}{\\pi+2}$——没有依据地强行令 $x=y/2$。\n- C：$x=\\dfrac{300}{\\pi+2},\\quad y=\\dfrac{300}{\\pi+2}$——根据外形对称强行令 $x=y$。\n- D：$x=0,\\quad y=\\dfrac{300}{\\pi}$——与第 3 步的最终结果一致。\n- E：$x=150,\\quad y=0$——只使直线段长度最大，忽略围成的面积。\n\n结论:\n\n因此答案为 D。",
+        "content.blocks.1.text": "$x$ 和 $y$ 取何值可使面积最大，允许 $x=0$？",
+        "content.blocks.2.alt": "题目示意图",
+        "solution.examFocus": "约束代入与二次函数最优化",
+        "solution.reviewGuidance": "复习“约束代入与二次函数最优化”时，先独立完成推导，完整写出 $2x+\\pi y=300$、$x=(300-\\pi y)/2$、$xy+\\pi y^2/4=150y-\\pi y^2/4$，再逐步算到最终结果。完成后分别说明选项 A、B、C、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：图像的平移、反射、边界性质、关键点或阴影区域判断错误，因而得到 $x=75,\\quad y=\\dfrac{150}{\\pi}$；应重新核对 $2x+\\pi y=300$、$x=(300-\\pi y)/2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：改变了题干指定的对象、关系或运算步骤，因而得到 $x=\\dfrac{150}{\\pi+2},\\quad y=\\dfrac{300}{\\pi+2}$；应重新核对 $x=y/2$、$2x+\\pi y=300$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 C：改变了题干指定的对象、关系或运算步骤，因而得到 $x=\\dfrac{300}{\\pi+2},\\quad y=\\dfrac{300}{\\pi+2}$；应重新核对 $x=y$、$2x+\\pi y=300$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：长度、面积、体积或相似尺度关系使用错误，因而得到 $x=150,\\quad y=0$；应重新核对 $2x+\\pi y=300$、$x=(300-\\pi y)/2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- A stadium-shaped enclosure consists of two straight sections of length$x$and two semicircles of common diameter$y$. Its perimeter is$300$m.\n- Which values of$x$and$y$maximise its area, allowing$x=0$?\n- The labelled diagram is part of the given information and must be read together with the text.\n\nSolution steps:\n\n1. The perimeter constraint is$2x+\\pi y=300$, so$x=(300-\\pi y)/2$.\n2. The area is$xy+\\pi y^2/4=150y-\\pi y^2/4$.\n3. Differentiating gives$150-\\pi y/2=0$, hence$y=300/\\pi$and then$x=0$. The quadratic is concave, so this is the maximum.\n\nChecking the options:\n\n- A:$x=75,\\quad y=\\dfrac{150}{\\pi}$— split the perimeter equally between straight and curved portions without optimisation.\n- B:$x=\\dfrac{150}{\\pi+2},\\quad y=\\dfrac{300}{\\pi+2}$— force$x=y/2$without justification.\n- C:$x=\\dfrac{300}{\\pi+2},\\quad y=\\dfrac{300}{\\pi+2}$— force$x=y$by symmetry of appearance.\n- D:$x=0,\\quad y=\\dfrac{300}{\\pi}$— matches the final result established in step 3.\n- E:$x=150,\\quad y=0$— maximise straight length while ignoring the enclosed area.\n\nConclusion:\n\nTherefore, the answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A: an error was made in interpreting a graph translation, reflection, boundary property, key point, or shaded region; this gives $x=75,\\quad y=\\dfrac{150}{\\pi}$; recheck the derivation steps involving $2x+\\pi y=300$, $x=(300-\\pi y)/2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing B: the object, relation, or calculation specified in the question was changed; this gives $x=\\dfrac{150}{\\pi+2},\\quad y=\\dfrac{300}{\\pi+2}$; recheck the derivation steps involving $x=y/2$, $2x+\\pi y=300$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing C: the object, relation, or calculation specified in the question was changed; this gives $x=\\dfrac{300}{\\pi+2},\\quad y=\\dfrac{300}{\\pi+2}$; recheck the derivation steps involving $x=y$, $2x+\\pi y=300$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an incorrect relation was used for length, area, volume, or the scale factor of similar figures; this gives $x=150,\\quad y=0$; recheck the derivation steps involving $2x+\\pi y=300$, $x=(300-\\pi y)/2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Substitution under a constraint and quadratic optimisation",
+        "solution.reviewGuidance": "When reviewing “Substitution under a constraint and quadratic optimisation”, first derive the result independently, writing out $2x+\\pi y=300$, $x=(300-\\pi y)/2$, $xy+\\pi y^2/4=150y-\\pi y^2/4$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, C, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-027-V2",
+      "sourceHash": "cf02452307e4f4e73bcb1d50988065dfdd67d6ff03af3a7046a6b46eb4c593b6",
+      "cn": {
+        "content.blocks.0.text": "$x\\cos(2x)=\\sin(2x)$ 在区间 $-2\\pi<x<2\\pi$ 内有多少个实数解？",
+        "content.title": "$x\\cos(2x)=\\sin(2x)$ 在区间 $-2\\pi<x<2\\pi$ 内有多少个实数解？",
+        "solution.correctSolution": "已知条件:\n- 只计算 $-2\\pi<x<2\\pi$ 内的解。\n\n解题步骤:\n1. 若 $\\cos(2x)=0$，则左侧为 $0$，而 $\\sin(2x)=\\pm1$，因此这些点都不是解。\n2. 在每个可能的解处，除以 $\\cos(2x)$ 得 $\\tan(2x)=x$。将解看作 $y=\\tan(2x)$ 与 $y=x$ 的交点。\n3. 区间内部的竖直渐近线为\n   $x=\\pm\\dfrac{\\pi}{4},\\ \\pm\\dfrac{3\\pi}{4},\\ \\pm\\dfrac{5\\pi}{4},\\ \\pm\\dfrac{7\\pi}{4}$。\n4. 这八条渐近线在相邻渐近线之间形成七个完整的正切分支。在标准图像中，每个完整递增分支都从任意小的负值延伸至任意大的正值，并与直线 $y=x$ 相交一次。\n5. 在两端的残段上，$\\tan(2x)$ 与 $x$ 符号相反：从 $-2\\pi$ 到 $-7\\pi/4$，正切非负，而 $x<0$；从 $7\\pi/4$ 到 $2\\pi$，正切非正，而 $x>0$。两段都不产生根。\n6. 因此，区间内恰有七个解。\n\n验证:\n- 中间分支给出 $x=0$，其余六个根形成三对对称根。\n\n选项核对:\n- C：七个完整分支各计一个交点，两端残段均不计交点。\n- A：只计算中央根和附近的一对对称根。\n- B：漏掉最外侧的一对完整对称分支。\n- D：将两端不完整残段都当作完整分支。\n- E：忽略有界区间，在整个实数轴上计算分支。\n\n结论:\n因此答案为 C。",
+        "content.options.0.text": "恰好三个",
+        "content.options.1.text": "恰好五个",
+        "content.options.2.text": "恰好七个",
+        "content.options.3.text": "恰好九个",
+        "content.options.4.text": "无穷多个",
+        "solution.commonErrorCauses.0": "选项 A：只计算原点附近的交点。\n修正：列出区间内全部八条渐近线。",
+        "solution.commonErrorCauses.1": "选项 B：漏掉 $\\pm7\\pi/4$ 旁的完整分支。\n修正：按相邻渐近线逐段编号。",
+        "solution.commonErrorCauses.2": "选项 D：将两个不完整边缘区间计为完整分支。\n修正：检查边缘残段上 $\\tan(2x)$ 与 $x$ 的符号。",
+        "solution.commonErrorCauses.3": "选项 E：已限定区间，却仍使用原来的无界图像。\n修正：只保留 $-2\\pi<x<2\\pi$ 内的分支。",
+        "solution.examFocus": "在给定区间内列出正切渐近线、区分完整分支与边缘残段并数图像交点",
+        "solution.reviewGuidance": "先安全化为 $\\tan(2x)=x$，再按渐近线切分区间；七个完整分支各有一个交点，两个边缘残段用符号排除。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- Only solutions in $-2\\pi<x<2\\pi$ are counted.\n\nSolution steps:\n1. If $\\cos(2x)=0$, then the left side is $0$ while $\\sin(2x)=\\pm1$, so no such point is a solution.\n2. At every possible solution, divide by $\\cos(2x)$ to obtain $\\tan(2x)=x$. Interpret the solutions as intersections of $y=\\tan(2x)$ and $y=x$.\n3. The vertical asymptotes inside the interval are\n   $x=\\pm\\dfrac{\\pi}{4},\\ \\pm\\dfrac{3\\pi}{4},\\ \\pm\\dfrac{5\\pi}{4},\\ \\pm\\dfrac{7\\pi}{4}$.\n4. These eight asymptotes create seven complete tangent branches between consecutive asymptotes. On the standard graph, each complete increasing branch runs from arbitrarily negative to arbitrarily positive values and crosses the line $y=x$ once.\n5. On the two outer fragments, $\\tan(2x)$ and $x$ have opposite signs: from $-2\\pi$ to $-7\\pi/4$, tangent is non-negative while $x<0$; from $7\\pi/4$ to $2\\pi$, tangent is non-positive while $x>0$. Neither fragment contributes a root.\n6. Therefore the interval contains exactly seven solutions.\n\nVerification:\n- The central branch contributes $x=0$, and the other six roots occur in three symmetric pairs.\n\nChecking the options:\n- C: counts one intersection on each of the seven complete branches and none on the two outer fragments.\n- A: counts only the central root and one nearby symmetric pair.\n- B: omits the outermost complete symmetric pair of branches.\n- D: treats both incomplete outer fragments as if they were complete branches.\n- E: ignores the bounded interval and counts branches over the whole real line.\n\nConclusion:\nTherefore, the answer is C.",
+        "solution.commonErrorCauses.0": "Option A: only intersections near the origin are counted.\nCorrection: list all eight asymptotes inside the interval.",
+        "solution.commonErrorCauses.1": "Option B: the complete branches next to $\\pm7\\pi/4$ are omitted.\nCorrection: number each interval between consecutive asymptotes.",
+        "solution.commonErrorCauses.2": "Option D: the two incomplete edge intervals are counted as complete branches.\nCorrection: check the signs of $\\tan(2x)$ and $x$ on the outer fragments.",
+        "solution.commonErrorCauses.3": "Option E: the original unbounded graph is used after an interval has been imposed.\nCorrection: retain only branches inside $-2\\pi<x<2\\pi$.",
+        "solution.examFocus": "Listing tangent asymptotes in the given interval, distinguishing complete branches from edge fragments, and counting graph intersections",
+        "solution.reviewGuidance": "First safely rearrange to $\\tan(2x)=x$, then split the interval at the asymptotes. Each of the seven complete branches has one intersection; exclude the two outer fragments by checking signs."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E05-001",
+      "sourceHash": "5aeccacfd03d34127728e12a77738ab7d37ae3e9e9598a764f7492f25d473a0c",
+      "cn": {
+        "content.blocks.0.text": "将 $y=3^x$ 的图像向上平移 2 个单位，再关于直线 $x=1$ 反射，再关于直线 $y=1$ 反射，最后向下平移 3 个单位。",
+        "content.title": "将 $y=3^x$ 的图像向上平移 2 个单位，再关于直线 $x=1$ 反射，再关于直线 $y=1$ 反射，最后向下平移 3 个单位。",
+        "solution.correctSolution": "已知条件:\n\n- 将 $y=3^x$ 的图像向上平移 2 个单位，再关于直线 $x=1$ 反射，再关于直线 $y=1$ 反射，最后向下平移 3 个单位。\n- 所得图像的方程是什么？\n\n解题步骤:\n\n1. 向上平移后，方程为 $y=3^x+2$。\n2. 因此，关于 $x=1$ 反射，将 $x$ 替换为 $2-x$，得 $y=3^{2-x}+2$。\n3. 因此，关于 $y=1$ 反射，将 $y$ 变为 $2-y$，得 $y=-3^{2-x}$。\n4. 最后向下平移，得 $y=-3^{2-x}-3$。\n5. 对照各选项检查推导出的截距、符号和变换；只有选项 A 具备全部所需特征。\n\n选项核对:\n\n- A：$y=-3^{2-x}-3$——与第 4 步的最终结果一致。\n- B：$y=3^{2-x}-3$——执行水平反射，但漏掉竖直反射。\n- C：$y=-3^{x-2}-3$——使用错误的水平反射代换 $x-2$。\n- D：$y=-3^{2-x}+1$——关于 $y=1$ 反射，但漏掉最后的向下平移。\n- E：$y=3^{x-2}+1$——将两次反射均当作平移。\n\n结论:\n\n因此答案为 A。",
+        "content.blocks.1.text": "所得图像的方程是什么？",
+        "solution.examFocus": "连续图像变换和函数代换",
+        "solution.reviewGuidance": "复习“连续图像变换和函数代换”时，先独立完成推导，完整写出 $y=3^x+2$、$x=1$、$2-x$，再逐步算到最终结果。完成后分别说明选项 B、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 B：图像的平移、反射、边界性质、关键点或阴影区域判断错误，因而得到 $y=3^{2-x}-3$；应重新核对 $y=3^x+2$、$x=1$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：图像的平移、反射、边界性质、关键点或阴影区域判断错误，因而得到 $y=-3^{x-2}-3$；应重新核对 $x-2$、$y=3^x+2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：图像的平移、反射、边界性质、关键点或阴影区域判断错误，因而得到 $y=-3^{2-x}+1$；应重新核对 $y=1$、$y=3^x+2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：图像的平移、反射、边界性质、关键点或阴影区域判断错误，因而得到 $y=3^{x-2}+1$；应重新核对 $y=3^x+2$、$x=1$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- The graph of$y=3^x$is translated 2 units upwards, reflected in the line$x=1$, reflected in the line$y=1$, and then translated 3 units downwards.\n- What is the equation of the resulting graph?\n\nSolution steps:\n\n1. After the upward translation the equation is$y=3^x+2$.\n2. Therefore, reflection in$x=1$replaces$x$by$2-x$, giving$y=3^{2-x}+2$.\n3. Therefore, reflection in$y=1$sends$y$to$2-y$, giving$y=-3^{2-x}$.\n4. The final downward translation gives$y=-3^{2-x}-3$.\n5. Check the derived intercepts, signs and transformation against each option; only option A has every required feature.\n\nChecking the options:\n\n- A:$y=-3^{2-x}-3$— matches the final result established in step 4.\n- B:$y=3^{2-x}-3$— carry out the horizontal reflection but omit the vertical reflection.\n- C:$y=-3^{x-2}-3$— use the wrong horizontal-reflection substitution$x-2$.\n- D:$y=-3^{2-x}+1$— reflect in$y=1$but omit the final downward translation.\n- E:$y=3^{x-2}+1$— treat both reflections as translations.\n\nConclusion:\n\nTherefore, the answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B: an error was made in interpreting a graph translation, reflection, boundary property, key point, or shaded region; this gives $y=3^{2-x}-3$; recheck the derivation steps involving $y=3^x+2$, $x=1$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing C: an error was made in interpreting a graph translation, reflection, boundary property, key point, or shaded region; this gives $y=-3^{x-2}-3$; recheck the derivation steps involving $x-2$, $y=3^x+2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: an error was made in interpreting a graph translation, reflection, boundary property, key point, or shaded region; this gives $y=-3^{2-x}+1$; recheck the derivation steps involving $y=1$, $y=3^x+2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in interpreting a graph translation, reflection, boundary property, key point, or shaded region; this gives $y=3^{x-2}+1$; recheck the derivation steps involving $y=3^x+2$, $x=1$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Successive graph transformations and function substitutions",
+        "solution.reviewGuidance": "When reviewing “Successive graph transformations and function substitutions”, first derive the result independently, writing out $y=3^x+2$, $x=1$, $2-x$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options B, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E05-002",
+      "sourceHash": "6a62902470858d64ad2a5ba0249926b7a168c7ce1d09208c26e6d194cca4786b",
+      "cn": {
+        "content.blocks.0.text": "设 $f(x)=3x^2$。将 $f$ 的图像向左平移 1 个单位，再向下平移 4 个单位，得到 $g$ 的图像。",
+        "content.title": "设 $f(x)=3x^2$。将 $f$ 的图像向左平移 1 个单位，再向下平移 4 个单位，得到 $g$ 的图像。",
+        "solution.correctSolution": "已知条件:\n\n- 设 $f(x)=3x^2$。将 $f$ 的图像向左平移 1 个单位，再向下平移 4 个单位，得到 $g$ 的图像。\n- $g(1)$ 的值是多少？\n\n解题步骤:\n\n1. 因此，向左平移 1 个单位，将 $x$ 替换为 $x+1$；向下平移 4 个单位则减去 4。\n2. 因此，$g(x)=3(x+1)^2-4$ 且 $g(1)=3(2)^2-4=8$。\n3. 对照各选项检查推导出的截距、符号和变换；只有选项 B 具备全部所需特征。\n\n选项核对:\n\n- A：$-4$——只执行竖直平移。\n- B：$8$——与第 2 步的最终结果一致。\n- C：$2$——对自变量作平移，却漏掉系数 3。\n- D：$-1$——向左平移时使用 $x-1$。\n- E：$23$——向右平移，随后加上 4 而非减去 4。\n\n结论:\n\n因此答案为 B。",
+        "content.blocks.1.text": "$g(1)$ 的值是多少？",
+        "solution.examFocus": "函数平移和代值",
+        "solution.reviewGuidance": "复习“函数平移和代值”时，先独立完成推导，完整写出 $x+1$、$g(x)=3(x+1)^2-4$、$g(1)=3(2)^2-4=8$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：漏掉题干条件、必要项或另一组有效结果，因而得到 $-4$；应重新核对 $x+1$、$g(x)=3(x+1)^2-4$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：图像的平移、反射、边界性质、关键点或阴影区域判断错误，因而得到 $2$；应重新核对 $x+1$、$g(x)=3(x+1)^2-4$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：改变了题干指定的对象、关系或运算步骤，因而得到 $-1$；应重新核对 $x-1$、$x+1$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：图像的平移、反射、边界性质、关键点或阴影区域判断错误，因而得到 $23$；应重新核对 $x+1$、$g(x)=3(x+1)^2-4$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- Let$f(x)=3x^2$. The graph of$f$is translated 1 unit to the left and 4 units down to form the graph of$g$.\n- What is the value of$g(1)$?\n\nSolution steps:\n\n1. Therefore, a translation 1 unit left replaces$x$by$x+1$; translating 4 units down subtracts 4.\n2. Therefore,$g(x)=3(x+1)^2-4$and$g(1)=3(2)^2-4=8$.\n3. Check the derived intercepts, signs and transformation against each option; only option B has every required feature.\n\nChecking the options:\n\n- A:$-4$— apply only the vertical translation.\n- B:$8$— matches the final result established in step 2.\n- C:$2$— translate the input but omit the coefficient 3.\n- D:$-1$— use$x-1$for a left translation.\n- E:$23$— translate right and then add rather than subtract 4.\n\nConclusion:\n\nTherefore, the answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A: a stated condition, a necessary term, or another set of valid results was omitted; this gives $-4$; recheck the derivation steps involving $x+1$, $g(x)=3(x+1)^2-4$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing C: an error was made in interpreting a graph translation, reflection, boundary property, key point, or shaded region; this gives $2$; recheck the derivation steps involving $x+1$, $g(x)=3(x+1)^2-4$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: the object, relation, or calculation specified in the question was changed; this gives $-1$; recheck the derivation steps involving $x-1$, $x+1$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in interpreting a graph translation, reflection, boundary property, key point, or shaded region; this gives $23$; recheck the derivation steps involving $x+1$, $g(x)=3(x+1)^2-4$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Function translations and evaluation",
+        "solution.reviewGuidance": "When reviewing “Function translations and evaluation”, first derive the result independently, writing out $x+1$, $g(x)=3(x+1)^2-4$, $g(1)=3(2)^2-4=8$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E05-005",
+      "sourceHash": "b1557b606124b8aebcae2af24891add1bef8365d7a6a27eaf6b6fb45a0d768a3",
+      "cn": {
+        "content.blocks.0.text": "如图，无穷多个圆 $C_1,C_2,\\ldots$ 位于角 $AOB$ 内，该角大小为 $60^\\circ$。每个圆均与角的两边相切，且相邻圆外切。",
+        "content.title": "如图，无穷多个圆 $C_1,C_2,\\ldots$ 位于角 $AOB$ 内，该角大小为 $60^\\circ$。每个圆均与角的两边相切，且相邻圆外切。",
+        "solution.correctSolution": "已知条件:\n\n- 如图，无穷多个圆 $C_1,C_2,\\ldots$ 位于角 $AOB$ 内，该角大小为 $60^\\circ$。每个圆均与角的两边相切，且相邻圆外切。\n- 所有圆的总面积为 $18\\pi\\text{ cm}^2$。$O$ 到 $C_2$ 圆心的距离是多少？\n- 带标注的图是已知信息的一部分，须结合文字阅读。\n\n解题步骤:\n\n1. 因此，对于半径为 $r$ 且与 $60^\\circ$ 角两边相切的圆，其圆心距离为 $r/\\sin30^\\circ=2r$，起点为 $O$。\n2. 对于相邻半径 $r_1>r_2$，相切条件给出 $2(r_1-r_2)=r_1+r_2$，所以 $r_2=r_1/3$。\n3. 总面积为 $\\pi r_1^2(1+1/9+\\cdots)=\\frac98\\pi r_1^2=18\\pi$，因此 $r_1=4$ 且 $r_2=4/3$。\n4. 所求圆心距离为 $2r_2=8/3\\text{ cm}$。\n5. 将结果代回给定的通项或求和关系式，验证相邻项的差或比值；由此确认选项 E。\n\n选项核对:\n\n- A：$\\frac{4}{3}\\text{ cm}$——求出第二个圆的半径，却没有换算成圆心距离。\n- B：$2\\text{ cm}$——假设半径比为 $1/2$，并将第二个圆的半径作为答案。\n- C：$8\\text{ cm}$——求的是从 $O$ 到第一个圆圆心的距离。\n- D：$4\\text{ cm}$——将第一个圆的半径作为答案。\n- E：$\\frac{8}{3}\\text{ cm}$——与第 4 步的最终结果一致。\n\n结论:\n\n因此答案为 E。",
+        "content.blocks.1.text": "所有圆的总面积为 $18\\pi\\text{ cm}^2$。$O$ 到 $C_2$ 圆心的距离是多少？",
+        "content.blocks.2.alt": "题目示意图",
+        "solution.examFocus": "角内切圆、相切递推和无穷等比面积",
+        "solution.reviewGuidance": "复习“角内切圆、相切递推和无穷等比面积”时，先独立完成推导，完整写出 $60^\\circ$、$r/\\sin30^\\circ=2r$、$r_1>r_2$，再逐步算到最终结果。完成后分别说明选项 A、B、C、D 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：长度、面积、体积或相似尺度关系使用错误，因而得到 $\\frac{4}{3}\\text{ cm}$；应重新核对 $60^\\circ$、$r/\\sin30^\\circ=2r$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：长度、面积、体积或相似尺度关系使用错误，因而得到 $2\\text{ cm}$；应重新核对 $1/2$、$60^\\circ$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 C：改变了题干指定的对象、关系或运算步骤，因而得到 $8\\text{ cm}$；应重新核对 $O$、$60^\\circ$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 D：长度、面积、体积或相似尺度关系使用错误，因而得到 $4\\text{ cm}$；应重新核对 $60^\\circ$、$r/\\sin30^\\circ=2r$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- An infinite sequence of circles$C_1,C_2,\\ldots$lies inside an angle$AOB$of$60^\\circ$. Each circle is tangent to both sides of the angle, and consecutive circles are externally tangent, as shown.\n- The total area of the circles is$18\\pi\\text{ cm}^2$. What is the distance from$O$to the centre of$C_2$?\n- The labelled diagram is part of the given information and must be read together with the text.\n\nSolution steps:\n\n1. Therefore, for a circle of radius$r$tangent to both sides of a$60^\\circ$angle, its centre is$r/\\sin30^\\circ=2r$from$O$.\n2. For consecutive radii$r_1>r_2$, tangency gives$2(r_1-r_2)=r_1+r_2$, so$r_2=r_1/3$.\n3. The total area is$\\pi r_1^2(1+1/9+\\cdots)=\\frac98\\pi r_1^2=18\\pi$, hence$r_1=4$and$r_2=4/3$.\n4. The required centre distance is$2r_2=8/3\\text{ cm}$.\n5. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio; this confirms option E.\n\nChecking the options:\n\n- A:$\\frac{4}{3}\\text{ cm}$— find the second radius but do not convert it to the centre distance.\n- B:$2\\text{ cm}$— assume the radius ratio is$1/2$and return the second radius.\n- C:$8\\text{ cm}$— return the distance from$O$to the centre of the first circle.\n- D:$4\\text{ cm}$— return the first radius.\n- E:$\\frac{8}{3}\\text{ cm}$— matches the final result established in step 4.\n\nConclusion:\n\nTherefore, the answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A: an incorrect relation was used for length, area, volume, or the scale factor of similar figures; this gives $\\frac{4}{3}\\text{ cm}$; recheck the derivation steps involving $60^\\circ$, $r/\\sin30^\\circ=2r$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing B: an incorrect relation was used for length, area, volume, or the scale factor of similar figures; this gives $2\\text{ cm}$; recheck the derivation steps involving $1/2$, $60^\\circ$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing C: the object, relation, or calculation specified in the question was changed; this gives $8\\text{ cm}$; recheck the derivation steps involving $O$, $60^\\circ$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing D: an incorrect relation was used for length, area, volume, or the scale factor of similar figures; this gives $4\\text{ cm}$; recheck the derivation steps involving $60^\\circ$, $r/\\sin30^\\circ=2r$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Circles tangent to the sides of an angle, tangency recurrences, and infinite geometric area sums",
+        "solution.reviewGuidance": "When reviewing “Circles tangent to the sides of an angle, tangency recurrences, and infinite geometric area sums”, first derive the result independently, writing out $60^\\circ$, $r/\\sin30^\\circ=2r$, $r_1>r_2$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, C, D. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E05-006",
+      "sourceHash": "72c9488add63e5026fbc523e4094caffee85861c65018325f07e636db7e6eb53",
+      "cn": {
+        "content.blocks.0.text": "$f(x)=x^4-8x^2+3$ 在 $x$ 为实数时的最小值是多少？",
+        "content.title": "$f(x)=x^4-8x^2+3$ 在 $x$ 为实数时的最小值是多少？",
+        "solution.correctSolution": "已知条件:\n\n- $f(x)=x^4-8x^2+3$ 在 $x$ 为实数时的最小值是多少？\n\n解题步骤:\n\n1. 设 $u=x^2\\ge0$。则 $f=u^2-8u+3=(u-4)^2-13$。\n2. 平方项可以等于零，因为 $x^2=4$ 有实数解。\n3. 因此，最小值为 $-13$。\n\n选项核对:\n\n- A：$-13$——与第 2 步的最终结果一致。\n- B：$-8$——将 $x^2$ 的系数误当作最小值。\n- C：$-16$——只使用 $-8x^2$ 在 $x^2=2$ 处的值。\n- D：$3$——假设最小值在 $x=0$ 处取得。\n- E：$13$——配方后漏掉负号。\n\n结论:\n\n因此答案为 A。",
+        "solution.examFocus": "换元配方和全局最值",
+        "solution.reviewGuidance": "复习“换元配方和全局最值”时，先独立完成推导，完整写出 $u=x^2\\ge0$、$f=u^2-8u+3=(u-4)^2-13$、$x^2=4$，再逐步算到最终结果。完成后分别说明选项 B、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 B：代数变形、系数、代入或运算因子处理错误，因而得到 $-8$；应重新核对 $x^2$、$u=x^2\\ge0$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：漏掉题干条件、必要项或另一组有效结果，因而得到 $-16$；应重新核对 $-8x^2$、$x^2=2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：改变了题干指定的对象、关系或运算步骤，因而得到 $3$；应重新核对 $x=0$、$u=x^2\\ge0$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：幂、指数、根式或对数关系处理错误，因而得到 $13$；应重新核对 $u=x^2\\ge0$、$f=u^2-8u+3=(u-4)^2-13$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- What is the minimum value of$f(x)=x^4-8x^2+3$for real$x$?\n\nSolution steps:\n\n1. Let$u=x^2\\ge0$. Then$f=u^2-8u+3=(u-4)^2-13$.\n2. The square can equal zero because$x^2=4$has real solutions.\n3. Therefore, the minimum is$-13$.\n\nChecking the options:\n\n- A:$-13$— matches the final result established in step 2.\n- B:$-8$— confuse the coefficient of$x^2$with the minimum.\n- C:$-16$— use only the value of$-8x^2$at$x^2=2$.\n- D:$3$— assume the minimum occurs at$x=0$.\n- E:$13$— lose the negative sign after completing the square.\n\nConclusion:\n\nTherefore, the answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B: an error was made in algebraic manipulation, coefficients, substitution, or calculation factors; this gives $-8$; recheck the derivation steps involving $x^2$, $u=x^2\\ge0$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing C: a stated condition, a necessary term, or another set of valid results was omitted; this gives $-16$; recheck the derivation steps involving $-8x^2$, $x^2=2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: the object, relation, or calculation specified in the question was changed; this gives $3$; recheck the derivation steps involving $x=0$, $u=x^2\\ge0$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $13$; recheck the derivation steps involving $u=x^2\\ge0$, $f=u^2-8u+3=(u-4)^2-13$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Substitution, completing the square, and global extrema",
+        "solution.reviewGuidance": "When reviewing “Substitution, completing the square, and global extrema”, first derive the result independently, writing out $u=x^2\\ge0$, $f=u^2-8u+3=(u-4)^2-13$, $x^2=4$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options B, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E05-007",
+      "sourceHash": "1c0600eafb9f88dcc50a66d61197ab7ab8617e2b7ef0f076b2f7966f5cbf103e",
+      "cn": {
+        "content.blocks.0.text": "如图，半径为 $2\\text{ cm}$ 的圆内切于一个等边三角形。该三角形的面积是多少？",
+        "content.title": "如图，半径为 $2\\text{ cm}$ 的圆内切于一个等边三角形。该三角形的面积是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 如图，半径为 $2\\text{ cm}$ 的圆内切于一个等边三角形。该三角形的面积是多少？\n- 带标注的图是已知信息的一部分，须结合文字阅读。\n\n解题步骤:\n\n1. 对边长为 $s$ 的等边三角形，内切圆半径为 $r=s\\sqrt3/6$。\n2. 因此，当 $r=2$ 时，$s=4\\sqrt3$。\n3. 面积为 $s^2\\sqrt3/4=(4\\sqrt3)^2\\sqrt3/4=12\\sqrt3\\text{ cm}^2$。\n4. 根据原图或给定尺寸，重新检查角度或长度关系及所需单位；由此确认选项 B。\n\n选项核对:\n\n- A：$6\\sqrt3\\text{ cm}^2$——用外接圆半径关系代替内切圆半径关系。\n- B：$12\\sqrt3\\text{ cm}^2$——与第 3 步的最终结果一致。\n- C：$18\\sqrt3\\text{ cm}^2$——求边长时，将因子 3 而非 $\\sqrt3$ 平方。\n- D：$24\\sqrt3\\text{ cm}^2$——漏掉三角形面积公式中的除以 4。\n- E：$36\\sqrt3\\text{ cm}^2$——将半径当作三角形 $s$ 的高。\n\n结论:\n\n因此答案为 B。",
+        "content.blocks.1.alt": "题目示意图",
+        "solution.examFocus": "等边三角形内切圆与面积",
+        "solution.reviewGuidance": "复习“等边三角形内切圆与面积”时，先独立完成推导，完整写出 $r=s\\sqrt3/6$、$r=2$、$s=4\\sqrt3$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：长度、面积、体积或相似尺度关系使用错误，因而得到 $6\\sqrt3\\text{ cm}^2$；应重新核对 $r=s\\sqrt3/6$、$r=2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：幂、指数、根式或对数关系处理错误，因而得到 $18\\sqrt3\\text{ cm}^2$；应重新核对 $\\sqrt3$、$r=s\\sqrt3/6$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：角关系、平行关系、象限或三角比判断错误，因而得到 $24\\sqrt3\\text{ cm}^2$；应重新核对 $r=s\\sqrt3/6$、$r=2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：角关系、平行关系、象限或三角比判断错误，因而得到 $36\\sqrt3\\text{ cm}^2$；应重新核对 $s$、$r=s\\sqrt3/6$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- A circle of radius$2\\text{ cm}$is inscribed in an equilateral triangle, as shown. What is the area of the triangle?\n- The labelled diagram is part of the given information and must be read together with the text.\n\nSolution steps:\n\n1. For an equilateral triangle of side$s$, the inradius is$r=s\\sqrt3/6$.\n2. Therefore, with$r=2$,$s=4\\sqrt3$.\n3. The area is$s^2\\sqrt3/4=(4\\sqrt3)^2\\sqrt3/4=12\\sqrt3\\text{ cm}^2$.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option B.\n\nChecking the options:\n\n- A:$6\\sqrt3\\text{ cm}^2$— use the circumradius relation in place of the inradius relation.\n- B:$12\\sqrt3\\text{ cm}^2$— matches the final result established in step 3.\n- C:$18\\sqrt3\\text{ cm}^2$— square the factor 3 rather than$\\sqrt3$when finding the side.\n- D:$24\\sqrt3\\text{ cm}^2$— omit the division by 4 in the triangle-area formula.\n- E:$36\\sqrt3\\text{ cm}^2$— treat the radius as the triangle'$s$altitude.\n\nConclusion:\n\nTherefore, the answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A: an incorrect relation was used for length, area, volume, or the scale factor of similar figures; this gives $6\\sqrt3\\text{ cm}^2$; recheck the derivation steps involving $r=s\\sqrt3/6$, $r=2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing C: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $18\\sqrt3\\text{ cm}^2$; recheck the derivation steps involving $\\sqrt3$, $r=s\\sqrt3/6$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: an error was made in angle relations, parallel lines, quadrants, or trigonometric ratios; this gives $24\\sqrt3\\text{ cm}^2$; recheck the derivation steps involving $r=s\\sqrt3/6$, $r=2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in angle relations, parallel lines, quadrants, or trigonometric ratios; this gives $36\\sqrt3\\text{ cm}^2$; recheck the derivation steps involving $s$, $r=s\\sqrt3/6$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Incircle and area of an equilateral triangle",
+        "solution.reviewGuidance": "When reviewing “Incircle and area of an equilateral triangle”, first derive the result independently, writing out $r=s\\sqrt3/6$, $r=2$, $s=4\\sqrt3$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E05-011",
+      "sourceHash": "5098caaa621ae3d36af3efca5a730c7d360f349372430d981a5d845e66a558f3",
+      "cn": {
+        "content.blocks.0.text": "$f(x)=2x^3+3x^2+\\alpha x+\\beta$，其中 $\\alpha$ 和 $\\beta$ 为常数。",
+        "content.title": "$f(x)=2x^3+3x^2+\\alpha x+\\beta$，其中 $\\alpha$ 和 $\\beta$ 为常数。",
+        "solution.correctSolution": "已知条件:\n\n- $f(x)=2x^3+3x^2+\\alpha x+\\beta$，其中 $\\alpha$ 和 $\\beta$ 为常数。\n- 该多项式有因式 $(x-2)$，余数为 $6$，对应的除式为 $(x+1)$。$f(x)$ 的完全因式分解形式是什么？\n\n解题步骤:\n\n1. 由 $f(2)=0$ 得 $28+2\\alpha+\\beta=0$。\n2. 由 $f(-1)=6$ 得 $1-\\alpha+\\beta=6$。\n3. 因此，解得 $\\alpha=-11$ 和 $\\beta=-6$，所以 $f(x)=2x^3+3x^2-11x-6$。\n4. 因此，除以 $(x-2)$ 得 $2x^2+7x+3=(x+3)(2x+1)$。\n5. 将 $(x-2)(x+3)(2x+1)$ 代回原关系式并验证所有已知限制；由此确认选项 A。\n\n选项核对:\n\n- A：$(x-2)(x+3)(2x+1)$——与第 4 步的最终结果一致。\n- B：$(x+2)(x+3)(2x-1)$——使用 $x=-2$ 来处理给定因式 $(x-2)$。\n- C：$(x-2)(x+3)(2x-1)$——颠倒最后一个一次因式中常数项的符号。\n- D：$(x-2)(x-3)(2x+1)$——将 $-3$ 而非 $3$ 用作第二个根。\n- E：$(x+2)(x-3)(2x+1)$——将两个非首位根的符号都颠倒。\n\n结论:\n\n因此答案为 A。",
+        "content.blocks.1.text": "该多项式有因式 $(x-2)$，余数为 $6$，对应的除式为 $(x+1)$。$f(x)$ 的完全因式分解形式是什么？",
+        "solution.examFocus": "因式定理、余数定理和选项检验",
+        "solution.reviewGuidance": "复习“因式定理、余数定理和选项检验”时，先独立完成推导，完整写出 $f(2)=0$、$28+2\\alpha+\\beta=0$、$f(-1)=6$，再逐步算到最终结果。完成后分别说明选项 B、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 B：代数变形、系数、代入或运算因子处理错误，因而得到 $(x+2)(x+3)(2x-1)$；应重新核对 $x=-2$、$(x-2)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：正负号、加减方向或运算次序处理错误，因而得到 $(x-2)(x+3)(2x-1)$；应重新核对 $f(2)=0$、$28+2\\alpha+\\beta=0$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：幂、指数、根式或对数关系处理错误，因而得到 $(x-2)(x-3)(2x+1)$；应重新核对 $-3$、$3$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：幂、指数、根式或对数关系处理错误，因而得到 $(x+2)(x-3)(2x+1)$；应重新核对 $f(2)=0$、$28+2\\alpha+\\beta=0$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n-$f(x)=2x^3+3x^2+\\alpha x+\\beta$, where$\\alpha$and$\\beta$are constants.\n- The polynomial has a factor$(x-2)$and leaves a remainder of$6$when divided by$(x+1)$. What is the fully factorised form of$f(x)$?\n\nSolution steps:\n\n1. $f(2)=0$gives$28+2\\alpha+\\beta=0$.\n2. $f(-1)=6$gives$1-\\alpha+\\beta=6$.\n3. Therefore, solving gives$\\alpha=-11$and$\\beta=-6$, so$f(x)=2x^3+3x^2-11x-6$.\n4. Therefore, division by$(x-2)$gives$2x^2+7x+3=(x+3)(2x+1)$.\n5. Substitute $(x-2)(x+3)(2x+1)$ into the original relation and verify every stated restriction; this confirms option A.\n\nChecking the options:\n\n- A:$(x-2)(x+3)(2x+1)$— matches the final result established in step 4.\n- B:$(x+2)(x+3)(2x-1)$— use$x=-2$for the stated factor$(x-2)$.\n- C:$(x-2)(x+3)(2x-1)$— reverse the sign of the constant in the final linear factor.\n- D:$(x-2)(x-3)(2x+1)$— use$-3$rather than$3$as the second root.\n- E:$(x+2)(x-3)(2x+1)$— reverse both non-leading root signs.\n\nConclusion:\n\nTherefore, the answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B: an error was made in algebraic manipulation, coefficients, substitution, or calculation factors; this gives $(x+2)(x+3)(2x-1)$; recheck the derivation steps involving $x=-2$, $(x-2)$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing C: an error was made in signs, addition or subtraction, or the order of operations; this gives $(x-2)(x+3)(2x-1)$; recheck the derivation steps involving $f(2)=0$, $28+2\\alpha+\\beta=0$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $(x-2)(x-3)(2x+1)$; recheck the derivation steps involving $-3$, $3$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $(x+2)(x-3)(2x+1)$; recheck the derivation steps involving $f(2)=0$, $28+2\\alpha+\\beta=0$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "The factor theorem, remainder theorem, and checking options",
+        "solution.reviewGuidance": "When reviewing “The factor theorem, remainder theorem, and checking options”, first derive the result independently, writing out $f(2)=0$, $28+2\\alpha+\\beta=0$, $f(-1)=6$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options B, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E05-012",
+      "sourceHash": "624064de4705484f10b9ea5a986ebb40f97625f9dca775cd8b0a6f1ecfd3bb4a",
+      "cn": {
+        "content.blocks.0.text": "一堆棒材共 $225$ 根，按水平层堆放。最顶层有 4 根，每往下一层比上一层多一根。共有多少层？",
+        "content.title": "一堆棒材共 $225$ 根，按水平层堆放。最顶层有 4 根，每往下一层比上一层多一根。共有多少层？",
+        "solution.correctSolution": "已知条件:\n\n- 一堆棒材共 $225$ 根，按水平层堆放。最顶层有 4 根，每往下一层比上一层多一根。共有多少层？\n\n解题步骤:\n\n1. 因此，若有 $n$ 层，最底层有 $n+3$ 根棒材。\n2. 总数为 $\\frac n2(4+n+3)=\\frac{n(n+7)}2=225$。\n3. 因此，$n^2+7n-450=0=(n-18)(n+25)$，所以 $n=18$。\n4. 将 $18$ 代回原关系式并验证所有已知限制；由此确认选项 B。\n\n选项核对:\n\n- A：$15$——用三角数估算，忽略起始项为四根。\n- B：$18$——与第 3 步的最终结果一致。\n- C：$16$——用 $n+2$ 而非 $n+3$ 表示最底层根数。\n- D：$21$——将每层平均根数固定为 225 除以估计的层数。\n- E：$25$——取被舍弃的二次方程负根的绝对值。\n\n结论:\n\n因此答案为 B。",
+        "solution.examFocus": "等差数列建模和整数根",
+        "solution.reviewGuidance": "复习“等差数列建模和整数根”时，先独立完成推导，完整写出 $n+3$、$\\frac n2(4+n+3)=\\frac{n(n+7)}2=225$、$n^2+7n-450=0=(n-18)(n+25)$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：在中间步骤提前近似或错误取整，因而得到 $15$；应重新核对 $n+3$、$\\frac n2(4+n+3)=\\frac{n(n+7)}2=225$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：改变了题干指定的对象、关系或运算步骤，因而得到 $16$；应重新核对 $n+2$、$n+3$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：样本空间、组合数或计数范围处理错误，因而得到 $21$；应重新核对 $n+3$、$\\frac n2(4+n+3)=\\frac{n(n+7)}2=225$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：幂、指数、根式或对数关系处理错误，因而得到 $25$；应重新核对 $n+3$、$\\frac n2(4+n+3)=\\frac{n(n+7)}2=225$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- A stack contains$225$rods arranged in horizontal layers. The top layer contains 4 rods, and each layer below contains one more rod than the layer above. How many layers are there?\n\nSolution steps:\n\n1. Therefore, with$n$layers the bottom layer has$n+3$rods.\n2. The total is$\\frac n2(4+n+3)=\\frac{n(n+7)}2=225$.\n3. Therefore, $n^2+7n-450=0=(n-18)(n+25)$, so$n=18$.\n4. Substitute $18$ into the original relation and verify every stated restriction; this confirms option B.\n\nChecking the options:\n\n- A:$15$— use a triangular-number estimate and ignore the four-rod starting term.\n- B:$18$— matches the final result established in step 3.\n- C:$16$— use$n+2$rather than$n+3$for the bottom layer.\n- D:$21$— treat the average layer size as fixed at 225 divided by an estimated count.\n- E:$25$— select the magnitude of the rejected negative quadratic root.\n\nConclusion:\n\nTherefore, the answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A: an intermediate step was approximated too early or rounded incorrectly; this gives $15$; recheck the derivation steps involving $n+3$, $\\frac n2(4+n+3)=\\frac{n(n+7)}2=225$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing C: the object, relation, or calculation specified in the question was changed; this gives $16$; recheck the derivation steps involving $n+2$, $n+3$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: an error was made in the sample space, combinations, or counting range; this gives $21$; recheck the derivation steps involving $n+3$, $\\frac n2(4+n+3)=\\frac{n(n+7)}2=225$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $25$; recheck the derivation steps involving $n+3$, $\\frac n2(4+n+3)=\\frac{n(n+7)}2=225$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Modelling with arithmetic progressions and integer roots",
+        "solution.reviewGuidance": "When reviewing “Modelling with arithmetic progressions and integer roots”, first derive the result independently, writing out $n+3$, $\\frac n2(4+n+3)=\\frac{n(n+7)}2=225$, $n^2+7n-450=0=(n-18)(n+25)$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E05-013-V2",
+      "sourceHash": "71a2771f4c39ff98da3c034aa454a40e3871f9debe9b862adda09b0ac56c44cc",
+      "cn": {
+        "content.blocks.0.text": "计算",
+        "content.title": "计算",
+        "solution.correctSolution": "已知条件:\n- 绝对值内的二次式在积分区间内有两个根。\n\n解题步骤:\n1. 分解因式得 $x^2-4x+3=(x-1)(x-3)$。其符号在 $[0,1]$ 和 $[3,4]$ 上为正，在 $[1,3]$ 上为负。\n2. $x^2(x^2-4x+3)$ 的一个原函数为 $F(x)=x^5/5-x^4+x^3$。\n3. 各端点值为 $F(0)=0,F(1)=1/5,F(3)=-27/5,F(4)=64/5$。\n4. 只将中间一段的贡献反号：$1/5+28/5+91/5=24$。\n   ※ 绝对值造成三个区间，只有中间一段需要反号。\n\n验证:\n- 带符号总和为 $64/5$；加上中间一段绝对值 $28/5$ 的两倍，得 $120/5=24$。\n\n选项核对:\n- D：与 $24$ 一致。\n- A：忽略绝对值。\n- B：漏掉中间区间。\n- C：漏掉第一个区间。\n- E：漏掉最后一个区间。\n\n结论:\n因此答案为 D。",
+        "solution.examFocus": "双断点绝对值、幂积分与分段合并",
+        "solution.reviewGuidance": "先因式分解并列出完整符号表，再计算统一原函数的端点值；按符号表只调整需要反号的段。",
+        "solution.commonErrorCauses.0": "只找到一个绝对值零点。",
+        "solution.commonErrorCauses.1": "把三个区间全部反号或都不反号。",
+        "solution.commonErrorCauses.2": "五次、四次、三次原函数的系数处理错误。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The quadratic inside the absolute value has two roots inside the integration interval.\n\nSolution steps:\n1. Factor $x^2-4x+3=(x-1)(x-3)$. Its sign is positive on $[0,1]$ and $[3,4]$, negative on $[1,3]$.\n2. An antiderivative of $x^2(x^2-4x+3)$ is $F(x)=x^5/5-x^4+x^3$.\n3. The values are $F(0)=0,F(1)=1/5,F(3)=-27/5,F(4)=64/5$.\n4. Reverse only the middle contribution: $1/5+28/5+91/5=24$.\n   ※ The absolute value creates three intervals; only the middle contribution needs its sign reversed.\n\nVerification:\n- The signed total is $64/5$; adding twice the middle magnitude $28/5$ gives $120/5=24$.\n\nChecking the options:\n- D: matches $24$.\n- A: ignores the absolute value.\n- B: omits the middle interval.\n- C: omits the first interval.\n- E: omits the final interval.\n\nConclusion:\nTherefore, the answer is D.",
+        "solution.commonErrorCauses.0": "Finding only one zero of the expression inside the absolute value.",
+        "solution.commonErrorCauses.1": "Reversing the signs on all three intervals, or on none of them.",
+        "solution.commonErrorCauses.2": "Mishandling coefficients in the quintic, quartic, and cubic antiderivative terms.",
+        "solution.examFocus": "Absolute values with two breakpoints, power integration, and combining intervals",
+        "solution.reviewGuidance": "First factorise and write a complete sign table, then calculate endpoint values using a single antiderivative. Reverse only the contributions indicated by the sign table."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E05-014",
+      "sourceHash": "34286b8dfe0bdb1b079db5620e3cd39ba1ec1d2ad07ac1d8881c3acd08f510f1",
+      "cn": {
+        "content.blocks.0.text": "从点 $(0,-9)$ 向曲线 $y=x^2$ 引两条切线。两条切线与 $x$ 轴围成的面积是多少？",
+        "content.title": "从点 $(0,-9)$ 向曲线 $y=x^2$ 引两条切线。两条切线与 $x$ 轴围成的面积是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 从点 $(0,-9)$ 向曲线 $y=x^2$ 引两条切线。两条切线与 $x$ 轴围成的面积是多少？\n\n解题步骤:\n\n1. 因此，曲线 $y=x^2$ 在 $x=t$ 处的切线为 $y=2tx-t^2$。\n2. 因此，经过 $(0,-9)$ 要求 $t^2=9$，所以 $t=\\pm3$。\n3. 因此，两条切线与 $x$ 轴相交于 $x=\\pm3/2$。\n4. 围成的区域是底为 3、高为 9 的三角形，因此面积为 $27/2$。\n5. 根据原图或给定尺寸，重新检查角度或长度关系及所需单位；由此确认选项 D。\n\n选项核对:\n\n- A：$9$——只将竖直高度作为面积。\n- B：$12$——将两切点之间的间距作为底。\n- C：$18$——采用底为 4 后，漏掉三角形面积公式中的因子 $1/2$。\n- D：$\\dfrac{27}{2}$——与第 4 步的最终结果一致。\n- E：$27$——底和高正确，但漏掉因子 $1/2$。\n\n结论:\n\n因此答案为 D。",
+        "solution.examFocus": "抛物线切线参数和三角形面积",
+        "solution.reviewGuidance": "复习“抛物线切线参数和三角形面积”时，先独立完成推导，完整写出 $y=x^2$、$x=t$、$y=2tx-t^2$，再逐步算到最终结果。完成后分别说明选项 A、B、C、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：长度、面积、体积或相似尺度关系使用错误，因而得到 $9$；应重新核对 $y=x^2$、$x=t$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：幂、指数、根式或对数关系处理错误，因而得到 $12$；应重新核对 $y=x^2$、$x=t$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 C：幂、指数、根式或对数关系处理错误，因而得到 $18$；应重新核对 $1/2$、$y=x^2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：幂、指数、根式或对数关系处理错误，因而得到 $27$；应重新核对 $1/2$、$y=x^2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- Two tangents are drawn from the point$(0,-9)$to the curve$y=x^2$. What is the area enclosed by the two tangents and the$x$-axis?\n\nSolution steps:\n\n1. Therefore, the tangent to$y=x^2$at$x=t$is$y=2tx-t^2$.\n2. Therefore, passing through$(0,-9)$requires$t^2=9$, so$t=\\pm3$.\n3. Therefore, the tangents meet the$x$-axis at$x=\\pm3/2$.\n4. The enclosed region is a triangle with base 3 and height 9, so its area is$27/2$.\n5. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option D.\n\nChecking the options:\n\n- A:$9$— use only the vertical height as the area.\n- B:$12$— use the tangency-point separation as the base.\n- C:$18$— omit the factor$1/2$in the triangle-area formula after using base 4.\n- D:$\\dfrac{27}{2}$— matches the final result established in step 4.\n- E:$27$— omit the factor$1/2$with the correct base and height.\n\nConclusion:\n\nTherefore, the answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A: an incorrect relation was used for length, area, volume, or the scale factor of similar figures; this gives $9$; recheck the derivation steps involving $y=x^2$, $x=t$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing B: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $12$; recheck the derivation steps involving $y=x^2$, $x=t$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing C: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $18$; recheck the derivation steps involving $1/2$, $y=x^2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $27$; recheck the derivation steps involving $1/2$, $y=x^2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Tangent parameters for a parabola and triangle area",
+        "solution.reviewGuidance": "When reviewing “Tangent parameters for a parabola and triangle area”, first derive the result independently, writing out $y=x^2$, $x=t$, $y=2tx-t^2$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, C, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    }
+  ]
+}

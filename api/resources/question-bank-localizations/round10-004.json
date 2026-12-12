@@ -1,0 +1,746 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "150000",
+  "questions": [
+    {
+      "code": "ESAT-BIO-DIRECT-019",
+      "sourceHash": "0c78179f82360345a65b86bed704f0de93970c9f830da6b141aa69940644b9c5",
+      "cn": {
+        "content.title": "一片草原上生活着一个鹿种群。持续干旱使植物生物量连续数年减少。",
+        "content.blocks.0.text": "一片草原上生活着一个鹿种群。持续干旱使植物生物量连续数年减少。",
+        "content.blocks.1.text": "这最可能对草原上鹿的环境容纳量产生什么影响？",
+        "content.options.0.text": "下降，因为可获得的食物减少。",
+        "content.options.1.text": "上升，因为竞争加剧。",
+        "content.options.2.text": "不变，因为环境容纳量只取决于捕食者。",
+        "content.options.3.text": "上升，因为鹿的繁殖速度减慢。",
+        "content.options.4.text": "不变，因为降雨量不会影响消费者。",
+        "solution.correctSolution": "已知条件:\n- 持续干旱使草原的植物生物量连续数年减少。\n- 鹿以植物为食，依赖草原上的植物生物量。\n- 环境容纳量是现有条件下栖息地能长期维持的最大种群数量。\n\n解题步骤:\n1. 干旱使鹿群可获得的食物减少。\n2. 食物的限制作用增强，能长期养活的鹿就更少。\n3. 因此，鹿的环境容纳量下降。\n\n验证：\n- 这种变化持续了数年，因此会影响栖息地长期维持鹿群的能力，而不只是引起鹿数量的短期波动。\n\n选项核对:\n- A: 植物生物量下降意味着食物减少，草原能长期养活的鹿更少，环境容纳量下降。\n- B: 竞争加剧是资源减少的结果，不会使栖息地能养活更多的鹿。\n- C: 除了捕食者，环境容纳量还取决于限制性资源，因此食物减少会改变环境容纳量。\n- D: 繁殖减慢无法增加栖息地提供的食物或其他资源。\n- E: 降雨量会影响植物的生产量，从而间接影响鹿等植食性消费者。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Predicting changes in carrying capacity from long-term changes in resources",
+        "solution.reviewGuidance": "Identify the resource that limits the population over the long term. Here, drought reduces plant biomass and food availability, so fewer deer can be sustained. Distinguish this limit from short-term birth rates and current population size.",
+        "solution.correctSolution": "Given information:\n- A prolonged drought reduces plant biomass in a grassland for several years.\n- Deer depend on plant biomass as a food resource.\n- Carrying capacity is the maximum population that the habitat can support sustainably under the prevailing conditions.\n\nSolution steps:\n1. The drought reduces the amount of food available to the deer population.\n2. Food becomes a more restrictive limiting resource, so fewer deer can be supported over the long term.\n3. The carrying capacity for deer therefore decreases.\n\nVerification:\n- The change is persistent for several years, so it affects the habitat's sustainable support level rather than only a short-term fluctuation in deer number.\n\nChecking the options:\n- A: Less plant biomass means less food, so the grassland can sustainably support fewer deer and carrying capacity decreases.\n- B: Stronger competition is a consequence of reduced resources; it does not make the habitat support more deer.\n- C: Carrying capacity depends on limiting resources as well as predators, so reduced food can change it.\n- D: Slower reproduction cannot increase the amount of food or other resources supplied by the habitat.\n- E: Rainfall affects plant production and therefore can indirectly affect herbivorous consumers such as deer.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Taking stronger competition as a cause of increased carrying capacity. It actually reflects a relative shortage of resources.",
+        "solution.commonErrorCauses.1": "Assuming carrying capacity depends solely on predators and overlooking food, space and other limiting factors.",
+        "solution.commonErrorCauses.2": "Confusing the actual population growth rate with the maximum population the environment can sustain."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-020",
+      "sourceHash": "ad625f244271f87d5263af2c374be2cf0dd3be0edbddc60ddb8fc1b9ec9e7a6d",
+      "cn": {
+        "content.title": "一种遗传病由隐性等位基因$a$引起。一对未患病的夫妇生了一个患病的孩子。他们的第二个孩子 U 未患病。",
+        "content.blocks.0.text": "一种遗传病由隐性等位基因$a$引起。一对未患病的夫妇生了一个患病的孩子。他们的第二个孩子 U 未患病。",
+        "content.blocks.1.text": "U 和同一位伴侣育有两个孩子。已知伴侣的基因型为$Aa$，两个孩子均未患病。",
+        "content.blocks.2.text": "假设双亲的基因型确定后，各次生育相互独立，且没有新突变，他们的下一个孩子患病的概率是多少？",
+        "solution.correctSolution": "已知条件:\n- 该病为常染色体隐性遗传病。一对未患病的夫妇生了一个患病的孩子，因此这对夫妇的基因型均为$Aa$。\n- 他们未患病的孩子 U 与基因型为$Aa$的伴侣已生育两个未患病的孩子。\n\n解题步骤:\n1. 根据$Aa\\times Aa$，在考虑后续证据前，未患病的 U 的基因型概率为\n   $P(AA)=1/3$和$P(Aa)=2/3$。\n   ※ ‘已知无症状’会删去 $aa$ 分支，并把 $1:2$ 重新归一化为 $1/3:2/3$。\n2. 若 U 的基因型为$AA$，与基因型为$Aa$的伴侣生育的两个孩子一定都不患病，因此观测到这一结果的概率为$1$。\n3. 若 U 的基因型为$Aa$，每个孩子不患病的概率为$3/4$，因此两个孩子均不患病的概率为$(3/4)^2=9/16$。\n4. 分别计算两种可能基因型的权重：\n   $AA: (1/3)(1)=1/3$,\n   $Aa: (2/3)(9/16)=3/8$.\n   观测结果的总权重为$1/3+3/8=17/24$。\n5. 因此，更新后 U 为携带者的概率为\n   $P(Aa\\mid\\text{two unaffected})=(3/8)/(17/24)=9/17$.\n   ※ 已观察到的两个无症状孩子会降低携带者概率；不能继续沿用先验 $2/3$。\n6. 若 U 为携带者，基因型组合$Aa\\times Aa$生育的下一个孩子患病的概率为$1/4$。因此所求风险为\n   $(9/17)(1/4)=9/68$，选 C。\n\n验证：\n- 后验概率$9/17$低于先验概率$2/3$，符合预期，因为连续生育未患病的孩子更支持$AA$这种情况。\n- 最终风险低于$1/6$，后者是得知这两次生育结果前的风险。\n\n选项核对:\n- A: 直接用未归一化的携带者权重$3/8$乘以$1/4$，没有除以总权重。\n- B: 无依据地把携带者概率取为$1/2$。\n- C: 正确更新了未知基因型的概率，再据此计算下一胎的患病风险。\n- D: 把似然$9/16$当作后验携带者概率。\n- E: 忽略两个孩子均未患病这一证据，直接使用$(2/3)(1/4)=1/6$。\n- F: 假设 U 一定是携带者。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Conditional genotypes in recessive inheritance, updating carrier probability from offspring and predicting risk for the next child",
+        "solution.reviewGuidance": "List the possible unknown genotypes and calculate the likelihood of the observations for each. Multiply each prior by its likelihood and normalise the weights. Then calculate the Mendelian risk for the next child.",
+        "solution.correctSolution": "Given information:\n- The condition is autosomal recessive. Two unaffected parents have an affected child, so both original parents are $Aa$.\n- Their unaffected child U has partner $Aa$ and the couple has already had two unaffected children.\n\nSolution steps:\n1. From $Aa\\times Aa$, before using later evidence, an unaffected U has\n   $P(AA)=1/3$ and $P(Aa)=2/3$.\n※ Knowing U is unaffected excludes $aa$ and renormalises $1:2$ to $1/3:2/3$.\n2. If U is $AA$, two children with an $Aa$ partner are certainly unaffected, so the likelihood of the evidence is $1$.\n3. If U is $Aa$, each child is unaffected with probability $3/4$, so two unaffected children have likelihood $(3/4)^2=9/16$.\n4. Weight the two hidden-genotype cases:\n   $AA: (1/3)(1)=1/3$,\n   $Aa: (2/3)(9/16)=3/8$.\n   The total evidence weight is $1/3+3/8=17/24$.\n5. Therefore the updated probability that U is a carrier is\n   $P(Aa\\mid\\text{two unaffected})=(3/8)/(17/24)=9/17$.\n※ Two unaffected children lower the carrier probability. The prior $2/3$ no longer applies.\n6. If U is a carrier, the next child from $Aa\\times Aa$ is affected with probability $1/4$. Thus the required risk is\n   $(9/17)(1/4)=9/68$, option C.\n\nVerification:\n- The posterior $9/17$ is below the prior $2/3$, as expected because repeated unaffected births favour the $AA$ case.\n- The final risk is below $1/6$, the risk obtained before observing those two births.\n\nChecking the options:\n- A: uses the unnormalised carrier weight $3/8$ and multiplies by $1/4$ without dividing by the evidence total.\n- B: uses an unjustified carrier probability $1/2$.\n- C: correctly updates the hidden genotype and then applies the next-birth risk.\n- D: treats the likelihood $9/16$ as the posterior carrier probability.\n- E: ignores the two observed unaffected children and uses $(2/3)(1/4)=1/6$.\n- F: assumes U is certainly a carrier.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Retaining U's prior carrier probability $2/3$ after observing two unaffected children.",
+        "solution.commonErrorCauses.1": "Calculating only the joint weight $3/8$ for the carrier case without normalising over all cases compatible with the evidence.",
+        "solution.commonErrorCauses.2": "Treating the likelihood of the evidence for $9/16$ as U's posterior carrier probability."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-021",
+      "sourceHash": "174187741658d50e77a76ff04c2c35b9e0bd5504c9d3f2a2adfb55c58620373b",
+      "cn": {
+        "content.title": "在森林生态系统中，死亡的植物残体被分解。",
+        "content.blocks.0.text": "在森林生态系统中，死亡的植物残体被分解。",
+        "content.blocks.1.text": "哪种说法正确区分了养分循环和能量流动？",
+        "content.options.0.text": "分解者以热的形式将能量回收给生产者。",
+        "content.options.1.text": "分解者释放可供生产者吸收的矿质离子，而能量最终以热的形式散失。",
+        "content.options.2.text": "生产者将全部化学能循环返还给分解者。",
+        "content.options.3.text": "矿质离子被永久移出非生物环境。",
+        "content.options.4.text": "能量和矿质养分都只能从生产者流向消费者。",
+        "solution.correctSolution": "已知条件:\n- 在森林生态系统中，死亡的植物残体被分解。\n\n解题步骤:\n1. 分解者将有机物矿化，向非生物环境释放矿质离子，供生产者再次吸收。\n2. 传递给生物的化学能在呼吸过程中释放，最终以热的形式散失，不会回到生产者。\n3. 因此矿质养分循环利用，能量则流经生态系统并以热的形式散失。选项 B 正确描述了这两点。\n   ※ 同一分解过程对物质和能量的结果不同：前者回库，后者散失。\n\n验证：\n- 只有选项 B 指出矿质离子可被生产者再次吸收，同时没有声称能量也能循环利用。\n\n选项核对:\n- B: 符合矿质离子循环利用、能量以热的形式散失的规律。\n- A: 把分解者释放的热当作回收给生产者的能量，但散失的热不会以可用化学能的形式返回。\n- C: 声称生产者的全部化学能都循环回到分解者，忽略了每次传递中呼吸作用造成的能量散失。\n- D: 说矿质离子被永久移出非生物环境，颠倒了矿化过程中离子释放到环境中的方向。\n- E: 把能量和矿质养分的路径都限定为从生产者到消费者，遗漏了分解作用和生产者对矿质离子的吸收。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Distinguishing mineral nutrient cycling from heat loss during decomposition",
+        "solution.reviewGuidance": "Decomposers return mineral ions to the abiotic environment for uptake by producers. Respiration gradually releases energy as heat, which leaves the food chain. Draw separate arrow sequences for matter and energy. Matter in elements and compounds cycles, but usable energy does not. Heat dissipation is not energy recycling within the ecosystem.",
+        "solution.correctSolution": "Given information:\n- Dead plant material is decomposed in a woodland ecosystem.\n\nSolution steps:\n1. Decomposers mineralise organic material and release mineral ions into the abiotic environment, where producers can absorb them again.\n2. Chemical energy transferred to organisms is released during respiration and is ultimately dissipated as heat rather than returned to producers.\n3. Thus mineral nutrients cycle, whereas energy flows through the ecosystem and leaves as heat; option B states both parts correctly.\n※ Decomposition returns matter to its pool but dissipates energy.\n\nVerification:\n- Only option B returns mineral ions to producer uptake without also claiming that energy is recycled.\n\nChecking the options:\n- B: matches mineral ions are recycled while energy is dissipated as heat.\n- A: treats heat released by decomposers as energy recycled to producers, although dissipated heat is not returned as usable chemical energy.\n- C: claims that all producer chemical energy is recycled to decomposers and omits the energy dissipated by respiration at every transfer.\n- D: reverses mineralisation by saying mineral ions are permanently removed from the abiotic environment rather than released into it.\n- E: forces both energy and mineral nutrients into a producer-to-consumer-only path, excluding decomposition and mineral uptake by producers.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Treating respiratory heat as energy that producers can recover reverses the direction of heat loss.",
+        "solution.commonErrorCauses.1": "Claiming that all chemical energy cycles from producers back to decomposers ignores ongoing respiratory heat losses at each trophic level.",
+        "solution.commonErrorCauses.2": "Saying mineral ions permanently leave the abiotic environment reverses what happens when decomposition releases them.",
+        "solution.commonErrorCauses.3": "Drawing only a one-way path from producers to consumers for both energy and minerals omits decomposers and renewed mineral uptake by producers."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-022",
+      "sourceHash": "f1d6eaa42f06f349b025115e3c540d4de43861a918c9fa56d7abac51faf95487",
+      "cn": {
+        "content.title": "八个相互独立的细菌种群中，耐药等位基因的初始频率均为$0.20$。",
+        "content.blocks.0.text": "八个相互独立的细菌种群中，耐药等位基因的初始频率均为$0.20$。",
+        "content.blocks.1.text": "十代后，接触抗生素的四个种群中，该基因的频率分别为$0.61$、$0.65$、$0.63$和$0.66$。未接触抗生素的四个种群中，频率分别为$0.11$、$0.14$、$0.13$和$0.12$。接触前耐药等位基因就已存在，未检测到新突变。",
+        "content.blocks.2.text": "考虑以下结论。",
+        "content.blocks.3.text": "I. 抗生素使敏感细菌产生了耐药等位基因。",
+        "content.blocks.4.text": "II. 有抗生素时，耐药等位基因与较高的繁殖成功率相关。",
+        "content.blocks.5.text": "III. 没有抗生素时，耐药等位基因与较低的繁殖成功率相关。",
+        "content.blocks.6.text": "IV. 各重复种群在两种条件下均呈相反的变化趋势，最可能的解释是单纯的随机遗传漂变。",
+        "content.blocks.7.text": "哪两项结论最受数据支持？",
+        "content.options.0.text": "仅 I 和 II",
+        "content.options.1.text": "仅 I 和 IV",
+        "content.options.2.text": "仅 II 和 III",
+        "content.options.3.text": "仅 II 和 IV",
+        "content.options.4.text": "仅 III 和 IV",
+        "content.options.5.text": "仅 I 和 III",
+        "solution.correctSolution": "已知条件:\n- 八个独立种群中耐药等位基因的初始频率均为$0.20$。\n- 接触抗生素的四个种群中，频率均升至$0.61$与$0.66$之间；未接触的四个种群中，频率均降至$0.11$与$0.14$之间。\n- 接触前该等位基因已存在，未检测到新突变。\n- 说法 I 至 IV 分别涉及诱导产生、两种环境中的繁殖成功率以及仅用遗传漂变解释变化。\n\n解题步骤:\n1. 说法 I 缺乏支持。耐药等位基因本就存在，接触后未检测到新突变。\n2. 说法 II 有依据。接触抗生素的每个重复种群中，该等位基因频率都上升，与该环境下较高的繁殖成功率一致。\n   ※ 这里的结论是“与较高繁殖成功相关”，不是说抗生素让细菌定向产生新等位基因。\n3. 说法 III 有依据。未接触抗生素的每个重复种群中，该等位基因频率都下降，符合无抗生素时存在适合度代价的情况。\n4. 说法 IV 并非最佳解释。漂变可以改变频率，但各重复种群一致呈现的相反变化方向与实验处理相对应。\n   ※ 漂变可能改变单个种群，但八个重复都按处理呈相反方向，使“漂变单独解释”明显变弱。\n5. 只有说法 II 和 III 得到支持，因此只选 II 和 III。\n\n验证：\n- 所选组合包含两条有依据的说法，同时排除了诱导产生和单纯漂变这两种解释。\n- 六个选项列出了从 I 至 IV 中任选两项的全部六种组合，没有遗漏任何一种。\n\n选项核对:\n- C: 与仅 II 和 III 相符。\n- A: 选择了说法 I，但接触前该等位基因就已存在，且未检测到新突变。\n- B: 不顾多个重复种群呈现的处理效应，既接受了与证据矛盾的诱导说，也接受了单纯漂变说。\n- D: 保留了抗生素环境中的优势，却用证据较弱的单纯漂变说取代了有证据支持的无抗生素环境中的劣势。\n- E: 注意到无抗生素时频率下降，却忽略了所有接触组的频率都上升，接受了单纯漂变说。\n- F: 正确识别了无抗生素时的劣势，却搭配了说法 I。该等位基因原本就存在，且未检测到新突变，这与 I 矛盾。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Evaluating natural selection using independent replicates, a common starting point and opposite frequency changes",
+        "solution.reviewGuidance": "Evidence for natural selection comes from consistent differences between treatment and control groups across independent replicates, rather than a single frequency change. Distinguish pre-existing variation, environment-dependent reproductive success and random drift. The data support different directions of selection in different environments without identifying a molecular mechanism or ruling out drift entirely.",
+        "solution.correctSolution": "Given information:\n- Eight independent populations begin with resistance-allele frequency $0.20$.\n- All four antibiotic populations rise to frequencies between $0.61$ and $0.66$, while all four no-antibiotic populations fall to frequencies between $0.11$ and $0.14$.\n- The allele existed before exposure, and no new mutation was detected.\n- Statements I to IV propose induction, reproductive success in each environment and drift-only explanations.\n\nSolution steps:\n1. Statement I is not supported: the resistance allele was already present, and no new mutation was detected after exposure.\n2. Statement II is supported because the allele rises in every antibiotic-exposed replicate, consistent with greater reproductive success in that environment.\n※ The conclusion is an association with higher reproductive success. It does not imply that antibiotics directed the formation of a new allele.\n3. Statement III is supported because the allele falls in every no-antibiotic replicate, consistent with a fitness cost when the antibiotic is absent.\n4. Statement IV is not the best explanation: drift can change frequencies, but the consistent opposite direction across all replicates tracks the experimental treatment.\n※ Drift can affect one population, but opposite treatment-related trends across all eight replicates make drift alone much less convincing.\n5. Only statements II and III are supported, so the required pair is II and III only.\n\nVerification:\n- The selected pair contains both supported statements and excludes both the induction claim and the drift-only claim.\n- The six options now enumerate all six possible pairs formed by choosing two of statements I-IV, so no response category is omitted.\n\nChecking the options:\n- C: matches II and III only.\n- A: includes statement I even though the allele was present before exposure and no new mutation was detected.\n- B: accepts both the contradicted induction claim and the drift-only claim despite the replicated treatment pattern.\n- D: keeps the antibiotic advantage but replaces the supported no-antibiotic disadvantage with the weaker drift-only explanation.\n- E: recognises the no-antibiotic decrease but ignores the consistent rise in every exposed replicate and accepts drift alone.\n- F: includes the supported no-antibiotic disadvantage but pairs it with statement I, which is contradicted by the allele's pre-existence and the absence of a detected new mutation.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Accepting the selection evidence under antibiotic exposure but attributing the pre-existing resistance allele to directed induction by the antibiotic.",
+        "solution.commonErrorCauses.1": "Accepting directed induction and drift alone while overlooking the allele's prior presence and consistent trends across replicates.",
+        "solution.commonErrorCauses.2": "Identifying the advantage under antibiotic exposure but replacing the consistent decline without antibiotics with drift alone.",
+        "solution.commonErrorCauses.3": "Keeping only the decline without antibiotics and accepting drift alone overlooks the increase in every exposed population.",
+        "solution.commonErrorCauses.4": "Identifying the decline without antibiotics but attributing the pre-existing resistance allele to directed induction by the antibiotic."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-023",
+      "sourceHash": "6329dfd73c271cd34b6f23eedc6feff3c73ae2e6b7773a37dfe26330edc275c9",
+      "cn": {
+        "content.title": "在草地上随机放置 20 个面积各为$1\\,\\mathrm{m^2}$的样方。草地总面积为$1200\\,\\mathrm{m^2}$，样方中共数到某种植物 90 株。",
+        "content.blocks.0.text": "在草地上随机放置 20 个面积各为$1\\,\\mathrm{m^2}$的样方。草地总面积为$1200\\,\\mathrm{m^2}$，样方中共数到某种植物 90 株。",
+        "content.blocks.1.text": "估计整片草地上共有多少株这种植物？",
+        "solution.correctSolution": "已知条件:\n- 20 个样方各占$1\\,\\mathrm{m^2}$，所以取样总面积为$20\\,\\mathrm{m^2}$。\n- 样方内共有 90 株植物，草地面积为$1200\\,\\mathrm{m^2}$。\n\n解题步骤:\n1. 估算平均密度，每平方米有$90\\div20=4.5$株。\n   ※ 样方数据先换成单位面积平均数量，再外推到整个研究区域。\n2. 乘以草地总面积得$4.5\\times1200=5400$。\n3. 因此估计共有 5400 株，选 D。\n\n验证：\n- 草地总面积是取样面积的$1200/20=60$倍，且$90\\times60=5400$，估算结果相同。\n- 随机布设样方很重要，因为它可以减少人为选择位置造成的估计偏差。\n\n选项核对:\n- A: $90$只是样方内实际观察到的数量，并非整片草地的估计值。\n- B: $240$用草地面积除以样方数，没有正确利用植物株数。\n- C: $1800$用 90 乘以 20，混淆了样方数量和外推倍数。\n- D: $5400$正确地将平均密度外推到$1200\\,\\mathrm{m^2}$。\n- E: $108000$直接将 1200 与样本株数相乘，没有先考虑取样面积$20\\,\\mathrm{m^2}$。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Estimating plant abundance from random quadrats by scaling mean density to total area",
+        "solution.reviewGuidance": "Divide the total count by the total sampled area, then multiply the mean density by the study area. Random placement reduces selection bias. Extrapolation is meaningful for relatively immobile species whose distribution the quadrats represent.",
+        "solution.correctSolution": "Given information:\n- Twenty quadrats each sample $1\\,\\mathrm{m^2}$, so the sampled area is $20\\,\\mathrm{m^2}$.\n- The sample contains 90 plants and the meadow area is $1200\\,\\mathrm{m^2}$.\n\nSolution steps:\n1. Find the estimated mean density: $90\\div20=4.5$ plants per square metre.\n※ Convert quadrat counts to a mean per unit area before extrapolating to the whole study area.\n2. Multiply by the total meadow area: $4.5\\times1200=5400$.\n3. Therefore the estimated abundance is 5400 plants, option D.\n\nVerification:\n- The whole meadow is $1200/20=60$ times the sampled area, and $90\\times60=5400$, giving the same estimate.\n- Random placement is important because it reduces deliberate placement bias in the estimate.\n\nChecking the options:\n- A: $90$ is only the observed sample count, not the estimate for the whole meadow.\n- B: $240$ divides the meadow area by the number of quadrats but does not use the plant count correctly.\n- C: $1800$ multiplies 90 by 20, confusing the number of quadrats with the scale-up factor.\n- D: $5400$ correctly scales the mean density to $1200\\,\\mathrm{m^2}$.\n- E: $108000$ multiplies by both 1200 and the sample count without first accounting for the $20\\,\\mathrm{m^2}$ sampled area.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Using the 90 plants observed in the quadrats as the total for the meadow.",
+        "solution.commonErrorCauses.1": "Multiplying 90 by the meadow area without dividing by the total quadrat area first.",
+        "solution.commonErrorCauses.2": "Mistaking twenty $1\\,\\mathrm{m^2}$ quadrats for a total sample area of only $1\\,\\mathrm{m^2}$."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-024",
+      "sourceHash": "0bd2237a131e905e4aadddb165c55ba3fddb875edcb7059eb439e5c0fe4788d8",
+      "cn": {
+        "content.title": "一个二倍体细胞已完成 DNA 复制，开始进行细胞核分裂。",
+        "content.blocks.0.text": "一个二倍体细胞已完成 DNA 复制，开始进行细胞核分裂。",
+        "content.blocks.1.text": "哪一事件能表明这是减数第一次分裂而非有丝分裂？",
+        "content.options.0.text": "染色体凝缩",
+        "content.options.1.text": "形成纺锤体",
+        "content.options.2.text": "同源染色体配对形成二价体",
+        "content.options.3.text": "姐妹染色单体与纺锤丝相连",
+        "content.options.4.text": "核分裂后发生胞质分裂",
+        "solution.correctSolution": "已知条件:\n- 一个二倍体细胞已经复制了 DNA，正开始核分裂。\n\n解题步骤:\n1. 染色体凝缩、纺锤体形成、染色单体与纺锤丝相连和胞质分裂在有丝分裂与减数分裂中都可能发生，单凭其中任何一项都无法确定是减数第一次分裂。\n   ※ “发生在减数分裂”还不够，题目要求的是能排除有丝分裂的事件。\n2. 同源染色体在减数第一次分裂前期配对形成二价体，有丝分裂中不会出现这种配对。\n\n验证：\n- 只有选项 C 能区分减数第一次分裂和有丝分裂，其余事件在有丝分裂中均可观察到。\n\n选项核对:\n- C: 符合同源染色体配对形成二价体这一特征。\n- A: 用染色体凝缩来区分，但有丝分裂开始时染色体也会凝缩。\n- B: 选择了纺锤体形成，但有丝分裂和减数第一次分裂中染色体的移动都需要纺锤体。\n- D: 认为姐妹染色单体与纺锤丝相连是特有现象，但有丝分裂中也有这种连接。\n- E: 把核分裂后的胞质分裂当成减数第一次分裂的证据，但有丝分裂后通常也发生胞质分裂。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Distinguishing meiosis I from mitosis by the formation of bivalents between homologous chromosomes",
+        "solution.reviewGuidance": "Set aside shared events such as condensation, spindle formation and cytokinesis. Look for synapsis in meiosis I. Evidence specific to meiosis I includes homologous pairing, bivalents or crossing over, rather than general division structures. Homologues form bivalents in prophase I. Sister chromatid behaviour alone is insufficient here.",
+        "solution.correctSolution": "Given information:\n- A diploid cell has replicated its DNA and is beginning a nuclear division.\n\nSolution steps:\n1. Chromosome condensation, spindle formation, chromatid attachment and cytokinesis can occur in both mitosis and meiotic divisions, so none alone identifies meiosis I.\n※ An event occurring in meiosis is not enough. It must rule out mitosis.\n2. Homologous chromosomes pair to form bivalents in prophase I of meiosis; this pairing does not occur in mitosis.\n\nVerification:\n- Option C is the only event that distinguishes meiosis I from mitosis; each remaining event can be observed in mitosis.\n\nChecking the options:\n- C: matches homologous chromosomes pair to form bivalents.\n- A: uses chromosome condensation as the discriminator even though chromosomes also condense at the start of mitosis.\n- B: selects spindle formation, a structure required for chromosome movement in both mitosis and meiosis I.\n- D: treats sister-chromatid attachment to spindle fibres as unique, although spindle attachment is also part of mitosis.\n- E: uses cytokinesis after nuclear division as proof of meiosis I even though cytokinesis commonly follows mitosis as well.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Treating chromosome condensation as unique to meiosis I overlooks condensation in mitotic prophase.",
+        "solution.commonErrorCauses.1": "Identifying meiosis from spindle formation alone overlooks the spindle's role in chromosome separation during mitosis.",
+        "solution.commonErrorCauses.2": "Assuming sister chromatids attach to spindle fibres only in meiosis I overlooks the same attachment in mitosis.",
+        "solution.commonErrorCauses.3": "Using cytokinesis after nuclear division as the deciding feature, although it also commonly follows mitosis."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-025",
+      "sourceHash": "227a50c96bffd770d8e366db0dcac9b10d17baf0b285c75ac5d26c1a740c31d7",
+      "cn": {
+        "content.title": "从一名健康成年人的骨髓中获得一个干细胞。",
+        "content.blocks.0.text": "从一名健康成年人的骨髓中获得一个干细胞。",
+        "content.blocks.1.text": "哪些说法可能正确？",
+        "content.blocks.2.text": "I 该细胞含有$46$条染色体。",
+        "content.blocks.3.text": "II 它能分化为白细胞。",
+        "content.blocks.4.text": "III 它通过减数分裂产生遗传物质相同的子细胞。",
+        "content.options.0.text": "仅 I",
+        "content.options.1.text": "仅 II",
+        "content.options.2.text": "仅 III",
+        "content.options.3.text": "仅 I 和 II",
+        "content.options.4.text": "I、II 和 III",
+        "solution.correctSolution": "已知条件:\n- 该干细胞来自健康成年人的骨髓。\n\n解题步骤:\n1. 健康成年人的骨髓干细胞可以是二倍体，因此可能含有 46 条染色体，说法 I 可能正确。\n2. 骨髓干细胞可以沿血细胞谱系分化，包括分化为白细胞，因此说法 II 可能正确。\n3. 干细胞通过有丝分裂产生遗传上相似的子细胞。减数分裂使染色体数目减半并产生变异，因此说法 III 错误。\n   ※ “遗传相似的子细胞”应与有丝分裂对应，不能与减数分裂搭配。\n4. 只有 I 和 II 正确，对应选项 D。\n\n验证：\n- I 正确、II 正确、III 错误，只有选项 D 恰好符合这一组合。\n\n选项核对:\n- D: 与仅 I 和 II 正确相符。\n- A: 认可了 I 的二倍体染色体数目，却错误排除了骨髓干细胞分化为白细胞的能力，因此只选 I。\n- B: 保留 II，却认为成体干细胞不可能含有 46 条染色体，因此只选 II。\n- C: 否定了两条关于成体干细胞的正确说法，却接受了减数分裂产生遗传物质相同的子细胞这一错误说法，因此只选 III。\n- E: 正确选择 I 和 II，却也选了 III，忽略了干细胞自我更新所需的遗传上相似的子细胞并非由减数分裂产生。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.2": "同时拒绝成人体细胞倍性和白细胞分化，\n却把减数分裂说成产生遗传相同子细胞，只保留 III。",
+        "solution.commonErrorCauses.3": "正确接受 I、II 后未审查分裂类型，\n把错误的 III 一并纳入全部三项。"
+      },
+      "en": {
+        "solution.examFocus": "Assessing ploidy, differentiation potential and mitosis in adult bone marrow stem cells",
+        "solution.reviewGuidance": "Adult bone marrow stem cells can remain diploid and differentiate into blood cells. They renew themselves by mitosis, not meiosis. Assess chromosome number, possible lineages and division type separately before combining the statements. Adult stem cells are usually restricted by tissue of origin. Here it is enough to recognise white blood cells as part of the blood-forming lineage in bone marrow.",
+        "solution.correctSolution": "Given information:\n- The cell is a stem cell obtained from the bone marrow of a healthy adult.\n\nSolution steps:\n1. A healthy adult bone-marrow stem cell can be diploid and therefore can contain 46 chromosomes, so statement I could be correct.\n2. Bone-marrow stem cells can differentiate along blood-cell lineages, including into white blood cells, so statement II could be correct.\n3. Stem cells produce genetically similar daughter cells by mitosis; meiosis reduces chromosome number and generates variation, so statement III is false.\n※ Genetically similar daughter cells are associated with mitosis, not meiosis.\n4. The true combination is I and II only, which is option D.\n\nVerification:\n- The statement truth values are I true, II true and III false, and option D is the only card with exactly that combination.\n\nChecking the options:\n- D: matches I and II only.\n- A: accepts the diploid chromosome count in I but wrongly excludes the bone-marrow stem cell's ability to differentiate into a white blood cell, leaving I only.\n- B: keeps statement II but treats the adult somatic stem cell as unable to contain 46 chromosomes, so it selects II only.\n- C: rejects both valid adult-stem-cell statements and accepts the false claim that meiosis produces genetically identical daughter cells, yielding III only.\n- E: correctly accepts I and II but also includes III, overlooking that meiosis does not produce the genetically similar daughter cells used for stem-cell renewal.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Accepting that adult stem cells can have $46$ chromosomes but denying the ability of bone marrow stem cells to form white blood cells, leaving only I.",
+        "solution.commonErrorCauses.1": "Accepting white blood cell differentiation but rejecting I by assuming all stem cells are haploid or have variable chromosome numbers.",
+        "solution.commonErrorCauses.2": "Rejecting both adult somatic ploidy and white blood cell differentiation while claiming meiosis produces genetically identical cells, leaving only III.",
+        "solution.commonErrorCauses.3": "Accepting I and II correctly but failing to check the division type and including the false statement III as well."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-026",
+      "sourceHash": "c7d1d632ce20d0ee9df8e7ee2899ee056c33b2a8c74d43171c5f7f9dbfc83e44",
+      "cn": {
+        "content.title": "用蒸腾计在两种条件下测量同一根带叶枝条的吸水量。在静止、潮湿的空气中，枝条 30 分钟吸水$1.2\\,\\mathrm{cm^3}$；在流动、较干燥的空气中，20 分钟吸水$2.4\\,\\mathrm{cm^3}$。",
+        "content.blocks.0.text": "用蒸腾计在两种条件下测量同一根带叶枝条的吸水量。在静止、潮湿的空气中，枝条 30 分钟吸水$1.2\\,\\mathrm{cm^3}$；在流动、较干燥的空气中，20 分钟吸水$2.4\\,\\mathrm{cm^3}$。",
+        "content.blocks.1.text": "哪项说法正确比较了两次测得的速率，并解释了变化原因？",
+        "content.options.0.text": "第二次速率是第一次的两倍，因为流动的空气会使气孔关闭。",
+        "content.options.1.text": "第二次速率是第一次的三倍，因为流动且较干燥的空气使叶片与外界之间保持更大的水蒸气浓度梯度。",
+        "content.options.2.text": "第二次速率是第一次的三倍，因为外界湿度升高会加快叶片水分蒸发。",
+        "content.options.3.text": "第二次速率是第一次的四倍，因为水被主动泵出气孔。",
+        "content.options.4.text": "第二次速率是第一次的三分之一，因为流动的空气带走了叶片表面的水蒸气。",
+        "solution.correctSolution": "已知条件:\n- 静止、潮湿的空气中，吸水量为$1.2\\,\\mathrm{cm^3}$，用时 30 分钟。\n- 流动、较干燥的空气中，吸水量为$2.4\\,\\mathrm{cm^3}$，用时 20 分钟。\n- 蒸腾计通过测量吸水速率来估计蒸腾速率。\n\n解题步骤:\n1. 第一次的速率为$1.2/30=0.04\\,\\mathrm{cm^3\\,min^{-1}}$。\n2. 第二次的速率为$2.4/20=0.12\\,\\mathrm{cm^3\\,min^{-1}}$。\n3. 两次速率之比为$0.12/0.04=3$，所以第二次测得的速率是第一次的三倍。\n   ※ 比较速率必须先统一成‘单位时间体积’，不能只比较总吸水量。\n4. 较干燥的空气使叶内气隙与外界之间的水蒸气浓度差增大。空气流动会带走叶片附近的潮湿空气，有助于维持这一梯度。这两种变化都会加强蒸腾作用。\n5. 数值比较和原因解释均与 B 相符。\n\n验证：\n- 按这两种速率，60 分钟内的吸水量分别为$2.4\\,\\mathrm{cm^3}$和$7.2\\,\\mathrm{cm^3}$，后者仍是前者的 3 倍。\n- 解释与观测到的变化方向一致：流动而较干燥的空气应使水分流失增加而非减少。\n\n选项核对:\n- A: 倍数是 3 而非 2，且关闭气孔通常会减弱蒸腾作用。\n- B: 倍数正确，对水蒸气浓度梯度的解释也正确。\n- C: 倍数正确，但外界湿度升高会使浓度梯度减小，从而减慢蒸发。\n- D: 倍数不是 4，水蒸气主要通过扩散逸出，并非经气孔主动泵出。\n- E: 流动空气带走潮湿的边界层，使速率增大，不会让第二次速率变成第一次的三分之一。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Calculating transpiration rates from volume and time and explaining how humidity and air movement affect the water vapour gradient",
+        "solution.reviewGuidance": "Calculate $\\text{rate}=\\text{volume}/\\text{time}$ first. Low humidity increases the water vapour concentration gradient, while air movement removes humid air near the leaf. Both usually increase transpiration.",
+        "solution.correctSolution": "Given information:\n- Still, humid air: $1.2\\,\\mathrm{cm^3}$ in 30 minutes.\n- Moving, drier air: $2.4\\,\\mathrm{cm^3}$ in 20 minutes.\n- A potometer measures water uptake as an estimate of transpiration rate.\n\nSolution steps:\n1. Calculate the first rate: $1.2/30=0.04\\,\\mathrm{cm^3\\,min^{-1}}$.\n2. Calculate the second rate: $2.4/20=0.12\\,\\mathrm{cm^3\\,min^{-1}}$.\n3. The rate factor is $0.12/0.04=3$, so the second measured rate is three times the first.\n※ Compare volumes per unit time, not just the total volumes absorbed.\n4. Drier air gives a larger difference in water-vapour concentration between the leaf air spaces and the surroundings. Air movement removes humid air near the leaf, helping maintain this gradient. Both changes increase transpiration.\n5. The numerical comparison and explanation both match B.\n\nVerification:\n- In 60 minutes the two rates would correspond to $2.4\\,\\mathrm{cm^3}$ and $7.2\\,\\mathrm{cm^3}$, again a factor of 3.\n- The explanation predicts the observed direction: moving, drier air should increase rather than reduce water loss.\n\nChecking the options:\n- A: The factor is 3, not 2, and stomatal closure would tend to reduce transpiration.\n- B: Gives both the correct factor and the correct water-vapour-gradient explanation.\n- C: The factor is correct, but higher external humidity would reduce the gradient and reduce evaporation.\n- D: The factor is not 4, and water vapour leaves mainly by diffusion rather than being actively pumped through stomata.\n- E: Moving air removes the humid boundary layer and increases the rate; it does not make the second rate one third of the first.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Using $2.4/1.2=2$ to compare total volumes ignores the different measurement times.",
+        "solution.commonErrorCauses.1": "Assuming high humidity speeds evaporation. Higher external humidity usually reduces the water vapour gradient across the leaf surface.",
+        "solution.commonErrorCauses.2": "Describing water vapour diffusion through stomata as active transport or active pumping."
+      }
+    },
+    {
+      "code": "ESAT-BIO-DIRECT-027",
+      "sourceHash": "5220dc671494ec18137b7f6ef971e4bd31922399c97be156d9022f8aa3731bb4",
+      "cn": {
+        "content.title": "用比色计比较不同的酶促反应。即使没有显色产物，溶剂和比色皿也会吸收少量光。",
+        "content.blocks.0.text": "用比色计比较不同的酶促反应。即使没有显色产物，溶剂和比色皿也会吸收少量光。",
+        "content.blocks.1.text": "哪项操作最能减小由此造成的系统误差？",
+        "content.options.0.text": "每个读数重复测量三次后取平均值。",
+        "content.options.1.text": "使用更多反应混合物。",
+        "content.options.2.text": "使用含溶剂及其他不参与反应的组分的空白样品将比色计调零。",
+        "content.options.3.text": "随机安排样品的测量顺序。",
+        "content.options.4.text": "每次读数都换一个未经校准的比色皿。",
+        "solution.correctSolution": "已知条件:\n- 即使没有显色产物，溶剂和比色皿也会吸收部分光。\n- 所选操作必须能减小比色计读数中的系统误差。\n\n解题步骤:\n1. 溶剂和比色皿的吸光度包含在每次读数中，形成系统性的基线偏移，而非随机波动。\n2. 重复测量并取平均值无法消除共同偏移，因为每个读数都含有相同的背景值。\n   ※ 共同偏移不会因取平均而趋近于零；平均只减少随机散布。\n3. 使用相同的溶剂、比色皿及其他不参与反应的组分配制空白样品，不加入显色产物。测出的吸光度只反映需要扣除的背景。\n   ※ 空白必须保留造成背景的组分，同时去掉目标显色产物。\n4. 用空白样品调零，可从之后的样品读数中扣除背景，只留下显色产物的吸光度。因此 C 能直接减小系统误差。\n\n验证：\n- 若样品读数为产物吸光度与空白吸光度之和，减去实测的空白吸光度就得到产物的吸光度。\n\n选项核对:\n- C: 与 C 相符：用组分匹配的空白样品将比色计调零。\n- A: 把溶剂和比色皿造成的共同偏移当成随机波动，以为三次读数取平均就能抵消。\n- B: 增加反应混合物的数量，但每次测量仍包含相同的背景吸光度。\n- D: 把固定光学基线误当作测量顺序的影响，随机安排样品顺序，却没有测量或扣除基线。\n- E: 每次都使用未经校准的新比色皿，既未建立配套的空白基线，又引入了比色皿之间的差异。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Recognising systematic background absorbance, preparing a blank and zeroing a colorimeter",
+        "solution.reviewGuidance": "The solvent and cuvette contribute the same background to each reading. A matched blank without the coloured product measures this background alone so zeroing subtracts it from sample readings. A reading without the target product suggests a baseline offset. Use a blank missing only that product. Repeats, larger samples and randomisation cannot replace baseline subtraction. Match the non-reacting components and optical path. Switching to an uncalibrated cuvette may break that match and increase error.",
+        "solution.correctSolution": "Given information:\n- The solvent and cuvette absorb some light even when no coloured product is present.\n- The required action must reduce the systematic error in colorimeter readings.\n\nSolution steps:\n1. Absorbance from the solvent and cuvette is present in every reading, so it is a systematic baseline rather than random scatter.\n2. Repeating and averaging readings does not remove a shared offset: every repeated value still contains the same baseline contribution.\n※ Averaging reduces random scatter but does not make a shared offset tend to zero.\n3. Prepare a blank with the same solvent, cuvette and other non-reacting components, but without the coloured product. Its absorbance measures the unwanted baseline alone.\n※ Keep the components responsible for the background in the blank and exclude the coloured product.\n4. Zeroing with that blank subtracts its baseline from subsequent sample readings, leaving absorbance due to the coloured product. Therefore C directly reduces the systematic error.\n\nVerification:\n- If a sample reading contains product absorbance plus blank absorbance, subtracting the measured blank leaves the product absorbance.\n\nChecking the options:\n- C: matches C: zero the colorimeter with a composition-matched blank.\n- A: treats the shared solvent-and-cuvette offset as random scatter and expects averaging three readings to cancel it.\n- B: increases the number of reaction mixtures but leaves the same background absorbance added to every measurement.\n- D: treats a fixed optical baseline as an order effect and randomises sample order without measuring or subtracting the baseline.\n- E: changes to an uncalibrated cuvette for every reading, adding cuvette-to-cuvette variation without establishing a matched blank baseline.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Mistaking a systematic baseline for random variation and expecting three readings to average out the shared solvent and cuvette absorbance.",
+        "solution.commonErrorCauses.1": "Assuming more reaction mixtures remove the baseline. The sample size increases, but each mixture still has the same offset.",
+        "solution.commonErrorCauses.2": "Confusing fixed absorption by the solvent and cuvette with a measurement order effect and trying to remove it by randomising the order.",
+        "solution.commonErrorCauses.3": "Changing to an uncalibrated cuvette each time without a matched blank introduces differences in absorbance and optical path length."
+      }
+    },
+    {
+      "code": "ESAT-BIO-MOCK-ADAPT-E03-001-R7-FINAL-20260818",
+      "sourceHash": "b84d649f0e59fbca78900b7723c6b97a0d30d1a2027858b88fd85152c8dc5150",
+      "cn": {
+        "content.title": "图中显示了由半透膜隔开的两个隔室的初始情况。",
+        "content.blocks.0.text": "图中显示了由半透膜隔开的两个隔室的初始情况。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪一项正确描述了最初的净移动方向及其对隔室 X 的影响？",
+        "content.options.0.text": "水从 X 移向 Y，X 中溶液的质量减小。",
+        "content.options.1.text": "水从 Y 移向 X，X 中溶液的质量增大。",
+        "content.options.2.text": "蔗糖穿过膜之前，水没有净移动。",
+        "content.options.3.text": "蔗糖从 Y 移向 X，X 中溶液的质量增大。",
+        "content.options.4.text": "水和蔗糖都从 Y 移向 X。",
+        "solution.examFocus": "考查重点：水能通过而溶质不能通过的膜两侧的渗透作用及其对隔室内溶液质量的影响。",
+        "solution.correctSolution": "已知条件：\n- 图中显示了由半透膜隔开的两个隔室的初始情况。\n- 哪一项正确描述了最初的净移动方向及其对隔室 X 的影响？\n\n必要推理：\n1. 膜允许水通过，但不允许蔗糖通过。\n2. X 中的溶液比 Y 中的稀，因此水的净移动方向为从 X 到 Y。\n3. 失水使 X 中溶液的质量减小。\n\n逐项核对：\n选项 A：水从 X 移向 Y，X 中溶液的质量减小 —— 正确。只有选项 A 同时符合膜的选择透过性和浓度差决定的移动方向。\n选项 B：水从 Y 移向 X，X 中溶液的质量增大 —— 颠倒了渗透方向。Y 中不能透过膜的溶质浓度更高。\n选项 C：蔗糖穿过膜之前，水没有净移动 —— 水的净移动不需要蔗糖穿过膜。\n选项 D：蔗糖从 Y 移向 X，X 中溶液的质量增大 —— 蔗糖不能通过题给的半透膜。\n选项 E：水和蔗糖都从 Y 移向 X —— 蔗糖不能透过膜，最初只有水从 X 净移向 Y。\n\n结论：\n正确答案为 A：水从 X 移向 Y，X 中溶液的质量减小。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：颠倒了渗透方向。Y 中不能透过膜的溶质浓度更高。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：水的净移动不需要蔗糖穿过膜。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：蔗糖不能通过题给的半透膜。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：蔗糖不能透过膜，最初只有水从 X 净移向 Y。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Osmosis across a membrane permeable to water but not solute, including the effect on compartment mass.",
+        "solution.reviewGuidance": "Mark the membrane as permeable to water but not sucrose. Compare the concentrations of impermeable solute. Water flows from the more dilute to the more concentrated side. Use this direction to determine changes in solution mass on each side.",
+        "solution.correctSolution": "Given information:\n- The diagram shows the initial conditions in two compartments separated by a partially permeable membrane.\n- Which option correctly describes the initial net movement and its effect on compartment X?\n\nNecessary reasoning:\n1. The membrane permits water but not sucrose to cross.\n2. X is more dilute than Y, so net water movement is from X to Y.\n3. Loss of water decreases the mass of solution in X.\n\nOption-by-option check:\nOption A: Water moves from X to Y; the mass of solution in X decreases. — Correct. Only option A satisfies both membrane selectivity and the direction imposed by the concentration difference.\nOption B: Water moves from Y to X; the mass of solution in X increases. — it reverses the osmotic direction; Y has the higher impermeant-solute concentration.\nOption C: There is no net movement of water until sucrose crosses the membrane. — net water movement does not require sucrose to cross the membrane.\nOption D: Sucrose moves from Y to X; the mass of solution in X increases. — sucrose cannot cross the stated partially permeable membrane.\nOption E: Both water and sucrose move from Y to X. — sucrose cannot cross, and only water moves initially from X to Y.\n\nConclusion:\nThe correct answer is A: Water moves from X to Y; the mass of solution in X decreases.",
+        "solution.commonErrorCauses.0": "Option B: it reverses the osmotic direction; Y has the higher impermeant-solute concentration.",
+        "solution.commonErrorCauses.1": "Option C: net water movement does not require sucrose to cross the membrane.",
+        "solution.commonErrorCauses.2": "Option D: sucrose cannot cross the stated partially permeable membrane.",
+        "solution.commonErrorCauses.3": "Option E: sucrose cannot cross, and only water moves initially from X to Y."
+      }
+    },
+    {
+      "code": "ESAT-BIO-MOCK-ADAPT-E03-002-R7-FINAL-20260818",
+      "sourceHash": "642a3804198551c3890115416ea2c6be70c7bedb4fb0a10276cb1ee298b3f8f8",
+      "cn": {
+        "content.title": "图中标出了真核细胞的四种结构。",
+        "content.blocks.0.text": "图中标出了真核细胞的四种结构。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪一项指出了没有膜包被的结构，并正确描述了它的组成？",
+        "content.options.0.text": "P，由 rRNA 和蛋白质组成。",
+        "content.options.1.text": "Q，含有消化酶。",
+        "content.options.2.text": "R，由 rRNA 和蛋白质组成。",
+        "content.options.3.text": "S，外面没有膜包被。",
+        "content.options.4.text": "R，含有一个环状 DNA 分子。",
+        "solution.examFocus": "考查重点：识别真核细胞结构，理解核糖体由 rRNA 和蛋白质组成。",
+        "solution.reviewGuidance": "先用形态识别细胞器，再分别检查“是否有膜”和“组成”两项。核糖体无膜且由rRNA和蛋白质组成，不要把线粒体的环状DNA特征移到核糖体上。",
+        "solution.correctSolution": "已知条件：\n- 图中标出了真核细胞的四种结构。\n- 哪一项指出了没有膜包被的结构，并正确描述了它的组成？\n\n必要推理：\n1. 根据图示，P 是线粒体，Q 是高尔基体的扁囊堆，R 是核糖体，S 是细胞核。\n2. 线粒体、高尔基体和细胞核都有膜包被。\n3. 核糖体没有膜包被，由 rRNA 和蛋白质组成。\n4. 只有 R 同时满足题中两个条件，因此只有选项 C 正确。\n\n逐项核对：\n选项 A：P，由 rRNA 和蛋白质组成 —— P 是线粒体，有膜包被，并非由 rRNA 和蛋白质组成。\n选项 B：Q，含有消化酶 —— Q 是高尔基体。含有消化酶的是溶酶体，并非高尔基体的扁囊堆本身。\n选项 C：R，由 rRNA 和蛋白质组成 —— 正确。只有选项 C 将核糖体的标记 R 与其正确组成对应起来，其余选项要么标记不对，要么性质描述有误。\n选项 D：S，外面没有膜包被 —— S 是细胞核，外有双层核膜包被。\n选项 E：R，含有一个环状 DNA 分子 —— 核糖体不含环状 DNA 分子。\n\n结论：\n正确答案为 C：R，由 rRNA 和蛋白质组成。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：P 是线粒体，有膜包被，并非由 rRNA 和蛋白质组成。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：Q 是高尔基体。含有消化酶的是溶酶体，并非高尔基体的扁囊堆本身。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：S 是细胞核，外有双层核膜包被。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：核糖体不含环状 DNA 分子。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Recognising eukaryotic cell structures and linking ribosome structure to rRNA and protein.",
+        "solution.reviewGuidance": "Identify organelles by shape, then check membrane status and composition separately. Ribosomes lack a membrane and consist of rRNA and protein. Circular DNA is a feature of mitochondria, not ribosomes.",
+        "solution.correctSolution": "Given information:\n- The diagram shows four labelled structures in a eukaryotic cell.\n- Which option identifies the non-membrane-bound structure and correctly describes its composition?\n\nNecessary reasoning:\n1. Use the diagram to identify P as a mitochondrion, Q as Golgi stacks, R as ribosomes and S as the nucleus.\n2. Mitochondria, Golgi apparatus and nuclei are bounded by membranes.\n3. Ribosomes are not membrane bound and consist of rRNA and protein.\n4. Only R satisfies both conditions in the question, so option C is uniquely correct.\n\nOption-by-option check:\nOption A: P; it is made of rRNA and protein. — P is a mitochondrion, which is membrane-bound and is not made of rRNA and protein.\nOption B: Q; it contains digestive enzymes. — Q is Golgi apparatus; lysosomes, rather than the Golgi stack itself, are described as containing digestive enzymes.\nOption C: R; it is made of rRNA and protein. — Correct. Only option C pairs the ribosome label R with its correct composition; every other option either assigns the wrong label or a false property.\nOption D: S; it has no surrounding membrane. — S is the nucleus and is surrounded by a double nuclear envelope.\nOption E: R; it contains a circular DNA molecule. — ribosomes do not contain a circular DNA molecule.\n\nConclusion:\nThe correct answer is C: R; it is made of rRNA and protein.",
+        "solution.commonErrorCauses.0": "Option A: P is a mitochondrion, which is membrane-bound and is not made of rRNA and protein.",
+        "solution.commonErrorCauses.1": "Option B: Q is Golgi apparatus; lysosomes, rather than the Golgi stack itself, are described as containing digestive enzymes.",
+        "solution.commonErrorCauses.2": "Option D: S is the nucleus and is surrounded by a double nuclear envelope.",
+        "solution.commonErrorCauses.3": "Option E: ribosomes do not contain a circular DNA molecule."
+      }
+    },
+    {
+      "code": "ESAT-BIO-MOCK-ADAPT-E03-003-R7-FINAL-20260818",
+      "sourceHash": "abd7f949990836a8a663d94b028beb9d622d8a657926eded5c7568993569e7d8",
+      "cn": {
+        "content.title": "该系谱图显示一种罕见的常染色体隐性遗传病。假设没有发生新突变。",
+        "content.blocks.0.text": "该系谱图显示一种罕见的常染色体隐性遗传病。假设没有发生新突变。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪种说法一定正确？",
+        "content.options.0.text": "$I-1$是显性纯合子。",
+        "content.options.1.text": "$I-2$患有该病。",
+        "content.options.2.text": "$I-1$和$I-2$都是杂合子。",
+        "content.options.3.text": "$II-1$是杂合子。",
+        "content.options.4.text": "祖父母和外祖父母中至少有一人一定患过该病。",
+        "solution.examFocus": "考查重点：从常染色体隐性遗传病系谱图推断必然的基因型。",
+        "solution.reviewGuidance": "先把患病者写成aa，再沿亲子连线向上追踪两个a的来源。未患病父母若能生出aa子代，二者都必须是Aa；注意“携带者”不等于“患病者”。",
+        "solution.correctSolution": "已知条件：\n- 该系谱图显示一种罕见的常染色体隐性遗传病。假设没有发生新突变。\n- 哪种说法一定正确？\n\n必要推理：\n1. 常染色体隐性遗传病患者的基因型为 aa。\n2. 患病的女儿$II-1$必然从父母双方各获得一个隐性等位基因。\n3. 父母均未患病，基因型都不可能是 aa，因此双方都必须是 Aa。\n4. 所以父母双方一定都是杂合携带者，只有选项 C 必然成立。\n\n逐项核对：\n选项 A：$I-1$是显性纯合子 —— $I-1$必须携带一个隐性等位基因，因此不可能是显性纯合子。\n选项 B：$I-2$患有该病 —— 系谱图中$I-2$标为未患病。\n选项 C：$I-1$和$I-2$都是杂合子 —— 正确。根据患病孩子的基因型和双亲未患病的表型，一定能推出 C。但无法据此确定任何一位祖辈的表型。\n选项 D：$II-1$是杂合子 —— 患病的$II-1$基因型为 aa，并非杂合子 Aa。\n选项 E：祖父母和外祖父母中至少有一人一定患过该病 —— 隐性等位基因可能来自未患病的祖辈携带者，不能断定祖辈中一定有人患病。\n\n结论：\n正确答案为 C：$I-1$和$I-2$都是杂合子。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：$I-1$必须携带一个隐性等位基因，因此不可能是显性纯合子。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：系谱图中$I-2$标为未患病。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：患病的$II-1$基因型为 aa，并非杂合子 Aa。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：隐性等位基因可能来自未患病的祖辈携带者，不能断定祖辈中一定有人患病。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Inferring obligatory genotypes in an autosomal-recessive pedigree.",
+        "solution.reviewGuidance": "Label affected individuals aa, then trace both a alleles back to their parents. If unaffected parents have an aa child, both must be Aa. Being a carrier is distinct from being affected.",
+        "solution.correctSolution": "Given information:\n- The pedigree shows a rare autosomal recessive condition. Assume that no new mutation occurred.\n- Which statement must be true?\n\nNecessary reasoning:\n1. An affected individual with an autosomal recessive condition has genotype aa.\n2. The affected daughter $II-1$ must have received one recessive allele from each parent.\n3. Both parents are unaffected, so neither can be aa; each must therefore be Aa.\n4. Therefore both parents must be heterozygous carriers, making option C uniquely necessary.\n\nOption-by-option check:\nOption A: $I-1$ is homozygous dominant. — $I-1$ must carry a recessive allele and therefore cannot be homozygous dominant.\nOption B: $I-2$ has the condition. — the pedigree marks $I-2$ as unaffected.\nOption C: $I-1$ and $I-2$ are both heterozygous. — Correct. C is forced by the affected child's genotype and both parents' unaffected phenotypes. No grandparent phenotype is forced by these facts.\nOption D: $II-1$ is heterozygous. — affected $II-1$ has genotype aa, not heterozygous Aa.\nOption E: At least one grandparent must have had the condition. — the recessive alleles may come from unaffected carrier grandparents; no grandparent must have been affected.\n\nConclusion:\nThe correct answer is C: $I-1$ and $I-2$ are both heterozygous.",
+        "solution.commonErrorCauses.0": "Option A: $I-1$ must carry a recessive allele and therefore cannot be homozygous dominant.",
+        "solution.commonErrorCauses.1": "Option B: the pedigree marks $I-2$ as unaffected.",
+        "solution.commonErrorCauses.2": "Option D: affected $II-1$ has genotype aa, not heterozygous Aa.",
+        "solution.commonErrorCauses.3": "Option E: the recessive alleles may come from unaffected carrier grandparents; no grandparent must have been affected."
+      }
+    },
+    {
+      "code": "ESAT-BIO-MOCK-ADAPT-E03-004-R7-FINAL-20260818",
+      "sourceHash": "37940eb1b7e139e002b1129c14ba70116aa9acf4119830925643478e7d5f0862",
+      "cn": {
+        "content.title": "三组在同等程度接触同一种病原体前，抗体浓度和吞噬细胞数量相同。各组体表屏障的差异如图所示。",
+        "content.blocks.0.text": "三组在同等程度接触同一种病原体前，抗体浓度和吞噬细胞数量相同。各组体表屏障的差异如图所示。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "实验结果最支持哪项结论？",
+        "content.options.0.text": "感染情况的差异由抗体浓度变化引起。",
+        "content.options.1.text": "完整的上皮和黏液可在需要体内免疫应答之前阻止病原体进入。",
+        "content.options.2.text": "擦伤上皮主要会减少血小板的产生。",
+        "content.options.3.text": "黏液将病原体困在体表，因而增加感染。",
+        "content.options.4.text": "只有 P 组发生了吞噬作用。",
+        "solution.examFocus": "考查重点：通过控制变量的比较区分体表防御与体内免疫应答。",
+        "solution.correctSolution": "已知条件：\n- 三组在同等程度接触同一种病原体前，抗体浓度和吞噬细胞数量相同。各组体表屏障的差异如图所示。\n- 实验结果最支持哪项结论？\n\n必要推理：\n1. 测量的各项体内免疫指标起初都保持相同，因此不能解释组间的初始差异。\n2. 与屏障完好的情况相比，上皮受损或黏液减少时，感染明显更多。\n3. 数据支持的结论是，上皮和黏液构成第一道防线，能减少病原体的入侵。\n4. 因此，受控的体内免疫指标和屏障变化支持选项 B，不能据此得出更强的因果结论。\n\n逐项核对：\n选项 A：感染情况的差异由抗体浓度变化引起 —— 各组最初的抗体浓度相同，无法解释组间差异。\n选项 B：完整的上皮和黏液可在需要体内免疫应答之前阻止病原体进入 —— 正确。只有 B 能在体内免疫指标受控的前提下解释两组比较结果。其他选项要么与控制条件矛盾，要么颠倒了观测到的关联。\n选项 C：擦伤上皮主要会减少血小板的产生 —— 擦伤破坏的是体表的物理屏障，实验结果不涉及血小板的产生。\n选项 D：黏液将病原体困在体表，因而增加感染 —— 黏液正常时感染较少，黏液能捕获或清除病原体，并不会增加感染。\n选项 E：只有 P 组发生了吞噬作用 —— 吞噬细胞数量相同，不能说明只有 P 组发生了吞噬作用。\n\n结论：\n正确答案为 B：完整的上皮和黏液可在需要体内免疫应答之前阻止病原体进入。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：各组最初的抗体浓度相同，无法解释组间差异。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：擦伤破坏的是体表的物理屏障，实验结果不涉及血小板的产生。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：黏液正常时感染较少，黏液能捕获或清除病原体，并不会增加感染。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：吞噬细胞数量相同，不能说明只有 P 组发生了吞噬作用。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Using controlled comparisons to distinguish surface defences from internal immune responses.",
+        "solution.reviewGuidance": "Identify the controlled variables first and attribute differences between groups only to the manipulated factor. Antibody concentrations and phagocyte counts are equal here, so the evidence points to the first line of defence provided by epithelium and mucus.",
+        "solution.correctSolution": "Given information:\n- Three groups had equal antibody concentrations and phagocyte counts before equal exposure to the same pathogen. Their surface barriers differed as shown.\n- Which conclusion is best supported by the results?\n\nNecessary reasoning:\n1. The measured internal immune variables were held equal, so they cannot explain the between-group difference at the start.\n2. Damage to the epithelial layer or reduction of mucus is associated with many more infections than the intact-barrier condition.\n3. The supported conclusion is that epithelium and mucus act as first-line barriers that reduce pathogen entry.\n4. The controlled internal variables and the barrier changes therefore support option B and no stronger causal claim.\n\nOption-by-option check:\nOption A: The differences in infection were caused by changes in antibody concentration. — antibody concentration was equal initially, so it cannot explain the group difference.\nOption B: An intact epithelium and mucus can prevent pathogen entry before internal immune responses are required. — Correct. Only B explains both comparisons while respecting the controlled internal immune variables; the other options contradict a control or reverse the observed association.\nOption C: Abrading the epithelium mainly reduces platelet production. — abrasion damages a physical surface barrier; the results do not concern platelet production.\nOption D: Mucus increases infection by trapping pathogens at the surface. — normal mucus is associated with less infection and traps or removes pathogens rather than increasing infection.\nOption E: Phagocytosis occurred only in group P. — equal phagocyte counts do not imply phagocytosis occurred only in group P.\n\nConclusion:\nThe correct answer is B: An intact epithelium and mucus can prevent pathogen entry before internal immune responses are required.",
+        "solution.commonErrorCauses.0": "Option A: antibody concentration was equal initially, so it cannot explain the group difference.",
+        "solution.commonErrorCauses.1": "Option C: abrasion damages a physical surface barrier; the results do not concern platelet production.",
+        "solution.commonErrorCauses.2": "Option D: normal mucus is associated with less infection and traps or removes pathogens rather than increasing infection.",
+        "solution.commonErrorCauses.3": "Option E: equal phagocyte counts do not imply phagocytosis occurred only in group P."
+      }
+    },
+    {
+      "code": "ESAT-BIO-MOCK-ADAPT-E03-005-R7-FINAL-20260818",
+      "sourceHash": "3184812a6c7c5ba8e07203774fc05988083486f04e1d69e6907c7ffffd6d1a6c",
+      "cn": {
+        "content.title": "图中对比了同一染色体区域在突变前后的情况。",
+        "content.blocks.0.text": "图中对比了同一染色体区域在突变前后的情况。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "图中显示的是哪种突变？",
+        "content.options.0.text": "重复",
+        "content.options.1.text": "倒位",
+        "content.options.2.text": "缺失",
+        "content.options.3.text": "易位",
+        "content.options.4.text": "不分离",
+        "solution.examFocus": "考查重点：根据突变前后基因排列顺序的变化识别染色体突变类型。",
+        "solution.correctSolution": "已知条件：\n- 图中对比了同一染色体区域在突变前后的情况。\n- 图中显示的是哪种突变？\n\n必要推理：\n1. 比较变化前后各标记染色体片段的排列顺序和数量。\n2. 变化后片段 R 消失，其余片段保持原来的排列顺序。\n3. 染色体失去一个片段称为缺失。\n4. P、Q、S 和 T 的顺序不变，排除了倒位和易位，因此只有 C 符合。\n\n逐项核对：\n选项 A：重复 —— 重复会增加一份片段的拷贝，而不会使片段消失。\n选项 B：倒位 —— 倒位会保留该片段，但使其方向反转。\n选项 C：缺失 —— 正确。R 消失，没有片段重复、倒转或移位，也不涉及整条染色体的分离，只有缺失符合。\n选项 D：易位 —— 易位使片段转移到另一条染色体或另一位置，图中没有显示片段转移。\n选项 E：不分离 —— 不分离改变的是染色体数目，而非一段染色体的内部序列。\n\n结论：\n正确答案为 C：缺失。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：重复会增加一份片段的拷贝，而不会使片段消失。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：倒位会保留该片段，但使其方向反转。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：易位使片段转移到另一条染色体或另一位置，图中没有显示片段转移。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：不分离改变的是染色体数目，而非一段染色体的内部序列。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Identifying chromosome mutation types from before-and-after gene order.",
+        "solution.reviewGuidance": "Align segments before and after mutation. A deletion removes a segment, a duplication adds a copy, an inversion reverses the order and a translocation moves a segment. Distinguish changes in chromosome number from structural changes.",
+        "solution.correctSolution": "Given information:\n- The diagram compares the same chromosome region before and after a mutation.\n- Which type of mutation is shown?\n\nNecessary reasoning:\n1. Compare the order and number of labelled chromosome segments before and after the event.\n2. Segment R is absent after the event, while the remaining segments retain their original order.\n3. Loss of a chromosome segment is a deletion.\n4. The unchanged order of P, Q, S and T excludes inversion and translocation, so option C is unique.\n\nOption-by-option check:\nOption A: Duplication — duplication would create an extra copy of a segment rather than remove one.\nOption B: Inversion — inversion would retain the segment but reverse its orientation.\nOption C: Deletion — Correct. Only deletion describes loss of R with no duplicated, reversed or relocated segment and no whole-chromosome segregation event.\nOption D: Translocation — translocation moves a segment to another chromosome or location; no such moved segment is shown.\nOption E: Non-disjunction — non-disjunction changes chromosome number, not the internal sequence of one chromosome segment.\n\nConclusion:\nThe correct answer is C: Deletion.",
+        "solution.commonErrorCauses.0": "Option A: duplication would create an extra copy of a segment rather than remove one.",
+        "solution.commonErrorCauses.1": "Option B: inversion would retain the segment but reverse its orientation.",
+        "solution.commonErrorCauses.2": "Option D: translocation moves a segment to another chromosome or location; no such moved segment is shown.",
+        "solution.commonErrorCauses.3": "Option E: non-disjunction changes chromosome number, not the internal sequence of one chromosome segment."
+      }
+    },
+    {
+      "code": "ESAT-BIO-MOCK-ADAPT-E03-006-R7-FINAL-20260818",
+      "sourceHash": "f6e245fde235e5137e3fd34c760580348b0f2b443ac7c6ca626c46204bfae45c",
+      "cn": {
+        "content.title": "图中显示了一种嵌入剂如何插入 DNA 相邻的碱基对之间。",
+        "content.blocks.0.text": "图中显示了一种嵌入剂如何插入 DNA 相邻的碱基对之间。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "为什么接触这类化学物质可能增加患癌风险？",
+        "content.options.0.text": "它使相邻的 DNA 链通过共价键连接，从而防止突变。",
+        "content.options.1.text": "它会水解 DNA 分子中的每一个核苷酸。",
+        "content.options.2.text": "它阻止氧气到达细胞。",
+        "content.options.3.text": "它可能增加复制过程中碱基插入或缺失的概率，导致移码。",
+        "content.options.4.text": "它导致细胞中的每条染色体都发生重复。",
+        "solution.examFocus": "考查重点：理解 DNA 嵌入作用、复制错误、移码和患癌风险之间的联系。",
+        "solution.correctSolution": "已知条件：\n- 图中显示了一种嵌入剂如何插入 DNA 相邻的碱基对之间。\n- 为什么接触这类化学物质可能增加患癌风险？\n\n必要推理：\n1. 这种分子占据相邻碱基对之间的空间，可能使 DNA 复制时碱基对的排列发生错位。\n2. 错位可能使新链插入或缺失一个或多个碱基。\n3. 若编码区插入或缺失的碱基数不是三的倍数，阅读框就会改变，编码的蛋白质也可能发生变化。\n4. 调控细胞周期的基因发生突变可能促使癌症发生。\n\n逐项核对：\n选项 A：它使相邻的 DNA 链通过共价键连接，从而防止突变 —— 嵌入剂不会通过共价连接相邻链来保护 DNA。\n选项 B：它会水解 DNA 分子中的每一个核苷酸 —— 它不会水解 DNA 分子中的每一个核苷酸。\n选项 C：它阻止氧气到达细胞 —— 图示的致突变机制并非阻止供氧。\n选项 D：它可能增加复制过程中碱基插入或缺失的概率，导致移码 —— 正确。只有 D 将嵌入作用与合理的突变机制联系起来，并进一步说明其对$protein/cell$周期调控的影响。\n选项 E：它导致细胞中的每条染色体都发生重复 —— 它不会使所有染色体都发生重复。\n\n结论：\n正确答案为 D：它可能增加复制过程中碱基插入或缺失的概率，导致移码。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：嵌入剂不会通过共价连接相邻链来保护 DNA。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：它不会水解 DNA 分子中的每一个核苷酸。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：图示的致突变机制并非阻止供氧。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：它不会使所有染色体都发生重复。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Connecting DNA intercalation with replication errors, frameshifts and cancer risk.",
+        "solution.reviewGuidance": "A chemical that fits between base pairs can cause a base to be inserted or deleted during replication, shifting the reading frame. Link possible mutations in genes controlling the cell cycle to cancer risk.",
+        "solution.correctSolution": "Given information:\n- The diagram shows how an intercalating chemical can fit between adjacent DNA base pairs.\n- Why can exposure to such a chemical increase cancer risk?\n\nNecessary reasoning:\n1. The molecule occupies space between adjacent base pairs and can distort their alignment during DNA replication.\n2. Misalignment can lead to insertion or deletion of one or more bases in the new strand.\n3. If the number of inserted or deleted bases is not a multiple of three in a coding region, the reading frame changes and the encoded protein may be altered.\n4. Mutations affecting genes that regulate the cell cycle can contribute to cancer.\n\nOption-by-option check:\nOption A: It covalently joins adjacent DNA strands and prevents mutation. — an intercalator does not protect DNA by covalently joining adjacent strands.\nOption B: It hydrolyses every nucleotide in the DNA molecule. — it does not hydrolyse every nucleotide in the DNA molecule.\nOption C: It prevents oxygen from reaching cells. — preventing oxygen delivery is not the mutagenic mechanism shown.\nOption D: During replication it can increase the chance of a base insertion or deletion, shifting the reading frame. — Correct. D is the only option linking intercalation to a plausible mutation mechanism and then to altered $protein/cell$-cycle control.\nOption E: It causes every chromosome in a cell to be duplicated. — it does not cause duplication of every chromosome.\n\nConclusion:\nThe correct answer is D: During replication it can increase the chance of a base insertion or deletion, shifting the reading frame.",
+        "solution.commonErrorCauses.0": "Option A: an intercalator does not protect DNA by covalently joining adjacent strands.",
+        "solution.commonErrorCauses.1": "Option B: it does not hydrolyse every nucleotide in the DNA molecule.",
+        "solution.commonErrorCauses.2": "Option C: preventing oxygen delivery is not the mutagenic mechanism shown.",
+        "solution.commonErrorCauses.3": "Option E: it does not cause duplication of every chromosome."
+      }
+    },
+    {
+      "code": "ESAT-BIO-MOCK-ADAPT-E03-007-R7-FINAL-20260818",
+      "sourceHash": "92f12a1c352e1ee8a6093ee45232c6faabaf48561f56c36aaee2aa222aabd75e",
+      "cn": {
+        "content.title": "图中概述了利用转基因细菌生产人胰岛素的过程。",
+        "content.blocks.0.text": "图中概述了利用转基因细菌生产人胰岛素的过程。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "I 同一种限制性内切酶可使胰岛素基因片段和质粒产生互补末端。",
+        "content.blocks.3.text": "II 插入片段与质粒连接时，DNA 连接酶封闭糖—磷酸骨架上的缺口。",
+        "content.blocks.4.text": "III 先培养经改造的细菌，再提取和纯化胰岛素。",
+        "content.blocks.5.text": "哪些说法正确？",
+        "content.options.0.text": "I、II 和 III 均不正确",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.examFocus": "考查重点：判断限制性内切酶、DNA 连接酶和细菌培养在生产重组胰岛素中的作用。",
+        "solution.correctSolution": "已知条件：\n- 图中概述了利用转基因细菌生产人胰岛素的过程。\n- I 同一种限制性内切酶可使胰岛素基因片段和质粒产生互补末端。\n- II 插入片段与质粒连接时，DNA 连接酶封闭糖—磷酸骨架上的缺口。\n- III 先培养经改造的细菌，再提取和纯化胰岛素。\n- 哪些说法正确？\n\n必要推理：\n1. 用同一种限制性内切酶切割插入片段和质粒，可以产生互补的黏性末端，因此 I 正确。\n2. DNA 连接酶在糖—磷酸骨架中形成磷酸二酯键，因此 II 正确。\n3. 提取和纯化产品前需要培养转化后的细菌以生产胰岛素，因此 III 正确。\n4. 得到支持的完整组合是 I、II 和 III。\n\n逐项核对：\n选项 A：I、II 和 III 均不正确 —— 否定了三条正确说法。同一种限制酶可产生互补末端，连接酶封闭骨架缺口，经改造的细菌需要培养。\n选项 B：仅 I —— 选了正确的 I，却漏掉了同样正确的 II 和 III。\n选项 C：仅 II —— 选了正确的 II，却漏掉了同样正确的 I 和 III。\n选项 D：仅 III —— 选了正确的 III，却漏掉了同样正确的 I 和 II。\n选项 E：仅 I 和 II —— 正确选择了 I 和 II，却漏掉了关于培养改造后细菌的正确说法 III。\n选项 F：仅 I 和 III —— 正确选择了 I 和 III，却漏掉了关于连接酶封闭骨架缺口的正确说法 II。\n选项 G：仅 II 和 III —— 正确选择了 II 和 III，却漏掉了关于互补末端的正确说法 I。\n选项 H：I、II 和 III —— 正确。三条说法描述了不同且必要的环节，均符合图示过程。只有选项 H 包含全部三项。\n\n结论：\n正确答案为 H：I、II 和 III。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：否定了三条正确说法。同一种限制酶可产生互补末端，连接酶封闭骨架缺口，经改造的细菌需要培养。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：选了正确的 I，却漏掉了同样正确的 II 和 III。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：选了正确的 II，却漏掉了同样正确的 I 和 III。",
+        "solution.commonErrorCauses.3": "选项 D 的错误原因：选了正确的 III，却漏掉了同样正确的 I 和 II。",
+        "solution.commonErrorCauses.4": "选项 E 的错误原因：正确选择了 I 和 II，却漏掉了关于培养改造后细菌的正确说法 III。",
+        "solution.commonErrorCauses.5": "选项 F 的错误原因：正确选择了 I 和 III，却漏掉了关于连接酶封闭骨架缺口的正确说法 II。",
+        "solution.commonErrorCauses.6": "选项 G 的错误原因：正确选择了 II 和 III，却漏掉了关于互补末端的正确说法 I。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Evaluating the roles of restriction endonuclease, DNA ligase and bacterial culture in recombinant insulin production.",
+        "solution.reviewGuidance": "Assess each statement separately before choosing a combination. Restriction enzymes produce compatible ends, ligase seals the sugar–phosphate backbone, and transformed bacteria are cultured before insulin extraction and purification.",
+        "solution.correctSolution": "Given information:\n- The diagram summarises production of human insulin using genetically modified bacteria.\n- I  The same restriction endonuclease can produce complementary ends on the insulin-gene fragment and the plasmid.\n- II  DNA ligase seals the sugar-phosphate backbone when the insert is joined to the plasmid.\n- III  Modified bacteria are cultured before insulin is extracted and purified.\n- Which statements are correct?\n\nNecessary reasoning:\n1. Cutting the insert and plasmid with the same restriction endonuclease can produce complementary sticky ends, so statement I is correct.\n2. DNA ligase forms phosphodiester bonds in the sugar-phosphate backbone, so statement II is correct.\n3. The transformed bacteria must be cultured to produce insulin before the product is extracted and purified, so statement III is correct.\n4. The complete supported set is I, II and III.\n\nOption-by-option check:\nOption A: None of I, II and III — it rejects all three true statements; the same restriction enzyme can form complementary ends, ligase seals the backbone, and modified bacteria are cultured.\nOption B: I only — it includes true statement I but omits true statements II and III.\nOption C: II only — it includes true statement II but omits true statements I and III.\nOption D: III only — it includes true statement III but omits true statements I and II.\nOption E: I and II only — it includes true statements I and II but omits true statement III about culturing modified bacteria.\nOption F: I and III only — it includes true statements I and III but omits true statement II about ligase sealing the backbone.\nOption G: II and III only — it includes true statements II and III but omits true statement I about complementary ends.\nOption H: I, II and III — Correct. The three statements describe distinct, necessary stages and are all supported by the process; only option H contains exactly all three.\n\nConclusion:\nThe correct answer is H: I, II and III.",
+        "solution.commonErrorCauses.0": "Option A: it rejects all three true statements; the same restriction enzyme can form complementary ends, ligase seals the backbone, and modified bacteria are cultured.",
+        "solution.commonErrorCauses.1": "Option B: it includes true statement I but omits true statements II and III.",
+        "solution.commonErrorCauses.2": "Option C: it includes true statement II but omits true statements I and III.",
+        "solution.commonErrorCauses.3": "Option D: it includes true statement III but omits true statements I and II.",
+        "solution.commonErrorCauses.4": "Option E: it includes true statements I and II but omits true statement III about culturing modified bacteria.",
+        "solution.commonErrorCauses.5": "Option F: it includes true statements I and III but omits true statement II about ligase sealing the backbone.",
+        "solution.commonErrorCauses.6": "Option G: it includes true statements II and III but omits true statement I about complementary ends."
+      }
+    },
+    {
+      "code": "ESAT-BIO-MOCK-ADAPT-E03-008-R7-FINAL-20260818",
+      "sourceHash": "30ac38063e3f8ffca10996a35cdbba7ca560059a56d9670a3babf066bc2cb573",
+      "cn": {
+        "content.title": "图中标出了某荧光蛋白的三种能量变化。",
+        "content.blocks.0.text": "图中标出了某荧光蛋白的三种能量变化。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "蓝光照射后要观察到绿色荧光，P、Q 和 R 必须按什么顺序发生？",
+        "solution.examFocus": "考查重点：解读荧光能级图，判断激发、能量损失和发光的先后顺序。",
+        "solution.correctSolution": "已知条件：\n- 图中标出了某荧光蛋白的三种能量变化。\n- 蓝光照射后要观察到绿色荧光，P、Q 和 R 必须按什么顺序发生？\n\n必要推理：\n1. 蛋白质先吸收一个蓝光光子，使电子跃迁到较高的激发态，对应 P。\n2. 随后损失少量能量，不发射光子，对应 Q。\n3. 电子回到基态，发射一个能量较低的绿光光子，对应 R。\n4. 因此，唯一符合物理规律的顺序是 P、Q、R，对应选项 A。\n\n逐项核对：\n选项 A：P, Q, R —— 正确。发光不能发生在激发之前，且较小的非辐射能量损失必须发生在低能光子发射之前。只有 P、Q、R 这一顺序符合。\n选项 B：Q, P, R —— 能量损失 Q 不可能先于使电子进入激发态的吸收过程 P。\n选项 C：P, R, Q —— 发出绿光的过程 R 发生在非辐射能量损失 Q 之后，而非之前。\n选项 D：R, Q, P —— 发射过程 R 不能先于激发过程 P。\n选项 E：Q, R, P —— 能量损失和光子发射都不能先于最初吸收光子的过程 P。\n\n结论：\n正确答案为 A：P, Q, R。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：能量损失 Q 不可能先于使电子进入激发态的吸收过程 P。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：发出绿光的过程 R 发生在非辐射能量损失 Q 之后，而非之前。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：发射过程 R 不能先于激发过程 P。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：能量损失和光子发射都不能先于最初吸收光子的过程 P。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Interpreting an energy-level diagram for fluorescence and ordering excitation, energy loss and emission.",
+        "solution.reviewGuidance": "Identify upward arrows as absorption and large downward transitions as emission. Fluorescence typically involves absorption of high-energy light, a small non-radiative loss and emission of lower-energy light.",
+        "solution.correctSolution": "Given information:\n- The diagram shows three labelled energy changes in a fluorescent protein.\n- In which order must P, Q and R occur for green fluorescence to be observed after blue-light illumination?\n\nNecessary reasoning:\n1. The protein first absorbs a blue photon, raising an electron to the higher excited state: P.\n2. A small amount of energy is then lost without photon emission: Q.\n3. The electron returns to the ground state and emits a lower-energy green photon: R.\n4. Thus the only physically coherent event order is P, then Q, then R, which is option A.\n\nOption-by-option check:\nOption A: P, Q, R — Correct. Energy cannot be emitted before excitation, and the smaller non-radiative loss must occur before the lower-energy photon is released; only P, Q, R is valid.\nOption B: Q, P, R — energy loss Q cannot precede absorption P that creates the excited state.\nOption C: P, R, Q — green emission R occurs after, not before, the non-radiative loss Q.\nOption D: R, Q, P — emission R cannot occur before the excitation event P.\nOption E: Q, R, P — neither energy loss nor emission can precede the initial absorbed photon P.\n\nConclusion:\nThe correct answer is A: P, Q, R.",
+        "solution.commonErrorCauses.0": "Option B: energy loss Q cannot precede absorption P that creates the excited state.",
+        "solution.commonErrorCauses.1": "Option C: green emission R occurs after, not before, the non-radiative loss Q.",
+        "solution.commonErrorCauses.2": "Option D: emission R cannot occur before the excitation event P.",
+        "solution.commonErrorCauses.3": "Option E: neither energy loss nor emission can precede the initial absorbed photon P."
+      }
+    },
+    {
+      "code": "ESAT-BIO-MOCK-ADAPT-E03-009-R7-FINAL-20260818",
+      "sourceHash": "bdc5346708dcb99747b665d9f0bf78d33ca0d002ad86c8fa39033e49fb41bfaf",
+      "cn": {
+        "content.title": "表中给出了消化酶、底物、产物和最适 pH 的五种组合。",
+        "content.blocks.0.text": "表中给出了消化酶、底物、产物和最适 pH 的五种组合。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪一行的各项均相符？",
+        "content.options.0.text": "A 行",
+        "content.options.1.text": "B 行",
+        "content.options.2.text": "C 行",
+        "content.options.3.text": "D 行",
+        "content.options.4.text": "E 行",
+        "solution.examFocus": "考查重点：将消化酶与其底物、产物和最适 pH 相匹配。",
+        "solution.correctSolution": "已知条件：\n- 表中给出了消化酶、底物、产物和最适 pH 的五种组合。\n- 哪一行的各项均相符？\n\n必要推理：\n1. 逐行核对，先检查酶与底物和产物是否匹配。\n2. 淀粉酶将淀粉分解为麦芽糖，蛋白酶将蛋白质分解为肽或氨基酸，脂肪酶将脂质分解为脂肪酸和甘油，麦芽糖酶将麦芽糖分解为葡萄糖。\n3. 胃蛋白酶在胃内的酸性环境中作用于蛋白质，因此在 pH 为 2 时将蛋白质分解为肽符合其特性。\n4. 只有 D 行的酶、底物、产物和 pH 同时匹配，因此唯一答案是 D。\n\n逐项核对：\n选项 A：A 行 —— 淀粉酶作用于淀粉，但不产生氨基酸，通常最适 pH 也不是 2。\n选项 B：B 行 —— 蛋白酶作用于蛋白质，但不产生麦芽糖。\n选项 C：C 行 —— 脂肪酶作用于脂质，产生脂肪酸和甘油，而非葡萄糖。\n选项 D：D 行 —— 正确。只有 D 行的底物与产物对应正确，且 pH 符合该酶的生物学特性。\n选项 E：E 行 —— 麦芽糖酶将麦芽糖转化为葡萄糖，而非脂肪酸。\n\n结论：\n正确答案为 D：D 行。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：淀粉酶作用于淀粉，但不产生氨基酸，通常最适 pH 也不是 2。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：蛋白酶作用于蛋白质，但不产生麦芽糖。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：脂肪酶作用于脂质，产生脂肪酸和甘油，而非葡萄糖。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：麦芽糖酶将麦芽糖转化为葡萄糖，而非脂肪酸。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Matching digestive enzymes to their substrates, products and optimum pH.",
+        "solution.reviewGuidance": "Check every column in each row, not just the enzyme and substrate. Pepsin breaks proteins into peptides in the acidic stomach. Rule out any row with an incorrect entry.",
+        "solution.correctSolution": "Given information:\n- The table gives five proposed combinations of a digestive enzyme, its substrate, its product and its best pH.\n- Which row is consistent throughout?\n\nNecessary reasoning:\n1. Check each row first by matching the enzyme to its substrate and product.\n2. Amylase produces maltose from starch, proteases produce peptides or amino acids from proteins, lipase produces fatty acids and glycerol from lipids, and maltase produces glucose from maltose.\n3. Pepsin acts on protein in the acidic conditions of the stomach, so protein to peptides at pH 2 is consistent.\n4. Only row D matches enzyme, substrate, product and pH simultaneously, so option D is unique.\n\nOption-by-option check:\nOption A: Row A — amylase acts on starch but does not produce amino acids and does not have pH 2 as its usual optimum.\nOption B: Row B — protease acts on protein but does not produce maltose.\nOption C: Row C — lipase acts on lipid but produces fatty acids and glycerol, not glucose.\nOption D: Row D — Correct. Row D is the only row with both a correct substrate-product relationship and a biologically appropriate pH.\nOption E: Row E — maltase converts maltose to glucose, not fatty acids.\n\nConclusion:\nThe correct answer is D: Row D.",
+        "solution.commonErrorCauses.0": "Option A: amylase acts on starch but does not produce amino acids and does not have pH 2 as its usual optimum.",
+        "solution.commonErrorCauses.1": "Option B: protease acts on protein but does not produce maltose.",
+        "solution.commonErrorCauses.2": "Option C: lipase acts on lipid but produces fatty acids and glycerol, not glucose.",
+        "solution.commonErrorCauses.3": "Option E: maltase converts maltose to glucose, not fatty acids."
+      }
+    },
+    {
+      "code": "ESAT-BIO-MOCK-ADAPT-E03-010-R7-FINAL-20260818",
+      "sourceHash": "3395367ba5ed76ffd1cfccc12b53ba723be58df663115fbc5e3b4155324162b2",
+      "cn": {
+        "content.title": "图中显示了冠状动脉病变发展的三个阶段。",
+        "content.blocks.0.text": "图中显示了冠状动脉病变发展的三个阶段。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "I 冠状动脉向持续进行细胞呼吸的心肌供应富氧血。",
+        "content.blocks.3.text": "II 斑块可减少血流量，在斑块上形成的血栓可导致急性阻塞。",
+        "content.blocks.4.text": "III 如果两个人的饮食相同，遗传差异就不会影响他们患冠心病的风险。",
+        "content.blocks.5.text": "哪些说法正确？",
+        "content.options.0.text": "I、II 和 III 均不正确",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.examFocus": "考查重点：理解冠状动脉病变与心肌供氧的关系，以及多种因素对患病风险的影响。",
+        "solution.correctSolution": "已知条件：\n- 图中显示了冠状动脉病变发展的三个阶段。\n- I 冠状动脉向持续进行细胞呼吸的心肌供应富氧血。\n- II 斑块可减少血流量，在斑块上形成的血栓可导致急性阻塞。\n- III 如果两个人的饮食相同，遗传差异就不会影响他们患冠心病的风险。\n- 哪些说法正确？\n\n必要推理：\n1. P 表示动脉通畅，Q 表示斑块使管腔变窄，R 表示血栓进一步阻塞了血管。\n2. 冠状动脉血流为心肌持续供应氧和营养物质，因此 I 正确。\n3. 从 Q 到 R 的变化可见，斑块限制血流，血栓可造成急性闭塞，因此 II 正确。\n4. 遗传变异可影响脂质代谢、血压及其他冠心病风险因素，因此 III 错误。\n\n逐项核对：\n选项 A：I、II 和 III 均不正确 —— 漏选了正确的 I 和 II。冠状动脉血流为心肌持续供应氧和营养物质，因此 I 正确。从 Q 到 R 的变化可见，斑块限制血流，血栓可造成急性闭塞，因此 II 正确。\n选项 B：仅 I —— 漏选了正确的 II。从 Q 到 R 的变化可见，斑块限制血流，血栓可造成急性闭塞，因此 II 正确。\n选项 C：仅 II —— 漏选了正确的 I。冠状动脉血流为心肌持续供应氧和营养物质，因此 I 正确。\n选项 D：仅 III —— 漏选了正确的 I 和 II，误选了 III。冠状动脉血流为心肌持续供应氧和营养物质，因此 I 正确。从 Q 到 R 的变化可见，斑块限制血流，血栓可造成急性闭塞，因此 II 正确。遗传变异可影响脂质代谢、血压及其他冠心病风险因素，因此 III 错误。\n选项 E：仅 I 和 II —— 正确。逐项判断可知，正确的只有 I 和 II。八种组合中仅选项 E 与之相符。\n选项 F：仅 I 和 III —— 漏选了正确的 II，误选了 III。从 Q 到 R 的变化可见，斑块限制血流，血栓可造成急性闭塞，因此 II 正确。遗传变异可影响脂质代谢、血压及其他冠心病风险因素，因此 III 错误。\n选项 G：仅 II 和 III —— 漏选了正确的 I，误选了 III。冠状动脉血流为心肌持续供应氧和营养物质，因此 I 正确。遗传变异可影响脂质代谢、血压及其他冠心病风险因素，因此 III 错误。\n选项 H：I、II 和 III —— 误选了 III。遗传变异可影响脂质代谢、血压及其他冠心病风险因素，因此 III 错误。\n\n结论：\n正确答案为 E：仅 I 和 II。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：漏选了正确的 I 和 II。冠状动脉血流为心肌持续供应氧和营养物质，因此 I 正确。从 Q 到 R 的变化可见，斑块限制血流，血栓可造成急性闭塞，因此 II 正确。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：漏选了正确的 II。从 Q 到 R 的变化可见，斑块限制血流，血栓可造成急性闭塞，因此 II 正确。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：漏选了正确的 I。冠状动脉血流为心肌持续供应氧和营养物质，因此 I 正确。",
+        "solution.commonErrorCauses.3": "选项 D 的错误原因：漏选了正确的 I 和 II，误选了 III。冠状动脉血流为心肌持续供应氧和营养物质，因此 I 正确。从 Q 到 R 的变化可见，斑块限制血流，血栓可造成急性闭塞，因此 II 正确。遗传变异可影响脂质代谢、血压及其他冠心病风险因素，因此 III 错误。",
+        "solution.commonErrorCauses.4": "选项 F 的错误原因：漏选了正确的 II，误选了 III。从 Q 到 R 的变化可见，斑块限制血流，血栓可造成急性闭塞，因此 II 正确。遗传变异可影响脂质代谢、血压及其他冠心病风险因素，因此 III 错误。",
+        "solution.commonErrorCauses.5": "选项 G 的错误原因：漏选了正确的 I，误选了 III。冠状动脉血流为心肌持续供应氧和营养物质，因此 I 正确。遗传变异可影响脂质代谢、血压及其他冠心病风险因素，因此 III 错误。",
+        "solution.commonErrorCauses.6": "选项 H 的错误原因：误选了 III。遗传变异可影响脂质代谢、血压及其他冠心病风险因素，因此 III 错误。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Relating coronary artery pathology to myocardial oxygen supply and multifactorial disease risk.",
+        "solution.reviewGuidance": "Assess the facts separately. Coronary arteries supply the heart muscle, plaque narrows the lumen and a clot can cause acute blockage. Identical diets do not exclude inherited risk. Then match the combination to the options.",
+        "solution.correctSolution": "Given information:\n- The diagram shows three stages in the development of disease in a coronary artery.\n- I  Coronary arteries supply oxygenated blood to cardiac muscle, which respires continuously.\n- II  Plaque can reduce blood flow, and a clot forming on the plaque can cause an acute blockage.\n- III  If two people eat the same diet, inherited differences cannot affect their risk of coronary artery disease.\n- Which statements are correct?\n\nNecessary reasoning:\n1. Identify P as an open artery, Q as plaque-narrowed and R as additionally blocked by a thrombus.\n2. Connect coronary blood flow with the continuous oxygen and nutrient demand of cardiac muscle, so statement I is true.\n3. Use the progression Q to R to confirm that plaque restricts flow and a clot can produce acute occlusion, so statement II is true.\n4. Reject statement III because genetic variants can influence lipid metabolism, blood pressure and other coronary-risk factors.\n\nOption-by-option check:\nOption A: None of I, II and III — It omits statement(s) I, II that the evidence establishes as true. Question-specific check: Connect coronary blood flow with the continuous oxygen and nutrient demand of cardiac muscle, so statement I is true. Use the progression Q to R to confirm that plaque restricts flow and a clot can produce acute occlusion, so statement II is true.\nOption B: I only — It omits statement(s) II that the evidence establishes as true. Question-specific check: Use the progression Q to R to confirm that plaque restricts flow and a clot can produce acute occlusion, so statement II is true.\nOption C: II only — It omits statement(s) I that the evidence establishes as true. Question-specific check: Connect coronary blood flow with the continuous oxygen and nutrient demand of cardiac muscle, so statement I is true.\nOption D: III only — It omits statement(s) I, II that the evidence establishes as true; It includes statement(s) III that the evidence establishes as false. Question-specific check: Connect coronary blood flow with the continuous oxygen and nutrient demand of cardiac muscle, so statement I is true. Use the progression Q to R to confirm that plaque restricts flow and a clot can produce acute occlusion, so statement II is true. Reject statement III because genetic variants can influence lipid metabolism, blood pressure and other coronary-risk factors.\nOption E: I and II only — Correct. The independently supported set is exactly {I, II}; only option E names that set in the complete eight-combination response space.\nOption F: I and III only — It omits statement(s) II that the evidence establishes as true; It includes statement(s) III that the evidence establishes as false. Question-specific check: Use the progression Q to R to confirm that plaque restricts flow and a clot can produce acute occlusion, so statement II is true. Reject statement III because genetic variants can influence lipid metabolism, blood pressure and other coronary-risk factors.\nOption G: II and III only — It omits statement(s) I that the evidence establishes as true; It includes statement(s) III that the evidence establishes as false. Question-specific check: Connect coronary blood flow with the continuous oxygen and nutrient demand of cardiac muscle, so statement I is true. Reject statement III because genetic variants can influence lipid metabolism, blood pressure and other coronary-risk factors.\nOption H: I, II and III — It includes statement(s) III that the evidence establishes as false. Question-specific check: Reject statement III because genetic variants can influence lipid metabolism, blood pressure and other coronary-risk factors.\n\nConclusion:\nThe correct answer is E: I and II only.",
+        "solution.commonErrorCauses.0": "Option A: It omits statement(s) I, II that the evidence establishes as true. Question-specific check: Connect coronary blood flow with the continuous oxygen and nutrient demand of cardiac muscle, so statement I is true. Use the progression Q to R to confirm that plaque restricts flow and a clot can produce acute occlusion, so statement II is true.",
+        "solution.commonErrorCauses.1": "Option B: It omits statement(s) II that the evidence establishes as true. Question-specific check: Use the progression Q to R to confirm that plaque restricts flow and a clot can produce acute occlusion, so statement II is true.",
+        "solution.commonErrorCauses.2": "Option C: It omits statement(s) I that the evidence establishes as true. Question-specific check: Connect coronary blood flow with the continuous oxygen and nutrient demand of cardiac muscle, so statement I is true.",
+        "solution.commonErrorCauses.3": "Option D: It omits statement(s) I, II that the evidence establishes as true; It includes statement(s) III that the evidence establishes as false. Question-specific check: Connect coronary blood flow with the continuous oxygen and nutrient demand of cardiac muscle, so statement I is true. Use the progression Q to R to confirm that plaque restricts flow and a clot can produce acute occlusion, so statement II is true. Reject statement III because genetic variants can influence lipid metabolism, blood pressure and other coronary-risk factors.",
+        "solution.commonErrorCauses.4": "Option F: It omits statement(s) II that the evidence establishes as true; It includes statement(s) III that the evidence establishes as false. Question-specific check: Use the progression Q to R to confirm that plaque restricts flow and a clot can produce acute occlusion, so statement II is true. Reject statement III because genetic variants can influence lipid metabolism, blood pressure and other coronary-risk factors.",
+        "solution.commonErrorCauses.5": "Option G: It omits statement(s) I that the evidence establishes as true; It includes statement(s) III that the evidence establishes as false. Question-specific check: Connect coronary blood flow with the continuous oxygen and nutrient demand of cardiac muscle, so statement I is true. Reject statement III because genetic variants can influence lipid metabolism, blood pressure and other coronary-risk factors.",
+        "solution.commonErrorCauses.6": "Option H: It includes statement(s) III that the evidence establishes as false. Question-specific check: Reject statement III because genetic variants can influence lipid metabolism, blood pressure and other coronary-risk factors."
+      }
+    },
+    {
+      "code": "ESAT-BIO-MOCK-ADAPT-E03-011-R7-FINAL-20260818",
+      "sourceHash": "4edb5acee4708e17f8a72d220634b184e9c833831537d8a3b32df7e632b287dc",
+      "cn": {
+        "content.title": "样品 P、Q 和 R 中含有图示的生物分子。",
+        "content.blocks.0.text": "样品 P、Q 和 R 中含有图示的生物分子。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪一项正确指出了哪个样品中的物质不是聚合物，并给出了正确理由？",
+        "content.options.0.text": "P，因为每个核苷酸都彼此分离。",
+        "content.options.1.text": "Q，因为肽键使分子成为单体。",
+        "content.options.2.text": "R，因为其中的氨基酸没有通过共价键连成链。",
+        "content.options.3.text": "P，因为核酸只含一种单体。",
+        "content.options.4.text": "R，因为氨基酸不能形成聚合物。",
+        "solution.examFocus": "考查重点：根据是否存在共价连接区分聚合物和分散的单体。",
+        "solution.correctSolution": "已知条件：\n- 样品 P、Q 和 R 中含有图示的生物分子。\n- 哪一项正确指出了哪个样品中的物质不是聚合物，并给出了正确理由？\n\n必要推理：\n1. 聚合物是由重复的单体单元通过共价键连接而成的大分子。\n2. P 中的核苷酸单元通过共价键连成链，表示核酸聚合物。\n3. Q 中的氨基酸通过肽键连成链，表示多肽聚合物。\n4. R 中的氨基酸彼此分离，没有通过共价键连成链，因此 R 不是聚合物。\n\n逐项核对：\n选项 A：P，因为每个核苷酸都彼此分离 —— 图中 P 的核苷酸通过共价键相连，所以 P 是聚合物。\n选项 B：Q，因为肽键使分子成为单体 —— 肽键把氨基酸单体连接成聚合物 Q，并不会使其成为单体。\n选项 C：R，因为其中的氨基酸没有通过共价键连成链 —— 正确。只有 C 指出是 R，并以缺少共价连接作为判断依据。\n选项 D：P，因为核酸只含一种单体 —— 核酸是聚合物。是否为聚合物取决于单体是否通过共价键反复连接，而非单体是否有多个类别。\n选项 E：R，因为氨基酸不能形成聚合物 —— 氨基酸通过肽键连接时可以形成多肽聚合物。\n\n结论：\n正确答案为 C：R，因为其中的氨基酸没有通过共价键连成链。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：图中 P 的核苷酸通过共价键相连，所以 P 是聚合物。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：肽键把氨基酸单体连接成聚合物 Q，并不会使其成为单体。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：核酸是聚合物。是否为聚合物取决于单体是否通过共价键反复连接，而非单体是否有多个类别。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：氨基酸通过肽键连接时可以形成多肽聚合物。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Distinguishing polymers from unlinked monomers using covalent bonds.",
+        "solution.reviewGuidance": "Check whether repeating monomers form a long covalently bonded chain. Simply having many monomers together is insufficient. Amino acids linked by peptide bonds form a polypeptide. A collection of separate amino acids is not a polymer.",
+        "solution.correctSolution": "Given information:\n- Samples P, Q and R contain biological molecules represented in the diagram.\n- Which option correctly identifies the sample that is not a polymer and gives the reason?\n\nNecessary reasoning:\n1. Define a polymer as a large molecule made from repeating monomer units joined by covalent bonds.\n2. P is a chain of covalently linked nucleotide units, so it represents a nucleic-acid polymer.\n3. Q is a chain of amino acids joined by peptide bonds, so it represents a polypeptide polymer.\n4. R contains separate amino acids rather than a covalently linked chain, so R is not a polymer.\n\nOption-by-option check:\nOption A: P, because each nucleotide is separate. — the nucleotides in P are shown covalently linked, so P is a polymer.\nOption B: Q, because peptide bonds make a molecule monomeric. — peptide bonds link amino-acid monomers into polymer Q rather than making it monomeric.\nOption C: R, because its amino acids are not covalently linked into a chain. — Correct. Only option C identifies R and uses absence of covalent linkage as the decisive criterion.\nOption D: P, because a nucleic acid contains only one type of monomer. — nucleic acids are polymers; polymer status depends on repeated covalent linkage, not on having several classes of monomer.\nOption E: R, because amino acids cannot form polymers. — amino acids can form polypeptide polymers when joined by peptide bonds.\n\nConclusion:\nThe correct answer is C: R, because its amino acids are not covalently linked into a chain.",
+        "solution.commonErrorCauses.0": "Option A: the nucleotides in P are shown covalently linked, so P is a polymer.",
+        "solution.commonErrorCauses.1": "Option B: peptide bonds link amino-acid monomers into polymer Q rather than making it monomeric.",
+        "solution.commonErrorCauses.2": "Option D: nucleic acids are polymers; polymer status depends on repeated covalent linkage, not on having several classes of monomer.",
+        "solution.commonErrorCauses.3": "Option E: amino acids can form polypeptide polymers when joined by peptide bonds."
+      }
+    },
+    {
+      "code": "ESAT-BIO-MOCK-ADAPT-E03-012-R7-FINAL-20260818",
+      "sourceHash": "07e44a7ac36f04eceb8ee0f4439d449a360b394817999a24ff85fdf9b8822c52",
+      "cn": {
+        "content.title": "图中标出了哺乳动物体循环中的三个位置：A 是主动脉，B 是体循环毛细血管周围的组织液，C 是腔静脉。",
+        "content.blocks.0.text": "图中标出了哺乳动物体循环中的三个位置：A 是主动脉，B 是体循环毛细血管周围的组织液，C 是腔静脉。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪项正确表示 A、B 和 C 三处压力的相对高低？",
+        "content.options.0.text": "A 高；B 高；C 高",
+        "content.options.1.text": "A 高；B 高；C 低",
+        "content.options.2.text": "A 高；B 低；C 高",
+        "content.options.3.text": "A 高；B 低；C 低",
+        "content.options.4.text": "A 低；B 高；C 高",
+        "content.options.5.text": "A 低；B 高；C 低",
+        "content.options.6.text": "A 低；B 低；C 高",
+        "content.options.7.text": "A 低；B 低；C 低",
+        "solution.examFocus": "考查重点：比较主动脉、组织液和腔静脉中的静水压。",
+        "solution.correctSolution": "已知条件：\n- 图中标出了哺乳动物体循环中的三个位置：A 是主动脉，B 是体循环毛细血管周围的组织液，C 是腔静脉。\n- 哪项正确表示 A、B 和 C 三处压力的相对高低？\n\n必要推理：\n1. A 处的血液刚从左心室射入主动脉，因此压力高。\n2. 小动脉和毛细血管的阻力使压力大幅下降，因此 B 处组织液的压力低。\n3. C 是静脉回流途径中的腔静脉，压力比主动脉低。\n4. 因此正确的顺序是高、低、低。\n\n逐项核对：\n选项 A：A 高；B 高；C 高 —— B 处组织液压力和 C 处腔静脉压力并非都高。\n选项 B：A 高；B 高；C 低 —— B 处组织液压力低，并不高。\n选项 C：A 高；B 低；C 高 —— C 处腔静脉压力低，并不高。\n选项 D：A 高；B 低；C 低 —— 正确。A、B、C 三处的八种$high/low$组合各出现一次，只有 D 给出高、低、低。\n选项 E：A 低；B 高；C 高 —— A 处主动脉压力高而非低，另外两处压力均不高。\n选项 F：A 低；B 高；C 低 —— C 处压力低，但 A 处压力不低，B 处压力不高。\n选项 G：A 低；B 低；C 高 —— A 处压力高，C 处压力低，与此选项恰好相反。\n选项 H：A 低；B 低；C 低 —— 主动脉是高压血管，因此 A 处压力不可能低。\n\n结论：\n正确答案为 D：A 高；B 低；C 低。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：B 处组织液压力和 C 处腔静脉压力并非都高。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：B 处组织液压力低，并不高。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：C 处腔静脉压力低，并不高。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：A 处主动脉压力高而非低，另外两处压力均不高。",
+        "solution.commonErrorCauses.4": "选项 F 的错误原因：C 处压力低，但 A 处压力不低，B 处压力不高。",
+        "solution.commonErrorCauses.5": "选项 G 的错误原因：A 处压力高，C 处压力低，与此选项恰好相反。",
+        "solution.commonErrorCauses.6": "选项 H 的错误原因：主动脉是高压血管，因此 A 处压力不可能低。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Comparing hydrostatic pressures in the aorta, tissue fluid and vena cava.",
+        "solution.reviewGuidance": "Sketch the pressure gradient along the systemic circulation. Pressure is highest in the left ventricle and aorta, then falls markedly across arterioles and capillaries. Tissue fluid and the vena cava both have low pressure. Assess each location before choosing a combination.",
+        "solution.correctSolution": "Given information:\n- The diagram identifies three locations in the mammalian systemic circulation: A is the aorta, B is tissue fluid around systemic capillaries, and C is the vena cava.\n- Which option gives the relative pressure at A, B and C?\n\nNecessary reasoning:\n1. At A, blood has just been ejected by the left ventricle into the aorta, so pressure is high.\n2. Resistance in arterioles and capillaries causes a large pressure fall before fluid is present around tissues, so B is low pressure.\n3. C is the vena cava on the venous return side, where pressure is low compared with the aorta.\n4. The required pattern is therefore high, low, low.\n\nOption-by-option check:\nOption A: A high; B high; C high — tissue-fluid pressure B and vena-cava pressure C are not both high.\nOption B: A high; B high; C low — tissue-fluid pressure B is low, not high.\nOption C: A high; B low; C high — vena-cava pressure C is low, not high.\nOption D: A high; B low; C low — Correct. All eight $high/low$ assignments to A, B and C appear exactly once; only option D gives high, low, low.\nOption E: A low; B high; C high — aortic pressure A is high rather than low, and the other two are not high.\nOption F: A low; B high; C low — although C is low, A is not low and B is not high.\nOption G: A low; B low; C high — A is high and C is low, the reverse of this option's claims.\nOption H: A low; B low; C low — the aorta is a high-pressure vessel, so A cannot be low.\n\nConclusion:\nThe correct answer is D: A high; B low; C low.",
+        "solution.commonErrorCauses.0": "Option A: tissue-fluid pressure B and vena-cava pressure C are not both high.",
+        "solution.commonErrorCauses.1": "Option B: tissue-fluid pressure B is low, not high.",
+        "solution.commonErrorCauses.2": "Option C: vena-cava pressure C is low, not high.",
+        "solution.commonErrorCauses.3": "Option E: aortic pressure A is high rather than low, and the other two are not high.",
+        "solution.commonErrorCauses.4": "Option F: although C is low, A is not low and B is not high.",
+        "solution.commonErrorCauses.5": "Option G: A is high and C is low, the reverse of this option's claims.",
+        "solution.commonErrorCauses.6": "Option H: the aorta is a high-pressure vessel, so A cannot be low."
+      }
+    },
+    {
+      "code": "ESAT-BIO-MOCK-ADAPT-E03-013-R7-FINAL-20260818",
+      "sourceHash": "5952ac1f52aea86d766a528611b4a1a2767802ebe856ec3e7b3bcfe16a98c8f3",
+      "cn": {
+        "content.title": "一个质粒和一个基因片段已被切开，形成互补的黏性末端。如图所示，末端的碱基已经配对，但糖—磷酸骨架上仍有缺口。",
+        "content.blocks.0.text": "一个质粒和一个基因片段已被切开，形成互补的黏性末端。如图所示，末端的碱基已经配对，但糖—磷酸骨架上仍有缺口。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪一项正确指出了酶 X 及其所需发挥的作用？",
+        "content.options.0.text": "DNA 聚合酶，因为它将片段直接连接到两个黏性末端。",
+        "content.options.1.text": "限制性内切酶，因为它能封闭糖—磷酸骨架上的断口。",
+        "content.options.2.text": "DNA 连接酶，因为它能在剩余缺口处形成磷酸二酯键。",
+        "content.options.3.text": "RNA 聚合酶，因为它在质粒闭合前复制插入的 DNA。",
+        "content.options.4.text": "DNA 解旋酶，因为它能将互补的黏性末端转化为共价键。",
+        "solution.examFocus": "考查重点：根据重组 DNA 骨架上的缺口需要封闭这一点识别 DNA 连接酶。",
+        "solution.reviewGuidance": "区分“产生黏性末端”和“封闭缺口”：限制酶负责切割，互补碱基先配对，DNA连接酶再形成磷酸二酯键，使糖—磷酸骨架连续。",
+        "solution.correctSolution": "已知条件：\n- 一个质粒和一个基因片段已被切开，形成互补的黏性末端。如图所示，末端的碱基已经配对，但糖—磷酸骨架上仍有缺口。\n- 哪一项正确指出了酶 X 及其所需发挥的作用？\n\n必要推理：\n1. 根据图和题干可知，限制酶已完成切割，黏性末端的碱基也已配对。\n2. 互补碱基之间的氢键无法通过共价连接封闭糖—磷酸骨架上的缺口。\n3. 还需要在骨架缺口处形成磷酸二酯键。\n4. DNA 连接酶催化这一封口过程，使重组质粒成为连续的环状 DNA 分子。\n\n逐项核对：\n选项 A：DNA 聚合酶，因为它将片段直接连接到两个黏性末端 —— DNA 聚合酶以模板合成 DNA，单纯封闭这些缺口并不需要它。\n选项 B：限制性内切酶，因为它能封闭糖—磷酸骨架上的断口 —— 限制性内切酶切割 DNA，不封闭骨架上的断口。\n选项 C：DNA 连接酶，因为它能在剩余缺口处形成磷酸二酯键 —— 正确。只有 C 正确指出 DNA 连接酶能在已有的缺口处形成磷酸二酯键。\n选项 D：RNA 聚合酶，因为它在质粒闭合前复制插入的 DNA —— RNA 聚合酶负责转录合成 RNA，质粒闭合不需要它。\n选项 E：DNA 解旋酶，因为它能将互补的黏性末端转化为共价键 —— 解旋酶使 DNA 双链分开，不能将碱基配对转化为磷酸二酯键。\n\n结论：\n正确答案为 C：DNA 连接酶，因为它能在剩余缺口处形成磷酸二酯键。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：DNA 聚合酶以模板合成 DNA，单纯封闭这些缺口并不需要它。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：限制性内切酶切割 DNA，不封闭骨架上的断口。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：RNA 聚合酶负责转录合成 RNA，质粒闭合不需要它。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：解旋酶使 DNA 双链分开，不能将碱基配对转化为磷酸二酯键。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Identifying DNA ligase from the need to seal backbone nicks in recombinant DNA.",
+        "solution.reviewGuidance": "Distinguish making sticky ends from sealing nicks. Restriction enzymes cut DNA, complementary bases pair and DNA ligase forms phosphodiester bonds to complete the sugar–phosphate backbone.",
+        "solution.correctSolution": "Given information:\n- A plasmid and a gene fragment have already been cut to produce complementary sticky ends. They base-pair as shown, but nicks remain in the sugar-phosphate backbones.\n- Which option identifies enzyme X and its required action?\n\nNecessary reasoning:\n1. Use the diagram and stem to establish that restriction cutting has already occurred and the sticky ends have base-paired.\n2. Recognise that hydrogen bonding between complementary bases does not covalently seal the sugar-phosphate backbone.\n3. Identify the remaining chemical task as formation of phosphodiester bonds across backbone nicks.\n4. DNA ligase catalyses this sealing step, so the recombinant plasmid becomes a continuous circular DNA molecule.\n\nOption-by-option check:\nOption A: DNA polymerase, because it joins the fragment directly to both sticky ends. — DNA polymerase synthesises DNA from a template; it is not the enzyme required simply to seal these nicks.\nOption B: A restriction endonuclease, because it seals breaks in the sugar-phosphate backbone. — restriction endonuclease cuts DNA and does not seal backbone breaks.\nOption C: DNA ligase, because it forms phosphodiester bonds across the remaining nicks. — Correct. Only option C assigns phosphodiester-bond formation across pre-existing nicks to DNA ligase.\nOption D: RNA polymerase, because it copies the inserted DNA before the plasmid closes. — RNA polymerase transcribes RNA and is not needed to close the plasmid.\nOption E: DNA helicase, because it converts complementary sticky ends into covalent bonds. — helicase separates DNA strands and does not convert base pairing into phosphodiester bonds.\n\nConclusion:\nThe correct answer is C: DNA ligase, because it forms phosphodiester bonds across the remaining nicks.",
+        "solution.commonErrorCauses.0": "Option A: DNA polymerase synthesises DNA from a template; it is not the enzyme required simply to seal these nicks.",
+        "solution.commonErrorCauses.1": "Option B: restriction endonuclease cuts DNA and does not seal backbone breaks.",
+        "solution.commonErrorCauses.2": "Option D: RNA polymerase transcribes RNA and is not needed to close the plasmid.",
+        "solution.commonErrorCauses.3": "Option E: helicase separates DNA strands and does not convert base pairing into phosphodiester bonds."
+      }
+    },
+    {
+      "code": "ESAT-BIO-MOCK-ADAPT-E03-014-R7-FINAL-20260818",
+      "sourceHash": "54d618f21252ba614ca4c90a713312ca4b0480c9655a58d136137178d36b1e16",
+      "cn": {
+        "content.title": "图 Q 显示一个处于有丝分裂中期的二倍体体细胞。其余各图显示同一次分裂的不同阶段。",
+        "content.blocks.0.text": "图 Q 显示一个处于有丝分裂中期的二倍体体细胞。其余各图显示同一次分裂的不同阶段。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪一项正确指出紧接 Q 的图，并说明了关键事件？",
+        "content.options.0.text": "P，染色体在排列到赤道板上之前凝缩。",
+        "content.options.1.text": "R，着丝粒分裂，姐妹染色单体移向相反的两极。",
+        "content.options.2.text": "S，同源染色体分离并移向相反的两极。",
+        "content.options.3.text": "Q，染色体仍排列在赤道板上时发生 DNA 复制。",
+        "content.options.4.text": "P，分离后的染色体周围重新形成核膜。",
+        "solution.examFocus": "考查重点：排列有丝分裂各阶段的先后顺序，识别标志后期开始的着丝粒分裂。",
+        "solution.correctSolution": "已知条件：\n- 图 Q 显示一个处于有丝分裂中期的二倍体体细胞。其余各图显示同一次分裂的不同阶段。\n- 哪一项正确指出紧接 Q 的图，并说明了关键事件？\n\n必要推理：\n1. Q 中复制后的染色体排列在赤道板上，表明细胞处于中期。\n2. 有丝分裂中期之后是后期。\n3. 后期着丝粒分裂，移向相反两极的是姐妹染色单体，而非成对的同源染色体。\n4. R 显示两组染色单体正在分离，所以 R 紧接在 Q 之后。\n\n逐项核对：\n选项 A：P，染色体在排列到赤道板上之前凝缩 —— P 是中期之前的阶段，不是紧接在 Q 之后的阶段。\n选项 B：R，着丝粒分裂，姐妹染色单体移向相反的两极 —— 正确。只有 B 既选出了图 R 又正确描述了有丝分裂事件，其他选项的阶段或事件至少有一项错误。\n选项 C：S，同源染色体分离并移向相反的两极 —— 有丝分裂中分离的是姐妹染色单体，而非成对的同源染色体，且 S 是更晚的阶段。\n选项 D：Q，染色体仍排列在赤道板上时发生 DNA 复制 —— DNA 复制发生在有丝分裂之前的间期，并非发生在中期染色体排列在赤道板上时。\n选项 E：P，分离后的染色体周围重新形成核膜 —— P 没有显示分离的两组染色体周围重新形成核膜。\n\n结论：\n正确答案为 B：R，着丝粒分裂，姐妹染色单体移向相反的两极。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：P 是中期之前的阶段，不是紧接在 Q 之后的阶段。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：有丝分裂中分离的是姐妹染色单体，而非成对的同源染色体，且 S 是更晚的阶段。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：DNA 复制发生在有丝分裂之前的间期，并非发生在中期染色体排列在赤道板上时。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：P 没有显示分离的两组染色体周围重新形成核膜。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Ordering mitotic stages and identifying the centromere division that initiates anaphase.",
+        "solution.reviewGuidance": "Chromosome alignment at the equator identifies Q as metaphase. Anaphase follows, with centromeres dividing and sister chromatids moving to opposite poles. Distinguish this from separation of homologues in meiosis.",
+        "solution.correctSolution": "Given information:\n- Panel Q shows a diploid body cell in metaphase of mitosis. The other panels show different stages from the same division.\n- Which option identifies the panel that follows Q immediately and states the decisive event?\n\nNecessary reasoning:\n1. Read Q as metaphase because duplicated chromosomes are aligned at the equator.\n2. Recall that anaphase follows metaphase in mitosis.\n3. During anaphase, centromeres divide and sister chromatids, not homologous chromosome pairs, move to opposite poles.\n4. Panel R shows the two groups of chromatids separating, so R is the immediate successor to Q.\n\nOption-by-option check:\nOption A: P; chromosomes condense before they align at the equator. — P is an earlier stage before metaphase, not the stage immediately after Q.\nOption B: R; centromeres divide and sister chromatids move towards opposite poles. — Correct. Only option B selects panel R and gives the correct mitotic event; every other option has the wrong stage, event or both.\nOption C: S; homologous chromosomes separate to opposite poles. — mitosis separates sister chromatids, not homologous chromosome pairs, and S is later.\nOption D: Q; DNA replication occurs while chromosomes remain at the equator. — DNA replication occurs during interphase before mitosis, not while metaphase chromosomes remain aligned.\nOption E: P; nuclear envelopes reform around the separated chromosomes. — P does not show re-forming nuclear envelopes around separated chromosome sets.\n\nConclusion:\nThe correct answer is B: R; centromeres divide and sister chromatids move towards opposite poles.",
+        "solution.commonErrorCauses.0": "Option A: P is an earlier stage before metaphase, not the stage immediately after Q.",
+        "solution.commonErrorCauses.1": "Option C: mitosis separates sister chromatids, not homologous chromosome pairs, and S is later.",
+        "solution.commonErrorCauses.2": "Option D: DNA replication occurs during interphase before mitosis, not while metaphase chromosomes remain aligned.",
+        "solution.commonErrorCauses.3": "Option E: P does not show re-forming nuclear envelopes around separated chromosome sets."
+      }
+    },
+    {
+      "code": "ESAT-BIO-MOCK-ADAPT-E03-015-R7-FINAL-20260818",
+      "sourceHash": "0921b8741666286f2e068458c4db31f6bf4e0a309039c7680a4a87da99abc28d",
+      "cn": {
+        "content.title": "一名对照受试者和患者 X 空腹后饮用相同的葡萄糖饮料。图中显示了他们的血糖浓度。患者 X 的肝肾功能正常。",
+        "content.blocks.0.text": "一名对照受试者和患者 X 空腹后饮用相同的葡萄糖饮料。图中显示了他们的血糖浓度。患者 X 的肝肾功能正常。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪种组织受损最能直接解释患者 X 的反应？",
+        "content.options.0.text": "甲状腺滤泡细胞，甲状腺素分泌减少",
+        "content.options.1.text": "肾上腺髓质细胞，肾上腺素分泌减少",
+        "content.options.2.text": "胰岛 β 细胞，胰岛素分泌减少",
+        "content.options.3.text": "胰岛 α 细胞，胰高血糖素分泌减少",
+        "content.options.4.text": "垂体后叶组织，抗利尿激素（ADH）分泌减少",
+        "solution.examFocus": "考查重点：解读糖耐量曲线，理解持续高血糖与胰岛 β 细胞分泌胰岛素不足的关系。",
+        "solution.correctSolution": "已知条件：\n- 一名对照受试者和患者 X 空腹后饮用相同的葡萄糖饮料。图中显示了他们的血糖浓度。患者 X 的肝肾功能正常。\n- 哪种组织受损最能直接解释患者 X 的反应？\n\n必要推理：\n1. 读图可知，患者 X 的血糖升幅更大，且在测量期间未回落至接近对照组的水平。\n2. 血糖升高后，胰岛 β 细胞通常会分泌胰岛素。\n3. 胰岛素促进细胞摄取葡萄糖并将其转化为糖原储存，使血糖回落至调节范围。\n4. β 细胞受损会减少胰岛素分泌，导致图中所示的持续高血糖。\n\n逐项核对：\n选项 A：甲状腺滤泡细胞，甲状腺素分泌减少 —— 甲状腺素减少并不直接调控图中摄入葡萄糖后的血糖回落。\n选项 B：肾上腺髓质细胞，肾上腺素分泌减少 —— 肾上腺素减少并非饮用葡萄糖饮料后持续高血糖的最直接原因。\n选项 C：胰岛 β 细胞，胰岛素分泌减少 —— 正确。只有选项 C 将观察到的血糖未能下降与分泌胰岛素的组织联系起来。\n选项 D：胰岛 α 细胞，胰高血糖素分泌减少 —— 胰高血糖素减少通常使肝脏释放的葡萄糖减少，不会导致这种持续高血糖。\n选项 E：垂体后叶组织，抗利尿激素（ADH）分泌减少 —— ADH 调节水分平衡，并不直接促进餐后血液中葡萄糖的清除。\n\n结论：\n正确答案为 C：胰岛 β 细胞，胰岛素分泌减少。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：甲状腺素减少并不直接调控图中摄入葡萄糖后的血糖回落。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：肾上腺素减少并非饮用葡萄糖饮料后持续高血糖的最直接原因。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：胰高血糖素减少通常使肝脏释放的葡萄糖减少，不会导致这种持续高血糖。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：ADH 调节水分平衡，并不直接促进餐后血液中葡萄糖的清除。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Interpreting a glucose-tolerance curve and linking persistent hyperglycaemia to beta-cell insulin deficiency.",
+        "solution.reviewGuidance": "Look at how quickly glucose falls after the peak and whether it returns to the normal range. For prolonged high glucose after a meal, consider the pancreatic beta cell–insulin pathway first. Use normal liver and kidney function to exclude less direct explanations.",
+        "solution.correctSolution": "Given information:\n- A control subject and patient X consume the same glucose drink after fasting. Their blood glucose concentrations are shown. Liver and kidney function in patient X are normal.\n- Damage to which tissue most directly explains the response of patient X?\n\nNecessary reasoning:\n1. Read the graph: patient X develops a larger rise in blood glucose and does not return towards the control range over the measured interval.\n2. After blood glucose rises, pancreatic beta cells normally secrete insulin.\n3. Insulin promotes uptake of glucose by cells and storage as glycogen, lowering blood glucose towards the set range.\n4. Damage to beta cells would reduce insulin secretion and produce the persistent hyperglycaemia shown.\n\nOption-by-option check:\nOption A: Thyroid follicular cells; reduced thyroxine secretion — reduced thyroxine is not the direct regulator of the post-load blood-glucose decline shown.\nOption B: Adrenal medulla cells; reduced adrenaline secretion — reduced adrenaline would not most directly cause persistent hyperglycaemia after a glucose drink.\nOption C: Pancreatic beta cells; reduced insulin secretion — Correct. Only option C links the observed failure to reduce blood glucose with the tissue that secretes insulin.\nOption D: Pancreatic alpha cells; reduced glucagon secretion — reduced glucagon would tend to reduce hepatic glucose release rather than cause this prolonged high concentration.\nOption E: Posterior pituitary tissue; reduced ADH secretion — ADH controls water balance rather than directly driving postprandial glucose clearance.\n\nConclusion:\nThe correct answer is C: Pancreatic beta cells; reduced insulin secretion.",
+        "solution.commonErrorCauses.0": "Option A: reduced thyroxine is not the direct regulator of the post-load blood-glucose decline shown.",
+        "solution.commonErrorCauses.1": "Option B: reduced adrenaline would not most directly cause persistent hyperglycaemia after a glucose drink.",
+        "solution.commonErrorCauses.2": "Option D: reduced glucagon would tend to reduce hepatic glucose release rather than cause this prolonged high concentration.",
+        "solution.commonErrorCauses.3": "Option E: ADH controls water balance rather than directly driving postprandial glucose clearance."
+      }
+    },
+    {
+      "code": "ESAT-BIO-MOCK-ADAPT-E03-016-R7-FINAL-20260818",
+      "sourceHash": "ca76f0a8645900ac72f08963e5da089edc3e8a388d74f5120bb39140e73593ad",
+      "cn": {
+        "content.title": "在反馈调节图中，变化 P 表示血浆中溶质浓度升高。",
+        "content.blocks.0.text": "在反馈调节图中，变化 P 表示血浆中溶质浓度升高。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "I 下丘脑的渗透感受器促使 ADH 的释放量增加。",
+        "content.blocks.3.text": "II ADH 提高集合管对水的通透性，使更多水被重吸收。",
+        "content.blocks.4.text": "III 该反应使尿量增多，尿液更稀。",
+        "content.blocks.5.text": "哪些说法正确？",
+        "content.options.0.text": "I、II 和 III 均不正确",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.examFocus": "考查重点：运用渗透调节中的负反馈原理，分析 ADH 释放、集合管通透性和尿量的变化。",
+        "solution.reviewGuidance": "把负反馈链完整写出：血浆渗透浓度升高→渗透感受器→ADH增多→集合管透水性增大→重吸收水增多→尿量少且更浓。组合题尤其要核对尿量和浓度的方向。",
+        "solution.correctSolution": "已知条件：\n- 在反馈调节图中，变化 P 表示血浆中溶质浓度升高。\n- I 下丘脑的渗透感受器促使 ADH 的释放量增加。\n- II ADH 提高集合管对水的通透性，使更多水被重吸收。\n- III 该反应使尿量增多，尿液更稀。\n- 哪些说法正确？\n\n必要推理：\n1. P 表示血浆浓度升高，即血液的水势降低。\n2. 下丘脑的渗透感受器促使垂体后叶释放更多 ADH，所以 I 正确。\n3. ADH 提高集合管对水的通透性，增加水的重吸收，所以 II 正确。\n4. 体内保留的水增多，尿量减少，尿液更浓，所以 III 错误。\n\n逐项核对：\n选项 A：I、II 和 III 均不正确 —— 漏选了正确的 I 和 II。下丘脑的渗透感受器促使垂体后叶释放更多 ADH，所以 I 正确。ADH 提高集合管对水的通透性，增加水的重吸收，所以 II 正确。\n选项 B：仅 I —— 漏选了正确的 II。ADH 提高集合管对水的通透性，增加水的重吸收，所以 II 正确。\n选项 C：仅 II —— 漏选了正确的 I。下丘脑的渗透感受器促使垂体后叶释放更多 ADH，所以 I 正确。\n选项 D：仅 III —— 漏选了正确的 I 和 II，误选了 III。下丘脑的渗透感受器促使垂体后叶释放更多 ADH，所以 I 正确。ADH 提高集合管对水的通透性，增加水的重吸收，所以 II 正确。体内保留的水增多，尿量减少，尿液更浓，所以 III 错误。\n选项 E：仅 I 和 II —— 正确。只有 I 和 II 得到支持，A 至 H 中只有 E 符合这一组合。\n选项 F：仅 I 和 III —— 漏选了正确的 II，误选了 III。ADH 提高集合管对水的通透性，增加水的重吸收，所以 II 正确。体内保留的水增多，尿量减少，尿液更浓，所以 III 错误。\n选项 G：仅 II 和 III —— 漏选了正确的 I，误选了 III。下丘脑的渗透感受器促使垂体后叶释放更多 ADH，所以 I 正确。体内保留的水增多，尿量减少，尿液更浓，所以 III 错误。\n选项 H：I、II 和 III —— 误选了 III。体内保留的水增多，尿量减少，尿液更浓，所以 III 错误。\n\n结论：\n正确答案为 E：仅 I 和 II。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：漏选了正确的 I 和 II。下丘脑的渗透感受器促使垂体后叶释放更多 ADH，所以 I 正确。ADH 提高集合管对水的通透性，增加水的重吸收，所以 II 正确。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：漏选了正确的 II。ADH 提高集合管对水的通透性，增加水的重吸收，所以 II 正确。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：漏选了正确的 I。下丘脑的渗透感受器促使垂体后叶释放更多 ADH，所以 I 正确。",
+        "solution.commonErrorCauses.3": "选项 D 的错误原因：漏选了正确的 I 和 II，误选了 III。下丘脑的渗透感受器促使垂体后叶释放更多 ADH，所以 I 正确。ADH 提高集合管对水的通透性，增加水的重吸收，所以 II 正确。体内保留的水增多，尿量减少，尿液更浓，所以 III 错误。",
+        "solution.commonErrorCauses.4": "选项 F 的错误原因：漏选了正确的 II，误选了 III。ADH 提高集合管对水的通透性，增加水的重吸收，所以 II 正确。体内保留的水增多，尿量减少，尿液更浓，所以 III 错误。",
+        "solution.commonErrorCauses.5": "选项 G 的错误原因：漏选了正确的 I，误选了 III。下丘脑的渗透感受器促使垂体后叶释放更多 ADH，所以 I 正确。体内保留的水增多，尿量减少，尿液更浓，所以 III 错误。",
+        "solution.commonErrorCauses.6": "选项 H 的错误原因：误选了 III。体内保留的水增多，尿量减少，尿液更浓，所以 III 错误。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Applying negative feedback in osmoregulation to ADH release, collecting-duct permeability and urine output.",
+        "solution.reviewGuidance": "Trace the complete negative feedback sequence: higher plasma osmolarity → osmoreceptor response → increased ADH → greater collecting duct permeability to water → more water reabsorbed → less, more concentrated urine. Check the direction of both volume and concentration changes when combining statements.",
+        "solution.correctSolution": "Given information:\n- In the feedback diagram, change P is an increase in the solute concentration of blood plasma.\n- I  Hypothalamic osmoreceptors stimulate an increase in ADH release.\n- II  ADH increases the water permeability of collecting ducts, so more water is reabsorbed.\n- III  The response produces a larger volume of more dilute urine.\n- Which statements are correct?\n\nNecessary reasoning:\n1. Translate P as concentrated plasma, meaning lower water potential in the blood.\n2. Osmoreceptors in the hypothalamus respond by increasing ADH release from the posterior pituitary, so I is true.\n3. ADH increases collecting-duct permeability to water and therefore increases water reabsorption, so II is true.\n4. Retaining more water reduces urine volume and makes it more concentrated, so III is false.\n\nOption-by-option check:\nOption A: None of I, II and III — It omits statement(s) I, II that the evidence establishes as true. Question-specific check: Osmoreceptors in the hypothalamus respond by increasing ADH release from the posterior pituitary, so I is true. ADH increases collecting-duct permeability to water and therefore increases water reabsorption, so II is true.\nOption B: I only — It omits statement(s) II that the evidence establishes as true. Question-specific check: ADH increases collecting-duct permeability to water and therefore increases water reabsorption, so II is true.\nOption C: II only — It omits statement(s) I that the evidence establishes as true. Question-specific check: Osmoreceptors in the hypothalamus respond by increasing ADH release from the posterior pituitary, so I is true.\nOption D: III only — It omits statement(s) I, II that the evidence establishes as true; It includes statement(s) III that the evidence establishes as false. Question-specific check: Osmoreceptors in the hypothalamus respond by increasing ADH release from the posterior pituitary, so I is true. ADH increases collecting-duct permeability to water and therefore increases water reabsorption, so II is true. Retaining more water reduces urine volume and makes it more concentrated, so III is false.\nOption E: I and II only — Correct. The supported set is exactly {I, II}; only option E gives this subset in the complete A-H response space.\nOption F: I and III only — It omits statement(s) II that the evidence establishes as true; It includes statement(s) III that the evidence establishes as false. Question-specific check: ADH increases collecting-duct permeability to water and therefore increases water reabsorption, so II is true. Retaining more water reduces urine volume and makes it more concentrated, so III is false.\nOption G: II and III only — It omits statement(s) I that the evidence establishes as true; It includes statement(s) III that the evidence establishes as false. Question-specific check: Osmoreceptors in the hypothalamus respond by increasing ADH release from the posterior pituitary, so I is true. Retaining more water reduces urine volume and makes it more concentrated, so III is false.\nOption H: I, II and III — It includes statement(s) III that the evidence establishes as false. Question-specific check: Retaining more water reduces urine volume and makes it more concentrated, so III is false.\n\nConclusion:\nThe correct answer is E: I and II only.",
+        "solution.commonErrorCauses.0": "Option A: It omits statement(s) I, II that the evidence establishes as true. Question-specific check: Osmoreceptors in the hypothalamus respond by increasing ADH release from the posterior pituitary, so I is true. ADH increases collecting-duct permeability to water and therefore increases water reabsorption, so II is true.",
+        "solution.commonErrorCauses.1": "Option B: It omits statement(s) II that the evidence establishes as true. Question-specific check: ADH increases collecting-duct permeability to water and therefore increases water reabsorption, so II is true.",
+        "solution.commonErrorCauses.2": "Option C: It omits statement(s) I that the evidence establishes as true. Question-specific check: Osmoreceptors in the hypothalamus respond by increasing ADH release from the posterior pituitary, so I is true.",
+        "solution.commonErrorCauses.3": "Option D: It omits statement(s) I, II that the evidence establishes as true; It includes statement(s) III that the evidence establishes as false. Question-specific check: Osmoreceptors in the hypothalamus respond by increasing ADH release from the posterior pituitary, so I is true. ADH increases collecting-duct permeability to water and therefore increases water reabsorption, so II is true. Retaining more water reduces urine volume and makes it more concentrated, so III is false.",
+        "solution.commonErrorCauses.4": "Option F: It omits statement(s) II that the evidence establishes as true; It includes statement(s) III that the evidence establishes as false. Question-specific check: ADH increases collecting-duct permeability to water and therefore increases water reabsorption, so II is true. Retaining more water reduces urine volume and makes it more concentrated, so III is false.",
+        "solution.commonErrorCauses.5": "Option G: It omits statement(s) I that the evidence establishes as true; It includes statement(s) III that the evidence establishes as false. Question-specific check: Osmoreceptors in the hypothalamus respond by increasing ADH release from the posterior pituitary, so I is true. Retaining more water reduces urine volume and makes it more concentrated, so III is false.",
+        "solution.commonErrorCauses.6": "Option H: It includes statement(s) III that the evidence establishes as false. Question-specific check: Retaining more water reduces urine volume and makes it more concentrated, so III is false."
+      }
+    }
+  ]
+}

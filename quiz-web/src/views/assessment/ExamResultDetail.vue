@@ -1,22 +1,46 @@
 <!-- 答题结果入口：诊断真题按考试类型分流，题库练习在当前页展示解析。 -->
 <template>
-  <div class="practice-report">
-    <NavBar />
-    <main class="report-main">
-      <div v-if="loading" class="state-card">{{ t('正在识别报告类型...') }}</div>
+  <div :class="{ 'practice-report': !inlineMistake }">
+    <NavBar v-if="!inlineMistake" />
+    <component :is="inlineMistake ? 'div' : 'main'" :class="{ 'report-main': !inlineMistake }">
+      <div v-if="loading" class="state-card">
+        {{ t(inlineMistake ? '正在加载题目…' : '正在识别报告类型...') }}
+      </div>
       <DiagnosticExpiredNotice v-else-if="paperExpired" />
       <div v-else-if="membershipRequired" class="state-card">
         <p>{{ t('当前会员已到期，续费后即可继续查看题目解析。') }}</p>
         <AppButton type="primary" @click="analysisMembershipOpen = true">{{
           t('立即续费')
         }}</AppButton>
-        <AppButton type="text" @click="returnToSource">{{ t(returnLabel) }}</AppButton>
+        <AppButton v-if="!inlineMistake" type="text" @click="returnToSource">{{ t(returnLabel) }}</AppButton>
       </div>
       <div v-else-if="loadError" class="state-card state-card--error">
         {{ translateDiagnosticError(loadError) }}
+        <AppButton v-if="inlineMistake" type="text" @click="loadAnalysis">{{ t('重试') }}</AppButton>
       </div>
+      <section v-else-if="redoQuestion">
+        <QuestionCard
+          v-model:language="redoLanguage"
+          :question="redoQuestion"
+          :index="0"
+          variant="exam"
+          show-language-switcher
+          :selected-answer="redoSelection"
+          :disabled="redoSaving"
+          @select="redoSelection = $event"
+        />
+        <div class="redo-actions">
+          <span v-if="redoError" role="alert">{{ translateDiagnosticError(redoError) }}</span>
+          <AppButton type="primary" :loading="redoSaving" :disabled="!redoSelection" @click="submitRedo">
+            {{ t('提交答案') }}
+          </AppButton>
+        </div>
+      </section>
       <section v-else class="practice-result">
-        <header class="analysis-page-header">
+        <p v-if="inlineMistake?.result" class="redo-result" :class="{ correct: correctCount }" role="status">
+          {{ t(correctCount ? '本次重做正确' : '本次重做错误') }}
+        </p>
+        <header v-if="!inlineMistake" class="analysis-page-header">
           <AppButton type="text" :icon="Back" @click="returnToSource">
             {{ t(returnLabel) }}
           </AppButton>
@@ -28,7 +52,7 @@
           :class="{ 'analysis-page-content--with-history': showMistakeAttemptHistory }"
         >
           <ExamQuestionAnalysis
-            show-favorite
+            :show-favorite="!inlineMistake"
             :questions="questions"
             :record-id="examId"
             :correct-count="correctCount"
@@ -38,7 +62,7 @@
             navigation-scroll
             :group-by="analysisSource === 'question-bank' ? 'syllabus' : 'module'"
           >
-            <template v-if="showMistakeAttemptHistory" #question-actions>
+            <template v-if="showMistakeAttemptHistory && !inlineMistake" #question-actions>
               <AppButton
                 class="remove-mistake-button"
                 type="text"
@@ -62,13 +86,14 @@
           />
         </div>
       </section>
-    </main>
+    </component>
     <AnalysisMembershipDialog
       v-model="analysisMembershipOpen"
       :exam-type="recordExamType"
       @renewed="loadAnalysis"
     />
     <AppDialog
+      v-if="!inlineMistake"
       v-model="removeMistakeOpen"
       :title="t('移出错题本')"
       :confirm-text="t('确认移出')"
@@ -99,12 +124,18 @@ import AppButton from '@/components/AppButton.vue'
 import AppDialog from '@/components/AppDialog.vue'
 import AnalysisMembershipDialog from '@/components/AnalysisMembershipDialog.vue'
 import ExamQuestionAnalysis from '@/components/report/ExamQuestionAnalysis.vue'
+import QuestionCard from '@/components/QuestionCard.vue'
+import { useQuestionLanguage } from '@/composables/useQuestionLanguage'
+import type { AttemptQuestion } from '@/types'
 import MistakeAttemptTimeline from '@/views/mistakeNotebook/MistakeAttemptTimeline.vue'
 import {
   getDiagnosticReportStatus,
   getExamResultData,
   getExamReviewAccess,
   getMistakeAttemptHistory,
+  getMistakeRedoQuestion,
+  submitMistakeRedo,
+  type MistakeRedoResult,
   recordMistakeQuestionView,
   removeMistakeQuestions,
   type ExamQuestion,
@@ -134,6 +165,39 @@ const QUESTION_MODULE_LABELS: Record<string, string> = {
   paper2: 'Paper 2',
 }
 
+// 错题本原地展开时由列表提供答卷和题目，独立解析页仍从路由定位。
+const props = defineProps<{
+  inlineMistake?: { recordId: string; questionId: string; mode: 'redo' | 'analysis'; result?: MistakeRedoResult }
+}>()
+const emit = defineEmits<{ submitRedo: [result: MistakeRedoResult] }>()
+const redoQuestion = ref<AttemptQuestion>()
+const redoSelection = ref<string>()
+const redoSaving = ref(false)
+const redoError = ref('')
+let redoRequestId = ''
+let redoStartedAt = 0
+const redoLanguage = useQuestionLanguage(() => redoQuestion.value?.id, () => props.inlineMistake?.recordId)
+
+// 保存成功后才展示服务端判分与最新轨迹，失败时保留选择供重试。
+async function submitRedo() {
+  if (redoSaving.value || !redoSelection.value || !props.inlineMistake) return
+  redoSaving.value = true
+  redoError.value = ''
+  try {
+    const result = await submitMistakeRedo(examId.value, props.inlineMistake.questionId, {
+      requestId: redoRequestId,
+      selectedAnswer: redoSelection.value,
+      durationSeconds: Math.round((performance.now() - redoStartedAt) / 1000),
+    })
+    if (detailActive) emit('submitRedo', result)
+  } catch (error) {
+    redoError.value = getApiErrorMessage(error, '重做记录保存失败，请重试。')
+    analysisMembershipOpen.value = hasApiErrorCode(error, 'ANALYSIS_MEMBERSHIP_REQUIRED')
+  } finally {
+    redoSaving.value = false
+  }
+}
+
 const route = useRoute()
 const router = useRouter()
 const loading = ref(true)
@@ -161,14 +225,15 @@ onBeforeUnmount(() => {
 })
 
 // 当前答卷 ID 用于读取结果并决定后续进入哪一种报告页面。
-const examId = computed(() => String(route.params.id || ''))
+const examId = computed(() => props.inlineMistake?.recordId ?? String(route.params.id || ''))
 
 // 专用逐题解析路由需要保留在当前页，不能再被诊断报告自动分流逻辑重定向。
-const isQuestionReview = computed(() => route.name === 'exam-question-review')
+const isQuestionReview = computed(() => Boolean(props.inlineMistake) || route.name === 'exam-question-review')
 
 // questionId 用于错题本单题模式；诊断报告则通过模块与正式题号定位整卷中的目标题。
 const targetQuestionId = computed(() =>
-  typeof route.query.questionId === 'string' ? route.query.questionId : undefined,
+  props.inlineMistake?.questionId ??
+  (typeof route.query.questionId === 'string' ? route.query.questionId : undefined),
 )
 // 将报告链接携带的模块编码规范化，配合科目内题号定位解析。
 const targetModuleId = computed(() =>
@@ -204,7 +269,9 @@ const analysisSource = computed<'diagnostic' | 'question-bank' | 'mock-exam'>(()
 })
 
 // 错题本入口单独决定返回行为，并允许携带已校验的列表筛选地址。
-const cameFromMistakeNotebook = computed(() => route.query.from === 'mistake-notebook')
+const cameFromMistakeNotebook = computed(
+  () => Boolean(props.inlineMistake) || route.query.from === 'mistake-notebook',
+)
 // 诊断历史的错题入口返回年份列表，不依赖报告是否已生成。
 const cameFromAssessmentHistory = computed(() => route.query.from === 'assessment-history')
 // 识别练习本来路，解析结束后回到原练习本流程。
@@ -320,6 +387,14 @@ async function loadAnalysis(): Promise<void> {
       analysisMembershipOpen.value = true
       return
     }
+    // 自测期间只加载题干和选项，不提前读取解析或展示历史错选。
+    if (props.inlineMistake?.mode === 'redo') {
+      const redo = await getMistakeRedoQuestion(examId.value, props.inlineMistake.questionId)
+      redoQuestion.value = redo.question
+      redoRequestId = redo.requestId
+      redoStartedAt = performance.now()
+      return
+    }
     // 仅诊断历史的错题回顾需要独立记录查看日志，模考和报告均读取普通答卷。
     const data = await getExamResultData(
       examId.value,
@@ -385,8 +460,9 @@ async function loadAnalysis(): Promise<void> {
         loadError.value = '该题不属于本次答卷'
         return
       }
-      questions.value = [target]
-      correctCount.value = target.isCorrect ? 1 : 0
+      const reviewed = { ...target, ...props.inlineMistake?.result }
+      questions.value = [reviewed]
+      correctCount.value = reviewed.isCorrect ? 1 : 0
       // 先解析原题别名，再读取新题关联的历次作答，避免旧链接显示空时间轴。
       if (showMistakeAttemptHistory.value) void loadMistakeAttemptHistory()
       return
@@ -504,6 +580,27 @@ async function redirectDiagnosticReport(examType: string, reportRecordId: string
 </script>
 
 <style scoped lang="scss">
+.redo-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 16px;
+  color: var(--color-ink-muted);
+  font-size: var(--text-sm);
+}
+
+.redo-result {
+  margin: 0 0 12px;
+  color: var(--color-danger);
+  font-weight: var(--weight-semi);
+}
+
+.redo-result.correct {
+  color: var(--color-success);
+}
+
 .remove-mistake-button.app-button.el-button.app-button--text {
   --app-button-color: var(--color-danger);
 }

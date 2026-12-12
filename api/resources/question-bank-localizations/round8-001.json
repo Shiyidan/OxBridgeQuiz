@@ -1,0 +1,546 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "130000",
+  "questions": [
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q01",
+      "sourceHash": "34f0a41c388d84a5a03cedb9e48aed75dc65d70bdf2e85a33580daeaf35926f3",
+      "cn": {
+        "content.blocks.0.text": "一物块在地球上重 $50\\,\\mathrm{N}$，在火星上重 $19\\,\\mathrm{N}$。",
+        "content.blocks.1.text": "取地球表面的重力场强度为 $10\\,\\mathrm{N\\,kg^{-1}}$。火星表面的重力场强度是多少？",
+        "content.title": "一物块在地球上重 $50\\,\\mathrm{N}$，在火星上重 $19\\,\\mathrm{N}$。",
+        "solution.correctSolution": "已知条件\n- 物块在不同的行星上质量相同。\n- $W=mg$.\n\n方法\n先用地球上的数据求质量，再用火星上的重量求 $g$。\n\n解题步骤\n1. 在地球上，$m=50/10=5.0\\,\\mathrm{kg}$。\n※ 同一物体换到另一行星，质量不变，重量随当地 $g$ 改变；先用地球数据求质量。\n2. 在火星上，$g=19/5.0=3.8\\,\\mathrm{N\\,kg^{-1}}$。\n\n复核\n$5.0\\times3.8=19\\,\\mathrm{N}$，与题给的火星上的重量一致。\n\n选项核对\n- A: 将火星上的重量除以地球上的 $g$，所得数值相当于质量。\n- B: 在两颗行星上质量均为 $50/10=5.0\\,\\mathrm{kg}$，所以火星表面的重力场强度为 $19/5=3.8\\,\\mathrm{N\\,kg^{-1}}$。\n- C: 质量恒为 $5.0\\,\\mathrm{kg}$，按此场强计算，物块在火星上重 $5.0\\times2.6=13\\,\\mathrm{N}$。\n- D: 将物块的质量当作场强。\n- E: 直接使用火星上的重量，未除以质量。\n\n结论\n因此答案为 B。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Weight $W=mg$ and the constancy of mass.",
+        "solution.reviewGuidance": "Find the mass where $g$ is known, then use it on the other planet.",
+        "solution.correctSolution": "Given\n- The block's mass is unchanged between planets.\n- $W=mg$.\n\nMethod\nUse the Earth data to find the mass, then use the Mars weight to find $g$.\n\nWorking\n1. On Earth, $m=50/10=5.0\\,\\mathrm{kg}$.\n※ Moving an object to another planet leaves its mass unchanged, but its weight varies with the local $g$. Find the mass using the Earth data first.\n2. On Mars, $g=19/5.0=3.8\\,\\mathrm{N\\,kg^{-1}}$.\n\nVerification\n$5.0\\times3.8=19\\,\\mathrm{N}$, reproducing the stated Mars weight.\n\nOption check\n- A: This divides the Mars weight by Earth's $g$ and reports a mass-like value.\n- B: The mass is $50/10=5.0\\,\\mathrm{kg}$ on either planet, so the Mars field strength is $19/5=3.8\\,\\mathrm{N\\,kg^{-1}}$.\n- C: The mass is fixed at $5.0\\,\\mathrm{kg}$; this field strength would give weight $5.0\\times2.6=13\\,\\mathrm{N}$ on Mars.\n- D: This reports the block's mass as a field strength.\n- E: This copies the Mars weight without dividing by mass.\n\nConclusion\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Confusing mass with weight.",
+        "solution.commonErrorCauses.1": "Subtracting the weights without finding the mass first.",
+        "solution.commonErrorCauses.2": "C: The Earth data fix the mass at $5.0\\,\\mathrm{kg}$. This value gives only $13\\,\\mathrm{N}$ instead of $19\\,\\mathrm{N}$."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q02",
+      "sourceHash": "7220b547828f6601dc98fadb4887e9de568aa506399f9e1d739ed717de1dc586",
+      "cn": {
+        "content.blocks.0.text": "一块石头被竖直向上抛出，随后落下。",
+        "content.blocks.1.text": "假设空气静止，空气阻力随速率增大而增大。",
+        "content.blocks.2.text": "某一瞬间，石头受到的空气阻力为 $0.3\\,\\mathrm{N}$，重力为 $0.8\\,\\mathrm{N}$，两者均竖直向下。下列哪项描述了石头此时的运动状态？",
+        "content.options.0.text": "向上运动，加速度向下且大小减小",
+        "content.options.1.text": "向下运动，加速度向下且大小增大",
+        "content.options.2.text": "向下运动，加速度向下且大小减小",
+        "content.options.3.text": "向下运动，加速度向上且大小减小",
+        "content.options.4.text": "向上运动，加速度向下且大小增大",
+        "content.title": "一块石头被竖直向上抛出，随后落下。",
+        "solution.correctSolution": "已知条件\n- 阻力方向与瞬时速度方向相反。\n- 题中两个力都向下。\n\n方法\n由阻力判断速度方向，再结合合力和速率的变化判断加速度的方向及大小变化。\n\n解题步骤\n1. 阻力向下，说明石头正向上运动。\n2. 合力大小为 $0.8+0.3=1.1\\,\\mathrm{N}$，方向向下，所以加速度向下。\n3. 随着上升速率降低，阻力减小，向下的加速度大小也随之减小，趋近于 $g$。\n※ 速度向上与加速度向下可以同时发生，表示正在减速；“加速度减小”说的是大小，不是方向变成向上。\n\n复核\n所选运动方向与阻力相反，加速度方向与合力一致。\n\n选项核对\n- A: 阻力向下说明石头向上运动。石头减速时，向下的合力逐渐减小至接近其重力，因此加速度大小减小。\n- B: 若石头向下运动，阻力应向上，与题设的向下阻力矛盾。\n- C: 与 B 一样，阻力方向与题设矛盾。\n- D: 与阻力方向和合力向下这两个条件均矛盾。\n- E: 运动和加速度方向正确，但速率降低使阻力减小，加速度大小也会减小而非增大。\n\n结论\n因此答案为 A。"
+      },
+      "en": {
+        "content.blocks.3.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Qualitative reasoning about drag direction, resultant force and changing acceleration.",
+        "solution.reviewGuidance": "Use drag to infer the instantaneous velocity direction and the resultant force to infer the acceleration direction. Keep the two separate. During ascent the downward resultant reduces the speed, so drag falls and the acceleration magnitude decreases towards $g$. This trend applies only before the highest point.",
+        "solution.correctSolution": "Given\n- Drag acts opposite to the instantaneous velocity.\n- Both stated forces act downward.\n\nMethod\nInfer the velocity direction from drag, then use resultant force and the changing speed to determine acceleration direction and trend.\n\nWorking\n1. Downward drag means the stone is moving upward.\n2. The resultant force is $0.8+0.3=1.1\\,\\mathrm{N}$ downward, so acceleration is downward.\n3. As the upward speed falls, drag decreases, so the magnitude of the downward acceleration decreases toward $g$.\n※ Upward velocity and downward acceleration can coexist when the stone slows down. A decrease in acceleration refers to its magnitude and does not mean it turns upwards.\n\nVerification\nThe chosen motion direction makes drag oppose motion, and the chosen acceleration direction matches the resultant force.\n\nOption check\n- A: Downward drag implies upward motion; as the stone slows, the downward resultant falls towards its weight, so the acceleration magnitude decreases.\n- B: If the stone moved downward, drag would act upward, contradicting the stated downward drag.\n- C: This has the same drag-direction contradiction as B.\n- D: It contradicts both the drag direction and the downward resultant force.\n- E: The motion and acceleration directions are right, but decreasing speed reduces drag, so acceleration magnitude decreases rather than increases.\n\nConclusion\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Assuming motion and acceleration must be in the same direction.",
+        "solution.commonErrorCauses.1": "Failing to infer upward motion from the direction of drag."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q03",
+      "sourceHash": "0fa5734200d054291050c2be7db59d5c56198402d842176d07ba0ac3827e1dca",
+      "cn": {
+        "content.blocks.0.text": "一个电阻接在 $12\\,\\mathrm{V}$ 的电源上，电流为 $3.0\\,\\mathrm{A}$。",
+        "content.blocks.1.text": "再串联一个电阻后，电流减小了 $2.0\\,\\mathrm{A}$。第二个电阻的阻值是多少？",
+        "content.title": "一个电阻接在 $12\\,\\mathrm{V}$ 的电源上，电流为 $3.0\\,\\mathrm{A}$。",
+        "solution.correctSolution": "已知条件\n- 初始电流为 $=3.0\\,\\mathrm{A}$，最终电流为 $=1.0\\,\\mathrm{A}$。\n- 电源电压不变。\n\n方法\n变化前后分别用 $R=V/I$ 求电阻，再利用串联关系相减。\n\n解题步骤\n1. 初始电阻为 $=12/3=4\\,\\Omega$。\n※ “减少了 $2\\,\\mathrm{A}$”意味着末电流为 $1\\,\\mathrm{A}$，不能直接把 $2$ 当末电流。\n2. 新的总电阻为 $=12/1=12\\,\\Omega$。\n3. 第二个电阻的阻值为 $=12-4=8\\,\\Omega$。\n\n复核\n$4\\,\\Omega+8\\,\\Omega=12\\,\\Omega$，由此可得电流为 $1\\,\\mathrm{A}$，所用电源电压为 $12\\,\\mathrm{V}$。\n\n选项核对\n- A: 若串入 $2\\,\\Omega$，总电阻为 $6\\,\\Omega$，电流为 $2\\,\\mathrm{A}$，只减小了 $1\\,\\mathrm{A}$。\n- B: 给出的是原电阻的阻值。\n- C: 最终电流为 $1.0\\,\\mathrm{A}$，故总电阻为 $12\\,\\Omega$，减去原电阻 $4\\,\\Omega$ 得 $8\\,\\Omega$。\n- D: 给出的是新的总电阻，而非新增的电阻。\n- E: 将总电阻与原电阻相加，而应相减。\n\n结论\n因此答案为 C。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Ohm’s law and resistors in series.",
+        "solution.reviewGuidance": "Write down the actual currents before and after the change, calculate each total resistance and subtract to find the added series resistance.",
+        "solution.correctSolution": "Given\n- Initial current $=3.0\\,\\mathrm{A}$; final current $=1.0\\,\\mathrm{A}$.\n- The supply voltage is constant.\n\nMethod\nUse $R=V/I$ before and after, then subtract series resistances.\n\nWorking\n1. Initial resistance $=12/3=4\\,\\Omega$.\n※ A decrease of $2\\,\\mathrm{A}$ gives a final current of $1\\,\\mathrm{A}$. Do not use $2$ as the final current.\n2. New total resistance $=12/1=12\\,\\Omega$.\n3. Second resistance $=12-4=8\\,\\Omega$.\n\nVerification\n$4\\,\\Omega+8\\,\\Omega=12\\,\\Omega$, which gives $1\\,\\mathrm{A}$ from a $12\\,\\mathrm{V}$ supply.\n\nOption check\n- A: Adding $2\\,\\Omega$ would make total resistance $6\\,\\Omega$ and current $2\\,\\mathrm{A}$, a decrease of only $1\\,\\mathrm{A}$.\n- B: This reports the original resistor resistance.\n- C: The final current is $1.0\\,\\mathrm{A}$, making the total resistance $12\\,\\Omega$; subtracting the original $4\\,\\Omega$ gives $8\\,\\Omega$.\n- D: This reports the new total resistance instead of the added resistance.\n- E: This adds rather than subtracts the original resistance from the total.\n\nConclusion\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Reading “decreases by $2\\,\\mathrm{A}$” as “decreases to $2\\,\\mathrm{A}$”.",
+        "solution.commonErrorCauses.1": "Forgetting to subtract the original resistance from the total.",
+        "solution.commonErrorCauses.2": "A: Distinguish “decreases to” from “decreases by”. This resistance reduces the current by only $1\\,\\mathrm{A}$."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q04",
+      "sourceHash": "ca299c472446f3b6155050a528bdd5d3085682ee06b10c0bc7bbc5cdace11193",
+      "cn": {
+        "content.blocks.0.text": "以恒定功率加热某固体，固体在 $40^\\circ\\mathrm{C}$ 下熔化，耗时 $\\Delta t$。",
+        "content.blocks.1.text": "随后液体从 $40^\\circ\\mathrm{C}$ 升温至 $70^\\circ\\mathrm{C}$，耗时 $\\frac12\\Delta t$。其比热容为 $1500\\,\\mathrm{J\\,kg^{-1}\\,K^{-1}}$。熔化比潜热是多少？",
+        "content.blocks.2.text": "假设加热功率恒定，向周围环境散失的能量可忽略。",
+        "content.title": "以恒定功率加热某固体，固体在 $40^\\circ\\mathrm{C}$ 下熔化，耗时 $\\Delta t$。",
+        "solution.correctSolution": "已知条件\n- 加热功率恒定时，能量与时间成正比。\n- 温度升高了 $30\\,\\mathrm{K}$。\n\n方法\n比较熔化阶段与随后升温阶段单位质量物质吸收的能量。\n\n解题步骤\n1. 液体升温吸收的单位质量能量为 $q/m=c\\Delta T=1500\\times30=4.5\\times10^4\\,\\mathrm{J\\,kg^{-1}}$，用时 $\\Delta t/2$。\n2. 熔化时功率相同，耗时为两倍，故单位质量吸收的能量也是两倍。\n※ 恒功率且忽略散热时，时间比才等于吸热量比；熔化更久，单位质量吸热也更多。\n3. $L=9.0\\times10^4\\,\\mathrm{J\\,kg^{-1}}$.\n\n复核\n能量比 $L:(c\\Delta T)=2:1$ 与时间比 $\\Delta t:(\\Delta t/2)$ 相同。\n\n选项核对\n- A: 将 $c\\Delta T$ 减半，实际上熔化时间更长，应将其加倍。\n- B: 只给出了单位质量物质升温所吸收的显热。\n- C: 液体吸收 $45000\\,\\mathrm{J\\,kg^{-1}}$ 所用的时间是熔化时间的一半，因此熔化所需能量为其两倍，即 $90000\\,\\mathrm{J\\,kg^{-1}}$。\n- D: $105000=1500\\times70$ 使用了最终摄氏温度，未用温升 $30\\,\\mathrm{K}$，也没有考虑熔化时间与升温时间之比。\n- E: 直接给出了比热容，未考虑温差和时间比。\n\n结论\n因此答案为 C。"
+      },
+      "en": {
+        "content.blocks.3.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Energy and time ratios at constant power, and latent heat.",
+        "solution.reviewGuidance": "At constant net heating power, the heat absorbed is proportional to time. Use $c(70-40)$ during warming to find the heat absorbed per unit mass, then multiply by the ratio of melting time to warming time, $2$. If the net powers differ or heat losses are significant, time alone cannot determine the heat ratio.",
+        "solution.correctSolution": "Given\n- Constant heating power makes energy proportional to time.\n- The temperature rise is $30\\,\\mathrm{K}$.\n\nMethod\nCompare energy per unit mass during melting with that during the subsequent temperature rise.\n\nWorking\n1. Heating the liquid uses $q/m=c\\Delta T=1500\\times30=4.5\\times10^4\\,\\mathrm{J\\,kg^{-1}}$ in $\\Delta t/2$.\n2. Melting lasts twice as long at the same power, so it requires twice this energy per unit mass.\n※ The time ratio equals the heat ratio only at constant power with negligible heat loss. Melting takes longer, so more heat is absorbed per unit mass.\n3. $L=9.0\\times10^4\\,\\mathrm{J\\,kg^{-1}}$.\n\nVerification\nThe ratio of energies $L:(c\\Delta T)=2:1$ matches the time ratio $\\Delta t:(\\Delta t/2)$.\n\nOption check\n- A: This halves $c\\Delta T$ instead of doubling it for the longer melting interval.\n- B: This reports only the sensible-heating energy per unit mass.\n- C: The liquid receives $45000\\,\\mathrm{J\\,kg^{-1}}$ in half the melting time, so melting requires twice that energy, $90000\\,\\mathrm{J\\,kg^{-1}}$.\n- D: $105000=1500\\times70$ uses the final Celsius temperature rather than the $30\\,\\mathrm{K}$ rise, and does not apply the melting-to-heating time ratio.\n- E: This reports the specific heat capacity without applying temperature change or time ratio.\n\nConclusion\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Overlooking that melting takes twice as long as warming.",
+        "solution.commonErrorCauses.1": "Using the temperature $70$ itself in place of the temperature change $30$.",
+        "solution.commonErrorCauses.2": "D: Use the temperature difference $70-40$ to calculate sensible heat, then multiply by the time ratio $2$."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q05",
+      "sourceHash": "bc61eadc3c973bf36f94659d2c1674d64f64fc129de0549f6abc61b071ee6f3b",
+      "cn": {
+        "content.blocks.0.text": "一个尺寸为 $20\\,\\mathrm{cm}\\times10\\,\\mathrm{cm}\\times5\\,\\mathrm{cm}$ 的长方体重 $30\\,\\mathrm{N}$。",
+        "content.blocks.1.text": "它可以任意一面着地。它对地面产生的最大压强与最小压强之差是多少？",
+        "content.title": "一个尺寸为 $20\\,\\mathrm{cm}\\times10\\,\\mathrm{cm}\\times5\\,\\mathrm{cm}$ 的长方体重 $30\\,\\mathrm{N}$。",
+        "solution.correctSolution": "已知条件\n- 压强为 $=F/A$。\n- 最小的面着地时压强最大，最大的面着地时压强最小。\n\n方法\n把面积换算为平方米，分别求出两个压强再相减。\n\n解题步骤\n1. 最小面积为 $=10\\times5=50\\,\\mathrm{cm^2}=0.005\\,\\mathrm{m^2}$，因此 $P_{max}=6000\\,\\mathrm{Pa}$。\n※ 同样的重量作用下，面积越小压强越大；平方厘米换平方米要除以 $10^4$。\n2. 最大面积为 $=20\\times10=200\\,\\mathrm{cm^2}=0.020\\,\\mathrm{m^2}$，因此 $P_{min}=1500\\,\\mathrm{Pa}$。\n3. 差值为 $=4500\\,\\mathrm{Pa}$。\n\n复核\n$6000-1500=4500\\,\\mathrm{Pa}$，两个结果所用的力均为 $30\\,\\mathrm{N}$。\n\n选项核对\n- A: 只给出了最小压强。\n- B: 使用了面积居中的 $20\\times5$ 面，未比较两个极值。\n- C: 两个极值分别为 $6000$ 和 $1500\\,\\mathrm{Pa}$，相差 $4500\\,\\mathrm{Pa}$。\n- D: 只给出了最大压强。\n- E: 将最大和最小压强相加，而应相减。\n\n结论\n因此答案为 C。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Pressure, extreme contact areas and area conversions.",
+        "solution.reviewGuidance": "List all three areas in the same units, then identify the smallest and largest.",
+        "solution.correctSolution": "Given\n- Pressure $=F/A$.\n- Maximum pressure uses the smallest face; minimum pressure uses the largest face.\n\nMethod\nConvert face areas to square metres, compute both pressures, and subtract.\n\nWorking\n1. Smallest area $=10\\times5=50\\,\\mathrm{cm^2}=0.005\\,\\mathrm{m^2}$, so $P_{max}=6000\\,\\mathrm{Pa}$.\n※ For the same weight, a smaller area gives greater pressure. Divide by $10^4$ to convert square centimetres to square metres.\n2. Largest area $=20\\times10=200\\,\\mathrm{cm^2}=0.020\\,\\mathrm{m^2}$, so $P_{min}=1500\\,\\mathrm{Pa}$.\n3. Difference $=4500\\,\\mathrm{Pa}$.\n\nVerification\n$6000-1500=4500\\,\\mathrm{Pa}$ and both values use the same $30\\,\\mathrm{N}$ force.\n\nOption check\n- A: This reports the minimum pressure only.\n- B: This uses the intermediate $20\\times5$ face rather than comparing extrema.\n- C: The extreme pressures are $6000$ and $1500\\,\\mathrm{Pa}$, whose difference is $4500\\,\\mathrm{Pa}$.\n- D: This reports the maximum pressure only.\n- E: This adds maximum and minimum pressures instead of subtracting.\n\nConclusion\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Converting from $\\mathrm{cm^2}$ to $\\mathrm{m^2}$ by dividing by only $100$.",
+        "solution.commonErrorCauses.1": "Reversing the relationship between maximum pressure and maximum area."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q06",
+      "sourceHash": "ef778d3f68f75cf423129910e923b44e411e9e38f966042ced6b2fb6137abbd9",
+      "cn": {
+        "content.blocks.0.text": "容器底面为边长 $0.30\\,\\mathrm{m}$ 的正方形，内装深度为 $8.0\\,\\mathrm{cm}$ 的水。",
+        "content.blocks.1.text": "水的密度为 $1000\\,\\mathrm{kg\\,m^{-3}}$，取 $g=10\\,\\mathrm{N\\,kg^{-1}}$。",
+        "content.blocks.2.text": "水的表压对底面产生多大的力？忽略大气压。",
+        "content.title": "容器底面为边长 $0.30\\,\\mathrm{m}$ 的正方形，内装深度为 $8.0\\,\\mathrm{cm}$ 的水。",
+        "solution.correctSolution": "已知条件\n- 正方形底面边长为 $0.30\\,\\mathrm{m}$，水深为 $0.080\\,\\mathrm{m}$。\n- 使用 $\\rho=1000\\,\\mathrm{kg\\,m^{-3}}$ 和 $g=10\\,\\mathrm{N\\,kg^{-1}}$，不计大气压。\n\n方法\n先求静水压强，再乘以底面积。\n\n解题步骤\n1. $h=0.080\\,\\mathrm{m}$，故 $p=1000\\times10\\times0.080=800\\,\\mathrm{Pa}$。\n2. $A=0.30^2=0.090\\,\\mathrm{m^2}$.\n3. $F=pA=800\\times0.090=72\\,\\mathrm{N}$.\n※ 液体压强不是最终所求的力，还要乘整个底面积；这里求的是水柱引起的表压作用。\n\n复核\n由水的重量也可得相同结果。体积为 $0.09\\times0.08=0.0072\\,\\mathrm{m^3}$，质量为 $7.2\\,\\mathrm{kg}$，重量为 $72\\,\\mathrm{N}$。\n\n选项核对\n- A: 漏乘 $g=10$，所得数值实际上与质量有关。\n- B: 按正确压强 $800\\,\\mathrm{Pa}$，若力为 $24\\,\\mathrm{N}$，则需面积 $0.030\\,\\mathrm{m^2}$，与正方形底面积 $0.090\\,\\mathrm{m^2}$ 不符。\n- C: 水的表压为 $800\\,\\mathrm{Pa}$，底面积为 $0.090\\,\\mathrm{m^2}$，故 $F=72\\,\\mathrm{N}$。\n- D: 将压强乘以 $0.30$，而应乘以 $0.09$。\n- E: 错误地将 $8.0\\,\\mathrm{cm}$ 换算为 $0.8\\,\\mathrm{m}$。\n\n结论\n因此答案为 C。"
+      },
+      "en": {
+        "content.blocks.3.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Liquid pressure, base area and force.",
+        "solution.reviewGuidance": "For the force due to the water alone, multiply the gauge pressure $\\rho gh$ by the base area. Convert the depth from centimetres to metres and square the side length for the area. Check using the weight $\\rho Ahg$ of a water column with the same base and height. For absolute pressure, add atmospheric pressure.",
+        "solution.correctSolution": "Given\n- The square base has side $0.30\\,\\mathrm{m}$; the water depth is $0.080\\,\\mathrm{m}$.\n- Use $\\rho=1000\\,\\mathrm{kg\\,m^{-3}}$ and $g=10\\,\\mathrm{N\\,kg^{-1}}$; atmospheric pressure is excluded.\n\nMethod\nFind hydrostatic pressure and multiply by the base area.\n\nWorking\n1. $h=0.080\\,\\mathrm{m}$, so $p=1000\\times10\\times0.080=800\\,\\mathrm{Pa}$.\n2. $A=0.30^2=0.090\\,\\mathrm{m^2}$.\n3. $F=pA=800\\times0.090=72\\,\\mathrm{N}$.\n※ Multiply the liquid pressure by the entire base area to find the force. Here the pressure is the gauge pressure due to the water column.\n\nVerification\nThe same result follows from water weight: volume $0.09\\times0.08=0.0072\\,\\mathrm{m^3}$, mass $7.2\\,\\mathrm{kg}$, weight $72\\,\\mathrm{N}$.\n\nOption check\n- A: This omits the factor $g=10$ and effectively reports a mass-related value.\n- B: At the correct pressure $800\\,\\mathrm{Pa}$, a force of $24\\,\\mathrm{N}$ would require area $0.030\\,\\mathrm{m^2}$, not the square base area $0.090\\,\\mathrm{m^2}$.\n- C: The water gauge pressure is $800\\,\\mathrm{Pa}$ and the base area is $0.090\\,\\mathrm{m^2}$, giving $F=72\\,\\mathrm{N}$.\n- D: This multiplies pressure by $0.30$ instead of $0.09$.\n- E: This converts $8.0\\,\\mathrm{cm}$ incorrectly as $0.8\\,\\mathrm{m}$.\n\nConclusion\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Converting the depth incorrectly from centimetres to metres.",
+        "solution.commonErrorCauses.1": "Using the side length without squaring it for the base area.",
+        "solution.commonErrorCauses.2": "B: Use $F/p$ to work back to the contact area. The result $0.030\\,\\mathrm{m^2}$ disagrees with $0.30^2$."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q07",
+      "sourceHash": "f65759cedbcd344fc1f2a025fd4a20ab956e03ce7c66beb7cf3a4652bf3f71e1",
+      "cn": {
+        "content.blocks.0.text": "一个半径为 $r$ 的气泡从水下 $150\\,\\mathrm{m}$ 处释放。",
+        "content.blocks.1.text": "气泡上升至深度 $d$ 时半径为 $2r$。温度恒定，大气压为 $1.0\\times10^5\\,\\mathrm{Pa}$，水的密度为 $1000\\,\\mathrm{kg\\,m^{-3}}$。求 $d$。",
+        "content.blocks.2.text": "取 $g=10\\,\\mathrm{N\\,kg^{-1}}$。假设气泡内的气体不增不减，忽略表面张力。",
+        "content.title": "一个半径为 $r$ 的气泡从水下 $150\\,\\mathrm{m}$ 处释放。",
+        "solution.correctSolution": "已知条件\n- 温度不变时，$PV$ 为常量。\n- 半径加倍，体积变为原来的 $8$ 倍。\n- 绝对压强等于大气压与静水压强之和。\n\n方法\n将绝对压强代入波耳定律，再由末态压强求深度。\n\n解题步骤\n1. 一定量的气体在恒温下满足 $P_1V_1=P_2V_2$，其中压强为绝对压强。\n2. 球的半径加倍，得到 $V_2/V_1=(2r/r)^3=8$。\n3. 初始绝对压强为 $P_1=10^5+1000(10)(150)=1.6\\times10^6\\,\\mathrm{Pa}$。\n4. 因此 $P_2=P_1/8=2.0\\times10^5\\,\\mathrm{Pa}$。减去大气压得水的压强 $1.0\\times10^5\\,\\mathrm{Pa}$。\n※ 气体定律用绝对压强，深度公式对应水的表压；求完末压强后必须先减去大气压。\n5. 利用 $\\rho gd=10^5$，得 $d=10^5/[1000(10)]=10\\,\\mathrm{m}$。\n\n复核\n深度为 $10\\,\\mathrm{m}$ 时绝对压强为 $2.0\\times10^5\\,\\mathrm{Pa}$，恰为初值的八分之一。\n\n选项核对\n- A: 深度为 $5\\,\\mathrm{m}$ 时绝对压强为 $150000\\,\\mathrm{Pa}$，故体积比为 $1600000/150000=32/3$，而非 $8$。\n- B: 体积增至八倍，绝对压强由 $1.6\\times10^6$ 降至 $2.0\\times10^5\\,\\mathrm{Pa}$，其中水产生的压强对应深度 $10\\,\\mathrm{m}$。\n- C: 深度为 $15\\,\\mathrm{m}$ 时绝对压强为 $250000\\,\\mathrm{Pa}$，得体积比 $6.4$，而非 $8$。\n- D: 将初始深度直接除以 $8$，忽略了大气压。\n- E: $20\\,\\mathrm{m}$ 是将末态绝对压强直接除以 $\\rho g$ 得到的，未先减去大气压。\n\n结论\n因此答案为 B。"
+      },
+      "en": {
+        "content.blocks.3.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Boyle’s law, scaling of spherical volume and absolute pressure.",
+        "solution.reviewGuidance": "Gas laws use absolute pressure, whereas water depth corresponds to gauge pressure. Distinguish them in the last step. Cube the radius ratio to get the volume ratio, then invert it for the pressure ratio. Here temperature and gas quantity are constant and surface tension is negligible. Do not divide the initial depth directly by $8$.",
+        "solution.correctSolution": "Given\n- At constant temperature, $PV$ is constant.\n- Doubling radius multiplies volume by $8$.\n- Absolute pressure is atmospheric plus hydrostatic pressure.\n\nMethod\nUse Boyle's law with absolute pressures, then convert the final pressure to depth.\n\nWorking\n1. At constant temperature, a fixed amount of gas obeys $P_1V_1=P_2V_2$, with absolute pressures.\n2. Doubling the spherical radius gives $V_2/V_1=(2r/r)^3=8$.\n3. The initial absolute pressure is $P_1=10^5+1000(10)(150)=1.6\\times10^6\\,\\mathrm{Pa}$.\n4. Thus $P_2=P_1/8=2.0\\times10^5\\,\\mathrm{Pa}$. Subtract the atmospheric contribution to obtain water pressure $1.0\\times10^5\\,\\mathrm{Pa}$.\n※ Use absolute pressure for the gas law and gauge pressure for depth. Subtract atmospheric pressure from the final pressure first.\n5. Use $\\rho gd=10^5$: $d=10^5/[1000(10)]=10\\,\\mathrm{m}$.\n\nVerification\nAt $10\\,\\mathrm{m}$ the absolute pressure is $2.0\\times10^5\\,\\mathrm{Pa}$, exactly one eighth of the initial value.\n\nOption check\n- A: At $5\\,\\mathrm{m}$ the absolute pressure is $150000\\,\\mathrm{Pa}$, so the volume ratio would be $1600000/150000=32/3$, not $8$.\n- B: Eightfold expansion reduces absolute pressure from $1.6\\times10^6$ to $2.0\\times10^5\\,\\mathrm{Pa}$; the remaining water pressure corresponds to $10\\,\\mathrm{m}$.\n- C: At $15\\,\\mathrm{m}$ the absolute pressure is $250000\\,\\mathrm{Pa}$, giving volume ratio $6.4$, not $8$.\n- D: This divides the original depth by $8$ and ignores atmospheric pressure.\n- E: $20\\,\\mathrm{m}$ comes from dividing the final absolute pressure by $\\rho g$ without first subtracting atmospheric pressure.\n\nConclusion\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Using gauge pressure and forgetting atmospheric pressure.",
+        "solution.commonErrorCauses.1": "Assuming the volume merely doubles when the radius doubles.",
+        "solution.commonErrorCauses.2": "A: The proposed depth must give an absolute pressure consistent with an eightfold volume increase. $5\\,\\mathrm{m}$ fails this test.",
+        "solution.commonErrorCauses.3": "C: Substitute into the total pressure to check the volume ratio. $15\\,\\mathrm{m}$ gives a factor of $6.4$ instead of $8$.",
+        "solution.commonErrorCauses.4": "E: The atmosphere accounts for $10^5\\,\\mathrm{Pa}$ of the final absolute pressure. Subtract it before finding the depth."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q08",
+      "sourceHash": "72fb1e131e0563f0563425eed2f14712377d8d083775ce623355f9b418999a52",
+      "cn": {
+        "content.blocks.0.text": "一个质量为 $300\\,\\mathrm{g}$ 的物块漂浮在密度为 $1.0\\,\\mathrm{g\\,cm^{-3}}$ 的水中。",
+        "content.blocks.1.text": "在物块下方系上一个质量为 $500\\,\\mathrm{g}$、密度为 $2.5\\,\\mathrm{g\\,cm^{-3}}$ 的沉子。两者一起漂浮，物块恰好完全浸没。物块的密度是多少？",
+        "content.title": "一个质量为 $300\\,\\mathrm{g}$ 的物块漂浮在密度为 $1.0\\,\\mathrm{g\\,cm^{-3}}$ 的水中。",
+        "solution.correctSolution": "已知条件\n- 物块质量为 $300\\,\\mathrm{g}$，沉子质量为 $500\\,\\mathrm{g}$。\n- 沉子密度为 $2.5\\,\\mathrm{g\\,cm^{-3}}$，水的密度为 $1.0\\,\\mathrm{g\\,cm^{-3}}$。\n- 两者均完全浸没，整体处于漂浮平衡状态。\n\n方法\n令排开水的总质量等于两者的总质量，再求物块的体积和密度。\n\n解题步骤\n1. 整体所受浮力与重力平衡，故排开的水质量为 $300+500=800\\,\\mathrm{g}$。\n2. 水的密度为 $1.0\\,\\mathrm{g\\,cm^{-3}}$，故总排水体积为 $800\\,\\mathrm{cm^3}$。\n3. 沉子本身排水 $500/2.5=200\\,\\mathrm{cm^3}$，减去这部分得物块体积 $800-200=600\\,\\mathrm{cm^3}$。\n※ 沉子不仅增加重量，也排开水产生浮力。总排水量减去沉子体积，才是木块体积。\n4. 用物块自身的质量与体积求密度，得 $300/600=0.50\\,\\mathrm{g\\,cm^{-3}}$。\n\n复核\n物块和沉子共排开 $600+200=800\\,\\mathrm{cm^3}$ 的水，其质量等于两者的总质量 $800\\,\\mathrm{g}$。\n\n选项核对\n- A: 由此得物块体积 $300/0.40=750\\,\\mathrm{cm^3}$，排开水的总质量为 $950\\,\\mathrm{g}$，大于系统质量 $800\\,\\mathrm{g}$。\n- B: 总排水体积为 $800\\,\\mathrm{cm^3}$，其中沉子占 $200$，故物块密度为 $300/600=0.50\\,\\mathrm{g\\,cm^{-3}}$。\n- C: 由此得物块体积 $500\\,\\mathrm{cm^3}$，总排水体积为 $700\\,\\mathrm{cm^3}$，不足以支撑 $800\\,\\mathrm{g}$。\n- D: 由此得物块体积 $400\\,\\mathrm{cm^3}$，排开水的总质量为 $600\\,\\mathrm{g}$，而非 $800\\,\\mathrm{g}$。\n- E: 用物块质量除以总排水体积，而应除以物块体积。\n\n结论\n因此答案为 B。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Floating equilibrium, displaced volume and density.",
+        "solution.reviewGuidance": "Treat the block and sinker as one system in equilibrium. The string tension is internal. Find the total displaced volume and subtract the sinker volume. Use only the block’s own mass and volume for its density. Work back from a proposed density to check whether the displaced water has mass $800\\,\\mathrm{g}$.",
+        "solution.correctSolution": "Given\n- The block mass is $300\\,\\mathrm{g}$ and the sinker mass is $500\\,\\mathrm{g}$.\n- The sinker density is $2.5\\,\\mathrm{g\\,cm^{-3}}$, and the water density is $1.0\\,\\mathrm{g\\,cm^{-3}}$.\n- Both objects are fully submerged and the combined system floats in equilibrium.\n\nMethod\nEquate total displaced-water mass to total mass, then infer the block volume and density.\n\nWorking\n1. For the combined system, upthrust balances weight, so the displaced water has mass $300+500=800\\,\\mathrm{g}$.\n2. At water density $1.0\\,\\mathrm{g\\,cm^{-3}}$, the total displaced volume is $800\\,\\mathrm{cm^3}$.\n3. The sinker itself displaces $500/2.5=200\\,\\mathrm{cm^3}$. Subtract this to obtain block volume $800-200=600\\,\\mathrm{cm^3}$.\n※ The sinker adds weight but also displaces water and experiences upthrust. Subtract its volume from the total displacement to find the block volume.\n4. The required density uses the block's own mass and volume: $300/600=0.50\\,\\mathrm{g\\,cm^{-3}}$.\n\nVerification\nThe block and sinker displace $600+200=800\\,\\mathrm{cm^3}$ of water, whose mass equals their total mass $800\\,\\mathrm{g}$.\n\nOption check\n- A: This gives block volume $300/0.40=750\\,\\mathrm{cm^3}$ and total displaced-water mass $950\\,\\mathrm{g}$, exceeding the system mass $800\\,\\mathrm{g}$.\n- B: The combined displacement is $800\\,\\mathrm{cm^3}$, of which the sinker occupies $200$; the block density is $300/600=0.50\\,\\mathrm{g\\,cm^{-3}}$.\n- C: This gives block volume $500\\,\\mathrm{cm^3}$ and total displacement $700\\,\\mathrm{cm^3}$, too little to support $800\\,\\mathrm{g}$.\n- D: This gives block volume $400\\,\\mathrm{cm^3}$ and total displaced-water mass $600\\,\\mathrm{g}$, not $800\\,\\mathrm{g}$.\n- E: This divides the block mass by the total displaced volume rather than the block volume.\n\nConclusion\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Counting the sinker’s weight but ignoring its upthrust.",
+        "solution.commonErrorCauses.1": "Dividing total mass by block volume to find the block density.",
+        "solution.commonErrorCauses.2": "A: Find the block volume from the proposed density and add the sinker volume $200\\,\\mathrm{cm^3}$. The upthrust would exceed the total weight.",
+        "solution.commonErrorCauses.3": "C: This density displaces water of mass only $700\\,\\mathrm{g}$, insufficient to balance the weight of $800\\,\\mathrm{g}$.",
+        "solution.commonErrorCauses.4": "D: Even including the sinker volume, the displacement is only $600\\,\\mathrm{cm^3}$, insufficient for floating equilibrium."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q09",
+      "sourceHash": "018528e1637bc09ec9683143669255ad36672b1670e1d446cf2932974961411e",
+      "cn": {
+        "content.blocks.0.text": "三个相同的电阻接在电动势为 $E$ 的理想电池上，先全部串联，再全部并联。",
+        "content.blocks.1.text": "$A$ 为串联电路中的一个电阻，$B$ 为并联电路中的一个电阻。下列哪项依次给出 $I_A/I_B$、$V_A/V_B$ 和 $P_A/P_B$？",
+        "content.title": "三个相同的电阻接在电动势为 $E$ 的理想电池上，先全部串联，再全部并联。",
+        "solution.correctSolution": "已知条件\n- 每个电阻的阻值均为 $R$，两电路所用理想电池的电动势均为 $E$。\n- 比较的是各电路中单个电阻的相关量，并非电池提供的总电流。\n\n方法\n比较两电路中单个电阻的各物理量，并使用 $P=V^2/R$ 或 $I^2R$。\n\n解题步骤\n1. 串联时总电阻为 $3R$，故每个电阻中的电流为 $I_A=E/(3R)$，两端电压为 $V_A=I_AR=E/3$。\n2. 并联时每个电阻都直接接在电池两端，故 $V_B=E$，$I_B=E/R$。题目要求支路电流，并非电池的总电流。\n※ 比较的是每个电阻的支路电流，不是两种接法下电源提供的总电流。\n3. 按题给顺序求比值得 $I_A/I_B=1/3$ 和 $V_A/V_B=1/3$。\n4. 电阻相同时，$P=V^2/R$，故 $P_A/P_B=(1/3)^2=1/9$。\n\n复核\n改用电流计算得功率比 $(I_A/I_B)^2=1/9$，与用电压计算的结果一致。\n\n选项核对\n- A: 认为电阻一定时功率与电压成正比，实际应与电压的平方成正比。\n- B: 串联时每个电阻的电压和电流均为并联时的三分之一。电阻一定，功率为并联时的九分之一。\n- C: 假定串联和并联时单个电阻中的电流相同。\n- D: 将所有要求的比值都取了倒数。\n- E: 过早将电流比平方，并把结果当成 $I_A/I_B$。\n\n结论\n因此答案为 B。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Ratios of branch currents, voltages and powers for equal resistors in series and parallel.",
+        "solution.reviewGuidance": "Label the current and voltage for one resistor in each circuit. Keep the total parallel current separate from the branch current. Only for equal resistances can the power ratio be found by squaring the current or voltage ratio directly. Keep all ratios in the stated order.",
+        "solution.correctSolution": "Given\n- All resistors have resistance $R$ and both circuits use the same ideal emf $E$.\n- The ratios concern one resistor in each circuit, not the currents drawn from the cell.\n\nMethod\nCompare each per-resistor quantity between the two circuits and use $P=V^2/R$ or $I^2R$.\n\nWorking\n1. In series the total resistance is $3R$, so each resistor carries $I_A=E/(3R)$ and has $V_A=I_AR=E/3$.\n2. In parallel each resistor is connected across the cell, so $V_B=E$ and $I_B=E/R$. The total cell current is not the requested branch current.\n※ Compare the current through each resistor, not the total supply currents for the two arrangements.\n3. Form the ratios in the stated order: $I_A/I_B=1/3$ and $V_A/V_B=1/3$.\n4. For equal resistances, $P=V^2/R$, so $P_A/P_B=(1/3)^2=1/9$.\n\nVerification\nUsing current instead gives $(I_A/I_B)^2=1/9$ for the power ratio, consistent with the voltage method.\n\nOption check\n- A: This treats power as proportional to voltage rather than voltage squared for fixed resistance.\n- B: Each series resistor receives one third the voltage and current of a parallel resistor; at fixed resistance its power is one ninth as large.\n- C: This assumes the per-resistor currents are equal in series and parallel.\n- D: This reverses every requested ratio.\n- E: This squares the current ratio too early and assigns it to $I_A/I_B$.\n\nConclusion\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Using total parallel current as the current in one branch.",
+        "solution.commonErrorCauses.1": "Failing to square the voltage or current ratio for the power ratio."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q10",
+      "sourceHash": "e0c91ae71c18b9d0db55608adb3afd032ec0e4ea4ad8a428c0c6f51e7a0fa055",
+      "cn": {
+        "content.blocks.0.text": "灯丝灯泡与定值电阻的 $V$–$I$ 图线交于 $(0.25\\,\\mathrm{A},12\\,\\mathrm{V})$。",
+        "content.blocks.1.text": "灯泡的额定值为 $12\\,\\mathrm{V}$。考虑以下说法。",
+        "content.blocks.2.text": "I　将两个元件串联接在 $24\\,\\mathrm{V}$ 的电池上时，灯泡正常工作。",
+        "content.blocks.3.text": "II　两元件两端电压均为 $12\\,\\mathrm{V}$ 时，灯丝电阻较小。",
+        "content.blocks.4.text": "III　定值电阻的阻值为 $3.0\\,\\Omega$。",
+        "content.blocks.5.text": "哪些说法正确？",
+        "content.options.0.text": "仅 I",
+        "content.options.1.text": "仅 III",
+        "content.options.2.text": "仅 I 和 II",
+        "content.options.3.text": "仅 I 和 III",
+        "content.options.4.text": "仅 II 和 III",
+        "content.options.5.text": "I、II 和 III",
+        "content.title": "灯丝灯泡与定值电阻的 $V$–$I$ 图线交于 $(0.25\\,\\mathrm{A},12\\,\\mathrm{V})$。",
+        "solution.correctSolution": "已知条件\n- 交点处，两元件的电流均为 $0.25\\,\\mathrm{A}$，电压均为 $12\\,\\mathrm{V}$。\n\n方法\n检验共同工作点并计算该点的电阻。\n\n解题步骤\n1. 串联时电流为 $0.25\\,\\mathrm{A}$，每个元件两端电压均为 $12\\,\\mathrm{V}$，总计 $24\\,\\mathrm{V}$，故 I 正确。\n2. 该点两者的电阻均为 $V/I=12/0.25=48\\,\\Omega$，故 II 错误。\n※ 在交点比较电阻要取 $V/I$，不是看两条曲线谁更陡；相同的 $V,I$ 就给出相同电阻。\n3. 定值电阻的阻值为 $48\\,\\Omega$，而非 $3.0\\,\\Omega$，故 III 错误。\n\n复核\n交点同时满足串联电压之和等于电源电压、电流相同这两个条件。\n\n选项核对\n- A: 电流为 $0.25\\,\\mathrm{A}$ 时，两电压降之和为 $24\\,\\mathrm{V}$，故 I 正确。此时两元件的电阻均为 $48\\,\\Omega$，故 II 和 III 错误。\n- B: 接受了错误的数值 $3.0\\,\\Omega$，却否定了在交点处可实现的串联工作状态。\n- C: 交点处 $V$ 和 $I$ 均相同，却认为灯丝电阻较小。\n- D: 同时选择了正确的 I 与错误的 III。\n- E: II 和 III 均与 $R=12/0.25=48\\,\\Omega$ 矛盾。\n- F: 保留了 II 和 III 两个错误说法。\n\n结论\n因此答案为 A。"
+      },
+      "en": {
+        "content.blocks.6.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "The intersection of current–voltage curves, the series operating point and the resistance $R=V/I$ at that point, distinct from differential resistance given by the tangent slope.",
+        "solution.reviewGuidance": "The intersection gives the same voltage and current for both components. In series the current is common and the voltage drops add. Use $V/I$ for resistance at that point, not the tangent slope of the nonlinear curve. Do not assume the filament has a constant $48\\,\\Omega$ at other operating points.",
+        "solution.correctSolution": "Given\n- At the crossing, both components carry $0.25\\,\\mathrm{A}$ at $12\\,\\mathrm{V}$.\n\nMethod\nTest the shared operating point and calculate resistance there.\n\nWorking\n1. In series, a current of $0.25\\,\\mathrm{A}$ gives $12\\,\\mathrm{V}$ across each component, totalling $24\\,\\mathrm{V}$; I is true.\n2. At that point both resistances are $V/I=12/0.25=48\\,\\Omega$; II is false.\n※ Compare resistances using $V/I$ at the intersection, not the steepness of the curves. Equal $V,I$ gives equal resistance.\n3. The fixed resistor is $48\\,\\Omega$, not $3.0\\,\\Omega$; III is false.\n\nVerification\nThe series voltage sum and equal current are simultaneously satisfied at the crossing point.\n\nOption check\n- A: At $0.25\\,\\mathrm{A}$ the two voltage drops add to $24\\,\\mathrm{V}$, making I true; both component resistances there equal $48\\,\\Omega$, so II and III are false.\n- B: This accepts the incorrect $3.0\\,\\Omega$ value and rejects the valid crossing-point series operation.\n- C: This treats the filament resistance as smaller despite equal $V$ and $I$ at the crossing.\n- D: This combines true I with false III.\n- E: Both II and III contradict $R=12/0.25=48\\,\\Omega$.\n- F: It retains both false statements II and III.\n\nConclusion\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Assuming the nonlinear filament has a fixed resistance at every voltage.",
+        "solution.commonErrorCauses.1": "Miscalculating $12/0.25$ as $3$."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q11",
+      "sourceHash": "042f9a43a7f1b20bbc0c37cee21fc3f0705c53189e448bf7c5a6106276178cc2",
+      "cn": {
+        "content.blocks.0.text": "水波的波峰距底面 $12.6\\,\\mathrm{cm}$，波谷距底面 $12.0\\,\\mathrm{cm}$。",
+        "content.blocks.1.text": "波速为 $40\\,\\mathrm{cm\\,s^{-1}}$，一个质点从波峰运动到下一个波谷耗时 $0.050\\,\\mathrm{s}$。振幅和波长各是多少？",
+        "content.options.0.text": "振幅 $0.3\\,\\mathrm{cm}$，波长 $2\\,\\mathrm{cm}$",
+        "content.options.1.text": "振幅 $0.6\\,\\mathrm{cm}$，波长 $4\\,\\mathrm{cm}$",
+        "content.options.2.text": "振幅 $0.3\\,\\mathrm{cm}$，波长 $4\\,\\mathrm{cm}$",
+        "content.options.3.text": "振幅 $0.6\\,\\mathrm{cm}$，波长 $2\\,\\mathrm{cm}$",
+        "content.options.4.text": "振幅 $12.3\\,\\mathrm{cm}$，波长 $4\\,\\mathrm{cm}$",
+        "content.title": "水波的波峰距底面 $12.6\\,\\mathrm{cm}$，波谷距底面 $12.0\\,\\mathrm{cm}$。",
+        "solution.correctSolution": "已知条件\n- 波峰与波谷的位移之差是振幅的两倍。\n- 从波峰到下一个波谷需半个周期。\n\n方法\n由高度差求振幅，由相位间隔求周期，再使用 $v=f\\lambda$。\n\n解题步骤\n1. 振幅为 $=(12.6-12.0)/2=0.3\\,\\mathrm{cm}$。\n2. $T/2=0.050\\,\\mathrm{s}$，故 $T=0.100\\,\\mathrm{s}$。\n※ 峰到相邻谷只经历半个周期，峰谷高度差则是两倍振幅，这两个“二倍关系”方向不同。\n3. $\\lambda=vT=40\\times0.100=4.0\\,\\mathrm{cm}$.\n\n复核\n频率为 $10\\,\\mathrm{Hz}$，得 $v=f\\lambda=10\\times4=40\\,\\mathrm{cm\\,s^{-1}}$。\n\n选项核对\n- A: 把 $0.050\\,\\mathrm{s}$ 当成完整周期，使波长减半。\n- B: 将峰谷高度差 $0.6\\,\\mathrm{cm}$ 当成振幅。\n- C: 振幅为峰谷高度差 $0.6\\,\\mathrm{cm}$ 的一半，周期为 $0.10\\,\\mathrm{s}$，故波长为 $4\\,\\mathrm{cm}$。\n- D: 既把峰谷高度差当作振幅，又把半个周期当作整个周期。\n- E: 将距底面的平均高度当作振幅。\n\n结论\n因此答案为 C。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Amplitude, time between phases, period and wavelength.",
+        "solution.reviewGuidance": "Sketch one cycle. The time from crest to trough is $T/2$ and the height difference is $2A$.",
+        "solution.correctSolution": "Given\n- Peak-to-trough displacement range is twice the amplitude.\n- Peak to next trough takes half a period.\n\nMethod\nFind amplitude from the vertical range and period from the phase interval, then use $v=f\\lambda$.\n\nWorking\n1. Amplitude $=(12.6-12.0)/2=0.3\\,\\mathrm{cm}$.\n2. $T/2=0.050\\,\\mathrm{s}$, so $T=0.100\\,\\mathrm{s}$.\n※ A crest and the next trough are half a period apart in time, but their height difference is twice the amplitude. The factors of two work in opposite directions.\n3. $\\lambda=vT=40\\times0.100=4.0\\,\\mathrm{cm}$.\n\nVerification\nFrequency $10\\,\\mathrm{Hz}$ gives $v=f\\lambda=10\\times4=40\\,\\mathrm{cm\\,s^{-1}}$.\n\nOption check\n- A: This uses $0.050\\,\\mathrm{s}$ as the full period, halving the wavelength.\n- B: This takes the full peak-to-trough range $0.6\\,\\mathrm{cm}$ as amplitude.\n- C: The amplitude is half the $0.6\\,\\mathrm{cm}$ peak-to-trough difference; the period is $0.10\\,\\mathrm{s}$, giving wavelength $4\\,\\mathrm{cm}$.\n- D: It makes both errors: full range as amplitude and half-period as period.\n- E: This takes the mean height above the base as amplitude.\n\nConclusion\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Taking the crest-to-trough height difference as the amplitude.",
+        "solution.commonErrorCauses.1": "Taking the time from a crest to the next trough as a full period."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q12",
+      "sourceHash": "7ade44fa5055d8667a247bd6c585510086ebcdec933a2a04d0ba15f97b738587",
+      "cn": {
+        "content.blocks.0.text": "波上的一点 $P$ 以振幅 $5\\,\\mathrm{cm}$、周期 $2\\,\\mathrm{s}$ 振动。",
+        "content.blocks.1.text": "该点从平衡位置开始运动。$P$ 在 $3.5\\,\\mathrm{s}$ 内经过的总路程是多少？",
+        "content.title": "波上的一点 $P$ 以振幅 $5\\,\\mathrm{cm}$、周期 $2\\,\\mathrm{s}$ 振动。",
+        "solution.correctSolution": "已知条件\n- 振幅为 $5\\,\\mathrm{cm}$，周期为 $2\\,\\mathrm{s}$，该点从平衡位置出发。\n\n方法\n数出完整周期和四分之一周期的个数，注意求的是总路程而非位移。\n\n解题步骤\n1. 一个完整周期内的路程为 $20\\,\\mathrm{cm}$。\n2. 剩余的 $0.75T$ 包含三个四分之一周期，每段路程均为 $A=5\\,\\mathrm{cm}$。\n※ 本题从平衡位置开始，四分之一周期路程为一个振幅；算总路程时各段相加，不计正负抵消。\n3. 总路程为 $=20+3(5)=35\\,\\mathrm{cm}$。\n\n复核\n按平衡位置 $\\to$ 一侧极端位置 $\\to$ 平衡位置 $\\to$ 另一侧极端位置的顺序，最后 $0.75T$ 内的路程恰为 $15\\,\\mathrm{cm}$。\n\n选项核对\n- A: 只计了四分之一周期的路程。\n- B: 将时间乘以振幅，误把振幅当成速率。\n- C: 只计了第一次完整振动。\n- D: $30\\,\\mathrm{cm}$ 相当于六个四分之一周期的路程，在 $3.0\\,\\mathrm{s}$ 时达到，随后 $0.5\\,\\mathrm{s}$ 又增加了 $5\\,\\mathrm{cm}$。\n- E: 总时间为七个四分之一周期，每段路程均为一个振幅，故总路程为 $7\\times5=35\\,\\mathrm{cm}$。\n\n结论\n因此答案为 E。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Distance travelled in simple harmonic motion over fractions of a period.",
+        "solution.reviewGuidance": "Starting at equilibrium, divide the motion into quarter cycles between equilibrium and an extreme. Here $3.5\\,\\mathrm{s}=7(T/4)$, with one amplitude travelled per interval. Distance cannot generally be apportioned in proportion to time for arbitrary starting phases or intervals. Add positive distances rather than using the final displacement.",
+        "solution.correctSolution": "Given\n- The oscillation amplitude is $5\\,\\mathrm{cm}$, the period is $2\\,\\mathrm{s}$, and the point starts at equilibrium.\n\nMethod\nCount full and quarter cycles, remembering total distance rather than displacement.\n\nWorking\n1. One full period contributes $20\\,\\mathrm{cm}$.\n2. The remaining $0.75T$ contains three quarter-period paths, each of length $A=5\\,\\mathrm{cm}$.\n※ Starting at equilibrium, the point travels one amplitude per quarter cycle. Add the distances without cancelling opposite directions.\n3. Total distance $=20+3(5)=35\\,\\mathrm{cm}$.\n\nVerification\nFollowing equilibrium $\\to$ extreme $\\to$ equilibrium $\\to$ opposite extreme for the final $0.75T$ gives exactly $15\\,\\mathrm{cm}$.\n\nOption check\n- A: This counts only one quarter-cycle distance.\n- B: This multiplies time by amplitude as if amplitude were a speed.\n- C: This counts only the first complete oscillation.\n- D: $30\\,\\mathrm{cm}$ is six quarter-period distances, reached at $3.0\\,\\mathrm{s}$; the extra $0.5\\,\\mathrm{s}$ adds another $5\\,\\mathrm{cm}$.\n- E: The elapsed time is seven quarter-periods; each contributes one amplitude of path length, giving $7\\times5=35\\,\\mathrm{cm}$.\n\nConclusion\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Confusing displacement with total distance.",
+        "solution.commonErrorCauses.1": "Taking the distance per cycle as $2A$ instead of $4A$.",
+        "solution.commonErrorCauses.2": "D: $3.5\\,\\mathrm{s}$ spans seven quarter cycles, so six sections are insufficient."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q13",
+      "sourceHash": "4d7c661474e3e65c6c2ee41e05bc867997c501fa137b7032106efa7b5cfd7f68",
+      "cn": {
+        "content.blocks.0.text": "将 $12\\,\\mathrm{V}$ 的电压加在一个 $40\\,\\Omega$ 的电阻两端，持续 $2.5$ 分钟。",
+        "content.blocks.1.text": "通过电阻的电荷量是多少？",
+        "content.title": "将 $12\\,\\mathrm{V}$ 的电压加在一个 $40\\,\\Omega$ 的电阻两端，持续 $2.5$ 分钟。",
+        "solution.correctSolution": "已知条件\n- $I=V/R$ 和 $Q=It$。\n- $2.5$ 分钟等于 $150\\,\\mathrm{s}$。\n\n方法\n先求电流，将时间换算为秒，再将两者相乘。\n\n解题步骤\n1. $I=12/40=0.30\\,\\mathrm{A}$.\n※ 电流单位安培就是每秒的电荷量，时间必须先从分钟换成秒后才能相乘。\n2. $Q=0.30\\times150=45\\,\\mathrm{C}$.\n\n复核\n$45/150=0.30\\,\\mathrm{A}$，对应的电压降为 $12\\,\\mathrm{V}$，电阻为 $40\\,\\Omega$。\n\n选项核对\n- A: 直接将电流值当成电荷量，忽略了时间。\n- B: 电流为 $0.30\\,\\mathrm{A}$，持续 $150\\,\\mathrm{s}$，故电荷量为 $45\\,\\mathrm{C}$。\n- C: 把 $2.5$ 分钟换算成 $15$ 秒，而应为 $150$。\n- D: $150$ 是以秒计的时间，并非电荷量，还需乘以 $0.30\\,\\mathrm{A}$。\n- E: 计算时间或电流时多乘了 $10$。\n\n结论\n因此答案为 B。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Ohm’s law, charge and time conversion.",
+        "solution.reviewGuidance": "Write $I=V/R$ and $Q=It$ on separate lines and use seconds throughout.",
+        "solution.correctSolution": "Given\n- $I=V/R$ and $Q=It$.\n- $2.5$ minutes is $150\\,\\mathrm{s}$.\n\nMethod\nCalculate current, convert time to seconds, then multiply.\n\nWorking\n1. $I=12/40=0.30\\,\\mathrm{A}$.\n※ Current in amperes gives the charge per second. Convert minutes to seconds before multiplying.\n2. $Q=0.30\\times150=45\\,\\mathrm{C}$.\n\nVerification\n$45/150=0.30\\,\\mathrm{A}$, which gives a $12\\,\\mathrm{V}$ drop across $40\\,\\Omega$.\n\nOption check\n- A: This reports the current value as charge and omits time.\n- B: The current is $0.30\\,\\mathrm{A}$ for $150\\,\\mathrm{s}$, so the charge is $45\\,\\mathrm{C}$.\n- C: This converts $2.5$ minutes as $15$ seconds rather than $150$.\n- D: $150$ is the elapsed time in seconds, not the charge; it must be multiplied by $0.30\\,\\mathrm{A}$.\n- E: This introduces an extra factor of $10$ in time or current.\n\nConclusion\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Failing to convert minutes to seconds.",
+        "solution.commonErrorCauses.1": "Using the numerical value of current as charge.",
+        "solution.commonErrorCauses.2": "D: After converting time, apply $Q=It$. A number of seconds cannot be used directly as a number of coulombs."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q14",
+      "sourceHash": "1c664e3b7bdd92d0573de20080bfbb319b6f7c47ff9c5d1fc42436754ba7e334",
+      "cn": {
+        "content.blocks.0.text": "一束光射到两种介质的分界面上，入射角为 $40^\\circ$，折射角为 $25^\\circ$。",
+        "content.blocks.1.text": "反射光线与折射光线之间的夹角是多少？",
+        "content.title": "一束光射到两种介质的分界面上，入射角为 $40^\\circ$，折射角为 $25^\\circ$。",
+        "solution.correctSolution": "已知条件\n- 反射光线与法线的夹角为 $40^\\circ$。\n- 折射光线位于界面的另一侧。\n\n方法\n以同一条法线为基准，从 $180^\\circ$ 中减去两条光线各自与法线的夹角。\n\n解题步骤\n1. 反射光线在界面上方与法线成 $40^\\circ$ 角。\n2. 折射光线与法线在界面下方的延长线成 $25^\\circ$ 角。\n※ 反射角与折射角分别相对法线的两个方向测量，两条出射光线的夹角不是简单把两角相加。\n3. 两条光线的夹角为 $180^\\circ-40^\\circ-25^\\circ=115^\\circ$。\n\n复核\n两条光线与法线的夹角之和仅为 $65^\\circ$，故跨界面的较小夹角必为钝角。\n\n选项核对\n- A: 直接将两个与法线的夹角相加，忽略了平角关系。\n- B: 反射光线和折射光线与法线的两个相反方向分别成 $40^\\circ$ 和 $25^\\circ$ 角，故两者夹角为 $180^\\circ-40^\\circ-25^\\circ=115^\\circ$。\n- C: $130^\\circ=180^\\circ-2(25^\\circ)$ 将折射角用了两次，实际反射光线与法线的夹角是 $40^\\circ$。\n- D: 只减去了折射角。\n- E: 未使用任何已知角度就假定两条光线垂直。\n\n结论\n因此答案为 B。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "The law of reflection, refraction angle and angle relationships on opposite sides of the normal.",
+        "solution.reviewGuidance": "Extend the normal in both directions and subtract the two known angles from $180^\\circ$.",
+        "solution.correctSolution": "Given\n- The reflected angle to the normal is $40^\\circ$.\n- The refracted ray lies on the other side of the boundary.\n\nMethod\nMeasure both rays from the same straight normal line and subtract their adjacent angles from $180^\\circ$.\n\nWorking\n1. The reflected ray makes $40^\\circ$ with the normal above the boundary.\n2. The refracted ray makes $25^\\circ$ with the continuation of the normal below the boundary.\n※ Reflection and refraction angles are measured from opposite directions of the normal. The angle between the outgoing rays is not simply their sum.\n3. The angle between the rays is $180^\\circ-40^\\circ-25^\\circ=115^\\circ$.\n\nVerification\nThe smaller angle across the interface must be obtuse because the two normal-based angles total only $65^\\circ$.\n\nOption check\n- A: This adds the two normal angles but omits the straight-angle geometry.\n- B: The reflected and refracted rays make angles $40^\\circ$ and $25^\\circ$ to opposite directions of the normal; their included angle is $180^\\circ-40^\\circ-25^\\circ=115^\\circ$.\n- C: $130^\\circ=180^\\circ-2(25^\\circ)$ uses the refraction angle twice; the reflected ray instead makes $40^\\circ$ with the normal.\n- D: This subtracts the refraction angle alone.\n- E: This assumes the two rays are perpendicular without using either angle.\n\nConclusion\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Taking the angle between the rays as the sum of their angles to the normal.",
+        "solution.commonErrorCauses.1": "Failing to set the angle of reflection equal to the angle of incidence.",
+        "solution.commonErrorCauses.2": "C: The two outgoing rays make different angles. Subtract $40^\\circ$ and $25^\\circ$ rather than subtracting the refraction angle twice."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q15",
+      "sourceHash": "e9ac3735c224cd9f823558ddff3c8d55d1a6300f7f678ec5cd8ceabc64aa0d1a",
+      "cn": {
+        "content.blocks.0.text": "一束光从空气中斜射入玻璃块。",
+        "content.blocks.1.text": "下列哪种说法正确？",
+        "content.options.0.text": "光线向法线偏折，光速减小，频率不变。",
+        "content.options.1.text": "光线偏离法线，光速减小，频率不变。",
+        "content.options.2.text": "光线向法线偏折，光速增大，频率不变。",
+        "content.options.3.text": "光线向法线偏折，光速和频率均减小。",
+        "content.options.4.text": "光线偏离法线，光速和频率均增大。",
+        "content.title": "一束光从空气中斜射入玻璃块。",
+        "solution.correctSolution": "已知条件\n- 玻璃的折射率大于空气的折射率。\n- 频率由光源决定，跨越界面时保持不变。\n\n方法\n结合折射方向和界面处的关系式 $v=f\\lambda$ 判断。\n\n解题步骤\n1. 光进入玻璃时速度减小。\n2. 因此光线向法线偏折。\n3. 频率不变，波长随光速减小而减小。\n※ 跨静止界面保持不变的是频率；波速下降时，波长也下降，不是频率跟着下降。\n\n复核\n由斯涅尔定律和 $n_{glass}>n_{air}$ 得折射角较小，与向法线偏折一致。\n\n选项核对\n- A: 进入玻璃时光速减小，频率不变，光线向法线偏折。\n- B: 光速和频率的变化正确，但偏折方向相反。\n- C: 偏折方向正确，但光进入玻璃时不会加速。\n- D: 光通过静止界面时频率不变。\n- E: 所述三项变化均不符合光从空气进入玻璃时的折射规律。\n\n结论\n因此答案为 A。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Direction, speed and frequency when light enters an optically denser medium.",
+        "solution.reviewGuidance": "Remember that frequency is unchanged across the boundary. Speed and wavelength change in the same direction.",
+        "solution.correctSolution": "Given\n- Glass has a larger refractive index than air.\n- Frequency is fixed by the source and remains continuous across the boundary.\n\nMethod\nApply refraction direction and $v=f\\lambda$ at a boundary.\n\nWorking\n1. Light slows on entering glass.\n2. It therefore bends towards the normal.\n3. Its frequency is unchanged; the wavelength decreases with the speed.\n※ Frequency stays constant at a stationary boundary. When wave speed falls, wavelength falls with it while frequency stays the same.\n\nVerification\nSnell's law with $n_{glass}>n_{air}$ gives a smaller refracted angle, consistent with bending towards the normal.\n\nOption check\n- A: Entering glass reduces the speed but preserves the frequency; the ray bends towards the normal.\n- B: It has the correct speed and frequency changes but the bending direction is reversed.\n- C: The bending direction is right but light does not speed up in glass.\n- D: Frequency does not change at a stationary boundary.\n- E: All three claimed changes are inconsistent with air-to-glass refraction.\n\nConclusion\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Assuming frequency changes with the speed of light.",
+        "solution.commonErrorCauses.1": "Saying the ray bends away from the normal on entering glass."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q16",
+      "sourceHash": "cae852d02a34fa5da3cad99dc5b93a5b5a7f883610a849c849cff7afb20c8d2a",
+      "cn": {
+        "content.blocks.0.text": "在某行星上，物块 $P$ 重 $12\\,\\mathrm{N}$，静置在物块 $Q$ 上，后者的质量为 $4.0\\,\\mathrm{kg}$。",
+        "content.blocks.1.text": "物块 $Q$ 漂浮在液体中，受到的浮力为 $30\\,\\mathrm{N}$。该行星表面的重力场强度是多少？",
+        "content.title": "在某行星上，物块 $P$ 重 $12\\,\\mathrm{N}$，静置在物块 $Q$ 上，后者的质量为 $4.0\\,\\mathrm{kg}$。",
+        "solution.correctSolution": "已知条件\n- 两个物块组成的系统处于漂浮平衡状态。\n- 向下的力为 $12\\,\\mathrm{N}$ 加上 $4.0g$。\n\n方法\n对整体应用竖直方向的力平衡条件。\n\n解题步骤\n1. 将两个物块视为整体。两者间的接触力是内力，在整体的力平衡方程中相互抵消。\n2. 向下的外力为已知重力 $12\\,\\mathrm{N}$ 和大小为 $4.0g$ 的重力，后者作用于物块 $Q$。向上的力为 $30\\,\\mathrm{N}$。\n※ 上块已经给的是重量，下块给的是质量；只有下块那一项需要乘未知的 $g$。\n3. 由漂浮平衡得 $30=12+4.0g$，故 $g=(30-12)/4.0=4.5\\,\\mathrm{N\\,kg^{-1}}$。\n\n复核\n$12+4(4.5)=30\\,\\mathrm{N}$ 恰好与浮力平衡。\n\n选项核对\n- A: 将物块 P 的 $12\\,\\mathrm{N}$ 除以 Q 的质量，忽略了浮力平衡。\n- B: 由漂浮平衡得 $30=12+4g$，所以 $g=4.5\\,\\mathrm{N\\,kg^{-1}}$。\n- C: 将全部浮力除以 Q 的质量，忽略了 P 的重力。\n- D: 忽略了题给的该行星数据，直接采用地球的重力场强度。\n- E: 若取 $g=7\\,\\mathrm{N\\,kg^{-1}}$，总重将为 $12+4(7)=40\\,\\mathrm{N}$，大于浮力 $30\\,\\mathrm{N}$。\n\n结论\n因此答案为 B。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Buoyancy equilibrium and forces on a system.",
+        "solution.reviewGuidance": "Treat the two blocks as a single system to eliminate the contact force. Include weights given in newtons directly. Multiply only a mass by the unknown $g$. Do not treat $12\\,\\mathrm{N}$ as a mass and multiply it by $g$ again or assume the Earth value.",
+        "solution.correctSolution": "Given\n- The two-block system floats in equilibrium.\n- Downward forces are $12\\,\\mathrm{N}$ plus $4.0g$.\n\nMethod\nApply vertical force balance to the combined system.\n\nWorking\n1. Treat both blocks as one system. Their mutual contact force is internal and cancels from the whole-system force balance.\n2. The downward external forces are the given weight $12\\,\\mathrm{N}$ and the weight $4.0g$ of block $Q$; the upward force is $30\\,\\mathrm{N}$.\n※ The upper block’s weight is given, whereas the lower block’s mass is given. Only the latter needs multiplying by the unknown $g$.\n3. Floating equilibrium gives $30=12+4.0g$, hence $g=(30-12)/4.0=4.5\\,\\mathrm{N\\,kg^{-1}}$.\n\nVerification\n$12+4(4.5)=30\\,\\mathrm{N}$ exactly balances the upthrust.\n\nOption check\n- A: This divides block P's $12\\,\\mathrm{N}$ by Q's mass and ignores upthrust balance.\n- B: Floating equilibrium gives $30=12+4g$, so $g=4.5\\,\\mathrm{N\\,kg^{-1}}$.\n- C: This divides the full upthrust by Q's mass and ignores P's weight.\n- D: This assumes Earth gravity despite the planet-specific data.\n- E: At $g=7\\,\\mathrm{N\\,kg^{-1}}$, the total weight would be $12+4(7)=40\\,\\mathrm{N}$, larger than the $30\\,\\mathrm{N}$ upthrust.\n\nConclusion\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Considering only the forces on $Q$ and ignoring the downward force of $P$ on the system.",
+        "solution.commonErrorCauses.1": "Treating the weight of $P$, which is $12\\,\\mathrm{N}$, as a mass.",
+        "solution.commonErrorCauses.2": "E: Substitute the proposed $g$ into the floating equilibrium equation. The total weight $40\\,\\mathrm{N}$ does not equal the upthrust."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q17",
+      "sourceHash": "2a1fd96f5c343ba4ceb8fae506de59ee817418734139bff9c595dbadebaa9423",
+      "cn": {
+        "content.blocks.0.text": "某样品最初含有 $16\\,\\mathrm{g}$ 的核素 $X$ 和 $4\\,\\mathrm{g}$ 的稳定核素 $Y$。",
+        "content.blocks.1.text": "$X$ 衰变成 $Y$，半衰期为 $2$ 天。假设质量没有损失，$Y$ 在 $6$ 天后的质量是多少？",
+        "content.title": "某样品最初含有 $16\\,\\mathrm{g}$ 的核素 $X$ 和 $4\\,\\mathrm{g}$ 的稳定核素 $Y$。",
+        "solution.correctSolution": "已知条件\n- 六天相当于三个半衰期。\n- 将由 $X$ 转化而来的质量加到原有的 $Y$ 上。\n\n方法\n先求三个半衰期后剩余的 $X$，再用质量守恒。\n\n解题步骤\n1. 剩余量为 $X=16(1/2)^3=2\\,\\mathrm{g}$。\n2. 衰变量为 $X=16-2=14\\,\\mathrm{g}$。\n※ 衰变掉的母核量只是新生成的子核量，还要加上样品原先已有的子核。\n3. 最终为 $Y=4+14=18\\,\\mathrm{g}$。\n\n复核\n剩余的 $X$ 加上最终的 $Y$ 等于 $2+18=20\\,\\mathrm{g}$，与初始总量一致。\n\n选项核对\n- A: 假设没有任何 $X$ 转化为 $Y$。\n- B: $8$ 是一个半衰期后剩余的 $X$ 的量，题目求的是三个半衰期后的 $Y$，还需计入初始的 $Y=4$。\n- C: 只给出了已衰变的 $X$ 的质量，漏掉了初始含量为 $4\\,\\mathrm{g}$ 的 $Y$。\n- D: 三个半衰期后剩余 $2$ 单位的 $X$，转化的 $14$ 单位加上原有的 $4$ 单位，得到 $18$ 单位的 $Y$。\n- E: 认为三个半衰期后所有 $X$ 均已衰变。\n\n结论\n因此答案为 D。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Decay over several half-lives and conservation of mass in the products.",
+        "solution.reviewGuidance": "Track both the remaining $X$ and the amount converted into $Y$, then check the total mass.",
+        "solution.correctSolution": "Given\n- Six days is three half-lives.\n- Mass converted from $X$ is added to the initial $Y$.\n\nMethod\nFind the remaining $X$ after three half-lives, then use mass conservation.\n\nWorking\n1. Remaining $X=16(1/2)^3=2\\,\\mathrm{g}$.\n2. Decayed $X=16-2=14\\,\\mathrm{g}$.\n※ The parent nuclei that decay account only for newly formed daughter nuclei. Add the daughter nuclei already present.\n3. Final $Y=4+14=18\\,\\mathrm{g}$.\n\nVerification\nRemaining $X$ plus final $Y$ is $2+18=20\\,\\mathrm{g}$, equal to the initial total.\n\nOption check\n- A: This assumes none of $X$ becomes $Y$.\n- B: $8$ is the amount of $X$ remaining after one half-life; the question asks for $Y$ after three half-lives and includes initial $Y=4$.\n- C: This reports the mass of $X$ that decayed but omits the initial $4\\,\\mathrm{g}$ of $Y$.\n- D: Three half-lives leave $2$ units of $X$; the $14$ converted units plus the original $4$ give $18$ units of $Y$.\n- E: This assumes all $X$ decays after three half-lives.\n\nConclusion\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Taking the decayed $14\\,\\mathrm{g}$ as the final $Y$ and forgetting the initial $Y$.",
+        "solution.commonErrorCauses.1": "Assuming complete decay after three half-lives.",
+        "solution.commonErrorCauses.2": "B: Distinguish the remaining parent nuclei from the accumulated daughter nuclei and use all three half-lives."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q18",
+      "sourceHash": "867ac4e98e299d6bfb57665cddafb71f676bd897bf1d3f0151659dadca5c6983",
+      "cn": {
+        "content.blocks.0.text": "某原子核经历七次衰变，每次为 $\\alpha$ 衰变或 $\\beta^-$ 衰变。",
+        "content.blocks.1.text": "其质量数减小了 $20$。原子序数减小了多少？",
+        "content.title": "某原子核经历七次衰变，每次为 $\\alpha$ 衰变或 $\\beta^-$ 衰变。",
+        "solution.correctSolution": "已知条件\n- 每次 $\\alpha$ 衰变使质量数减小 $4$，原子序数减小 $2$。\n- 每次 $\\beta^-$ 衰变使质量数不变，原子序数增加 $1$。\n\n方法\n由质量数变化求出 α 衰变次数，再用总次数求 β 衰变次数。\n\n解题步骤\n1. 质量数减小 $20$，需要发生 $20/4=5$ 次 α 衰变。\n2. β⁻ 衰变的次数为 $7-5=2$。\n※ 质量数只由 $\\alpha$ 次数决定；$\\beta^-$ 不改质量数，却使原子序数增加 $1$。\n3. 原子序数的变化量为 $-2(5)+1(2)=-8$，即减小了 $8$。\n\n复核\n五次 α 衰变和两次 β⁻ 衰变共七次，质量数的减少量恰为 $20$。\n\n选项核对\n- A: 若原子序数减小 $4$，除了五次 α 衰变还需六次 β⁻ 衰变，共十一次而非七次。\n- B: 若减小 $6$，则五次 α 衰变后还需四次 β⁻ 衰变，共九次。\n- C: 五次 α 衰变使质子数减小 $10$，另两次为 β⁻ 衰变，使质子数回升 $2$，净减少 $8$。\n- D: 只计入 α 衰变减少的 $10$ 个质子，漏掉两次 β⁻ 衰变带来的增加。\n- E: $12=10+2$ 将两次 β⁻ 衰变都视作原子序数减小，实际上每次均使其增加 $1$。\n\n结论\n因此答案为 C。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Effects of $\\alpha$ and $\\beta^-$ decay on mass number and atomic number.",
+        "solution.reviewGuidance": "Find the number of $\\alpha$ decays from the mass number, then the number of $\\beta^-$ decays from the total. Track the proton changes separately.",
+        "solution.correctSolution": "Given\n- Each $\\alpha$ decay reduces mass number by $4$ and atomic number by $2$.\n- Each $\\beta^-$ decay leaves mass number unchanged and increases atomic number by $1$.\n\nMethod\nUse the mass-number change to count alpha decays, then use the total number of decays to count beta decays.\n\nWorking\n1. A decrease of $20$ in mass number requires $20/4=5$ alpha decays.\n2. There are $7-5=2$ beta-minus decays.\n※ Only the number of $\\alpha$ decays determines the mass number change. $\\beta^-$ leaves the mass number unchanged but increases the atomic number by $1$.\n3. Atomic number changes by $-2(5)+1(2)=-8$, so it decreases by $8$.\n\nVerification\nFive alpha and two beta-minus decays total seven events and give the required mass-number decrease $20$.\n\nOption check\n- A: A decrease of $4$ with five alpha decays would require six beta-minus decays, giving eleven events rather than seven.\n- B: A decrease of $6$ would require four beta-minus decays after the five alpha decays, totalling nine events.\n- C: Five alpha decays reduce proton number by $10$; the other two decays are beta-minus and restore $2$, for a net decrease of $8$.\n- D: This counts only the $10$-proton decrease from alpha decays and ignores the two beta-minus increases.\n- E: $12=10+2$ treats the two beta-minus decays as decreases in atomic number; each actually increases it by $1$.\n\nConclusion\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Assuming $\\beta^-$ decay reduces the atomic number by $1$.",
+        "solution.commonErrorCauses.1": "Failing to use the mass number change to determine the number of $\\alpha$ decays first.",
+        "solution.commonErrorCauses.2": "A: Five $\\alpha$ decays already reduce the atomic number by $10$. A net decrease of $4$ requires six $\\beta^-$ decays, exceeding seven events in total.",
+        "solution.commonErrorCauses.3": "B: A net decrease of $6$ requires four $\\beta^-$ decays, giving nine events in total, contrary to the question.",
+        "solution.commonErrorCauses.4": "E: $\\beta^-$ converts a neutron into a proton, increasing the atomic number. Reduce the decrease of $10$ by $2$."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q19",
+      "sourceHash": "28e2f7a69bd794d10247af915e2b58c8308f3a0219011242708391179cc1fa1c",
+      "cn": {
+        "content.blocks.0.text": "一个均匀绕制的长螺线管套在软铁芯上。",
+        "content.blocks.1.alt": "长螺线管绕在软铁芯上，X 在上方，Y 在铁芯内，Z 在下方。",
+        "content.blocks.2.text": "点 $Y$ 位于铁芯内，靠近螺线管中心。点 $X$ 和 $Z$ 紧靠螺线管外侧，分别在其中心的上方和下方。考虑以下说法。",
+        "content.blocks.3.text": "I　通入恒定电流时，$Y$ 处的磁场比 $X$ 和 $Z$ 处都强。",
+        "content.blocks.4.text": "II　在远离两端的区域，螺线管内部的磁场近似均匀。",
+        "content.blocks.5.text": "III　切断电流后，铁芯内仍会长时间保持强磁场。",
+        "content.blocks.6.text": "哪些说法正确？",
+        "content.options.0.text": "仅 I",
+        "content.options.1.text": "仅 II",
+        "content.options.2.text": "仅 III",
+        "content.options.3.text": "仅 I 和 II",
+        "content.options.4.text": "仅 II 和 III",
+        "content.title": "一个均匀绕制的长螺线管套在软铁芯上。",
+        "solution.correctSolution": "已知条件\n- 铁芯由软铁制成。\n- 点 $Y$ 在中央区域内部，$X$ 和 $Z$ 在外部。\n\n方法\n比较长螺线管内外的磁场，再结合软铁的磁性判断。\n\n解题步骤\n1. 通电时，铁芯中央磁场比紧靠管外处强，软铁会增强内部磁场，故 I 正确。\n2. 均匀绕制的长螺线管中心附近，磁感线近似平行且等间距，表示磁场方向和大小近似不变，故 II 正确。\n※ “磁场强”和“磁场均匀”不是一回事：线密表示强，平行且等间距才表示均匀。\n3. 软铁易磁化，保磁性低。断电后大部分磁性消失，无法长期保持强磁场，故 III 错误。\n\n复核\n只有 I 和 II 正确，对应选项 D。\n\n选项核对\n- A: 漏掉了长螺线管内部磁场近似均匀的性质。\n- B: 忽略了螺线管与软铁芯产生的较强内部磁场。\n- C: 认为软铁能长期保持很强的剩磁，实际其保磁性低。\n- D: 中心附近的磁场比紧靠管外处强且近似均匀，断电后软铁不会保持强磁场。\n- E: 选了正确的 II 和错误的 III。\n\n结论\n因此答案为 D。"
+      },
+      "en": {
+        "content.blocks.7.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "The magnetic field inside a current-carrying solenoid and the low remanence of soft iron.",
+        "solution.reviewGuidance": "Examine both direction and spacing. Parallel, equally spaced lines indicate an approximately uniform field, whereas close spacing alone indicates a stronger field. The central approximation fails near the ends where the field spreads out. Remanence depends on the material. Distinguish soft iron from permanent magnet materials.",
+        "solution.correctSolution": "Given\n- The core is soft iron.\n- Point $Y$ is inside the central region, while $X$ and $Z$ are outside.\n\nMethod\nCompare the field inside and outside a long solenoid, then use the magnetic properties of soft iron.\n\nWorking\n1. With current flowing, the field in the central core is stronger than just outside; the soft iron strengthens the internal field. Hence I is true.\n2. Near the centre of a long, uniformly wound solenoid, the field lines are approximately parallel and equally spaced. This describes approximately constant direction and magnitude, so II is true.\n※ Field strength and uniformity are different properties. Closely spaced lines indicate strength, while parallel, equally spaced lines indicate uniformity.\n3. Soft iron is readily magnetised and has low retentivity. Removing the current removes most of its magnetisation; a strong lasting field does not remain, so III is false.\n\nVerification\nThe accepted pair is I and II only, which is option D.\n\nOption check\n- A: This omits the approximately uniform-field property inside a long solenoid.\n- B: This omits the stronger internal field produced by the solenoid and soft-iron core.\n- C: This assigns strong long-term remanence to soft iron, which has low retentivity.\n- D: The field near the centre is stronger than just outside and approximately uniform; soft iron does not retain a strong field after the current is switched off.\n- E: This combines true II with false III.\n\nConclusion\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Confusing the remanence of soft iron with that of steel.",
+        "solution.commonErrorCauses.1": "Considering only field strength and overlooking the approximately uniform field at the centre of a long solenoid."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q20",
+      "sourceHash": "165fc9134a14b0cb6a057fd52cda3e6da70ff16016f35b987fec78350ee2d6a9",
+      "cn": {
+        "content.blocks.0.text": "一台电暖器加热室内空气。",
+        "content.blocks.1.text": "下列哪项正确描述了受热空气的密度变化及电暖器的最佳摆放位置？",
+        "content.options.0.text": "密度减小，电暖器应靠近地面。",
+        "content.options.1.text": "密度减小，电暖器应靠近天花板。",
+        "content.options.2.text": "密度增大，电暖器应靠近地面。",
+        "content.options.3.text": "密度增大，电暖器应靠近天花板。",
+        "content.title": "一台电暖器加热室内空气。",
+        "solution.correctSolution": "已知条件\n- 空气在近似恒压下受热膨胀。\n- 自然对流使密度较小的暖空气上升。\n\n方法\n由热膨胀判断密度变化，再根据浮力引起的运动确定电暖器位置。\n\n解题步骤\n1. 质量一定的空气受热后体积增大，密度减小。\n※ 追踪同一团空气时质量不变，受热膨胀使体积增大，因此密度减小。\n2. 密度较小的暖空气上升，地面附近的冷空气补充进来。\n3. 将电暖器放在靠近地面的位置，可在室内形成对流循环。\n\n复核\n靠近地面的电暖器能利用暖空气上升的特点，若靠近天花板，最冷的空气会留在下方。\n\n选项核对\n- A: 空气受热膨胀，密度减小。电暖器靠近地面时，暖空气上升，冷空气回流。\n- B: 密度变化正确，但在该位置，上升的暖空气难以在房间下部有效循环。\n- C: 电暖器位置正确，但膨胀引起的密度变化方向相反。\n- D: 密度变化方向相反，电暖器也放在了效果较差的高处。\n\n结论\n因此答案为 A。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Thermal expansion of gases, density changes and natural convection.",
+        "solution.reviewGuidance": "Track the mass and volume of the same parcel of air to determine its density. To circulate air by letting warm air rise, place the heat source low down.",
+        "solution.correctSolution": "Given\n- Heated air expands at approximately constant pressure.\n- Natural convection makes warmer, less dense air rise.\n\nMethod\nRelate thermal expansion to density, then use the resulting buoyant motion to place the heater.\n\nWorking\n1. Heating increases the volume of a fixed mass of air, so its density decreases.\n※ The same parcel of air keeps its mass. Heating expands it, increasing its volume and reducing its density.\n2. The less dense warm air rises and is replaced by cooler air near the floor.\n3. Placing the heater near the floor establishes a convection circulation through the room.\n\nVerification\nA floor-level heater uses the upward motion of warm air; a ceiling-level heater would leave the coolest air below it.\n\nOption check\n- A: Heated air expands and becomes less dense, so a heater near the floor establishes rising warm air and returning cooler air.\n- B: It identifies the density change correctly but places the heater where rising warm air cannot circulate through the lower room effectively.\n- C: It places the heater correctly but reverses the density change caused by expansion.\n- D: It reverses the density change and also places the heater at the ineffective upper position.\n\nConclusion\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Assuming a fixed mass of air becomes denser as its temperature rises.",
+        "solution.commonErrorCauses.1": "Remembering that warm air rises but putting the heater near the ceiling."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q21",
+      "sourceHash": "feb39a2ce16c2c7042c9e070585cf3446b8ab812816a9bc7df7373ac3f1e1dda",
+      "cn": {
+        "content.blocks.0.text": "一根均匀金属棒在两个不同温度的热源之间稳定地传导热量。",
+        "content.blocks.1.text": "哪些改变能提高通过金属棒的能量传递速率？",
+        "content.blocks.2.text": "I　换用导热系数较低的金属棒。",
+        "content.blocks.3.text": "II　使用横截面积和材料相同但更短的金属棒。",
+        "content.blocks.4.text": "III　增大两端温差。",
+        "content.options.0.text": "仅 I 和 III",
+        "content.options.1.text": "仅 II",
+        "content.options.2.text": "仅 II 和 III",
+        "content.options.3.text": "仅 I 和 II",
+        "content.options.4.text": "I、II 和 III",
+        "content.title": "一根均匀金属棒在两个不同温度的热源之间稳定地传导热量。",
+        "solution.correctSolution": "已知条件\n- 稳态热传导时，功率与 $kA\\Delta T/L$ 成正比。\n\n方法\n根据传热速率与导热系数、长度和温差的比例关系判断。\n\n解题步骤\n1. 减小 $k$ 会降低传热速率，故 I 错误。\n2. 减小 $L$ 会增大 $kA\\Delta T/L$，故 II 正确。\n※ 长度出现在分母，缩短导热路径会加快传热；逐条判断时其他量保持不变。\n3. 增大 $\\Delta T$ 会提高传热速率，故 III 正确。\n\n复核\n只有 II 和 III 正确，对应选项 C。\n\n选项核对\n- A: 认为降低导热系数会提高传热速率。\n- B: 考虑了长度的影响，却忽略了传热速率与温差成正比。\n- C: 由 $P=kA\\Delta T/L$ 可知，减小 $k$ 会减慢传热，而缩短 $L$ 和增大 $\\Delta T$ 均会加快传热，只有 II 和 III 正确。\n- D: 选了错误的 I，漏掉了正确的 III。\n- E: 选了全部说法，但 I 的效果恰好相反。\n\n结论\n因此答案为 C。"
+      },
+      "en": {
+        "content.blocks.5.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "How steady conduction rate depends on material, length and temperature difference.",
+        "solution.reviewGuidance": "Write the conduction relation as $P=kA\\Delta T/L$ and change one variable at a time. The model applies to steady conduction in a uniform material with a uniform cross-section.",
+        "solution.correctSolution": "Given\n- For steady conduction, power is proportional to $kA\\Delta T/L$.\n\nMethod\nApply the proportional dependence of conduction rate on conductivity, length and temperature difference.\n\nWorking\n1. Lowering $k$ reduces the transfer rate, so I is false.\n2. Reducing $L$ increases $kA\\Delta T/L$, so II is true.\n※ Length appears in the denominator, so a shorter path transfers heat faster. Hold other quantities constant for each statement.\n3. Increasing $\\Delta T$ increases the transfer rate, so III is true.\n\nVerification\nThe only true pair is II and III, matching option C.\n\nOption check\n- A: It treats lower thermal conductivity as increasing the heat-transfer rate.\n- B: It recognises the length effect but omits the direct dependence on temperature difference.\n- C: In $P=kA\\Delta T/L$, lowering $k$ decreases transfer, while shortening $L$ and increasing $\\Delta T$ increase it; only II and III hold.\n- D: It includes false I and omits true III.\n- E: It includes all statements even though I has the opposite effect.\n\nConclusion\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Assuming lower thermal conductivity means faster heat transfer.",
+        "solution.commonErrorCauses.1": "Remembering only the length effect and overlooking direct proportionality to temperature difference."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q22",
+      "sourceHash": "68743fb20bd0fec283850d3c3f7085c071dc602340ffa1b640590e0f214ba785",
+      "cn": {
+        "content.blocks.0.text": "图中所示为一台简单的直流电动机。",
+        "content.blocks.1.alt": "从端面观察位于 S 极与 N 极之间的简单直流电动机，边 1 中电流垂直纸面向外，边 2 中电流垂直纸面向里。",
+        "content.blocks.2.text": "沿转轴从端面观察电动机。矩形线圈位于左侧的南极与右侧的北极之间，此时线圈平面水平。边 1 中电流垂直纸面向外，边 2 中电流垂直纸面向里。",
+        "content.blocks.3.text": "考虑以下说法。",
+        "content.blocks.4.text": "I　从图示位置看，边 1 中的电流在其周围产生顺时针方向的磁场。",
+        "content.blocks.5.text": "II　从端视图看，线圈最初沿逆时针方向转动。",
+        "content.blocks.6.text": "III　每转半圈，分裂环式换向器就使线圈中的电流反向。",
+        "content.blocks.7.text": "哪些说法正确？",
+        "content.options.0.text": "仅 I",
+        "content.options.1.text": "仅 II",
+        "content.options.2.text": "仅 I 和 II",
+        "content.options.3.text": "仅 II 和 III",
+        "content.options.4.text": "I、II 和 III",
+        "content.title": "图中所示为一台简单的直流电动机。",
+        "solution.correctSolution": "已知条件\n- 磁场从右侧北极指向左侧南极。\n- 边 1 中电流垂直纸面向外，边 2 中电流垂直纸面向里。\n\n方法\n用右手螺旋定则判断 I，用弗莱明左手定则判断线圈两边的受力。\n\n解题步骤\n1. 边 1 中电流垂直纸面向外。将右手拇指指向纸面外，四指沿逆时针方向弯曲，故自身磁场并非顺时针方向，I 错误。\n2. 两极间的外磁场从右侧北极指向左侧南极。\n3. 由弗莱明左手定则，左侧的边 1 受力向下，右侧的边 2 受力向上。\n※ 右手规则判断电流自身的磁场，左手规则判断外磁场中的受力；先固定电流朝里或朝外再判方向。\n4. 从端视图看，这对反向力使线圈逆时针转动，故 II 正确。\n5. 每转半圈，分裂环式换向器就使各边中的电流反向，使驱动转矩方向不变，故 III 正确。\n\n复核\n只有 II 和 III 正确，对应选项 D。\n\n选项核对\n- A: 用右手螺旋定则时弄反了方向，也漏掉了两条正确说法。\n- B: 判断对了初始转向，却漏掉了换向器每半圈换向一次的作用。\n- C: 选了正确的 II 和错误的 I。\n- D: 边 1 自身磁场为逆时针方向，故 I 错误。外磁场的作用力使线圈在图中逆时针转动，换向器每半圈使电流反向一次。\n- E: 在两个正确说法之外还选了错误的 I。\n\n结论\n因此答案为 D。"
+      },
+      "en": {
+        "content.blocks.8.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Field direction around a current-carrying wire, motor forces and the commutator’s role.",
+        "solution.reviewGuidance": "Fix the viewing direction first. A dot points out of the page and a cross into it. Use the right-hand grip rule for the wire’s own field and the left-hand rule for the force in the external field. Draw the downward force on the left and the upward force on the right before deciding the rotation. The commutator reverses the coil current, leaving the poles unchanged.",
+        "solution.correctSolution": "Given\n- The magnetic field is from the north pole on the right to the south pole on the left.\n- Current is out of the page in side 1 and into the page in side 2.\n\nMethod\nUse the right-hand grip rule for statement I and Fleming's left-hand rule for the forces on the two coil sides.\n\nWorking\n1. Side 1 carries current out of the page. Point the right thumb outwards: the curled fingers run anticlockwise, so its own field is not clockwise and I is false.\n2. Between the poles the external magnetic field points from the north pole on the right to the south pole on the left.\n3. Fleming's left-hand rule gives a downward force on the left side 1 and an upward force on the right side 2.\n※ The right-hand rule gives the current’s own field and the left-hand rule gives the force in an external field. Decide first whether the current goes into or out of the page.\n4. These opposite forces turn the coil anticlockwise as seen in the end-on diagram, so II is true.\n5. The split-ring commutator reverses the current in each side after each half-turn; this maintains the driving rotational sense, so III is true.\n\nVerification\nThe valid statements are II and III only, matching option D.\n\nOption check\n- A: It applies the right-hand grip rule in the wrong direction and omits both true motor statements.\n- B: It identifies the initial rotation but omits the commutator's half-turn reversal.\n- C: It combines true II with false I.\n- D: Side 1 has an anticlockwise self-field, making I false; the external-field forces give anticlockwise rotation in the diagram and the commutator reverses current each half-turn.\n- E: It retains false I together with the two true statements.\n\nConclusion\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Reversing the current direction when applying the right-hand grip rule.",
+        "solution.commonErrorCauses.1": "Assuming the commutator reverses the external field."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q23",
+      "sourceHash": "9f2bce715e94c00b807666067edf3740c1ec5be9cbf014725d0421af8e7a0c57",
+      "cn": {
+        "content.blocks.0.text": "一台发电机产生正弦交流电压。",
+        "content.blocks.1.text": "怎样改变才能增大周期，同时保持峰值电压不变？",
+        "content.options.0.text": "只降低转速。",
+        "content.options.1.text": "只增加线圈匝数。",
+        "content.options.2.text": "将转速减半，线圈匝数加倍。",
+        "content.options.3.text": "将转速加倍，磁感应强度减半。",
+        "content.options.4.text": "以上均不符合。",
+        "content.title": "一台发电机产生正弦交流电压。",
+        "solution.correctSolution": "已知条件\n- 周期与角速度成反比。\n- 磁场强度和线圈面积固定时，峰值电动势与 $N\\omega$ 成正比。\n\n方法\n分别判断各项变化对周期和峰值电动势的影响。\n\n解题步骤\n1. 周期为 $T=2\\pi/\\omega$，故要增大周期需降低角速度。\n2. 磁场和面积固定时，峰值电动势为 $E_0=NBA\\omega$。仅降低转速也会降低峰值。\n3. 选项 C 将 $\\omega$ 减半并将 $N$ 加倍，新周期为 $2T$，而 $(2N)(\\omega/2)=N\\omega$ 使峰值保持不变。\n※ 峰值不变不等于转速不变。匝数加倍可补偿转速减半，但周期只由转速决定。\n4. 选项 D 通过磁场与转速的变化相互补偿也能维持峰值，但转速加倍使周期减半，变化方向不符合要求。\n\n复核\n$(2N)(\\omega/2)=N\\omega$，因此峰值电动势不变，周期加倍。\n\n选项核对\n- A: 降低转速使周期增大，但也使峰值电压降低，因为 $E_0\\propto\\omega$。\n- B: 增加匝数会提高峰值电压，但不改变转动周期。\n- C: 角速度减半使周期加倍，匝数加倍在 $E_0=NBA\\omega$ 中起到补偿作用，使峰值不变。\n- D: 转速加倍使周期缩短。磁感应强度减半能维持峰值电压，却不能改变周期缩短的趋势。\n- E: 选项 C 同时满足两个要求，故“以上均不符合”错误。\n\n结论\n因此答案为 C。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "How rotation rate and turn count affect the period and peak emf of an AC generator.",
+        "solution.reviewGuidance": "Write down both constraints and consider the factors by which each quantity changes. The question asks only for a longer period. Doubling it is the outcome of C. When speed falls, increase turns, field strength or area to preserve the peak and check that the proposed change compensates exactly.",
+        "solution.correctSolution": "Given\n- The period is inversely proportional to angular speed.\n- Peak emf is proportional to $N\\omega$ when field strength and coil area are fixed.\n\nMethod\nTest how each proposed change affects both the period and the peak emf.\n\nWorking\n1. The period is $T=2\\pi/\\omega$, so increasing it requires reducing the angular speed.\n2. For fixed field and area, the peak emf is $E_0=NBA\\omega$. Reducing speed alone would also reduce the peak.\n3. Option C halves $\\omega$ and doubles $N$: the new period is $2T$ while $(2N)(\\omega/2)=N\\omega$ keeps the peak unchanged.\n※ A fixed peak does not imply fixed speed. Doubling the turns can offset halving the speed, but only the speed determines the period.\n4. Option D also preserves the peak through its field-speed compensation, but doubles speed and therefore halves the period; it fails the requested direction of change.\n\nVerification\n$(2N)(\\omega/2)=N\\omega$, so the peak emf is unchanged while the period doubles.\n\nOption check\n- A: A lower rotation rate increases the period but also lowers the peak voltage because $E_0\\propto\\omega$.\n- B: Increasing the turn count raises the peak voltage but does not change the rotation period.\n- C: Halving angular speed doubles the period; doubling the turn count compensates in $E_0=NBA\\omega$, keeping the peak unchanged.\n- D: Doubling the rotation rate shortens the period; halving the flux density can preserve the peak voltage but cannot reverse that period change.\n- E: Option C satisfies both requirements, so 'none of the above' is false.\n\nConclusion\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Meeting the period requirement without checking the peak.",
+        "solution.commonErrorCauses.1": "Assuming the period is directly proportional to angular speed."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q24",
+      "sourceHash": "bf03b29d59c548c3adfa02ef1c74482a080721efb3f3e11c67e82534c2fb2c3a",
+      "cn": {
+        "content.blocks.0.text": "半波整流器将正弦电源产生的脉冲电流供给一个 $20\\,\\Omega$ 的电阻。",
+        "content.blocks.1.text": "对于理想半波整流正弦电流，完整周期内的平均电流为 $I_0/\\pi$，其中 $I_0$ 为峰值电流。",
+        "content.blocks.2.text": "电源峰值电压为 $30\\,\\mathrm{V}$，周期为 $0.040\\,\\mathrm{s}$。在 $0.20\\,\\mathrm{s}$ 内通过电阻的电荷量是多少？假设二极管理想。",
+        "content.title": "半波整流器将正弦电源产生的脉冲电流供给一个 $20\\,\\Omega$ 的电阻。",
+        "solution.correctSolution": "已知条件\n- 电源峰值电压为 $30\\,\\mathrm{V}$，电阻为 $20\\,\\Omega$，周期为 $0.040\\,\\mathrm{s}$。\n- 对于理想半波波形，题目给出了整周期平均值 $I_\\mathrm{mean}=I_0/\\pi$。\n\n方法\n先求整流后的平均电流，再用 $Q=I_{mean}t$。\n\n解题步骤\n1. 二极管每个周期仅导通半个周期。导通时电流呈正弦波的正半波，另外半个周期电流为零。\n2. 峰值电流为 $I_0=V_0/R=30/20=1.5\\,\\mathrm{A}$。\n3. 所给时间包含 $0.20/0.040=5$ 个完整周期，因此可对整个时间段使用题给的整周期平均值，得 $I_\\mathrm{mean}=1.5/\\pi\\,\\mathrm{A}$。\n※ 题给平均电流已经按完整周期把断流的半周算进去了，不能再除以 $2$。\n4. 电荷量为电流随时间变化的图线下的面积，即平均电流乘以时间，得 $Q=(1.5/\\pi)(0.20)=0.30/\\pi\\,\\mathrm{C}$。\n5. 取 $\\pi\\simeq3.14$ 得 $Q\\simeq0.0955\\,\\mathrm{C}$，与 $0.095\\,\\mathrm{C}$ 最接近。\n\n复核\n一个周期通过的电荷量为 $(1.5/\\pi)(0.040)=0.060/\\pi\\,\\mathrm{C}$，五个周期为 $0.30/\\pi\\,\\mathrm{C}$，小于持续以峰值电流通电时的上限 $1.5(0.20)=0.30\\,\\mathrm{C}$。\n\n选项核对\n- A: 相当于又将半波整流的平均电流减半了一次。\n- B: 峰值电流为 $1.5\\,\\mathrm{A}$，半波平均电流为 $1.5/\\pi\\,\\mathrm{A}$，五个周期内的电荷量为 $0.30/\\pi\\simeq0.095\\,\\mathrm{C}$。\n- C: 使用了全波平均值 $2I_0/\\pi$，而应使用半波平均值。\n- D: 假定峰值电流在整个时段内持续流过。\n- E: $0.060\\,\\mathrm{C}$ 等于 $I_0T$，相当于用峰值电流计算一个完整周期，实际给定的时间包含五个整流周期。\n\n结论\n因此答案为 B。"
+      },
+      "en": {
+        "content.blocks.3.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Cycle-averaged current and charge integration in half-wave rectification.",
+        "solution.reviewGuidance": "Sketch a positive conducting half-cycle and a negative half-cycle with zero current. The given mean covers a full cycle, so do not divide by $2$ again. Apply it directly only to whole numbers of cycles. For fractional cycles, find the area under the curve over the actual interval. The mean is supplied, so there is no need to recall or derive the sine integral.",
+        "solution.correctSolution": "Given\n- The source peak is $30\\,\\mathrm{V}$, the resistor is $20\\,\\Omega$, and the period is $0.040\\,\\mathrm{s}$.\n- For the ideal half-wave waveform, the question supplies the full-cycle mean $I_\\mathrm{mean}=I_0/\\pi$.\n\nMethod\nFind the mean rectified current, then use $Q=I_{mean}t$.\n\nWorking\n1. The diode conducts on only one half of each cycle. On that half the current follows the positive sine pulse; during the other half it is zero.\n2. The peak current is $I_0=V_0/R=30/20=1.5\\,\\mathrm{A}$.\n3. The elapsed time contains $0.20/0.040=5$ complete cycles. The supplied full-cycle mean therefore applies to the entire interval: $I_\\mathrm{mean}=1.5/\\pi\\,\\mathrm{A}$.\n※ The given full-cycle mean already includes the non-conducting half-cycle. Do not divide by $2$ again.\n4. Charge is the area under the current-time graph, or mean current times time: $Q=(1.5/\\pi)(0.20)=0.30/\\pi\\,\\mathrm{C}$.\n5. Using $\\pi\\simeq3.14$ gives $Q\\simeq0.0955\\,\\mathrm{C}$, closest to $0.095\\,\\mathrm{C}$.\n\nVerification\nOne full cycle transfers $(1.5/\\pi)(0.040)=0.060/\\pi\\,\\mathrm{C}$; five cycles transfer $0.30/\\pi\\,\\mathrm{C}$. This is below the constant-peak bound $1.5(0.20)=0.30\\,\\mathrm{C}$.\n\nOption check\n- A: This effectively halves the half-wave mean current a second time.\n- B: The peak current is $1.5\\,\\mathrm{A}$ and the half-wave mean is $1.5/\\pi\\,\\mathrm{A}$; over five periods the charge is $0.30/\\pi\\simeq0.095\\,\\mathrm{C}$.\n- C: This uses the full-wave mean $2I_0/\\pi$ instead of the half-wave mean.\n- D: This treats the peak current as if it flowed continuously for the entire time.\n- E: $0.060\\,\\mathrm{C}$ equals $I_0T$, using peak current for one whole period; the specified interval contains five rectified cycles.\n\nConclusion\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Using the full-wave value $2I_0/\\pi$ for the half-wave mean.",
+        "solution.commonErrorCauses.1": "Multiplying peak current directly by total time.",
+        "solution.commonErrorCauses.2": "E: $1.5\\times0.040=0.060$ assumes a constant peak current and uses only one cycle. Use the area under the waveform over five cycles."
+      }
+    },
+    {
+      "code": "ESAT-2025-CN-RECALL-PHY-Q25",
+      "sourceHash": "e4ffa51c31b10840c15c90dc2e1996450b86e4056c359b0634720cdc89d1e24c",
+      "cn": {
+        "content.blocks.0.text": "某扬声器线圈有 $400$ 匝，每匝半径为 $2.5\\,\\mathrm{cm}$，位于磁感应强度为 $0.50\\,\\mathrm{mT}$ 的径向磁场中。",
+        "content.blocks.1.text": "线圈中通有 $0.40\\,\\mathrm{A}$ 的电流。线圈所受的力是多少？",
+        "content.title": "某扬声器线圈有 $400$ 匝，每匝半径为 $2.5\\,\\mathrm{cm}$，位于磁感应强度为 $0.50\\,\\mathrm{mT}$ 的径向磁场中。",
+        "solution.correctSolution": "已知条件\n- 有效导线长度为所有线圈的周长之和。\n- $B=0.50\\times10^{-3}\\,\\mathrm{T}$ 和 $r=0.025\\,\\mathrm{m}$。\n\n方法\n计算径向磁场中导线的总长度，再用 $F=BIL$。\n\n解题步骤\n1. $L=N(2\\pi r)=400(2\\pi)(0.025)=20\\pi\\,\\mathrm{m}$.\n※ 每匝有整圈导线参与受力，先用匝数乘圆周长；半径和磁感应强度都要先换成国际单位制单位。\n2. $F=(0.50\\times10^{-3})(0.40)(20\\pi)=1.26\\times10^{-2}\\,\\mathrm{N}$.\n3. 保留两位有效数字，得 $F=1.3\\times10^{-2}\\,\\mathrm{N}$。\n\n复核\n将毫特斯拉换算后，根据所给电流和导线长度，力的数量级为 $10^{-2}\\,\\mathrm{N}$ 是合理的。\n\n选项核对\n- A: 该值约为 $B I N 2\\pi r$ 的百分之一。若使用 $r=0.00025\\,\\mathrm{m}$ 代替 $0.025\\,\\mathrm{m}$，就会得到这一数量级。\n- B: 计算周长或匝数时漏乘了约为二的因子。\n- C: 由于 $BI=0.00020\\,\\mathrm{N\\,m^{-1}}$，要产生该力需有效长度 $250\\,\\mathrm{m}$，而实际只有 $20\\pi\\,\\mathrm{m}$。\n- D: 有效长度为 $400(2\\pi)(0.025)=20\\pi\\,\\mathrm{m}$，故 $F=(0.00050)(0.40)(20\\pi)\\simeq0.013\\,\\mathrm{N}$。\n- E: 将半径保留为 $2.5$ 而未换算为 $0.025\\,\\mathrm{m}$，使力增至正确值的一百倍，约为 $1.3\\,\\mathrm{N}$。\n\n结论\n因此答案为 D。"
+      },
+      "en": {
+        "content.blocks.2.text": "(Source: 2025 recalled question)",
+        "solution.examFocus": "Effective wire length and magnetic force on a loudspeaker coil.",
+        "solution.reviewGuidance": "Convert radius to metres and flux density to tesla. Multiply the circumference by the number of turns for total active length. The radial field is perpendicular to the circular wire and all axial forces add in the same direction, allowing direct use of $F=BIL$. Distinguish this from the net force on a closed loop in a uniform field.",
+        "solution.correctSolution": "Given\n- The active wire length is the total circumference of all turns.\n- $B=0.50\\times10^{-3}\\,\\mathrm{T}$ and $r=0.025\\,\\mathrm{m}$.\n\nMethod\nCalculate the total wire length in the radial field and apply $F=BIL$.\n\nWorking\n1. $L=N(2\\pi r)=400(2\\pi)(0.025)=20\\pi\\,\\mathrm{m}$.\n※ The whole circumference of every turn experiences force. Multiply the circumference by the turn count and convert both radius and flux density to SI units first.\n2. $F=(0.50\\times10^{-3})(0.40)(20\\pi)=1.26\\times10^{-2}\\,\\mathrm{N}$.\n3. To two significant figures, $F=1.3\\times10^{-2}\\,\\mathrm{N}$.\n\nVerification\nThe millitesla conversion makes a force of order $10^{-2}\\,\\mathrm{N}$ reasonable for the stated current and wire length.\n\nOption check\n- A: This is about one hundredth of $B I N 2\\pi r$; using $r=0.00025\\,\\mathrm{m}$ instead of $0.025\\,\\mathrm{m}$ would produce this scale.\n- B: This omits a factor of about two in the circumference or turn count.\n- C: Since $BI=0.00020\\,\\mathrm{N\\,m^{-1}}$, this force would require active length $250\\,\\mathrm{m}$, not the available $20\\pi\\,\\mathrm{m}$.\n- D: The active length is $400(2\\pi)(0.025)=20\\pi\\,\\mathrm{m}$, giving $F=(0.00050)(0.40)(20\\pi)\\simeq0.013\\,\\mathrm{N}$.\n- E: Keeping the radius as $2.5$ rather than $0.025\\,\\mathrm{m}$ makes the force one hundred times too large, about $1.3\\,\\mathrm{N}$.\n\nConclusion\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Using one turn’s length and omitting the factor for $400$ turns.",
+        "solution.commonErrorCauses.1": "Treating $0.50\\,\\mathrm{mT}$ as $0.50\\,\\mathrm{T}$.",
+        "solution.commonErrorCauses.2": "A: Check the conversion from centimetres to metres. It gives $2.5\\,\\mathrm{cm}=0.025\\,\\mathrm{m}$ rather than $0.00025\\,\\mathrm{m}$.",
+        "solution.commonErrorCauses.3": "C: Working back from $F/(BI)$ gives a required length of $250\\,\\mathrm{m}$, inconsistent with the total wire length $20\\pi\\,\\mathrm{m}$.",
+        "solution.commonErrorCauses.4": "E: This scale corresponds to neglecting the conversion of radius from centimetres to metres. Omitting the millitesla-to-tesla conversion would instead multiply the result by a thousand."
+      }
+    }
+  ]
+}

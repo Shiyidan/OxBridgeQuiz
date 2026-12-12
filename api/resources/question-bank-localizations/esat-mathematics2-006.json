@@ -1,0 +1,522 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "120000",
+  "questions": [
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-027",
+      "sourceHash": "de6d3c098e50528ff4d895bd399ee25a2a1e6b429ffb407f06ff15e93a681ff9",
+      "cn": {
+        "content.title": "图像 $y=x^2+8x+k$（其中 $k>20$）由图像 $y=x^2$ 平移得到。",
+        "content.blocks.0.text": "图像 $y=x^2+8x+k$（其中 $k>20$）由图像 $y=x^2$ 平移得到。",
+        "content.blocks.1.text": "使用的是哪种平移？",
+        "solution.correctSolution": "已知条件:\n\n- 图像 $y=x^2+8x+k$（其中 $k>20$）由图像 $y=x^2$ 平移得到。\n- 使用的是哪种平移？\n\n解题步骤:\n\n1. 配方：$x^2+8x+k=(x+4)^2+k-16$。\n2. 因此，将 $x$ 替换为 $x+4$，使图像向左平移 4 个单位。\n3. 因此，加上 $k-16$ 使图像向上平移，因为 $k>20$。\n4. 将推导出的截距、符号和变换与各选项核对；只有选项 A 具有全部所需特征。\n\n选项核对:\n\n- A：向左 4 个单位，向上 $k-16$ 个单位——与第 2 步确定的最终结果一致。\n- B：向右 4 个单位，向上 $k-16$ 个单位——水平方向用错。\n- C：向右 8 个单位，向上 $k$ 个单位——将系数 8 作为水平位移。\n- D：向左 4 个单位，向上 $k+16$ 个单位——加上而非减去配方的修正量 16。\n- E：向左 8 个单位，向上 $k-16$ 个单位——使用所需水平位移的两倍。\n\n结论:\n\n因此答案为 A。",
+        "content.options.0.text": "向左 4 个单位，向上 $k-16$ 个单位",
+        "content.options.1.text": "向右 4 个单位，向上 $k-16$ 个单位",
+        "content.options.2.text": "向右 8 个单位，向上 $k$ 个单位",
+        "content.options.3.text": "向左 4 个单位，向上 $k+16$ 个单位",
+        "content.options.4.text": "向左 8 个单位，向上 $k-16$ 个单位"
+      },
+      "en": {
+        "solution.examFocus": " Completing the square and translating a quadratic graph ",
+        "solution.reviewGuidance": " When reviewing “Completing the square and translating a quadratic graph”, first derive the result independently, writing out $x^2+8x+k=(x+4)^2+k-16$, $x+4$, $k-16$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options B, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing B: changing the object, relation, or operation specified in the question; recheck the derivation involving $x^2+8x+k=(x+4)^2+k-16$, $x+4$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor; recheck the derivation involving $x^2+8x+k=(x+4)^2+k-16$, $x+4$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling a power, exponent, radical, or logarithmic relation; recheck the derivation involving $x^2+8x+k=(x+4)^2+k-16$, $x+4$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: changing the object, relation, or operation specified in the question; recheck the derivation involving $x^2+8x+k=(x+4)^2+k-16$, $x+4$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- The graph $y=x^2+8x+k$, where $k>20$, is obtained by translating the graph $y=x^2$.\n- Which translation is used?\n\nSolution steps:\n\n1. Complete the square:$x^2+8x+k=(x+4)^2+k-16$.\n2. Therefore, replacing $x$ by $x+4$ translates the graph 4 units left.\n3. Therefore, adding $k-16$ translates it upward because $k>20$.\n4. Check the derived intercepts, signs and transformation against each option; only option A has every required feature.\n\nChecking the options:\n\n- A: 4 units left and $k-16$ units up  —  matches the final result established in step 2.\n- B: 4 units right and $k-16$ units up  —  uses the wrong horizontal direction.\n- C: 8 units right and $k$ units up  —  uses the coefficient 8 as the horizontal displacement.\n- D: 4 units left and $k+16$ units up  —  adds rather than subtracts the square-completion correction 16.\n- E: 8 units left and $k-16$ units up  —  uses twice the required horizontal displacement.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-001",
+      "sourceHash": "f565a39bdd9e0406f4065b178b18c5a609e0a0fd917489132d817bfe67e25dd8",
+      "cn": {
+        "content.title": "直线 $y=1-kx$（其中 $k>0$）在与曲线 $y=5-x^2$ 的交点处为该曲线的法线。",
+        "content.blocks.0.text": "直线 $y=1-kx$（其中 $k>0$）在与曲线 $y=5-x^2$ 的交点处为该曲线的法线。",
+        "content.blocks.1.text": "$k$ 的值是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 直线 $y=1-kx$（其中 $k>0$）在与曲线 $y=5-x^2$ 的交点处为该曲线的法线。\n- $k$ 的值是多少？\n\n解题步骤:\n\n1. 在 $x$ 坐标为 $p$ 的点处，切线斜率为 $-2p$，所以法线斜率为 $1/(2p)$。\n2. 直线斜率为 $-k$，从而 $p=-1/(2k)$。\n3. 因此，在交点处，$5-p^2=1-kp$。代入 $p$ 得 $5-1/(4k^2)=1+1/2$。\n4. 因此，$1/(4k^2)=7/2$，所以 $k^2=1/14$。由于 $k>0$，$k=1/\\sqrt{14}$。\n5. 将 $\\dfrac{1}{\\sqrt{14}}$ 代入原关系并验证所有题设限制；这确认了选项 B。\n\n选项核对:\n\n- A：$\\dfrac{1}{14}$——求出 $k^2$，但未取正平方根。\n- B：$\\dfrac{1}{\\sqrt{14}}$——与第 4 步确定的最终结果一致。\n- C：$\\sqrt{14}$——将所需正值取倒数。\n- D：$14$——将 $k^2$ 取倒数，并且遗漏平方根。\n- E：$\\dfrac17$——使用 $1/2$ 作为法线斜率关系，遗漏点的坐标。\n\n结论:\n\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": " Derivatives, normal gradients, and simultaneous intersection equations ",
+        "solution.reviewGuidance": " When reviewing “Derivatives, normal gradients, and simultaneous intersection equations”, first derive the result independently, writing out $-2p$, $1/(2p)$, $p=-1/(2k)$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $\\dfrac{1}{14}$; recheck the derivation involving $k^2$, $-2p$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $\\sqrt{14}$; recheck the derivation involving $-2p$, $1/(2p)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $14$; recheck the derivation involving $k^2$, $-2p$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: changing the object, relation, or operation specified in the question and therefore obtaining $\\dfrac17$; recheck the derivation involving $1/2$, $-2p$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- The line $y=1-kx$, where $k>0$, is the normal to the curve $y=5-x^2$ at their point of intersection.\n- What is the value of $k$?\n\nSolution steps:\n\n1. At a point with $x$-coordinate $p$, the tangent gradient is $-2p$, so the normal gradient is $1/(2p)$.\n2. The line gradient is $-k$, hence $p=-1/(2k)$.\n3. Therefore, at the intersection,$5-p^2=1-kp$. Substituting $p$ gives $5-1/(4k^2)=1+1/2$.\n4. Therefore,$1/(4k^2)=7/2$, so $k^2=1/14$. Since $k>0$,$k=1/\\sqrt{14}$.\n5. Substitute $\\dfrac{1}{\\sqrt{14}}$ into the original relation and verify every stated restriction; this confirms option B.\n\nChecking the options:\n\n- A:$\\dfrac{1}{14}$ —  finds $k^2$ but does not take the positive square root.\n- B:$\\dfrac{1}{\\sqrt{14}}$ —  matches the final result established in step 4.\n- C:$\\sqrt{14}$ —  takes the reciprocal of the required positive value.\n- D:$14$ —  inverts $k^2$ and also omits the square root.\n- E:$\\dfrac17$ —  uses $1/2$ as the normal-gradient relation without the point coordinate.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-002",
+      "sourceHash": "7004bf3cfa909912ab0ac3cf747021130c55bbc3d1635c71a329497116f92439",
+      "cn": {
+        "content.title": "交错等比级数",
+        "content.blocks.0.text": "交错等比级数",
+        "content.blocks.1.text": "$S=\\sum_{i=1}^{\\infty}3^{1-i}(-1)^{i+1}$",
+        "content.blocks.2.text": "拆分为包含全部正项的级数 $A$ 和包含全部负项的级数 $B$。",
+        "content.blocks.3.text": "$AB$ 是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 交错等比级数\n-$S=\\sum_{i=1}^{\\infty}3^{1-i}(-1)^{i+1}$\n- 拆分为包含全部正项的级数 $A$ 和包含全部负项的级数 $B$。\n- $AB$ 是多少？\n\n解题步骤:\n\n1. 正项为 $1+1/9+1/81+\\cdots$，所以 $A=1/(1-1/9)=9/8$。\n2. 负项为 $-1/3-1/27-1/243-\\cdots$，所以 $B=(-1/3)/(1-1/9)=-3/8$。\n3. 因此，$AB=(9/8)(-3/8)=-27/64$。\n4. 将结果代入题设的项或级数关系，并验证相邻差或比；这确认了选项 C。\n\n选项核对:\n\n- A：$-\\dfrac{9}{64}$——因遗漏 B 的首项而将其取为 $-1/8$。\n- B：$-\\dfrac38$——给出 B 而非乘积 AB。\n- C：$-\\dfrac{27}{64}$——与第 3 步确定的最终结果一致。\n- D：$\\dfrac{27}{64}$——遗漏负项级数的负号。\n- E：$\\dfrac98$——给出 A 而非 AB。\n\n结论:\n\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": " Infinite geometric series and separating positive and negative terms ",
+        "solution.reviewGuidance": " When reviewing “Infinite geometric series and separating positive and negative terms”, first derive the result independently, writing out $1+1/9+1/81+\\cdots$, $A=1/(1-1/9)=9/8$, $-1/3-1/27-1/243-\\cdots$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $-\\dfrac{9}{64}$; recheck the derivation involving $-1/8$, $1+1/9+1/81+\\cdots$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: changing the object, relation, or operation specified in the question and therefore obtaining $-\\dfrac38$; recheck the derivation involving $1+1/9+1/81+\\cdots$, $A=1/(1-1/9)=9/8$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $\\dfrac{27}{64}$; recheck the derivation involving $1+1/9+1/81+\\cdots$, $A=1/(1-1/9)=9/8$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: changing the object, relation, or operation specified in the question and therefore obtaining $\\dfrac98$; recheck the derivation involving $1+1/9+1/81+\\cdots$, $A=1/(1-1/9)=9/8$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- The alternating geometric series\n-$S=\\sum_{i=1}^{\\infty}3^{1-i}(-1)^{i+1}$\n- is separated into a series $A$ containing all its positive terms and a series $B$ containing all its negative terms.\n- What is $AB$?\n\nSolution steps:\n\n1. The positive terms are $1+1/9+1/81+\\cdots$, so $A=1/(1-1/9)=9/8$.\n2. The negative terms are $-1/3-1/27-1/243-\\cdots$, so $B=(-1/3)/(1-1/9)=-3/8$.\n3. Therefore,$AB=(9/8)(-3/8)=-27/64$.\n4. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio; this confirms option C.\n\nChecking the options:\n\n- A:$-\\dfrac{9}{64}$ —  uses $-1/8$ for B by omitting its first term.\n- B:$-\\dfrac38$ —  reports B rather than the product AB.\n- C:$-\\dfrac{27}{64}$ —  matches the final result established in step 3.\n- D:$\\dfrac{27}{64}$ —  drops the negative sign of the negative-term series.\n- E:$\\dfrac98$ —  reports A rather than AB.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-003",
+      "sourceHash": "ec5db749cd439763e229d676d727f46f39b4e56f2c6a1646672368c75594c11f",
+      "cn": {
+        "content.title": "设 $m>0$，且 $c$ 为实数。考虑方程",
+        "content.blocks.0.text": "设 $m>0$，且 $c$ 为实数。考虑方程",
+        "content.blocks.1.text": "$e^x=mx+c$。",
+        "content.blocks.2.text": "哪个命题一定成立？",
+        "solution.correctSolution": "已知条件:\n\n- 设 $m>0$，且 $c$ 为实数。考虑方程\n-$e^x=mx+c$。\n- 哪个命题一定成立？\n\n解题步骤:\n\n1. 根据题设条件，令 $h(x)=e^x-mx-c$。\n2. $h''(x)=e^x>0$，所以 h 严格凸，且 $h'$ 严格递增。\n3. 因此，一个具有一个转折点的严格凸可微函数最多与 $x$ 轴相交两次。\n4. 实际解的数量取决于 $m$ 和 c，可以为零、一或二，但绝不会超过二。\n5. 将“它至多有两个实数解”代入原关系并验证所有题设限制；这确认了选项 D。\n\n选项核对:\n\n- A：它没有实数解。——忽略了直线与指数曲线相交的参数选择。\n- B：它恰有一个实数解。——将相切情况与所有参数选择混淆。\n- C：只要 $c>1$，它就恰有两个实数解。——只使用关于 c 的条件，而阈值也取决于 $m$。\n- D：它至多有两个实数解。——与第 4 步确定的最终结果一致。\n- E：对于某个 $c$ 值，它有无穷多个实数解。——不相同的直线和指数曲线不可能在一个区间上重合，且严格凸性排除了无穷多个孤立根。\n\n结论:\n\n因此答案为 D。",
+        "content.options.0.text": "它没有实数解。",
+        "content.options.1.text": "它恰有一个实数解。",
+        "content.options.2.text": "只要 $c>1$，它就恰有两个实数解。",
+        "content.options.3.text": "它至多有两个实数解。",
+        "content.options.4.text": "对于某个 $c$ 值，它有无穷多个实数解。"
+      },
+      "en": {
+        "solution.examFocus": " Convexity of an exponential function and the number of intersections ",
+        "solution.reviewGuidance": " When reviewing “Convexity of an exponential function and the number of intersections”, first derive the result independently, writing out $h(x)=e^x-mx-c$, $h''(x)=e^x>0$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling a power, exponent, radical, or logarithmic relation; recheck the derivation involving $h(x)=e^x-mx-c$, $h''(x)=e^x>0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: changing the object, relation, or operation specified in the question; recheck the derivation involving $h(x)=e^x-mx-c$, $h''(x)=e^x>0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: changing the object, relation, or operation specified in the question; recheck the derivation involving $m$, $h(x)=e^x-mx-c$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling a power, exponent, radical, or logarithmic relation; recheck the derivation involving $h(x)=e^x-mx-c$, $h''(x)=e^x>0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- Let $m>0$ and let $c$ be real. Consider the equation\n-$e^x=mx+c$.\n- Which statement must be true?\n\nSolution steps:\n\n1. From the stated conditions, set $h(x)=e^x-mx-c$.\n2. $h''(x)=e^x>0$, so h is strictly convex and $h'$ is strictly increasing.\n3. Therefore, a strictly convex differentiable function with one turning point can cross the $x$-axis at most twice.\n4. The actual number can be zero, one or two depending on $m$ and c, but never more than two.\n5. Substitute It has at most two real solutions. into the original relation and verify every stated restriction; this confirms option D.\n\nChecking the options:\n\n- A: It has no real solutions.  —  ignores parameter choices for which the line meets the exponential.\n- B: It has exactly one real solution.  —  confuses the tangency case with every parameter choice.\n- C: It has exactly two real solutions whenever $c>1$.  —  uses a condition on c alone even though the threshold depends on $m$.\n- D: It has at most two real solutions.  —  matches the final result established in step 4.\n- E: It has infinitely many real solutions for some value of $c$.  —  a non-identical line and exponential cannot agree on an interval, and strict convexity rules out infinitely many isolated roots.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-005",
+      "sourceHash": "5f244d3cb5dd7240b047a23bffb8a4e01a3b5076b7111d4779381c13c85a7d47",
+      "cn": {
+        "content.title": "角 $\\theta$ 满足 $0<\\theta<\\frac{\\pi}{2}$ 和 $\\sin\\theta=\\frac{5}{13}$。",
+        "content.blocks.0.text": "角 $\\theta$ 满足 $0<\\theta<\\frac{\\pi}{2}$ 和 $\\sin\\theta=\\frac{5}{13}$。",
+        "content.blocks.1.text": "$\\cos\\theta$ 是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 角 $\\theta$ 满足 $0<\\theta<\\frac{\\pi}{2}$ 和 $\\sin\\theta=\\frac{5}{13}$。\n- $\\cos\\theta$ 是多少？\n\n解题步骤:\n\n1. 由 $\\sin^2\\theta+\\cos^2\\theta=1$，得 $\\cos^2\\theta=1-25/169=144/169$。\n2. 该角在第一象限。\n3. 因此，余弦为正，且 $\\cos\\theta=12/13$。\n4. 对照原图或尺寸再次核对角或长度关系及所需单位；这确认了选项 A。\n\n选项核对:\n\n- A：$\\dfrac{12}{13}$——与第 2 步确定的最终结果一致。\n- B：$\\dfrac{8}{13}$——剩余分子使用了不符合勾股关系的数。\n- C：$\\dfrac{5}{13}$——直接照搬正弦值。\n- D：$\\dfrac{5}{12}$——将两直角边之比的顺序用错。\n- E：$-\\dfrac{12}{13}$——无视第一象限条件而选择负平方根。\n\n结论:\n\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": " The Pythagorean identity and quadrant signs ",
+        "solution.reviewGuidance": " When reviewing “The Pythagorean identity and quadrant signs”, first derive the result independently, writing out $\\sin^2\\theta+\\cos^2\\theta=1$, $\\cos^2\\theta=1-25/169=144/169$, $\\cos\\theta=12/13$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options B, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing B: changing the object, relation, or operation specified in the question and therefore obtaining $\\dfrac{8}{13}$; recheck the derivation involving $\\sin^2\\theta+\\cos^2\\theta=1$, $\\cos^2\\theta=1-25/169=144/169$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: misjudging an angle relation, parallelism, quadrant, or trigonometric ratio and therefore obtaining $\\dfrac{5}{13}$; recheck the derivation involving $\\sin^2\\theta+\\cos^2\\theta=1$, $\\cos^2\\theta=1-25/169=144/169$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: changing the object, relation, or operation specified in the question and therefore obtaining $\\dfrac{5}{12}$; recheck the derivation involving $\\sin^2\\theta+\\cos^2\\theta=1$, $\\cos^2\\theta=1-25/169=144/169$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $-\\dfrac{12}{13}$; recheck the derivation involving $\\sin^2\\theta+\\cos^2\\theta=1$, $\\cos^2\\theta=1-25/169=144/169$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- The angle $\\theta$ satisfies $0<\\theta<\\frac{\\pi}{2}$ and $\\sin\\theta=\\frac{5}{13}$.\n- What is $\\cos\\theta$?\n\nSolution steps:\n\n1. By $\\sin^2\\theta+\\cos^2\\theta=1$,$\\cos^2\\theta=1-25/169=144/169$.\n2. The angle is in the first quadrant.\n3. Therefore, cosine is positive and $\\cos\\theta=12/13$.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option A.\n\nChecking the options:\n\n- A:$\\dfrac{12}{13}$ —  matches the final result established in step 2.\n- B:$\\dfrac{8}{13}$ —  uses a non-Pythagorean remaining numerator.\n- C:$\\dfrac{5}{13}$ —  copies the sine value.\n- D:$\\dfrac{5}{12}$ —  uses the ratio of the two legs in the wrong order.\n- E:$-\\dfrac{12}{13}$ —  chooses the negative square root despite the first-quadrant condition.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-006",
+      "sourceHash": "dd9c053e2c6df4a7df54494006f22672532750a4de85c7f1538f5ebfda76fce7",
+      "cn": {
+        "content.title": "如图，点 $A$、$B$、$C$ 和 $D$ 在以 $O$ 为圆心的圆上。弦 $AD$ 位于角 $BAC$ 内部。",
+        "content.blocks.0.text": "如图，点 $A$、$B$、$C$ 和 $D$ 在以 $O$ 为圆心的圆上。弦 $AD$ 位于角 $BAC$ 内部。",
+        "content.blocks.1.text": "$\\angle BAD=18^\\circ$ 且 $\\angle DAC=24^\\circ$。",
+        "content.blocks.2.text": "$\\angle OBC$ 是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 如图，点 $A$、$B$、$C$ 和 $D$ 在以 $O$ 为圆心的圆上。弦 $AD$ 位于角 $BAC$ 内部。\n-$\\angle BAD=18^\\circ$ 且 $\\angle DAC=24^\\circ$。\n- $\\angle OBC$ 是多少？\n- 带标注的图是已知信息的一部分，必须结合文字阅读。\n\n解题步骤:\n\n1. 第一个关系化简为 $\\angle BAC=18^\\circ+24^\\circ=42^\\circ$。\n2. 同弧 BC 所对的圆心角为 $\\angle BOC=84^\\circ$。\n3. 由于 $OB=OC$，三角形 OBC 为等腰三角形。\n4. 因此，$\\angle OBC=(180^\\circ-84^\\circ)/2=48^\\circ$。\n5. 对照原图或尺寸再次核对角或长度关系及所需单位；这确认了选项 B。\n\n选项核对:\n\n- A：$42^\\circ$——直接将圆周角作为底角。\n- B：$48^\\circ$——与第 4 步确定的最终结果一致。\n- C：$44^\\circ$——只从直角中减去一个已知角。\n- D：$52^\\circ$——使用 $180^\\circ-(18^\\circ+24^\\circ)$ 的一半。\n- E：$84^\\circ$——给出圆心角，而非底角。\n\n结论:\n\n因此答案为 B。",
+        "content.blocks.3.alt": "题目示意图"
+      },
+      "en": {
+        "solution.examFocus": " The angle at the centre theorem and an isosceles triangle formed by radii ",
+        "solution.reviewGuidance": " When reviewing “The angle at the centre theorem and an isosceles triangle formed by radii”, first derive the result independently, writing out $\\angle BAC=18^\\circ+24^\\circ=42^\\circ$, $\\angle BOC=84^\\circ$, $OB=OC$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $42^\\circ$; recheck the derivation involving $\\angle BAC=18^\\circ+24^\\circ=42^\\circ$, $\\angle BOC=84^\\circ$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $44^\\circ$; recheck the derivation involving $\\angle BAC=18^\\circ+24^\\circ=42^\\circ$, $\\angle BOC=84^\\circ$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: changing the object, relation, or operation specified in the question and therefore obtaining $52^\\circ$; recheck the derivation involving $180^\\circ-(18^\\circ+24^\\circ)$, $\\angle BAC=18^\\circ+24^\\circ=42^\\circ$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $84^\\circ$; recheck the derivation involving $\\angle BAC=18^\\circ+24^\\circ=42^\\circ$, $\\angle BOC=84^\\circ$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- Points $A$,$B$,$C$ and $D$ lie on a circle with centre $O$, as shown. The chord $AD$ lies inside angle $BAC$.\n-$\\angle BAD=18^\\circ$ and $\\angle DAC=24^\\circ$.\n- What is $\\angle OBC$?\n- The labelled diagram is part of the given information and must be read together with the text.\n\nSolution steps:\n\n1. The first relation simplifies to $\\angle BAC=18^\\circ+24^\\circ=42^\\circ$.\n2. The angle at the centre standing on the same arc BC is $\\angle BOC=84^\\circ$.\n3. Since $OB=OC$, triangle OBC is isosceles.\n4. Therefore,$\\angle OBC=(180^\\circ-84^\\circ)/2=48^\\circ$.\n5. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option B.\n\nChecking the options:\n\n- A:$42^\\circ$ —  uses the angle at the circumference directly as the base angle.\n- B:$48^\\circ$ —  matches the final result established in step 4.\n- C:$44^\\circ$ —  subtracts only one given angle from a right angle.\n- D:$52^\\circ$ —  uses half of $180^\\circ-(18^\\circ+24^\\circ)$.\n- E:$84^\\circ$ —  reports the central angle rather than a base angle.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-007",
+      "sourceHash": "9a793828a835776c17fee4df1f45cfbe101c0b0ac60961ec1bab59f7a205fbbc",
+      "cn": {
+        "content.title": "方程 $x^2-px+q=0$ 的根为 $a$ 和 $b$。",
+        "content.blocks.0.text": "方程 $x^2-px+q=0$ 的根为 $a$ 和 $b$。",
+        "content.blocks.1.text": "哪个方程的根为 $3a$ 和 $3b$？",
+        "solution.correctSolution": "已知条件:\n\n- 方程 $x^2-px+q=0$ 的根为 $a$ 和 $b$。\n- 哪个方程的根为 $3a$ 和 $3b$？\n\n解题步骤:\n\n1. 因此，原来的根之和为 $a+b=p$，根之积为 $ab=q$。\n2. 因此，新根之和为 $3p$，根之积为 $9q$。\n3. 以这些数为根的首一二次方程为 $x^2-3px+9q=0$。\n4. 将 $x^2-3px+9q=0$ 代入原关系并验证所有题设限制；这确认了选项 C。\n\n选项核对:\n\n- A：$x^2-3px+3q=0$——将根之积乘以 3 而非 9。\n- B：$x^2-9px+9q=0$——将根之和乘以 9。\n- C：$x^2-3px+9q=0$——与第 3 步确定的最终结果一致。\n- D：$x^2-px+9q=0$——只对根之积作缩放。\n- E：$x^2-9px+3q=0$——交换了根之和与根之积的缩放因子。\n\n结论:\n\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": " Scaling roots and Vieta’s formulas ",
+        "solution.reviewGuidance": " When reviewing “Scaling roots and Vieta’s formulas”, first derive the result independently, writing out $a+b=p$, $ab=q$, $3p$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: misusing a length, area, volume, or similarity scale relation and therefore obtaining $x^2-3px+3q=0$; recheck the derivation involving $a+b=p$, $ab=q$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: misusing a length, area, volume, or similarity scale relation and therefore obtaining $x^2-9px+9q=0$; recheck the derivation involving $a+b=p$, $ab=q$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: misusing a length, area, volume, or similarity scale relation and therefore obtaining $x^2-px+9q=0$; recheck the derivation involving $a+b=p$, $ab=q$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $x^2-9px+3q=0$; recheck the derivation involving $a+b=p$, $ab=q$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- The equation $x^2-px+q=0$ has roots $a$ and $b$.\n- Which equation has roots $3a$ and $3b$?\n\nSolution steps:\n\n1. Therefore, the original roots have sum $a+b=p$ and product $ab=q$.\n2. Therefore, the new roots have sum $3p$ and product $9q$.\n3. A monic quadratic with these roots is $x^2-3px+9q=0$.\n4. Substitute $x^2-3px+9q=0$ into the original relation and verify every stated restriction; this confirms option C.\n\nChecking the options:\n\n- A:$x^2-3px+3q=0$ —  scales the product by 3 rather than 9.\n- B:$x^2-9px+9q=0$ —  scales the sum by 9.\n- C:$x^2-3px+9q=0$ —  matches the final result established in step 3.\n- D:$x^2-px+9q=0$ —  scales only the product.\n- E:$x^2-9px+3q=0$ —  interchanges the scaling factors for sum and product.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-010",
+      "sourceHash": "68b7c1a844689e6ffe8b15bb11e7ea440429efedd0ac52d2c27d8887701aa8ad",
+      "cn": {
+        "content.title": "首一二次多项式 $F(t)=t^2-pt+q$ 的根为 $r$ 和 $s$。",
+        "content.blocks.0.text": "首一二次多项式 $F(t)=t^2-pt+q$ 的根为 $r$ 和 $s$。",
+        "content.blocks.1.text": "首一二次多项式 $G(t)=t^2-11t+24$ 的根为 $r+2$ 和 $s+2$。",
+        "content.blocks.2.text": "$p+q$ 是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 首一二次多项式 $F(t)=t^2-pt+q$ 的根为 $r$ 和 $s$。\n- 首一二次多项式 $G(t)=t^2-11t+24$ 的根为 $r+2$ 和 $s+2$。\n- $p+q$ 是多少？\n\n解题步骤:\n\n1. 因此，G 的根之和为 11，所以 $(r+2)+(s+2)=11$，从而 $r+s=7$。因此 $p=7$。\n2. 因此，G 的根之积为 24，所以 $(r+2)(s+2)=rs+2(r+s)+4=24$。\n3. 因此，代入 $r+s=7$ 得 $q+14+4=24$，所以 $q=6$。\n4. 因此，$p+q=7+6=13$。\n5. 将 $13$ 代入原关系并验证所有题设限制；这确认了选项 E。\n\n选项核对:\n\n- A：$6$——给出还原后的常数项系数 $q$，但遗漏 $p$。\n- B：$7$——给出还原后的一次项系数 $p$，但遗漏 $q$。\n- C：$11$——照搬平移后的根之和，而未还原两个原系数。\n- D：$24$——照搬平移后的根之积，而未撤销平移。\n- E：$13$——与第 4 步确定的最终结果一致。\n\n结论:\n\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": " Shifted roots and Vieta’s formulas ",
+        "solution.reviewGuidance": " When reviewing “Shifted roots and Vieta’s formulas”, first derive the result independently, writing out $(r+2)+(s+2)=11$, $r+s=7$, $p=7$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, D. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $6$; recheck the derivation involving $q$, $p$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $7$; recheck the derivation involving $p$, $q$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: misjudging a graph translation, reflection, boundary property, key point, or shaded region and therefore obtaining $11$; recheck the derivation involving $(r+2)+(s+2)=11$, $r+s=7$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing D: misjudging a graph translation, reflection, boundary property, key point, or shaded region and therefore obtaining $24$; recheck the derivation involving $(r+2)+(s+2)=11$, $r+s=7$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- A monic quadratic $F(t)=t^2-pt+q$ has roots $r$ and $s$.\n- The monic quadratic $G(t)=t^2-11t+24$ has roots $r+2$ and $s+2$.\n- What is $p+q$?\n\nSolution steps:\n\n1. Therefore, the roots of G have sum 11, so $(r+2)+(s+2)=11$ and hence $r+s=7$. Therefore $p=7$.\n2. Therefore, the roots of G have product 24, so $(r+2)(s+2)=rs+2(r+s)+4=24$.\n3. Therefore, substituting $r+s=7$ gives $q+14+4=24$, so $q=6$.\n4. Therefore,$p+q=7+6=13$.\n5. Substitute $13$ into the original relation and verify every stated restriction; this confirms option E.\n\nChecking the options:\n\n- A:$6$ —  reports the recovered constant coefficient $q$ but omits $p$.\n- B:$7$ —  reports the recovered linear coefficient $p$ but omits $q$.\n- C:$11$ —  copies the sum of the shifted roots rather than recovering both original coefficients.\n- D:$24$ —  copies the product of the shifted roots rather than undoing the translation.\n- E:$13$ —  matches the final result established in step 4.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-013",
+      "sourceHash": "d1a35a5b27a79853fb762ea1c8391887309860e338370f1499fceb0b0cca0ec5",
+      "cn": {
+        "content.title": "某学生尝试证明：若 $ab$ 为偶数且 $a$ 为奇数，则 $b$ 为偶数。",
+        "content.blocks.0.text": "某学生尝试证明：若 $ab$ 为偶数且 $a$ 为奇数，则 $b$ 为偶数。",
+        "content.blocks.1.text": "I 因为 $ab$ 为偶数，写成 $ab=2n$。",
+        "content.blocks.2.text": "II 因为 $a$ 为奇数，写成 $a=2k+1$。",
+        "content.blocks.3.text": "III 因此 $2n=(2k+1)b$。",
+        "content.blocks.4.text": "IV 展开得 $2n=2kb+2b$。",
+        "content.blocks.5.text": "V 从而 $n=b(k+1)$，所以 $b$ 为偶数。",
+        "content.blocks.6.text": "哪个命题正确？",
+        "solution.correctSolution": "已知条件:\n\n- 某学生尝试证明：若 $ab$ 为偶数且 $a$ 为奇数，则 $b$ 为偶数。\n- I 因为 $ab$ 为偶数，写成 $ab=2n$。\n- II 因为 $a$ 为奇数，写成 $a=2k+1$。\n- III 因此 $2n=(2k+1)b$。\n- IV 展开得 $2n=2kb+2b$。\n- V 从而 $n=b(k+1)$，所以 $b$ 为偶数。\n- 哪个命题正确？\n\n解题步骤:\n\n1. 第 I 行和第 II 行正确地表示偶整数和奇整数，代入后得到第 III 行。\n2. 因此，展开 $(2k+1)b$ 得 $2kb+b$，而非 $2kb+2b$。\n3. 所以第 IV 行是首个错误；第 V 行同样未能证明偶数性质，但它出现在后面。\n4. 将“首个错误出现在第 IV 行”代入原关系并验证所有题设限制；这确认了选项 C。\n\n选项核对:\n\n- A：该证明正确。——忽略了第 IV 行的错误展开。\n- B：首个错误出现在第 I 行。——否定了偶整数的标准形式。\n- C：首个错误出现在第 IV 行。——与第 3 步确定的最终结果一致。\n- D：首个错误出现在第 III 行。——将直接代入视为无效。\n- E：首个错误出现在第 II 行。——否定了奇整数的标准形式。\n\n结论:\n\n因此答案为 C。",
+        "content.options.0.text": "该证明正确。",
+        "content.options.1.text": "首个错误出现在第 I 行。",
+        "content.options.2.text": "首个错误出现在第 IV 行。",
+        "content.options.3.text": "首个错误出现在第 III 行。",
+        "content.options.4.text": "首个错误出现在第 II 行。"
+      },
+      "en": {
+        "solution.examFocus": " Reviewing an algebraic proof line by line ",
+        "solution.reviewGuidance": " When reviewing “Reviewing an algebraic proof line by line”, first derive the result independently, writing out $(2k+1)b$, $2kb+b$, $2kb+2b$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: changing the object, relation, or operation specified in the question; recheck the derivation involving $(2k+1)b$, $2kb+b$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: changing the object, relation, or operation specified in the question; recheck the derivation involving $(2k+1)b$, $2kb+b$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: changing the object, relation, or operation specified in the question; recheck the derivation involving $(2k+1)b$, $2kb+b$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: changing the object, relation, or operation specified in the question; recheck the derivation involving $(2k+1)b$, $2kb+b$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- A student attempts to prove: if $ab$ is even and $a$ is odd, then $b$ is even.\n- I Since $ab$ is even, write $ab=2n$.\n- II Since $a$ is odd, write $a=2k+1$.\n- III Therefore $2n=(2k+1)b$.\n- IV Expanding gives $2n=2kb+2b$.\n- V Hence $n=b(k+1)$, so $b$ is even.\n- Which statement is correct?\n\nSolution steps:\n\n1. Lines I and II correctly represent even and odd integers, and substitution gives line III.\n2. Therefore, expanding $(2k+1)b$ gives $2kb+b$, not $2kb+2b$.\n3. Therefore line IV is the first error; line V also does not establish evenness, but it occurs later.\n4. Substitute The first error occurs in line IV. into the original relation and verify every stated restriction; this confirms option C.\n\nChecking the options:\n\n- A: The proof is correct.  —  overlooks the incorrect expansion in line IV.\n- B: The first error occurs in line I.  —  rejects the standard form of an even integer.\n- C: The first error occurs in line IV.  —  matches the final result established in step 3.\n- D: The first error occurs in line III.  —  treats direct substitution as invalid.\n- E: The first error occurs in line II.  —  rejects the standard form of an odd integer.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-014",
+      "sourceHash": "b4ca0d818c1fea6f2069876c9d7dedf715a9a753c17ab463a4bfa204594153b0",
+      "cn": {
+        "content.title": "实数 $x$ 和 $y$ 满足",
+        "content.blocks.0.text": "实数 $x$ 和 $y$ 满足",
+        "content.blocks.1.text": "$x^2+4xy+y^2=18$",
+        "content.blocks.2.text": "和",
+        "content.blocks.3.text": "$x^2+y^2=12-2xy$。",
+        "content.blocks.4.text": "$xy$ 的值是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 实数 $x$ 和 $y$ 满足\n-$x^2+4xy+y^2=18$\n- 和\n-$x^2+y^2=12-2xy$。\n- $xy$ 的值是多少？\n\n解题步骤:\n\n1. 根据题设条件，令 $p=xy$。\n2. 因此，将 $x^2+y^2=12-2p$ 代入第一个方程：$12-2p+4p=18$。\n3. 根据题设条件，从而 $2p=6$ 且 $p=3$。\n4. 这是可行的：$x=y=\\pm\\sqrt3$ 满足两个方程，因此该方程组的条件闭合。\n5. 将 $3$ 代入原关系并验证所有题设限制；这确认了选项 D。\n\n选项核对:\n\n- A：$-3$——代入时改变乘积的符号。\n- B：$0$——错误地消去所有 xy 项。\n- C：$2$——使用系数之差，却未使用常数之差。\n- D：$3$——与第 4 步确定的最终结果一致。\n- E：$6$——停在 $2p=6$，未除以 2。\n\n结论:\n\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": " Elimination in simultaneous equations and completing a square ",
+        "solution.reviewGuidance": " When reviewing “Elimination in simultaneous equations and completing a square”, first derive the result independently, writing out $p=xy$, $x^2+y^2=12-2p$, $12-2p+4p=18$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $-3$; recheck the derivation involving $p=xy$, $x^2+y^2=12-2p$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $0$; recheck the derivation involving $p=xy$, $x^2+y^2=12-2p$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $2$; recheck the derivation involving $p=xy$, $x^2+y^2=12-2p$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: changing the object, relation, or operation specified in the question and therefore obtaining $6$; recheck the derivation involving $2p=6$, $p=xy$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- Real numbers $x$ and $y$ satisfy\n-$x^2+4xy+y^2=18$\n- and\n-$x^2+y^2=12-2xy$.\n- What is the value of $xy$?\n\nSolution steps:\n\n1. From the stated conditions, let $p=xy$.\n2. Therefore, substitute $x^2+y^2=12-2p$ into the first equation:$12-2p+4p=18$.\n3. From the stated conditions, thus $2p=6$ and $p=3$.\n4. This is feasible:$x=y=\\pm\\sqrt3$ satisfies both equations, so the system is closed.\n5. Substitute $3$ into the original relation and verify every stated restriction; this confirms option D.\n\nChecking the options:\n\n- A:$-3$ —  changes the sign of the product during substitution.\n- B:$0$ —  cancels all xy terms incorrectly.\n- C:$2$ —  uses the coefficient difference but not the constant difference.\n- D:$3$ —  matches the final result established in step 4.\n- E:$6$ —  stops at $2p=6$ without dividing by 2.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-015",
+      "sourceHash": "b4f271298741283c06b3e97e75fc928df4af8a5947034df3f2b022794e119145",
+      "cn": {
+        "content.title": "一个数列定义如下：",
+        "content.blocks.0.text": "一个数列定义如下：",
+        "content.blocks.1.text": "$x_0=2$",
+        "content.blocks.2.text": "且",
+        "content.blocks.3.text": "$x_n=6x_{n-1}\\int_0^1 y^2\\,dy$，适用于 $n\\ge1$。",
+        "content.blocks.4.text": "$x_{15}$ 是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 一个数列定义如下：\n-$x_0=2$\n- 且\n-$x_n=6x_{n-1}\\int_0^1 y^2\\,dy$，适用于 $n\\ge1$。\n- $x_{15}$ 是多少？\n\n解题步骤:\n\n1. 第一个关系化简为 $\\int_0^1y^2dy=1/3$。\n2. 因此，$x_n=2x_{n-1}$。\n3. 因此，从 $x_0=2$ 出发，乘以 2 共 15 次后，$x_{15}=2\\cdot2^{15}=2^{16}$。\n4. 将结果代入题设的项或级数关系，并验证相邻差或比；这确认了选项 E。\n\n选项核对:\n\n- A：$2^{15}$——忘记初始因子 $x_0=2$。\n- B：$3^{15}$——将积分值取倒数。\n- C：$6^{15}$——忽略积分因子。\n- D：$2\\cdot6^{15}$——将 6 作为递推的乘数。\n- E：$2^{16}$——与第 3 步确定的最终结果一致。\n\n结论:\n\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": " Definite integration and counting exponents in a recurrence ",
+        "solution.reviewGuidance": " When reviewing “Definite integration and counting exponents in a recurrence”, first derive the result independently, writing out $\\int_0^1y^2dy=1/3$, $x_n=2x_{n-1}$, $x_0=2$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, D. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $2^{15}$; recheck the derivation involving $\\int_0^1y^2dy=1/3$, $x_n=2x_{n-1}$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: changing the object, relation, or operation specified in the question and therefore obtaining $3^{15}$; recheck the derivation involving $\\int_0^1y^2dy=1/3$, $x_n=2x_{n-1}$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $6^{15}$; recheck the derivation involving $\\int_0^1y^2dy=1/3$, $x_n=2x_{n-1}$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing D: changing the object, relation, or operation specified in the question and therefore obtaining $2\\cdot6^{15}$; recheck the derivation involving $\\int_0^1y^2dy=1/3$, $x_n=2x_{n-1}$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- A sequence is defined by\n-$x_0=2$\n- and\n-$x_n=6x_{n-1}\\int_0^1 y^2\\,dy$ for $n\\ge1$.\n- What is $x_{15}$?\n\nSolution steps:\n\n1. The first relation simplifies to $\\int_0^1y^2dy=1/3$.\n2. Therefore,$x_n=2x_{n-1}$.\n3. Therefore, starting from $x_0=2$, after 15 multiplications by 2,$x_{15}=2\\cdot2^{15}=2^{16}$.\n4. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio; this confirms option E.\n\nChecking the options:\n\n- A:$2^{15}$ —  forgets the initial factor $x_0=2$.\n- B:$3^{15}$ —  inverts the integral value.\n- C:$6^{15}$ —  ignores the integral factor.\n- D:$2\\cdot6^{15}$ —  uses 6 as the recurrence multiplier.\n- E:$2^{16}$ —  matches the final result established in step 3.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-017",
+      "sourceHash": "d47bf3608b73ad11676c0fdca6fabf6cabb86c30b28832468ff126562766281f",
+      "cn": {
+        "content.title": "顶点为 $A(2,1)$、$B(-2,3)$ 和 $C(1,-2)$ 的三角形面积是多少？",
+        "content.blocks.0.text": "顶点为 $A(2,1)$、$B(-2,3)$ 和 $C(1,-2)$ 的三角形面积是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 顶点为 $A(2,1)$、$B(-2,3)$ 和 $C(1,-2)$ 的三角形面积是多少？\n\n解题步骤:\n\n1. 因此，从 A 出发的边向量为 $B-A=(-4,2)$ 和 $C-A=(-1,-3)$。\n2. 行列式的绝对值为 $|(-4)(-3)-2(-1)|=14$。\n3. 三角形面积为其一半，即 7。\n4. 对照原图或尺寸再次核对角或长度关系及所需单位；这确认了选项 B。\n\n选项核对:\n\n- A：$5$——将坐标差组合起来，未使用行列式交叉乘积。\n- B：$7$——与第 3 步确定的最终结果一致。\n- C：$6$——遗漏行列式中的一项。\n- D：$8$——行列式中使用错误符号。\n- E：$14$——给出平行四边形面积，未除以 2。\n\n结论:\n\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": " Coordinate triangle area and the shoelace formula ",
+        "solution.reviewGuidance": " When reviewing “Coordinate triangle area and the shoelace formula”, first derive the result independently, writing out $B-A=(-4,2)$, $C-A=(-1,-3)$, $|(-4)(-3)-2(-1)|=14$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $5$; recheck the derivation involving $B-A=(-4,2)$, $C-A=(-1,-3)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $6$; recheck the derivation involving $B-A=(-4,2)$, $C-A=(-1,-3)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $8$; recheck the derivation involving $B-A=(-4,2)$, $C-A=(-1,-3)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $14$; recheck the derivation involving $B-A=(-4,2)$, $C-A=(-1,-3)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- What is the area of the triangle with vertices $A(2,1)$,$B(-2,3)$ and $C(1,-2)$?\n\nSolution steps:\n\n1. Therefore, from A, the side vectors are $B-A=(-4,2)$ and $C-A=(-1,-3)$.\n2. The absolute determinant is $|(-4)(-3)-2(-1)|=14$.\n3. The triangle area is half of this, namely 7.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option B.\n\nChecking the options:\n\n- A:$5$ —  combines coordinate differences without the determinant cross-products.\n- B:$7$ —  matches the final result established in step 3.\n- C:$6$ —  omits one determinant term.\n- D:$8$ —  uses an incorrect sign in the determinant.\n- E:$14$ —  gives the parallelogram area without dividing by 2.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-018",
+      "sourceHash": "852f0b5495ba0f145c265e39d112afa86dcbf448af3a2e61b9fd415c6c38ab09",
+      "cn": {
+        "content.title": "假设出现的所有对数均有定义，哪个表达式等于",
+        "content.blocks.0.text": "假设出现的所有对数均有定义，哪个表达式等于",
+        "content.blocks.1.text": "$\\log_{10}(a^2-4b^2)$？",
+        "solution.correctSolution": "已知条件:\n\n- 假设出现的所有对数均有定义，哪个表达式等于\n-$\\log_{10}(a^2-4b^2)$？\n\n解题步骤:\n\n1. 对平方差因式分解：$a^2-4b^2=(a-2b)(a+2b)$。\n2. 乘积的对数等于各因子的对数之和。\n3. 这得到选项 D。\n\n选项核对:\n\n- A：$2\\log_{10}(a-2b)$——将两个不相等的因子当作同一个因子的平方。\n- B：$\\log_{10}(a-2b)-\\log_{10}(a+2b)$——使用商法则而非积法则。\n- C：$\\log_{10}(a-2b)+\\log_{10}(a+2b)$——与第 2 步确定的最终结果一致。\n- D：$2\\log_{10}a-4\\log_{10}b$——将对数对减法作分配。\n- E：$\\log_{10}(a^2)-\\log_{10}(4b^2)$——同样将对数内部的减法当作商。\n\n结论:\n\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": " Factorising a difference of squares and the logarithmic product rule ",
+        "solution.reviewGuidance": " When reviewing “Factorising a difference of squares and the logarithmic product rule”, first derive the result independently, writing out $a^2-4b^2=(a-2b)(a+2b)$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $2\\log_{10}(a-2b)$; recheck the derivation involving $a^2-4b^2=(a-2b)(a+2b)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: changing the object, relation, or operation specified in the question and therefore obtaining $\\log_{10}(a-2b)-\\log_{10}(a+2b)$; recheck the derivation involving $a^2-4b^2=(a-2b)(a+2b)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $2\\log_{10}a-4\\log_{10}b$; recheck the derivation involving $a^2-4b^2=(a-2b)(a+2b)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $\\log_{10}(a^2)-\\log_{10}(4b^2)$; recheck the derivation involving $a^2-4b^2=(a-2b)(a+2b)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- Assuming all logarithms shown are defined, which expression is equal to\n-$\\log_{10}(a^2-4b^2)$?\n\nSolution steps:\n\n1. Factor the difference of squares:$a^2-4b^2=(a-2b)(a+2b)$.\n2. The logarithm of a product is the sum of the logarithms.\n3. This gives option D.\n\nChecking the options:\n\n- A:$2\\log_{10}(a-2b)$ —  treats the two unequal factors as a repeated square.\n- B:$\\log_{10}(a-2b)-\\log_{10}(a+2b)$ —  uses the quotient law instead of the product law.\n- C:$\\log_{10}(a-2b)+\\log_{10}(a+2b)$ —  matches the final result established in step 2.\n- D:$2\\log_{10}a-4\\log_{10}b$ —  distributes logarithms across subtraction.\n- E:$\\log_{10}(a^2)-\\log_{10}(4b^2)$ —  again treats subtraction inside a logarithm as a quotient.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-019",
+      "sourceHash": "9782dce9d3dc7e836a3e74432b5a0a78de3aec57c9f1c2bd7cfd7e93cbcee764",
+      "cn": {
+        "content.title": "下列方程的所有解之和是多少？",
+        "content.blocks.0.text": "下列方程的所有解之和是多少？",
+        "content.blocks.1.text": "$2^{2\\cos x}-2\\sqrt2\\,2^{\\cos x}+2=0$",
+        "content.blocks.2.text": "解限定在区间 $0<x<4\\pi$ 内。",
+        "solution.correctSolution": "已知条件:\n\n- 下列方程的所有解之和是多少？\n-$2^{2\\cos x}-2\\sqrt2\\,2^{\\cos x}+2=0$\n- 解限定在区间 $0<x<4\\pi$ 内。\n\n解题步骤:\n\n1. 令 $t=2^{\\cos x}$。方程为 $(t-\\sqrt2)^2=0$。\n2. 因此，$2^{\\cos x}=2^{1/2}$ 且 $\\cos x=1/2$。\n3. 在 $0<x<4\\pi$ 内，解为 $\\pi/3,5\\pi/3,7\\pi/3,11\\pi/3$。\n4. 它们的和为 $24\\pi/3=8\\pi$。\n5. 在原不等式中检验边界值及每个区间内的一个值；有效区间对应选项 D。\n\n选项核对:\n\n- A：$2\\pi$——只对第一个周期内的两个解求和。\n- B：$4\\pi$——计入四个解，但求平均而非求和。\n- C：$6\\pi$——使用对称但不完整的一组根。\n- D：$8\\pi$——与第 4 步确定的最终结果一致。\n- E：没有解。——假定 $\\sqrt2$ 位于 $2^{\\cos x}$ 的值域之外。\n\n结论:\n\n因此答案为 D。",
+        "content.options.4.text": "没有解。"
+      },
+      "en": {
+        "solution.examFocus": " Exponential substitution, a trigonometric equation, and enumerating periods ",
+        "solution.reviewGuidance": " When reviewing “Exponential substitution, a trigonometric equation, and enumerating periods”, first derive the result independently, writing out $t=2^{\\cos x}$, $(t-\\sqrt2)^2=0$, $2^{\\cos x}=2^{1/2}$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $2\\pi$; recheck the derivation involving $t=2^{\\cos x}$, $(t-\\sqrt2)^2=0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: mishandling the sample space, combination count, or counting range and therefore obtaining $4\\pi$; recheck the derivation involving $t=2^{\\cos x}$, $(t-\\sqrt2)^2=0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $6\\pi$; recheck the derivation involving $t=2^{\\cos x}$, $(t-\\sqrt2)^2=0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: misusing the definition of a statistic or the range of the data; recheck the derivation involving $\\sqrt2$, $2^{\\cos x}$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- What is the sum of all solutions of\n-$2^{2\\cos x}-2\\sqrt2\\,2^{\\cos x}+2=0$\n- in the interval $0<x<4\\pi$?\n\nSolution steps:\n\n1. Let $t=2^{\\cos x}$. The equation is $(t-\\sqrt2)^2=0$.\n2. Therefore,$2^{\\cos x}=2^{1/2}$ and $\\cos x=1/2$.\n3. In $0<x<4\\pi$, the solutions are $\\pi/3,5\\pi/3,7\\pi/3,11\\pi/3$.\n4. Their sum is $24\\pi/3=8\\pi$.\n5. Test the boundary values and one value from each interval in the original inequality; the valid interval corresponds to option D.\n\nChecking the options:\n\n- A:$2\\pi$ —  sums only the two solutions in the first period.\n- B:$4\\pi$ —  counts four solutions but averages rather than sums them.\n- C:$6\\pi$ —  uses a symmetric but incomplete set of roots.\n- D:$8\\pi$ —  matches the final result established in step 4.\n- E: There are no solutions.  —  assumes $\\sqrt2$ lies outside the range of $2^{\\cos x}$.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-020-V2",
+      "sourceHash": "3a4d06f3bb5c03bca3ec542466e078b31d6d85db07ae8e1a2232a2931851d179",
+      "cn": {
+        "content.title": "对于曲线 $y=x^2-4x+3$，数 $k$ 满足 $1<k<3$。",
+        "content.blocks.0.text": "对于曲线 $y=x^2-4x+3$，数 $k$ 满足 $1<k<3$。",
+        "content.blocks.1.text": "曲线与 $x$ 轴之间在 $0\\le x\\le k$ 上的总面积为 $\\frac{59}{24}$。",
+        "content.blocks.2.text": "$k$ 是多少？",
+        "solution.correctSolution": "已知条件:\n- $1<k<3$，且从 $0$ 到 $k$ 的几何总面积已知。\n\n解题步骤:\n1. 因式分解得 $y=(x-1)(x-3)$。它在 $[0,1]$ 上为正，在 $[1,k]$ 上为负。\n2. 取 $F(x)=x^3/3-2x^2+3x$，且 $F(1)=4/3$，总面积为 $[F(1)-F(0)]-[F(k)-F(1)]=8/3-F(k)$。\n3. 因而 $F(k)=5/24$，得到 $8k^3-48k^2+72k-5=0$。\n4. 因式分解：$(2k-5)(4k^2-14k+1)=0$。\n5. 根为 $5/2$ 和 $(7\\pm3\\sqrt5)/4$；只有 $5/2$ 位于 $1<k<3$ 内。\n   ※ 未知上限位于负函数区间，面积方程必须反转第二段定积分的符号。\n\n验证:\n- 将 $k=5/2$ 代入分段面积表达式，恰好得到 $59/24$。\n\n选项核对:\n- A：$k=3/2$ 得到面积 $8/3-F(3/2)=37/24$，而非 $59/24$。\n- B：$k=7/4$ 得到面积 $337/192$，低于 $59/24=472/192$。\n- C：$k=2$ 是顶点横坐标，但其面积仅为 $2=48/24$。\n- D：$k=5/2$ 是面积方程中位于 $1<k<3$ 内的唯一根。\n- E：$k=11/4$ 得到面积 $167/64=501/192$，高于 $59/24$。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": " Total area with a variable upper limit, splitting by sign, a cubic equation, and filtering by an interval.",
+        "solution.reviewGuidance": " First identify the sign interval containing the unknown upper limit, then construct the total-area equation; check each algebraic root against the original interval condition.",
+        "solution.commonErrorCauses.0": " Writing total area as a single signed integral without splitting the interval.",
+        "solution.commonErrorCauses.1": " Failing to reverse the sign of the contribution from the negative interval.",
+        "solution.commonErrorCauses.2": " Failing to filter using the strict interval after solving the area equation.",
+        "solution.correctSolution": " Given:\n- $1<k<3$ and the total geometric area from $0$ to $k$ is specified.\n\nSolution steps:\n1. Factor $y=(x-1)(x-3)$. It is positive on $[0,1]$ and negative on $[1,k]$.\n2. With $F(x)=x^3/3-2x^2+3x$ and $F(1)=4/3$, total area is $[F(1)-F(0)]-[F(k)-F(1)]=8/3-F(k)$.\n3. Thus $F(k)=5/24$, giving $8k^3-48k^2+72k-5=0$.\n4. Factor: $(2k-5)(4k^2-14k+1)=0$.\n5. The roots are $5/2$ and $(7\\pm3\\sqrt5)/4$; only $5/2$ lies in $1<k<3$.\n   ※ The unknown upper limit lies in an interval where the function is negative, so reverse the sign of the second definite integral in the area equation.\n\nVerification:\n- Substituting $k=5/2$ into the split area expression gives exactly $59/24$.\n\nChecking the options:\n- A: $k=3/2$ gives area $8/3-F(3/2)=37/24$, not $59/24$.\n- B: $k=7/4$ gives area $337/192$, below $59/24=472/192$.\n- C: $k=2$ is the vertex abscissa, but its area is only $2=48/24$.\n- D: $k=5/2$ is the sole root of the area equation lying in $1<k<3$.\n- E: $k=11/4$ gives area $167/64=501/192$, above $59/24$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-021",
+      "sourceHash": "63383a0000f3c43bb47aef04fb3963088eee7323551ce19e637859ecc98a8076",
+      "cn": {
+        "content.title": "一个等腰直角三角形最初的直角边长为 1 cm。将上一个三角形的斜边长作为两个相等直角边的边长，构造一个新的相似三角形。然后重复此操作。",
+        "content.blocks.0.text": "一个等腰直角三角形最初的直角边长为 1 cm。将上一个三角形的斜边长作为两个相等直角边的边长，构造一个新的相似三角形。然后重复此操作。",
+        "content.blocks.1.text": "至少需要多少次操作，才能使新三角形的面积大于 $80\\text{ cm}^2$？",
+        "solution.correctSolution": "已知条件:\n\n- 一个等腰直角三角形最初的直角边长为 1 cm。将上一个三角形的斜边长作为两个相等直角边的边长，构造一个新的相似三角形。然后重复此操作。\n- 至少需要多少次操作，才能使新三角形的面积大于 $80\\text{ cm}^2$？\n- 带标注的图是已知信息的一部分，必须结合文字阅读。\n\n解题步骤:\n\n1. 初始面积为 $1/2$。\n2. 每条斜边是原直角边的 $\\sqrt2$ 倍，因此每个新三角形的面积是上一个的两倍。\n3. 经过 $n$ 次操作后，面积为 $(1/2)2^n=2^{n-1}$。\n4. 因此，$2^6=64<80$ 且 $2^7=128>80$，所以 $n-1=7$ 首次出现于 $n=8$。\n5. 对照原图或尺寸再次核对角或长度关系及所需单位；这确认了选项 A。\n\n选项核对:\n\n- A：8——与第 4 步确定的最终结果一致。\n- B：7——数的是指数，而非从初始三角形起的操作次数。\n- C：6——认为 $2^6$ 超过 80。\n- D：9——将初始三角形重复计为第 1 次操作。\n- E：10——使用周长增长而非面积增长。\n\n结论:\n\n因此答案为 A。",
+        "content.blocks.2.alt": "题目示意图"
+      },
+      "en": {
+        "solution.examFocus": " Area scale factors of similar shapes and a minimum integer threshold ",
+        "solution.reviewGuidance": " When reviewing “Area scale factors of similar shapes and a minimum integer threshold”, first derive the result independently, writing out $1/2$, $\\sqrt2$, $(1/2)2^n=2^{n-1}$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options B, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing B: mishandling the sample space, combination count, or counting range and therefore obtaining 7; recheck the derivation involving $1/2$, $\\sqrt2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: changing the object, relation, or operation specified in the question and therefore obtaining 6; recheck the derivation involving $2^6$, $1/2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling the sample space, combination count, or counting range and therefore obtaining 9; recheck the derivation involving $1/2$, $\\sqrt2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: misusing a length, area, volume, or similarity scale relation and therefore obtaining 10; recheck the derivation involving $1/2$, $\\sqrt2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- A right-angled isosceles triangle initially has legs of length 1 cm. A new similar triangle is formed using the previous hypotenuse as the length of each of its two equal legs. The operation is then repeated.\n- What is the least number of operations needed before the new triangle has area greater than $80\\text{ cm}^2$?\n- The labelled diagram is part of the given information and must be read together with the text.\n\nSolution steps:\n\n1. The initial area is $1/2$.\n2. Each hypotenuse is $\\sqrt2$ times the previous leg, so each new area is twice the previous area.\n3. After $n$ operations the area is $(1/2)2^n=2^{n-1}$.\n4. Therefore, $2^6=64<80$ and $2^7=128>80$, so $n-1=7$ first occurs at $n=8$.\n5. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option A.\n\nChecking the options:\n\n- A: 8  —  matches the final result established in step 4.\n- B: 7  —  counts the exponent rather than the operations from the initial triangle.\n- C: 6  —  uses $2^6$ as exceeding 80.\n- D: 9  —  counts the initial triangle as operation 1 twice.\n- E: 10  —  uses perimeter growth rather than area growth.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-024",
+      "sourceHash": "857a27903a4e26e1919a328d581a1b7976038883208b9239b4c08f350aa459fb",
+      "cn": {
+        "content.title": "一个函数满足",
+        "content.blocks.0.text": "一个函数满足",
+        "content.blocks.1.text": "$\\frac{dy}{dx}-2=\\frac{2x^2-6x+3}{x^4}$",
+        "content.blocks.2.text": "且 $y=4$，其对应条件为 $x=1$。",
+        "content.blocks.3.text": "哪个表达式给出 $y$？",
+        "solution.correctSolution": "已知条件:\n\n- 一个函数满足\n-$\\frac{dy}{dx}-2=\\frac{2x^2-6x+3}{x^4}$\n- 且 $y=4$，其对应条件为 $x=1$。\n- 哪个表达式给出 $y$？\n\n解题步骤:\n\n1. 将导数改写为 $dy/dx=2+2x^{-2}-6x^{-3}+3x^{-4}$。\n2. 积分得 $y=2x-2x^{-1}+3x^{-2}-x^{-3}+C$。\n3. 因此，当 $x=1$ 时，非常数项之和为 2，所以 $C=2$。\n4. 将 $y=2x-2x^{-1}+3x^{-2}-x^{-3}+2$ 代入原关系并验证所有题设限制；这确认了选项 B。\n\n选项核对:\n\n- A：$y=2x+2x^{-1}-3x^{-2}+x^{-3}+2$——颠倒了负幂积分得到的符号。\n- B：$y=2x-2x^{-1}+3x^{-2}-x^{-3}+2$——与第 3 步确定的最终结果一致。\n- C：$y=2x-2x^{-1}+3x^{-2}-x^{-3}$——遗漏积分常数和初始条件。\n- D：$y=-2x-2x^{-1}+3x^{-2}-x^{-3}+6$——积分前将常数 2 移到错误的一侧。\n- E：$y=2x-x^{-1}+3x^{-2}-2x^{-3}+2$——两项中除以指数的运算有误。\n\n结论:\n\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": " Integrating negative integer powers and using an initial value to determine a constant ",
+        "solution.reviewGuidance": " When reviewing “Integrating negative integer powers and using an initial value to determine a constant”, first derive the result independently, writing out $dy/dx=2+2x^{-2}-6x^{-3}+3x^{-4}$, $y=2x-2x^{-1}+3x^{-2}-x^{-3}+C$, $x=1$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $y=2x+2x^{-1}-3x^{-2}+x^{-3}+2$; recheck the derivation involving $dy/dx=2+2x^{-2}-6x^{-3}+3x^{-4}$, $y=2x-2x^{-1}+3x^{-2}-x^{-3}+C$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $y=2x-2x^{-1}+3x^{-2}-x^{-3}$; recheck the derivation involving $dy/dx=2+2x^{-2}-6x^{-3}+3x^{-4}$, $y=2x-2x^{-1}+3x^{-2}-x^{-3}+C$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: changing the object, relation, or operation specified in the question and therefore obtaining $y=-2x-2x^{-1}+3x^{-2}-x^{-3}+6$; recheck the derivation involving $dy/dx=2+2x^{-2}-6x^{-3}+3x^{-4}$, $y=2x-2x^{-1}+3x^{-2}-x^{-3}+C$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $y=2x-x^{-1}+3x^{-2}-2x^{-3}+2$; recheck the derivation involving $dy/dx=2+2x^{-2}-6x^{-3}+3x^{-4}$, $y=2x-2x^{-1}+3x^{-2}-x^{-3}+C$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- A function satisfies\n-$\\frac{dy}{dx}-2=\\frac{2x^2-6x+3}{x^4}$\n- and $y=4$ when $x=1$.\n- Which expression gives $y$?\n\nSolution steps:\n\n1. Rewrite the derivative as $dy/dx=2+2x^{-2}-6x^{-3}+3x^{-4}$.\n2. Integrating gives $y=2x-2x^{-1}+3x^{-2}-x^{-3}+C$.\n3. Therefore, at $x=1$, the non-constant terms sum to 2, so $C=2$.\n4. Substitute $y=2x-2x^{-1}+3x^{-2}-x^{-3}+2$ into the original relation and verify every stated restriction; this confirms option B.\n\nChecking the options:\n\n- A:$y=2x+2x^{-1}-3x^{-2}+x^{-3}+2$ —  reverses the signs produced by integrating negative powers.\n- B:$y=2x-2x^{-1}+3x^{-2}-x^{-3}+2$ —  matches the final result established in step 3.\n- C:$y=2x-2x^{-1}+3x^{-2}-x^{-3}$ —  omits the integration constant and initial condition.\n- D:$y=-2x-2x^{-1}+3x^{-2}-x^{-3}+6$ —  moves the constant 2 to the wrong side before integrating.\n- E:$y=2x-x^{-1}+3x^{-2}-2x^{-3}+2$ —  divides by exponents incorrectly in two terms.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-026",
+      "sourceHash": "5e4281de71f960eb963c38fea36d2b14cb1ca07536d4ca7143cdc2ef6a348e93",
+      "cn": {
+        "content.title": "$x$ 取何值时，函数",
+        "content.blocks.0.text": "$x$ 取何值时，函数",
+        "content.blocks.1.text": "$g(x)=3x^2-12x+5$",
+        "content.blocks.2.text": "递增？",
+        "solution.correctSolution": "已知条件:\n\n- $x$ 取何值时，函数\n-$g(x)=3x^2-12x+5$\n- 递增？\n\n解题步骤:\n\n1. 第一个关系化简为 $g'(x)=6x-12$。\n2. 函数在 $g'(x)>0$ 时递增，解得 $x>2$。\n3. 将 $x>2$ 代入原关系并验证所有题设限制；这确认了选项 D。\n\n选项核对:\n\n- A：$x<2$——选择导数为负的范围。\n- B：$0<x<2$——使用零与转折点之间的区间。\n- C：$x\\ge-2$——改变转折点坐标的符号。\n- D：$x>2$——与第 2 步确定的最终结果一致。\n- E：$x>4$——将一次项系数的绝对值除以 3，而非解 $g'(x)>0$。\n\n结论:\n\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": " The sign of a derivative and monotonicity of a quadratic function ",
+        "solution.reviewGuidance": " When reviewing “The sign of a derivative and monotonicity of a quadratic function”, first derive the result independently, writing out $g'(x)=6x-12$, $g'(x)>0$, $x>2$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $x<2$; recheck the derivation involving $g'(x)=6x-12$, $g'(x)>0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: changing the object, relation, or operation specified in the question and therefore obtaining $0<x<2$; recheck the derivation involving $g'(x)=6x-12$, $g'(x)>0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $x\\ge-2$; recheck the derivation involving $g'(x)=6x-12$, $g'(x)>0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $x>4$; recheck the derivation involving $g'(x)=6x-12$, $g'(x)>0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- For which values of $x$ is the function\n-$g(x)=3x^2-12x+5$\n- increasing?\n\nSolution steps:\n\n1. The first relation simplifies to $g'(x)=6x-12$.\n2. The function is increasing where $g'(x)>0$, which gives $x>2$.\n3. Substitute $x>2$ into the original relation and verify every stated restriction; this confirms option D.\n\nChecking the options:\n\n- A:$x<2$ —  selects where the derivative is negative.\n- B:$0<x<2$ —  uses the interval between zero and the turning point.\n- C:$x\\ge-2$ —  changes the sign of the turning-point coordinate.\n- D:$x>2$ —  matches the final result established in step 2.\n- E:$x>4$ —  uses the magnitude of the linear coefficient divided by 3 rather than solving $g'(x)>0$.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E02-027",
+      "sourceHash": "c9043f09d7522869585670b78ec2785f6ccc4fa18da24930d3cc6a1aa8ad1f2f",
+      "cn": {
+        "content.title": "在一个正方形内画四个半圆，各以正方形的一条边为直径。图中四个角部的透镜形区域涂有阴影。",
+        "content.blocks.0.text": "在一个正方形内画四个半圆，各以正方形的一条边为直径。图中四个角部的透镜形区域涂有阴影。",
+        "content.blocks.1.text": "正方形边长为 $4a$。阴影总面积是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 在一个正方形内画四个半圆，各以正方形的一条边为直径。图中四个角部的透镜形区域涂有阴影。\n- 正方形边长为 $4a$。阴影总面积是多少？\n- 带标注的图是已知信息的一部分，必须结合文字阅读。\n\n解题步骤:\n\n1. 每个半圆的半径为 $2a$。\n2. 一个角部的透镜形区域由两个四分之一圆扇形减去两个等腰直角三角形构成，因此其面积为 $(2a)^2(\\pi/2-1)=2a^2(\\pi-2)$。\n3. 共有四个全等的角部透镜形区域，得到 $8a^2(\\pi-2)$。\n\n选项核对:\n\n- A：$4a^2(\\pi-2)$——只计入四个角部透镜形区域中的两个。\n- B：$4\\pi a^2$——将半圆面积相加，未考虑重叠和无阴影区域。\n- C：$16a^2(\\pi-2)$——将各扇形贡献加倍，却未正确减去三角形。\n- D：$8\\pi a^2-4a^2$——总共只减去一个位于正方形角部的三角形。\n- E：$8a^2(\\pi-2)$——与第 3 步确定的最终结果一致。\n\n结论:\n\n因此答案为 E。",
+        "content.blocks.2.alt": "题目示意图"
+      },
+      "en": {
+        "solution.examFocus": " Lens area from sectors minus triangles and symmetric counting ",
+        "solution.reviewGuidance": " When reviewing “Lens area from sectors minus triangles and symmetric counting”, first derive the result independently, writing out $2a$, $(2a)^2(\\pi/2-1)=2a^2(\\pi-2)$, $8a^2(\\pi-2)$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, D. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling the sample space, combination count, or counting range and therefore obtaining $4a^2(\\pi-2)$; recheck the derivation involving $2a$, $(2a)^2(\\pi/2-1)=2a^2(\\pi-2)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: misjudging a graph translation, reflection, boundary property, key point, or shaded region and therefore obtaining $4\\pi a^2$; recheck the derivation involving $2a$, $(2a)^2(\\pi/2-1)=2a^2(\\pi-2)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $16a^2(\\pi-2)$; recheck the derivation involving $2a$, $(2a)^2(\\pi/2-1)=2a^2(\\pi-2)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing D: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $8\\pi a^2-4a^2$; recheck the derivation involving $2a$, $(2a)^2(\\pi/2-1)=2a^2(\\pi-2)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- Four semicircles are drawn inside a square, each with one side of the square as diameter. The four corner lenses shown are shaded.\n- The side length of the square is $4a$. What is the total shaded area?\n- The labelled diagram is part of the given information and must be read together with the text.\n\nSolution steps:\n\n1. Each semicircle has radius $2a$.\n2. One corner lens is formed from two quarter-circle sectors minus two right isosceles triangles, so its area is $(2a)^2(\\pi/2-1)=2a^2(\\pi-2)$.\n3. There are four congruent corner lenses, giving $8a^2(\\pi-2)$.\n\nChecking the options:\n\n- A:$4a^2(\\pi-2)$ —  counts only two of the four corner lenses.\n- B:$4\\pi a^2$ —  adds semicircle areas without accounting for overlap and unshaded regions.\n- C:$16a^2(\\pi-2)$ —  doubles each sector contribution without subtracting the triangles correctly.\n- D:$8\\pi a^2-4a^2$ —  subtracts only one square-corner triangle in total.\n- E:$8a^2(\\pi-2)$ —  matches the final result established in step 3.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-001",
+      "sourceHash": "1234f55a93e0156c38dff149e69c71d536bb5df3704007e373ba2d0eeabb238d",
+      "cn": {
+        "content.title": "两个不等式同时成立时，取值范围是什么？",
+        "content.blocks.0.text": "两个不等式同时成立时，取值范围是什么？",
+        "content.blocks.1.text": "$3x-4\\ge 2,\\qquad x^2<25$",
+        "solution.correctSolution": "已知条件:\n\n- 两个不等式同时成立时，取值范围是什么？\n-$3x-4\\ge 2,\\qquad x^2<25$\n\n解题步骤:\n\n1. 一次不等式给出 $x\\ge2$。\n2. 二次不等式给出 $-5<x<5$。\n3. 它们的交集为 $2\\le x<5$。\n\n选项核对:\n\n- A：$2\\le x<5$——与第 3 步确定的最终结果一致。\n- B：$2<x<5$——将一次不等式的端点改为不包含。\n- C：$-5<x<5$——只使用二次不等式。\n- D：$-5<x\\le2$——将一次不等式方向颠倒。\n- E：$2\\le x\\le5$——包含了二次不等式不允许的端点 $x=5$。\n\n结论:\n\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": " Inequalities in one variable, squared inequalities, and interval intersections ",
+        "solution.reviewGuidance": " When reviewing “Inequalities in one variable, squared inequalities, and interval intersections”, first derive the result independently, writing out $x\\ge2$, $-5<x<5$, $2\\le x<5$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options B, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing B: changing the object, relation, or operation specified in the question and therefore obtaining $2<x<5$; recheck the derivation involving $x\\ge2$, $-5<x<5$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $-5<x<5$; recheck the derivation involving $x\\ge2$, $-5<x<5$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $-5<x\\le2$; recheck the derivation involving $x\\ge2$, $-5<x<5$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: changing the object, relation, or operation specified in the question and therefore obtaining $2\\le x\\le5$; recheck the derivation involving $x=5$, $x\\ge2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- For which range of values are both inequalities satisfied?\n-$3x-4\\ge 2,\\qquad x^2<25$\n\nSolution steps:\n\n1. The linear inequality gives $x\\ge2$.\n2. The quadratic inequality gives $-5<x<5$.\n3. Their intersection is $2\\le x<5$.\n\nChecking the options:\n\n- A:$2\\le x<5$ —  matches the final result established in step 3.\n- B:$2<x<5$ —  make the linear endpoint strict.\n- C:$-5<x<5$ —  use only the quadratic inequality.\n- D:$-5<x\\le2$ —  reverse the linear inequality.\n- E:$2\\le x\\le5$ —  include the forbidden quadratic endpoint $x=5$.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-002",
+      "sourceHash": "207737c5af0ad0a2cf2f0e6f3edaf1ae7b1c37a57c9b533d2c2b2d72a60a8367",
+      "cn": {
+        "content.title": "圆的圆心 $O$ 位于原点，半径为 $2$。点 $C$ 在圆上且位于 $x$ 轴上方，其 $x$ 坐标为 $\\frac85$。点 $C$ 处的切线与 $x$ 轴正半轴相交于 $A$。",
+        "content.blocks.0.text": "圆的圆心 $O$ 位于原点，半径为 $2$。点 $C$ 在圆上且位于 $x$ 轴上方，其 $x$ 坐标为 $\\frac85$。点 $C$ 处的切线与 $x$ 轴正半轴相交于 $A$。",
+        "content.blocks.1.text": "$OA+OC$ 是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 圆的圆心 $O$ 位于原点，半径为 $2$。点 $C$ 在圆上且位于 $x$ 轴上方，其 $x$ 坐标为 $\\frac85$。点 $C$ 处的切线与 $x$ 轴正半轴相交于 $A$。\n- $OA+OC$ 是多少？\n- 带标注的图是已知信息的一部分，必须结合文字阅读。\n\n解题步骤:\n\n1. 由于 $C$ 位于 $x^2+y^2=4$ 上，其坐标为 $(8/5,6/5)$。\n2. 半径 $OC$ 的斜率为 $3/4$，所以切线斜率为 $-4/3$。\n3. 因此，过 $C$ 的切线到达 $y=0$ 时，水平位移为 $9/10$，从而 $OA=8/5+9/10=5/2$。\n4. 因此，$OA+OC=5/2+2=9/2$。\n5. 对照原图或尺寸再次核对角或长度关系及所需单位；这确认了选项 B。\n\n选项核对:\n\n- A：$4$——将两条半径相加，而未确定切线截距。\n- B：$\\frac92$——与第 4 步确定的最终结果一致。\n- C：$5$——将 $OA$ 当作 $3$-$4$-$5$ 三角形中的切线长度。\n- D：$\\frac{21}{5}$——将 $C$ 的坐标与半径相加。\n- E：$2+\\sqrt{21}$——用切线长 $AC=\\sqrt{OA^2-OC^2}$ 代替 $OA$。\n\n结论:\n\n因此答案为 B。",
+        "content.blocks.2.alt": "题目示意图"
+      },
+      "en": {
+        "solution.examFocus": " Coordinates of a point on a circle, a tangent equation, and an intercept ",
+        "solution.reviewGuidance": " When reviewing “Coordinates of a point on a circle, a tangent equation, and an intercept”, first derive the result independently, writing out $x^2+y^2=4$, $(8/5,6/5)$, $3/4$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: misjudging a graph translation, reflection, boundary property, key point, or shaded region and therefore obtaining $4$; recheck the derivation involving $x^2+y^2=4$, $(8/5,6/5)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: misjudging an angle relation, parallelism, quadrant, or trigonometric ratio and therefore obtaining $5$; recheck the derivation involving $OA$, $3$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $\\frac{21}{5}$; recheck the derivation involving $C$, $x^2+y^2=4$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: misjudging an angle relation, parallelism, quadrant, or trigonometric ratio and therefore obtaining $2+\\sqrt{21}$; recheck the derivation involving $AC=\\sqrt{OA^2-OC^2}$, $OA$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- The circle has centre $O$ at the origin and radius $2$. The point $C$ is above the $x$-axis on the circle and has $x$-coordinate $\\frac85$. The tangent at $C$ meets the positive $x$-axis at $A$.\n- What is $OA+OC$?\n- The labelled diagram is part of the given information and must be read together with the text.\n\nSolution steps:\n\n1. Since $C$ lies on $x^2+y^2=4$, its coordinates are $(8/5,6/5)$.\n2. The radius $OC$ has slope $3/4$, so the tangent has slope $-4/3$.\n3. Therefore, the tangent through $C$ reaches $y=0$ after a horizontal displacement $9/10$, hence $OA=8/5+9/10=5/2$.\n4. Therefore,$OA+OC=5/2+2=9/2$.\n5. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option B.\n\nChecking the options:\n\n- A:$4$ —  add two radii instead of locating the tangent intercept.\n- B:$\\frac92$ —  matches the final result established in step 4.\n- C:$5$ —  treat $OA$ as the tangent length in a $3$-$4$-$5$ triangle.\n- D:$\\frac{21}{5}$ —  add the coordinates of $C$ to the radius.\n- E:$2+\\sqrt{21}$ —  use the tangent length $AC=\\sqrt{OA^2-OC^2}$ in place of $OA$.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-003",
+      "sourceHash": "d131d22fbc229267ae0fa29a1f3e14ed7d96396bb94e28da3d4c99158de759bd",
+      "cn": {
+        "content.title": "函数 $h$ 对所有实数 $x$ 均有定义。哪个条件足以保证",
+        "content.blocks.0.text": "函数 $h$ 对所有实数 $x$ 均有定义。哪个条件足以保证",
+        "content.blocks.1.text": "$$\\int_{-3}^{3}h(x)\\,dx=0?$$",
+        "solution.correctSolution": "已知条件:\n\n- 函数 $h$ 对所有实数 $x$ 均有定义。哪个条件足以保证\n-$$\\int_{-3}^{3}h(x)\\,dx=0?$$\n\n解题步骤:\n\n1. 在关于零对称的区间上，奇函数的积分为零。\n2. 因此，条件 D 恰好说明 $h$ 在该区间上为奇函数。\n3. 将 $h(-x)=-h(x)$（适用于 $-3\\le x\\le3$）代入原关系并验证所有题设限制；这确认了选项 C。\n\n选项核对:\n\n- A：$h(-3)=h(3)$——假定相等的端点值决定积分值。\n- B：$h(0)=0$——认为一个函数值就能决定总有向面积。\n- C：$h(-x)=-h(x)$，适用于 $-3\\le x\\le3$——与第 2 步确定的最终结果一致。\n- D：$h(-x)=h(x)$，适用于 $-3\\le x\\le3$——将偶对称与相消混淆。\n- E：$h(-3)=h(0)=h(3)=0$——假定三个零点就能保证有向面积为零。\n\n结论:\n\n因此答案为 C。",
+        "content.options.2.text": "$h(-x)=-h(x)$，适用于 $-3\\le x\\le3$",
+        "content.options.3.text": "$h(-x)=h(x)$，适用于 $-3\\le x\\le3$"
+      },
+      "en": {
+        "solution.examFocus": " Odd and even functions and integration over a symmetric interval ",
+        "solution.reviewGuidance": " When reviewing “Odd and even functions and integration over a symmetric interval”, first derive the result independently, writing out the key equations, boundaries, or diagram conditions in the question in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $h(-3)=h(3)$；substitute back into each stated condition to check this step, confirming that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $h(0)=0$；substitute back into each stated condition to check this step, confirming that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor；substitute back into each stated condition to check this step, confirming that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $h(-3)=h(0)=h(3)=0$；substitute back into each stated condition to check this step, confirming that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- A function $h$ is defined for all real $x$. Which condition is sufficient to guarantee that\n-$$\\int_{-3}^{3}h(x)\\,dx=0?$$\n\nSolution steps:\n\n1. On an interval symmetric about zero, the integral of an odd function is zero.\n2. Therefore, condition D states exactly that $h$ is odd on the interval.\n3. Substitute $h(-x)=-h(x)$ for $-3\\le x\\le3$ into the original relation and verify every stated restriction; this confirms option C.\n\nChecking the options:\n\n- A:$h(-3)=h(3)$ —  assume equal endpoint values determine the integral.\n- B:$h(0)=0$ —  use one function value as if it controlled total signed area.\n- C:$h(-x)=-h(x)$ for $-3\\le x\\le3$ —  matches the final result established in step 2.\n- D:$h(-x)=h(x)$ for $-3\\le x\\le3$ —  confuse even symmetry with cancellation.\n- E:$h(-3)=h(0)=h(3)=0$ —  assume three zeros force zero signed area.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-004",
+      "sourceHash": "04441bc1a00bdc62abedbb887cdee8f046c8913a38b9fe6b9ea23e568fe746a8",
+      "cn": {
+        "content.title": "直线 $3x-2y=4$ 和 $2x+y=7$ 相交于 $P$。哪个方程表示经过 $P$ 和原点的直线？",
+        "content.blocks.0.text": "直线 $3x-2y=4$ 和 $2x+y=7$ 相交于 $P$。哪个方程表示经过 $P$ 和原点的直线？",
+        "solution.correctSolution": "已知条件:\n\n- 直线 $3x-2y=4$ 和 $2x+y=7$ 相交于 $P$。哪个方程表示经过 $P$ 和原点的直线？\n\n解题步骤:\n\n1. 因此，由 $2x+y=7$ 得 $y=7-2x$。\n2. 代入得 $3x-2(7-2x)=4$，所以 $x=18/7$ 且 $y=13/7$。\n3. 过原点的直线斜率为 $13/18$，从而 $13x-18y=0$。\n4. 将 $13x-18y=0$ 代入原关系并验证所有题设限制；这确认了选项 D。\n\n选项核对:\n\n- A：$18x-13y=0$——建立直线方程时交换坐标的作用。\n- B：$13x+18y=0$——斜率符号用错。\n- C：$18x+13y=0$——既交换系数，又用错符号。\n- D：$13x-18y=0$——与第 3 步确定的最终结果一致。\n- E：$7x-13y=0$——将公分母作为 $x$ 的系数。\n\n结论:\n\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": " Simultaneous line equations and a line through the origin ",
+        "solution.reviewGuidance": " When reviewing “Simultaneous line equations and a line through the origin”, first derive the result independently, writing out $2x+y=7$, $y=7-2x$, $3x-2(7-2x)=4$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: changing the object, relation, or operation specified in the question and therefore obtaining $18x-13y=0$; recheck the derivation involving $2x+y=7$, $y=7-2x$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $13x+18y=0$; recheck the derivation involving $2x+y=7$, $y=7-2x$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $18x+13y=0$; recheck the derivation involving $2x+y=7$, $y=7-2x$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $7x-13y=0$; recheck the derivation involving $x$, $2x+y=7$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- The lines $3x-2y=4$ and $2x+y=7$ intersect at $P$. Which equation represents the line through $P$ and the origin?\n\nSolution steps:\n\n1. Therefore, from $2x+y=7$,$y=7-2x$.\n2. Substitution gives $3x-2(7-2x)=4$, so $x=18/7$ and $y=13/7$.\n3. The line through the origin has slope $13/18$, hence $13x-18y=0$.\n4. Substitute $13x-18y=0$ into the original relation and verify every stated restriction; this confirms option D.\n\nChecking the options:\n\n- A:$18x-13y=0$ —  swap the coordinate roles when forming the line.\n- B:$13x+18y=0$ —  use the wrong sign for the slope.\n- C:$18x+13y=0$ —  both swap the coefficients and use the wrong sign.\n- D:$13x-18y=0$ —  matches the final result established in step 3.\n- E:$7x-13y=0$ —  use the common denominator as the $x$ coefficient.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-005",
+      "sourceHash": "f403f3aaa730d297c84b24764d9ae6cfb39a0296c3347f2a813f96a7331d7115",
+      "cn": {
+        "content.title": "一个等差数列的第一项和第六项，分别是一个等比数列的第四项和第五项。等差数列首项为 $5$。",
+        "content.blocks.0.text": "一个等差数列的第一项和第六项，分别是一个等比数列的第四项和第五项。等差数列首项为 $5$。",
+        "content.blocks.1.text": "若 $d$ 为公差，$r$ 为公比，则 $r-d$ 是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 一个等差数列的第一项和第六项，分别是一个等比数列的第四项和第五项。等差数列首项为 $5$。\n- 若 $d$ 为公差，$r$ 为公比，则 $r-d$ 是多少？\n\n解题步骤:\n\n1. 因此，两个相邻等比项为 $5$ 和 $5+5d$。\n2. 因此，$r=(5+5d)/5=1+d$。\n3. 根据题设条件，从而 $r-d=1$。\n4. 将结果代入题设的项或级数关系，并验证相邻差或比；这确认了选项 E。\n\n选项核对:\n\n- A：$0$——假定公比等于公差。\n- B：$\\frac15$——将常数项除以 $5$，但遗漏 $d$ 的贡献。\n- C：$1+d$——给出 $r$，未减去 $d$。\n- D：$5$——给出首项，而非所求的差。\n- E：$1$——与第 3 步确定的最终结果一致。\n\n结论:\n\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": " The general arithmetic term and the ratio of adjacent geometric terms ",
+        "solution.reviewGuidance": " When reviewing “The general arithmetic term and the ratio of adjacent geometric terms”, first derive the result independently, writing out $5$, $5+5d$, $r=(5+5d)/5=1+d$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, D. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: changing the object, relation, or operation specified in the question and therefore obtaining $0$; recheck the derivation involving $5$, $5+5d$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $\\frac15$; recheck the derivation involving $d$, $5$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $1+d$; recheck the derivation involving $r$, $d$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing D: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $5$; recheck the derivation involving $5$, $5+5d$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- The first and sixth terms of an arithmetic progression are, respectively, the fourth and fifth terms of a geometric progression. The first term of the arithmetic progression is $5$.\n- If $d$ is the common difference and $r$ the common ratio, what is $r-d$?\n\nSolution steps:\n\n1. Therefore, the two consecutive geometric terms are $5$ and $5+5d$.\n2. Therefore,$r=(5+5d)/5=1+d$.\n3. From the stated conditions, hence $r-d=1$.\n4. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio; this confirms option E.\n\nChecking the options:\n\n- A:$0$ —  assume the common ratio equals the common difference.\n- B:$\\frac15$ —  divide the constant term by $5$ but omit the $d$ contribution.\n- C:$1+d$ —  report $r$ without subtracting $d$.\n- D:$5$ —  report the first term rather than the requested difference.\n- E:$1$ —  matches the final result established in step 3.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-006",
+      "sourceHash": "ec652d39b7a837b46f9c46017c54cf14cb3205cec694f070b57b898ee21c6e0d",
+      "cn": {
+        "content.title": "一个边长为 $s$ 的正方形，从上边缘挖去一块半圆。半圆直径为正方形的整条边。剩余面积为 $36$ 平方单位。",
+        "content.blocks.0.text": "一个边长为 $s$ 的正方形，从上边缘挖去一块半圆。半圆直径为正方形的整条边。剩余面积为 $36$ 平方单位。",
+        "content.blocks.1.text": "$s$ 是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 一个边长为 $s$ 的正方形，从上边缘挖去一块半圆。半圆直径为正方形的整条边。剩余面积为 $36$ 平方单位。\n- $s$ 是多少？\n- 带标注的图是已知信息的一部分，必须结合文字阅读。\n\n解题步骤:\n\n1. 半圆半径为 $s/2$，面积为 $\\pi s^2/8$。\n2. 因此，$s^2(1-\\pi/8)=36$。\n3. 因此，$s^2=288/(8-\\pi)$ 且 $s=6\\sqrt{8/(8-\\pi)}$。\n4. 对照原图或尺寸再次核对角或长度关系及所需单位；这确认了选项 A。\n\n选项核对:\n\n- A：$6\\sqrt{\\dfrac{8}{8-\\pi}}$——与第 3 步确定的最终结果一致。\n- B：$24\\sqrt{\\dfrac{2}{32-\\pi}}$——将给定直径两次减半，使用半径 $s/4$，从而得到错误方程 $s^2-\\pi(s/4)^2/2=36$。\n- C：$6\\sqrt{\\dfrac{2}{8-\\pi}}$——正确求得 $s^2=288/(8-\\pi)$ 后，又将正平方根减半一次。\n- D：$12\\sqrt{\\dfrac{1}{4-\\pi}}$——减去半径为 $s/2$ 的整个圆。\n- E：$6\\sqrt{\\dfrac{8}{8+\\pi}}$——将被挖去的半圆面积相加，而非相减。\n\n结论:\n\n因此答案为 A。",
+        "content.blocks.2.alt": "题目示意图"
+      },
+      "en": {
+        "solution.examFocus": " Composite-shape area, semicircle radius, and simplifying radicals ",
+        "solution.reviewGuidance": " When reviewing “Composite-shape area, semicircle radius, and simplifying radicals”, first derive the result independently, writing out $s/2$, $\\pi s^2/8$, $s^2(1-\\pi/8)=36$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options B, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing B: misusing a length, area, volume, or similarity scale relation and therefore obtaining $24\\sqrt{\\dfrac{2}{32-\\pi}}$; recheck the derivation involving $s/4$, $s^2-\\pi(s/4)^2/2=36$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $6\\sqrt{\\dfrac{2}{8-\\pi}}$; recheck the derivation involving $s^2=288/(8-\\pi)$, $s/2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $12\\sqrt{\\dfrac{1}{4-\\pi}}$; recheck the derivation involving $s/2$, $\\pi s^2/8$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $6\\sqrt{\\dfrac{8}{8+\\pi}}$; recheck the derivation involving $s/2$, $\\pi s^2/8$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- A square of side length $s$ has a semicircular piece removed from its upper edge. The diameter of the semicircle is the full side of the square. The remaining area is $36$ square units.\n- What is $s$?\n- The labelled diagram is part of the given information and must be read together with the text.\n\nSolution steps:\n\n1. The semicircle has radius $s/2$ and area $\\pi s^2/8$.\n2. Therefore,$s^2(1-\\pi/8)=36$.\n3. Therefore, so $s^2=288/(8-\\pi)$ and $s=6\\sqrt{8/(8-\\pi)}$.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option A.\n\nChecking the options:\n\n- A:$6\\sqrt{\\dfrac{8}{8-\\pi}}$ —  matches the final result established in step 3.\n- B:$24\\sqrt{\\dfrac{2}{32-\\pi}}$ —  halve the stated diameter twice, using radius $s/4$ and hence the incorrect equation $s^2-\\pi(s/4)^2/2=36$.\n- C:$6\\sqrt{\\dfrac{2}{8-\\pi}}$ —  halve the positive square root once more after correctly obtaining $s^2=288/(8-\\pi)$.\n- D:$12\\sqrt{\\dfrac{1}{4-\\pi}}$ —  subtract a full circle with radius $s/2$.\n- E:$6\\sqrt{\\dfrac{8}{8+\\pi}}$ —  add the removed semicircle instead of subtracting it.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    }
+  ]
+}

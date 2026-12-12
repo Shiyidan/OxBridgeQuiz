@@ -1,0 +1,263 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "120000",
+  "questions": [
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-018",
+      "sourceHash": "f1e798b7835f7968c5cecb0baaaa220e3ec4e905f79a77138d919bab302838fa",
+      "cn": {
+        "content.title": "一个等差数列的第五项为 $18$，第九项为 $30$。首项是多少？",
+        "content.blocks.0.text": "一个等差数列的第五项为 $18$，第九项为 $30$。首项是多少？",
+        "solution.examFocus": "等差数列项间距离和首项",
+        "solution.reviewGuidance": "复习“等差数列项间距离和首项”时，先独立完成推导，完整写出 $4d=30-18=12$、$d=3$、$18-4d=6$，再逐步算到最终结果。完成后分别说明选项 B、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n\n- 一个等差数列的第五项为$18$，第九项为$30$。首项是多少？\n\n解题步骤:\n\n1. 第五项与第九项之间相差四个公差，所以$4d=30-18=12$，且$d=3$。\n2. 首项为$18-4d=6$。\n3. 将结果代回题设的通项或级数关系，验证相邻项的差或比，确认选项 A。\n\n选项核对:\n\n- A：$6$——与第2步得到的最终结果一致。\n- B：$5$——将两项之差除以项号差时出错。\n- C：$3$——给出公差。\n- D：$9$——只从第五项中减去三个公差。\n- E：$12$——减去两个公差，而不是四个。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：代数变形、系数、代入或运算因子处理错误，因而得到 $5$；应重新核对 $4d=30-18=12$、$d=3$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：改变了题干指定的对象、关系或运算步骤，因而得到 $3$；应重新核对 $4d=30-18=12$、$d=3$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：正负号、加减方向或运算次序处理错误，因而得到 $9$；应重新核对 $4d=30-18=12$、$d=3$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：正负号、加减方向或运算次序处理错误，因而得到 $12$；应重新核对 $4d=30-18=12$、$d=3$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.examFocus": "Term spacing and the first term of an arithmetic sequence",
+        "solution.reviewGuidance": "When reviewing “Term spacing and the first term of an arithmetic sequence”, first work through the derivation independently, writing $4d=30-18=12$, $d=3$, $18-4d=6$ in full before working step by step to the final result. Afterwards, explain which condition, sign or operation is changed by each of options B, C, D, E. Move on to the next question type when you can derive the result independently, check it against the original conditions and accurately explain the source of each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- The fifth term of an arithmetic sequence is $18$ and the ninth term is $30$. What is the first term?\n\nWorking:\n\n1. Therefore, four common differences separate the fifth and ninth terms, so $4d=30-18=12$ and $d=3$.\n2. The first term is $18-4d=6$.\n3. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio; this confirms option A.\n\nChecking the options:\n\n- A:$6$— matches the final result established in step 2.\n- B:$5$— divide the term difference by the term number difference incorrectly.\n- C:$3$— report the common difference.\n- D:$9$— subtract only three common differences from the fifth term.\n- E:$12$— subtract two common differences rather than four.\n\nConclusion:\n\nTherefore the answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B: making an error in algebraic manipulation, coefficients, substitution or multiplicative factors leads to $5$; recheck the derivation steps involving $4d=30-18=12$, $d=3$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.1": "Choosing C: changing the quantity, relationship or calculation step specified in the question leads to $3$; recheck the derivation steps involving $4d=30-18=12$, $d=3$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.2": "Choosing D: mishandling signs, addition or subtraction, or the order of operations leads to $9$; recheck the derivation steps involving $4d=30-18=12$, $d=3$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.3": "Choosing E: mishandling signs, addition or subtraction, or the order of operations leads to $12$; recheck the derivation steps involving $4d=30-18=12$, $d=3$ and confirm that the quantities, signs and applicable conditions have not changed."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-021",
+      "sourceHash": "661e25fe65259276ddd019b9a587f6216e08d9922cd1e8c599639ca685a472a6",
+      "cn": {
+        "content.title": "以下哪个式子对于每一个 $x$（满足 $\\frac{\\pi}{6}<x<\\frac{\\pi}{3}$）都严格大于零？",
+        "content.blocks.0.text": "以下哪个式子对于每一个 $x$（满足 $\\frac{\\pi}{6}<x<\\frac{\\pi}{3}$）都严格大于零？",
+        "solution.examFocus": "三角函数区间符号与全称判断",
+        "solution.reviewGuidance": "复习“三角函数区间符号与全称判断”时，先独立完成推导，完整写出 $\\sin x$、$\\cos x$、$\\cos(2x)$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n\n- 以下哪个式子对于每一个$x$（满足$\\frac{\\pi}{6}<x<\\frac{\\pi}{3}$）都严格大于零？\n\n解题步骤:\n\n1. 在整个区间内，$\\sin x$和$\\cos x$都为正。\n2. 因此，它们的乘积严格大于零。\n3. $\\cos(2x)$在$x=\\pi/4$处变号；$\\tan x-\\sqrt3<0$；$\\ln(\\sin x)<0$；而$1-2\\sin x$并非在整个区间内都为正。\n4. 将$\\sin x\\cos x$代回原关系，并验证所有题设限制，确认选项 C。\n\n选项核对:\n\n- A：$\\cos(2x)$——只检查倍角区间的左半部分。\n- B：$\\tan x-\\sqrt3$——将不等式$\\tan x<\\sqrt3$的方向颠倒。\n- C：$\\sin x\\cos x$——与第2步得到的最终结果一致。\n- D：$\\ln(\\sin x)$——认为对数的真数为正就能保证对数值为正。\n- E：$1-2\\sin x$——只检查接近下端点时的趋势，没有检查整个区间。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A：角关系、平行关系、象限或三角比判断错误，因而得到 $\\cos(2x)$；应重新核对 $\\sin x$、$\\cos x$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：正负号、加减方向或运算次序处理错误，因而得到 $\\tan x-\\sqrt3$；应重新核对 $\\tan x<\\sqrt3$、$\\sin x$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：幂、指数、根式或对数关系处理错误，因而得到 $\\ln(\\sin x)$；应重新核对 $\\sin x$、$\\cos x$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：改变了题干指定的对象、关系或运算步骤，因而得到 $1-2\\sin x$；应重新核对 $\\sin x$、$\\cos x$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.examFocus": "Signs of trigonometric expressions on an interval and universal statements",
+        "solution.reviewGuidance": "When reviewing “Signs of trigonometric expressions on an interval and universal statements”, first work through the derivation independently, writing $\\sin x$, $\\cos x$, $\\cos(2x)$ in full before working step by step to the final result. Afterwards, explain which condition, sign or operation is changed by each of options A, B, D, E. Move on to the next question type when you can derive the result independently, check it against the original conditions and accurately explain the source of each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- Which expression is strictly positive for every $x$ satisfying $\\frac{\\pi}{6}<x<\\frac{\\pi}{3}$?\n\nWorking:\n\n1. Therefore, throughout the interval, both $\\sin x$ and $\\cos x$ are positive.\n2. Therefore, their product is strictly positive.\n3. Therefore, $\\cos(2x)$ changes sign at $x=\\pi/4$;$\\tan x-\\sqrt3<0$;$\\ln(\\sin x)<0$; and $1-2\\sin x$ is not positive throughout.\n4. Substitute $\\sin x\\cos x$ into the original relation and verify every stated restriction; this confirms option C.\n\nChecking the options:\n\n- A:$\\cos(2x)$— check only the left part of the doubled-angle interval.\n- B:$\\tan x-\\sqrt3$— reverse the inequality $\\tan x<\\sqrt3$.\n- C:$\\sin x\\cos x$— matches the final result established in step 2.\n- D:$\\ln(\\sin x)$— assume a positive logarithm argument gives a positive logarithm.\n- E:$1-2\\sin x$— check the lower endpoint trend but not the whole interval.\n\nConclusion:\n\nTherefore the answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A: misjudging angle relationships, parallelism, quadrants or trigonometric ratios leads to $\\cos(2x)$; recheck the derivation steps involving $\\sin x$, $\\cos x$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.1": "Choosing B: mishandling signs, addition or subtraction, or the order of operations leads to $\\tan x-\\sqrt3$; recheck the derivation steps involving $\\tan x<\\sqrt3$, $\\sin x$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.2": "Choosing D: mishandling powers, exponents, roots or logarithmic relationships leads to $\\ln(\\sin x)$; recheck the derivation steps involving $\\sin x$, $\\cos x$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.3": "Choosing E: changing the quantity, relationship or calculation step specified in the question leads to $1-2\\sin x$; recheck the derivation steps involving $\\sin x$, $\\cos x$ and confirm that the quantities, signs and applicable conditions have not changed."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-024",
+      "sourceHash": "ecad9aff84a88f6863625369eae298edc89c02a32e7e470babb5e29b64741db1",
+      "cn": {
+        "content.title": "求曲线 $y=5+6x-3x^2$ 与直线 $y=5$ 所围成区域的面积。",
+        "content.blocks.0.text": "求曲线 $y=5+6x-3x^2$ 与直线 $y=5$ 所围成区域的面积。",
+        "solution.examFocus": "曲线与直线围成面积",
+        "solution.reviewGuidance": "复习“曲线与直线围成面积”时，先独立完成推导，完整写出 $6x-3x^2=0$、$x=0$、$x=2$，再逐步算到最终结果。完成后分别说明选项 B、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n\n- 求曲线$y=5+6x-3x^2$与直线$y=5$所围成区域的面积。\n\n解题步骤:\n\n1. 交点满足$6x-3x^2=0$，所以$x=0$且$x=2$。\n2. 在两交点之间，曲线位于直线上方。\n3. 面积为$\\int_0^2(6x-3x^2)\\,dx=[3x^2-x^3]_0^2=4$。\n4. 对照原图或尺寸，复核角度或长度关系及所需单位，确认选项 A。\n\n选项核对:\n\n- A：$4$——与第3步得到的最终结果一致。\n- B：$\\dfrac83$——只对二次项积分并取其大小。\n- C：$3$——尚未求出完整的原函数就代入某一个端点。\n- D：$\\dfrac{10}{3}$——对$3x^2$积分时使用了错误的系数。\n- E：$2$——将区间宽度当作面积。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：漏掉题干条件、必要项或另一组有效结果，因而得到 $\\dfrac83$；应重新核对 $6x-3x^2=0$、$x=0$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：改变了题干指定的对象、关系或运算步骤，因而得到 $3$；应重新核对 $6x-3x^2=0$、$x=0$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：代数变形、系数、代入或运算因子处理错误，因而得到 $\\dfrac{10}{3}$；应重新核对 $3x^2$、$6x-3x^2=0$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：长度、面积、体积或相似尺度关系使用错误，因而得到 $2$；应重新核对 $6x-3x^2=0$、$x=0$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.examFocus": "Area enclosed by a curve and a straight line",
+        "solution.reviewGuidance": "When reviewing “Area enclosed by a curve and a straight line”, first work through the derivation independently, writing $6x-3x^2=0$, $x=0$, $x=2$ in full before working step by step to the final result. Afterwards, explain which condition, sign or operation is changed by each of options B, C, D, E. Move on to the next question type when you can derive the result independently, check it against the original conditions and accurately explain the source of each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- Find the area enclosed by the curve $y=5+6x-3x^2$ and the line $y=5$.\n\nWorking:\n\n1. Therefore, the intersections satisfy $6x-3x^2=0$, so $x=0$ and $x=2$.\n2. The curve lies above the line between them.\n3. The area is $\\int_0^2(6x-3x^2)\\,dx=[3x^2-x^3]_0^2=4$.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option A.\n\nChecking the options:\n\n- A:$4$— matches the final result established in step 3.\n- B:$\\dfrac83$— integrate only the quadratic term in magnitude.\n- C:$3$— evaluate at one endpoint before completing the antiderivative.\n- D:$\\dfrac{10}{3}$— use an incorrect coefficient when integrating $3x^2$.\n- E:$2$— use the interval width as the area.\n\nConclusion:\n\nTherefore the answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B: omitting a condition, a necessary term or another set of valid results leads to $\\dfrac83$; recheck the derivation steps involving $6x-3x^2=0$, $x=0$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.1": "Choosing C: changing the quantity, relationship or calculation step specified in the question leads to $3$; recheck the derivation steps involving $6x-3x^2=0$, $x=0$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.2": "Choosing D: making an error in algebraic manipulation, coefficients, substitution or multiplicative factors leads to $\\dfrac{10}{3}$; recheck the derivation steps involving $3x^2$, $6x-3x^2=0$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.3": "Choosing E: misusing scale relationships for length, area, volume or similarity leads to $2$; recheck the derivation steps involving $6x-3x^2=0$, $x=0$ and confirm that the quantities, signs and applicable conditions have not changed."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-025",
+      "sourceHash": "a7c66dc1d50a4ab12870433a8618921afd435714c045ba58b147b1c679f56700",
+      "cn": {
+        "content.title": "三角形 $ABC$ 内接于一个圆心为 $O$、半径为 $3$ 厘米的圆，两底角满足 $\\angle CAB=\\angle CBA=47.5^\\circ$。",
+        "content.blocks.0.text": "三角形 $ABC$ 内接于一个圆心为 $O$、半径为 $3$ 厘米的圆，两底角满足 $\\angle CAB=\\angle CBA=47.5^\\circ$。",
+        "content.blocks.1.text": "三角形 $AOB$ 的面积是多少？",
+        "content.blocks.2.alt": "题目示意图",
+        "solution.examFocus": "圆周角定理和两边夹角面积",
+        "solution.reviewGuidance": "复习“圆周角定理和两边夹角面积”时，先独立完成推导，完整写出 $180^\\circ-2(47.5^\\circ)=85^\\circ$、$\\angle AOB=2\\angle ACB=170^\\circ$、$\\tfrac12(3)(3)\\sin170^\\circ=\\tfrac92\\sin170^\\circ$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n\n- 三角形$ABC$内接于一个圆心为$O$、半径为$3$厘米的圆，两底角满足$\\angle CAB=\\angle CBA=47.5^\\circ$。\n- 三角形$AOB$的面积是多少？\n- 标有数据的图形也是题设信息的一部分，需要结合文字阅读。\n\n解题步骤:\n\n1. $C$处的角为$180^\\circ-2(47.5^\\circ)=85^\\circ$。\n2. 因此，弦$AB$所对的圆心角为$\\angle AOB=2\\angle ACB=170^\\circ$。\n3. 面积为$\\tfrac12(3)(3)\\sin170^\\circ=\\tfrac92\\sin170^\\circ$平方厘米。\n4. 对照原图或尺寸，复核角度或长度关系及所需单位，确认选项 B。\n\n选项核对:\n\n- A：$\\frac92\\sin20^\\circ\\text{ cm}^2$——使用错误的锐角圆心角$20^\\circ$。\n- B：$\\dfrac92\\sin170^\\circ\\text{ cm}^2$——与第3步得到的最终结果一致。\n- C：$\\dfrac92\\sin85^\\circ\\text{ cm}^2$——使用圆周角，没有将其加倍。\n- D：$9\\sin10^\\circ\\text{ cm}^2$——漏掉三角形面积公式中的系数，使用$\\sin10^\\circ$。\n- E：$9\\sin170^\\circ\\text{ cm}^2$——漏掉面积公式中的因子$1/2$。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：角关系、平行关系、象限或三角比判断错误，因而得到 $\\frac92\\sin20^\\circ\\text{ cm}^2$；应重新核对 $20^\\circ$、$180^\\circ-2(47.5^\\circ)=85^\\circ$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：角关系、平行关系、象限或三角比判断错误，因而得到 $\\dfrac92\\sin85^\\circ\\text{ cm}^2$；应重新核对 $180^\\circ-2(47.5^\\circ)=85^\\circ$、$\\angle AOB=2\\angle ACB=170^\\circ$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：角关系、平行关系、象限或三角比判断错误，因而得到 $9\\sin10^\\circ\\text{ cm}^2$；应重新核对 $\\sin10^\\circ$、$180^\\circ-2(47.5^\\circ)=85^\\circ$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：长度、面积、体积或相似尺度关系使用错误，因而得到 $9\\sin170^\\circ\\text{ cm}^2$；应重新核对 $1/2$、$180^\\circ-2(47.5^\\circ)=85^\\circ$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.examFocus": "The inscribed-angle theorem and triangle area from two sides and their included angle",
+        "solution.reviewGuidance": "When reviewing “The inscribed-angle theorem and triangle area from two sides and their included angle”, first work through the derivation independently, writing $180^\\circ-2(47.5^\\circ)=85^\\circ$, $\\angle AOB=2\\angle ACB=170^\\circ$, $\\tfrac12(3)(3)\\sin170^\\circ=\\tfrac92\\sin170^\\circ$ in full before working step by step to the final result. Afterwards, explain which condition, sign or operation is changed by each of options A, C, D, E. Move on to the next question type when you can derive the result independently, check it against the original conditions and accurately explain the source of each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- Triangle $ABC$ is inscribed in a circle with centre $O$ and radius $3$ cm. The base angles satisfy $\\angle CAB=\\angle CBA=47.5^\\circ$.\n- What is the area of triangle $AOB$?\n- The labelled diagram is part of the given information and must be read together with the text.\n\nWorking:\n\n1. Therefore, the angle at $C$ is $180^\\circ-2(47.5^\\circ)=85^\\circ$.\n2. Therefore, the central angle subtending chord $AB$ is $\\angle AOB=2\\angle ACB=170^\\circ$.\n3. Therefore, the area is $\\tfrac12(3)(3)\\sin170^\\circ=\\tfrac92\\sin170^\\circ$ square centimetres.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option B.\n\nChecking the options:\n\n- A:$\\frac92\\sin20^\\circ\\text{ cm}^2$— use an incorrect acute central angle of $20^\\circ$.\n- B:$\\dfrac92\\sin170^\\circ\\text{ cm}^2$— matches the final result established in step 3.\n- C:$\\dfrac92\\sin85^\\circ\\text{ cm}^2$— use the inscribed angle rather than doubling it.\n- D:$9\\sin10^\\circ\\text{ cm}^2$— omit the triangle-area factor and use $\\sin10^\\circ$.\n- E:$9\\sin170^\\circ\\text{ cm}^2$— omit the factor $1/2$ in the area formula.\n\nConclusion:\n\nTherefore the answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A: misjudging angle relationships, parallelism, quadrants or trigonometric ratios leads to $\\frac92\\sin20^\\circ\\text{ cm}^2$; recheck the derivation steps involving $20^\\circ$, $180^\\circ-2(47.5^\\circ)=85^\\circ$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.1": "Choosing C: misjudging angle relationships, parallelism, quadrants or trigonometric ratios leads to $\\dfrac92\\sin85^\\circ\\text{ cm}^2$; recheck the derivation steps involving $180^\\circ-2(47.5^\\circ)=85^\\circ$, $\\angle AOB=2\\angle ACB=170^\\circ$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.2": "Choosing D: misjudging angle relationships, parallelism, quadrants or trigonometric ratios leads to $9\\sin10^\\circ\\text{ cm}^2$; recheck the derivation steps involving $\\sin10^\\circ$, $180^\\circ-2(47.5^\\circ)=85^\\circ$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.3": "Choosing E: misusing scale relationships for length, area, volume or similarity leads to $9\\sin170^\\circ\\text{ cm}^2$; recheck the derivation steps involving $1/2$, $180^\\circ-2(47.5^\\circ)=85^\\circ$ and confirm that the quantities, signs and applicable conditions have not changed."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-027",
+      "sourceHash": "1fde94cee288421deb7db774dc5b6e406adce9d8f8b48dbc60677c8ba7439158",
+      "cn": {
+        "content.title": "下面尝试证明一个猜想：若 $u$ 和 $v$ 都是奇整数，则 $u+v$ 不可能是奇数。",
+        "content.blocks.0.text": "下面尝试证明一个猜想：若 $u$ 和 $v$ 都是奇整数，则 $u+v$ 不可能是奇数。",
+        "content.blocks.1.text": "1. 为使用反证法，假设 $u+v$ 为奇数，所以 $u+v=2k+1$，其中 $k$ 为某个整数。",
+        "content.blocks.2.text": "2. 由于 $u$ 和 $v$ 均为奇数，可写成 $u=2m+1$ 和 $v=2n+1$，其中 $m,n$ 为整数。",
+        "content.blocks.3.text": "3. 于是 $2k+1=(2m+1)+(2n+1)=2m+2n+2$。",
+        "content.blocks.4.text": "4. 因而 $k=m+n+\\frac12$。",
+        "content.blocks.5.text": "5. 这与 $k,m,n$ 为整数矛盾。",
+        "content.blocks.6.text": "以下哪个说法正确？",
+        "content.options.0.text": "第一处错误出现在第3行。",
+        "content.options.1.text": "第一处错误出现在第1行。",
+        "content.options.2.text": "第一处错误出现在第2行。",
+        "content.options.3.text": "证明正确。",
+        "content.options.4.text": "第一处错误出现在第4行。",
+        "solution.examFocus": "奇偶表示与反证法审查",
+        "solution.reviewGuidance": "复习“奇偶表示与反证法审查”时，先独立完成推导，完整写出 题干中的关键等式、边界或图形条件，再逐步算到最终结果。完成后分别说明选项 A、B、C、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n\n- 下面尝试证明一个猜想：若$u$和$v$都是奇整数，则$u+v$不可能是奇数。\n- 1. 为使用反证法，假设$u+v$为奇数，因此$u+v=2k+1$，其中$k$为某个整数。\n- 2. 由于$u$和$v$均为奇数，可写成$u=2m+1$和$v=2n+1$，其中$m,n$为整数。\n- 3. 于是$2k+1=(2m+1)+(2n+1)=2m+2n+2$。\n- 4. 因而$k=m+n+\\frac12$。\n- 5. 这与$k,m,n$为整数矛盾。\n- 以下哪个说法正确？\n\n解题步骤:\n\n1. 第1行正确地假设了待证命题的否定。\n2. 第2行正确地表示了奇整数。\n3. 第3、4行的代数运算成立；第4行表明$k$是半整数，因为$m+n$是整数。\n4. 矛盾成立，因此证明正确。\n5. 将“证明正确”代回原关系，并验证所有题设限制，确认选项 D。\n\n选项核对:\n\n- A：第一处错误出现在第3行。——将两个奇数表示式的和错误化简。\n- B：第一处错误出现在第1行。——把有效的反证法假设误当成直接断言结论。\n- C：第一处错误出现在第2行。——不认可奇整数的标准表示。\n- D：证明正确。——与第4步得到的最终结果一致。\n- E：第一处错误出现在第4行。——认为整数可以等于某个整数加二分之一。\n\n结论:\n\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A：改变了题干指定的对象、关系或运算步骤；应逐条代回题干条件检查该步，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：改变了题干指定的对象、关系或运算步骤；应逐条代回题干条件检查该步，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 C：改变了题干指定的对象、关系或运算步骤；应逐条代回题干条件检查该步，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：改变了题干指定的对象、关系或运算步骤；应逐条代回题干条件检查该步，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.examFocus": "Representing odd and even numbers and examining a proof by contradiction",
+        "solution.reviewGuidance": "When reviewing “Representing odd and even numbers and examining a proof by contradiction”, first work through the derivation independently, writing the key equations, boundaries or diagram conditions in the question in full before working step by step to the final result. Afterwards, explain which condition, sign or operation is changed by each of options A, B, C, E. Move on to the next question type when you can derive the result independently, check it against the original conditions and accurately explain the source of each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- The following is an attempted proof of the conjecture: if $u$ and $v$ are odd integers, then $u+v$ cannot be odd.\n- 1. Suppose, for a contradiction, that $u+v$ is odd, so $u+v=2k+1$ for some integer $k$.\n- 2. Since $u$ and $v$ are odd, write $u=2m+1$ and $v=2n+1$ for integers $m,n$.\n- 3. Then $2k+1=(2m+1)+(2n+1)=2m+2n+2$.\n- 4. Hence $k=m+n+\\frac12$.\n- 5. This contradicts the fact that $k,m,n$ are integers.\n- Which statement is correct?\n\nWorking:\n\n1. Therefore, line 1 correctly assumes the negation of the desired statement.\n2. Therefore, line 2 correctly represents odd integers.\n3. Lines 3 and 4 are valid algebra, and line 4 makes $k$ a half-integer because $m+n$ is an integer.\n4. The contradiction is valid, so the proof is correct.\n5. Substitute The proof is correct. into the original relation and verify every stated restriction; this confirms option D.\n\nChecking the options:\n\n- A: The first error occurs in line 3. — incorrectly simplify the sum of the two odd representations.\n- B: The first error occurs in line 1. — mistake a valid proof-by-contradiction assumption for asserting the conclusion.\n- C: The first error occurs in line 2. — reject the standard representation of odd integers.\n- D: The proof is correct. — matches the final result established in step 4.\n- E: The first error occurs in line 4. — assume an integer may equal an integer plus one half.\n\nConclusion:\n\nTherefore the answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A: changing the quantity, relationship or calculation step specified in the question; check the step against each original condition and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.1": "Choosing B: changing the quantity, relationship or calculation step specified in the question; check the step against each original condition and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.2": "Choosing C: changing the quantity, relationship or calculation step specified in the question; check the step against each original condition and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.3": "Choosing E: changing the quantity, relationship or calculation step specified in the question; check the step against each original condition and confirm that the quantities, signs and applicable conditions have not changed."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-002",
+      "sourceHash": "f530df6d33a833da1d82266c6b8c8553cdf35e89659318fff768c3241901add3",
+      "cn": {
+        "content.title": "当 $\\alpha$ 取哪些值时，方程",
+        "content.blocks.0.text": "当 $\\alpha$ 取哪些值时，方程",
+        "content.blocks.2.text": "恰好有三个互不相同的实根？",
+        "content.options.2.text": "$\\alpha<-27$ 或 $\\alpha>5$",
+        "solution.examFocus": "三次函数极值与三个互异实根条件",
+        "solution.reviewGuidance": "复习“三次函数极值与三个互异实根条件”时，先独立完成推导，完整写出 $F(x)=x^3+3x^2-9x+\\alpha$、$F'(x)=3(x+3)(x-1)$、$F(-3)=27+\\alpha$，再逐步算到最终结果。完成后分别说明选项 B、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n\n- 当$\\alpha$取哪些值时，方程\n- $x^3+3x^2-9x+\\alpha=0$\n- 恰好有三个互不相同的实根？\n\n解题步骤:\n\n1. 对于$F(x)=x^3+3x^2-9x+\\alpha$，有$F'(x)=3(x+3)(x-1)$。\n2. 极大值为$F(-3)=27+\\alpha$，极小值为$F(1)=\\alpha-5$。\n3. 要有三个互不相同的实根，需极大值为正、极小值为负，即$\\alpha>-27$且$\\alpha<5$。\n4. 将$-27<\\alpha<5$代回原关系，并验证所有题设限制，确认选项 A。\n\n选项核对:\n\n- A：$-27<\\alpha<5$——与第3步得到的最终结果一致。\n- B：$-5<\\alpha<27$——将两个极值的顺序及符号颠倒。\n- C：$\\alpha<-27$或$\\alpha>5$——选取了转折点界限外、只有一个实根的范围。\n- D：$-27\\le\\alpha\\le5$——包含等号，此时会出现重根。\n- E：$-5<\\alpha<0$——只凭直观选取中间的一段，没有计算两个极值。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：正负号、加减方向或运算次序处理错误，因而得到 $-5<\\alpha<27$；应重新核对 $F(x)=x^3+3x^2-9x+\\alpha$、$F'(x)=3(x+3)(x-1)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：图像的平移、反射、边界性质、关键点或阴影区域判断错误；应重新核对 $F(x)=x^3+3x^2-9x+\\alpha$、$F'(x)=3(x+3)(x-1)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：幂、指数、根式或对数关系处理错误，因而得到 $-27\\le\\alpha\\le5$；应重新核对 $F(x)=x^3+3x^2-9x+\\alpha$、$F'(x)=3(x+3)(x-1)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：漏掉题干条件、必要项或另一组有效结果，因而得到 $-5<\\alpha<0$；应重新核对 $F(x)=x^3+3x^2-9x+\\alpha$、$F'(x)=3(x+3)(x-1)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.examFocus": "Stationary values of a cubic and the condition for three distinct real roots",
+        "solution.reviewGuidance": "When reviewing “Stationary values of a cubic and the condition for three distinct real roots”, first work through the derivation independently, writing $F(x)=x^3+3x^2-9x+\\alpha$, $F'(x)=3(x+3)(x-1)$, $F(-3)=27+\\alpha$ in full before working step by step to the final result. Afterwards, explain which condition, sign or operation is changed by each of options B, C, D, E. Move on to the next question type when you can derive the result independently, check it against the original conditions and accurately explain the source of each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- For which values of $\\alpha$ does the equation\n-$x^3+3x^2-9x+\\alpha=0$\n- have exactly three distinct real roots?\n\nWorking:\n\n1. Therefore, for $F(x)=x^3+3x^2-9x+\\alpha$,$F'(x)=3(x+3)(x-1)$.\n2. The local maximum is $F(-3)=27+\\alpha$ and the local minimum is $F(1)=\\alpha-5$.\n3. Three distinct real roots require the maximum to be positive and the minimum negative:$\\alpha>-27$ and $\\alpha<5$.\n4. Substitute $-27<\\alpha<5$ into the original relation and verify every stated restriction; this confirms option A.\n\nChecking the options:\n\n- A:$-27<\\alpha<5$— matches the final result established in step 3.\n- B:$-5<\\alpha<27$— reverse and change the signs of the two extremal values.\n- C:$\\alpha<-27$ or $\\alpha>5$— select the one-real-root region outside the turning-point bounds.\n- D:$-27\\le\\alpha\\le5$— include equality, which produces a repeated root.\n- E:$-5<\\alpha<0$— use only a visually central subinterval without evaluating both extrema.\n\nConclusion:\n\nTherefore the answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B: mishandling signs, addition or subtraction, or the order of operations leads to $-5<\\alpha<27$; recheck the derivation steps involving $F(x)=x^3+3x^2-9x+\\alpha$, $F'(x)=3(x+3)(x-1)$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.1": "Choosing C: misjudging a graph’s translation, reflection, boundary type, key points or shaded region; recheck the derivation steps involving $F(x)=x^3+3x^2-9x+\\alpha$, $F'(x)=3(x+3)(x-1)$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.2": "Choosing D: mishandling powers, exponents, roots or logarithmic relationships leads to $-27\\le\\alpha\\le5$; recheck the derivation steps involving $F(x)=x^3+3x^2-9x+\\alpha$, $F'(x)=3(x+3)(x-1)$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.3": "Choosing E: omitting a condition, a necessary term or another set of valid results leads to $-5<\\alpha<0$; recheck the derivation steps involving $F(x)=x^3+3x^2-9x+\\alpha$, $F'(x)=3(x+3)(x-1)$ and confirm that the quantities, signs and applicable conditions have not changed."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-004",
+      "sourceHash": "a42f7d2ee4e6f0228bb92d8e3469527092e86f2800e5ea5bdd41c3d50ffeec8e",
+      "cn": {
+        "content.title": "计算 $\\displaystyle\\int_0^4(x-\\sqrt{x})^2\\,dx$。",
+        "content.blocks.0.text": "计算 $\\displaystyle\\int_0^4(x-\\sqrt{x})^2\\,dx$。",
+        "solution.examFocus": "含根式平方展开和幂函数定积分",
+        "solution.reviewGuidance": "复习“含根式平方展开和幂函数定积分”时，先独立完成推导，完整写出 $(x-\\sqrt x)^2=x^2-2x^{3/2}+x$、$x^3/3-(4/5)x^{5/2}+x^2/2$、$x=4$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n\n- 计算$\\displaystyle\\int_0^4(x-\\sqrt{x})^2\\,dx$。\n\n解题步骤:\n\n1. 展开被积函数：$(x-\\sqrt x)^2=x^2-2x^{3/2}+x$。\n2. 一个原函数为$x^3/3-(4/5)x^{5/2}+x^2/2$。\n3. 当$x=4$时，其值为$64/3-128/5+8=56/15$；下端点的贡献为零。\n\n选项核对:\n\n- A：$\\dfrac{32}{15}$——对交叉项积分时使用系数$2/5$，而不是$4/5$。\n- B：$\\dfrac{64}{15}$——展开后漏掉$x$项。\n- C：$\\dfrac{56}{15}$——与第3步得到的最终结果一致。\n- D：$\\dfrac{88}{15}$——在原函数中使用$x^{3/2}$，而不是$x^{5/2}$。\n- E：$\\dfrac{128}{15}$——将交叉项的符号颠倒。\n\n结论:\n\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A：代数变形、系数、代入或运算因子处理错误，因而得到 $\\dfrac{32}{15}$；应重新核对 $2/5$、$4/5$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：漏掉题干条件、必要项或另一组有效结果，因而得到 $\\dfrac{64}{15}$；应重新核对 $x$、$(x-\\sqrt x)^2=x^2-2x^{3/2}+x$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：改变了题干指定的对象、关系或运算步骤，因而得到 $\\dfrac{88}{15}$；应重新核对 $x^{3/2}$、$x^{5/2}$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：正负号、加减方向或运算次序处理错误，因而得到 $\\dfrac{128}{15}$；应重新核对 $(x-\\sqrt x)^2=x^2-2x^{3/2}+x$、$x^3/3-(4/5)x^{5/2}+x^2/2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.examFocus": "Expanding a squared expression containing a radical and integrating powers",
+        "solution.reviewGuidance": "When reviewing “Expanding a squared expression containing a radical and integrating powers”, first work through the derivation independently, writing $(x-\\sqrt x)^2=x^2-2x^{3/2}+x$, $x^3/3-(4/5)x^{5/2}+x^2/2$, $x=4$ in full before working step by step to the final result. Afterwards, explain which condition, sign or operation is changed by each of options A, B, D, E. Move on to the next question type when you can derive the result independently, check it against the original conditions and accurately explain the source of each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- Evaluate $\\displaystyle\\int_0^4(x-\\sqrt{x})^2\\,dx$.\n\nWorking:\n\n1. Expand the integrand:$(x-\\sqrt x)^2=x^2-2x^{3/2}+x$.\n2. An antiderivative is $x^3/3-(4/5)x^{5/2}+x^2/2$.\n3. At $x=4$ this is $64/3-128/5+8=56/15$; the lower endpoint contributes zero.\n\nChecking the options:\n\n- A:$\\dfrac{32}{15}$— integrate the cross-term with coefficient $2/5$ instead of $4/5$.\n- B:$\\dfrac{64}{15}$— drop the $x$ term after expansion.\n- C:$\\dfrac{56}{15}$— matches the final result established in step 3.\n- D:$\\dfrac{88}{15}$— use $x^{3/2}$ rather than $x^{5/2}$ in the antiderivative.\n- E:$\\dfrac{128}{15}$— reverse the sign of the cross-term.\n\nConclusion:\n\nTherefore the answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A: making an error in algebraic manipulation, coefficients, substitution or multiplicative factors leads to $\\dfrac{32}{15}$; recheck the derivation steps involving $2/5$, $4/5$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.1": "Choosing B: omitting a condition, a necessary term or another set of valid results leads to $\\dfrac{64}{15}$; recheck the derivation steps involving $x$, $(x-\\sqrt x)^2=x^2-2x^{3/2}+x$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.2": "Choosing D: changing the quantity, relationship or calculation step specified in the question leads to $\\dfrac{88}{15}$; recheck the derivation steps involving $x^{3/2}$, $x^{5/2}$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.3": "Choosing E: mishandling signs, addition or subtraction, or the order of operations leads to $\\dfrac{128}{15}$; recheck the derivation steps involving $(x-\\sqrt x)^2=x^2-2x^{3/2}+x$, $x^3/3-(4/5)x^{5/2}+x^2/2$ and confirm that the quantities, signs and applicable conditions have not changed."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-006",
+      "sourceHash": "5ccbfed4970df110b31233e06903cc11e9393108a0ee76e7ffb02f5dbe81f42f",
+      "cn": {
+        "content.title": "图中给出了 $y=y(x)$ 图像的一小段。哪一行给出了 $y$、$dy/dx$ 和 $d^2y/dx^2$ 在这一整段上的符号？",
+        "content.blocks.0.text": "图中给出了 $y=y(x)$ 图像的一小段。哪一行给出了 $y$、$dy/dx$ 和 $d^2y/dx^2$ 在这一整段上的符号？",
+        "content.blocks.1.alt": "题目示意图",
+        "solution.examFocus": "函数图像的值、单调性和凹凸性",
+        "solution.reviewGuidance": "复习“函数图像的值、单调性和凹凸性”时，先独立完成推导，完整写出 $y<0$、$y'>0$、$y''<0$，再逐步算到最终结果。完成后分别说明选项 A、B、C、D 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n\n- 图中给出了$y=y(x)$图像的一小段。哪一行给出了$y$、$dy/dx$和$d^2y/dx^2$在这一整段上的符号？\n- 标有数据的图形也是题设信息的一部分，需要结合文字阅读。\n\n解题步骤:\n\n1. 曲线位于$x$轴下方，所以$y<0$。\n2. 曲线从左向右上升，所以$y'>0$。\n3. 随着$x$增大，斜率减小，因此曲线向下凹，且$y''<0$。\n4. 对照各选项检查所得截距、符号和变换，只有选项 E 具备全部所需特征。\n\n选项核对:\n\n- A：$y:+,\\quad y':+,\\quad y'':-$——忽略图像位于$x$轴下方。\n- B：$y:-,\\quad y':-,\\quad y'':+$——将函数值为负与斜率为负混淆。\n- C：$y:-,\\quad y':+,\\quad y'':+$——把逐渐变平的曲线看成向上凹。\n- D：$y:+,\\quad y':-,\\quad y'':-$——将函数值的符号和变化方向都颠倒。\n- E：$y:-,\\quad y':+,\\quad y'':-$——与第3步得到的最终结果一致。\n\n结论:\n\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A：图像的平移、反射、边界性质、关键点或阴影区域判断错误，因而得到 $y:+,\\quad y':+,\\quad y'':-$；应重新核对 $x$、$y<0$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：正负号、加减方向或运算次序处理错误，因而得到 $y:-,\\quad y':-,\\quad y'':+$；应重新核对 $y<0$、$y'>0$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 C：图像的平移、反射、边界性质、关键点或阴影区域判断错误，因而得到 $y:-,\\quad y':+,\\quad y'':+$；应重新核对 $y<0$、$y'>0$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 D：正负号、加减方向或运算次序处理错误，因而得到 $y:+,\\quad y':-,\\quad y'':-$；应重新核对 $y<0$、$y'>0$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.examFocus": "Function values, monotonicity and concavity from a graph",
+        "solution.reviewGuidance": "When reviewing “Function values, monotonicity and concavity from a graph”, first work through the derivation independently, writing $y<0$, $y'>0$, $y''<0$ in full before working step by step to the final result. Afterwards, explain which condition, sign or operation is changed by each of options A, B, C, D. Move on to the next question type when you can derive the result independently, check it against the original conditions and accurately explain the source of each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- A short section of the graph of $y=y(x)$ is shown. Which row gives the signs of $y$,$dy/dx$ and $d^2y/dx^2$ throughout the section?\n- The labelled diagram is part of the given information and must be read together with the text.\n\nWorking:\n\n1. The curve lies below the $x$-axis, so $y<0$.\n2. Therefore, it rises from left to right, so $y'>0$.\n3. Its gradient decreases as $x$ increases, so it is concave down and $y''<0$.\n4. Check the derived intercepts, signs and transformation against each option; only option E has every required feature.\n\nChecking the options:\n\n- A:$y:+,\\quad y':+,\\quad y'':-$— ignore that the graph lies below the $x$-axis.\n- B:$y:-,\\quad y':-,\\quad y'':+$— confuse a negative function value with a negative gradient.\n- C:$y:-,\\quad y':+,\\quad y'':+$— read the flattening curve as concave up.\n- D:$y:+,\\quad y':-,\\quad y'':-$— reverse both the function sign and direction of motion.\n- E:$y:-,\\quad y':+,\\quad y'':-$— matches the final result established in step 3.\n\nConclusion:\n\nTherefore the answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A: misjudging a graph’s translation, reflection, boundary type, key points or shaded region leads to $y:+,\\quad y':+,\\quad y'':-$; recheck the derivation steps involving $x$, $y<0$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.1": "Choosing B: mishandling signs, addition or subtraction, or the order of operations leads to $y:-,\\quad y':-,\\quad y'':+$; recheck the derivation steps involving $y<0$, $y'>0$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.2": "Choosing C: misjudging a graph’s translation, reflection, boundary type, key points or shaded region leads to $y:-,\\quad y':+,\\quad y'':+$; recheck the derivation steps involving $y<0$, $y'>0$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.3": "Choosing D: mishandling signs, addition or subtraction, or the order of operations leads to $y:+,\\quad y':-,\\quad y'':-$; recheck the derivation steps involving $y<0$, $y'>0$ and confirm that the quantities, signs and applicable conditions have not changed."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-007",
+      "sourceHash": "42d91eb16220fc9fa8e5f7e7ff2e419d07d86b40fb6c7f5afac0b7fd57f1c6d0",
+      "cn": {
+        "content.title": "已知各个量均为正，且满足",
+        "content.blocks.0.text": "已知各个量均为正，且满足",
+        "content.blocks.2.text": "将 $x$ 表示为其余各量的式子。",
+        "solution.examFocus": "根式方程平方与公式变形",
+        "solution.reviewGuidance": "复习“根式方程平方与公式变形”时，先独立完成推导，完整写出 $z=c^2(3-x)/(d^2+1)$、$z(d^2+1)=c^2(3-x)$、$c^2$，再逐步算到最终结果。完成后分别说明选项 B、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n\n- 已知各个量均为正，且满足\n- $\\sqrt z=\\sqrt{\\dfrac{c^2(3-x)}{d^2+1}},$\n- 将$x$表示为其余各量的式子。\n\n解题步骤:\n\n1. 平方得$z=c^2(3-x)/(d^2+1)$。\n2. 因此，$z(d^2+1)=c^2(3-x)$。\n3. 除以$c^2$并整理，得$x=3-z(d^2+1)/c^2$。\n4. 将$x=3-\\dfrac{z(d^2+1)}{c^2}$代回原关系，并验证所有题设限制，确认选项 A。\n\n选项核对:\n\n- A：$x=3-\\dfrac{z(d^2+1)}{c^2}$——与第3步得到的最终结果一致。\n- B：$x=3-\\dfrac{z(d+1)}{c}$——没有依据地把$c^2$和$d^2$由平方改为一次方。\n- C：$x=3+\\dfrac{z(d^2+1)}{c^2}$——移项时使用了错误的符号。\n- D：$x=\\dfrac{3c^2-z}{d^2+1}$——将分母分配到无关的各项上。\n- E：$x=3-\\dfrac{\\sqrt z(d^2+1)}{c^2}$——没有对左边平方。\n\n结论:\n\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B：幂、指数、根式或对数关系处理错误，因而得到 $x=3-\\dfrac{z(d+1)}{c}$；应重新核对 $d^2$、$z=c^2(3-x)/(d^2+1)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：正负号、加减方向或运算次序处理错误，因而得到 $x=3+\\dfrac{z(d^2+1)}{c^2}$；应重新核对 $z=c^2(3-x)/(d^2+1)$、$z(d^2+1)=c^2(3-x)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：代数变形、系数、代入或运算因子处理错误，因而得到 $x=\\dfrac{3c^2-z}{d^2+1}$；应重新核对 $z=c^2(3-x)/(d^2+1)$、$z(d^2+1)=c^2(3-x)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：幂、指数、根式或对数关系处理错误，因而得到 $x=3-\\dfrac{\\sqrt z(d^2+1)}{c^2}$；应重新核对 $z=c^2(3-x)/(d^2+1)$、$z(d^2+1)=c^2(3-x)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.examFocus": "Squaring a radical equation and rearranging a formula",
+        "solution.reviewGuidance": "When reviewing “Squaring a radical equation and rearranging a formula”, first work through the derivation independently, writing $z=c^2(3-x)/(d^2+1)$, $z(d^2+1)=c^2(3-x)$, $c^2$ in full before working step by step to the final result. Afterwards, explain which condition, sign or operation is changed by each of options B, C, D, E. Move on to the next question type when you can derive the result independently, check it against the original conditions and accurately explain the source of each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- Given positive quantities satisfying\n-$\\sqrt z=\\sqrt{\\dfrac{c^2(3-x)}{d^2+1}},$\n- make $x$ the subject.\n\nWorking:\n\n1. Squaring gives $z=c^2(3-x)/(d^2+1)$.\n2. Therefore,$z(d^2+1)=c^2(3-x)$.\n3. Dividing by $c^2$ and rearranging gives $x=3-z(d^2+1)/c^2$.\n4. Substitute $x=3-\\dfrac{z(d^2+1)}{c^2}$ into the original relation and verify every stated restriction; this confirms option A.\n\nChecking the options:\n\n- A:$x=3-\\dfrac{z(d^2+1)}{c^2}$— matches the final result established in step 3.\n- B:$x=3-\\dfrac{z(d+1)}{c}$— unsquare $c^2$ and $d^2$ without justification.\n- C:$x=3+\\dfrac{z(d^2+1)}{c^2}$— move the isolated term with the wrong sign.\n- D:$x=\\dfrac{3c^2-z}{d^2+1}$— distribute the denominator across unrelated terms.\n- E:$x=3-\\dfrac{\\sqrt z(d^2+1)}{c^2}$— fail to square the left side.\n\nConclusion:\n\nTherefore the answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B: mishandling powers, exponents, roots or logarithmic relationships leads to $x=3-\\dfrac{z(d+1)}{c}$; recheck the derivation steps involving $d^2$, $z=c^2(3-x)/(d^2+1)$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.1": "Choosing C: mishandling signs, addition or subtraction, or the order of operations leads to $x=3+\\dfrac{z(d^2+1)}{c^2}$; recheck the derivation steps involving $z=c^2(3-x)/(d^2+1)$, $z(d^2+1)=c^2(3-x)$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.2": "Choosing D: making an error in algebraic manipulation, coefficients, substitution or multiplicative factors leads to $x=\\dfrac{3c^2-z}{d^2+1}$; recheck the derivation steps involving $z=c^2(3-x)/(d^2+1)$, $z(d^2+1)=c^2(3-x)$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.3": "Choosing E: mishandling powers, exponents, roots or logarithmic relationships leads to $x=3-\\dfrac{\\sqrt z(d^2+1)}{c^2}$; recheck the derivation steps involving $z=c^2(3-x)/(d^2+1)$, $z(d^2+1)=c^2(3-x)$ and confirm that the quantities, signs and applicable conditions have not changed."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E04-008",
+      "sourceHash": "81f28e72c274aa0b596e9e951a54d083ae8e6ffb45bd67967736bdbcb02f736f",
+      "cn": {
+        "content.title": "参考图中给出了 $f(x)=\\log_3x$ 的图像。每个选项图中，虚线为 $f$，实线是 $g$ 的一种候选图像。",
+        "content.blocks.0.text": "参考图中给出了 $f(x)=\\log_3x$ 的图像。每个选项图中，虚线为 $f$，实线是 $g$ 的一种候选图像。",
+        "content.blocks.1.text": "哪条实线可能表示 $g(x)=\\log_a(bx)$，其中 $a>3$ 且 $b>1$？",
+        "content.blocks.2.alt": "题目示意图",
+        "solution.examFocus": "对数底数、真数伸缩与图像特征",
+        "solution.reviewGuidance": "复习“对数底数、真数伸缩与图像特征”时，先独立完成推导，完整写出 $a>3>1$、$x=0$、$b>1$，再逐步算到最终结果。完成后分别说明选项 A、C、D 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.correctSolution": "已知条件:\n\n- 参考图中给出了$f(x)=\\log_3x$的图像。每个选项图中，虚线为$f$，实线是$g$的一种候选图像。\n- 哪条实线可能表示$g(x)=\\log_a(bx)$，其中$a>3$且$b>1$？\n\n解题步骤:\n\n1. 由于$a>3>1$，符合条件的图像必须递增，且竖直渐近线仍为$x=0$。\n2. 由于$b>1$，其$x$轴截距为$1/b<1$；因为$a>3$，考虑水平平移后，其对数增长趋势比以$3$为底的曲线更平缓。\n3. 因此，图 A 给出了符合条件的例子$\\log_9(4x)$。其余各图分别对应$b<1$、底数小于$1$和底数小于$3$的情形。\n4. 对照所得边界、方向、截距或比例条件检查每幅图，只有选项 B 全部满足。\n\n选项核对:\n\n- A：选项 A 中的图像——选择向右平移、截距大于$1$的图像，这意味着$b<1$。\n- B：选项 B 中的图像——与第3步得到的最终结果一致。\n- C：选项 C 中的图像——接受递减的对数图像，而这要求$0<a<1$。\n- D：选项 D 中的图像——选择增长速度对应底数小于$3$的曲线。\n\n结论:\n\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A：图像的平移、反射、边界性质、关键点或阴影区域判断错误；应重新核对 $1$、$b<1$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：幂、指数、根式或对数关系处理错误；应重新核对 $0<a<1$、$a>3>1$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：图像的平移、反射、边界性质、关键点或阴影区域判断错误；应重新核对 $3$、$a>3>1$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.examFocus": "Logarithm bases, scaling the argument and graph features",
+        "solution.reviewGuidance": "When reviewing “Logarithm bases, scaling the argument and graph features”, first work through the derivation independently, writing $a>3>1$, $x=0$, $b>1$ in full before working step by step to the final result. Afterwards, explain which condition, sign or operation is changed by each of options A, C, D. Move on to the next question type when you can derive the result independently, check it against the original conditions and accurately explain the source of each incorrect option.",
+        "solution.correctSolution": "Given:\n\n- The graph of $f(x)=\\log_3x$ is shown in the reference diagram. In each option diagram, the dashed curve is $f$ and the solid curve is a candidate for $g$.\n- Which solid curve could be $g(x)=\\log_a(bx)$, where $a>3$ and $b>1$?\n\nWorking:\n\n1. A valid graph must be increasing because $a>3>1$, and its vertical asymptote remains $x=0$.\n2. Since $b>1$, its $x$-intercept is $1/b<1$; because $a>3$, its logarithmic growth is flatter than a base-$3$ curve after accounting for the horizontal shift.\n3. Therefore, diagram A shows the valid example $\\log_9(4x)$. The other diagrams correspond respectively to $b<1$, a base below $1$, and a base below $3$.\n4. Compare every diagram with the derived boundary, direction, intercept or scale conditions; only option B satisfies all of them.\n\nChecking the options:\n\n- A: the diagram in option A — choose a right-shifted graph whose intercept is greater than $1$, implying $b<1$.\n- B: the diagram in option B — matches the final result established in step 3.\n- C: the diagram in option C — accept a decreasing logarithm, which would require $0<a<1$.\n- D: the diagram in option D — choose a curve with the growth rate of a base below $3$.\n\nConclusion:\n\nTherefore the answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A: misjudging a graph’s translation, reflection, boundary type, key points or shaded region; recheck the derivation steps involving $1$, $b<1$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.1": "Choosing C: mishandling powers, exponents, roots or logarithmic relationships; recheck the derivation steps involving $0<a<1$, $a>3>1$ and confirm that the quantities, signs and applicable conditions have not changed.",
+        "solution.commonErrorCauses.2": "Choosing D: misjudging a graph’s translation, reflection, boundary type, key points or shaded region; recheck the derivation steps involving $3$, $a>3>1$ and confirm that the quantities, signs and applicable conditions have not changed."
+      }
+    }
+  ]
+}

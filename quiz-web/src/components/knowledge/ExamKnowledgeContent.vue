@@ -339,8 +339,6 @@
             <PastPaperQuestion
               v-if="example.source"
               :source="example.source"
-              :hide-source="sourceInPattern"
-              :hide-reason="exampleHasPattern"
               @ready="loadedSource = $event"
               @source-info="exampleSourceInfo = $event"
             />
@@ -654,11 +652,6 @@ const displayExamples = computed<KnowledgeExamFocus['examples']>(() => {
 })
 // 已选择的例题随考法列表读取，切换知识点时按既有流程恢复第一题。
 const example = computed(() => displayExamples.value[exampleIndex.value])
-// 已在考法中说明的题目不再重复显示练习目的。
-const exampleHasPattern = computed(() => {
-  const code = example.value?.source?.questionCode
-  return Boolean(code && displayPatterns.value.some((pattern) => pattern.sourceCodes?.includes(code)))
-})
 // 同一真题可能涉及多条考法，优先按生成的考法标题确定对应入口。
 function getPatternExampleIndex(pattern: { form: string; sourceCodes?: string[] }): number {
   const codes = pattern.sourceCodes || []
@@ -781,12 +774,6 @@ function getPatternSourceLabels(pattern: { reference: string; sourceCodes?: stri
     .sort((a, b) => b.year - a.year)
     .slice(0, 2)
 }
-// 仅在来源编号与考法明确对应时上移，避免把例题归到不相关的考法。
-const sourceInPattern = computed(() =>
-  Boolean(exampleSourceInfo.value && displayPatterns.value.some((pattern) =>
-    pattern.sourceCodes?.includes(exampleSourceInfo.value!.code),
-  )),
-)
 // 原题尚未加载时不展示脱离题干的解析，旧请求不能解锁另一道题。
 const exampleReady = computed(
   () => !example.value?.source || loadedSource.value === example.value.source.questionCode,

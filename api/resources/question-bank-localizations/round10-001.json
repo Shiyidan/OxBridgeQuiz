@@ -1,0 +1,762 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "150000",
+  "questions": [
+    {
+      "code": "BIO-MOCK-ADAPT-E04-021-R7-FINAL-20260818",
+      "sourceHash": "87895483b1d0b2b5e967348c3f3cbfc876a1c09c69bcd5927f199060df9735b7",
+      "cn": {
+        "content.title": "一份双链 DNA 样品共含 2400 个核苷酸，其中含鸟嘌呤的核苷酸占$28\\%$。",
+        "content.blocks.0.text": "一份双链 DNA 样品共含 2400 个核苷酸，其中含鸟嘌呤的核苷酸占$28\\%$。",
+        "content.blocks.1.text": "样品中有多少个含胸腺嘧啶的核苷酸？",
+        "solution.examFocus": "考查重点：利用双链 DNA 中互补碱基的比例，将胸腺嘧啶的百分比换算成相应的核苷酸数。",
+        "solution.reviewGuidance": "双链 DNA 的比例题先写出 $G=C$、$A=T$。已知 G 占 $28\\%$，则 C 也占 $28\\%$，二者共 $56\\%$；剩余 $44\\%$ 由 A 和 T 平分，所以 T 占 $22\\%$。最后再用总数乘比例。要区分单一碱基数量与一对互补碱基的合计数量。",
+        "solution.correctSolution": "已知条件：\n- 一份双链 DNA 样品共含 2400 个核苷酸，其中含鸟嘌呤的核苷酸占$28\\%$。\n- 样品中有多少个含胸腺嘧啶的核苷酸？\n\n必要推理：\n1. 双链 DNA 中鸟嘌呤与胞嘧啶配对，因此胞嘧啶也占$28\\%$。\n2. 鸟嘌呤和胞嘧啶合计占$56\\%$，剩下的$44\\%$是腺嘌呤和胸腺嘧啶。\n3. 腺嘌呤与胸腺嘧啶配对，各占$44\\%$的一半，即$22\\%$。\n4. 含胸腺嘧啶的核苷酸数为$0.22 \\times 2400 = 528.$\n\n逐项核对：\n选项 A：432 — 直接用了$18\\%$，没有先算出 A 和 T 共占$44\\%$再平分。$0.18 \\times 2400 = 432.$\n选项 B：672 — 将题给的鸟嘌呤比例$28\\%$当成胸腺嘧啶的比例，忽略了鸟嘌呤与胞嘧啶配对。$0.28 \\times 2400 = 672.$\n选项 C：528 — 正确。只有 C 等于 2400 的$22\\%$。其余数值分别按$18\\%$、$28\\%$、$44\\%$或$50\\%$计算，不符合互补配对关系。\n选项 D：1056 — 把腺嘌呤和胸腺嘧啶合占的$44\\%$全部算成了胸腺嘧啶。$0.44 \\times 2400 = 1056.$\n选项 E：1200 — 认为全部核苷酸中有一半含胸腺嘧啶，实际上只有 A 和 T 合计数的一半含胸腺嘧啶。$0.50 \\times 2400 = 1200.$\n\n结论：\n正确答案为 C：528。",
+        "solution.commonErrorCauses.0": "误选 A 的原因：直接用了$18\\%$，没有先算出 A 和 T 共占$44\\%$再平分。$0.18 \\times 2400 = 432.$",
+        "solution.commonErrorCauses.1": "误选 B 的原因：将题给的鸟嘌呤比例$28\\%$当成胸腺嘧啶的比例，忽略了鸟嘌呤与胞嘧啶配对。$0.28 \\times 2400 = 672.$",
+        "solution.commonErrorCauses.2": "误选 D 的原因：把腺嘌呤和胸腺嘧啶合占的$44\\%$全部算成了胸腺嘧啶。$0.44 \\times 2400 = 1056.$",
+        "solution.commonErrorCauses.3": "误选 E 的原因：认为全部核苷酸中有一半含胸腺嘧啶，实际上只有 A 和 T 合计数的一半含胸腺嘧啶。$0.50 \\times 2400 = 1200.$"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Applying complementary-base percentages in double-stranded DNA and converting the thymine percentage into a nucleotide count.",
+        "solution.reviewGuidance": "For double-stranded DNA, first write $G=C$ and $A=T$. If G accounts for $28\\%$, C also accounts for $28\\%$, giving $56\\%$ together. A and T share the remaining $44\\%$ equally, so T accounts for $22\\%$. Multiply the total by this fraction. Distinguish the count for one base from the combined count for a complementary pair.",
+        "solution.correctSolution": "Given information:\n- A double-stranded DNA sample contains 2400 nucleotides in total. Guanine accounts for $28\\%$ of these nucleotides.\n- How many thymine nucleotides are present in the sample?\n\nNecessary reasoning:\n1. In double-stranded DNA, guanine pairs with cytosine, so cytosine also accounts for $28\\%$.\n2. Guanine plus cytosine therefore accounts for $56\\%$, leaving $44\\%$ for adenine plus thymine.\n3. Adenine pairs with thymine, so each accounts for half of $44\\%$, which is $22\\%$.\n4. The thymine count is $0.22 \\times 2400 = 528.$\n\nOption-by-option check:\nOption A: 432 — Uses $18\\%$ rather than calculating the $44\\%$ AT remainder and halving it. $0.18 \\times 2400 = 432.$\nOption B: 672 — Assigns thymine the given $28\\%$ guanine proportion instead of pairing guanine with cytosine. $0.28 \\times 2400 = 672.$\nOption C: 528 — Correct. Only option C equals $22\\%$ of 2400; the other counts correspond to using $18\\%$, $28\\%$, $44\\%$ or $50\\%$ and therefore cannot satisfy complementary base pairing.\nOption D: 1056 — Uses the entire $44\\%$ remaining for adenine plus thymine as though it were all thymine. $0.44 \\times 2400 = 1056.$\nOption E: 1200 — Assumes half of all nucleotides are thymine rather than only half of the AT fraction. $0.50 \\times 2400 = 1200.$\n\nConclusion:\nThe correct answer is C: 528.",
+        "solution.commonErrorCauses.0": "Reason for choosing A: Uses $18\\%$ rather than calculating the $44\\%$ AT remainder and halving it. $0.18 \\times 2400 = 432.$",
+        "solution.commonErrorCauses.1": "Reason for choosing B: Assigns thymine the given $28\\%$ guanine proportion instead of pairing guanine with cytosine. $0.28 \\times 2400 = 672.$",
+        "solution.commonErrorCauses.2": "Reason for choosing D: Uses the entire $44\\%$ remaining for adenine plus thymine as though it were all thymine. $0.44 \\times 2400 = 1056.$",
+        "solution.commonErrorCauses.3": "Reason for choosing E: Assumes half of all nucleotides are thymine rather than only half of the AT fraction. $0.50 \\times 2400 = 1200.$"
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E04-022-R7-FINAL-20260818",
+      "sourceHash": "908ac3a34fca4edbda5fbc284b7dfba23b19e48d71a2abf9c33011f8a19f514e",
+      "cn": {
+        "content.title": "下列哪些过程属于负反馈？",
+        "content.blocks.0.text": "下列哪些过程属于负反馈？",
+        "content.blocks.1.text": "1. 血液水势下降会促使机体释放更多抗利尿激素（ADH），从而减少水分随尿液流失。",
+        "content.blocks.2.text": "2. 分娩时释放的催产素使子宫收缩加强，进而刺激更多催产素释放。",
+        "content.blocks.3.text": "3. 甲状腺素浓度升高会抑制那些促进甲状腺素进一步释放的激素的分泌。",
+        "content.options.0.text": "1、2、3 均不符合",
+        "content.options.1.text": "仅 1",
+        "content.options.2.text": "仅 2",
+        "content.options.3.text": "仅 3",
+        "content.options.4.text": "仅 1 和 2",
+        "content.options.5.text": "仅 1 和 3",
+        "content.options.6.text": "仅 2 和 3",
+        "content.options.7.text": "1、2 和 3",
+        "solution.examFocus": "考查重点：根据反应是抵消还是放大最初的生理变化来判断反馈类型。",
+        "solution.reviewGuidance": "判断反馈类型不要看激素名称，而要比较反应与初始变化的方向。反应把变量拉回原范围属于负反馈；反应继续放大变化属于正反馈。ADH 减少水分丢失和高甲状腺素抑制上游刺激都在抵消偏差，分娩时催产素加强宫缩则持续放大过程。",
+        "solution.correctSolution": "已知条件：\n- 下列哪些过程属于负反馈？\n- 1. 血液水势下降会促使机体释放更多抗利尿激素（ADH），从而减少水分随尿液流失。\n- 2. 分娩时释放的催产素使子宫收缩加强，进而刺激更多催产素释放。\n- 3. 甲状腺素浓度升高会抑制那些促进甲状腺素进一步释放的激素的分泌。\n\n必要推理：\n1. 过程 1 中，机体保留水分，抵消最初的血液水势下降，属于负反馈。\n2. 过程 2 中，宫缩加强使催产素释放增加，放大最初的变化，属于正反馈。\n3. 过程 3 中，甲状腺素升高会抑制上游刺激，阻止其进一步升高，属于负反馈。\n4. 因此负反馈过程为 {1, 3}。\n\n逐项核对：\n选项 A：均不符合 — 没有看出 ADH 的保水作用和甲状腺素的抑制作用都能抵消最初的变化，因而一项也没选。\n选项 B：仅 1 — 正确识别了 ADH 调节，却忽略高浓度甲状腺素对上游的抑制作用，只选了 1。\n选项 C：仅 2 — 把催产素的自我放大过程当成负反馈，排除了两个抵消变化的过程，只选了 2。\n选项 D：仅 3 — 识别了甲状腺素的抑制作用，却忽略 ADH 能减小最初的水势偏差，只选了 3。\n选项 E：仅 1 和 2 — 选入催产素的正反馈，漏掉甲状腺素的负反馈，只选了 1 和 2。\n选项 F：仅 1 和 3 — 正确。只有 F 同时包含抵消变化的过程 1 和 3，并排除了放大变化的催产素反馈过程 2。\n选项 G：仅 2 和 3 — 选入催产素的放大作用，漏掉 ADH 的抵消作用，只选了 2 和 3。\n选项 H：1、2 和 3 — 过程 2 明确说明宫缩会加强，却仍把所有激素调节都当成负反馈，选了 1、2 和 3。\n\n结论：\n正确答案为 F：仅 1 和 3。",
+        "solution.commonErrorCauses.0": "误选 A 的原因：没有看出 ADH 的保水作用和甲状腺素的抑制作用都能抵消最初的变化，因而一项也没选。",
+        "solution.commonErrorCauses.1": "误选 B 的原因：正确识别了 ADH 调节，却忽略高浓度甲状腺素对上游的抑制作用，只选了 1。",
+        "solution.commonErrorCauses.2": "误选 C 的原因：把催产素的自我放大过程当成负反馈，排除了两个抵消变化的过程，只选了 2。",
+        "solution.commonErrorCauses.3": "误选 D 的原因：识别了甲状腺素的抑制作用，却忽略 ADH 能减小最初的水势偏差，只选了 3。",
+        "solution.commonErrorCauses.4": "误选 E 的原因：选入催产素的正反馈，漏掉甲状腺素的负反馈，只选了 1 和 2。",
+        "solution.commonErrorCauses.5": "误选 G 的原因：选入催产素的放大作用，漏掉 ADH 的抵消作用，只选了 2 和 3。",
+        "solution.commonErrorCauses.6": "误选 H 的原因：过程 2 明确说明宫缩会加强，却仍把所有激素调节都当成负反馈，选了 1、2 和 3。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Classifying feedback by whether the response opposes or amplifies the initiating physiological change.",
+        "solution.reviewGuidance": "Compare the direction of the response with the initial change instead of relying on hormone names. Negative feedback restores a variable towards its normal range. Positive feedback amplifies the change. Water conservation by ADH and suppression of upstream stimulation by high thyroxine both counter deviations. Oxytocin strengthens contractions during labour, amplifying the process.",
+        "solution.correctSolution": "Given information:\n- Which processes are examples of negative feedback?\n- 1. A fall in blood water potential causes more ADH to be released, reducing water loss in urine.\n- 2. Oxytocin released during labour strengthens uterine contractions, causing further oxytocin release.\n- 3. A rise in thyroxine concentration inhibits secretion of hormones that stimulate further thyroxine release.\n\nNecessary reasoning:\n1. In statement 1, the response conserves water and opposes the initial fall in blood water potential, so it is negative feedback.\n2. In statement 2, stronger contractions promote more oxytocin and amplify the original change, so it is positive feedback.\n3. In statement 3, elevated thyroxine suppresses upstream stimulation and opposes further increase, so it is negative feedback.\n4. The negative-feedback set is {1, 3}.\n\nOption-by-option check:\nOption A: none — Fails to identify that both ADH conservation and thyroxine inhibition oppose their initiating changes. none.\nOption B: 1 only — Correctly classifies ADH control but overlooks the upstream inhibition produced by high thyroxine. 1 only.\nOption C: 2 only — Classifies the self-amplifying oxytocin loop as negative feedback and rejects both opposing loops. 2 only.\nOption D: 3 only — Recognises thyroxine inhibition but misses that ADH reduces the original water-potential disturbance. 3 only.\nOption E: 1 and 2 only — Includes the positive oxytocin loop and omits the negative thyroxine loop. 1 and 2 only.\nOption F: 1 and 3 only — Correct. Option F is the only complete-space response containing both opposing-loop mechanisms 1 and 3 while excluding the amplifying oxytocin loop in statement 2.\nOption G: 2 and 3 only — Includes the amplifying oxytocin loop and omits the opposing ADH response. 2 and 3 only.\nOption H: 1, 2 and 3 — Treats all hormonal control as negative feedback despite statement 2 explicitly amplifying contractions. 1, 2 and 3.\n\nConclusion:\nThe correct answer is F: 1 and 3 only.",
+        "solution.commonErrorCauses.0": "Reason for choosing A: Fails to identify that both ADH conservation and thyroxine inhibition oppose their initiating changes. none.",
+        "solution.commonErrorCauses.1": "Reason for choosing B: Correctly classifies ADH control but overlooks the upstream inhibition produced by high thyroxine. 1 only.",
+        "solution.commonErrorCauses.2": "Reason for choosing C: Classifies the self-amplifying oxytocin loop as negative feedback and rejects both opposing loops. 2 only.",
+        "solution.commonErrorCauses.3": "Reason for choosing D: Recognises thyroxine inhibition but misses that ADH reduces the original water-potential disturbance. 3 only.",
+        "solution.commonErrorCauses.4": "Reason for choosing E: Includes the positive oxytocin loop and omits the negative thyroxine loop. 1 and 2 only.",
+        "solution.commonErrorCauses.5": "Reason for choosing G: Includes the amplifying oxytocin loop and omits the opposing ADH response. 2 and 3 only.",
+        "solution.commonErrorCauses.6": "Reason for choosing H: Treats all hormonal control as negative feedback despite statement 2 explicitly amplifying contractions. 1, 2 and 3."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E04-023-R7-FINAL-20260818",
+      "sourceHash": "dd00106f9f267cfd7a8439bf83f99d32c14fbb2f10ba6f8b45c195e55ddd0ea9",
+      "cn": {
+        "content.title": "一名患者的血糖浓度异常升高。假设在监测患者状况的同时，分别单独采取以下干预措施。",
+        "content.blocks.0.text": "一名患者的血糖浓度异常升高。假设在监测患者状况的同时，分别单独采取以下干预措施。",
+        "content.blocks.1.text": "哪些措施能降低血糖浓度？",
+        "content.blocks.2.text": "1. 给予胰岛素。",
+        "content.blocks.3.text": "2. 持续运动，使骨骼肌摄取更多葡萄糖。",
+        "content.blocks.4.text": "3. 给予胰高血糖素。",
+        "content.options.0.text": "1、2、3 均不符合",
+        "content.options.1.text": "仅 1 和 2",
+        "content.options.2.text": "仅 1",
+        "content.options.3.text": "仅 2",
+        "content.options.4.text": "仅 3",
+        "content.options.5.text": "仅 1 和 3",
+        "content.options.6.text": "仅 2 和 3",
+        "content.options.7.text": "1、2 和 3",
+        "solution.examFocus": "考查重点：分别预测胰岛素、持续的肌肉活动及胰高血糖素对高血糖的影响。",
+        "solution.correctSolution": "已知条件：\n- 一名患者的血糖浓度异常升高。假设在监测患者状况的同时，分别单独采取以下干预措施。\n- 哪些措施能降低血糖浓度？\n- 1. 给予胰岛素。\n- 2. 持续运动，使骨骼肌摄取更多葡萄糖。\n- 3. 给予胰高血糖素。\n\n必要推理：\n1. 胰岛素促进细胞摄取葡萄糖和糖原合成，因此措施 1 可降低偏高的血糖。\n2. 持续运动使骨骼肌利用和摄取更多葡萄糖，因此在题设监测条件下，措施 2 也能降低血糖。\n3. 胰高血糖素促进糖原分解和肝脏释放葡萄糖，因此措施 3 往往会升高而非降低血糖。\n4. 因此降血糖的措施为 {1, 2}。\n\n逐项核对：\n选项 A：均不符合 — 虽然目标是降低偏高的血糖，却排除了两种能从血液中移走葡萄糖的机制，因而一项也没选。\n选项 B：仅 1 和 2 — 正确。所有选项中只有 B 恰好包含 {1, 2}。凡是含 3 的选项都包含对血糖作用相反的措施。\n选项 C：仅 1 — 知道胰岛素的作用，却忽略持续运动时骨骼肌摄取葡萄糖增加，只选了 1。\n选项 D：仅 2 — 知道运动的作用，却漏掉胰岛素促进细胞摄取葡萄糖及糖原合成的作用，只选了 2。\n选项 E：仅 3 — 选了促进肝脏释放葡萄糖的胰高血糖素，漏掉两种降血糖措施，只选了 3。\n选项 F：仅 1 和 3 — 选入升高血糖的胰高血糖素，却排除了持续运动的降血糖作用，只选了 1 和 3。\n选项 G：仅 2 和 3 — 选入升高血糖的胰高血糖素，却排除了胰岛素的降血糖作用，只选了 2 和 3。\n选项 H：1、2 和 3 — 胰高血糖素能升高血糖，与胰岛素作用相反，却被当成降血糖措施，因而选了 1、2 和 3。\n\n结论：\n正确答案为 B：仅 1 和 2。",
+        "solution.commonErrorCauses.0": "误选 A 的原因：虽然目标是降低偏高的血糖，却排除了两种能从血液中移走葡萄糖的机制，因而一项也没选。",
+        "solution.commonErrorCauses.1": "误选 C 的原因：知道胰岛素的作用，却忽略持续运动时骨骼肌摄取葡萄糖增加，只选了 1。",
+        "solution.commonErrorCauses.2": "误选 D 的原因：知道运动的作用，却漏掉胰岛素促进细胞摄取葡萄糖及糖原合成的作用，只选了 2。",
+        "solution.commonErrorCauses.3": "误选 E 的原因：选了促进肝脏释放葡萄糖的胰高血糖素，漏掉两种降血糖措施，只选了 3。",
+        "solution.commonErrorCauses.4": "误选 F 的原因：选入升高血糖的胰高血糖素，却排除了持续运动的降血糖作用，只选了 1 和 3。",
+        "solution.commonErrorCauses.5": "误选 G 的原因：选入升高血糖的胰高血糖素，却排除了胰岛素的降血糖作用，只选了 2 和 3。",
+        "solution.commonErrorCauses.6": "误选 H 的原因：胰高血糖素能升高血糖，与胰岛素作用相反，却被当成降血糖措施，因而选了 1、2 和 3。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Predicting the separate effects of insulin, sustained muscular activity and glucagon on elevated blood glucose.",
+        "solution.reviewGuidance": "Draw a separate causal chain for each intervention. Insulin promotes cellular uptake and storage of glucose. Sustained exercise increases glucose uptake and use by skeletal muscles. Both can lower blood glucose. Glucagon promotes glycogen breakdown and glucose release, raising blood glucose. As the interventions are applied separately, do not assume their effects cancel.",
+        "solution.correctSolution": "Given information:\n- A patient has an abnormally high blood glucose concentration. Assume each intervention is applied separately while the patient is being monitored.\n- Which interventions can lower the blood glucose concentration?\n- 1. Giving insulin.\n- 2. Sustained exercise that increases glucose uptake by skeletal muscles.\n- 3. Giving glucagon.\n\nNecessary reasoning:\n1. Insulin promotes glucose uptake by cells and glycogen formation, so intervention 1 can lower elevated blood glucose.\n2. Sustained exercise increases glucose use and uptake by skeletal muscle, so intervention 2 can also lower blood glucose under the stated monitored condition.\n3. Glucagon promotes glycogen breakdown and glucose release by the liver, so intervention 3 tends to raise rather than lower blood glucose.\n4. The lowering interventions are therefore {1, 2}.\n\nOption-by-option check:\nOption A: none — Rejects both mechanisms that remove glucose from blood despite the stated high-glucose objective. none.\nOption B: 1 and 2 only — Correct. The complete response set contains {1, 2} exactly once at option B; every response containing 3 includes an intervention with the opposite glucose effect.\nOption C: 1 only — Recognises insulin action but ignores increased skeletal-muscle glucose uptake during sustained exercise. 1 only.\nOption D: 2 only — Recognises the exercise effect but omits insulin-driven cellular uptake and glycogen formation. 2 only.\nOption E: 3 only — Selects glucagon even though it stimulates hepatic glucose release and omits both lowering interventions. 3 only.\nOption F: 1 and 3 only — Includes glucose-raising glucagon while excluding the lowering effect of sustained exercise. 1 and 3 only.\nOption G: 2 and 3 only — Includes glucose-raising glucagon while excluding the lowering effect of insulin. 2 and 3 only.\nOption H: 1, 2 and 3 — Treats glucagon as a lowering intervention even though it opposes insulin by increasing blood glucose. 1, 2 and 3.\n\nConclusion:\nThe correct answer is B: 1 and 2 only.",
+        "solution.commonErrorCauses.0": "Reason for choosing A: Rejects both mechanisms that remove glucose from blood despite the stated high-glucose objective. none.",
+        "solution.commonErrorCauses.1": "Reason for choosing C: Recognises insulin action but ignores increased skeletal-muscle glucose uptake during sustained exercise. 1 only.",
+        "solution.commonErrorCauses.2": "Reason for choosing D: Recognises the exercise effect but omits insulin-driven cellular uptake and glycogen formation. 2 only.",
+        "solution.commonErrorCauses.3": "Reason for choosing E: Selects glucagon even though it stimulates hepatic glucose release and omits both lowering interventions. 3 only.",
+        "solution.commonErrorCauses.4": "Reason for choosing F: Includes glucose-raising glucagon while excluding the lowering effect of sustained exercise. 1 and 3 only.",
+        "solution.commonErrorCauses.5": "Reason for choosing G: Includes glucose-raising glucagon while excluding the lowering effect of insulin. 2 and 3 only.",
+        "solution.commonErrorCauses.6": "Reason for choosing H: Treats glucagon as a lowering intervention even though it opposes insulin by increasing blood glucose. 1, 2 and 3."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E04-024-R7-FINAL-20260818",
+      "sourceHash": "d820cb0fab084abd615076c5c99d624f914d554bd551ed064ba46da83e32629a",
+      "cn": {
+        "content.title": "某可逆抑制剂的形状与一种酶的底物足够相似，能与该底物竞争。",
+        "content.blocks.0.text": "某可逆抑制剂的形状与一种酶的底物足够相似，能与该底物竞争。",
+        "content.blocks.1.text": "关于这种抑制剂，哪些说法正确？",
+        "content.blocks.2.text": "1. 它可以占据酶的活性位点。",
+        "content.blocks.3.text": "2. 提高底物浓度可以降低被抑制剂占据的活性位点比例。",
+        "content.blocks.4.text": "3. 它必须通过共价键永久结合，并使活性位点发生不可逆改变。",
+        "content.options.0.text": "1、2、3 均不符合",
+        "content.options.1.text": "仅 1",
+        "content.options.2.text": "仅 2",
+        "content.options.3.text": "仅 3",
+        "content.options.4.text": "仅 1 和 3",
+        "content.options.5.text": "仅 2 和 3",
+        "content.options.6.text": "仅 1 和 2",
+        "content.options.7.text": "1、2 和 3",
+        "solution.examFocus": "考查重点：识别可逆的竞争性抑制，并预测底物浓度如何影响活性位点的占用情况。",
+        "solution.correctSolution": "已知条件：\n- 某可逆抑制剂的形状与一种酶的底物足够相似，能与该底物竞争。\n- 关于这种抑制剂，哪些说法正确？\n- 1. 它可以占据酶的活性位点。\n- 2. 提高底物浓度可以降低被抑制剂占据的活性位点比例。\n- 3. 它必须通过共价键永久结合，并使活性位点发生不可逆改变。\n\n必要推理：\n1. 竞争性抑制剂与底物竞争活性位点，所以说法 1 正确。\n2. 提高底物浓度后，与抑制剂分子相比，底物分子会与更多活性位点碰撞并占据这些位点，因此说法 2 正确。\n3. 题干明确说明抑制是可逆的。竞争性抑制不要求永久性共价结合或不可逆的形状改变，因此说法 3 错误。\n4. 正确说法为 {1, 2}。\n\n逐项核对：\n选项 A：均不符合 — 既否认活性位点上的竞争，又否认提高底物浓度的影响，因而一项也没选。\n选项 B：仅 1 — 识别了对活性位点的结合，却忽略增加底物可以使其在与可逆抑制剂的竞争中占优势，只选了 1。\n选项 C：仅 2 — 知道底物浓度的影响，却否认活性位点上的直接竞争，只选了 2。\n选项 D：仅 3 — 把可逆竞争性抑制当成永久性共价修饰，否认了实际的竞争特征，只选了 3。\n选项 E：仅 1 和 3 — 误选了不可逆结合的说法，漏掉提高底物浓度的真实作用，只选了 1 和 3。\n选项 F：仅 2 和 3 — 误选了共价结合的说法，又否认抑制剂能占据活性位点，只选了 2 和 3。\n选项 G：仅 1 和 2 — 正确。只有 G 同时包含竞争性结合的两个结果 1 和 2，并排除了说法 3 中的不可逆共价结合。\n选项 H：1、2 和 3 — 接受了两项竞争特征，又保留了与之矛盾的永久性共价结合说法，选了 1、2 和 3。\n\n结论：\n正确答案为 G：仅 1 和 2。",
+        "solution.commonErrorCauses.0": "误选 A 的原因：既否认活性位点上的竞争，又否认提高底物浓度的影响，因而一项也没选。",
+        "solution.commonErrorCauses.1": "误选 B 的原因：识别了对活性位点的结合，却忽略增加底物可以使其在与可逆抑制剂的竞争中占优势，只选了 1。",
+        "solution.commonErrorCauses.2": "误选 C 的原因：知道底物浓度的影响，却否认活性位点上的直接竞争，只选了 2。",
+        "solution.commonErrorCauses.3": "误选 D 的原因：把可逆竞争性抑制当成永久性共价修饰，否认了实际的竞争特征，只选了 3。",
+        "solution.commonErrorCauses.4": "误选 E 的原因：误选了不可逆结合的说法，漏掉提高底物浓度的真实作用，只选了 1 和 3。",
+        "solution.commonErrorCauses.5": "误选 F 的原因：误选了共价结合的说法，又否认抑制剂能占据活性位点，只选了 2 和 3。",
+        "solution.commonErrorCauses.6": "误选 H 的原因：接受了两项竞争特征，又保留了与之矛盾的永久性共价结合说法，选了 1、2 和 3。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Recognising reversible competitive inhibition and predicting how substrate concentration changes active-site occupancy.",
+        "solution.reviewGuidance": "A competitive inhibitor resembles the substrate and can temporarily occupy the active site. A higher substrate concentration increases the chance that substrate binds first, reducing the fraction occupied by inhibitor. If inhibition is explicitly reversible, reject permanent covalent binding or irreversible changes to the active site.",
+        "solution.correctSolution": "Given information:\n- A reversible inhibitor has a shape sufficiently similar to an enzyme's substrate to compete with that substrate.\n- Which statements about this inhibitor are correct?\n- 1. It can occupy the enzyme's active site.\n- 2. Increasing substrate concentration can reduce the proportion of active sites occupied by the inhibitor.\n- 3. It must bind permanently by a covalent bond and irreversibly change the active site.\n\nNecessary reasoning:\n1. A competitive inhibitor competes with substrate for the active site, so statement 1 is true.\n2. At higher substrate concentration, substrate molecules collide with and occupy more active sites relative to inhibitor molecules, so statement 2 is true.\n3. The stem explicitly defines the inhibitor as reversible; competitive inhibition does not require permanent covalent binding or irreversible shape change, so statement 3 is false.\n4. The correct set is {1, 2}.\n\nOption-by-option check:\nOption A: none — Rejects both active-site competition and the effect of increasing substrate concentration. none.\nOption B: 1 only — Identifies active-site binding but fails to recognise that more substrate can outcompete a reversible inhibitor. 1 only.\nOption C: 2 only — Recognises the substrate-concentration effect but denies that direct competition occurs at the active site. 2 only.\nOption D: 3 only — Treats reversible competitive inhibition as permanent covalent modification and rejects its actual competitive properties. 3 only.\nOption E: 1 and 3 only — Adds the false irreversible-binding claim and omits the genuine effect of increasing substrate concentration. 1 and 3 only.\nOption F: 2 and 3 only — Adds the false covalent claim while denying active-site occupation by the inhibitor. 2 and 3 only.\nOption G: 1 and 2 only — Correct. Option G is the only response containing both competitive-binding consequences 1 and 2 while excluding the irreversible-covalent claim in statement 3.\nOption H: 1, 2 and 3 — Accepts the two competitive features but also retains the contradictory permanent-covalent statement. 1, 2 and 3.\n\nConclusion:\nThe correct answer is G: 1 and 2 only.",
+        "solution.commonErrorCauses.0": "Reason for choosing A: Rejects both active-site competition and the effect of increasing substrate concentration. none.",
+        "solution.commonErrorCauses.1": "Reason for choosing B: Identifies active-site binding but fails to recognise that more substrate can outcompete a reversible inhibitor. 1 only.",
+        "solution.commonErrorCauses.2": "Reason for choosing C: Recognises the substrate-concentration effect but denies that direct competition occurs at the active site. 2 only.",
+        "solution.commonErrorCauses.3": "Reason for choosing D: Treats reversible competitive inhibition as permanent covalent modification and rejects its actual competitive properties. 3 only.",
+        "solution.commonErrorCauses.4": "Reason for choosing E: Adds the false irreversible-binding claim and omits the genuine effect of increasing substrate concentration. 1 and 3 only.",
+        "solution.commonErrorCauses.5": "Reason for choosing F: Adds the false covalent claim while denying active-site occupation by the inhibitor. 2 and 3 only.",
+        "solution.commonErrorCauses.6": "Reason for choosing H: Accepts the two competitive features but also retains the contradictory permanent-covalent statement. 1, 2 and 3."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E04-025-R7-FINAL-20260818",
+      "sourceHash": "5d1b6b3c473940c7a9c2858c635a54a5508f5de4630b47c06f95aac661b492c6",
+      "cn": {
+        "content.title": "以下哪些反应属于稳态调节？",
+        "content.blocks.0.text": "以下哪些反应属于稳态调节？",
+        "content.blocks.1.text": "1. 核心体温高于正常范围，引起出汗和皮肤血流量增加。",
+        "content.blocks.2.text": "2. 血液水势降低，使抗利尿激素（ADH）释放增加，肾脏重吸收更多水分。",
+        "content.blocks.3.text": "3. 触碰尖锐物体时，人还未意识到刺激，手就迅速缩回。",
+        "content.options.0.text": "1、2、3 均不符合",
+        "content.options.1.text": "仅 1",
+        "content.options.2.text": "仅 2",
+        "content.options.3.text": "仅 3",
+        "content.options.4.text": "仅 1 和 2",
+        "content.options.5.text": "仅 1 和 3",
+        "content.options.6.text": "仅 2 和 3",
+        "content.options.7.text": "1、2 和 3",
+        "solution.examFocus": "考查重点：区分纠正内环境变量偏差的稳态反应与快速保护性反射。",
+        "solution.reviewGuidance": "稳态反应的判据不是“自动”或“快速”，而是是否把内部变量拉回正常范围。出汗和皮肤血流增加降低过高体温，ADH 增加帮助纠正过低血液水势；缩手反射虽然快速且有保护作用，却不调节某个内部变量。做题时先找被监测的变量和纠偏方向。",
+        "solution.correctSolution": "已知条件：\n- 以下哪些反应属于稳态调节？\n- 1. 核心体温高于正常范围，引起出汗和皮肤血流量增加。\n- 2. 血液水势降低，使抗利尿激素（ADH）释放增加，肾脏重吸收更多水分。\n- 3. 触碰尖锐物体时，人还未意识到刺激，手就迅速缩回。\n\n必要推理：\n1. 出汗和皮肤血管扩张促进散热，抵消核心体温升高的趋势，所以反应 1 属于稳态调节。\n2. ADH 促进水的重吸收，抵消血液水势下降的趋势，所以反应 2 属于稳态调节。\n3. 缩手反射是对外界刺激的保护性神经反应，并未使某一特定的内环境变量恢复到设定范围，因此反应 3 不属于稳态调节。\n4. 稳态反应为 {1, 2}。\n\n逐项核对：\n选项 A：均不符合 — 没有看出散热和保水反应都能纠正内环境偏差，因而一项也没选。\n选项 B：仅 1 — 识别了体温调节，却漏掉通过 ADH 恢复血液水势的反应，只选了 1。\n选项 C：仅 2 — 识别了渗透调节，却漏掉出汗和皮肤血管扩张这两种纠正体温偏高的散热反应，只选了 2。\n选项 D：仅 3 — 尽管缩手反射没有调节内环境变量，却只把它视为稳态反应，只选了 3。\n选项 E：仅 1 和 2 — 正确。只有 E 包含两种能纠正受调节的内环境变量偏差的反应，同时排除了保护性缩手反射。\n选项 F：仅 1 和 3 — 选入了保护性反射，排除了真正由 ADH 介导的稳态反应，只选了 1 和 3。\n选项 G：仅 2 和 3 — 选入了保护性反射，排除了真正的体温调节反应，只选了 2 和 3。\n选项 H：1、2 和 3 — 将所有有益反应视为稳态反应，连没有调节作用的缩手反射也包括在内，选了 1、2 和 3。\n\n结论：\n正确答案为 E：仅 1 和 2。",
+        "solution.commonErrorCauses.0": "误选 A 的原因：没有看出散热和保水反应都能纠正内环境偏差，因而一项也没选。",
+        "solution.commonErrorCauses.1": "误选 B 的原因：识别了体温调节，却漏掉通过 ADH 恢复血液水势的反应，只选了 1。",
+        "solution.commonErrorCauses.2": "误选 C 的原因：识别了渗透调节，却漏掉出汗和皮肤血管扩张这两种纠正体温偏高的散热反应，只选了 2。",
+        "solution.commonErrorCauses.3": "误选 D 的原因：尽管缩手反射没有调节内环境变量，却只把它视为稳态反应，只选了 3。",
+        "solution.commonErrorCauses.4": "误选 F 的原因：选入了保护性反射，排除了真正由 ADH 介导的稳态反应，只选了 1 和 3。",
+        "solution.commonErrorCauses.5": "误选 G 的原因：选入了保护性反射，排除了真正的体温调节反应，只选了 2 和 3。",
+        "solution.commonErrorCauses.6": "误选 H 的原因：将所有有益反应视为稳态反应，连没有调节作用的缩手反射也包括在内，选了 1、2 和 3。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Distinguishing homeostatic correction of internal variables from a rapid protective reflex.",
+        "solution.reviewGuidance": "A response is homeostatic if it returns an internal variable towards its normal range. Being automatic or rapid is insufficient. Sweating and increased skin blood flow lower excessive body temperature. Increased ADH helps restore low blood water potential. The withdrawal reflex is rapid and protective but does not regulate an internal variable. Identify the monitored variable and direction of correction first.",
+        "solution.correctSolution": "Given information:\n- Which responses are homeostatic responses?\n- 1. Core body temperature rises above its normal range, causing sweating and increased skin blood flow.\n- 2. Blood water potential falls, causing increased ADH release and greater water reabsorption by the kidneys.\n- 3. Touching a sharp object causes rapid withdrawal of the hand before conscious perception.\n\nNecessary reasoning:\n1. Sweating and skin vasodilation increase heat loss and oppose a rise in core temperature, so response 1 is homeostatic.\n2. ADH-driven water reabsorption opposes a fall in blood water potential, so response 2 is homeostatic.\n3. The withdrawal reflex is a protective nervous response to an external stimulus but does not restore a named internal variable around a set range, so response 3 is not homeostatic.\n4. The homeostatic set is {1, 2}.\n\nOption-by-option check:\nOption A: none — Fails to recognise that both heat-loss and water-conservation responses oppose internal deviations. none.\nOption B: 1 only — Recognises thermoregulation but omits the ADH response that restores blood water potential. 1 only.\nOption C: 2 only — Recognises osmoregulation but omits sweating and skin vasodilation as corrective heat-loss responses. 2 only.\nOption D: 3 only — Classifies only the withdrawal reflex as homeostatic despite its lack of a regulated internal variable. 3 only.\nOption E: 1 and 2 only — Correct. Only option E contains the two responses that correct deviations in regulated internal conditions while excluding the protective withdrawal reflex.\nOption F: 1 and 3 only — Includes the protective reflex and excludes the genuine ADH-mediated homeostatic response. 1 and 3 only.\nOption G: 2 and 3 only — Includes the protective reflex and excludes the genuine thermoregulatory response. 2 and 3 only.\nOption H: 1, 2 and 3 — Treats every useful response as homeostatic and therefore includes the non-regulatory withdrawal reflex. 1, 2 and 3.\n\nConclusion:\nThe correct answer is E: 1 and 2 only.",
+        "solution.commonErrorCauses.0": "Reason for choosing A: Fails to recognise that both heat-loss and water-conservation responses oppose internal deviations. none.",
+        "solution.commonErrorCauses.1": "Reason for choosing B: Recognises thermoregulation but omits the ADH response that restores blood water potential. 1 only.",
+        "solution.commonErrorCauses.2": "Reason for choosing C: Recognises osmoregulation but omits sweating and skin vasodilation as corrective heat-loss responses. 2 only.",
+        "solution.commonErrorCauses.3": "Reason for choosing D: Classifies only the withdrawal reflex as homeostatic despite its lack of a regulated internal variable. 3 only.",
+        "solution.commonErrorCauses.4": "Reason for choosing F: Includes the protective reflex and excludes the genuine ADH-mediated homeostatic response. 1 and 3 only.",
+        "solution.commonErrorCauses.5": "Reason for choosing G: Includes the protective reflex and excludes the genuine thermoregulatory response. 2 and 3 only.",
+        "solution.commonErrorCauses.6": "Reason for choosing H: Treats every useful response as homeostatic and therefore includes the non-regulatory withdrawal reflex. 1, 2 and 3."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E04-026-R7-FINAL-20260818",
+      "sourceHash": "cc79e46d57972a27176692083cb12ec72198757bd0ad875f5e890ede09548e11",
+      "cn": {
+        "content.title": "两个二倍体前体细胞各含 18 条染色体。细胞 P 完成一次正常的有丝分裂，细胞 Q 完成减数分裂的两次分裂。忽略突变和染色体分离错误。",
+        "content.blocks.0.text": "两个二倍体前体细胞各含 18 条染色体。细胞 P 完成一次正常的有丝分裂，细胞 Q 完成减数分裂的两次分裂。忽略突变和染色体分离错误。",
+        "content.blocks.1.text": "哪些说法正确？",
+        "content.blocks.2.text": "1. P 产生的每个子细胞都含 18 条染色体。",
+        "content.blocks.3.text": "2. Q 产生四个细胞核，每个核含 9 条染色体。",
+        "content.blocks.4.text": "3. Q 产生的各个细胞核在遗传上与 Q 相同，彼此也相同。",
+        "content.options.0.text": "1、2、3 均不符合",
+        "content.options.1.text": "仅 1",
+        "content.options.2.text": "仅 2",
+        "content.options.3.text": "仅 3",
+        "content.options.4.text": "仅 1 和 3",
+        "content.options.5.text": "仅 2 和 3",
+        "content.options.6.text": "1、2 和 3",
+        "content.options.7.text": "仅 1 和 2",
+        "solution.examFocus": "考查重点：比较有丝分裂和减数分裂产物的染色体数目与遗传相似性。",
+        "solution.correctSolution": "已知条件：\n- 两个二倍体前体细胞各含 18 条染色体。细胞 P 完成一次正常的有丝分裂，细胞 Q 完成减数分裂的两次分裂。忽略突变和染色体分离错误。\n- 哪些说法正确？\n- 1. P 产生的每个子细胞都含 18 条染色体。\n- 2. Q 产生四个细胞核，每个核含 9 条染色体。\n- 3. Q 产生的各个细胞核在遗传上与 Q 相同，彼此也相同。\n\n必要推理：\n1. 有丝分裂保持染色体数不变，所以二倍体细胞 P 产生的每个子细胞都有 18 条染色体，说法 1 正确。\n2. 减数分裂包括两次分裂，染色体数减半，因此 Q 产生四个单倍体细胞核，各含 9 条染色体，说法 2 正确。\n3. 自由组合和交叉互换使减数分裂产物出现遗传差异，因此即使不考虑突变和分离错误，说法 3 也不正确。\n4. 正确说法为 {1, 2}。\n\n逐项核对：\n选项 A：均不符合 — 否认有丝分裂维持染色体数不变，也否认减数分裂通常产生四个单倍体细胞核，因而一项也没选。\n选项 B：仅 1 — 对有丝分裂的判断正确，却没看出两次减数分裂后染色体数减半并产生四个核，只选了 1。\n选项 C：仅 2 — 对减数分裂的判断正确，却误以为有丝分裂会改变 P 的子细胞的染色体数，只选了 2。\n选项 D：仅 3 — 认为减数分裂产物在遗传上完全相同，排除了两项正确的数量结论，只选了 3。\n选项 E：仅 1 和 3 — 误选了遗传组成相同的说法，漏掉减数分裂产生四个单倍体细胞核的结论，只选了 1 和 3。\n选项 F：仅 2 和 3 — 误选了遗传组成相同的说法，漏掉有丝分裂保持染色体数不变的结论，只选了 2 和 3。\n选项 G：1、2 和 3 — 接受了两项数量结论，却误以为交叉互换和自由组合产生完全相同的细胞核，选了 1、2 和 3。\n选项 H：仅 1 和 2 — 正确。只有 H 同时指出有丝分裂维持染色体数、减数分裂产生四个单倍体细胞核，并排除了遗传组成完全相同的说法。\n\n结论：\n正确答案为 H：仅 1 和 2。",
+        "solution.commonErrorCauses.0": "误选 A 的原因：否认有丝分裂维持染色体数不变，也否认减数分裂通常产生四个单倍体细胞核，因而一项也没选。",
+        "solution.commonErrorCauses.1": "误选 B 的原因：对有丝分裂的判断正确，却没看出两次减数分裂后染色体数减半并产生四个核，只选了 1。",
+        "solution.commonErrorCauses.2": "误选 C 的原因：对减数分裂的判断正确，却误以为有丝分裂会改变 P 的子细胞的染色体数，只选了 2。",
+        "solution.commonErrorCauses.3": "误选 D 的原因：认为减数分裂产物在遗传上完全相同，排除了两项正确的数量结论，只选了 3。",
+        "solution.commonErrorCauses.4": "误选 E 的原因：误选了遗传组成相同的说法，漏掉减数分裂产生四个单倍体细胞核的结论，只选了 1 和 3。",
+        "solution.commonErrorCauses.5": "误选 F 的原因：误选了遗传组成相同的说法，漏掉有丝分裂保持染色体数不变的结论，只选了 2 和 3。",
+        "solution.commonErrorCauses.6": "误选 G 的原因：接受了两项数量结论，却误以为交叉互换和自由组合产生完全相同的细胞核，选了 1、2 和 3。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Comparing chromosome number and genetic similarity in the products of mitosis and meiosis.",
+        "solution.reviewGuidance": "Compare chromosome counts and genetic composition separately. One mitotic division produces two daughter cells with 18 chromosomes each. Two meiotic divisions produce four nuclei, each with half the original number, 9. Even without mutation or segregation errors, normal crossing over and independent assortment generate genetic differences among meiotic products.",
+        "solution.correctSolution": "Given information:\n- Two diploid precursor cells each contain 18 chromosomes. Cell P completes one normal mitotic division. Cell Q completes meiosis, including both meiotic divisions. Ignore mutation and chromosome-separation errors.\n- Which statements are correct?\n- 1. Each daughter cell produced from P contains 18 chromosomes.\n- 2. Q produces four nuclei, each containing 9 chromosomes.\n- 3. The nuclei produced from Q are genetically identical to Q and to one another.\n\nNecessary reasoning:\n1. Mitosis preserves chromosome number, so each daughter cell from diploid P has 18 chromosomes and statement 1 is true.\n2. Meiosis includes two divisions and halves the diploid chromosome number, so Q produces four haploid nuclei with 9 chromosomes each; statement 2 is true.\n3. Independent assortment and crossing over generate genetic differences among meiotic products, so statement 3 is false even when mutation and separation errors are excluded.\n4. The true set is {1, 2}.\n\nOption-by-option check:\nOption A: none — Rejects chromosome-number conservation in mitosis and the normal four-haploid-nuclei outcome of meiosis. none.\nOption B: 1 only — Correctly handles mitosis but fails to halve chromosome number and count four nuclei after both meiotic divisions. 1 only.\nOption C: 2 only — Correctly handles meiosis but incorrectly assumes mitosis changes the chromosome number of P's daughters. 2 only.\nOption D: 3 only — Selects genetic identity for meiotic products while rejecting both correct numerical outcomes. 3 only.\nOption E: 1 and 3 only — Adds the false identity claim and omits the four haploid nuclei produced by meiosis. 1 and 3 only.\nOption F: 2 and 3 only — Adds the false identity claim and omits chromosome-number conservation in mitosis. 2 and 3 only.\nOption G: 1, 2 and 3 — Accepts the two numerical outcomes but incorrectly claims that crossing over and independent assortment produce identical nuclei. 1, 2 and 3.\nOption H: 1 and 2 only — Correct. Option H is the only response containing the correct mitotic chromosome conservation and meiotic four-haploid-nuclei outcome while excluding genetic identity.\n\nConclusion:\nThe correct answer is H: 1 and 2 only.",
+        "solution.commonErrorCauses.0": "Reason for choosing A: Rejects chromosome-number conservation in mitosis and the normal four-haploid-nuclei outcome of meiosis. none.",
+        "solution.commonErrorCauses.1": "Reason for choosing B: Correctly handles mitosis but fails to halve chromosome number and count four nuclei after both meiotic divisions. 1 only.",
+        "solution.commonErrorCauses.2": "Reason for choosing C: Correctly handles meiosis but incorrectly assumes mitosis changes the chromosome number of P's daughters. 2 only.",
+        "solution.commonErrorCauses.3": "Reason for choosing D: Selects genetic identity for meiotic products while rejecting both correct numerical outcomes. 3 only.",
+        "solution.commonErrorCauses.4": "Reason for choosing E: Adds the false identity claim and omits the four haploid nuclei produced by meiosis. 1 and 3 only.",
+        "solution.commonErrorCauses.5": "Reason for choosing F: Adds the false identity claim and omits chromosome-number conservation in mitosis. 2 and 3 only.",
+        "solution.commonErrorCauses.6": "Reason for choosing G: Accepts the two numerical outcomes but incorrectly claims that crossing over and independent assortment produce identical nuclei. 1, 2 and 3."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E04-027-R7-FINAL-20260818",
+      "sourceHash": "5f62d45ce97a367ce6d4e65b54068c70c7b026c8856fd17db03b19438bc13de4",
+      "cn": {
+        "content.title": "下列哪种物质通常以溶解在人体血浆中的形式运输？",
+        "content.blocks.0.text": "下列哪种物质通常以溶解在人体血浆中的形式运输？",
+        "content.options.0.text": "尿素",
+        "content.options.1.text": "红细胞内的血红蛋白",
+        "content.options.2.text": "血小板",
+        "content.options.3.text": "中性粒细胞",
+        "content.options.4.text": "构成动脉内衬的上皮细胞",
+        "solution.examFocus": "考查重点：区分血浆中的溶质、悬浮的血细胞和细胞碎片以及固定在血管壁上的细胞。",
+        "solution.correctSolution": "已知条件：\n- 下列哪种物质通常以溶解在人体血浆中的形式运输？\n\n必要推理：\n1. 血浆是血液的液体成分，将可溶性废物从组织运到排泄器官。\n2. 尿素能溶于血浆，并从肝脏和组织运往肾脏。\n3. 血红蛋白主要位于红细胞内，血小板和中性粒细胞则是悬浮在血液中的有形成分，并非溶质。\n4. 动脉上皮细胞构成血管内衬的一部分，不由血浆运输。\n\n逐项核对：\n选项 A：尿素 — 正确。只有 A 是溶于血浆的溶质，其余选项分别属于细胞内成分、血液有形成分或固定的组织细胞。\n选项 B：红细胞内的血红蛋白 — 把红细胞内的蛋白质血红蛋白误当成溶解在周围血浆中的物质。\n选项 C：血小板 — 血小板是悬浮在血浆中的血液有形成分，却被当成溶于血浆的分子溶质。\n选项 D：中性粒细胞 — 把随血液流动的完整中性粒细胞误当成血浆溶质，忽略了它是血细胞。\n选项 E：构成动脉内衬的上皮细胞 — 把固定在动脉壁上的组织细胞误当成由血浆运输的物质。\n\n结论：\n正确答案为 A：尿素。",
+        "solution.commonErrorCauses.0": "误选 B 的原因：把红细胞内的蛋白质血红蛋白误当成溶解在周围血浆中的物质。",
+        "solution.commonErrorCauses.1": "误选 C 的原因：血小板是悬浮在血浆中的血液有形成分，却被当成溶于血浆的分子溶质。",
+        "solution.commonErrorCauses.2": "误选 D 的原因：把随血液流动的完整中性粒细胞误当成血浆溶质，忽略了它是血细胞。",
+        "solution.commonErrorCauses.3": "误选 E 的原因：把固定在动脉壁上的组织细胞误当成由血浆运输的物质。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Distinguishing plasma solutes from suspended blood cells, cell fragments and fixed vessel-wall cells.",
+        "solution.reviewGuidance": "Plasma is a liquid transport medium that dissolves and carries small molecules such as urea. Haemoglobin is inside red blood cells. Platelets are cell fragments and neutrophils are intact white blood cells. These blood components are suspended in plasma, whereas arterial endothelial cells are fixed to the vessel wall. Judge whether something is dissolved by whether it exists as molecules or ions, not simply by whether it moves with blood.",
+        "solution.correctSolution": "Given information:\n- Which material is normally transported dissolved in human blood plasma?\n\nNecessary reasoning:\n1. Plasma is the liquid component of blood and carries soluble waste products from tissues to excretory organs.\n2. Urea is soluble in plasma and is transported from the liver and tissues towards the kidneys.\n3. Haemoglobin is mainly contained inside erythrocytes, while platelets and neutrophils are formed elements suspended in blood rather than dissolved solutes.\n4. Arterial epithelial cells form part of the vessel lining and are not transported in plasma.\n\nOption-by-option check:\nOption A: urea — Correct. Only option A names a solute dissolved in plasma; each other option is explicitly an intracellular component, formed element or stationary tissue cell.\nOption B: haemoglobin contained within erythrocytes — Confuses haemoglobin carried inside erythrocytes with a substance dissolved in the surrounding plasma. intracellular erythrocyte protein.\nOption C: platelets — Treats platelets suspended in plasma as if they were molecular solutes dissolved in it. formed blood element.\nOption D: neutrophils — Treats a whole neutrophil travelling in blood as a dissolved plasma substance. formed blood cell.\nOption E: epithelial cells lining an artery — Classifies stationary cells of the artery wall as material transported within the plasma. fixed tissue cell.\n\nConclusion:\nThe correct answer is A: urea.",
+        "solution.commonErrorCauses.0": "Reason for choosing B: Confuses haemoglobin carried inside erythrocytes with a substance dissolved in the surrounding plasma. intracellular erythrocyte protein.",
+        "solution.commonErrorCauses.1": "Reason for choosing C: Treats platelets suspended in plasma as if they were molecular solutes dissolved in it. formed blood element.",
+        "solution.commonErrorCauses.2": "Reason for choosing D: Treats a whole neutrophil travelling in blood as a dissolved plasma substance. formed blood cell.",
+        "solution.commonErrorCauses.3": "Reason for choosing E: Classifies stationary cells of the artery wall as material transported within the plasma. fixed tissue cell."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-055F738787D9",
+      "sourceHash": "ff4fb2bb8650e6349bae5c47e1fae1a31aac9e99efc0186251477766d884790e",
+      "cn": {
+        "content.title": "现测试两种舒张支气管的治疗方法。在相同压差下，与对照组相比，疗法 P 使气流量增加 40%，疗法 Q 使气流量增加 10%。哪种疗法降低气道阻力的效果最明显？",
+        "content.blocks.0.text": "现测试两种舒张支气管的治疗方法。在相同压差下，与对照组相比，疗法 P 使气流量增加 40%，疗法 Q 使气流量增加 10%。哪种疗法降低气道阻力的效果最明显？",
+        "content.blocks.1.alt": "柱状图比较了相同压差下对照组、疗法 P 组和疗法 Q 组的气流量。",
+        "content.options.1.text": "两种疗法都增大阻力",
+        "content.options.2.text": "都没有，因为压力不变",
+        "content.options.3.text": "气流量较低的疗法",
+        "solution.correctSolution": "已知条件:\n- 现测试两种舒张支气管的治疗方法。在相同压差下，与对照组相比，疗法 P 使气流量增加 40%，疗法 Q 使气流量增加 10%。哪种疗法降低气道阻力的效果最明显？\n\n解题步骤:\n1. 两种疗法在相同压差下比较，因此气流量越大，气道阻力越小。\n2. 与对照组相比，疗法 P 使气流量增加$40\\%$，而疗法 Q 仅使其增加$10\\%$。\n3. 因此疗法 P 降低气道阻力的效果最明显。\n\n选项核对:\n- A: Q 对气流量的改善小于 P，却选择了 Q。\n- B: 将相同压差下气流量增加理解为阻力增大，实际是阻力减小。\n- C: 否定了这项比较，然而保持压差恒定正是比较阻力的必要条件。\n- D: 将较低的气流量与较低的阻力相联系，颠倒了两者的关系。\n- E: 与疗法 P 相符。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.1": "选择 B（两种疗法都增大阻力）：流量上升说明阻力下降，不是上升。\n修正：比较气道阻力时先确认压差是否相同；压差固定后，可用流量大小反向判断阻力。",
+        "solution.commonErrorCauses.2": "选择 C（都没有，因为压力不变）：保持压差相同正是比较阻力所需的控制条件。\n修正：比较气道阻力时先确认压差是否相同；压差固定后，可用流量大小反向判断阻力。",
+        "solution.commonErrorCauses.3": "选择 D（气流量较低的疗法）：较低流量对应较高而非较低阻力。\n修正：比较气道阻力时先确认压差是否相同；压差固定后，可用流量大小反向判断阻力。"
+      },
+      "en": {
+        "solution.examFocus": "Using evidence to assess relationships between respiratory and circulatory variables",
+        "solution.reviewGuidance": "Hold the driving conditions fixed, identify how the measured physiological variable changes and infer the direction of change in resistance or substance transfer. Aim to explain the correct option and rule out all four alternatives using one complete causal chain.",
+        "solution.correctSolution": "Given information:\n- Two bronchodilator treatments are tested. At the same pressure difference, treatment P gives 40% greater airflow while treatment Q gives 10% greater airflow than control. Which treatment most clearly reduces airway resistance?\n\nSteps:\n1. Both treatments are compared at the same pressure difference, so a greater airflow indicates a lower airway resistance.\n2. Treatment P increases airflow by $40\\%$ above control, whereas treatment Q increases it by only $10\\%$.\n3. Therefore treatment P produces the clearest reduction in airway resistance.\n\nChecking the options:\n- A: selects Q even though its improvement in airflow is smaller than that produced by P.\n- B: interprets increased airflow at the same pressure difference as increased rather than decreased resistance.\n- C: rejects the comparison even though holding the pressure difference constant is exactly what allows resistance to be compared.\n- D: associates the lower airflow with lower resistance, reversing the relationship.\n- E: matches P.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A (Q): Q produces a smaller improvement than P.\nCorrection: Check that the pressure difference is the same before comparing airway resistance. At fixed pressure difference, higher flow indicates lower resistance.",
+        "solution.commonErrorCauses.1": "Choosing B (both increase resistance): Greater flow indicates lower resistance, not higher resistance.\nCorrection: Check that the pressure difference is the same before comparing airway resistance. At fixed pressure difference, higher flow indicates lower resistance.",
+        "solution.commonErrorCauses.2": "Choosing C (neither, because pressure is unchanged): A constant pressure difference is precisely the control needed to compare resistance.\nCorrection: Check that the pressure difference is the same before comparing airway resistance. At fixed pressure difference, higher flow indicates lower resistance.",
+        "solution.commonErrorCauses.3": "Choosing D (the treatment with lower flow): Lower flow corresponds to higher resistance.\nCorrection: Check that the pressure difference is the same before comparing airway resistance. At fixed pressure difference, higher flow indicates lower resistance."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-0A59896AD0F2",
+      "sourceHash": "b9de9cf1f0eccaae223dca848ad21359b59cd25de78489df56f54d6bca3b302e",
+      "cn": {
+        "content.title": "沿一条样带，除一个点外，土壤湿度和某物种的出现频率都随距离增加而升高。仅凭这些观察能得出什么结论？",
+        "content.blocks.0.text": "沿一条样带，除一个点外，土壤湿度和某物种的出现频率都随距离增加而升高。仅凭这些观察能得出什么结论？",
+        "content.blocks.1.alt": "两条折线分别表示样带上的土壤湿度和物种出现频率，两者的上升趋势在同一点出现例外。",
+        "content.options.0.text": "湿度是造成这种频率分布的唯一原因",
+        "content.options.1.text": "该物种使土壤湿度升高",
+        "content.options.2.text": "例外点证明两者没有关系",
+        "content.options.3.text": "在这条样带上，物种出现频率与湿度相关",
+        "content.options.4.text": "其他环境变量都保持不变",
+        "solution.correctSolution": "已知条件:\n- 沿一条样带，除一个点外，土壤湿度和某物种的出现频率都随距离增加而升高。仅凭这些观察能得出什么结论？\n\n解题步骤:\n1. 在样带的大多数位置，土壤湿度与物种出现频率同步升高，支持两者在该样带上存在关联。\n2. 这项观察性调查没有人为改变湿度，也没有控制所有其他环境变量。\n3. 因此可以推断两者相关，但不能认定存在某个唯一的致因。\n\n选项核对:\n- A: 声称湿度是唯一原因，仅凭这些观察无法证明这一点。\n- B: 数据只显示两者共同变化，却反过来认定物种影响湿度。\n- C: 用一个例外点否定了整体关联。\n- D: 与该样带上物种出现频率与湿度相关的结论相符。\n- E: 假设其他环境变量均不变，而调查并未证实这一点。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A（湿度是造成这种频率分布的唯一原因）：观察结果不能证明湿度是唯一原因。\n修正：样带和相关图通常支持“相关”而非“导致”。看到 “唯一”“证明”“全部不变” 等绝对表述，要检查实验是否真的控制了这些条件。",
+        "solution.commonErrorCauses.1": "选择 B（该物种使土壤湿度升高）：数据没有建立物种导致湿度上升的因果方向。\n修正：样带和相关图通常支持“相关”而非“导致”。看到 “唯一”“证明”“全部不变” 等绝对表述，要检查实验是否真的控制了这些条件。",
+        "solution.commonErrorCauses.2": "选择 C（例外点证明两者没有关系）：一个例外点不会推翻整体关联。\n修正：样带和相关图通常支持“相关”而非“导致”。看到 “唯一”“证明”“全部不变” 等绝对表述，要检查实验是否真的控制了这些条件。",
+        "solution.commonErrorCauses.3": "选择 E（其他环境变量都保持不变）：调查没有证明其他环境变量恒定。\n修正：样带和相关图通常支持“相关”而非“导致”。看到 “唯一”“证明”“全部不变” 等绝对表述，要检查实验是否真的控制了这些条件。"
+      },
+      "en": {
+        "solution.examFocus": "Assessing ecological survey data, sampling error and correlation",
+        "solution.reviewGuidance": "Separate observed spatial patterns from causal explanations. Decide which conclusions the sampling design can and cannot support. Aim to distinguish correlation, sampling variation and causation accurately.",
+        "solution.correctSolution": "Given information:\n- Along a transect, soil moisture and species frequency both rise with distance, except at one point. Which conclusion is justified by these observations alone?\n\nSteps:\n1. At most positions along the transect, soil moisture and species frequency increase together, supporting an association within this transect.\n2. The observational survey neither manipulates moisture nor controls every other environmental variable.\n3. The justified conclusion is therefore an association, not a claim of a single causal factor.\n\nChecking the options:\n- A: claims that moisture is the only cause, which cannot be established from these observations.\n- B: assigns causation in the reverse direction even though the data show only covariation.\n- C: uses one exceptional point to dismiss the overall association.\n- D: matches species frequency is associated with moisture along this transect.\n- E: assumes that every other environmental variable was constant, which was not established by the survey.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A (moisture is the only cause of the frequency pattern): The observations do not prove moisture is the sole cause.\nCorrection: Transects and correlation plots generally support association, not causation. For absolute claims such as “only”, “proves” or “all constant”, check whether the study actually controlled those conditions.",
+        "solution.commonErrorCauses.1": "Choosing B (the species causes soil moisture to rise): The data do not establish that the species causes moisture to rise.\nCorrection: Transects and correlation plots generally support association, not causation. For absolute claims such as “only”, “proves” or “all constant”, check whether the study actually controlled those conditions.",
+        "solution.commonErrorCauses.2": "Choosing C (the exceptional point proves no relationship): One exception does not negate the overall association.\nCorrection: Transects and correlation plots generally support association, not causation. For absolute claims such as “only”, “proves” or “all constant”, check whether the study actually controlled those conditions.",
+        "solution.commonErrorCauses.3": "Choosing E (all other environmental variables are constant): The survey did not establish that other environmental variables were constant.\nCorrection: Transects and correlation plots generally support association, not causation. For absolute claims such as “only”, “proves” or “all constant”, check whether the study actually controlled those conditions."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-0C00EA4900B9",
+      "sourceHash": "b5e4770036882c5d83a0bf569b0a7bc4a3b2f63d89e684482b2a5985ab5f39f7",
+      "cn": {
+        "content.title": "对一种集群分布的植物进行取样，分别使用许多小样方和较少的大样方，两种方案的总取样面积相同。小样方所得估计值的方差大得多。哪种解释最合理？",
+        "content.blocks.0.text": "对一种集群分布的植物进行取样，分别使用许多小样方和较少的大样方，两种方案的总取样面积相同。小样方所得估计值的方差大得多。哪种解释最合理？",
+        "content.blocks.1.alt": "箱线图比较总取样面积相同时，小样方和大样方所得丰度估计值的离散程度。",
+        "content.options.0.text": "大样方总是含有更多物种",
+        "content.options.1.text": "方差证明小样方并非随机选取",
+        "content.options.2.text": "大样方能消除所有抽样误差",
+        "content.options.3.text": "植物密度只随样方形状变化",
+        "content.options.4.text": "小样方的结果更易受是否采到植物群落斑块的影响",
+        "solution.correctSolution": "已知条件:\n- 对一种集群分布的植物进行取样，分别使用许多小样方和较少的大样方，两种方案的总取样面积相同。小样方所得估计值的方差大得多。哪种解释最合理？\n\n解题步骤:\n1. 植物呈斑块状分布时，小样方更容易完全错过某个斑块，或完全落在斑块内。\n2. 因此，在总取样面积相同的条件下，小样方的估计值波动更大。\n3. 最合理的解释是，小样方的结果更易受是否碰巧覆盖斑块的影响。\n\n选项核对:\n- A: 认为大样方必然含有更多物种，但题目讨论的是同一种植物的密度估计。\n- B: 把方差较大当成非随机取样的证据。\n- C: 声称大样方能消除所有抽样误差，而实际上只能减少其中一部分。\n- D: 将差异归因于样方形状，但样方形状本身不会改变植物的真实密度。\n- E: 与小样方的结果更易受是否采到斑块的影响相符。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A（大样方总是含有更多物种）：大样方面积更大不等于一定含有更多物种，且题目讨论的是同一植物密度估计。\n修正：面对斑块分布，样方面积会影响“命中或错过斑块”的概率。解释方差时要区分真实密度和抽样估计的波动。",
+        "solution.commonErrorCauses.1": "选择 B（方差证明小样方并非随机选取）：方差大不能证明取样非随机。\n修正：面对斑块分布，样方面积会影响“命中或错过斑块”的概率。解释方差时要区分真实密度和抽样估计的波动。",
+        "solution.commonErrorCauses.2": "选择 C（大样方能消除所有抽样误差）：大样方只能降低部分抽样误差，不能消除全部误差。\n修正：面对斑块分布，样方面积会影响“命中或错过斑块”的概率。解释方差时要区分真实密度和抽样估计的波动。",
+        "solution.commonErrorCauses.3": "选择 D（植物密度只随样方形状变化）：样方形状不会单独改变真实植物密度。\n修正：面对斑块分布，样方面积会影响“命中或错过斑块”的概率。解释方差时要区分真实密度和抽样估计的波动。"
+      },
+      "en": {
+        "solution.examFocus": "Assessing ecological survey data, sampling error and correlation",
+        "solution.reviewGuidance": "Separate observed spatial patterns from causal explanations. Decide which conclusions the sampling design can and cannot support. Aim to distinguish correlation, sampling variation and causation accurately.",
+        "solution.correctSolution": "Given information:\n- A clumped plant is sampled using many small quadrats and fewer large quadrats covering the same total area. The small-quadrat estimates have much greater variance. Which explanation is best?\n\nSteps:\n1. When a plant has a patchy distribution, a small quadrat is more likely either to miss a patch completely or to fall wholly within one.\n2. For the same total sampled area, this produces greater variation among estimates from the smaller quadrats.\n3. The most justified explanation is that small quadrats are more sensitive to whether they happen to intersect a patch.\n\nChecking the options:\n- A: assumes that a larger quadrat must contain more species, although the question concerns density estimates for the same plant.\n- B: treats greater variance as proof that sampling was non-random.\n- C: claims that larger quadrats remove every source of sampling error rather than only reducing some of it.\n- D: attributes the difference to quadrat shape even though shape alone does not change the true plant density.\n- E: matches small quadrats are more sensitive to whether a clump is hit.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A (large quadrats always contain more species): Larger quadrats need not contain more species, and the question concerns density estimates for the same plant.\nCorrection: In a patchy distribution, quadrat area affects the chance of hitting or missing a patch. Distinguish true density from variation in sample estimates when explaining variance.",
+        "solution.commonErrorCauses.1": "Choosing B (variance proves the small quadrats were non-random): High variance does not prove non-random sampling.\nCorrection: In a patchy distribution, quadrat area affects the chance of hitting or missing a patch. Distinguish true density from variation in sample estimates when explaining variance.",
+        "solution.commonErrorCauses.2": "Choosing C (large quadrats remove all sampling error): Larger quadrats can reduce some sampling error but cannot eliminate it all.\nCorrection: In a patchy distribution, quadrat area affects the chance of hitting or missing a patch. Distinguish true density from variation in sample estimates when explaining variance.",
+        "solution.commonErrorCauses.3": "Choosing D (plant density changes with quadrat shape only): Quadrat shape alone does not change true plant density.\nCorrection: In a patchy distribution, quadrat area affects the chance of hitting or missing a patch. Distinguish true density from variation in sample estimates when explaining variance."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-0F8C25B6069F",
+      "sourceHash": "54db3a62ae3ab79cc708ccfe3154b03f399eb8f806055fcbd6de858c8d03a194",
+      "cn": {
+        "content.title": "将一种酶从 20 ℃ 加热至 60 ℃ 后再冷却。升温至 40 ℃ 时酶活性很高，但冷却至 40 ℃ 时活性很低。这最能说明什么？",
+        "content.blocks.0.text": "将一种酶从 20 ℃ 加热至 60 ℃ 后再冷却。升温至 40 ℃ 时酶活性很高，但冷却至 40 ℃ 时活性很低。这最能说明什么？",
+        "content.blocks.1.alt": "酶活性随温度变化的曲线，分别显示升温过程和升至 60 ℃ 后的冷却过程。",
+        "content.options.0.text": "冷却时添加了底物",
+        "content.options.1.text": "冷却总会提高活化能",
+        "content.options.2.text": "酶变成了竞争性抑制剂",
+        "content.options.3.text": "高温导致不可逆变性",
+        "content.options.4.text": "pH 一定升高了",
+        "solution.correctSolution": "已知条件:\n- 将一种酶从 20 ℃ 加热至 60 ℃ 后再冷却。升温至 40 ℃ 时酶活性很高，但冷却至 40 ℃ 时活性很低。这最能说明什么？\n\n解题步骤:\n1. 比较升温和冷却后在相同温度$40\\,^{\\circ}\\mathrm{C}$下的酶活性。\n2. 冷却后酶活性未能恢复，说明高温引起的结构变化不可逆。\n3. 这与酶在$60\\,^{\\circ}\\mathrm{C}$下发生不可逆变性的解释相符。\n\n选项核对:\n- A: 假设增加了底物，但题中没有相应证据。\n- B: 声称冷却会使活化能永久升高，无法解释酶活性为何未恢复。\n- C: 把受热的酶本身视为竞争性抑制剂。\n- D: 与高温导致不可逆变性的解释相符。\n- E: 用 pH 变化解释现象，但题中既未改变也未测量 pH。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A（冷却时添加了底物）：题目没有添加底物的证据。\n修正：判断可逆性要比较相同条件下处理前后的表现。同温度下仍无法恢复，才支持结构已发生不可逆改变。",
+        "solution.commonErrorCauses.1": "选择 B（冷却总会提高活化能）：冷却不会必然提高活化能，也不能解释不可恢复。\n修正：判断可逆性要比较相同条件下处理前后的表现。同温度下仍无法恢复，才支持结构已发生不可逆改变。",
+        "solution.commonErrorCauses.2": "选择 C（酶变成了竞争性抑制剂）：酶本身不会因受热变成竞争性抑制剂。\n修正：判断可逆性要比较相同条件下处理前后的表现。同温度下仍无法恢复，才支持结构已发生不可逆改变。",
+        "solution.commonErrorCauses.3": "选择 E（pH 一定升高了）：没有测量或改变 pH 的信息。\n修正：判断可逆性要比较相同条件下处理前后的表现。同温度下仍无法恢复，才支持结构已发生不可逆改变。"
+      },
+      "en": {
+        "solution.examFocus": "Using enzyme activity curves to assess inhibition and denaturation",
+        "solution.reviewGuidance": "Read the reaction rate, maximum rate and extent of recovery before and after treatment, then identify the type of inhibition or denaturation. Aim to link every conclusion to a specific observable result.",
+        "solution.correctSolution": "Given information:\n- An enzyme is heated from 20 C to 60 C and then cooled. At 40 C during heating it has high activity, but at 40 C after cooling it has very low activity. What does this most strongly indicate?\n\nSteps:\n1. Compare enzyme activity at the same temperature, $40\\,^{\\circ}\\mathrm{C}$, during heating and after cooling.\n2. The failure of activity to recover after cooling shows that the structural change caused at high temperature was irreversible.\n3. This is consistent with irreversible denaturation during exposure to $60\\,^{\\circ}\\mathrm{C}$.\n\nChecking the options:\n- A: assumes that more substrate was added, for which no evidence is given.\n- B: claims that cooling permanently raises activation energy, which does not explain the failure to recover.\n- C: treats the heated enzyme itself as a competitive inhibitor.\n- D: matches the high temperature caused irreversible denaturation.\n- E: invokes a change in pH even though pH was neither changed nor measured.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A (substrate was added during cooling): There is no evidence that substrate was added.\nCorrection: To assess reversibility, compare performance before and after treatment under the same conditions. Failure to recover at the same temperature supports irreversible structural change.",
+        "solution.commonErrorCauses.1": "Choosing B (cooling always increases activation energy): Cooling does not necessarily increase activation energy or explain the lack of recovery.\nCorrection: To assess reversibility, compare performance before and after treatment under the same conditions. Failure to recover at the same temperature supports irreversible structural change.",
+        "solution.commonErrorCauses.2": "Choosing C (the enzyme became a competitive inhibitor): Heating an enzyme does not turn the enzyme itself into a competitive inhibitor.\nCorrection: To assess reversibility, compare performance before and after treatment under the same conditions. Failure to recover at the same temperature supports irreversible structural change.",
+        "solution.commonErrorCauses.3": "Choosing E (pH must have increased): No measurement or change in pH is described.\nCorrection: To assess reversibility, compare performance before and after treatment under the same conditions. Failure to recover at the same temperature supports irreversible structural change."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-1AB07CAE973B",
+      "sourceHash": "428d9ffe9c0e8dd180ba668b8d391b680dad0d3a50afc4d59f5463ee0eccbb71",
+      "cn": {
+        "content.title": "DNA 编码链序列由 5'-ATG GAA TTT-3' 变为 5'-ATG GTA TTT-3'。相关的 mRNA 密码子为$\\text{GAA}=\\text{glutamate}$和$\\text{GUA}=\\text{valine}$。这一变化的直接影响是什么？",
+        "content.blocks.0.text": "DNA 编码链序列由 5'-ATG GAA TTT-3' 变为 5'-ATG GTA TTT-3'。相关的 mRNA 密码子为$\\text{GAA}=\\text{glutamate}$和$\\text{GUA}=\\text{valine}$。这一变化的直接影响是什么？",
+        "content.options.0.text": "缬氨酸被谷氨酸替代",
+        "content.options.1.text": "产生终止密码子",
+        "content.options.2.text": "阅读框发生移位",
+        "content.options.3.text": "谷氨酸被缬氨酸替代",
+        "content.options.4.text": "第一个氨基酸被删除",
+        "solution.examFocus": "DNA 信息传递、复制与表达结果的推断",
+        "solution.reviewGuidance": "复习任务：按照 DNA 或链的初始状态、中间过程和最终分子产物的顺序逐步追踪信息，不跳过中间阶段。达标标准：能在整个推导中保持方向、代次和分子数量一致。",
+        "solution.correctSolution": "已知条件:\n- DNA 编码链序列由 5'-ATG GAA TTT-3' 变为 5'-ATG GTA TTT-3'。相关的 mRNA 密码子为\n- $\\text{GAA}=\\text{glutamate}$\n- 和\n- $\\text{GUA}=\\text{valine}$\n- 。这一变化的直接影响是什么？\n\n解题步骤:\n1. DNA 编码链上的 GAA 对应 mRNA 上的 GAA。\n2. DNA 编码链上的 GTA 对应 mRNA 上的 GUA。\n3. 密码子的改变使谷氨酸被缬氨酸替代，没有发生移码。\n\n选项核对:\n- A: 误选了 DNA 链并直接翻译，得出缬氨酸被谷氨酸替代的结论。但编码链上的 GTA 对应 mRNA 上的 GUA。\n- B: 在没有插入的情况下误认为阅读框发生移位，得出产生终止密码子的结论。但编码链上的 GTA 对应 mRNA 上的 GUA。\n- C: 从分子变化直接跳到表型，忽略了中间的编码变化，得出阅读框移位的结论。但编码链上的 GTA 对应 mRNA 上的 GUA。\n- D: 与谷氨酸被缬氨酸替代的结论相符。\n- E: 将局部看似合理的说法组合起来，没有对照完整的生物学机制，得出第一个氨基酸被删除的结论。但编码链上的 GTA 对应 mRNA 上的 GUA。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A（缬氨酸被谷氨酸替代）：把一个局部成立的关系直接当成最终结论（翻译），因而误选了“缬氨酸被谷氨酸替代”。\n修正：先把编码链按互补配对转成 mRNA，再用题目给出的密码子表判断氨基酸变化。要区分碱基替换、密码子改变和蛋白质功能变化：本题只问直接结果，不能越过翻译步骤推测整条蛋白质一定失活。",
+        "solution.commonErrorCauses.1": "选择 B（产生终止密码子）：把一个局部成立的关系直接当成最终结论（移码），因而误选了“产生终止密码子”。\n修正：先把编码链按互补配对转成 mRNA，再用题目给出的密码子表判断氨基酸变化。要区分碱基替换、密码子改变和蛋白质功能变化：本题只问直接结果，不能越过翻译步骤推测整条蛋白质一定失活。",
+        "solution.commonErrorCauses.2": "选择 C（阅读框发生移位）：把一个局部成立的关系直接当成最终结论（跳过中间步骤），因而误选了“阅读框发生移位”。\n修正：先把编码链按互补配对转成 mRNA，再用题目给出的密码子表判断氨基酸变化。要区分碱基替换、密码子改变和蛋白质功能变化：本题只问直接结果，不能越过翻译步骤推测整条蛋白质一定失活。",
+        "solution.commonErrorCauses.3": "选择 E（第一个氨基酸被删除）：把两个局部成立的步骤直接拼成结论（组合），因而误选了“第一个氨基酸被删除”。\n修正：先把编码链按互补配对转成 mRNA，再用题目给出的密码子表判断氨基酸变化。要区分碱基替换、密码子改变和蛋白质功能变化：本题只问直接结果，不能越过翻译步骤推测整条蛋白质一定失活。"
+      },
+      "en": {
+        "solution.examFocus": "Inferring the outcomes of DNA information transfer, replication and expression",
+        "solution.reviewGuidance": "Trace information from the initial DNA molecule or strand through each intermediate stage to the final molecular products. Aim to keep direction, generation and molecule counts consistent throughout.",
+        "solution.correctSolution": "Given information:\n- The coding DNA sequence 5'-ATG GAA TTT-3' changes to 5'-ATG GTA TTT-3'. The relevant mRNA codons are\n- $\\text{GAA}=\\text{glutamate}$\n- and\n- $\\text{GUA}=\\text{valine}$\n- . What is the direct effect?\n\nSteps:\n1. Coding DNA GAA gives mRNA GAA.\n2. Coding DNA GTA gives mRNA GUA.\n3. The codon change replaces glutamate with valine without a frameshift.\n\nChecking the options:\n- A: This option would translate DNA directly from wrong strand. It therefore gives valine is replaced by glutamate, but coding DNA GTA gives mRNA GUA.\n- B: This option would shift the frame without an insertion. It therefore gives a stop codon is created, but coding DNA GTA gives mRNA GUA.\n- C: This option would jump from the molecular change directly to the phenotype and skips the intervening coding consequence. It therefore gives the reading frame shifts, but coding DNA GTA gives mRNA GUA.\n- D: matches glutamate is replaced by valine.\n- E: This option would combine locally plausible statements without checking them against the complete biological mechanism. It therefore gives the first amino acid is deleted, but coding DNA GTA gives mRNA GUA.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A (valine is replaced by glutamate): Taking a relationship that holds for one step as the final conclusion (translate), leading to the mistaken choice “valine is replaced by glutamate”.\nCorrection: First convert the coding strand to mRNA by complementary base pairing, then use the given codon table to identify the amino acid change. Distinguish a base substitution from a codon change and a change in protein function. The question asks only about the direct effect. Do not skip translation and assume the entire protein loses function.",
+        "solution.commonErrorCauses.1": "Choosing B (a stop codon is created): Taking a relationship that holds for one step as the final conclusion (shift), leading to the mistaken choice “a stop codon is created”.\nCorrection: First convert the coding strand to mRNA by complementary base pairing, then use the given codon table to identify the amino acid change. Distinguish a base substitution from a codon change and a change in protein function. The question asks only about the direct effect. Do not skip translation and assume the entire protein loses function.",
+        "solution.commonErrorCauses.2": "Choosing C (the reading frame shifts): Taking a relationship that holds for one step as the final conclusion (jump), leading to the mistaken choice “the reading frame shifts”.\nCorrection: First convert the coding strand to mRNA by complementary base pairing, then use the given codon table to identify the amino acid change. Distinguish a base substitution from a codon change and a change in protein function. The question asks only about the direct effect. Do not skip translation and assume the entire protein loses function.",
+        "solution.commonErrorCauses.3": "Choosing E (the first amino acid is deleted): Combining two locally valid steps directly into a conclusion (combine), leading to the mistaken choice “the first amino acid is deleted”.\nCorrection: First convert the coding strand to mRNA by complementary base pairing, then use the given codon table to identify the amino acid change. Distinguish a base substitution from a codon change and a change in protein function. The question asks only about the direct effect. Do not skip translation and assume the entire protein loses function."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-1BEDA8E807E7",
+      "sourceHash": "97b48a988f120957a6fc6639b3b34deb1d9e787a0fcda5ea84317f553e6f1be2",
+      "cn": {
+        "content.title": "一个人开始吸入含 3% 二氧化碳的空气后，通气量急剧上升，随后维持在基线水平以上。哪种解释最合理？",
+        "content.blocks.0.text": "一个人开始吸入含 3% 二氧化碳的空气后，通气量急剧上升，随后维持在基线水平以上。哪种解释最合理？",
+        "content.blocks.1.alt": "开始吸入含 3% 二氧化碳的空气前后的通气量变化曲线。",
+        "content.options.0.text": "二氧化碳不参与呼吸调节",
+        "content.options.1.text": "氧气一定已降至零",
+        "content.options.2.text": "通气量上升是因为肺表面积增大",
+        "content.options.3.text": "通气量上升是对二氧化碳增加的代偿反应",
+        "content.options.4.text": "红细胞数量在几秒内增加",
+        "solution.correctSolution": "已知条件:\n- 一个人开始吸入含 3% 二氧化碳的空气后，通气量急剧上升，随后维持在基线水平以上。哪种解释最合理？\n\n解题步骤:\n1. 吸入含$3\\%$二氧化碳的空气会增强体内二氧化碳和氢离子产生的刺激。\n2. 通气量迅速增加可加快二氧化碳的排出。\n3. 因此，这是对二氧化碳增加的代偿反应。\n\n选项核对:\n- A: 忽略了观察到的通气量变化正是二氧化碳参与呼吸调节的证据。\n- B: 认为氧分压必须降至零，通气量才会发生变化。\n- C: 将几秒内发生的反应归因于肺表面积增大。\n- D: 与通气量上升是对二氧化碳增加的代偿反应这一解释相符。\n- E: 将即时反应归因于红细胞数量增加，但如此短的时间内不可能发生这种变化。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A（二氧化碳不参与呼吸调节）：通气变化恰好说明二氧化碳参与调节。\n修正：呼吸调节题先看变量变化的时间尺度。秒到分钟内的通气变化主要来自神经和化学感受调节，不是结构或细胞数量改变。",
+        "solution.commonErrorCauses.1": "选择 B（氧气一定已降至零）：无需氧分压降到零即可触发反应。\n修正：呼吸调节题先看变量变化的时间尺度。秒到分钟内的通气变化主要来自神经和化学感受调节，不是结构或细胞数量改变。",
+        "solution.commonErrorCauses.2": "选择 C（通气量上升是因为肺表面积增大）：肺表面积不会在数秒内增加并造成这种变化。\n修正：呼吸调节题先看变量变化的时间尺度。秒到分钟内的通气变化主要来自神经和化学感受调节，不是结构或细胞数量改变。",
+        "solution.commonErrorCauses.3": "选择 E（红细胞数量在几秒内增加）：红细胞数量不可能在该时间尺度内迅速增加。\n修正：呼吸调节题先看变量变化的时间尺度。秒到分钟内的通气变化主要来自神经和化学感受调节，不是结构或细胞数量改变。"
+      },
+      "en": {
+        "solution.examFocus": "Using evidence to assess relationships between respiratory and circulatory variables",
+        "solution.reviewGuidance": "Hold the driving conditions fixed, identify how the measured physiological variable changes and infer the direction of change in resistance or substance transfer. Aim to explain the correct option and rule out all four alternatives using one complete causal chain.",
+        "solution.correctSolution": "Given information:\n- When a person begins breathing air with 3% carbon dioxide, ventilation rises sharply and then remains above baseline. Which interpretation is best?\n\nSteps:\n1. Breathing air containing $3\\%$ carbon dioxide raises the carbon dioxide and hydrogen ion stimulus in the body.\n2. The rapid increase in ventilation removes carbon dioxide more quickly.\n3. This is therefore a compensatory response to increased carbon dioxide.\n\nChecking the options:\n- A: ignores that the observed change in ventilation is evidence that carbon dioxide participates in respiratory control.\n- B: assumes that oxygen partial pressure must fall to zero before ventilation can respond.\n- C: attributes a response occurring within seconds to an increase in lung surface area.\n- D: matches the rise is a compensatory response to increased carbon dioxide.\n- E: attributes the immediate response to an increase in red blood cell number, which cannot occur on this timescale.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A (carbon dioxide has no role in breathing control): The change in ventilation itself shows that carbon dioxide contributes to regulation.\nCorrection: Check the timescale first. Changes in ventilation over seconds to minutes mainly result from neural control and chemoreceptor responses, rather than structural changes or altered cell counts.",
+        "solution.commonErrorCauses.1": "Choosing B (oxygen must have reached zero): The oxygen partial pressure need not reach zero to trigger a response.\nCorrection: Check the timescale first. Changes in ventilation over seconds to minutes mainly result from neural control and chemoreceptor responses, rather than structural changes or altered cell counts.",
+        "solution.commonErrorCauses.2": "Choosing C (ventilation rises because lung surface area increases): Lung surface area cannot increase within seconds to produce this change.\nCorrection: Check the timescale first. Changes in ventilation over seconds to minutes mainly result from neural control and chemoreceptor responses, rather than structural changes or altered cell counts.",
+        "solution.commonErrorCauses.3": "Choosing E (red blood cell number rises within seconds): Red blood cell numbers cannot rise this rapidly on the stated timescale.\nCorrection: Check the timescale first. Changes in ventilation over seconds to minutes mainly result from neural control and chemoreceptor responses, rather than structural changes or altered cell counts."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-1DE6BEF2C2AC",
+      "sourceHash": "00187c0b1b749be04ad8815eef72632806945966ccb0dbcdb677818b1f582b93",
+      "cn": {
+        "content.title": "透析袋内装有淀粉和葡萄糖，袋外是碘溶液。一小时后，袋内液体变成蓝黑色，袋外检测到葡萄糖，但未检测到淀粉。哪些物质穿过了透析袋的膜？",
+        "content.blocks.0.text": "透析袋内装有淀粉和葡萄糖，袋外是碘溶液。一小时后，袋内液体变成蓝黑色，袋外检测到葡萄糖，但未检测到淀粉。哪些物质穿过了透析袋的膜？",
+        "content.options.0.text": "葡萄糖和碘",
+        "content.options.1.text": "仅淀粉",
+        "content.options.2.text": "仅葡萄糖",
+        "content.options.3.text": "仅碘",
+        "content.options.4.text": "淀粉、葡萄糖和碘",
+        "solution.correctSolution": "已知条件:\n- 透析袋内装有淀粉和葡萄糖，袋外是碘溶液。一小时后，袋内液体变成蓝黑色，袋外检测到葡萄糖，但未检测到淀粉。哪些物质穿过了透析袋的膜？\n\n解题步骤:\n1. 袋内出现$Blue-black$，说明碘进入袋内并与淀粉接触。\n2. 袋外检测到葡萄糖说明葡萄糖移出了袋子。\n3. 袋外没有检测到淀粉，说明淀粉没有穿过膜。\n\n选项核对:\n- A: 与葡萄糖和碘相符。\n- B: 仅根据袋子质量的变化推断溶质能否通过，因而只选淀粉。但袋外检测到葡萄糖，说明葡萄糖移出了袋子。\n- C: 认为膜对淀粉、葡萄糖和碘的通透性相同，因而只选葡萄糖。但袋外检测到葡萄糖说明葡萄糖移出了袋子。\n- D: 颠倒了检测位置，因而只选碘。但袋外检测到葡萄糖，说明葡萄糖移出了袋子。\n- E: 把局部看似合理的说法组合起来，未核对完整机制，因而选择淀粉、葡萄糖和碘。但袋外检测到葡萄糖表明葡萄糖移出了袋子。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B（仅淀粉）：只依据透析袋的变化判断跨膜物质，错误把淀粉列为唯一通过者；袋外没有检出淀粉。\n修正：袋内变蓝黑证明碘进入，袋外检出葡萄糖证明葡萄糖离开，袋外未检出淀粉说明淀粉没有通过膜。",
+        "solution.commonErrorCauses.1": "选择 C（仅葡萄糖）：只考虑袋外检出葡萄糖，漏掉袋内变蓝黑这一现象；变蓝黑说明碘也穿过膜进入袋内。\n修正：袋内变蓝黑证明碘进入，袋外检出葡萄糖证明葡萄糖离开，袋外未检出淀粉说明淀粉没有通过膜。",
+        "solution.commonErrorCauses.2": "选择 D（仅碘）：只考虑碘进入袋内，漏掉袋外已经检出葡萄糖；这说明葡萄糖也离开了透析袋。\n修正：袋内变蓝黑证明碘进入，袋外检出葡萄糖证明葡萄糖离开，袋外未检出淀粉说明淀粉没有通过膜。",
+        "solution.commonErrorCauses.3": "选择 E（淀粉、葡萄糖和碘）：把淀粉、葡萄糖和碘视为具有相同膜通透性；袋外没有检出淀粉，不能把淀粉列入。\n修正：袋内变蓝黑证明碘进入，袋外检出葡萄糖证明葡萄糖离开，袋外未检出淀粉说明淀粉没有通过膜。"
+      },
+      "en": {
+        "solution.examFocus": "Distinguishing diffusion, osmosis and active transport",
+        "solution.reviewGuidance": "Assess the concentration gradient, membrane permeability and energy dependence separately before identifying the transport mechanism. Aim to state the direction of net movement and explain any plateau or residual flux.",
+        "solution.correctSolution": "Given information:\n- Dialysis tubing contains starch and glucose; iodine solution is outside. After one hour, the tubing contents turn blue-black, glucose is detected outside, and starch is not detected outside. Which substances crossed the tubing?\n\nSteps:\n1. $Blue-black$ inside shows iodine entered and contacted starch.\n2. Glucose detected outside shows glucose left.\n3. No outside starch indicates starch did not cross.\n\nChecking the options:\n- A: matches glucose and iodine.\n- B: This option would infer solute crossing from the bag-mass change alone. It therefore gives starch only, but glucose detected outside shows glucose left.\n- C: This option would treat starch, glucose and iodine as though they had equal membrane permeability. It therefore gives glucose only, but glucose detected outside shows glucose left.\n- D: This option would reverse test locations. It therefore gives iodine only, but glucose detected outside shows glucose left.\n- E: This option would combine locally plausible statements without checking them against the complete biological mechanism. It therefore gives starch, glucose and iodine, but glucose detected outside shows glucose left.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B (starch only): Using only the change in the bag to identify what crossed the membrane incorrectly singles out starch. No starch was detected outside.\nCorrection: The blue-black colour inside shows that iodine entered. Glucose outside shows that glucose left, while the absence of starch outside indicates that starch did not cross.",
+        "solution.commonErrorCauses.1": "Choosing C (glucose only): Considering only the glucose detected outside overlooks the blue-black colour inside, which shows iodine also crossed into the bag.\nCorrection: The blue-black colour inside shows that iodine entered. Glucose outside shows that glucose left, while the absence of starch outside indicates that starch did not cross.",
+        "solution.commonErrorCauses.2": "Choosing D (iodine only): Considering only iodine entry overlooks the glucose detected outside, which shows that glucose also left the bag.\nCorrection: The blue-black colour inside shows that iodine entered. Glucose outside shows that glucose left, while the absence of starch outside indicates that starch did not cross.",
+        "solution.commonErrorCauses.3": "Choosing E (starch, glucose and iodine): Assuming equal permeability for starch, glucose and iodine. No starch was detected outside, so it should not be included.\nCorrection: The blue-black colour inside shows that iodine entered. Glucose outside shows that glucose left, while the absence of starch outside indicates that starch did not cross."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-20B2496F61A3",
+      "sourceHash": "6dd711045c8bf5ebcb131d06c40327e131abc30d319cc802a409e15b4ffa9820",
+      "cn": {
+        "content.title": "各物种两两之间的 DNA 差异数如下：A-B 为 4，A-C 为 10，A-D 为 11，B-C 为 9，B-D 为 10，C-D 为 3。这些数据最支持哪种分组？",
+        "content.blocks.0.text": "各物种两两之间的 DNA 差异数如下：A-B 为 4，A-C 为 10，A-D 为 11，B-C 为 9，B-D 为 10，C-D 为 3。这些数据最支持哪种分组？",
+        "content.options.0.text": "A 与 C 一组，B 与 D 一组",
+        "content.options.1.text": "A 与 D 一组，B 与 C 一组",
+        "content.options.2.text": "A、B、C 一组，排除 D",
+        "content.options.3.text": "A 与 B 一组，C 与 D 一组",
+        "content.options.4.text": "四个物种的亲缘关系同样近",
+        "solution.correctSolution": "已知条件:\n- 各物种两两之间的 DNA 差异数如下：A-B 为 4，A-C 为 10，A-D 为 11，B-C 为 9，B-D 为 10，C-D 为 3。这些数据最支持哪种分组？\n\n解题步骤:\n1. 两两距离最小的物种对亲缘关系最近。\n2. $A-B$相差 4，$C-D$相差 3。\n3. 其余$cross-pair$距离大得多，支持将 (A,B) 和 (C,D) 分为两组。\n\n选项核对:\n- A: 只根据一次比较分组，得出 A 与 C 一组、B 与 D 一组。但$A-B$相差 4，$C-D$相差 3。\n- B: 将距离大小当成祖先与后代的方向，得出 A 与 D 一组、B 与 C 一组。但$A-B$相差 4，$C-D$相差 3。\n- C: 把化石年代硬套进应根据所给分子距离进行的分组，因而将 A、B、C 分为一组，排除 D。但$A-B$相差 4，$C-D$相差 3。\n- D: 与 A 和 B 一组、C 和 D 一组相符。\n- E: 把局部看似合理的说法组合起来，未核对完整机制，因而认为四者亲缘关系同样近。但$A-B$相差 4，$C-D$相差 3。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A（A 与 C 一组，B 与 D 一组）：把一个局部成立的关系直接当成最终结论（分组），因而误选了“A 与 C 一组，B 与 D 一组”。\n修正：DNA 差异越少，通常表示共同祖先越近。先找差异最小的物种对，再检查剩余物种之间的距离是否支持同一分组；不要只比较某一个物种与其他物种的单列数据。",
+        "solution.commonErrorCauses.1": "选择 B（A 与 D 一组，B 与 C 一组）：把局部关系当成了充分条件（看待距离），因而误选了“A 与 D 一组，B 与 C 一组”。\n修正：DNA 差异越少，通常表示共同祖先越近。先找差异最小的物种对，再检查剩余物种之间的距离是否支持同一分组；不要只比较某一个物种与其他物种的单列数据。",
+        "solution.commonErrorCauses.2": "选择 C（A、B、C 一组，排除 D）：把一个局部成立的关系直接当成最终结论（强行套用），因而误选了“A、B、C 一组，排除 D”。\n修正：DNA 差异越少，通常表示共同祖先越近。先找差异最小的物种对，再检查剩余物种之间的距离是否支持同一分组；不要只比较某一个物种与其他物种的单列数据。",
+        "solution.commonErrorCauses.3": "选择 E（四个物种的亲缘关系同样近）：把两个局部成立的步骤直接拼成结论（组合），因而误选了“四个物种的亲缘关系同样近”。\n修正：DNA 差异越少，通常表示共同祖先越近。先找差异最小的物种对，再检查剩余物种之间的距离是否支持同一分组；不要只比较某一个物种与其他物种的单列数据。"
+      },
+      "en": {
+        "solution.examFocus": "Linking evidence for natural selection, variation and population change",
+        "solution.reviewGuidance": "Distinguish pre-existing variation, differences in survival and reproduction, and changes in allele frequencies at population level. Avoid presenting individual adaptation, directed mutation or a single observation as the mechanism of evolution.",
+        "solution.correctSolution": "Given information:\n- Pairwise DNA differences among species are: A-B 4, A-C 10, A-D 11, B-C 9, B-D 10, C-D 3. Which grouping is best supported?\n\nSteps:\n1. The smallest pairwise distances identify the closest pairs.\n2. $A-B$ differ by 4 and $C-D$ by 3.\n3. The remaining $cross-pair$ distances are much larger, supporting (A,B) and (C,D).\n\nChecking the options:\n- A: This option would group by one comparison. It therefore gives A with C, and B with D, but $A-B$ differ by 4 and $C-D$ by 3.\n- B: This option would treat a distance measure as a direction of ancestry. It therefore gives A with D, and B with C, but $A-B$ differ by 4 and $C-D$ by 3.\n- C: This option would force fossil age into a grouping that should be based on the stated molecular distance. It therefore gives A with B with C, excluding D, but $A-B$ differ by 4 and $C-D$ by 3.\n- D: matches A with B, and C with D.\n- E: This option would combine locally plausible statements without checking them against the complete biological mechanism. It therefore gives all four equally related, but $A-B$ differ by 4 and $C-D$ by 3.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A (A with C, and B with D): Taking a relationship that holds for one step as the final conclusion (group), leading to the mistaken choice “A with C, and B with D”.\nCorrection: Fewer DNA differences usually indicate a more recent common ancestor. Identify the pairs with the fewest differences, then check whether the remaining distances support the grouping. Do not rely on a single column comparing one species with the others.",
+        "solution.commonErrorCauses.1": "Choosing B (A with D, and B with C): Treating a partial relationship as sufficient (treat), leading to the mistaken choice “A with D, and B with C”.\nCorrection: Fewer DNA differences usually indicate a more recent common ancestor. Identify the pairs with the fewest differences, then check whether the remaining distances support the grouping. Do not rely on a single column comparing one species with the others.",
+        "solution.commonErrorCauses.2": "Choosing C (A with B with C, excluding D): Taking a relationship that holds for one step as the final conclusion (force), leading to the mistaken choice “A with B with C, excluding D”.\nCorrection: Fewer DNA differences usually indicate a more recent common ancestor. Identify the pairs with the fewest differences, then check whether the remaining distances support the grouping. Do not rely on a single column comparing one species with the others.",
+        "solution.commonErrorCauses.3": "Choosing E (all four equally related): Combining two locally valid steps directly into a conclusion (combine), leading to the mistaken choice “all four equally related”.\nCorrection: Fewer DNA differences usually indicate a more recent common ancestor. Identify the pairs with the fewest differences, then check whether the remaining distances support the grouping. Do not rely on a single column comparing one species with the others."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-21A983D283C6",
+      "sourceHash": "bb9ae32efeae85cc37c680c57357be88184da20fd6aa8a26eadcd3979ccebdcc",
+      "cn": {
+        "content.title": "溶质的吸收速率随外界浓度升高而增加，并逐渐趋于平台。加入呼吸抑制剂后，形成平台的那部分吸收消失，但仍保留较小的线性吸收。抑制前有哪些机制参与吸收？",
+        "content.blocks.0.text": "溶质的吸收速率随外界浓度升高而增加，并逐渐趋于平台。加入呼吸抑制剂后，形成平台的那部分吸收消失，但仍保留较小的线性吸收。抑制前有哪些机制参与吸收？",
+        "content.options.0.text": "仅渗透作用",
+        "content.options.1.text": "仅主动运输",
+        "content.options.2.text": "仅简单扩散",
+        "content.options.3.text": "仅胞吞作用",
+        "content.options.4.text": "主动运输和被动扩散",
+        "solution.correctSolution": "已知条件:\n- 溶质的吸收速率随外界浓度升高而增加，并逐渐趋于平台。加入呼吸抑制剂后，形成平台的那部分吸收消失，但仍保留较小的线性吸收。抑制前有哪些机制参与吸收？\n\n解题步骤:\n1. 出现饱和现象提示存在$carrier-mediated$的吸收。\n2. 该过程对呼吸作用敏感，说明有主动运输参与。\n3. $inhibitor-resistant$的线性部分符合被动扩散的特点。\n\n选项核对:\n- A: 将所有会饱和的吸收过程都视为主动运输，因而只选渗透作用。但对呼吸作用敏感说明有主动运输参与。\n- B: 忽略残余吸收，因而只选主动运输。但对呼吸作用敏感说明有主动运输参与。\n- C: 把扩散与斜率为零等同起来，因而只选简单扩散。但对呼吸作用敏感说明有主动运输参与。\n- D: 将局部看似合理的说法组合起来，未核对完整机制，因而只选胞吞作用。但对呼吸作用敏感说明有主动运输参与。\n- E: 与主动运输和被动扩散共同参与相符。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A（仅渗透作用）：把一个局部成立的关系直接当成最终结论（归类），因而误选了“仅渗透作用”。\n修正：接近平台且被呼吸抑制剂消除的部分需要载体和 ATP，保留下来的线性部分可由被动扩散解释。判断运输机制时同时看曲线形状和抑制剂效应，不能把“有平台”直接等同于所有吸收都由主动运输完成。",
+        "solution.commonErrorCauses.1": "选择 B（仅主动运输）：漏掉一个仍然有效的条件（忽略），因而误选了“仅主动运输”。\n修正：接近平台且被呼吸抑制剂消除的部分需要载体和 ATP，保留下来的线性部分可由被动扩散解释。判断运输机制时同时看曲线形状和抑制剂效应，不能把“有平台”直接等同于所有吸收都由主动运输完成。",
+        "solution.commonErrorCauses.2": "选择 C（仅简单扩散）：把一个局部成立的关系直接当成最终结论（等同），因而误选了“仅简单扩散”。\n修正：接近平台且被呼吸抑制剂消除的部分需要载体和 ATP，保留下来的线性部分可由被动扩散解释。判断运输机制时同时看曲线形状和抑制剂效应，不能把“有平台”直接等同于所有吸收都由主动运输完成。",
+        "solution.commonErrorCauses.3": "选择 D（仅胞吞作用）：把两个局部成立的步骤直接拼成结论（组合），因而误选了“仅胞吞作用”。\n修正：接近平台且被呼吸抑制剂消除的部分需要载体和 ATP，保留下来的线性部分可由被动扩散解释。判断运输机制时同时看曲线形状和抑制剂效应，不能把“有平台”直接等同于所有吸收都由主动运输完成。"
+      },
+      "en": {
+        "solution.examFocus": "Distinguishing diffusion, osmosis and active transport",
+        "solution.reviewGuidance": "Assess the concentration gradient, membrane permeability and energy dependence separately before identifying the transport mechanism. Aim to state the direction of net movement and explain any plateau or residual flux.",
+        "solution.correctSolution": "Given information:\n- Solute uptake rises with external concentration and approaches a plateau. A respiration inhibitor removes the plateau-forming component, but a smaller linear uptake remains. Which mechanisms contribute before inhibition?\n\nSteps:\n1. Saturation suggests $carrier-mediated$ uptake.\n2. Its sensitivity to respiration indicates an active component.\n3. The $inhibitor-resistant$ linear component is consistent with passive diffusion.\n\nChecking the options:\n- A: This option would treat every saturating uptake component as active transport. It therefore gives osmosis only, but its sensitivity to respiration indicates an active component.\n- B: This option would ignore residual uptake. It therefore gives active transport only, but its sensitivity to respiration indicates an active component.\n- C: This option would equate diffusion with zero slope. It therefore gives simple diffusion only, but its sensitivity to respiration indicates an active component.\n- D: This option would combine locally plausible statements without checking them against the complete biological mechanism. It therefore gives endocytosis only, but its sensitivity to respiration indicates an active component.\n- E: matches active transport plus passive diffusion.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A (osmosis only): Taking a relationship that holds for one step as the final conclusion (call), leading to the mistaken choice “osmosis only”.\nCorrection: The component approaching a plateau and abolished by a respiration inhibitor requires carriers and ATP. Passive diffusion can explain the remaining linear component. Consider both curve shape and inhibitor effects. A plateau alone does not mean all uptake is active.",
+        "solution.commonErrorCauses.1": "Choosing B (active transport only): Overlooking a condition that still applies (ignore), leading to the mistaken choice “active transport only”.\nCorrection: The component approaching a plateau and abolished by a respiration inhibitor requires carriers and ATP. Passive diffusion can explain the remaining linear component. Consider both curve shape and inhibitor effects. A plateau alone does not mean all uptake is active.",
+        "solution.commonErrorCauses.2": "Choosing C (simple diffusion only): Taking a relationship that holds for one step as the final conclusion (equate), leading to the mistaken choice “simple diffusion only”.\nCorrection: The component approaching a plateau and abolished by a respiration inhibitor requires carriers and ATP. Passive diffusion can explain the remaining linear component. Consider both curve shape and inhibitor effects. A plateau alone does not mean all uptake is active.",
+        "solution.commonErrorCauses.3": "Choosing D (endocytosis only): Combining two locally valid steps directly into a conclusion (combine), leading to the mistaken choice “endocytosis only”.\nCorrection: The component approaching a plateau and abolished by a respiration inhibitor requires carriers and ATP. Passive diffusion can explain the remaining linear component. Consider both curve shape and inhibitor effects. A plateau alone does not mean all uptake is active."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-2F756D3F3C9E",
+      "sourceHash": "0e85f74974929ff1a6d3fdc9920416935ab44cfee31ca77559df4d555b136181",
+      "cn": {
+        "content.title": "在某植物的生活史中，二倍体孢子体产生单倍体孢子，孢子发育为多细胞配子体，配子融合形成合子。单倍体孢子是通过哪种过程产生的？",
+        "content.blocks.0.text": "在某植物的生活史中，二倍体孢子体产生单倍体孢子，孢子发育为多细胞配子体，配子融合形成合子。单倍体孢子是通过哪种过程产生的？",
+        "content.blocks.1.alt": "植物生活史图展示二倍体孢子体、单倍体孢子、配子体、配子和二倍体合子之间的关系。",
+        "content.options.0.text": "减数分裂",
+        "content.options.1.text": "有丝分裂",
+        "content.options.2.text": "受精作用",
+        "content.options.3.text": "仅 DNA 复制",
+        "content.options.4.text": "二分裂",
+        "solution.reviewGuidance": "复习任务：在题目指定的细胞阶段，按着丝粒数计算染色体，按复制后的 DNA 分子数计算染色单体。达标标准：能根据 DNA 复制、同源染色体分离和姐妹染色单体分离切换正确的计数规则。",
+        "solution.correctSolution": "已知条件:\n- 在某植物的生活史中，二倍体孢子体产生单倍体孢子，孢子发育为多细胞配子体，配子融合形成合子。单倍体孢子是通过哪种过程产生的？\n\n解题步骤:\n1. 孢子体是二倍体，产生的孢子是单倍体。\n2. 染色体组数从两组减为一组需要经过减数分裂。\n3. 因此，单倍体孢子通过减数分裂产生。\n\n选项核对:\n- A: 与减数分裂相符。\n- B: 有丝分裂保持染色体数不变，不能直接由二倍体细胞产生单倍体孢子。\n- C: 受精作用使两个单倍体配子融合成二倍体合子。\n- D: DNA 复制改变 DNA 含量，但不会使染色体组数减半。\n- E: 二分裂并非这种植物生活史中产生孢子的分裂方式。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B（有丝分裂）：有丝分裂保持染色体组数，不能由二倍体直接产生单倍体孢子。\n修正：生活史图先标出每一阶段的倍性。倍性减半对应减数分裂，两个单倍体合并对应受精。",
+        "solution.commonErrorCauses.1": "选择 C（受精作用）：受精使两个单倍体配子结合形成二倍体合子。\n修正：生活史图先标出每一阶段的倍性。倍性减半对应减数分裂，两个单倍体合并对应受精。",
+        "solution.commonErrorCauses.2": "选择 D（仅 DNA 复制）：DNA 复制改变 DNA 含量但不降低染色体组数。\n修正：生活史图先标出每一阶段的倍性。倍性减半对应减数分裂，两个单倍体合并对应受精。",
+        "solution.commonErrorCauses.3": "选择 E（二分裂）：二分裂不是该植物生活史中的产孢过程。\n修正：生活史图先标出每一阶段的倍性。倍性减半对应减数分裂，两个单倍体合并对应受精。"
+      },
+      "en": {
+        "solution.examFocus": "Cell cycle, meiosis and chromosome counts",
+        "solution.reviewGuidance": "At the specified stage, count chromosomes by centromeres and chromatids by the number of DNA molecules after replication. Aim to apply the appropriate counting rule as DNA replicates, homologous chromosomes separate and sister chromatids separate.",
+        "solution.correctSolution": "Given information:\n- In a plant life cycle, a diploid sporophyte produces haploid spores, spores grow into a multicellular gametophyte, and gametes fuse to form a zygote. Which process produces the haploid spores?\n\nSteps:\n1. The sporophyte is diploid, whereas the spores it produces are haploid.\n2. A reduction from two chromosome sets to one chromosome set requires meiosis.\n3. Therefore the haploid spores are produced by meiosis.\n\nChecking the options:\n- A: matches meiosis.\n- B: uses mitosis, which preserves chromosome number and cannot directly produce haploid spores from a diploid cell.\n- C: uses fertilisation, which fuses two haploid gametes to form a diploid zygote.\n- D: uses DNA replication, which changes DNA content but does not halve the number of chromosome sets.\n- E: uses binary fission, which is not the spore-producing division in this plant life cycle.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B (mitosis): Mitosis preserves ploidy and cannot produce haploid spores directly from a diploid cell.\nCorrection: Label the ploidy of each life-cycle stage first. Halving ploidy indicates meiosis. Fusion of two haploid gametes indicates fertilisation.",
+        "solution.commonErrorCauses.1": "Choosing C (fertilisation): Fertilisation combines two haploid gametes to form a diploid zygote.\nCorrection: Label the ploidy of each life-cycle stage first. Halving ploidy indicates meiosis. Fusion of two haploid gametes indicates fertilisation.",
+        "solution.commonErrorCauses.2": "Choosing D (DNA replication only): DNA replication changes DNA content without reducing the number of chromosome sets.\nCorrection: Label the ploidy of each life-cycle stage first. Halving ploidy indicates meiosis. Fusion of two haploid gametes indicates fertilisation.",
+        "solution.commonErrorCauses.3": "Choosing E (binary fission): Binary fission does not produce spores in this plant life cycle.\nCorrection: Label the ploidy of each life-cycle stage first. Halving ploidy indicates meiosis. Fusion of two haploid gametes indicates fertilisation."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-34469936A467",
+      "sourceHash": "941d248bb569f3059155d280ff3331aedb01f2281f9f2e30e0df2445e715c4b2",
+      "cn": {
+        "content.title": "向正在合成分泌蛋白的细胞中加入一种带放射性标记的氨基酸。放射性先后出现在粗面内质网、高尔基体和细胞外液中。下列哪一顺序最符合该蛋白质的运输路径？",
+        "content.blocks.0.text": "向正在合成分泌蛋白的细胞中加入一种带放射性标记的氨基酸。放射性先后出现在粗面内质网、高尔基体和细胞外液中。下列哪一顺序最符合该蛋白质的运输路径？",
+        "content.options.0.text": "高尔基体 → 粗面内质网 → 囊泡",
+        "content.options.1.text": "细胞核 → 线粒体 → 高尔基体",
+        "content.options.2.text": "核糖体 → 细胞核 → 溶酶体",
+        "content.options.3.text": "光面内质网 → 细胞核 → 细胞表面",
+        "content.options.4.text": "粗面内质网 → 高尔基体 → 分泌囊泡",
+        "solution.correctSolution": "已知条件:\n- 向正在合成分泌蛋白的细胞中加入一种带放射性标记的氨基酸。放射性先后出现在粗面内质网、高尔基体和细胞外液中。下列哪一顺序最符合该蛋白质的运输路径？\n\n解题步骤:\n1. 分泌蛋白在合成过程中进入粗面内质网。\n2. 它们在高尔基体中被修饰和分选。\n3. 随后，分泌囊泡将它们运至细胞表面。\n\n选项核对:\n- A: 认为蛋白质翻译后经过细胞核，因而得出高尔基体 → 粗面内质网 → 囊泡的路径。但分泌蛋白在高尔基体中被修饰和分选。\n- B: 颠倒高尔基体和粗面内质网的先后顺序，因而得出细胞核 → 线粒体 → 高尔基体的路径。但分泌蛋白在高尔基体中被修饰和分选。\n- C: 把线粒体列入包装环节，因而得出核糖体 → 细胞核 → 溶酶体的路径。但分泌蛋白在高尔基体中被修饰和分选。\n- D: 将局部看似合理的说法组合起来，未核对完整机制，因而得出光面内质网 → 细胞核 → 细胞表面的路径。但分泌蛋白在高尔基体中被修饰和分选。\n- E: 与粗面内质网 → 高尔基体 → 分泌囊泡的路径相符。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A（高尔基体 → 粗面内质网 → 囊泡）：把一个局部成立的关系直接当成最终结论（运输），因而误选了“高尔基体 → 粗面内质网 → 囊泡”。\n修正：分泌蛋白在粗面内质网上合成，经运输囊泡到高尔基体加工，再由分泌囊泡与细胞膜融合。示踪题要按放射性首次出现的先后顺序还原路线，不要把核糖体、线粒体等没有得到示踪支持的结构插入其中。",
+        "solution.commonErrorCauses.1": "选择 B（细胞核 → 线粒体 → 高尔基体）：把变化方向或因果顺序写反（颠倒），因而误选了“细胞核 → 线粒体 → 高尔基体”。\n修正：分泌蛋白在粗面内质网上合成，经运输囊泡到高尔基体加工，再由分泌囊泡与细胞膜融合。示踪题要按放射性首次出现的先后顺序还原路线，不要把核糖体、线粒体等没有得到示踪支持的结构插入其中。",
+        "solution.commonErrorCauses.2": "选择 C（核糖体 → 细胞核 → 溶酶体）：把一个局部成立的关系直接当成最终结论（纳入），因而误选了“核糖体 → 细胞核 → 溶酶体”。\n修正：分泌蛋白在粗面内质网上合成，经运输囊泡到高尔基体加工，再由分泌囊泡与细胞膜融合。示踪题要按放射性首次出现的先后顺序还原路线，不要把核糖体、线粒体等没有得到示踪支持的结构插入其中。",
+        "solution.commonErrorCauses.3": "选择 D（光面内质网 → 细胞核 → 细胞表面）：把两个局部成立的步骤直接拼成结论（组合），因而误选了“光面内质网 → 细胞核 → 细胞表面”。\n修正：分泌蛋白在粗面内质网上合成，经运输囊泡到高尔基体加工，再由分泌囊泡与细胞膜融合。示踪题要按放射性首次出现的先后顺序还原路线，不要把核糖体、线粒体等没有得到示踪支持的结构插入其中。"
+      },
+      "en": {
+        "solution.examFocus": "Organelle structure, function and transport pathways",
+        "solution.reviewGuidance": "Trace the movement of matter or energy between the listed organelles in chronological order. Each step should be supported by the known structure and function of the organelle involved.",
+        "solution.correctSolution": "Given information:\n- A radioactive amino acid is added to cells making a secreted protein. Radioactivity appears first in rough endoplasmic reticulum, then Golgi apparatus, then extracellular fluid. Which sequence best describes the protein's route?\n\nSteps:\n1. Secreted proteins enter rough ER during synthesis.\n2. They are modified and sorted in the Golgi.\n3. Secretory vesicles then deliver them to the cell surface.\n\nChecking the options:\n- A: This option would send protein through nucleus after translation. It therefore gives Golgi -> rough ER -> vesicle, but they are modified and sorted in the Golgi.\n- B: This option would reverse Golgi and rough ER. It therefore gives nucleus -> mitochondrion -> Golgi, but they are modified and sorted in the Golgi.\n- C: This option would include mitochondria as a packaging step. It therefore gives ribosome -> nucleus -> lysosome, but they are modified and sorted in the Golgi.\n- D: This option would combine locally plausible statements without checking them against the complete biological mechanism. It therefore gives smooth ER -> nucleus -> cell surface, but they are modified and sorted in the Golgi.\n- E: matches rough ER -> Golgi -> secretory vesicle.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A (Golgi -> rough ER -> vesicle): Taking a relationship that holds for one step as the final conclusion (send), leading to the mistaken choice “Golgi -> rough ER -> vesicle”.\nCorrection: Secreted proteins are synthesised on the rough ER, carried by transport vesicles to the Golgi for processing, and released when secretory vesicles fuse with the cell membrane. Reconstruct the route in the order radioactivity first appears. Do not insert structures such as ribosomes or mitochondria without tracer evidence.",
+        "solution.commonErrorCauses.1": "Choosing B (nucleus -> mitochondrion -> Golgi): Reversing the direction of change or the causal sequence (reverse), leading to the mistaken choice “nucleus -> mitochondrion -> Golgi”.\nCorrection: Secreted proteins are synthesised on the rough ER, carried by transport vesicles to the Golgi for processing, and released when secretory vesicles fuse with the cell membrane. Reconstruct the route in the order radioactivity first appears. Do not insert structures such as ribosomes or mitochondria without tracer evidence.",
+        "solution.commonErrorCauses.2": "Choosing C (ribosome -> nucleus -> lysosome): Taking a relationship that holds for one step as the final conclusion (include), leading to the mistaken choice “ribosome -> nucleus -> lysosome”.\nCorrection: Secreted proteins are synthesised on the rough ER, carried by transport vesicles to the Golgi for processing, and released when secretory vesicles fuse with the cell membrane. Reconstruct the route in the order radioactivity first appears. Do not insert structures such as ribosomes or mitochondria without tracer evidence.",
+        "solution.commonErrorCauses.3": "Choosing D (smooth ER -> nucleus -> cell surface): Combining two locally valid steps directly into a conclusion (combine), leading to the mistaken choice “smooth ER -> nucleus -> cell surface”.\nCorrection: Secreted proteins are synthesised on the rough ER, carried by transport vesicles to the Golgi for processing, and released when secretory vesicles fuse with the cell membrane. Reconstruct the route in the order radioactivity first appears. Do not insert structures such as ribosomes or mitochondria without tracer evidence."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-384DC8BEE6DB",
+      "sourceHash": "f05ea244c6de189736ad59a31d07aae3f51519e63fb1266a061d478ca5ec68b2",
+      "cn": {
+        "content.title": "细胞的 DNA 已全部用重氮标记，随后在轻氮环境中培养一代。此时每个 DNA 分子都含一条重链和一条轻链。若 DNA 进行半保留复制，在轻氮环境中再培养一代后，预计各类 DNA 分子的比例如何？",
+        "content.blocks.0.text": "细胞的 DNA 已全部用重氮标记，随后在轻氮环境中培养一代。此时每个 DNA 分子都含一条重链和一条轻链。若 DNA 进行半保留复制，在轻氮环境中再培养一代后，预计各类 DNA 分子的比例如何？",
+        "content.options.0.text": "一半为重链与轻链组合，一半为两条轻链",
+        "content.options.1.text": "全部为两条重链",
+        "content.options.2.text": "全部为一条重链和一条轻链",
+        "content.options.3.text": "四分之一为两条重链，四分之三为两条轻链",
+        "content.options.4.text": "四分之三为一条重链和一条轻链，四分之一为两条轻链",
+        "solution.examFocus": "DNA 信息传递、复制与表达结果的推断",
+        "solution.reviewGuidance": "复习任务：按照 DNA 或链的初始状态、中间过程和最终分子产物的顺序逐步追踪信息，不跳过中间阶段。达标标准：能在整个推导中保持方向、代次和分子数量一致。",
+        "solution.correctSolution": "已知条件:\n- 细胞的 DNA 已全部用重氮标记，随后在轻氮环境中培养一代。此时每个 DNA 分子都含一条重链和一条轻链。若 DNA 进行半保留复制，在轻氮环境中再培养一代后，预计各类 DNA 分子的比例如何？\n\n解题步骤:\n1. 一代后，每个分子都是杂合分子。\n2. 下一轮复制时，每个杂合分子产生一个杂合分子和一个$all-light$分子。\n3. 因此，第二代中一半是杂合分子，另一半是$light-light.$\n\n选项核对:\n- A: 与一半为重链和轻链组合、另一半为两条轻链相符。\n- B: 只看同位素标记总量，忽略半保留复制中新旧链的分配，因而认为所有分子均为$heavy-heavy$。但下一轮复制时，每个杂合分子都产生一个杂合分子和一个$all-light$分子。\n- C: 颠倒了新旧链，因而认为所有分子均为$heavy-light$。但下一轮复制时，每个杂合分子都产生一个杂合分子和一个$all-light$分子。\n- D: 忽略第二代，因而认为四分之一为$heavy-heavy$、四分之三为$light-light$。但下一轮复制时，每个杂合分子都产生一个杂合分子和一个$all-light$分子。\n- E: 将局部看似合理的说法组合起来，未核对完整机制，因而认为四分之三为$heavy-light$、四分之一为$light-light$。但下一轮复制时，每个杂合分子都产生一个杂合分子和一个$all-light$分子。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B（全部为两条重链）：把一个局部成立的关系直接当成最终结论（合计），因而误选了“全部分子均为$heavy-heavy$”。\n修正：第一轮后每条 DNA 都是一条重链和一条轻链；第二轮时，每条旧链各作为模板，因此一半仍为杂合分子，一半为全轻分子。建议画出每轮的两条链，避免把分子数比例与单链比例混为一谈。",
+        "solution.commonErrorCauses.1": "选择 C（全部为一条重链和一条轻链）：把变化方向或因果顺序写反（颠倒），因而误选了“全部分子均为$heavy-light$”。\n修正：第一轮后每条 DNA 都是一条重链和一条轻链；第二轮时，每条旧链各作为模板，因此一半仍为杂合分子，一半为全轻分子。建议画出每轮的两条链，避免把分子数比例与单链比例混为一谈。",
+        "solution.commonErrorCauses.2": "选择 D（四分之一为两条重链，四分之三为两条轻链）：漏掉一个仍然有效的条件（忽略），因而误选了“四分之一为$heavy-heavy$，四分之三为$light-light$”。\n修正：第一轮后每条 DNA 都是一条重链和一条轻链；第二轮时，每条旧链各作为模板，因此一半仍为杂合分子，一半为全轻分子。建议画出每轮的两条链，避免把分子数比例与单链比例混为一谈。",
+        "solution.commonErrorCauses.3": "选择 E（四分之三为一条重链和一条轻链，四分之一为两条轻链）：把两个局部成立的步骤直接拼成结论（组合），因而误选了“四分之三为$heavy-light$，四分之一为$light-light$”。\n修正：第一轮后每条 DNA 都是一条重链和一条轻链；第二轮时，每条旧链各作为模板，因此一半仍为杂合分子，一半为全轻分子。建议画出每轮的两条链，避免把分子数比例与单链比例混为一谈。"
+      },
+      "en": {
+        "solution.examFocus": "Inferring the outcomes of DNA information transfer, replication and expression",
+        "solution.reviewGuidance": "Trace information from the initial DNA molecule or strand through each intermediate stage to the final molecular products. Aim to keep direction, generation and molecule counts consistent throughout.",
+        "solution.correctSolution": "Given information:\n- Cells are grown for one generation in light nitrogen after DNA has been fully labelled with heavy nitrogen. Every DNA molecule then has one heavy and one light strand. After a second generation in light nitrogen, what distribution is expected under semiconservative replication?\n\nSteps:\n1. After one generation every molecule is hybrid.\n2. Each hybrid makes one hybrid and one $all-light$ molecule in the next replication.\n3. The second generation is therefore half hybrid and half $light-light.$\n\nChecking the options:\n- A: matches half heavy-light and half light-light.\n- B: This option would use total isotope label but ignores how semiconservative replication distributes old and new strands. It therefore gives all molecules $heavy-heavy$, but each hybrid makes one hybrid and one $all-light$ molecule in the next replication.\n- C: This option would reverse old and new strands. It therefore gives all molecules $heavy-light$, but each hybrid makes one hybrid and one $all-light$ molecule in the next replication.\n- D: This option would ignore second generation. It therefore gives one quarter $heavy-heavy$ and three quarters $light-light$, but each hybrid makes one hybrid and one $all-light$ molecule in the next replication.\n- E: This option would combine locally plausible statements without checking them against the complete biological mechanism. It therefore gives three quarters $heavy-light$ and one quarter $light-light$, but each hybrid makes one hybrid and one $all-light$ molecule in the next replication.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B (all molecules heavy-heavy): Taking a relationship that holds for one step as the final conclusion (total), leading to the mistaken choice “all molecules $heavy-heavy$”.\nCorrection: After the first round, each DNA molecule has one heavy and one light strand. In the second round, each existing strand serves as a template. Half the molecules remain hybrid and half have two light strands. Draw both strands in each round to avoid confusing molecular proportions with single-strand proportions.",
+        "solution.commonErrorCauses.1": "Choosing C (all molecules heavy-light): Reversing the direction of change or the causal sequence (reverse), leading to the mistaken choice “all molecules $heavy-light$”.\nCorrection: After the first round, each DNA molecule has one heavy and one light strand. In the second round, each existing strand serves as a template. Half the molecules remain hybrid and half have two light strands. Draw both strands in each round to avoid confusing molecular proportions with single-strand proportions.",
+        "solution.commonErrorCauses.2": "Choosing D (one quarter heavy-heavy and three quarters light-light): Overlooking a condition that still applies (ignore), leading to the mistaken choice “one quarter $heavy-heavy$ and three quarters $light-light$”.\nCorrection: After the first round, each DNA molecule has one heavy and one light strand. In the second round, each existing strand serves as a template. Half the molecules remain hybrid and half have two light strands. Draw both strands in each round to avoid confusing molecular proportions with single-strand proportions.",
+        "solution.commonErrorCauses.3": "Choosing E (three quarters heavy-light and one quarter light-light): Combining two locally valid steps directly into a conclusion (combine), leading to the mistaken choice “three quarters $heavy-light$ and one quarter $light-light$”.\nCorrection: After the first round, each DNA molecule has one heavy and one light strand. In the second round, each existing strand serves as a template. Half the molecules remain hybrid and half have two light strands. Draw both strands in each round to avoid confusing molecular proportions with single-strand proportions."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-3FC6B0E85989",
+      "sourceHash": "ad2a089061c16b778a91d401dc63ec1ec49dc9b69e98966a6876211b7c5dd743",
+      "cn": {
+        "content.title": "干旱前，某雀类种群的喙深分布范围很广。幸存个体的平均喙深较大，且干旱后以大而坚硬的种子为主。这些数据直接支持什么结论？",
+        "content.blocks.0.text": "干旱前，某雀类种群的喙深分布范围很广。幸存个体的平均喙深较大，且干旱后以大而坚硬的种子为主。这些数据直接支持什么结论？",
+        "content.options.0.text": "鸟类个体的喙变大了",
+        "content.options.1.text": "喙深一定可以遗传",
+        "content.options.2.text": "喙较深的鸟存活率较高",
+        "content.options.3.text": "干旱引发了定向突变",
+        "content.options.4.text": "所有小喙的鸟都死亡了",
+        "solution.correctSolution": "已知条件:\n- 干旱前，某雀类种群的喙深分布范围很广。幸存个体的平均喙深较大，且干旱后以大而坚硬的种子为主。这些数据直接支持什么结论？\n\n解题步骤:\n1. 幸存个体的喙深分布与最初的分布不同。\n2. 食物环境的改变提供了一种合理的选择条件。\n3. 数据支持差异性存活，但单凭这些数据不能证实遗传性。\n\n选项核对:\n- A: 从单个个体的变化推断进化，因而认为鸟类个体的喙变大了。但食物环境的改变提供了一种合理的选择条件。\n- B: 实验只报告了存活情况和喙深分布，却断言该性状可遗传，因而认为喙深一定可以遗传。但食物环境的改变提供了一种合理的选择条件。\n- C: 与喙较深的鸟存活率较高相符。\n- D: 忽略幸存个体的分布，因而认为干旱引发了定向突变。但食物环境的改变提供了一种合理的选择条件。\n- E: 将局部看似合理的说法组合起来，未核对完整机制，因而认为所有$small-beaked$的鸟都死亡了。但食物环境的改变提供了一种合理的选择条件。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A（鸟类个体的喙变大了）：把一个局部成立的关系直接当成最终结论（推断），因而误选了“鸟类个体的喙变大了”。\n修正：题目支持的是较深喙个体在硬种子环境中的存活优势，使幸存者的平均喙深上升。要把环境压力、差异存活和群体性状变化连起来；不能说干旱让个体按需要产生更深的喙。",
+        "solution.commonErrorCauses.1": "选择 B（喙深一定可以遗传）：把一个局部成立的关系直接当成最终结论（断言），因而误选了“喙深一定可以遗传”。\n修正：题目支持的是较深喙个体在硬种子环境中的存活优势，使幸存者的平均喙深上升。要把环境压力、差异存活和群体性状变化连起来；不能说干旱让个体按需要产生更深的喙。",
+        "solution.commonErrorCauses.2": "选择 D（干旱引发了定向突变）：漏掉一个仍然有效的条件（忽略），因而误选了“干旱引发了定向突变”。\n修正：题目支持的是较深喙个体在硬种子环境中的存活优势，使幸存者的平均喙深上升。要把环境压力、差异存活和群体性状变化连起来；不能说干旱让个体按需要产生更深的喙。",
+        "solution.commonErrorCauses.3": "选择 E（所有小喙的鸟都死亡了）：把两个局部成立的步骤直接拼成结论（组合），因而误选了“所有$small-beaked$的鸟都死亡了”。\n修正：题目支持的是较深喙个体在硬种子环境中的存活优势，使幸存者的平均喙深上升。要把环境压力、差异存活和群体性状变化连起来；不能说干旱让个体按需要产生更深的喙。"
+      },
+      "en": {
+        "solution.examFocus": "Linking evidence for natural selection, variation and population change",
+        "solution.reviewGuidance": "Distinguish pre-existing variation, differences in survival and reproduction, and changes in allele frequencies at population level. Avoid presenting individual adaptation, directed mutation or a single observation as the mechanism of evolution.",
+        "solution.correctSolution": "Given information:\n- Before a drought, a finch population has a broad beak-depth distribution. Survivors have a higher mean beak depth, and large hard seeds dominate after the drought. What is directly supported?\n\nSteps:\n1. The survivor distribution differs from the starting distribution.\n2. The changed food environment provides a plausible selective condition.\n3. The data support differential survival, but do not by themselves establish inheritance.\n\nChecking the options:\n- A: This option would infer evolution from one individual's change. It therefore gives individual birds enlarged their beaks, but the changed food environment provides a plausible selective condition.\n- B: This option would assert heritability even though the experiment reports only survival and beak-depth distributions. It therefore gives beak depth is definitely inherited, but the changed food environment provides a plausible selective condition.\n- C: matches birds with deeper beaks survived differentially.\n- D: This option would ignore survivor distribution. It therefore gives the drought created a targeted mutation, but the changed food environment provides a plausible selective condition.\n- E: This option would combine locally plausible statements without checking them against the complete biological mechanism. It therefore gives all $small-beaked$ birds died, but the changed food environment provides a plausible selective condition.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A (individual birds enlarged their beaks): Taking a relationship that holds for one step as the final conclusion (infer), leading to the mistaken choice “individual birds enlarged their beaks”.\nCorrection: The evidence supports a survival advantage for birds with deeper beaks when hard seeds dominate, raising mean beak depth among survivors. Link environmental pressure to differential survival and changes in population traits. Avoid claiming drought makes individuals develop deeper beaks in response to need.",
+        "solution.commonErrorCauses.1": "Choosing B (beak depth is definitely inherited): Taking a relationship that holds for one step as the final conclusion (claim), leading to the mistaken choice “beak depth is definitely inherited”.\nCorrection: The evidence supports a survival advantage for birds with deeper beaks when hard seeds dominate, raising mean beak depth among survivors. Link environmental pressure to differential survival and changes in population traits. Avoid claiming drought makes individuals develop deeper beaks in response to need.",
+        "solution.commonErrorCauses.2": "Choosing D (the drought created a targeted mutation): Overlooking a condition that still applies (ignore), leading to the mistaken choice “the drought created a targeted mutation”.\nCorrection: The evidence supports a survival advantage for birds with deeper beaks when hard seeds dominate, raising mean beak depth among survivors. Link environmental pressure to differential survival and changes in population traits. Avoid claiming drought makes individuals develop deeper beaks in response to need.",
+        "solution.commonErrorCauses.3": "Choosing E (all small-beaked birds died): Combining two locally valid steps directly into a conclusion (combine), leading to the mistaken choice “all $small-beaked$ birds died”.\nCorrection: The evidence supports a survival advantage for birds with deeper beaks when hard seeds dominate, raising mean beak depth among survivors. Link environmental pressure to differential survival and changes in population traits. Avoid claiming drought makes individuals develop deeper beaks in response to need."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-404115654421",
+      "sourceHash": "8f829da93870072d1d7c905c10cc737c43a2c16930fddab0fa436f35cb3403bd",
+      "cn": {
+        "content.title": "用抗生素处理前，2% 的细菌携带某种抗性等位基因。处理后，抗性细菌的存活率为 90%，敏感细菌的存活率为 10%，这种抗性等位基因的频率显著升高。哪种解释最有依据？",
+        "content.blocks.0.text": "用抗生素处理前，2% 的细菌携带某种抗性等位基因。处理后，抗性细菌的存活率为 90%，敏感细菌的存活率为 10%，这种抗性等位基因的频率显著升高。哪种解释最有依据？",
+        "content.options.0.text": "抗生素使敏感细菌发生定向突变",
+        "content.options.1.text": "选择作用于原本就存在的抗性变异",
+        "content.options.2.text": "每个存活的细菌都获得了该等位基因",
+        "content.options.3.text": "抗性细菌立即变成了一个新物种",
+        "content.options.4.text": "等位基因频率发生了变化，但存活率没有差异",
+        "solution.correctSolution": "已知条件:\n- 用抗生素处理前，2% 的细菌携带某种抗性等位基因。处理后，抗性细菌的存活率为 90%，敏感细菌的存活率为 10%，这种抗性等位基因的频率显著升高。哪种解释最有依据？\n\n解题步骤:\n1. 接触抗生素之前就存在抗性。\n2. 两类细菌的存活概率差异很大。\n3. 存活率的差异提高了$pre-existing$抗性的频率。\n\n选项核对:\n- A: 认为抗生素产生了有利突变，而非选择已有变异，因而断言抗生素使敏感细菌发生定向突变。但两类细菌的存活概率差异很大。\n- B: 与选择作用于原有抗性变异的解释相符。\n- C: 仅根据频率变化、未结合适合度证据就认为每个幸存细菌都获得了该等位基因。但两类细菌的存活概率差异很大。\n- D: 认为所有细菌均产生抗性，因而断言抗性细菌立即成为新物种。但两类细菌的存活概率差异很大。\n- E: 将局部看似合理的说法组合起来，未核对完整机制，因而认为等位基因频率改变却没有存活率差异。但两类细菌的存活概率差异很大。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A（抗生素使敏感细菌发生定向突变）：把一个局部成立的关系直接当成最终结论（抗生素），因而误选了“抗生素使敏感细菌发生定向突变”。\n修正：抗生素没有定向制造抗性等位基因，而是使原有抗性个体更容易存活并繁殖。比较处理前后的频率时，先确认变异在处理前已存在，再用差异存活解释频率上升。",
+        "solution.commonErrorCauses.1": "选择 C（每个存活的细菌都获得了该等位基因）：把一个局部成立的关系直接当成最终结论（频率），因而误选了“每个存活的细菌都获得了该等位基因”。\n修正：抗生素没有定向制造抗性等位基因，而是使原有抗性个体更容易存活并繁殖。比较处理前后的频率时，先确认变异在处理前已存在，再用差异存活解释频率上升。",
+        "solution.commonErrorCauses.2": "选择 D（抗性细菌立即变成了一个新物种）：把一个局部成立的关系直接当成最终结论（断言），因而误选了“抗性细菌立即变成了一个新物种”。\n修正：抗生素没有定向制造抗性等位基因，而是使原有抗性个体更容易存活并繁殖。比较处理前后的频率时，先确认变异在处理前已存在，再用差异存活解释频率上升。",
+        "solution.commonErrorCauses.3": "选择 E（等位基因频率发生了变化，但存活率没有差异）：把两个局部成立的步骤直接拼成结论（组合），因而误选了“等位基因频率发生了变化，但存活率没有差异”。\n修正：抗生素没有定向制造抗性等位基因，而是使原有抗性个体更容易存活并繁殖。比较处理前后的频率时，先确认变异在处理前已存在，再用差异存活解释频率上升。"
+      },
+      "en": {
+        "solution.examFocus": "Linking evidence for natural selection, variation and population change",
+        "solution.reviewGuidance": "Distinguish pre-existing variation, differences in survival and reproduction, and changes in allele frequencies at population level. Avoid presenting individual adaptation, directed mutation or a single observation as the mechanism of evolution.",
+        "solution.correctSolution": "Given information:\n- Before antibiotic treatment, 2% of bacteria carry a resistance allele. Resistant bacteria survive treatment at 90%, while sensitive bacteria survive at 10%; after treatment the resistance allele is much more frequent. Which explanation is best supported?\n\nSteps:\n1. Resistance exists before exposure.\n2. The two types have very different survival probabilities.\n3. Differential survival raises the frequency of $pre-existing$ resistance.\n\nChecking the options:\n- A: This option would claim that the antibiotic creates the useful mutation instead of selecting pre-existing variation. It therefore gives the antibiotic directed sensitive bacteria to mutate, but the two types have very different survival probabilities.\n- B: matches selection acted on resistance variation already present.\n- C: This option would use frequency change without fitness evidence. It therefore gives every surviving bacterium acquired the allele, but the two types have very different survival probabilities.\n- D: This option would claim all bacteria become resistant. It therefore gives resistant bacteria became a new species immediately, but the two types have very different survival probabilities.\n- E: This option would combine locally plausible statements without checking them against the complete biological mechanism. It therefore gives the allele frequency changed without differential survival, but the two types have very different survival probabilities.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A (the antibiotic directed sensitive bacteria to mutate): Taking a relationship that holds for one step as the final conclusion (antibiotic), leading to the mistaken choice “the antibiotic directed sensitive bacteria to mutate”.\nCorrection: The antibiotic did not direct the formation of the resistance allele. Individuals already carrying resistance were more likely to survive and reproduce. When comparing frequencies, establish that variation existed before treatment, then explain the increase through differential survival.",
+        "solution.commonErrorCauses.1": "Choosing C (every surviving bacterium acquired the allele): Taking a relationship that holds for one step as the final conclusion (frequency), leading to the mistaken choice “every surviving bacterium acquired the allele”.\nCorrection: The antibiotic did not direct the formation of the resistance allele. Individuals already carrying resistance were more likely to survive and reproduce. When comparing frequencies, establish that variation existed before treatment, then explain the increase through differential survival.",
+        "solution.commonErrorCauses.2": "Choosing D (resistant bacteria became a new species immediately): Taking a relationship that holds for one step as the final conclusion (claim), leading to the mistaken choice “resistant bacteria became a new species immediately”.\nCorrection: The antibiotic did not direct the formation of the resistance allele. Individuals already carrying resistance were more likely to survive and reproduce. When comparing frequencies, establish that variation existed before treatment, then explain the increase through differential survival.",
+        "solution.commonErrorCauses.3": "Choosing E (the allele frequency changed without differential survival): Combining two locally valid steps directly into a conclusion (combine), leading to the mistaken choice “the allele frequency changed without differential survival”.\nCorrection: The antibiotic did not direct the formation of the resistance allele. Individuals already carrying resistance were more likely to survive and reproduce. When comparing frequencies, establish that variation existed before treatment, then explain the increase through differential survival."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-47425A368CC3",
+      "sourceHash": "c44a6c79f49c713715829cc9a6550089afac590f22f3c02e042004b37f7a6f2a",
+      "cn": {
+        "content.title": "在一个家系中，均不表现性状 P 的父母所生的儿子和女儿中都有人表现出 P。性状 Q 只出现在儿子中，表现 Q 的父亲从不将 Q 传给儿子。哪一组简单遗传方式最符合这些情况？",
+        "content.blocks.0.text": "在一个家系中，均不表现性状 P 的父母所生的儿子和女儿中都有人表现出 P。性状 Q 只出现在儿子中，表现 Q 的父亲从不将 Q 传给儿子。哪一组简单遗传方式最符合这些情况？",
+        "content.blocks.1.alt": "两张单色系谱图分别标有性状 P 和性状 Q，显示了题中所述表现相应性状的男性和女性。",
+        "content.options.0.text": "P 为伴 Y 染色体遗传，Q 为常染色体显性遗传",
+        "content.options.1.text": "P 为伴 X 染色体显性遗传，Q 为线粒体遗传",
+        "content.options.2.text": "两种性状均为伴 Y 染色体遗传",
+        "content.options.3.text": "P 为常染色体隐性遗传，Q 为伴 X 染色体隐性遗传",
+        "content.options.4.text": "两种性状均为常染色体显性遗传",
+        "solution.correctSolution": "已知条件:\n- 在一个家系中，均不表现性状 P 的父母所生的儿子和女儿中都有人表现出 P。性状 Q 只出现在儿子中，表现 Q 的父亲从不将 Q 传给儿子。哪一组简单遗传方式最符合这些情况？\n\n解题步骤:\n1. 父母均不表现性状 P，子女中男女都有表现者，符合常染色体隐性遗传。\n2. 性状 Q 只在儿子中出现，且表现该性状的父亲不传给儿子，排除了伴 Y 染色体遗传，支持伴 X 染色体隐性遗传。\n3. 因此 P 为常染色体隐性遗传，Q 为伴 X 染色体隐性遗传。\n\n选项核对:\n- A: 女儿中有人表现 P，却将其判为伴 Y 染色体遗传；所选 Q 的遗传方式也不符合没有父子传递的情况。\n- B: 父母均不表现而子女表现的性状被判为伴 X 染色体显性遗传；有性别限制的另一种性状被判为与其分布不符的线粒体遗传。\n- C: 有女儿表现 P，却认为 P 伴 Y 染色体遗传；Q 没有父子传递，却也被判为伴 Y 染色体遗传。\n- D: 与 P 为常染色体隐性遗传、Q 为伴 X 染色体隐性遗传相符。\n- E: 按题述完全外显模式，双亲均不表现而子女表现 P，却把 P 判为常染色体显性遗传。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A（P 为伴 Y 染色体遗传，Q 为常染色体显性遗传）：P 出现在女儿中，不能是 Y 连锁；Q 的父子不传递也不支持常染色体显性。\n修正：系谱判定先用性别限制和父子传递排除类型，再看未患病父母能否生出患病子女。不要只凭“男性多”就判断 Y 连锁。",
+        "solution.commonErrorCauses.1": "选择 B（P 为伴 X 染色体显性遗传，Q 为线粒体遗传）：未患病父母生患病子女不符合简单 X 连锁显性，Q 的性别分布也不支持线粒体遗传。\n修正：系谱判定先用性别限制和父子传递排除类型，再看未患病父母能否生出患病子女。不要只凭“男性多”就判断 Y 连锁。",
+        "solution.commonErrorCauses.2": "选择 C（两种性状均为伴 Y 染色体遗传）：女儿患 P 已排除 P 为 Y 连锁，且 Q 的父子不传递也排除 Y 连锁。\n修正：系谱判定先用性别限制和父子传递排除类型，再看未患病父母能否生出患病子女。不要只凭“男性多”就判断 Y 连锁。",
+        "solution.commonErrorCauses.3": "选择 E（两种性状均为常染色体显性遗传）：两个未患病父母生患病子女不符合完全外显的常染色体显性。\n修正：系谱判定先用性别限制和父子传递排除类型，再看未患病父母能否生出患病子女。不要只凭“男性多”就判断 Y 连锁。"
+      },
+      "en": {
+        "solution.examFocus": "Combining inheritance patterns, pedigrees and probability",
+        "solution.reviewGuidance": "List the constraints of each mode of inheritance, rule out incompatible pedigrees, then calculate offspring probabilities. Check sex, parent-to-child transmission and dominance together. Explain why each alternative mode can be excluded.",
+        "solution.correctSolution": "Given information:\n- In one family, trait P appears in sons and daughters born to unaffected parents. Trait Q appears only in sons, and affected fathers never transmit Q to sons. Which pair of simple modes is most consistent?\n\nSteps:\n1. Trait P appears in children of two unaffected parents and affects both sexes, which is consistent with autosomal recessive inheritance.\n2. Trait Q appears only in sons and is not transmitted from an affected father to a son, excluding Y-linkage and supporting X-linked recessive inheritance.\n3. Therefore P is autosomal recessive and Q is X-linked recessive.\n\nChecking the options:\n- A: makes P Y-linked even though P occurs in a daughter, and its proposed pattern for Q does not fit the absence of father-to-son transmission.\n- B: uses X-linked dominant inheritance for a trait appearing in children of unaffected parents and mitochondrial inheritance for a sex-specific pattern that does not fit it.\n- C: makes P Y-linked despite an affected daughter and also makes Q Y-linked despite the absence of father-to-son transmission.\n- D: matches P autosomal recessive; Q X-linked recessive.\n- E: makes P autosomal dominant even though two unaffected parents produce affected children under the stated fully penetrant pattern.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A (P Y-linked; Q autosomal dominant): A daughter shows P, ruling out Y linkage. The absence of father-to-son transmission of Q also fails to support autosomal dominance.\nCorrection: Use sex restrictions and father-to-son transmission to eliminate modes first, then check whether unaffected parents can have affected children. More affected males alone does not establish Y linkage.",
+        "solution.commonErrorCauses.1": "Choosing B (P X-linked dominant; Q mitochondrial): Affected children of unaffected parents do not fit simple X-linked dominance. The sex distribution of Q also fails to support mitochondrial inheritance.\nCorrection: Use sex restrictions and father-to-son transmission to eliminate modes first, then check whether unaffected parents can have affected children. More affected males alone does not establish Y linkage.",
+        "solution.commonErrorCauses.2": "Choosing C (both traits Y-linked): An affected daughter rules out Y linkage for P. Lack of father-to-son transmission also excludes Y linkage for Q.\nCorrection: Use sex restrictions and father-to-son transmission to eliminate modes first, then check whether unaffected parents can have affected children. More affected males alone does not establish Y linkage.",
+        "solution.commonErrorCauses.3": "Choosing E (both traits autosomal dominant): Affected offspring of two unaffected parents do not fit fully penetrant autosomal dominant inheritance.\nCorrection: Use sex restrictions and father-to-son transmission to eliminate modes first, then check whether unaffected parents can have affected children. More affected males alone does not establish Y linkage."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-4DDFA1C3C7DC",
+      "sourceHash": "49b362438c23f8203f4574c32076f89ba73cb259307b2c0e7a20558f9f0d7748",
+      "cn": {
+        "content.title": "一名患者的甲状腺素浓度偏低，促甲状腺激素（TSH）浓度偏高。根据负反馈机制，哪种原发性功能障碍最符合这种情况？",
+        "content.blocks.0.text": "一名患者的甲状腺素浓度偏低，促甲状腺激素（TSH）浓度偏高。根据负反馈机制，哪种原发性功能障碍最符合这种情况？",
+        "content.blocks.1.alt": "下丘脑、垂体分泌的 TSH、甲状腺和甲状腺素之间的负反馈关系图。",
+        "content.options.0.text": "垂体无法释放 TSH",
+        "content.options.1.text": "甲状腺不能产生足量的甲状腺素",
+        "content.options.2.text": "甲状腺素强烈促进自身合成",
+        "content.options.3.text": "下丘脑检测到甲状腺素过多",
+        "content.options.4.text": "甲状腺产生过多甲状腺素",
+        "solution.correctSolution": "已知条件:\n- 一名患者的甲状腺素浓度偏低，促甲状腺激素（TSH）浓度偏高。根据负反馈机制，哪种原发性功能障碍最符合这种情况？\n\n解题步骤:\n1. 甲状腺素浓度降低会减弱对下丘脑和垂体的负反馈，因此 TSH 分泌增加。\n2. TSH 浓度偏高说明垂体仍在提供强烈刺激。\n3. 因此，甲状腺未能在这一刺激下产生足够的甲状腺素。\n\n选项核对:\n- A: 若 TSH 分泌受阻，TSH 浓度应偏低，而非偏高。\n- B: 与甲状腺不能产生足量甲状腺素相符。\n- C: 误将发挥负反馈作用的甲状腺素视为强烈促进自身合成的刺激因素。\n- D: 认为检测到了过量甲状腺素，但这应抑制 TSH 分泌，而不会使其增加。\n- E: 认为甲状腺分泌过多，但这会使甲状腺素升高并抑制 TSH 分泌。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A（垂体无法释放 TSH）：垂体不释放 TSH 应导致 TSH 低，而题中 TSH 高。\n修正：内分泌轴题先沿箭头写刺激关系，再沿反馈箭头判断上游激素应升还是降。低末端激素加高促激素通常提示末端腺体原发不足。",
+        "solution.commonErrorCauses.1": "选择 C（甲状腺素强烈促进自身合成）：甲状腺素在正常轴中提供负反馈，不是强烈促进自身产生。\n修正：内分泌轴题先沿箭头写刺激关系，再沿反馈箭头判断上游激素应升还是降。低末端激素加高促激素通常提示末端腺体原发不足。",
+        "solution.commonErrorCauses.2": "选择 D（下丘脑检测到甲状腺素过多）：若检测到甲状腺素过多，TSH 应下降。\n修正：内分泌轴题先沿箭头写刺激关系，再沿反馈箭头判断上游激素应升还是降。低末端激素加高促激素通常提示末端腺体原发不足。",
+        "solution.commonErrorCauses.3": "选择 E（甲状腺产生过多甲状腺素）：甲状腺过度分泌会使甲状腺素高并抑制 TSH。\n修正：内分泌轴题先沿箭头写刺激关系，再沿反馈箭头判断上游激素应升还是降。低末端激素加高促激素通常提示末端腺体原发不足。"
+      },
+      "en": {
+        "solution.examFocus": "Causal links in hormonal regulation and negative feedback",
+        "solution.reviewGuidance": "Draw the feedback loop linking stimulus, gland, hormone and target organ. Label each effect as an increase or decrease. Use the complete loop to explain why the two observed concentrations change together as described.",
+        "solution.correctSolution": "Given information:\n- A patient has a low thyroxine concentration and a high TSH concentration. Which primary failure is most consistent with negative feedback?\n\nSteps:\n1. A low thyroxine concentration weakens negative feedback to the hypothalamus and pituitary, so TSH secretion increases.\n2. The high TSH concentration shows that the pituitary is still providing a strong stimulus.\n3. The thyroid gland is therefore failing to produce enough thyroxine in response to that stimulus.\n\nChecking the options:\n- A: predicts failure of TSH secretion, which would give a low rather than a high TSH concentration.\n- B: matches the thyroid fails to produce sufficient thyroxine.\n- C: treats thyroxine as a strong positive stimulus for its own production instead of a negative-feedback hormone.\n- D: claims that excessive thyroxine has been detected, which should suppress TSH rather than raise it.\n- E: proposes thyroid over-secretion, which would raise thyroxine and suppress TSH.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A (the pituitary fails to release TSH): If the pituitary failed to release TSH, the concentration would be low, yet it is high here.\nCorrection: Follow the stimulatory arrows along the endocrine axis, then use feedback arrows to predict whether upstream hormone levels rise or fall. Low end-hormone levels with high stimulating hormone levels usually suggest primary failure of the target gland.",
+        "solution.commonErrorCauses.1": "Choosing C (thyroxine strongly stimulates its own production): Thyroxine provides negative feedback in the normal axis and does not strongly stimulate its own production.\nCorrection: Follow the stimulatory arrows along the endocrine axis, then use feedback arrows to predict whether upstream hormone levels rise or fall. Low end-hormone levels with high stimulating hormone levels usually suggest primary failure of the target gland.",
+        "solution.commonErrorCauses.2": "Choosing D (the hypothalamus detects too much thyroxine): If excess thyroxine were detected, TSH should fall.\nCorrection: Follow the stimulatory arrows along the endocrine axis, then use feedback arrows to predict whether upstream hormone levels rise or fall. Low end-hormone levels with high stimulating hormone levels usually suggest primary failure of the target gland.",
+        "solution.commonErrorCauses.3": "Choosing E (the thyroid overproduces thyroxine): An overactive thyroid would raise thyroxine levels and suppress TSH.\nCorrection: Follow the stimulatory arrows along the endocrine axis, then use feedback arrows to predict whether upstream hormone levels rise or fall. Low end-hormone levels with high stimulating hormone levels usually suggest primary failure of the target gland."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-4F3E49737F5A",
+      "sourceHash": "6ab4690d21da784195809e26cd7e2fe6a0b689e2e295276f5f963dbb122564ac",
+      "cn": {
+        "content.title": "在某罕见性状的系谱中，均不表现该性状的双亲生有一个表现该性状的儿子和一个表现该性状的女儿。后代中也有男性和女性表现该性状。哪种简单遗传方式最符合这一情况？",
+        "content.blocks.0.text": "在某罕见性状的系谱中，均不表现该性状的双亲生有一个表现该性状的儿子和一个表现该性状的女儿。后代中也有男性和女性表现该性状。哪种简单遗传方式最符合这一情况？",
+        "content.blocks.1.alt": "三代系谱图中，均不表现该性状的双亲所生的儿子和女儿中都有人表现该性状。",
+        "content.options.0.text": "常染色体显性遗传",
+        "content.options.1.text": "常染色体隐性遗传",
+        "content.options.2.text": "伴 Y 染色体遗传",
+        "content.options.3.text": "完全外显的线粒体遗传",
+        "content.options.4.text": "伴 X 染色体显性遗传",
+        "solution.correctSolution": "已知条件:\n- 在某罕见性状的系谱中，均不表现该性状的双亲生有一个表现该性状的儿子和一个表现该性状的女儿。后代中也有男性和女性表现该性状。哪种简单遗传方式最符合这一情况？\n\n解题步骤:\n1. 双亲均不表现该性状，而子女中有人表现，最直接地支持隐性遗传。\n2. 男性和女性均有表现者，排除了伴 Y 染色体遗传，且该模式不符合简单的伴 X 染色体显性遗传。\n3. 因此最符合的是常染色体隐性遗传。\n\n选项核对:\n- A: 选择完全外显的常染色体显性遗传，但这种情况下，表现该性状的子女通常至少有一位亲代也表现该性状。\n- B: 与常染色体隐性遗传相符。\n- C: 有女性表现该性状，却选择伴 Y 染色体遗传。\n- D: 选择线粒体遗传，但按所述简单模式，表现性状的母亲应把该性状传给所有子女。\n- E: 双亲均不表现而女儿表现该性状，却选择伴 X 染色体显性遗传。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A（常染色体显性遗传）：完全外显的常染色体显性通常要求患病子女至少有一位患病父母。\n修正：稀有性状系谱先找最强排除证据：未患病父母生患病子女指向隐性；两性都患病则支持常染色体而非性别限定遗传。",
+        "solution.commonErrorCauses.1": "选择 C（伴 Y 染色体遗传）：女性患病排除 Y 连锁。\n修正：稀有性状系谱先找最强排除证据：未患病父母生患病子女指向隐性；两性都患病则支持常染色体而非性别限定遗传。",
+        "solution.commonErrorCauses.2": "选择 D（完全外显的线粒体遗传）：线粒体遗传应由患病母亲传给所有子女，图中模式不符。\n修正：稀有性状系谱先找最强排除证据：未患病父母生患病子女指向隐性；两性都患病则支持常染色体而非性别限定遗传。",
+        "solution.commonErrorCauses.3": "选择 E（伴 X 染色体显性遗传）：未患病父母产生患病女儿不符合简单 X 连锁显性。\n修正：稀有性状系谱先找最强排除证据：未患病父母生患病子女指向隐性；两性都患病则支持常染色体而非性别限定遗传。"
+      },
+      "en": {
+        "solution.examFocus": "Combining inheritance patterns, pedigrees and probability",
+        "solution.reviewGuidance": "List the constraints of each mode of inheritance, rule out incompatible pedigrees, then calculate offspring probabilities. Check sex, parent-to-child transmission and dominance together. Explain why each alternative mode can be excluded.",
+        "solution.correctSolution": "Given information:\n- In a rare-trait pedigree, two unaffected parents have an affected son and an affected daughter; affected individuals also occur in later generations of both sexes. Which simple inheritance mode is most consistent?\n\nSteps:\n1. Affected children born to two unaffected parents most directly support recessive inheritance.\n2. Both males and females are affected, excluding Y-linkage, and the pattern does not fit simple X-linked dominant inheritance.\n3. Autosomal recessive inheritance is therefore the best fit.\n\nChecking the options:\n- A: uses fully penetrant autosomal dominant inheritance even though an affected child would normally have an affected parent.\n- B: matches autosomal recessive.\n- C: uses Y-linked inheritance despite the presence of an affected female.\n- D: uses mitochondrial inheritance, which would require an affected mother to transmit the trait to all her children in the stated simple pattern.\n- E: uses X-linked dominant inheritance even though unaffected parents produce an affected daughter.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A (autosomal dominant): In fully penetrant autosomal dominant inheritance, an affected child normally has at least one affected parent.\nCorrection: Start with the strongest evidence for excluding alternatives. Affected children of unaffected parents suggest recessive inheritance. Affected individuals of both sexes support autosomal rather than sex-limited inheritance.",
+        "solution.commonErrorCauses.1": "Choosing C (Y-linked): An affected female rules out Y linkage.\nCorrection: Start with the strongest evidence for excluding alternatives. Affected children of unaffected parents suggest recessive inheritance. Affected individuals of both sexes support autosomal rather than sex-limited inheritance.",
+        "solution.commonErrorCauses.2": "Choosing D (mitochondrial with complete penetrance): In mitochondrial inheritance an affected mother would transmit the trait to all her children. The pedigree does not fit.\nCorrection: Start with the strongest evidence for excluding alternatives. Affected children of unaffected parents suggest recessive inheritance. Affected individuals of both sexes support autosomal rather than sex-limited inheritance.",
+        "solution.commonErrorCauses.3": "Choosing E (X-linked dominant): An affected daughter of unaffected parents does not fit simple X-linked dominance.\nCorrection: Start with the strongest evidence for excluding alternatives. Affected children of unaffected parents suggest recessive inheritance. Affected individuals of both sexes support autosomal rather than sex-limited inheritance."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-580F1FF03BC5",
+      "sourceHash": "2c02ae561b219680abfefcf4d4e080e0b41ca12e1860abd85b8c21b19450679e",
+      "cn": {
+        "content.title": "某代谢通路为 A --E1--> B --E2--> C。加入抑制剂后，B 积累，C 减少，A 变化很小。哪种酶受到了最直接的抑制？",
+        "content.blocks.0.text": "某代谢通路为 A --E1--> B --E2--> C。加入抑制剂后，B 积累，C 减少，A 变化很小。哪种酶受到了最直接的抑制？",
+        "content.blocks.1.alt": "代谢通路图显示 A 经酶 E1 作用转化为 B，再经酶 E2 作用转化为 C，并标出了加入抑制剂后观察到的变化。",
+        "content.options.0.text": "仅 E2",
+        "content.options.1.text": "仅 E1",
+        "content.options.2.text": "E1 和 E2 受到同等程度的抑制",
+        "content.options.3.text": "两种酶均未受到抑制",
+        "content.options.4.text": "无法根据数据区分任何步骤",
+        "solution.correctSolution": "已知条件:\n- 某代谢通路为 A --E1--> B --E2--> C。加入抑制剂后，B 积累，C 减少，A 变化很小。哪种酶受到了最直接的抑制？\n\n解题步骤:\n1. B 是 E2 的底物，C 是 E2 的产物。\n2. 加入抑制剂后，B 积累而 C 减少，说明 B 转化为 C 的过程受阻。\n3. 因此，受抑制最直接的是 E2。\n\n选项核对:\n- A: 与仅抑制 E2 相符。\n- B: 若抑制 E1，B 应减少而非积累。\n- C: 认为两个步骤受抑制程度相同，但 A 变化很小，B 却明显积累。\n- D: 底物 B 和产物 C 的变化方向相反，却认为没有步骤受阻。\n- E: 认为无法确定受阻步骤，但底物积累和产物减少已经指向 E2。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B（仅 E1）：若 E1 受抑制，B 应减少而不是积累。\n修正：线性代谢通路中，受阻步骤常表现为上游底物积累、下游产物减少。先明确每种物质是哪个酶的底物和产物。",
+        "solution.commonErrorCauses.1": "选择 C（E1 和 E2 受到同等程度的抑制）：A 变化很小且 B 明显积累，不支持两步同等受抑。\n修正：线性代谢通路中，受阻步骤常表现为上游底物积累、下游产物减少。先明确每种物质是哪个酶的底物和产物。",
+        "solution.commonErrorCauses.2": "选择 D（两种酶均未受到抑制）：B 与 C 的相反变化直接表明通路中存在受阻步骤。\n修正：线性代谢通路中，受阻步骤常表现为上游底物积累、下游产物减少。先明确每种物质是哪个酶的底物和产物。",
+        "solution.commonErrorCauses.3": "选择 E（无法根据数据区分任何步骤）：底物积累和产物下降已经足以定位到 E2。\n修正：线性代谢通路中，受阻步骤常表现为上游底物积累、下游产物减少。先明确每种物质是哪个酶的底物和产物。"
+      },
+      "en": {
+        "solution.examFocus": "Using enzyme activity curves to assess inhibition and denaturation",
+        "solution.reviewGuidance": "Read the reaction rate, maximum rate and extent of recovery before and after treatment, then identify the type of inhibition or denaturation. Aim to link every conclusion to a specific observable result.",
+        "solution.correctSolution": "Given information:\n- A pathway is A --E1--> B --E2--> C. After an inhibitor is added, B accumulates while C falls, and A changes little. Which enzyme is most directly inhibited?\n\nSteps:\n1. B is the substrate of E2 and C is the product of E2.\n2. After the inhibitor is added, B accumulates while C decreases, so the conversion of B to C is blocked.\n3. E2 is therefore the enzyme most directly inhibited.\n\nChecking the options:\n- A: matches E2 only.\n- B: inhibits E1, which would reduce rather than accumulate B.\n- C: claims that both steps are equally inhibited even though A changes little while B accumulates strongly.\n- D: claims that no step is blocked despite the opposing changes in substrate B and product C.\n- E: claims that the blocked step cannot be located even though substrate accumulation and product loss identify E2.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B (E1 only): Inhibiting E1 would reduce B rather than cause it to accumulate.\nCorrection: A block in a linear metabolic pathway often causes the upstream substrate to accumulate and the downstream product to decrease. Identify which substances are substrates and products of each enzyme first.",
+        "solution.commonErrorCauses.1": "Choosing C (both E1 and E2 equally): Little change in A alongside significant accumulation of B does not support equal inhibition of both steps.\nCorrection: A block in a linear metabolic pathway often causes the upstream substrate to accumulate and the downstream product to decrease. Identify which substances are substrates and products of each enzyme first.",
+        "solution.commonErrorCauses.2": "Choosing D (neither enzyme): The opposite changes in B and C directly indicate a blocked step.\nCorrection: A block in a linear metabolic pathway often causes the upstream substrate to accumulate and the downstream product to decrease. Identify which substances are substrates and products of each enzyme first.",
+        "solution.commonErrorCauses.3": "Choosing E (the data cannot distinguish any step): Substrate accumulation and product depletion are sufficient to identify E2.\nCorrection: A block in a linear metabolic pathway often causes the upstream substrate to accumulate and the downstream product to decrease. Identify which substances are substrates and products of each enzyme first."
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 <!-- 桌面营销首页诊断介绍：真实页面三卡片缓慢循环，展示流程而不打开预览弹窗。 -->
 <script setup lang="ts">
-import { t, useSiteLocale } from '@/locales'
+import { t } from '@/locales'
 
 import { onBeforeUnmount, onMounted, ref } from 'vue'
 import questionUrl from '@/assets/home/tmua-diagnostic-question-03.png'
@@ -153,7 +153,6 @@ onBeforeUnmount(() => {
   motionPreference?.removeEventListener('change', handleMotionChange)
   document.removeEventListener('visibilitychange', syncPlayback)
 })
-const { isEnglish } = useSiteLocale()
 </script>
 
 <template>
@@ -192,9 +191,6 @@ const { isEnglish } = useSiteLocale()
               :class="`diagnostic-intro__image--${card.kind}`"
             >
               <img :src="card.image" :alt="t(card.alt)" loading="lazy" decoding="async" />
-              <figcaption>
-                {{ isEnglish ? 'Current product preview (Chinese)' : t('页面演示') }}
-              </figcaption>
             </figure>
             <div class="diagnostic-intro__body">
               <p class="diagnostic-intro__label">{{ t(card.label) }}</p>
@@ -208,7 +204,6 @@ const { isEnglish } = useSiteLocale()
           <article v-for="card in cards" :key="card.kind" class="diagnostic-intro__card">
             <div class="diagnostic-intro__image" :class="`diagnostic-intro__image--${card.kind}`">
               <img :src="card.image" alt="" loading="lazy" decoding="async" />
-              <span class="diagnostic-intro__demo">{{ t('页面演示') }}</span>
             </div>
             <div class="diagnostic-intro__body">
               <p class="diagnostic-intro__label">{{ t(card.label) }}</p>
@@ -334,19 +329,6 @@ const { isEnglish } = useSiteLocale()
 .diagnostic-intro__image--path img {
   height: auto;
   transform: translateY(-76%);
-}
-.diagnostic-intro__image figcaption,
-.diagnostic-intro__demo {
-  position: absolute;
-  top: 9px;
-  right: 9px;
-  padding: 4px 9px;
-  border: 1px solid #dfe7f2;
-  border-radius: 20px;
-  background: #f7faff;
-  color: #72849a;
-  font-size: 10px;
-  line-height: 1.4;
 }
 
 .diagnostic-intro__body {

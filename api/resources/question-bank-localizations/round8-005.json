@@ -1,0 +1,649 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "130000",
+  "questions": [
+    {
+      "code": "ESAT-PHY-AI-20260809-70E1B7772091-R4",
+      "sourceHash": "066c5ef9b89249af9484bf9f51881096d216cd8c317be276244c472b56a4d235",
+      "cn": {
+        "content.blocks.0.text": "图中两个相同的灯泡已有一个断开。流过另一个灯泡的电流是多少？",
+        "content.blocks.1.alt": "一节12 V电池和一个采用IEC矩形符号的2 Ω电阻与两个并联的6 Ω灯泡串联。上方灯泡所在支路断开，下方支路仍接通。",
+        "content.title": "图中两个相同的灯泡已有一个断开。流过另一个灯泡的电流是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 在$12\\,\\mathrm{V}$电源上接入一个$2\\,\\Omega$电阻，再与两个相同的$6\\,\\Omega$灯泡组成的并联部分串联。断开其中一个灯泡后，流过另一个灯泡的电流是多少？\n\n解题步骤:\n1. 一条支路断开后，电路中只剩$2\\,\\Omega$与$6\\,\\Omega$串联。\n2. 总电阻为$8\\,\\Omega$，因此电路中的电流为$12/8=1.5\\,\\mathrm{A}$。\n3. 该电流全部流过剩下的灯泡。\n4. 按原题单位、符号约定和物理变化趋势核对，结果为$1.5\\,\\mathrm{A}$，对应选项A。\n\n选项核对:\n- A（$1.5\\,\\mathrm{A}$）：正确。与独立推导的结果一致，且满足所有已知条件。\n- B（$0.75\\,\\mathrm{A}$）：误以为已断开的灯泡仍参与分流，因而将单回路电流减半。\n- C（$1.2\\,\\mathrm{A}$）：误把总电阻当成$10\\,\\Omega$，实际为$2+6=8\\,\\Omega$。\n- D（$2.0\\,\\mathrm{A}$）：只考虑了$6\\,\\Omega$的灯泡，漏掉了串联的$2\\,\\Omega$电阻。\n- E（$6.0\\,\\mathrm{A}$）：只用电源电压除以$2\\,\\Omega$的串联电阻，未使用整个回路的电阻。\n\n结论:\n因此答案为 A（$1.5\\,\\mathrm{A}$）。",
+        "solution.commonErrorCauses.0": "选项 B（$0.75\\,\\mathrm{A}$）：误以为已断开的灯泡仍参与分流，因而将单回路电流减半。\n修正：先按实际节点重画串并联关系，再分别核对电流、电压与等效电阻，不能只凭元件位置判断。",
+        "solution.commonErrorCauses.1": "选项 C（$1.2\\,\\mathrm{A}$）：误把总电阻当成$10\\,\\Omega$，实际为$2+6=8\\,\\Omega$。\n修正：先按实际节点重画串并联关系，再分别核对电流、电压与等效电阻，不能只凭元件位置判断。",
+        "solution.commonErrorCauses.2": "选项 D（$2.0\\,\\mathrm{A}$）：只考虑了$6\\,\\Omega$的灯泡，漏掉了串联的$2\\,\\Omega$电阻。\n修正：先按实际节点重画串并联关系，再分别核对电流、电压与等效电阻，不能只凭元件位置判断。",
+        "solution.commonErrorCauses.3": "选项 E（$6.0\\,\\mathrm{A}$）：只用电源电压除以$2\\,\\Omega$的串联电阻，未使用整个回路的电阻。\n修正：先按实际节点重画串并联关系，再分别核对电流、电压与等效电阻，不能只凭元件位置判断。"
+      },
+      "en": {
+        "solution.examFocus": "Circuits",
+        "solution.reviewGuidance": "Mark the series and parallel connections and the specified component on the diagram. Write down its voltage, current and power separately. After a change, find the new equivalent circuit instead of reusing the old current or terminal voltage.",
+        "solution.correctSolution": "Solution\nGiven:\n- A $12\\,\\mathrm{V}$ supply is connected to a $2\\,\\Omega$ resistor in series with two identical $6\\,\\Omega$ lamps in parallel. One lamp is then disconnected. What is the current in the remaining lamp?\n\nSteps:\n1. After one branch is opened, the circuit contains $2\\,\\Omega$ and $6\\,\\Omega$ in series.\n2. The total resistance is $8\\,\\Omega$, so the circuit current is $12/8=1.5\\,\\mathrm{A}$.\n3. That current flows through the only remaining lamp.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is $1.5\\,\\mathrm{A}$, which corresponds to option A.\n\nChecking the options:\n- A ($1.5\\,\\mathrm{A}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- B ($0.75\\,\\mathrm{A}$): This halves the single-loop current as though the disconnected lamp still shared the current.\n- C ($1.2\\,\\mathrm{A}$): This assumes a total resistance of $10\\,\\Omega$ instead of the actual $2+6=8\\,\\Omega$.\n- D ($2.0\\,\\mathrm{A}$): This uses the $6\\,\\Omega$ lamp alone and omits the series $2\\,\\Omega$ resistor.\n- E ($6.0\\,\\mathrm{A}$): This divides the supply voltage by the $2\\,\\Omega$ series resistor alone, not by the complete loop resistance.\n\nConclusion:\nTherefore the answer is A ($1.5\\,\\mathrm{A}$).",
+        "solution.commonErrorCauses.0": "Option B ($0.75\\,\\mathrm{A}$): This halves the single-loop current as though the disconnected lamp still shared the current.\nCorrection: Redraw the series and parallel connections using the actual nodes, then check the currents, voltages and equivalent resistance. Component positions alone are insufficient.",
+        "solution.commonErrorCauses.1": "Option C ($1.2\\,\\mathrm{A}$): This assumes a total resistance of $10\\,\\Omega$ instead of the actual $2+6=8\\,\\Omega$.\nCorrection: Redraw the series and parallel connections using the actual nodes, then check the currents, voltages and equivalent resistance. Component positions alone are insufficient.",
+        "solution.commonErrorCauses.2": "Option D ($2.0\\,\\mathrm{A}$): This uses the $6\\,\\Omega$ lamp alone and omits the series $2\\,\\Omega$ resistor.\nCorrection: Redraw the series and parallel connections using the actual nodes, then check the currents, voltages and equivalent resistance. Component positions alone are insufficient.",
+        "solution.commonErrorCauses.3": "Option E ($6.0\\,\\mathrm{A}$): This divides the supply voltage by the $2\\,\\Omega$ series resistor alone, not by the complete loop resistance.\nCorrection: Redraw the series and parallel connections using the actual nodes, then check the currents, voltages and equivalent resistance. Component positions alone are insufficient."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-7751F61528BB-R4-V2",
+      "sourceHash": "60425d3dddb88b728ecf40547f135981d21ae70a63b81a509bd3ebc108bd72ba",
+      "cn": {
+        "content.blocks.0.text": "质量为\\(0.40\\,\\mathrm{kg}\\)的小车A以\\(8.0\\,\\mathrm{m\\,s^{-1}}\\)向右运动，质量为\\(0.60\\,\\mathrm{kg}\\)的小车B以\\(2.0\\,\\mathrm{m\\,s^{-1}}\\)向左运动。",
+        "content.blocks.1.text": "两车相撞，碰撞后A立即以\\(1.0\\,\\mathrm{m\\,s^{-1}}\\)向左运动。随后一个水平恒力作用于B，持续\\(0.30\\,\\mathrm{s}\\)。",
+        "content.blocks.2.text": "接着B与质量为\\(0.90\\,\\mathrm{kg}\\)的静止小车C相撞，之后B和C一起以\\(1.2\\,\\mathrm{m\\,s^{-1}}\\)向右运动。",
+        "content.blocks.3.text": "作用在B上的恒力是多少？",
+        "content.options.0.text": "\\(6.0\\,\\mathrm{N}\\)，向左",
+        "content.options.1.text": "\\(3.3\\,\\mathrm{N}\\)，向左",
+        "content.options.2.text": "\\(8.0\\,\\mathrm{N}\\)，向右",
+        "content.options.3.text": "\\(4.0\\,\\mathrm{N}\\)，向左",
+        "content.options.4.text": "\\(2.0\\,\\mathrm{N}\\)，向左",
+        "content.options.5.text": "\\(2.0\\,\\mathrm{N}\\)，向右",
+        "content.options.6.text": "\\(5.3\\,\\mathrm{N}\\)，向右",
+        "content.title": "质量为\\(0.40\\,\\mathrm{kg}\\)的小车A以\\(8.0\\,\\mathrm{m\\,s^{-1}}\\)向右运动，质量为\\(0.60\\,\\mathrm{kg}\\)的小车B以\\(2.0\\,\\mathrm{m\\,s^{-1}}\\)向左运动。",
+        "solution.correctSolution": "已知条件:\n- 规定向右的速度为正。\n- 每次碰撞中动量守恒，给定时间内力等于动量变化率。\n\n解题步骤:\n1. 三个阶段均规定向右的动量为正。\n2. A与B碰撞前的总动量为$(0.40)(8.0)+(0.60)(-2.0)=2.0\\,\\mathrm{kg\\,m\\,s^{-1}}$。\n3. 碰撞后A的动量为$(0.40)(-1.0)=-0.40\\,\\mathrm{kg\\,m\\,s^{-1}}$。由动量守恒，B的动量为$2.4\\,\\mathrm{kg\\,m\\,s^{-1}}$，即以$4.0\\,\\mathrm{m\\,s^{-1}}$向右运动。\n4. B与C碰撞前，B的动量等于两车碰撞后的总动量$(0.60+0.90)(1.2)=1.8\\,\\mathrm{kg\\,m\\,s^{-1}}$，所以B以$3.0\\,\\mathrm{m\\,s^{-1}}$向右运动。\n5. 两次碰撞间的力作用在B上，因此比较第一次碰撞后和第二次碰撞前B的动量。\n6. B的动量变化量为$\\Delta p_B=1.8-2.4=-0.60\\,\\mathrm{kg\\,m\\,s^{-1}}$。\n7. 因此$F=\\Delta p_B/\\Delta t=-0.60/0.30=-2.0\\,\\mathrm{N}$，即力的大小为$2.0\\,\\mathrm{N}$，方向向左。\n   ※ 碰撞用系统动量守恒；恒力阶段改为只跟踪B的动量变化。\n\n验证：\n- 两次碰撞及其间的冲量计算得到力为$2.0\\,\\mathrm{N}$，向左，只有选项E符合。\n\n选项核对:\n- E: 与$2.0\\,\\mathrm{N}$、方向向左的结果相符。\n- A: 把A反弹后的方向当成向右，会得到“$6.0\\,\\mathrm{N}$，向左”。\n- B: 把B与C粘在一起后的速度当作碰撞前B的速度，会得到“$3.3\\,\\mathrm{N}$，向左”。\n- C: 用动量除以B的质量而非力的作用时间，会得到“$8.0\\,\\mathrm{N}$，向右”。\n- D: 第一次碰撞时漏掉B最初向左的动量，会得到“$4.0\\,\\mathrm{N}$，向左”。\n- F: 把B所受冲量的方向弄反，会得到“$2.0\\,\\mathrm{N}$，向右”。\n- G: 用总动量代替恒力作用期间B的动量变化量，会得到“$5.3\\,\\mathrm{N}$，向右”。\n\n结论:\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": "Working backwards with signs through two momentum conservation equations and an intervening impulse",
+        "solution.reviewGuidance": "Solve the A–B collision forwards for B's momentum after the first stage. Work backwards from B and C sticking together to find B's momentum before the second collision, then calculate the intervening impulse. For each stage, identify the event boundaries, the system and the relevant conservation or impulse equation. This applies to one-dimensional collisions alternating with constant-force impulses of known duration.",
+        "solution.correctSolution": "Given:\n- Rightward velocity is taken as positive.\n- Momentum is conserved in each collision, and force equals rate of change of momentum during the stated interval.\n\nSteps:\n1. Take rightward momentum as positive throughout all three stages.\n2. Before the A-B collision, the total momentum is $(0.40)(8.0)+(0.60)(-2.0)=2.0\\,\\mathrm{kg\\,m\\,s^{-1}}$.\n3. After that collision, A has momentum $(0.40)(-1.0)=-0.40\\,\\mathrm{kg\\,m\\,s^{-1}}$; conservation therefore gives B momentum $2.4\\,\\mathrm{kg\\,m\\,s^{-1}}$, or $4.0\\,\\mathrm{m\\,s^{-1}}$ to the right.\n4. Immediately before the B-C collision, B must supply the final combined momentum $(0.60+0.90)(1.2)=1.8\\,\\mathrm{kg\\,m\\,s^{-1}}$, so its speed is $3.0\\,\\mathrm{m\\,s^{-1}}$ to the right.\n5. The intervening force acts on B, so compare B's momentum after the first collision with B's momentum before the second collision.\n6. B's momentum change is $\\Delta p_B=1.8-2.4=-0.60\\,\\mathrm{kg\\,m\\,s^{-1}}$.\n7. Hence $F=\\Delta p_B/\\Delta t=-0.60/0.30=-2.0\\,\\mathrm{N}$, so the force has magnitude $2.0\\,\\mathrm{N}$ and acts to the left.\n   ※ Use conservation of system momentum during each collision. During the constant force interval, track only B's change in momentum.\n\nVerification:\n- The two collision calculations and the intervening impulse give $2.0\\,\\mathrm{N}$ to the left, which appears only in option E.\n\nChecking the options:\n- E: matches $2.0\\,\\mathrm{N}$ to the left.\n- A: Using A's rebound speed as if it were to the right would give the response \"$6.0\\,\\mathrm{N}$ to the left\".\n- B: Using B's final velocity after joining C as B's velocity before that collision would give the response \"$3.3\\,\\mathrm{N}$ to the left\".\n- C: Dividing a momentum value by B's mass instead of by the force duration would give the response \"$8.0\\,\\mathrm{N}$ to the right\".\n- D: Omitting the initial leftward momentum of B in the first collision would give the response \"$4.0\\,\\mathrm{N}$ to the left\".\n- F: Reversing the direction of the impulse on B would give the response \"$2.0\\,\\mathrm{N}$ to the right\".\n- G: Using total momentum rather than B's momentum change during the force interval would give the response \"$5.3\\,\\mathrm{N}$ to the right\".\n\nConclusion:\nTherefore the answer is E.",
+        "solution.commonErrorCauses.0": "Taking A to move right after rebounding gives the wrong intermediate momentum for B.",
+        "solution.commonErrorCauses.1": "Using the shared speed of 1.2 m/s after B and C stick together as B's speed before impact.",
+        "solution.commonErrorCauses.2": "Instead of using F=Δp/Δt, dividing a momentum or velocity by mass.",
+        "solution.commonErrorCauses.3": "Omitting B's initial negative leftward momentum makes the first-stage result too large.",
+        "solution.commonErrorCauses.4": "Using the total momentum change instead of B's change alone during the 0.30 s interval and taking the direction to be rightwards.",
+        "solution.commonErrorCauses.5": "Finding the correct force magnitude but reversing the impulse direction to the right."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-7766921DB398-R4",
+      "sourceHash": "c530703c376ae50a5f4664db9e594bc82c034b23ea39b1189e8114e8c4b79b4b",
+      "cn": {
+        "content.blocks.0.text": "两个原本静止的物体因内部弹簧释放而分开，已知两者的质量。",
+        "content.blocks.1.text": "再知道哪个量就足以确定两者的最终速率？",
+        "content.options.0.text": "总质量",
+        "content.options.1.text": "弹簧释放的能量",
+        "content.options.2.text": "两物体的质量之比",
+        "content.options.3.text": "质心的初始位置",
+        "content.options.4.text": "分开所需的时间",
+        "content.title": "两个原本静止的物体因内部弹簧释放而分开，已知两者的质量。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 两个原本静止的物体因内部弹簧释放而分开，已知两者的质量。再知道哪个量就足以确定两者的最终速率？\n\n解题步骤:\n1. 由动量守恒可得两个速率之间的一个关系式。\n2. 还需要另一个独立的关系式。\n3. 弹簧释放的能量给出了最终总动能，使方程组可解。\n4. 按原题单位、符号约定和物理变化趋势核对，结果是弹簧释放的能量，对应选项B。\n\n选项核对:\n- A（总质量）：两物体的质量已知，总质量也就已知，但无法由此确定能量的大小。\n- B（弹簧释放的能量）：正确。与独立推导的结果一致，且满足所有已知条件。\n- C（两物体的质量之比）：质量比已知，只能重复给出由动量守恒得到的速率关系。\n- D（质心的初始位置）：质心的初始位置不能确定弹簧释放的能量。\n- E（分开所需的时间）：不知道力或能量的变化过程，仅凭分开所需的时间无法确定最终速率。\n\n结论:\n因此答案为 B（弹簧释放的能量）。",
+        "solution.commonErrorCauses.0": "选项 A（总质量）：两物体的质量已知，总质量也就已知，但无法由此确定能量的大小。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.1": "选项 C（两物体的质量之比）：质量比已知，只能重复给出由动量守恒得到的速率关系。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.2": "选项 D（质心的初始位置）：质心的初始位置不能确定弹簧释放的能量。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.3": "选项 E（分开所需的时间）：不知道力或能量的变化过程，仅凭分开所需的时间无法确定最终速率。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。"
+      },
+      "en": {
+        "solution.examFocus": "Energy",
+        "solution.reviewGuidance": "Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.correctSolution": "Solution\nGiven:\n- Two masses initially at rest separate because an internal spring is released. Their masses are known. Which additional quantity is sufficient to determine both final speeds?\n\nSteps:\n1. Momentum conservation supplies one relation between the two speeds.\n2. A second independent relation is needed.\n3. The released spring energy gives the total final kinetic energy and closes the system.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is The released spring energy, which corresponds to option B.\n\nChecking the options:\n- A (The total mass): is already known from the two individual masses and supplies no energy scale.\n- B (The released spring energy): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C (The ratio of the masses): The mass ratio is already known and only repeats the momentum relation between the speeds.\n- D (The initial centre-of-mass position): Initial centre-of-mass position does not determine the spring energy released.\n- E (The time taken for separation): Separation time without the force or energy history does not determine the final speeds.\n\nConclusion:\nTherefore the answer is B (The released spring energy).",
+        "solution.commonErrorCauses.0": "Option A (The total mass): is already known from the two individual masses and supplies no energy scale.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.commonErrorCauses.1": "Option C (The ratio of the masses): The mass ratio is already known and only repeats the momentum relation between the speeds.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.commonErrorCauses.2": "Option D (The initial centre-of-mass position): Initial centre-of-mass position does not determine the spring energy released.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.commonErrorCauses.3": "Option E (The time taken for separation): Separation time without the force or energy history does not determine the final speeds.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-86AB8E65457A-R4",
+      "sourceHash": "daa8a0924883297f29b9a3bfe4184cfcfb8393c3befbcf82bde71c7331b42870",
+      "cn": {
+        "content.blocks.0.text": "一部电梯从静止开始上升，高度增加h后停下。运动过程中缆绳张力随之变化。",
+        "content.blocks.1.text": "若忽略阻力，缆绳做的总功是多少？",
+        "content.options.2.text": "最大张力乘以h",
+        "content.options.3.text": "不知道时间就无法确定",
+        "content.options.4.text": "mgh",
+        "content.title": "一部电梯从静止开始上升，高度增加h后停下。运动过程中缆绳张力随之变化。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一部电梯从静止开始上升，高度增加h后停下。运动过程中缆绳张力随之变化。若忽略阻力，缆绳做的总功是多少？\n\n解题步骤:\n1. 电梯开始和结束时都静止，因此动能的净变化为零。\n2. 缆绳做的功减去克服重力做的功等于动能的变化量。\n3. 因此缆绳做功mgh。\n4. 按原题单位、符号约定和物理变化趋势核对，结果为mgh，对应选项E。\n\n选项核对:\n- A（$0$）：重力势能增加，因此动能净变化为零并不意味着缆绳做功为零。\n- B（$2mgh$）：把同一份能量增量mgh计算了两次。\n- C（最大张力乘以h）：张力在变化，不能用最大张力乘以全部位移。\n- D（不知道时间就无法确定）：由能量变化就能求出功，无需知道运动时间。\n- E（mgh）：正确。与独立推导的结果一致，且满足所有已知条件。\n\n结论:\n因此答案为 E（mgh）。",
+        "solution.commonErrorCauses.0": "选项 A（$0$）：重力势能增加，因此动能净变化为零并不意味着缆绳做功为零。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.1": "选项 B（$2mgh$）：把同一份能量增量mgh计算了两次。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.2": "选项 C（最大张力乘以h）：张力在变化，不能用最大张力乘以全部位移。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.3": "选项 D（不知道时间就无法确定）：由能量变化就能求出功，无需知道运动时间。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。"
+      },
+      "en": {
+        "solution.examFocus": "Momentum",
+        "solution.reviewGuidance": "Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.correctSolution": "Solution\nGiven:\n- A lift starts and finishes at rest after rising through height h. The cable tension varies during the journey. What is the total work done by the cable if resistive forces are negligible?\n\nSteps:\n1. The net change in kinetic energy is zero because the lift starts and ends at rest.\n2. The cable work minus the work against gravity equals that change.\n3. Therefore the cable does work mgh.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is mgh, which corresponds to option E.\n\nChecking the options:\n- A ($0$): Zero net change in kinetic energy does not mean zero cable work because gravitational potential energy increases.\n- B ($2mgh$): This counts the same mgh energy gain twice.\n- C (The maximum tension times h): Tension varies, so maximum tension cannot be multiplied by the whole displacement.\n- D (It cannot be determined without the time): The work follows from the energy change and does not require journey time.\n- E (mgh): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion:\nTherefore the answer is E (mgh).",
+        "solution.commonErrorCauses.0": "Option A ($0$): Zero net change in kinetic energy does not mean zero cable work because gravitational potential energy increases.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.commonErrorCauses.1": "Option B ($2mgh$): This counts the same mgh energy gain twice.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.commonErrorCauses.2": "Option C (The maximum tension times h): Tension varies, so maximum tension cannot be multiplied by the whole displacement.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.commonErrorCauses.3": "Option D (It cannot be determined without the time): The work follows from the energy change and does not require journey time.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-8CE2C3D978E9-R4",
+      "sourceHash": "a28782481bb4af91343bd4e35a6f308b0b4fee236006dd2f8b674fe1a78bf081",
+      "cn": {
+        "content.blocks.0.text": "一个粒子运动时，速率$v$和位移$x$满足$v^2=4x+1$。关于其加速度，哪项说法正确？",
+        "content.options.0.text": "为零",
+        "content.options.1.text": "为$1\\,\\mathrm{m}\\,\\mathrm{s^{-2}}$",
+        "content.options.2.text": "随$x$线性增大",
+        "content.options.3.text": "与$v$成正比",
+        "content.options.4.text": "为$2\\,\\mathrm{m}\\,\\mathrm{s^{-2}}$",
+        "content.title": "一个粒子运动时，速率$v$和位移$x$满足$v^2=4x+1$。关于其加速度，哪项说法正确？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个粒子运动时，速率$v$和位移$x$满足$v^2=4x+1$。关于其加速度，哪项说法正确？\n\n解题步骤:\n1. 将$v^2=4x+1$对时间求导。\n2. 得到$2v\\,dv/dt=4\\,dx/dt=4v$。\n3. 当$v\\ne0$时，$dv/dt=2\\,\\mathrm{m\\,s^{-2}}$。由连续性，端点处也取相同的值。\n4. 按原题单位、符号约定和物理变化趋势核对，结果为$2\\,\\mathrm{m}\\,\\mathrm{s^{-2}}$，对应选项E。\n\n选项核对:\n- A（为零）：$v$发生变化并不意味着加速度为零，求导可得一个非零常量。\n- B（为$1\\,\\mathrm{m}\\,\\mathrm{s^{-2}}$）：漏掉了$d(v^2)/dt=2va$中的因数2。\n- C（随$x$线性增大）：$v^2$对$x$的图像斜率恒定，说明加速度恒定，并非线性增大。\n- D（与$v$成正比）：算到$2va=4v$就停下了，没有约去公因子$v$。\n- E（为$2\\,\\mathrm{m}\\,\\mathrm{s^{-2}}$）：正确。与独立推导的结果一致，且满足所有已知条件。\n\n结论:\n因此答案为 E（为$2\\,\\mathrm{m}\\,\\mathrm{s^{-2}}$）。",
+        "solution.commonErrorCauses.0": "选项 A（为零）：$v$发生变化并不意味着加速度为零，求导可得一个非零常量。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.1": "选项 B（为$1\\,\\mathrm{m}\\,\\mathrm{s^{-2}}$）：漏掉了$d(v^2)/dt=2va$中的因数2。\n修正：先统一单位和数量级，再代入题干对应公式；最后用量纲与数量级同时复核。",
+        "solution.commonErrorCauses.2": "选项 C（随$x$线性增大）：$v^2$对$x$的图像斜率恒定，说明加速度恒定，并非线性增大。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.3": "选项 D（与$v$成正比）：算到$2va=4v$就停下了，没有约去公因子$v$。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。"
+      },
+      "en": {
+        "solution.examFocus": "Kinematics",
+        "solution.reviewGuidance": "Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.correctSolution": "Solution\nGiven:\n- A particle moves so that its speed $v$ and displacement $x$ satisfy $v^2=4x+1$. Which statement about its acceleration is correct?\n\nSteps:\n1. Differentiate $v^2=4x+1$ with respect to time.\n2. This gives $2v\\,dv/dt=4\\,dx/dt=4v$.\n3. For $v\\ne0$, $dv/dt=2\\,\\mathrm{m\\,s^{-2}}$; the same value holds at the endpoint by continuity.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is It is $2\\,\\mathrm{m}\\,\\mathrm{s^{-2}}$, which corresponds to option E.\n\nChecking the options:\n- A (It is zero): A changing $v$ does not imply zero acceleration; differentiating gives a non-zero constant.\n- B (It is $1\\,\\mathrm{m}\\,\\mathrm{s^{-2}}$): This loses the factor of two in $d(v^2)/dt=2va$.\n- C (It increases linearly with $x$): A constant gradient of $v^2$ against $x$ gives constant, not linearly increasing, acceleration.\n- D (It is proportional to $v$): This stops at $2va=4v$ and fails to cancel the common factor $v$.\n- E (It is $2\\,\\mathrm{m}\\,\\mathrm{s^{-2}}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion:\nTherefore the answer is E (It is $2\\,\\mathrm{m}\\,\\mathrm{s^{-2}}$).",
+        "solution.commonErrorCauses.0": "Option A (It is zero): A changing $v$ does not imply zero acceleration; differentiating gives a non-zero constant.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.commonErrorCauses.1": "Option B (It is $1\\,\\mathrm{m}\\,\\mathrm{s^{-2}}$): This loses the factor of two in $d(v^2)/dt=2va$.\nCorrection: Use consistent units and scales before substituting into the appropriate formula, then check both dimensions and order of magnitude.",
+        "solution.commonErrorCauses.2": "Option C (It increases linearly with $x$): A constant gradient of $v^2$ against $x$ gives constant, not linearly increasing, acceleration.\nCorrection: Match each quantity in the diagram to the equation or geometric relation, then check against intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.3": "Option D (It is proportional to $v$): This stops at $2va=4v$ and fails to cancel the common factor $v$.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-8F64099589DB-R3",
+      "sourceHash": "1ca45cdab4e4cb357dd4c7b1aeb81b0a9a136bebecf31f1b4f0282e98a15dcf0",
+      "cn": {
+        "content.blocks.0.text": "将$10\\,\\mathrm{g}$温度为$100^\\circ\\mathrm{C}$的水蒸气放入绝热容器中。水蒸气凝结并冷却到$0^\\circ\\mathrm{C}$后，再移走$8.35\\,\\mathrm{kJ}$的热量。已知冰的比熔化潜热为$334\\,\\mathrm{kJ\\,kg^{-1}}$。",
+        "content.blocks.1.text": "最终状态如何？",
+        "content.options.0.text": "全部为$0^\\circ\\mathrm{C}$的水",
+        "content.options.1.text": "$25\\,\\mathrm{g}$的冰，温度为$0^\\circ\\mathrm{C}$",
+        "content.options.2.text": "$10\\,\\mathrm{g}$的冰，温度为$0^\\circ\\mathrm{C}$",
+        "content.options.3.text": "全部为温度低于$0^\\circ\\mathrm{C}$的冰",
+        "content.options.4.text": "冰水混合物，含$25\\,\\mathrm{g}$的冰，温度为$0^\\circ\\mathrm{C}$",
+        "content.title": "将$10\\,\\mathrm{g}$温度为$100^\\circ\\mathrm{C}$的水蒸气放入绝热容器中。水蒸气凝结并冷却到$0^\\circ\\mathrm{C}$后，再移走$8.35\\,\\mathrm{kJ}$的热量。已知冰的比熔化潜热为$334\\,\\mathrm{kJ\\,kg^{-1}}$。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 将$10\\,\\mathrm{g}$温度为$100^\\circ\\mathrm{C}$的水蒸气放入绝热容器中。水蒸气凝结并冷却到$0^\\circ\\mathrm{C}$后，再移走$8.35\\,\\mathrm{kJ}$的热量。已知冰的比熔化潜热为$334\\,\\mathrm{kJ\\,kg^{-1}}$。最终状态如何？\n\n解题步骤:\n1. 凝结并冷却后，质量为$10\\,\\mathrm{g}$的样品成为温度为$0^\\circ\\mathrm{C}$的液态水。\n2. 将全部$10\\,\\mathrm{g}$的水冻成冰只需移走$3.34\\,\\mathrm{kJ}$的热量。\n3. 继续移走剩余的热量会使结成的冰降至$0^\\circ\\mathrm{C}$以下。余下的$5.01\\,\\mathrm{kJ}$使冰温低于$0^\\circ\\mathrm{C}$，所以选D。\n4. 按原题单位、符号约定和物理变化趋势核对，结果是样品全部变成低于$0^\\circ\\mathrm{C}$的冰，对应选项D。\n\n选项核对:\n- A（全部为$0^\\circ\\mathrm{C}$的水）：水全部结冰只需移走3.34 kJ的热量，所以移走8.35 kJ后不可能仍全部为液态。\n- B（$25\\,\\mathrm{g}$的冰，温度为$0^\\circ\\mathrm{C}$）：样品只有10 g，不可能生成25 g的冰。\n- C（$10\\,\\mathrm{g}$的冰，温度为$0^\\circ\\mathrm{C}$）：只算到水在0 °C结冰，忽略了之后移走的5.01 kJ热量。\n- D（全部为温度低于$0^\\circ\\mathrm{C}$的冰）：正确。与独立推导的结果一致，且满足所有已知条件。\n- E（冰水混合物，含$25\\,\\mathrm{g}$的冰，温度为$0^\\circ\\mathrm{C}$）：既超过了样品的10 g总质量，又忽略了完全结冰后还要移走的热量。\n\n结论:\n因此答案为 D（全部为温度低于$0^\\circ\\mathrm{C}$的冰）。",
+        "solution.commonErrorCauses.0": "选项 A（全部为$0^\\circ\\mathrm{C}$的水）：水全部结冰只需移走3.34 kJ的热量，所以移走8.35 kJ后不可能仍全部为液态。\n修正：先按升温、相变、再升温分段列能量，分别选择 $Q=mc\\Delta T$ 或 $Q=mL$。每一段都核对质量、温差和单位，再把各段能量合并。",
+        "solution.commonErrorCauses.1": "选项 B（$25\\,\\mathrm{g}$的冰，温度为$0^\\circ\\mathrm{C}$）：样品只有10 g，不可能生成25 g的冰。\n修正：先按升温、相变、再升温分段列能量，分别选择 $Q=mc\\Delta T$ 或 $Q=mL$。每一段都核对质量、温差和单位，再把各段能量合并。",
+        "solution.commonErrorCauses.2": "选项 C（$10\\,\\mathrm{g}$的冰，温度为$0^\\circ\\mathrm{C}$）：只算到水在0 °C结冰，忽略了之后移走的5.01 kJ热量。\n修正：先按升温、相变、再升温分段列能量，分别选择 $Q=mc\\Delta T$ 或 $Q=mL$。每一段都核对质量、温差和单位，再把各段能量合并。",
+        "solution.commonErrorCauses.3": "选项 E（冰水混合物，含$25\\,\\mathrm{g}$的冰，温度为$0^\\circ\\mathrm{C}$）：既超过了样品的10 g总质量，又忽略了完全结冰后还要移走的热量。\n修正：先按升温、相变、再升温分段列能量，分别选择 $Q=mc\\Delta T$ 或 $Q=mL$。每一段都核对质量、温差和单位，再把各段能量合并。"
+      },
+      "en": {
+        "solution.examFocus": "Heat capacity",
+        "solution.reviewGuidance": "Calculate the energy for initial heating, phase change and further heating separately, using $Q=mc\\Delta T$ or $Q=mL$ as appropriate. Check the mass, temperature change and units in each stage, then add the energies.",
+        "solution.correctSolution": "Solution\nGiven:\n- $10\\,\\mathrm{g}$ of steam at $100^\\circ\\mathrm{C}$ is placed in an insulated vessel. After it condenses and cools to $0^\\circ\\mathrm{C}$, a further $8.35\\,\\mathrm{kJ}$ is removed. The latent heat of fusion of ice is $334\\,\\mathrm{kJ\\,kg^{-1}}$. What is the final state?\n\nSteps:\n1. After condensation and cooling, the $10\\,\\mathrm{g}$ sample is liquid water at $0^\\circ\\mathrm{C}$.\n2. Freezing all $10\\,\\mathrm{g}$ requires only $3.34\\,\\mathrm{kJ}$.\n3. The remaining removed energy cools the resulting ice below $0^\\circ\\mathrm{C}$, the remaining $5.01\\,\\mathrm{kJ}$ cools the ice below $0^\\circ\\mathrm{C}$, so option D is correct.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is All the sample is ice below $0^\\circ\\mathrm{C}$, which corresponds to option D.\n\nChecking the options:\n- A (All water at $0^\\circ\\mathrm{C}$): Removing 8.35 kJ cannot leave all the water liquid because only 3.34 kJ is needed to freeze it all.\n- B ($25\\,\\mathrm{g}$ of ice at $0^\\circ\\mathrm{C}$): The sample contains only 10 g of material, so it cannot produce 25 g of ice.\n- C ($10\\,\\mathrm{g}$ of ice at $0^\\circ\\mathrm{C}$): This stops at 0 °C after freezing and ignores the remaining 5.01 kJ removed.\n- D (All the sample is ice below $0^\\circ\\mathrm{C}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- E (A water-ice mixture containing $25\\,\\mathrm{g}$ of ice at $0^\\circ\\mathrm{C}$): It both exceeds the available 10 g mass and ignores the energy left after complete freezing.\n\nConclusion:\nTherefore the answer is D (All the sample is ice below $0^\\circ\\mathrm{C}$).",
+        "solution.commonErrorCauses.0": "Option A (All water at $0^\\circ\\mathrm{C}$): Removing 8.35 kJ cannot leave all the water liquid because only 3.34 kJ is needed to freeze it all.\nCorrection: Calculate the energy for initial heating, phase change and further heating separately, using $Q=mc\\Delta T$ or $Q=mL$ as appropriate. Check the mass, temperature change and units in each stage, then add the energies.",
+        "solution.commonErrorCauses.1": "Option B ($25\\,\\mathrm{g}$ of ice at $0^\\circ\\mathrm{C}$): The sample contains only 10 g of material, so it cannot produce 25 g of ice.\nCorrection: Calculate the energy for initial heating, phase change and further heating separately, using $Q=mc\\Delta T$ or $Q=mL$ as appropriate. Check the mass, temperature change and units in each stage, then add the energies.",
+        "solution.commonErrorCauses.2": "Option C ($10\\,\\mathrm{g}$ of ice at $0^\\circ\\mathrm{C}$): This stops at 0 °C after freezing and ignores the remaining 5.01 kJ removed.\nCorrection: Calculate the energy for initial heating, phase change and further heating separately, using $Q=mc\\Delta T$ or $Q=mL$ as appropriate. Check the mass, temperature change and units in each stage, then add the energies.",
+        "solution.commonErrorCauses.3": "Option E (A water-ice mixture containing $25\\,\\mathrm{g}$ of ice at $0^\\circ\\mathrm{C}$): It both exceeds the available 10 g mass and ignores the energy left after complete freezing.\nCorrection: Calculate the energy for initial heating, phase change and further heating separately, using $Q=mc\\Delta T$ or $Q=mL$ as appropriate. Check the mass, temperature change and units in each stage, then add the energies."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-A14726B7A7AA-R4",
+      "sourceHash": "f9ca0269bf69ca875b8650bcf646d14df1e3210b86499d22d0b031cc8f24c19f",
+      "cn": {
+        "content.blocks.0.text": "图中静止的原子核连续发生两次发射。子核最终的动量是多少？",
+        "content.blocks.1.alt": "包含本题所需观测信息的物理示意图或图像。",
+        "content.options.0.text": "$3p/2$，向左",
+        "content.options.1.text": "零",
+        "content.options.2.text": "$p/2$，向右",
+        "content.options.3.text": "$p/2$，向左",
+        "content.options.4.text": "$3p/2$，向右",
+        "content.title": "图中静止的原子核连续发生两次发射。子核最终的动量是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个静止的原子核先向右发射动量大小为$p$的β粒子，再向左发射动量大小为$p/2$的γ光子。子核最终的动量是多少？\n\n解题步骤:\n1. 发射β粒子后，剩余原子核的动量大小为$p$，方向向左。\n2. 向左发射光子使原子核获得大小为$p/2$、方向向右的反冲动量。\n3. 因此最终动量大小为$p - p/2 = p/2$，方向向左。\n4. 按原题单位、符号约定和物理变化趋势核对，结果为$p/2$，向左，对应选项D。\n\n选项核对:\n- A（$3p/2$，向左）：两次发射方向相反，却把两个动量的大小直接相加。\n- B（零）：两次发射方向相反但动量大小不等，因此合动量不为零。\n- C（$p/2$，向右）：大小正确，但由动量守恒可知子核的动量方向应向左。\n- D（$p/2$，向左）：正确。与独立推导的结果一致，且满足所有已知条件。\n- E（$3p/2$，向右）：既把方向相反的动量大小相加，又弄错了子核的运动方向。\n\n结论:\n因此答案为 D（$p/2$，向左）。",
+        "solution.commonErrorCauses.0": "选项 A（$3p/2$，向左）：两次发射方向相反，却把两个动量的大小直接相加。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.1": "选项 B（零）：两次发射方向相反但动量大小不等，因此合动量不为零。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.2": "选项 C（$p/2$，向右）：大小正确，但由动量守恒可知子核的动量方向应向左。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.3": "选项 E（$3p/2$，向右）：既把方向相反的动量大小相加，又弄错了子核的运动方向。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。"
+      },
+      "en": {
+        "solution.examFocus": "Momentum",
+        "solution.reviewGuidance": "Write down conservation of nucleon number, charge number or momentum before the decay or recoil equation. For activity, retain the initial number of nuclei and the decay constant. Finally check conservation and order of magnitude.",
+        "solution.correctSolution": "Solution\nGiven:\n- A stationary nucleus first emits a beta particle of momentum $p$ to the right and then a gamma photon of momentum $p/2$ to the left. What is the final momentum of the daughter nucleus?\n\nSteps:\n1. After beta emission, the remaining nucleus has momentum $p$ to the left.\n2. Emitting a photon to the left gives the nucleus recoil $p/2$ to the right.\n3. Its final momentum is therefore $p - p/2 = p/2$ to the left.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is $p/2$ to the left, which corresponds to option D.\n\nChecking the options:\n- A ($3p/2$ to the left): This adds the two emitted momentum magnitudes although their directions are opposite.\n- B (zero): The unequal opposite emissions leave a non-zero resultant momentum.\n- C ($p/2$ to the right): The magnitude is correct, but momentum conservation requires the daughter to point left.\n- D ($p/2$ to the left): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- E ($3p/2$ to the right): This both adds opposite momenta and assigns the daughter the wrong direction.\n\nConclusion:\nTherefore the answer is D ($p/2$ to the left).",
+        "solution.commonErrorCauses.0": "Option A ($3p/2$ to the left): This adds the two emitted momentum magnitudes although their directions are opposite.\nCorrection: Choose a positive direction or sign convention, write each relation with signs and check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.1": "Option B (zero): The unequal opposite emissions leave a non-zero resultant momentum.\nCorrection: Write down conservation of nucleon number, charge number or momentum before the decay or recoil equation. For activity, retain the initial number of nuclei and the decay constant. Finally check conservation and order of magnitude.",
+        "solution.commonErrorCauses.2": "Option C ($p/2$ to the right): The magnitude is correct, but momentum conservation requires the daughter to point left.\nCorrection: Write down conservation of nucleon number, charge number or momentum before the decay or recoil equation. For activity, retain the initial number of nuclei and the decay constant. Finally check conservation and order of magnitude.",
+        "solution.commonErrorCauses.3": "Option E ($3p/2$ to the right): This both adds opposite momenta and assigns the daughter the wrong direction.\nCorrection: Choose a positive direction or sign convention, write each relation with signs and check the result against the directions in the diagram."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-A35F57DBA5CC-R4",
+      "sourceHash": "0e802cd0a1192647115520ba1a7c1a3f893b902c7ae431d3f521ad0405b093e5",
+      "cn": {
+        "content.blocks.0.text": "图中为$P$和$Q$两种接法。上方$6\\,\\Omega$电阻的功率之比$Q:P$是多少？",
+        "content.blocks.1.alt": "接法P中，两个采用IEC矩形符号的6 Ω电阻串联后接在12 V电池两端。接法Q中，一个同样的6 Ω矩形电阻接在相同的12 V电池两端。",
+        "content.title": "图中为$P$和$Q$两种接法。上方$6\\,\\Omega$电阻的功率之比$Q:P$是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个$6\\,\\Omega$电阻接在$12\\,\\mathrm{V}$电源上。接法$P$中，它与另一个$6\\,\\Omega$电阻串联。接法$Q$中，它单独连接。标出的电阻的功率之比$Q:P$是多少？\n\n解题步骤:\n1. 接法$P$中，电流为$12/(6+6)=1\\,\\mathrm{A}$，所以标出的电阻消耗的功率为$6\\,\\mathrm{W}$。\n2. 接法$Q$中，它承受全部电压$12\\,\\mathrm{V}$，所以功率为$12^2/6=24\\,\\mathrm{W}$。\n3. 所求比值为$Q:P=24:6=4:1$。\n4. 按原题单位、符号约定和物理变化趋势核对，结果为$4:1$，对应选项C。\n\n选项核对:\n- A（$1:4$）：这是所求Q与P功率之比的倒数。\n- B（$1:2$）：只考虑了电压变为两倍，没有在计算功率时平方。\n- C（$4:1$）：正确。与独立推导的结果一致，且满足所有已知条件。\n- D（$2:1$）：误以为定值电阻的功率与电压成正比，实际应与电压的平方成正比。\n- E（$8:1$）：电压已经平方后，又重复用了两次因数2。\n\n结论:\n因此答案为 C（$4:1$）。",
+        "solution.commonErrorCauses.0": "选项 A（$1:4$）：这是所求Q与P功率之比的倒数。\n修正：先在电路图上标出串并联关系和题目指定元件，再分别写该元件的电压、电流与功率。改动电路后重新求等效关系，不沿用改动前的电流或端电压。",
+        "solution.commonErrorCauses.1": "选项 B（$1:2$）：只考虑了电压变为两倍，没有在计算功率时平方。\n修正：先按实际节点重画串并联关系，再分别核对电流、电压与等效电阻，不能只凭元件位置判断。",
+        "solution.commonErrorCauses.2": "选项 D（$2:1$）：误以为定值电阻的功率与电压成正比，实际应与电压的平方成正比。\n修正：先按实际节点重画串并联关系，再分别核对电流、电压与等效电阻，不能只凭元件位置判断。",
+        "solution.commonErrorCauses.3": "选项 E（$8:1$）：电压已经平方后，又重复用了两次因数2。\n修正：先统一单位和数量级，再代入题干对应公式；最后用量纲与数量级同时复核。"
+      },
+      "en": {
+        "solution.examFocus": "Circuits",
+        "solution.reviewGuidance": "Mark the series and parallel connections and the specified component on the diagram. Write down its voltage, current and power separately. After a change, find the new equivalent circuit instead of reusing the old current or terminal voltage.",
+        "solution.correctSolution": "Solution\nGiven:\n- A $6\\,\\Omega$ resistor is connected to a $12\\,\\mathrm{V}$ supply. In arrangement $P$ it is in series with another $6\\,\\Omega$ resistor; in arrangement $Q$ it is connected alone. What is the ratio of the power in the marked resistor, $Q:P$?\n\nSteps:\n1. In arrangement $P$, the current is $12/(6+6)=1\\,\\mathrm{A}$, so the marked resistor dissipates $6\\,\\mathrm{W}$.\n2. In arrangement $Q$, it has the full $12\\,\\mathrm{V}$, so its power is $12^2/6=24\\,\\mathrm{W}$.\n3. The required ratio is $Q:P=24:6=4:1$.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is $4:1$, which corresponds to option C.\n\nChecking the options:\n- A ($1:4$): This is the reciprocal of the required Q-to-P power ratio.\n- B ($1:2$): This uses the factor-of-two voltage change without squaring it for power.\n- C ($4:1$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($2:1$): This assumes power is proportional to voltage rather than to voltage squared for a fixed resistor.\n- E ($8:1$): This applies the factor of two twice after the voltage has already been squared.\n\nConclusion:\nTherefore the answer is C ($4:1$).",
+        "solution.commonErrorCauses.0": "Option A ($1:4$): This is the reciprocal of the required Q-to-P power ratio.\nCorrection: Mark the series and parallel connections and the specified component on the diagram. Write down its voltage, current and power separately. After a change, find the new equivalent circuit instead of reusing the old current or terminal voltage.",
+        "solution.commonErrorCauses.1": "Option B ($1:2$): This uses the factor-of-two voltage change without squaring it for power.\nCorrection: Redraw the series and parallel connections using the actual nodes, then check the currents, voltages and equivalent resistance. Component positions alone are insufficient.",
+        "solution.commonErrorCauses.2": "Option D ($2:1$): This assumes power is proportional to voltage rather than to voltage squared for a fixed resistor.\nCorrection: Redraw the series and parallel connections using the actual nodes, then check the currents, voltages and equivalent resistance. Component positions alone are insufficient.",
+        "solution.commonErrorCauses.3": "Option E ($8:1$): This applies the factor of two twice after the voltage has already been squared.\nCorrection: Use consistent units and scales before substituting into the appropriate formula, then check both dimensions and order of magnitude."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-A86AC21BC121-R4-V2",
+      "sourceHash": "06c3511a84b5ecf40efb0d496f4fc3d59caab99ad68c08a8a1de73c7dccabf86",
+      "cn": {
+        "content.blocks.0.text": "金属层X和隔热层Y组成一面双层墙。两层厚度和横截面积均相等。两侧外表面分别保持在80 °C和20 °C，已达到稳态。",
+        "content.blocks.1.alt": "等厚的金属层和隔热层位于温度分别为80摄氏度和20摄氏度的两个表面之间。",
+        "content.blocks.2.text": "从高温面到低温面，哪幅图可能表示温度随距离的变化？",
+        "content.title": "金属层X和隔热层Y组成一面双层墙。两层厚度和横截面积均相等。两侧外表面分别保持在80 °C和20 °C，已达到稳态。",
+        "solution.correctSolution": "已知条件:\n- 金属层X和隔热层Y厚度及面积相同，处于稳态导热状态。\n- 两侧外表面温度分别固定为80摄氏度和20摄氏度。\n\n解题步骤:\n1. 稳态下通过两层的能量传递速率相同，而金属的导热能力更强。\n2. 在厚度和面积相等时，导热较差的Y需要更大的温度梯度，因此温降也比金属层X大。\n   ※ 等厚不等于等温降，材料导热能力决定梯度大小。\n3. 温度应从80摄氏度连续降至20摄氏度，在X中较平缓，在Y中较陡，图A符合。\n\n验证：\n- 所选图像的两个端点温度均符合给定值，层间界面也没有无依据的温度突变。\n\n选项核对:\n- A: 符合温度连续变化且X中温降较小、Y中温降较大的特征。\n- B: 把较大的温降分给了金属层而非隔热层。\n- C: 因厚度相等就认为温降相等，忽略了导热性能的差别。\n- D: 虽然能量通过隔热层传导，却把它画成等温层。\n- E: 在界面处引入了没有依据的温度突变。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Steady-state temperature gradients in a composite wall",
+        "solution.reviewGuidance": "For the same steady heat flow, the poorer conductor has the larger temperature drop. For a temperature–distance graph of layered materials, compare their conductivities, then check the end temperatures, continuity at the interface and both gradients.",
+        "solution.correctSolution": "Given:\n- Metal layer X and insulating layer Y have equal thickness and area and are in steady conduction.\n- The outside temperatures are fixed at 80 degrees Celsius and 20 degrees Celsius.\n\nSteps:\n1. In steady state the same energy-transfer rate passes through both layers, while the metal conducts better than the insulator.\n2. With equal thickness and area, the poorer conductor Y needs a larger temperature gradient and therefore a larger temperature drop than metal X.\n   ※ Equal thickness does not imply equal temperature drops. Conductivity determines the gradient.\n3. The temperature must fall continuously from 80 to 20 degrees Celsius with a shallow segment in X and a steeper segment in Y; graph A has this form.\n\nVerification:\n- The selected graph reaches both fixed face temperatures and has no unsupported jump at the layer interface.\n\nChecking the options:\n- A: matches continuous profile with a smaller drop in X and a larger drop in Y.\n- B: assigns the larger temperature drop to the metal rather than to the insulating layer.\n- C: gives equal drops to equal thicknesses and ignores the different conducting properties.\n- D: makes the insulating layer isothermal even though energy is conducted through it.\n- E: introduces an unsupported temperature discontinuity at the interface.\n\nConclusion:\nTherefore the answer is A.",
+        "solution.commonErrorCauses.0": "Reversing the relative conductivities of the metal and the insulation.",
+        "solution.commonErrorCauses.1": "Assigning equal temperature drops solely because the layers are equally thick, ignoring the different materials.",
+        "solution.commonErrorCauses.2": "Treating the insulating layer as entirely isothermal, which contradicts steady heat transfer.",
+        "solution.commonErrorCauses.3": "Introducing a temperature jump at the interface without support from the question."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-AA1ADC3E0707-R4-V2",
+      "sourceHash": "486baaa977cdc31b8f5800e695ccbfc65e64586d4e34dd0e942cfb20a5e7801b",
+      "cn": {
+        "content.blocks.0.text": "两种互不相溶的液体在一个内横截面积为$25.0\\,\\mathrm{cm^2}$的竖直圆筒中静置分层。",
+        "content.blocks.1.text": "液体Y的密度为$1.20\\,\\mathrm{g\\,cm^{-3}}$，体积为$150\\,\\mathrm{cm^3}$。液体X的密度未知，体积为$200\\,\\mathrm{cm^3}$。",
+        "content.blocks.2.text": "液体静置后，题目没有说明哪种液体在上层。自由液面与大气相通。",
+        "content.blocks.3.text": "距筒底$2.0\\,\\mathrm{cm}$的压强传感器测得相对于大气压的表压为$1120\\,\\mathrm{Pa}$。",
+        "content.blocks.4.text": "取$g=10\\,\\mathrm{N\\,kg^{-1}}$。",
+        "content.blocks.5.text": "液体X的密度是多少？",
+        "content.title": "两种互不相溶的液体在一个内横截面积为$25.0\\,\\mathrm{cm^2}$的竖直圆筒中静置分层。",
+        "solution.correctSolution": "已知条件:\n- 两种互不相溶的液体在一个内横截面积为$25.0\\,\\mathrm{cm^2}$的竖直圆筒中静置分层。\n- 液体Y的密度为$1.20\\,\\mathrm{g\\,cm^{-3}}$，体积为$150\\,\\mathrm{cm^3}$。液体X的密度未知，体积为$200\\,\\mathrm{cm^3}$。\n- 液体静置后，题目没有说明哪种液体在上层。自由液面与大气相通。\n- 距筒底$2.0\\,\\mathrm{cm}$的压强传感器测得相对于大气压的表压为$1120\\,\\mathrm{Pa}$。\n- 取$g=10\\,\\mathrm{N\\,kg^{-1}}$。\n\n解题步骤:\n1. Y层厚$150/25.0=6.0\\,\\mathrm{cm}$，X层厚$200/25.0=8.0\\,\\mathrm{cm}$。\n2. 符合条件的层序是密度较大的Y在X下方。传感器距筒底$2.0\\,\\mathrm{cm}$，其上方有$4.0\\,\\mathrm{cm}$的Y和全部$8.0\\,\\mathrm{cm}$的X。\n   ※ 先用体积与横截面积求层高，再根据密度自洽地确定上下顺序和测点上方的实际液柱。\n3. 用国际单位制表示，表压为$1120=(1200)(10)(0.040)+\\rho_X(10)(0.080)$。\n4. 因此$\\rho_X=(1120-480)/0.80=800\\,\\mathrm{kg\\,m^{-3}}=0.80\\,\\mathrm{g\\,cm^{-3}}$。\n5. 由于$0.80<1.20$，X在Y上方与假定的层序一致。\n\n验证：\n- 当$\\rho_X=800\\,\\mathrm{kg\\,m^{-3}}$时，液体X贡献$(800)(10)(0.080)=640\\,\\mathrm{Pa}$的压强，4.0 cm高的Y贡献$(1200)(10)(0.040)=480\\,\\mathrm{Pa}$。两者之和等于实测值$1120\\,\\mathrm{Pa}$，且$800<1200$说明X可位于Y上方。\n\n选项核对:\n- E: 与$0.80\\,\\mathrm{g\\,cm^{-3}}$相符。\n- A: 分离未知液体的贡献时，把已知液体的贡献加上去，而没有从实测总压强中减去。\n- B: 用平均密度或总高度构成的单个乘积代替两层压强之和。\n- C: 计入界面下Y的全部深度$6.0\\,\\mathrm{cm}$，而不是传感器上方的$4.0\\,\\mathrm{cm}$，得到$\\rho_X=(1120-720)/0.80=500\\,\\mathrm{kg\\,m^{-3}}$。\n- D: 假设X在下层，由$1120=\\rho_X(10)(0.060)+(1200)(10)(0.060)$得到$\\rho_X=667\\,\\mathrm{kg\\,m^{-3}}$。由于$\\rho_X<\\rho_Y$与X在Y下方矛盾，须排除。\n- F: 认为测得的压强全部来自未知液体，漏掉了已知液体的贡献。\n- G: 将传感器的高度$2.0\\,\\mathrm{cm}$当成X的厚度，得到$\\rho_X=(1120-480)/(10\\times0.020)=3200\\,\\mathrm{kg\\,m^{-3}}$。\n- H: 求得$800\\,\\mathrm{kg\\,m^{-3}}$后，误除以$10^4$，本应除以$10^3$，换算为$\\mathrm{g\\,cm^{-3}}$时得到$0.08\\,\\mathrm{g\\,cm^{-3}}$。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.2": "把Y的完整6.0 cm层高都计入测点上方，得到0.50 g cm⁻³。",
+        "solution.commonErrorCauses.3": "假设X在下层得到0.667 g cm⁻³后，没有检查该密度与上下层序矛盾。",
+        "solution.commonErrorCauses.5": "把传感器离底部的2.0 cm误当成X的层高，得到3.20 g cm⁻³。",
+        "solution.commonErrorCauses.6": "把kg m⁻³换算为g cm⁻³时多除一个10，得到0.08 g cm⁻³。"
+      },
+      "en": {
+        "solution.examFocus": "Gauge pressure at a point in layered liquids",
+        "solution.reviewGuidance": "Find each layer's height from volume and cross-sectional area, then check which order is consistent with the sensor position. Add the product of density, gravitational field strength and column height for each layer above the sensor.",
+        "solution.correctSolution": "Given:\n- Two immiscible liquids settle in a vertical cylinder of internal cross-sectional area $25.0\\,\\mathrm{cm^2}$.\n- Liquid Y has density $1.20\\,\\mathrm{g\\,cm^{-3}}$ and volume $150\\,\\mathrm{cm^3}$. Liquid X has unknown density and volume $200\\,\\mathrm{cm^3}$.\n- The liquids are allowed to settle, but it is not stated which liquid forms the upper layer. The free surface is exposed to atmospheric pressure.\n- A pressure sensor $2.0\\,\\mathrm{cm}$ above the base measures a gauge pressure of $1120\\,\\mathrm{Pa}$ relative to atmospheric pressure.\n- Take $g=10\\,\\mathrm{N\\,kg^{-1}}$.\n\nSteps:\n1. The layer thicknesses are $150/25.0=6.0\\,\\mathrm{cm}$ for Y and $200/25.0=8.0\\,\\mathrm{cm}$ for X.\n2. A self-consistent arrangement has denser Y below X; the sensor lies $2.0\\,\\mathrm{cm}$ above the base, leaving $4.0\\,\\mathrm{cm}$ of Y and all $8.0\\,\\mathrm{cm}$ of X above it.\n   ※ Use volume and cross-sectional area to find the layer heights, then use density to establish a consistent order and the actual columns above the sensor.\n3. The gauge pressure is $1120=(1200)(10)(0.040)+\\rho_X(10)(0.080)$ in SI units.\n4. Thus $\\rho_X=(1120-480)/0.80=800\\,\\mathrm{kg\\,m^{-3}}=0.80\\,\\mathrm{g\\,cm^{-3}}$.\n5. Since $0.80<1.20$, X above Y is consistent with the assumed ordering.\n\nVerification:\n- With $\\rho_X=800\\,\\mathrm{kg\\,m^{-3}}$, liquid X contributes $(800)(10)(0.080)=640\\,\\mathrm{Pa}$ and the 4.0 cm of Y contributes $(1200)(10)(0.040)=480\\,\\mathrm{Pa}$. Their sum is the measured $1120\\,\\mathrm{Pa}$, and $800<1200$ confirms that X can lie above Y.\n\nChecking the options:\n- E: matches $0.80\\,\\mathrm{g\\,cm^{-3}}$.\n- A: Add the known contribution after isolating the unknown contribution instead of subtracting it from the measured total.\n- B: Replace the two-layer pressure sum with one average-density or total-height product.\n- C: includes the full $6.0\\,\\mathrm{cm}$ depth of Y below the interface instead of only the $4.0\\,\\mathrm{cm}$ above the sensor, giving $\\rho_X=(1120-720)/0.80=500\\,\\mathrm{kg\\,m^{-3}}$.\n- D: assumes X is the lower layer, so $1120=\\rho_X(10)(0.060)+(1200)(10)(0.060)$ gives $\\rho_X=667\\,\\mathrm{kg\\,m^{-3}}$; this must be rejected because $\\rho_X<\\rho_Y$ is inconsistent with X being below Y.\n- F: Treat the measured pressure as if it were produced by the unknown liquid alone and omit the known-liquid contribution.\n- G: uses the sensor height $2.0\\,\\mathrm{cm}$ as the thickness of X, giving $\\rho_X=(1120-480)/(10\\times0.020)=3200\\,\\mathrm{kg\\,m^{-3}}$.\n- H: obtains $800\\,\\mathrm{kg\\,m^{-3}}$ but divides by $10^4$ instead of $10^3$ when converting to $\\mathrm{g\\,cm^{-3}}$, giving $0.08\\,\\mathrm{g\\,cm^{-3}}$.\n\nConclusion:\nTherefore the answer is E.",
+        "solution.commonErrorCauses.0": "Adding the known liquid's contribution instead of subtracting it to isolate the unknown liquid's pressure.",
+        "solution.commonErrorCauses.1": "Multiplying the average density by the total column height, ignoring the different densities.",
+        "solution.commonErrorCauses.2": "Counting all 6.0 cm of Y above the sensor gives 0.50 g cm⁻³.",
+        "solution.commonErrorCauses.3": "Assuming X is below gives 0.667 g cm⁻³, without checking that this density contradicts the assumed order.",
+        "solution.commonErrorCauses.4": "Attributing all the measured pressure to the unknown liquid, omitting the known liquid's contribution.",
+        "solution.commonErrorCauses.5": "Taking the sensor's 2.0 cm height above the bottom as the height of X gives 3.20 g cm⁻³.",
+        "solution.commonErrorCauses.6": "Dividing by an extra factor of 10 when converting kg m⁻³ to g cm⁻³ gives 0.08 g cm⁻³."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-AA528C03787E-R4-V2",
+      "sourceHash": "7367d0ff7123ee218e69b2b973d91bb47e4cc81b9823cc2117f71e8f510481b9",
+      "cn": {
+        "content.blocks.0.text": "一块除冰板含两条并联的相同电阻丝。",
+        "content.blocks.1.text": "第一次测试中，两条电阻丝接在\\(11.0\\,\\mathrm{V}\\)电源上，持续\\(2.0\\)分钟，共转移\\(33.0\\,\\mathrm{J}\\)的电能。",
+        "content.blocks.2.text": "第二次测试中，只将一条电阻丝接在\\(18.0\\,\\mathrm{V}\\)电源上，持续\\(3.3\\)分钟。每条电阻丝的电阻均恒定。",
+        "content.blocks.3.text": "第二次测试中通过电阻丝的电荷量是多少？",
+        "content.title": "一块除冰板含两条并联的相同电阻丝。",
+        "solution.correctSolution": "已知条件:\n- 第一次测试时，两条相同的电阻丝并联，在11.0 V下工作2.0分钟，共转移33.0 J的能量。\n- 第二次测试时，一条电阻不变的电阻丝单独接在18.0 V电源上，持续3.3分钟。\n\n解题步骤:\n1. 换算第一次测试的时长，得$2.0\\,\\mathrm{min}\\times60\\,\\mathrm{s\\,min^{-1}}=120\\,\\mathrm{s}$。\n2. 两条电阻丝的总功率为$P_{total}=33.0\\,\\mathrm{J}/120\\,\\mathrm{s}=0.275\\,\\mathrm{W}$。\n3. 总电流为$I_{total}=0.275\\,\\mathrm{W}/11.0\\,\\mathrm{V}=0.0250\\,\\mathrm{A}$，因此每条相同并联电阻丝中的电流为$I_1=0.0125\\,\\mathrm{A}$。\n   ※ 首轮读数属于两条相同并联支路的总量，必须先均分到单支路。\n4. 单条电阻丝的电阻为$R=11.0\\,\\mathrm{V}/0.0125\\,\\mathrm{A}=880\\,\\Omega$。\n5. 电压为18.0 V时，这一条电阻丝中的电流为$I_2=18.0\\,\\mathrm{V}/880\\,\\Omega=0.02045\\,\\mathrm{A}$。\n   ※ 保持不变的是电阻，不是电流；电压改变后电流要重新计算。\n6. 换算第二次测试的时长，得$3.3\\,\\mathrm{min}\\times60\\,\\mathrm{s\\,min^{-1}}=198\\,\\mathrm{s}$。\n   ※ 电荷公式中的时间应使用秒，不能直接使用题面分钟数。\n7. 电荷量为$Q=I_2t=(0.02045\\,\\mathrm{A})(198\\,\\mathrm{s})=4.05\\,\\mathrm{C}$。\n\n验证：\n- 第一次测试时每条电阻丝的功率为$0.275/2=0.1375\\,\\mathrm{W}$，因此$R=11.0^2/0.1375=880\\,\\Omega$。由此也能独立算出$I_2=0.02045\\,\\mathrm{A}$和$Q=4.05\\,\\mathrm{C}$。\n\n选项核对:\n- A: 与$4.05\\,\\mathrm{C}$相符。\n- B: 算到第二次测试的电流约为0.0205 A就停止，并将该中间值当成电荷量。\n- C: 把两条电阻丝的总功率分给一条，使单条电阻丝的电流加倍，随后把第二次的电流当成电荷量。\n- D: 正确求出总功率0.275 W，却直接把数值当成电荷量。\n- E: 直接按电源电压之比缩放功率，把所得的0.450当成电荷量。\n- F: 在第二次较高电压下仍沿用第一次的支路电流，因此得到约2.48 C。\n- G: 第二次电流正确，但把3.3分钟当成3.3秒，得到0.0675 C。\n- H: 以为第二次仍接有原来的两条并联电阻丝，把所求的单条电荷量加倍为8.10 C。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Finding branch resistance from total energy in parallel and calculating charge at a new voltage",
+        "solution.reviewGuidance": "Identify whether each measurement applies to the parallel network or one branch, then use the single branch's constant resistance under the new conditions. When total energy is given for identical parallel components and only one remains later, work from total to branch quantity, component parameter, new conditions and target quantity. Current scales with voltage only for the same component with explicitly unchanged resistance.",
+        "solution.correctSolution": "Given:\n- Two identical resistance tracks in parallel transfer 33.0 J at 11.0 V during a 2.0 minute first test.\n- In the second test, one unchanged track is connected alone at 18.0 V for 3.3 minutes.\n\nSteps:\n1. Convert the first-test duration: $2.0\\,\\mathrm{min}\\times60\\,\\mathrm{s\\,min^{-1}}=120\\,\\mathrm{s}$.\n2. The total power of the two tracks is $P_{total}=33.0\\,\\mathrm{J}/120\\,\\mathrm{s}=0.275\\,\\mathrm{W}$.\n3. The total current is $I_{total}=0.275\\,\\mathrm{W}/11.0\\,\\mathrm{V}=0.0250\\,\\mathrm{A}$, so each identical parallel track carries $I_1=0.0125\\,\\mathrm{A}$.\n   ※ The first reading is the total for two identical parallel branches. Divide it equally between them first.\n4. The resistance of one track is $R=11.0\\,\\mathrm{V}/0.0125\\,\\mathrm{A}=880\\,\\Omega$.\n5. At 18.0 V, the current in that one track is $I_2=18.0\\,\\mathrm{V}/880\\,\\Omega=0.02045\\,\\mathrm{A}$.\n   ※ Resistance stays constant. Recalculate the current when the voltage changes.\n6. Convert the second-test duration: $3.3\\,\\mathrm{min}\\times60\\,\\mathrm{s\\,min^{-1}}=198\\,\\mathrm{s}$.\n   ※ Use seconds in the charge equation. Convert the given minutes first.\n7. The charge is $Q=I_2t=(0.02045\\,\\mathrm{A})(198\\,\\mathrm{s})=4.05\\,\\mathrm{C}$.\n\nVerification:\n- Each track has first-test power $0.275/2=0.1375\\,\\mathrm{W}$, so $R=11.0^2/0.1375=880\\,\\Omega$; this independently reproduces $I_2=0.02045\\,\\mathrm{A}$ and $Q=4.05\\,\\mathrm{C}$.\n\nChecking the options:\n- A: matches $4.05\\,\\mathrm{C}$.\n- B: stops at the later-test current of about 0.0205 A and relabels that intermediate value as charge.\n- C: assigns the recovered power of the pair to one track, doubles the one-track current, and then reports the later current as charge.\n- D: takes the correctly recovered total power of 0.275 W and carries its numerical value directly into the charge response.\n- E: scales the recovered power magnitude directly by the supply-voltage ratio and treats the resulting 0.450 as charge.\n- F: keeps the first-test branch current unchanged at the higher second-test voltage and therefore obtains about 2.48 C.\n- G: uses the correct later current but treats the displayed 3.3 minutes as 3.3 seconds, giving 0.0675 C.\n- H: models the second test as if both original parallel tracks were still connected, doubling the required one-track charge to 8.10 C.\n\nConclusion:\nTherefore the answer is A.",
+        "solution.commonErrorCauses.0": "Stopping at the second current of 0.0205 A and relabelling its value in coulombs.",
+        "solution.commonErrorCauses.1": "Assigning all the power of both branches to one branch, doubling its current and stopping at the second current.",
+        "solution.commonErrorCauses.2": "Finding the initial total power of 0.275 W correctly but treating it as charge without considering individual branches or the second setup.",
+        "solution.commonErrorCauses.3": "Multiplying the total power value 0.275 by the voltage ratio and treating the scaled value as charge.",
+        "solution.commonErrorCauses.4": "Reusing the initial branch current of 0.0125 A at 18.0 V, ignoring how current varies with voltage at constant resistance.",
+        "solution.commonErrorCauses.5": "Entering 3.3 minutes as 3.3 seconds in the charge equation, omitting the time conversion.",
+        "solution.commonErrorCauses.6": "Still counting both original branches in the second setup, doubling the charge for the specified single branch to 8.10 C."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-ABB0A6C03BA0-R4-V2",
+      "sourceHash": "1dd9214ea3443b5ab6abc932107b51819ad8ef149e78e0a32acab4aa511572a8",
+      "cn": {
+        "content.blocks.0.text": "五根实心棒W、X、Y、Z和V在热源之间传导热量。图表定性列出了它们的特性。",
+        "content.blocks.1.alt": "五行表格对比了W、X、Y、Z和V的横截面积、长度、两端温差和材料。",
+        "content.blocks.2.text": "只有根据所列因素无需具体数值就能判定快慢时，才可以说一根棒的导热速率一定比另一根大。哪个选项中的两个比较都一定成立？",
+        "content.options.0.text": "X比Y快，W比V快",
+        "content.options.1.text": "Y比Z快，W比X快",
+        "content.options.2.text": "Z比X快，Y比V快",
+        "content.options.3.text": "V比X快，W比Y快",
+        "content.options.4.text": "X比W快，Z比V快",
+        "content.options.5.text": "Y比W快，X比V快",
+        "content.options.6.text": "Z比W快，W比V快",
+        "content.options.7.text": "W比X快，Y比V快",
+        "content.title": "五根实心棒W、X、Y、Z和V在热源之间传导热量。图表定性列出了它们的特性。",
+        "solution.correctSolution": "已知条件:\n- 表格给出了W、X、Y、Z和V的面积、长度、温差和材料。\n- 每个选项包含两个导热速率的两两比较，两者都必须一定成立。\n\n解题步骤:\n1. 面积较大、长度较短、温差较大和材料导热性较好都有利于提高导热速率。\n2. W和X长度、材料相同，而W面积更大、温差更大，所以W一定比X快。Y和V长度、温差及材料相同，而Y面积更大，所以Y一定比V快。\n   ※ “一定” 不是多数投票；任何反向因素都会破坏支配关系。\n3. A至G每行都至少有一项比较方向颠倒或各因素影响方向相反，因而该项错误或无法确定。\n4. 只有H行的两项比较都一定成立。\n\n验证：\n- W在面积和温差上优于X，其他因素也不差。Y在面积上优于V，其余因素相同。\n\n选项核对:\n- H: W比X快，Y比V快。\n- A: 包含X与Y的比较，四个因素的影响方向不一致。\n- B: 包含Y与Z的比较，面积和温差的影响相反。\n- C: 包含Z与X的比较，两根棒各有优势。\n- D: 认为V比X快，但X在长度和材料上更有利。\n- E: 认为X比W快，但W比X更有优势。\n- F: 认为Y比W快，但W在所列各方面更有利。\n- G: 认为Z比W快，但W在所列各方面更有利。\n\n结论:\n因此答案为 H。",
+        "solution.commonErrorCauses.2": "把 Z 与 X 的混合方向判为 确定。"
+      },
+      "en": {
+        "solution.examFocus": "Partial ordering of heat conduction rates using four factors",
+        "solution.reviewGuidance": "A larger cross-section, shorter path, greater temperature difference and higher thermal conductivity all increase the conduction rate. Check each column separately. A definite comparison is possible only if one rod is at least as favourable on every known factor.",
+        "solution.correctSolution": "Given:\n- The table gives area, length, temperature difference and material for W, X, Y, Z and V.\n- Each response contains two pairwise conduction-rate comparisons, both of which must be definitely true.\n\nSteps:\n1. Larger area, shorter length, larger temperature difference and a better conducting material each favour a higher conduction rate.\n2. W is definitely faster than X because length and material are equal while W has larger area and temperature difference. Y is definitely faster than V because length, temperature difference and material are equal while Y has larger area.\n   ※ A definite conclusion is not a majority vote. Any opposing factor rules out dominance.\n3. Each row A-G contains at least one reversed or mixed-direction comparison; such a claim is false or indeterminate.\n4. Only row H contains two comparisons that are both definitely true.\n\nVerification:\n- W dominates X in area and temperature difference with no worse factor; Y dominates V in area with all other factors equal.\n\nChecking the options:\n- H: W is faster than X; Y is faster than V.\n- A: contains X versus Y, whose four factors point in mixed directions.\n- B: contains Y versus Z, which has opposing area and temperature-difference effects.\n- C: contains Z versus X, with factors favouring both bars.\n- D: states V is faster than X although X is better in length and material.\n- E: states X is faster than W although W dominates X.\n- F: states Y is faster than W although W is better in every listed factor.\n- G: states Z is faster than W although W is better in every listed factor.\n\nConclusion:\nTherefore the answer is H.",
+        "solution.commonErrorCauses.0": "Forcing a ranking of X and Y despite opposing effects.",
+        "solution.commonErrorCauses.1": "Assuming the area advantage outweighs the temperature disadvantage for Y and Z.",
+        "solution.commonErrorCauses.2": "Treating the opposing effects for Z and X as giving a definite ranking.",
+        "solution.commonErrorCauses.3": "Reversing the order of X and V.",
+        "solution.commonErrorCauses.4": "Reversing the order of W and X.",
+        "solution.commonErrorCauses.5": "Reversing the order of W and Y.",
+        "solution.commonErrorCauses.6": "Reversing the order of W and Z."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-ABB9AA622089-R4-V2",
+      "sourceHash": "77ebb90a3e5198cd386d225887ee27f183559e79caf416e747e37a8691f99586",
+      "cn": {
+        "content.blocks.0.text": "每个选项都用同种铜棒连接两个温度不同的热源。",
+        "content.blocks.1.text": "哪种完整配置下沿棒传导热量的速率最低？",
+        "content.title": "每个选项都用同种铜棒连接两个温度不同的热源。",
+        "solution.correctSolution": "已知条件:\n- 各选项的铜棒材料相同，但棒长、直径和热源温度可能不同。\n- 所求配置的热传导速率最低。\n\n解题步骤:\n1. 将每个选项记为三个量，即棒长L、直径d和两端温差。\n2. 同种材料的横截面积与d的平方成正比，因此速率与d的平方乘温差再除以L所得的值成正比。\n3. 选项F的棒长为0.80 m，直径为4.0 mm，低温热源为60度，温差较小。其他选项至少有一个因素较不利。\n   ※ 图像选项必须统一转换为同一个直径平方—温差—长度指标。\n\n验证：\n- 与F相比，其他选项的棒更短、更粗或两端温差更大，且没有其他因素比F的三个最有利值更好来抵消影响。\n\n选项核对:\n- F: 符合棒又长又细且两端温差较小的条件。\n- A: 比最低速率的配置棒更短、温差更大。\n- B: 直径和温差有利，但棒较短。\n- C: 长度和温差有利，但棒较粗。\n- D: 传导路径更短且横截面积更大。\n- E: 几何尺寸有利，但驱动传热的温差较大。\n- G: 棒较粗且温差较大。\n- H: 棒更短、直径更大且温差更大。\n\n结论:\n因此答案为 F。"
+      },
+      "en": {
+        "solution.examFocus": "Comparing heat conduction arrangements with several variables",
+        "solution.reviewGuidance": "For the same material, a thin, long rod with a small temperature difference conducts heat most slowly. If diameter, length and temperature difference all vary, record the three values for each option and compare $d^2\\Delta T/L$.",
+        "solution.correctSolution": "Given:\n- Every response card shows the same copper material but may change bar length, diameter and reservoir temperatures.\n- The required configuration is the one with the lowest thermal-energy conduction rate.\n\nSteps:\n1. Read each option card as a triple consisting of bar length L, diameter d and endpoint temperature difference.\n2. For the same material, the rate varies as d squared times the temperature difference divided by L, because area varies as d squared.\n3. Card F combines the 0.80 m length, 4.0 mm diameter and the smaller temperature difference produced by the 60 degree cold reservoir; every other card worsens at least one factor.\n   ※ Compare the diagram options using the same measure based on diameter squared, temperature difference and length.\n\nVerification:\n- Against F, each other card is shorter, wider or has a larger endpoint difference, with no compensating improvement beyond F's three minima.\n\nChecking the options:\n- F: matches the long, narrow bar with the smaller endpoint temperature difference.\n- A: uses both a shorter bar and a larger temperature difference than the minimum-rate configuration.\n- B: keeps favourable diameter and temperature difference but uses the shorter length.\n- C: keeps favourable length and temperature difference but uses the wider bar.\n- D: uses both the shorter path and the wider cross-section.\n- E: keeps favourable geometry but uses the larger driving temperature difference.\n- G: uses both the wider bar and the larger temperature difference.\n- H: combines the shorter length, wider diameter and larger temperature difference.\n\nConclusion:\nTherefore the answer is F.",
+        "solution.commonErrorCauses.0": "Choosing a shorter rod with a greater temperature difference.",
+        "solution.commonErrorCauses.1": "Considering only diameter and temperature difference, overlooking the shorter conduction path.",
+        "solution.commonErrorCauses.2": "Considering only length and temperature difference, overlooking the larger area due to the greater diameter.",
+        "solution.commonErrorCauses.3": "Choosing a rod that is both shorter and wider.",
+        "solution.commonErrorCauses.4": "Choosing the right length and diameter but a greater temperature difference between the ends.",
+        "solution.commonErrorCauses.5": "Ignoring the increases in rate due to both greater width and greater temperature difference.",
+        "solution.commonErrorCauses.6": "Choosing all three parameters in the direction that increases the rate."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-ACAB2D627AB6-R4",
+      "sourceHash": "91d1bd03962d0dd3ffbc9fd5bf729f52e1215c948a2c16dbfc329dfc98a74d9e",
+      "cn": {
+        "content.blocks.0.text": "图中给出了粒子$A$和$B$的位移–时间图像。在哪段时间内两者以相同的速率同向运动？",
+        "content.blocks.1.alt": "包含本题所需观测信息的物理示意图或图像。",
+        "content.options.4.text": "没有这样的时段",
+        "content.title": "图中给出了粒子$A$和$B$的位移–时间图像。在哪段时间内两者以相同的速率同向运动？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- A的位移–时间图像是从（$0\\,\\mathrm{s}$，$0\\,\\mathrm{m}$）到（$5\\,\\mathrm{s}$，$10\\,\\mathrm{m}$）的直线。B的图像经过（$0\\,\\mathrm{s}$，$5\\,\\mathrm{m}$）、（$2\\,\\mathrm{s}$，$1\\,\\mathrm{m}$）、（$3\\,\\mathrm{s}$，$1\\,\\mathrm{m}$）和（$5\\,\\mathrm{s}$，$5\\,\\mathrm{m}$）。A和B在哪段时间内以相同速率同向运动？\n\n解题步骤:\n1. 位移–时间图像的斜率表示速度。\n2. A的斜率恒为2 $\\mathrm{m\\,s^{-1}}$。\n3. 只有当B的斜率为2 $\\mathrm{m\\,s^{-1}}$时，即从$3\\,\\mathrm{s}$到$5\\,\\mathrm{s}$，两者的运动方向和速率才相同。\n4. 按原题单位、符号约定和物理变化趋势核对，结果为$3 to 5\\,\\mathrm{s}$，对应选项A。\n\n选项核对:\n- A（$3 to 5\\,\\mathrm{s}$）：正确。与独立推导的结果一致，且满足所有已知条件。\n- B（$0 to 2\\,\\mathrm{s}$）：这段时间内，两条图线的斜率并非符号和大小都相同。\n- C（$2 to 3\\,\\mathrm{s}$）：这段时间内，两条图线斜率不同，因此速率不相同。\n- D（$0 to 5\\,\\mathrm{s}$）：在整个五秒内，两条图线只在部分时段斜率相同。\n- E（没有这样的时段）：从3秒到5秒的平行线段表明确实存在符合要求的时段。\n\n结论:\n因此答案为 A（$3 to 5\\,\\mathrm{s}$）。",
+        "solution.commonErrorCauses.0": "选项 B（$0 to 2\\,\\mathrm{s}$）：这段时间内，两条图线的斜率并非符号和大小都相同。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.1": "选项 C（$2 to 3\\,\\mathrm{s}$）：这段时间内，两条图线斜率不同，因此速率不相同。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.2": "选项 D（$0 to 5\\,\\mathrm{s}$）：在整个五秒内，两条图线只在部分时段斜率相同。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.3": "选项 E（没有这样的时段）：从3秒到5秒的平行线段表明确实存在符合要求的时段。\n修正：先按实际节点重画串并联关系，再分别核对电流、电压与等效电阻，不能只凭元件位置判断。"
+      },
+      "en": {
+        "solution.examFocus": "Kinematics",
+        "solution.reviewGuidance": "Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.correctSolution": "Solution\nGiven:\n- The displacement-time graph of A is a straight line from ($0\\,\\mathrm{s}$, $0\\,\\mathrm{m}$) to ($5\\,\\mathrm{s}$, $10\\,\\mathrm{m}$). For B it passes through ($0\\,\\mathrm{s}$, $5\\,\\mathrm{m}$), ($2\\,\\mathrm{s}$, $1\\,\\mathrm{m}$), ($3\\,\\mathrm{s}$, $1\\,\\mathrm{m}$) and ($5\\,\\mathrm{s}$, $5\\,\\mathrm{m}$). During which interval do A and B move in the same direction at the same speed?\n\nSteps:\n1. The gradient of a displacement-time graph is velocity.\n2. A has constant gradient 2 $\\mathrm{m\\,s^{-1}}$.\n3. B has gradient 2 $\\mathrm{m\\,s^{-1}}$ only from $3\\,\\mathrm{s}$ to $5\\,\\mathrm{s}$, so both direction and speed then match.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is $3 to 5\\,\\mathrm{s}$, which corresponds to option A.\n\nChecking the options:\n- A ($3 to 5\\,\\mathrm{s}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- B ($0 to 2\\,\\mathrm{s}$): Over this interval the two graph gradients do not have both the same sign and magnitude.\n- C ($2 to 3\\,\\mathrm{s}$): One graph has a different gradient over this interval, so the speeds do not match.\n- D ($0 to 5\\,\\mathrm{s}$): Their gradients agree only during part of the full five-second interval.\n- E (At no time): The parallel segment from 3 to 5 seconds provides a definite matching interval.\n\nConclusion:\nTherefore the answer is A ($3 to 5\\,\\mathrm{s}$).",
+        "solution.commonErrorCauses.0": "Option B ($0 to 2\\,\\mathrm{s}$): Over this interval the two graph gradients do not have both the same sign and magnitude.\nCorrection: Choose a positive direction or sign convention, write each relation with signs and check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.1": "Option C ($2 to 3\\,\\mathrm{s}$): One graph has a different gradient over this interval, so the speeds do not match.\nCorrection: Match each quantity in the diagram to the equation or geometric relation, then check against intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.2": "Option D ($0 to 5\\,\\mathrm{s}$): Their gradients agree only during part of the full five-second interval.\nCorrection: Match each quantity in the diagram to the equation or geometric relation, then check against intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.3": "Option E (At no time): The parallel segment from 3 to 5 seconds provides a definite matching interval.\nCorrection: Redraw the series and parallel connections using the actual nodes, then check the currents, voltages and equivalent resistance. Component positions alone are insufficient."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-AE71B4BFFC9C-R4-V2",
+      "sourceHash": "d489d37abb09f41d856376792a781ec029e444a6f87e2187c719dc6c29ab9436",
+      "cn": {
+        "content.blocks.0.text": "锕系衰变链用两个连续的总反应方程表示。",
+        "content.blocks.1.text": "系数p、q、r和s均为正整数。γ光子不改变质量数和质子数。",
+        "content.blocks.4.text": "有序数对(q, s)是多少？",
+        "content.title": "锕系衰变链用两个连续的总反应方程表示。",
+        "solution.correctSolution": "已知条件:\n- 第一段总反应由铀-235变为锕-227，α和β⁻的系数分别为p和q。\n- 第二段总反应由锕-227变为铅-207，α和β⁻的系数分别为r和s。\n- γ光子既不改变质量数也不改变质子数，所求为有序数对(q, s)。\n\n解题步骤:\n1. 第一段由质量数守恒得$235=227+4p$，所以$p=2$。\n2. 第一段由质子数守恒得$92=89+2p-q$。代入$p=2$，得$92=93-q$，所以$q=1$。\n3. 第二段由质量数守恒得$227=207+4r$，所以$r=5$。\n4. 第二段由质子数守恒得$89=82+2r-s$。代入$r=5$，得$89=92-s$，所以$s=3$。\n   ※ 每段先用质量数求 α，再用质子数求 β⁻；γ 在两条账中都为零。\n5. 按要求的方程顺序得到$(q,s)=(1,3)$，对应选项F。\n\n验证：\n- 第一段的质量数为$227+2\\times4=235$，质子数为$89+2\\times2-1=92$。\n- 第二段的质量数为$207+5\\times4=227$，质子数为$82+5\\times2-3=89$。\n- 只有选项F将$q=1$列在第一位，$s=3$列在第二位。\n\n选项核对:\n- F: 符合(q, s) = (1, 3)。\n- A: 给出了α的系数对(2,5)。\n- B: 把正确的有序数对写反。\n- C: 保留正确的s，却把q取为3。\n- D: 把第二段的α系数当作s。\n- E: 把第一段的α系数当作q。\n\n结论:\n因此答案为 F。",
+        "solution.commonErrorCauses.0": "把两段的 α 系数 (p,r) 当成题目要求的 (q,s)。",
+        "solution.commonErrorCauses.2": "第一段只看端点质子数变化，\n漏掉 α 对质子数的贡献。"
+      },
+      "en": {
+        "solution.examFocus": "Conservation of mass and proton numbers in two successive nuclear decay equations",
+        "solution.reviewGuidance": "Track changes in mass and proton numbers together in each stage, keeping the ordered pair in the requested order. For successive nuclear reactions with several unknown coefficients, record how alpha, beta-minus and gamma radiation affect each number at every stage.",
+        "solution.correctSolution": "Given:\n- The first aggregate equation is uranium-235 to actinium-227 with coefficients p for alpha and q for beta-minus.\n- The second aggregate equation is actinium-227 to lead-207 with coefficients r for alpha and s for beta-minus.\n- Gamma photons change neither mass number nor proton number, and the required answer is the ordered pair (q, s).\n\nSteps:\n1. For the first segment, mass-number balance gives $235=227+4p$, so $p=2$.\n2. Proton-number balance for the first segment is $92=89+2p-q$. With $p=2$, $92=93-q$, so $q=1$.\n3. For the second segment, mass-number balance gives $227=207+4r$, so $r=5$.\n4. Proton-number balance for the second segment is $89=82+2r-s$. With $r=5$, $89=92-s$, so $s=3$.\n   ※ For each stage, use mass number for alpha emission and proton number for beta-minus emission. Gamma emission contributes zero to both balances.\n5. Keeping the requested equation order gives $(q,s)=(1,3)$, which is option F.\n\nVerification:\n- First segment: mass $227+2\\times4=235$ and proton number $89+2\\times2-1=92$.\n- Second segment: mass $207+5\\times4=227$ and proton number $82+5\\times2-3=89$.\n- Option F is the only response that lists $q=1$ first and $s=3$ second.\n\nChecking the options:\n- F: matches (q, s) = (1, 3).\n- A: reports the alpha-coefficient pair (2,5).\n- B: reverses the correct ordered pair.\n- C: uses 3 for q while retaining the correct s.\n- D: uses the second alpha coefficient as s.\n- E: uses the first alpha coefficient as q.\n\nConclusion:\nTherefore the answer is F.",
+        "solution.commonErrorCauses.0": "Giving the alpha coefficients (p,r) instead of the required (q,s).",
+        "solution.commonErrorCauses.1": "Reversing the correct order of q and s.",
+        "solution.commonErrorCauses.2": "Considering only the net proton number change in the first stage, omitting the contribution from alpha emission.",
+        "solution.commonErrorCauses.3": "Finding $r=5$ and using it as $s$.",
+        "solution.commonErrorCauses.4": "Finding $p=2$ and using it as $q$."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-BF43A2FC6D3E-R4-V2",
+      "sourceHash": "d61458b7e17461dbfbb9f907e76baead2bc6111fec59a5144eb6646402147e4c",
+      "cn": {
+        "content.blocks.0.text": "现将一幅未标明物理量的y对x图像视为运动图像。",
+        "content.blocks.1.text": "图线为过原点的直线。每种解释中，两轴均采用相应的国际单位制单位。",
+        "content.blocks.2.alt": "y对x的直线经过原点和标注点(3, 12)，图中未标物理单位。",
+        "content.blocks.3.text": "可能的解释如下。",
+        "content.blocks.4.text": "1. 物体以4 m s⁻¹的恒定速度运动的位移–时间图像",
+        "content.blocks.5.text": "2. 物体从静止开始以4 m s⁻²匀加速运动的速度–时间图像",
+        "content.blocks.6.text": "3. 物体从静止开始以2 m s⁻²匀加速运动的位移–时间图像",
+        "content.blocks.7.text": "4. 物体从静止开始以4 m s⁻²匀加速运动的速率平方–位移图像",
+        "content.blocks.8.text": "这幅图可能对应哪两种解释？",
+        "content.options.0.text": "2和4",
+        "content.options.1.text": "1和3",
+        "content.options.2.text": "1和2",
+        "content.options.3.text": "3和4",
+        "content.options.4.text": "2和3",
+        "content.options.5.text": "1和4",
+        "content.title": "现将一幅未标明物理量的y对x图像视为运动图像。",
+        "solution.correctSolution": "已知条件:\n- 未标物理量的直线经过原点和点$(3,12)$。\n- 解释1是物体以恒定速度$4\\,\\mathrm{m\\,s^{-1}}$运动的位移–时间图像。\n- 解释2是物体从静止开始以$4\\,\\mathrm{m\\,s^{-2}}$匀加速运动的速度–时间图像。\n- 解释3是物体从静止开始以$2\\,\\mathrm{m\\,s^{-2}}$匀加速运动的位移–时间图像。\n- 解释4是物体从静止开始运动时$v^2$随位移变化的图像，加速度为$4\\,\\mathrm{m\\,s^{-2}}$。\n\n解题步骤:\n1. 读出直线上两个标注点$(0,0)$和$(3,12)$。\n2. 图线斜率为$\\frac{12-0}{3-0}=4$。\n3. 解释1中位移–时间图像的斜率是速度，因此斜率$4$表示恒定速度$4\\,\\mathrm{m\\,s^{-1}}$。解释2中速度–时间图像的斜率是加速度，因此过原点且斜率为$4$的直线表示从静止开始以$4\\,\\mathrm{m\\,s^{-2}}$匀加速运动。两种解释均可能。\n   ※ 位移—时间图斜率是速度；速度—时间图斜率是加速度。\n4. 解释3中$s=ut+\\frac{1}{2}at^2=t^2$，因此位移–时间图像是曲线。解释4中$v^2=u^2+2as=8s$，所以$v^2$对$s$的图像是直线，但斜率为$8$，而非$4$。两种解释都不成立。\n   ※ 匀加速位移—时间关系含 $t^2$；$v^2$—位移图斜率为 $2a$，不是 $a$。\n5. 只有解释1和2成立，故所求的无序组合是1和2。\n\n验证：\n- 六个选项恰好列出了四种解释的所有无序两两组合，只有C是1和2。\n\n选项核对:\n- C: 唯一可能的组合是解释1和2，对应选项C。\n- A: 把加速度数值与图中斜率相匹配而选2和4，但解释4要求斜率为$2a=8$。\n- B: 保留解释1，又用错误的线性关系$s=at$接受了解释3。正确关系$s=t^2$对应曲线。\n- D: 把两个匀加速运动都视为正比例直线。解释3中位移是时间的二次函数，解释4中斜率应为$8$。\n- E: 正确保留了解释2，但把加速度当成解释3中位移–时间图像的恒定斜率，实际斜率随时间变化。\n- F: 正确保留了解释1，却用$a$代替$2a$作为$v^2$对$s$图像的斜率，从而接受了解释4。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Interpreting gradients and functional forms of motion graphs under uniform acceleration",
+        "solution.reviewGuidance": "Read a numerical gradient from the graph, then write the kinematic equation for each interpretation of the axes. Both shape and gradient must agree. For unlabelled motion graphs, identify the axes, write the relation, determine its form, interpret the gradient and combine the valid interpretations. A straight line through the origin shows only that the plotted quantities are proportional. Uniform acceleration does not make every relation linear, and the gradient depends on the axes.",
+        "solution.correctSolution": "Given:\n- The unnamed graph is a straight line through the origin and the point $(3,12)$.\n- Interpretation 1 is displacement against time for motion at constant velocity $4\\,\\mathrm{m\\,s^{-1}}$.\n- Interpretation 2 is velocity against time for an object starting from rest with uniform acceleration $4\\,\\mathrm{m\\,s^{-2}}$.\n- Interpretation 3 is displacement against time for an object starting from rest with uniform acceleration $2\\,\\mathrm{m\\,s^{-2}}$.\n- Interpretation 4 plots $v^2$ against displacement for motion from rest at $4\\,\\mathrm{m\\,s^{-2}}$.\n\nSteps:\n1. Read the two labelled points on the line as $(0,0)$ and $(3,12)$.\n2. The graph gradient is $\\frac{12-0}{3-0}=4$.\n3. For interpretation 1, the gradient of displacement against time is velocity, so gradient $4$ represents constant velocity $4\\,\\mathrm{m\\,s^{-1}}$. For interpretation 2, the gradient of velocity against time is acceleration, so a line through the origin with gradient $4$ represents uniform acceleration $4\\,\\mathrm{m\\,s^{-2}}$ from rest. Both interpretations are possible.\n   ※ The gradient of a displacement–time graph is velocity. The gradient of a velocity–time graph is acceleration.\n4. For interpretation 3, $s=ut+\\frac{1}{2}at^2=t^2$, so the displacement-time graph is curved rather than straight. For interpretation 4, $v^2=u^2+2as=8s$, so the $v^2$-against-$s$ graph is straight but has gradient $8$, not $4$. Both interpretations are impossible.\n   ※ For uniform acceleration, displacement includes a term in $t^2$. The gradient of the $v^2$–displacement graph is $2a$, not $a$.\n5. The only valid interpretations are 1 and 2, so the required unordered pair is 1 and 2.\n\nVerification:\n- The six choices list every unordered pair of the four interpretations once, and the pair 1 and 2 appears only as option C.\n\nChecking the options:\n- C: Interpretations 1 and 2 are the only possible pair, so the matching choice is option C.\n- A: selects interpretations 2 and 4 by matching their stated acceleration value to the observed gradient, but interpretation 4 requires the gradient $2a=8$.\n- B: keeps interpretation 1 but accepts interpretation 3 by using the invalid linear relation $s=at$; the correct relation is $s=t^2$, which gives a curved graph.\n- D: treats both constant-acceleration descriptions as straight proportional graphs; interpretation 3 is quadratic in time, while interpretation 4 would have gradient $8$.\n- E: correctly keeps interpretation 2 but treats acceleration as the constant gradient of the displacement-time graph in interpretation 3, whose actual gradient changes with time.\n- F: correctly keeps interpretation 1 but accepts interpretation 4 by using $a$ instead of $2a$ as the gradient of a $v^2$-against-$s$ graph.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.commonErrorCauses.0": "Choosing interpretations 2 and 4 solely because both give an acceleration of 4, ignoring the different meanings of the gradients.",
+        "solution.commonErrorCauses.1": "Writing displacement under uniform acceleration as $s=at$, treating interpretation 3 as linear and overlooking the valid velocity–time interpretation.",
+        "solution.commonErrorCauses.2": "Treating all uniform-acceleration relations as straight lines through the origin and accepting both 3 and 4.",
+        "solution.commonErrorCauses.3": "Keeping the correct interpretation 2 but treating acceleration as the constant gradient of a displacement–time graph and accepting 3.",
+        "solution.commonErrorCauses.4": "Keeping the correct interpretation 1 but writing the gradient of the $v^2$–displacement graph as $a$, so that interpretation 4 also appears to fit a gradient of 4."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-CD636757379D-R4-V2",
+      "sourceHash": "3d38b649b530f784e5109606521ab3e0c3945cc035184d62469c0d08e3d61d1c",
+      "cn": {
+        "content.blocks.0.text": "一台质量为660 kg的自动平台先做非匀加速运动，再进入匀速检测区。",
+        "content.blocks.1.text": "平台沿水平直轨从静止开始做非匀加速运动，持续6 s后改做匀速运动。位移随时间的变化如图所示。",
+        "content.blocks.2.alt": "位移–时间图像由从(0, 0)到(6, 12)的平滑曲线和随后延伸至(11, 52)的直线段组成。",
+        "content.blocks.3.text": "前6 s内平台所受的平均合力是多少？",
+        "content.title": "一台质量为660 kg的自动平台先做非匀加速运动，再进入匀速检测区。",
+        "solution.correctSolution": "已知条件:\n- 自动平台的质量为660 kg。\n- 平台从静止开始，前6 s做非匀加速运动，随后匀速运动。\n- 位移–时间图像的直线段经过(6 s, 12 m)和(11 s, 52 m)。\n\n解题步骤:\n1. 读出匀速直线段上标出的两点(6 s, 12 m)和(11 s, 52 m)。\n2. 直线段的斜率给出加速结束时的速率$(52-12)/(11-6)=8\\,\\mathrm{m\\,s^{-1}}$。\n   ※ 直线段不通过原点，因此必须用两个端点的坐标差求斜率。\n3. 平台从静止开始，前6 s的平均加速度为$(8-0)/6=4/3\\,\\mathrm{m\\,s^{-2}}$。期间加速度变化不影响由两端速度算出的平均值。\n   ※ 非匀加速不妨碍用初末速度求整个时间段的平均加速度。\n4. 平均合力为$F_{\\mathrm{avg}}=m a_{\\mathrm{avg}}=660\\times(4/3)=880\\,\\mathrm{N}$。\n\n验证：\n- 千克乘以米每二次方秒得到牛顿，因此$660\\times(4/3)$具有所需的力的单位。\n- 计算值$880\\,\\mathrm{N}$只出现在选项B中。\n\n选项核对:\n- B: 与$880\\,\\mathrm{N}$相符。\n- A: 选项A把8 m s⁻¹的速度变化量除以图示全部11 s，而不是加速的6 s，得到$480\\,\\mathrm{N}$。\n- C: 选项C把末速率的一半4 m s⁻¹当作4 m s⁻²的加速度，没有除以时间，得到$2640\\,\\mathrm{N}$。\n- D: 选项D用后段位移变化量40 m除以最后时刻11 s，而不是除以$11-6=5\\,\\mathrm{s}$，最终得到$400\\,\\mathrm{N}$。\n- E: 选项E把质量直接乘以末速率$8\\,\\mathrm{m\\,s^{-1}}$，漏除加速时间，得到$5280\\,\\mathrm{N}$。\n- F: 选项F用第一段位移的平均变化率$12/6=2\\,\\mathrm{m\\,s^{-1}}$作为末速率，得到$220\\,\\mathrm{N}$。\n- G: 选项G用最终纵坐标除以最终时间得$52/11\\,\\mathrm{m\\,s^{-1}}$，忽略了直线段的非零截距，得到$520\\,\\mathrm{N}$。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Finding final velocity from the straight section of a displacement–time graph and mean resultant force from mean acceleration",
+        "solution.reviewGuidance": "Use the gradient of the subsequent constant-velocity section to find the velocity at the end of acceleration. Divide the velocity change by the acceleration time and multiply by mass. When a displacement–time graph curves then straightens, use the straight section for the velocity at the transition, not the mean gradient of the curve. Endpoint velocities give the mean acceleration over the interval, not the instantaneous acceleration at each moment.",
+        "solution.correctSolution": "Given:\n- The automated platform has mass 660 kg.\n- The platform starts from rest, accelerates non-uniformly for the first 6 s, and then moves at constant speed.\n- The straight part of the displacement–time graph passes through (6 s, 12 m) and (11 s, 52 m).\n\nSteps:\n1. Read the two labelled points on the straight constant-speed section as (6 s, 12 m) and (11 s, 52 m).\n2. The gradient of the straight section gives the speed at the end of the acceleration: $(52-12)/(11-6)=8\\,\\mathrm{m\\,s^{-1}}$.\n   ※ The straight section misses the origin, so use the coordinate differences between its two ends to find the gradient.\n3. Starting from rest, the average acceleration over the first 6 s is $(8-0)/6=4/3\\,\\mathrm{m\\,s^{-2}}$; the non-uniform variation within the interval does not change this endpoint average.\n   ※ Even with non-uniform acceleration, initial and final velocities give the mean acceleration over the whole interval.\n4. The average resultant force is $F_{\\mathrm{avg}}=m a_{\\mathrm{avg}}=660\\times(4/3)=880\\,\\mathrm{N}$.\n\nVerification:\n- Multiplying kilograms by metres per second squared gives newtons, so $660\\times(4/3)$ has the required force unit.\n- The calculated value $880\\,\\mathrm{N}$ appears only in option B.\n\nChecking the options:\n- B: matches $880\\,\\mathrm{N}$.\n- A: Option A divides the 8 m s⁻¹ velocity change by the full displayed 11 s instead of the 6 s acceleration interval, giving $480\\,\\mathrm{N}$.\n- C: Option C treats half the terminal speed, 4 m s⁻¹, as an acceleration of 4 m s⁻² without dividing by time, producing $2640\\,\\mathrm{N}$.\n- D: Option D uses the later displacement change 40 m but divides it by the final clock reading 11 s rather than by $11-6=5\\,\\mathrm{s}$, which propagates to $400\\,\\mathrm{N}$.\n- E: Option E multiplies the mass directly by the terminal speed $8\\,\\mathrm{m\\,s^{-1}}$, omitting the acceleration-time division and producing $5280\\,\\mathrm{N}$.\n- F: Option F uses the first segment's average displacement rate $12/6=2\\,\\mathrm{m\\,s^{-1}}$ as the terminal speed, which leads to $220\\,\\mathrm{N}$.\n- G: Option G uses $52/11\\,\\mathrm{m\\,s^{-1}}$ from the final ordinate divided by final time, ignoring the non-zero intercept of the straight section and producing $520\\,\\mathrm{N}$.\n\nConclusion:\nTherefore the answer is B.",
+        "solution.commonErrorCauses.0": "Using the entire $11\\,\\mathrm{s}$ as the acceleration time and taking the mean acceleration as $8/11\\,\\mathrm{m\\,s^{-2}}$ gives $480\\,\\mathrm{N}$.",
+        "solution.commonErrorCauses.1": "Taking half the final velocity, $4\\,\\mathrm{m\\,s^{-1}}$, as the mean acceleration, omitting division by time and confusing units, gives $2640\\,\\mathrm{N}$.",
+        "solution.commonErrorCauses.2": "Using the later displacement change of $40\\,\\mathrm{m}$ but dividing by the final time of $11\\,\\mathrm{s}$ instead of the straight section's duration of $5\\,\\mathrm{s}$ gives $400\\,\\mathrm{N}$.",
+        "solution.commonErrorCauses.3": "Using the constant velocity of $8\\,\\mathrm{m\\,s^{-1}}$ as the mean acceleration and multiplying by mass gives $5280\\,\\mathrm{N}$.",
+        "solution.commonErrorCauses.4": "Using the mean rate of change of displacement over the curved section, $12/6=2\\,\\mathrm{m\\,s^{-1}}$, instead of the instantaneous velocity at six seconds gives $220\\,\\mathrm{N}$.",
+        "solution.commonErrorCauses.5": "Dividing the final displacement by the final time and using $52/11\\,\\mathrm{m\\,s^{-1}}$ as the later velocity ignores the non-zero intercept and gives $520\\,\\mathrm{N}$."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-CE2EC95DB088-R4-V2",
+      "sourceHash": "5dd3194ae1532a3ab9b9e4664085d6f9b5e39dc0e5dca3f569a5ff2077538745",
+      "cn": {
+        "content.blocks.0.text": "电路包含三个相同的电阻\\(R_1\\)、\\(R_2\\)和\\(R_3\\)，一个理想直流电源和一个理想电流表。",
+        "content.blocks.1.alt": "上支路有R1及测量其电流的电流表，下支路由开关控制，含串联的R2和R3。",
+        "content.blocks.2.text": "起初开关S断开，电流表示数为\\(1.5\\,\\mathrm{A}\\)，电源提供的功率为\\(4.5\\,\\mathrm{W}\\)。随后闭合S。",
+        "content.blocks.3.text": "哪一组给出了新的电流表示数和电源提供的新功率？",
+        "content.title": "电路包含三个相同的电阻\\(R_1\\)、\\(R_2\\)和\\(R_3\\)，一个理想直流电源和一个理想电流表。",
+        "solution.correctSolution": "已知条件:\n- R1、R2和R3相同，理想直流电源保持电压恒定。\n- S断开时，R1支路电流表读数为1.5 A，电源提供4.5 W功率。\n- 闭合S后新增一条由R2和R3串联组成的支路。\n\n解题步骤:\n1. 初始时$V=P/I=4.5/1.5=3.0\\,\\mathrm{V}$。\n2. 起初只有R1导电，因此每个相同电阻的阻值均为$R=V/I=3.0/1.5=2.0\\,\\Omega$。\n3. S闭合时，R2与R3所在支路的电阻为$4.0\\,\\Omega$，电流为$3.0/4.0=0.75\\,\\mathrm{A}$。\n   ※ R2与R3在新增支路中串联，阻值应相加。\n4. R1两端电压仍为3.0 V，因此其支路电流表仍显示$1.5\\,\\mathrm{A}$。\n   ※ 电流表只位于R1支路；新增支路不会改变理想电源下R1两端的3.0 V。\n5. 电源电流为$1.5+0.75=2.25\\,\\mathrm{A}$。\n6. 电源的新功率为$P=VI=3.0\\times2.25=6.75\\,\\mathrm{W}$。\n\n验证：\n- 两支路功率分别为$3.0\\times1.5=4.5\\,\\mathrm{W}$和$3.0\\times0.75=2.25\\,\\mathrm{W}$，合计$6.75\\,\\mathrm{W}$。\n- 只有选项F给出$1.5\\,\\mathrm{A}$和$6.75\\,\\mathrm{W}$。\n\n选项核对:\n- F: 与$1.5\\,\\mathrm{A};\\ 6.75\\,\\mathrm{W}$相符。\n- A: 把等效电阻$4/3\\,\\Omega$的数值当成电流表示数，再乘以电源电压$3.0\\,\\mathrm{V}$求功率。\n- B: 把$4/3\\,\\Omega$当成电流表示数，用其平方乘以$6.0\\,\\Omega$求功率。\n- C: 把$4/3\\,\\Omega$当成电流表示数，同时按最终电路求电源功率。\n- D: 把$4/3\\,\\Omega$当成电流表示数，计算总功率时认为两支路电流均为$1.5\\,\\mathrm{A}$。\n- E: 沿用了初始状态的1.5 A和4.5 W。\n- G: 把R2和R3合起来视为一个2.0 Ω电阻，认为两支路都有1.5 A电流。\n- H: 保留支路电流表示数，却给每个电阻分配4.5 W再将三份功率相加。\n\n结论:\n因此答案为 F。"
+      },
+      "en": {
+        "solution.examFocus": "Deriving supply and resistor parameters from the initial state, analysing branches with the switch closed and finding supply power",
+        "solution.reviewGuidance": "Find the common parameters from the simpler initial state, then analyse the branches separately with the switch closed and add their currents. In switching problems, use the simpler state to determine supply or component parameters for the more complex state. An ideal constant-voltage supply keeps the original branch current unchanged. This cannot be assumed with internal resistance or a non-ideal supply.",
+        "solution.correctSolution": "Given:\n- R1, R2 and R3 are identical, and the ideal d.c. source maintains a fixed voltage.\n- With S open, the R1-branch ammeter reads 1.5 A and the source supplies 4.5 W.\n- Closing S adds a second branch containing R2 and R3 in series.\n\nSteps:\n1. Initially, $V=P/I=4.5/1.5=3.0\\,\\mathrm{V}$.\n2. Only R1 conducts initially, so each identical resistor has $R=V/I=3.0/1.5=2.0\\,\\Omega$.\n3. When S closes, the R2-R3 branch has resistance $4.0\\,\\Omega$ and current $3.0/4.0=0.75\\,\\mathrm{A}$.\n   ※ R2 and R3 are in series in the new branch, so add their resistances.\n4. R1 remains directly across 3.0 V, so its branch ammeter still reads $1.5\\,\\mathrm{A}$.\n   ※ The ammeter is only in the R1 branch. With an ideal supply the extra branch leaves 3.0 V across R1.\n5. The source current is $1.5+0.75=2.25\\,\\mathrm{A}$.\n6. The new source power is $P=VI=3.0\\times2.25=6.75\\,\\mathrm{W}$.\n\nVerification:\n- The branch powers are $3.0\\times1.5=4.5\\,\\mathrm{W}$ and $3.0\\times0.75=2.25\\,\\mathrm{W}$, summing to $6.75\\,\\mathrm{W}$.\n- Only option F gives $1.5\\,\\mathrm{A}$ and $6.75\\,\\mathrm{W}$.\n\nChecking the options:\n- F: matches $1.5\\,\\mathrm{A};\\ 6.75\\,\\mathrm{W}$.\n- A: uses the numerical equivalent resistance $4/3\\,\\Omega$ as the ammeter reading and multiplies it by the $3.0\\,\\mathrm{V}$ supply for power.\n- B: uses $4/3\\,\\Omega$ as the ammeter reading and calculates power from its square multiplied by $6.0\\,\\Omega$.\n- C: uses $4/3\\,\\Omega$ as the ammeter reading while evaluating source power from the final-state network.\n- D: uses $4/3\\,\\Omega$ as the ammeter reading and treats both conducting paths as carrying $1.5\\,\\mathrm{A}$ for total power.\n- E: carry the 1.5 A and 4.5 W initial-state pair into the final state.\n- G: treat R2 and R3 as one 2.0 Ω resistance, so both paths carry 1.5 A.\n- H: assign 4.5 W to each resistor and sum three copies while retaining the branch-meter value.\n\nConclusion:\nTherefore the answer is F.",
+        "solution.commonErrorCauses.0": "Taking the equivalent resistance of 4/3 ohms as the ammeter reading and multiplying it by 3.0 V.",
+        "solution.commonErrorCauses.1": "Taking 4/3 as the current and multiplying its square by 6.0 ohms for power.",
+        "solution.commonErrorCauses.2": "Finding the total power with the switch closed but reporting 4/3 ohms as the ammeter reading.",
+        "solution.commonErrorCauses.3": "Taking 4/3 as the ammeter reading and assuming both branches carry 1.5 A.",
+        "solution.commonErrorCauses.4": "Reusing both 1.5 A and 4.5 W from before the switch was closed.",
+        "solution.commonErrorCauses.5": "Still taking R2 and R3 together as 2.0 ohms, giving an incorrect 1.5 A in the new branch.",
+        "solution.commonErrorCauses.6": "Assigning 4.5 W to each resistor and adding to get 13.5 W."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-D16E2E7D7882-R4",
+      "sourceHash": "cfe6ee8a29fd4e46a0740eb19a6c3b7629665a158b746e505c85bd2089469291",
+      "cn": {
+        "content.blocks.0.text": "两辆车以相同的恒定速率爬同一个坡，已知各自的质量和所受阻力。",
+        "content.blocks.1.text": "要比较两车的效率，还需要测量什么？",
+        "content.options.0.text": "斜坡长度",
+        "content.options.1.text": "每辆车的输入功率",
+        "content.options.2.text": "仅需行驶时间",
+        "content.options.3.text": "每辆车所受的支持力",
+        "content.options.4.text": "轮胎半径",
+        "content.title": "两辆车以相同的恒定速率爬同一个坡，已知各自的质量和所受阻力。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 两辆车以相同的恒定速率爬同一个坡，已知各自的质量和所受阻力。要比较两车的效率，还需要测量什么？\n\n解题步骤:\n1. 质量、坡度和阻力决定每辆车的有用机械功率。\n2. 效率等于有用输出功率除以输入功率。\n3. 所以还需要测量每辆车的输入功率。\n4. 按原题单位、符号约定和物理变化趋势核对，所需的是每辆车的输入功率，对应选项B。\n\n选项核对:\n- A（斜坡长度）：匀速时有用功率等于力乘以速率，无需知道坡长。\n- B（每辆车的输入功率）：正确。与独立推导的结果一致，且满足所有已知条件。\n- C（仅需行驶时间）：仅凭行驶时间无法确定输入能量或输入功率。\n- D（每辆车所受的支持力）：支持力不能确定发动机提供的能量。\n- E（轮胎半径）：车速已知后，轮胎半径与效率比较无关。\n\n结论:\n因此答案为 B（每辆车的输入功率）。",
+        "solution.commonErrorCauses.0": "选项 A（斜坡长度）：匀速时有用功率等于力乘以速率，无需知道坡长。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.1": "选项 C（仅需行驶时间）：仅凭行驶时间无法确定输入能量或输入功率。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.2": "选项 D（每辆车所受的支持力）：支持力不能确定发动机提供的能量。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.3": "选项 E（轮胎半径）：车速已知后，轮胎半径与效率比较无关。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。"
+      },
+      "en": {
+        "solution.examFocus": "Energy",
+        "solution.reviewGuidance": "Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.correctSolution": "Solution\nGiven:\n- Two vehicles climb the same slope at the same steady speed. Their masses and resistive forces are known. Which additional measurement is required to compare their efficiencies?\n\nSteps:\n1. Mass, slope and resistance determine each vehicle's useful mechanical power.\n2. Efficiency is useful output power divided by input power.\n3. The input power for each vehicle is therefore the missing measurement.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is The input power of each vehicle, which corresponds to option B.\n\nChecking the options:\n- A (The slope length): Slope length is unnecessary because useful power at steady speed is force multiplied by speed.\n- B (The input power of each vehicle): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C (The journey time only): Journey time alone does not determine the input energy or input power.\n- D (The normal reaction on each vehicle): The normal reaction does not determine the energy supplied by the engine.\n- E (The tyre radius): Tyre radius is unrelated to the efficiency comparison once vehicle speed is known.\n\nConclusion:\nTherefore the answer is B (The input power of each vehicle).",
+        "solution.commonErrorCauses.0": "Option A (The slope length): Slope length is unnecessary because useful power at steady speed is force multiplied by speed.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.commonErrorCauses.1": "Option C (The journey time only): Journey time alone does not determine the input energy or input power.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.commonErrorCauses.2": "Option D (The normal reaction on each vehicle): The normal reaction does not determine the energy supplied by the engine.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.commonErrorCauses.3": "Option E (The tyre radius): Tyre radius is unrelated to the efficiency comparison once vehicle speed is known.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-D2E802B66373-R3-V2",
+      "sourceHash": "36180e4f54750083be403b960d80de87d5ee1f22fca92f139ba126e30489b393",
+      "cn": {
+        "content.blocks.0.text": "小车P和Q在光滑轨道上运动。P的质量为$3m$，从高出轨道水平段$3h$的位置由静止释放。P到达水平段前没有能量耗散，随后与质量为$5m$的静止小车Q发生正碰。碰撞为完全弹性碰撞，重力场强为$g$。碰撞刚结束时Q的速率是多少？",
+        "content.title": "小车P和Q在光滑轨道上运动。P的质量为$3m$，从高出轨道水平段$3h$的位置由静止释放。P到达水平段前没有能量耗散，随后与质量为$5m$的静止小车Q发生正碰。碰撞为完全弹性碰撞，重力场强为$g$。碰撞刚结束时Q的速率是多少？",
+        "solution.correctSolution": "已知条件:\n- 小车P的质量为$3m$，由静止释放后竖直下降$3h$到达水平轨道，期间没有能量耗散。重力场强为$g$。\n- 小车Q质量为$5m$，起初静止。P在光滑水平轨道上与Q发生完全弹性正碰。\n\n解题步骤:\n1. 设P碰撞前瞬间的速率为$u$。下降时机械能守恒，得$3mg(3h)=\\frac{1}{2}(3m)u^2$，故$u^2=6gh$，$u=\\sqrt{6gh}$。\n   ※ 下降高度是 $3h$，约去质量后仍要保留动能中的 $1/2$。\n2. 取P的入射方向为正，分别设P和Q碰后的速度为$v$和$V$。由动量守恒得$3mu=3mv+5mV$，即$3u=3v+5V$。\n3. 由于碰撞完全弹性，总动能守恒给出独立于动量方程的关系$\\frac{1}{2}(3m)u^2=\\frac{1}{2}(3m)v^2+\\frac{1}{2}(5m)V^2$，所以$3u^2=3v^2+5V^2$。\n   ※ “完全弹性”才允许碰撞前后总动能守恒；只列动量式不足以确定两个碰后速度。\n4. 将两式改写为$3(u-v)=5V$和$3(u-v)(u+v)=5V^2$。若取$V=0$，则$v=u$，表示运动状态未变。由于确实发生了碰撞，应取非平凡解。将该式除以动量关系式得$V=u+v$。代入$3u=3v+5V$得$v=-u/4$和$V=3u/4$。\n   ※ 联立后出现平凡根时，要用“实际发生碰撞”排除速度状态未改变的分支。\n5. 将$u=\\sqrt{6gh}$代入$V=3u/4$，因此碰撞刚结束时Q的速率为$V=\\frac{3\\sqrt{6gh}}{4}$。\n\n验证：\n- 代入$v=-u/4$和$V=3u/4$得到$3v+5V=3u$和$3v^2+5V^2=3u^2$，两个碰撞守恒方程均满足。\n- 乘积$gh$的单位是$\\mathrm{m^2\\,s^{-2}}$，因此$\\sqrt{gh}$和最终表达式均具有所需的速率单位$\\mathrm{m\\,s^{-1}}$。\n\n选项核对:\n- D: 与$\\frac{3\\sqrt{6gh}}{4}$相符。\n- A: 把P的入射速率$u=\\sqrt{6gh}$当作Q碰后的速率，忽略了碰撞中的两个守恒条件。\n- B: 假设P停下，只用动量守恒得到$V=3u/5=3\\sqrt{6gh}/5$，不满足动能守恒。\n- C: 把完全弹性碰撞换成两车共速的非弹性碰撞模型，得到$V=3u/8=3\\sqrt{6gh}/8$。\n- E: 下降时漏掉动能公式中的二分之一，得到$u=\\sqrt{3gh}$，再假设P停下，只考虑动量传递，得到$V=3\\sqrt{3gh}/5$。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Two-stage energy and momentum modelling using the descent speed and both conservation laws for a perfectly elastic collision",
+        "solution.reviewGuidance": "Separate the descent and collision. Use conservation of mechanical energy to find the incoming speed, then solve the independent conservation equations for momentum and kinetic energy together and select the physical collision solution. For a fall or slide from rest followed by a perfectly elastic collision, establish the pre-impact state first. If a root represents no change, consider actual contact to choose the branch. This method applies to explicitly perfectly elastic one-dimensional collisions with negligible external impulse. Kinetic energy is not conserved if the bodies stick or dissipate energy.",
+        "solution.correctSolution": "Given:\n- Trolley P has mass $3m$, is released from rest, and descends through a vertical height $3h$ without any energy dissipation before reaching the horizontal track, where the gravitational field strength is $g$.\n- Trolley Q has mass $5m$ and is initially stationary; P collides head-on with Q on the smooth horizontal track, and the collision is perfectly elastic.\n\nSteps:\n1. Let $u$ be P's speed immediately before the collision. Conservation of mechanical energy during the descent gives $3mg(3h)=\\frac{1}{2}(3m)u^2$, so $u^2=6gh$ and $u=\\sqrt{6gh}$.\n   ※ The drop is $3h$. Keep the factor $1/2$ in kinetic energy even after cancelling mass.\n2. Take P's incident direction as positive. Let $v$ and $V$ be the post-collision velocities of P and Q respectively. Momentum conservation gives $3mu=3mv+5mV$, or $3u=3v+5V$.\n3. Because the collision is perfectly elastic, total kinetic energy is conserved independently of the momentum equation: $\\frac{1}{2}(3m)u^2=\\frac{1}{2}(3m)v^2+\\frac{1}{2}(5m)V^2$, so $3u^2=3v^2+5V^2$.\n   ※ A perfectly elastic collision conserves total kinetic energy. Momentum alone cannot determine both final velocities.\n4. Rewrite the two equations as $3(u-v)=5V$ and $3(u-v)(u+v)=5V^2$. The branch $V=0$ would leave $v=u$ and describes no change of state, so actual contact selects the non-trivial branch. Dividing that branch by the momentum relation gives $V=u+v$. Substitution into $3u=3v+5V$ then gives $v=-u/4$ and $V=3u/4$.\n   ※ If the simultaneous equations give a trivial root, actual contact excludes the branch where both velocities remain unchanged.\n5. Substitute $u=\\sqrt{6gh}$ into $V=3u/4$. Therefore trolley Q's speed immediately after the collision is $V=\\frac{3\\sqrt{6gh}}{4}$.\n\nVerification:\n- Substituting $v=-u/4$ and $V=3u/4$ gives $3v+5V=3u$ and $3v^2+5V^2=3u^2$, so both collision conservation equations are satisfied.\n- The product $gh$ has units $\\mathrm{m^2\\,s^{-2}}$, so $\\sqrt{gh}$ and the final expression have the required speed unit $\\mathrm{m\\,s^{-1}}$.\n\nChecking the options:\n- D: matches $\\frac{3\\sqrt{6gh}}{4}$.\n- A: reports P's incident speed $u=\\sqrt{6gh}$ as Q's outgoing speed and omits both collision conservation constraints.\n- B: assumes P stops and uses momentum alone, giving $V=3u/5=3\\sqrt{6gh}/5$ without satisfying kinetic-energy conservation.\n- C: replaces the perfectly elastic collision with a common-speed inelastic model, producing $V=3u/8=3\\sqrt{6gh}/8$.\n- E: omits the one-half factor in the descent kinetic energy, obtaining $u=\\sqrt{3gh}$, then assumes P stops and transfers momentum alone to give $V=3\\sqrt{3gh}/5$.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.commonErrorCauses.0": "Stopping at $u=\\sqrt{6gh}$ after the descent and using P's incident speed as Q's final speed, bypassing the collision constraints.",
+        "solution.commonErrorCauses.1": "Assuming P stops and giving Q all the incoming momentum yields $V=3u/5$ but violates kinetic energy conservation for an elastic collision.",
+        "solution.commonErrorCauses.2": "Replacing the perfectly elastic collision with a perfectly inelastic one in which the carts move together gives $V=3u/8$ by momentum conservation alone.",
+        "solution.commonErrorCauses.3": "Omitting $1/2$ in kinetic energy during the descent gives an incorrect $u=\\sqrt{3gh}$, compounded by assuming P stops and using momentum alone."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-D35497F87464-R4-V2",
+      "sourceHash": "10e62f04c2d89c8acea068f7c711ba7d9cdb69a3dd374fa6411ac9f05743a2ef",
+      "cn": {
+        "content.blocks.0.text": "均匀平板的两个相对表面分别保持在温度\\(\\theta_h\\)和\\(\\theta_c\\)，其中\\(\\theta_h>\\theta_c\\)。",
+        "content.blocks.1.text": "每个表面的面积为\\(S\\)，板厚为\\(d\\)，可忽略边缘传热。",
+        "content.blocks.2.text": "哪个关系式表示通过平板的稳态能量传递速率\\(P\\)与各量的比例关系？",
+        "content.title": "均匀平板的两个相对表面分别保持在温度\\(\\theta_h\\)和\\(\\theta_c\\)，其中\\(\\theta_h>\\theta_c\\)。",
+        "solution.correctSolution": "已知条件:\n- 平板表面积为$S$，厚度为$d$，两面温度为$\\theta_h>\\theta_c$。\n- 平板均匀，可忽略边缘传热。\n\n解题步骤:\n1. 增大面积可提供更多并行传热路径，因此$P$与$S$成正比。\n2. 冷热两面的温差越大，导热速率越高，因此相关因素是$\\theta_h-\\theta_c$，而非温度之和。\n   ※ 驱动传导的是两端温差，不是温度之和。\n3. 增大板厚使传热路径变长、速率降低，因此$P$与$d$成反比。\n   ※ 路径越长传导越慢，因此厚度在分母。\n4. 综合这三种定性关系得到$P\\propto S(\\theta_h-\\theta_c)/d$，对应选项C。\n\n验证：\n- 若两面温度相等，则$\\theta_h-\\theta_c=0$，所选表达式给出的净导热速率为零。\n- 只有选项C同时满足与面积和温差成正比、与厚度成反比。\n\n选项核对:\n- C: 与$P\\propto S(\\theta_h-\\theta_c)/d$相符。\n- A: 保留温差和厚度的倒数，却把面积因子取反。\n- B: 使用$\\theta_h+\\theta_c$并把$S$放在分母。\n- D: 面积和厚度的影响方向正确，却用了温度之和。\n- E: 颠倒了三个量的单调关系。\n- F: 在完全颠倒的关系中使用温度之和。\n- G: 把$d$放在分子，$\\theta_h-\\theta_c$放在分母。\n- H: 既使用温度之和，又让速率与厚度成正比。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Comparing conduction rates using area, temperature difference and path length",
+        "solution.reviewGuidance": "Greater cross-sectional area and temperature difference increase the rate, while a longer path reduces it. For the same uniform material, determine the effect of each of the three factors separately before combining them.",
+        "solution.correctSolution": "Given:\n- The slab has face area $S$, thickness $d$ and face temperatures $\\theta_h>\\theta_c$.\n- The slab is uniform and transfer through the edges is neglected.\n\nSteps:\n1. Increasing face area provides more parallel paths for energy transfer, so $P$ is directly proportional to $S$.\n2. Increasing the difference between the hot and cold face temperatures increases the conduction rate, so the relevant factor is $\\theta_h-\\theta_c$, not their sum.\n   ※ The temperature difference drives conduction, not the sum.\n3. Increasing slab thickness lengthens the conduction path and reduces the rate, so $P$ is inversely proportional to $d$.\n   ※ Longer paths slow conduction, so thickness goes in the denominator.\n4. Combining the three qualitative dependencies gives $P\\propto S(\\theta_h-\\theta_c)/d$, which is option C.\n\nVerification:\n- If the face temperatures become equal, $\\theta_h-\\theta_c=0$ and the selected expression gives zero net conduction rate.\n- Only option C has direct area, direct temperature difference and inverse thickness simultaneously.\n\nChecking the options:\n- C: matches $P\\propto S(\\theta_h-\\theta_c)/d$.\n- A: keeps the temperature difference and inverse thickness but inverts the area factor.\n- B: uses $\\theta_h+\\theta_c$ and places $S$ in the denominator.\n- D: has the correct area and thickness directions but uses the temperature sum.\n- E: inverts all three monotonic dependencies.\n- F: uses the temperature sum inside the fully inverted relation.\n- G: puts $d$ in the numerator and $\\theta_h-\\theta_c$ in the denominator.\n- H: uses both the temperature sum and direct thickness dependence.\n\nConclusion:\nTherefore the answer is C.",
+        "solution.commonErrorCauses.0": "Putting area in the denominator, implying that a larger area slows conduction.",
+        "solution.commonErrorCauses.1": "Adding the end temperatures and inverting the area factor.",
+        "solution.commonErrorCauses.2": "Adding the end temperatures instead of using their difference, which drives conduction.",
+        "solution.commonErrorCauses.3": "Reversing the effects of area, temperature difference and thickness.",
+        "solution.commonErrorCauses.4": "Using the sum of temperatures as well as inverting the whole relation.",
+        "solution.commonErrorCauses.5": "Making the rate proportional to thickness and putting temperature difference in the denominator.",
+        "solution.commonErrorCauses.6": "Using the sum of temperatures and direct proportionality to thickness."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-DDC740696ACB-R4-V2",
+      "sourceHash": "7003bfeaf69591a29be5af5af9f7c45607ecf08e46189ce1257604c09b8bc72b",
+      "cn": {
+        "content.blocks.0.text": "一种母核素发生放射性衰变，恰好发射两个α粒子和三个β⁻粒子，顺序未知。",
+        "content.blocks.1.text": "每个选项分别给出第二次和第三次发射后相对于母核素的累计变化。",
+        "content.blocks.2.text": "每个累计变化用有序数对（质量数变化量，质子数变化量）表示。",
+        "content.blocks.3.text": "哪个选项可能正确？",
+        "content.options.0.text": "第二次发射后为\\((0,+2)\\)，第三次发射后为\\((-8,-3)\\)",
+        "content.options.1.text": "第二次发射后为\\((-4,0)\\)，第三次发射后为\\((-4,+1)\\)",
+        "content.options.2.text": "第二次发射后为\\((-4,-1)\\)，第三次发射后为\\((0,+3)\\)",
+        "content.options.3.text": "第二次发射后为\\((-4,-1)\\)，第三次发射后为\\((-8,-3)\\)",
+        "content.options.4.text": "第二次发射后为\\((-4,-2)\\)，第三次发射后为\\((-4,-1)\\)",
+        "content.options.5.text": "第二次发射后为\\((-8,-4)\\)，第三次发射后为\\((-8,-2)\\)",
+        "content.title": "一种母核素发生放射性衰变，恰好发射两个α粒子和三个β⁻粒子，顺序未知。",
+        "solution.correctSolution": "已知条件:\n- 整个过程恰有两次α发射和三次β⁻发射，顺序未知。\n- 每个选项给出第二次和第三次发射后的累计变化$(\\Delta A,\\Delta Z)$。\n\n解题步骤:\n1. 根据给定的核变化，一次α发射引起$(\\Delta A,\\Delta Z)=(-4,-2)$，一次β⁻发射引起$(0,+1)$。\n   ※ α 对应 $(-4,-2)$，β⁻ 对应 $(0,+1)$。\n2. 选项D中，两次发射后的$(-4,-1)$对应一次α发射和一次β⁻发射。\n3. 选项D中，三次发射后的$(-8,-3)$对应两次α发射和一次β⁻发射。\n4. 两个检查点之差为$(-4,-2)$，恰好是一次α发射。剩余两次均可为β⁻发射，满足给定总数。\n   ※ 相邻检查点相减应恰好得到一个单次衰变向量。\n5. 其余各行均不符合检查点次数、单调性、单次发射过渡或β⁻变化的要求，因此只有D可能。\n\n验证：\n- $(-8,-3)-(-4,-1)=(-4,-2)$，对应一次α发射。\n- 第三次发射后已发生两次α发射和一次β⁻发射，恰好还剩两次β⁻发射。\n\n选项核对:\n- D: 符合第二次后为$(-4,-1)$、第三次后为$(-8,-3)$。\n- A: 检查点之差不是允许的单次发射变化向量。\n- B: 给出的累计状态并非恰好发生两次和三次发射后的状态。\n- C: 后一个检查点要求撤销之前的一次α发射。\n- E: 反推出的次数之和分别为1和2，而非2和3。\n- F: β⁻发射引起的质子数变化量用错。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Consistency of two cumulative checkpoints in an unknown decay sequence",
+        "solution.reviewGuidance": "Work backwards at each checkpoint to find the cumulative counts of alpha and beta-minus decays, then subtract to find the intervening decays. When the order is unknown, express each nuclide in terms of both cumulative counts.",
+        "solution.correctSolution": "Given:\n- The sequence contains exactly two alpha emissions and three beta-minus emissions in an unknown order.\n- Each option gives the cumulative changes $(\\Delta A,\\Delta Z)$ after the second and third emissions.\n\nSteps:\n1. Use the stated nuclear changes: one alpha emission gives $(\\Delta A,\\Delta Z)=(-4,-2)$ and one beta-minus emission gives $(0,+1)$.\n   ※ α corresponds to $(-4,-2)$ and β⁻ to $(0,+1)$.\n2. For option D, $(-4,-1)$ after two emissions is one alpha plus one beta-minus emission.\n3. For option D, $(-8,-3)$ after three emissions is two alpha plus one beta-minus emission.\n4. The difference between the two checkpoints is $(-4,-2)$, exactly one alpha emission. The remaining two emissions can both be beta-minus, completing the stated total.\n   ※ Subtracting consecutive checkpoints must give exactly one decay vector.\n5. Checking the other rows shows that each breaks a checkpoint count, monotonicity, one-emission transition or beta-minus change. Therefore only D could occur.\n\nVerification:\n- $(-8,-3)-(-4,-1)=(-4,-2)$, which is one alpha emission.\n- After the third emission, two alpha and one beta-minus have occurred, leaving exactly two beta-minus emissions.\n\nChecking the options:\n- D: matches after 2: $(-4,-1)$; after 3: $(-8,-3)$.\n- A: the checkpoint difference is not one allowed emission vector.\n- B: the proposed cumulative states do not occur after exactly two and three emissions.\n- C: the later checkpoint would require undoing an earlier alpha emission.\n- E: the recovered counts sum to one and two instead of two and three.\n- F: the proton-number change uses the wrong beta-minus scale.\n\nConclusion:\nTherefore the answer is D.",
+        "solution.commonErrorCauses.0": "Accepting two plausible cumulative decay results without checking whether one decay connects them.",
+        "solution.commonErrorCauses.1": "Assigning the cumulative state to the wrong emission number.",
+        "solution.commonErrorCauses.2": "Allowing the cumulative α count to fall between the second and third points.",
+        "solution.commonErrorCauses.3": "Moving the checkpoints one emission too early.",
+        "solution.commonErrorCauses.4": "Taking a single β⁻ decay to increase the proton number by 2."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-EBAAF8FF5E37-R4",
+      "sourceHash": "b2255b3561313808f9ac0b56b7d7913fa81871156df96f4e44693fbe6e446833",
+      "cn": {
+        "content.blocks.0.text": "电梯向上加速。球A在$t=0$时释放，球B稍后在电梯仍加速时释放。",
+        "content.blocks.1.text": "关于两个球各自释放后的速度–时间图像，哪项说法正确？",
+        "content.options.0.text": "两球初速度均为零",
+        "content.options.1.text": "两条图线的斜率均等于电梯的加速度",
+        "content.options.2.text": "B的图线斜率为-($g+a$)",
+        "content.options.3.text": "从$t=0$起两条图线重合",
+        "content.options.4.text": "两条图线的斜率均为-g，但B的初速度是电梯稍后更大的速度",
+        "content.title": "电梯向上加速。球A在$t=0$时释放，球B稍后在电梯仍加速时释放。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 电梯向上加速。球A在$t=0$时释放，球B稍后在电梯仍加速时释放。关于两个球各自释放后的速度–时间图像，哪项说法正确？\n\n解题步骤:\n1. 每个球释放时的速度均等于当时电梯的速度。\n2. 释放后只受重力作用，因此两球自由运动时的图线斜率均为$-g$。\n3. 电梯仍在加速，因此B向上的初速度更大。\n4. 按原题单位、符号约定和物理变化趋势核对，两条图线斜率均为$-g$，但B的初速度是电梯稍后更大的速度，对应选项E。\n\n选项核对:\n- A（两球初速度均为零）：各球释放时都具有电梯当时的非零速度。\n- B（两条图线的斜率均等于电梯的加速度）：释放后两球不再与电梯具有相同加速度。\n- C（B的图线斜率为-($g+a$)）：在地面参考系中，每个球的加速度为$-g$，而非$-(g+a)$。\n- D（从$t=0$起两条图线重合）：B释放较晚，当时电梯速度不同，因此两条图线不可能从$t=0$起重合。\n- E（两条图线斜率均为$-g$，但B的初速度是电梯稍后更大的速度）：正确。与独立推导的结果一致，且满足所有已知条件。\n\n结论:\n因此答案为 E（两条图线斜率均为$-g$，但B的初速度是电梯稍后更大的速度）。",
+        "solution.commonErrorCauses.0": "选项 A（两球初速度均为零）：各球释放时都具有电梯当时的非零速度。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.1": "选项 B（两条图线的斜率均等于电梯的加速度）：释放后两球不再与电梯具有相同加速度。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.2": "选项 C（B的图线斜率为-($g+a$)）：在地面参考系中，每个球的加速度为$-g$，而非$-(g+a)$。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.3": "选项 D（从$t=0$起两条图线重合）：B释放较晚，当时电梯速度不同，因此两条图线不可能从$t=0$起重合。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。"
+      },
+      "en": {
+        "solution.examFocus": "Kinematics",
+        "solution.reviewGuidance": "Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.correctSolution": "Solution\nGiven:\n- A lift accelerates upward. Ball A is released at $t=0$ and ball B is released later while the lift is still accelerating. Which statement about their velocity-time graphs after each release is correct?\n\nSteps:\n1. Each ball inherits the lift velocity at its own release instant.\n2. After release, only gravity acts, so both free-flight gradients are $-g$.\n3. Because the lift is still accelerating, B begins with the larger upward velocity.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is Both have gradient $-g$, but B starts from the lift's larger later velocity, which corresponds to option E.\n\nChecking the options:\n- A (Both start from zero): Each ball inherits the lift's non-zero velocity at its release instant.\n- B (Both have gradient equal to the lift acceleration): After release the balls no longer share the lift's acceleration.\n- C (B has gradient -($g+a$)): In the ground frame each ball accelerates at $-g$, not at $-(g+a)$.\n- D (Their graphs are identical from $t=0$): B is released later from a different lift velocity, so the two graphs cannot be identical from $t=0$.\n- E (Both have gradient $-g$, but B starts from the lift's larger later velocity): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion:\nTherefore the answer is E (Both have gradient $-g$, but B starts from the lift's larger later velocity).",
+        "solution.commonErrorCauses.0": "Option A (Both start from zero): Each ball inherits the lift's non-zero velocity at its release instant.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.commonErrorCauses.1": "Option B (Both have gradient equal to the lift acceleration): After release the balls no longer share the lift's acceleration.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.commonErrorCauses.2": "Option C (B has gradient -($g+a$)): In the ground frame each ball accelerates at $-g$, not at $-(g+a)$.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.commonErrorCauses.3": "Option D (Their graphs are identical from $t=0$): B is released later from a different lift velocity, so the two graphs cannot be identical from $t=0$.\nCorrection: Match each quantity in the diagram to the equation or geometric relation, then check against intercepts, directions, boundaries or angles."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-EBC144C2C7EC-R4",
+      "sourceHash": "596a822d6e329c20a79c493619fa226ddff99a3c2c1efb61c89c884b5a6157e6",
+      "cn": {
+        "content.blocks.0.text": "一辆质量为$500\\,\\mathrm{kg}$的车沿满足$\\sin\\theta=0.10$的斜坡上行。阻力为$400\\,\\mathrm{N}$，速率为$8.0\\,\\mathrm{m\\,s^{-1}}$。若驱动装置效率为$80\\%$，所需输入功率是多少？取$g=10\\,\\mathrm{m\\,s^{-2}}$。",
+        "content.title": "一辆质量为$500\\,\\mathrm{kg}$的车沿满足$\\sin\\theta=0.10$的斜坡上行。阻力为$400\\,\\mathrm{N}$，速率为$8.0\\,\\mathrm{m\\,s^{-1}}$。若驱动装置效率为$80\\%$，所需输入功率是多少？取$g=10\\,\\mathrm{m\\,s^{-2}}$。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一辆质量为$500\\,\\mathrm{kg}$的车沿满足$\\sin\\theta=0.10$的斜坡上行。阻力为$400\\,\\mathrm{N}$，速率为$8.0\\,\\mathrm{m\\,s^{-1}}$。若驱动装置效率为$80\\%$，所需输入功率是多少？取$g=10\\,\\mathrm{m\\,s^{-2}}$。\n\n解题步骤:\n1. 重力沿斜坡向下的分力为$mg\\sin\\theta=500\\times10\\times0.10=500\\,\\mathrm{N}$。\n2. 计入阻力后，驱动力为$500+400=900\\,\\mathrm{N}$，所以输出功率为$900\\times8.0=7.2\\,\\mathrm{kW}$。\n3. 效率为$80\\%$时，输入功率为$7.2/0.80=9.0\\,\\mathrm{kW}$。\n4. 按原题单位、符号约定和物理变化趋势核对，结果为$9.0\\,\\mathrm{kW}$，对应选项A。\n\n选项核对:\n- A（$9.0\\,\\mathrm{kW}$）：正确。与独立推导的结果一致，且满足所有已知条件。\n- B（$3.2\\,\\mathrm{kW}$）：只计入了克服阻力的功率$400 imes8$，漏掉了爬坡所需的功率。\n- C（$5.0\\,\\mathrm{kW}$）：只对爬坡功率进行了效率折算，漏掉阻力。\n- D（$7.2\\,\\mathrm{kW}$）：这是还未计入80%效率的有用机械功率。\n- E（$11.3\\,\\mathrm{kW}$）：只需除以一次效率，却除以了两次。\n\n结论:\n因此答案为 A（$9.0\\,\\mathrm{kW}$）。",
+        "solution.commonErrorCauses.0": "选项 B（$3.2\\,\\mathrm{kW}$）：只计入了克服阻力的功率$400 imes8$，漏掉了爬坡所需的功率。\n修正：先按实际节点重画串并联关系，再分别核对电流、电压与等效电阻，不能只凭元件位置判断。",
+        "solution.commonErrorCauses.1": "选项 C（$5.0\\,\\mathrm{kW}$）：只对爬坡功率进行了效率折算，漏掉阻力。\n修正：先按实际节点重画串并联关系，再分别核对电流、电压与等效电阻，不能只凭元件位置判断。",
+        "solution.commonErrorCauses.2": "选项 D（$7.2\\,\\mathrm{kW}$）：这是还未计入80%效率的有用机械功率。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.3": "选项 E（$11.3\\,\\mathrm{kW}$）：只需除以一次效率，却除以了两次。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。"
+      },
+      "en": {
+        "solution.examFocus": "Energy",
+        "solution.reviewGuidance": "Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.correctSolution": "Solution\nGiven:\n- A $500\\,\\mathrm{kg}$ vehicle moves up a slope for which $\\sin\\theta=0.10$. The resistive force is $400\\,\\mathrm{N}$ and the speed is $8.0\\,\\mathrm{m\\,s^{-1}}$. If the drive is $80\\%$ efficient, what input power is required? Take $g=10\\,\\mathrm{m\\,s^{-2}}$.\n\nSteps:\n1. The component of weight down the slope is $mg\\sin\\theta=500\\times10\\times0.10=500\\,\\mathrm{N}$.\n2. Including resistance, the driving force is $500+400=900\\,\\mathrm{N}$, so the output power is $900\\times8.0=7.2\\,\\mathrm{kW}$.\n3. At $80\\%$ efficiency, the input power is $7.2/0.80=9.0\\,\\mathrm{kW}$.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is $9.0\\,\\mathrm{kW}$, which corresponds to option A.\n\nChecking the options:\n- A ($9.0\\,\\mathrm{kW}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- B ($3.2\\,\\mathrm{kW}$): This is resistance power only, $400 imes8$, and omits the power needed to climb.\n- C ($5.0\\,\\mathrm{kW}$): This is the efficiency-corrected climbing power only and omits resistance.\n- D ($7.2\\,\\mathrm{kW}$): This is the useful mechanical power before allowing for 80% efficiency.\n- E ($11.3\\,\\mathrm{kW}$): This divides by the efficiency twice instead of once.\n\nConclusion:\nTherefore the answer is A ($9.0\\,\\mathrm{kW}$).",
+        "solution.commonErrorCauses.0": "Option B ($3.2\\,\\mathrm{kW}$): This is resistance power only, $400 imes8$, and omits the power needed to climb.\nCorrection: Redraw the series and parallel connections using the actual nodes, then check the currents, voltages and equivalent resistance. Component positions alone are insufficient.",
+        "solution.commonErrorCauses.1": "Option C ($5.0\\,\\mathrm{kW}$): This is the efficiency-corrected climbing power only and omits resistance.\nCorrection: Redraw the series and parallel connections using the actual nodes, then check the currents, voltages and equivalent resistance. Component positions alone are insufficient.",
+        "solution.commonErrorCauses.2": "Option D ($7.2\\,\\mathrm{kW}$): This is the useful mechanical power before allowing for 80% efficiency.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout.",
+        "solution.commonErrorCauses.3": "Option E ($11.3\\,\\mathrm{kW}$): This divides by the efficiency twice instead of once.\nCorrection: Choose a positive direction and split the motion into stages. Apply the relevant force, kinematic, energy or momentum equations to each. Check continuity of velocity, time and constraints at each transition. Conditions for one stage need not hold throughout."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-F01B8570E7D0-R4",
+      "sourceHash": "e8005f53f48f18db3f5bd063b63c4095c1d00ed3528750bcb82778b3ed9adbd2",
+      "cn": {
+        "content.blocks.0.text": "哪种情况符合图示经修正的放射性活度–时间图像？",
+        "content.blocks.1.alt": "包含本题所需观测信息的物理示意图或图像。",
+        "content.options.0.text": "半衰期变为原来的两倍",
+        "content.options.1.text": "移走一半放射性样品",
+        "content.options.2.text": "衰变常量变为原来的两倍",
+        "content.options.3.text": "探测器本底变为原来的两倍",
+        "content.options.4.text": "加入稳定同位素，未移除放射性物质",
+        "content.title": "哪种情况符合图示经修正的放射性活度–时间图像？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 经修正的活度–时间图像中，活度从$120\\,\\mathrm{Bq}$瞬间降至$60\\,\\mathrm{Bq}$，随后按原来的半衰期继续衰减。哪种情况符合图像？\n\n解题步骤:\n1. 瞬间减半改变了放射性原子核的数量，却不改变随后按比例衰减的速率。\n2. 半衰期不变说明核素相同。\n3. 移走一半放射性样品恰好产生这样的图像。\n4. 按原题单位、符号约定和物理变化趋势核对，结果是移走一半放射性样品，对应选项B。\n\n选项核对:\n- A（半衰期变为原来的两倍）：改变半衰期会改变随后衰减的斜率，不会只形成一次竖直跳变后仍保持相同斜率。\n- B（移走一半放射性样品）：正确。与独立推导的结果一致，且满足所有已知条件。\n- C（衰变常量变为原来的两倍）：衰变常量加倍会改变之后的半衰期，图中并未显示这种变化。\n- D（探测器本底变为原来的两倍）：图像已扣除本底，因此探测器本底变化不能使修正后的活度减半。\n- E（加入稳定同位素，未移除放射性物质）：加入稳定同位素不会移走放射性原子核，因此不能使活度减半。\n\n结论:\n因此答案为 B（移走一半放射性样品）。",
+        "solution.commonErrorCauses.0": "选项 A（半衰期变为原来的两倍）：改变半衰期会改变随后衰减的斜率，不会只形成一次竖直跳变后仍保持相同斜率。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.1": "选项 C（衰变常量变为原来的两倍）：衰变常量加倍会改变之后的半衰期，图中并未显示这种变化。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.2": "选项 D（探测器本底变为原来的两倍）：图像已扣除本底，因此探测器本底变化不能使修正后的活度减半。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.3": "选项 E（加入稳定同位素，未移除放射性物质）：加入稳定同位素不会移走放射性原子核，因此不能使活度减半。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。"
+      },
+      "en": {
+        "solution.examFocus": "Half-life",
+        "solution.reviewGuidance": "Write down conservation of nucleon number, charge number or momentum before the decay or recoil equation. For activity, retain the initial number of nuclei and the decay constant. Finally check conservation and order of magnitude.",
+        "solution.correctSolution": "Solution\nGiven:\n- A corrected activity-time graph falls instantaneously from $120\\,\\mathrm{Bq}$ to $60\\,\\mathrm{Bq}$, after which it continues with the same half-life as before. Which event is consistent with the graph?\n\nSteps:\n1. An instantaneous halving changes the number of radioactive nuclei but not the subsequent fractional decay rate.\n2. The unchanged half-life shows that the nuclide is the same.\n3. Removing half the radioactive sample produces exactly this graph.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is Half the radioactive sample was removed, which corresponds to option B.\n\nChecking the options:\n- A (The half-life doubled): A changed half-life would alter the subsequent decay slope instead of producing a single vertical step with the same slope.\n- B (Half the radioactive sample was removed): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C (The decay constant doubled): Doubling the decay constant would change the subsequent half-life, which the graph does not show.\n- D (The detector background doubled): The graph is already background-corrected, so changing detector background cannot halve the corrected activity.\n- E (A stable isotope was added without removing activity): Adding a stable isotope does not remove radioactive nuclei and therefore cannot halve activity.\n\nConclusion:\nTherefore the answer is B (Half the radioactive sample was removed).",
+        "solution.commonErrorCauses.0": "Option A (The half-life doubled): A changed half-life would alter the subsequent decay slope instead of producing a single vertical step with the same slope.\nCorrection: Write down conservation of nucleon number, charge number or momentum before the decay or recoil equation. For activity, retain the initial number of nuclei and the decay constant. Finally check conservation and order of magnitude.",
+        "solution.commonErrorCauses.1": "Option C (The decay constant doubled): Doubling the decay constant would change the subsequent half-life, which the graph does not show.\nCorrection: Match each quantity in the diagram to the equation or geometric relation, then check against intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.2": "Option D (The detector background doubled): The graph is already background-corrected, so changing detector background cannot halve the corrected activity.\nCorrection: Match each quantity in the diagram to the equation or geometric relation, then check against intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.3": "Option E (A stable isotope was added without removing activity): Adding a stable isotope does not remove radioactive nuclei and therefore cannot halve activity.\nCorrection: Write down conservation of nucleon number, charge number or momentum before the decay or recoil equation. For activity, retain the initial number of nuclei and the decay constant. Finally check conservation and order of magnitude."
+      }
+    }
+  ]
+}

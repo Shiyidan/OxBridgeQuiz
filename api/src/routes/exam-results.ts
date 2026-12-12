@@ -1,5 +1,8 @@
 // 提供考试结果、个人统计及诊断报告任务与摘要接口。
 import { Prisma } from '@prisma/client'
+import { randomUUID } from 'node:crypto'
+import { z } from 'zod'
+import { getQuestionAnswer, resolveQuestionLanguage } from '../utils/questionDocument.js'
 import { prisma } from '../services/prisma.js'
 import { requireAvailableDiagnosticHistory } from '../middleware/diagnosticHistory.js'
 import { requireAuth } from '../middleware/auth.js'
@@ -9,6 +12,7 @@ import { diagnosticHistoryQuestionFields, parseDiagnosticHistorySnapshot } from 
 import { parseJsonField, parseJsonArray, parseJsonObject } from '../utils/jsonField.js'
 import { orderQuestionsForResult } from '../utils/questionOrder.js'
 import { hasPracticeRecordAccess } from '../services/freePracticeAccess.js'
+import { attemptQuestionSelect, formatQuestionForAttempt } from './papers-shared.js'
 import { createAsyncRouter } from '../utils/asyncRouter.js'
 import { buildMockPaperNumber } from '../utils/mockPaperNumber.js'
 import { computeScores } from '../services/scoring.js'
@@ -160,8 +164,63 @@ examResultRouter.get('/:id/review-access', requireAuth, async (req, res) => {
   }))
 })
 
-// 答卷解析
-examResultRouter.get(['/:id/result', '/:id/diagnostic-wrong-questions'], requireAuth, requireAvailableDiagnosticHistory, async (req, res) => {
+const redoSubmission = z.object({
+  requestId: z.string().uuid(),
+  selectedAnswer: z.string().trim().min(1).max(64),
+  durationSeconds: z.number().int().nonnegative().max(2147483647),
+})
+
+// 记录单题重做
+examResultRouter.post('/:id/mistakes/:questionId/redo', requireAuth, requireAvailableDiagnosticHistory, async (req, res) => {
+  const input = redoSubmission.safeParse(req.body)
+  if (!input.success) {
+    res.status(422).json(fail('重做答案无效，请重新选择。'))
+    return
+  }
+  const userId = req.user!.userId
+  const { id: examRecordId, questionId } = req.params
+  const record = await prisma.examRecord.findFirst({
+    where: { id: examRecordId, userId, status: EXAM_RECORD_STATUS.SUBMITTED },
+    select: { examType: true, paperId: true, practiceSource: true, practiceNotebookId: true, practiceSnapshot: true },
+  })
+  if (!record) {
+    res.status(404).json(fail('Exam record not found'))
+    return
+  }
+  if (!(await hasPracticeRecordAccess(userId, record))) {
+    res.status(403).json(fail('当前会员已到期，续费后即可继续查看题目解析。', 'ANALYSIS_MEMBERSHIP_REQUIRED'))
+    return
+  }
+  const summary = await prisma.wrongQuestionSummary.findFirst({
+    where: { userId, questionId, removedAt: null, attempts: { some: { examRecordId } } },
+    select: { id: true, question: { select: { content: true, solution: true } } },
+  })
+  if (!summary) {
+    res.status(404).json(fail('该题不属于本次答卷'))
+    return
+  }
+  const { requestId, selectedAnswer, durationSeconds } = input.data
+  const { options } = resolveQuestionLanguage(summary.question.content, 'content')
+  if (!options.some((option: { label: string }) => option.label === selectedAnswer)) {
+    res.status(422).json(fail('重做答案无效，请重新选择。'))
+    return
+  }
+  const isCorrect = getQuestionAnswer(summary.question).includes(selectedAnswer)
+  // 同一次展开只收录首次提交，网络重试返回已保存的判分结果。
+  const summaryId = summary.id
+  await prisma.mistakeRedo.createMany({
+    data: [{ summaryId, examRecordId, requestId, selectedAnswer, durationSeconds, isCorrect }],
+    skipDuplicates: true,
+  })
+  const saved = await prisma.mistakeRedo.findUniqueOrThrow({
+    where: { summaryId_requestId: { summaryId, requestId } },
+    select: { selectedAnswer: true, isCorrect: true },
+  })
+  res.json(success(saved))
+})
+
+// 答卷解析与错题重做
+examResultRouter.get(['/:id/result', '/:id/diagnostic-wrong-questions', '/:id/mistakes/:questionId/redo'], requireAuth, requireAvailableDiagnosticHistory, async (req, res) => {
   try {
     const examRecord = await prisma.examRecord.findFirst({
       where: { id: req.params.id, userId: req.user!.userId },
@@ -180,6 +239,21 @@ examResultRouter.get(['/:id/result', '/:id/diagnostic-wrong-questions'], require
     // 读取答案前重新验证权益，旧链接及预检后刚好到期的请求也不能获取解析。
     if (!(await hasPracticeRecordAccess(req.user!.userId, examRecord))) {
       res.status(403).json(fail('当前会员已到期，续费后即可继续查看题目解析。', 'ANALYSIS_MEMBERSHIP_REQUIRED'))
+      return
+    }
+
+    // 重做沿用原答卷的归属、有效期和权益校验，只读取该错题的作答白名单。
+    if (req.params.questionId) {
+      const answer = await prisma.answerRecord.findFirst({
+        where: { examRecordId: examRecord.id, questionId: req.params.questionId, isCorrect: false },
+        select: { question: { select: attemptQuestionSelect } },
+      })
+      if (!answer) {
+        res.status(404).json(fail('该题不属于本次答卷'))
+        return
+      }
+      res.set('Cache-Control', 'no-store')
+      res.json(success({ requestId: randomUUID(), question: formatQuestionForAttempt(answer.question) }))
       return
     }
 

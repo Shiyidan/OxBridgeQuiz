@@ -1,0 +1,561 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "140000",
+  "questions": [
+    {
+      "code": "ESAT-CHEM-AI-20260809-A1CF76C5612B-R4",
+      "sourceHash": "5b53dfcc35b491db2d3d404a2ac5c37c35bb3ab979aa579c750961135ca3d878",
+      "cn": {
+        "content.title": "一种燃料释放$100\\,\\mathrm{kJ}$的能量，其中只有$70\\%$传递给水。",
+        "content.blocks.0.text": "一种燃料释放$100\\,\\mathrm{kJ}$的能量，其中只有$70\\%$传递给水。",
+        "content.blocks.1.text": "最多能使多大质量的水升温$20^\\circ\\mathrm{C}$？取$c=4.2\\,\\mathrm{kJ\\,kg^{-1}\\,K^{-1}}$。",
+        "solution.correctSolution": "已知条件:\n- 一种燃料释放$100\\,\\mathrm{kJ}$的能量，其中只有$70\\%$传递给水。最多能使多大质量的水升温$20^\\circ\\mathrm{C}$？取$c=4.2\\,\\mathrm{kJ\\,kg^{-1}\\,K^{-1}}$。\n\n解题步骤:\n1. 有效能量为$0.70\\times100=70\\,\\mathrm{kJ}$。\n2. 利用$Q=mc\\Delta T$，其中$c=4.2\\,\\mathrm{kJ\\,kg^{-1}\\,K^{-1}}$，$\\Delta T=20^\\circ\\mathrm{C}$。\n3. 因此$m=70/(4.2\\times20)=0.833\\,\\mathrm{kg}$。\n\n选项核对:\n- A: 与$0.83\\,\\mathrm{kg}$相符。\n- B: 将有效能量减半或将温升加倍，得到的水质量只有允许值的一半。\n- C: 把效率$0.70$当作质量，没有使用$Q=mc\\Delta T$。\n- D: 使用燃料释放的全部$100\\,\\mathrm{kJ}$，忽略了$70\\%$的传热限制。\n- E: 分母中的热容项不完整，使水质量超过$70\\,\\mathrm{kJ}$能加热的范围。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Energy transfer, efficiency and calorimetry",
+        "solution.reviewGuidance": "Distinguish total energy released from useful energy absorbed. Retain units throughout $Q=mc\\Delta T$ or efficiency calculations. Match each percentage to the correct energy transfer.",
+        "solution.correctSolution": "Given:\n- A fuel releases $100\\,\\mathrm{kJ}$. Only $70\\%$ is transferred to water. What maximum mass of water can be heated through $20^\\circ\\mathrm{C}$? Use $c=4.2\\,\\mathrm{kJ\\,kg^{-1}\\,K^{-1}}$.\n\nSteps:\n1. The useful energy is $0.70\\times100=70\\,\\mathrm{kJ}$.\n2. Use $Q=mc\\Delta T$ with $c=4.2\\,\\mathrm{kJ\\,kg^{-1}\\,K^{-1}}$ and $\\Delta T=20^\\circ\\mathrm{C}$.\n3. Thus $m=70/(4.2\\times20)=0.833\\,\\mathrm{kg}$.\n\nChecking the options:\n- A: matches $0.83\\,\\mathrm{kg}$.\n- B: halves the useful energy or doubles the temperature rise, producing half the permitted water mass.\n- C: uses the efficiency value $0.70$ as though it were a mass and never applies $Q=mc\\Delta T$.\n- D: uses the full $100\\,\\mathrm{kJ}$ released by the fuel and ignores the $70\\%$ transfer limit.\n- E: divides by an incomplete heat-capacity term and therefore allows more water than $70\\,\\mathrm{kJ}$ can heat.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B ($0.42\\,\\mathrm{kg}$): Halving useful energy or doubling the temperature rise gives half the correct water mass.\nCorrection: Use $Q=mc\\Delta T$ with $c=4.2\\,\\mathrm{kJ\\,kg^{-1}\\,K^{-1}}$ and $\\Delta T=20^\\circ\\mathrm{C}$.",
+        "solution.commonErrorCauses.1": "Choosing C ($0.70\\,\\mathrm{kg}$): Treating dimensionless efficiency $0.70$ as water mass skips both the actual heat transfer and substitution into $Q=mc\\Delta T$.\nCorrection: Use $Q=mc\\Delta T$ with $c=4.2\\,\\mathrm{kJ\\,kg^{-1}\\,K^{-1}}$ and $\\Delta T=20^\\circ\\mathrm{C}$.",
+        "solution.commonErrorCauses.2": "Choosing D ($1.19\\,\\mathrm{kg}$): Using all $100\\,\\mathrm{kJ}$ released by the fuel ignores that only $70\\%$ reaches the water.\nCorrection: Use $Q=mc\\Delta T$ with $c=4.2\\,\\mathrm{kJ\\,kg^{-1}\\,K^{-1}}$ and $\\Delta T=20^\\circ\\mathrm{C}$.",
+        "solution.commonErrorCauses.3": "Choosing E ($1.67\\,\\mathrm{kg}$): An incomplete heat capacity term in the denominator overestimates the water mass that $70\\,\\mathrm{kJ}$ can heat.\nCorrection: Use $Q=mc\\Delta T$ with $c=4.2\\,\\mathrm{kJ\\,kg^{-1}\\,K^{-1}}$ and $\\Delta T=20^\\circ\\mathrm{C}$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-B157F67BC643-R4",
+      "sourceHash": "a0a54233194ce6f9cf76c97597ac7511220d7c69bee29e62e30ab09b80ca6d79",
+      "cn": {
+        "content.title": "路径$P$的估算值为$\\Delta H=120-2E$，路径$Q$的估算值为$\\Delta H=E-330$，其中$E$是以$\\mathrm{kJ\\,mol^{-1}}$为单位的平均键能。",
+        "content.blocks.0.text": "路径$P$的估算值为$\\Delta H=120-2E$，路径$Q$的估算值为$\\Delta H=E-330$，其中$E$是以$\\mathrm{kJ\\,mol^{-1}}$为单位的平均键能。",
+        "content.blocks.1.text": "$E$取何值时两条路径的放热量相同？",
+        "solution.correctSolution": "已知条件:\n- 路径$P$的估算值为$\\Delta H=120-2E$，路径$Q$的估算值为$\\Delta H=E-330$，其中$E$是以$\\mathrm{kJ\\,mol^{-1}}$为单位的平均键能。$E$取何值时两条路径的放热量相同？\n\n解题步骤:\n1. 两条路径放热量相同要求$120-2E=E-330$。\n2. 整理得$3E=450$。\n3. 因此$E=150\\,\\mathrm{kJ\\,mol^{-1}}$。\n\n选项核对:\n- A: 移项时符号出错，丢掉了$450$差值的一部分。\n- B: 与$150$相符。\n- C: 合并$E$的系数时出错，没有得到$3E=450$。\n- D: 常数移项正确，却除以了错误的系数。\n- E: 直接报告中间常数$450$，没有除以系数 3。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Bond energies, enthalpy changes and uncertainty calculations",
+        "solution.reviewGuidance": "List every bond broken and formed using the stoichiometric coefficients, then substitute into $\\Delta H=\\Sigma E_{broken}-\\Sigma E_{formed}$. Check the enthalpy sign, bond counts and uncertainty multipliers against the list.",
+        "solution.correctSolution": "Given:\n- Pathway $P$ has estimated $\\Delta H=120-2E$ and pathway $Q$ has estimated $\\Delta H=E-330$, where $E$ is an average bond energy in $\\mathrm{kJ\\,mol^{-1}}$. For what value of $E$ are the pathways equally exothermic?\n\nSteps:\n1. Equally exothermic pathways require $120-2E=E-330$.\n2. Rearranging gives $3E=450$.\n3. Therefore $E=150\\,\\mathrm{kJ\\,mol^{-1}}$.\n\nChecking the options:\n- A: rearranges the equality with the wrong sign and loses part of the $450$ difference.\n- B: matches $150$.\n- C: combines coefficients of $E$ incorrectly instead of obtaining $3E=450$.\n- D: moves the constants correctly but divides by an incorrect coefficient.\n- E: reports the intermediate constant $450$ without dividing by the coefficient three.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A ($70$): A sign error when rearranging loses part of the $450$ difference.\nCorrection: Rearranging correctly gives $3E=450$.",
+        "solution.commonErrorCauses.1": "Choosing C ($110$): Combining the coefficients of $E$ incorrectly fails to give $3E=450$.\nCorrection: Rearranging correctly gives $3E=450$.",
+        "solution.commonErrorCauses.2": "Choosing D ($210$): Moving the constants correctly but dividing by the wrong coefficient.\nCorrection: Rearranging correctly gives $3E=450$.",
+        "solution.commonErrorCauses.3": "Choosing E ($450$): Reporting the intermediate value $450$ without dividing by 3.\nCorrection: Rearranging correctly gives $3E=450$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-B1686B12BB2B-R4",
+      "sourceHash": "6e808f8006697d271e19e0d7f3a31e123562a0ca3b45693a0d86af265d41f4f0",
+      "cn": {
+        "content.title": "一份报告声称：“路线$P$的百分产率更高，所以原子经济性也一定更高。”主要错误是什么？",
+        "content.blocks.0.text": "一份报告声称：“路线$P$的百分产率更高，所以原子经济性也一定更高。”主要错误是什么？",
+        "content.options.0.text": "百分产率可超过$100\\%$",
+        "content.options.1.text": "原子经济性只适用于气体",
+        "content.options.2.text": "产率越高，副产物一定越多",
+        "content.options.3.text": "计算原子经济性时要计入催化剂质量",
+        "content.options.4.text": "原子经济性取决于按化学计量计算的产物和副产物质量，与实测产率无关",
+        "solution.correctSolution": "已知条件:\n- 一份报告声称：“路线$P$的百分产率更高，所以原子经济性也一定更高。”主要错误是什么？\n\n解题步骤:\n1. 百分产率比较实际产量和理论产量。\n2. 原子经济性根据配平的方程式和目标产物的式量计算。\n3. 一条路线可能产率高而原子经济性低，反之亦然。\n\n选项核对:\n- A: 提出不成立的百分产率通则，却未涉及原子经济性的定义。\n- B: 将原子经济性限定于气体，实际上它普遍适用于配平的反应。\n- C: 认为产率更高必然产生更多副产物，这并非化学计量关系的必然结果。\n- D: 将催化剂计入反应物与产物质量比，尽管催化剂不按化学计量消耗。\n- E: 与原子经济性取决于按化学计量计算的产物和副产物质量，与实测产率无关相符。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A（百分产率可超过$100\\%$）：提出关于百分产率的不成立普遍命题，没有回答原子经济性的定义。\n修正：原子经济性由配平方程和目标产物的式量计算。",
+        "solution.commonErrorCauses.1": "选择 B（原子经济性只适用于气体）：把原子经济性限制在气体反应中，实际上它适用于一般配平反应。\n修正：原子经济性由配平方程和目标产物的式量计算。",
+        "solution.commonErrorCauses.2": "选择 C（产率越高，副产物一定越多）：声称产率越高必然产生越多副产物，这不是化学计量关系能够推出的。\n修正：原子经济性由配平方程和目标产物的式量计算。",
+        "solution.commonErrorCauses.3": "选择 D（计算原子经济性时要计入催化剂质量）：把催化剂计入反应物与产物的质量比，但催化剂不按化学计量被消耗。\n修正：原子经济性由配平方程和目标产物的式量计算。"
+      },
+      "en": {
+        "solution.examFocus": "Industrial routes, yields, recycling and resource efficiency",
+        "solution.reviewGuidance": "Calculate each route separately, allowing for step yields or the single recycling pass permitted, then compare amounts of the same final product. Distinguish percentage yield, atom economy, recovery rate and economic value.",
+        "solution.correctSolution": "Given:\n- A report claims: 'Route $P$ has the higher percentage yield, so it must also have the higher atom economy.' What is the main error?\n\nSteps:\n1. Percentage yield compares actual with theoretical amount obtained.\n2. Atom economy is calculated from the balanced equation and desired-product formula mass.\n3. A route can have high yield but poor atom economy, or the reverse.\n\nChecking the options:\n- A: introduces an impossible general statement about percentage yield instead of addressing the atom-economy definition.\n- B: restricts atom economy to gases even though it applies to balanced reactions in general.\n- C: claims higher yield necessarily creates more by-products, which is not a stoichiometric consequence.\n- D: includes a catalyst in the reactant-product mass ratio even though a catalyst is not consumed stoichiometrically.\n- E: matches Atom economy depends on stoichiometric product and by-product masses, not the measured yield.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A (Percentage yield can exceed $100\\%$): Making an invalid general claim about percentage yield instead of addressing the definition of atom economy.\nCorrection: Calculate atom economy from the balanced equation and the formula mass of the desired product.",
+        "solution.commonErrorCauses.1": "Choosing B (Atom economy applies only to gases): Restricting atom economy to gases when it applies to balanced reactions generally.\nCorrection: Calculate atom economy from the balanced equation and the formula mass of the desired product.",
+        "solution.commonErrorCauses.2": "Choosing C (Higher yield always means more by-products): Claiming higher yields necessarily produce more by-products does not follow from stoichiometry.\nCorrection: Calculate atom economy from the balanced equation and the formula mass of the desired product.",
+        "solution.commonErrorCauses.3": "Choosing D (Catalysts are included in atom-economy mass): Including a catalyst in the reactant-to-product mass ratio overlooks that it is not consumed stoichiometrically.\nCorrection: Calculate atom economy from the balanced equation and the formula mass of the desired product."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-BF5A421DCAB5-R4",
+      "sourceHash": "8b79501dfe0980c9897d927c44228db7867afcf8f150778f676c35f1fc109e53",
+      "cn": {
+        "content.title": "一名学生认为，通过保温使反应热的保留比例翻倍，产率也一定翻倍。哪项回应最恰当？",
+        "content.blocks.0.text": "一名学生认为，通过保温使反应热的保留比例翻倍，产率也一定翻倍。哪项回应最恰当？",
+        "content.options.0.text": "对所有放热反应都正确",
+        "content.options.1.text": "只有反应物用量翻倍时才正确",
+        "content.options.2.text": "错误，因为保温一定降低产率",
+        "content.options.3.text": "只要有催化剂就正确",
+        "content.options.4.text": "错误，保热率和化学产率是不同的量，除非已明确温度与产率的具体关系，否则不能据此推断",
+        "solution.correctSolution": "已知条件:\n- 一名学生认为，通过保温使反应热的保留比例翻倍，产率也一定翻倍。哪项回应最恰当？\n\n解题步骤:\n1. 热效率描述能量转移或保留的情况。\n2. 化学产率取决于转化、平衡、动力学和物料损失。\n3. 没有明确的过程模型，就不能假设两者存在某种定量关系。\n\n选项核对:\n- A: 保留热量与物料转化是不同的测量量，却据此断言存在普遍的产率规律。\n- B: 将结论与反应物用量联系起来，仍无法证明保热率与产率成正比。\n- C: 用相反但同样缺乏依据的说法取代原说法，声称保温一定降低产率。\n- D: 把有催化剂当作定量关系的证据，催化剂本身并未提供这种关系。\n- E: 与错误，保热率和化学产率是不同的量，除非已明确温度与产率的具体关系，否则不能据此推断相符。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A（对所有放热反应都正确）：把测得的保留热量与物料转化率当成同一变量，错误推出普遍的产率规律。\n修正：化学产率由转化、平衡、动力学和物料损失共同决定，不能由单一热量指标推出。",
+        "solution.commonErrorCauses.1": "选择 B（只有反应物用量翻倍时才正确）：把结论与反应物用量相连，但这仍不能证明热量保留率与产率成正比。\n修正：化学产率由转化、平衡、动力学和物料损失共同决定，不能由单一热量指标推出。",
+        "solution.commonErrorCauses.2": "选择 C（错误，因为保温一定降低产率）：用相反方向的无证据断言替代原断言，声称保温一定降低产率。\n修正：化学产率由转化、平衡、动力学和物料损失共同决定，不能由单一热量指标推出。",
+        "solution.commonErrorCauses.3": "选择 D（只要有催化剂就正确）：把存在催化剂当成数值关系的证据，而催化剂本身不能给出该比例。\n修正：化学产率由转化、平衡、动力学和物料损失共同决定，不能由单一热量指标推出。"
+      },
+      "en": {
+        "solution.examFocus": "Energy transfer, efficiency and calorimetry",
+        "solution.reviewGuidance": "Distinguish total energy released from useful energy absorbed. Retain units throughout $Q=mc\\Delta T$ or efficiency calculations. Match each percentage to the correct energy transfer.",
+        "solution.correctSolution": "Given:\n- A student says that doubling the fraction of reaction heat retained by insulation must double the product yield. What is the best response?\n\nSteps:\n1. Thermal efficiency describes energy transfer or retention.\n2. Chemical yield depends on conversion, equilibrium, kinetics and losses of material.\n3. A numerical relation between the two cannot be assumed without an explicit process model.\n\nChecking the options:\n- A: asserts a universal yield law even though retained heat and material conversion are different measured quantities.\n- B: links the claim to reactant amount, which still does not establish a proportional heat-retention–yield relation.\n- C: replaces one unsupported direction with the opposite unsupported claim that insulation always lowers yield.\n- D: uses the presence of a catalyst as evidence for a numerical relation that the catalyst does not provide.\n- E: matches Incorrect: heat retention and chemical yield are different quantities unless a specific temperature-yield relation is established.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A (Correct for every exothermic reaction): Equating measured heat retention with material conversion leads to a false universal yield rule.\nCorrection: Chemical yield depends on conversion, equilibrium, kinetics and material losses. Heat alone cannot determine it.",
+        "solution.commonErrorCauses.1": "Choosing B (Correct only if reactant amount doubles): Linking the conclusion to reactant amount still fails to show that yield is proportional to heat retention.\nCorrection: Chemical yield depends on conversion, equilibrium, kinetics and material losses. Heat alone cannot determine it.",
+        "solution.commonErrorCauses.2": "Choosing C (Incorrect because insulation always lowers yield): Replacing the original claim with the equally unsupported opposite claim that insulation always reduces yield.\nCorrection: Chemical yield depends on conversion, equilibrium, kinetics and material losses. Heat alone cannot determine it.",
+        "solution.commonErrorCauses.3": "Choosing D (Correct whenever a catalyst is present): Treating a catalyst as proof of a numerical ratio it cannot establish.\nCorrection: Chemical yield depends on conversion, equilibrium, kinetics and material losses. Heat alone cannot determine it."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-C67A003AEB40-R4",
+      "sourceHash": "c3e8a8c67dfd3643db1aa176df6e41e346d32d1225851f0bc40bbf30ae063e18",
+      "cn": {
+        "content.title": "路线$P$加热$100\\,\\mathrm{g}$纯度为$90\\%$的$\\mathrm{Ca}\\mathrm{C}\\mathrm{O}_{3}$，路线$Q$加热$168\\,\\mathrm{g}$纯度为$80\\%$的$\\mathrm{Na}\\mathrm{H}\\mathrm{C}\\mathrm{O}_{3}$。两者均完全分解。在$RTP$下，气体摩尔体积为$24\\,\\mathrm{dm^{3}}\\,\\mathrm{mol^{-1}}$。",
+        "content.blocks.0.text": "路线$P$加热$100\\,\\mathrm{g}$纯度为$90\\%$的$\\mathrm{Ca}\\mathrm{C}\\mathrm{O}_{3}$，路线$Q$加热$168\\,\\mathrm{g}$纯度为$80\\%$的$\\mathrm{Na}\\mathrm{H}\\mathrm{C}\\mathrm{O}_{3}$。两者均完全分解。在$RTP$下，气体摩尔体积为$24\\,\\mathrm{dm^{3}}\\,\\mathrm{mol^{-1}}$。",
+        "content.blocks.1.text": "哪条路线生成的$\\mathrm{CO_2}$更多？多多少？取$M_r(\\mathrm{Ca}\\mathrm{C}\\mathrm{O}_{3})=100$和$M_r(\\mathrm{Na}\\mathrm{H}\\mathrm{C}\\mathrm{O}_{3})=84$。",
+        "content.options.0.text": "P 多$4.8\\,\\mathrm{dm^{3}}$",
+        "content.options.1.text": "体积相等",
+        "content.options.2.text": "P 多$2.4\\,\\mathrm{dm^{3}}$",
+        "content.options.3.text": "Q 多$2.4\\,\\mathrm{dm^{3}}$",
+        "content.options.4.text": "Q 多$4.8\\,\\mathrm{dm^{3}}$",
+        "solution.correctSolution": "已知条件:\n- 路线$P$加热$100\\,\\mathrm{g}$纯度为$90\\%$的$\\mathrm{Ca}\\mathrm{C}\\mathrm{O}_{3}$，路线$Q$加热$168\\,\\mathrm{g}$纯度为$80\\%$的$\\mathrm{Na}\\mathrm{H}\\mathrm{C}\\mathrm{O}_{3}$。两者均完全分解。在$RTP$下，气体摩尔体积为$24\\,\\mathrm{dm^{3}}\\,\\mathrm{mol^{-1}}$。哪条路线生成的$\\mathrm{CO_2}$更多？多多少？取$M_r(\\mathrm{Ca}\\mathrm{C}\\mathrm{O}_{3})=100$和$M_r(\\mathrm{Na}\\mathrm{H}\\mathrm{C}\\mathrm{O}_{3})=84$。\n\n解题步骤:\n1. 路线$P$中含有$0.90\\,\\mathrm{mol}$的$\\mathrm{CaCO_3}$，因此生成$0.90\\,\\mathrm{mol}$的$\\mathrm{CO_2}$，即$21.6\\,\\mathrm{dm^3}$。\n2. 路线$Q$中含有$1.60\\,\\mathrm{mol}$的$\\mathrm{NaHCO_3}$。因每两摩尔生成一摩尔$\\mathrm{CO_2}$，所以得到$0.80\\,\\mathrm{mol}=19.2\\,\\mathrm{dm^3}$。\n3. 因此路线$P$多生成$2.4\\,\\mathrm{dm^3}$。\n\n选项核对:\n- A: 将实际差值$2.4\\,\\mathrm{dm^3}$加倍，通常是忘记两个碳酸氢根只生成一个二氧化碳分子。\n- B: 忽略纯度或碳酸氢根的$2:1$计量关系，认为两条路线产量相同。\n- C: 与P 多$2.4\\,\\mathrm{dm^{3}}$相符。\n- D: 差值正确，却弄反了哪条路线生成更多二氧化碳。\n- E: 将差值加倍，还误认为路线 Q 产量更多。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A（P 多$4.8\\,\\mathrm{dm^{3}}$）：把实际 $2.4\\,\\mathrm{dm^3}$ 差值加倍，通常源于忘记两个碳酸氢根只生成一个二氧化碳。\n修正：路线 Q 含 $1.60\\,\\mathrm{mol}$ $\\mathrm{NaHCO_3}$；两摩尔生成一摩尔 $\\mathrm{CO_2}$，故得 $0.80\\,\\mathrm{mol}=19.2\\,\\mathrm{dm^3}$。",
+        "solution.commonErrorCauses.1": "选择 B（体积相等）：忽略纯度或碳酸氢根的 $2:1$ 计量关系，错误认为两条路线相同。\n修正：路线 Q 含 $1.60\\,\\mathrm{mol}$ $\\mathrm{NaHCO_3}$；两摩尔生成一摩尔 $\\mathrm{CO_2}$，故得 $0.80\\,\\mathrm{mol}=19.2\\,\\mathrm{dm^3}$。",
+        "solution.commonErrorCauses.2": "选择 D（Q 多$2.4\\,\\mathrm{dm^{3}}$）：差值计算正确，却倒置了二氧化碳产量较高的路线。\n修正：路线 Q 含 $1.60\\,\\mathrm{mol}$ $\\mathrm{NaHCO_3}$；两摩尔生成一摩尔 $\\mathrm{CO_2}$，故得 $0.80\\,\\mathrm{mol}=19.2\\,\\mathrm{dm^3}$。",
+        "solution.commonErrorCauses.3": "选择 E（Q 多$4.8\\,\\mathrm{dm^{3}}$）：既把差值加倍，又把优势错误归给路线 Q。\n修正：路线 Q 含 $1.60\\,\\mathrm{mol}$ $\\mathrm{NaHCO_3}$；两摩尔生成一摩尔 $\\mathrm{CO_2}$，故得 $0.80\\,\\mathrm{mol}=19.2\\,\\mathrm{dm^3}$。"
+      },
+      "en": {
+        "solution.examFocus": "Electron transfer and product identification in redox reactions",
+        "solution.reviewGuidance": "Identify the electron count for oxidation or reduction of each species before assessing current efficiency or competing cathode reactions. Identify which half-reactions use the current and calculate the useful product fraction.",
+        "solution.correctSolution": "Given:\n- Route $P$ heats $100\\,\\mathrm{g}$ of $90\\%$ pure $\\mathrm{Ca}\\mathrm{C}\\mathrm{O}_{3}$. Route $Q$ heats $168\\,\\mathrm{g}$ of $80\\%$ pure $\\mathrm{Na}\\mathrm{H}\\mathrm{C}\\mathrm{O}_{3}$. Both decompose completely. At $RTP$, molar gas volume is $24\\,\\mathrm{dm^{3}}\\,\\mathrm{mol^{-1}}$. Which produces more $\\mathrm{CO_2}$, and by how much? Use $M_r(\\mathrm{Ca}\\mathrm{C}\\mathrm{O}_{3})=100$ and $M_r(\\mathrm{Na}\\mathrm{H}\\mathrm{C}\\mathrm{O}_{3})=84$.\n\nSteps:\n1. Route $P$ contains $0.90\\,\\mathrm{mol}$ of $\\mathrm{CaCO_3}$ and therefore gives $0.90\\,\\mathrm{mol}$ of $\\mathrm{CO_2}$, or $21.6\\,\\mathrm{dm^3}$.\n2. Route $Q$ contains $1.60\\,\\mathrm{mol}$ of $\\mathrm{NaHCO_3}$. Since two moles give one mole of $\\mathrm{CO_2}$, it produces $0.80\\,\\mathrm{mol}=19.2\\,\\mathrm{dm^3}$.\n3. Route $P$ therefore gives $2.4\\,\\mathrm{dm^3}$ more.\n\nChecking the options:\n- A: doubles the actual $2.4\\,\\mathrm{dm^3}$ difference, typically by forgetting that two hydrogencarbonates give one carbon dioxide.\n- B: treats the two routes as equal after overlooking purity or the $2:1$ hydrogencarbonate stoichiometry.\n- C: matches P by $2.4\\,\\mathrm{dm^{3}}$.\n- D: finds the correct difference but reverses which route produces more carbon dioxide.\n- E: both doubles the difference and assigns the advantage to route Q.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A (P by $4.8\\,\\mathrm{dm^{3}}$): Doubling the actual difference $2.4\\,\\mathrm{dm^3}$, usually by forgetting that two hydrogencarbonate ions produce one carbon dioxide molecule.\nCorrection: Route Q contains $1.60\\,\\mathrm{mol}$ of $\\mathrm{NaHCO_3}$. Two moles give one mole of $\\mathrm{CO_2}$, yielding $0.80\\,\\mathrm{mol}=19.2\\,\\mathrm{dm^3}$.",
+        "solution.commonErrorCauses.1": "Choosing B (Equal volumes): Ignoring purity or the $2:1$ hydrogencarbonate ratio leads to equal outputs in error.\nCorrection: Route Q contains $1.60\\,\\mathrm{mol}$ of $\\mathrm{NaHCO_3}$. Two moles give one mole of $\\mathrm{CO_2}$, yielding $0.80\\,\\mathrm{mol}=19.2\\,\\mathrm{dm^3}$.",
+        "solution.commonErrorCauses.2": "Choosing D (Q by $2.4\\,\\mathrm{dm^{3}}$): Finding the correct difference but reversing which route produces more carbon dioxide.\nCorrection: Route Q contains $1.60\\,\\mathrm{mol}$ of $\\mathrm{NaHCO_3}$. Two moles give one mole of $\\mathrm{CO_2}$, yielding $0.80\\,\\mathrm{mol}=19.2\\,\\mathrm{dm^3}$.",
+        "solution.commonErrorCauses.3": "Choosing E (Q by $4.8\\,\\mathrm{dm^{3}}$): Doubling the difference and wrongly giving route Q the advantage.\nCorrection: Route Q contains $1.60\\,\\mathrm{mol}$ of $\\mathrm{NaHCO_3}$. Two moles give one mole of $\\mathrm{CO_2}$, yielding $0.80\\,\\mathrm{mol}=19.2\\,\\mathrm{dm^3}$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-C9256A607FDD-R4",
+      "sourceHash": "6c673341a6aeb9dfee889f69638da2812d59fc8c4ac5bfa453729b9d9e1741f7",
+      "cn": {
+        "content.title": "用电荷量 It 使$\\mathrm{Cu}^{2+}$析出铜。现换成由$\\mathrm{Al}^{3+}$析出铝的电解池。",
+        "content.blocks.0.text": "用电荷量 It 使$\\mathrm{Cu}^{2+}$析出铜。现换成由$\\mathrm{Al}^{3+}$析出铝的电解池。",
+        "content.blocks.1.text": "要析出相同质量的金属，It 应乘以多少？取$A_r(\\mathrm{Cu})=63.5$和$A_r(\\mathrm{Al})=27.0$。",
+        "solution.correctSolution": "已知条件:\n- 用电荷量 It 使$\\mathrm{Cu}^{2+}$析出铜。现换成由$\\mathrm{Al}^{3+}$析出铝的电解池。要析出相同质量的金属，It 应乘以多少？取$A_r(\\mathrm{Cu})=63.5$和$A_r(\\mathrm{Al})=27.0$。\n\n解题步骤:\n1. 析出质量与$Q A_r/z$成正比。\n2. 质量相等时，$Q_Al/Q_Cu=(63.5/2)/(27/3)$。\n3. 这个比值为$31.75/9=3.53$。\n\n选项核对:\n- A: 颠倒所需的电荷量之比，因而认为铝需要更少电荷。\n- B: 只用原子质量比，未正确处理离子电荷数。\n- C: 使用了$3:2$的电子数比，却忽略原子质量不同。\n- D: 与$3.53$相符。\n- E: 错误组合原子质量比和电荷比，得到偏小的倍数。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Electrode reactions, electron stoichiometry and electrolysis products",
+        "solution.reviewGuidance": "Write $Q=It$, convert charge to moles of electrons, use the half-equation to find the product and apply its molar mass. Keep charge, electron amount, electrode product and limiting ion consistent.",
+        "solution.correctSolution": "Given:\n- Copper is deposited from $\\mathrm{Cu}^{2+}$ using charge It. The cell is replaced by one depositing aluminium from $\\mathrm{Al}^{3+}$. What factor must multiply It to deposit the same mass? Use $A_r(\\mathrm{Cu})=63.5$ and $A_r(\\mathrm{Al})=27.0$.\n\nSteps:\n1. Deposited mass is proportional to $Q A_r/z$.\n2. For equal masses, $Q_Al/Q_Cu=(63.5/2)/(27/3)$.\n3. This ratio is $31.75/9=3.53$.\n\nChecking the options:\n- A: inverts the required charge ratio and therefore predicts less charge for aluminium.\n- B: uses only an atomic-mass ratio and mishandles the ionic charge factors.\n- C: uses the $3:2$ electron-number ratio but ignores the different atomic masses.\n- D: matches $3.53$.\n- E: combines the atomic-mass and charge ratios incorrectly, giving too small a multiplier.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A ($0.28$): Inverting the charge ratio incorrectly predicts that aluminium needs less charge.\nCorrection: For equal masses, $Q_{Al}/Q_{Cu}=(63.5/2)/(27/3)$.",
+        "solution.commonErrorCauses.1": "Choosing B ($0.57$): Using only the atomic mass ratio and mishandling the charges of the two ions.\nCorrection: For equal masses, $Q_{Al}/Q_{Cu}=(63.5/2)/(27/3)$.",
+        "solution.commonErrorCauses.2": "Choosing C ($1.50$): Using only the $3:2$ electron ratio ignores the different atomic masses.\nCorrection: For equal masses, $Q_{Al}/Q_{Cu}=(63.5/2)/(27/3)$.",
+        "solution.commonErrorCauses.3": "Choosing E ($2.35$): Combining the atomic mass and charge ratios incorrectly gives too small a multiplier.\nCorrection: For equal masses, $Q_{Al}/Q_{Cu}=(63.5/2)/(27/3)$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-D04F697887D6-R4",
+      "sourceHash": "93e60bb48e35220e0e106e00e53c611c4aeae7dac3ed2ba8c20ea2ae89b1bc5a",
+      "cn": {
+        "content.title": "混合气体含有$\\mathrm{CO_2}$和$\\mathrm{C}\\mathrm{H}_{4}$，物质的量之比为$2:1$，总物质的量为$0.600\\,\\mathrm{mol}$。",
+        "content.blocks.0.text": "混合气体含有$\\mathrm{CO_2}$和$\\mathrm{C}\\mathrm{H}_{4}$，物质的量之比为$2:1$，总物质的量为$0.600\\,\\mathrm{mol}$。",
+        "content.blocks.1.text": "混合气体的质量是多少？",
+        "solution.correctSolution": "已知条件:\n- 混合气体含有$\\mathrm{CO_2}$和$\\mathrm{C}\\mathrm{H}_{4}$，物质的量之比为$2:1$，总物质的量为$0.600\\,\\mathrm{mol}$。混合气体的质量是多少？\n\n解题步骤:\n1. 混合物中含$0.400\\,\\mathrm{mol}\\,\\mathrm{CO_2}$和$0.200\\,\\mathrm{mol}\\,\\mathrm{C}\\mathrm{H}_{4}$。\n2. 质量为$0.400 \\times 44 + 0.200 \\times 16$。\n3. 这等于$20.8\\,\\mathrm{g}$。\n\n选项核对:\n- A: 只计算甲烷的贡献，或将$2:1$的配比用于质量而非物质的量。\n- B: 与$20.8\\,\\mathrm{g}$相符。\n- C: 将全部混合气体视为摩尔质量为$16\\,\\mathrm{g\\,mol^{-1}}$的甲烷。\n- D: 只计入$0.400\\,\\mathrm{mol}$二氧化碳的质量，漏掉甲烷。\n- E: 将全部混合物视为二氧化碳，或没有按$2:1$的比例分配总物质的量。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Chemical equations, gas volumes and stoichiometry",
+        "solution.reviewGuidance": "Review task: balance the equation first, then compare gas volumes or particle counts under the stated conditions. Aim to account for all species remaining gaseous after heating, cooling and condensation in line with the coefficients.",
+        "solution.correctSolution": "Given:\n- A gas mixture contains $\\mathrm{CO_2}$ and $\\mathrm{C}\\mathrm{H}_{4}$ in mole ratio $2:1$. Its total amount is $0.600\\,\\mathrm{mol}$. What is its mass?\n\nSteps:\n1. The mixture contains $0.400\\,\\mathrm{mol}\\,\\mathrm{CO_2}$ and $0.200\\,\\mathrm{mol}\\,\\mathrm{C}\\mathrm{H}_{4}$.\n2. Its mass is $0.400 \\times 44 + 0.200 \\times 16$.\n3. This equals $20.8\\,\\mathrm{g}$.\n\nChecking the options:\n- A: uses the methane contribution alone or applies the $2:1$ ratio to mass instead of amount.\n- B: matches $20.8\\,\\mathrm{g}$.\n- C: treats the entire mixture as methane with molar mass $16\\,\\mathrm{g\\,mol^{-1}}$.\n- D: uses only the $0.400\\,\\mathrm{mol}$ carbon-dioxide mass and omits methane.\n- E: treats the entire mixture as carbon dioxide or fails to divide the total amount in the $2:1$ ratio.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A ($12.8\\,\\mathrm{g}$): Counting only methane or applying the $2:1$ ratio to mass rather than amount.\nCorrection: The total mass is $0.400\\times44+0.200\\times16$.",
+        "solution.commonErrorCauses.1": "Choosing C ($16.0\\,\\mathrm{g}$): Treating the whole mixture as methane of molar mass $16\\,\\mathrm{g\\,mol^{-1}}$.\nCorrection: The total mass is $0.400\\times44+0.200\\times16$.",
+        "solution.commonErrorCauses.2": "Choosing D ($17.6\\,\\mathrm{g}$): Counting only the mass of $0.400\\,\\mathrm{mol}$ of carbon dioxide omits the contribution of $0.200\\,\\mathrm{mol}$ of methane.\nCorrection: The total mass is $0.400\\times44+0.200\\times16$.",
+        "solution.commonErrorCauses.3": "Choosing E ($26.4\\,\\mathrm{g}$): Treating the mixture as carbon dioxide or failing to split the total amount in the ratio $2:1$.\nCorrection: The total mass is $0.400\\times44+0.200\\times16$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-D0A50E79F5BD-R4",
+      "sourceHash": "4bdcdc056e5c3d53ecf020b9140f5dbdd3524fe94af2ea88e66a9484e2e74e2f",
+      "cn": {
+        "content.title": "实验 P 用$50\\,\\mathrm{cm^{3}}$浓度为$0.200\\,\\mathrm{mol}\\,dm^{-3}$的酸溶液，实验 Q 用$25\\,\\mathrm{cm^{3}}$浓度为$0.400\\,\\mathrm{mol}\\,dm^{-3}$的同种酸溶液。分别将它们加到等量的过量金属中，该金属与酸按$1:1$反应。",
+        "content.blocks.0.text": "实验 P 用$50\\,\\mathrm{cm^{3}}$浓度为$0.200\\,\\mathrm{mol}\\,dm^{-3}$的酸溶液，实验 Q 用$25\\,\\mathrm{cm^{3}}$浓度为$0.400\\,\\mathrm{mol}\\,dm^{-3}$的同种酸溶液。分别将它们加到等量的过量金属中，该金属与酸按$1:1$反应。",
+        "content.blocks.1.text": "两次实验中理论上参与反应的金属的物质的量相比如何？",
+        "content.options.0.text": "P 是 Q 的一半",
+        "content.options.1.text": "P 是 Q 的两倍",
+        "content.options.2.text": "两者相等",
+        "content.options.3.text": "P 是 Q 的四倍",
+        "content.options.4.text": "需要知道反应时间才能比较",
+        "solution.correctSolution": "已知条件:\n- 实验 P 用$50\\,\\mathrm{cm^{3}}$浓度为$0.200\\,\\mathrm{mol}\\,dm^{-3}$的酸溶液，实验 Q 用$25\\,\\mathrm{cm^{3}}$浓度为$0.400\\,\\mathrm{mol}\\,dm^{-3}$的同种酸溶液。分别将它们加到等量的过量金属中，该金属与酸按$1:1$反应。两次实验中理论上参与反应的金属的物质的量相比如何？\n\n解题步骤:\n1. P 中有$0.050 \\times 0.200=0.0100$ mol 酸。\n2. Q 中有$0.025 \\times 0.400=0.0100$ mol 酸。\n3. 酸仍是限量试剂，反应计量比为$1:1$，所以参与反应的金属的物质的量相等。\n\n选项核对:\n- A: 只比较溶液体积，忽略 Q 的浓度是 P 的两倍。\n- B: 只比较浓度，忽略 P 的体积是 Q 的两倍。\n- C: 与两者相等相符。\n- D: 将两个二倍的差异相乘，未对每份溶液分别使用$n=cV$。\n- E: 依据反应时间判断，但问题求的是金属过量时的理论反应量。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A（P 是 Q 的一半）：只比较溶液体积，忽略 Q 的浓度是 P 的两倍。\n修正：Q 中酸的物质的量为 $0.025\\times0.400=0.0100\\,\\mathrm{mol}$。",
+        "solution.commonErrorCauses.1": "选择 B（P 是 Q 的两倍）：只比较浓度，忽略 P 的体积是 Q 的两倍。\n修正：Q 中酸的物质的量为 $0.025\\times0.400=0.0100\\,\\mathrm{mol}$。",
+        "solution.commonErrorCauses.2": "选择 D（P 是 Q 的四倍）：把两个二倍差异直接相乘，而没有分别使用 $n=cV$。\n修正：Q 中酸的物质的量为 $0.025\\times0.400=0.0100\\,\\mathrm{mol}$。",
+        "solution.commonErrorCauses.3": "选择 E（需要知道反应时间才能比较）：使用反应时间作判断，但题目问的是金属过量时的理论物质的量。\n修正：Q 中酸的物质的量为 $0.025\\times0.400=0.0100\\,\\mathrm{mol}$。"
+      },
+      "en": {
+        "solution.examFocus": "Limiting reagents and mass calculations from equations",
+        "solution.reviewGuidance": "Use the balanced equation to identify the limiting reagent and calculate product or remainder. Check mass conservation and units. Distinguish the final product amount from the initial total, excess reagent amount and theoretical yield.",
+        "solution.correctSolution": "Given:\n- Experiment P uses $50\\,\\mathrm{cm^{3}}$ of $0.200\\,\\mathrm{mol}\\,dm^{-3}$ acid. Experiment Q uses $25\\,\\mathrm{cm^{3}}$ of $0.400\\,\\mathrm{mol}\\,dm^{-3}$ of the same acid. Each is added to an identical excess of metal that reacts $1:1$ with the acid. How do the theoretical metal amounts reacted compare?\n\nSteps:\n1. P contains $0.050 \\times 0.200=0.0100$ mol acid.\n2. Q contains $0.025 \\times 0.400=0.0100$ mol acid.\n3. Because acid remains limiting with $1:1$ stoichiometry, equal metal amounts react.\n\nChecking the options:\n- A: compares solution volumes alone and ignores that Q has twice the concentration.\n- B: compares concentrations alone and ignores that P has twice the volume.\n- C: matches They are equal.\n- D: multiplies the two factor-of-two differences instead of using $n=cV$ for each solution.\n- E: uses reaction time even though the question asks for theoretical amounts with excess metal.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A (P is half Q): Comparing only volumes overlooks that Q is twice as concentrated as P.\nCorrection: The amount of acid in Q is $0.025\\times0.400=0.0100\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.1": "Choosing B (P is twice Q): Comparing only concentrations overlooks that P has twice the volume of Q.\nCorrection: The amount of acid in Q is $0.025\\times0.400=0.0100\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.2": "Choosing D (P is four times Q): Multiplying the two factors of two instead of using $n=cV$ separately.\nCorrection: The amount of acid in Q is $0.025\\times0.400=0.0100\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.3": "Choosing E (The comparison requires reaction time): Using reaction time when the question asks for theoretical amounts with excess metal.\nCorrection: The amount of acid in Q is $0.025\\times0.400=0.0100\\,\\mathrm{mol}$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-D7492C476ABB-R4",
+      "sourceHash": "c70fe3032e125bece7d824e7528c4d7b3c1e0321b5f709b4efd387d1e31a8a71",
+      "cn": {
+        "content.title": "将$8.00\\,\\mathrm{g}$金属氧化物完全还原后剩下$6.40\\,\\mathrm{g}$铜。",
+        "content.blocks.0.text": "将$8.00\\,\\mathrm{g}$金属氧化物完全还原后剩下$6.40\\,\\mathrm{g}$铜。",
+        "content.blocks.1.text": "数据支持哪个最简式？取$A_r(\\mathrm{Cu})=63.5$和$A_r(\\mathrm{O})=16.0$。",
+        "content.options.4.text": "数据无法区分这些选项",
+        "solution.correctSolution": "已知条件:\n- 将$8.00\\,\\mathrm{g}$金属氧化物完全还原后剩下$6.40\\,\\mathrm{g}$铜。数据支持哪个最简式？取$A_r(\\mathrm{Cu})=63.5$和$A_r(\\mathrm{O})=16.0$。\n\n解题步骤:\n1. 除去的氧质量为$1.60\\,\\mathrm{g}$，即$0.100\\,\\mathrm{mol}$氧原子。\n2. 铜的物质的量为$6.40/63.5=0.1008$ mol。\n3. 物质的量之比约为$1:1$，得到$\\mathrm{Cu}\\mathrm{O}$。\n\n选项核对:\n- A: 与$\\mathrm{CuO}$相符。\n- B: 采用接近$2:1$的铜氧比，而实测比约为$1:1$。\n- C: 尽管二者的物质的量相等，却给每个铜原子配两个氧原子。\n- D: 使用了$2:3$的配比，剩余金属与氧的质量不支持该比值。\n- E: 两种元素的物质的量都可独立求出，却认为数据不足。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.3": "选择 E（数据无法区分这些选项）：声称数据不足，但两种元素的物质的量都可独立计算。\n修正：铜的物质的量为 $6.40/63.5=0.1008\\,\\mathrm{mol}$。"
+      },
+      "en": {
+        "solution.examFocus": "Element masses, amounts and empirical formulae",
+        "solution.reviewGuidance": "Convert each measured mass to moles of atoms, find the simplest integer ratio and check against the total sample mass. Explain why molecular form does not change the atom counts in the empirical formula.",
+        "solution.correctSolution": "Given:\n- An $8.00\\,\\mathrm{g}$ metal oxide is completely reduced and leaves $6.40\\,\\mathrm{g}$ copper. Which empirical formula is supported? Use $A_r(\\mathrm{Cu})=63.5$ and $A_r(\\mathrm{O})=16.0$.\n\nSteps:\n1. Oxygen removed has mass $1.60\\,\\mathrm{g}$, or $0.100\\,\\mathrm{mol}$ O atoms.\n2. Copper amount is $6.40/63.5=0.1008$ mol.\n3. The mole ratio is approximately $1:1$, giving $\\mathrm{Cu}\\mathrm{O}$.\n\nChecking the options:\n- A: matches $\\mathrm{CuO}$.\n- B: uses a copper-to-oxygen ratio close to $2:1$ instead of the measured approximately $1:1$ ratio.\n- C: assigns two oxygen atoms per copper despite the equal mole amounts.\n- D: uses a $2:3$ ratio that is unsupported by the residual metal and oxygen masses.\n- E: claims the data are insufficient even though both element amounts can be calculated independently.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B ($\\mathrm{Cu_2O}$): Using a copper-to-oxygen ratio close to $2:1$ instead of the measured mole ratio of about $1:1$.\nCorrection: The amount of copper is $6.40/63.5=0.1008\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.1": "Choosing C ($\\mathrm{CuO_2}$): Assigning two oxygen atoms per copper atom despite equal mole amounts.\nCorrection: The amount of copper is $6.40/63.5=0.1008\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.2": "Choosing D ($\\mathrm{Cu_2O_3}$): Using a ratio of $2:3$ unsupported by the remaining metal and oxygen masses.\nCorrection: The amount of copper is $6.40/63.5=0.1008\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.3": "Choosing E (The data cannot distinguish them): Claiming insufficient data although the two amounts can be found independently.\nCorrection: The amount of copper is $6.40/63.5=0.1008\\,\\mathrm{mol}$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-E1699ED7C0DC-R4-V2",
+      "sourceHash": "c3a0e91f7f2da6ca45af3ef9893323ffc85415b37eda0ae5339a1edf85025774",
+      "cn": {
+        "content.title": "相同的电荷量通过两个串联的电解池。P 池装有硝酸铅(II)水溶液，Q 池装有熔融氧化铝。",
+        "content.blocks.0.text": "相同的电荷量通过两个串联的电解池。P 池装有硝酸铅(II)水溶液，Q 池装有熔融氧化铝。",
+        "content.blocks.1.text": "析出铅与析出铝的质量比是多少？相对原子质量为$\\mathrm{Pb}=207$、$\\mathrm{Al}=27$。",
+        "content.blocks.2.alt": "P 和 Q 串联在同一直流电源上。P 含 Pb²⁺(aq)，Q 含 Al₂O₃(l)，P 的阴极与 Q 的阳极相连。",
+        "solution.reviewGuidance": "先用半反应写出每个金属离子需要多少电子，再比较每摩尔电子对应的金属质量。看到“电荷量相同”或“电解池串联”时，统一以电子的物质的量为基准，不直接比较原子量。只有电流和时间相同或总电荷量相同时，才能直接共用电子量；并联且电流不同的装置须分别计算。",
+        "solution.correctSolution": "已知条件:\n- 两个电解池串联，通过的电荷量相同。\n- 二价铅离子和三价铝离子被还原为金属。\n- 相对原子质量分别为$\\mathrm{Pb}=207$和$\\mathrm{Al}=27$。\n\n解题步骤:\n1. 电荷量相同表示通过各池的电子物质的量相同。\n2. 析出一摩尔铅需两摩尔电子，析出一摩尔铝需三摩尔电子。\n   ※ 串联保证电子物质的量相同，比较沉积质量时必须同时除以各金属离子的电荷数。\n3. 每摩尔电子对应的析出质量分别为$207/2$和$27/3$，所以质量比为$103.5:9=11.5:1$。\n\n验证：\n- 只有选项 C 与独立推导的结论$11.5:1$相符。\n\n选项核对:\n- C: 与$11.5:1$相符。\n- A: 只比较相对原子质量，没有考虑离子电荷数不同。\n- B: 将铅的质量除以二，却没有调整铝的原子质量。\n- D: 将电子数比例用作乘数而非除数。\n- E: 认为相同电荷量析出的质量相同。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Comparing metal deposits in series cells by electron balance",
+        "solution.reviewGuidance": "Write each metal half-equation to find electrons per ion, then compare the mass per mole of electrons. For “same charge” or “cells in series”, use moles of electrons as the reference rather than atomic masses alone. Use a common electron amount only for equal current and time or equal total charge. Calculate parallel cells with different currents separately.",
+        "solution.correctSolution": "Given:\n- The two cells are in series, so the same charge passes through both.\n- Lead(II) ions and aluminium(III) ions are reduced to their metals.\n- The relative atomic masses are $\\mathrm{Pb}=207$ and $\\mathrm{Al}=27$.\n\nSteps:\n1. The same charge means the same number of moles of electrons passes through each cell.\n2. One mole of lead needs two moles of electrons, whereas one mole of aluminium needs three moles of electrons.\n   ※ Series cells share the same electron amount. Divide each metal's molar mass by its ionic charge number to compare deposits.\n3. The deposited masses per mole of electrons are $207/2$ and $27/3$, so the ratio is $103.5:9=11.5:1$.\n\nVerification:\n- Only option C matches the independently derived conclusion $11.5:1$.\n\nChecking the options:\n- C: matches $11.5:1$.\n- A: Compare relative atomic masses without allowing for the different ionic charges.\n- B: Divide the lead mass by two but leave the aluminium atomic mass unadjusted.\n- D: Multiply rather than divide by the electron-number ratio.\n- E: Assume equal charge deposits equal mass.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Comparing only relative atomic masses ignores ionic charges.",
+        "solution.commonErrorCauses.1": "Dividing the lead mass by its electron count but not doing the same for aluminium.",
+        "solution.commonErrorCauses.2": "Reversing the effect of electron count by multiplying.",
+        "solution.commonErrorCauses.3": "Assuming equal charges always deposit equal masses."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-E45266F378A6-R4",
+      "sourceHash": "dbf6ac8aff14f802483bacfc11e77ee2626600500d1d12dea3e9c99f8b94a30f",
+      "cn": {
+        "content.title": "燃烧$1\\,\\mathrm{mol}\\,\\mathrm{C}\\mathrm{H}_{4}$释放$890\\,\\mathrm{kJ}$能量，消耗$2\\,\\mathrm{mol}\\,\\mathrm{O}_{2}$。燃烧$1\\,\\mathrm{mol}\\,\\mathrm{H}_{2}$释放$286\\,\\mathrm{kJ}$能量，消耗$0.5\\,\\mathrm{mol}\\,\\mathrm{O}_{2}$。",
+        "content.blocks.0.text": "燃烧$1\\,\\mathrm{mol}\\,\\mathrm{C}\\mathrm{H}_{4}$释放$890\\,\\mathrm{kJ}$能量，消耗$2\\,\\mathrm{mol}\\,\\mathrm{O}_{2}$。燃烧$1\\,\\mathrm{mol}\\,\\mathrm{H}_{2}$释放$286\\,\\mathrm{kJ}$能量，消耗$0.5\\,\\mathrm{mol}\\,\\mathrm{O}_{2}$。",
+        "content.blocks.1.text": "每消耗一摩尔$\\mathrm{O}_{2}$，哪种燃料释放的能量更多？多多少？",
+        "content.options.0.text": "$\\mathrm{C}\\mathrm{H}_{4}$多$127\\,\\mathrm{kJ}$",
+        "content.options.1.text": "$\\mathrm{C}\\mathrm{H}_{4}$多$445\\,\\mathrm{kJ}$",
+        "content.options.2.text": "$\\mathrm{H}_{2}$多$127\\,\\mathrm{kJ}$",
+        "content.options.3.text": "相等",
+        "content.options.4.text": "$\\mathrm{H}_{2}$多$286\\,\\mathrm{kJ}$",
+        "solution.correctSolution": "已知条件:\n- 燃烧$1\\,\\mathrm{mol}\\,\\mathrm{C}\\mathrm{H}_{4}$释放$890\\,\\mathrm{kJ}$能量，消耗$2\\,\\mathrm{mol}\\,\\mathrm{O}_{2}$。燃烧$1\\,\\mathrm{mol}\\,\\mathrm{H}_{2}$释放$286\\,\\mathrm{kJ}$能量，消耗$0.5\\,\\mathrm{mol}\\,\\mathrm{O}_{2}$。每消耗一摩尔$\\mathrm{O}_{2}$，哪种燃料释放的能量更多？多多少？\n\n解题步骤:\n1. $\\mathrm{C}\\mathrm{H}_{4}$释放$890/2=445$ kJ，这是每摩尔$\\mathrm{O}_{2}$对应的放热量。\n2. $\\mathrm{H}_{2}$释放$286/0.5=572$ kJ，这是每摩尔$\\mathrm{O}_{2}$对应的放热量。\n3. $\\mathrm{H}_{2}$多释放$127\\,\\mathrm{kJ}$，以每摩尔$\\mathrm{O}_{2}$计。\n\n选项核对:\n- A: 算出差值$127\\,\\mathrm{kJ}$，却颠倒了每摩尔氧气放热更多的燃料。\n- B: 只给出甲烷每摩尔氧气放热$445\\,\\mathrm{kJ}$，没有与氢气比较。\n- C: 与$\\mathrm{H}_{2}$多$127\\,\\mathrm{kJ}$相符。\n- D: 按每摩尔燃料比较，未统一换算为每摩尔氧气。\n- E: 将每摩尔氢气燃烧释放的能量当作差值，未计算$572-445$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A（$\\mathrm{C}\\mathrm{H}_{4}$多$127\\,\\mathrm{kJ}$）：算出 $127\\,\\mathrm{kJ}$ 差值，却倒置了每摩尔氧气放热更多的燃料。\n修正：$\\mathrm{H_2}$ 每摩尔 $\\mathrm{O_2}$ 放热 $286/0.5=572\\,\\mathrm{kJ}$。",
+        "solution.commonErrorCauses.1": "选择 B（$\\mathrm{C}\\mathrm{H}_{4}$多$445\\,\\mathrm{kJ}$）：只报告甲烷的 $445\\,\\mathrm{kJ}$ 每摩尔氧气，没有与氢比较。\n修正：$\\mathrm{H_2}$ 每摩尔 $\\mathrm{O_2}$ 放热 $286/0.5=572\\,\\mathrm{kJ}$。",
+        "solution.commonErrorCauses.2": "选择 D（相等）：按每摩尔燃料比较，没有把两者都统一到每摩尔氧气。\n修正：$\\mathrm{H_2}$ 每摩尔 $\\mathrm{O_2}$ 放热 $286/0.5=572\\,\\mathrm{kJ}$。",
+        "solution.commonErrorCauses.3": "选择 E（$\\mathrm{H}_{2}$多$286\\,\\mathrm{kJ}$）：把氢每摩尔燃料的放热量当成差值，没有计算 $572-445$。\n修正：$\\mathrm{H_2}$ 每摩尔 $\\mathrm{O_2}$ 放热 $286/0.5=572\\,\\mathrm{kJ}$。"
+      },
+      "en": {
+        "solution.examFocus": "Bond energies, enthalpy changes and uncertainty calculations",
+        "solution.reviewGuidance": "List every bond broken and formed using the stoichiometric coefficients, then substitute into $\\Delta H=\\Sigma E_{broken}-\\Sigma E_{formed}$. Check the enthalpy sign, bond counts and uncertainty multipliers against the list.",
+        "solution.correctSolution": "Given:\n- Combustion of $1\\,\\mathrm{mol}\\,\\mathrm{C}\\mathrm{H}_{4}$ releases $890\\,\\mathrm{kJ}$ and consumes $2\\,\\mathrm{mol}\\,\\mathrm{O}_{2}$. Combustion of $1\\,\\mathrm{mol}\\,\\mathrm{H}_{2}$ releases $286\\,\\mathrm{kJ}$ and consumes $0.5\\,\\mathrm{mol}\\,\\mathrm{O}_{2}$. Which fuel releases more energy per mole of $\\mathrm{O}_{2}$, and by how much?\n\nSteps:\n1. $\\mathrm{C}\\mathrm{H}_{4}$ releases $890/2=445$ kJ per mole $\\mathrm{O}_{2}$.\n2. $\\mathrm{H}_{2}$ releases $286/0.5=572$ kJ per mole $\\mathrm{O}_{2}$.\n3. $\\mathrm{H}_{2}$ is larger by $127\\,\\mathrm{kJ}$ per mole $\\mathrm{O}_{2}$.\n\nChecking the options:\n- A: finds the $127\\,\\mathrm{kJ}$ difference but reverses which fuel releases more per mole of oxygen.\n- B: reports methane's $445\\,\\mathrm{kJ}$ per mole of oxygen without comparing it with hydrogen.\n- C: matches $\\mathrm{H}_{2}$ by $127\\,\\mathrm{kJ}$.\n- D: compares per mole of fuel rather than normalising both values per mole of oxygen.\n- E: uses hydrogen's per-mole-of-fuel energy as the difference instead of calculating $572-445$.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A ($\\mathrm{C}\\mathrm{H}_{4}$ by $127\\,\\mathrm{kJ}$): Finding the difference $127\\,\\mathrm{kJ}$ but reversing which fuel releases more energy per mole of oxygen.\nCorrection: For $\\mathrm{H_2}$, each mole of $\\mathrm{O_2}$ corresponds to a heat release of $286/0.5=572\\,\\mathrm{kJ}$.",
+        "solution.commonErrorCauses.1": "Choosing B ($\\mathrm{C}\\mathrm{H}_{4}$ by $445\\,\\mathrm{kJ}$): Reporting only methane's $445\\,\\mathrm{kJ}$ per mole of oxygen without comparison to hydrogen.\nCorrection: For $\\mathrm{H_2}$, each mole of $\\mathrm{O_2}$ corresponds to a heat release of $286/0.5=572\\,\\mathrm{kJ}$.",
+        "solution.commonErrorCauses.2": "Choosing D (Equal): Comparing per mole of fuel instead of normalising both to one mole of oxygen.\nCorrection: For $\\mathrm{H_2}$, each mole of $\\mathrm{O_2}$ corresponds to a heat release of $286/0.5=572\\,\\mathrm{kJ}$.",
+        "solution.commonErrorCauses.3": "Choosing E ($\\mathrm{H}_{2}$ by $286\\,\\mathrm{kJ}$): Taking hydrogen's energy per mole of fuel as the difference without calculating $572-445$.\nCorrection: For $\\mathrm{H_2}$, each mole of $\\mathrm{O_2}$ corresponds to a heat release of $286/0.5=572\\,\\mathrm{kJ}$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-EA76B562FD10-R4",
+      "sourceHash": "afb07adad1e1d7c1079a7257ee95b2e9dd9e12529911d81cae13ae323b7dd9c6",
+      "cn": {
+        "content.title": "每批最多生成$10\\,\\mathrm{mol}$产物，需$800\\,\\mathrm{kJ}$有效工艺热量。至少要分离出$8.0\\,\\mathrm{mol}$产物，且燃料输入能量不能超过$1000\\,\\mathrm{kJ}$。",
+        "content.blocks.0.text": "每批最多生成$10\\,\\mathrm{mol}$产物，需$800\\,\\mathrm{kJ}$有效工艺热量。至少要分离出$8.0\\,\\mathrm{mol}$产物，且燃料输入能量不能超过$1000\\,\\mathrm{kJ}$。",
+        "content.blocks.1.text": "哪组产率和热效率同时满足这两个限制？",
+        "solution.correctSolution": "已知条件:\n- 每批最多生成$10\\,\\mathrm{mol}$产物，需$800\\,\\mathrm{kJ}$有效工艺热量。至少要分离出$8.0\\,\\mathrm{mol}$产物，且燃料输入能量不能超过$1000\\,\\mathrm{kJ}$。哪组产率和热效率同时满足这两个限制？\n\n解题步骤:\n1. 产物条件要求产率至少为$8/10=80$%。\n2. 供热条件要求效率至少为$800/1000=80$%。\n3. 选项中只有产率$80\\%$、效率$80\\%$的组合同时满足两项限制。\n\n选项核对:\n- A: 达到热效率下限，却未达到最低分离产率。\n- B: 产率达标，但$75\\%$的效率不能提供足够的有效热量。\n- C: 产率超过要求，但$70\\%$的效率只能提供$700\\,\\mathrm{kJ}$有效热量。\n- D: 与$80\\% \\text{ and } 80\\%$相符。\n- E: 试图以高产率弥补低效率，但该效率无法提供所需的$800\\,\\mathrm{kJ}$。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Energy transfer, efficiency and calorimetry",
+        "solution.reviewGuidance": "Distinguish total energy released from useful energy absorbed. Retain units throughout $Q=mc\\Delta T$ or efficiency calculations. Match each percentage to the correct energy transfer.",
+        "solution.correctSolution": "Given:\n- A batch can form at most $10\\,\\mathrm{mol}$ of product and requires $800\\,\\mathrm{kJ}$ of useful process heat. At least $8.0\\,\\mathrm{mol}$ must be isolated and no more than $1000\\,\\mathrm{kJ}$ of fuel energy may be supplied. Which pair of product yield and thermal efficiency meets both limits?\n\nSteps:\n1. The product condition requires yield at least $8/10=80$%.\n2. The heat condition requires efficiency at least $800/1000=80$%.\n3. Only $80\\%$ yield with $80\\%$ efficiency meets both boundaries among the options.\n\nChecking the options:\n- A: meets the heat-efficiency boundary but fails the minimum isolated-product yield.\n- B: meets the product-yield boundary but supplies too little useful heat at $75\\%$ efficiency.\n- C: exceeds the yield requirement but $70\\%$ efficiency supplies only $700\\,\\mathrm{kJ}$ of useful heat.\n- D: matches $80\\% \\text{ and } 80\\%$.\n- E: uses a high yield to compensate for an efficiency that cannot deliver the required $800\\,\\mathrm{kJ}$.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A ($75\\% \\text{ and } 90\\%$): Meeting the thermal efficiency threshold but missing the minimum isolated yield.\nCorrection: The heat requirement calls for efficiency of at least $800/1000=80\\%$.",
+        "solution.commonErrorCauses.1": "Choosing B ($80\\% \\text{ and } 75\\%$): Meeting the yield requirement but failing to supply enough useful heat at $75\\%$ efficiency.\nCorrection: The heat requirement calls for efficiency of at least $800/1000=80\\%$.",
+        "solution.commonErrorCauses.2": "Choosing C ($85\\% \\text{ and } 70\\%$): The yield is adequate but $70\\%$ efficiency delivers only $700\\,\\mathrm{kJ}$ of useful heat.\nCorrection: The heat requirement calls for efficiency of at least $800/1000=80\\%$.",
+        "solution.commonErrorCauses.3": "Choosing E ($90\\% \\text{ and } 60\\%$): Trying to offset low efficiency with higher yield still fails to supply the required $800\\,\\mathrm{kJ}$.\nCorrection: The heat requirement calls for efficiency of at least $800/1000=80\\%$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-EE2A6CF71951-R4",
+      "sourceHash": "dac7ead56f0575264fbb09bf25b48dddac7181e4047b26e13b1759f042a0ccb5",
+      "cn": {
+        "content.title": "能量流向图中有两个转换阶段和一个回收环节。燃料能量$F$至少要有多少才能提供总计$430\\,\\mathrm{kJ}$的有效热量？",
+        "content.blocks.0.text": "能量流向图中有两个转换阶段和一个回收环节。燃料能量$F$至少要有多少才能提供总计$430\\,\\mathrm{kJ}$的有效热量？",
+        "content.blocks.1.alt": "显示题目所需装置、结构或数据的化学示意图。",
+        "solution.correctSolution": "已知条件:\n- 燃料提供能量$F$。第一阶段将 F 的$80\\%$转化为有效热量，损失的$20\\%$有一半被回收，第二阶段将回收热量的$60\\%$转化为有效热量。要得到总计$430\\,\\mathrm{kJ}$的有效热量，F 至少为多少？\n\n解题步骤:\n1. 第一阶段提供$0.80F$有效热量。\n2. 进入第二阶段的回收热量为$0.5\\times0.20F$，其中$60\\%$得到有效利用，即$0.06F$。\n3. 总有效热量为$0.86F$，所以$F=430/0.86=500\\,\\mathrm{kJ}$。\n\n选项核对:\n- A: 与$500\\,\\mathrm{kJ}$相符。\n- B: 令燃料输入等于所需有效输出，假设完全转化。\n- C: 只计入部分回收贡献，因而低估必要的燃料输入。\n- D: 只采用第一阶段的效率$80\\%$，漏掉额外回收利用的$0.06F$。\n- E: 采用低于题给综合效率$0.86$的数值，因而高估输入。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Energy transfer, efficiency and calorimetry",
+        "solution.reviewGuidance": "Distinguish total energy released from useful energy absorbed. Retain units throughout $Q=mc\\Delta T$ or efficiency calculations. Match each percentage to the correct energy transfer.",
+        "solution.correctSolution": "Given:\n- A fuel supplies energy $F$. Stage 1 converts $80\\%$ of F to useful heat. Half of the $20\\%$ loss is recovered, and stage 2 converts $60\\%$ of that recovered heat to useful heat. What least F gives $430\\,\\mathrm{kJ}$ of total useful heat?\n\nSteps:\n1. Stage 1 gives $0.80F$ useful heat.\n2. Recovered heat entering stage 2 is $0.5\\times0.20F$, of which $60\\%$ is useful: $0.06F$.\n3. Total useful heat is $0.86F$, so $F=430/0.86=500\\,\\mathrm{kJ}$.\n\nChecking the options:\n- A: matches $500\\,\\mathrm{kJ}$.\n- B: sets fuel input equal to the required useful output and assumes perfect conversion.\n- C: counts only part of the recovery contribution and so underestimates the necessary fuel input.\n- D: uses only the $80\\%$ first-stage efficiency and omits the additional $0.06F$ recovered contribution.\n- E: uses an efficiency smaller than the stated combined $0.86$ and therefore overestimates the input.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B ($430\\,\\mathrm{kJ}$): Setting fuel input equal to useful output assumes a conversion efficiency of $100\\%$.\nCorrection: The useful heat recovered in stage two is $0.5\\times0.20F\\times0.60=0.06F$.",
+        "solution.commonErrorCauses.1": "Choosing C ($465\\,\\mathrm{kJ}$): Counting only part of the recovery underestimates the fuel input needed to meet the target.\nCorrection: The useful heat recovered in stage two is $0.5\\times0.20F\\times0.60=0.06F$.",
+        "solution.commonErrorCauses.2": "Choosing D ($538\\,\\mathrm{kJ}$): Using only the first-stage efficiency $80\\%$ omits the additional $0.06F$ recovered and used.\nCorrection: The useful heat recovered in stage two is $0.5\\times0.20F\\times0.60=0.06F$.",
+        "solution.commonErrorCauses.3": "Choosing E ($625\\,\\mathrm{kJ}$): Using less than the combined efficiency $0.86$ overestimates the required input.\nCorrection: The useful heat recovered in stage two is $0.5\\times0.20F\\times0.60=0.06F$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-F735FCDBAD3A-R4",
+      "sourceHash": "5e721ee1dca9c2c8929e4acba5a68cb8c298bbf7077512b7b398bef8156f47b9",
+      "cn": {
+        "content.title": "高温下将 3 体积$\\mathrm{H}_{2}$与 1 体积$\\mathrm{O}_{2}$反应，反应刚结束时剩余 3 体积气体。冷却除去水蒸气后剩余 1 体积气体。",
+        "content.blocks.0.text": "高温下将 3 体积$\\mathrm{H}_{2}$与 1 体积$\\mathrm{O}_{2}$反应，反应刚结束时剩余 3 体积气体。冷却除去水蒸气后剩余 1 体积气体。",
+        "content.blocks.1.text": "哪个方程式符合这一现象？",
+        "solution.correctSolution": "已知条件:\n- 高温下将 3 体积$\\mathrm{H}_{2}$与 1 体积$\\mathrm{O}_{2}$反应，反应刚结束时剩余 3 体积气体。冷却除去水蒸气后剩余 1 体积气体。哪个方程式符合这一现象？\n\n解题步骤:\n1. 方程式 B 消耗 2 体积$\\mathrm{H}_{2}$和 1 体积$\\mathrm{O}_{2}$，生成 2 体积水蒸气。\n2. 最初 3 体积$\\mathrm{H}_{2}$反应后剩下 1 体积$\\mathrm{H}_{2}$，因此高温混合气共 3 体积。\n3. 冷却除去 2 体积水蒸气，剩下 1 体积$\\mathrm{H}_{2}$。\n\n选项核对:\n- A: 采用未配平的一比一氢氧反应方程式，无法同时解释高温和冷却后的体积。\n- B: 与$\\mathrm{2H_2+O_2\\rightarrow2H_2O}$相符。\n- C: 使用过氧化物方程式，氢氧体积比错误，冷凝结果也不符。\n- D: 描述的是水的分解，与题给反应方向相反。\n- E: 按一比一生成过氧化氢，剩余气体体积与观察结果不符。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Titration, back titration and mole balance",
+        "solution.reviewGuidance": "Review task: find the unreacted amount by back titration, subtract it from the initial amount and compare with the precipitation stoichiometry. Aim to reconcile the initial, remaining and reacted amounts.",
+        "solution.correctSolution": "Given:\n- Three volumes of gas remain immediately after reacting 3 volumes $\\mathrm{H}_{2}$ with 1 volume $\\mathrm{O}_{2}$ at high temperature. After cooling to remove water vapour, one volume of gas remains. Which equation is consistent?\n\nSteps:\n1. Equation B consumes 2 volumes $\\mathrm{H}_{2}$ with 1 volume $\\mathrm{O}_{2}$ and forms 2 volumes steam.\n2. Starting with 3 volumes $\\mathrm{H}_{2}$ leaves 1 volume $\\mathrm{H}_{2}$, so the hot mixture has 3 volumes total.\n3. Cooling removes the 2 volumes water vapour, leaving 1 volume $\\mathrm{H}_{2}$.\n\nChecking the options:\n- A: uses an unbalanced one-to-one hydrogen–oxygen equation and cannot reproduce both the hot and cooled gas volumes.\n- B: matches $\\mathrm{2H_2+O_2\\rightarrow2H_2O}$.\n- C: uses the peroxide equation with the wrong hydrogen-to-oxygen volume ratio and no matching condensation result.\n- D: describes water decomposition, the reverse of the stated reaction.\n- E: forms hydrogen peroxide in a one-to-one ratio and leaves gas volumes inconsistent with the observations.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A ($\\mathrm{H_2+O_2\\rightarrow H_2O}$): An unbalanced one-to-one hydrogen–oxygen equation cannot account for both hot and cooled gas volumes.\nCorrection: Of the initial 3 volumes of hydrogen, 1 remains, giving 3 volumes of hot gas in total.",
+        "solution.commonErrorCauses.1": "Choosing C ($\\mathrm{H_2+2O_2\\rightarrow H_2O_2}$): Using the hydrogen peroxide equation gives the wrong gas volume ratio and a condensation result inconsistent with observation.\nCorrection: Of the initial 3 volumes of hydrogen, 1 remains, giving 3 volumes of hot gas in total.",
+        "solution.commonErrorCauses.2": "Choosing D ($2\\mathrm{H_2O}\\rightarrow2\\mathrm{H_2}+\\mathrm{O_2}$): Describing water decomposition reverses the stated reaction.\nCorrection: Of the initial 3 volumes of hydrogen, 1 remains, giving 3 volumes of hot gas in total.",
+        "solution.commonErrorCauses.3": "Choosing E ($\\mathrm{H_2+O_2\\rightarrow H_2O_2}$): Forming hydrogen peroxide in a one-to-one ratio leaves gas volumes inconsistent with observation.\nCorrection: Of the initial 3 volumes of hydrogen, 1 remains, giving 3 volumes of hot gas in total."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-FB967B0BE8DF-R4-V2",
+      "sourceHash": "dcbc10408c28c6071a2f63f76daa628d73aab846c95a4ca5d6618f5e6cc1ee86",
+      "cn": {
+        "content.title": "如图，锌铜原电池正在工作。",
+        "content.blocks.0.text": "如图，锌铜原电池正在工作。",
+        "content.blocks.1.text": "保持外部导线连接，移去盐桥会怎样？",
+        "content.blocks.2.alt": "锌铜原电池，外电路中接有电流表，图中标出了盐桥。",
+        "content.options.0.text": "电流增大，因为离子不再阻碍电子流动。",
+        "content.options.1.text": "电流不变，因为电子仍能通过导线。",
+        "content.options.2.text": "电流反向，因为锌和铜交换了电极角色。",
+        "content.options.3.text": "电流迅速降至零，因为无法维持离子电荷平衡。",
+        "content.options.4.text": "电压翻倍，因为两种溶液彼此电隔离。",
+        "solution.reviewGuidance": "把完整电路分成外部电子通路和内部离子通路，任何一条中断都不能维持持续电流。题目改变盐桥时，要追踪两个半电池的电荷积累，而不是只看导线是否连接。盐桥被更换为其他可导离子的隔膜时，需依据该隔膜是否允许离子迁移重新判断。",
+        "solution.correctSolution": "已知条件:\n- 锌和铜两个半电池由外部导线和盐桥连接。\n- 只移去盐桥。\n\n解题步骤:\n1. 起初电子可通过外部导线流动，同时离子经盐桥迁移以保持电荷平衡。\n2. 移去盐桥会使两个半电池中积累电荷。\n   ※ 移去盐桥后外导线虽仍连接，半电池中的电荷积累会迅速阻止持续电子转移。\n3. 电荷分离阻碍氧化还原反应继续进行，电流迅速降至零。\n\n验证：\n- 只有 D 与独立推导的结论相符，即因无法维持离子电荷平衡，电流迅速降至零。\n\n选项核对:\n- D: 与电流迅速降至零，因为无法维持离子电荷平衡。相符。\n- A: 将盐桥当作阻碍原电池工作的电阻。\n- B: 只考虑外部电子通路，忽略半电池中的电荷积累。\n- C: 认为移去盐桥会改变自发氧化还原反应的方向。\n- E: 把断开离子通路与串联电池电势相加混淆。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Predicting current changes from the role of the salt bridge in charge balance",
+        "solution.reviewGuidance": "Consider the external electron path and internal ion path separately. Breaking either prevents sustained current. When the salt bridge changes, track charge build-up in both half-cells as well as the wire connection. If a membrane replaces the bridge, check whether it permits ion migration.",
+        "solution.correctSolution": "Given:\n- The cell has zinc and copper half-cells joined by an external wire and a salt bridge.\n- Only the salt bridge is removed.\n\nSteps:\n1. Electrons can initially travel through the external wire, while ions move through the salt bridge to preserve charge balance.\n2. Removing the bridge causes charge to accumulate in the half-cells.\n   ※ Even with the wire connected, removing the bridge allows charge to build up in the half-cells and quickly stops sustained electron transfer.\n3. This charge separation opposes further redox reaction, so the current rapidly falls to zero.\n\nVerification:\n- Only option D matches the independently derived conclusion The current rapidly falls to zero because ionic charge balance cannot be maintained..\n\nChecking the options:\n- D: matches The current rapidly falls to zero because ionic charge balance cannot be maintained..\n- A: Treat the salt bridge as an electrical resistance that impedes the cell.\n- B: Consider only the external electron path and ignore charge accumulation in the half-cells.\n- C: Assume removing the bridge changes the spontaneous redox direction.\n- E: Confuse loss of ionic connection with adding cell potentials in series.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Treating the bridge as extra resistance to current.",
+        "solution.commonErrorCauses.1": "Checking only the wire and overlooking charge build-up in both half-cells.",
+        "solution.commonErrorCauses.2": "Assuming removal of the bridge reverses the spontaneous redox reaction.",
+        "solution.commonErrorCauses.3": "Mistaking a broken ion path for adding another cell in series."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-FDC357B22CDF-R4",
+      "sourceHash": "10764a6ba1aab59c1c7a7d2f2cb0fbf023be67be5537222df2c67d50448b2824",
+      "cn": {
+        "content.title": "图中两种组分的色谱图说明了什么？",
+        "content.blocks.0.text": "图中两种组分的色谱图说明了什么？",
+        "content.blocks.1.alt": "显示题目所需装置、结构或数据的化学示意图。",
+        "content.options.0.text": "它们被溶剂 1 分开，但未被溶剂 2 分开",
+        "content.options.1.text": "它们在溶剂 1 中共同迁移，却被溶剂 2 分开",
+        "content.options.2.text": "它们在两种溶剂中都共同迁移",
+        "content.options.3.text": "它们在两次展开前就已分解",
+        "content.options.4.text": "它们在所有溶剂中的 Rf 值都相同",
+        "solution.correctSolution": "已知条件:\n- 两种组分在二维色谱图上的斑点坐标为 (2,3) 和 (2,5)。这一结果说明什么？\n\n解题步骤:\n1. 第一坐标相同，说明在第一种溶剂中的位移相同。\n2. 第二坐标不同，说明第二种溶剂将它们分开。\n3. 不能由此推断它们在所有溶剂中的行为都相同。\n\n选项核对:\n- A: 颠倒了两条坐标轴的作用，相同的是第一坐标而非第二坐标。\n- B: 与它们在溶剂 1 中共同迁移，却被溶剂 2 分开相符。\n- C: 第二坐标分别为 3 和 5，却认为两种溶剂中都共同迁移。\n- D: 没有证据将第一坐标相同、第二坐标不同的特征与展开前的事件联系起来，就推断发生了分解。\n- E: 由一次位移相同就推断所有溶剂中的$R_f$值都相同。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A（它们被溶剂 1 分开，但未被溶剂 2 分开）：倒置两个坐标轴的含义；相同的是第一坐标，不是第二坐标。\n修正：第二坐标不同说明第二种溶剂能把它们分开。",
+        "solution.commonErrorCauses.1": "选择 C（它们在两种溶剂中都共同迁移）：声称两种溶剂中都共同迁移，但第二坐标分别为 3 和 5。\n修正：第二坐标不同说明第二种溶剂能把它们分开。",
+        "solution.commonErrorCauses.2": "选择 D（它们在两次展开前就已分解）：没有把同第一坐标、异第二坐标的特征与第一次展开后发生分解相联系。\n修正：第二坐标不同说明第二种溶剂能把它们分开。",
+        "solution.commonErrorCauses.3": "选择 E（它们在所有溶剂中的 Rf 值都相同）：由一次相同位移推广为在所有溶剂中 $R_f$ 都相同。\n修正：第二坐标不同说明第二种溶剂能把它们分开。"
+      },
+      "en": {
+        "solution.examFocus": "Coordinates, co-migration and component identification in two-dimensional chromatography",
+        "solution.reviewGuidance": "Review task: treat the two solvent developments as independent coordinates and determine overlap or separation along each axis. Aim to distinguish co-migration, separation after decomposition and changes caused by reversing an axis.",
+        "solution.correctSolution": "Given:\n- Two components give spots at (2,3) and (2,5) on a two-dimensional chromatogram. What does the result show?\n\nSteps:\n1. The equal first coordinates show equal displacement in the first solvent.\n2. The different second coordinates show that the second solvent separates them.\n3. The result does not imply identical behaviour in every solvent.\n\nChecking the options:\n- A: reverses the roles of the two coordinate axes: the first coordinates are equal, not the second.\n- B: matches They co-migrated in solvent 1 but were separated by solvent 2.\n- C: claims co-migration in both solvents even though the second coordinates are 3 and 5.\n- D: infers decomposition without the characteristic same-first/different-second pattern being tied to a pre-run event.\n- E: generalises one equal displacement to identical $R_f$ values in every solvent.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A (They were separated by solvent 1 but not solvent 2): Reversing the axes. The first coordinates are equal, not the second.\nCorrection: Different second coordinates show that solvent 2 separates them.",
+        "solution.commonErrorCauses.1": "Choosing C (They co-migrated in both solvents): Claiming co-migration in both solvents despite second coordinates of 3 and 5.\nCorrection: Different second coordinates show that solvent 2 separates them.",
+        "solution.commonErrorCauses.2": "Choosing D (They decomposed before either run): Failing to relate equal first and different second coordinates to decomposition after the first run.\nCorrection: Different second coordinates show that solvent 2 separates them.",
+        "solution.commonErrorCauses.3": "Choosing E (Their Rf values are identical in every solvent): Generalising one equal displacement to equal $R_f$ in all solvents.\nCorrection: Different second coordinates show that solvent 2 separates them."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-FE395661DB10-R4",
+      "sourceHash": "5c8f20a5d58f63bc67018cc7fb7bb78101b11e27c33cbd8b7e9ad2a5ce698fc7",
+      "cn": {
+        "content.title": "$19300\\,\\mathrm{C}$的电荷量通过$\\mathrm{Cu}^{2+}$溶液，析出的铜质量为$5.08\\,\\mathrm{g}$。",
+        "content.blocks.0.text": "$19300\\,\\mathrm{C}$的电荷量通过$\\mathrm{Cu}^{2+}$溶液，析出的铜质量为$5.08\\,\\mathrm{g}$。",
+        "content.blocks.1.text": "析铜的电流效率是多少？取$F=96500\\,\\mathrm{C\\,mol^{-1}}$和$A_r(\\mathrm{Cu})=63.5$。",
+        "solution.correctSolution": "已知条件:\n- $19300\\,\\mathrm{C}$的电荷量通过$\\mathrm{Cu}^{2+}$溶液，析出的铜质量为$5.08\\,\\mathrm{g}$。析铜的电流效率是多少？取$F=96500\\,\\mathrm{C\\,mol^{-1}}$和$A_r(\\mathrm{Cu})=63.5$。\n\n解题步骤:\n1. $19300\\,\\mathrm{C}$相当于$0.200\\,\\mathrm{mol}$电子，理论上可析出$0.100\\,\\mathrm{mol}$铜。\n2. 铜的理论质量为$6.35\\,\\mathrm{g}$。\n3. 效率为$5.08/6.35=0.80$，即$80\\%$。\n\n选项核对:\n- A: 与$80\\%$相符。\n- B: 用实际质量除以理论质量的两倍，额外引入因子 2。\n- C: 采用错误的铜理论质量或电子与铜的比例。\n- D: 对实际质量与理论质量之比取近似值或代入时出错。\n- E: 假设全部电荷都用于析铜，尽管实测质量只有理论值的$5.08/6.35$。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Stoichiometric limits in acid–carbonate reactions",
+        "solution.reviewGuidance": "Review task: write separate ionic equations for carbonate and hydrogencarbonate in excess acid, then count the carbon atoms ending up in $\\mathrm{CO_2}$. Aim to apply the excess-acid condition consistently with the stoichiometry of gas formation.",
+        "solution.correctSolution": "Given:\n- A charge of $19300\\,\\mathrm{C}$ passes through $\\mathrm{Cu}^{2+}$ solution. The copper deposited has mass $5.08\\,\\mathrm{g}$. What is the current efficiency for copper deposition? Use $F=96500\\,\\mathrm{C\\,mol^{-1}}$ and $A_r(\\mathrm{Cu})=63.5$.\n\nSteps:\n1. $19300\\,\\mathrm{C}$ is $0.200\\,\\mathrm{mol}$ electrons, theoretically depositing $0.100\\,\\mathrm{mol}$ Cu.\n2. The theoretical copper mass is $6.35\\,\\mathrm{g}$.\n3. Efficiency is $5.08/6.35=0.80$, or $80\\%$.\n\nChecking the options:\n- A: matches $80\\%$.\n- B: divides the actual mass by twice the theoretical mass and introduces an extra factor of two.\n- C: uses an incorrect theoretical copper mass or electron-to-copper ratio.\n- D: rounds or substitutes the actual-to-theoretical mass ratio incorrectly.\n- E: assumes all charge deposits copper despite the measured mass being only $5.08/6.35$ of theoretical.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B ($40\\%$): Dividing actual mass by twice the theoretical mass introduces an extra factor of 2.\nCorrection: The theoretical copper mass is $6.35\\,\\mathrm{g}$.",
+        "solution.commonErrorCauses.1": "Choosing C ($60\\%$): Using the wrong theoretical mass or electron-to-copper ratio.\nCorrection: The theoretical copper mass is $6.35\\,\\mathrm{g}$.",
+        "solution.commonErrorCauses.2": "Choosing D ($75\\%$): Rounding or substituting the actual-to-theoretical mass ratio incorrectly.\nCorrection: The theoretical copper mass is $6.35\\,\\mathrm{g}$.",
+        "solution.commonErrorCauses.3": "Choosing E ($100\\%$): Assuming all charge deposits copper overlooks that the measured mass is only $5.08/6.35$ of theoretical.\nCorrection: The theoretical copper mass is $6.35\\,\\mathrm{g}$."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q001-20260824-V11",
+      "sourceHash": "507e95f51791346c427a08138f11bddf73b215383eda16be85529ae763cb827b",
+      "cn": {
+        "content.title": "一个装有可自由移动活塞的密闭微型燃烧室内有 0.040 mol 环己醇 C₆H₁₂O 和室温条件下体积为 12.0 dm³ 的氧气。",
+        "content.blocks.0.text": "一个装有可自由移动活塞的密闭微型燃烧室内有 0.040 mol 环己醇 C₆H₁₂O 和室温条件下体积为 12.0 dm³ 的氧气。",
+        "content.blocks.1.text": "环己醇完全燃烧后，装置冷却回室温，活塞使气体恢复到初始压强。",
+        "content.blocks.2.text": "在此条件下，气体摩尔体积为 24.0 dm³ mol⁻¹。",
+        "content.blocks.3.text": "装置内气体的最终体积是多少？",
+        "content.options.0.text": "5.76 dm³",
+        "content.options.1.text": "9.60 dm³",
+        "content.options.2.text": "15.36 dm³",
+        "content.options.3.text": "17.76 dm³",
+        "solution.correctSolution": "已知条件:\n- 燃烧室中有$0.040\\,\\mathrm{mol}$的$\\mathrm{C_6H_{12}O}$和$12.0\\,\\mathrm{dm^3}$的氧气。\n- 完全燃烧后，产物在初始压强下冷却回室温。\n- 气体摩尔体积为$24.0\\,\\mathrm{dm^3\\,mol^{-1}}$。\n\n解题步骤:\n1. 配平完全燃烧方程式得$\\mathrm{C_6H_{12}O+\\tfrac{17}{2}O_2\\to6CO_2+6H_2O}$。\n2. 将初始氧气体积换算为物质的量，得到$n(\\mathrm{O_2})=12.0/24.0=0.500\\,\\mathrm{mol}$。\n3. 由系数比求耗氧量，得到$0.040\\times8.5=0.340\\,\\mathrm{mol}$。\n4. 从初始量中扣除耗氧量，剩余$0.500-0.340=0.160\\,\\mathrm{mol}$的$\\mathrm{O_2}$。\n   ※ 余氧必须从初始量扣除耗氧量，不能把初始氧气原样带到末态。\n5. 由系数比求生成的二氧化碳的量，得到$0.040\\times6=0.240\\,\\mathrm{mol}$。\n6. 室温下水为液态，最终气体只含过量的$\\mathrm{O_2}$和$\\mathrm{CO_2}$，即$n_{\\mathrm{gas}}=0.160+0.240=0.400\\,\\mathrm{mol}$。\n   ※ 室温下生成水凝结，末态气体只汇总余氧和二氧化碳。\n7. 将最终气体物质的量换算为体积，得到$V=0.400\\times24.0=9.60\\,\\mathrm{dm^3}$。\n\n验证：\n- $0.400\\,\\mathrm{mol}$乘以$24.0\\,\\mathrm{dm^3\\,mol^{-1}}$得$9.60\\,\\mathrm{dm^3}$，摩尔单位约去。\n- 只有选项 B 给出了计算结果$9.60\\,\\mathrm{dm^3}$。\n\n选项核对:\n- B: 与$9.60\\,\\mathrm{dm^3}$相符。\n- A: 只计算$0.240\\,\\mathrm{mol}$的$\\mathrm{CO_2}$，漏掉$0.160\\,\\mathrm{mol}$过量的$\\mathrm{O_2}$，得到$5.76\\,\\mathrm{dm^3}$。\n- C: 误将$0.240\\,\\mathrm{mol}$的水计入室温气体，得到$0.640\\,\\mathrm{mol}$和$15.36\\,\\mathrm{dm^3}$。\n- D: 将$0.240\\,\\mathrm{mol}$的$\\mathrm{CO_2}$直接加到初始$0.500\\,\\mathrm{mol}$的$\\mathrm{O_2}$中，没有扣除消耗的氧气，得到$17.76\\,\\mathrm{dm^3}$。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Complete combustion stoichiometry, excess oxygen and the gas inventory after cooling",
+        "solution.reviewGuidance": "Use the balanced equation to calculate oxygen consumed and gas produced. List final gases by physical state after cooling. For combustion followed by cooling to room temperature, balance the equation, find residual oxygen and product amounts, select gaseous species and only then apply the molar gas volume. Direct conversion requires the same temperature and pressure and the corresponding molar gas volume.",
+        "solution.correctSolution": "Given:\n- The combustor contains $0.040\\,\\mathrm{mol}$ of $\\mathrm{C_6H_{12}O}$ and $12.0\\,\\mathrm{dm^3}$ of oxygen.\n- Combustion is complete, and the products are cooled back to room conditions at the initial pressure.\n- The molar gas volume is $24.0\\,\\mathrm{dm^3\\,mol^{-1}}$.\n\nSteps:\n1. Balance the complete combustion: $\\mathrm{C_6H_{12}O+\\tfrac{17}{2}O_2\\to6CO_2+6H_2O}$.\n2. Convert the initial oxygen volume to amount: $n(\\mathrm{O_2})=12.0/24.0=0.500\\,\\mathrm{mol}$.\n3. Use the coefficient ratio to find the oxygen consumed: $0.040\\times8.5=0.340\\,\\mathrm{mol}$.\n4. Subtract the consumed oxygen from the initial amount: $0.500-0.340=0.160\\,\\mathrm{mol}$ of $\\mathrm{O_2}$ remains.\n   ※ Subtract oxygen consumed from the initial amount. Do not carry the entire initial oxygen amount into the final state.\n5. Use the coefficient ratio to find carbon dioxide formed: $0.040\\times6=0.240\\,\\mathrm{mol}$.\n6. At room conditions the water is liquid, so the final gas contains only excess $\\mathrm{O_2}$ and $\\mathrm{CO_2}$: $n_{\\mathrm{gas}}=0.160+0.240=0.400\\,\\mathrm{mol}$.\n   ※ Water condenses at room temperature. Count only excess oxygen and carbon dioxide as final gases.\n7. Convert the final gas amount to volume: $V=0.400\\times24.0=9.60\\,\\mathrm{dm^3}$.\n\nVerification:\n- Multiplying $0.400\\,\\mathrm{mol}$ by $24.0\\,\\mathrm{dm^3\\,mol^{-1}}$ gives $9.60\\,\\mathrm{dm^3}$, with moles cancelling.\n- The calculated $9.60\\,\\mathrm{dm^3}$ appears only in option B.\n\nChecking the options:\n- B: matches $9.60\\,\\mathrm{dm^3}$.\n- A: counts only the $0.240\\,\\mathrm{mol}$ of $\\mathrm{CO_2}$ and omits the $0.160\\,\\mathrm{mol}$ of excess $\\mathrm{O_2}$, giving $5.76\\,\\mathrm{dm^3}$.\n- C: incorrectly keeps $0.240\\,\\mathrm{mol}$ of water in the room-temperature gas inventory, producing $0.640\\,\\mathrm{mol}$ and $15.36\\,\\mathrm{dm^3}$.\n- D: adds $0.240\\,\\mathrm{mol}$ of $\\mathrm{CO_2}$ to the initial $0.500\\,\\mathrm{mol}$ of $\\mathrm{O_2}$ without subtracting oxygen consumed, giving $17.76\\,\\mathrm{dm^3}$.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Counting only $0.240\\,\\mathrm{mol}$ of carbon dioxide and omitting $0.160\\,\\mathrm{mol}$ of excess oxygen gives $5.76\\,\\mathrm{dm^3}$.",
+        "solution.commonErrorCauses.1": "Counting $0.240\\,\\mathrm{mol}$ of condensed water as gas and adding it to residual oxygen and carbon dioxide gives $0.640\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.2": "Adding the initial $0.500\\,\\mathrm{mol}$ of oxygen to the $0.240\\,\\mathrm{mol}$ of carbon dioxide formed without subtracting oxygen consumed."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q002-20260824-V11",
+      "sourceHash": "b9861b3823ff906ad929189e0e968ae0026bbc86918cd7327bf60a3d8fafa5e7",
+      "cn": {
+        "content.title": "技术人员将$25.0\\,\\mathrm{cm^3}$浓度为$0.400\\,\\mathrm{mol\\,dm^{-3}}$的氢氧化钠溶液与$40.0\\,\\mathrm{cm^3}$另一份氢氧化钠溶液混合。",
+        "content.blocks.0.text": "技术人员将$25.0\\,\\mathrm{cm^3}$浓度为$0.400\\,\\mathrm{mol\\,dm^{-3}}$的氢氧化钠溶液与$40.0\\,\\mathrm{cm^3}$另一份氢氧化钠溶液混合。",
+        "content.blocks.1.text": "将混合液转移至$250\\,\\mathrm{cm^3}$的容量瓶中，加水稀释至刻度线。最终浓度为$0.120\\,\\mathrm{mol\\,dm^{-3}}$。",
+        "content.blocks.2.text": "第二份氢氧化钠溶液的浓度是多少？",
+        "solution.correctSolution": "已知条件:\n- 第一份溶液体积为$25.0\\,\\mathrm{cm^3}$，浓度为$0.400\\,\\mathrm{mol\\,dm^{-3}}$；第二份体积为$40.0\\,\\mathrm{cm^3}$，浓度未知。\n- 混合并稀释至$250\\,\\mathrm{cm^3}$后，NaOH 浓度为$0.120\\,\\mathrm{mol\\,dm^{-3}}$。\n- 两份原液都含 NaOH，物质的量相加，稀释不改变 NaOH 总物质的量。\n\n解题步骤:\n1. 将$250\\,\\mathrm{cm^3}$换算为$0.250\\,\\mathrm{dm^3}$，求最终物质的量，得到$n_{\\text{final}}=0.120\\times0.250=0.0300\\,\\mathrm{mol}$。\n   ※ 稀释只增加总体积，不改变氢氧化钠物质的量；终态浓度必须与终态总体积配对。\n2. 将$25.0\\,\\mathrm{cm^3}$换算为$0.0250\\,\\mathrm{dm^3}$，求第一份溶液提供的量，得到$n_1=0.400\\times0.0250=0.0100\\,\\mathrm{mol}$。\n3. 第二份溶液必须提供$n_2=0.0300-0.0100=0.0200\\,\\mathrm{mol}$。\n   ※ 第二份不是提供终态全部溶质，而是只补足扣除第一份贡献后的缺口。\n4. 其体积为$0.0400\\,\\mathrm{dm^3}$，所以$c_2=0.0200/0.0400=0.500\\,\\mathrm{mol\\,dm^{-3}}$。\n\n验证：\n- 两份原液提供的量为$0.0100+0.500(0.0400)=0.0300\\,\\mathrm{mol}$，且$0.0300/0.250=0.120\\,\\mathrm{mol\\,dm^{-3}}$。\n- 与$\\mathrm{mol\\,dm^{-3}}$配合使用的体积均以$\\mathrm{dm^3}$表示，因此每个$cV$乘积的单位都是摩尔。\n\n选项核对:\n- C: 与$0.500\\,\\mathrm{mol\\,dm^{-3}}$相符。\n- A: 第二份溶液只提供$0.250\\times0.0400=0.0100\\,\\mathrm{mol}$，使稀释前总量只有$0.0200\\,\\mathrm{mol}$。\n- B: 直接照搬第一份溶液的浓度，$0.400\\times0.0400=0.0160\\,\\mathrm{mol}$使总量仅为$0.0260\\,\\mathrm{mol}$。\n- D: 把最终全部$0.0300\\,\\mathrm{mol}$都算作第二份溶液提供的量，加上第一份就会得到$0.0400\\,\\mathrm{mol}$。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Working back from the diluted solution to total moles and finding an unknown concentration by mole balance",
+        "solution.reviewGuidance": "Track the final total, the known first contribution and the unknown second contribution. When two solutions of the same solute are mixed and diluted, find the final total first, then add or subtract the original contributions. This assumes no reaction consumes sodium hydroxide during mixing.",
+        "solution.correctSolution": "Given:\n- The first solution has volume $25.0\\,\\mathrm{cm^3}$ and concentration $0.400\\,\\mathrm{mol\\,dm^{-3}}$; the second has volume $40.0\\,\\mathrm{cm^3}$ and unknown concentration.\n- After mixing and dilution to $250\\,\\mathrm{cm^3}$, the NaOH concentration is $0.120\\,\\mathrm{mol\\,dm^{-3}}$.\n- Both starting solutions contain NaOH, so their amounts add and dilution does not change the total amount of NaOH.\n\nSteps:\n1. Convert $250\\,\\mathrm{cm^3}$ to $0.250\\,\\mathrm{dm^3}$ and calculate the final amount: $n_{\\text{final}}=0.120\\times0.250=0.0300\\,\\mathrm{mol}$.\n   ※ Dilution increases volume without changing the amount of sodium hydroxide. Pair the final concentration with the final volume.\n2. Convert $25.0\\,\\mathrm{cm^3}$ to $0.0250\\,\\mathrm{dm^3}$ and calculate the first contribution: $n_1=0.400\\times0.0250=0.0100\\,\\mathrm{mol}$.\n3. The second solution must supply $n_2=0.0300-0.0100=0.0200\\,\\mathrm{mol}$.\n   ※ The second solution supplies only the shortfall after subtracting the first contribution from the final total.\n4. Its volume is $0.0400\\,\\mathrm{dm^3}$, so $c_2=0.0200/0.0400=0.500\\,\\mathrm{mol\\,dm^{-3}}$.\n\nVerification:\n- The two initial contributions are $0.0100+0.500(0.0400)=0.0300\\,\\mathrm{mol}$, and $0.0300/0.250=0.120\\,\\mathrm{mol\\,dm^{-3}}$.\n- All volumes used with $\\mathrm{mol\\,dm^{-3}}$ are expressed in $\\mathrm{dm^3}$, so each $cV$ product has units of moles.\n\nChecking the options:\n- C: matches $0.500\\,\\mathrm{mol\\,dm^{-3}}$.\n- A: supplies only $0.250\\times0.0400=0.0100\\,\\mathrm{mol}$ from the second solution, leaving only $0.0200\\,\\mathrm{mol}$ before dilution.\n- B: copies the first concentration; $0.400\\times0.0400=0.0160\\,\\mathrm{mol}$ gives a total of only $0.0260\\,\\mathrm{mol}$.\n- D: assigns the full $0.0300\\,\\mathrm{mol}$ final amount to the second solution; adding the first solution would give $0.0400\\,\\mathrm{mol}$.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Using 0.01 mol for the second solution fills only half the shortfall.",
+        "solution.commonErrorCauses.1": "Copying the first concentration of 0.4 without using the amount required from the second solution.",
+        "solution.commonErrorCauses.2": "Assigning all 0.03 mol to the second solution double-counts the first contribution."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q003-20260824-V11",
+      "sourceHash": "e06be62d73b1b045043540bf6796909a8a74a9730438358d3a63b9eea0d87ed9",
+      "cn": {
+        "content.title": "一个校准用燃烧器中通入室温下测得的 7.20 dm³ 丁烷 C₄H₁₀，丁烷将完全燃烧。",
+        "content.blocks.0.text": "一个校准用燃烧器中通入室温下测得的 7.20 dm³ 丁烷 C₄H₁₀，丁烷将完全燃烧。",
+        "content.blocks.1.text": "室温下气体摩尔体积为 24.0 dm³ mol⁻¹，氧气的摩尔质量为 32.0 g mol⁻¹。",
+        "content.blocks.2.text": "燃烧器气罐中至少需要装入多少质量的氧气？",
+        "solution.correctSolution": "已知条件:\n- $7.20\\,\\mathrm{dm^3}$丁烷完全燃烧。\n- 室温下气体摩尔体积为$24.0\\,\\mathrm{dm^3\\,mol^{-1}}$，且$M(\\mathrm{O_2})=32.0\\,\\mathrm{g\\,mol^{-1}}$。\n\n解题步骤:\n1. 配平燃烧方程式得$\\mathrm{2C_4H_{10}+13O_2\\to8CO_2+10H_2O}$。\n2. 将丁烷体积换算为物质的量，得到$n(\\mathrm{C_4H_{10}})=7.20/24.0=0.300\\,\\mathrm{mol}$。\n3. 应用$13:2$的系数比，得到$n(\\mathrm{O_2})=0.300\\times13/2=1.95\\,\\mathrm{mol}$。\n   ※ $13/2$表示每摩尔丁烷所需氧气量，还必须乘实际丁烷物质的量。\n4. 将氧气的物质的量换算为质量，得到$m(\\mathrm{O_2})=1.95\\times32.0=62.4\\,\\mathrm{g}$。\n\n验证：\n- $1.95\\,\\mathrm{mol}\\times32.0\\,\\mathrm{g\\,mol^{-1}}=62.4\\,\\mathrm{g}$，所以最终为质量单位。\n\n选项核对:\n- C: 与$62.4\\,\\mathrm{g}$相符。\n- A: 将丁烷与氧气的比例误取为$1:1$，由$0.300\\,\\mathrm{mol}\\times32.0\\,\\mathrm{g\\,mol^{-1}}$得到$9.60\\,\\mathrm{g}$。\n- B: 重复除以丁烷的系数，用$13/4$代替$13/2$，得到$0.975\\,\\mathrm{mol}$或$31.2\\,\\mathrm{g}$的氧气。\n- D: 将$6.5\\,\\mathrm{mol}$当成氧气的实际用量，而非每摩尔丁烷所需的量，得到$6.5\\times32.0=208\\,\\mathrm{g}$。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Converting gas amount to oxygen mass using combustion coefficients",
+        "solution.reviewGuidance": "Separate volume conversion, mole ratio and mass conversion. Coefficients are not actual amounts. When given a fuel gas volume, write three lines for moles of fuel, moles of oxygen and mass of oxygen. The stated molar volume applies only at the given room conditions, not at different temperatures or pressures.",
+        "solution.correctSolution": "Given:\n- $7.20\\,\\mathrm{dm^3}$ of butane undergoes complete combustion.\n- At room conditions the molar gas volume is $24.0\\,\\mathrm{dm^3\\,mol^{-1}}$ and $M(\\mathrm{O_2})=32.0\\,\\mathrm{g\\,mol^{-1}}$.\n\nSteps:\n1. Balance the combustion equation: $\\mathrm{2C_4H_{10}+13O_2\\to8CO_2+10H_2O}$.\n2. Convert the butane volume to amount: $n(\\mathrm{C_4H_{10}})=7.20/24.0=0.300\\,\\mathrm{mol}$.\n3. Apply the $13:2$ coefficient ratio: $n(\\mathrm{O_2})=0.300\\times13/2=1.95\\,\\mathrm{mol}$.\n   ※ $13/2$ is the oxygen requirement per mole of butane. Multiply by the actual amount of butane.\n4. Convert oxygen amount to mass: $m(\\mathrm{O_2})=1.95\\times32.0=62.4\\,\\mathrm{g}$.\n\nVerification:\n- $1.95\\,\\mathrm{mol}\\times32.0\\,\\mathrm{g\\,mol^{-1}}=62.4\\,\\mathrm{g}$, so the final unit is mass.\n\nChecking the options:\n- C: matches $62.4\\,\\mathrm{g}$.\n- A: uses a false $1:1$ butane-to-oxygen ratio, so $0.300\\,\\mathrm{mol}\\times32.0\\,\\mathrm{g\\,mol^{-1}}$ gives $9.60\\,\\mathrm{g}$.\n- B: divides by the butane coefficient twice, using $13/4$ instead of $13/2$ and obtaining $0.975\\,\\mathrm{mol}$ or $31.2\\,\\mathrm{g}$ of oxygen.\n- D: treats $6.5\\,\\mathrm{mol}$ as the actual oxygen amount instead of the amount per mole of butane, giving $6.5\\times32.0=208\\,\\mathrm{g}$.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Using the wrong butane-to-oxygen ratio $1:1$ and multiplying $0.300\\,\\mathrm{mol}$ of oxygen by its molar mass gives $9.60\\,\\mathrm{g}$.",
+        "solution.commonErrorCauses.1": "Including the $2$ moles of butane in the denominator twice uses $13/4$ instead of $13/2$, giving only $0.975\\,\\mathrm{mol}$ of oxygen.",
+        "solution.commonErrorCauses.2": "After finding $6.5$ moles of oxygen per mole of butane, multiplying $6.5$ by molar mass alone misses the actual butane amount $0.300$."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q004-20260824-V11",
+      "sourceHash": "099889dd14a29be01fd180fdb1ec48b17814f4bb3d8734b33b56807515d0088b",
+      "cn": {
+        "content.title": "一种只含乙烷和丙烷的混合燃料完全燃烧。生成的二氧化碳和水分别在相同压强、160 ℃ 下测量，此时水为水蒸气。",
+        "content.blocks.0.text": "一种只含乙烷和丙烷的混合燃料完全燃烧。生成的二氧化碳和水分别在相同压强、160 ℃ 下测量，此时水为水蒸气。",
+        "content.blocks.1.text": "测得二氧化碳的体积为 95 cm³，水蒸气的体积为 135 cm³。",
+        "content.blocks.2.text": "混合燃料中乙烷与丙烷的物质的量之比是多少？",
+        "content.options.0.text": "一比六",
+        "content.options.1.text": "三比五",
+        "content.options.2.text": "五比三",
+        "content.options.3.text": "八比一",
+        "solution.correctSolution": "已知条件:\n- 燃料只含乙烷和丙烷，完全燃烧后，在相同温度和压强下测量二氧化碳和水蒸气。\n- 产物包括$95\\,\\mathrm{cm^3}$的$\\mathrm{CO_2}$和$135\\,\\mathrm{cm^3}$水蒸气。\n\n解题步骤:\n1. 完全燃烧时，1 体积乙烷生成 2 体积$\\mathrm{CO_2}$和 3 体积水蒸气，1 体积丙烷生成 3 体积$\\mathrm{CO_2}$和 4 体积水蒸气。\n2. 用相同体积单位表示乙烷和丙烷的量，分别记为$x$和$y$。则$2x+3y=95$，$3x+4y=135$。\n3. 第二式减第一式得$(3x+4y)-(2x+3y)=135-95$，所以$x+y=40$。\n   ※ 相减只得到总量关系，仍需回代原方程才能分别求出两种燃料。\n4. 将$x=40-y$代入$2x+3y=95$，得$2(40-y)+3y=95$，所以$y=15$，$x=25$。\n5. 按要求写出乙烷与丙烷之比并化简，得到$x:y=25:15=5:3$。\n   ※ 约分前先核对题目要求的是乙烷比丙烷。\n\n验证：\n- $2(25)+3(15)=95$，$3(25)+4(15)=135$，两项产物体积均与实测值相符。\n\n选项核对:\n- C: 与$5:3$相符。\n- A: 将二氧化碳体积$95\\,\\mathrm{cm^3}$取近似值$100\\,\\mathrm{cm^3}$，解$(2x+3y)/(3x+4y)=100/135$得$x:y=1:6$。\n- B: 颠倒了题目要求的顺序，给出丙烷与乙烷之比$15:25=3:5$，而非乙烷与丙烷之比。\n- D: 将水蒸气体积$135\\,\\mathrm{cm^3}$取近似值$140\\,\\mathrm{cm^3}$，解$(2x+3y)/(3x+4y)=95/140$得$x:y=8:1$。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Using combustion product volumes to set up simultaneous equations and find the mixture ratio in the requested order",
+        "solution.reviewGuidance": "Write equations for each fuel's contributions to carbon dioxide and steam, then eliminate and substitute back. When both gases are measured at the same temperature and pressure, use volume as a common unit with stoichiometric coefficients. Only under these conditions can volume ratios directly replace mole ratios.",
+        "solution.correctSolution": "Given:\n- The fuel contains only ethane and propane and burns completely; carbon dioxide and steam are measured at the same temperature and pressure.\n- The product volumes are $95\\,\\mathrm{cm^3}$ of $\\mathrm{CO_2}$ and $135\\,\\mathrm{cm^3}$ of steam.\n\nSteps:\n1. From complete combustion, one volume of ethane forms two volumes of $\\mathrm{CO_2}$ and three of steam, while one volume of propane forms three volumes of $\\mathrm{CO_2}$ and four of steam.\n2. Let the ethane and propane amounts in common volume units be $x$ and $y$. Then $2x+3y=95$ and $3x+4y=135$.\n3. Subtract the first equation from the second: $(3x+4y)-(2x+3y)=135-95$, so $x+y=40$.\n   ※ Subtraction gives only the total. Substitute back to find each fuel amount.\n4. Substitute $x=40-y$ into $2x+3y=95$: $2(40-y)+3y=95$, so $y=15$ and $x=25$.\n5. Write the ratio in the requested ethane-to-propane order and simplify: $x:y=25:15=5:3$.\n   ※ Check that the required ratio is ethane to propane before simplifying.\n\nVerification:\n- $2(25)+3(15)=95$ and $3(25)+4(15)=135$, so both measured product volumes are recovered.\n\nChecking the options:\n- C: matches $5:3$.\n- A: rounds the $95\\,\\mathrm{cm^3}$ carbon-dioxide volume to $100\\,\\mathrm{cm^3}$; solving $(2x+3y)/(3x+4y)=100/135$ then gives $x:y=1:6$.\n- B: reverses the requested order and reports propane to ethane, $15:25=3:5$, rather than ethane to propane.\n- D: rounds the $135\\,\\mathrm{cm^3}$ steam volume to $140\\,\\mathrm{cm^3}$; solving $(2x+3y)/(3x+4y)=95/140$ then gives $x:y=8:1$.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Rounding $95\\,\\mathrm{cm^3}$ of carbon dioxide to $100\\,\\mathrm{cm^3}$ before setting up the ratio equation gives ethane to propane as $1:6$.",
+        "solution.commonErrorCauses.1": "Finding $25$ of ethane and $15$ of propane but reporting propane to ethane as $15:25=3:5$.",
+        "solution.commonErrorCauses.2": "Rounding $135\\,\\mathrm{cm^3}$ of steam to $140\\,\\mathrm{cm^3}$ before setting up the ratio equation gives $8:1$."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q005-20260824-V11",
+      "sourceHash": "cbc5a41a0e85ec7ba5ff1457ed7717372b0a80677d2d1ba894f648b9445701e2",
+      "cn": {
+        "content.title": "一摩尔铜与热浓硫酸反应，产物只有一摩尔硫酸铜(II)、两摩尔水和一摩尔物质 X。",
+        "content.blocks.0.text": "一摩尔铜与热浓硫酸反应，产物只有一摩尔硫酸铜(II)、两摩尔水和一摩尔物质 X。",
+        "content.blocks.1.text": "X 是什么？",
+        "content.options.2.text": "SO₂",
+        "content.options.3.text": "SO₃",
+        "solution.correctSolution": "已知条件:\n- 一摩尔铜与热浓硫酸反应，生成一摩尔$\\mathrm{CuSO_4}$、两摩尔水和一摩尔$X$。\n- 产物只有这些。\n\n解题步骤:\n1. 两摩尔$\\mathrm{H_2O}$对应每个铜原子有四个氢原子。硫酸是唯一的氢源，因此需要两个$\\mathrm{H_2SO_4}$单位，反应物的原子清单为$\\mathrm{Cu_1H_4S_2O_8}$。\n   ※ 先由已知的两摩尔水确定氢来源，不要预先假定X含硫。\n2. 已知产物$\\mathrm{CuSO_4+2H_2O}$含$\\mathrm{Cu_1H_4S_1O_6}$，因此剩下的一摩尔产物必须含$\\mathrm{S_1O_2}$，所以$X=\\mathrm{SO_2}$。\n   ※ 未知产物等于反应物总清单减去全部已知产物清单。\n3. 写出完整方程式$\\mathrm{Cu+2H_2SO_4\\to CuSO_4+2H_2O+SO_2}$。\n4. 核对方程式：两侧均含$1$个 Cu、$4$个 H、$2$个 S 和$8$个 O 原子。所有物种均呈电中性，净电荷也平衡。\n\n验证：\n- 统计$\\mathrm{Cu+2H_2SO_4\\to CuSO_4+2H_2O+SO_2}$中的原子数，得到 Cu 为$1=1$，H 为$4=4$，S 为$2=2$，O 为$8=8$。\n\n选项核对:\n- C: 与$\\mathrm{SO_2}$相符。\n- A: 套用稀酸放氢的规律，选了$\\mathrm{H_2}$，但硫和氧的原子数不平衡。\n- B: 将硫从$+6$还原为$-2$，得到$\\mathrm{H_2S}$，需要八个电子，但一摩尔铜只能提供两个。\n- D: 选择$\\mathrm{SO_3}$时硫仍为$+6$价，方程式产物侧有九个氧原子，反应物侧却只有八个。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Identifying an unknown product by atom balance without circular reasoning and checking the equation",
+        "solution.reviewGuidance": "Determine the reactant atom totals and subtract the known products to find X. For specified product amounts, list inputs, known outputs and differences for each element. This requires a complete product list and known coefficients. If several products remain possible, use additional redox or experimental information.",
+        "solution.correctSolution": "Given:\n- One mole of copper forms one mole of $\\mathrm{CuSO_4}$, two moles of water and one mole of $X$ when it reacts with hot concentrated sulfuric acid.\n- These are the only products.\n\nSteps:\n1. The two moles of $\\mathrm{H_2O}$ contain four hydrogen atoms per copper atom. Since sulfuric acid is the only hydrogen source, two $\\mathrm{H_2SO_4}$ units are required, giving a reactant inventory of $\\mathrm{Cu_1H_4S_2O_8}$.\n   ※ Use the two known moles of water to establish the hydrogen source first. Do not assume X contains sulfur.\n2. The known products $\\mathrm{CuSO_4+2H_2O}$ contain $\\mathrm{Cu_1H_4S_1O_6}$. The remaining one-mole product must therefore contain $\\mathrm{S_1O_2}$, so $X=\\mathrm{SO_2}$.\n   ※ Subtract all known product atoms from the reactant inventory to find the unknown product.\n3. Write the completed equation: $\\mathrm{Cu+2H_2SO_4\\to CuSO_4+2H_2O+SO_2}$.\n4. Verify the equation: both sides contain $1$ Cu, $4$ H, $2$ S and $8$ O atoms; all displayed species are neutral, so the net charge is also balanced.\n\nVerification:\n- Counting atoms in $\\mathrm{Cu+2H_2SO_4\\to CuSO_4+2H_2O+SO_2}$ gives Cu $1=1$, H $4=4$, S $2=2$ and O $8=8$.\n\nChecking the options:\n- C: matches $\\mathrm{SO_2}$.\n- A: applies the dilute-acid hydrogen rule and chooses $\\mathrm{H_2}$, but this leaves the sulfur and oxygen inventory unbalanced.\n- B: reduces sulfur from $+6$ to $-2$ in $\\mathrm{H_2S}$, requiring eight electrons although one mole of copper supplies only two.\n- D: chooses $\\mathrm{SO_3}$, which leaves sulfur at $+6$ and makes the proposed equation contain nine oxygen atoms on the product side but eight on the reactant side.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Applying the reactive-metal and dilute-acid model gives $X$ as $\\mathrm{H_2}$, ignoring redox with hot concentrated sulfuric acid and the oxygen and sulfur balances.",
+        "solution.commonErrorCauses.1": "Reducing sulfur from $+6$ to $-2$ to choose $\\mathrm{H_2S}$ requires eight electrons, but one mole of copper forming $\\mathrm{Cu^{2+}}$ supplies only two.",
+        "solution.commonErrorCauses.2": "Choosing $\\mathrm{SO_3}$ leaves sulfur at $+6$. It accepts no electrons from copper oxidation and fails the oxygen balance."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q006-20260824-V11",
+      "sourceHash": "f86ac596b3d03c2543cd2ad9602dc3ab801ca4317de68d81fb65e1ca8f66d12a",
+      "cn": {
+        "content.title": "一个产气筒中装有碳化钙 CaC₂。加水后，碳化钙完全反应，产物只有氢氧化钙 Ca(OH)₂ 和一种烃。",
+        "content.blocks.0.text": "一个产气筒中装有碳化钙 CaC₂。加水后，碳化钙完全反应，产物只有氢氧化钙 Ca(OH)₂ 和一种烃。",
+        "content.blocks.1.text": "生成的是哪种烃？",
+        "content.options.0.text": "CH₄",
+        "solution.correctSolution": "已知条件:\n- $\\mathrm{CaC_2}$与水完全反应，只生成$\\mathrm{Ca(OH)_2}$和一种烃。\n\n解题步骤:\n1. 一个$\\mathrm{CaC_2}$化学式单位含两个碳原子，而$\\mathrm{Ca(OH)_2}$不含碳，所以该烃必须具有$\\mathrm{C_2}$骨架。\n2. $\\mathrm{Ca(OH)_2}$含两个氧原子，因此反应物侧需要两个$\\mathrm{H_2O}$分子。\n   ※ 先用产物中的两个氧固定水系数，氢守恒才有确定输入。\n3. 两个水分子提供四个氢原子，其中两个在$\\mathrm{Ca(OH)_2}$中，剩余两个归入烃，因此烃为$\\mathrm{C_2H_2}$。\n   ※ 四个氢中已有两个属于氢氧化钙，烃只能得到剩余两个。\n4. 写出$\\mathrm{CaC_2+2H_2O\\to Ca(OH)_2+C_2H_2}$，核对原子数：Ca 为$1=1$，C 为$2=2$，H 为$4=4$，O 为$2=2$。\n\n验证：\n- 配平后，方程式两侧的 Ca、C、H 和 O 原子数分别相等。\n\n选项核对:\n- B: 与$\\mathrm{C_2H_2}$相符。\n- A: 选择$\\mathrm{CH_4}$，遗漏了$\\mathrm{CaC_2}$提供的两个碳原子之一。\n- C: 将$2\\mathrm{H_2O}$中的四个氢原子全部分配给烃，忽略$\\mathrm{Ca(OH)_2}$已需要两个氢原子。\n- D: 未配平氢就选择饱和二碳烃$\\mathrm{C_2H_6}$，使产物需要八个氢原子，而反应物只提供了四个。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Balancing carbon, oxygen and hydrogen in order and identifying a hydrocarbon from the remaining atoms",
+        "solution.reviewGuidance": "Use carbon to set the skeleton, oxygen to set the water coefficient and hydrogen to determine the hydrocarbon formula. When another product is known, start with an element that fixes a coefficient, then use the remaining atoms. Determine saturation by balancing the whole reaction, not from general hydrocarbon formulae alone.",
+        "solution.correctSolution": "Given:\n- $\\mathrm{CaC_2}$ reacts completely with water to form only $\\mathrm{Ca(OH)_2}$ and a hydrocarbon.\n\nSteps:\n1. One formula unit of $\\mathrm{CaC_2}$ contains two carbon atoms, and $\\mathrm{Ca(OH)_2}$ contains none, so the hydrocarbon must have a $\\mathrm{C_2}$ skeleton.\n2. $\\mathrm{Ca(OH)_2}$ contains two oxygen atoms, so two $\\mathrm{H_2O}$ molecules are required on the reactant side.\n   ※ Use the two product oxygen atoms to fix the water coefficient first and establish the hydrogen input.\n3. Two water molecules supply four hydrogen atoms. Two are in $\\mathrm{Ca(OH)_2}$, leaving two for the hydrocarbon; therefore it is $\\mathrm{C_2H_2}$.\n   ※ Calcium hydroxide accounts for two of the four hydrogen atoms, leaving two for the hydrocarbon.\n4. Write $\\mathrm{CaC_2+2H_2O\\to Ca(OH)_2+C_2H_2}$ and verify Ca $1=1$, C $2=2$, H $4=4$ and O $2=2$.\n\nVerification:\n- The completed equation has equal counts of Ca, C, H and O on both sides.\n\nChecking the options:\n- B: matches $\\mathrm{C_2H_2}$.\n- A: chooses $\\mathrm{CH_4}$ and loses one of the two carbon atoms supplied by $\\mathrm{CaC_2}$.\n- C: assigns all four hydrogen atoms from $2\\mathrm{H_2O}$ to the hydrocarbon and ignores the two hydrogens already required in $\\mathrm{Ca(OH)_2}$.\n- D: selects the saturated two-carbon formula $\\mathrm{C_2H_6}$ without balancing hydrogen; the products would then require eight hydrogen atoms rather than the four supplied.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing $\\mathrm{CH_4}$ retains only one carbon atom, leaving the other in $\\mathrm{CaC_2}$ unaccounted for.",
+        "solution.commonErrorCauses.1": "Assigning all four hydrogen atoms from two waters to the hydrocarbon gives $\\mathrm{C_2H_4}$ and overlooks the two in $\\mathrm{Ca(OH)_2}$.",
+        "solution.commonErrorCauses.2": "Choosing $\\mathrm{C_2H_6}$ solely from the saturated two-carbon formula without balancing hydrogen in water and calcium hydroxide."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q007-20260824-V11",
+      "sourceHash": "137daea7f633abe111e72295c59b4134d54b6f59949ad7b83312412beda9f43b",
+      "cn": {
+        "content.title": "一种盐含乙基铵离子 C₂H₅NH₃⁺ 和阴离子 X。",
+        "content.blocks.0.text": "一种盐含乙基铵离子 C₂H₅NH₃⁺ 和阴离子 X。",
+        "content.blocks.1.text": "隔绝空气加热这种盐时，它发生重排，只生成乙基脲 C₂H₅NHCONH₂，没有其他产物。",
+        "content.blocks.2.text": "X 是什么？",
+        "content.options.0.text": "CN⁻",
+        "content.options.1.text": "CO₂⁻",
+        "content.options.2.text": "OCN⁻",
+        "content.options.3.text": "OCN²⁻",
+        "solution.reviewGuidance": "把重排视为原子重新连接：总组成不变，盐的电荷也必须闭合。看到“重排”和“无其他产物”，先做分子式差额，再检查离子价态。若反应产生水、氨等副产物，就不能直接把产物与一个式量单位等同。",
+        "solution.correctSolution": "已知条件:\n- 盐含有乙基铵离子$\\mathrm{C_2H_5NH_3^+}$和阴离子 X。\n- 隔绝空气加热只生成乙基脲$\\mathrm{C_2H_5NHCONH_2}$，没有其他产物。\n\n解题步骤:\n1. 乙基脲的分子式为$\\mathrm{C_3H_8N_2O}$。减去一个乙基铵离子$\\mathrm{C_2H_8N^+}$，剩下一个 C、一个 N 和一个 O 组成 X。\n2. 带$1+$电荷的乙基铵离子在$1:1$的盐中需配一个一价阴离子，因此$X$为$\\mathrm{OCN^-}$。\n   ※ 元素组成正确还不够，+1阳离子要求对应的一价阴离子。\n3. $\\mathrm{C_2H_8N^++OCN^-}$的组成恰好为$\\mathrm{C_3H_8N_2O}$，能重排为乙基脲而不生成副产物。\n\n验证：\n- $\\mathrm{C_2H_8N^+}$与$\\mathrm{OCN^-}$结合形成电中性的$\\mathrm{C_3H_8N_2O}$，即乙基脲的分子式。\n\n选项核对:\n- C: 与$\\mathrm{OCN^-}$相符。\n- A: $\\mathrm{CN^-}$能平衡电荷却不提供氧，没有其他氧源时该盐无法重排成含氧的乙基脲。\n- B: $\\mathrm{CO_2^-}$会使总组成为$\\mathrm{C_3H_8NO_2}$，少一个氮原子，多一个氧原子。\n- D: $\\mathrm{OCN^{2-}}$含有所需原子，却不能与一个$\\mathrm{C_2H_5NH_3^+}$中和，形成保持组成不变的$1:1$化学式单位。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "CN⁻虽是一价阴离子，\n却缺少产物乙基脲所含的氧，无法在无其他产物条件下守恒。",
+        "solution.commonErrorCauses.1": "CO₂⁻少一个氮且多一个氧，\n合并后得到C₃H₈NO₂而不是乙基脲的C₃H₈N₂O。",
+        "solution.commonErrorCauses.2": "OCN²⁻的元素组成虽合适，\n但与一个+1乙基铵离子不能形成1:1中性盐；若用两个阳离子又会改变总组成。"
+      },
+      "en": {
+        "solution.examFocus": "Element balance and ionic charge matching in rearrangements without by-products",
+        "solution.reviewGuidance": "Rearrangement reconnects atoms while preserving overall composition. The salt must also be neutral. For “rearranges” and “no other product”, subtract formulae first, then check ionic charges. If water, ammonia or other by-products form, the product cannot simply be equated to one formula unit.",
+        "solution.correctSolution": "Given:\n- The salt contains ethylammonium ions, $\\mathrm{C_2H_5NH_3^+}$, and anions X.\n- Heating without air forms only ethylurea, $\\mathrm{C_2H_5NHCONH_2}$, with no other product.\n\nSteps:\n1. Ethylurea has formula $\\mathrm{C_3H_8N_2O}$. Subtracting one ethylammonium ion, $\\mathrm{C_2H_8N^+}$, leaves one C, one N and one O for X.\n2. A $1+$ ethylammonium ion requires a singly charged anion in a $1:1$ salt, so $X$ is $\\mathrm{OCN^-}$.\n   ※ Correct composition alone is insufficient. A +1 cation needs a singly charged anion.\n3. The composition of $\\mathrm{C_2H_8N^++OCN^-}$ is exactly $\\mathrm{C_3H_8N_2O}$, allowing rearrangement to ethylurea without a coproduct.\n\nVerification:\n- Combining $\\mathrm{C_2H_8N^+}$ with $\\mathrm{OCN^-}$ gives neutral $\\mathrm{C_3H_8N_2O}$, the formula of ethylurea.\n\nChecking the options:\n- C: matches $\\mathrm{OCN^-}$.\n- A: $\\mathrm{CN^-}$ balances charge but supplies no oxygen, so the salt cannot rearrange into oxygen-containing ethylurea without another source.\n- B: $\\mathrm{CO_2^-}$ would give total composition $\\mathrm{C_3H_8NO_2}$, with one nitrogen missing and one oxygen too many.\n- D: $\\mathrm{OCN^{2-}}$ has the right atoms but cannot neutralise one $\\mathrm{C_2H_5NH_3^+}$ in the required composition-preserving $1:1$ formula unit.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "CN⁻ is singly charged but lacks the oxygen present in ethylurea, violating atom balance when no other products form.",
+        "solution.commonErrorCauses.1": "CO₂⁻ lacks one nitrogen and has one extra oxygen, giving C₃H₈NO₂ instead of C₃H₈N₂O.",
+        "solution.commonErrorCauses.2": "OCN²⁻ has the right atoms but cannot form a neutral 1:1 salt with one +1 ethylammonium ion. Two cations would change the composition."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-CHEM-Q008-20260824-V10",
+      "sourceHash": "6ab1a14b8c90131ea109df16bdbf09e1ccd6452e58a5817aa2450c127c9980c5",
+      "cn": {
+        "content.title": "室温下，将$4.00\\,\\mathrm{g}$的$\\mathrm{CaCO_3}$样品加入$60.0\\,\\mathrm{cm^3}$浓度为$1.00\\,\\mathrm{mol\\,dm^{-3}}$的硝酸中搅拌。生成的$\\mathrm{CO_2}$体积为$720\\,\\mathrm{cm^3}$。",
+        "content.blocks.0.text": "室温下，将$4.00\\,\\mathrm{g}$的$\\mathrm{CaCO_3}$样品加入$60.0\\,\\mathrm{cm^3}$浓度为$1.00\\,\\mathrm{mol\\,dm^{-3}}$的硝酸中搅拌。生成的$\\mathrm{CO_2}$体积为$720\\,\\mathrm{cm^3}$。",
+        "content.blocks.3.text": "要计算生成的$\\mathrm{CO_2}$体积，若在相同室温条件下将$1.50\\,\\mathrm{g}$的$\\mathrm{CaCO_3}$样品加入等量硝酸中搅拌，应选哪个体积？",
+        "solution.correctSolution": "已知条件:\n- 原实验使用$4.00\\,\\mathrm{g}$的$\\mathrm{CaCO_3}$和$60.0\\,\\mathrm{cm^3}$浓度为$1.00\\,\\mathrm{mol\\,dm^{-3}}$的硝酸，产生$720\\,\\mathrm{cm^3}$的$\\mathrm{CO_2}$。\n- 反应方程式为$\\mathrm{CaCO_3+2HNO_3\\to Ca(NO_3)_2+CO_2+H_2O}$，且$M_r(\\mathrm{CaCO_3})=100.0$。\n- 新实验在相同室温条件下使用$1.50\\,\\mathrm{g}$的$\\mathrm{CaCO_3}$和相同用量的酸。\n\n解题步骤:\n1. 新实验中，$n(\\mathrm{CaCO_3})=1.50/100.0=0.0150\\,\\mathrm{mol}$。\n2. 酸的物质的量为$n(\\mathrm{HNO_3})=0.0600\\,\\mathrm{dm^3}\\times1.00\\,\\mathrm{mol\\,dm^{-3}}=0.0600\\,\\mathrm{mol}$。\n3. 新样品的物质的量为$0.0150\\,\\mathrm{mol}$，恰好对应$0.0300\\,\\mathrm{mol}$的$\\mathrm{HNO_3}$，符合$1:2$的化学计量比。该用量小于已有的$0.0600\\,\\mathrm{mol}$，所以有$0.0300\\,\\mathrm{mol}$酸参与反应，另有$0.0300\\,\\mathrm{mol}$剩余。\n   ※ 新样品的$0.0150:0.0300$反应量恰符合$1:2$，不要把原实验的限制结论机械搬过来。\n4. 碳酸盐与二氧化碳之比为$1:1$，得到$n(\\mathrm{CO_2,new})=0.0150\\,\\mathrm{mol}$。\n5. 原实验中，$n(\\mathrm{CaCO_3})=4.00/100.0=0.0400\\,\\mathrm{mol}$，需要$0.0800\\,\\mathrm{mol}$的酸。实际只有$0.0600\\,\\mathrm{mol}$，因此硝酸是限量试剂，$n(\\mathrm{CO_2,original})=0.0600/2=0.0300\\,\\mathrm{mol}$。\n   ※ 原实验需酸$0.0800$摩尔但只有$0.0600$摩尔，因此这里才是酸限制。\n6. 用原实验测得的气体体积求室温下的摩尔体积，得到$V_m=720/0.0300=24000\\,\\mathrm{cm^3\\,mol^{-1}}$。\n7. 将新实验中二氧化碳的物质的量换算为体积，得到$V=0.0150\\times24000=360\\,\\mathrm{cm^3}$。\n\n验证：\n- $0.0150\\,\\mathrm{mol}\\times24000\\,\\mathrm{cm^3\\,mol^{-1}}=360\\,\\mathrm{cm^3}$，物质的量单位相互抵消。\n\n选项核对:\n- B: 与$360\\,\\mathrm{cm^3}$相符。\n- A: 仅因酸量不变就沿用原来的$720\\,\\mathrm{cm^3}$，忽略了新样品只与$0.0300\\,\\mathrm{mol}$的酸反应。\n- C: 求二氧化碳时误将$0.0150\\,\\mathrm{mol}$碳酸盐的物质的量减半，得到$0.00750\\,\\mathrm{mol}$和$180\\,\\mathrm{cm^3}$。\n- D: 将$720\\,\\mathrm{cm^3}$直接按$1.50/4.00$缩放，得到$270\\,\\mathrm{cm^3}$，但原实验受硝酸限制，并非全部$4.00\\,\\mathrm{g}$碳酸盐都反应。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Comparing two acid–carbonate experiments independently and reusing the measured molar gas volume",
+        "solution.reviewGuidance": "Determine the reacting amounts separately and interpret $720\\,\\mathrm{cm^3}$ using the actual moles of carbon dioxide from the original run. When one reactant changes, recalculate required and available amounts each time. Establish the original limiting condition before calibration. Reuse the original molar volume only at the same temperature and pressure.",
+        "solution.correctSolution": "Given:\n- The original run uses $4.00\\,\\mathrm{g}$ of $\\mathrm{CaCO_3}$ and $60.0\\,\\mathrm{cm^3}$ of $1.00\\,\\mathrm{mol\\,dm^{-3}}$ nitric acid and produces $720\\,\\mathrm{cm^3}$ of $\\mathrm{CO_2}$.\n- The reaction is $\\mathrm{CaCO_3+2HNO_3\\to Ca(NO_3)_2+CO_2+H_2O}$ and $M_r(\\mathrm{CaCO_3})=100.0$.\n- The new run uses $1.50\\,\\mathrm{g}$ of $\\mathrm{CaCO_3}$ with the same acid quantity under the same room conditions.\n\nSteps:\n1. For the new run, $n(\\mathrm{CaCO_3})=1.50/100.0=0.0150\\,\\mathrm{mol}$.\n2. The acid quantity is $n(\\mathrm{HNO_3})=0.0600\\,\\mathrm{dm^3}\\times1.00\\,\\mathrm{mol\\,dm^{-3}}=0.0600\\,\\mathrm{mol}$.\n3. The new $0.0150\\,\\mathrm{mol}$ sample corresponds exactly to $0.0300\\,\\mathrm{mol}$ of $\\mathrm{HNO_3}$ in the $1:2$ stoichiometric proportion. This is less than the $0.0600\\,\\mathrm{mol}$ available, so $0.0300\\,\\mathrm{mol}$ acid reacts and the additional $0.0300\\,\\mathrm{mol}$ remains.\n   ※ The reacting amounts $0.0150:0.0300$ in the new run match $1:2$ exactly. Do not automatically carry over the original limiting condition.\n4. The $1:1$ carbonate-to-carbon-dioxide ratio gives $n(\\mathrm{CO_2,new})=0.0150\\,\\mathrm{mol}$.\n5. In the original run, $n(\\mathrm{CaCO_3})=4.00/100.0=0.0400\\,\\mathrm{mol}$, which would require $0.0800\\,\\mathrm{mol}$ of acid. Only $0.0600\\,\\mathrm{mol}$ is available, so nitric acid is the limiting reagent and $n(\\mathrm{CO_2,original})=0.0600/2=0.0300\\,\\mathrm{mol}$.\n   ※ The original run requires $0.0800$ moles of acid but has only $0.0600$ moles, so acid is limiting in that run.\n6. Use the original measured gas volume to obtain the room-condition molar volume: $V_m=720/0.0300=24000\\,\\mathrm{cm^3\\,mol^{-1}}$.\n7. Convert the new carbon-dioxide amount: $V=0.0150\\times24000=360\\,\\mathrm{cm^3}$.\n\nVerification:\n- $0.0150\\,\\mathrm{mol}\\times24000\\,\\mathrm{cm^3\\,mol^{-1}}=360\\,\\mathrm{cm^3}$, with amount units cancelling.\n\nChecking the options:\n- B: matches $360\\,\\mathrm{cm^3}$.\n- A: keeps the original $720\\,\\mathrm{cm^3}$ merely because the acid quantity is unchanged, ignoring that the new sample reacts with only $0.0300\\,\\mathrm{mol}$ of acid.\n- C: incorrectly halves $0.0150\\,\\mathrm{mol}$ of carbonate when finding carbon dioxide, giving $0.00750\\,\\mathrm{mol}$ and $180\\,\\mathrm{cm^3}$.\n- D: scales $720\\,\\mathrm{cm^3}$ directly by $1.50/4.00$ to get $270\\,\\mathrm{cm^3}$, although the original run was limited by nitric acid rather than by all $4.00\\,\\mathrm{g}$ of carbonate reacting.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Reusing $720\\,\\mathrm{cm^3}$ simply because the acid quantity is unchanged ignores that the new sample needs only $0.0300\\,\\mathrm{mol}$ of acid.",
+        "solution.commonErrorCauses.1": "Applying the acid coefficient $2$ to calcium carbonate conversion to carbon dioxide divides $0.0150\\,\\mathrm{mol}$ by $2$ again.",
+        "solution.commonErrorCauses.2": "Scaling by the mass ratio $1.50/4.00$ from the original $720\\,\\mathrm{cm^3}$ to $270\\,\\mathrm{cm^3}$ ignores the original acid limitation."
+      }
+    }
+  ]
+}

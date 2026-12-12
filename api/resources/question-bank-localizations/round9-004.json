@@ -1,0 +1,653 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "130000",
+  "questions": [
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-010",
+      "sourceHash": "a297687de5b2572a1eded4b926a7fe6e17e8fd9b4ac462d713d2b275b2a42508",
+      "cn": {
+        "content.title": "给一根弹簧施加载荷，未超过其比例极限。",
+        "content.blocks.0.text": "给一根弹簧施加载荷，未超过其比例极限。",
+        "content.blocks.1.text": "哪种说法是胡克定律？",
+        "content.options.0.text": "伸长量与外力成反比。",
+        "content.options.1.text": "伸长量与外力成正比。",
+        "content.options.2.text": "无论施加多大的力，弹簧都能恢复原长。",
+        "content.options.3.text": "弹性势能与伸长量无关。",
+        "content.options.4.text": "弹簧的劲度系数与力成正比。",
+        "solution.examFocus": "胡克定律、弹性形变、弹性势能及力—伸长图像；本题实际需要完成选择物理模型、逐项判断，并把独立结果匹配到选项 B（伸长量与外力成正比）。",
+        "solution.reviewGuidance": "先确认是否仍在胡克定律线性区，再用 $F=kx$；能量题必须考虑力—伸长图下的面积而非末端力直接乘伸长。 本题复做时应在不看选项的情况下重现 2 个必要步骤，并最终得到 伸长量与外力成正比；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 给一根弹簧施加载荷，未超过其比例极限。\n- 哪种说法是胡克定律？\n\n解题步骤:\n1. 在比例极限内，胡克定律为$F=kx$，其中$k$为常量。\n2. 因此伸长量与外力成正比。\n3. 检查结果的正负号、方向、量纲及极限情况，并核对力、力矩、动量或能量的平衡关系。因此，只有“伸长量与外力成正比”与结果相符。\n\n选项核对:\n- A（伸长量与外力成反比）：两者成正比，并非反比。\n- B（伸长量与外力成正比）：正确。这就是题给范围内的胡克定律。\n- C（无论施加多大的力，弹簧都能恢复原长）：超过弹性极限后，不能保证撤去任意大小的力后都能恢复原长。\n- D（弹性势能与伸长量无关）：弹性势能与伸长量的关系为$ frac12kx^2$。\n- E（弹簧的劲度系数与力成正比）：在比例范围内，劲度系数保持不变。\n\n结论:\n因此答案为 B（伸长量与外力成正比）。",
+        "solution.commonErrorCauses.0": "选择 A（伸长量与外力成反比）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.1": "选择 C（无论施加多大的力，弹簧都能恢复原长）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.2": "选择 D（弹性势能与伸长量无关）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.3": "选择 E（弹簧的劲度系数与力成正比）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。"
+      },
+      "en": {
+        "solution.examFocus": "Hooke’s law, elastic deformation, elastic potential energy and force–extension graphs. Choose a physical model and assess each option, then match the independent result to option B (Extension is directly proportional to applied force).",
+        "solution.reviewGuidance": "Check that the spring is in the linear region before using $F=kx$. For energy, take the area under the force–extension graph rather than multiplying the final force by the extension. Redo the 2 essential steps without looking at the options to obtain Extension is directly proportional to applied force. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- A spring is loaded without exceeding its limit of proportionality.\n- Which statement is Hooke's law?\n\nSteps:\n1. Within the limit of proportionality, Hooke's law is $F=kx$ with constant $k$.\n2. Thus extension is directly proportional to applied force.\n3. Check the sign, direction, dimensions and limiting case of the result, and verify that the force, moment, momentum or energy balance closes. This leaves Extension is directly proportional to applied force as the only option consistent with the result.\n\nChecking the options:\n- A (Extension is inversely proportional to applied force): The relation is direct, not inverse.\n- B (Extension is directly proportional to applied force): Correct. This is Hooke's law within the stated limit.\n- C (The spring always returns to its original length after any force): Return after any force is not guaranteed beyond the elastic limit.\n- D (Elastic energy is independent of extension): Elastic energy depends on extension as $ frac12kx^2$.\n- E (The spring constant increases in direct proportion to force): The spring constant stays constant in the proportional region.\n\nConclusion:\nThe answer is B (Extension is directly proportional to applied force).",
+        "solution.commonErrorCauses.0": "Choosing A (Extension is inversely proportional to applied force): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nChoose a positive direction and write the complete equation for force, work, energy, momentum or power, then check units.",
+        "solution.commonErrorCauses.1": "Choosing C (The spring always returns to its original length after any force): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nChoose a positive direction and write the complete equation for force, work, energy, momentum or power, then check units.",
+        "solution.commonErrorCauses.2": "Choosing D (Elastic energy is independent of extension): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nChoose a positive direction and write the complete equation for force, work, energy, momentum or power, then check units.",
+        "solution.commonErrorCauses.3": "Choosing E (The spring constant increases in direct proportion to force): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nChoose a positive direction and write the complete equation for force, work, energy, momentum or power, then check units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-011",
+      "sourceHash": "0a1abe0cdeeb985406f4574d710abe311d5b86401200abd3f2786ab7ea814a0f",
+      "cn": {
+        "content.title": "电热淋浴器的进水温度为$12\\,^{\\circ}\\text{C}$，出水温度为$37\\,^{\\circ}\\text{C}$。加热器向水传递的功率为$8.4\\,\\text{kW}$。取$c=4200\\,\\text{J kg}^{-1}\\text{K}^{-1}$。",
+        "content.blocks.0.text": "电热淋浴器的进水温度为$12\\,^{\\circ}\\text{C}$，出水温度为$37\\,^{\\circ}\\text{C}$。加热器向水传递的功率为$8.4\\,\\text{kW}$。取$c=4200\\,\\text{J kg}^{-1}\\text{K}^{-1}$。",
+        "content.blocks.1.text": "每秒流过淋浴器的水的质量是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 电热淋浴器的进水温度为$12\\,^{\\circ}\\text{C}$，出水温度为$37\\,^{\\circ}\\text{C}$。加热器向水传递的功率为$8.4\\,\\text{kW}$。取$c=4200\\,\\text{J kg}^{-1}\\text{K}^{-1}$。\n- 每秒流过淋浴器的水的质量是多少？\n\n解题步骤:\n1. 为题述热过程列出能量平衡式，分别考虑加热、做功和可能的物态变化。\n2. 传递给水流的功率为$P=\\dot m c\\Delta T$，所以$\\dot m=8400/(4200\\times25)=0.080\\,\\mathrm{kg\\,s^{-1}}$。\n3. 检查能量的正负号、单位和变化趋势。理想相变过程中温度不变，转移的能量改变内能。因此，只有“$0.080\\,\\text{kg s}^{-1}$”与结果相符。\n\n选项核对:\n- A（$0.020\\,\\text{kg s}^{-1}$）：这只是所需流量的四分之一。\n- B（$0.040\\,\\text{kg s}^{-1}$）：这只是所需流量的一半。原关系式中没有额外的因子 2。正确计算为传递给水流的功率$P=\\dot m c\\Delta T$，所以$\\dot m=8400/(4200\\times25)=0.080\\,\\mathrm{kg\\,s^{-1}}$。\n- C（$0.080\\,\\text{kg s}^{-1}$）：正确。$0.080\\,\\mathrm{kg\\,s^{-1}}$满足功率平衡。\n- D（$0.050\\,\\text{kg s}^{-1}$）：这与$25\\,\\mathrm{K}$的温升不符。重新核对热量平衡与物态、温度条件，传递给水流的功率为$P=\\dot m c\\Delta T$，所以$\\dot m=8400/(4200\\times25)=0.080\\,\\mathrm{kg\\,s^{-1}}$。\n- E（$0.20\\,\\text{kg s}^{-1}$）：这需要$21\\,\\mathrm{kW}$。重新核对热量平衡与物态、温度条件，传递给水流的功率为$P=\\dot m c\\Delta T$，所以$\\dot m=8400/(4200\\times25)=0.080\\,\\mathrm{kg\\,s^{-1}}$。\n\n结论:\n因此答案为 C（$0.080\\,\\text{kg s}^{-1}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Heat capacity, specific heat capacity and $Q=mc\\Delta T$. Set up the equation and calculate the result, then match the independent result to option C ($0.080\\,\\text{kg s}^{-1}$).",
+        "solution.reviewGuidance": "Use consistent mass, energy and temperature units before writing $Q=mc\\Delta T$. Calculate each case separately, then find the sum, difference or ratio requested. Redo the 2 essential steps without looking at the options to obtain $0.080\\,\\text{kg s}^{-1}$. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- Water enters an electric shower at $12\\,^{\\circ}\\text{C}$ and leaves at $37\\,^{\\circ}\\text{C}$. The heater transfers $8.4\\,\\text{kW}$ to the water. Take $c=4200\\,\\text{J kg}^{-1}\\text{K}^{-1}$.\n- What mass of water flows through the shower each second?\n\nSteps:\n1. Write an energy balance for the stated thermal process, separating heating, work and any change of state.\n2. Power transferred to a mass flow is $P=\\dot m c\\Delta T$, so $\\dot m=8400/(4200\\times25)=0.080\\,\\mathrm{kg\\,s^{-1}}$.\n3. Check the energy sign, units and physical trend: temperature is constant during an ideal phase change, while transferred energy changes the internal energy. This leaves $0.080\\,\\text{kg s}^{-1}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($0.020\\,\\text{kg s}^{-1}$): This is one quarter of the required flow.\n- B ($0.040\\,\\text{kg s}^{-1}$): This is half the required flow. The extra factor of two is not present in the governing relation; the correct evaluation is Power transferred to a mass flow is $P=\\dot m c\\Delta T$, so $\\dot m=8400/(4200\\times25)=0.080\\,\\mathrm{kg\\,s^{-1}}$.\n- C ($0.080\\,\\text{kg s}^{-1}$): Correct. $0.080\\,\\mathrm{kg\\,s^{-1}}$ satisfies the power balance.\n- D ($0.050\\,\\text{kg s}^{-1}$): This does not match the $25\\,\\mathrm{K}$ rise. Reapplying the thermal-energy balance and the phase/temperature condition gives Power transferred to a mass flow is $P=\\dot m c\\Delta T$, so $\\dot m=8400/(4200\\times25)=0.080\\,\\mathrm{kg\\,s^{-1}}$.\n- E ($0.20\\,\\text{kg s}^{-1}$): This would require $21\\,\\mathrm{kW}$. Reapplying the thermal-energy balance and the phase/temperature condition gives Power transferred to a mass flow is $P=\\dot m c\\Delta T$, so $\\dot m=8400/(4200\\times25)=0.080\\,\\mathrm{kg\\,s^{-1}}$.\n\nConclusion:\nThe answer is C ($0.080\\,\\text{kg s}^{-1}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($0.020\\,\\text{kg s}^{-1}$): The result is one quarter of the required value, often because time, distance or a conversion factor was divided out twice.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately.",
+        "solution.commonErrorCauses.1": "Choosing B ($0.040\\,\\text{kg s}^{-1}$): A factor of two was missed, often by counting only half the process or omitting an equal contribution.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately.",
+        "solution.commonErrorCauses.2": "Choosing D ($0.050\\,\\text{kg s}^{-1}$): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase change.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately.",
+        "solution.commonErrorCauses.3": "Choosing E ($0.20\\,\\text{kg s}^{-1}$): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase change.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-012",
+      "sourceHash": "d22b86cb4b64bbf273261d2969c666e6f3e5e801b6af15c2d5277de6fba11e93",
+      "cn": {
+        "content.title": "一个电阻器的温度保持恒定，阻值不变。",
+        "content.blocks.0.text": "一个电阻器的温度保持恒定，阻值不变。",
+        "content.blocks.1.text": "哪项改变会增大流过它的电流？",
+        "content.options.0.text": "大幅增加连接导线的长度",
+        "content.options.1.text": "再串联一个电阻器",
+        "content.options.2.text": "减小电源电动势",
+        "content.options.3.text": "增大电源电动势",
+        "content.options.4.text": "断开开关",
+        "solution.examFocus": "串并联关系、欧姆定律、分压分流或基尔霍夫定律在具体电路中的应用；本题实际需要完成选择物理模型、逐项判断，并把独立结果匹配到选项 D（增大电源电动势）。",
+        "solution.reviewGuidance": "先在图上标出节点和支路，再确定串联、并联或分压结构；每次计算后用电流守恒、电压和或等效电阻范围复核。 本题复做时应在不看选项的情况下重现 2 个必要步骤，并最终得到 增大电源电动势；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个电阻器的温度保持恒定，阻值不变。\n- 哪项改变会增大流过它的电流？\n\n解题步骤:\n1. 电阻不变时，由欧姆定律得$I=V/R$。\n2. 增大电源电动势会增大电势差，从而增大电流。\n3. 按题给串并联关系和电源电压限制核对元件电流与电势差，必要时应用基尔霍夫定律，保留题给电学单位。因此，只有“增大电源电动势”与结果相符。\n\n选项核对:\n- A（大幅增加连接导线的长度）：大幅延长导线会增加电阻，使电流趋于减小。\n- B（再串联一个电阻器）：串联电阻使总电阻增大，电流减小。\n- C（减小电源电动势）：减小电动势会使电流减小。\n- D（增大电源电动势）：正确。电阻不变时，增大电动势会增大电流。\n- E（断开开关）：断开开关后电流为零。\n\n结论:\n因此答案为 D（增大电源电动势）。",
+        "solution.commonErrorCauses.0": "选择 A（大幅增加连接导线的长度）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.1": "选择 B（再串联一个电阻器）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.2": "选择 C（减小电源电动势）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.3": "选择 E（断开开关）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。"
+      },
+      "en": {
+        "solution.examFocus": "Applying series and parallel rules, Ohm’s law, voltage or current division and Kirchhoff’s laws to circuits. Choose a physical model and assess each option, then match the independent result to option D (Increase the supply e.m.f).",
+        "solution.reviewGuidance": "Mark junctions and branches, then identify series, parallel or potential divider arrangements. Check each calculation using current conservation, voltage sums or the range of possible equivalent resistances. Redo the 2 essential steps without looking at the options to obtain Increase the supply e.m.f. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- A resistor remains at constant temperature and its resistance is unchanged.\n- Which change increases the current through it?\n\nSteps:\n1. For unchanged resistance, Ohm's law gives $I=V/R$.\n2. Increasing the supply e.m.f. increases the potential difference and therefore the current.\n3. Check that the component currents and potential differences obey the stated series/parallel topology, Kirchhoff's rules where needed, and the supply-voltage limit; retain the stated electrical units. This leaves Increase the supply e.m.f as the only option consistent with the result.\n\nChecking the options:\n- A (Increase the length of the connecting wire substantially): Substantial wire length adds resistance and tends to reduce current.\n- B (Add another resistor in series): A series resistor increases total resistance and reduces current.\n- C (Reduce the supply e.m.f): Reducing e.m.f. reduces current.\n- D (Increase the supply e.m.f): Correct. Increasing e.m.f. increases current at fixed resistance.\n- E (Open the switch): Opening the switch makes current zero.\n\nConclusion:\nThe answer is D (Increase the supply e.m.f).",
+        "solution.commonErrorCauses.0": "Choosing A (Increase the length of the connecting wire substantially): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting.",
+        "solution.commonErrorCauses.1": "Choosing B (Add another resistor in series): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting.",
+        "solution.commonErrorCauses.2": "Choosing C (Reduce the supply e.m.f): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting.",
+        "solution.commonErrorCauses.3": "Choosing E (Open the switch): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-013-R44",
+      "sourceHash": "1bfb23d916b5504a212f0ce985c9c1a54e313403e211624ed80acdcfd4f3d72d",
+      "cn": {
+        "content.title": "一个欧姆导体两端的电势差为 18 V，电流为 3.0 A。",
+        "content.blocks.0.text": "一个欧姆导体两端的电势差为 18 V，电流为 3.0 A。",
+        "content.blocks.1.text": "它的电阻是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个欧姆导体两端的电势差为 18 V，电流为 3.0 A。\n- 它的电阻是多少？\n\n解题步骤:\n1. 将$V=IR$应用于相应元件，先根据题给串并联关系确定电流和电势差，再合并计算。\n2. 电阻为$18/3.0=6\\,\\Omega$，选 E。\n3. 按题给串并联关系和电源电压限制核对元件电流与电势差，必要时应用基尔霍夫定律，保留题给电学单位。因此，只有“6 Ω”与结果相符。\n\n选项核对:\n- A（3 Ω）：3 Ω 与题给电路连接方式及相应的电流或电压规律不符。应用该规律得电阻为$18/3.0=6\\,\\Omega$，选 E。\n- B（54 Ω）：54 Ω 与题给电路连接方式及相应的电流或电压规律不符。应用该规律得电阻为$18/3.0=6\\,\\Omega$，选 E。\n- C（15 Ω）：15 Ω 与题给电路连接方式及相应的电流或电压规律不符。应用该规律得电阻为$18/3.0=6\\,\\Omega$，选 E。\n- D（21 Ω）：21 Ω 与题给电路连接方式及相应的电流或电压规律不符。应用该规律得电阻为$18/3.0=6\\,\\Omega$，选 E。\n- E（6 Ω）：正确。与独立推导结果一致。\n\n结论:\n因此答案为 E（6 Ω）。"
+      },
+      "en": {
+        "solution.examFocus": "Ohm’s law",
+        "solution.reviewGuidance": "When reviewing Ohm’s law, write down the directions, units, connections or graph features as explicit conditions. Choose the relevant law and solve independently. Check all five options. Move on to mixed practice when you can consistently identify the key relationships in similar problems and explain their physical meaning.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- The potential difference across an ohmic conductor is 18 V and the current is 3.0 A.\n- What is its resistance?\n\nSteps:\n1. Apply $V=IR$ to the relevant component and use the stated series/parallel current and potential-difference rules before combining values.\n2. The resistance is $18/3.0=6\\,\\Omega$, option E.\n3. Check that the component currents and potential differences obey the stated series/parallel topology, Kirchhoff's rules where needed, and the supply-voltage limit; retain the stated electrical units. This leaves 6 Ω as the only option consistent with the result.\n\nChecking the options:\n- A (3 Ω): 3 Ω is inconsistent with the stated circuit topology and the corresponding current or potential-difference rule; applying that rule gives The resistance is $18/3.0=6\\,\\Omega$, option E.\n- B (54 Ω): 54 Ω is inconsistent with the stated circuit topology and the corresponding current or potential-difference rule; applying that rule gives The resistance is $18/3.0=6\\,\\Omega$, option E.\n- C (15 Ω): 15 Ω is inconsistent with the stated circuit topology and the corresponding current or potential-difference rule; applying that rule gives The resistance is $18/3.0=6\\,\\Omega$, option E.\n- D (21 Ω): 21 Ω is inconsistent with the stated circuit topology and the corresponding current or potential-difference rule; applying that rule gives The resistance is $18/3.0=6\\,\\Omega$, option E.\n- E (6 Ω): Correct. matches the independently derived result.\n\nConclusion:\nThe answer is E (6 Ω).",
+        "solution.commonErrorCauses.0": "Choosing A (3 Ω): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting.",
+        "solution.commonErrorCauses.1": "Choosing B (54 Ω): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting.",
+        "solution.commonErrorCauses.2": "Choosing C (15 Ω): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting.",
+        "solution.commonErrorCauses.3": "Choosing D (21 Ω): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-014",
+      "sourceHash": "e150f8aa01b0739b10c600f07dd26940d27e7bc98a13ca03c54c8615916b4539",
+      "cn": {
+        "content.title": "考虑以下说法：1. 紫光的波长比红光短。2. 超声波是电磁波。3. 微波属于非电离辐射。",
+        "content.blocks.0.text": "考虑以下说法：1. 紫光的波长比红光短。2. 超声波是电磁波。3. 微波属于非电离辐射。",
+        "content.blocks.1.text": "哪些说法正确？",
+        "content.options.0.text": "仅 1 和 3",
+        "content.options.1.text": "仅 2",
+        "content.options.2.text": "仅 3",
+        "content.options.3.text": "仅 1",
+        "content.options.4.text": "1、2 和 3",
+        "solution.examFocus": "电磁波谱的顺序、性质、用途与危害；本题实际需要完成逐项判断、联立约束，并把独立结果匹配到选项 A（仅 1 和 3）。",
+        "solution.reviewGuidance": "先按频率或波长排波谱顺序，再用“电离/非电离、穿透、加热或通信”判断性质与用途。 本题复做时应在不看选项的情况下重现 3 个必要步骤，并最终得到 仅 1 和 3；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 考虑以下说法：1. 紫光的波长比红光短。2. 超声波是电磁波。3. 微波属于非电离辐射。\n- 哪些说法正确？\n\n解题步骤:\n1. 紫光的波长比红光短，所以说法 1 正确。\n2. 超声波是机械波，所以说法 2 错误；微波属于非电离辐射，所以说法 3 正确。\n3. 只有说法 1 和 3 正确。\n\n选项核对:\n- A（仅 1 和 3）：正确。恰好包含正确的说法 1 和 3。\n- B（仅 2）：说法 2 错误。按标出的波动或光学关系及方向、相位约定重新判断可知，只有说法 1 和 3 正确。\n- C（仅 3）：说法 1 也正确。按标出的波动或光学关系及方向、相位约定重新判断可知，只有说法 1 和 3 正确。\n- D（仅 1）：说法 3 也正确。按标出的波动或光学关系及方向、相位约定重新判断可知，只有说法 1 和 3 正确。\n- E（1、2 和 3）：不应选入说法 2。\n\n结论:\n因此答案为 A（仅 1 和 3）。",
+        "solution.commonErrorCauses.0": "选择 B（仅 2）：混淆了波速、频率、波长、相位或光线方向，未按图中标注建立对应关系。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。",
+        "solution.commonErrorCauses.1": "选择 C（仅 3）：混淆了波速、频率、波长、相位或光线方向，未按图中标注建立对应关系。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。",
+        "solution.commonErrorCauses.2": "选择 D（仅 1）：混淆了波速、频率、波长、相位或光线方向，未按图中标注建立对应关系。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。",
+        "solution.commonErrorCauses.3": "选择 E（1、2 和 3）：混淆了波速、频率、波长、相位或光线方向，未按图中标注建立对应关系。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。"
+      },
+      "en": {
+        "solution.examFocus": "Order, properties, uses and hazards of the electromagnetic spectrum. Evaluate each statement and combine the constraints, then match the independent result to option A (1 and 3 only).",
+        "solution.reviewGuidance": "Order the spectrum by frequency or wavelength, then consider ionisation, penetration, heating and communication to identify properties and uses. Redo the 3 essential steps without looking at the options to obtain 1 and 3 only. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- Consider the statements: 1. Violet light has a shorter wavelength than red light. 2. Ultrasound is an electromagnetic wave. 3. Microwaves are non-ionising.\n- Which statements are correct?\n\nSteps:\n1. Violet light has shorter wavelength than red, so statement 1 is true.\n2. Ultrasound is a mechanical sound wave, so statement 2 is false; microwaves are non-ionising, so statement 3 is true.\n3. Statements 1 and 3 only are correct.\n\nChecking the options:\n- A (1 and 3 only): Correct. It contains exactly the true statements 1 and 3.\n- B (2 only): Statement 2 is false. Reapplying the labelled wave/optical relation and its direction or phase convention gives Statements 1 and 3 only are correct.\n- C (3 only): Statement 1 is also true. Reapplying the labelled wave/optical relation and its direction or phase convention gives Statements 1 and 3 only are correct.\n- D (1 only): Statement 3 is also true. Reapplying the labelled wave/optical relation and its direction or phase convention gives Statements 1 and 3 only are correct.\n- E (1, 2 and 3): Including statement 2 is incorrect.\n\nConclusion:\nThe answer is A (1 and 3 only).",
+        "solution.commonErrorCauses.0": "Choosing B (2 only): Wave speed, frequency, wavelength, phase or ray direction was confused by misreading the diagram.\nCheck the directions and given values, choose the wave or optics equation and verify units.",
+        "solution.commonErrorCauses.1": "Choosing C (3 only): Wave speed, frequency, wavelength, phase or ray direction was confused by misreading the diagram.\nCheck the directions and given values, choose the wave or optics equation and verify units.",
+        "solution.commonErrorCauses.2": "Choosing D (1 only): Wave speed, frequency, wavelength, phase or ray direction was confused by misreading the diagram.\nCheck the directions and given values, choose the wave or optics equation and verify units.",
+        "solution.commonErrorCauses.3": "Choosing E (1, 2 and 3): Wave speed, frequency, wavelength, phase or ray direction was confused by misreading the diagram.\nCheck the directions and given values, choose the wave or optics equation and verify units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-015",
+      "sourceHash": "cb45822496cedb01e5cb23b482e4aace2f3dd39481e1ed6afdfcddffc7ee1ed2",
+      "cn": {
+        "content.title": "电梯和乘客的总质量为$1200\\,\\text{kg}$。电梯以$1.5\\,\\text{m s}^{-2}$的加速度上升，同时受到大小为$1800\\,\\text{N}$的恒定向下摩擦力。取$g=10\\,\\text{m s}^{-2}$。",
+        "content.blocks.0.text": "电梯和乘客的总质量为$1200\\,\\text{kg}$。电梯以$1.5\\,\\text{m s}^{-2}$的加速度上升，同时受到大小为$1800\\,\\text{N}$的恒定向下摩擦力。取$g=10\\,\\text{m s}^{-2}$。",
+        "content.blocks.1.text": "电动机必须提供多大的向上的力？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 电梯和乘客的总质量为$1200\\,\\text{kg}$。电梯以$1.5\\,\\text{m s}^{-2}$的加速度上升，同时受到大小为$1800\\,\\text{N}$的恒定向下摩擦力。取$g=10\\,\\text{m s}^{-2}$。\n- 电动机必须提供多大的向上的力？\n\n解题步骤:\n1. 由向上的合力得$F-1200(10)-1800=1200(1.5)$。\n2. 代入已知数值，计算得$F=12000+1800+1800=15600\\,\\mathrm{N}$。\n3. 检查结果的正负号、方向、量纲及极限情况，并核对力、力矩、动量或能量的平衡关系。因此，只有“$15\\,600\\,\\text{N}$”与结果相符。\n\n选项核对:\n- A（$1800\\,\\text{N}$）：$1800\\,\\mathrm{N}$只是摩擦力或$ma$的值。重新按正负号列出力、力矩、动量或能量平衡式，代入得$F=12000+1800+1800=15600\\,\\mathrm{N}$。\n- B（$15\\,600\\,\\text{N}$）：正确。$15600\\,\\mathrm{N}$既平衡了重力和摩擦力，又提供了向上的合力。\n- C（$12\\,000\\,\\text{N}$）：$12000\\,\\mathrm{N}$只能平衡重力。计入物理关系式中的所有项，代入得$F=12000+1800+1800=15600\\,\\mathrm{N}$。\n- D（$13\\,800\\,\\text{N}$）：$13800\\,\\mathrm{N}$平衡了重力和摩擦力，但加速度为零。\n- E（$10\\,200\\,\\text{N}$）：这甚至小于重力。重新按正负号列出力、力矩、动量或能量平衡式，代入得$F=12000+1800+1800=15600\\,\\mathrm{N}$。\n\n结论:\n因此答案为 B（$15\\,600\\,\\text{N}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Newton’s laws, forces, acceleration and interacting force pairs. Set up the equations, combine the constraints and calculate, then match the independent result to option B ($15\\,600\\,\\text{N}$).",
+        "solution.reviewGuidance": "Draw a separate force diagram for each body and use $F=ma$. Action and reaction are equal and opposite but act on different bodies. Redo the 2 essential steps without looking at the options to obtain $15\\,600\\,\\text{N}$. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- A lift and its passengers have total mass $1200\\,\\text{kg}$. The lift accelerates upward at $1.5\\,\\text{m s}^{-2}$ while a constant frictional force of $1800\\,\\text{N}$ acts downward. Take $g=10\\,\\text{m s}^{-2}$.\n- What upward force must the motor provide?\n\nSteps:\n1. Upward resultant gives $F-1200(10)-1800=1200(1.5)$.\n2. Substitute the stated values and carry out the calculation: $F=12000+1800+1800=15600\\,\\mathrm{N}$ .\n3. Check the sign, direction, dimensions and limiting case of the result, and verify that the force, moment, momentum or energy balance closes. This leaves $15\\,600\\,\\text{N}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($1800\\,\\text{N}$): $1800\\,\\mathrm{N}$ is only the friction or $ma$ value. Reapplying the signed force, moment, momentum or energy balance gives Substitute the stated values and carry out the calculation: $F=12000+1800+1800=15600\\,\\mathrm{N}$ .\n- B ($15\\,600\\,\\text{N}$): Correct. $15600\\,\\mathrm{N}$ balances weight and friction and supplies the upward resultant.\n- C ($12\\,000\\,\\text{N}$): $12000\\,\\mathrm{N}$ only balances weight. Applying every term in the governing physical relation instead gives Substitute the stated values and carry out the calculation: $F=12000+1800+1800=15600\\,\\mathrm{N}$ .\n- D ($13\\,800\\,\\text{N}$): $13800\\,\\mathrm{N}$ balances weight and friction but gives zero acceleration.\n- E ($10\\,200\\,\\text{N}$): This is below the weight alone. Reapplying the signed force, moment, momentum or energy balance gives Substitute the stated values and carry out the calculation: $F=12000+1800+1800=15600\\,\\mathrm{N}$ .\n\nConclusion:\nThe answer is B ($15\\,600\\,\\text{N}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($1800\\,\\text{N}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nChoose a positive direction and write the complete equation for force, work, energy, momentum or power, then check units.",
+        "solution.commonErrorCauses.1": "Choosing C ($12\\,000\\,\\text{N}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nChoose a positive direction and write the complete equation for force, work, energy, momentum or power, then check units.",
+        "solution.commonErrorCauses.2": "Choosing D ($13\\,800\\,\\text{N}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nChoose a positive direction and write the complete equation for force, work, energy, momentum or power, then check units.",
+        "solution.commonErrorCauses.3": "Choosing E ($10\\,200\\,\\text{N}$): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nChoose a positive direction and write the complete equation for force, work, energy, momentum or power, then check units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-016",
+      "sourceHash": "6aa36627723fc74a810f036cc5e029ed7c221f5ab56f76e316016853d3bc3263",
+      "cn": {
+        "content.title": "图示符号序列表示先发生一次 α 衰变，再发生一次 β⁻ 衰变。",
+        "content.blocks.0.text": "图示符号序列表示先发生一次 α 衰变，再发生一次 β⁻ 衰变。",
+        "content.blocks.1.text": "哪两个字母表示的数值必定相等？",
+        "content.blocks.2.alt": "题图",
+        "content.options.0.text": "$A$和$M$",
+        "content.options.1.text": "$K$和$Q$",
+        "content.options.2.text": "$M$和$P$",
+        "content.options.3.text": "$Z$和$K$",
+        "content.options.4.text": "$A$和$P$",
+        "solution.examFocus": "核衰变方程中质量数和质子数守恒；本题实际需要完成读取图像或数据、追踪因果链、逐项判断，并把独立结果匹配到选项 C（$M$和$P$）。",
+        "solution.reviewGuidance": "每次衰变分别记录质量数和质子数变化，再同时平衡方程上下标；不要把 $\\alpha$ 的质量数 $4$ 与质子数 $2$ 混用。 本题复做时应在不看选项的情况下重现 3 个必要步骤，并最终得到 $M$和$P$；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 图示符号序列表示先发生一次 α 衰变，再发生一次 β⁻ 衰变。\n- 哪两个字母表示的数值必定相等？\n\n解题步骤:\n1. α 衰变使质量数减小四，所以$M=A-4$。\n2. β⁻ 衰变不改变质量数，所以$P=M$。\n3. 因此$M$和$P$一定相等。\n\n选项核对:\n- A（$A$和$M$）：α 衰变使$A$和$M$相差四。\n- B（$K$和$Q$）：β⁻ 衰变改变原子序数，所以$Q=K+1$。\n- C（$M$和$P$）：正确。β⁻ 衰变不改变质量数，因此$M=P$。\n- D（$Z$和$K$）：α 衰变使$K=Z-2$，两者不相等。根据衰变规律或核子数及电荷守恒，$M$和$P$一定相等。\n- E（$A$和$P$）：经过两次衰变有$P=A-4$，两者不相等。根据衰变规律或核子数及电荷守恒，$M$和$P$一定相等。\n\n结论:\n因此答案为 C（$M$和$P$）。",
+        "solution.commonErrorCauses.0": "选择 A（$A$和$M$）：没有同时核对衰变规律以及核子数、电荷数守恒，只匹配了局部变化。\n修正：逐步列出每次核变化，并同时核对质量数、电荷数或剩余比例。",
+        "solution.commonErrorCauses.1": "选择 B（$K$和$Q$）：没有同时核对衰变规律以及核子数、电荷数守恒，只匹配了局部变化。\n修正：逐步列出每次核变化，并同时核对质量数、电荷数或剩余比例。",
+        "solution.commonErrorCauses.2": "选择 D（$Z$和$K$）：没有同时核对衰变规律以及核子数、电荷数守恒，只匹配了局部变化。\n修正：逐步列出每次核变化，并同时核对质量数、电荷数或剩余比例。",
+        "solution.commonErrorCauses.3": "选择 E（$A$和$P$）：没有同时核对衰变规律以及核子数、电荷数守恒，只匹配了局部变化。\n修正：逐步列出每次核变化，并同时核对质量数、电荷数或剩余比例。"
+      },
+      "en": {
+        "solution.examFocus": "Conservation of mass and proton numbers in nuclear decay equations. Read the diagram or data, trace the causal chain and assess each option, then match the independent result to option C ($M$ and $P$).",
+        "solution.reviewGuidance": "Record the changes in mass and proton numbers separately for each decay, then balance both superscripts and subscripts. For $\\alpha$ distinguish mass number $4$ from proton number $2$. Redo the 3 essential steps without looking at the options to obtain $M$ and $P$. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- The symbolic sequence shows one alpha decay followed by one beta-minus decay.\n- Which pair of letters must have the same value?\n\nSteps:\n1. Alpha decay reduces mass number by four, so $M=A-4$.\n2. Beta-minus decay leaves mass number unchanged, so $P=M$.\n3. Therefore $M$ and $P$ must be equal.\n\nChecking the options:\n- A ($A$ and $M$): Alpha decay makes $A$ and $M$ differ by four.\n- B ($K$ and $Q$): Beta-minus changes atomic number, so $Q=K+1$.\n- C ($M$ and $P$): Correct. Beta-minus leaves the mass number unchanged, hence $M=P$.\n- D ($Z$ and $K$): Alpha decay makes $K=Z-2$, not equal. Reapplying the decay law or conserving nucleon number and charge gives Therefore $M$ and $P$ must be equal.\n- E ($A$ and $P$): Across both decays $P=A-4$, not equal. Reapplying the decay law or conserving nucleon number and charge gives Therefore $M$ and $P$ must be equal.\n\nConclusion:\nThe answer is C ($M$ and $P$).",
+        "solution.commonErrorCauses.0": "Choosing A ($A$ and $M$): Only part of the change was considered without checking decay rules and conservation of nucleon number and charge.\nList each nuclear change and check mass number, charge number or the fraction remaining.",
+        "solution.commonErrorCauses.1": "Choosing B ($K$ and $Q$): Only part of the change was considered without checking decay rules and conservation of nucleon number and charge.\nList each nuclear change and check mass number, charge number or the fraction remaining.",
+        "solution.commonErrorCauses.2": "Choosing D ($Z$ and $K$): Only part of the change was considered without checking decay rules and conservation of nucleon number and charge.\nList each nuclear change and check mass number, charge number or the fraction remaining.",
+        "solution.commonErrorCauses.3": "Choosing E ($A$ and $P$): Only part of the change was considered without checking decay rules and conservation of nucleon number and charge.\nList each nuclear change and check mass number, charge number or the fraction remaining."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-017-V2",
+      "sourceHash": "16863fafdb903ea2fe87e81a6c2959b6583591e2a2621dcbc560087332e227a8",
+      "cn": {
+        "content.title": "一小块质量为\\(24\\,\\mathrm{g}\\)的软木漂浮在水中。",
+        "content.blocks.0.text": "一小块质量为\\(24\\,\\mathrm{g}\\)的软木漂浮在水中。",
+        "content.blocks.1.text": "单独放入沉子后，量筒读数从\\(50\\,\\mathrm{cm^3}\\)升至\\(65\\,\\mathrm{cm^3}\\)。将沉子和完全浸没的软木一起放入水中时，读数为\\(95\\,\\mathrm{cm^3}\\)。",
+        "content.blocks.2.text": "软木的密度是多少？",
+        "solution.correctSolution": "已知条件:\n- 沉子排开水的体积为$15\\,\\mathrm{cm^3}$。\n- 沉子与软木共同排开水的体积为$45\\,\\mathrm{cm^3}$。\n\n解题步骤:\n1. 沉子单独排开$65-50=15\\,\\mathrm{cm^3}$的水。\n2. 沉子与浸没的软木共排开$95-50=45\\,\\mathrm{cm^3}$的水。\n3. 减去沉子排水量得到软木的体积$V_{cork}=45-15=30\\,\\mathrm{cm^3}$。\n4. 计算软木密度得$\\rho=24/30=0.80\\,\\mathrm{g\\,cm^{-3}}$。\n   ※ 联合排水量中含沉子，必须用沉子单独实验消去。\n\n验证：\n- 先减去沉子的排水量，再求密度得到$0.80\\,\\mathrm{g\\,cm^{-3}}$，只有选项 B 符合。\n\n选项核对:\n- B：与$0.80\\,\\mathrm{g\\,cm^{-3}}$相符。\n- A：将量筒读数的不完整差值当成软木的体积，会得到“$2.40\\,\\mathrm{g\\,cm^{-3}}$”。\n- C：只从组合读数中减去初始水位，得到“$1.60\\,\\mathrm{g\\,cm^{-3}}$”。\n- D：将密度公式中的比值颠倒，得到“$1.25\\,\\mathrm{g\\,cm^{-3}}$”。\n- E：使用包含沉子在内的总排水体积，得到“$0.36\\,\\mathrm{g\\,cm^{-3}}$”。\n- F：将量筒最终读数当作软木体积，得到“$0.53\\,\\mathrm{g\\,cm^{-3}}$”。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "只扣除初始水位，\n仍把沉子的15 cm³算进软木体积。",
+        "solution.commonErrorCauses.1": "把量筒最终读数95 cm³直接当作软木体积。",
+        "solution.commonErrorCauses.3": "用错误的10 cm³作为软木体积。"
+      },
+      "en": {
+        "solution.examFocus": "Using sinker displacement to isolate the volume of an irregular object and find its density",
+        "solution.reviewGuidance": "Subtract the water displaced by the sinker alone from the combined displacement to obtain cork volume, then find density. For floating objects that cannot submerge unaided, compare the two readings with the same sinker. This applies to light, irregular objects held fully submerged by a sinker.",
+        "solution.correctSolution": "Given information:\n- The sinker displaces $15\\,\\mathrm{cm^3}$.\n- The sinker and cork together displace $45\\,\\mathrm{cm^3}$.\n\nSteps:\n1. The sinker alone displaces $65-50=15\\,\\mathrm{cm^3}$ of water.\n2. The sinker and submerged cork together displace $95-50=45\\,\\mathrm{cm^3}$.\n3. Subtract the sinker's displacement to isolate the cork volume: $V_{cork}=45-15=30\\,\\mathrm{cm^3}$.\n4. Calculate the cork density: $\\rho=24/30=0.80\\,\\mathrm{g\\,cm^{-3}}$.\n   ※ The combined displacement includes the sinker. Subtract its displacement measured separately.\n\nVerification:\n- Subtracting the sinker displacement before applying density gives $0.80\\,\\mathrm{g\\,cm^{-3}}$, which appears only in option B.\n\nChecking the options:\n- B: matches $0.80\\,\\mathrm{g\\,cm^{-3}}$.\n- A: Using an incomplete difference between the cylinder readings as the cork volume would give the response \"$2.40\\,\\mathrm{g\\,cm^{-3}}$\".\n- C: Subtracting only the initial water level from the combined reading would give the response \"$1.60\\,\\mathrm{g\\,cm^{-3}}$\".\n- D: Inverting the density ratio would give the response \"$1.25\\,\\mathrm{g\\,cm^{-3}}$\".\n- E: Using the combined displaced volume including the sinker would give the response \"$0.36\\,\\mathrm{g\\,cm^{-3}}$\".\n- F: Using the final cylinder reading as the cork volume would give the response \"$0.53\\,\\mathrm{g\\,cm^{-3}}$\".\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Subtracting only the initial water reading still includes the sinker's 15 cm³ in the cork volume.",
+        "solution.commonErrorCauses.1": "Using the final 95 cm³ cylinder reading as the cork volume.",
+        "solution.commonErrorCauses.2": "Counting the total displacement of cork and sinker as cork volume.",
+        "solution.commonErrorCauses.3": "Using an incorrect volume of 10 cm³ for the cork.",
+        "solution.commonErrorCauses.4": "Inverting the mass-to-volume ratio for cork density."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-018",
+      "sourceHash": "b43ed91cf63a8f6a767e9eec3e8fb760b3af42517ace8276cd2acb6c94df1d19",
+      "cn": {
+        "content.title": "考虑以下关于地球表面附近重力的说法：1. 物体与地球之间的引力大小相等。2. 在同一地点，忽略空气阻力时，自由落体的加速度相同。3. 地球表面各处的$g$值完全相同。",
+        "content.blocks.0.text": "考虑以下关于地球表面附近重力的说法：1. 物体与地球之间的引力大小相等。2. 在同一地点，忽略空气阻力时，自由落体的加速度相同。3. 地球表面各处的$g$值完全相同。",
+        "content.blocks.1.text": "哪些说法正确？",
+        "content.options.0.text": "仅 1",
+        "content.options.1.text": "仅 2",
+        "content.options.2.text": "1、2 和 3",
+        "content.options.3.text": "仅 2 和 3",
+        "content.options.4.text": "仅 1 和 2",
+        "solution.examFocus": "质量、重量与重力场强的关系；本题实际需要完成逐项判断、联立约束，并把独立结果匹配到选项 E（仅 1 和 2）。",
+        "solution.reviewGuidance": "质量用千克且不随位置改变，重量用牛顿并满足 $W=mg$；换星球时只改变 $g$。 本题复做时应在不看选项的情况下重现 3 个必要步骤，并最终得到 仅 1 和 2；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 考虑以下关于地球表面附近重力的说法：1. 物体与地球之间的引力大小相等。2. 在同一地点，忽略空气阻力时，自由落体的加速度相同。3. 地球表面各处的$g$值完全相同。\n- 哪些说法正确？\n\n解题步骤:\n1. 根据牛顿第三定律，物体与地球间的引力大小相等、方向相反，所以说法 1 正确。\n2. 在给定地点，忽略阻力时自由落体加速度与质量无关，所以 2 正确。\n3. $g$随纬度、海拔和当地地质条件变化，所以说法 3 错误。\n\n选项核对:\n- A（仅 1）：说法 2 也正确。重新应用题给串并联关系和相应的电流与电压关系可得，$g$随纬度、海拔和当地地质条件变化，所以说法 3 错误。\n- B（仅 2）：说法 1 也正确。重新应用题给串并联关系和相应的电流与电压关系可得，$g$随纬度、海拔和当地地质条件变化，所以说法 3 错误。\n- C（1、2 和 3）：说法 3 错误。重新应用题给串并联关系和相应的电流与电压关系可得，$g$随纬度、海拔和当地地质条件变化，所以说法 3 错误。\n- D（仅 2 和 3）：说法 3 错误，说法 1 正确。\n- E（仅 1 和 2）：正确。只有说法 1 和 2 正确。\n\n结论:\n因此答案为 E（仅 1 和 2）。",
+        "solution.commonErrorCauses.0": "选择 A（仅 1）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.1": "选择 B（仅 2）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.2": "选择 C（1、2 和 3）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.3": "选择 D（仅 2 和 3）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。"
+      },
+      "en": {
+        "solution.examFocus": "Mass, weight and gravitational field strength. Evaluate each statement and combine the constraints, then match the independent result to option E (1 and 2 only).",
+        "solution.reviewGuidance": "Mass is measured in kilograms and does not change with location. Weight is measured in newtons and satisfies $W=mg$. When changing planets, change only $g$. Redo the 3 essential steps without looking at the options to obtain 1 and 2 only. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- Consider these statements about gravitational weight near Earth's surface: 1. An object and Earth exert equal-magnitude gravitational forces on each other. 2. At the same location and neglecting air resistance, freely falling objects have the same acceleration. 3. The value of $g$ is exactly identical at every point on Earth's surface.\n- Which statements are correct?\n\nSteps:\n1. By Newton's third law, object and Earth exert equal and opposite gravitational forces, so statement 1 is true.\n2. At a given location with drag neglected, free-fall acceleration is independent of mass, so 2 is true.\n3. $g$ varies with latitude, altitude and local geology, so statement 3 is false.\n\nChecking the options:\n- A (1 only): Statement 2 is also true. Reapplying the stated series/parallel topology and the relevant current–voltage relation gives $g$ varies with latitude, altitude and local geology, so statement 3 is false.\n- B (2 only): Statement 1 is also true. Reapplying the stated series/parallel topology and the relevant current–voltage relation gives $g$ varies with latitude, altitude and local geology, so statement 3 is false.\n- C (1, 2 and 3): Statement 3 is false. Reapplying the stated series/parallel topology and the relevant current–voltage relation gives $g$ varies with latitude, altitude and local geology, so statement 3 is false.\n- D (2 and 3 only): Statement 3 is false and statement 1 is true.\n- E (1 and 2 only): Correct. Statements 1 and 2 only are correct.\n\nConclusion:\nThe answer is E (1 and 2 only).",
+        "solution.commonErrorCauses.0": "Choosing A (1 only): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting.",
+        "solution.commonErrorCauses.1": "Choosing B (2 only): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting.",
+        "solution.commonErrorCauses.2": "Choosing C (1, 2 and 3): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting.",
+        "solution.commonErrorCauses.3": "Choosing D (2 and 3 only): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-019",
+      "sourceHash": "d731a308e716b9eebf74cbbc9adf43e3520c1eed3d4474cca8f718c9b3dddef9",
+      "cn": {
+        "content.title": "哪项应用不使用 X 射线？",
+        "content.blocks.0.text": "哪项应用不使用 X 射线？",
+        "content.options.0.text": "用回声测深法测量海深",
+        "content.options.1.text": "机场行李检查",
+        "content.options.2.text": "测定晶体结构",
+        "content.options.3.text": "拍摄骨折影像",
+        "content.options.4.text": "观测高能天体源",
+        "solution.examFocus": "电磁波谱的顺序、性质、用途与危害；本题实际需要完成逐项判断、选择物理模型，并把独立结果匹配到选项 A（用回声测深法测量海深）。",
+        "solution.reviewGuidance": "先按频率或波长排波谱顺序，再用“电离/非电离、穿透、加热或通信”判断性质与用途。 本题复做时应在不看选项的情况下重现 2 个必要步骤，并最终得到 用回声测深法测量海深；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 哪项应用不使用 X 射线？\n\n解题步骤:\n1. 回声测深法测量声波（通常为超声波）在水中传播的时间。\n2. 因此它不使用 X 射线，其他应用则可能涉及 X 射线光子。\n3. 检查单位及实际方向或图像形状，结果必须与标出的波长、频率、相位或光路一致。因此，只有“用回声测深法测量海深”与结果相符。\n\n选项核对:\n- A（用回声测深法测量海深）：正确。回声测深用的是声波，而非 X 射线。\n- B（机场行李检查）：机场扫描仪通常使用 X 射线。综合考虑物理关系式中的各项可知，回声测深不使用 X 射线，其他应用则可能涉及 X 射线光子。\n- C（测定晶体结构）：利用 X 射线衍射可测定晶体结构。\n- D（拍摄骨折影像）：医学放射成像利用 X 射线拍摄骨骼。\n- E（观测高能天体源）：X 射线望远镜用于观测高能天体源。\n\n结论:\n因此答案为 A（用回声测深法测量海深）。",
+        "solution.commonErrorCauses.0": "选择 B（机场行李检查）：混淆了波速、频率、波长、相位或光线方向，未按图中标注建立对应关系。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。",
+        "solution.commonErrorCauses.1": "选择 C（测定晶体结构）：混淆了波速、频率、波长、相位或光线方向，未按图中标注建立对应关系。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。",
+        "solution.commonErrorCauses.2": "选择 D（拍摄骨折影像）：混淆了波速、频率、波长、相位或光线方向，未按图中标注建立对应关系。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。",
+        "solution.commonErrorCauses.3": "选择 E（观测高能天体源）：混淆了波速、频率、波长、相位或光线方向，未按图中标注建立对应关系。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。"
+      },
+      "en": {
+        "solution.examFocus": "Order, properties, uses and hazards of the electromagnetic spectrum. Assess each option and choose a physical model, then match the independent result to option A (Measuring sea depth by echo sounding).",
+        "solution.reviewGuidance": "Order the spectrum by frequency or wavelength, then consider ionisation, penetration, heating and communication to identify properties and uses. Redo the 2 essential steps without looking at the options to obtain Measuring sea depth by echo sounding. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- Which application does not use X-rays?\n\nSteps:\n1. Echo sounding measures the travel time of sound, usually ultrasound, through water.\n2. It therefore does not use X-rays, while the other applications can involve X-ray photons.\n3. Check the units and the physical direction or graph shape; the result must be consistent with the labelled wavelength, frequency, phase or ray path. This leaves Measuring sea depth by echo sounding as the only option consistent with the result.\n\nChecking the options:\n- A (Measuring sea depth by echo sounding): Correct. Echo sounding uses sound waves, not X-rays.\n- B (Checking luggage at an airport): Airport scanners commonly use X-rays. Applying every term in the governing physical relation instead gives It therefore does not use X-rays, while the other applications can involve X-ray photons.\n- C (Determining crystal structure): X-ray diffraction determines crystal structure.\n- D (Imaging a broken bone): Medical radiographs image bones with X-rays.\n- E (Observing high-energy astronomical sources): X-ray telescopes observe high-energy astronomical sources.\n\nConclusion:\nThe answer is A (Measuring sea depth by echo sounding).",
+        "solution.commonErrorCauses.0": "Choosing B (Checking luggage at an airport): Wave speed, frequency, wavelength, phase or ray direction was confused by misreading the diagram.\nCheck the directions and given values, choose the wave or optics equation and verify units.",
+        "solution.commonErrorCauses.1": "Choosing C (Determining crystal structure): Wave speed, frequency, wavelength, phase or ray direction was confused by misreading the diagram.\nCheck the directions and given values, choose the wave or optics equation and verify units.",
+        "solution.commonErrorCauses.2": "Choosing D (Imaging a broken bone): Wave speed, frequency, wavelength, phase or ray direction was confused by misreading the diagram.\nCheck the directions and given values, choose the wave or optics equation and verify units.",
+        "solution.commonErrorCauses.3": "Choosing E (Observing high-energy astronomical sources): Wave speed, frequency, wavelength, phase or ray direction was confused by misreading the diagram.\nCheck the directions and given values, choose the wave or optics equation and verify units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-020-V2",
+      "sourceHash": "49d78f4d1291a1e11d4f4336b10c533c94adf38aa2810a289079808ed6d5953f",
+      "cn": {
+        "content.title": "四颗相同的球形树脂珠以$v$的速率在冷却液中运动。",
+        "content.blocks.0.text": "四颗相同的球形树脂珠以$v$的速率在冷却液中运动。",
+        "content.blocks.1.text": "每颗珠子的半径为$r$。珠子所受阻力的大小$D$由$D=cr^2v^2$给出，其中$c$为常量。",
+        "content.blocks.2.text": "克服阻力做功的功率$P$由$P=Dv$给出。对原来的一颗珠子，该功率为$P$。",
+        "content.blocks.3.text": "四颗珠子合并成一颗球形珠子。树脂总体积不变，合并后的珠子继续以$v$的速率运动。",
+        "content.blocks.4.text": "哪个表达式给出了合并后珠子克服阻力做功的功率？",
+        "solution.correctSolution": "已知条件:\n- 原来每颗球形珠子的半径为$r$。\n- 四颗相同的珠子合并成一颗球形珠子，树脂的总体积不变。\n- 题给阻力模型为$D=cr^2v^2$，其中$c$为常量。\n- 题给功率关系为$P=Dv$，$P$表示原来一颗珠子的功率。\n- 合并后的珠子与原来每颗珠子的速率相同，均为$v$。\n\n解题步骤:\n1. 设合并后珠子的半径为$R$。球的体积与半径的立方成正比，根据体积守恒有$R^3=4r^3$，因此$R/r=\\sqrt[3]{4}$。\n   ※ 四颗小球的总体积并入一颗球，因此先比较半径的立方，而不是直接把半径乘四。\n2. 在相同速率下应用题给模型得$D_{\\text{merged}}/D_{\\text{original}}=(R/r)^2=(\\sqrt[3]{4})^2=\\sqrt[3]{16}$。\n3. 由于$P=Dv$且速率不变，得到$P_{\\text{merged}}/P=D_{\\text{merged}}/D_{\\text{original}}=\\sqrt[3]{16}$。因此$P_{\\text{merged}}=\\sqrt[3]{16}P$。\n   ※ 速度相同使功率比等于阻力比；参考量是“一颗原球”的功率。\n\n验证：\n- 推导出的倍数$\\sqrt[3]{16}$恰好出现在选项 C 中，参照量同样为原来一颗珠子的功率$P$。\n\n选项核对:\n- C：与$P_{\\text{merged}}=\\sqrt[3]{16}P$相符。\n- A：将所需的半径比平方$(R/r)^2$换成$4^2(R/r)$，得到$16\\sqrt[3]{4}P$。\n- B：先求出了合并后单颗珠子的正确倍数$\\sqrt[3]{16}$，却又乘以原珠子数量四，得到$4\\sqrt[3]{16}P$。\n- D：在合并后单颗珠子的正确倍数$\\sqrt[3]{16}$上又乘以原珠子数的平方，得到$16\\sqrt[3]{16}P$。\n- E：用另一个因子替代$(R/r)^2$，写成$4(R/r)$，保留了独立的珠子数因子，半径比只用一次，得到$4\\sqrt[3]{4}P$。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Radius scaling from volume conservation, drag scaling with radius squared and comparison with one original bead",
+        "solution.reviewGuidance": "Use conservation of volume to convert the bead count into a radius ratio. Apply the given squared dependence to get the drag ratio, then compare one merged bead with one original bead at the same speed. For identical spheres merging at constant volume, follow volume ratio → radius ratio → force ratio → required quantity. Check what is being compared at each step. This assumes the same drag model applies before and after merging with unchanged constants and equal speeds. Do not multiply the final single-bead result by the original number of beads.",
+        "solution.correctSolution": "Given information:\n- Each original spherical bead has radius $r$.\n- Four identical beads merge into one spherical bead, with the total resin volume unchanged.\n- The supplied drag-force model is $D=cr^2v^2$, where $c$ is constant.\n- The supplied power relation is $P=Dv$, and $P$ denotes the rate for one original bead.\n- The merged bead moves at the same speed $v$ as each original bead.\n\nSteps:\n1. Let the merged-bead radius be $R$. Spherical volume is proportional to the cube of radius, so volume conservation gives $R^3=4r^3$ and hence $R/r=\\sqrt[3]{4}$.\n   ※ The whole volume of four beads is now in one sphere. Compare cubed radii first rather than multiplying the radius by four.\n2. Apply the supplied model at the common speed: $D_{\\text{merged}}/D_{\\text{original}}=(R/r)^2=(\\sqrt[3]{4})^2=\\sqrt[3]{16}$.\n3. Because $P=Dv$ and the speed is unchanged, $P_{\\text{merged}}/P=D_{\\text{merged}}/D_{\\text{original}}=\\sqrt[3]{16}$. Therefore $P_{\\text{merged}}=\\sqrt[3]{16}P$.\n   ※ Equal speeds make the power ratio equal to the drag ratio. The reference power is for one original bead.\n\nVerification:\n- The derived multiplier $\\sqrt[3]{16}$ appears exactly in option C, with the same one-original-bead reference $P$.\n\nChecking the options:\n- C: matches $P_{\\text{merged}}=\\sqrt[3]{16}P$.\n- A: replaces the required squared radius ratio $(R/r)^2$ with $4^2(R/r)$, producing $16\\sqrt[3]{4}P$.\n- B: first obtains the correct single-merged-bead factor $\\sqrt[3]{16}$ but then multiplies by the four original beads, giving $4\\sqrt[3]{16}P$.\n- D: takes the correct single-merged-bead factor $\\sqrt[3]{16}$ and reapplies the square of the original bead count, producing $16\\sqrt[3]{16}P$.\n- E: replaces $(R/r)^2$ with $4(R/r)$, retaining a separate bead-count factor and using the radius ratio only once, which gives $4\\sqrt[3]{4}P$.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Replacing the squared radius ratio in the drag calculation with the squared bead count times the radius ratio gives $16\\sqrt[3]{4}P$.",
+        "solution.commonErrorCauses.1": "After finding the correct factor for one merged bead, multiplying again by the original count $4$ gives $4\\sqrt[3]{16}P$.",
+        "solution.commonErrorCauses.2": "Multiplying the correct factor for one merged bead by the squared original count $16$ gives $16\\sqrt[3]{16}P$.",
+        "solution.commonErrorCauses.3": "Replacing the squared radius dependence with the bead count times the radius ratio gives $4\\sqrt[3]{4}P$."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-021",
+      "sourceHash": "fb5557e901c2c89cad3b13f5b26618ca0534505ff9be114ac95eb70cc67550cb",
+      "cn": {
+        "content.title": "一根质量为 $8.0\\,\\text{kg}$ 的均匀横梁放在质量为 $3.0\\,\\text{kg}$ 的支架上。支架与桌面接触的矩形底面长为 $0.25\\,\\text{m}$，宽为 $0.20\\,\\text{m}$。取 $g=10\\,\\text{N kg}^{-1}$。",
+        "content.blocks.0.text": "一根质量为 $8.0\\,\\text{kg}$ 的均匀横梁放在质量为 $3.0\\,\\text{kg}$ 的支架上。支架与桌面接触的矩形底面长为 $0.25\\,\\text{m}$，宽为 $0.20\\,\\text{m}$。取 $g=10\\,\\text{N kg}^{-1}$。",
+        "content.blocks.1.text": "横梁和支架对桌面产生的平均压强是多少？",
+        "content.blocks.2.alt": "题图",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一根质量为 $8.0\\,\\text{kg}$ 的均匀横梁放在质量为 $3.0\\,\\text{kg}$ 的支架上。支架与桌面接触的矩形底面长为 $0.25\\,\\text{m}$，宽为 $0.20\\,\\text{m}$。取 $g=10\\,\\text{N kg}^{-1}$。\n- 横梁和支架对桌面产生的平均压强是多少？\n\n解题步骤:\n1. 总向下作用力为 $(8.0+3.0)10=110\\,\\mathrm{N}$。\n2. 底面积为 $0.25\\times0.20=0.050\\,\\mathrm{m^2}$。\n3. 平均压强为 $110/0.050=2200\\,\\mathrm{Pa}$。\n\n选项核对:\n- A（$220\\,\\text{Pa}$）：$220\\,\\mathrm{Pa}$ 只有正确值的十分之一，原因是单位换算或计算时的系数有误。代入所给数据可得平均压强为 $110/0.050=2200\\,\\mathrm{Pa}$。\n- B（$550\\,\\text{Pa}$）：$550\\,\\mathrm{Pa}$ 所用的面积或力不正确。\n- C（$2200\\,\\text{Pa}$）：正确。$2200\\,\\mathrm{Pa}$ 是总重力除以底面积所得的结果。\n- D（$1100\\,\\text{Pa}$）：$1100\\,\\mathrm{Pa}$ 只有正确压强的一半。相关公式中没有这个额外的因子 2，正确算出的平均压强为 $110/0.050=2200\\,\\mathrm{Pa}$。\n- E（$4400\\,\\text{Pa}$）：$4400\\,\\mathrm{Pa}$ 是正确压强的两倍。按完整的物理定义并考虑其适用条件，可得平均压强为 $110/0.050=2200\\,\\mathrm{Pa}$。\n\n结论:\n因此答案为 C（$2200\\,\\text{Pa}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Force diagrams, equilibrium conditions, moments or vector addition. Read the graph or data, combine the constraints and calculate the result, then match the independent result to option C ($2200\\,\\text{Pa}$).",
+        "solution.reviewGuidance": "Draw a free-body diagram and choose fixed axes for resolving forces. For equilibrium, check the resultant force and the net moment separately. When adding vectors, do not simply add their magnitudes. Redo the 3 essential steps without looking at the options to obtain $2200\\,\\text{Pa}$. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- A uniform $8.0\\,\\text{kg}$ beam rests on a $3.0\\,\\text{kg}$ support. The support contacts the table over a rectangular base $0.25\\,\\text{m}$ by $0.20\\,\\text{m}$. Take $g=10\\,\\text{N kg}^{-1}$.\n- What average pressure do the beam and support exert on the table?\n\nSteps:\n1. Total downward force is $(8.0+3.0)10=110\\,\\mathrm{N}$.\n2. Base area is $0.25\\times0.20=0.050\\,\\mathrm{m^2}$.\n3. Average pressure is $110/0.050=2200\\,\\mathrm{Pa}$.\n\nChecking the options:\n- A ($220\\,\\text{Pa}$): $220\\,\\mathrm{Pa}$ is ten times too small. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives Average pressure is $110/0.050=2200\\,\\mathrm{Pa}$.\n- B ($550\\,\\text{Pa}$): $550\\,\\mathrm{Pa}$ uses an incorrect area or force.\n- C ($2200\\,\\text{Pa}$): Correct. $2200\\,\\mathrm{Pa}$ is total weight divided by base area.\n- D ($1100\\,\\text{Pa}$): $1100\\,\\mathrm{Pa}$ is half the correct pressure. The extra factor of two is not present in the governing relation; the correct evaluation is Average pressure is $110/0.050=2200\\,\\mathrm{Pa}$.\n- E ($4400\\,\\text{Pa}$): $4400\\,\\mathrm{Pa}$ is double the correct pressure. Applying the complete physical definition, including its necessary conditions, gives Average pressure is $110/0.050=2200\\,\\mathrm{Pa}$.\n\nConclusion:\nThe answer is C ($2200\\,\\text{Pa}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($220\\,\\text{Pa}$): An error in unit conversion or a scale factor makes the magnitude inconsistent with the given data.\nCorrection: First identify any phase change, then consider temperature change, potential energy change and conservation of total energy separately.",
+        "solution.commonErrorCauses.1": "Choosing B ($550\\,\\text{Pa}$): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase change.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately.",
+        "solution.commonErrorCauses.2": "Choosing D ($1100\\,\\text{Pa}$): A factor of two was missed, often by counting only half the process or omitting an equal contribution.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately.",
+        "solution.commonErrorCauses.3": "Choosing E ($4400\\,\\text{Pa}$): An extra factor of two counts the same stage or quantity twice.\nCorrection: First identify any phase change, then consider temperature change, potential energy change and conservation of total energy separately."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-022",
+      "sourceHash": "f28dd8288be418f6874e511c16a39d9389c6680afb7b999afceed8961c057926",
+      "cn": {
+        "content.title": "如图所示，串联电路中 $9\\,\\text{V}$ 和 $3\\,\\text{V}$ 的两节电池反向连接。灯泡的电阻为 $6\\,\\Omega$，其他电阻忽略不计。",
+        "content.blocks.0.text": "如图所示，串联电路中 $9\\,\\text{V}$ 和 $3\\,\\text{V}$ 的两节电池反向连接。灯泡的电阻为 $6\\,\\Omega$，其他电阻忽略不计。",
+        "content.blocks.1.text": "下列哪种说法正确？",
+        "content.blocks.2.alt": "题图",
+        "content.options.0.text": "电流大小为 $2.0\\,\\text{A}$，方向为逆时针。",
+        "content.options.1.text": "两节电池反向连接，因此没有电流。",
+        "content.options.2.text": "电流大小为 $0.50\\,\\text{A}$，方向为顺时针。",
+        "content.options.3.text": "电流大小为 $1.0\\,\\text{A}$，方向为顺时针。",
+        "content.options.4.text": "电流大小为 $1.0\\,\\text{A}$，方向为逆时针。",
+        "solution.examFocus": "串并联关系、欧姆定律、分压分流或基尔霍夫定律在具体电路中的应用；本题实际需要完成读取图像或数据、联立约束、定量计算、解释结果，并把独立结果匹配到选项 D（电流大小为 $1.0\\,\\text{A}$，方向为顺时针）。",
+        "solution.reviewGuidance": "先在图上标出节点和支路，再确定串联、并联或分压结构；每次计算后用电流守恒、电压和或等效电阻范围复核。 本题复做时应在不看选项的情况下重现 3 个必要步骤，并最终得到 电流大小为 $1.0\\,\\text{A}$，方向为顺时针；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 如图所示，串联电路中 $9\\,\\text{V}$ 和 $3\\,\\text{V}$ 的两节电池反向连接。灯泡的电阻为 $6\\,\\Omega$，其他电阻忽略不计。\n- 下列哪种说法正确？\n\n解题步骤:\n1. 两节电池反向连接，合电动势为 $9-3=6\\,\\mathrm{V}$。\n2. 电阻为 $6\\,\\Omega$，所以 $I=6/6=1.0\\,\\mathrm{A}$。\n3. $9\\,\\mathrm{V}$ 的电池电动势较大，其正极（长线）在左侧，推动电流沿顺时针方向流过灯泡。\n\n选项核对:\n- A（电流大小为 $2.0\\,\\text{A}$，方向为逆时针）：合电动势为 $6\\,\\mathrm{V}$，而非 $12\\,\\mathrm{V}$，因此电流并非 $2\\,\\mathrm{A}$。\n- B（两节电池反向连接，因此没有电流）：两节电动势不同的电池反向连接时，合电动势不为零。\n- C（电流大小为 $0.50\\,\\text{A}$，方向为顺时针）：$0.50\\,\\mathrm{A}$ 所用的合电压有误。根据图示的串并联关系和相应的电流与电压关系可知，$9\\,\\mathrm{V}$ 的电池电动势较大，其正极（长线）在左侧，推动电流沿顺时针方向流过灯泡。\n- D（电流大小为 $1.0\\,\\text{A}$，方向为顺时针）：正确。电流大小和顺时针方向均正确。\n- E（电流大小为 $1.0\\,\\text{A}$，方向为逆时针）：大小正确，但方向相反。\n\n结论:\n因此答案为 D（电流大小为 $1.0\\,\\text{A}$，方向为顺时针）。",
+        "solution.commonErrorCauses.0": "选择 A（电流大小为 $2.0\\,\\text{A}$，方向为逆时针）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.1": "选择 B（两节电池反向连接，因此没有电流）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.2": "选择 C（电流大小为 $0.50\\,\\text{A}$，方向为顺时针）：没有按实际串并联拓扑分配电流和电势差，直接套用了不适用的电路关系。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。",
+        "solution.commonErrorCauses.3": "选择 E（电流大小为 $1.0\\,\\text{A}$，方向为逆时针）：方向或正负号取反，导致结果与题干规定的方向、变化趋势或矢量关系不一致。\n修正：先标出串并联节点，再分别写出电流、电势差和电阻关系后代入。"
+      },
+      "en": {
+        "solution.examFocus": "Applying series and parallel rules, Ohm’s law, voltage or current division and Kirchhoff’s laws to circuits. Read the graph or data, combine the constraints, calculate and interpret the result, then match the independent result to option D (The current is $1.0\\,\\text{A}$ clockwise).",
+        "solution.reviewGuidance": "Mark junctions and branches, then identify series, parallel or potential divider arrangements. Check each calculation using current conservation, voltage sums or the range of possible equivalent resistances. Redo the 3 essential steps without looking at the options to obtain The current is $1.0\\,\\text{A}$ clockwise. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- The $9\\,\\text{V}$ and $3\\,\\text{V}$ cells oppose each other in the series circuit shown. The lamp has resistance $6\\,\\Omega$ and other resistance is negligible.\n- Which statement is correct?\n\nSteps:\n1. The opposing cells give net e.m.f. $9-3=6\\,\\mathrm{V}$.\n2. With $6\\,\\Omega$ resistance, $I=6/6=1.0\\,\\mathrm{A}$.\n3. The $9\\,\\mathrm{V}$ cell dominates; its long positive plate is on the left, driving current clockwise through the lamp.\n\nChecking the options:\n- A (The current is $2.0\\,\\text{A}$ anticlockwise): The net e.m.f. is $6\\,\\mathrm{V}$, not $12\\,\\mathrm{V}$, so current is not $2\\,\\mathrm{A}$.\n- B (No current flows because the cells oppose): Opposing unequal cells leave a non-zero net e.m.f.\n- C (The current is $0.50\\,\\text{A}$ clockwise): $0.50\\,\\mathrm{A}$ uses an incorrect net voltage. Reapplying the stated series/parallel topology and the relevant current–voltage relation gives The $9\\,\\mathrm{V}$ cell dominates; its long positive plate is on the left, driving current clockwise through the lamp.\n- D (The current is $1.0\\,\\text{A}$ clockwise): Correct. The magnitude and clockwise direction are both correct.\n- E (The current is $1.0\\,\\text{A}$ anticlockwise): The magnitude is correct but the direction is reversed.\n\nConclusion:\nThe answer is D (The current is $1.0\\,\\text{A}$ clockwise).",
+        "solution.commonErrorCauses.0": "Choosing A (The current is $2.0\\,\\text{A}$ anticlockwise): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting.",
+        "solution.commonErrorCauses.1": "Choosing B (No current flows because the cells oppose): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting.",
+        "solution.commonErrorCauses.2": "Choosing C (The current is $0.50\\,\\text{A}$ clockwise): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting.",
+        "solution.commonErrorCauses.3": "Choosing E (The current is $1.0\\,\\text{A}$ anticlockwise): Reversing the direction or sign gives a result inconsistent with the specified direction, trend or vector relationship.\nCorrection: Mark the series and parallel connections first. Write down the current, potential difference and resistance relationships before substituting values."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-023",
+      "sourceHash": "dd6a4fd257f176fdc81f39470a97a513688910cbf3e0387127401ac2c64da96d",
+      "cn": {
+        "content.title": "一种纯物质在持续吸收能量的过程中以恒定的温度熔化。",
+        "content.blocks.0.text": "一种纯物质在持续吸收能量的过程中以恒定的温度熔化。",
+        "content.blocks.1.text": "吸收的潜热起什么作用？",
+        "content.options.0.text": "使粒子的平均动能增大，温度升高。",
+        "content.options.1.text": "使物质的内能减小。",
+        "content.options.2.text": "对物质没有影响。",
+        "content.options.3.text": "将热能直接转化为质量。",
+        "content.options.4.text": "改变粒子的排列方式，温度不升高。",
+        "solution.examFocus": "相变中的潜热、温度和内能变化；本题实际需要完成追踪因果链、逐项判断，并把独立结果匹配到选项 E（改变粒子的排列方式，温度不升高）。",
+        "solution.reviewGuidance": "相变平台温度不变不等于内能不变；把输入潜热对应到分子势能和状态改变。 本题复做时应在不看选项的情况下重现 2 个必要步骤，并最终得到 改变粒子的排列方式，温度不升高；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一种纯物质在持续吸收能量的过程中以恒定的温度熔化。\n- 吸收的潜热起什么作用？\n\n解题步骤:\n1. 纯物质熔化过程中，温度和粒子的平均动能保持不变。\n2. 吸收的潜热改变了粒子的排列和间距，使内势能增大。\n3. 检查能量的正负号、单位和变化趋势。理想相变过程中温度不变，转移的能量改变内能。因此，只有“改变粒子的排列方式，温度不升高”与结果相符。\n\n选项核对:\n- A（使粒子的平均动能增大，温度升高）：相变过程中温度不升高。\n- B（使物质的内能减小）：内能增大，并未减小。\n- C（对物质没有影响）：这部分能量改变了物质的物态和内能。\n- D（将热能直接转化为质量）：在这一模型中，能量不会直接转化为可测量的静止质量。\n- E（改变粒子的排列方式，温度不升高）：正确。它改变粒子的排列方式，温度不升高。\n\n结论:\n因此答案为 E（改变粒子的排列方式，温度不升高）。",
+        "solution.commonErrorCauses.0": "选择 A（使粒子的平均动能增大，温度升高）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.1": "选择 B（使物质的内能减小）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.2": "选择 C（对物质没有影响）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.3": "选择 D（将热能直接转化为质量）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。"
+      },
+      "en": {
+        "solution.examFocus": "Latent heat and changes in temperature and internal energy during a phase change. Trace cause and effect and assess each option, then match the independent result to option E (It changes the arrangement of particles without raising the temperature).",
+        "solution.reviewGuidance": "A constant temperature on the phase-change plateau does not imply constant internal energy. Relate the latent heat supplied to changes in molecular potential energy and state. Redo the 2 essential steps without looking at the options to obtain It changes the arrangement of particles without raising the temperature. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- A pure substance melts at constant temperature while energy is supplied.\n- What does the supplied latent heat do?\n\nSteps:\n1. During melting of a pure substance, temperature and mean kinetic energy stay constant.\n2. The supplied latent heat increases internal potential energy by changing particle arrangement and separation.\n3. Check the energy sign, units and physical trend: temperature is constant during an ideal phase change, while transferred energy changes the internal energy. This leaves It changes the arrangement of particles without raising the temperature as the only option consistent with the result.\n\nChecking the options:\n- A (It increases the mean kinetic energy and temperature of the particles): Temperature does not rise during the phase change.\n- B (It decreases the substance's internal energy): Internal energy increases rather than decreases.\n- C (It has no effect on the substance): The energy changes the phase and internal energy.\n- D (It converts thermal energy directly into mass): It does not convert energy directly into measurable rest mass in this model.\n- E (It changes the arrangement of particles without raising the temperature): Correct. It changes particle arrangement without raising temperature.\n\nConclusion:\nThe answer is E (It changes the arrangement of particles without raising the temperature).",
+        "solution.commonErrorCauses.0": "Choosing A (It increases the mean kinetic energy and temperature of the particles): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase change.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately.",
+        "solution.commonErrorCauses.1": "Choosing B (It decreases the substance's internal energy): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase change.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately.",
+        "solution.commonErrorCauses.2": "Choosing C (It has no effect on the substance): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase change.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately.",
+        "solution.commonErrorCauses.3": "Choosing D (It converts thermal energy directly into mass): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase change.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-024",
+      "sourceHash": "22303cd794f402e11172f274ed4b4cc29895c6737cc6ea32b0da08c174b44094",
+      "cn": {
+        "content.title": "对于通过平板的一维稳态热传导，传热速率公式中不包含下列哪个量？",
+        "content.blocks.0.text": "对于通过平板的一维稳态热传导，传热速率公式中不包含下列哪个量？",
+        "content.options.0.text": "折射率",
+        "content.options.1.text": "横截面积",
+        "content.options.2.text": "温差",
+        "content.options.3.text": "平板厚度",
+        "content.options.4.text": "热导率",
+        "solution.examFocus": "热传导机制及导热速率的变量关系；本题实际需要完成选择物理模型、逐项判断，并把独立结果匹配到选项 A（折射率）。",
+        "solution.reviewGuidance": "用粒子振动/自由电子解释微观机制，用 $P=kA\\Delta T/L$ 判断宏观变量；不要把辐射表面性质混入传导公式。 本题复做时应在不看选项的情况下重现 2 个必要步骤，并最终得到 折射率；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 对于通过平板的一维稳态热传导，传热速率公式中不包含下列哪个量？\n\n解题步骤:\n1. 平板的导热速率为 $P=kA\\Delta T/L$。\n2. 公式中没有折射率。折射率描述光的传播，与此处的热传导无关。\n3. 检查能量的正负号、单位和变化趋势。理想相变过程中温度不变，转移的能量改变内能。因此，只有“折射率”与结果相符。\n\n选项核对:\n- A（折射率）：正确。导热速率模型中不包含折射率。\n- B（横截面积）：面积 $A$ 直接影响导热速率。\n- C（温差）：温差 $\\Delta T$ 是热传导的驱动力。\n- D（平板厚度）：导热速率与厚度 $L$ 成反比。\n- E（热导率）：热导率 $k$ 直接影响导热速率。\n\n结论:\n因此答案为 A（折射率）。",
+        "solution.commonErrorCauses.0": "选择 B（横截面积）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.1": "选择 C（温差）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.2": "选择 D（平板厚度）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.3": "选择 E（热导率）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。"
+      },
+      "en": {
+        "solution.examFocus": "Mechanisms of thermal conduction and factors affecting the conduction rate. Choose a physical model and assess each option, then match the independent result to option A (Refractive index).",
+        "solution.reviewGuidance": "Use particle vibrations and free electrons to explain the microscopic mechanism and $P=kA\\Delta T/L$ to assess macroscopic variables. Keep surface properties relevant to radiation out of the conduction equation. Redo the 2 essential steps without looking at the options to obtain Refractive index. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- For steady one-dimensional thermal conduction through a slab, which property is not part of the rate equation?\n\nSteps:\n1. The slab conduction rate is $P=kA\\Delta T/L$.\n2. Refractive index is absent from the equation and concerns optical propagation rather than thermal conduction.\n3. Check the energy sign, units and physical trend: temperature is constant during an ideal phase change, while transferred energy changes the internal energy. This leaves Refractive index as the only option consistent with the result.\n\nChecking the options:\n- A (Refractive index): Correct. Refractive index is not part of the conduction-rate model.\n- B (Cross-sectional area): Area $A$ directly affects the rate.\n- C (Temperature difference): Temperature difference $\\Delta T$ drives the rate.\n- D (Slab thickness): Thickness $L$ inversely affects the rate.\n- E (Thermal conductivity): Thermal conductivity $k$ directly affects the rate.\n\nConclusion:\nThe answer is A (Refractive index).",
+        "solution.commonErrorCauses.0": "Choosing B (Cross-sectional area): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase change.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately.",
+        "solution.commonErrorCauses.1": "Choosing C (Temperature difference): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase change.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately.",
+        "solution.commonErrorCauses.2": "Choosing D (Slab thickness): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase change.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately.",
+        "solution.commonErrorCauses.3": "Choosing E (Thermal conductivity): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase change.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-025-V2",
+      "sourceHash": "204a70b0fd854d0e79cf21d43e935d95725c1e9d58b5514d16a61eb029836568",
+      "cn": {
+        "content.title": "一台采用折叠光路的观察仪中有三面大小有限的平面镜 M1、M2 和 M3。",
+        "content.blocks.0.text": "一台采用折叠光路的观察仪中有三面大小有限的平面镜 M1、M2 和 M3。",
+        "content.blocks.1.alt": "折叠光路观察仪中的三面有限大小的平面镜和一条首先射到 M1 的入射光线。",
+        "content.blocks.2.text": "图中所有方向角均从水平方向起逆时针量取。光线首先射到 M1。图中未画出任何反射光线。该图按比例绘制。",
+        "content.blocks.3.text": "下列哪项正确描述了光线经 M1 反射后的路径？",
+        "content.options.0.text": "光线照到 M2 和 M3，两次入射角均小于 \\(69^\\circ\\)。",
+        "content.options.1.text": "光线照到 M2 和 M3，两次入射角均为 \\(69^\\circ\\)。",
+        "content.options.2.text": "光线经 M1 反射后，既没有照到 M2，也没有照到 M3。",
+        "content.options.3.text": "光线照到 M2 和 M3，两次入射角均大于 \\(69^\\circ\\)。",
+        "content.options.4.text": "光线没有照到 M2，随后以 \\(28^\\circ\\) 的入射角照到 M3。",
+        "solution.correctSolution": "已知条件:\n- 以水平方向为基准，入射光线的方向角为 $16^\\circ$，M1 的方向角为 $37^\\circ$，M3 的方向角为 $120^\\circ$。\n- 图中的端点表明 M1、M2 和 M3 的反射面是有限的线段，并非无限延伸的直线。\n- 所有方向角均按逆时针方向量取，光线首先照到 M1。\n\n解题步骤:\n1. 以同一水平方向为基准，读出入射光线、M1 和 M3 的方向角。判断光线随后能否照到各面镜子时，要以图中的端点为界。\n2. 以 M1 的法线为基准，根据入射角等于反射角，可得出射方向角为 $2(37^\\circ)-16^\\circ=58^\\circ$。\n   ※ 统一以水平向右为方向角起点，再用法线对称关系求出射方向。\n3. 沿 $58^\\circ$ 方向追踪光线。它从 M2 的端点外经过，未照到 M2，随后沿原方向继续传播，与 M3 的交点位于其两个端点之间。\n   ※ 越过 M2 端点后光线不改变方向；只有实际碰到镜面才发生新的反射。\n4. 将 M3 的镜面方向 $120^\\circ$ 旋转 $90^\\circ$ 得到法线方向 $30^\\circ$，因此入射角为 $58^\\circ-30^\\circ=28^\\circ$。\n   ※ M3 的 $120^\\circ$ 是镜面方向，减去 $90^\\circ$ 后才是用于入射角的法线方向。\n\n验证：\n- 根据光线照到各面镜子的顺序及其与法线的夹角 $28^\\circ$，可选出 E。其余选项均额外假定光线照到 M2，或漏掉了光线照到 M3 这一点。\n\n选项核对:\n- E：反射光线没有照到 M2，随后以 $28^\\circ$ 的入射角照到 M3。\n- A：假定光线随后两次照到镜面，且两次入射角均小于 $69^\\circ$。但沿 $58^\\circ$ 方向传播的光线从 M2 的端点外经过，并未照到 M2。\n- B：假定光线依次照到三面镜子，并沿用第一次的入射角 $69^\\circ$。实际上光线没有照到 M2，与 M3 法线的夹角为 $28^\\circ$。\n- C：误以为光线没有照到 M2 就结束了传播，忽略了它仍会沿原方向传播并照到 M3。\n- D：没有先确认光线是否照到有限长的 M2，就假定它照到了后两面镜子，并判断两个角都大于 $69^\\circ$。\n\n结论:\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": "Tracing light through multiple plane mirrors, testing intersections with finite segments and calculating angles of incidence to the normal",
+        "solution.reviewGuidance": "Trace the ray in stages. At each stage, follow its path, check whether it reaches the mirror within its bounds and reflect it only if it does. If it misses, continue in the same direction. When options describe both the sequence of reflections and the angles of incidence, establish the sequence first, then calculate the angles. A mirror the ray misses contributes no angle of incidence. The mirror orientation gives the normal, but the angle to this normal is physically meaningful only if the ray strikes the finite mirror segment.",
+        "solution.correctSolution": "Given information:\n- Relative to the horizontal, the incident ray is at $16^\\circ$, M1 is at $37^\\circ$ and M3 is at $120^\\circ$.\n- The endpoints in the drawing make M1, M2 and M3 finite reflecting segments rather than infinite lines.\n- All shown directions use the same anticlockwise convention, and the first mirror struck is M1.\n\nSteps:\n1. Use the common horizontal reference to read the incident, M1 and M3 directions, and retain the drawn endpoints as boundaries for every possible later contact.\n2. Applying equal incidence and reflection angles about the M1 normal gives an outgoing direction of $2(37^\\circ)-16^\\circ=58^\\circ$.\n   ※ Measure every direction anticlockwise from the rightward horizontal, then use symmetry about the normal to find the outgoing direction.\n3. Follow the $58^\\circ$ ray through the finite layout: it goes past the end of M2 without contact, then continues in the same direction to an intersection inside the endpoints of M3.\n   ※ The ray continues unchanged past the end of M2. Another reflection occurs only when the ray strikes a mirror.\n4. Rotating the $120^\\circ$ M3 surface direction by $90^\\circ$ gives a normal at $30^\\circ$, so the incidence angle is $58^\\circ-30^\\circ=28^\\circ$.\n   ※ For M3, $120^\\circ$ is the surface direction. Subtract $90^\\circ$ to find the normal direction used to calculate the angle of incidence.\n\nVerification:\n- The hit sequence and $28^\\circ$ normal angle together select option E, while every other option asserts an additional M2 contact or omits the M3 contact.\n\nChecking the options:\n- E: The reflected ray misses M2 and reaches M3 at an incidence angle of $28^\\circ$.\n- A: assumes two later contacts and two incidences below $69^\\circ$, although the $58^\\circ$ ray travels beyond the end of M2 without striking it.\n- B: forces a three-mirror sequence and copies the initial $69^\\circ$ incidence, but the ray misses M2 and meets the M3 normal at $28^\\circ$.\n- C: treats the M2 miss as the end of the entire path and fails to continue the unchanged ray to its valid intersection with M3.\n- D: invents contacts with both later mirrors and compares two angles above $69^\\circ$ without first verifying that the ray lies on the finite M2 segment.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Assumes that both M2 and M3 reflect the ray\nand that both subsequent angles of incidence are below $69^\\circ$, without checking the endpoints of M2.",
+        "solution.commonErrorCauses.1": "Assumes a fixed M1–M2–M3 path\nand carries the initial angle of incidence of $69^\\circ$ over to both supposed reflections.",
+        "solution.commonErrorCauses.2": "Mistakes passing the end of M2 for leaving the entire system\nand fails to follow the ray in the $58^\\circ$ direction to its intersection with M3.",
+        "solution.commonErrorCauses.3": "Skips the check for intersections within the mirror boundaries,\nassumes the ray strikes both M2 and M3 and claims both angles exceed $69^\\circ$."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E15-026-V2",
+      "sourceHash": "b866bdd43a4d5b1757c749aef89897d71a0667c5630dacc12a65698bfb561958",
+      "cn": {
+        "content.title": "一列频率为 \\(15\\,\\mathrm{Hz}\\) 的声波在空气中传播。",
+        "content.blocks.0.text": "一列频率为 \\(15\\,\\mathrm{Hz}\\) 的声波在空气中传播。",
+        "content.blocks.1.text": "下列哪种说法正确？",
+        "content.options.0.text": "它能在真空中传播。",
+        "content.options.1.text": "它经静止墙面反射后，频率必定升高。",
+        "content.options.2.text": "它在空气中是横波。",
+        "content.options.3.text": "其频率高于人耳听觉的频率上限。",
+        "content.options.4.text": "其频率低于人耳听觉的频率下限。",
+        "solution.reviewGuidance": "先把15 Hz与听觉下限20 Hz比较，再核对声波在空气中的机械纵波性质。听觉范围题直接比较给定频率与20 Hz—20 kHz边界。适用于空气中声波的听觉范围、传播介质和纵波性质。",
+        "solution.correctSolution": "已知条件:\n- 人耳听觉的频率下限约为 $20\\,\\mathrm{Hz}$。\n- 声波在空气中是机械纵波。\n\n解题步骤:\n1. 在空气中传播的声波是机械纵波，因此不能在真空中传播，也不是横波。\n2. 静止墙面反射声波会改变其传播方向，但不要求频率发生变化。\n3. 将所给频率与人耳听觉的频率下限比较可得 $15\\,\\mathrm{Hz}<20\\,\\mathrm{Hz}$。\n4. 因此，该声波的频率低于人耳听觉的频率下限。只有这一说法正确。\n   ※ 先做频率边界比较，不要用陌生术语替代数值判断。\n\n验证：\n- 由于 $15\\,\\mathrm{Hz}$ 低于听觉下限 $20\\,\\mathrm{Hz}$，只有选项 E 与所给数据相符。\n\n选项核对:\n- E：与该声波频率低于人耳听觉频率下限这一事实相符。\n- A：误把声波当作电磁波，就会认为“它能在真空中传播”。\n- B：误以为静止界面的反射会改变频率，就会认为“它经静止墙面反射后，频率必定升高”。\n- C：误把空气中的声波归为横波，就会认为“它在空气中是横波”。\n- D：混淆听觉频率的上下限，就会认为“其频率高于人耳听觉的频率上限”。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.2": "把15 Hz误判为高于人耳听觉上限。"
+      },
+      "en": {
+        "solution.examFocus": "The human hearing range and properties of sound in air",
+        "solution.reviewGuidance": "Compare 15 Hz with the lower hearing limit of 20 Hz, then recall that sound in air is a longitudinal mechanical wave. For hearing-range questions, compare the given frequency directly with the limits of 20 Hz and 20 kHz. This approach applies to questions about the audible range, the medium of propagation and the longitudinal nature of sound in air.",
+        "solution.correctSolution": "Given information:\n- The human hearing range begins at about $20\\,\\mathrm{Hz}$.\n- Sound in air is a longitudinal mechanical wave.\n\nSteps:\n1. Sound travelling through air is a mechanical longitudinal wave, so it cannot travel through a vacuum and is not transverse.\n2. Reflection from a stationary wall changes the direction of travel but does not require a change in frequency.\n3. Compare the stated frequency with the lower hearing limit: $15\\,\\mathrm{Hz}<20\\,\\mathrm{Hz}$.\n4. Therefore the wave is below the lower frequency limit of human hearing, which identifies the only correct statement.\n   ※ Compare the frequency with the limits first. Do not let unfamiliar terminology replace a numerical comparison.\n\nVerification:\n- Because $15\\,\\mathrm{Hz}$ is below the $20\\,\\mathrm{Hz}$ hearing threshold, only option E is consistent with the data.\n\nChecking the options:\n- E: matches the sound is below the lower frequency limit of human hearing.\n- A: Treating sound as an electromagnetic wave would give the response \"It can travel through a vacuum\".\n- B: Assuming reflection from a stationary boundary changes frequency would give the response \"Its frequency must increase when it is reflected from a stationary wall\".\n- C: Classifying sound in air as transverse would give the response \"It is a transverse wave in air\".\n- D: Confusing the lower and upper hearing limits would give the response \"It is above the upper frequency limit of human hearing\".\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Assumes that reflection from a stationary wall must change the frequency of sound.",
+        "solution.commonErrorCauses.1": "Mistakes a longitudinal wave in air for a transverse wave.",
+        "solution.commonErrorCauses.2": "Mistakes 15 Hz for a frequency above the upper limit of human hearing.",
+        "solution.commonErrorCauses.3": "Mistakes sound, a mechanical wave, for an electromagnetic wave that can travel through a vacuum."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E16-001",
+      "sourceHash": "afbd05ec704ce12d7a738aa4fbaf354f17343cce9c1abb4f60a427a3cb52e91d",
+      "cn": {
+        "content.title": "下列关于原子核变化的说法哪项正确？",
+        "content.blocks.0.text": "下列关于原子核变化的说法哪项正确？",
+        "content.options.0.text": "β⁻ 衰变使质量数减少 1。",
+        "content.options.1.text": "原子核内的核子数可以少于质子数。",
+        "content.options.2.text": "发射 γ 射线使质量数增大。",
+        "content.options.3.text": "α 衰变使质子数减少 2。",
+        "content.options.4.text": "核反应中的能量不守恒。",
+        "solution.examFocus": "原子结构、核符号以及质子中子电子的计数；本题实际需要完成逐项判断、选择物理模型，并把独立结果匹配到选项 D（α 衰变使质子数减少 2）。",
+        "solution.reviewGuidance": "从核符号分别读取质量数和质子数；中子数为 $A-Z$，离子电子数还要结合净电荷。 本题复做时应在不看选项的情况下重现 2 个必要步骤，并最终得到 α 衰变使质子数减少 2；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 下列关于原子核变化的说法哪项正确？\n\n解题步骤:\n1. 原子核发射一个 α 粒子时失去两个质子和两个中子。\n2. 因此质子数减少 2。其他说法与核子数的计算规则或能量守恒定律相矛盾。\n3. 对照完整定义及其必要条件检验所选说法，排除只说明某一结果或遗漏必要条件的选项。因此，只有“α 衰变使质子数减少 2”与结果相符。\n\n选项核对:\n- A（β⁻ 衰变使质量数减少 1）：β⁻ 衰变不改变质量数。\n- B（原子核内的核子数可以少于质子数）：核子数是质子数与中子数之和，不可能少于质子数。\n- C（发射 γ 射线使质量数增大）：发射 γ 射线改变的是能量状态，质量数不变。\n- D（α 衰变使质子数减少 2）：正确。α 衰变使质子数减少 2。\n- E（核反应中的能量不守恒）：在核反应中，包含质量所对应能量在内的总能量守恒。\n\n结论:\n因此答案为 D（α 衰变使质子数减少 2）。",
+        "solution.commonErrorCauses.0": "选择 A（β⁻ 衰变使质量数减少 1）：没有同时核对衰变规律以及核子数、电荷数守恒，只匹配了局部变化。\n修正：逐步列出每次核变化，并同时核对质量数、电荷数或剩余比例。",
+        "solution.commonErrorCauses.1": "选择 B（原子核内的核子数可以少于质子数）：没有同时核对衰变规律以及核子数、电荷数守恒，只匹配了局部变化。\n修正：逐步列出每次核变化，并同时核对质量数、电荷数或剩余比例。",
+        "solution.commonErrorCauses.2": "选择 C（发射 γ 射线使质量数增大）：没有同时核对衰变规律以及核子数、电荷数守恒，只匹配了局部变化。\n修正：逐步列出每次核变化，并同时核对质量数、电荷数或剩余比例。",
+        "solution.commonErrorCauses.3": "选择 E（核反应中的能量不守恒）：没有同时核对衰变规律以及核子数、电荷数守恒，只匹配了局部变化。\n修正：逐步列出每次核变化，并同时核对质量数、电荷数或剩余比例。"
+      },
+      "en": {
+        "solution.examFocus": "Atomic structure, nuclear notation and counting protons, neutrons and electrons. Assess each option and choose a physical model, then match the independent result to option D (Alpha decay reduces the proton number by two).",
+        "solution.reviewGuidance": "Read the mass number and proton number separately from the nuclear symbol. The neutron number is $A-Z$. For an ion, take the net charge into account when counting electrons. Redo the 2 essential steps without looking at the options to obtain Alpha decay reduces the proton number by two. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- Which statement about nuclear changes is correct?\n\nSteps:\n1. Alpha emission removes two protons and two neutrons from a nucleus.\n2. Therefore proton number falls by two; the other statements conflict with nucleon bookkeeping or energy conservation.\n3. Test the chosen statement against the complete definition, including its necessary conditions; reject alternatives that state only a consequence or omit a required condition. This leaves Alpha decay reduces the proton number by two as the only option consistent with the result.\n\nChecking the options:\n- A (Beta-minus decay reduces the mass number by one): Beta-minus decay leaves mass number unchanged.\n- B (A nucleus can contain fewer nucleons than protons): Nucleon number is protons plus neutrons and cannot be fewer than the proton count.\n- C (Gamma emission increases the mass number): Gamma emission changes energy state, not mass number.\n- D (Alpha decay reduces the proton number by two): Correct. Alpha decay reduces proton number by two.\n- E (Energy is not conserved in nuclear reactions): Total energy, including mass-energy, is conserved in nuclear reactions.\n\nConclusion:\nThe answer is D (Alpha decay reduces the proton number by two).",
+        "solution.commonErrorCauses.0": "Choosing A (Beta-minus decay reduces the mass number by one): Only part of the change was considered without checking decay rules and conservation of nucleon number and charge.\nList each nuclear change and check mass number, charge number or the fraction remaining.",
+        "solution.commonErrorCauses.1": "Choosing B (A nucleus can contain fewer nucleons than protons): Only part of the change was considered without checking decay rules and conservation of nucleon number and charge.\nList each nuclear change and check mass number, charge number or the fraction remaining.",
+        "solution.commonErrorCauses.2": "Choosing C (Gamma emission increases the mass number): Only part of the change was considered without checking decay rules and conservation of nucleon number and charge.\nList each nuclear change and check mass number, charge number or the fraction remaining.",
+        "solution.commonErrorCauses.3": "Choosing E (Energy is not conserved in nuclear reactions): Only part of the change was considered without checking decay rules and conservation of nucleon number and charge.\nList each nuclear change and check mass number, charge number or the fraction remaining."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E16-002",
+      "sourceHash": "be953f1e7a640a0f780abbd17c32922849ffbd09ab20ef58c6388d777cf88fb7",
+      "cn": {
+        "content.title": "一台小型加热器接在 $120\\,\\text{V}$ 的电源上，工作电流为 $2.8\\,\\text{A}$。",
+        "content.blocks.0.text": "一台小型加热器接在 $120\\,\\text{V}$ 的电源上，工作电流为 $2.8\\,\\text{A}$。",
+        "content.blocks.1.text": "它的电功率是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一台小型加热器接在 $120\\,\\text{V}$ 的电源上，工作电流为 $2.8\\,\\text{A}$。\n- 它的电功率是多少？\n\n解题步骤:\n1. 电功率为 $P=VI$。\n2. 代入已知数值，计算得$P=120\\times2.8=336\\,\\mathrm{W}$。\n3. 按题给串并联关系和电源电压限制核对元件电流与电势差，必要时应用基尔霍夫定律，保留题给电学单位。因此，只有“$336\\,\\text{W}$”与结果相符。\n\n选项核对:\n- A（$42.9\\,\\text{W}$）：$42.9\\,\\mathrm{W}$ 将关系式颠倒为 $V/I$。根据题设的串并联方式和相应的电流与电压关系，代入已知数值计算可得 $P=120\\times2.8=336\\,\\mathrm{W}$。\n- B（$120\\,\\text{W}$）：这只是电压的数值。按完整的物理关系式代入已知数值计算可得 $P=120\\times2.8=336\\,\\mathrm{W}$。\n- C（$240\\,\\text{W}$）：这种做法实际上使用了 $2.0\\,\\mathrm{A}$。根据题设的串并联方式和相应的电流与电压关系，代入已知数值计算可得 $P=120\\times2.8=336\\,\\mathrm{W}$。\n- D（$428\\,\\text{W}$）：计算有误，导致结果偏大。\n- E（$336\\,\\text{W}$）：正确。$336\\,\\mathrm{W}$ 是正确的乘积。\n\n结论:\n因此答案为 E（$336\\,\\text{W}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Work, power, efficiency and quantitative conversions between energy stores. Choose a physical model and calculate the result, then match the independent result to option E ($336\\,\\text{W}$).",
+        "solution.reviewGuidance": "Draw an energy flow diagram showing input, losses and useful output. Multiply the factors for efficiency and percentage losses in the order they occur. Check the units of power, work and distance. Redo the 2 essential steps without looking at the options to obtain $336\\,\\text{W}$. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- A small heater operates from a $120\\,\\text{V}$ supply and draws a current of $2.8\\,\\text{A}$.\n- What is its electrical power?\n\nSteps:\n1. Electrical power is $P=VI$.\n2. Substitute the stated values and carry out the calculation: $P=120\\times2.8=336\\,\\mathrm{W}$ .\n3. Check that the component currents and potential differences obey the stated series/parallel topology, Kirchhoff's rules where needed, and the supply-voltage limit; retain the stated electrical units. This leaves $336\\,\\text{W}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($42.9\\,\\text{W}$): $42.9\\,\\mathrm{W}$ reverses the relation as $V/I$. Reapplying the stated series/parallel topology and the relevant current–voltage relation gives Substitute the stated values and carry out the calculation: $P=120\\times2.8=336\\,\\mathrm{W}$ .\n- B ($120\\,\\text{W}$): This is only the voltage value. Applying every term in the governing physical relation instead gives Substitute the stated values and carry out the calculation: $P=120\\times2.8=336\\,\\mathrm{W}$ .\n- C ($240\\,\\text{W}$): This effectively uses $2.0\\,\\mathrm{A}$. Reapplying the stated series/parallel topology and the relevant current–voltage relation gives Substitute the stated values and carry out the calculation: $P=120\\times2.8=336\\,\\mathrm{W}$ .\n- D ($428\\,\\text{W}$): This is an arithmetic overestimate.\n- E ($336\\,\\text{W}$): Correct. $336\\,\\mathrm{W}$ is the correct product.\n\nConclusion:\nThe answer is E ($336\\,\\text{W}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($42.9\\,\\text{W}$): Reversing the direction or sign gives a result inconsistent with the specified direction, trend or vector relationship.\nCorrection: Mark the series and parallel connections first. Write down the current, potential difference and resistance relationships before substituting values.",
+        "solution.commonErrorCauses.1": "Choosing B ($120\\,\\text{W}$): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting.",
+        "solution.commonErrorCauses.2": "Choosing C ($240\\,\\text{W}$): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting.",
+        "solution.commonErrorCauses.3": "Choosing D ($428\\,\\text{W}$): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E16-003",
+      "sourceHash": "15bbd7ebc5d93794910c9995f5a5fce054c895ae4b9ca082e9c8e3bc69647d25",
+      "cn": {
+        "content.title": "考虑以下关于弹性形变的说法。1. 卸载后，物体永久伸长。2. 受载时，粒子相对平衡位置发生微小位移。3. 卸载后，物体恢复原来的形状。4. 卸载后，粒子仍停留在发生位移后的位置。5. 卸载后，应变消失。6. 在任何载荷下，力都与伸长量成正比。",
+        "content.blocks.0.text": "考虑以下关于弹性形变的说法。1. 卸载后，物体永久伸长。2. 受载时，粒子相对平衡位置发生微小位移。3. 卸载后，物体恢复原来的形状。4. 卸载后，粒子仍停留在发生位移后的位置。5. 卸载后，应变消失。6. 在任何载荷下，力都与伸长量成正比。",
+        "content.blocks.1.text": "哪些说法描述了弹性形变？",
+        "content.options.0.text": "2、3 和 5",
+        "content.options.1.text": "1、3 和 6",
+        "content.options.2.text": "1、2 和 4",
+        "content.options.3.text": "2、4 和 5",
+        "content.options.4.text": "3、5 和 6",
+        "solution.examFocus": "胡克定律、弹性形变、弹性势能及力—伸长图像；本题实际需要完成联立约束、逐项判断，并把独立结果匹配到选项 A（2、3 和 5）。",
+        "solution.reviewGuidance": "先确认是否仍在胡克定律线性区，再用 $F=kx$；能量题必须考虑力—伸长图下的面积而非末端力直接乘伸长。 本题复做时应在不看选项的情况下重现 2 个必要步骤，并最终得到 2、3 和 5；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 考虑以下关于弹性形变的说法。1. 卸载后，物体永久伸长。2. 受载时，粒子相对平衡位置发生微小位移。3. 卸载后，物体恢复原来的形状。4. 卸载后，粒子仍停留在发生位移后的位置。5. 卸载后，应变消失。6. 在任何载荷下，力都与伸长量成正比。\n- 哪些说法描述了弹性形变？\n\n解题步骤:\n1. 弹性形变是可逆的。受载时，粒子发生微小位移。卸载后，物体恢复原状，应变消失。\n2. 因此，说法 2、3 和 5 描述了弹性形变。说法 1 和 4 描述的是永久形变，说法 6 过于绝对。\n3. 检查绕所选支点的顺时针力矩和逆时针力矩是否平衡，并确认水平和竖直方向的合力都为零。摩擦系数必须为正且无量纲。因此，只有“2、3 和 5”与结果相符。\n\n选项核对:\n- A（2、3 和 5）：正确。恰好包含说法 2、3 和 5。\n- B（1、3 和 6）：说法 1 描述的是塑性形变，说法 6 并非在所有载荷下都成立。\n- C（1、2 和 4）：说法 1 和 4 描述的是永久形变。\n- D（2、4 和 5）：说法 4 与弹性恢复相矛盾。\n- E（3、5 和 6）：说法 6 错误地将正比关系推广到了所有载荷。\n\n结论:\n因此答案为 A（2、3 和 5）。",
+        "solution.commonErrorCauses.0": "选择 B（1、3 和 6）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.1": "选择 C（1、2 和 4）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.2": "选择 D（2、4 和 5）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。",
+        "solution.commonErrorCauses.3": "选择 E（3、5 和 6）：受力、力矩、动量或能量平衡没有闭合，遗漏了方向、作用距离或时间关系。\n修正：先规定正方向并列出完整的力、功、能量、动量或功率方程，再核对单位。"
+      },
+      "en": {
+        "solution.examFocus": "Hooke’s law, elastic deformation, elastic potential energy and force–extension graphs. Combine the constraints and assess each statement, then match the independent result to option A (2, 3 and 5).",
+        "solution.reviewGuidance": "Check that the spring is in the linear region before using $F=kx$. For energy, take the area under the force–extension graph rather than multiplying the final force by the extension. Redo the 2 essential steps without looking at the options to obtain 2, 3 and 5. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- Consider the statements about elastic deformation: 1. The object remains permanently longer after unloading. 2. Particles move small distances from equilibrium while loaded. 3. The original shape is recovered when the load is removed. 4. Particles remain in their displaced positions after unloading. 5. The strain disappears after unloading. 6. Force is proportional to extension for every possible load.\n- Which statements describe elastic deformation?\n\nSteps:\n1. Elastic deformation is reversible: particles move slightly while loaded, the original shape returns, and strain disappears after unloading.\n2. Thus statements 2, 3 and 5 describe elastic behaviour; 1 and 4 describe permanent deformation and 6 is too absolute.\n3. Verify that clockwise and anticlockwise moments balance about the chosen pivot and that the horizontal and vertical force balances close; the coefficient of friction must be dimensionless and positive. This leaves 2, 3 and 5 as the only option consistent with the result.\n\nChecking the options:\n- A (2, 3 and 5): Correct. It contains exactly statements 2, 3 and 5.\n- B (1, 3 and 6): Statement 1 is plastic and statement 6 is not true for every load.\n- C (1, 2 and 4): Statements 1 and 4 describe permanent deformation.\n- D (2, 4 and 5): Statement 4 contradicts elastic recovery.\n- E (3, 5 and 6): Statement 6 wrongly extends proportionality to every load.\n\nConclusion:\nThe answer is A (2, 3 and 5).",
+        "solution.commonErrorCauses.0": "Choosing B (1, 3 and 6): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nChoose a positive direction and write the complete equation for force, work, energy, momentum or power, then check units.",
+        "solution.commonErrorCauses.1": "Choosing C (1, 2 and 4): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nChoose a positive direction and write the complete equation for force, work, energy, momentum or power, then check units.",
+        "solution.commonErrorCauses.2": "Choosing D (2, 4 and 5): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nChoose a positive direction and write the complete equation for force, work, energy, momentum or power, then check units.",
+        "solution.commonErrorCauses.3": "Choosing E (3, 5 and 6): The force, moment, momentum or energy balance is incomplete because a direction, distance or time relationship was missed.\nChoose a positive direction and write the complete equation for force, work, energy, momentum or power, then check units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E16-004",
+      "sourceHash": "2e55c114398eb6f6ba117af5913752b9bab3c486014c44e41240cc4527455e91",
+      "cn": {
+        "content.title": "一种昆虫能感知频率略高于紫光的电磁辐射。",
+        "content.blocks.0.text": "一种昆虫能感知频率略高于紫光的电磁辐射。",
+        "content.blocks.1.text": "它能感知哪个波段的电磁辐射？",
+        "content.options.0.text": "红外线",
+        "content.options.1.text": "紫外线",
+        "content.options.2.text": "无线电波",
+        "content.options.3.text": "X 射线",
+        "content.options.4.text": "微波",
+        "solution.examFocus": "电磁波谱的顺序、性质、用途与危害；本题实际需要完成转换表征、选择物理模型，并把独立结果匹配到选项 B（紫外线）。",
+        "solution.reviewGuidance": "先按频率或波长排波谱顺序，再用“电离/非电离、穿透、加热或通信”判断性质与用途。 本题复做时应在不看选项的情况下重现 2 个必要步骤，并最终得到 紫外线；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一种昆虫能感知频率略高于紫光的电磁辐射。\n- 它能感知哪个波段的电磁辐射？\n\n解题步骤:\n1. 从可见光中的紫光往频率升高的方向看，便进入电磁波谱中的相邻波段。\n2. 频率紧邻紫光且高于紫光的波段是紫外线。\n3. 检查单位及实际方向或图像形状，结果必须与标出的波长、频率、相位或光路一致。因此，只有“紫外线”与结果相符。\n\n选项核对:\n- A（红外线）：红外线的频率低于红光。\n- B（紫外线）：正确。紫外线的频率略高于紫光。\n- C（无线电波）：无线电波的频率低得多。\n- D（X 射线）：X 射线的频率更高，但其波段与紫光并不相邻。\n- E（微波）：微波的频率低于红外线和可见光。\n\n结论:\n因此答案为 B（紫外线）。",
+        "solution.commonErrorCauses.0": "选择 A（红外线）：混淆了波速、频率、波长、相位或光线方向，未按图中标注建立对应关系。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。",
+        "solution.commonErrorCauses.1": "选择 C（无线电波）：混淆了波速、频率、波长、相位或光线方向，未按图中标注建立对应关系。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。",
+        "solution.commonErrorCauses.2": "选择 D（X 射线）：混淆了波速、频率、波长、相位或光线方向，未按图中标注建立对应关系。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。",
+        "solution.commonErrorCauses.3": "选择 E（微波）：混淆了波速、频率、波长、相位或光线方向，未按图中标注建立对应关系。\n修正：先从图中确认方向与已知量，再选用对应的波动或光学关系并检查单位。"
+      },
+      "en": {
+        "solution.examFocus": "Order, properties, uses and hazards of the electromagnetic spectrum. Convert between representations and choose a physical model, then match the independent result to option B (Ultraviolet).",
+        "solution.reviewGuidance": "Order the spectrum by frequency or wavelength, then consider ionisation, penetration, heating and communication to identify properties and uses. Redo the 2 essential steps without looking at the options to obtain Ultraviolet. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- An insect can detect electromagnetic radiation at frequencies just above those of violet light.\n- Which region can it detect?\n\nSteps:\n1. Frequency increases from visible violet into the adjacent electromagnetic region.\n2. The region immediately above violet frequency is ultraviolet.\n3. Check the units and the physical direction or graph shape; the result must be consistent with the labelled wavelength, frequency, phase or ray path. This leaves Ultraviolet as the only option consistent with the result.\n\nChecking the options:\n- A (Infrared): Infrared lies below red in frequency.\n- B (Ultraviolet): Correct. Ultraviolet lies just above violet in frequency.\n- C (Radio waves): Radio waves have much lower frequencies.\n- D (X-rays): X-rays are higher still but are not immediately adjacent to violet.\n- E (Microwaves): Microwaves are below infrared and visible frequencies.\n\nConclusion:\nThe answer is B (Ultraviolet).",
+        "solution.commonErrorCauses.0": "Choosing A (Infrared): Wave speed, frequency, wavelength, phase or ray direction was confused by misreading the diagram.\nCheck the directions and given values, choose the wave or optics equation and verify units.",
+        "solution.commonErrorCauses.1": "Choosing C (Radio waves): Wave speed, frequency, wavelength, phase or ray direction was confused by misreading the diagram.\nCheck the directions and given values, choose the wave or optics equation and verify units.",
+        "solution.commonErrorCauses.2": "Choosing D (X-rays): Wave speed, frequency, wavelength, phase or ray direction was confused by misreading the diagram.\nCheck the directions and given values, choose the wave or optics equation and verify units.",
+        "solution.commonErrorCauses.3": "Choosing E (Microwaves): Wave speed, frequency, wavelength, phase or ray direction was confused by misreading the diagram.\nCheck the directions and given values, choose the wave or optics equation and verify units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E16-005-V2",
+      "sourceHash": "6f1931f158fbcce403d0ca10f27e1ed2b0dff830992857b753598cab85212065",
+      "cn": {
+        "content.title": "一个固体以带凹槽的一面放置。",
+        "content.blocks.0.text": "一个固体以带凹槽的一面放置。",
+        "content.blocks.1.text": "该面的外轮廓尺寸为 $6.0\\,\\mathrm{cm}$ × $5.0\\,\\mathrm{cm}$。中央尺寸为 $2.0\\,\\mathrm{cm}$ × $2.0\\,\\mathrm{cm}$ 的凹槽不与水平面接触。",
+        "content.blocks.2.text": "实际接触面上的压强为 $0.500\\,\\mathrm{N\\,cm^{-2}}$。固体的体积为 $325\\,\\mathrm{cm^3}$。取 $g=10\\,\\mathrm{N\\,kg^{-1}}$。",
+        "content.blocks.3.text": "该固体的密度是多少？",
+        "solution.correctSolution": "已知条件:\n- 一个固体以带凹槽的一面放置。\n- 该面的外轮廓尺寸为 $6.0\\,\\mathrm{cm}$ × $5.0\\,\\mathrm{cm}$。中央尺寸为 $2.0\\,\\mathrm{cm}$ × $2.0\\,\\mathrm{cm}$ 的凹槽不与水平面接触。\n- 实际接触面上的压强为 $0.500\\,\\mathrm{N\\,cm^{-2}}$。固体的体积为 $325\\,\\mathrm{cm^3}$。取 $g=10\\,\\mathrm{N\\,kg^{-1}}$。\n\n解题步骤:\n1. 实际接触面积为 $(6.0)(5.0)-(2.0)(2.0)=26.0\\,\\mathrm{cm^2}$。\n2. 重力大小为 $W=pA=(0.500)(26.0)=13.0\\,\\mathrm N$。\n   ※ 凹槽不接触桌面，受力面积是外轮廓面积减去凹槽面积。\n3. 质量为 $m=W/g=13.0/10=1.30\\,\\mathrm{kg}$。\n4. 由 $325\\,\\mathrm{cm^3}=3.25\\times10^{-4}\\,\\mathrm{m^3}$ 可得 $\\rho=1.30/(3.25\\times10^{-4})=4.00\\times10^3\\,\\mathrm{kg\\,m^{-3}}$。\n\n验证：\n- 根据所选密度可得质量为 $(4.00\\times10^3)(3.25\\times10^{-4})=1.30\\,\\mathrm{kg}$，重力大小为 $13.0\\,\\mathrm{N}$。将该力分布在 $26.0\\,\\mathrm{cm^2}$ 的面积上，所得压强为 $13.0/26.0=0.500\\,\\mathrm{N\\,cm^{-2}}$。\n\n选项核对:\n- B：与$4.00\\times10^3\\,\\mathrm{kg\\,m^{-3}}$相符。\n- A：将面积为 $4.0\\,\\mathrm{cm^2}$ 的凹槽计入接触面积，因而得到 $A=30.0\\,\\mathrm{cm^2}$ 和 $\\rho=(0.500\\times30.0/10)/(3.25\\times10^{-4})=4.62\\times10^3\\,\\mathrm{kg\\,m^{-3}}$。\n- C：将 $325\\,\\mathrm{cm^3}$ 换算为 $3.25\\times10^{-5}\\,\\mathrm{m^3}$，仅为正确值的十分之一，因而得到 $4.00\\times10^4\\,\\mathrm{kg\\,m^{-3}}$。\n- D：将质量除以体积的结果取了倒数。\n- E：将压强的数值 $0.500$ 当成以牛顿为单位的力，得到 $m=0.0500\\,\\mathrm{kg}$ 和 $\\rho=0.0500/(3.25\\times10^{-4})=154\\,\\mathrm{kg\\,m^{-3}}$。\n- F：算出 $4.00\\,\\mathrm{g\\,cm^{-3}}$ 后直接抄下数值，但将单位写成 $\\mathrm{kg\\,m^{-3}}$。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "把凹槽面积也计入接触面，得到4.62×10³ kg m⁻³。",
+        "solution.commonErrorCauses.1": "把325 cm³换算成3.25×10⁻⁵ m³，体积小了10倍。",
+        "solution.commonErrorCauses.3": "把0.500这一压强数值直接当作支持力，得到154 kg m⁻³。",
+        "solution.commonErrorCauses.4": "算得4.00 g cm⁻³后只照抄数值，却把单位写成kg m⁻³。"
+      },
+      "en": {
+        "solution.examFocus": "Contact area of a recessed face, pressure and density",
+        "solution.reviewGuidance": "Use only the actual contact area for pressure, excluding the recess. Find the normal force from the pressure, use equilibrium to find the weight and mass, then calculate the density using the full volume of the solid.",
+        "solution.correctSolution": "Given information:\n- A solid rests on a face containing a recessed region.\n- The outer face is $6.0\\,\\mathrm{cm}$ by $5.0\\,\\mathrm{cm}$. A central $2.0\\,\\mathrm{cm}$ by $2.0\\,\\mathrm{cm}$ recess does not touch the horizontal surface.\n- The pressure on the actual contact area is $0.500\\,\\mathrm{N\\,cm^{-2}}$. The solid volume is $325\\,\\mathrm{cm^3}$. Take $g=10\\,\\mathrm{N\\,kg^{-1}}$.\n\nSteps:\n1. The actual contact area is $(6.0)(5.0)-(2.0)(2.0)=26.0\\,\\mathrm{cm^2}$.\n2. The weight is $W=pA=(0.500)(26.0)=13.0\\,\\mathrm N$.\n   ※ The recess does not touch the table. Subtract its area from the area within the outer boundary to get the load-bearing area.\n3. The mass is $m=W/g=13.0/10=1.30\\,\\mathrm{kg}$.\n4. With $325\\,\\mathrm{cm^3}=3.25\\times10^{-4}\\,\\mathrm{m^3}$, $\\rho=1.30/(3.25\\times10^{-4})=4.00\\times10^3\\,\\mathrm{kg\\,m^{-3}}$.\n\nVerification:\n- The proposed density gives mass $(4.00\\times10^3)(3.25\\times10^{-4})=1.30\\,\\mathrm{kg}$ and weight $13.0\\,\\mathrm{N}$. Spread over $26.0\\,\\mathrm{cm^2}$, this is $13.0/26.0=0.500\\,\\mathrm{N\\,cm^{-2}}$.\n\nChecking the options:\n- B: matches $4.00\\times10^3\\,\\mathrm{kg\\,m^{-3}}$.\n- A: includes the recessed $4.0\\,\\mathrm{cm^2}$ in the contact area, so $A=30.0\\,\\mathrm{cm^2}$ and $\\rho=(0.500\\times30.0/10)/(3.25\\times10^{-4})=4.62\\times10^3\\,\\mathrm{kg\\,m^{-3}}$.\n- C: converts $325\\,\\mathrm{cm^3}$ as $3.25\\times10^{-5}\\,\\mathrm{m^3}$, one power of ten too small, giving $4.00\\times10^4\\,\\mathrm{kg\\,m^{-3}}$.\n- D: Invert mass divided by volume.\n- E: treats the pressure value $0.500$ as a force in newtons, giving $m=0.0500\\,\\mathrm{kg}$ and $\\rho=0.0500/(3.25\\times10^{-4})=154\\,\\mathrm{kg\\,m^{-3}}$.\n- F: obtains $4.00\\,\\mathrm{g\\,cm^{-3}}$ but copies the numerical value while labelling it in $\\mathrm{kg\\,m^{-3}}$.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Includes the recess in the contact area, giving 4.62×10³ kg m⁻³.",
+        "solution.commonErrorCauses.1": "Converts 325 cm³ to 3.25×10⁻⁵ m³, a tenth of the correct volume.",
+        "solution.commonErrorCauses.2": "Reverses the order of division of mass and volume in the density formula.",
+        "solution.commonErrorCauses.3": "Uses the pressure value 0.500 directly as the normal force, giving 154 kg m⁻³.",
+        "solution.commonErrorCauses.4": "Obtains 4.00 g cm⁻³ and copies the number unchanged with the unit kg m⁻³."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E16-006",
+      "sourceHash": "96157d2fea869e9b9fb3c63379cbcbc2838241a0f874456ce46ef9727a231800",
+      "cn": {
+        "content.title": "一列波的频率为 $80\\,\\text{Hz}$，波长为 $0.75\\,\\text{m}$。它穿过一层均匀介质需要 $0.30\\,\\text{s}$。",
+        "content.blocks.0.text": "一列波的频率为 $80\\,\\text{Hz}$，波长为 $0.75\\,\\text{m}$。它穿过一层均匀介质需要 $0.30\\,\\text{s}$。",
+        "content.blocks.1.text": "该介质层有多厚？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一列波的频率为 $80\\,\\text{Hz}$，波长为 $0.75\\,\\text{m}$。它穿过一层均匀介质需要 $0.30\\,\\text{s}$。\n- 该介质层有多厚？\n\n解题步骤:\n1. 将所给数据换算为国际单位制单位，并应用波动关系式 $v=f\\lambda$。\n2. 介质层厚度为 $d=vt=60\\times0.30=18\\,\\mathrm{m}$。\n3. 核对 $v=f\\lambda$ 中的单位换算和量纲。由 $\\text{Hz}\\times\\text{m}$ 得到 $\\text{m s}^{-1}$，数值的数量级必须与标注的频率和波长相符。因此，只有“$18\\,\\text{m}$”与结果相符。\n\n选项核对:\n- A（$6.0\\,\\text{m}$）：$6.0\\,\\mathrm{m}$ 的计算中漏乘了因子。按所标注的波动或光学关系及其方向或相位约定重新计算，可得介质层厚度为 $d=vt=60\\times0.30=18\\,\\mathrm{m}$。\n- B（$12\\,\\text{m}$）：$12\\,\\mathrm{m}$ 偏小，原因是单位换算或计算时的系数有误。代入所给数据可得介质层厚度为 $d=vt=60\\times0.30=18\\,\\mathrm{m}$。\n- C（$24\\,\\text{m}$）：$24\\,\\mathrm{m}$ 将频率与时间相乘，却未正确计入波长。\n- D（$18\\,\\text{m}$）：正确。$18\\,\\mathrm{m}$ 可由算出的波速和穿过介质层所用的时间求得。\n- E（$32\\,\\text{m}$）：$32\\,\\mathrm{m}$ 与 $v=60\\,\\mathrm{m\\,s^{-1}}$ 不符。按所标注的波动或光学关系及其方向或相位约定重新计算，可得介质层厚度为 $d=vt=60\\times0.30=18\\,\\mathrm{m}$。\n\n结论:\n因此答案为 D（$18\\,\\text{m}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Wavelength, frequency, amplitude, wave speed and reading wave diagrams. Combine the constraints and calculate the result, then match the independent result to option D ($18\\,\\text{m}$).",
+        "solution.reviewGuidance": "Mark the equilibrium position on the wave diagram first. Measure wavelength between corresponding points in phase and amplitude from equilibrium to an extreme. Use $v=f\\lambda$ for wave speed. Redo the 2 essential steps without looking at the options to obtain $18\\,\\text{m}$. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- A wave has frequency $80\\,\\text{Hz}$ and wavelength $0.75\\,\\text{m}$. It crosses a uniform layer in $0.30\\,\\text{s}$.\n- How thick is the layer?\n\nSteps:\n1. Convert the data to SI units and apply the wave relation $v=f\\lambda$.\n2. Layer thickness is $d=vt=60\\times0.30=18\\,\\mathrm{m}$.\n3. Check the SI conversions and dimensions in $v=f\\lambda$: $\\text{Hz}\\times\\text{m}$ gives $\\text{m s}^{-1}$, and the numerical scale must match the labelled frequency and wavelength. This leaves $18\\,\\text{m}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($6.0\\,\\text{m}$): $6.0\\,\\mathrm{m}$ uses an incomplete product. Reapplying the labelled wave/optical relation and its direction or phase convention gives Layer thickness is $d=vt=60\\times0.30=18\\,\\mathrm{m}$.\n- B ($12\\,\\text{m}$): $12\\,\\mathrm{m}$ is too small. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives Layer thickness is $d=vt=60\\times0.30=18\\,\\mathrm{m}$.\n- C ($24\\,\\text{m}$): $24\\,\\mathrm{m}$ uses frequency times time without wavelength correctly.\n- D ($18\\,\\text{m}$): Correct. $18\\,\\mathrm{m}$ follows from the calculated wave speed and crossing time.\n- E ($32\\,\\text{m}$): $32\\,\\mathrm{m}$ is not consistent with $v=60\\,\\mathrm{m\\,s^{-1}}$. Reapplying the labelled wave/optical relation and its direction or phase convention gives Layer thickness is $d=vt=60\\times0.30=18\\,\\mathrm{m}$.\n\nConclusion:\nThe answer is D ($18\\,\\text{m}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($6.0\\,\\text{m}$): Wave speed, frequency, wavelength, phase or ray direction was confused by misreading the diagram.\nCheck the directions and given values, choose the wave or optics equation and verify units.",
+        "solution.commonErrorCauses.1": "Choosing B ($12\\,\\text{m}$): An error in unit conversion or a scale factor makes the magnitude inconsistent with the given data.\nCorrection: Identify the directions and given quantities in the diagram, then select the corresponding wave or optical relationship and check the units.",
+        "solution.commonErrorCauses.2": "Choosing C ($24\\,\\text{m}$): Wave speed, frequency, wavelength, phase or ray direction was confused by misreading the diagram.\nCheck the directions and given values, choose the wave or optics equation and verify units.",
+        "solution.commonErrorCauses.3": "Choosing E ($32\\,\\text{m}$): Wave speed, frequency, wavelength, phase or ray direction was confused by misreading the diagram.\nCheck the directions and given values, choose the wave or optics equation and verify units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E16-007",
+      "sourceHash": "16de4737c761d5ae616e947643f5333ba1074da8dd4ede8b9a352d63902f32bd",
+      "cn": {
+        "content.title": "一台工作电压为 $24\\,\\text{V}$ 的电动机以 $5.0\\,\\text{A}$ 的电流运行了 $40\\,\\text{s}$。",
+        "content.blocks.0.text": "一台工作电压为 $24\\,\\text{V}$ 的电动机以 $5.0\\,\\text{A}$ 的电流运行了 $40\\,\\text{s}$。",
+        "content.blocks.1.text": "传输了多少电能？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一台工作电压为 $24\\,\\text{V}$ 的电动机以 $5.0\\,\\text{A}$ 的电流运行了 $40\\,\\text{s}$。\n- 传输了多少电能？\n\n解题步骤:\n1. 传输的电能为 $E=VIt$。\n2. 代入已知数值，计算得$E=24\\times5.0\\times40=4800\\,\\mathrm{J}$。\n3. 对照完整定义及其必要条件检验所选说法，排除只说明某一结果或遗漏必要条件的选项。因此，只有“$4800\\,\\text{J}$”与结果相符。\n\n选项核对:\n- A（$120\\,\\text{J}$）：$120\\,\\mathrm{J}$ 是功率，并非能量。根据完整的物理定义及其适用条件，代入已知数值计算可得 $E=24\\times5.0\\times40=4800\\,\\mathrm{J}$。\n- B（$960\\,\\text{J}$）：计算电流与时间的乘积时遗漏了部分因子。\n- C（$2400\\,\\text{J}$）：该结果只有正确能量的一半。公式中没有额外的因子 2，代入已知数值正确计算可得 $E=24\\times5.0\\times40=4800\\,\\mathrm{J}$。\n- D（$19\\,200\\,\\text{J}$）：该结果是正确值的四倍，原因是单位换算或计算时的系数有误。代入已知数值计算可得 $E=24\\times5.0\\times40=4800\\,\\mathrm{J}$。\n- E（$4800\\,\\text{J}$）：正确。$4800\\,\\mathrm{J}$ 是功率与时间的乘积。\n\n结论:\n因此答案为 E（$4800\\,\\text{J}$）。"
+      },
+      "en": {
+        "solution.examFocus": "Work, power, efficiency and quantitative conversions between energy stores. Choose a physical model and calculate the result, then match the independent result to option E ($4800\\,\\text{J}$).",
+        "solution.reviewGuidance": "Draw an energy flow diagram showing input, losses and useful output. Multiply the factors for efficiency and percentage losses in the order they occur. Check the units of power, work and distance. Redo the 2 essential steps without looking at the options to obtain $4800\\,\\text{J}$. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- A $24\\,\\text{V}$ motor draws $5.0\\,\\text{A}$ for $40\\,\\text{s}$.\n- How much electrical energy is transferred?\n\nSteps:\n1. Electrical energy transferred is $E=VIt$.\n2. Substitute the stated values and carry out the calculation: $E=24\\times5.0\\times40=4800\\,\\mathrm{J}$ .\n3. Test the chosen statement against the complete definition, including its necessary conditions; reject alternatives that state only a consequence or omit a required condition. This leaves $4800\\,\\text{J}$ as the only option consistent with the result.\n\nChecking the options:\n- A ($120\\,\\text{J}$): $120\\,\\mathrm{J}$ is the power, not energy. Applying the complete physical definition, including its necessary conditions, gives Substitute the stated values and carry out the calculation: $E=24\\times5.0\\times40=4800\\,\\mathrm{J}$ .\n- B ($960\\,\\text{J}$): This omits part of the current-time factor.\n- C ($2400\\,\\text{J}$): This is half the correct energy. The extra factor of two is not present in the governing relation; the correct evaluation is Substitute the stated values and carry out the calculation: $E=24\\times5.0\\times40=4800\\,\\mathrm{J}$ .\n- D ($19\\,200\\,\\text{J}$): This is four times too large. This scale error comes from an incorrect unit conversion or arithmetic factor; evaluating the stated quantities gives Substitute the stated values and carry out the calculation: $E=24\\times5.0\\times40=4800\\,\\mathrm{J}$ .\n- E ($4800\\,\\text{J}$): Correct. $4800\\,\\mathrm{J}$ is power times time.\n\nConclusion:\nThe answer is E ($4800\\,\\text{J}$).",
+        "solution.commonErrorCauses.0": "Choosing A ($120\\,\\text{J}$): A circuit rule was applied without checking how currents and voltages are distributed in the actual series and parallel connections.\nMark junctions, then write the current, voltage and resistance relationships before substituting.",
+        "solution.commonErrorCauses.1": "Choosing B ($960\\,\\text{J}$): Omits an essential quantity, stage or constraint in the question.\nCorrection: Mark the series and parallel connections first. Write down the current, potential difference and resistance relationships before substituting values.",
+        "solution.commonErrorCauses.2": "Choosing C ($2400\\,\\text{J}$): Misses a factor of two, often by considering only half the process or overlooking an equal contribution.\nCorrection: Mark the series and parallel connections first. Write down the current, potential difference and resistance relationships before substituting values.",
+        "solution.commonErrorCauses.3": "Choosing D ($19\\,200\\,\\text{J}$): Gives four times the correct result, usually by counting the same factor twice or using a quadratic relationship where a linear one applies.\nCorrection: Mark the series and parallel connections first. Write down the current, potential difference and resistance relationships before substituting values."
+      }
+    },
+    {
+      "code": "ESAT-PHY-MOCK-ADAPT-E16-008",
+      "sourceHash": "143fb77594d99477c712dc8a04dec0a3310d28a395378e625e718b58c76d52c2",
+      "cn": {
+        "content.title": "一块金属板和一块木板的温度都等于室温。用手触摸时，金属板感觉更冷。",
+        "content.blocks.0.text": "一块金属板和一块木板的温度都等于室温。用手触摸时，金属板感觉更冷。",
+        "content.blocks.1.text": "下列哪项最能解释这一现象？",
+        "content.options.0.text": "金属能更快地将热量从手上传走。",
+        "content.options.1.text": "每千克木材所含的热能更多。",
+        "content.options.2.text": "金属的实际温度更低。",
+        "content.options.3.text": "金属发出更多可见光。",
+        "content.options.4.text": "木材的折射率更高。",
+        "solution.examFocus": "热传导机制及导热速率的变量关系；本题实际需要完成追踪因果链、逐项判断，并把独立结果匹配到选项 A（金属能更快地将热量从手上传走）。",
+        "solution.reviewGuidance": "用粒子振动/自由电子解释微观机制，用 $P=kA\\Delta T/L$ 判断宏观变量；不要把辐射表面性质混入传导公式。 本题复做时应在不看选项的情况下重现 2 个必要步骤，并最终得到 金属能更快地将热量从手上传走；随后逐项说明其余 4 个选项分别在哪个关系、方向、单位或中间量上出错。",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一块金属板和一块木板的温度都等于室温。用手触摸时，金属板感觉更冷。\n- 下列哪项最能解释这一现象？\n\n解题步骤:\n1. 两块板的温度相同，因此触感的差异取决于传热速率，与两块板之间的温差无关。\n2. 金属的热导率更高，能更快地从手上传走热量，所以摸起来更冷。\n3. 检查能量的正负号、单位和变化趋势。理想相变过程中温度不变，转移的能量改变内能。因此，只有“金属能更快地将热量从手上传走”与结果相符。\n\n选项核对:\n- A（金属能更快地将热量从手上传走）：正确。热量迅速从手上传走，因而感觉更冷。\n- B（每千克木材所含的热能更多）：单位质量的内能并非造成触感差异的直接原因。\n- C（金属的实际温度更低）：题干已说明两者温度相同。\n- D（金属发出更多可见光）：室温下，发射可见光与此现象无关。\n- E（木材的折射率更高）：折射率是光学性质，与此现象无关。\n\n结论:\n因此答案为 A（金属能更快地将热量从手上传走）。",
+        "solution.commonErrorCauses.0": "选择 B（每千克木材所含的热能更多）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.1": "选择 C（金属的实际温度更低）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.2": "选择 D（金属发出更多可见光）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。",
+        "solution.commonErrorCauses.3": "选择 E（木材的折射率更高）：混淆温度、分子动能、势能和内能，或在相变过程中错误改变了温度。\n修正：先判断是否发生相变，再分别处理温度变化、势能变化和总能量守恒。"
+      },
+      "en": {
+        "solution.examFocus": "Mechanisms of thermal conduction and factors affecting the conduction rate. Trace cause and effect and assess each option, then match the independent result to option A (Metal conducts thermal energy away from the hand more rapidly).",
+        "solution.reviewGuidance": "Use particle vibrations and free electrons to explain the microscopic mechanism and $P=kA\\Delta T/L$ to assess macroscopic variables. Keep surface properties relevant to radiation out of the conduction equation. Redo the 2 essential steps without looking at the options to obtain Metal conducts thermal energy away from the hand more rapidly. For each of the other 4 options, identify the error in the relationship, direction, unit or intermediate value.",
+        "solution.correctSolution": "【Solution】\nGiven information:\n- A metal tile and a wooden tile are at the same room temperature. The metal feels colder when touched.\n- What best explains this?\n\nSteps:\n1. Both tiles have the same temperature, so the sensation depends on transfer rate rather than temperature difference between tiles.\n2. Metal's higher thermal conductivity removes energy from the hand faster, making it feel colder.\n3. Check the energy sign, units and physical trend: temperature is constant during an ideal phase change, while transferred energy changes the internal energy. This leaves Metal conducts thermal energy away from the hand more rapidly as the only option consistent with the result.\n\nChecking the options:\n- A (Metal conducts thermal energy away from the hand more rapidly): Correct. Rapid conduction away from the hand explains the sensation.\n- B (Wood contains more thermal energy per kilogram): Specific internal energy per kilogram is not the direct cause of touch sensation.\n- C (The metal is actually at a lower temperature): The stem states equal temperature.\n- D (Metal emits more visible light): Visible-light emission is irrelevant at room temperature.\n- E (Wood has a higher refractive index): Refractive index is an optical property and irrelevant here.\n\nConclusion:\nThe answer is A (Metal conducts thermal energy away from the hand more rapidly).",
+        "solution.commonErrorCauses.0": "Choosing B (Wood contains more thermal energy per kilogram): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase change.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately.",
+        "solution.commonErrorCauses.1": "Choosing C (The metal is actually at a lower temperature): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase change.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately.",
+        "solution.commonErrorCauses.2": "Choosing D (Metal emits more visible light): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase change.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately.",
+        "solution.commonErrorCauses.3": "Choosing E (Wood has a higher refractive index): Temperature, molecular kinetic energy, potential energy and internal energy were confused, or temperature was incorrectly changed during a phase change.\nFirst identify any phase change, then consider temperature, potential energy and total energy conservation separately."
+      }
+    }
+  ]
+}

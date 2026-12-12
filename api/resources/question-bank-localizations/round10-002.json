@@ -1,0 +1,684 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "150000",
+  "questions": [
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-5D5B09CA757E",
+      "sourceHash": "447323b141f08369a7a0e0b7be00d266724d9435489d0714ef6d9b58cb9d77e9",
+      "cn": {
+        "content.title": "一名患者餐后胰岛素浓度较高，但血糖下降速度明显慢于对照者。哪种功能异常最符合这两项观察结果？",
+        "content.blocks.0.text": "一名患者餐后胰岛素浓度较高，但血糖下降速度明显慢于对照者。哪种功能异常最符合这两项观察结果？",
+        "content.blocks.1.alt": "对照者和一名胰岛素浓度较高、血糖下降较慢的患者的餐后血糖曲线。",
+        "content.options.0.text": "无法分泌胰岛素",
+        "content.options.1.text": "不可能存在胰高血糖素过多的情况",
+        "content.options.2.text": "完全没有吸收葡萄糖",
+        "content.options.3.text": "胰腺无法感知葡萄糖",
+        "content.options.4.text": "组织对胰岛素的反应减弱",
+        "solution.correctSolution": "已知条件:\n- 一名患者餐后胰岛素浓度较高，但血糖下降速度明显慢于对照者。哪种功能异常最符合这两项观察结果？\n\n解题步骤:\n1. 患者餐后胰岛素浓度较高，排除了无法分泌胰岛素的可能。\n2. 尽管胰岛素浓度较高，血糖仍下降缓慢，说明靶组织对胰岛素的反应减弱。\n3. 这一表现最符合胰岛素抵抗。\n\n选项核对:\n- A: 题中已说明胰岛素浓度较高，却认为胰岛素分泌失败。\n- B: 排除了胰高血糖素过多的可能，但现有数据不足以支持这一结论。\n- C: 餐后血糖升高，却认为葡萄糖没有被吸收。\n- D: 胰岛素分泌增加，却认为胰腺没有感知到血糖升高。\n- E: 符合组织对胰岛素反应减弱的情况。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A（无法分泌胰岛素）：题目明确给出高胰岛素，和分泌失败矛盾。\n修正：激素题要同时使用激素浓度和生理结果。激素高但效应弱，优先考虑靶组织反应不足，而不是激素缺乏。",
+        "solution.commonErrorCauses.1": "选择 B（不可能存在胰高血糖素过多的情况）：题目不能据此断言胰高血糖素过多不可能。\n修正：激素题要同时使用激素浓度和生理结果。激素高但效应弱，优先考虑靶组织反应不足，而不是激素缺乏。",
+        "solution.commonErrorCauses.2": "选择 C（完全没有吸收葡萄糖）：血糖已经升高，说明葡萄糖发生了吸收。\n修正：激素题要同时使用激素浓度和生理结果。激素高但效应弱，优先考虑靶组织反应不足，而不是激素缺乏。",
+        "solution.commonErrorCauses.3": "选择 D（胰腺无法感知葡萄糖）：胰岛素升高说明胰腺已检测到餐后血糖变化。\n修正：激素题要同时使用激素浓度和生理结果。激素高但效应弱，优先考虑靶组织反应不足，而不是激素缺乏。"
+      },
+      "en": {
+        "solution.examFocus": "Cause and effect in hormonal regulation and negative feedback",
+        "solution.reviewGuidance": "Draw a feedback loop linking stimulus, gland, hormone and target organ. Mark each effect as an increase or decrease. Aim to use the entire loop to explain why both concentrations change as observed.",
+        "solution.correctSolution": "Given:\n- After a meal, a patient has a high insulin concentration but blood glucose falls much more slowly than in a control. Which defect is most consistent with both observations?\n\nSteps:\n1. The patient's insulin concentration is high after the meal, excluding failure to secrete insulin.\n2. Blood glucose still falls slowly despite the high insulin concentration, showing a reduced response of target tissues to insulin.\n3. This pattern is most consistent with insulin resistance.\n\nChecking the options:\n- A: claims insulin secretion has failed despite the stated high insulin concentration.\n- B: rules out excess glucagon even though the data do not establish that conclusion.\n- C: claims glucose was not absorbed even though blood glucose rose after the meal.\n- D: claims that the pancreas did not detect the glucose rise even though insulin secretion increased.\n- E: matches reduced tissue response to insulin.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A (failure to secrete insulin): The high insulin level stated in the question contradicts a failure of secretion.\nCorrection: Consider both hormone concentration and physiological effect. When the concentration is high but the effect is weak, consider a poor target tissue response before hormone deficiency.",
+        "solution.commonErrorCauses.1": "Choosing B (excess glucagon is impossible): The evidence does not rule out excess glucagon.\nCorrection: Consider both hormone concentration and physiological effect. When the concentration is high but the effect is weak, consider a poor target tissue response before hormone deficiency.",
+        "solution.commonErrorCauses.2": "Choosing C (complete absence of glucose absorption): The rise in blood glucose shows that glucose was absorbed.\nCorrection: Consider both hormone concentration and physiological effect. When the concentration is high but the effect is weak, consider a poor target tissue response before hormone deficiency.",
+        "solution.commonErrorCauses.3": "Choosing D (failure of the pancreas to detect glucose): The rise in insulin shows that the pancreas detected the change in blood glucose after the meal.\nCorrection: Consider both hormone concentration and physiological effect. When the concentration is high but the effect is weak, consider a poor target tissue response before hormone deficiency."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-5F3B3E7CBA3C",
+      "sourceHash": "9fbf7ae8b04b6b6faf458f64263d28205a58517525db6098759d4a82a15c048d",
+      "cn": {
+        "content.title": "一个点样方有 50 根探针。在地点 X 有 18 根探针接触到某物种，在地点 Y 有 30 根探针接触到该物种。估算该物种在 X 和 Y 的覆盖率分别是多少？",
+        "content.blocks.0.text": "一个点样方有 50 根探针。在地点 X 有 18 根探针接触到某物种，在地点 Y 有 30 根探针接触到该物种。估算该物种在 X 和 Y 的覆盖率分别是多少？",
+        "content.blocks.1.alt": "两幅点样方图显示，在 50 根探针中，地点 X 有 18 根接触到该物种，地点 Y 有 30 根。",
+        "content.options.0.text": "36% 和 60%",
+        "content.options.1.text": "18% 和 30%",
+        "content.options.2.text": "30% 和 50%",
+        "content.options.3.text": "50% 和 80%",
+        "content.options.4.text": "68% 和 80%",
+        "solution.correctSolution": "已知条件:\n- 一个点样方有 50 根探针。在地点 X 有 18 根探针接触到某物种，在地点 Y 有 30 根探针接触到该物种。估算该物种在 X 和 Y 的覆盖率分别是多少？\n\n解题步骤:\n1. 将接触到该物种的探针数除以探针总数，再乘以$100\\%$，即得覆盖率。\n2. X 的覆盖率为$18/50\\times100\\%=36\\%$，Y 的覆盖率为$30/50\\times100\\%=60\\%$。\n3. 这两个数值就是所求的两地覆盖率。\n\n选项核对:\n- A: 与 36% 和 60% 相符。\n- B: 直接把探针数写成百分比，没有除以 50。\n- C: 分母用错了，或把探针数与地点对应错了。\n- D: 把未接触到该物种的探针数或其他互补比例当成覆盖率。\n- E: 将两地接触到该物种的探针数相加后进行了不当换算。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B（18% 和 30%）：直接把针数写成百分比，没有除以 50。\n修正：点样方覆盖率的分母是总触针数。先分别计算每个站点，避免把计数直接当百分比。",
+        "solution.commonErrorCauses.1": "选择 C（30% 和 50%）：使用了错误分母或把两个站点数据错配。\n修正：点样方覆盖率的分母是总触针数。先分别计算每个站点，避免把计数直接当百分比。",
+        "solution.commonErrorCauses.2": "选择 D（50% 和 80%）：把未触及针数或其他比例当成覆盖率。\n修正：点样方覆盖率的分母是总触针数。先分别计算每个站点，避免把计数直接当百分比。",
+        "solution.commonErrorCauses.3": "选择 E（68% 和 80%）：把两个站点的触及数相加后进行了不当换算。\n修正：点样方覆盖率的分母是总触针数。先分别计算每个站点，避免把计数直接当百分比。"
+      },
+      "en": {
+        "solution.examFocus": "Ecological survey data, sampling error and correlation",
+        "solution.reviewGuidance": "Separate observed spatial patterns from causal explanations. Decide which conclusions the sampling design can and cannot support. Aim to distinguish correlation, sampling variation and causation accurately.",
+        "solution.correctSolution": "Given:\n- A point quadrat has 50 pins. A species is touched by 18 pins at site X and 30 pins at site Y. What are the estimated percentage covers at X and Y?\n\nSteps:\n1. Percentage cover is the number of pins touching the species divided by the total number of pins, multiplied by $100\\%$.\n2. For X, the cover is $18/50\\times100\\%=36\\%$; for Y, it is $30/50\\times100\\%=60\\%$.\n3. These values give the required pair of percentage covers.\n\nChecking the options:\n- A: matches 36% and 60%.\n- B: writes the pin counts directly as percentages without dividing by 50.\n- C: uses the wrong denominator or pairs the counts with the wrong sites.\n- D: uses the number of pins that did not touch the species, or another complementary proportion, as the cover.\n- E: adds the contact counts from the two sites before applying an inappropriate conversion.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B (18% and 30%): The pin counts were written directly as percentages without dividing by 50.\nCorrection: Use the total number of pins as the denominator for point-quadrat cover. Calculate each site separately and convert counts to percentages.",
+        "solution.commonErrorCauses.1": "Choosing C (30% and 50%): The denominator is wrong or the two sites' data were mismatched.\nCorrection: Use the total number of pins as the denominator for point-quadrat cover. Calculate each site separately and convert counts to percentages.",
+        "solution.commonErrorCauses.2": "Choosing D (50% and 80%): The number of pins missing the species or another proportion was used as cover.\nCorrection: Use the total number of pins as the denominator for point-quadrat cover. Calculate each site separately and convert counts to percentages.",
+        "solution.commonErrorCauses.3": "Choosing E (68% and 80%): The contact counts from both sites were added and then converted incorrectly.\nCorrection: Use the total number of pins as the denominator for point-quadrat cover. Calculate each site separately and convert counts to percentages."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-661B7676F657",
+      "sourceHash": "ebc93b7b842c8648b1501378e9507860c1ce5579c9f2afbe48bb997b140d1ceb",
+      "cn": {
+        "content.title": "减数第一次分裂时有一对同源染色体未分离，减数第二次分裂正常进行。就这对染色体而言，预计会形成哪种配子组合？",
+        "content.blocks.0.text": "减数第一次分裂时有一对同源染色体未分离，减数第二次分裂正常进行。就这对染色体而言，预计会形成哪种配子组合？",
+        "content.blocks.1.alt": "减数第一次分裂示意图显示，在进入减数第二次分裂前，一对同源染色体移入了同一个子细胞。",
+        "content.options.0.text": "四个正常配子",
+        "content.options.1.text": "一个 n+1 配子、一个 n-1 配子和两个正常配子",
+        "content.options.2.text": "一个二倍体配子和三个单倍体配子",
+        "content.options.3.text": "所有配子均为 n+1",
+        "content.options.4.text": "两个 n+1 配子和两个 n-1 配子",
+        "solution.reviewGuidance": "复习任务：在题目指定的细胞阶段，按着丝粒数计算染色体，按复制后的 DNA 分子数计算染色单体。达标标准：能根据 DNA 复制、同源染色体分离和姐妹染色单体分离切换正确的计数规则。",
+        "solution.correctSolution": "已知条件:\n- 减数第一次分裂时有一对同源染色体未分离，减数第二次分裂正常进行。就这对染色体而言，预计会形成哪种配子组合？\n\n解题步骤:\n1. 减数第一次分裂时，同源染色体未能分离，因此一个子细胞获得这一对染色体，另一个两条都没有获得。\n2. 减数第二次分裂正常进行，只分离姐妹染色单体。\n3. 因此四个配子中有两个$n+1$配子和两个$n-1$配子。\n\n选项核对:\n- A: 题中已说明减数第一次分裂发生不分离，却仍认为会产生四个正常配子。\n- B: 产生两个正常配子通常是减数第二次分裂发生不分离的结果，而非第一次分裂。\n- C: 误以为一对同源染色体不分离就会形成具有完整二倍体染色体组的配子。\n- D: 漏掉了未获得这对同源染色体的子细胞形成的$n-1$配子。\n- E: 符合两个 n+1 配子和两个 n-1 配子的组合。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A（四个正常配子）：第一次分裂已发生不分离，不会产生四个正常配子。\n修正：区分减 I 与减 II 不分离：减 I 出现两枚 $n+1$ 和两枚 $n-1$；减 II 才会出现两枚正常配子。",
+        "solution.commonErrorCauses.1": "选择 B（一个 n+1 配子、一个 n-1 配子和两个正常配子）：一半正常配子是减数第二次分裂不分离的典型结果。\n修正：区分减 I 与减 II 不分离：减 I 出现两枚 $n+1$ 和两枚 $n-1$；减 II 才会出现两枚正常配子。",
+        "solution.commonErrorCauses.2": "选择 C（一个二倍体配子和三个单倍体配子）：不分离一对染色体不会产生一个完整二倍体配子。\n修正：区分减 I 与减 II 不分离：减 I 出现两枚 $n+1$ 和两枚 $n-1$；减 II 才会出现两枚正常配子。",
+        "solution.commonErrorCauses.3": "选择 D（所有配子均为 n+1）：缺少该同源染色体的一侧会产生 $n-1$ 配子。\n修正：区分减 I 与减 II 不分离：减 I 出现两枚 $n+1$ 和两枚 $n-1$；减 II 才会出现两枚正常配子。"
+      },
+      "en": {
+        "solution.examFocus": "The cell cycle, meiosis and chromosome counts",
+        "solution.reviewGuidance": "At the specified stage, count chromosomes by centromeres and chromatids by DNA molecules after replication. Aim to apply the correct counting rule as DNA replicates, homologues separate and sister chromatids separate.",
+        "solution.correctSolution": "Given:\n- Nondisjunction of one homologous chromosome pair occurs in meiosis I, while meiosis II proceeds normally. Which gamete pattern is expected for that chromosome?\n\nSteps:\n1. During meiosis I, the homologous chromosomes fail to separate, so one daughter cell receives both homologues and the other receives neither.\n2. Meiosis II proceeds normally and separates only the sister chromatids.\n3. The four gametes are therefore two $n+1$ gametes and two $n-1$ gametes.\n\nChecking the options:\n- A: produces four normal gametes despite the stated non-disjunction in meiosis I.\n- B: produces two normal gametes, which is the typical outcome of non-disjunction in meiosis II rather than meiosis I.\n- C: treats non-disjunction of one homologous pair as though it produced a complete diploid gamete.\n- D: omits the $n-1$ gametes formed from the daughter cell that received neither homologue.\n- E: matches two n+1 and two n-1 gametes.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A (four normal gametes): Nondisjunction in the first division rules out four normal gametes.\nCorrection: Distinguish the two divisions. Nondisjunction in meiosis I produces two $n+1$ and two $n-1$ gametes. Two normal gametes occur only with nondisjunction in meiosis II.",
+        "solution.commonErrorCauses.1": "Choosing B (one n+1, one n-1 and two normal gametes): Half the gametes being normal is typical of nondisjunction in meiosis II.\nCorrection: Distinguish the two divisions. Nondisjunction in meiosis I produces two $n+1$ and two $n-1$ gametes. Two normal gametes occur only with nondisjunction in meiosis II.",
+        "solution.commonErrorCauses.2": "Choosing C (one diploid and three haploid gametes): Nondisjunction of one pair does not produce a fully diploid gamete.\nCorrection: Distinguish the two divisions. Nondisjunction in meiosis I produces two $n+1$ and two $n-1$ gametes. Two normal gametes occur only with nondisjunction in meiosis II.",
+        "solution.commonErrorCauses.3": "Choosing D (all gametes n+1): The cell lacking both homologues produces $n-1$ gametes.\nCorrection: Distinguish the two divisions. Nondisjunction in meiosis I produces two $n+1$ and two $n-1$ gametes. Two normal gametes occur only with nondisjunction in meiosis II."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-6B21DB1DC535",
+      "sourceHash": "96175fb2ba0863d69918c9c76e6167fd6cf9e8db26f66e5c6c71bae0abfadc61",
+      "cn": {
+        "content.title": "五个等面积样方中分别有 2、3、4、11 和 5 株植物。取样总面积为 5 平方米，栖息地面积为 80 平方米。按样本均值估计，栖息地共有多少株植物？",
+        "content.blocks.0.text": "五个等面积样方中分别有 2、3、4、11 和 5 株植物。取样总面积为 5 平方米，栖息地面积为 80 平方米。按样本均值估计，栖息地共有多少株植物？",
+        "content.blocks.1.alt": "五个等面积样方中分别画有 2、3、4、11 和 5 个植物图标。",
+        "solution.correctSolution": "已知条件:\n- 五个等面积样方中分别有 2、3、4、11 和 5 株植物。取样总面积为 5 平方米，栖息地面积为 80 平方米。按样本均值估计，栖息地共有多少株植物？\n\n解题步骤:\n1. 五个面积均为$1\\,\\mathrm{m}^2$的样方中共有$2+3+4+11+5=25$株植物。\n2. 因此平均密度为每平方米$25/5=5$株。\n3. 在面积为$80\\,\\mathrm{m}^2$的栖息地中，估计共有$5\\times80=400$株植物。\n\n选项核对:\n- A: 只用了栖息地面积，没有乘以样本平均密度。\n- B: 平均密度或样方面积换算有误。\n- C: 与 400 株相符。\n- D: 无故剔除了株数较多的样方，或使用了由此得到的错误均值。\n- E: 将样本总数$25$按过大的倍数外推。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Ecological survey data, sampling error and correlation",
+        "solution.reviewGuidance": "Separate observed spatial patterns from causal explanations. Decide which conclusions the sampling design can and cannot support. Aim to distinguish correlation, sampling variation and causation accurately.",
+        "solution.correctSolution": "Given:\n- Five equal-area quadrats contain 2, 3, 4, 11 and 5 plants. The sampled area is 5 square metres and the habitat is 80 square metres. What is the abundance estimate based on the sample mean?\n\nSteps:\n1. The five $1\\,\\mathrm{m}^2$ quadrats contain a total of $2+3+4+11+5=25$ plants.\n2. The mean density is therefore $25/5=5$ plants per square metre.\n3. Across a habitat of $80\\,\\mathrm{m}^2$, the estimated abundance is $5\\times80=400$ plants.\n\nChecking the options:\n- A: uses only the habitat area and does not multiply by the sampled mean density.\n- B: uses an incorrect mean density or quadrat-area conversion.\n- C: matches 400.\n- D: removes the high-count quadrat without justification or uses the resulting incorrect mean.\n- E: scales the sample total of $25$ by an excessively large factor.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A (80): Only the habitat area was used, without multiplying by the mean sample density.\nCorrection: For quadrat estimates, total the counts, divide by the sampled area for density, then multiply by the entire area. Include both high and low counts from valid random samples.",
+        "solution.commonErrorCauses.1": "Choosing B (160): The mean density or area conversion was underestimated by a factor of two or more.\nCorrection: For quadrat estimates, total the counts, divide by the sampled area for density, then multiply by the entire area. Include both high and low counts from valid random samples.",
+        "solution.commonErrorCauses.2": "Choosing D (320): A high-count quadrat was excluded inappropriately or an incorrect mean was used.\nCorrection: For quadrat estimates, total the counts, divide by the sampled area for density, then multiply by the entire area. Include both high and low counts from valid random samples.",
+        "solution.commonErrorCauses.3": "Choosing E (800): The total sample count $25$ was scaled up by too large a factor.\nCorrection: For quadrat estimates, total the counts, divide by the sampled area for density, then multiply by the entire area. Include both high and low counts from valid random samples."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-71E506E0A7FD",
+      "sourceHash": "a33afe459accded8dfcc5b951ea00ae75ace5bcf678fdf3fbd13225c3b03537d",
+      "cn": {
+        "content.title": "一人喝水后，过了一段时间又进行长时间运动并大量出汗。预计哪个时期抗利尿激素（ADH）浓度最高？",
+        "content.blocks.0.text": "一人喝水后，过了一段时间又进行长时间运动并大量出汗。预计哪个时期抗利尿激素（ADH）浓度最高？",
+        "content.blocks.1.alt": "饮水及随后长时间运动并大量出汗后，ADH 相对浓度随时间变化的示意图。",
+        "content.options.0.text": "出汗使血浆渗透浓度升高后",
+        "content.options.1.text": "刚喝完水时",
+        "content.options.2.text": "血浆含水量最高时",
+        "content.options.3.text": "仅在尿量最高时",
+        "content.options.4.text": "ADH 浓度保持不变",
+        "solution.correctSolution": "已知条件:\n- 一人喝水后，过了一段时间又进行长时间运动并大量出汗。预计哪个时期抗利尿激素（ADH）浓度最高？\n\n解题步骤:\n1. 饮水后，血浆渗透浓度下降，ADH 分泌通常减少。\n2. 长时间大量出汗会使身体失水，血浆渗透浓度升高。\n3. 此时肾脏对水的重吸收需求最大，因此长时间大量出汗后 ADH 浓度最高。\n\n选项核对:\n- A: 符合出汗导致血浆渗透浓度升高后的情况。\n- B: 认为刚饮水后浓度最高，但此时血浆渗透浓度下降，应使 ADH 减少。\n- C: 认为血浆含水量最高时 ADH 浓度最高，而此时保水需求最低。\n- D: 认为尿量最大时 ADH 浓度最高，但通常尿量大时 ADH 浓度较低。\n- E: 认为渗透浓度和血容量变化时 ADH 仍保持不变。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B（刚喝完水时）：刚饮水后渗透压降低，ADH 不会达到最高。\n修正：ADH 题先判断血浆是变稀还是变浓。失水和高渗透压提高 ADH，饮水和低渗透压降低 ADH。",
+        "solution.commonErrorCauses.1": "选择 C（血浆含水量最高时）：血浆水含量最高时保水需求最低。\n修正：ADH 题先判断血浆是变稀还是变浓。失水和高渗透压提高 ADH，饮水和低渗透压降低 ADH。",
+        "solution.commonErrorCauses.2": "选择 D（仅在尿量最高时）：尿量最高通常对应 ADH 较低。\n修正：ADH 题先判断血浆是变稀还是变浓。失水和高渗透压提高 ADH，饮水和低渗透压降低 ADH。",
+        "solution.commonErrorCauses.3": "选择 E（ADH 浓度保持不变）：ADH 会随渗透压和血容量变化而改变。\n修正：ADH 题先判断血浆是变稀还是变浓。失水和高渗透压提高 ADH，饮水和低渗透压降低 ADH。"
+      },
+      "en": {
+        "solution.examFocus": "Cause and effect in hormonal regulation and negative feedback",
+        "solution.reviewGuidance": "Draw a feedback loop linking stimulus, gland, hormone and target organ. Mark each effect as an increase or decrease. Aim to use the entire loop to explain why both concentrations change as observed.",
+        "solution.correctSolution": "Given:\n- A person drinks water, then later performs prolonged exercise with heavy sweating. In which period is ADH concentration expected to be highest?\n\nSteps:\n1. After drinking water, plasma osmolarity falls and ADH secretion normally decreases.\n2. Prolonged heavy sweating removes water and raises plasma osmolarity.\n3. This creates the greatest need for renal water reabsorption, so ADH is highest after prolonged heavy sweating.\n\nChecking the options:\n- A: matches after sweating has increased plasma osmolarity.\n- B: places the maximum immediately after drinking, when lower plasma osmolarity should reduce ADH.\n- C: places the maximum when plasma water content is highest and the need to conserve water is lowest.\n- D: associates maximum urine output with maximum ADH, although high urine output normally occurs when ADH is low.\n- E: claims that ADH remains constant despite changes in osmolarity and blood volume.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B (immediately after drinking water): Plasma osmotic pressure falls just after drinking, so ADH will not peak then.\nCorrection: First decide whether plasma becomes more dilute or concentrated. Water loss and high osmotic pressure raise ADH, while drinking and low osmotic pressure lower it.",
+        "solution.commonErrorCauses.1": "Choosing C (while plasma water content is highest): The need to conserve water is lowest when plasma water content is highest.\nCorrection: First decide whether plasma becomes more dilute or concentrated. Water loss and high osmotic pressure raise ADH, while drinking and low osmotic pressure lower it.",
+        "solution.commonErrorCauses.2": "Choosing D (only while urine volume is highest): Peak urine output usually corresponds to low ADH.\nCorrection: First decide whether plasma becomes more dilute or concentrated. Water loss and high osmotic pressure raise ADH, while drinking and low osmotic pressure lower it.",
+        "solution.commonErrorCauses.3": "Choosing E (ADH remains constant): ADH changes with osmotic pressure and blood volume.\nCorrection: First decide whether plasma becomes more dilute or concentrated. Water loss and high osmotic pressure raise ADH, while drinking and low osmotic pressure lower it."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-72B5168B282E",
+      "sourceHash": "b89f3cec37aa0c55b2ab5273296fdbb664465bc8ee5429c177cfe741ebe239dc",
+      "cn": {
+        "content.title": "显微镜视野的实际宽度为 400 微米，一个细胞的像占视野宽度的八分之一。这个细胞的实际宽度约为多少？",
+        "content.blocks.0.text": "显微镜视野的实际宽度为 400 微米，一个细胞的像占视野宽度的八分之一。这个细胞的实际宽度约为多少？",
+        "content.options.0.text": "25 微米",
+        "content.options.1.text": "50 微米",
+        "content.options.2.text": "80 微米",
+        "content.options.3.text": "200 微米",
+        "content.options.4.text": "3200 微米",
+        "solution.correctSolution": "已知条件:\n- 显微镜视野的实际宽度为 400 微米，一个细胞的像占视野宽度的八分之一。这个细胞的实际宽度约为多少？\n\n解题步骤:\n1. 细胞的像占已校准视野宽度的$1/8$。\n2. $400/8=50$微米。\n3. 视野的实际宽度已经校准，无须再乘以放大倍数。\n\n选项核对:\n- A: 将宽度乘以放大倍数，得到 25 微米，但实际为$400/8=50$微米。\n- B: 与 50 微米相符。\n- C: 把像的大小当成实际大小，得到 80 微米，但实际为$400/8=50$微米。\n- D: 漏掉了微米的单位换算，得到 200 微米，但实际为$400/8=50$微米。\n- E: 拼凑了几条局部看似合理的说法，未结合完整的生物学机制核对，得到 3200 微米，但实际为$400/8=50$微米。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A（25 微米）：把一个局部成立的关系直接当成最终结论，直接相乘，因而误选了“25 微米”。\n修正：细胞约占视野宽度的八分之一，所以真实宽度等于视野真实宽度乘以该比例。先统一单位，再做比例换算；题目没有给放大倍数时，不应额外引入放大倍数公式。",
+        "solution.commonErrorCauses.1": "选择 C（80 微米）：把一个局部成立的关系直接当成最终结论，使用像的大小，因而误选了“80 微米”。\n修正：细胞约占视野宽度的八分之一，所以真实宽度等于视野真实宽度乘以该比例。先统一单位，再做比例换算；题目没有给放大倍数时，不应额外引入放大倍数公式。",
+        "solution.commonErrorCauses.2": "选择 D（200 微米）：把一个局部成立的关系直接当成最终结论，遗漏换算，因而误选了“200 微米”。\n修正：细胞约占视野宽度的八分之一，所以真实宽度等于视野真实宽度乘以该比例。先统一单位，再做比例换算；题目没有给放大倍数时，不应额外引入放大倍数公式。",
+        "solution.commonErrorCauses.3": "选择 E（3200 微米）：把两个局部成立的步骤直接拼成结论，因而误选了“3200 微米”。\n修正：细胞约占视野宽度的八分之一，所以真实宽度等于视野真实宽度乘以该比例。先统一单位，再做比例换算；题目没有给放大倍数时，不应额外引入放大倍数公式。"
+      },
+      "en": {
+        "solution.examFocus": "Organelle structure, function and transport pathways",
+        "solution.reviewGuidance": "Trace the movement of material or energy between the listed organelles in sequence. Aim to justify each step using the known structure and function of the relevant organelle.",
+        "solution.correctSolution": "Given:\n- A cell image occupies one eighth of a microscope field whose true width is 400 micrometres. What is the cell's approximate true width?\n\nSteps:\n1. The image fraction is $1/8$ of the calibrated field width.\n2. $400/8=50$ micrometres.\n3. Magnification is not multiplied into an already calibrated true field width.\n\nChecking the options:\n- A: This option multiplies by the magnification. This leads to 25 micrometres, but $400/8=50$ micrometres.\n- B: matches 50 micrometres.\n- C: This option takes image size as actual size. This leads to 80 micrometres, but $400/8=50$ micrometres.\n- D: This option misses the conversion to micrometres. This leads to 200 micrometres, but $400/8=50$ micrometres.\n- E: This option combines locally plausible statements without checking them against the complete biological mechanism. This leads to 3200 micrometres, but $400/8=50$ micrometres.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A (25 micrometres): Treating a partial relationship as conclusive and multiplying gives the distractor 25 micrometres.\nCorrection: The cell spans about one eighth of the field width. Multiply the true field width by that fraction. Use consistent units first, then scale. Do not introduce a magnification formula when magnification is not given.",
+        "solution.commonErrorCauses.1": "Choosing C (80 micrometres): Taking a partial relationship as conclusive and using image size gives the distractor 80 micrometres.\nCorrection: The cell spans about one eighth of the field width. Multiply the true field width by that fraction. Use consistent units first, then scale. Do not introduce a magnification formula when magnification is not given.",
+        "solution.commonErrorCauses.2": "Choosing D (200 micrometres): Using a partial relationship and missing a conversion leads to the distractor 200 micrometres.\nCorrection: The cell spans about one eighth of the field width. Multiply the true field width by that fraction. Use consistent units first, then scale. Do not introduce a magnification formula when magnification is not given.",
+        "solution.commonErrorCauses.3": "Choosing E (3200 micrometres): Combining two individually plausible steps without checking the conclusion gives the distractor 3200 micrometres.\nCorrection: The cell spans about one eighth of the field width. Multiply the true field width by that fraction. Use consistent units first, then scale. Do not introduce a magnification formula when magnification is not given."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-77CD6336532A",
+      "sourceHash": "ad9fe181f736ff149a2028a8d52b93527589fcef0c428858e15312986c65ee7e",
+      "cn": {
+        "content.title": "森林被砍伐后，植物碳储量从 80 个单位降至 25 个单位，土壤有机碳储量从 140 个单位降至 105 个单位，大气中的二氧化碳增加。最直接的推断是，相对于固碳量，哪项碳通量必然增加了？",
+        "content.blocks.0.text": "森林被砍伐后，植物碳储量从 80 个单位降至 25 个单位，土壤有机碳储量从 140 个单位降至 105 个单位，大气中的二氧化碳增加。最直接的推断是，相对于固碳量，哪项碳通量必然增加了？",
+        "content.blocks.1.alt": "森林砍伐后植物、土壤和大气的碳库示意图，标有碳储量和转移方向。",
+        "content.options.0.text": "植物和土壤中的碳通过呼吸作用和燃烧进入大气",
+        "content.options.1.text": "大气中的碳通过光合作用进入植物",
+        "content.options.2.text": "植物中的碳通过枯枝落叶进入土壤",
+        "content.options.3.text": "土壤中的碳通过矿物质吸收进入植物",
+        "content.options.4.text": "大气中的碳通过扩散进入土壤",
+        "solution.correctSolution": "已知条件:\n- 森林被砍伐后，植物碳储量从 80 个单位降至 25 个单位，土壤有机碳储量从 140 个单位降至 105 个单位，大气中的二氧化碳增加。最直接的推断是，相对于固碳量，哪项碳通量必然增加了？\n\n解题步骤:\n1. 森林砍伐后，植物碳和土壤有机碳储量都减少，而大气中的二氧化碳增加。\n2. 因此，从植物和土壤转移到大气中的碳必然超过生态系统固定的碳。\n3. 呼吸作用增强和燃烧增加最直接地导致了这种净变化。\n\n选项核对:\n- A: 符合植物和土壤中的碳通过呼吸作用和燃烧进入大气的过程。\n- B: 认为光合作用增强，但这会将碳从大气转移到植物中，不会减少植物碳储量。\n- C: 枯枝落叶将碳从植物转移到土壤，不能直接解释大气二氧化碳的增加。\n- D: 把矿物质吸收当作土壤有机碳进入植物的主要途径。\n- E: 将碳从大气转移到土壤，与观测到的大气碳增加方向相反。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B（大气中的碳通过光合作用进入植物）：光合作用增强会把大气碳转入植物，与植物碳下降不符。\n修正：碳循环图先看每个碳库的净增减，再找能同时解释多个碳库方向的通量。不要只盯一个箭头。",
+        "solution.commonErrorCauses.1": "选择 C（植物中的碳通过枯枝落叶进入土壤）：凋落物把碳从植物转到土壤，不能直接解释大气二氧化碳上升。\n修正：碳循环图先看每个碳库的净增减，再找能同时解释多个碳库方向的通量。不要只盯一个箭头。",
+        "solution.commonErrorCauses.2": "选择 D（土壤中的碳通过矿物质吸收进入植物）：矿质吸收不是土壤有机碳向植物的主要碳通量。\n修正：碳循环图先看每个碳库的净增减，再找能同时解释多个碳库方向的通量。不要只盯一个箭头。",
+        "solution.commonErrorCauses.3": "选择 E（大气中的碳通过扩散进入土壤）：大气向土壤扩散方向与观测到的大气增加相反。\n修正：碳循环图先看每个碳库的净增减，再找能同时解释多个碳库方向的通量。不要只盯一个箭头。"
+      },
+      "en": {
+        "solution.examFocus": "Energy flow and carbon cycling in ecosystems",
+        "solution.reviewGuidance": "Label the carbon pools at both ends of each transfer and check that the arrows agree with the observed changes. Aim to distinguish the directions of carbon transfer in photosynthesis, respiration, feeding and decomposition.",
+        "solution.correctSolution": "Given:\n- After forest clearance, plant carbon falls from 80 to 25 units, soil organic carbon falls from 140 to 105 units, and atmospheric carbon dioxide rises. Which flux most directly must have increased relative to carbon fixation?\n\nSteps:\n1. After forest clearance, both plant carbon and soil organic carbon decrease while atmospheric carbon dioxide increases.\n2. Carbon transfer from plants and soil to the atmosphere must therefore exceed carbon fixation into the ecosystem.\n3. Increased respiration and combustion most directly produce this net change.\n\nChecking the options:\n- A: matches plant and soil carbon to the atmosphere by respiration and combustion.\n- B: uses increased photosynthesis, which would transfer carbon from the atmosphere into plants rather than reduce plant carbon.\n- C: uses litter fall, which transfers carbon from plants to soil but does not directly explain the rise in atmospheric carbon dioxide.\n- D: treats mineral uptake as a major transfer of organic carbon from soil into plants.\n- E: moves carbon from the atmosphere into the soil, opposite to the observed atmospheric increase.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B (atmosphere to plants by photosynthesis): More photosynthesis transfers atmospheric carbon into plants, inconsistent with the observed decrease in plant carbon.\nCorrection: Check the net change in each carbon pool, then find a flux that explains the directions of change in several pools. Consider more than one arrow.",
+        "solution.commonErrorCauses.1": "Choosing C (plant material to soil by litter fall): Litter fall moves carbon from plants to soil and cannot directly explain the rise in atmospheric carbon dioxide.\nCorrection: Check the net change in each carbon pool, then find a flux that explains the directions of change in several pools. Consider more than one arrow.",
+        "solution.commonErrorCauses.2": "Choosing D (soil carbon to plants by mineral uptake): Mineral uptake is not a major route for soil organic carbon to enter plants.\nCorrection: Check the net change in each carbon pool, then find a flux that explains the directions of change in several pools. Consider more than one arrow.",
+        "solution.commonErrorCauses.3": "Choosing E (atmosphere to soil by diffusion): Diffusion from air to soil goes against the observed increase in atmospheric carbon.\nCorrection: Check the net change in each carbon pool, then find a flux that explains the directions of change in several pools. Consider more than one arrow."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-8ACB05EA7EE2",
+      "sourceHash": "93b91f743d53dde02749409668d2bb61ea07d10551542ef46f33fc8913307603",
+      "cn": {
+        "content.title": "肺泡和脱氧血液中的氧分压分别为 13.3 kPa 和 5.3 kPa。患病后，两者分别为 11.0 kPa 和 7.0 kPa。氧气的扩散梯度如何变化？",
+        "content.blocks.0.text": "肺泡和脱氧血液中的氧分压分别为 13.3 kPa 和 5.3 kPa。患病后，两者分别为 11.0 kPa 和 7.0 kPa。氧气的扩散梯度如何变化？",
+        "content.blocks.1.alt": "患病前后肺泡与脱氧血液之间氧分压梯度的比较。",
+        "content.options.0.text": "从 8.0 kPa 升至 18.0 kPa",
+        "content.options.1.text": "保持在 8.0 kPa",
+        "content.options.2.text": "从 8.0 kPa 降至 4.0 kPa",
+        "content.options.3.text": "方向反转",
+        "content.options.4.text": "无法计算",
+        "solution.correctSolution": "已知条件:\n- 肺泡和脱氧血液中的氧分压分别为 13.3 kPa 和 5.3 kPa。患病后，两者分别为 11.0 kPa 和 7.0 kPa。氧气的扩散梯度如何变化？\n\n解题步骤:\n1. 患病前，氧分压梯度为$13.3-5.3=8.0\\,\\mathrm{kPa}$。\n2. 患病后，梯度为$11.0-7.0=4.0\\,\\mathrm{kPa}$。\n3. 因此，梯度从$8.0\\,\\mathrm{kPa}$降至$4.0\\,\\mathrm{kPa}$。\n\n选项核对:\n- A: 把两个氧分压相加，或相减时前后方向不一致。\n- B: 未考虑肺泡和血液中的氧分压都发生了变化。\n- C: 符合从 8.0 kPa 降至 4.0 kPa 的结果。\n- D: 肺泡氧分压仍高于血液氧分压，却认为扩散方向反转。\n- E: 两种情况下的两个分压都已给出，却认为无法确定梯度。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A（从 8.0 kPa 升至 18.0 kPa）：把两个氧分压相加或错误改变方向。\n修正：气体扩散梯度用高分压减低分压。先分别算处理前后，再判断大小和方向是否变化。",
+        "solution.commonErrorCauses.1": "选择 B（保持在 8.0 kPa）：忽略病后肺泡和血液数值均发生变化。\n修正：气体扩散梯度用高分压减低分压。先分别算处理前后，再判断大小和方向是否变化。",
+        "solution.commonErrorCauses.2": "选择 D（方向反转）：病后肺泡氧分压仍高于血液，扩散方向没有反转。\n修正：气体扩散梯度用高分压减低分压。先分别算处理前后，再判断大小和方向是否变化。",
+        "solution.commonErrorCauses.3": "选择 E（无法计算）：两组氧分压都已给出，可以直接相减。\n修正：气体扩散梯度用高分压减低分压。先分别算处理前后，再判断大小和方向是否变化。"
+      },
+      "en": {
+        "solution.examFocus": "Assessing evidence for relationships between respiratory and circulatory variables",
+        "solution.reviewGuidance": "Keep the driving conditions fixed, determine how the measured physiological variable changes, then infer the direction of change in resistance or material transfer. Aim to use one complete causal chain to justify the correct option and rule out each of the four distractors.",
+        "solution.correctSolution": "Given:\n- Alveolar and deoxygenated blood oxygen partial pressures are 13.3 kPa and 5.3 kPa. After disease they are 11.0 kPa and 7.0 kPa. What happens to the oxygen diffusion gradient?\n\nSteps:\n1. Before the disease, the oxygen partial-pressure gradient is $13.3-5.3=8.0\\,\\mathrm{kPa}$.\n2. After the disease, the gradient is $11.0-7.0=4.0\\,\\mathrm{kPa}$.\n3. The gradient therefore falls from $8.0\\,\\mathrm{kPa}$ to $4.0\\,\\mathrm{kPa}$.\n\nChecking the options:\n- A: adds the two oxygen partial pressures or subtracts them in an inconsistent direction.\n- B: does not account for the changes in both alveolar and blood oxygen partial pressures.\n- C: matches it falls from 8.0 to 4.0 kPa.\n- D: reverses the diffusion direction even though alveolar oxygen partial pressure remains higher than blood oxygen partial pressure.\n- E: claims the gradient cannot be determined even though both partial pressures are given for each condition.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A (it rises from 8.0 to 18.0 kPa): The two partial pressures were added or the direction was reversed incorrectly.\nCorrection: Subtract the lower partial pressure from the higher one. Calculate the gradient before and after the change separately, then compare magnitudes and directions.",
+        "solution.commonErrorCauses.1": "Choosing B (it remains 8.0 kPa): Both alveolar and blood values changed after the illness, which was overlooked.\nCorrection: Subtract the lower partial pressure from the higher one. Calculate the gradient before and after the change separately, then compare magnitudes and directions.",
+        "solution.commonErrorCauses.2": "Choosing D (it reverses direction): Alveolar oxygen partial pressure is still higher than blood oxygen partial pressure, so diffusion has not reversed.\nCorrection: Subtract the lower partial pressure from the higher one. Calculate the gradient before and after the change separately, then compare magnitudes and directions.",
+        "solution.commonErrorCauses.3": "Choosing E (it cannot be calculated): Both sets of partial pressures are given and can be subtracted directly.\nCorrection: Subtract the lower partial pressure from the higher one. Calculate the gradient before and after the change separately, then compare magnitudes and directions."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-8CF38CC57F4E",
+      "sourceHash": "54cb6507d1d94c8eda8857008917256735db5919f6c60dc32c91a8384efc79e7",
+      "cn": {
+        "content.title": "叶片 A 的光补偿点为 18 个单位，叶片 B 的光补偿点为 32 个单位。两者的最大光合速率相近。在持续弱光下，哪片叶更能保持碳的净积累？",
+        "content.blocks.0.text": "叶片 A 的光补偿点为 18 个单位，叶片 B 的光补偿点为 32 个单位。两者的最大光合速率相近。在持续弱光下，哪片叶更能保持碳的净积累？",
+        "content.blocks.1.alt": "叶片 A 和 B 的光响应曲线在不同光照强度下与净碳交换量为零的水平线相交。",
+        "content.options.0.text": "叶片 B",
+        "content.options.1.text": "叶片 A",
+        "content.options.2.text": "两者相同",
+        "content.options.3.text": "两者都不能，因为最大光合速率相近",
+        "content.options.4.text": "无法从光补偿点推断",
+        "solution.correctSolution": "已知条件:\n- 叶片 A 的光补偿点为 18 个单位，叶片 B 的光补偿点为 32 个单位。两者的最大光合速率相近。在持续弱光下，哪片叶更能保持碳的净积累？\n\n解题步骤:\n1. 光补偿点是光合作用与呼吸作用恰好平衡、净碳交换量为零时的光照强度。\n2. 光补偿点越低，叶片就能在越弱的光照下实现碳的净积累。\n3. 叶片 A 的光补偿点较低，为$18$，而叶片 B 为$32$，因此叶片 A 更适应持续弱光。\n\n选项核对:\n- A: 叶片 B 需要更高的光照强度才能使净碳交换量为零，却选择了它。\n- B: 与叶片 A 相符。\n- C: 两片叶的光补偿点不同，却认为它们在弱光下的表现相同。\n- D: 因最大光合速率相近，忽略了光补偿点的差异。\n- E: 认为信息不足，但光补偿点能直接反映叶片在持续弱光下的表现。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A（叶片 B）：叶片 B 需要更高光强才达到净碳平衡。\n修正：低光适应看补偿点，不看最大光合速率。补偿点低意味着在更弱光下也能保持净碳增加。",
+        "solution.commonErrorCauses.1": "选择 C（两者相同）：两片叶的补偿点不同，弱光表现不相同。\n修正：低光适应看补偿点，不看最大光合速率。补偿点低意味着在更弱光下也能保持净碳增加。",
+        "solution.commonErrorCauses.2": "选择 D（两者都不能，因为最大光合速率相近）：相似的最大速率不能抵消补偿点差异。\n修正：低光适应看补偿点，不看最大光合速率。补偿点低意味着在更弱光下也能保持净碳增加。",
+        "solution.commonErrorCauses.3": "选择 E（无法从光补偿点推断）：补偿点正是判断持续低光净碳收益的直接信息。\n修正：低光适应看补偿点，不看最大光合速率。补偿点低意味着在更弱光下也能保持净碳增加。"
+      },
+      "en": {
+        "solution.examFocus": "Photosynthesis, respiration and net exchange",
+        "solution.reviewGuidance": "Calculate or compare photosynthesis and respiration separately, then determine the direction of net exchange or the compensation point. Aim to explain precisely what zero, positive and negative net exchange mean.",
+        "solution.correctSolution": "Given:\n- Leaf A has a light compensation point of 18 units and Leaf B one of 32 units. Both have similar maximum photosynthetic rates. Which leaf is better able to maintain a positive carbon balance in persistent low light?\n\nSteps:\n1. The light compensation point is the light intensity at which photosynthesis exactly balances respiration and net carbon exchange is zero.\n2. A lower compensation point allows a leaf to achieve positive net carbon gain at a lower light intensity.\n3. Leaf A has the lower compensation point, $18$ rather than $32$, so it is better suited to sustained low light.\n\nChecking the options:\n- A: selects Leaf B even though it requires a higher light intensity to reach zero net carbon exchange.\n- B: matches Leaf A.\n- C: claims identical low-light performance despite the different compensation points.\n- D: uses similar maximum photosynthetic rates to ignore the difference in compensation points.\n- E: claims there is insufficient information even though compensation point directly indicates performance under sustained low light.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A (Leaf B): Leaf B needs more light to reach zero net carbon exchange.\nCorrection: Use the compensation point to assess low-light adaptation. A lower compensation point allows net carbon gain in dimmer light. Maximum photosynthetic rate does not show this.",
+        "solution.commonErrorCauses.1": "Choosing C (both equally): The leaves have different compensation points and therefore perform differently in low light.\nCorrection: Use the compensation point to assess low-light adaptation. A lower compensation point allows net carbon gain in dimmer light. Maximum photosynthetic rate does not show this.",
+        "solution.commonErrorCauses.2": "Choosing D (neither, because maximum rates are similar): Similar maximum rates do not cancel out the difference in compensation points.\nCorrection: Use the compensation point to assess low-light adaptation. A lower compensation point allows net carbon gain in dimmer light. Maximum photosynthetic rate does not show this.",
+        "solution.commonErrorCauses.3": "Choosing E (cannot be inferred from compensation points): The compensation point directly informs us about net carbon gain in persistent low light.\nCorrection: Use the compensation point to assess low-light adaptation. A lower compensation point allows net carbon gain in dimmer light. Maximum photosynthetic rate does not show this."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-93BCBE3AAFA3",
+      "sourceHash": "261c6019902b4c2573b408a5fcde7f5561509762e4507a5fdd256cf6fee79dc4",
+      "cn": {
+        "content.title": "将相同的土壤样品分别置于 15 ℃ 和 25 ℃ 下。在没有植物材料的情况下，十天内温度较高的样品损失了更多有机碳，释放了更多二氧化碳。以下哪个结论最有依据？",
+        "content.blocks.0.text": "将相同的土壤样品分别置于 15 ℃ 和 25 ℃ 下。在没有植物材料的情况下，十天内温度较高的样品损失了更多有机碳，释放了更多二氧化碳。以下哪个结论最有依据？",
+        "content.blocks.1.alt": "两幅图比较了 15 ℃ 和 25 ℃ 下土壤有机碳的剩余量和二氧化碳的释放量。",
+        "content.options.0.text": "升温增强了光合作用",
+        "content.options.1.text": "升温使二氧化碳转化为土壤碳",
+        "content.options.2.text": "土壤生物停止了生长",
+        "content.options.3.text": "升温增强了分解者的呼吸作用",
+        "content.options.4.text": "损失的碳全部以甲烷形式排出",
+        "solution.correctSolution": "已知条件:\n- 将相同的土壤样品分别置于 15 ℃ 和 25 ℃ 下。在没有植物材料的情况下，十天内温度较高的样品损失了更多有机碳，释放了更多二氧化碳。以下哪个结论最有依据？\n\n解题步骤:\n1. 样品中没有植物，因此额外释放的二氧化碳不可能来自光合作用。\n2. 温度较高时，损失的有机碳更多，释放的二氧化碳也更多。\n3. 最直接的解释是升温增强了分解者的呼吸作用。\n\n选项核对:\n- A: 没有植物，却用植物光合作用增强来解释。\n- B: 认为碳转入土壤，但观测结果为土壤碳减少、二氧化碳释放量增加。\n- C: 二氧化碳释放量增加，却认为土壤生物停止了活动。\n- D: 与升温增强分解者呼吸作用的结论相符。\n- E: 测得的气体是二氧化碳，却认为损失的碳全部变成了甲烷。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A（升温增强了光合作用）：样品中没有植物，无法发生植物光合作用增强。\n修正：实验解释要使用关键控制条件。无植物排除了植物过程，土壤碳减少配合二氧化碳增加指向分解和呼吸。",
+        "solution.commonErrorCauses.1": "选择 B（升温使二氧化碳转化为土壤碳）：观测是土壤碳减少而二氧化碳增加，方向相反。\n修正：实验解释要使用关键控制条件。无植物排除了植物过程，土壤碳减少配合二氧化碳增加指向分解和呼吸。",
+        "solution.commonErrorCauses.2": "选择 C（土壤生物停止了生长）：二氧化碳释放增加不支持土壤生物停止活动。\n修正：实验解释要使用关键控制条件。无植物排除了植物过程，土壤碳减少配合二氧化碳增加指向分解和呼吸。",
+        "solution.commonErrorCauses.3": "选择 E（损失的碳全部以甲烷形式排出）：数据测得二氧化碳，不能推断全部碳损失为甲烷。\n修正：实验解释要使用关键控制条件。无植物排除了植物过程，土壤碳减少配合二氧化碳增加指向分解和呼吸。"
+      },
+      "en": {
+        "solution.examFocus": "Energy flow and carbon cycling in ecosystems",
+        "solution.reviewGuidance": "Label the carbon pools at both ends of each transfer and check that the arrows agree with the observed changes. Aim to distinguish the directions of carbon transfer in photosynthesis, respiration, feeding and decomposition.",
+        "solution.correctSolution": "Given:\n- Identical soil samples are kept at 15 C and 25 C. Over ten days the warm samples lose more organic carbon and release more carbon dioxide, while plant material is absent. Which conclusion is best supported?\n\nSteps:\n1. There are no plants in the samples, so the additional carbon dioxide cannot have arisen from photosynthesis.\n2. At the higher temperature, more organic carbon is lost and more carbon dioxide is released.\n3. The most direct explanation is that warming increased respiration by decomposers.\n\nChecking the options:\n- A: invokes increased plant photosynthesis even though no plants are present.\n- B: moves carbon into the soil despite the observed decrease in soil carbon and increase in released carbon dioxide.\n- C: claims soil organisms stopped functioning even though carbon dioxide release increased.\n- D: matches warming increased decomposer respiration.\n- E: concludes that all lost carbon became methane even though the measured gas was carbon dioxide.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A (warming increased photosynthesis): There are no plants in the samples, so plant photosynthesis cannot have increased.\nCorrection: Use the key controlled conditions. The absence of plants rules out plant processes. Falling soil carbon and rising carbon dioxide point to decomposition and respiration.",
+        "solution.commonErrorCauses.1": "Choosing B (warming converted carbon dioxide into soil carbon): The observations show the reverse: soil carbon fell and carbon dioxide increased.\nCorrection: Use the key controlled conditions. The absence of plants rules out plant processes. Falling soil carbon and rising carbon dioxide point to decomposition and respiration.",
+        "solution.commonErrorCauses.2": "Choosing C (soil organisms stopped growing): Increased carbon dioxide release does not support the idea that soil organisms stopped functioning.\nCorrection: Use the key controlled conditions. The absence of plants rules out plant processes. Falling soil carbon and rising carbon dioxide point to decomposition and respiration.",
+        "solution.commonErrorCauses.3": "Choosing E (all carbon loss was methane): The measurements were of carbon dioxide. They do not establish that all carbon was lost as methane.\nCorrection: Use the key controlled conditions. The absence of plants rules out plant processes. Falling soil carbon and rising carbon dioxide point to decomposition and respiration."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-95F924B414EB",
+      "sourceHash": "f70a3b2491f007b0c4832648af65845a9e4b1c4616e2e8bcebea57d6331bef87",
+      "cn": {
+        "content.title": "一次无义突变在编码跨膜结构域的区域之前产生了一个终止密码子。最可能出现的直接后果是什么？",
+        "content.blocks.0.text": "一次无义突变在编码跨膜结构域的区域之前产生了一个终止密码子。最可能出现的直接后果是什么？",
+        "content.options.0.text": "蛋白质多出一个跨膜区段",
+        "content.options.1.text": "所有转录都在突变位点之前停止",
+        "content.options.2.text": "整条染色体被删除",
+        "content.options.3.text": "蛋白质缺少正常插入细胞膜所需的结构域",
+        "content.options.4.text": "上游的每个氨基酸都发生改变",
+        "solution.correctSolution": "已知条件:\n- 一次无义突变在编码跨膜结构域的区域之前产生了一个终止密码子。最可能出现的直接后果是什么？\n\n解题步骤:\n1. 翻译在提前出现的终止密码子处结束。\n2. 上游序列仍可翻译，但下游的跨膜结构域缺失。\n3. 因此蛋白质无法正常插入膜中。\n\n选项核对:\n- A: 假设蛋白质完全缺失，得出“蛋白质多出一个跨膜区段”的结论，但上游序列仍可翻译，缺失的是下游跨膜结构域。\n- B: 把核苷酸的位置当成氨基酸的位置，得出“所有转录都在突变位点之前停止”的结论，但上游序列仍可翻译，缺失的是下游跨膜结构域。\n- C: 选择了保留结构域的功能，得出“整条染色体被删除”的结论，但上游序列仍可翻译，缺失的是下游跨膜结构域。\n- D: 符合蛋白质缺少正常插入细胞膜所需结构域的情况。\n- E: 将局部看似合理的说法拼在一起，未结合完整的生物学机制核对，得出“上游的每个氨基酸都发生改变”的结论，但上游序列仍可翻译，缺失的是下游跨膜结构域。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A（蛋白质多出一个跨膜区段）：加入了题目没有给出的假设，因而误选了“蛋白质多出一个跨膜区段”。\n修正：无义突变使翻译在新的终止密码子处提前结束。若终止位置位于跨膜结构域之前，生成的多肽将缺少该结构域；判断直接后果时先看截短位置，再讨论定位或功能变化。",
+        "solution.commonErrorCauses.1": "选择 B（所有转录都在突变位点之前停止）：没有完整区分可数情形，因而误选了“所有转录都在突变位点之前停止”。\n修正：无义突变使翻译在新的终止密码子处提前结束。若终止位置位于跨膜结构域之前，生成的多肽将缺少该结构域；判断直接后果时先看截短位置，再讨论定位或功能变化。",
+        "solution.commonErrorCauses.2": "选择 C（整条染色体被删除）：把一个局部成立的关系直接当成最终结论，因而误选了“整条染色体被删除”。\n修正：无义突变使翻译在新的终止密码子处提前结束。若终止位置位于跨膜结构域之前，生成的多肽将缺少该结构域；判断直接后果时先看截短位置，再讨论定位或功能变化。",
+        "solution.commonErrorCauses.3": "选择 E（上游的每个氨基酸都发生改变）：把两个局部成立的步骤直接拼成结论，因而误选了“上游的每个氨基酸都发生改变”。\n修正：无义突变使翻译在新的终止密码子处提前结束。若终止位置位于跨膜结构域之前，生成的多肽将缺少该结构域；判断直接后果时先看截短位置，再讨论定位或功能变化。"
+      },
+      "en": {
+        "solution.examFocus": "Effects of gene mutations on protein structure and function",
+        "solution.reviewGuidance": "Trace the chain from mutation to molecular change, altered protein structure or function, and measurable phenotype. Aim to locate nucleotides, codons and amino acids separately without confusing their numbering.",
+        "solution.correctSolution": "Given:\n- A nonsense mutation creates a stop codon before the region encoding a transmembrane domain. Which consequence is most directly expected?\n\nSteps:\n1. Translation terminates at the premature stop.\n2. Upstream sequence can still be translated, but the downstream transmembrane domain is absent.\n3. Normal membrane insertion is therefore lost.\n\nChecking the options:\n- A: This option assumes the entire protein is absent. This leads to the protein gains an extra membrane span, yet the upstream sequence can still be translated while the downstream transmembrane domain is absent.\n- B: This option treats a nucleotide position as an amino-acid position. This leads to all transcription stops before the mutation, yet the upstream sequence can still be translated while the downstream transmembrane domain is absent.\n- C: This option selects a function of a retained domain. This leads to the chromosome is deleted, yet the upstream sequence can still be translated while the downstream transmembrane domain is absent.\n- D: matches the protein lacks the domain needed for normal membrane insertion.\n- E: This option combines locally plausible statements without checking them against the complete biological mechanism. This leads to every upstream amino acid changes, yet the upstream sequence can still be translated while the downstream transmembrane domain is absent.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A (the protein gains an extra membrane span): An unstated assumption leads to the claim that the protein gains an extra membrane span.\nCorrection: A nonsense mutation ends translation early at the new stop codon. If this occurs before the transmembrane domain, the polypeptide lacks that domain. Locate the truncation first, then consider changes in localisation or function.",
+        "solution.commonErrorCauses.1": "Choosing B (all transcription stops before the mutation): Failing to distinguish all the cases when counting leads to the claim that all transcription stops before the mutation.\nCorrection: A nonsense mutation ends translation early at the new stop codon. If this occurs before the transmembrane domain, the polypeptide lacks that domain. Locate the truncation first, then consider changes in localisation or function.",
+        "solution.commonErrorCauses.2": "Choosing C (the chromosome is deleted): Treating a partial relationship as conclusive leads to the choice that the chromosome is deleted.\nCorrection: A nonsense mutation ends translation early at the new stop codon. If this occurs before the transmembrane domain, the polypeptide lacks that domain. Locate the truncation first, then consider changes in localisation or function.",
+        "solution.commonErrorCauses.3": "Choosing E (every upstream amino acid changes): Combining two individually plausible steps leads to the claim that every upstream amino acid changes.\nCorrection: A nonsense mutation ends translation early at the new stop codon. If this occurs before the transmembrane domain, the polypeptide lacks that domain. Locate the truncation first, then consider changes in localisation or function."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-985ADF880F93",
+      "sourceHash": "7663447b95fd8d96c689566c5b46d6ec70cdaf421af7f4eb38b89ba43c8c4214",
+      "cn": {
+        "content.title": "月经周期图中，一种激素的浓度在排卵标记之前出现短暂的尖峰。这最可能是哪种激素？",
+        "content.blocks.0.text": "月经周期图中，一种激素的浓度在排卵标记之前出现短暂的尖峰。这最可能是哪种激素？",
+        "content.blocks.1.alt": "激素 X 在一个月经周期中的浓度变化，紧邻排卵标记之前出现短暂的尖峰。",
+        "content.options.0.text": "孕酮",
+        "content.options.1.text": "仅排卵后的雌激素",
+        "content.options.2.text": "促黄体生成素（LH）",
+        "content.options.3.text": "抗利尿激素（ADH）",
+        "content.options.4.text": "甲状腺素",
+        "solution.correctSolution": "已知条件:\n- 月经周期图中，一种激素的浓度在排卵标记之前出现短暂的尖峰。这最可能是哪种激素？\n\n解题步骤:\n1. 排卵前短暂而陡峭的激素峰是 LH 峰。\n2. LH 的激增触发排卵。\n3. 因此图中所示激素为 LH。\n\n选项核对:\n- A: 选择了孕酮。孕酮通常在排卵后的黄体期升高，不会在排卵前出现尖峰。\n- B: 选择了雌激素。雌激素可在排卵前升高，但不会出现图示 LH 特有的短暂激增。\n- C: 与 LH 相符。\n- D: 选择了 ADH，它调节水分平衡，并非调节月经周期。\n- E: 选择了甲状腺素，它不会在排卵前出现这种周期性激增。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A（孕酮）：孕酮通常在排卵后黄体期升高，并非排卵前尖峰。\n修正：月经周期图先用事件锚点定位：排卵前的尖锐峰对应 LH；排卵后的宽峰更可能与黄体激素有关。",
+        "solution.commonErrorCauses.1": "选择 B（仅排卵后的雌激素）：雌激素可在排卵前升高，但典型短促尖峰是 LH。\n修正：月经周期图先用事件锚点定位：排卵前的尖锐峰对应 LH；排卵后的宽峰更可能与黄体激素有关。",
+        "solution.commonErrorCauses.2": "选择 D（抗利尿激素（ADH））：ADH 调节水分平衡，不主导月经周期。\n修正：月经周期图先用事件锚点定位：排卵前的尖锐峰对应 LH；排卵后的宽峰更可能与黄体激素有关。",
+        "solution.commonErrorCauses.3": "选择 E（甲状腺素）：甲状腺素不会在排卵前出现这种周期性尖峰。\n修正：月经周期图先用事件锚点定位：排卵前的尖锐峰对应 LH；排卵后的宽峰更可能与黄体激素有关。"
+      },
+      "en": {
+        "solution.examFocus": "Cause and effect in hormonal regulation and negative feedback",
+        "solution.reviewGuidance": "Draw a feedback loop linking stimulus, gland, hormone and target organ. Mark each effect as an increase or decrease. Aim to use the entire loop to explain why both concentrations change as observed.",
+        "solution.correctSolution": "Given:\n- On a menstrual-cycle graph, one hormone shows a short, sharp peak immediately before the ovulation marker. Which hormone is it most likely to be?\n\nSteps:\n1. A short, steep hormone peak immediately before ovulation is the LH surge.\n2. The LH surge triggers ovulation.\n3. The hormone shown is therefore LH.\n\nChecking the options:\n- A: selects progesterone, which normally rises during the luteal phase after ovulation rather than as a sharp pre-ovulatory peak.\n- B: selects oestrogen, which can rise before ovulation but does not produce the characteristic brief LH surge shown.\n- C: matches LH.\n- D: selects ADH, which regulates water balance rather than the menstrual cycle.\n- E: selects thyroxine, which does not show this cyclic pre-ovulatory surge.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A (progesterone): Progesterone normally rises in the luteal phase after ovulation and does not peak sharply just before ovulation.\nCorrection: Use key events to read a menstrual-cycle graph. A sharp pre-ovulatory peak indicates LH. A broad peak after ovulation is more likely to reflect progesterone.",
+        "solution.commonErrorCauses.1": "Choosing B (oestrogen only after ovulation): Oestrogen can rise before ovulation, but the characteristic brief surge is LH.\nCorrection: Use key events to read a menstrual-cycle graph. A sharp pre-ovulatory peak indicates LH. A broad peak after ovulation is more likely to reflect progesterone.",
+        "solution.commonErrorCauses.2": "Choosing D (ADH): ADH regulates water balance and does not control the menstrual cycle.\nCorrection: Use key events to read a menstrual-cycle graph. A sharp pre-ovulatory peak indicates LH. A broad peak after ovulation is more likely to reflect progesterone.",
+        "solution.commonErrorCauses.3": "Choosing E (thyroxine): Thyroxine does not show this cyclical pre-ovulatory surge.\nCorrection: Use key events to read a menstrual-cycle graph. A sharp pre-ovulatory peak indicates LH. A broad peak after ovulation is more likely to reflect progesterone."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-9B6459D7FF2E",
+      "sourceHash": "74c156f38152b24cf758dc05822ea41175a07a21adf1ea58582420fb4eb203b6",
+      "cn": {
+        "content.title": "启动子突变后，编码序列保持不变。突变细胞中的 mRNA 和蛋白质含量分别为正常值的 20% 和 22%。哪个步骤受到最直接的影响？",
+        "content.blocks.0.text": "启动子突变后，编码序列保持不变。突变细胞中的 mRNA 和蛋白质含量分别为正常值的 20% 和 22%。哪个步骤受到最直接的影响？",
+        "content.options.0.text": "DNA 复制",
+        "content.options.1.text": "转录起始",
+        "content.options.2.text": "翻译所用的遗传密码",
+        "content.options.3.text": "蛋白质折叠",
+        "content.options.4.text": "染色体分离",
+        "solution.examFocus": "DNA 信息传递、复制与表达结果的推断",
+        "solution.reviewGuidance": "复习任务：按照 DNA 或链的初始状态、中间过程和最终分子产物的顺序逐步追踪信息，不跳过中间阶段。达标标准：能在整个推导中保持方向、代次和分子数量一致。",
+        "solution.correctSolution": "已知条件:\n- 启动子突变后，编码序列保持不变。突变细胞中的 mRNA 和蛋白质含量分别为正常值的 20% 和 22%。哪个步骤受到最直接的影响？\n\n解题步骤:\n1. 编码序列不变。\n2. mRNA 先大幅减少，这可以解释蛋白质含量随后出现的相似降幅。\n3. 启动子突变最直接的影响是减少转录起始。\n\n选项核对:\n- A: 因蛋白质含量低而选择蛋白质折叠，进而得出“DNA 复制”的结论，但 mRNA 先大幅减少，能解释蛋白质含量随后出现的相似降幅。\n- B: 与转录起始相符。\n- C: 忽略了 mRNA 的证据，得出“翻译所用的遗传密码”的结论，但 mRNA 先大幅减少，能解释蛋白质含量随后出现的相似降幅。\n- D: 假设启动子改变了编码序列，得出“蛋白质折叠”的结论，但 mRNA 先大幅减少，能解释蛋白质含量随后出现的相似降幅。\n- E: 将局部看似合理的说法拼在一起，未结合完整的生物学机制核对，得出“染色体分离”的结论，但 mRNA 先大幅减少，能解释蛋白质含量随后出现的相似降幅。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A（DNA 复制）：把一个局部成立的关系直接当成最终结论，因而误选了“DNA 复制”。\n修正：编码序列不变而 mRNA 明显减少，首先指向转录起始或转录调控受损；蛋白随之下降是下游结果。定位突变环节时，应先找最早发生变化的分子层级。",
+        "solution.commonErrorCauses.1": "选择 C（翻译所用的遗传密码）：漏掉一个仍然有效的条件，因而误选了“翻译所用的遗传密码”。\n修正：编码序列不变而 mRNA 明显减少，首先指向转录起始或转录调控受损；蛋白随之下降是下游结果。定位突变环节时，应先找最早发生变化的分子层级。",
+        "solution.commonErrorCauses.2": "选择 D（蛋白质折叠）：加入了题目没有给出的假设，因而误选了“蛋白质折叠”。\n修正：编码序列不变而 mRNA 明显减少，首先指向转录起始或转录调控受损；蛋白随之下降是下游结果。定位突变环节时，应先找最早发生变化的分子层级。",
+        "solution.commonErrorCauses.3": "选择 E（染色体分离）：把两个局部成立的步骤直接拼成结论，因而误选了“染色体分离”。\n修正：编码序列不变而 mRNA 明显减少，首先指向转录起始或转录调控受损；蛋白随之下降是下游结果。定位突变环节时，应先找最早发生变化的分子层级。"
+      },
+      "en": {
+        "solution.examFocus": "Inferring outcomes of DNA information transfer, replication and expression",
+        "solution.reviewGuidance": "Follow the DNA or strand from its initial state through every intermediate step to the final molecular products. Aim to keep direction, generation and molecule counts consistent throughout.",
+        "solution.correctSolution": "Given:\n- A promoter mutation leaves the coding sequence unchanged. Mutant cells contain 20% of the normal mRNA and 22% of the normal protein. Which step is most directly affected?\n\nSteps:\n1. The coding sequence is unchanged.\n2. The large fall in mRNA precedes and explains the similar fall in protein.\n3. A promoter mutation most directly reduces transcription initiation.\n\nChecking the options:\n- A: This option infers protein folding from the low protein level. This leads to DNA replication, but the large fall in mRNA precedes and explains the similar fall in protein.\n- B: matches transcription initiation.\n- C: This option would ignore mRNA evidence. This leads to translation code, but the large fall in mRNA precedes and explains the similar fall in protein.\n- D: This option assumes that the promoter changes the coding sequence. This leads to protein folding, but the large fall in mRNA precedes and explains the similar fall in protein.\n- E: This option combines locally plausible statements without checking them against the complete biological mechanism. This leads to chromosome separation, but the large fall in mRNA precedes and explains the similar fall in protein.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A (DNA replication): Treating a partial relationship as conclusive leads to choosing DNA replication.\nCorrection: An unchanged coding sequence with much less mRNA first suggests impaired transcription initiation or regulation. The fall in protein is a downstream effect. Locate the earliest molecular change to identify the affected step.",
+        "solution.commonErrorCauses.1": "Choosing C (translation code): Ignoring a relevant condition leads to choosing the translation code.\nCorrection: An unchanged coding sequence with much less mRNA first suggests impaired transcription initiation or regulation. The fall in protein is a downstream effect. Locate the earliest molecular change to identify the affected step.",
+        "solution.commonErrorCauses.2": "Choosing D (protein folding): An unstated assumption leads to choosing protein folding.\nCorrection: An unchanged coding sequence with much less mRNA first suggests impaired transcription initiation or regulation. The fall in protein is a downstream effect. Locate the earliest molecular change to identify the affected step.",
+        "solution.commonErrorCauses.3": "Choosing E (chromosome separation): Combining two individually plausible steps leads to choosing chromosome separation.\nCorrection: An unchanged coding sequence with much less mRNA first suggests impaired transcription initiation or regulation. The fall in protein is a downstream effect. Locate the earliest molecular change to identify the affected step."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-9BCF57B71BD9",
+      "sourceHash": "86ca905ee81028bbc897c6f5453c139e47fe5a28b5347a09c240f91dcd3ffdde",
+      "cn": {
+        "content.title": "基因型 AA、Aa 和 aa 产生的某种酶的量分别为 100%、50% 和 0%，测得的表型依次为高、中、低。哪种描述最符合这种表型？",
+        "content.blocks.0.text": "基因型 AA、Aa 和 aa 产生的某种酶的量分别为 100%、50% 和 0%，测得的表型依次为高、中、低。哪种描述最符合这种表型？",
+        "content.options.0.text": "不完全显性",
+        "content.options.1.text": "A 完全显性",
+        "content.options.2.text": "a 完全显性",
+        "content.options.3.text": "伴 X 染色体遗传",
+        "content.options.4.text": "线粒体遗传",
+        "solution.correctSolution": "已知条件:\n- 基因型 AA、Aa 和 aa 产生的某种酶的量分别为 100%、50% 和 0%，测得的表型依次为高、中、低。哪种描述最符合这种表型？\n\n解题步骤:\n1. 杂合子的酶量和表型都处于中间水平。\n2. 它与两种纯合子的表现都不相同。\n3. 就所测表型而言，这属于不完全显性。\n\n选项核对:\n- A: 符合不完全显性的特征。\n- B: 将任何中间表型都称为共显性，得出“A 完全显性”的结论，但杂合子与两种纯合子的表现都不相同。\n- C: 忽略酶量数据，得出“a 完全显性”的结论，但杂合子与两种纯合子的表现都不相同。\n- D: 因性状罕见便假定其为隐性，得出“$X-linked$遗传”的结论，但杂合子与两种纯合子的表现都不相同。\n- E: 将局部看似合理的说法拼在一起，未结合完整的生物学机制核对，得出“线粒体遗传”的结论，但杂合子与两种纯合子的表现都不相同。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B（A 完全显性）：把一个局部成立的关系直接当成最终结论，因而误选了“A 完全显性”。\n修正：杂合子酶活与表型都位于两个纯合子之间，符合不完全显性。判断显性关系时应比较杂合子与两种纯合子的实际表型，不能只凭等位基因写法推断完全显性。",
+        "solution.commonErrorCauses.1": "选择 C（a 完全显性）：漏掉一个仍然有效的条件，因而误选了“a 完全显性”。\n修正：杂合子酶活与表型都位于两个纯合子之间，符合不完全显性。判断显性关系时应比较杂合子与两种纯合子的实际表型，不能只凭等位基因写法推断完全显性。",
+        "solution.commonErrorCauses.2": "选择 D（伴 X 染色体遗传）：加入了题目没有给出的假设，因而误选了“$X-linked$ 遗传”。\n修正：杂合子酶活与表型都位于两个纯合子之间，符合不完全显性。判断显性关系时应比较杂合子与两种纯合子的实际表型，不能只凭等位基因写法推断完全显性。",
+        "solution.commonErrorCauses.3": "选择 E（线粒体遗传）：把两个局部成立的步骤直接拼成结论，因而误选了“线粒体遗传”。\n修正：杂合子酶活与表型都位于两个纯合子之间，符合不完全显性。判断显性关系时应比较杂合子与两种纯合子的实际表型，不能只凭等位基因写法推断完全显性。"
+      },
+      "en": {
+        "solution.examFocus": "Effects of gene mutations on protein structure and function",
+        "solution.reviewGuidance": "Trace the chain from mutation to molecular change, altered protein structure or function, and measurable phenotype. Aim to locate nucleotides, codons and amino acids separately without confusing their numbering.",
+        "solution.correctSolution": "Given:\n- Genotypes AA, Aa and aa produce 100%, 50% and 0% of an enzyme, and their measured phenotypes are high, intermediate and low respectively. Which description best fits the phenotype?\n\nSteps:\n1. The heterozygote is intermediate in both enzyme amount and phenotype.\n2. It does not match either homozygote.\n3. This is incomplete dominance at the measured phenotype.\n\nChecking the options:\n- A: matches incomplete dominance.\n- B: This option calls any intermediate phenotype codominance. This leads to complete dominance of A, but it does not match either homozygote.\n- C: This option would ignore enzyme data. This leads to complete dominance of a, but it does not match either homozygote.\n- D: This option infers recessiveness from rarity. This leads to $X-linked$ inheritance, but it does not match either homozygote.\n- E: This option combines locally plausible statements without checking them against the complete biological mechanism. This leads to mitochondrial inheritance, but it does not match either homozygote.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B (complete dominance of A): Treating a partial relationship as conclusive leads to calling A completely dominant.\nCorrection: Enzyme activity and phenotype in the heterozygote lie between those of the two homozygotes, indicating incomplete dominance. Compare actual phenotypes of all three genotypes. Allele notation alone cannot establish complete dominance.",
+        "solution.commonErrorCauses.1": "Choosing C (complete dominance of a): Ignoring a relevant condition leads to calling a completely dominant.\nCorrection: Enzyme activity and phenotype in the heterozygote lie between those of the two homozygotes, indicating incomplete dominance. Compare actual phenotypes of all three genotypes. Allele notation alone cannot establish complete dominance.",
+        "solution.commonErrorCauses.2": "Choosing D (X-linked inheritance): An unstated assumption leads to choosing $X-linked$ inheritance.\nCorrection: Enzyme activity and phenotype in the heterozygote lie between those of the two homozygotes, indicating incomplete dominance. Compare actual phenotypes of all three genotypes. Allele notation alone cannot establish complete dominance.",
+        "solution.commonErrorCauses.3": "Choosing E (mitochondrial inheritance): Combining two individually plausible steps leads to choosing mitochondrial inheritance.\nCorrection: Enzyme activity and phenotype in the heterozygote lie between those of the two homozygotes, indicating incomplete dominance. Compare actual phenotypes of all three genotypes. Allele notation alone cannot establish complete dominance."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-A5F68045B445",
+      "sourceHash": "ee18f2e4c470bee658170198830afd8bc2c57020d19936c1e70d91fd5b49bae3",
+      "cn": {
+        "content.title": "将相同的细胞依次移入溶质浓度逐渐升高的溶液中。细胞的平均质量先增加，随后保持不变，最后下降。在质量不变的阶段，哪种说法最恰当？",
+        "content.blocks.0.text": "将相同的细胞依次移入溶质浓度逐渐升高的溶液中。细胞的平均质量先增加，随后保持不变，最后下降。在质量不变的阶段，哪种说法最恰当？",
+        "content.options.0.text": "水只进入细胞，不流出",
+        "content.options.1.text": "没有任何分子运动",
+        "content.options.2.text": "溶质一定被主动泵出",
+        "content.options.3.text": "水进出细胞的速率相等",
+        "content.options.4.text": "细胞膜已变得不透水",
+        "solution.correctSolution": "已知条件:\n- 将相同的细胞依次移入溶质浓度逐渐升高的溶液中。细胞的平均质量先增加，随后保持不变，最后下降。在质量不变的阶段，哪种说法最恰当？\n\n解题步骤:\n1. 质量不变说明水的净移动量为零。\n2. 水分子仍可沿两个方向移动。\n3. 此时外部溶液与细胞内液等渗。\n\n选项核对:\n- A: 选择质量最大的情况，得出“水只进入细胞，不流出”的结论，但水分子仍能双向移动。\n- B: 根据水的移动推断溶质的移动，得出“没有任何分子运动”的结论，但水分子仍能双向移动。\n- C: 忽略溶液的变化，得出“溶质一定被主动泵出”的结论，但水分子仍能双向移动。\n- D: 符合水进出细胞速率相等的情况。\n- E: 将局部看似合理的说法拼在一起，未结合完整的生物学机制核对，得出“细胞膜已变得不透水”的结论，但水分子仍能双向移动。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A（水只进入细胞，不流出）：把一个局部成立的关系直接当成最终结论，因而误选了“水只进入细胞，不流出”。\n修正：质量保持不变说明进出细胞的水量相等，即没有净水分移动，并不表示水分子停止运动。渗透题要区分动态平衡和完全没有分子运动。",
+        "solution.commonErrorCauses.1": "选择 B（没有任何分子运动）：把一个局部成立的关系直接当成最终结论，因而误选了“没有任何分子运动”。\n修正：质量保持不变说明进出细胞的水量相等，即没有净水分移动，并不表示水分子停止运动。渗透题要区分动态平衡和完全没有分子运动。",
+        "solution.commonErrorCauses.2": "选择 C（溶质一定被主动泵出）：漏掉一个仍然有效的条件，因而误选了“溶质一定被主动泵出”。\n修正：质量保持不变说明进出细胞的水量相等，即没有净水分移动，并不表示水分子停止运动。渗透题要区分动态平衡和完全没有分子运动。",
+        "solution.commonErrorCauses.3": "选择 E（细胞膜已变得不透水）：把两个局部成立的步骤直接拼成结论，因而误选了“细胞膜已变得不透水”。\n修正：质量保持不变说明进出细胞的水量相等，即没有净水分移动，并不表示水分子停止运动。渗透题要区分动态平衡和完全没有分子运动。"
+      },
+      "en": {
+        "solution.examFocus": "Distinguishing diffusion, osmosis and active transport",
+        "solution.reviewGuidance": "Check the concentration gradient, membrane permeability and need for energy separately, then identify the transport mechanism. Aim to explain the direction of net movement and the origin of a plateau or residual flux.",
+        "solution.correctSolution": "Given:\n- Identical cells are moved through solutions of increasing solute concentration. Their mean mass first rises, then becomes constant, then falls. At the constant-mass stage, which statement is best?\n\nSteps:\n1. Constant mass indicates zero net water movement.\n2. Water molecules can still move in both directions.\n3. At that stage the external solution is isotonic to the cell contents.\n\nChecking the options:\n- A: This option chooses the maximum mass. This leads to water enters but none leaves, but water molecules can still move in both directions.\n- B: This option would infer solute movement from water movement. This leads to there is no molecular movement, but water molecules can still move in both directions.\n- C: This option ignores the change in solution. This leads to solute must be actively pumped out, but water molecules can still move in both directions.\n- D: matches water enters and leaves at equal net rates.\n- E: This option combines locally plausible statements without checking them against the complete biological mechanism. This leads to the membrane has become impermeable, but water molecules can still move in both directions.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A (water enters but none leaves): Treating a partial relationship as conclusive leads to choosing water entry without exit.\nCorrection: Constant mass means equal amounts of water enter and leave, giving no net movement. Water molecules still move. Distinguish dynamic equilibrium in osmosis from a complete absence of molecular movement.",
+        "solution.commonErrorCauses.1": "Choosing B (there is no molecular movement): A partial relationship was taken as conclusive to infer that no molecules move.\nCorrection: Constant mass means equal amounts of water enter and leave, giving no net movement. Water molecules still move. Distinguish dynamic equilibrium in osmosis from a complete absence of molecular movement.",
+        "solution.commonErrorCauses.2": "Choosing C (solute must be actively pumped out): Ignoring a relevant condition leads to the claim that solute must be actively pumped out.\nCorrection: Constant mass means equal amounts of water enter and leave, giving no net movement. Water molecules still move. Distinguish dynamic equilibrium in osmosis from a complete absence of molecular movement.",
+        "solution.commonErrorCauses.3": "Choosing E (the membrane has become impermeable): Combining two individually plausible steps leads to the conclusion that the membrane has become impermeable.\nCorrection: Constant mass means equal amounts of water enter and leave, giving no net movement. Water molecules still move. Distinguish dynamic equilibrium in osmosis from a complete absence of molecular movement."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-B6D8A5854E37",
+      "sourceHash": "68814ec069845827b45fa030a5d5a7a1ceabd5650e7d525333a795ee83266a6a",
+      "cn": {
+        "content.title": "一对实验瓶中均有水生植物。黑暗中氧气量每小时减少 2 个单位，在某一光照强度下每小时增加 1 个单位。该光照强度下的总产氧速率是多少？",
+        "content.blocks.0.text": "一对实验瓶中均有水生植物。黑暗中氧气量每小时减少 2 个单位，在某一光照强度下每小时增加 1 个单位。该光照强度下的总产氧速率是多少？",
+        "content.blocks.1.alt": "柱状图显示黑暗中和指定光照强度下每小时氧气量的变化。",
+        "content.options.0.text": "每小时 3 个单位",
+        "content.options.1.text": "每小时 1 个单位",
+        "content.options.2.text": "每小时 2 个单位",
+        "content.options.3.text": "每小时 4 个单位",
+        "content.options.4.text": "无法估计",
+        "solution.correctSolution": "已知条件:\n- 一对实验瓶中均有水生植物。黑暗中氧气量每小时减少 2 个单位，在某一光照强度下每小时增加 1 个单位。该光照强度下的总产氧速率是多少？\n\n解题步骤:\n1. 黑暗中氧气量每小时减少 2 个单位，说明呼吸作用每小时消耗 2 个单位的氧气。\n2. 光照下氧气量每小时净增 1 个单位，因此总产氧量减去呼吸耗氧量等于每小时 1 个单位。\n3. 因此总产氧速率为每小时$1+2=3$个单位。\n\n选项核对:\n- A: 与每小时 3 个单位相符。\n- B: 把每小时 1 个单位的净产氧量当作总产氧量。\n- C: 把黑暗瓶中的呼吸耗氧量当作总产氧量。\n- D: 重复相加净产氧量和呼吸耗氧量，得到每小时 4 个单位，而应为每小时$1+2=3$个单位。\n- E: 黑暗处理已经提供了呼吸速率，却认为无法估计总产氧速率。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B（每小时 1 个单位）：$1$ 是净产氧，不是总产氧。\n修正：光合作用瓶题记住：净产氧 = 总光合产氧 − 呼吸耗氧。黑暗瓶用于估计呼吸，再加回净变化。",
+        "solution.commonErrorCauses.1": "选择 C（每小时 2 个单位）：$2$ 是由黑暗瓶估计的呼吸耗氧。\n修正：光合作用瓶题记住：净产氧 = 总光合产氧 − 呼吸耗氧。黑暗瓶用于估计呼吸，再加回净变化。",
+        "solution.commonErrorCauses.2": "选择 D（每小时 4 个单位）：把净产氧和呼吸耗氧重复相加。\n修正：光合作用瓶题记住：净产氧 = 总光合产氧 − 呼吸耗氧。黑暗瓶用于估计呼吸，再加回净变化。",
+        "solution.commonErrorCauses.3": "选择 E（无法估计）：黑暗瓶数据已提供呼吸速率，能够估计总产氧。\n修正：光合作用瓶题记住：净产氧 = 总光合产氧 − 呼吸耗氧。黑暗瓶用于估计呼吸，再加回净变化。"
+      },
+      "en": {
+        "solution.examFocus": "Photosynthesis, respiration and net exchange",
+        "solution.reviewGuidance": "Calculate or compare photosynthesis and respiration separately, then determine the direction of net exchange or the compensation point. Aim to explain precisely what zero, positive and negative net exchange mean.",
+        "solution.correctSolution": "Given:\n- In paired bottles containing an aquatic plant, oxygen falls by 2 units per hour in darkness. At one light intensity it rises by 1 unit per hour. What is the gross oxygen production rate at that light intensity?\n\nSteps:\n1. In darkness, oxygen falls by 2 units per hour, so respiration consumes oxygen at 2 units per hour.\n2. In light, the net oxygen gain is 1 unit per hour, so gross oxygen production minus respiratory consumption equals 1 unit per hour.\n3. Gross oxygen production is therefore $1+2=3$ units per hour.\n\nChecking the options:\n- A: matches 3 units/h.\n- B: uses the net oxygen production of 1 unit per hour as the gross production.\n- C: uses the dark-bottle respiratory oxygen consumption as the gross production.\n- D: adds the net gain and respiratory consumption more than once, producing 4 units per hour instead of the required $1+2=3$ units per hour.\n- E: claims gross production cannot be estimated even though the dark treatment provides the respiratory rate.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B (1 unit/h): $1$ is net oxygen production, not gross production.\nCorrection: For light and dark bottles, net oxygen production equals gross photosynthetic oxygen production minus respiratory oxygen consumption. Estimate respiration from the dark bottle and add it back to the net change.",
+        "solution.commonErrorCauses.1": "Choosing C (2 units/h): $2$ is respiratory oxygen consumption estimated from the dark bottle.\nCorrection: For light and dark bottles, net oxygen production equals gross photosynthetic oxygen production minus respiratory oxygen consumption. Estimate respiration from the dark bottle and add it back to the net change.",
+        "solution.commonErrorCauses.2": "Choosing D (4 units/h): The net oxygen gain and respiratory consumption were added more than once.\nCorrection: For light and dark bottles, net oxygen production equals gross photosynthetic oxygen production minus respiratory oxygen consumption. Estimate respiration from the dark bottle and add it back to the net change.",
+        "solution.commonErrorCauses.3": "Choosing E (cannot be estimated): The dark bottle gives the respiration rate, so gross oxygen production can be estimated.\nCorrection: For light and dark bottles, net oxygen production equals gross photosynthetic oxygen production minus respiratory oxygen consumption. Estimate respiration from the dark bottle and add it back to the net change."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-B82B0DCED53F",
+      "sourceHash": "2438c80381c34878213d57952b1a1d7a0dca710e380a7c24ae0b5110f06f7cad",
+      "cn": {
+        "content.title": "一种酶在有无抑制剂时的最大反应速率相同，但有抑制剂时，需要更高的底物浓度才能达到最大速率的一半。数据最支持哪种抑制模式？",
+        "content.blocks.0.text": "一种酶在有无抑制剂时的最大反应速率相同，但有抑制剂时，需要更高的底物浓度才能达到最大速率的一半。数据最支持哪种抑制模式？",
+        "content.blocks.1.alt": "有无抑制剂时的酶促反应速率曲线具有相同的最大速率，但达到最大速率一半时的底物浓度不同。",
+        "content.options.0.text": "非竞争性抑制",
+        "content.options.1.text": "不可逆变性",
+        "content.options.2.text": "竞争性抑制",
+        "content.options.3.text": "酶浓度升高",
+        "content.options.4.text": "底物抑制",
+        "solution.correctSolution": "已知条件:\n- 一种酶在有无抑制剂时的最大反应速率相同，但有抑制剂时，需要更高的底物浓度才能达到最大速率的一半。数据最支持哪种抑制模式？\n\n解题步骤:\n1. 抑制剂未改变最大反应速率，说明足够高的底物浓度能够克服抑制作用。\n2. 有抑制剂时，达到最大速率的一半需要更高的底物浓度，说明表观亲和力降低。\n3. 这是竞争性抑制的典型特征。\n\n选项核对:\n- A: 选择了非竞争性抑制，但它通常会降低最大反应速率。\n- B: 选择了不可逆变性，但这也会降低所能达到的最大速率。\n- C: 符合竞争性抑制的特征。\n- D: 选择了酶浓度升高，但这会提高最大反应速率。\n- E: 选择了底物抑制，但底物抑制表现为高底物浓度下速率下降，而非最大速率不变、曲线右移。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A（非竞争性抑制）：非竞争性抑制通常降低最大速率。\n修正：酶动力学图先比较最大速率，再比较达到半最大速率所需的底物浓度。最大速率不变而曲线右移是竞争性抑制的典型组合。",
+        "solution.commonErrorCauses.1": "选择 B（不可逆变性）：不可逆变性也会降低可达到的最大速率。\n修正：酶动力学图先比较最大速率，再比较达到半最大速率所需的底物浓度。最大速率不变而曲线右移是竞争性抑制的典型组合。",
+        "solution.commonErrorCauses.2": "选择 D（酶浓度升高）：增加酶浓度会提高最大速率。\n修正：酶动力学图先比较最大速率，再比较达到半最大速率所需的底物浓度。最大速率不变而曲线右移是竞争性抑制的典型组合。",
+        "solution.commonErrorCauses.3": "选择 E（底物抑制）：底物抑制表现为高底物浓度下速率下降，而不是相同最大速率右移。\n修正：酶动力学图先比较最大速率，再比较达到半最大速率所需的底物浓度。最大速率不变而曲线右移是竞争性抑制的典型组合。"
+      },
+      "en": {
+        "solution.examFocus": "Interpreting enzyme activity curves and evidence for inhibition and denaturation",
+        "solution.reviewGuidance": "Read the reaction rate, maximum rate and extent of recovery before and after treatment, then identify the type of inhibition or denaturation. Aim to link each conclusion to a clearly observable experimental result.",
+        "solution.correctSolution": "Given:\n- An enzyme has the same maximum rate with and without inhibitor, but a higher substrate concentration is required to reach half the maximum rate when inhibitor is present. Which inhibition pattern is best supported?\n\nSteps:\n1. The maximum reaction rate is unchanged by the inhibitor, so a sufficiently high substrate concentration can overcome its effect.\n2. With the inhibitor present, a higher substrate concentration is required to reach half the maximum rate, indicating lower apparent affinity.\n3. This pattern is characteristic of competitive inhibition.\n\nChecking the options:\n- A: uses non-competitive inhibition, which would normally lower the maximum reaction rate.\n- B: uses irreversible denaturation, which would also reduce the attainable maximum rate.\n- C: matches competitive inhibition.\n- D: uses increased enzyme concentration, which would raise the maximum reaction rate.\n- E: uses substrate inhibition, which causes the rate to fall at high substrate concentration rather than producing a rightward shift with the same maximum.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A (non-competitive inhibition): Non-competitive inhibition normally lowers the maximum rate.\nCorrection: Compare maximum rates first, then the substrate concentrations needed to reach half the maximum. An unchanged maximum rate with a shift to the right is typical of competitive inhibition.",
+        "solution.commonErrorCauses.1": "Choosing B (irreversible denaturation): Irreversible denaturation also lowers the maximum attainable rate.\nCorrection: Compare maximum rates first, then the substrate concentrations needed to reach half the maximum. An unchanged maximum rate with a shift to the right is typical of competitive inhibition.",
+        "solution.commonErrorCauses.2": "Choosing D (increased enzyme concentration): Increasing enzyme concentration raises the maximum rate.\nCorrection: Compare maximum rates first, then the substrate concentrations needed to reach half the maximum. An unchanged maximum rate with a shift to the right is typical of competitive inhibition.",
+        "solution.commonErrorCauses.3": "Choosing E (substrate inhibition): Substrate inhibition causes the rate to fall at high substrate concentrations rather than shifting the curve rightwards with an unchanged maximum.\nCorrection: Compare maximum rates first, then the substrate concentrations needed to reach half the maximum. An unchanged maximum rate with a shift to the right is typical of competitive inhibition."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-BB0D7CB15911",
+      "sourceHash": "78623d1a817fe04506ba4ef211333b92548c014992865141c9b8d0799729b61f",
+      "cn": {
+        "content.title": "在条件受控的溶液中，红细胞通常缓慢流失钾离子。加入通道阻断剂后，细胞内钾离子浓度维持在较高水平，细胞膨胀。哪种运输变化最能解释这些数据？",
+        "content.blocks.0.text": "在条件受控的溶液中，红细胞通常缓慢流失钾离子。加入通道阻断剂后，细胞内钾离子浓度维持在较高水平，细胞膨胀。哪种运输变化最能解释这些数据？",
+        "content.options.0.text": "钾离子外流增加",
+        "content.options.1.text": "钾离子外流受阻，随后水通过渗透进入细胞",
+        "content.options.2.text": "水进入细胞的过程受阻，钾离子正常流失",
+        "content.options.3.text": "水被主动泵入细胞",
+        "content.options.4.text": "淀粉扩散进入细胞",
+        "solution.correctSolution": "已知条件:\n- 在条件受控的溶液中，红细胞通常缓慢流失钾离子。加入通道阻断剂后，细胞内钾离子浓度维持在较高水平，细胞膨胀。哪种运输变化最能解释这些数据？\n\n解题步骤:\n1. 直接测得的变化是钾离子滞留在细胞内。\n2. 这支持钾离子外流通路受阻的解释。\n3. 随后细胞内溶质浓度升高，促进水通过渗透进入细胞，使细胞膨胀。\n\n选项核对:\n- A: 直接把水的移动归因于主动泵送，得出“钾离子外流增加”的结论，但数据支持钾离子外流通路受阻。\n- B: 符合钾离子外流受阻、随后水通过渗透进入细胞的过程。\n- C: 颠倒了浓度梯度的方向，得出“水进入细胞的过程受阻，钾离子正常流失”的结论，但数据支持钾离子外流通路受阻。\n- D: 忽略电荷平衡，得出“水被主动泵入细胞”的结论，但数据支持钾离子外流通路受阻。\n- E: 将局部看似合理的说法拼在一起，未结合完整的生物学机制核对，得出“淀粉扩散进入细胞”的结论，但数据支持钾离子外流通路受阻。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A（钾离子外流增加）：把一个局部成立的关系直接当成最终结论，因而误选了“钾离子外流增加”。\n修正：通道阻断后钾离子留在细胞内，提高细胞内溶质浓度，使水通过渗透进入并导致细胞膨胀。先解释离子分布变化，再判断水势和水的净移动方向。",
+        "solution.commonErrorCauses.1": "选择 C（水进入细胞的过程受阻，钾离子正常流失）：把变化方向或因果顺序写反，因而误选了“水进入细胞的过程受阻，钾离子正常流失”。\n修正：通道阻断后钾离子留在细胞内，提高细胞内溶质浓度，使水通过渗透进入并导致细胞膨胀。先解释离子分布变化，再判断水势和水的净移动方向。",
+        "solution.commonErrorCauses.2": "选择 D（水被主动泵入细胞）：漏掉一个仍然有效的条件，因而误选了“水被主动泵入细胞”。\n修正：通道阻断后钾离子留在细胞内，提高细胞内溶质浓度，使水通过渗透进入并导致细胞膨胀。先解释离子分布变化，再判断水势和水的净移动方向。",
+        "solution.commonErrorCauses.3": "选择 E（淀粉扩散进入细胞）：把两个局部成立的步骤直接拼成结论，因而误选了“淀粉扩散进入细胞”。\n修正：通道阻断后钾离子留在细胞内，提高细胞内溶质浓度，使水通过渗透进入并导致细胞膨胀。先解释离子分布变化，再判断水势和水的净移动方向。"
+      },
+      "en": {
+        "solution.examFocus": "Distinguishing diffusion, osmosis and active transport",
+        "solution.reviewGuidance": "Check the concentration gradient, membrane permeability and need for energy separately, then identify the transport mechanism. Aim to explain the direction of net movement and the origin of a plateau or residual flux.",
+        "solution.correctSolution": "Given:\n- Red blood cells in a controlled solution normally lose potassium slowly. With a channel blocker, intracellular potassium remains high and the cells swell. Which transport change best explains the data?\n\nSteps:\n1. The direct measured change is retention of intracellular potassium.\n2. This supports blockade of an outward potassium pathway.\n3. Higher intracellular solute then favours osmotic water entry and swelling.\n\nChecking the options:\n- A: This option would attribute water movement to active pumping directly. This leads to increased outward potassium movement, but this supports blockade of an outward potassium pathway.\n- B: matches blocked outward potassium movement followed by osmotic water entry.\n- C: This option reverses the concentration gradient. This leads to blocked water entry with normal potassium loss, but this supports blockade of an outward potassium pathway.\n- D: This option would ignore charge balance. This leads to active pumping of water into cells, but this supports blockade of an outward potassium pathway.\n- E: This option combines locally plausible statements without checking them against the complete biological mechanism. This leads to starch diffusion into cells, but this supports blockade of an outward potassium pathway.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A (increased outward potassium movement): Treating a partial relationship as conclusive leads to attributing the change to increased potassium efflux.\nCorrection: When the channel is blocked, potassium ions remain inside the cells. The higher solute concentration draws water in by osmosis and the cells swell. Explain the change in ion distribution before considering water potential and net water movement.",
+        "solution.commonErrorCauses.1": "Choosing C (blocked water entry with normal potassium loss): Reversing the direction or causal sequence leads to the claim that water entry is blocked while potassium loss remains normal.\nCorrection: When the channel is blocked, potassium ions remain inside the cells. The higher solute concentration draws water in by osmosis and the cells swell. Explain the change in ion distribution before considering water potential and net water movement.",
+        "solution.commonErrorCauses.2": "Choosing D (active pumping of water into cells): Ignoring a relevant condition leads to the claim that water is actively pumped into cells.\nCorrection: When the channel is blocked, potassium ions remain inside the cells. The higher solute concentration draws water in by osmosis and the cells swell. Explain the change in ion distribution before considering water potential and net water movement.",
+        "solution.commonErrorCauses.3": "Choosing E (starch diffusion into cells): Combining two individually plausible steps leads to the claim that starch diffuses into cells.\nCorrection: When the channel is blocked, potassium ions remain inside the cells. The higher solute concentration draws water in by osmosis and the cells swell. Explain the change in ion distribution before considering water potential and net water movement."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-BB1C76EBE784",
+      "sourceHash": "59fb12689b11de1812a1a7bf8bce9ac71e88ff6cf88f516f24f9ca2559abd906",
+      "cn": {
+        "content.title": "在恒定弱光下测得的总光合速率和呼吸速率依次为：10 ℃ 时为 5 和 2，20 ℃ 时为 7 和 4，30 ℃ 时为 7 和 7，40 ℃ 时为 5 和 8。在哪些温度下，碳的净增益严格大于零？",
+        "content.blocks.0.text": "在恒定弱光下测得的总光合速率和呼吸速率依次为：10 ℃ 时为 5 和 2，20 ℃ 时为 7 和 4，30 ℃ 时为 7 和 7，40 ℃ 时为 5 和 8。在哪些温度下，碳的净增益严格大于零？",
+        "content.blocks.1.alt": "分组柱状图显示了 10、20、30 和 40 ℃ 下的总光合速率和呼吸速率。",
+        "content.options.0.text": "仅 10 ℃",
+        "content.options.1.text": "20 ℃ 和 30 ℃",
+        "content.options.2.text": "10 ℃ 和 20 ℃",
+        "content.options.3.text": "10 ℃、20 ℃ 和 30 ℃",
+        "content.options.4.text": "四个温度均符合",
+        "solution.correctSolution": "已知条件:\n- 在恒定弱光下测得的总光合速率和呼吸速率依次为：10 ℃ 时为 5 和 2，20 ℃ 时为 7 和 4，30 ℃ 时为 7 和 7，40 ℃ 时为 5 和 8。在哪些温度下，碳的净增益严格大于零？\n\n解题步骤:\n1. 碳的净增益等于总光合速率减去呼吸速率。\n2. 净增益为$5-2=3$（$10\\,^{\\circ}\\mathrm{C}$时）和$7-4=3$（$20\\,^{\\circ}\\mathrm{C}$时），在$30\\,^{\\circ}\\mathrm{C}$时为零，在$40\\,^{\\circ}\\mathrm{C}$时为负。\n3. 因此碳的净增益严格为正的温度是$10\\,^{\\circ}\\mathrm{C}$和$20\\,^{\\circ}\\mathrm{C}$。\n\n选项核对:\n- A: 漏掉了$20\\,^{\\circ}\\mathrm{C}$时的正净增益。\n- B: 选入了$30\\,^{\\circ}\\mathrm{C}$，但此时光合速率和呼吸速率相等，净增益为零而非正值。\n- C: 符合 10 ℃ 和 20 ℃。\n- D: 将$30\\,^{\\circ}\\mathrm{C}$时为零的净增益算作严格正值，尽管$7-7=0$。\n- E: 选入了$40\\,^{\\circ}\\mathrm{C}$，但此时呼吸速率超过光合速率，净增益为负。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A（仅 10 ℃）：漏掉了 $20\\,^{\\circ}\\mathrm{C}$ 的正净增益。\n修正：读双柱图时逐温度做“光合 − 呼吸”，并注意题目要求的是“正值”还是“非负值”。零不是严格正值。",
+        "solution.commonErrorCauses.1": "选择 B（20 ℃ 和 30 ℃）：$30\\,^{\\circ}\\mathrm{C}$ 时两速率相等，净增益为零而非正。\n修正：读双柱图时逐温度做“光合 − 呼吸”，并注意题目要求的是“正值”还是“非负值”。零不是严格正值。",
+        "solution.commonErrorCauses.2": "选择 D（10 ℃、20 ℃ 和 30 ℃）：把净增益为零也算作严格为正。\n修正：读双柱图时逐温度做“光合 − 呼吸”，并注意题目要求的是“正值”还是“非负值”。零不是严格正值。",
+        "solution.commonErrorCauses.3": "选择 E（四个温度均符合）：$40\\,^{\\circ}\\mathrm{C}$ 时呼吸大于光合作用，净增益为负。\n修正：读双柱图时逐温度做“光合 − 呼吸”，并注意题目要求的是“正值”还是“非负值”。零不是严格正值。"
+      },
+      "en": {
+        "solution.examFocus": "Photosynthesis, respiration and net exchange",
+        "solution.reviewGuidance": "Calculate or compare photosynthesis and respiration separately, then determine the direction of net exchange or the compensation point. Aim to explain precisely what zero, positive and negative net exchange mean.",
+        "solution.correctSolution": "Given:\n- At fixed low light, gross photosynthesis and respiration rates are measured: 10 C: 5 and 2; 20 C: 7 and 4; 30 C: 7 and 7; 40 C: 5 and 8. At which temperatures is net carbon gain strictly positive?\n\nSteps:\n1. Net carbon gain equals gross photosynthesis rate minus respiration rate.\n2. It is $5-2=3$ at $10\\,^{\\circ}\\mathrm{C}$ and $7-4=3$ at $20\\,^{\\circ}\\mathrm{C}$; it is zero at $30\\,^{\\circ}\\mathrm{C}$ and negative at $40\\,^{\\circ}\\mathrm{C}$.\n3. The temperatures with strictly positive net carbon gain are therefore $10\\,^{\\circ}\\mathrm{C}$ and $20\\,^{\\circ}\\mathrm{C}$.\n\nChecking the options:\n- A: omits the positive net carbon gain at $20\\,^{\\circ}\\mathrm{C}$.\n- B: includes $30\\,^{\\circ}\\mathrm{C}$ even though equal photosynthesis and respiration rates give zero rather than positive net gain.\n- C: matches 10 C and 20 C.\n- D: counts the zero net gain at $30\\,^{\\circ}\\mathrm{C}$ as strictly positive even though $7-7=0$.\n- E: includes $40\\,^{\\circ}\\mathrm{C}$ even though respiration exceeds photosynthesis and net gain is negative.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A (10 C only): The positive net gain at $20\\,^{\\circ}\\mathrm{C}$ was omitted.\nCorrection: For each temperature, subtract respiration from photosynthesis on the paired bar chart. Distinguish positive from non-negative. Zero is not strictly positive.",
+        "solution.commonErrorCauses.1": "Choosing B (20 C and 30 C): At $30\\,^{\\circ}\\mathrm{C}$ the two rates are equal, so net gain is zero rather than positive.\nCorrection: For each temperature, subtract respiration from photosynthesis on the paired bar chart. Distinguish positive from non-negative. Zero is not strictly positive.",
+        "solution.commonErrorCauses.2": "Choosing D (10 C, 20 C and 30 C): Zero net gain was counted as strictly positive.\nCorrection: For each temperature, subtract respiration from photosynthesis on the paired bar chart. Distinguish positive from non-negative. Zero is not strictly positive.",
+        "solution.commonErrorCauses.3": "Choosing E (all four): At $40\\,^{\\circ}\\mathrm{C}$ respiration exceeds photosynthesis, so net gain is negative.\nCorrection: For each temperature, subtract respiration from photosynthesis on the paired bar chart. Distinguish positive from non-negative. Zero is not strictly positive."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-BBDDCCB5C46C",
+      "sourceHash": "59b34373ab6608db3f8cdc78820f86e4ee318eec8ea357ffc512ba026a62ba83",
+      "cn": {
+        "content.title": "一次错义突变改变了酶活性位点中的一个氨基酸。突变细胞的酶活性只有正常值的 10%，底物积累，产物很少。证据最支持哪条因果链？",
+        "content.blocks.0.text": "一次错义突变改变了酶活性位点中的一个氨基酸。突变细胞的酶活性只有正常值的 10%，底物积累，产物很少。证据最支持哪条因果链？",
+        "content.options.0.text": "突变 → 转录增加 → 活性降低",
+        "content.options.1.text": "底物积累 → DNA 突变 → 活性位点改变",
+        "content.options.2.text": "突变 → 活性位点改变 → 活性降低 → 底物积累",
+        "content.options.3.text": "产物少 → 突变消失",
+        "content.options.4.text": "突变 → 染色体数目加倍",
+        "solution.correctSolution": "已知条件:\n- 一次错义突变改变了酶活性位点中的一个氨基酸。突变细胞的酶活性只有正常值的 10%，底物积累，产物很少。证据最支持哪条因果链？\n\n解题步骤:\n1. 序列的变化可能改变$active-site$的结构。\n2. 测得的酶活性降低可以解释底物积累和产物减少。\n3. 这条因果链利用了各层面的观察结果，没有加入缺乏依据的环节。\n\n选项核对:\n- A: 认为基因表达发生变化，得出“突变 → 转录增加 → 活性降低”，但测得的酶活性降低可以解释底物积累和产物减少。\n- B: 从 DNA 变化直接跳到表型，忽略了蛋白质层面的后果，得出“底物积累 → DNA 突变 → $active-site$改变”，但测得的酶活性降低可以解释底物积累和产物减少。\n- C: 符合“突变 → 活性位点改变 → 活性降低 → 底物积累”。\n- D: 混淆了相关性和实测的酶活性变化，得出“产物少 → 突变消失”，但测得的酶活性降低可以解释底物积累和产物减少。\n- E: 将局部看似合理的说法拼在一起，未结合完整的生物学机制核对，得出“突变 → 染色体数目加倍”，但测得的酶活性降低可以解释底物积累和产物减少。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A（突变 → 转录增加 → 活性降低）：把一个局部成立的关系直接当成最终结论，因而误选了“突变 → 转录增加 → 活性降低”。\n修正：活性位点氨基酸改变会影响底物结合或催化，使酶活降低，随后出现底物积累和产物减少。选择因果链时要保持先后顺序，不能把底物积累写成突变的原因。",
+        "solution.commonErrorCauses.1": "选择 B（底物积累 → DNA 突变 → 活性位点改变）：把一个局部成立的关系直接当成最终结论，因而误选了“底物积累 → DNA 突变 → $active-site$ 改变”。\n修正：活性位点氨基酸改变会影响底物结合或催化，使酶活降低，随后出现底物积累和产物减少。选择因果链时要保持先后顺序，不能把底物积累写成突变的原因。",
+        "solution.commonErrorCauses.2": "选择 D（产物少 → 突变消失）：把一个局部成立的关系直接当成最终结论，因而误选了“产物少 → 突变消失”。\n修正：活性位点氨基酸改变会影响底物结合或催化，使酶活降低，随后出现底物积累和产物减少。选择因果链时要保持先后顺序，不能把底物积累写成突变的原因。",
+        "solution.commonErrorCauses.3": "选择 E（突变 → 染色体数目加倍）：把两个局部成立的步骤直接拼成结论，因而误选了“突变 → 染色体数目加倍”。\n修正：活性位点氨基酸改变会影响底物结合或催化，使酶活降低，随后出现底物积累和产物减少。选择因果链时要保持先后顺序，不能把底物积累写成突变的原因。"
+      },
+      "en": {
+        "solution.examFocus": "Effects of gene mutations on protein structure and function",
+        "solution.reviewGuidance": "Trace the chain from mutation to molecular change, altered protein structure or function, and measurable phenotype. Aim to locate nucleotides, codons and amino acids separately without confusing their numbering.",
+        "solution.correctSolution": "Given:\n- A missense mutation changes one amino acid in an enzyme active site. Mutant cells have 10% of normal enzyme activity, accumulate substrate, and make little product. Which causal chain is best supported?\n\nSteps:\n1. The sequence change can alter $active-site$ structure.\n2. The measured activity loss explains substrate accumulation and low product.\n3. The chain uses each observed level without adding an unsupported step.\n\nChecking the options:\n- A: This option claims gene expression has changed. This leads to mutation -> more transcription -> lower activity, but the measured activity loss explains substrate accumulation and low product.\n- B: This option jumps directly from the DNA change to the phenotype and omits the protein-level consequence. This leads to substrate accumulation -> DNA mutation -> $active-site$ change, but the measured activity loss explains substrate accumulation and low product.\n- C: matches mutation -> altered active site -> lower activity -> substrate accumulation.\n- D: This option would confuse correlation with the measured enzyme effect. This leads to low product -> mutation disappears, but the measured activity loss explains substrate accumulation and low product.\n- E: This option combines locally plausible statements without checking them against the complete biological mechanism. This leads to mutation -> chromosome number doubles, but the measured activity loss explains substrate accumulation and low product.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A (mutation -> more transcription -> lower activity): Treating a partial relationship as conclusive leads to the claim “mutation → more transcription → lower activity”.\nCorrection: Changing an amino acid at the active site can affect substrate binding or catalysis, reducing activity. Substrate then accumulates and less product forms. Keep the causal order clear. Substrate accumulation does not cause the mutation.",
+        "solution.commonErrorCauses.1": "Choosing B (substrate accumulation -> DNA mutation -> active-site change): Jumping from a partial relationship to a conclusion gives “substrate accumulation → DNA mutation → $active-site$ change”.\nCorrection: Changing an amino acid at the active site can affect substrate binding or catalysis, reducing activity. Substrate then accumulates and less product forms. Keep the causal order clear. Substrate accumulation does not cause the mutation.",
+        "solution.commonErrorCauses.2": "Choosing D (low product -> mutation disappears): Mistaking a partial relationship for a conclusion gives “low product → mutation disappears”.\nCorrection: Changing an amino acid at the active site can affect substrate binding or catalysis, reducing activity. Substrate then accumulates and less product forms. Keep the causal order clear. Substrate accumulation does not cause the mutation.",
+        "solution.commonErrorCauses.3": "Choosing E (mutation -> chromosome number doubles): Combining two individually plausible steps gives “mutation → chromosome number doubles”.\nCorrection: Changing an amino acid at the active site can affect substrate binding or catalysis, reducing activity. Substrate then accumulates and less product forms. Keep the causal order clear. Substrate accumulation does not cause the mutation."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-BF2B3AAC7D95",
+      "sourceHash": "70a722d5b97a92107a743280d8fbbc14346b2290957e9acdc69b6da9802e2f88",
+      "cn": {
+        "content.title": "已确认母亲携带一种伴 X 染色体隐性致病等位基因，父亲未患病。他们的下一个孩子是患病男孩的概率是多少？",
+        "content.blocks.0.text": "已确认母亲携带一种伴 X 染色体隐性致病等位基因，父亲未患病。他们的下一个孩子是患病男孩的概率是多少？",
+        "content.blocks.1.alt": "母亲为携带者、父亲未患病的潘尼特方格，图中已标出双亲的配子，后代各格留空待组合。",
+        "solution.correctSolution": "已知条件:\n- 已确认母亲携带一种伴 X 染色体隐性致病等位基因，父亲未患病。他们的下一个孩子是患病男孩的概率是多少？\n\n解题步骤:\n1. 携带者母亲传递隐性等位基因的概率为$\\frac12$。\n2. 下一个孩子是男孩的概率为$\\frac12$，未患病的父亲不会将 X 染色体传给儿子。\n3. 两个事件同时发生的概率为$\\frac12\\times\\frac12=\\frac14$。\n\n选项核对:\n- A: 额外乘了一个不需要的第三个因子$\\frac12$。\n- B: 只考虑母亲传递该等位基因的概率，遗漏了孩子是男孩的概率。\n- C: 与$1/4$相符。\n- D: 将两个独立事件的概率相加，而应相乘。\n- E: 把隐性等位基因的传递和男孩的出生都当成了必然事件。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Combining inheritance patterns, pedigrees and probabilities",
+        "solution.reviewGuidance": "List the constraints imposed by the inheritance pattern, rule out incompatible pedigrees, then calculate offspring probabilities. Aim to check sex, transmission from parents and dominance together, explaining why each alternative pattern is ruled out.",
+        "solution.correctSolution": "Given:\n- A mother is a confirmed carrier of an X-linked recessive allele and the father is unaffected. What is the probability that their next child is an affected son?\n\nSteps:\n1. The carrier mother passes the recessive allele with probability $\\frac12$.\n2. The probability that the next child is a son is $\\frac12$; the unaffected father does not give an X chromosome to a son.\n3. The probability of both events is $\\frac12\\times\\frac12=\\frac14$.\n\nChecking the options:\n- A: multiplies by an unnecessary third factor of $\\frac12$.\n- B: uses only the probability that the mother transmits the allele and omits the probability that the child is male.\n- C: matches $1/4$.\n- D: adds the probabilities of the independent events instead of multiplying them.\n- E: treats transmission of the recessive allele and the birth of a son as certain events.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A ($1/8$): An extra factor of $\\frac12$ was applied in addition to the two independent probabilities of one half.\nCorrection: For X-linked inheritance, separate the child's sex from which maternal X is passed on, then multiply the probabilities. Draw a probability tree first to avoid missing a factor.",
+        "solution.commonErrorCauses.1": "Choosing B ($1/2$): Only maternal transmission of the disease allele was considered. The probability of a son was omitted.\nCorrection: For X-linked inheritance, separate the child's sex from which maternal X is passed on, then multiply the probabilities. Draw a probability tree first to avoid missing a factor.",
+        "solution.commonErrorCauses.2": "Choosing D ($3/4$): The probabilities of mutually exclusive or independent events were added.\nCorrection: For X-linked inheritance, separate the child's sex from which maternal X is passed on, then multiply the probabilities. Draw a probability tree first to avoid missing a factor.",
+        "solution.commonErrorCauses.3": "Choosing E (1): The carrier mother does not always transmit the disease allele, and the child is not necessarily a boy.\nCorrection: For X-linked inheritance, separate the child's sex from which maternal X is passed on, then multiply the probabilities. Draw a probability tree first to avoid missing a factor."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-C4EFB032D6CB",
+      "sourceHash": "5c230f3f39620bb9e51e606715090e6ed480c65befff67164d21d1d1a0337de5",
+      "cn": {
+        "content.title": "短时间内向植物供应带标记的二氧化碳。首次在植物的碳水化合物中检测到标记是在第 2 分钟，在食草动物组织中是第 25 分钟，在食肉动物组织中是第 70 分钟。第 2 分钟至第 25 分钟之间的时间差支持哪种转移过程？",
+        "content.blocks.0.text": "短时间内向植物供应带标记的二氧化碳。首次在植物的碳水化合物中检测到标记是在第 2 分钟，在食草动物组织中是第 25 分钟，在食肉动物组织中是第 70 分钟。第 2 分钟至第 25 分钟之间的时间差支持哪种转移过程？",
+        "content.blocks.1.alt": "标记从植物碳水化合物依次转移到食草动物组织和食肉动物组织的示意图，标有首次检出时间。",
+        "content.options.0.text": "植物的呼吸作用",
+        "content.options.1.text": "食草动物取食植物，使碳由植物转入食草动物",
+        "content.options.2.text": "食肉动物的分解",
+        "content.options.3.text": "食草动物的光合作用",
+        "content.options.4.text": "从土壤向植物扩散",
+        "solution.correctSolution": "已知条件:\n- 短时间内向植物供应带标记的二氧化碳。首次在植物的碳水化合物中检测到标记是在第 2 分钟，在食草动物组织中是第 25 分钟，在食肉动物组织中是第 70 分钟。第 2 分钟至第 25 分钟之间的时间差支持哪种转移过程？\n\n解题步骤:\n1. 标记先出现在植物的碳水化合物中，随后出现在食草动物组织中。\n2. 第 2 分钟到第 25 分钟的时间差符合植物中的碳进入食草动物体内的过程。\n3. 因此证据支持食草动物取食植物这一转移过程。\n\n选项核对:\n- A: 植物呼吸会以二氧化碳形式释放标记，无法解释标记后来为何出现在食草动物组织中。\n- B: 符合食草动物取食植物所引起的碳转移。\n- C: 食肉动物的分解发生得更晚，与第 2 至第 25 分钟之间的转移不符。\n- D: 需要食草动物进行光合作用，这不可能发生。\n- E: 认为二氧化碳从土壤进入植物，但带标记的二氧化碳是直接供应给植物的。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "选择 A（植物的呼吸作用）：植物呼吸会把标记释放为二氧化碳，不能解释其后进入食草动物组织。\n修正：示踪题按标记首次出现的顺序追踪物质流。相邻两个时间点之间对应它们之间最直接的摄食或转化过程。",
+        "solution.commonErrorCauses.1": "选择 C（食肉动物的分解）：食肉动物分解发生在更后阶段，与 2 到 25 分钟不符。\n修正：示踪题按标记首次出现的顺序追踪物质流。相邻两个时间点之间对应它们之间最直接的摄食或转化过程。",
+        "solution.commonErrorCauses.2": "选择 D（食草动物的光合作用）：食草动物不能进行光合作用。\n修正：示踪题按标记首次出现的顺序追踪物质流。相邻两个时间点之间对应它们之间最直接的摄食或转化过程。",
+        "solution.commonErrorCauses.3": "选择 E（从土壤向植物扩散）：标记来源是供应给植物的二氧化碳，不是土壤向植物扩散。\n修正：示踪题按标记首次出现的顺序追踪物质流。相邻两个时间点之间对应它们之间最直接的摄食或转化过程。"
+      },
+      "en": {
+        "solution.examFocus": "Energy flow and carbon cycling in ecosystems",
+        "solution.reviewGuidance": "Label the carbon pools at both ends of each transfer and check that the arrows agree with the observed changes. Aim to distinguish the directions of carbon transfer in photosynthesis, respiration, feeding and decomposition.",
+        "solution.correctSolution": "Given:\n- A pulse of labelled carbon dioxide is supplied to plants. Label is first detected in plant carbohydrate at 2 min, in herbivore tissue at 25 min, and in carnivore tissue at 70 min. Which transfer is supported by the delay from 2 to 25 min?\n\nSteps:\n1. The label first appears in plant carbohydrates and later appears in herbivore tissue.\n2. The delay from 2 minutes to 25 minutes is consistent with plant carbon entering the herbivore.\n3. The supported transfer is therefore feeding by the herbivore on the plant.\n\nChecking the options:\n- A: uses plant respiration, which would release the label as carbon dioxide and does not explain its later appearance in herbivore tissue.\n- B: matches feeding from plants to herbivores.\n- C: uses decomposition by carnivores, a later process that does not match the 2-to-25-minute transfer.\n- D: requires photosynthesis by a herbivore, which cannot occur.\n- E: moves carbon dioxide from soil to plant even though the labelled carbon dioxide was supplied directly to the plant.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A (respiration from plants): Plant respiration releases the label as carbon dioxide and cannot explain its subsequent entry into herbivore tissue.\nCorrection: Trace material flow in the order in which the label first appears. Between successive observations, identify the most direct feeding or conversion process linking them.",
+        "solution.commonErrorCauses.1": "Choosing C (decomposition of carnivores): Decomposition of carnivores occurs later and does not fit the interval from 2 to 25 minutes.\nCorrection: Trace material flow in the order in which the label first appears. Between successive observations, identify the most direct feeding or conversion process linking them.",
+        "solution.commonErrorCauses.2": "Choosing D (photosynthesis by herbivores): Herbivores cannot photosynthesise.\nCorrection: Trace material flow in the order in which the label first appears. Between successive observations, identify the most direct feeding or conversion process linking them.",
+        "solution.commonErrorCauses.3": "Choosing E (diffusion from soil to plants): The label came from carbon dioxide supplied to the plant, not diffusion from the soil.\nCorrection: Trace material flow in the order in which the label first appears. Between successive observations, identify the most direct feeding or conversion process linking them."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-CC858794ACA9",
+      "sourceHash": "61667e43c885be746da47b503d4135d3d45a2fcc1b4abaafe539bb423ea76715",
+      "cn": {
+        "content.title": "在一段编码序列接近末端、第 8 个密码子之前的位置插入一个核苷酸。此后没有发生其他插入或缺失。下列哪种情况最可能发生？",
+        "content.blocks.0.text": "在一段编码序列接近末端、第 8 个密码子之前的位置插入一个核苷酸。此后没有发生其他插入或缺失。下列哪种情况最可能发生？",
+        "content.options.0.text": "只有第 8 个密码子改变",
+        "content.options.1.text": "第 8 个密码子之前的所有密码子都改变",
+        "content.options.2.text": "氨基酸序列不变",
+        "content.options.3.text": "恰好增加一个氨基酸，之后所有密码子均不变",
+        "content.options.4.text": "从插入点起，阅读框发生改变",
+        "solution.examFocus": "DNA 信息传递、复制与表达结果的推断",
+        "solution.reviewGuidance": "复习任务：按照 DNA 或链的初始状态、中间过程和最终分子产物的顺序逐步追踪信息，不跳过中间阶段。达标标准：能在整个推导中保持方向、代次和分子数量一致。",
+        "solution.correctSolution": "已知条件:\n- 在一段编码序列接近末端、第 8 个密码子之前的位置插入一个核苷酸。此后没有发生其他插入或缺失。下列哪种情况最可能发生？\n\n解题步骤:\n1. 插入一个碱基（$one-base$），插入的碱基数不是三的倍数。\n2. 从插入点起，阅读框发生移位。\n3. 上游密码子保持不变。\n\n选项核对:\n- A: 认为阅读框不变的插入点上游也会出现氨基酸变化，得出“只有第 8 个密码子改变”的结论，但从插入点开始，阅读框就会改变。\n- B: 把插入三个碱基当作移码突变，得出“第 8 个密码子之前的所有密码子都改变”的结论，但从插入点开始，阅读框就会改变。\n- C: 忽略了终止密码子，得出“$amino-acid$序列不变”的结论，但从插入点开始，阅读框就会改变。\n- D: 将局部看似合理的说法拼在一起，未结合完整的生物学机制核对，得出“恰好增加一个氨基酸，之后所有密码子均不变”的结论，但从插入点开始，阅读框就会改变。\n- E: 符合从插入点起阅读框发生改变的情况。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A（只有第 8 个密码子改变）：把一个局部成立的关系直接当成最终结论，因而误选了“只有第 8 个密码子改变”。\n修正：编码区插入一个碱基会从插入点起改变后续密码子的分组，直到遇到终止密码子；插入点之前的密码子不受影响。判断影响范围时应按三个碱基重新分组，不能只看插入附近一个密码子。",
+        "solution.commonErrorCauses.1": "选择 B（第 8 个密码子之前的所有密码子都改变）：把局部关系当成了充分条件，因而误选了“第 8 个密码子之前的所有密码子都改变”。\n修正：编码区插入一个碱基会从插入点起改变后续密码子的分组，直到遇到终止密码子；插入点之前的密码子不受影响。判断影响范围时应按三个碱基重新分组，不能只看插入附近一个密码子。",
+        "solution.commonErrorCauses.2": "选择 C（氨基酸序列不变）：漏掉一个仍然有效的条件，因而误选了“$amino-acid$ 序列不变”。\n修正：编码区插入一个碱基会从插入点起改变后续密码子的分组，直到遇到终止密码子；插入点之前的密码子不受影响。判断影响范围时应按三个碱基重新分组，不能只看插入附近一个密码子。",
+        "solution.commonErrorCauses.3": "选择 D（恰好增加一个氨基酸，之后所有密码子均不变）：把两个局部成立的步骤直接拼成结论，因而误选了“恰好增加一个氨基酸，之后所有密码子均不变”。\n修正：编码区插入一个碱基会从插入点起改变后续密码子的分组，直到遇到终止密码子；插入点之前的密码子不受影响。判断影响范围时应按三个碱基重新分组，不能只看插入附近一个密码子。"
+      },
+      "en": {
+        "solution.examFocus": "Inferring outcomes of DNA information transfer, replication and expression",
+        "solution.reviewGuidance": "Follow the DNA or strand from its initial state through every intermediate step to the final molecular products. Aim to keep direction, generation and molecule counts consistent throughout.",
+        "solution.correctSolution": "Given:\n- One nucleotide is inserted near the end of a coding sequence, before codon 8. No second insertion or deletion occurs. Which statement is most likely?\n\nSteps:\n1. A $one-base$ insertion is not a multiple of three.\n2. It shifts the reading frame from the insertion onward.\n3. Upstream codons remain unchanged.\n\nChecking the options:\n- A: This option changes amino acids upstream of the insertion site, where the reading frame is unchanged. This leads to only codon 8 changes, but it shifts the reading frame from the insertion onward.\n- B: This option treats a three-base insertion as a frameshift. This leads to all codons before codon 8 change, but it shifts the reading frame from the insertion onward.\n- C: This option ignores the stop codon. This leads to the $amino-acid$ sequence is unchanged, but it shifts the reading frame from the insertion onward.\n- D: This option combines locally plausible statements without checking them against the complete biological mechanism. This leads to exactly one amino acid is added and all later codons are unchanged, but it shifts the reading frame from the insertion onward.\n- E: matches the reading frame changes from the insertion onward.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A (only codon 8 changes): Treating a partial relationship as conclusive leads to the claim that only codon 8 changes.\nCorrection: Inserting one base in the coding region changes codon grouping from the insertion until a stop codon is reached. Earlier codons are unaffected. Regroup bases in threes to assess the extent of the change, rather than looking only at the nearest codon.",
+        "solution.commonErrorCauses.1": "Choosing B (all codons before codon 8 change): Treating a partial relationship as sufficient leads to the claim that all codons before codon 8 change.\nCorrection: Inserting one base in the coding region changes codon grouping from the insertion until a stop codon is reached. Earlier codons are unaffected. Regroup bases in threes to assess the extent of the change, rather than looking only at the nearest codon.",
+        "solution.commonErrorCauses.2": "Choosing C (the amino-acid sequence is unchanged): Overlooking a relevant condition leads to the claim that the $amino-acid$ sequence is unchanged.\nCorrection: Inserting one base in the coding region changes codon grouping from the insertion until a stop codon is reached. Earlier codons are unaffected. Regroup bases in threes to assess the extent of the change, rather than looking only at the nearest codon.",
+        "solution.commonErrorCauses.3": "Choosing D (exactly one amino acid is added and all later codons are unchanged): Combining two individually plausible steps leads to the claim that exactly one amino acid is added and all later codons are unchanged.\nCorrection: Inserting one base in the coding region changes codon grouping from the insertion until a stop codon is reached. Earlier codons are unaffected. Regroup bases in threes to assess the extent of the change, rather than looking only at the nearest codon."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-D015E8EA146F",
+      "sourceHash": "b7f7e88cbcbd67304258476691ed0ccc842cf2cc9151aa7111a35f3011ddb23e",
+      "cn": {
+        "content.title": "在一个密闭的瓶中生态系统里，关灯后氧气浓度下降，二氧化碳浓度上升。植物和动物细胞一定都在继续进行哪种过程？",
+        "content.blocks.0.text": "在一个密闭的瓶中生态系统里，关灯后氧气浓度下降，二氧化碳浓度上升。植物和动物细胞一定都在继续进行哪种过程？",
+        "content.blocks.1.alt": "密闭瓶中生态系统示意图，显示关灯后植物周围的氧气浓度下降、二氧化碳浓度上升。",
+        "content.options.0.text": "光合作用",
+        "content.options.1.text": "蒸腾作用",
+        "content.options.2.text": "有氧呼吸",
+        "content.options.3.text": "固氮作用",
+        "content.options.4.text": "主动吸收二氧化碳",
+        "solution.correctSolution": "已知条件:\n- 在一个密闭的瓶中生态系统里，关灯后氧气浓度下降，二氧化碳浓度上升。植物和动物细胞一定都在继续进行哪种过程？\n\n解题步骤:\n1. 关灯后，光合作用停止或大幅减弱。\n2. 氧气减少、二氧化碳增加，说明细胞仍在消耗氧气并释放二氧化碳。\n3. 因此植物和动物细胞都在继续进行有氧呼吸。\n\n选项核对:\n- A: 认为黑暗中仍有光合作用，但这不能产生观测到的气体变化。\n- B: 蒸腾作用不是动物细胞的生理过程，也不能解释二氧化碳增加。\n- C: 符合有氧呼吸的特征。\n- D: 固氮并非所有植物和动物细胞共有的过程。\n- E: 主动吸收二氧化碳并非动物细胞共有的过程。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A（光合作用）：无光条件下光合作用不能持续造成所示变化。\n修正：密闭系统气体变化先对应到反应物和产物。氧下降、二氧化碳上升共同指向有氧呼吸。",
+        "solution.commonErrorCauses.1": "选择 B（蒸腾作用）：蒸腾不是动物细胞过程，也不能解释二氧化碳增加。\n修正：密闭系统气体变化先对应到反应物和产物。氧下降、二氧化碳上升共同指向有氧呼吸。",
+        "solution.commonErrorCauses.2": "选择 D（固氮作用）：固氮并非所有植物和动物细胞共同过程。\n修正：密闭系统气体变化先对应到反应物和产物。氧下降、二氧化碳上升共同指向有氧呼吸。",
+        "solution.commonErrorCauses.3": "选择 E（主动吸收二氧化碳）：主动吸收二氧化碳不是动物细胞的共同过程。\n修正：密闭系统气体变化先对应到反应物和产物。氧下降、二氧化碳上升共同指向有氧呼吸。"
+      },
+      "en": {
+        "solution.examFocus": "Energy flow and carbon cycling in ecosystems",
+        "solution.reviewGuidance": "Label the carbon pools at both ends of each transfer and check that the arrows agree with the observed changes. Aim to distinguish the directions of carbon transfer in photosynthesis, respiration, feeding and decomposition.",
+        "solution.correctSolution": "Given:\n- In a sealed bottle ecosystem, switching off the light causes oxygen concentration to fall and carbon dioxide concentration to rise. Which process is certainly continuing in both plant and animal cells?\n\nSteps:\n1. When the light is switched off, photosynthesis stops or decreases greatly.\n2. The fall in oxygen and rise in carbon dioxide show that cells continue to consume oxygen and release carbon dioxide.\n3. Both plant and animal cells therefore continue aerobic respiration.\n\nChecking the options:\n- A: uses photosynthesis in darkness, which cannot produce the observed gas changes.\n- B: uses transpiration, which is not an animal-cell process and does not explain the increase in carbon dioxide.\n- C: matches aerobic respiration.\n- D: uses nitrogen fixation, which is not a process shared by all plant and animal cells.\n- E: uses active carbon dioxide uptake, which is not a shared process of animal cells.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A (photosynthesis): Without light, photosynthesis cannot continue to produce the observed changes.\nCorrection: Relate gas changes in a sealed system to reactants and products. Falling oxygen and rising carbon dioxide together indicate aerobic respiration.",
+        "solution.commonErrorCauses.1": "Choosing B (transpiration): Transpiration does not occur in animal cells and cannot explain the increase in carbon dioxide.\nCorrection: Relate gas changes in a sealed system to reactants and products. Falling oxygen and rising carbon dioxide together indicate aerobic respiration.",
+        "solution.commonErrorCauses.2": "Choosing D (nitrogen fixation): Nitrogen fixation is not shared by all plant and animal cells.\nCorrection: Relate gas changes in a sealed system to reactants and products. Falling oxygen and rising carbon dioxide together indicate aerobic respiration.",
+        "solution.commonErrorCauses.3": "Choosing E (active uptake of carbon dioxide): Active carbon dioxide uptake is not common to animal cells.\nCorrection: Relate gas changes in a sealed system to reactants and products. Falling oxygen and rising carbon dioxide together indicate aerobic respiration."
+      }
+    },
+    {
+      "code": "ESAT-BIO-AI-ESAT-BIOLOGY-D4E8F3AFDA16",
+      "sourceHash": "3484e1f236f42581eb4ab94e749bc39e6de3d5b8389c1b0e7a4b24fb01a05ab8",
+      "cn": {
+        "content.title": "一次突变并未改变某基因的编码序列。该基因的 mRNA 含量仅在肝细胞中下降，在肌细胞和神经细胞中保持正常。最可能受影响的是哪个部位？",
+        "content.blocks.0.text": "一次突变并未改变某基因的编码序列。该基因的 mRNA 含量仅在肝细胞中下降，在肌细胞和神经细胞中保持正常。最可能受影响的是哪个部位？",
+        "content.options.0.text": "通用遗传密码",
+        "content.options.1.text": "蛋白质活性位点",
+        "content.options.2.text": "一个着丝粒",
+        "content.options.3.text": "每个核糖体",
+        "content.options.4.text": "具有组织特异性调控作用的增强子",
+        "solution.correctSolution": "已知条件:\n- 一次突变并未改变某基因的编码序列。该基因的 mRNA 含量仅在肝细胞中下降，在肌细胞和神经细胞中保持正常。最可能受影响的是哪个部位？\n\n解题步骤:\n1. 这种影响具有组织特异性（$tissue-specific$），发生在 mRNA 层面。\n2. 编码序列没有改变，排除了错义突变机制。\n3. 肝脏特异性（$liver-specific$）调控元件最符合这一情况。\n\n选项核对:\n- A: 选择了通用启动子缺失，得出“通用遗传密码”的结论，但编码序列不变排除了错义突变机制。\n- B: 推断氨基酸发生改变，得出“蛋白质活性位点”的结论，但编码序列不变排除了错义突变机制。\n- C: 忽略了未受影响的组织，得出“一个着丝粒”的结论，但编码序列不变排除了错义突变机制。\n- D: 将局部看似合理的说法拼在一起，未结合完整的生物学机制核对，得出“每个核糖体”的结论，但编码序列不变排除了错义突变机制。\n- E: 符合具有组织特异性调控作用的增强子。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A（通用遗传密码）：把一个局部成立的关系直接当成最终结论，因而误选了“通用遗传密码”。\n修正：编码序列正常且只有肝细胞的 mRNA 下降，说明异常更可能位于控制肝脏表达的调控元件，而不是所有组织共用的编码区。定位调控突变时要同时使用“哪些组织受影响”和“哪个分子层级改变”。",
+        "solution.commonErrorCauses.1": "选择 B（蛋白质活性位点）：把一个局部成立的关系直接当成最终结论，因而误选了“蛋白质活性位点”。\n修正：编码序列正常且只有肝细胞的 mRNA 下降，说明异常更可能位于控制肝脏表达的调控元件，而不是所有组织共用的编码区。定位调控突变时要同时使用“哪些组织受影响”和“哪个分子层级改变”。",
+        "solution.commonErrorCauses.2": "选择 C（一个着丝粒）：漏掉一个仍然有效的条件，因而误选了“一个着丝粒”。\n修正：编码序列正常且只有肝细胞的 mRNA 下降，说明异常更可能位于控制肝脏表达的调控元件，而不是所有组织共用的编码区。定位调控突变时要同时使用“哪些组织受影响”和“哪个分子层级改变”。",
+        "solution.commonErrorCauses.3": "选择 D（每个核糖体）：把两个局部成立的步骤直接拼成结论，因而误选了“每个核糖体”。\n修正：编码序列正常且只有肝细胞的 mRNA 下降，说明异常更可能位于控制肝脏表达的调控元件，而不是所有组织共用的编码区。定位调控突变时要同时使用“哪些组织受影响”和“哪个分子层级改变”。"
+      },
+      "en": {
+        "solution.examFocus": "Effects of gene mutations on protein structure and function",
+        "solution.reviewGuidance": "Trace the chain from mutation to molecular change, altered protein structure or function, and measurable phenotype. Aim to locate nucleotides, codons and amino acids separately without confusing their numbering.",
+        "solution.correctSolution": "Given:\n- A mutation leaves a gene's coding sequence unchanged. Its mRNA falls only in liver cells, while mRNA in muscle and nerve cells is normal. Which site is most plausibly affected?\n\nSteps:\n1. The effect is $tissue-specific$ and occurs at mRNA level.\n2. An unchanged coding sequence excludes a missense mechanism.\n3. A $liver-specific$ regulatory element best fits.\n\nChecking the options:\n- A: This option assumes deletion of a universal promoter. This leads to the universal genetic code, but an unchanged coding sequence excludes a missense mechanism.\n- B: This option infers an amino-acid change. This leads to the protein active site, but an unchanged coding sequence excludes a missense mechanism.\n- C: This option would ignore unaffected tissues. This leads to a centromere, but an unchanged coding sequence excludes a missense mechanism.\n- D: This option combines locally plausible statements without checking them against the complete biological mechanism. This leads to every ribosome, but an unchanged coding sequence excludes a missense mechanism.\n- E: matches a tissue-specific regulatory enhancer.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A (the universal genetic code): Treating a partial relationship as conclusive leads to choosing the universal genetic code.\nCorrection: An unchanged coding sequence and a fall in mRNA confined to liver cells point to a regulatory element controlling liver expression rather than the coding region shared by all tissues. Consider both the tissues affected and the molecular level of the change.",
+        "solution.commonErrorCauses.1": "Choosing B (the protein active site): Inferring a final answer from a partial relationship leads to choosing the protein active site.\nCorrection: An unchanged coding sequence and a fall in mRNA confined to liver cells point to a regulatory element controlling liver expression rather than the coding region shared by all tissues. Consider both the tissues affected and the molecular level of the change.",
+        "solution.commonErrorCauses.2": "Choosing C (a centromere): Ignoring a relevant condition leads to choosing a centromere.\nCorrection: An unchanged coding sequence and a fall in mRNA confined to liver cells point to a regulatory element controlling liver expression rather than the coding region shared by all tissues. Consider both the tissues affected and the molecular level of the change.",
+        "solution.commonErrorCauses.3": "Choosing D (every ribosome): Combining two individually plausible steps leads to choosing every ribosome.\nCorrection: An unchanged coding sequence and a fall in mRNA confined to liver cells point to a regulatory element controlling liver expression rather than the coding region shared by all tissues. Consider both the tissues affected and the molecular level of the change."
+      }
+    }
+  ]
+}

@@ -1,0 +1,769 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "150000",
+  "questions": [
+    {
+      "code": "BIO-MOCK-ADAPT-E01-001-R7-FINAL-20260818",
+      "sourceHash": "3eecf847dd5e06b45d82c9996fe3c4bf90fec624b9ed4204ee3746bc96906022",
+      "cn": {
+        "content.title": "两个相互隔离的甲虫种群中，抗性等位基因 R 的初始频率均为 0.12。接触杀虫剂后，R 能提高甲虫的存活率，但在没有杀虫剂时，R 会使甲虫的生长略微减慢。",
+        "content.blocks.0.text": "两个相互隔离的甲虫种群中，抗性等位基因 R 的初始频率均为 0.12。接触杀虫剂后，R 能提高甲虫的存活率，但在没有杀虫剂时，R 会使甲虫的生长略微减慢。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪项结论最能解释图中等位基因频率的变化？",
+        "content.options.0.text": "杀虫剂使每只接触它的甲虫的等位基因 S 都突变为 R。",
+        "content.options.1.text": "在使用杀虫剂的种群中，携带 R 的甲虫更容易存活并繁殖，因此 R 的频率升高。",
+        "content.options.2.text": "甲虫个体学会了耐受杀虫剂，并将这种后天获得的耐受性传给后代。",
+        "content.options.3.text": "杀虫剂消除了选择压力，使 R 的频率仅凭偶然因素升高。",
+        "content.options.4.text": "图像证明 R 在所有环境中都能提高繁殖成功率。",
+        "solution.examFocus": "考查重点：解读等位基因频率的不同变化趋势，将环境选择压力与存活和繁殖差异，以及随环境而变的适合度代价联系起来。",
+        "solution.correctSolution": "已知条件：\n- 两个相互隔离的甲虫种群中，抗性等位基因 R 的初始频率均为 0.12。接触杀虫剂后，R 能提高甲虫的存活率，但在没有杀虫剂时，R 会使甲虫的生长略微减慢。\n- 哪项结论最能解释图中等位基因频率的变化？\n\n必要推理：\n1. 处理前 R 已存在。\n2. 有杀虫剂时 R 能提高存活率，没有杀虫剂时却会带来代价。\n3. 只有处理组中 R 的频率持续上升。\n4. 种群中已经存在可遗传的变异。\n5. 接触杀虫剂会造成存活和繁殖上的差异。\n6. 携带 R 的个体对后代的贡献更大，使 R 的频率逐代提高。\n7. 在使用杀虫剂的特定环境中，自然选择有利于 R。\n\n逐项核对：\n选项 A：杀虫剂使每只接触它的甲虫的等位基因 S 都突变为 R —— 把选择误当成了定向突变。\n选项 B：在使用杀虫剂的种群中，携带 R 的甲虫更容易存活并繁殖，因此 R 的频率升高 —— 正确。独立推导后只有选项 B 符合，其他选项均可根据各自的错误原因排除。\n选项 C：甲虫个体学会了耐受杀虫剂，并将这种后天获得的耐受性传给后代 —— 认为后天获得的性状可以遗传。\n选项 D：杀虫剂消除了选择压力，使 R 的频率仅凭偶然因素升高 —— 颠倒了杀虫剂的作用。\n选项 E：图像证明 R 在所有环境中都能提高繁殖成功率 —— 把特定环境下的优势推广到了所有环境。\n\n结论：\n正确答案为 B：在使用杀虫剂的种群中，携带 R 的甲虫更容易存活并繁殖，因此 R 的频率升高。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：把选择误当成了定向突变。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：认为后天获得的性状可以遗传。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：颠倒了杀虫剂的作用。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：把特定环境下的优势推广到了所有环境。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Interpret contrasting allele-frequency trends and connect an environmental selection pressure to differential survival, reproduction, and an environment-dependent fitness cost.",
+        "solution.reviewGuidance": "Natural selection acts on existing genetic variation. Look for equal initial frequencies, treated and untreated groups and the effect of the allele on fitness. For antibiotic resistance or camouflage, link differences in survival to reproductive contribution and changes in allele frequency. A single observed trend cannot establish an advantage in all environments. Check whether R existed before treatment, why its frequency rose in the treated group and why the untreated group argues against a universal advantage.",
+        "solution.correctSolution": "Given information:\n- A resistance allele, R, was initially present at a frequency of 0.12 in each of two isolated beetle populations. R increases survival after exposure to an insecticide but slightly reduces growth when the insecticide is absent.\n- Which conclusion best explains the change in allele frequency shown?\n\nNecessary reasoning:\n1. R existed before treatment\n2. R improves survival under insecticide but has a cost without it\n3. Only the treated population shows a sustained rise in R frequency\n4. Heritable variation is already present.\n5. Insecticide exposure creates differential survival and reproduction.\n6. Greater reproductive contribution by R carriers raises R frequency across generations.\n7. Natural selection favours R specifically in the treated environment.\n\nOption-by-option check:\nOption A: The insecticide caused allele S to mutate into R in every exposed beetle. — treats selection as directed mutation.\nOption B: Beetles carrying R were more likely to survive and reproduce in the treated population, so R became more frequent. — Correct. The independent derivation selects only option B; all other visible options are rejected by their recorded mechanisms.\nOption C: Individual beetles learned to tolerate the insecticide and passed this acquired tolerance to their offspring. — invokes inheritance of an acquired characteristic.\nOption D: The insecticide removed selection pressure, allowing R to increase by chance alone. — reverses the role of the insecticide.\nOption E: The graph proves that R increases reproductive success in every environment. — generalises a context-dependent advantage to all environments.\n\nConclusion:\nThe correct answer is B: Beetles carrying R were more likely to survive and reproduce in the treated population, so R became more frequent.",
+        "solution.commonErrorCauses.0": "Option A: treats selection as directed mutation.",
+        "solution.commonErrorCauses.1": "Option C: invokes inheritance of an acquired characteristic.",
+        "solution.commonErrorCauses.2": "Option D: reverses the role of the insecticide.",
+        "solution.commonErrorCauses.3": "Option E: generalises a context-dependent advantage to all environments."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-002-R7-FINAL-20260818",
+      "sourceHash": "4053771e37d4d0cf68dc87442ebffe02a8474e02ec1245d57b1c951a96a1345a",
+      "cn": {
+        "content.title": "两个体积相等的隔室由一层允许氧气通过的膜隔开。图中的点表示实验开始时的氧分子。",
+        "content.blocks.0.text": "两个体积相等的隔室由一层允许氧气通过的膜隔开。图中的点表示实验开始时的氧分子。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "如果温度保持不变，以下哪种说法描述了将会发生的现象？",
+        "content.options.0.text": "氧分子从 P 向 Q 净移动，直到两侧浓度相等。之后分子继续以相同的速率双向移动。",
+        "content.options.1.text": "浓度一旦相等，所有氧分子就会停止运动。",
+        "content.options.2.text": "由于 Q 中起初的分子较少，氧分子会从 Q 向 P 净移动。",
+        "content.options.3.text": "只有水能通过膜，因此氧分子的分布不变。",
+        "content.options.4.text": "利用 ATP 将氧气从 P 泵入 Q，直到 Q 中浓度更高。",
+        "solution.examFocus": "考查重点：根据相同体积内的分子数判断浓度梯度，区分净扩散和平衡时仍在继续的双向运动。",
+        "solution.correctSolution": "已知条件：\n- 两个体积相等的隔室由一层允许氧气通过的膜隔开。图中的点表示实验开始时的氧分子。\n- 如果温度保持不变，以下哪种说法描述了将会发生的现象？\n\n必要推理：\n1. 两个隔室的体积相等。\n2. P 中氧气的初始浓度较高。\n3. 氧气可以通过这层膜。\n4. 氧分子会随机地向两个方向运动。\n5. P 中浓度较高，因此最初从 P 到 Q 的通量较大。\n6. 浓度相等时，两个方向的通量相等，但分子仍在运动。\n7. 扩散使系统达到动态平衡，分子运动并未停止。\n\n逐项核对：\n选项 A：氧分子从 P 向 Q 净移动，直到两侧浓度相等。之后分子继续以相同的速率双向移动 —— 正确。独立推导后只有选项 A 符合，其他选项均可根据各自的错误原因排除。\n选项 B：浓度一旦相等，所有氧分子就会停止运动 —— 把净移动为零等同于分子停止运动。\n选项 C：由于 Q 中起初的分子较少，氧分子会从 Q 向 P 净移动 —— 把粒子的移动方向写成了从低浓度到高浓度。\n选项 D：只有水能通过膜，因此氧分子的分布不变 —— 忽略了题中说明氧气能通过膜的条件。\n选项 E：利用 ATP 将氧气从 P 泵入 Q，直到 Q 中浓度更高 —— 在没有载体或能量输入的情况下引入了由 ATP 驱动的主动运输。\n\n结论：\n正确答案为 A：氧分子从 P 向 Q 净移动，直到两侧浓度相等。之后分子继续以相同的速率双向移动。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：把净移动为零等同于分子停止运动。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：把粒子的移动方向写成了从低浓度到高浓度。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：忽略了题中说明氧气能通过膜的条件。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：在没有载体或能量输入的情况下引入了由 ATP 驱动的主动运输。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Use molecule counts in equal volumes to identify a concentration gradient, then distinguish net diffusion from continuing two-way motion at equilibrium.",
+        "solution.reviewGuidance": "Focus on simple diffusion and dynamic equilibrium. For equal volumes separated by a permeable membrane, compare particle numbers to infer concentrations and the direction of net flux. This applies to gases and solutes. With unequal volumes, counts alone are insufficient. With an impermeable membrane, equilibrium cannot be inferred. Identify the side with the higher initial concentration, the direction of net movement and whether molecules still move at equilibrium.",
+        "solution.correctSolution": "Given information:\n- Two equal-volume compartments are separated by a membrane that is permeable to oxygen. The dots represent oxygen molecules at the start of the investigation.\n- Which statement describes what will occur if temperature remains constant?\n\nNecessary reasoning:\n1. The compartments have equal volume\n2. P has the higher initial oxygen concentration\n3. The membrane is permeable to oxygen\n4. Random oxygen movement occurs in both directions.\n5. The larger concentration in P gives a greater P-to-Q flux initially.\n6. At equal concentration, opposing fluxes are equal but molecular motion continues.\n7. Diffusion produces dynamic equilibrium, not cessation of movement.\n\nOption-by-option check:\nOption A: There is net movement of oxygen from P to Q until the concentrations are equal; molecules then continue moving in both directions at equal rates. — Correct. The independent derivation selects only option A; all other visible options are rejected by their recorded mechanisms.\nOption B: All oxygen molecules stop moving as soon as the concentrations become equal. — equates zero net movement with zero molecular movement.\nOption C: There is net movement of oxygen from Q to P because Q initially contains fewer molecules. — moves particles from low to high concentration.\nOption D: Only water can cross the membrane, so the oxygen distribution does not change. — ignores the stated oxygen permeability.\nOption E: Oxygen is pumped from P to Q using ATP until Q has the higher concentration. — adds ATP-driven active transport without carriers or energy input.\n\nConclusion:\nThe correct answer is A: There is net movement of oxygen from P to Q until the concentrations are equal; molecules then continue moving in both directions at equal rates.",
+        "solution.commonErrorCauses.0": "Option B: equates zero net movement with zero molecular movement.",
+        "solution.commonErrorCauses.1": "Option C: moves particles from low to high concentration.",
+        "solution.commonErrorCauses.2": "Option D: ignores the stated oxygen permeability.",
+        "solution.commonErrorCauses.3": "Option E: adds ATP-driven active transport without carriers or energy input."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-003-R7-FINAL-20260818",
+      "sourceHash": "9014edf731f8263ac92dcab19449f69362d064db538f8e435494685382f635ea",
+      "cn": {
+        "content.title": "在一份双链 DNA 样品中，$34\\%$的核苷酸含有鸟嘌呤。",
+        "content.blocks.0.text": "在一份双链 DNA 样品中，$34\\%$的核苷酸含有鸟嘌呤。",
+        "content.blocks.1.text": "含有胸腺嘧啶的核苷酸占百分之几？",
+        "solution.examFocus": "考查重点：应用查加夫法则中双链 DNA 互补碱基含量相等的关系，区分一对互补碱基的总占比和单种碱基的占比。",
+        "solution.reviewGuidance": "知识点是双链 DNA 的碱基比例关系。识别到“双链”后先写 $G=C$、$A=T$，再按 $100\\%$ 分配；可迁移到给 A、T 或某一互补碱基总量的题，但单链核酸不能直接套用两对比例。自检时把四种碱基百分比列出并确认总和为 $100\\%$，同时确认 $34\\%$ 配给的是 C 而不是 T。",
+        "solution.correctSolution": "已知条件：\n- 在一份双链 DNA 样品中，$34\\%$的核苷酸含有鸟嘌呤。\n- 含有胸腺嘧啶的核苷酸占百分之几？\n\n必要推理：\n1. 双链 DNA 中 G 与 C 的百分比相等，A 与 T 的百分比也相等。\n2. G 占$34\\%$。\n3. C 也占$34\\%$，因此 G 和 C 合计占$68\\%$。\n4. 其余的$32\\%$由 A 和 T 共同占据。\n5. A 和 T 含量相同，所以 T 占$16\\%$。\n6. 胸腺嘧啶的百分比为$16\\%$。\n\n逐项核对：\n选项 A：$16\\%$ —— 正确。独立推导后只有选项 A 符合，其他选项均可根据各自的错误原因排除。\n选项 B：$32\\%$ —— 把剩余的 A 和 T 的总占比全部算作胸腺嘧啶的占比。\n选项 C：$34\\%$ —— 认为胸腺嘧啶与鸟嘌呤的含量相等。\n选项 D：$66\\%$ —— 只从$100\\%$中减去了 G 的占比。\n选项 E：$8\\%$ —— 将剩余的 A 和 T 的总占比除以四。\n\n结论：\n正确答案为 A：$16\\%$。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：把剩余的 A 和 T 的总占比全部算作胸腺嘧啶的占比。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：认为胸腺嘧啶与鸟嘌呤的含量相等。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：只从$100\\%$中减去了 G 的占比。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：将剩余的 A 和 T 的总占比除以四。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Apply Chargaff's base-pair equality to a double-stranded DNA percentage and separate the complementary-pair total from one base's share.",
+        "solution.reviewGuidance": "For double-stranded DNA, first write $G=C$ and $A=T$, then allocate the full $100\\%$. The same approach works for a given proportion of A, T or a complementary pair. Do not assume both equalities for single-stranded nucleic acids. List the four percentages, check they total $100\\%$ and confirm that $34\\%$ is assigned to C rather than T.",
+        "solution.correctSolution": "Given information:\n- In a sample of double-stranded DNA, $34\\%$ of the nucleotides contain guanine.\n- What percentage of the nucleotides contain thymine?\n\nNecessary reasoning:\n1. Double-stranded DNA has equal percentages of G and C and equal percentages of A and T\n2. G is $34\\%$\n3. C is also $34\\%$, so G and C together are $68\\%$.\n4. A and T together make up the remaining $32\\%$.\n5. A and T are equal, so T is $16\\%$.\n6. The thymine percentage is $16\\%$.\n\nOption-by-option check:\nOption A: $16\\%$ — Correct. The independent derivation selects only option A; all other visible options are rejected by their recorded mechanisms.\nOption B: $32\\%$ — assigns the entire A+T remainder to thymine.\nOption C: $34\\%$ — sets thymine equal to guanine.\nOption D: $66\\%$ — subtracts only G from $100\\%$.\nOption E: $8\\%$ — divides the A+T remainder by four.\n\nConclusion:\nThe correct answer is A: $16\\%$.",
+        "solution.commonErrorCauses.0": "Option B: assigns the entire A+T remainder to thymine.",
+        "solution.commonErrorCauses.1": "Option C: sets thymine equal to guanine.",
+        "solution.commonErrorCauses.2": "Option D: subtracts only G from $100\\%$.",
+        "solution.commonErrorCauses.3": "Option E: divides the A+T remainder by four."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-004-R7-FINAL-20260818",
+      "sourceHash": "7a81b066e37ff376e8938a94e80073fde64b4d46adb17f920a2db8cdce920216",
+      "cn": {
+        "content.title": "图中简要展示了血糖浓度升高后的负反馈反应。",
+        "content.blocks.0.text": "图中简要展示了血糖浓度升高后的负反馈反应。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪一项正确指出了激素 X 及其作用？",
+        "content.options.0.text": "X 是胰岛素，能促进体细胞摄取葡萄糖和肝脏合成糖原。",
+        "content.options.1.text": "X 是胰岛素，能促进肝脏分解糖原并释放葡萄糖。",
+        "content.options.2.text": "X 是胰高血糖素，能促进餐后体细胞摄取葡萄糖。",
+        "content.options.3.text": "X 是胰高血糖素，能使胰腺停止监测血糖。",
+        "content.options.4.text": "X 是肾上腺素，能将葡萄糖直接转化为胰岛素。",
+        "solution.examFocus": "考查重点：沿血糖负反馈回路，从 β 细胞感知变化，追踪到胰岛素促进细胞摄取葡萄糖和储存糖原的反应。",
+        "solution.reviewGuidance": "知识点是血糖负反馈中刺激、分泌细胞、激素和效应的对应。看到“餐后/血糖升高 + β 细胞”应立即锁定胰岛素，并验证效应必须让血糖下降；迁移到低血糖情境时激素会换成胰高血糖素，不能机械套用。自检沿箭头读一遍：初始偏差、X 的来源、靶细胞作用以及最终方向是否都构成负反馈。",
+        "solution.correctSolution": "已知条件：\n- 图中简要展示了血糖浓度升高后的负反馈反应。\n- 哪一项正确指出了激素 X 及其作用？\n\n必要推理：\n1. 最初的变化是血糖升高。\n2. 反应使血糖回到设定范围附近。\n3. 起调节作用的激素必须能降低血糖。\n4. 血糖升高时，胰岛 β 细胞释放胰岛素。\n5. 胰岛素促进细胞摄取葡萄糖和合成糖原。\n6. X 是胰岛素，所述细胞和肝脏反应都能降低血糖。\n\n逐项核对：\n选项 A：X 是胰岛素，能促进体细胞摄取葡萄糖和肝脏合成糖原 —— 正确。独立推导后只有选项 A 符合，其他选项均可根据各自的错误原因排除。\n选项 B：X 是胰岛素，能促进肝脏分解糖原并释放葡萄糖 —— 把胰高血糖素促进糖原分解的作用归给了胰岛素。\n选项 C：X 是胰高血糖素，能促进餐后体细胞摄取葡萄糖 —— 误用胰高血糖素来调节过高的血糖。\n选项 D：X 是胰高血糖素，能使胰腺停止监测血糖 —— 取消了监测环节，未纠正发生偏离的变量。\n选项 E：X 是肾上腺素，能将葡萄糖直接转化为胰岛素 —— 凭空假设葡萄糖可直接转化为胰岛素。\n\n结论：\n正确答案为 A：X 是胰岛素，能促进体细胞摄取葡萄糖和肝脏合成糖原。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：把胰高血糖素促进糖原分解的作用归给了胰岛素。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：误用胰高血糖素来调节过高的血糖。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：取消了监测环节，未纠正发生偏离的变量。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：凭空假设葡萄糖可直接转化为胰岛素。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Trace the blood-glucose negative-feedback loop from the beta-cell sensor to insulin's cellular uptake and glycogen-storage responses.",
+        "solution.reviewGuidance": "Match the stimulus, secretory cells, hormone and effect in blood glucose negative feedback. Raised glucose after a meal and beta cells point to insulin. Check that the response lowers blood glucose. Low glucose involves glucagon, so do not reuse the same answer automatically. Follow the arrows and check that the initial deviation, source of X, effect on target cells and final direction form a negative feedback loop.",
+        "solution.correctSolution": "Given information:\n- The diagram shows a simplified negative-feedback response after blood glucose concentration rises.\n- Which option correctly identifies hormone X and its effect?\n\nNecessary reasoning:\n1. The initial disturbance is raised blood glucose\n2. The response returns blood glucose towards its set range\n3. A corrective hormone must lower blood glucose.\n4. Insulin is released by pancreatic beta cells when blood glucose rises.\n5. Insulin promotes cellular glucose uptake and glycogen formation.\n6. X is insulin and the stated cellular and liver effects lower blood glucose.\n\nOption-by-option check:\nOption A: X is insulin; it increases glucose uptake by body cells and glycogen formation in the liver. — Correct. The independent derivation selects only option A; all other visible options are rejected by their recorded mechanisms.\nOption B: X is insulin; it stimulates glycogen breakdown and glucose release by the liver. — assigns glucagon-like glycogen breakdown to insulin.\nOption C: X is glucagon; it increases glucose uptake by body cells after a meal. — uses glucagon for a high-glucose correction.\nOption D: X is glucagon; it causes the pancreas to stop monitoring blood glucose. — removes the monitoring component instead of correcting the variable.\nOption E: X is adrenaline; it converts glucose directly into insulin. — inventes direct conversion of glucose into insulin.\n\nConclusion:\nThe correct answer is A: X is insulin; it increases glucose uptake by body cells and glycogen formation in the liver.",
+        "solution.commonErrorCauses.0": "Option B: assigns glucagon-like glycogen breakdown to insulin.",
+        "solution.commonErrorCauses.1": "Option C: uses glucagon for a high-glucose correction.",
+        "solution.commonErrorCauses.2": "Option D: removes the monitoring component instead of correcting the variable.",
+        "solution.commonErrorCauses.3": "Option E: inventes direct conversion of glucose into insulin."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-005-R7-FINAL-20260818",
+      "sourceHash": "8d3af3d2417e0cdab77e24d5d04e86503dd08847a62bf8c9e46300cbe0155a8c",
+      "cn": {
+        "content.title": "要把一个基因插入细菌质粒，使转化后的细菌能复制该基因。",
+        "content.blocks.0.text": "要把一个基因插入细菌质粒，使转化后的细菌能复制该基因。",
+        "content.blocks.1.text": "下列哪个步骤顺序正确？",
+        "content.options.0.text": "用同一种限制酶切割基因和质粒，让互补末端配对，用 DNA 连接酶封闭骨架上的缺口，再将质粒导入细菌。",
+        "content.options.1.text": "先用 DNA 连接酶封闭完整的质粒，用限制酶切割基因，再把两个分子都放入细菌中。",
+        "content.options.2.text": "只切割质粒，用 DNA 连接酶复制基因，再用限制酶连接两个分子。",
+        "content.options.3.text": "先把未切割的质粒和基因导入细菌，再向培养物中加入限制酶。",
+        "content.options.4.text": "用不同的限制酶切割基因和质粒，产生不互补的末端，然后依靠有丝分裂将它们连接。",
+        "solution.examFocus": "考查重点：排列质粒构建中的分子步骤，区分限制酶的切割作用和 DNA 连接酶的封口作用。",
+        "solution.reviewGuidance": "知识点是重组质粒的构建顺序与酶功能。识别信号是“将基因插入质粒”，先检查两端是否由同一限制酶产生，再检查 连接酶 是否在转化前封口；迁移到不同限制酶的题时，只有产生兼容末端才可能连接，不能仅凭“用了两种酶”判断。自检可画四格流程：切割、配对、连接、转化，并在每格标注对象与酶。",
+        "solution.correctSolution": "已知条件：\n- 要把一个基因插入细菌质粒，使转化后的细菌能复制该基因。\n- 下列哪个步骤顺序正确？\n\n必要推理：\n1. 该基因必须成为质粒的一部分。\n2. 稳定连接需要互补的末端。\n3. 重组质粒构建完成后才进入细菌。\n4. 同一种限制酶可产生相容的末端。\n5. 相容末端之间发生碱基配对。\n6. DNA 连接酶封闭糖磷酸骨架上的缺口。\n7. 用重组质粒转化细菌。\n8. 只有选项 A 符合所要求的分子反应顺序和时间顺序。\n\n逐项核对：\n选项 A：用同一种限制酶切割基因和质粒，让互补末端配对，用 DNA 连接酶封闭骨架上的缺口，再将质粒导入细菌 —— 正确。独立推导后只有选项 A 符合，其他选项均可根据各自的错误原因排除。\n选项 B：先用 DNA 连接酶封闭完整的质粒，用限制酶切割基因，再把两个分子都放入细菌中 —— 在出现相容的 DNA 末端之前就使用了连接酶。\n选项 C：只切割质粒，用 DNA 连接酶复制基因，再用限制酶连接两个分子 —— 用连接酶复制 DNA，却用限制酶连接 DNA。\n选项 D：先把未切割的质粒和基因导入细菌，再向培养物中加入限制酶 —— 试图在培养物中进行不受控制的限制性酶切。\n选项 E：用不同的限制酶切割基因和质粒，产生不互补的末端，然后依靠有丝分裂将它们连接 —— 产生了不互补的末端，却认为细胞分裂能将它们连接。\n\n结论：\n正确答案为 A：用同一种限制酶切割基因和质粒，让互补末端配对，用 DNA 连接酶封闭骨架上的缺口，再将质粒导入细菌。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：在出现相容的 DNA 末端之前就使用了连接酶。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：用连接酶复制 DNA，却用限制酶连接 DNA。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：试图在培养物中进行不受控制的限制性酶切。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：产生了不互补的末端，却认为细胞分裂能将它们连接。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Order the molecular steps of plasmid construction and distinguish the cutting role of restriction enzymes from the sealing role of DNA ligase.",
+        "solution.reviewGuidance": "Focus on the order of recombinant plasmid construction and the roles of enzymes. For gene insertion into a plasmid, check whether the same restriction enzyme produced both ends and whether ligase sealed the break before transformation. Different enzymes can allow joining only if their ends are compatible. The number of enzymes alone is inconclusive. Label the molecules and enzymes in four boxes: cutting, pairing, ligation and transformation.",
+        "solution.correctSolution": "Given information:\n- A gene is to be inserted into a bacterial plasmid so that transformed bacteria can copy it.\n- Which sequence of steps is correct?\n\nNecessary reasoning:\n1. The gene must become part of the plasmid\n2. Complementary ends are needed for stable joining\n3. Bacteria receive the recombinant plasmid after construction\n4. Use the same restriction enzyme to create compatible ends.\n5. Allow base pairing between compatible ends.\n6. DNA ligase seals the sugar-phosphate backbone.\n7. Transform bacteria with the recombinant plasmid.\n8. Only option A preserves the required molecular and temporal order.\n\nOption-by-option check:\nOption A: Cut the gene and plasmid with the same restriction enzyme, allow complementary ends to pair, seal the backbone with DNA ligase, then introduce the plasmid into bacteria. — Correct. The independent derivation selects only option A; all other visible options are rejected by their recorded mechanisms.\nOption B: Seal the intact plasmid with DNA ligase, cut the gene with a restriction enzyme, then place both molecules in bacteria. — uses ligase before compatible DNA ends exist.\nOption C: Cut only the plasmid, copy the gene with DNA ligase, then use a restriction enzyme to join the two molecules. — uses ligase to copy DNA and restriction enzyme to join it.\nOption D: Introduce the uncut plasmid and gene into bacteria first, then add restriction enzyme to the culture. — attempts uncontrolled restriction digestion inside the culture.\nOption E: Cut the gene and plasmid with different restriction enzymes that produce non-complementary ends, then rely on mitosis to join them. — creates non-complementary ends and assumes cell division joins them.\n\nConclusion:\nThe correct answer is A: Cut the gene and plasmid with the same restriction enzyme, allow complementary ends to pair, seal the backbone with DNA ligase, then introduce the plasmid into bacteria.",
+        "solution.commonErrorCauses.0": "Option B: uses ligase before compatible DNA ends exist.",
+        "solution.commonErrorCauses.1": "Option C: uses ligase to copy DNA and restriction enzyme to join it.",
+        "solution.commonErrorCauses.2": "Option D: attempts uncontrolled restriction digestion inside the culture.",
+        "solution.commonErrorCauses.3": "Option E: creates non-complementary ends and assumes cell division joins them."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-006-R7-FINAL-20260818",
+      "sourceHash": "b78dd01285b44b7b0f4ff8f066ed21f3f844e8c7f3cd6955b35a5fcd73f0d5c1",
+      "cn": {
+        "content.title": "取自同一株亲本植物的插条在相同装置中培养了六周。实验设计中唯一的差异是营养液的硝酸盐浓度。",
+        "content.blocks.0.text": "取自同一株亲本植物的插条在相同装置中培养了六周。实验设计中唯一的差异是营养液的硝酸盐浓度。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "比较结果最支持哪项结论？",
+        "content.options.0.text": "叶片差异由环境引起，因为遗传组成相同的插条获得的硝酸盐供应不同。",
+        "content.options.1.text": "低硝酸盐溶液使每株植物都产生了一个导致叶色变浅的新显性等位基因。",
+        "content.options.2.text": "在低硝酸盐环境中，植物发生减数分裂的频率更高，从而造成了叶片差异。",
+        "content.options.3.text": "结果证明所有植物物种的叶色都只由环境决定。",
+        "content.options.4.text": "高硝酸盐组的植物从亲本继承了更多基因。",
+        "solution.examFocus": "考查重点：利用遗传组成相同的植物插条推断环境因素的作用，将结论限定在硝酸盐浓度对照实验所能支持的范围内。",
+        "solution.correctSolution": "已知条件：\n- 取自同一株亲本植物的插条在相同装置中培养了六周。实验设计中唯一的差异是营养液的硝酸盐浓度。\n- 比较结果最支持哪项结论？\n\n必要推理：\n1. 所有插条均来自同一株亲本植物。\n2. 对照实验中只有硝酸盐浓度不同。\n3. 生长后，叶片大小和颜色存在差异。\n4. 使用插条能尽量减少各组间的遗传差异。\n5. 因此，可获得的硝酸盐量是解释差异的变量。\n6. 在本实验中，观察到的表型差异由环境引起。\n7. 结果展示了环境引起的变异，但不能证明基因从不起作用。\n\n逐项核对：\n选项 A：叶片差异由环境引起，因为遗传组成相同的插条获得的硝酸盐供应不同 —— 正确。独立推导后只有选项 A 符合，其他选项均可根据各自的错误原因排除。\n选项 B：低硝酸盐溶液使每株植物都产生了一个导致叶色变浅的新显性等位基因 —— 根据营养处理推断发生了相同的定向突变。\n选项 C：在低硝酸盐环境中，植物发生减数分裂的频率更高，从而造成了叶片差异 —— 用减数分裂解释营养生长中的反应。\n选项 D：结果证明所有植物物种的叶色都只由环境决定 —— 把一次实验的结论推广到所有物种，并排除了遗传因素的影响。\n选项 E：高硝酸盐组的植物从亲本继承了更多基因 —— 认为营养供应会改变遗传自亲本的基因数量。\n\n结论：\n正确答案为 A：叶片差异由环境引起，因为遗传组成相同的插条获得的硝酸盐供应不同。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：根据营养处理推断发生了相同的定向突变。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：用减数分裂解释营养生长中的反应。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：把一次实验的结论推广到所有物种，并排除了遗传因素的影响。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：认为营养供应会改变遗传自亲本的基因数量。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Infer an environmental cause from genetically matched plant cuttings while keeping the conclusion within the limits of the controlled nitrate comparison.",
+        "solution.reviewGuidance": "Control genotype and isolate the environmental variable. Cuttings from one parent in identical apparatus with a single treatment difference allow the trait difference to be attributed to that factor. The same reasoning applies to cloned animals or identical twins. Different genotypes or multiple variables prevent the same single-cause inference. Check the genetic match, the sole independent variable and two observable outcomes. Remove claims about all species or exclusive environmental control.",
+        "solution.correctSolution": "Given information:\n- Cuttings taken from one parent plant were grown for six weeks in identical apparatus. The only planned difference was the nitrate concentration of the nutrient solution.\n- Which conclusion is best supported by the comparison?\n\nNecessary reasoning:\n1. All cuttings came from one parent plant\n2. The controlled setup differs only in nitrate concentration\n3. Leaf size and colour differ after growth\n4. Using cuttings minimises genetic differences among groups.\n5. Nitrate availability is therefore the explanatory variable.\n6. The observed phenotype difference is environmental within this experiment.\n7. The result demonstrates environmental variation without proving genes never contribute.\n\nOption-by-option check:\nOption A: The leaf differences are environmental because genetically identical cuttings experienced different nitrate availability. — Correct. The independent derivation selects only option A; all other visible options are rejected by their recorded mechanisms.\nOption B: The low-nitrate solution caused a new dominant allele for pale leaves in every plant. — infers identical directed mutations from a nutrient treatment.\nOption C: The plants in low nitrate underwent meiosis more frequently, creating the leaf differences. — uses meiosis to explain vegetative growth responses.\nOption D: The result proves that leaf colour is controlled only by the environment in every plant species. — generalises one experiment to all species and excludes genetic effects.\nOption E: The high-nitrate plants inherited more genes from the parent plant. — assumes nutrient supply changes inherited gene number.\n\nConclusion:\nThe correct answer is A: The leaf differences are environmental because genetically identical cuttings experienced different nitrate availability.",
+        "solution.commonErrorCauses.0": "Option B: infers identical directed mutations from a nutrient treatment.",
+        "solution.commonErrorCauses.1": "Option C: uses meiosis to explain vegetative growth responses.",
+        "solution.commonErrorCauses.2": "Option D: generalises one experiment to all species and excludes genetic effects.",
+        "solution.commonErrorCauses.3": "Option E: assumes nutrient supply changes inherited gene number."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-007-R7-FINAL-20260818",
+      "sourceHash": "b68d4bbd83a597f0b6e8a23c893d93eb33bb745834b7b98315e4b2a78542dde2",
+      "cn": {
+        "content.title": "表中列出了部分遗传密码。",
+        "content.blocks.0.text": "表中列出了部分遗传密码。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "一次碱基替换使 mRNA 密码子从 GCU 变为 GCA。对多肽最可能产生什么影响？",
+        "content.options.0.text": "该位置仍是丙氨酸，因此该处的氨基酸序列不变。",
+        "content.options.1.text": "由于 GCA 是终止密码子，翻译在该位置停止。",
+        "content.options.2.text": "该位置的丙氨酸被谷氨酸取代。",
+        "content.options.3.text": "核糖体在翻译前将 GCA 改回 GCU。",
+        "content.options.4.text": "替换位点之后的所有氨基酸都因移码而改变。",
+        "solution.examFocus": "考查重点：准确查阅密码子表，区分同义碱基替换、终止密码子的产生、氨基酸替换和移码突变。",
+        "solution.reviewGuidance": "知识点是遗传密码的简并性与突变类型。识别到 碱基替换 后，先分别查原、新密码子，再判断氨基酸是否改变；可迁移到无义或错义突变，但只有插入或缺失且数量不是 3 的倍数时才通常讨论移码。自检时用手指逐位核对 GCU 与 GCA，写出两者的氨基酸，并确认序列长度没有改变。",
+        "solution.correctSolution": "已知条件：\n- 表中列出了部分遗传密码。\n- 一次碱基替换使 mRNA 密码子从 GCU 变为 GCA。对多肽最可能产生什么影响？\n\n必要推理：\n1. 题给表格显示 GCU 和 GCA 均编码丙氨酸。\n2. 只有一个碱基被替换，没有碱基插入或缺失。\n3. 查出原密码子编码的氨基酸。\n4. 查出改变后的密码子编码的氨基酸。\n5. 比较两者的含义，认识遗传密码的简并性。\n6. 该密码子发生的是同义替换。\n\n逐项核对：\n选项 A：该位置仍是丙氨酸，因此该处的氨基酸序列不变 —— 正确。独立推导后只有选项 A 符合，其他选项均可根据各自的错误原因排除。\n选项 B：由于 GCA 是终止密码子，翻译在该位置停止 —— 把 GCA 误读为终止密码子。\n选项 C：该位置的丙氨酸被谷氨酸取代 —— 混淆了以 GC 和 GA 开头的两组密码子。\n选项 D：核糖体在翻译前将 GCA 改回 GCU —— 认为核糖体能校对并纠正 mRNA 密码子。\n选项 E：替换位点之后的所有氨基酸都因移码而改变 —— 把碱基替换误当作$insertion/deletion$移码。\n\n结论：\n正确答案为 A：该位置仍是丙氨酸，因此该处的氨基酸序列不变。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：把 GCA 误读为终止密码子。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：混淆了以 GC 和 GA 开头的两组密码子。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：认为核糖体能校对并纠正 mRNA 密码子。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：把碱基替换误当作$insertion/deletion$移码。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Read a codon table accurately and distinguish a synonymous base substitution from stop-codon creation, amino-acid replacement, and frameshift mutation.",
+        "solution.reviewGuidance": "Focus on degeneracy of the genetic code and types of mutation. For a substitution, look up the original and new codons before deciding whether the amino acid changes. Use this approach for nonsense and missense mutations too. Frameshifts usually involve insertions or deletions of a number of bases that is not a multiple of 3. Compare GCU and GCA base by base, write the amino acid for each and check that sequence length is unchanged.",
+        "solution.correctSolution": "Given information:\n- The table shows part of the genetic code.\n- A substitution changes an mRNA codon from GCU to GCA. What is the most likely effect on the polypeptide?\n\nNecessary reasoning:\n1. The supplied table maps both GCU and GCA to alanine\n2. Only one base is substituted and no base is inserted or deleted\n3. Read the amino acid encoded by the original codon.\n4. Read the amino acid encoded by the changed codon.\n5. Compare the two meanings and recognise degeneracy of the code.\n6. The substitution is synonymous at this codon.\n\nOption-by-option check:\nOption A: Alanine remains at that position, so the amino-acid sequence is unchanged there. — Correct. The independent derivation selects only option A; all other visible options are rejected by their recorded mechanisms.\nOption B: Translation stops at that position because GCA is a stop codon. — misreads GCA as a stop codon.\nOption C: Glutamic acid replaces alanine at that position. — confuses the GC codon family with the GA codon family.\nOption D: The ribosome changes GCA back to GCU before translation. — attributes proofreading correction of mRNA codons to the ribosome.\nOption E: Every amino acid after the substitution is changed by a frameshift. — treats a substitution as an $insertion/deletion$ frameshift.\n\nConclusion:\nThe correct answer is A: Alanine remains at that position, so the amino-acid sequence is unchanged there.",
+        "solution.commonErrorCauses.0": "Option B: misreads GCA as a stop codon.",
+        "solution.commonErrorCauses.1": "Option C: confuses the GC codon family with the GA codon family.",
+        "solution.commonErrorCauses.2": "Option D: attributes proofreading correction of mRNA codons to the ribosome.",
+        "solution.commonErrorCauses.3": "Option E: treats a substitution as an $insertion/deletion$ frameshift."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-008-R7-FINAL-20260818",
+      "sourceHash": "40128f59d590db3a11688a85b4cbf45a54bf56facff01b6d0ef7c4c2905e24ef",
+      "cn": {
+        "content.title": "在不同的 pH 下测试酶 P 和 Q，温度为$37\\,^{\\circ}\\mathrm{C}$。Q 能水解淀粉。",
+        "content.blocks.0.text": "在不同的 pH 下测试酶 P 和 Q，温度为$37\\,^{\\circ}\\mathrm{C}$。Q 能水解淀粉。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "根据现有证据，Q 最可能是以下哪种酶？",
+        "content.options.0.text": "在小肠中起作用的胰淀粉酶。",
+        "content.options.1.text": "在胃中起作用的胃蛋白酶。",
+        "content.options.2.text": "在小肠中作用于淀粉的胰脂肪酶。",
+        "content.options.3.text": "在口腔中起作用的一种蛋白酶。",
+        "content.options.4.text": "在强酸性的胃内容物中起作用的唾液淀粉酶。",
+        "solution.examFocus": "考查重点：结合底物专一性和酶活性曲线显示的最适 pH，识别消化酶及其在体内的作用部位。",
+        "solution.reviewGuidance": "知识点是酶的底物专一性、最适 pH 与消化部位的联合判断。遇到曲线鉴定题先用底物锁定酶类，再用峰值 pH 锁定器官环境；迁移到蛋白酶或脂肪酶时顺序不变，但不能仅凭“胰腺”或“消化酶”单一关键词选项。自检做双重勾选：每个候选同时满足“淀粉”和“pH 约 8”才保留。",
+        "solution.correctSolution": "已知条件：\n- 在不同的 pH 下测试酶 P 和 Q，温度为$37\\,^{\\circ}\\mathrm{C}$。Q 能水解淀粉。\n- 根据现有证据，Q 最可能是以下哪种酶？\n\n必要推理：\n1. Q 能水解淀粉。\n2. Q 在 pH 接近 8 时活性最高。\n3. 测试在体温下进行。\n4. 能水解淀粉的消化酶是淀粉酶。\n5. 最适环境偏碱性，符合小肠内的条件。\n6. 因此，酶的种类和作用部位都符合的是小肠中的胰淀粉酶。\n7. Q 是在小肠中起作用的胰淀粉酶。\n\n逐项核对：\n选项 A：在小肠中起作用的胰淀粉酶 —— 正确。独立推导后只有选项 A 符合，其他选项均可根据各自的错误原因排除。\n选项 B：在胃中起作用的胃蛋白酶 —— 底物是淀粉，却选择了在酸性环境中起作用的蛋白酶。\n选项 C：在小肠中作用于淀粉的胰脂肪酶 —— 只因作用部位符合就选择脂肪酶，忽略了底物。\n选项 D：在口腔中起作用的一种蛋白酶 —— 选了蛋白酶，作用部位也不符。\n选项 E：在强酸性的胃内容物中起作用的唾液淀粉酶 —— 酶的种类选对了淀粉酶，却把它放在强酸性环境中。\n\n结论：\n正确答案为 A：在小肠中起作用的胰淀粉酶。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：底物是淀粉，却选择了在酸性环境中起作用的蛋白酶。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：只因作用部位符合就选择脂肪酶，忽略了底物。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：选了蛋白酶，作用部位也不符。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：酶的种类选对了淀粉酶，却把它放在强酸性环境中。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Combine substrate specificity with the pH optimum of an activity curve to identify a digestive enzyme and its physiological site.",
+        "solution.reviewGuidance": "Use substrate specificity, optimum pH and digestive location together. Identify the enzyme class from the substrate, then match the peak pH to the organ. Follow the same order for proteases and lipases. A single clue such as “pancreas” or “digestive enzyme” is insufficient. Retain only candidates matching both starch and a pH of about 8.",
+        "solution.correctSolution": "Given information:\n- Enzymes P and Q were tested at different pH values at $37\\,^{\\circ}\\mathrm{C}$. Q hydrolyses starch.\n- Which identification of Q is most consistent with the evidence?\n\nNecessary reasoning:\n1. Q hydrolyses starch\n2. Q has greatest activity near pH 8\n3. The tests are at body temperature\n4. A starch-hydrolysing digestive enzyme is amylase.\n5. An alkaline optimum is consistent with conditions in the small intestine.\n6. Pancreatic amylase is therefore the matching enzyme and site.\n7. Q is pancreatic amylase acting in the small intestine.\n\nOption-by-option check:\nOption A: Pancreatic amylase acting in the small intestine. — Correct. The independent derivation selects only option A; all other visible options are rejected by their recorded mechanisms.\nOption B: Pepsin acting in the stomach. — selects an acidic protease despite the starch substrate.\nOption C: Pancreatic lipase acting on starch in the small intestine. — selects lipase because the site fits while ignoring the substrate.\nOption D: A protease acting in the mouth. — uses a protease in a mismatched location.\nOption E: Salivary amylase acting in strongly acidic stomach contents. — matches amylase but assigns it to strongly acidic conditions.\n\nConclusion:\nThe correct answer is A: Pancreatic amylase acting in the small intestine.",
+        "solution.commonErrorCauses.0": "Option B: selects an acidic protease despite the starch substrate.",
+        "solution.commonErrorCauses.1": "Option C: selects lipase because the site fits while ignoring the substrate.",
+        "solution.commonErrorCauses.2": "Option D: uses a protease in a mismatched location.",
+        "solution.commonErrorCauses.3": "Option E: matches amylase but assigns it to strongly acidic conditions."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-009-R7-FINAL-20260818",
+      "sourceHash": "acf97850ed9fca62b76283509bddf5ed1616bafd1807a761b4efb6323956ba5d",
+      "cn": {
+        "content.title": "图中比较了草莓产生新植株的两种方式。",
+        "content.blocks.0.text": "图中比较了草莓产生新植株的两种方式。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "下列哪一项正确比较了过程 X 和 Y？",
+        "content.options.0.text": "X 通过有丝分裂进行无性生殖，通常产生遗传组成相同的后代；Y 涉及配子融合，会产生遗传变异。",
+        "content.options.1.text": "X 中匍匐茎连接两株植物，因此是有性生殖；Y 只画出一株亲本，因此是无性生殖。",
+        "content.options.2.text": "X 和 Y 的后代都属于同一物种，因此两者都是无性生殖。",
+        "content.options.3.text": "X 需要减数分裂但不需要受精；Y 只需要有丝分裂。",
+        "content.options.4.text": "所有种子都在同一果实内发育，因此 Y 产生的后代遗传组成相同。",
+        "solution.examFocus": "考查重点：解读匍匐茎和种子形成示意图，比较通过有丝分裂进行的无性克隆繁殖与涉及配子、受精和变异的有性生殖。",
+        "solution.reviewGuidance": "知识点是无性与有性生殖的过程证据。识别 匍匐茎、块茎 或 插条 时检查是否无配子融合并由有丝分裂扩增；看到 花、配子、受精 或 种子 则按有性过程分析。迁移边界是“同一亲本/同一果实”本身不能判定遗传相同，必须看配子过程。自检分别为 X、Y 写出是否有配子融合、主要细胞分裂方式和后代变异预期。",
+        "solution.correctSolution": "已知条件：\n- 图中比较了草莓产生新植株的两种方式。\n- 下列哪一项正确比较了过程 X 和 Y？\n\n必要推理：\n1. X 由匍匐茎长出子株。\n2. Y 中花经过传粉和受精后产生种子。\n3. 匍匐茎通过有丝分裂生长，不涉及配子融合。\n4. 种子在配子融合后形成。\n5. 有性生殖组合遗传物质，增加变异。\n6. X 属于无性生殖，Y 属于有性生殖，因此后代的遗传相似程度不同。\n\n逐项核对：\n选项 A：X 通过有丝分裂进行无性生殖，通常产生遗传组成相同的后代；Y 涉及配子融合，会产生遗传变异 —— 正确。独立推导后只有选项 A 符合，其他选项均可根据各自的错误原因排除。\n选项 B：X 中匍匐茎连接两株植物，因此是有性生殖；Y 只画出一株亲本，因此是无性生殖 —— 以物理连接而非配子融合为判断依据。\n选项 C：X 和 Y 的后代都属于同一物种，因此两者都是无性生殖 —— 把同一物种等同于通过无性生殖产生。\n选项 D：X 需要减数分裂但不需要受精；Y 只需要有丝分裂 —— 颠倒了对$meiosis/fertilisation$的要求。\n选项 E：所有种子都在同一果实内发育，因此 Y 产生的后代遗传组成相同 —— 把同一果实中的共同环境误当作遗传组成相同。\n\n结论：\n正确答案为 A：X 通过有丝分裂进行无性生殖，通常产生遗传组成相同的后代；Y 涉及配子融合，会产生遗传变异。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：以物理连接而非配子融合为判断依据。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：把同一物种等同于通过无性生殖产生。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：颠倒了对$meiosis/fertilisation$的要求。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：把同一果实中的共同环境误当作遗传组成相同。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Interpret runner and seed-production diagrams to compare asexual mitotic cloning with sexual reproduction involving gametes, fertilisation, and variation.",
+        "solution.reviewGuidance": "Identify sexual and asexual reproduction from the processes shown. For runners, tubers or cuttings, check for mitotic growth without gamete fusion. For flowers, gametes, fertilisation or seeds, consider sexual reproduction. Sharing a parent or fruit alone does not imply genetic identity. Check what happens to the gametes. For X and Y, state whether gametes fuse, the main type of cell division and the expected variation in offspring.",
+        "solution.correctSolution": "Given information:\n- The diagram compares two ways in which new strawberry plants are produced.\n- Which statement correctly compares processes X and Y?\n\nNecessary reasoning:\n1. X produces a daughter plant from a runner\n2. Y produces seeds following flower pollination and fertilisation\n3. Runner growth uses mitosis without gamete fusion.\n4. Seed formation follows fusion of gametes.\n5. Sexual reproduction combines genetic material and increases variation.\n6. X is asexual and Y is sexual, with the corresponding difference in genetic similarity.\n\nOption-by-option check:\nOption A: X is asexual reproduction by mitosis and usually produces genetically identical offspring; Y involves gamete fusion and produces genetic variation. — Correct. The independent derivation selects only option A; all other visible options are rejected by their recorded mechanisms.\nOption B: X is sexual reproduction because a runner joins two plants; Y is asexual because only one parent plant is shown. — uses physical connection rather than gamete fusion as the criterion.\nOption C: Both X and Y are asexual because all offspring are plants of the same species. — equates same species with asexual origin.\nOption D: X requires meiosis but no fertilisation; Y requires mitosis only. — reverses $meiosis/fertilisation$ requirements.\nOption E: Y produces genetically identical offspring because all seeds develop in the same fruit. — treats a shared fruit environment as genetic identity.\n\nConclusion:\nThe correct answer is A: X is asexual reproduction by mitosis and usually produces genetically identical offspring; Y involves gamete fusion and produces genetic variation.",
+        "solution.commonErrorCauses.0": "Option B: uses physical connection rather than gamete fusion as the criterion.",
+        "solution.commonErrorCauses.1": "Option C: equates same species with asexual origin.",
+        "solution.commonErrorCauses.2": "Option D: reverses $meiosis/fertilisation$ requirements.",
+        "solution.commonErrorCauses.3": "Option E: treats a shared fruit environment as genetic identity."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-010-R7-FINAL-20260818",
+      "sourceHash": "e771466df9436ee5d75c4121d6a185ca129914536f2dadba2387a7bd5e9571d7",
+      "cn": {
+        "content.title": "两幅图显示了一个未经处理的细胞进行有丝分裂的两个连续阶段。",
+        "content.blocks.0.text": "两幅图显示了一个未经处理的细胞进行有丝分裂的两个连续阶段。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "某药物可阻止纺锤丝缩短。它最直接阻止的是哪个过程？",
+        "content.options.0.text": "有丝分裂开始前的 DNA 复制。",
+        "content.options.1.text": "前期染色体的凝缩。",
+        "content.options.2.text": "姐妹染色单体从赤道面向两极移动。",
+        "content.options.3.text": "末期核膜重新形成。",
+        "content.options.4.text": "细胞核形成后的细胞质分裂。",
+        "solution.examFocus": "考查重点：识别从中期到后期的过渡，将纺锤丝缩短与姐妹染色单体向两极移动联系起来。",
+        "solution.reviewGuidance": "知识点是有丝分裂阶段特征与纺锤体功能。识别“赤道排列→两极分离”就锁定中期到后期，并把缩短的纺锤丝对应到染色单体移动；迁移到药物阻断题时要区分直接作用与后续连锁失败。自检按时间轴标出 复制、凝缩、排列、分离、细胞核重新形成、细胞质分裂，再圈出需要纺锤丝缩短的一项。",
+        "solution.correctSolution": "已知条件：\n- 两幅图显示了一个未经处理的细胞进行有丝分裂的两个连续阶段。\n- 某药物可阻止纺锤丝缩短。它最直接阻止的是哪个过程？\n\n必要推理：\n1. 一幅图中染色体排列在赤道面上。\n2. 下一幅图中姐妹染色单体正向两极移动。\n3. 纺锤丝缩短驱动这一运动。\n4. 这是由中期向后期的过渡。\n5. 纺锤丝缩短使姐妹染色单体分离并向两极移动。\n6. 该药物最直接阻止的是后期染色单体的移动。\n\n逐项核对：\n选项 A：有丝分裂开始前的 DNA 复制 —— 把有丝分裂中纺锤体受到的影响归到了 S 期 DNA 复制上。\n选项 B：前期染色体的凝缩 —— 把纺锤丝缩短与染色体凝缩联系起来。\n选项 C：姐妹染色单体从赤道面向两极移动 —— 正确。独立推导后只有选项 C 符合，其他选项均可根据各自的错误原因排除。\n选项 D：末期核膜重新形成 —— 选择了后续影响，而非被直接阻止的运动。\n选项 E：细胞核形成后的细胞质分裂 —— 选择了细胞质分裂，而非依赖纺锤体的过程。\n\n结论：\n正确答案为 C：姐妹染色单体从赤道面向两极移动。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：把有丝分裂中纺锤体受到的影响归到了 S 期 DNA 复制上。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：把纺锤丝缩短与染色体凝缩联系起来。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：选择了后续影响，而非被直接阻止的运动。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：选择了细胞质分裂，而非依赖纺锤体的过程。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Identify the metaphase-to-anaphase transition and connect spindle-fibre shortening specifically to poleward sister-chromatid movement.",
+        "solution.reviewGuidance": "Relate mitotic stages to spindle function. Alignment at the equator followed by separation towards the poles marks the transition from metaphase to anaphase. Link spindle shortening to chromatid movement. In questions about inhibition, distinguish direct effects from later failures. Mark replication, condensation, alignment, separation, nuclear re-formation and cytokinesis on a timeline and circle the event requiring spindle shortening.",
+        "solution.correctSolution": "Given information:\n- The panels show two successive stages of mitosis in an untreated cell.\n- A drug prevents spindle fibres from shortening. Which event would the drug most directly prevent?\n\nNecessary reasoning:\n1. One panel shows chromosomes aligned at the equator\n2. The next shows sister chromatids moving towards opposite poles\n3. Spindle shortening supplies the movement\n4. Identify the transition as metaphase to anaphase.\n5. Link spindle shortening to separation and poleward movement of sister chromatids.\n6. The drug most directly prevents chromatid movement at anaphase.\n\nOption-by-option check:\nOption A: Replication of DNA before mitosis begins. — assigns a mitotic spindle effect to S-phase DNA replication.\nOption B: Condensation of chromosomes during prophase. — links shortening to chromosome condensation.\nOption C: Movement of sister chromatids from the equator towards opposite poles. — Correct. The independent derivation selects only option C; all other visible options are rejected by their recorded mechanisms.\nOption D: Re-formation of nuclear envelopes during telophase. — selects a later consequence rather than the direct blocked movement.\nOption E: Division of the cytoplasm after the nuclei have formed. — selects cytokinesis rather than the spindle-dependent event.\n\nConclusion:\nThe correct answer is C: Movement of sister chromatids from the equator towards opposite poles.",
+        "solution.commonErrorCauses.0": "Option A: assigns a mitotic spindle effect to S-phase DNA replication.",
+        "solution.commonErrorCauses.1": "Option B: links shortening to chromosome condensation.",
+        "solution.commonErrorCauses.2": "Option D: selects a later consequence rather than the direct blocked movement.",
+        "solution.commonErrorCauses.3": "Option E: selects cytokinesis rather than the spindle-dependent event."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-011-R7-FINAL-20260818",
+      "sourceHash": "63a23e7fd855c94252607a6ac6380fe49a9ee61e94c85e8cedcf6fd231cc8615",
+      "cn": {
+        "content.title": "将数量相等的两种干细胞置于多种分化条件下培养，观察结果如图所示。",
+        "content.blocks.0.text": "将数量相等的两种干细胞置于多种分化条件下培养，观察结果如图所示。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "图中结果支持哪项结论？",
+        "content.options.0.text": "两种细胞都能通过有丝分裂自我更新，但 P 类细胞能分化出的特化细胞种类比 Q 类更多。",
+        "content.options.1.text": "Q 类细胞形成的特化细胞种类较少，因此属于胚胎干细胞。",
+        "content.options.2.text": "P 类细胞能形成生物体内的所有细胞类型，因此一定具有全能性。",
+        "content.options.3.text": "Q 类细胞只能形成两种特化细胞，因此不能进行有丝分裂。",
+        "content.options.4.text": "分化使特化细胞中每个基因的 DNA 序列都发生变化。",
+        "solution.examFocus": "考查重点：区分观察到的干细胞自我更新和分化范围与缺乏依据的来源、全能性、有丝分裂能力或基因组变化等推断。",
+        "solution.correctSolution": "已知条件：\n- 将数量相等的两种干细胞置于多种分化条件下培养，观察结果如图所示。\n- 图中结果支持哪项结论？\n\n必要推理：\n1. 培养中，两种起始细胞的数量都增加了。\n2. 图中 P 形成四种特化细胞，Q 形成两种。\n3. 干细胞数量增加符合通过有丝分裂自我更新的特征。\n4. 观察到的 P 的分化范围比 Q 更广。\n5. 结论不能超出实验涉及的细胞类型范围。\n6. 现有证据表明 P 的分化潜能更广，两种细胞都能自我更新。\n\n逐项核对：\n选项 A：两种细胞都能通过有丝分裂自我更新，但 P 类细胞能分化出的特化细胞种类比 Q 类更多 —— 正确。独立推导后只有选项 A 符合，其他选项均可根据各自的错误原因排除。\n选项 B：Q 类细胞形成的特化细胞种类较少，因此属于胚胎干细胞 —— 根据分化范围较窄就判定为胚胎干细胞。\n选项 C：P 类细胞能形成生物体内的所有细胞类型，因此一定具有全能性 —— 由观察到的四种分化方向直接推断出全能性。\n选项 D：Q 类细胞只能形成两种特化细胞，因此不能进行有丝分裂 —— 把分化潜能有限等同于无法分裂。\n选项 E：分化使特化细胞中每个基因的 DNA 序列都发生变化 —— 声称整个基因组的 DNA 序列都发生了变化。\n\n结论：\n正确答案为 A：两种细胞都能通过有丝分裂自我更新，但 P 类细胞能分化出的特化细胞种类比 Q 类更多。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：根据分化范围较窄就判定为胚胎干细胞。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：由观察到的四种分化方向直接推断出全能性。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：把分化潜能有限等同于无法分裂。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：声称整个基因组的 DNA 序列都发生了变化。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Separate observed stem-cell self-renewal and differentiation breadth from unsupported claims about origin, totipotency, mitotic ability, or genome change.",
+        "solution.reviewGuidance": "Identify evidence for stem cell self-renewal and differentiation potential. Look for loops indicating self-renewal and compare the branches showing observed differentiation. Use labels such as $multipotent/pluripotent/totipotent$ only when the full corresponding range is demonstrated. More types does not mean all types. Classify each conclusion as directly observed, plausible but unproven, or contradicted by the diagram.",
+        "solution.correctSolution": "Given information:\n- The diagram shows the observed outcomes when equal numbers of two stem-cell types were cultured under several differentiation conditions.\n- Which conclusion is supported by the diagram?\n\nNecessary reasoning:\n1. Both starting cell types increase in number in culture\n2. P produces four displayed specialised cell types whereas Q produces two\n3. Increase in stem-cell number is consistent with self-renewal by mitosis.\n4. The observed differentiation range of P is wider than that of Q.\n5. Do not extend the evidence beyond the cell types tested.\n6. P has wider demonstrated potency, while both types self-renew.\n\nOption-by-option check:\nOption A: Both cell types can self-renew by mitosis, but cell type P can form a wider range of specialised cells than cell type Q. — Correct. The independent derivation selects only option A; all other visible options are rejected by their recorded mechanisms.\nOption B: Cell type Q is embryonic because it forms fewer specialised cell types. — identifies embryonic status from narrower differentiation.\nOption C: Cell type P can form every cell type in an organism, so it is necessarily totipotent. — upgrades four observed fates to totipotency.\nOption D: Cell type Q cannot undergo mitosis because it forms only two specialised cell types. — equates limited potency with inability to divide.\nOption E: Differentiation changes the DNA sequence of every gene in the specialised cells. — claims genome-wide DNA sequence change.\n\nConclusion:\nThe correct answer is A: Both cell types can self-renew by mitosis, but cell type P can form a wider range of specialised cells than cell type Q.",
+        "solution.commonErrorCauses.0": "Option B: identifies embryonic status from narrower differentiation.",
+        "solution.commonErrorCauses.1": "Option C: upgrades four observed fates to totipotency.",
+        "solution.commonErrorCauses.2": "Option D: equates limited potency with inability to divide.",
+        "solution.commonErrorCauses.3": "Option E: claims genome-wide DNA sequence change."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-012-R7-FINAL-20260818",
+      "sourceHash": "9f336c08346c7abde066fe0dcec4d9dd912f2f1829287d9d7859ff30bab014db",
+      "cn": {
+        "content.title": "图中显示了一个分泌蛋白质类酶的细胞中的细胞器。",
+        "content.blocks.0.text": "图中显示了一个分泌蛋白质类酶的细胞中的细胞器。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪一项给出了这种酶从合成到分泌所经过的路径？",
+        "content.options.0.text": "细胞核 → 光面内质网 → 线粒体 → 细胞表面。",
+        "content.options.1.text": "粗面内质网上的核糖体 → 高尔基体 → 分泌囊泡 → 细胞膜。",
+        "content.options.2.text": "高尔基体 → 细胞核 → 溶酶体 → 细胞膜。",
+        "content.options.3.text": "游离核糖体 → 叶绿体 → 高尔基体 → 细胞壁。",
+        "content.options.4.text": "线粒体 → 粗面内质网 → 细胞核 → 分泌囊泡。",
+        "solution.examFocus": "考查重点：追踪分泌蛋白从粗面内质网上的核糖体翻译，经高尔基体加工，再由囊泡介导胞吐的过程。",
+        "solution.reviewGuidance": "知识点是真核细胞分泌蛋白的内膜系统路线。识别到“分泌蛋白质类酶”时写 粗面内质网上的核糖体→高尔基体→分泌囊泡→细胞膜；迁移到胞内蛋白时起始核糖体位置和目的地可能不同，不能把所有蛋白都送入 RER。自检逐箭头说明每个站点的功能，并确认没有把 细胞核、线粒体 或 光面内质网 插进运输链。",
+        "solution.correctSolution": "已知条件：\n- 图中显示了一个分泌蛋白质类酶的细胞中的细胞器。\n- 哪一项给出了这种酶从合成到分泌所经过的路径？\n\n必要推理：\n1. 产物是将要分泌到细胞外的蛋白质。\n2. 粗面内质网上的核糖体合成分泌蛋白。\n3. 高尔基体和囊泡负责加工和运输这些蛋白质。\n4. 翻译在附着于粗面内质网的核糖体上进行。\n5. 蛋白质被运送到高尔基体。\n6. 分泌囊泡将蛋白质运至细胞膜，通过胞吐将其释放。\n7. 正确路径为粗面内质网上的核糖体 → 高尔基体 → 囊泡 → 细胞膜。\n\n逐项核对：\n选项 A：细胞核 → 光面内质网 → 线粒体 → 细胞表面 —— 把细胞核和光面内质网作为路径的起点。\n选项 B：粗面内质网上的核糖体 → 高尔基体 → 分泌囊泡 → 细胞膜 —— 正确。独立推导后只有选项 B 符合，其他选项均可根据各自的错误原因排除。\n选项 C：高尔基体 → 细胞核 → 溶酶体 → 细胞膜 —— 让产物从高尔基体返回细胞核，再经过溶酶体。\n选项 D：游离核糖体 → 叶绿体 → 高尔基体 → 细胞壁 —— 在普通动物分泌细胞中引入了叶绿体和细胞壁。\n选项 E：线粒体 → 粗面内质网 → 细胞核 → 分泌囊泡 —— 把线粒体当成了分泌酶的合成场所。\n\n结论：\n正确答案为 B：粗面内质网上的核糖体 → 高尔基体 → 分泌囊泡 → 细胞膜。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：把细胞核和光面内质网作为路径的起点。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：让产物从高尔基体返回细胞核，再经过溶酶体。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：在普通动物分泌细胞中引入了叶绿体和细胞壁。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：把线粒体当成了分泌酶的合成场所。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Trace a secreted protein from translation on rough-ER ribosomes through Golgi processing and vesicle-mediated exocytosis.",
+        "solution.reviewGuidance": "Trace the endomembrane pathway of a secreted protein in a eukaryotic cell. For a secreted protein enzyme, write rough ER-bound ribosome → Golgi apparatus → secretory vesicle → cell surface membrane. Intracellular proteins may have different starting ribosomes and destinations. Not every protein enters the rough ER. Explain each step and check that the nucleus, mitochondrion and smooth ER are absent from this transport pathway.",
+        "solution.correctSolution": "Given information:\n- The diagram shows organelles in a cell that secretes a protein enzyme.\n- Which sequence gives the route followed by the enzyme from synthesis to secretion?\n\nNecessary reasoning:\n1. The product is a protein destined for secretion\n2. Ribosomes on rough ER synthesise secreted proteins\n3. Golgi and vesicles process and transport them\n4. Translation occurs on a ribosome attached to rough ER.\n5. The protein is transported to the Golgi apparatus.\n6. A secretory vesicle carries it to the cell surface membrane for exocytosis.\n7. The correct route is rough-ER ribosome to Golgi to vesicle to surface membrane.\n\nOption-by-option check:\nOption A: Nucleus → smooth endoplasmic reticulum → mitochondrion → cell surface. — starts the route in the nucleus and smooth ER.\nOption B: Ribosome on rough endoplasmic reticulum → Golgi apparatus → secretory vesicle → cell surface membrane. — Correct. The independent derivation selects only option B; all other visible options are rejected by their recorded mechanisms.\nOption C: Golgi apparatus → nucleus → lysosome → cell surface membrane. — sends product from Golgi back through nucleus and lysosome.\nOption D: Free ribosome → chloroplast → Golgi apparatus → cell wall. — uses a chloroplast and cell wall for a generic secretory animal cell.\nOption E: Mitochondrion → rough endoplasmic reticulum → nucleus → secretory vesicle. — uses mitochondria as the site of secreted-enzyme synthesis.\n\nConclusion:\nThe correct answer is B: Ribosome on rough endoplasmic reticulum → Golgi apparatus → secretory vesicle → cell surface membrane.",
+        "solution.commonErrorCauses.0": "Option A: starts the route in the nucleus and smooth ER.",
+        "solution.commonErrorCauses.1": "Option C: sends product from Golgi back through nucleus and lysosome.",
+        "solution.commonErrorCauses.2": "Option D: uses a chloroplast and cell wall for a generic secretory animal cell.",
+        "solution.commonErrorCauses.3": "Option E: uses mitochondria as the site of secreted-enzyme synthesis."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-013-R7-FINAL-20260818",
+      "sourceHash": "dd8bb0b8764942bb2860103ef773e06081fbe24b986df4a0d0287e4e8610fc37",
+      "cn": {
+        "content.title": "在一项随机试验中，1000 人接种了疫苗，另有 1000 人接受了安慰剂。在相同的随访期内，疫苗组有 20 人发病，安慰剂组有 100 人发病。",
+        "content.blocks.0.text": "在一项随机试验中，1000 人接种了疫苗，另有 1000 人接受了安慰剂。在相同的随访期内，疫苗组有 20 人发病，安慰剂组有 100 人发病。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "这些数据最支持哪项结论？",
+        "content.options.0.text": "疫苗消除了患病风险。",
+        "content.options.1.text": "观察到的疫苗组患病风险比安慰剂组低$80\\%$。",
+        "content.options.2.text": "疫苗导致接种组中$20\\%$的人患病。",
+        "content.options.3.text": "安慰剂预防了 100 例疾病。",
+        "content.options.4.text": "该试验证明疫苗对所有人群都同样有效。",
+        "solution.examFocus": "考查重点：根据两组人数相等的试验计算各组风险和相对风险降低幅度，避免对因果关系或所有人群作出过度推断。",
+        "solution.correctSolution": "已知条件：\n- 在一项随机试验中，1000 人接种了疫苗，另有 1000 人接受了安慰剂。在相同的随访期内，疫苗组有 20 人发病，安慰剂组有 100 人发病。\n- 这些数据最支持哪项结论？\n\n必要推理：\n1. 疫苗组的风险为$20/1000 = 0.02$。\n2. 安慰剂组的风险为$100/1000 = 0.10$。\n3. 受试者随机分组，随访时间相同。\n4. 计算相对降低幅度：(0.10 - 0.02) / $0.10 = 0.80.$。\n5. 结论应限于本次试验的观察结果，不能声称风险降为零或对所有人群都有效。\n6. 观察到的疫苗组患病风险降低了$80\\%$。\n\n逐项核对：\n选项 A：疫苗消除了患病风险 —— 把发病率降低当成了发病率为零。\n选项 B：观察到的疫苗组患病风险比安慰剂组低$80\\%$ —— 正确。独立推导后只有选项 B 符合，其他选项均可根据各自的错误原因排除。\n选项 C：疫苗导致接种组中$20\\%$的人患病 —— 把 20 例误读成 20%。\n选项 D：安慰剂预防了 100 例疾病 —— 将预防疾病的效果归因于安慰剂。\n选项 E：该试验证明疫苗对所有人群都同样有效 —— 将一次试验的结果推广到所有人群。\n\n结论：\n正确答案为 B：观察到的疫苗组患病风险比安慰剂组低$80\\%$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：把发病率降低当成了发病率为零。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：把 20 例误读成 20%。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：将预防疾病的效果归因于安慰剂。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：将一次试验的结果推广到所有人群。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Calculate group risks and relative risk reduction from equal-sized trial arms while avoiding causal or population-wide overclaims.",
+        "solution.reviewGuidance": "Distinguish risk, relative risk reduction and the limits of the evidence. Even for equal groups, calculate $20/1000$ and $100/1000$ separately. Divide the difference by the control risk. For unequal groups, never compare case counts alone. Keep three values, $2\\%$, $10\\%$ and $80\\%$, and check for unsupported claims of zero risk, causation or universal applicability.",
+        "solution.correctSolution": "Given information:\n- In a randomised trial, 1000 people received a vaccine and 1000 received a placebo. During the same follow-up period, 20 vaccinated people and 100 placebo recipients developed the disease.\n- Which conclusion is best supported by these data?\n\nNecessary reasoning:\n1. Vaccinated risk is $20/1000 = 0.02$\n2. Placebo risk is $100/1000 = 0.10$\n3. Groups were randomised and followed for the same period\n4. Calculate relative reduction: (0.10 - 0.02) / $0.10 = 0.80.$\n5. Keep the conclusion within the observed trial and do not claim zero risk or universal effectiveness.\n6. The observed disease risk was $80\\%$ lower in the vaccinated group.\n\nOption-by-option check:\nOption A: The vaccine eliminated the risk of disease. — treats reduced incidence as zero incidence.\nOption B: The observed risk was $80\\%$ lower in the vaccinated group than in the placebo group. — Correct. The independent derivation selects only option B; all other visible options are rejected by their recorded mechanisms.\nOption C: The vaccine caused disease in $20\\%$ of the vaccinated group. — reads 20 cases as 20 percent.\nOption D: The placebo prevented 100 cases of disease. — attributes disease prevention to the placebo.\nOption E: The trial proves that the vaccine is equally effective in every population. — generalises one trial to every population.\n\nConclusion:\nThe correct answer is B: The observed risk was $80\\%$ lower in the vaccinated group than in the placebo group.",
+        "solution.commonErrorCauses.0": "Option A: treats reduced incidence as zero incidence.",
+        "solution.commonErrorCauses.1": "Option C: reads 20 cases as 20 percent.",
+        "solution.commonErrorCauses.2": "Option D: attributes disease prevention to the placebo.",
+        "solution.commonErrorCauses.3": "Option E: generalises one trial to every population."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-014-R7-FINAL-20260818",
+      "sourceHash": "a106b1eaed77906e6538a41eca7c7e9e6996e8226114b08d48c783f2fd5deca9",
+      "cn": {
+        "content.title": "来自同一个人的肌肉细胞和产生胰岛素的胰腺细胞具有相同的染色体组成，却产生不同种类的蛋白质。",
+        "content.blocks.0.text": "来自同一个人的肌肉细胞和产生胰岛素的胰腺细胞具有相同的染色体组成，却产生不同种类的蛋白质。",
+        "content.blocks.1.text": "哪项说法最能解释这一差异？",
+        "content.options.0.text": "两种细胞的遗传密码不同。",
+        "content.options.1.text": "两种细胞转录的基因不同，因此产生不同的 mRNA 分子。",
+        "content.options.2.text": "胰腺细胞丢失了所有合成胰岛素不需要的基因。",
+        "content.options.3.text": "肌肉细胞的核糖体采用不同的碱基配对规则。",
+        "content.options.4.text": "不同类型的细胞分别从不同亲本继承染色体。",
+        "solution.examFocus": "考查重点：在染色体和遗传密码相同的细胞中，用不同基因的转录解释细胞特化。",
+        "solution.reviewGuidance": "知识点是细胞分化中的选择性基因表达。识别到“同一人、同染色体、不同蛋白”时，把差异定位到转录产生的 mRNA 组合；迁移到神经元、红细胞或腺细胞比较时要结合各自功能，但不要轻易推断 DNA 序列普遍改变。自检用一条因果链写 基因组相同→转录的基因不同→mRNA 不同→蛋白质不同。",
+        "solution.correctSolution": "已知条件：\n- 来自同一个人的肌肉细胞和产生胰岛素的胰腺细胞具有相同的染色体组成，却产生不同种类的蛋白质。\n- 哪项说法最能解释这一差异？\n\n必要推理：\n1. 两种细胞来自同一个人，具有相同的染色体组成。\n2. 它们产生的蛋白质不同。\n3. 细胞特化通常不需要去除大部分基因。\n4. 不同类型的细胞中可以有不同的基因处于活跃状态。\n5. 转录的基因不同，产生的 mRNA 就不同，进而形成不同的蛋白质。\n6. 基因的差异表达解释了不同特化细胞为何产生不同的蛋白质组合。\n\n逐项核对：\n选项 A：两种细胞的遗传密码不同 —— 将基因差异表达与遗传密码不同混为一谈。\n选项 B：两种细胞转录的基因不同，因此产生不同的 mRNA 分子 —— 正确。独立推导后只有选项 B 符合，其他选项均可根据各自的错误原因排除。\n选项 C：胰腺细胞丢失了所有合成胰岛素不需要的基因 —— 声称未使用的基因会实际丢失。\n选项 D：肌肉细胞的核糖体采用不同的碱基配对规则 —— 认为互补碱基配对规则因细胞类型而异。\n选项 E：不同类型的细胞分别从不同亲本继承染色体 —— 认为不同类型的体细胞从不同的亲本获得染色体。\n\n结论：\n正确答案为 B：两种细胞转录的基因不同，因此产生不同的 mRNA 分子。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：将基因差异表达与遗传密码不同混为一谈。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：声称未使用的基因会实际丢失。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：认为互补碱基配对规则因细胞类型而异。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：认为不同类型的体细胞从不同的亲本获得染色体。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Explain cell specialisation through differential gene transcription in cells that retain the same chromosomes and genetic code.",
+        "solution.reviewGuidance": "Focus on selective gene expression during differentiation. In cells from one person with the same chromosomes but different proteins, look for different combinations of mRNAs produced by transcription. When comparing neurones, red blood cells or gland cells, consider their functions without assuming widespread DNA sequence changes. Check the chain: same genome → different genes transcribed → different mRNAs → different proteins.",
+        "solution.correctSolution": "Given information:\n- A muscle cell and an insulin-producing pancreatic cell from the same person contain the same set of chromosomes, but they produce different sets of proteins.\n- Which statement best explains this difference?\n\nNecessary reasoning:\n1. The cells are from the same person and contain the same chromosome set\n2. Their protein products differ\n3. Cell specialisation does not normally require removal of most genes.\n4. Different genes can be active in different cell types.\n5. Different transcription produces different mRNAs and therefore different proteins.\n6. Differential gene expression explains the specialised protein sets.\n\nOption-by-option check:\nOption A: The two cells contain different genetic codes. — confuses differential gene expression with a different genetic code.\nOption B: Different genes are transcribed in the two cell types, producing different mRNA molecules. — Correct. The independent derivation selects only option B; all other visible options are rejected by their recorded mechanisms.\nOption C: The pancreatic cell loses all genes that are not needed to make insulin. — claims unused genes are physically lost.\nOption D: Ribosomes in muscle cells use a different base-pairing rule. — changes complementary base-pairing by cell type.\nOption E: Each cell type inherits chromosomes from a different parent. — assigns different parental chromosome sets to somatic cell types.\n\nConclusion:\nThe correct answer is B: Different genes are transcribed in the two cell types, producing different mRNA molecules.",
+        "solution.commonErrorCauses.0": "Option A: confuses differential gene expression with a different genetic code.",
+        "solution.commonErrorCauses.1": "Option C: claims unused genes are physically lost.",
+        "solution.commonErrorCauses.2": "Option D: changes complementary base-pairing by cell type.",
+        "solution.commonErrorCauses.3": "Option E: assigns different parental chromosome sets to somatic cell types."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-015-R7-FINAL-20260818",
+      "sourceHash": "a3b1055b1ebe5a467d2fd67e1c5b248d1f08b74a709f5949a7b24bbcc3b869d2",
+      "cn": {
+        "content.title": "系谱图显示了一种常染色体隐性遗传病。父母双方均未患病，有一个患病的孩子和一个未患病的孩子 U。",
+        "content.blocks.0.text": "系谱图显示了一种常染色体隐性遗传病。父母双方均未患病，有一个患病的孩子和一个未患病的孩子 U。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "U 是携带者的概率是多少？",
+        "solution.examFocus": "考查重点：根据隐性遗传病患儿推断父母的携带者基因型，并计算未患病的兄弟姐妹是携带者的条件概率。",
+        "solution.reviewGuidance": "知识点是常染色体隐性系谱与条件概率。看到无患双亲生出患儿，先锁定双亲 Aa，再画 1:2:1；迁移到“已知未患”的兄弟姐妹时必须删去 aa 后重新归一化，若题目未给未患条件则仍用 $1/2$。自检问自己分母是在全部子代还是仅未患子代，并确认 $2/3$ 来自两份 Aa 对一份 AA。",
+        "solution.correctSolution": "已知条件：\n- 系谱图显示了一种常染色体隐性遗传病。父母双方均未患病，有一个患病的孩子和一个未患病的孩子 U。\n- U 是携带者的概率是多少？\n\n必要推理：\n1. 该病为常染色体隐性遗传病。\n2. 未患病的父母生出患病的孩子，说明双方都必须是杂合子。\n3. 已知 U 未患病。\n4. 对于$Aa \\times Aa$，后代为 AA 的概率为$1/4$，为 Aa 的概率为$1/2$，为 aa 的概率为$1/4$。\n5. 以 U 未患病为条件，只剩下 AA 和 Aa，两者的总概率为$3/4.$。\n6. 未患病后代中携带者的概率为 ($1/2$)/($3/4$) = $2/3.$。\n7. U 成为携带者的概率是$2/3$。\n\n逐项核对：\n选项 A：$\\frac{1}{4}$ —— 将患病概率当作携带者概率。\n选项 B：$\\frac{1}{2}$ —— 使用了未加条件的 Aa 概率。\n选项 C：$\\frac{2}{3}$ —— 正确。独立推导后只有选项 C 符合，其他选项均可根据各自的错误原因排除。\n选项 D：$\\frac{3}{4}$ —— 将未患病的总概率当作携带者概率。\n选项 E：1 —— 假设患儿所有未患病的兄弟姐妹都是携带者。\n\n结论：\n正确答案为 C：$\\frac{2}{3}$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：将患病概率当作携带者概率。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：使用了未加条件的 Aa 概率。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：将未患病的总概率当作携带者概率。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：假设患儿所有未患病的兄弟姐妹都是携带者。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Infer parental carrier genotypes from an affected recessive child and compute a conditional carrier probability for an unaffected sibling.",
+        "solution.reviewGuidance": "Use autosomal recessive pedigrees and conditional probability. Unaffected parents with an affected child must both be Aa. Write the 1:2:1 ratio. For a sibling known to be unaffected, exclude aa and rescale the probabilities. Without this condition, use $1/2$. Check whether the denominator includes all offspring or only unaffected ones and verify that $2/3$ comes from two Aa outcomes for every AA outcome.",
+        "solution.correctSolution": "Given information:\n- The pedigree shows an autosomal recessive condition. Two unaffected parents have one affected child and one unaffected child, U.\n- What is the probability that U is a carrier?\n\nNecessary reasoning:\n1. The condition is autosomal recessive\n2. An affected child of unaffected parents requires both parents to be heterozygous\n3. U is known to be unaffected\n4. For $Aa \\times Aa$, offspring probabilities are $1/4$ AA, $1/2$ Aa and $1/4$ aa.\n5. Condition on U being unaffected, leaving AA and Aa with total probability $3/4.$\n6. Carrier probability among unaffected offspring is ($1/2$)/($3/4$) = $2/3.$\n7. U has a $2/3$ probability of being a carrier.\n\nOption-by-option check:\nOption A: $\\frac{1}{4}$ — uses the affected probability as the carrier probability.\nOption B: $\\frac{1}{2}$ — uses the unconditional Aa probability.\nOption C: $\\frac{2}{3}$ — Correct. The independent derivation selects only option C; all other visible options are rejected by their recorded mechanisms.\nOption D: $\\frac{3}{4}$ — uses the total unaffected probability as the carrier probability.\nOption E: 1 — assumes every unaffected sibling of an affected child is a carrier.\n\nConclusion:\nThe correct answer is C: $\\frac{2}{3}$.",
+        "solution.commonErrorCauses.0": "Option A: uses the affected probability as the carrier probability.",
+        "solution.commonErrorCauses.1": "Option B: uses the unconditional Aa probability.",
+        "solution.commonErrorCauses.2": "Option D: uses the total unaffected probability as the carrier probability.",
+        "solution.commonErrorCauses.3": "Option E: assumes every unaffected sibling of an affected child is a carrier."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-016-R7-FINAL-20260818",
+      "sourceHash": "f6d4522315c9cfa06b10f750fa1ec59f778dd2060b8f34a5856e4868ebd9c785",
+      "cn": {
+        "content.title": "某植物的等位基因 R 决定红花，对决定白花的等位基因 r 为显性。一株红花植物与一株白花植物杂交，后代中有 48 株红花和 52 株白花。",
+        "content.blocks.0.text": "某植物的等位基因 R 决定红花，对决定白花的等位基因 r 为显性。一株红花植物与一株白花植物杂交，后代中有 48 株红花和 52 株白花。",
+        "content.blocks.1.text": "红花亲本的基因型是什么？",
+        "content.options.0.text": "RR",
+        "content.options.1.text": "Rr",
+        "content.options.2.text": "rr",
+        "content.options.3.text": "仅 R",
+        "content.options.4.text": "无法根据这些结果推断。",
+        "solution.examFocus": "考查重点：根据与隐性纯合亲本测交所得的约 1:1 的表型比例，判断表现显性性状的亲本为杂合子。",
+        "solution.reviewGuidance": "知识点是测交与显性表型的基因型判定。看到显性个体 乘以 rr 且后代近 1:1，立即检验 $Rr \\times rr$；迁移到有限样本时比例允许抽样偏差，不要求恰好 50:50，但若全为显性也不能仅凭小样本绝对证明 RR。自检从每个白花 rr 子代反推两个 r 的来源，再核对亲本红色表型。",
+        "solution.correctSolution": "已知条件：\n- 某植物的等位基因 R 决定红花，对决定白花的等位基因 r 为显性。一株红花植物与一株白花植物杂交，后代中有 48 株红花和 52 株白花。\n- 红花亲本的基因型是什么？\n\n必要推理：\n1. 白花的基因型为 rr。\n2. 后代中红花与白花的比例约为 1:1。\n3. R 为显性。\n4. $RR \\times rr$的杂交产生的后代将全部是红花 Rr。\n5. $Rr \\times rr$的杂交预期产生$1/2$的红花 Rr 和$1/2$的白花 rr。\n6. 观察到的比例与红花亲本为杂合子的情况一致。\n7. 红花亲本的基因型为 Rr。\n\n逐项核对：\n选项 A：RR —— 明明有白花后代，却选择了显性纯合子。\n选项 B：Rr —— 正确。独立推导后只有选项 B 符合，其他选项均可根据各自的错误原因排除。\n选项 C：rr —— 给红花植物指定了隐性基因型。\n选项 D：仅 R —— 只写出了二倍体亲本的一个等位基因。\n选项 E：无法根据这些结果推断 —— 忽略了具有判断意义的 1:1 测交比例。\n\n结论：\n正确答案为 B：Rr。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：明明有白花后代，却选择了显性纯合子。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：给红花植物指定了隐性基因型。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：只写出了二倍体亲本的一个等位基因。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：忽略了具有判断意义的 1:1 测交比例。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Use a test cross with a homozygous recessive parent and an approximately 1:1 phenotype ratio to identify a heterozygous dominant parent.",
+        "solution.reviewGuidance": "Use a test cross to identify the genotype behind a dominant phenotype. If crossing a dominant individual with rr yields a ratio near 1:1, test $Rr \\times rr$. Sampling variation means the ratio need not be exactly 50:50. A small sample of all dominant offspring cannot prove RR. Trace the two r alleles in each white rr offspring back to the parents and check the red phenotype.",
+        "solution.correctSolution": "Given information:\n- In a plant, allele R gives red flowers and is dominant to allele r, which gives white flowers. A red-flowered plant is crossed with a white-flowered plant. The offspring are 48 red-flowered and 52 white-flowered plants.\n- What is the genotype of the red-flowered parent?\n\nNecessary reasoning:\n1. White phenotype is rr\n2. The offspring ratio is approximately 1 red : 1 white\n3. R is dominant\n4. An $RR \\times rr$ cross would produce all red Rr offspring.\n5. An $Rr \\times rr$ cross produces expected $1/2$ Rr red and $1/2$ rr white.\n6. The observed ratio is consistent with the heterozygous red parent.\n7. The red-flowered parent is Rr.\n\nOption-by-option check:\nOption A: RR — uses homozygous dominant despite white offspring.\nOption B: Rr — Correct. The independent derivation selects only option B; all other visible options are rejected by their recorded mechanisms.\nOption C: rr — assigns the recessive genotype to a red plant.\nOption D: R only — records only one allele for a diploid parent.\nOption E: It cannot be inferred from these results. — ignores the diagnostic 1:1 test-cross ratio.\n\nConclusion:\nThe correct answer is B: Rr.",
+        "solution.commonErrorCauses.0": "Option A: uses homozygous dominant despite white offspring.",
+        "solution.commonErrorCauses.1": "Option C: assigns the recessive genotype to a red plant.",
+        "solution.commonErrorCauses.2": "Option D: records only one allele for a diploid parent.",
+        "solution.commonErrorCauses.3": "Option E: ignores the diagnostic 1:1 test-cross ratio."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-017-R7-FINAL-20260818",
+      "sourceHash": "8597efc2d4568d6e8f5483bc0b402932761935d8ed9e79eb2dd203ad74ffc79b",
+      "cn": {
+        "content.title": "疼痛刺激正常激活了感觉神经元。脊髓中连接感觉神经元与运动神经元的中间神经元被阻断，但通向大脑的感觉通路完好。",
+        "content.blocks.0.text": "疼痛刺激正常激活了感觉神经元。脊髓中连接感觉神经元与运动神经元的中间神经元被阻断，但通向大脑的感觉通路完好。",
+        "content.blocks.1.text": "最可能出现哪种结果？",
+        "content.options.0.text": "发生快速回缩，但感觉不到疼痛。",
+        "content.options.1.text": "能感觉到疼痛，但快速回缩反射消失或延迟。",
+        "content.options.2.text": "感觉冲动和痛觉都无法传到大脑。",
+        "content.options.3.text": "运动神经元直接检测刺激并产生正常反射。",
+        "content.options.4.text": "在任何神经冲动到达脊髓之前，肌肉就收缩了。",
+        "solution.examFocus": "考查重点：当特定中间神经元的连接被阻断时，区分脊髓反射弧和通向大脑的上行感觉通路。",
+        "solution.reviewGuidance": "知识点是反射弧与痛觉上行通路的分流。识别到“中继受阻，但通向大脑的通路完整”时分别追踪两条线路，不要把局部中断等同于全部感觉消失；迁移到 感觉神经元 或 运动神经元 受损题时，应从受损位置重新判断两种输出。自检画两条箭头：感受器→大脑 与 感受器→脊髓中继→运动神经元→肌肉，并在阻断处打叉。",
+        "solution.correctSolution": "已知条件：\n- 疼痛刺激正常激活了感觉神经元。脊髓中连接感觉神经元与运动神经元的中间神经元被阻断，但通向大脑的感觉通路完好。\n- 最可能出现哪种结果？\n\n必要推理：\n1. 感觉神经元和通向大脑的通路仍能正常工作。\n2. 脊髓中从感觉神经元到运动神经元的中继连接被阻断。\n3. 感觉信息仍能传至大脑，因此可以感知疼痛。\n4. 由于中继受阻，局部反射弧无法通过该通路有效激活运动神经元。\n5. 痛觉可能保留，但快速回缩反射消失或延迟。\n\n逐项核对：\n选项 A：发生快速回缩，但感觉不到疼痛 —— 把仍然完好的通路弄反了。\n选项 B：能感觉到疼痛，但快速回缩反射消失或延迟 —— 正确。独立推导后只有选项 B 符合，其他选项均可根据各自的错误原因排除。\n选项 C：感觉冲动和痛觉都无法传到大脑 —— 误将中间神经元受阻理解成感觉神经元受阻。\n选项 D：运动神经元直接检测刺激并产生正常反射 —— 认为运动神经元负责检测刺激。\n选项 E：在任何神经冲动到达脊髓之前，肌肉就收缩了 —— 把肌肉收缩放在中枢中继之前。\n\n结论：\n正确答案为 B：能感觉到疼痛，但快速回缩反射消失或延迟。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：把仍然完好的通路弄反了。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：误将中间神经元受阻理解成感觉神经元受阻。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：认为运动神经元负责检测刺激。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：把肌肉收缩放在中枢中继之前。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Separate the spinal reflex arc from the ascending sensory route to the brain when a specific relay-neurone connection is blocked.",
+        "solution.reviewGuidance": "Trace the reflex arc and ascending pain pathway separately. If a relay is blocked but the pathway to the brain is intact, a local interruption does not mean all sensation is lost. For damage to a sensory or motor neurone, reassess both outputs from the point of damage. Draw receptor → brain and receptor → spinal relay → motor neurone → muscle, marking the block with a cross.",
+        "solution.correctSolution": "Given information:\n- A painful stimulus activates a sensory neurone normally. The relay neurone that connects the sensory neurone to the motor neurone in the spinal cord is blocked, but the sensory pathway to the brain remains intact.\n- Which outcome is most likely?\n\nNecessary reasoning:\n1. The sensory neurone and pathway to the brain remain functional\n2. The spinal relay from sensory to motor neurone is blocked\n3. Sensory information can still reach the brain, allowing pain perception.\n4. The local reflex arc cannot efficiently activate the motor neurone through the blocked relay.\n5. Pain perception may remain while rapid reflex withdrawal is lost or delayed.\n\nOption-by-option check:\nOption A: A rapid withdrawal occurs, but pain is not perceived. — reverses which pathway remains intact.\nOption B: Pain can be perceived, but the rapid withdrawal reflex is absent or delayed. — Correct. The independent derivation selects only option B; all other visible options are rejected by their recorded mechanisms.\nOption C: Neither sensory impulses nor pain can reach the brain. — treats a relay block as a sensory-neurone block.\nOption D: The motor neurone detects the stimulus directly and produces a normal reflex. — assigns stimulus detection to the motor neurone.\nOption E: The muscle contracts before any impulse reaches the spinal cord. — places muscle contraction before central relay.\n\nConclusion:\nThe correct answer is B: Pain can be perceived, but the rapid withdrawal reflex is absent or delayed.",
+        "solution.commonErrorCauses.0": "Option A: reverses which pathway remains intact.",
+        "solution.commonErrorCauses.1": "Option C: treats a relay block as a sensory-neurone block.",
+        "solution.commonErrorCauses.2": "Option D: assigns stimulus detection to the motor neurone.",
+        "solution.commonErrorCauses.3": "Option E: places muscle contraction before central relay."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-018-R7-FINAL-20260818",
+      "sourceHash": "a11e6bd8de8bfdc4aee2a04cee609d35f9ebf5a573e8a99320f4094ea8d8819a",
+      "cn": {
+        "content.title": "一个环状质粒长 12 kb，图中标出了它的限制酶切位点。",
+        "content.blocks.0.text": "一个环状质粒长 12 kb，图中标出了它的限制酶切位点。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "用 EcoRI 和 HindIII 对质粒进行完全酶切，会产生哪些长度的片段？",
+        "content.options.0.text": "3 kb、4 kb 和 5 kb",
+        "content.options.1.text": "1 kb、3 kb 和 8 kb",
+        "content.options.2.text": "4 kb 和 8 kb",
+        "content.options.3.text": "1 kb、4 kb 和 7 kb",
+        "content.options.4.text": "仅 12 kb",
+        "solution.examFocus": "考查重点：由环状质粒的酶切位点坐标求出相邻位点间的片段长度，包括跨越零点的区间，并核对总长度。",
+        "solution.reviewGuidance": "知识点是环状 DNA 的限制性片段计算。识别圆图后按顺时针写相邻位点差，最后用总长减去已算区间得到跨零点片段；迁移到线性 DNA 时切点数与片段数关系不同，不能照搬环状规则。自检确认片段个数等于环状分子的切点数，且 3+4+$5=12$ kb。",
+        "solution.correctSolution": "已知条件：\n- 一个环状质粒长 12 kb，图中标出了它的限制酶切位点。\n- 用 EcoRI 和 HindIII 对质粒进行完全酶切，会产生哪些长度的片段？\n\n必要推理：\n1. 环状图谱中的分子长 12 kb，切点位于 1 kb、4 kb 和 8 kb 处。\n2. 完全酶切会在三个位置都切开。\n3. 顺时针从 1 到 4 的距离为 3 kb。\n4. 从 4 到 8 的距离为 4 kb。\n5. 从 8 经过$12/0$回到 1 的距离为 5 kb。\n6. 核对各片段总长为 12 kb。\n7. 片段长度分别为 3 kb、4 kb 和 5 kb。\n\n逐项核对：\n选项 A：3 kb、4 kb 和 5 kb —— 正确。独立推导后只有选项 A 符合，其他选项均可根据各自的错误原因排除。\n选项 B：1 kb、3 kb 和 8 kb —— 给出了位点坐标，而非相邻切点间的距离。\n选项 C：4 kb 和 8 kb —— 认为其中一种酶只有一个有效切点。\n选项 D：1 kb、4 kb 和 7 kb —— 跨越$0/12$ kb 原点的片段长度计算有误。\n选项 E：仅 12 kb —— 将质粒视为未经切割。\n\n结论：\n正确答案为 A：3 kb、4 kb 和 5 kb。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：给出了位点坐标，而非相邻切点间的距离。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：认为其中一种酶只有一个有效切点。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：跨越$0/12$ kb 原点的片段长度计算有误。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：将质粒视为未经切割。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Convert restriction-site coordinates on a circular plasmid into adjacent fragment lengths, including the wrap-around interval and total-length check.",
+        "solution.reviewGuidance": "For circular DNA, calculate the clockwise differences between adjacent restriction sites. Subtract the intervals already found from the total length to obtain the fragment crossing zero. Linear DNA has a different relationship between cuts and fragments. Check that the number of fragments equals the number of cuts on the circle and that 3+4+$5=12$ kb.",
+        "solution.correctSolution": "Given information:\n- A circular plasmid is 12 kb long. Its restriction sites are shown on the map.\n- The plasmid is completely digested with both EcoRI and HindIII. Which fragment sizes are produced?\n\nNecessary reasoning:\n1. The circular map has cut sites at 1 kb, 4 kb and 8 kb on a 12 kb molecule\n2. Complete digestion cuts at all three sites\n3. Measure clockwise distance from 1 to 4: 3 kb.\n4. Measure 4 to 8: 4 kb.\n5. Measure 8 through $12/0$ back to 1: 5 kb.\n6. Check fragments sum to 12 kb.\n7. The fragments are 3 kb, 4 kb and 5 kb.\n\nOption-by-option check:\nOption A: 3 kb, 4 kb and 5 kb — Correct. The independent derivation selects only option A; all other visible options are rejected by their recorded mechanisms.\nOption B: 1 kb, 3 kb and 8 kb — reports site coordinates rather than distances between adjacent cuts.\nOption C: 4 kb and 8 kb — treats one enzyme as having a single effective site.\nOption D: 1 kb, 4 kb and 7 kb — miscalculates the fragment crossing the $0/12$ kb origin.\nOption E: 12 kb only — treats the plasmid as uncut.\n\nConclusion:\nThe correct answer is A: 3 kb, 4 kb and 5 kb.",
+        "solution.commonErrorCauses.0": "Option B: reports site coordinates rather than distances between adjacent cuts.",
+        "solution.commonErrorCauses.1": "Option C: treats one enzyme as having a single effective site.",
+        "solution.commonErrorCauses.2": "Option D: miscalculates the fragment crossing the $0/12$ kb origin.",
+        "solution.commonErrorCauses.3": "Option E: treats the plasmid as uncut."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-019-R7-FINAL-20260818",
+      "sourceHash": "1f4460c30d5706d9c78ed785b688dd7bdbb6619554e210381854a3577d11ae40",
+      "cn": {
+        "content.title": "两幅图显示了两个真核细胞中细胞器的相对数量。",
+        "content.blocks.0.text": "两幅图显示了两个真核细胞中细胞器的相对数量。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪种细胞更适合分泌蛋白质类酶？为什么？",
+        "content.options.0.text": "细胞 P，因为丰富的粗面内质网和高尔基体有助于合成和包装分泌蛋白。",
+        "content.options.1.text": "细胞 P，因为大量的光面内质网可以翻译 mRNA。",
+        "content.options.2.text": "细胞 Q，因为线粒体中含有负责输出所有分泌蛋白的核糖体。",
+        "content.options.3.text": "细胞 Q，因为溶酶体能将消化酶直接释放到细胞核内。",
+        "content.options.4.text": "两种细胞同样适合，因为细胞器的数量与细胞功能无关。",
+        "solution.examFocus": "考查重点：将粗面内质网和高尔基体的相对数量与特化细胞合成、加工及分泌蛋白质的能力联系起来。",
+        "solution.reviewGuidance": "知识点是细胞超微结构与功能适应。看到“分泌蛋白质”时先找 粗面内质网 和 高尔基体 是否丰富，再说明各自的合成与加工包装作用；迁移到高耗能或脂质分泌细胞时指标会转向 线粒体 或 光面内质网，不能只数总细胞器。自检要求结构与功能一一对应，且每个结构都确实参与目标产物。",
+        "solution.correctSolution": "已知条件：\n- 两幅图显示了两个真核细胞中细胞器的相对数量。\n- 哪种细胞更适合分泌蛋白质类酶？为什么？\n\n必要推理：\n1. 细胞 P 的粗面内质网和高尔基体比细胞 Q 更丰富。\n2. 产物是一种需要分泌到细胞外的蛋白质。\n3. 粗面内质网上的核糖体合成进入分泌途径的蛋白质。\n4. 高尔基体修饰这些蛋白质并将其包装进囊泡。\n5. 这些细胞器越丰富，越有利于高效分泌。\n6. 细胞 P 更适合分泌。\n\n逐项核对：\n选项 A：细胞 P，因为丰富的粗面内质网和高尔基体有助于合成和包装分泌蛋白 —— 正确。独立推导后只有选项 A 符合，其他选项均可根据各自的错误原因排除。\n选项 B：细胞 P，因为大量的光面内质网可以翻译 mRNA —— 认为光面内质网负责翻译。\n选项 C：细胞 Q，因为线粒体中含有负责输出所有分泌蛋白的核糖体 —— 把线粒体核糖体当作一般分泌蛋白的合成场所。\n选项 D：细胞 Q，因为溶酶体能将消化酶直接释放到细胞核内 —— 将溶酶体内容物运入细胞核。\n选项 E：两种细胞同样适合，因为细胞器的数量与细胞功能无关 —— 否认细胞器数量与功能的关联。\n\n结论：\n正确答案为 A：细胞 P，因为丰富的粗面内质网和高尔基体有助于合成和包装分泌蛋白。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：认为光面内质网负责翻译。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：把线粒体核糖体当作一般分泌蛋白的合成场所。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：将溶酶体内容物运入细胞核。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：否认细胞器数量与功能的关联。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Relate the relative abundance of rough ER and Golgi apparatus to a specialised cell's capacity for protein synthesis, processing, and secretion.",
+        "solution.reviewGuidance": "Link cell ultrastructure to functional adaptation. For protein secretion, look for abundant rough ER and Golgi apparatus and explain their roles in synthesis, processing and packaging. For high energy demand or lipid secretion, focus on mitochondria or smooth ER respectively. Counting all organelles is insufficient. Match each structure to its function and check that it contributes to the product in question.",
+        "solution.correctSolution": "Given information:\n- The panels show the relative abundance of organelles in two eukaryotic cells.\n- Which cell is better adapted to secrete a protein enzyme, and why?\n\nNecessary reasoning:\n1. Cell P has more rough ER and Golgi apparatus than cell Q\n2. The product is a protein that must be secreted\n3. Ribosomes on rough ER synthesise proteins entering the secretory pathway.\n4. The Golgi modifies and packages these proteins into vesicles.\n5. Greater abundance supports a high secretion rate.\n6. Cell P is better adapted for secretion.\n\nOption-by-option check:\nOption A: Cell P, because abundant rough endoplasmic reticulum and Golgi apparatus support synthesis and packaging of secreted proteins. — Correct. The independent derivation selects only option A; all other visible options are rejected by their recorded mechanisms.\nOption B: Cell P, because abundant smooth endoplasmic reticulum translates mRNA. — assigns translation to smooth ER.\nOption C: Cell Q, because mitochondria contain the ribosomes that export all secreted proteins. — uses mitochondrial ribosomes as the general secretory-protein source.\nOption D: Cell Q, because lysosomes release digestive enzymes directly into the nucleus. — routes lysosomal contents into the nucleus.\nOption E: Both cells equally, because organelle abundance is unrelated to cell function. — denies the functional significance of organelle abundance.\n\nConclusion:\nThe correct answer is A: Cell P, because abundant rough endoplasmic reticulum and Golgi apparatus support synthesis and packaging of secreted proteins.",
+        "solution.commonErrorCauses.0": "Option B: assigns translation to smooth ER.",
+        "solution.commonErrorCauses.1": "Option C: uses mitochondrial ribosomes as the general secretory-protein source.",
+        "solution.commonErrorCauses.2": "Option D: routes lysosomal contents into the nucleus.",
+        "solution.commonErrorCauses.3": "Option E: denies the functional significance of organelle abundance."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-020-R7-FINAL-20260818",
+      "sourceHash": "e9fd8a1507c00e299253d49a3c621feb3133f846d5a966fb7ce8a8b2d800c843",
+      "cn": {
+        "content.title": "一名健康者和受试者 X 饮用葡萄糖溶液后，研究人员测量了他们的血糖浓度。X 产生的胰岛素很少，但注射胰岛素后，X 的血糖浓度下降。",
+        "content.blocks.0.text": "一名健康者和受试者 X 饮用葡萄糖溶液后，研究人员测量了他们的血糖浓度。X 产生的胰岛素很少，但注射胰岛素后，X 的血糖浓度下降。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪项解释最符合这些观察结果？",
+        "content.options.0.text": "X 患有 I 型糖尿病，因为产生胰岛素的细胞已被破坏，而靶细胞仍能对胰岛素作出反应。",
+        "content.options.1.text": "X 患有 II 型糖尿病，因为靶细胞完全无法对胰岛素作出反应。",
+        "content.options.2.text": "X 在饮用葡萄糖溶液后产生了过多胰岛素。",
+        "content.options.3.text": "X 的小肠无法吸收葡萄糖。",
+        "content.options.4.text": "X 缺乏胰高血糖素，导致血糖持续升高。",
+        "solution.examFocus": "考查重点：结合血糖曲线与注射胰岛素后的反应，区分胰岛素产生不足和靶细胞对胰岛素的抵抗。",
+        "solution.reviewGuidance": "知识点是糖尿病机制的证据判别。识别时分两问：自身胰岛素是否少、外源胰岛素是否有效；“少且有效”支持分泌缺陷。迁移到 II 型题时通常是仍可分泌但靶细胞反应降低，不能只凭高血糖曲线命名。自检把每个诊断同时对照内源水平与注射反应，任何一项不符就排除。",
+        "solution.correctSolution": "已知条件：\n- 一名健康者和受试者 X 饮用葡萄糖溶液后，研究人员测量了他们的血糖浓度。X 产生的胰岛素很少，但注射胰岛素后，X 的血糖浓度下降。\n- 哪项解释最符合这些观察结果？\n\n必要推理：\n1. X 分泌的胰岛素很少。\n2. 注射胰岛素能降低 X 的血糖。\n3. X 饮用葡萄糖溶液后血糖长时间偏高。\n4. 内源性胰岛素水平低提示产生胰岛素的 β 细胞功能受损。\n5. 注射胰岛素后产生反应，表明靶组织仍对胰岛素敏感。\n6. 这种表现是 I 型糖尿病的典型特征。\n7. 产生胰岛素的细胞受损丧失，可以解释观察结果。\n\n逐项核对：\n选项 A：X 患有 I 型糖尿病，因为产生胰岛素的细胞已被破坏，而靶细胞仍能对胰岛素作出反应 —— 正确。独立推导后只有选项 A 符合，其他选项均可根据各自的错误原因排除。\n选项 B：X 患有 II 型糖尿病，因为靶细胞完全无法对胰岛素作出反应 —— 明明注射胰岛素后有反应，却认为存在完全的胰岛素抵抗。\n选项 C：X 在饮用葡萄糖溶液后产生了过多胰岛素 —— 与题给的胰岛素产生量少这一事实相反。\n选项 D：X 的小肠无法吸收葡萄糖 —— 根据高血糖推断小肠吸收失败。\n选项 E：X 缺乏胰高血糖素，导致血糖持续升高 —— 把高血糖归因于胰高血糖素过少。\n\n结论：\n正确答案为 A：X 患有 I 型糖尿病，因为产生胰岛素的细胞已被破坏，而靶细胞仍能对胰岛素作出反应。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：明明注射胰岛素后有反应，却认为存在完全的胰岛素抵抗。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：与题给的胰岛素产生量少这一事实相反。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：根据高血糖推断小肠吸收失败。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：把高血糖归因于胰高血糖素过少。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Distinguish deficient insulin production from target-cell insulin resistance by combining a glucose curve with the response to injected hormone.",
+        "solution.reviewGuidance": "Distinguish diabetes mechanisms using two questions. Is endogenous insulin low? Does injected insulin work? Low production with a response supports a secretion defect. In type II diabetes, insulin is typically still secreted but target cells respond less. High glucose alone cannot distinguish the types. Check each diagnosis against both endogenous insulin levels and the response to injection. Reject any that fail either test.",
+        "solution.correctSolution": "Given information:\n- After a glucose drink, blood glucose concentration was measured in a healthy person and in person X. X produced very little insulin, but an insulin injection caused X’s blood glucose concentration to fall.\n- Which explanation best fits these observations?\n\nNecessary reasoning:\n1. X secretes very little insulin\n2. Injected insulin lowers X blood glucose\n3. X shows prolonged high glucose after a glucose drink\n4. Low endogenous insulin points to failure of insulin-producing beta cells.\n5. A response to injected insulin shows target tissues retain insulin sensitivity.\n6. This pattern is characteristic of type I diabetes.\n7. Loss of insulin-producing cells explains the observations.\n\nOption-by-option check:\nOption A: X has type I diabetes because insulin-producing cells have been destroyed, while target cells can still respond to insulin. — Correct. The independent derivation selects only option A; all other visible options are rejected by their recorded mechanisms.\nOption B: X has type II diabetes because target cells are completely unable to respond to insulin. — claims complete insulin resistance despite a response to injected insulin.\nOption C: X produces too much insulin after the drink. — reverses the stated low insulin production.\nOption D: X cannot absorb glucose from the small intestine. — infers failed intestinal absorption from high blood glucose.\nOption E: X has a glucagon deficiency that causes prolonged high blood glucose. — attributes high glucose to too little glucagon.\n\nConclusion:\nThe correct answer is A: X has type I diabetes because insulin-producing cells have been destroyed, while target cells can still respond to insulin.",
+        "solution.commonErrorCauses.0": "Option B: claims complete insulin resistance despite a response to injected insulin.",
+        "solution.commonErrorCauses.1": "Option C: reverses the stated low insulin production.",
+        "solution.commonErrorCauses.2": "Option D: infers failed intestinal absorption from high blood glucose.",
+        "solution.commonErrorCauses.3": "Option E: attributes high glucose to too little glucagon."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-021-R7-FINAL-20260818",
+      "sourceHash": "aee26c71e197dce78630f2a078c7f9a00adc49558991a3277a7b056d540b9cee",
+      "cn": {
+        "content.title": "某种处理破坏了 DNA 分子中互补碱基之间的氢键，但不破坏共价键。",
+        "content.blocks.0.text": "某种处理破坏了 DNA 分子中互补碱基之间的氢键，但不破坏共价键。",
+        "content.blocks.1.text": "预期会出现哪种结果？",
+        "content.options.0.text": "两条链分开，但每条链的糖磷酸骨架保持完整。",
+        "content.options.1.text": "每个核苷酸都分解成糖、磷酸和碱基。",
+        "content.options.2.text": "DNA 完全水解为氨基酸。",
+        "content.options.3.text": "由于碱基由共价键连接，两条链仍连在一起。",
+        "content.options.4.text": "磷酸二酯键断裂，氢键保持完整。",
+        "solution.examFocus": "考查重点：区分氢键和共价磷酸二酯键在双链 DNA 结构中的不同作用。",
+        "solution.reviewGuidance": "知识点是 DNA 两类连接的空间位置。识别“氢键断裂，共价键完好”时，横向碱基配对断开、纵向糖磷酸骨架保留；迁移到核酸酶或水解题时必须看其攻击的是磷酸二酯键还是碱基间作用。自检画梯子模型，横档标 氢键、两侧标 磷酸二酯键，再按题干只擦除横档。",
+        "solution.correctSolution": "已知条件：\n- 某种处理破坏了 DNA 分子中互补碱基之间的氢键，但不破坏共价键。\n- 预期会出现哪种结果？\n\n必要推理：\n1. 两条链上的互补碱基通过氢键相连。\n2. 每条链的糖磷酸骨架由共价的磷酸二酯键连接而成。\n3. 破坏碱基对之间的氢键就解除了两条链之间的连接。\n4. 共价键保持完整，每条链中的核苷酸序列和骨架就得以保留。\n5. 两条链分开，但各自的骨架保持完整。\n\n逐项核对：\n选项 A：两条链分开，但每条链的糖磷酸骨架保持完整 —— 正确。独立推导后只有选项 A 符合，其他选项均可根据各自的错误原因排除。\n选项 B：每个核苷酸都分解成糖、磷酸和碱基 —— 把核苷酸内部的化学键当成氢键。\n选项 C：DNA 完全水解为氨基酸 —— 把核酸转化成了氨基酸。\n选项 D：由于碱基由共价键连接，两条链仍连在一起 —— 认为互补碱基之间形成共价键。\n选项 E：磷酸二酯键断裂，氢键保持完整 —— 弄反了该处理破坏的键。\n\n结论：\n正确答案为 A：两条链分开，但每条链的糖磷酸骨架保持完整。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：把核苷酸内部的化学键当成氢键。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：把核酸转化成了氨基酸。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：认为互补碱基之间形成共价键。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：弄反了该处理破坏的键。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Map hydrogen bonds and covalent phosphodiester bonds to their distinct structural roles in double-stranded DNA.",
+        "solution.reviewGuidance": "Locate both types of bonds in DNA. Breaking hydrogen bonds while keeping covalent bonds intact separates paired bases across the strands but preserves each sugar–phosphate backbone. In nuclease or hydrolysis questions, identify whether phosphodiester bonds or interactions between bases are affected. Draw a ladder with hydrogen bonds on the rungs and phosphodiester bonds along the sides. Erase only the rungs as specified.",
+        "solution.correctSolution": "Given information:\n- A treatment disrupts the hydrogen bonds between complementary bases in a DNA molecule but does not break covalent bonds.\n- Which outcome is expected?\n\nNecessary reasoning:\n1. Hydrogen bonds join complementary bases across the two strands\n2. Covalent phosphodiester bonds form each sugar–phosphate backbone\n3. Disrupting base-pair hydrogen bonds removes the links between strands.\n4. Leaving covalent bonds intact preserves the nucleotide sequence and backbone within each strand.\n5. The strands separate while each backbone remains intact.\n\nOption-by-option check:\nOption A: The two strands separate, but the sugar–phosphate backbone of each strand remains intact. — Correct. The independent derivation selects only option A; all other visible options are rejected by their recorded mechanisms.\nOption B: Each nucleotide separates into a sugar, phosphate and base. — treats internal nucleotide bonds as hydrogen bonds.\nOption C: The DNA is hydrolysed completely into amino acids. — converts nucleic acid into amino acids.\nOption D: The two strands remain joined because bases are linked by covalent bonds. — assigns covalent bonds between complementary bases.\nOption E: Phosphodiester bonds break while hydrogen bonds remain intact. — reverses which bonds the treatment disrupts.\n\nConclusion:\nThe correct answer is A: The two strands separate, but the sugar–phosphate backbone of each strand remains intact.",
+        "solution.commonErrorCauses.0": "Option B: treats internal nucleotide bonds as hydrogen bonds.",
+        "solution.commonErrorCauses.1": "Option C: converts nucleic acid into amino acids.",
+        "solution.commonErrorCauses.2": "Option D: assigns covalent bonds between complementary bases.",
+        "solution.commonErrorCauses.3": "Option E: reverses which bonds the treatment disrupts."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-022-R7-FINAL-20260818",
+      "sourceHash": "3f73b2d43af6a041a99a63b69e459b98882fa141767e9355f06ef327d62e80ea",
+      "cn": {
+        "content.title": "一个人碰到高温表面，在意识到疼痛前就缩回了手。",
+        "content.blocks.0.text": "一个人碰到高温表面，在意识到疼痛前就缩回了手。",
+        "content.blocks.1.text": "哪项说法最能解释为什么先发生缩手反应？",
+        "content.options.0.text": "在大脑对神经冲动进行有意识的处理之前，脊髓中的中间神经元就已激活运动神经元。",
+        "content.options.1.text": "肌肉检测到高温，无须接收神经冲动便收缩。",
+        "content.options.2.text": "感觉神经元直接将神经冲动传至肌肉，不经过中枢神经系统。",
+        "content.options.3.text": "痛觉感受器释放胰岛素，刺激手臂肌肉。",
+        "content.options.4.text": "反射发生时，大脑无法接收痛觉感受器传来的冲动。",
+        "solution.examFocus": "考查重点：比较脊髓快速整合信息与大脑随后进行的有意识处理，解释缩手反射发生的时间顺序。",
+        "solution.reviewGuidance": "知识点是反射弧的快速保护作用。看到“在感知疼痛前缩手”时，不是脑不参与，而是脊髓先完成感受—中继—运动输出，信号随后到脑；迁移到膝跳反射等题时具体受体不同，但短回路原则相同。自检按时间写出 感觉神经元→中间神经元→运动神经元→肌肉 与 感觉神经元→大脑 两条路径，并解释前者为何先产生动作。",
+        "solution.correctSolution": "已知条件：\n- 一个人碰到高温表面，在意识到疼痛前就缩回了手。\n- 哪项说法最能解释为什么先发生缩手反应？\n\n必要推理：\n1. 缩手是一种反射反应。\n2. 意识到疼痛需要大脑处理信息。\n3. 反射弧包括脊髓中间神经元和运动神经元。\n4. 感觉神经冲动进入脊髓。\n5. 中间神经元迅速把信号传给运动神经元。\n6. 效应器收缩，同时神经冲动也传向大脑，形成有意识的感觉。\n7. 较短的脊髓反射通路使人在意识到疼痛之前就缩回了手。\n\n逐项核对：\n选项 A：在大脑对神经冲动进行有意识的处理之前，脊髓中的中间神经元就已激活运动神经元 —— 正确。独立推导后只有选项 A 符合，其他选项均可根据各自的错误原因排除。\n选项 B：肌肉检测到高温，无须接收神经冲动便收缩 —— 让肌肉同时充当感受器和控制中枢。\n选项 C：感觉神经元直接将神经冲动传至肌肉，不经过中枢神经系统 —— 完全绕过了中枢神经系统。\n选项 D：痛觉感受器释放胰岛素，刺激手臂肌肉 —— 用调节血糖的内分泌激素介导快速的神经反射。\n选项 E：反射发生时，大脑无法接收痛觉感受器传来的冲动 —— 认为反射会阻止信号传向大脑。\n\n结论：\n正确答案为 A：在大脑对神经冲动进行有意识的处理之前，脊髓中的中间神经元就已激活运动神经元。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：让肌肉同时充当感受器和控制中枢。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：完全绕过了中枢神经系统。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：用调节血糖的内分泌激素介导快速的神经反射。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：认为反射会阻止信号传向大脑。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Explain the timing of a withdrawal reflex by comparing rapid spinal integration with later conscious processing in the brain.",
+        "solution.reviewGuidance": "A reflex arc provides rapid protection. Withdrawal before conscious pain means the spinal sensory, relay and motor pathway acts first, with signals also reaching the brain later. In a knee-jerk reflex the receptors differ but the short pathway principle still applies. Write the sensory → relay → motor → muscle and sensory → brain pathways in time order and explain why the former produces movement first.",
+        "solution.correctSolution": "Given information:\n- A person touches a hot surface and withdraws the hand before becoming consciously aware of pain.\n- Which statement best explains why withdrawal occurs first?\n\nNecessary reasoning:\n1. Withdrawal is a reflex response\n2. Conscious pain requires processing in the brain\n3. The reflex arc includes spinal relay and motor neurones\n4. Sensory impulses enter the spinal cord.\n5. A relay neurone rapidly passes the signal to a motor neurone.\n6. The effector contracts while impulses also travel to the brain for conscious perception.\n7. The shorter spinal reflex pathway produces withdrawal before conscious awareness.\n\nOption-by-option check:\nOption A: Relay neurones in the spinal cord activate a motor neurone before impulses are processed consciously in the brain. — Correct. The independent derivation selects only option A; all other visible options are rejected by their recorded mechanisms.\nOption B: The muscle detects the high temperature and contracts without receiving a nerve impulse. — makes the muscle both receptor and controller.\nOption C: The sensory neurone carries impulses directly to the muscle without entering the central nervous system. — bypasses the central nervous system entirely.\nOption D: Pain receptors release insulin, which stimulates the arm muscle. — uses an endocrine glucose hormone to mediate a rapid neural reflex.\nOption E: The brain cannot receive impulses from pain receptors during a reflex. — assumes reflex action prevents brain signalling.\n\nConclusion:\nThe correct answer is A: Relay neurones in the spinal cord activate a motor neurone before impulses are processed consciously in the brain.",
+        "solution.commonErrorCauses.0": "Option B: makes the muscle both receptor and controller.",
+        "solution.commonErrorCauses.1": "Option C: bypasses the central nervous system entirely.",
+        "solution.commonErrorCauses.2": "Option D: uses an endocrine glucose hormone to mediate a rapid neural reflex.",
+        "solution.commonErrorCauses.3": "Option E: assumes reflex action prevents brain signalling."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-023-R7-FINAL-20260818",
+      "sourceHash": "adde54b94bca1a94063c506b8937bff2db54fbb21bd2a61498a9fb6ed78e88f1",
+      "cn": {
+        "content.title": "图中显示了草原生态系统四个营养级的生物量。",
+        "content.blocks.0.text": "图中显示了草原生态系统四个营养级的生物量。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "为什么生物量随营养级升高而逐级减少？",
+        "content.options.0.text": "并非所有生物量都会被摄食或吸收，生物还会在呼吸过程中利用一部分传递来的能量，释放热量。",
+        "content.options.1.text": "消费者把食物中的全部生物量转化为新的身体组织，但生产者停止光合作用。",
+        "content.options.2.text": "能量会全部循环回生产者，因此较高营养级所需的生物量较少。",
+        "content.options.3.text": "捕食者的 DNA 含量低于猎物。",
+        "content.options.4.text": "分解者在消费者利用矿质离子之前就将其全部移除。",
+        "solution.examFocus": "考查重点：从传递不完全、废物、呼吸作用及热量散失解释生物量逐级递减，避免误用能量循环的说法。",
+        "solution.correctSolution": "已知条件：\n- 图中显示了草原生态系统四个营养级的生物量。\n- 为什么生物量随营养级升高而逐级减少？\n\n必要推理：\n1. 从生产者到顶级消费者，生物量逐级减少。\n2. 摄食使有机物和能量在营养级之间传递。\n3. 生产者或猎物的部分生物量没有被摄食，或未被同化。\n4. 同化的部分能量用于呼吸作用并以热量散失，无法以生物量的形式保留。\n5. 因此能传递到下一营养级的新生物量更少。\n6. 传递不完全和呼吸损耗解释了金字塔的形状。\n\n逐项核对：\n选项 A：并非所有生物量都会被摄食或吸收，生物还会在呼吸过程中利用一部分传递来的能量，释放热量 —— 正确。独立推导后只有选项 A 符合，其他选项均可根据各自的错误原因排除。\n选项 B：消费者把食物中的全部生物量转化为新的身体组织，但生产者停止光合作用 —— 假定食物全部转化为组织。\n选项 C：能量会全部循环回生产者，因此较高营养级所需的生物量较少 —— 认为能量可以完全循环利用。\n选项 D：捕食者的 DNA 含量低于猎物 —— 用 DNA 含量解释营养级的生物量。\n选项 E：分解者在消费者利用矿质离子之前就将其全部移除 —— 声称分解者永久移除了全部矿质离子。\n\n结论：\n正确答案为 A：并非所有生物量都会被摄食或吸收，生物还会在呼吸过程中利用一部分传递来的能量，释放热量。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：假定食物全部转化为组织。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：认为能量可以完全循环利用。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：用 DNA 含量解释营养级的生物量。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：声称分解者永久移除了全部矿质离子。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Explain declining biomass across trophic levels through incomplete transfer, waste, respiration, and heat loss rather than energy recycling.",
+        "solution.reviewGuidance": "Relate energy transfer efficiency to the biomass pyramid. Identify three losses: uneaten material, unassimilated material and heat released through respiration. This also explains energy pyramids. A pyramid of numbers can depend on organism size and needs separate treatment. Check that you have avoided energy recycling and can identify what cannot become new tissue at the next trophic level.",
+        "solution.correctSolution": "Given information:\n- The diagram shows the biomass at four trophic levels in a grassland ecosystem.\n- Why is the biomass smaller at each successive trophic level?\n\nNecessary reasoning:\n1. The biomass values decrease from producers to top consumers\n2. Feeding transfers organic matter and energy between trophic levels\n3. Some producer or prey biomass is not consumed or is not assimilated.\n4. Assimilated energy is used in respiration and lost as heat rather than retained as biomass.\n5. Less new biomass is therefore available to the next trophic level.\n6. Incomplete transfer and respiratory losses explain the pyramid.\n\nOption-by-option check:\nOption A: Not all biomass is eaten or absorbed, and organisms use some transferred energy in respiration, releasing heat. — Correct. The independent derivation selects only option A; all other visible options are rejected by their recorded mechanisms.\nOption B: Consumers convert all food biomass into new body tissue, but producers stop photosynthesising. — assumes complete conversion of food to tissue.\nOption C: Energy is recycled completely to producers, so less biomass is required at higher levels. — treats energy as completely recycled.\nOption D: Predators contain less DNA than their prey. — uses DNA amount to explain trophic biomass.\nOption E: Decomposers remove all mineral ions before consumers can use them. — claims decomposers permanently remove all mineral ions.\n\nConclusion:\nThe correct answer is A: Not all biomass is eaten or absorbed, and organisms use some transferred energy in respiration, releasing heat.",
+        "solution.commonErrorCauses.0": "Option B: assumes complete conversion of food to tissue.",
+        "solution.commonErrorCauses.1": "Option C: treats energy as completely recycled.",
+        "solution.commonErrorCauses.2": "Option D: uses DNA amount to explain trophic biomass.",
+        "solution.commonErrorCauses.3": "Option E: claims decomposers permanently remove all mineral ions."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-024-R7-FINAL-20260818",
+      "sourceHash": "68cce44ba24fb4ce606efdc4022bf97dd76443db6bd9f95754094d4aca8522c8",
+      "cn": {
+        "content.title": "表中列出了流入和流出健康肾脏的血液及尿液中各物质的浓度。",
+        "content.blocks.0.text": "表中列出了流入和流出健康肾脏的血液及尿液中各物质的浓度。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "数据最支持哪项结论？",
+        "content.options.0.text": "肾脏从血液中清除尿素，同时将葡萄糖保留在血液中。",
+        "content.options.1.text": "肾脏产生葡萄糖并将其释放到尿液中。",
+        "content.options.2.text": "血液流经肾脏一次，其中的尿素就会被全部清除。",
+        "content.options.3.text": "葡萄糖被滤入尿液，并保持与血液中相同的浓度。",
+        "content.options.4.text": "通过尿液排泄尿素的器官是肝脏，而非肾脏。",
+        "solution.examFocus": "考查重点：比较肾动脉、肾静脉及尿液中的浓度，区分尿素排泄和葡萄糖保留，避免混淆生成和排泄。",
+        "solution.reviewGuidance": "知识点是肾脏前后血液与尿液数据判读。识别 动脉→静脉 的下降并结合 尿液 高值可判移除；血中不变且尿为 0 支持保留。迁移到其他物质时还需考虑浓缩、重吸收和代谢，不能只看单一列。自检分别回答每种物质“入肾多少、出肾多少、尿中多少”，再判断是部分移除、完全移除还是保留。",
+        "solution.correctSolution": "已知条件：\n- 表中列出了流入和流出健康肾脏的血液及尿液中各物质的浓度。\n- 数据最支持哪项结论？\n\n必要推理：\n1. 肾静脉血中的尿素浓度低于肾动脉血，尿液中尿素浓度较高。\n2. 动脉和静脉血中的葡萄糖浓度相近，尿中没有葡萄糖。\n3. 血液流经肾脏前后的变化与尿液数据表明，尿素从血液转移到了尿液。\n4. 尿中没有葡萄糖，而血糖浓度得以维持，表明葡萄糖被保留或重吸收。\n5. 静脉血中尿素浓度不为零，说明一次流经肾脏无法完全清除尿素。\n6. 肾脏清除了部分尿素，同时保留了葡萄糖。\n\n逐项核对：\n选项 A：肾脏从血液中清除尿素，同时将葡萄糖保留在血液中 —— 正确。独立推导后只有选项 A 符合，其他选项均可根据各自的错误原因排除。\n选项 B：肾脏产生葡萄糖并将其释放到尿液中 —— 推断肾脏生成葡萄糖并将其排入尿液。\n选项 C：血液流经肾脏一次，其中的尿素就会被全部清除 —— 将浓度降低理解成完全清除。\n选项 D：葡萄糖被滤入尿液，并保持与血液中相同的浓度 —— 忽略了尿糖测量值为零。\n选项 E：通过尿液排泄尿素的器官是肝脏，而非肾脏 —— 混淆了肝脏生成尿素和肾脏排泄尿素。\n\n结论：\n正确答案为 A：肾脏从血液中清除尿素，同时将葡萄糖保留在血液中。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：推断肾脏生成葡萄糖并将其排入尿液。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：将浓度降低理解成完全清除。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：忽略了尿糖测量值为零。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：混淆了肝脏生成尿素和肾脏排泄尿素。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Compare renal artery, renal vein, and urine concentrations to distinguish urea excretion from glucose retention and avoid confusing production with excretion.",
+        "solution.reviewGuidance": "Compare blood entering and leaving the kidney with urine. A fall from artery to vein and a high urine value suggest removal. An unchanged blood concentration and zero in urine support retention. For other substances, consider concentration, reabsorption and metabolism rather than relying on one column. Check the amount entering, leaving and appearing in urine before deciding between partial removal, complete removal and retention.",
+        "solution.correctSolution": "Given information:\n- The table gives concentrations in blood entering and leaving a healthy kidney and in urine.\n- Which conclusion is best supported?\n\nNecessary reasoning:\n1. Urea concentration is lower in renal-vein blood than renal-artery blood and high in urine\n2. Glucose concentration is similar in artery and vein and absent from urine\n3. The change across the kidney and urine value show transfer of urea from blood to urine.\n4. The absence of glucose from urine with maintained blood glucose shows glucose is retained or reabsorbed.\n5. A nonzero venous urea value rules out complete removal in one passage.\n6. The kidney removes some urea while conserving glucose.\n\nOption-by-option check:\nOption A: The kidney removes urea from the blood while retaining glucose in the blood. — Correct. The independent derivation selects only option A; all other visible options are rejected by their recorded mechanisms.\nOption B: The kidney produces glucose and releases it into urine. — infers glucose production and urinary release.\nOption C: All urea is removed from the blood in one passage through the kidney. — turns a decrease into complete removal.\nOption D: Glucose is filtered into urine and remains there at the same concentration as in blood. — ignores the measured zero urine glucose.\nOption E: The liver, rather than the kidney, is the organ that excretes urea in urine. — confuses urea production in the liver with excretion by kidneys.\n\nConclusion:\nThe correct answer is A: The kidney removes urea from the blood while retaining glucose in the blood.",
+        "solution.commonErrorCauses.0": "Option B: infers glucose production and urinary release.",
+        "solution.commonErrorCauses.1": "Option C: turns a decrease into complete removal.",
+        "solution.commonErrorCauses.2": "Option D: ignores the measured zero urine glucose.",
+        "solution.commonErrorCauses.3": "Option E: confuses urea production in the liver with excretion by kidneys."
+      }
+    },
+    {
+      "code": "BIO-MOCK-ADAPT-E01-025-R7-FINAL-20260818",
+      "sourceHash": "b02c3c503aec888a374a8676526659d546bfa5d6b0cfa572ee20990144bbe6b6",
+      "cn": {
+        "content.title": "请考虑以下说法。",
+        "content.blocks.0.text": "请考虑以下说法。",
+        "content.blocks.1.text": "I 等位基因是同一个基因的不同形式。",
+        "content.blocks.2.text": "II 显性等位基因总是种群中最常见的等位基因。",
+        "content.blocks.3.text": "III 杂合个体在某一基因座上具有两个不同的等位基因。",
+        "content.blocks.4.text": "哪些说法正确？",
+        "content.options.0.text": "I、II、III 均不正确",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.examFocus": "考查重点：分别判断等位基因、显性和杂合子的定义，再将正确说法的组合对应到八个选项之一。",
+        "solution.reviewGuidance": "知识点是遗传学定义与组合题作答。看到 I–III 先逐条写 $T/F$，不要先扫组合；显性 只描述杂合体表型，不描述群体频率。迁移到多陈述题时同样先建立真值集合，再选字母，避免选项组合干扰判断。自检最终真值应为 T-F-T，并逐项确认 F 正好表示 仅 I 和 III。",
+        "solution.correctSolution": "已知条件：\n- 请考虑以下说法。\n- I 等位基因是同一个基因的不同形式。\n- II 显性等位基因总是种群中最常见的等位基因。\n- III 杂合个体在某一基因座上具有两个不同的等位基因。\n- 哪些说法正确？\n\n必要推理：\n1. 等位基因是一个基因的不同形式。\n2. 显性描述杂合子中的表达情况，不代表种群频率。\n3. 杂合指具有两个不同的等位基因。\n4. 说法 I 正确。\n5. 说法 II 错误，因为显性和频率是相互独立的概念。\n6. 说法 III 正确。\n7. 在选项中找出只包含 I 和 III 的组合。\n8. 只有说法 I 和 III 正确。\n\n逐项核对：\n选项 A：均不正确 —— 否定了两个标准定义。\n选项 B：仅 I —— 认可等位基因的定义，却否定了杂合的定义。\n选项 C：仅 II —— 只接受了关于频率的错误说法。\n选项 D：仅 III —— 认可杂合的定义，却否定了等位基因的定义。\n选项 E：仅 I 和 II —— 在正确说法 I 之外，又接受了混淆显性和频率的说法。\n选项 F：仅 I 和 III —— 正确。独立推导后只有选项 F 符合，其他选项均可根据各自的错误原因排除。\n选项 G：仅 II 和 III —— 否定了等位基因的定义，并混淆了显性和频率。\n选项 H：I、II 和 III —— 没有区分显性和频率就接受了全部说法。\n\n结论：\n正确答案为 F：仅 I 和 III。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：否定了两个标准定义。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：认可等位基因的定义，却否定了杂合的定义。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：只接受了关于频率的错误说法。",
+        "solution.commonErrorCauses.3": "选项 D 的错误原因：认可杂合的定义，却否定了等位基因的定义。",
+        "solution.commonErrorCauses.4": "选项 E 的错误原因：在正确说法 I 之外，又接受了混淆显性和频率的说法。",
+        "solution.commonErrorCauses.5": "选项 G 的错误原因：否定了等位基因的定义，并混淆了显性和频率。",
+        "solution.commonErrorCauses.6": "选项 H 的错误原因：没有区分显性和频率就接受了全部说法。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Evaluate allele, dominance, and heterozygote definitions independently before mapping the resulting truth set to an eight-option combination.",
+        "solution.reviewGuidance": "For genetics definition questions, evaluate I–III individually as $T/F$ before looking at combinations. Dominance describes the heterozygous phenotype, not population frequency. For other multi-statement items, determine the truth values before choosing a letter. Check that the pattern is T-F-T and that option F means I and III only.",
+        "solution.correctSolution": "Given information:\n- Consider the following statements.\n- I  Alleles are alternative forms of the same gene.\n- II A dominant allele is always the most common allele in a population.\n- III A heterozygous individual has two different alleles at a gene locus.\n- Which statements are correct?\n\nNecessary reasoning:\n1. Alleles are alternative forms of a gene\n2. Dominance describes expression in a heterozygote, not population frequency\n3. Heterozygous means two different alleles\n4. Evaluate statement I as true.\n5. Evaluate statement II as false because dominance and frequency are independent concepts.\n6. Evaluate statement III as true.\n7. Select the explicitly offered I-and-III combination.\n8. Statements I and III only are correct.\n\nOption-by-option check:\nOption A: None — rejects both standard definitions.\nOption B: I only — recognises alleles but rejects heterozygosity definition.\nOption C: II only — accepts only the frequency misconception.\nOption D: III only — accepts heterozygosity but rejects allele definition.\nOption E: I and II only — adds the dominance-frequency misconception to true statement I.\nOption F: I and III only — Correct. The independent derivation selects only option F; all other visible options are rejected by their recorded mechanisms.\nOption G: II and III only — rejects allele definition and accepts dominance-frequency misconception.\nOption H: I, II and III — accepts all statements without separating dominance from frequency.\n\nConclusion:\nThe correct answer is F: I and III only.",
+        "solution.commonErrorCauses.0": "Option A: rejects both standard definitions.",
+        "solution.commonErrorCauses.1": "Option B: recognises alleles but rejects heterozygosity definition.",
+        "solution.commonErrorCauses.2": "Option C: accepts only the frequency misconception.",
+        "solution.commonErrorCauses.3": "Option D: accepts heterozygosity but rejects allele definition.",
+        "solution.commonErrorCauses.4": "Option E: adds the dominance-frequency misconception to true statement I.",
+        "solution.commonErrorCauses.5": "Option G: rejects allele definition and accepts dominance-frequency misconception.",
+        "solution.commonErrorCauses.6": "Option H: accepts all statements without separating dominance from frequency."
+      }
+    }
+  ]
+}

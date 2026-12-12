@@ -1,0 +1,136 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "120000",
+  "questions": [
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-007",
+      "sourceHash": "84f567377d77a7dd19eba7a8a743c001c8e79646bd6f4efe2b67f9421458ed62",
+      "cn": {
+        "content.title": "一个高为 $H$ 的倒置圆锥从顶点处开始注水。水占圆锥体积的三分之一。",
+        "content.blocks.0.text": "一个高为 $H$ 的倒置圆锥从顶点处开始注水。水占圆锥体积的三分之一。",
+        "content.blocks.1.text": "水深是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 一个高为 $H$ 的倒置圆锥从顶点处开始注水。水占圆锥体积的三分之一。\n- 水深是多少？\n\n解题步骤:\n\n1. 水体与整个圆锥相似，因此所有线性尺寸按 $h/H$ 缩放。\n2. 因此，它们的体积按 $(h/H)^3$ 缩放。\n3. 因此，$(h/H)^3=1/3$，得到 $h=H/\\sqrt[3]{3}$。\n4. 对照原图或尺寸再次核对角或长度关系及所需单位；这确认了选项 B。\n\n选项核对:\n\n- A：$\\dfrac{H}{3}$——认为体积与高度成正比。\n- B：$\\dfrac{H}{\\sqrt[3]{3}}$——与第 3 步确定的最终结果一致。\n- C：$\\dfrac{H}{\\sqrt[3]{9}}$——先将体积分数平方，再取立方根。\n- D：$\\dfrac{H}{\\sqrt3}$——使用面积缩放因子，而非体积缩放因子。\n- E：$\\sqrt[3]{3}H$——将体积比取倒数。\n\n结论:\n\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": " Linear and volume ratios of similar solids ",
+        "solution.reviewGuidance": " When reviewing “Linear and volume ratios of similar solids”, first derive the result independently, writing out $(h/H)^3$, $(h/H)^3=1/3$, $h=H/\\sqrt[3]{3}$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: misusing a length, area, volume, or similarity scale relation and therefore obtaining $\\dfrac{H}{3}$; recheck the derivation involving $(h/H)^3$, $(h/H)^3=1/3$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $\\dfrac{H}{\\sqrt[3]{9}}$; recheck the derivation involving $(h/H)^3$, $(h/H)^3=1/3$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: misusing a length, area, volume, or similarity scale relation and therefore obtaining $\\dfrac{H}{\\sqrt3}$; recheck the derivation involving $(h/H)^3$, $(h/H)^3=1/3$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: misusing a length, area, volume, or similarity scale relation and therefore obtaining $\\sqrt[3]{3}H$; recheck the derivation involving $(h/H)^3$, $(h/H)^3=1/3$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- An inverted cone of height $H$ is filled from its vertex. The water occupies one third of the volume of the cone.\n- What is the depth of the water?\n\nSolution steps:\n\n1. The water and full cone are similar, so all linear dimensions scale by $h/H$.\n2. Therefore, their volumes scale by $(h/H)^3$.\n3. Therefore,$(h/H)^3=1/3$, giving $h=H/\\sqrt[3]{3}$.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option B.\n\nChecking the options:\n\n- A:$\\dfrac{H}{3}$ —  treat volume as proportional to height.\n- B:$\\dfrac{H}{\\sqrt[3]{3}}$ —  matches the final result established in step 3.\n- C:$\\dfrac{H}{\\sqrt[3]{9}}$ —  square the volume fraction before taking a cube root.\n- D:$\\dfrac{H}{\\sqrt3}$ —  use an area scale factor rather than a volume scale factor.\n- E:$\\sqrt[3]{3}H$ —  invert the volume ratio.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-008",
+      "sourceHash": "a6a3e635f9c5e1db17151ced165947141ae51b6e90fb9e3ec1ba0076a6c8ad13",
+      "cn": {
+        "content.title": "一个有限区域由以下边界围成：$x$ 轴负半轴上从 $(-2,0)$ 到原点的线段，直线 $y=2x$ 上从原点到 $(-1,-2)$ 的线段，以及曲线 $y=(x+2)^2(x-1)$ 上从 $(-1,-2)$ 返回 $(-2,0)$ 的一段。",
+        "content.blocks.0.text": "一个有限区域由以下边界围成：$x$ 轴负半轴上从 $(-2,0)$ 到原点的线段，直线 $y=2x$ 上从原点到 $(-1,-2)$ 的线段，以及曲线 $y=(x+2)^2(x-1)$ 上从 $(-1,-2)$ 返回 $(-2,0)$ 的一段。",
+        "content.blocks.1.text": "该区域的面积是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 一个有限区域由以下边界围成：$x$ 轴负半轴上从 $(-2,0)$ 到原点的线段，直线 $y=2x$ 上从原点到 $(-1,-2)$ 的线段，以及曲线 $y=(x+2)^2(x-1)$ 上从 $(-1,-2)$ 返回 $(-2,0)$ 的一段。\n- 该区域的面积是多少？\n\n解题步骤:\n\n1. 在 $[-2,-1]$ 上，三次曲线位于 $x$ 轴下方。其积分为 $[x^4/4+x^3-4x]_{-2}^{-1}=-3/4$，因此这部分面积为 $3/4$。\n2. 因此，在 $[-1,0]$ 上，直线 $y=2x$ 位于坐标轴下方，贡献面积 $-\\int_{-1}^0 2x\\,dx=1$。\n3. 总面积为 $3/4+1=7/4$。\n4. 将推导出的截距、符号和变换与各选项核对；只有选项 C 具有全部所需特征。\n\n选项核对:\n\n- A：$\\dfrac34$——只积分三次曲线部分。\n- B：$1$——只积分直线围成的三角形部分。\n- C：$\\dfrac74$——与第 3 步确定的最终结果一致。\n- D：$\\dfrac{11}{4}$——以不一致的符号将负积分相减。\n- E：$\\dfrac72$——将完整面积加倍。\n\n结论:\n\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": " Area bounded in sections and the signs of definite integrals ",
+        "solution.reviewGuidance": " When reviewing “Area bounded in sections and the signs of definite integrals”, first derive the result independently, writing out $[-2,-1]$, $[x^4/4+x^3-4x]_{-2}^{-1}=-3/4$, $3/4$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $\\dfrac34$; recheck the derivation involving $[-2,-1]$, $[x^4/4+x^3-4x]_{-2}^{-1}=-3/4$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $1$; recheck the derivation involving $[-2,-1]$, $[x^4/4+x^3-4x]_{-2}^{-1}=-3/4$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $\\dfrac{11}{4}$; recheck the derivation involving $[-2,-1]$, $[x^4/4+x^3-4x]_{-2}^{-1}=-3/4$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: misusing a length, area, volume, or similarity scale relation and therefore obtaining $\\dfrac72$; recheck the derivation involving $[-2,-1]$, $[x^4/4+x^3-4x]_{-2}^{-1}=-3/4$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- A finite region is bounded by the negative $x$-axis from $(-2,0)$ to the origin, the line $y=2x$ from the origin to $(-1,-2)$, and the curve $y=(x+2)^2(x-1)$ from $(-1,-2)$ back to $(-2,0)$.\n- What is the area of the region?\n\nSolution steps:\n\n1. On $[-2,-1]$ the cubic is below the $x$-axis. Its integral is $[x^4/4+x^3-4x]_{-2}^{-1}=-3/4$, so this part has area $3/4$.\n2. Therefore, on $[-1,0]$ the line $y=2x$ is below the axis and contributes area $-\\int_{-1}^0 2x\\,dx=1$.\n3. The total area is $3/4+1=7/4$.\n4. Check the derived intercepts, signs and transformation against each option; only option C has every required feature.\n\nChecking the options:\n\n- A:$\\dfrac34$ —  integrate only the cubic portion.\n- B:$1$ —  integrate only the triangular line portion.\n- C:$\\dfrac74$ —  matches the final result established in step 3.\n- D:$\\dfrac{11}{4}$ —  subtract the negative integrals with inconsistent signs.\n- E:$\\dfrac72$ —  double the complete area.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-012",
+      "sourceHash": "6dc122725a3bb5f887880b58d59fcc0f0bc7562d37bd89294329bb154636d241",
+      "cn": {
+        "content.title": "下列哪个数最大？",
+        "content.blocks.0.text": "下列哪个数最大？",
+        "solution.correctSolution": "已知条件:\n\n- 下列哪个数最大？\n\n解题步骤:\n\n1. 可用的近似值为 $\\sqrt2\\approx1.414$、$\\sqrt3\\approx1.732$、$\\sqrt5\\approx2.236$ 和 $\\sqrt7\\approx2.646$。\n2. 各选项的近似值依次为 $1.366$、$1.138$、$1.323$、$1.382$ 和 $1.309$。\n3. 因此 D 最大。\n\n选项核对:\n\n- A：$\\dfrac{1+\\sqrt3}{2}$——高估 $\\sqrt3$ 相对于 $\\sqrt5$ 的大小。\n- B：$\\dfrac{2+\\sqrt2}{3}$——只比较分子，未考虑分母。\n- C：$\\dfrac{\\sqrt7}{2}$——将 $\\sqrt7$ 向上取整过多。\n- D：$\\dfrac{3+\\sqrt5}{4}$——认为正的 $\\sqrt5$ 项足以使其最大，尽管还要除以四。\n- E：$\\dfrac{5-\\sqrt5}{2}$——与第 3 步确定的最终结果一致。\n\n结论:\n\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": " Comparing radical values and reliable estimation ",
+        "solution.reviewGuidance": " When reviewing “Comparing radical values and reliable estimation”, first derive the result independently, writing out $\\sqrt2\\approx1.414$, $\\sqrt3\\approx1.732$, $\\sqrt5\\approx2.236$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, D. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: approximating too early in an intermediate step or rounding incorrectly and therefore obtaining $\\dfrac{1+\\sqrt3}{2}$; recheck the derivation involving $\\sqrt3$, $\\sqrt5$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: mishandling the sample space, combination count, or counting range and therefore obtaining $\\dfrac{2+\\sqrt2}{3}$; recheck the derivation involving $\\sqrt2\\approx1.414$, $\\sqrt3\\approx1.732$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: approximating too early in an intermediate step or rounding incorrectly and therefore obtaining $\\dfrac{\\sqrt7}{2}$; recheck the derivation involving $\\sqrt7$, $\\sqrt2\\approx1.414$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing D: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $\\dfrac{3+\\sqrt5}{4}$; recheck the derivation involving $\\sqrt5$, $\\sqrt2\\approx1.414$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- Which of the following numbers is greatest?\n\nSolution steps:\n\n1. Useful approximations are $\\sqrt2\\approx1.414$,$\\sqrt3\\approx1.732$,$\\sqrt5\\approx2.236$, and $\\sqrt7\\approx2.646$.\n2. The options are approximately $1.366$,$1.138$,$1.323$,$1.382$, and $1.309$.\n3. Therefore D is greatest.\n\nChecking the options:\n\n- A:$\\dfrac{1+\\sqrt3}{2}$ —  overestimate $\\sqrt3$ relative to $\\sqrt5$.\n- B:$\\dfrac{2+\\sqrt2}{3}$ —  compare numerators without accounting for the denominator.\n- C:$\\dfrac{\\sqrt7}{2}$ —  round $\\sqrt7$ up too far.\n- D:$\\dfrac{3+\\sqrt5}{4}$ —  treat the positive $\\sqrt5$ term as sufficient despite division by four.\n- E:$\\dfrac{5-\\sqrt5}{2}$ —  matches the final result established in step 3.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-013",
+      "sourceHash": "9f541c887bb390393c7fe465416acb4fb1b44cee642bdcce46ac5189b8b4b0c5",
+      "cn": {
+        "content.title": "函数 $f$ 为线性函数，满足 $f(4)=11$ 和 $f(10)=-1$。若 $f(x)=25$，则 $x$ 是多少？",
+        "content.blocks.0.text": "函数 $f$ 为线性函数，满足 $f(4)=11$ 和 $f(10)=-1$。若 $f(x)=25$，则 $x$ 是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 函数 $f$ 为线性函数，满足 $f(4)=11$ 和 $f(10)=-1$。若 $f(x)=25$，则 $x$ 是多少？\n\n解题步骤:\n\n1. 斜率为 $(-1-11)/(10-4)=-2$。\n2. 因此，使用 $f(4)=11$ 得 $f(x)=19-2x$。\n3. 因此，解 $19-2x=25$ 得 $x=-3$。\n4. 将 $-3$ 代入原关系并验证所有题设限制；这确认了选项 A。\n\n选项核对:\n\n- A：$-3$——与第 3 步确定的最终结果一致。\n- B：$-4$——使用正确斜率，但截距有误。\n- C：$-2$——计算斜率时颠倒其中一次相减的顺序。\n- D：$-7$——直接将输出变化量当作输入变化量。\n- E：$3$——解最终方程时丢失负号。\n\n结论:\n\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": " Determining a linear function from two points and finding its input ",
+        "solution.reviewGuidance": " When reviewing “Determining a linear function from two points and finding its input”, first derive the result independently, writing out $(-1-11)/(10-4)=-2$, $f(4)=11$, $f(x)=19-2x$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options B, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing B: misjudging a graph translation, reflection, boundary property, key point, or shaded region and therefore obtaining $-4$; recheck the derivation involving $(-1-11)/(10-4)=-2$, $f(4)=11$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $-2$; recheck the derivation involving $(-1-11)/(10-4)=-2$, $f(4)=11$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: changing the object, relation, or operation specified in the question and therefore obtaining $-7$; recheck the derivation involving $(-1-11)/(10-4)=-2$, $f(4)=11$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $3$; recheck the derivation involving $(-1-11)/(10-4)=-2$, $f(4)=11$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- The function $f$ is linear, with $f(4)=11$ and $f(10)=-1$. If $f(x)=25$, what is $x$?\n\nSolution steps:\n\n1. The gradient is $(-1-11)/(10-4)=-2$.\n2. Therefore, using $f(4)=11$ gives $f(x)=19-2x$.\n3. Therefore, solving $19-2x=25$ gives $x=-3$.\n4. Substitute $-3$ into the original relation and verify every stated restriction; this confirms option A.\n\nChecking the options:\n\n- A:$-3$ —  matches the final result established in step 3.\n- B:$-4$ —  use the correct slope but an incorrect intercept.\n- C:$-2$ —  reverse one subtraction in the gradient calculation.\n- D:$-7$ —  apply the output change directly as an input change.\n- E:$3$ —  lose the negative sign when solving the final equation.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-015",
+      "sourceHash": "3f2f7eda4c93ddd01cb0ef304b390053375314b6f67568a0e52bb92cbeae66dd",
+      "cn": {
+        "content.title": "对于正数 $p$ 和 $q$，满足 $p\\ne q$，且",
+        "content.blocks.0.text": "对于正数 $p$ 和 $q$，满足 $p\\ne q$，且",
+        "content.blocks.1.text": "$$p^{5x}q^{3-x}=q^{2x+1}p^{2x}.$$",
+        "content.blocks.2.text": "哪个表达式给出 $x$？",
+        "solution.correctSolution": "已知条件:\n\n- 对于正数 $p$ 和 $q$，满足 $p\\ne q$，且\n-$$p^{5x}q^{3-x}=q^{2x+1}p^{2x}.$$\n- 哪个表达式给出 $x$？\n\n解题步骤:\n\n1. 合并幂得 $p^{3x}q^{2-3x}=1$。\n2. 取对数得 $3x\\log p+(2-3x)\\log q=0$。\n3. 因此，$3x(\\log p-\\log q)=-2\\log q$，所以 $x=-2\\log q/[3(\\log p-\\log q)]$。\n4. 将 $-\\dfrac{2\\log q}{3(\\log p-\\log q)}$ 代入原关系并验证所有题设限制；这确认了选项 C。\n\n选项核对:\n\n- A：$\\dfrac{2\\log q}{3(\\log p-\\log q)}$——移项时丢失负号。\n- B：$\\dfrac{2\\log p}{3(\\log p-\\log q)}$——分子中使用错误底数变量的对数。\n- C：$-\\dfrac{2\\log q}{3(\\log p-\\log q)}$——与第 3 步确定的最终结果一致。\n- D：$-\\dfrac{\\log q}{\\log p-\\log q}$——遗漏系数比 $2/3$。\n- E：$\\dfrac{2q}{3(p-q)}$——将对数之差替换为原变量之差。\n\n结论:\n\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": " Collecting powers, taking logarithms, and an equation with parameters ",
+        "solution.reviewGuidance": " When reviewing “Collecting powers, taking logarithms, and an equation with parameters”, first derive the result independently, writing out $p^{3x}q^{2-3x}=1$, $3x\\log p+(2-3x)\\log q=0$, $3x(\\log p-\\log q)=-2\\log q$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $\\dfrac{2\\log q}{3(\\log p-\\log q)}$; recheck the derivation involving $p^{3x}q^{2-3x}=1$, $3x\\log p+(2-3x)\\log q=0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $\\dfrac{2\\log p}{3(\\log p-\\log q)}$; recheck the derivation involving $p^{3x}q^{2-3x}=1$, $3x\\log p+(2-3x)\\log q=0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $-\\dfrac{\\log q}{\\log p-\\log q}$; recheck the derivation involving $2/3$, $p^{3x}q^{2-3x}=1$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $\\dfrac{2q}{3(p-q)}$; recheck the derivation involving $p^{3x}q^{2-3x}=1$, $3x\\log p+(2-3x)\\log q=0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- For positive $p$ and $q$, with $p\\ne q$,\n-$$p^{5x}q^{3-x}=q^{2x+1}p^{2x}.$$\n- Which expression gives $x$?\n\nSolution steps:\n\n1. Collecting powers gives $p^{3x}q^{2-3x}=1$.\n2. Taking logarithms gives $3x\\log p+(2-3x)\\log q=0$.\n3. Therefore,$3x(\\log p-\\log q)=-2\\log q$, so $x=-2\\log q/[3(\\log p-\\log q)]$.\n4. Substitute $-\\dfrac{2\\log q}{3(\\log p-\\log q)}$ into the original relation and verify every stated restriction; this confirms option C.\n\nChecking the options:\n\n- A:$\\dfrac{2\\log q}{3(\\log p-\\log q)}$ —  lose the minus sign on transposition.\n- B:$\\dfrac{2\\log p}{3(\\log p-\\log q)}$ —  use the logarithm of the wrong base variable in the numerator.\n- C:$-\\dfrac{2\\log q}{3(\\log p-\\log q)}$ —  matches the final result established in step 3.\n- D:$-\\dfrac{\\log q}{\\log p-\\log q}$ —  omit the coefficient ratio $2/3$.\n- E:$\\dfrac{2q}{3(p-q)}$ —  replace logarithmic differences by differences of the original variables.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-016",
+      "sourceHash": "0247fdfb633d73762a18b7f3cc000a28fcf0e59af8790ca2c1237c49f1990826",
+      "cn": {
+        "content.title": "$x$ 取何值时，$f(x)=4x^2-20x+7$ 递减？",
+        "content.blocks.0.text": "$x$ 取何值时，$f(x)=4x^2-20x+7$ 递减？",
+        "solution.correctSolution": "已知条件:\n\n- $x$ 取何值时，$f(x)=4x^2-20x+7$ 递减？\n\n解题步骤:\n\n1. 导数为 $f'(x)=8x-20$。\n2. 函数在 $8x-20<0$ 时递减，即 $x<5/2$。\n3. 将 $x<\\dfrac52$ 代入原关系并验证所有题设限制；这确认了选项 D。\n\n选项核对:\n\n- A：$-\\dfrac52<x<\\dfrac52$——将两个系数作为对称边界。\n- B：$x>\\dfrac52$——选择递增区间。\n- C：$x<-\\dfrac52$——为顶点坐标加上错误符号。\n- D：$x<\\dfrac52$——与第 2 步确定的最终结果一致。\n- E：$x<5$——将 $20$ 除以 $4$，而非先求导。\n\n结论:\n\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": " The sign of a derivative and monotonic intervals of a quadratic function ",
+        "solution.reviewGuidance": " When reviewing “The sign of a derivative and monotonic intervals of a quadratic function”, first derive the result independently, writing out $f'(x)=8x-20$, $8x-20<0$, $x<5/2$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $-\\dfrac52<x<\\dfrac52$; recheck the derivation involving $f'(x)=8x-20$, $8x-20<0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: changing the object, relation, or operation specified in the question and therefore obtaining $x>\\dfrac52$; recheck the derivation involving $f'(x)=8x-20$, $8x-20<0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $x<-\\dfrac52$; recheck the derivation involving $f'(x)=8x-20$, $8x-20<0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $x<5$; recheck the derivation involving $20$, $4$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- For which values of $x$ is $f(x)=4x^2-20x+7$ decreasing?\n\nSolution steps:\n\n1. The derivative is $f'(x)=8x-20$.\n2. The function is decreasing where $8x-20<0$, namely $x<5/2$.\n3. Substitute $x<\\dfrac52$ into the original relation and verify every stated restriction; this confirms option D.\n\nChecking the options:\n\n- A:$-\\dfrac52<x<\\dfrac52$ —  treat the two coefficients as symmetric bounds.\n- B:$x>\\dfrac52$ —  select the increasing interval.\n- C:$x<-\\dfrac52$ —  attach the wrong sign to the vertex coordinate.\n- D:$x<\\dfrac52$ —  matches the final result established in step 2.\n- E:$x<5$ —  divide $20$ by $4$ rather than differentiating first.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E03-017",
+      "sourceHash": "cfaa00d5746bffa4a7239954cf2912399b88dd96edb9576a6c6cf92e7f6bc4c1",
+      "cn": {
+        "content.title": "直线 $3x+4y=0$ 和 $kx-8y+1=0$ 平行。$k$ 是多少？",
+        "content.blocks.0.text": "直线 $3x+4y=0$ 和 $kx-8y+1=0$ 平行。$k$ 是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 直线 $3x+4y=0$ 和 $kx-8y+1=0$ 平行。$k$ 是多少？\n\n解题步骤:\n\n1. 第一条直线的斜率为 $-3/4$。\n2. 第二条直线的斜率为 $k/8$。\n3. 令斜率相等，得 $k/8=-3/4$，所以 $k=-6$。\n\n选项核对:\n\n- A：$-8$——直接使用 $y$ 的系数。\n- B：$8$——假定 $y$ 的系数绝对值相等就意味着平行。\n- C：$-\\dfrac32$——建立系数比，但未乘以 $8$。\n- D：$6$——忽略第一个斜率中的负号。\n- E：$-6$——与第 3 步确定的最终结果一致。\n\n结论:\n\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": " Gradients of lines in general form and the parallelism condition ",
+        "solution.reviewGuidance": " When reviewing “Gradients of lines in general form and the parallelism condition”, first derive the result independently, writing out $-3/4$, $k/8$, $k/8=-3/4$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, D. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $-8$; recheck the derivation involving $y$, $-3/4$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: misjudging an angle relation, parallelism, quadrant, or trigonometric ratio and therefore obtaining $8$; recheck the derivation involving $y$, $-3/4$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $-\\dfrac32$; recheck the derivation involving $8$, $-3/4$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing D: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $6$; recheck the derivation involving $-3/4$, $k/8$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- The lines $3x+4y=0$ and $kx-8y+1=0$ are parallel. What is $k$?\n\nSolution steps:\n\n1. The first line has gradient $-3/4$.\n2. The second has gradient $k/8$.\n3. Equating gradients gives $k/8=-3/4$, so $k=-6$.\n\nChecking the options:\n\n- A:$-8$ —  use the $y$ coefficient directly.\n- B:$8$ —  assume equal-magnitude $y$ coefficients imply parallelism.\n- C:$-\\dfrac32$ —  form the coefficient ratio without scaling by $8$.\n- D:$6$ —  ignore the negative sign in the first gradient.\n- E:$-6$ —  matches the final result established in step 3.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    }
+  ]
+}

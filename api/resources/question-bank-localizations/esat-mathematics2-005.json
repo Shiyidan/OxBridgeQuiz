@@ -1,0 +1,543 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "120000",
+  "questions": [
+    {
+      "code": "ESAT-M2-DIRECT-001-LR3",
+      "sourceHash": "b57caf895f03704e911e77a3c474cc24c098f686afad8c56cb43502eebc51d7b",
+      "cn": {
+        "content.title": "解方程 $3^{2x}-10\\times3^x+9=0$。",
+        "content.blocks.0.text": "解方程 $3^{2x}-10\\times3^x+9=0$。",
+        "solution.correctSolution": "已知条件:\n- 方程为 $3^{2x}-10\\times3^x+9=0$。\n\n解题步骤:\n1. 令 $y=3^x$。由于 $3^x>0$ 且 $3^{2x}=y^2$，方程化为 $y^2-10y+9=0$。\n   ※ 换元后要保留三的 x 次幂恒为正这一条件，虽然本题两个二次根都有效。\n2. 对二次式因式分解：$(y-1)(y-9)=0$，所以 $y=1$ 或 $y=9$。\n3. 还原 $y=3^x$：由 $3^x=1=3^0$ 得 $x=0$，而由 $3^x=9=3^2$ 得 $x=2$。\n   ※ 一和九是换元变量 y 的值，不是 x；必须重新写成三的同底数幂。\n4. 两个分支均满足原方程，因此完整解集为 $x=0$ 或 $x=2$。\n\n验证:\n- 当 $x=0$ 时，$1-10+9=0$；当 $x=2$ 时，$81-90+9=0$。\n- 二次方程恰有两个根，且均为正数，因此还原为 $3^x$ 时没有遗漏或舍去任何分支。\n\n选项核对:\n- D：与 $x=0$ 或 $x=2$ 一致。\n- A：只保留 $y=1$，得到 $x=0$，遗漏有效分支 $y=9$。\n- B：只保留 $y=9$，得到 $x=2$，遗漏有效分支 $3^x=1$。\n- C：直接将换元后的根 $y=1$ 和 $y=9$ 当作 $x$ 的值。\n- E：将 $3^x=1$ 对应为 $x=1$ 而非 $x=0$，同时保留 $x=2$ 这一分支。\n\n结论:\n因此答案为 D。",
+        "content.options.0.text": "$x=0$ 是唯一解",
+        "content.options.1.text": "$x=2$ 是唯一解",
+        "content.options.2.text": "$x=1$ 或 $x=9$",
+        "content.options.3.text": "$x=0$ 或 $x=2$",
+        "content.options.4.text": "$x=1$ 或 $x=2$"
+      },
+      "en": {
+        "solution.examFocus": " Substitute to turn an exponential equation into a quadratic, retain both branches, and convert each back.",
+        "solution.reviewGuidance": " Recognise that the double exponent of three is the square of the same exponential term, and reduce the problem to a quadratic using one substitution. When an exponential equation contains both a to the power 2x and a to the power x, let y equal a to the power x, then check that y is positive. Any non-positive root of the resulting quadratic cannot be converted back to an exponential term with a positive base.",
+        "solution.commonErrorCauses.0": " Substituting back only the quadratic root y equals one,\nomitting the second exponential branch y equals nine.",
+        "solution.commonErrorCauses.1": " Substituting back only y equals nine,\nomitting the zero power corresponding to y equals one.",
+        "solution.commonErrorCauses.2": " Treating the substitution roots one and nine directly as roots of x,\nwithout restoring y equals three to the power x.",
+        "solution.commonErrorCauses.3": " Misinterpreting three to the power x equals one as x equals one,\nwhile handling the other branch correctly.",
+        "solution.correctSolution": " Given:\n- The equation is $3^{2x}-10\\times3^x+9=0$.\n\nSolution steps:\n1. Let $y=3^x$. Since $3^x>0$ and $3^{2x}=y^2$, the equation becomes $y^2-10y+9=0$.\n   ※ After substitution, retain the condition that three to the power x is always positive, even though both quadratic roots are valid here.\n2. Factor the quadratic: $(y-1)(y-9)=0$, so $y=1$ or $y=9$.\n3. Restore $y=3^x$: $3^x=1=3^0$ gives $x=0$, while $3^x=9=3^2$ gives $x=2$.\n   ※ One and nine are values of the substitution variable y, not x; rewrite them as powers of the same base, three.\n4. Both branches satisfy the original equation, so the complete solution set is $x=0$ or $x=2$.\n\nVerification:\n- For $x=0$, $1-10+9=0$; for $x=2$, $81-90+9=0$.\n- The quadratic has exactly two roots, and both are positive, so no branch is lost or rejected when returning to $3^x$.\n\nChecking the options:\n- D: matches $x=0$ or $x=2$.\n- A: keeps only $y=1$, giving $x=0$, and omits the valid branch $y=9$.\n- B: keeps only $y=9$, giving $x=2$, and omits the valid branch $3^x=1$.\n- C: reports the substitution roots $y=1$ and $y=9$ directly as values of $x$.\n- E: maps $3^x=1$ to $x=1$ instead of $x=0$, while retaining the $x=2$ branch.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M2-DIRECT-002-LR3",
+      "sourceHash": "809a89e62143e64c1770d8bc16fa1c6c7c4540517df88976cb0c1a1d4c47a969",
+      "cn": {
+        "content.title": "一个等差数列的首项为 $5$，公差为 $2$。设 $S_n$ 为其前 $n$ 项之和。",
+        "content.blocks.0.text": "一个等差数列的首项为 $5$，公差为 $2$。设 $S_n$ 为其前 $n$ 项之和。",
+        "content.blocks.1.text": "$n$ 为多少时，$S_n=4a_n$？",
+        "solution.correctSolution": "已知条件:\n- 一个等差数列的首项为 $5$，公差为 $2$。设 $S_n$ 为其前 $n$ 项之和。求 $n$，使 $S_n=4a_n$。\n\n解题步骤:\n1. 分别将 $a_n$ 和 $S_n$ 明确表示为关于 $n$ 的式子，再代入 $S_n=4a_n$，只保留符合要求的项数。\n2. 第 $n$ 项为 $a_n=5+2(n-1)=2n+3$。\n3. 前若干项之和为 $S_n=\\dfrac n2[2(5)+(n-1)2]=n(n+4)$。\n4. 利用 $S_n=4a_n$：$n(n+4)=4(2n+3)$。\n5. $n^2-4n-12=0$，所以 $(n-6)(n+2)=0$。\n6. 项数为正数，因此 $n=6$。\n\n验证:\n- 代入 $n=6$ 得 $a_6=15$ 且 $S_6=60=4a_6$。\n\n选项核对:\n- C：与 $6$ 一致。\n- A：当 $n=4$ 时，$S_n=32$，而 $4a_n=4(11)=44$；方程两边之差为 $-12$。\n- B：当 $n=5$ 时，$S_n=45$ 且 $4a_n=52$，两边之差为 $-7$。\n- D：当 $n=7$ 时，$S_n=77$，而 $4a_n=68$，因此和大了 $9$。\n- E：当 $n=8$ 时，$S_n=96$，而 $4a_n=76$，相差 $20$。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": " The general term, the sum of the first $n$ terms, and the integer constraint in an arithmetic progression.",
+        "solution.reviewGuidance": " When a sequence condition involves both $a_n$ and $S_n$, first express each in terms of $n$; after solving, filter using the condition that the number of terms is a positive integer. Write $a_n$ and $S_n$ separately, substitute into the multiple relation, solve the quadratic, and check that $n$ is a positive integer.",
+        "solution.commonErrorCauses.0": " Option A: when $n=4$, the two sides are $32$ and $44$,\nso the multiple relation is not satisfied.",
+        "solution.commonErrorCauses.1": " Option B: when $n=5$, the sum of the first five terms is $45$,\nwhile four times the fifth term is $52$.",
+        "solution.commonErrorCauses.2": " Option D: when $n=7$, the two sides differ by $9$,\nso the original equation is not satisfied.",
+        "solution.commonErrorCauses.3": " Option E: when $n=8$, $S_n=96$ and $4a_n=76$,\na difference of $20$.",
+        "solution.correctSolution": " Given:\n- An arithmetic progression has first term $5$ and common difference $2$. Let $S_n$ be the sum of its first $n$ terms. Find $n$ if $S_n=4a_n$.\n\nSolution steps:\n1. Write both $a_n$ and $S_n$ explicitly in terms of $n$, then impose $S_n=4a_n$ and retain only an admissible term number.\n2. The $n$ th term is $a_n=5+2(n-1)=2n+3$.\n3. The sum is $S_n=\\dfrac n2[2(5)+(n-1)2]=n(n+4)$.\n4. Use $S_n=4a_n$: $n(n+4)=4(2n+3)$.\n5. $n^2-4n-12=0$, so $(n-6)(n+2)=0$.\n6. A term number is positive, hence $n=6$.\n\nVerification:\n- Substitution at $n=6$ gives $a_6=15$ and $S_6=60=4a_6$.\n\nChecking the options:\n- C: matches $6$.\n- A: For $n=4$, $S_n=32$ while $4a_n=4(11)=44$; the equation misses by $-12$.\n- B: For $n=5$, $S_n=45$ and $4a_n=52$, leaving a difference of $-7$.\n- D: For $n=7$, $S_n=77$ but $4a_n=68$, so the sum is $9$ too large.\n- E: For $n=8$, $S_n=96$ whereas $4a_n=76$, a discrepancy of $20$.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M2-DIRECT-003-LR3",
+      "sourceHash": "2433d41e34085451b191fbc9e2a66ff28c25ef3bf3f88a95e939016ab4ceb825",
+      "cn": {
+        "content.title": "求实数 $x$ 的所有取值，使其同时满足 $2x^2-5x-3>0$ 和 $x\\leq4$。",
+        "content.blocks.0.text": "求实数 $x$ 的所有取值，使其同时满足 $2x^2-5x-3>0$ 和 $x\\leq4$。",
+        "solution.correctSolution": "已知条件:\n- 必须同时满足 $2x^2-5x-3>0$ 和 $x\\leq4$。\n\n解题步骤:\n1. 因式分解得 $2x^2-5x-3=(2x+1)(x-3)$，因此临界值为 $x=-1/2$ 和 $x=3$。\n2. 最高次项系数为正，因此乘积在两根外为正：$x<-1/2$ 或 $x>3$。由于不等式是严格不等式，不包含两个根。\n   ※ 开口向上的二次式在两根外为正、两根间为负；严格大于零不包含根。\n3. 将此解集与 $x\\leq4$ 取交集。左侧分支仍为 $x<-1/2$，右侧分支变为 $3<x\\leq4$。\n   ※ 线性上界只截断右侧分支，左侧小于负二分之一的分支全部保留。\n\n验证:\n- 当 $x=-1/2$ 和 $x=3$ 时二次式等于零，故不包含；当 $x=4$ 时得到 $9>0$，且满足 $x\\leq4$，故包含。\n- 取两根之间的值，例如 $x=0$，得 $-3<0$，证实中间区间不在解集中。\n\n选项核对:\n- D：与 $x<-\\dfrac12\\text{ or }3<x\\leq4$ 一致。\n- A：选择了两根之间的区间，其中的检验值（例如 $x=0$）使二次式为负。\n- B：正确解出二次不等式，但遗漏 $x\\leq4$，导致右侧分支没有上界。\n- C：包含两个二次式的根，尽管此时 $2x^2-5x-3=0$，而不等式是严格不等式。\n- E：将根外的两个符号区间合并为一个区间，因而包含两根之间使二次式为负的值。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": " Use factorisation to determine where a quadratic is positive, then intersect each branch with a linear upper bound.",
+        "solution.reviewGuidance": " First divide the number line using the zeros, then intersect each of the two branches of the quadratic inequality with the linear constraint. When a quadratic inequality and another constraint occur together, do not combine intervals too early; retain the structure inside or outside the roots, then take intersections branch by branch. The sign intervals depend on the leading coefficient and the direction of the inequality; for a downward-opening parabola, the conclusions inside and outside the roots are reversed.",
+        "solution.commonErrorCauses.0": " Incorrectly choosing the interval between the roots as the positive region of an upward-opening quadratic.",
+        "solution.commonErrorCauses.1": " Solving the quadratic inequality correctly,\nbut failing to intersect it with the linear constraint x is at most four.",
+        "solution.commonErrorCauses.2": " Incorrectly including both zeros in a strict positive inequality,\nwhile also handling the linear upper bound.",
+        "solution.commonErrorCauses.3": " Incorrectly combining the two disconnected branches outside the roots into a continuous interval,\nincluding the middle part where the quadratic is negative.",
+        "solution.correctSolution": " Given:\n- Both $2x^2-5x-3>0$ and $x\\leq4$ must hold.\n\nSolution steps:\n1. Factor $2x^2-5x-3=(2x+1)(x-3)$, so the critical values are $x=-1/2$ and $x=3$.\n2. The leading coefficient is positive, so the product is positive outside the roots: $x<-1/2$ or $x>3$. The roots are excluded because the inequality is strict.\n   ※ An upward-opening quadratic is positive outside its two roots and negative between them; a strict positive inequality excludes the roots.\n3. Intersect this with $x\\leq4$. The left branch remains $x<-1/2$, while the right branch becomes $3<x\\leq4$.\n   ※ The linear upper bound cuts off only the right branch; the entire left branch below minus one half remains.\n\nVerification:\n- At $x=-1/2$ and $x=3$ the quadratic equals zero and is excluded; $x=4$ gives $9>0$ and is included by $x\\leq4$.\n- A value between the roots, such as $x=0$, gives $-3<0$, confirming that the middle interval is not a solution.\n\nChecking the options:\n- D: matches $x<-\\dfrac12\\text{ or }3<x\\leq4$.\n- A: selects the interval between the roots, where a test value such as $x=0$ makes the quadratic negative.\n- B: solves the quadratic inequality correctly but omits $x\\leq4$, leaving the right branch unbounded.\n- C: includes both quadratic roots even though $2x^2-5x-3=0$ there and the inequality is strict.\n- E: merges the two outside sign regions into one interval and therefore includes values between the roots where the quadratic is negative.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M2-DIRECT-004-LR3",
+      "sourceHash": "e875bca4b01c319efe90855e3cc12f979356d57c9927d4f3c1311aea9ddd74d3",
+      "cn": {
+        "content.title": "对于 $x>0$，解方程 $16x^{-3/4}=2$。",
+        "content.blocks.0.text": "对于 $x>0$，解方程 $16x^{-3/4}=2$。",
+        "solution.correctSolution": "已知条件:\n- 方程为 $16x^{-3/4}=2$，其中 $x>0$。\n\n解题步骤:\n1. 两边除以 $16$：$x^{-3/4}=2/16=1/8=2^{-3}$。\n2. 由于 $x>0$，可写为 $x^{-3/4}=(x^{1/4})^{-3}$。比较 $(x^{1/4})^{-3}=2^{-3}$ 得 $x^{1/4}=2$。\n   ※ 负号表示取倒数，分母四表示四次根，分子三表示三次幂；三个信息都必须保留。\n3. 两边取四次幂：$x=2^4=16$。\n\n验证:\n- $16^{-3/4}=(2^4)^{-3/4}=2^{-3}=1/8$，所以 $16\\times1/8=2$。\n- 题设条件 $x>0$ 使四次根为正实数，因此不会引入其他实数分支。\n\n选项核对:\n- D：与 $x=16$ 一致。\n- A：只改变指数符号，得到 $x^{3/4}=1/8$，从而算出 $x=(1/8)^{4/3}=1/16$。\n- B：直接将中间值 $x^{-3/4}=1/8$ 作为 $x$ 的值。\n- C：将指数 $-3/4$ 替换为 $-1$，因此由 $x^{-1}=1/8$ 得到错误值 $x=8$。\n- E：将 $-3/4$ 替换为 $-1/2$，因此由 $x^{-1/2}=1/8$ 得到 $x=64$。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": " Split a negative rational exponent into reciprocal and radical structures, and solve over the positive real numbers.",
+        "solution.reviewGuidance": " Fully split the negative rational exponent into the negative third power of the fourth root of a positive base, then compare powers with the same base. Read a negative fractional exponent as a reciprocal power of a radical before choosing between a common base and raising both sides to a power. If the base is not guaranteed positive, check the real domains of even roots and rational exponents separately.",
+        "solution.commonErrorCauses.0": " Changing a negative exponent to a positive one\nwithout also taking the reciprocal, incorrectly obtaining x to the power three quarters equals one eighth.",
+        "solution.commonErrorCauses.1": " Treating x to the power negative three quarters equals one eighth directly as x equals one eighth.",
+        "solution.commonErrorCauses.2": " Simplifying the power negative three quarters to negative one,\nlosing the fourth-root and cube structure.",
+        "solution.commonErrorCauses.3": " Miswriting the power negative three quarters as negative one half,\nincorrectly obtaining a square-root relation.",
+        "solution.correctSolution": " Given:\n- The equation is $16x^{-3/4}=2$ with $x>0$.\n\nSolution steps:\n1. Divide by $16$: $x^{-3/4}=2/16=1/8=2^{-3}$.\n2. Because $x>0$, write $x^{-3/4}=(x^{1/4})^{-3}$. Matching $(x^{1/4})^{-3}=2^{-3}$ gives $x^{1/4}=2$.\n   ※ The negative sign indicates a reciprocal, the denominator four a fourth root, and the numerator three a cube; retain all three pieces of information.\n3. Raise both sides to the fourth power: $x=2^4=16$.\n\nVerification:\n- $16^{-3/4}=(2^4)^{-3/4}=2^{-3}=1/8$, so $16\\times1/8=2$.\n- The stated condition $x>0$ makes the fourth root a positive real number, so no additional real branch is introduced.\n\nChecking the options:\n- D: matches $x=16$.\n- A: changes only the sign to use $x^{3/4}=1/8$, which gives $x=(1/8)^{4/3}=1/16$.\n- B: copies the intermediate value $x^{-3/4}=1/8$ directly as the value of $x$.\n- C: replaces the exponent $-3/4$ by $-1$, so $x^{-1}=1/8$ gives the incorrect value $x=8$.\n- E: replaces $-3/4$ by $-1/2$, so $x^{-1/2}=1/8$ gives $x=64$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M2-DIRECT-005-LR3",
+      "sourceHash": "1de6edef71ba4f57ade2f35871097c58efa8d399dcb3beadd5ee2dade93ef405",
+      "cn": {
+        "content.title": "曲线 $y=2x$ 和 $y=\\dfrac{12}{x}-2$ 相交于两点。",
+        "content.blocks.0.text": "曲线 $y=2x$ 和 $y=\\dfrac{12}{x}-2$ 相交于两点。",
+        "content.blocks.1.text": "对应的 $x$ 值是多少？",
+        "solution.correctSolution": "已知条件:\n- 曲线 $y=2x$ 和 $y=\\dfrac{12}{x}-2$ 相交于两点。对应的 $x$ 值是多少。\n\n解题步骤:\n1. 在交点处，$y$ 的两个表达式相等；解该方程时保留限制条件 $x\\ne0$。\n2. 在交点处，$2x=12/x-2$，且 $x\\ne0$。\n3. 两边乘以 $x$：$2x^2=12-2x$。\n4. 移项并除以 $2$：$x^2+x-6=0$。\n5. 因式分解：$(x+3)(x-2)=0$。\n6. 因此 $x=-3$ 或 $x=2$，两者均符合要求。\n\n验证:\n- $2(-3)=-6=12/(-3)-2$ 且 $2(2)=4=12/2-2$。\n\n选项核对:\n- C：与 $x=-3$ 和 $x=2$ 一致。\n- A：当 $x=-6$ 时，两函数值为 $-12$ 和 $-4$；当 $x=1$ 时，函数值为 $2$ 和 $10$，因此两个值都不对应交点。\n- B：$x=2$ 有效，但当 $x=-4$ 时，函数值为 $-8$ 和 $-5$；这一对数包含一个错误的根。\n- D：当 $x=-2$ 时，函数值为 $-4$ 和 $-8$；当 $x=3$ 时，函数值为 $6$ 和 $2$，因此两者均不符合。\n- E：$x=2$ 有效，但当 $x=6$ 时，函数值为 $12$ 和 $0$；第二个值不是根。\n\n结论:\n因此答案为 C。",
+        "content.options.0.text": "$x=-6$ 和 $x=1$",
+        "content.options.1.text": "$x=-4$ 和 $x=2$",
+        "content.options.2.text": "$x=-3$ 和 $x=2$",
+        "content.options.3.text": "$x=-2$ 和 $x=3$",
+        "content.options.4.text": "$x=2$ 和 $x=6$"
+      },
+      "en": {
+        "solution.examFocus": " Solve equations for the intersections of a straight line and a reciprocal curve.",
+        "solution.reviewGuidance": " Finding graph intersections means solving simultaneous function equations; when $1/x$ occurs, record the domain before clearing denominators to form a quadratic. Equate the function values, state $x\\ne0$, clear denominators, solve the quadratic, and substitute each root back.",
+        "solution.commonErrorCauses.0": " Option A: substituting each candidate value fails to make the two functions equal.",
+        "solution.commonErrorCauses.1": " Option B: retaining the correct root $2$,\nbut changing the other root $-3$ incorrectly to $-4$.",
+        "solution.commonErrorCauses.2": " Option D: neither $-2$ nor $3$ satisfies the intersection equation,\nindicating an overall sign error in factorisation.",
+        "solution.commonErrorCauses.3": " Option E: retaining only one correct intersection,\nwhile miswriting the other root as $6$.",
+        "solution.correctSolution": " Given:\n- The graphs $y=2x$ and $y=\\dfrac{12}{x}-2$ intersect at two points. What are the corresponding values of $x$.\n\nSolution steps:\n1. At an intersection the two expressions for $y$ are equal; solve that equation while preserving the restriction $x\\ne0$.\n2. At an intersection, $2x=12/x-2$ with $x\\ne0$.\n3. Multiply by $x$: $2x^2=12-2x$.\n4. Rearrange and divide by $2$: $x^2+x-6=0$.\n5. Factor: $(x+3)(x-2)=0$.\n6. Thus $x=-3$ or $x=2$, and both are allowed.\n\nVerification:\n- $2(-3)=-6=12/(-3)-2$ and $2(2)=4=12/2-2$.\n\nChecking the options:\n- C: matches $x=-3$ and $x=2$.\n- A: At $x=-6$, the two functions give $-12$ and $-4$; at $x=1$, they give $2$ and $10$, so neither value is an intersection.\n- B: $x=2$ is valid, but at $x=-4$ the functions give $-8$ and $-5$; the pair contains one incorrect root.\n- D: At $x=-2$, the values are $-4$ and $-8$; at $x=3$, they are $6$ and $2$, so both fail.\n- E: $x=2$ is valid, but at $x=6$ the functions give $12$ and $0$; the second value is not a root.\n\nConclusion:\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M2-DIRECT-006-LR3",
+      "sourceHash": "662425c45ae64e1d89ecd81dcd978fee3a1d4f9e8f8cc90e51a4849fd950f716",
+      "cn": {
+        "content.title": "对于 $x>0$，解方程 $\\dfrac{(2x^{3/4})^4}{16x^{-1/2}}=7x^{3/2}-6x^{1/2}$。",
+        "content.blocks.0.text": "对于 $x>0$，解方程 $\\dfrac{(2x^{3/4})^4}{16x^{-1/2}}=7x^{3/2}-6x^{1/2}$。",
+        "solution.correctSolution": "已知条件:\n- $x>0$，且 $\\dfrac{(2x^{3/4})^4}{16x^{-1/2}}=7x^{3/2}-6x^{1/2}$。\n\n解题步骤:\n1. 对左边运用指数运算法则：\n   $(2x^{3/4})^4=16x^3$，所以 $\\dfrac{16x^3}{16x^{-1/2}}=x^{7/2}$。\n   ※ 括号外的四次方同时作用于系数和指数；除以 $x^{-1/2}$ 等于把指数再增加 $1/2$。\n2. 右边提出因子 $x^{1/2}$，并使用 $x>0$：\n   $x^{7/2}=x^{1/2}(7x-6)$。由于 $x^{1/2}>0$，两边除以它得到 $x^3=7x-6$。\n   ※ 正定义域不只是排除负根，也保证被约去的 $x^{1/2}$ 不为零。\n3. 移项并对三次式因式分解：\n   $x^3-7x+6=0=(x-1)(x-2)(x+3)$。\n4. 代数根为 $1,2,-3$。应用 $x>0$ 后剩下 $x=1$ 或 $x=2$，因此正确选项为 D。\n\n验证:\n- 代入 $x=1$ 得 $1=7-6$。\n- 代入 $x=2$ 得 $8=14-6$。\n- 余下因子的根 $-3$ 不在题设定义域内。\n\n选项核对:\n- A：只保留根 $1$，尚未处理完所有因子便停止。\n- B：只保留根 $2$，同样遗漏另一个有效分支。\n- C：$3$ 不是根，因为 $27-21+6=12$。\n- D：恰好包含两个正根。\n- E：错误地包含 $3$。\n- F：解出了三次方程，但忽略了正数定义域限制。\n\n结论:\n因此答案为 D。",
+        "content.options.0.text": "$x=1$ 是唯一解",
+        "content.options.1.text": "$x=2$ 是唯一解",
+        "content.options.2.text": "$x=3$ 是唯一解",
+        "content.options.3.text": "$x=1$ 或 $x=2$",
+        "content.options.4.text": "$x=1$, $x=2$ 或 $x=3$",
+        "content.options.5.text": "$x=-3$, $x=1$ 或 $x=2$"
+      },
+      "en": {
+        "solution.examFocus": " Fractional index laws, cancellation of non-zero factors, a factorisable cubic equation, and filtering by the domain.",
+        "solution.reviewGuidance": " Simplify a complicated exponential expression by treating coefficients and exponents separately. Before cancelling a variable factor, determine whether it can be zero. After factorising a higher-degree equation, list every root, then filter each using the original domain.",
+        "solution.commonErrorCauses.0": " Raising only $x^{3/4}$ to the fourth power while omitting the coefficient $2$, or mishandling division by a negative power as exponent subtraction.",
+        "solution.commonErrorCauses.1": " Stopping after finding an obvious integer root without fully factorising the cubic.",
+        "solution.commonErrorCauses.2": " Forgetting to use $x>0$ after finding three algebraic roots, and retaining $-3$ as well.",
+        "solution.correctSolution": " Given:\n- $x>0$ and $\\dfrac{(2x^{3/4})^4}{16x^{-1/2}}=7x^{3/2}-6x^{1/2}$.\n\nSolution steps:\n1. Apply the laws of indices to the left-hand side:\n   $(2x^{3/4})^4=16x^3$, so $\\dfrac{16x^3}{16x^{-1/2}}=x^{7/2}$.\n   ※ The fourth power outside the brackets applies to both the coefficient and exponent; dividing by $x^{-1/2}$ means adding a further $1/2$.\n2. Factor $x^{1/2}$ from the right-hand side and use $x>0$:\n   $x^{7/2}=x^{1/2}(7x-6)$. Since $x^{1/2}>0$, divide by it to obtain $x^3=7x-6$.\n   ※ The positive domain not only excludes negative roots but also ensures that the cancelled factor $x^{1/2}$ is non-zero.\n3. Rearrange and factor the cubic:\n   $x^3-7x+6=0=(x-1)(x-2)(x+3)$.\n4. The algebraic roots are $1,2,-3$. Applying $x>0$ leaves $x=1$ or $x=2$, so the correct response is D.\n\nVerification:\n- Substituting $x=1$ gives $1=7-6$.\n- Substituting $x=2$ gives $8=14-6$.\n- The remaining factor root $-3$ is outside the stated domain.\n\nChecking the options:\n- A: keeps only the root $1$ and stops before exhausting all factors.\n- B: keeps only the root $2$ and likewise omits another valid branch.\n- C: $3$ is not a root because $27-21+6=12$.\n- D: contains exactly the two positive roots.\n- E: incorrectly includes $3$.\n- F: solves the cubic but ignores the positive-domain restriction.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M2-DIRECT-007-LR3",
+      "sourceHash": "e1d46822c48c0a4cdda0f2dba1599136b549ffe4a41ae226285bc3108564dedb",
+      "cn": {
+        "content.title": "将 $\\dfrac{\\sqrt{12}+1}{\\sqrt3-2}$ 写成 $p\\sqrt3+q$ 的形式。",
+        "content.blocks.0.text": "将 $\\dfrac{\\sqrt{12}+1}{\\sqrt3-2}$ 写成 $p\\sqrt3+q$ 的形式。",
+        "solution.correctSolution": "已知条件:\n- 将 $\\dfrac{\\sqrt{12}+1}{\\sqrt3-2}$ 写成 $p\\sqrt3+q$ 的形式。\n\n解题步骤:\n1. 先化简 $\\sqrt{12}$，用共轭式有理化，并在最终变号之前留意分母为负。\n2. 化简得 $\\sqrt{12}=2\\sqrt3$，因此分子为 $2\\sqrt3+1$。\n3. 分子和分母同乘共轭式 $\\sqrt3+2$。\n4. 分母为 $(\\sqrt3-2)(\\sqrt3+2)=3-4=-1$。\n5. 分子为 $(2\\sqrt3+1)(\\sqrt3+2)=8+5\\sqrt3$。\n6. 除以 $-1$ 得 $-5\\sqrt3-8$。\n\n验证:\n- 相乘 $(-5\\sqrt3-8)(\\sqrt3-2)$ 得 $2\\sqrt3+1$，即原分子化简后的结果。\n\n选项核对:\n- A：与 $-5\\sqrt3-8$ 一致。\n- B：将该候选式乘以 $\\sqrt3-2$ 得 $\\sqrt3+2$，而非所需分子 $2\\sqrt3+1$。\n- C：乘以原分母得 $7-2\\sqrt3$，两部分均与 $2\\sqrt3+1$ 不一致。\n- D：乘以 $\\sqrt3-2$ 得 $31-18\\sqrt3$，而非原分子；没有正确处理分母 $-1$ 带来的符号。\n- E：乘以 $\\sqrt3-2$ 得 $-1-2\\sqrt3$，为所需分子的相反数；遗漏了最后除以 $-1$ 的步骤。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": " Rationalising a radical denominator and expanding a conjugate product.",
+        "solution.reviewGuidance": " When rationalising, the conjugate changes only the middle sign; if the difference of squares is negative, change the sign of the entire numerator at the end. Simplify the radical first, then multiply by the conjugate of the denominator; calculate the difference of squares in the denominator separately, and handle the overall negative sign last.",
+        "solution.commonErrorCauses.0": " Option B: multiplying back by the original denominator gives $\\sqrt3+2$,\nwhose radical and constant coefficients both disagree with the original numerator.",
+        "solution.commonErrorCauses.1": " Option C: multiplying back gives $7-2\\sqrt3$,\nindicating a serious error in expanding the cross terms.",
+        "solution.commonErrorCauses.2": " Option D: failing to handle the $-1$ from the difference of squares correctly,\nso multiplying back cannot recover the numerator.",
+        "solution.commonErrorCauses.3": " Option E: the result corresponds exactly to the negative of the original numerator,\nindicating failure to reverse the sign of the whole expression when finally dividing by $-1$.",
+        "solution.correctSolution": " Given:\n- Write $\\dfrac{\\sqrt{12}+1}{\\sqrt3-2}$ in the form $p\\sqrt3+q$.\n\nSolution steps:\n1. Simplify $\\sqrt{12}$ first, rationalise with the conjugate, and track the negative denominator before the final sign change.\n2. Simplify $\\sqrt{12}=2\\sqrt3$, so the numerator is $2\\sqrt3+1$.\n3. Multiply numerator and denominator by the conjugate $\\sqrt3+2$.\n4. The denominator is $(\\sqrt3-2)(\\sqrt3+2)=3-4=-1$.\n5. The numerator is $(2\\sqrt3+1)(\\sqrt3+2)=8+5\\sqrt3$.\n6. Dividing by $-1$ gives $-5\\sqrt3-8$.\n\nVerification:\n- Multiplying $(-5\\sqrt3-8)(\\sqrt3-2)$ gives $2\\sqrt3+1$, the simplified original numerator.\n\nChecking the options:\n- A: matches $-5\\sqrt3-8$.\n- B: Multiplying this candidate by $\\sqrt3-2$ gives $\\sqrt3+2$, not the required numerator $2\\sqrt3+1$.\n- C: Multiplying by the original denominator gives $7-2\\sqrt3$, so both components disagree with $2\\sqrt3+1$.\n- D: Multiplication by $\\sqrt3-2$ gives $31-18\\sqrt3$, not the original numerator; the sign from the denominator $-1$ was mishandled.\n- E: Multiplying by $\\sqrt3-2$ gives $-1-2\\sqrt3$, the negative of the required numerator; the final division by $-1$ was omitted.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-001",
+      "sourceHash": "6af5a4004c24dccd8d7b98c3b776dc87528166cca4cbb50810f19645c437f0c0",
+      "cn": {
+        "content.title": "求下式展开后的常数项：",
+        "content.blocks.0.text": "求下式展开后的常数项：",
+        "content.blocks.1.text": "$\\left(2x^3-\\frac{1}{x^2}\\right)^5$。",
+        "solution.correctSolution": "已知条件:\n\n- 求下式展开后的常数项：\n-$\\left(2x^3-\\frac{1}{x^2}\\right)^5$。\n\n解题步骤:\n\n1. 因此，含有 $k$ 个 $-x^{-2}$ 因子的项为 $\\binom{5}{k}(2x^3)^{5-k}(-x^{-2})^k$。\n2. 因此，它的 $x$ 次数为 $15-5k$，所以当 $k=3$ 时得到常数项。\n3. 系数为 $\\binom{5}{3}2^2(-1)^3=-40$。\n4. 将结果代入题设的项或级数关系，并验证相邻差或比；这确认了选项 A。\n\n选项核对:\n\n- A：$-40$——与第 3 步确定的最终结果一致。\n- B：$-80$——使用 $2^3$ 而非幂 $2^{5-3}$。\n- C：$40$——遗漏了三个所选倒数项带来的负号。\n- D：$80$——既遗漏负号，又使用了错误的 2 的幂。\n- E：$-20$——使用 $\\binom{5}{2}$ 而非 $\\binom{5}{3}$。\n\n结论:\n\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": " The general term of a binomial expansion, balancing powers, and signs ",
+        "solution.reviewGuidance": " When reviewing “The general term of a binomial expansion, balancing powers, and signs”, first derive the result independently, writing out $-x^{-2}$, $\\binom{5}{k}(2x^3)^{5-k}(-x^{-2})^k$, $15-5k$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options B, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing B: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $-80$; recheck the derivation involving $2^3$, $2^{5-3}$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $40$; recheck the derivation involving $-x^{-2}$, $\\binom{5}{k}(2x^3)^{5-k}(-x^{-2})^k$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $80$; recheck the derivation involving $-x^{-2}$, $\\binom{5}{k}(2x^3)^{5-k}(-x^{-2})^k$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: changing the object, relation, or operation specified in the question and therefore obtaining $-20$; recheck the derivation involving $\\binom{5}{2}$, $\\binom{5}{3}$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- Find the constant term in the expansion of\n-$\\left(2x^3-\\frac{1}{x^2}\\right)^5$.\n\nSolution steps:\n\n1. Therefore, the term containing $k$ factors of $-x^{-2}$ is $\\binom{5}{k}(2x^3)^{5-k}(-x^{-2})^k$.\n2. Therefore, its power of $x$ is $15-5k$, so the constant term occurs when $k=3$.\n3. The coefficient is $\\binom{5}{3}2^2(-1)^3=-40$.\n4. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio; this confirms option A.\n\nChecking the options:\n\n- A:$-40$ —  matches the final result established in step 3.\n- B:$-80$ —  uses $2^3$ instead of the power $2^{5-3}$.\n- C:$40$ —  drops the negative sign from the three selected reciprocal terms.\n- D:$80$ —  both drops the sign and uses the wrong power of 2.\n- E:$-20$ —  uses $\\binom{5}{2}$ rather than $\\binom{5}{3}$.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-002",
+      "sourceHash": "b18218eea79ebcf950220984d4f84108a0cc86626106eb8a3c4f39555a5c6075",
+      "cn": {
+        "content.title": "一个数列定义如下：",
+        "content.blocks.0.text": "一个数列定义如下：",
+        "content.blocks.1.text": "$u_{n+1}=\\frac{3u_n}{x}-2$，",
+        "content.blocks.2.text": "其中 $u_1=2$，$x$ 为实数。$x$ 取何值时，$u_3=0$？",
+        "solution.correctSolution": "已知条件:\n\n- 一个数列定义如下：\n-$u_{n+1}=\\frac{3u_n}{x}-2$，\n- 其中 $u_1=2$，$x$ 为实数。$x$ 取何值时，$u_3=0$？\n\n解题步骤:\n\n1. 第一个关系化简为 $u_2=6/x-2$。\n2. 下一个关系化简为 $u_3=3(6/x-2)/x-2=18/x^2-6/x-2$。\n3. 因此，令 $u_3=0$，再乘以 $x^2$，得到 $x^2+3x-9=0$。\n4. 因而 $x=(-3\\pm\\sqrt{45})/2=(-3\\pm3\\sqrt5)/2$；两个根均非零且有效。\n5. 展开各因子，并将所得根代入原方程；这确认了选项 B。\n\n选项核对:\n\n- A：$x=-3\\pm3\\sqrt5$——遗漏求根公式中的分母 2。\n- B：$x=\\dfrac{-3\\pm3\\sqrt5}{2}$——与第 4 步确定的最终结果一致。\n- C：$x=\\pm3$——处理递推时认为中间项消失了。\n- D：$x=\\dfrac{3\\pm3\\sqrt5}{2}$——在求根公式中改变一次项系数的符号。\n- E：$x$ 没有实数值。——未建立二次方程便假定判别式为负。\n\n结论:\n\n因此答案为 B。",
+        "content.options.4.text": "$x$ 没有实数值。"
+      },
+      "en": {
+        "solution.examFocus": " Substitution in a recurrence and a rational quadratic equation ",
+        "solution.reviewGuidance": " When reviewing “Substitution in a recurrence and a rational quadratic equation”, first derive the result independently, writing out $u_2=6/x-2$, $u_3=3(6/x-2)/x-2=18/x^2-6/x-2$, $u_3=0$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $x=-3\\pm3\\sqrt5$; recheck the derivation involving $u_2=6/x-2$, $u_3=3(6/x-2)/x-2=18/x^2-6/x-2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $x=\\pm3$; recheck the derivation involving $u_2=6/x-2$, $u_3=3(6/x-2)/x-2=18/x^2-6/x-2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $x=\\dfrac{3\\pm3\\sqrt5}{2}$; recheck the derivation involving $u_2=6/x-2$, $u_3=3(6/x-2)/x-2=18/x^2-6/x-2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling a sign, the direction of addition or subtraction, or the order of operations; recheck the derivation involving $u_2=6/x-2$, $u_3=3(6/x-2)/x-2=18/x^2-6/x-2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- A sequence is defined by\n-$u_{n+1}=\\frac{3u_n}{x}-2$,\n- where $u_1=2$ and $x$ is real. For which value or values of $x$ is $u_3=0$?\n\nSolution steps:\n\n1. The first relation simplifies to $u_2=6/x-2$.\n2. The next relation simplifies to $u_3=3(6/x-2)/x-2=18/x^2-6/x-2$.\n3. Therefore, setting $u_3=0$ and multiplying by $x^2$ gives $x^2+3x-9=0$.\n4. Thus $x=(-3\\pm\\sqrt{45})/2=(-3\\pm3\\sqrt5)/2$; both roots are non-zero and valid.\n5. Expand the factors and substitute the resulting root values into the original equation; this confirms option B.\n\nChecking the options:\n\n- A:$x=-3\\pm3\\sqrt5$ —  omits the denominator 2 in the quadratic formula.\n- B:$x=\\dfrac{-3\\pm3\\sqrt5}{2}$ —  matches the final result established in step 4.\n- C:$x=\\pm3$ —  treats the recurrence as if the middle term vanished.\n- D:$x=\\dfrac{3\\pm3\\sqrt5}{2}$ —  changes the sign of the linear coefficient in the quadratic formula.\n- E: There are no real values of $x$.  —  assumes a negative discriminant without forming the quadratic.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-003-V2",
+      "sourceHash": "d04a5092587ab4f5b6c0d870d6637f5df164f66985cc87b131a4f4107d053666",
+      "cn": {
+        "content.title": "考虑方程",
+        "content.blocks.0.text": "考虑方程",
+        "content.blocks.1.text": "$\\log_{16}(x^4-x^3-11x^2+9x+19)\\,\\log_{x+2}4=1$。",
+        "content.blocks.2.text": "所有实数解的平方和是多少？",
+        "solution.correctSolution": "已知条件:\n- 对数要求 $x^4-x^3-11x^2+9x+19>0$、$x+2>0$ 且 $x+2\\ne1$。\n- 两个对数的乘积为 $1$。\n\n解题步骤:\n1. 令 $t=\\log_{16}(x^4-x^3-11x^2+9x+19)$。则多项式等于 $16^t$。\n2. 原方程给出 $\\log_{x+2}4=1/t$。由对数定义，$(x+2)^{1/t}=4$，所以 $x+2=4^t$。\n3. 因此\n   $x^4-x^3-11x^2+9x+19=16^t=(4^t)^2=(x+2)^2$。\n4. 移项得\n   $x^4-x^3-12x^2+5x+15=0$。\n   两次运用因式定理，再对剩余二次式因式分解，得到\n   $x^4-x^3-12x^2+5x+15=(x+3)(x+1)(x^2-5x+5)$。\n5. 舍去候选值 $x=-3$ 和 $x=-1$：前者使 $x+2<0$，后者使底数 $x+2=1$。$x^2-5x+5=0$ 的两个根均为正，因此满足所有对数条件。\n6. 若两个符合要求的根为 $r_1,r_2$，则 $r_1+r_2=5$ 且 $r_1r_2=5$。所以\n   $r_1^2+r_2^2=(r_1+r_2)^2-2r_1r_2=25-10=15$。\n\n验证:\n- 对任一保留的根，多项式均等于 $(x+2)^2>0$。从对应的指数方程按定义读出两个对数，其乘积为 $1$；无需换底公式。\n\n选项核对:\n- D：利用两个有效根及恒等式 $r_1^2+r_2^2=(r_1+r_2)^2-2r_1r_2$，得到 $15$。\n- A：只将两个有效根相加而未平方，得到 $5$。\n- B：只将两个被舍去的代数根平方相加，得到 $(-3)^2+(-1)^2=10$。\n- C：只减去一次 $r_1r_2$，原式为 $(r_1+r_2)^2$，得到 $20$。\n- E：将两个被舍去的根与有效根都计入，得到 $15+10=25$。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选项 A：将两个有效根相加，没有按要求平方。\n修正：先用根与系数关系求平方和。",
+        "solution.commonErrorCauses.1": "选项 B：只将两个不符合定义域的代数根平方。\n修正：定义域筛根后，只统计二次因子的两个根。",
+        "solution.commonErrorCauses.2": "选项 C：将 $r_1^2+r_2^2$ 写成 $(r_1+r_2)^2-r_1r_2$。\n修正：交叉项是 $2r_1r_2$。",
+        "solution.commonErrorCauses.3": "选项 E：计入四次方程的每个根。\n修正：$x=-3$ 使底数为负，$x=-1$ 使底数为 $1$，二者都必须删去。"
+      },
+      "en": {
+        "solution.examFocus": " Use the definition of logarithms to establish a square relation, factorise a quartic with the Factor Theorem, reject two extraneous roots using the base conditions, and use root–coefficient relations to calculate the sum of squares of the valid roots; no change-of-base formula.",
+        "solution.reviewGuidance": " First use the definition of logarithms to obtain a polynomial equation, then factorise the quartic with the Factor Theorem. Check the base and argument conditions for each root, then use the root–coefficient relations of the quadratic factor to find the sum of squares, avoiding unnecessary radical expressions.",
+        "solution.commonErrorCauses.0": " Option A: the two valid roots are added without applying the requested squares.\nCorrection: first use root–coefficient relations to calculate the sum of squares.",
+        "solution.commonErrorCauses.1": " Option B: only the two domain-invalid algebraic roots are squared.\nCorrection: after filtering by the domain, count only the two roots of the quadratic factor.",
+        "solution.commonErrorCauses.2": " Option C: $r_1^2+r_2^2$ is written as $(r_1+r_2)^2-r_1r_2$.\nCorrection: the cross term is $2r_1r_2$.",
+        "solution.commonErrorCauses.3": " Option E: every root of the quartic is counted.\nCorrection: $x=-3$ gives a negative base and $x=-1$ gives base $1$; both must be discarded.",
+        "solution.correctSolution": " Given:\n- The logarithms require $x^4-x^3-11x^2+9x+19>0$, $x+2>0$ and $x+2\\ne1$.\n- The product of the two logarithms is $1$.\n\nSolution steps:\n1. Let $t=\\log_{16}(x^4-x^3-11x^2+9x+19)$. Then the polynomial is $16^t$.\n2. The original equation gives $\\log_{x+2}4=1/t$. By the definition of a logarithm, $(x+2)^{1/t}=4$, so $x+2=4^t$.\n3. Therefore\n   $x^4-x^3-11x^2+9x+19=16^t=(4^t)^2=(x+2)^2$.\n4. Rearranging gives\n   $x^4-x^3-12x^2+5x+15=0$.\n   Using the Factor Theorem twice and then factorising the remaining quadratic,\n   $x^4-x^3-12x^2+5x+15=(x+3)(x+1)(x^2-5x+5)$.\n5. The candidates $x=-3$ and $x=-1$ are rejected: the first makes $x+2<0$, and the second makes the base $x+2=1$. The two roots of $x^2-5x+5=0$ are positive, so they satisfy all the logarithm conditions.\n6. If those two admissible roots are $r_1,r_2$, then $r_1+r_2=5$ and $r_1r_2=5$. Hence\n   $r_1^2+r_2^2=(r_1+r_2)^2-2r_1r_2=25-10=15$.\n\nVerification:\n- For either retained root the polynomial equals $(x+2)^2>0$. Reading both logarithms from their defining exponential equations makes their product $1$; no change-of-base formula is required.\n\nChecking the options:\n- D: uses the two admissible roots and the identity $r_1^2+r_2^2=(r_1+r_2)^2-2r_1r_2$, giving $15$.\n- A: adds the two valid roots but does not square them, giving $5$.\n- B: squares only the two rejected algebraic roots, giving $(-3)^2+(-1)^2=10$.\n- C: subtracts $r_1r_2$ only once from $(r_1+r_2)^2$, giving $20$.\n- E: includes the two rejected roots as well as the valid roots, giving $15+10=25$.\n\nConclusion:\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-004",
+      "sourceHash": "2f2443597f9db5d8be1fcb60886c50e3da78cb105211eec47cbc918de4a19d10",
+      "cn": {
+        "content.title": "点 $A(0,1)$、$B(4,9)$ 和 $C(p^2,p+3)$ 共线。$p$ 的可能取值是什么？",
+        "content.blocks.0.text": "点 $A(0,1)$、$B(4,9)$ 和 $C(p^2,p+3)$ 共线。$p$ 的可能取值是什么？",
+        "solution.correctSolution": "已知条件:\n\n- 点 $A(0,1)$、$B(4,9)$ 和 $C(p^2,p+3)$ 共线。$p$ 的可能取值是什么？\n\n解题步骤:\n\n1. 因此，$AB$ 的斜率为 $(9-1)/(4-0)=2$。\n2. 由共线得 $(p+3-1)/(p^2-0)=2$，所以 $p+2=2p^2$。\n3. 因此，解 $2p^2-p-2=0$ 得 $p=(1\\pm\\sqrt{17})/4$。\n4. 计算没有引入 $p=0$，且两个根均不为零。\n5. 在原不等式中检验边界值及每个区间内的一个值；有效区间对应选项 D。\n\n选项核对:\n\n- A：$p=\\dfrac{1\\pm\\sqrt{17}}{2}$——将二次项系数 2 换成了 1。\n- B：$p=\\dfrac{-1\\pm\\sqrt{17}}{4}$——一次项系数符号用错。\n- C：$p=\\pm\\dfrac{\\sqrt{17}}{4}$——运用求根公式前遗漏一次项。\n- D：$p=\\dfrac{1\\pm\\sqrt{17}}{4}$——与第 4 步确定的最终结果一致。\n- E：仅 $p=\\dfrac{1+\\sqrt{17}}{4}$——没有几何或定义域方面的理由便舍去负根。\n\n结论:\n\n因此答案为 D。",
+        "content.options.4.text": "只有 $p=\\dfrac{1+\\sqrt{17}}{4}$"
+      },
+      "en": {
+        "solution.examFocus": " Collinear gradients and a quadratic equation ",
+        "solution.reviewGuidance": " When reviewing “Collinear gradients and a quadratic equation”, first derive the result independently, writing out $(9-1)/(4-0)=2$, $(p+3-1)/(p^2-0)=2$, $p+2=2p^2$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $p=\\dfrac{1\\pm\\sqrt{17}}{2}$; recheck the derivation involving $(9-1)/(4-0)=2$, $(p+3-1)/(p^2-0)=2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $p=\\dfrac{-1\\pm\\sqrt{17}}{4}$; recheck the derivation involving $(9-1)/(4-0)=2$, $(p+3-1)/(p^2-0)=2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $p=\\pm\\dfrac{\\sqrt{17}}{4}$; recheck the derivation involving $(9-1)/(4-0)=2$, $(p+3-1)/(p^2-0)=2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling a power, exponent, radical, or logarithmic relation; recheck the derivation involving $(9-1)/(4-0)=2$, $(p+3-1)/(p^2-0)=2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- The points $A(0,1)$,$B(4,9)$ and $C(p^2,p+3)$ are collinear. What are the possible values of $p$?\n\nSolution steps:\n\n1. Therefore, the gradient of $AB$ is $(9-1)/(4-0)=2$.\n2. Collinearity gives $(p+3-1)/(p^2-0)=2$, so $p+2=2p^2$.\n3. Therefore, solving $2p^2-p-2=0$ gives $p=(1\\pm\\sqrt{17})/4$.\n4. $p=0$ is not introduced by the calculation and neither root is zero.\n5. Test the boundary values and one value from each interval in the original inequality; the valid interval corresponds to option D.\n\nChecking the options:\n\n- A:$p=\\dfrac{1\\pm\\sqrt{17}}{2}$ —  uses 1 rather than 2 as the quadratic coefficient.\n- B:$p=\\dfrac{-1\\pm\\sqrt{17}}{4}$ —  uses the wrong sign for the linear coefficient.\n- C:$p=\\pm\\dfrac{\\sqrt{17}}{4}$ —  drops the linear term before applying the quadratic formula.\n- D:$p=\\dfrac{1\\pm\\sqrt{17}}{4}$ —  matches the final result established in step 4.\n- E:$p=\\dfrac{1+\\sqrt{17}}{4}$ only  —  discards the negative root without a geometric or domain reason.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-005",
+      "sourceHash": "210fe26dd643fa80e81d36b349bcd6598eb1959ecebf01af91db8d0f096b6212",
+      "cn": {
+        "content.title": "考虑下述命题的证明：若整数 $m$ 和 $n$ 除以 3 都余 2，则 $mn$ 除以 3 余 1。",
+        "content.blocks.0.text": "考虑下述命题的证明：若整数 $m$ 和 $n$ 除以 3 都余 2，则 $mn$ 除以 3 余 1。",
+        "content.blocks.1.text": "I 写成 $m=3a+2$，其中 $a$ 为某个整数。",
+        "content.blocks.2.text": "II 写成 $n=3b+2$，其中 $b$ 为某个整数。",
+        "content.blocks.3.text": "III  则 $mn=9ab+6a+6b+4$。",
+        "content.blocks.4.text": "IV  所以 $mn=3(3ab+2a+2b+1)+1$。",
+        "content.blocks.5.text": "V  因此 $mn$ 除以 3 余 1。",
+        "content.blocks.6.text": "关于该证明，下列哪一项正确？",
+        "solution.correctSolution": "已知条件:\n\n- 考虑下述命题的证明：若整数 $m$ 和 $n$ 除以 3 都余 2，则 $mn$ 除以 3 余 1。\n- I 对某个整数，写成 $m=3a+2$，该整数为 $a$。\n- II 对某个整数，写成 $n=3b+2$，该整数为 $b$。\n- III 则 $mn=9ab+6a+6b+4$。\n- IV 所以 $mn=3(3ab+2a+2b+1)+1$。\n- V 因此 $mn$ 除以 3 余 1。\n- 关于该证明，下列哪一项正确？\n\n解题步骤:\n\n1. 第 I 行和第 II 行正是模 3 余 2 的定义。\n2. 因此，展开 $(3a+2)(3b+2)$ 得第 III 行。\n3. 因此，将所有 3 的倍数提出因子后余 1，如第 IV 行所述。\n4. 第 V 行结论对任意整数 a 和 b 成立，因此该证明有效。\n5. 将“该证明正确”代入原关系，并核验所有题设限制；这确认了选项 E。\n\n选项核对:\n\n- A：首个错误出现在第 IV 行。——未识别出 $4=3+1$。\n- B：首个错误出现在第 I 行。——错误地否定了模 3 同余于 2 的整数的标准表示。\n- C：首个错误出现在第 II 行。——对 $n$ 犯了同样的错误。\n- D：首个错误出现在第 III 行。——展开乘积有误，且忽略 $4$ 项。\n- E：该证明正确。——与第 4 步确定的最终结果一致。\n\n结论:\n\n因此答案为 E。",
+        "content.options.0.text": "首个错误出现在第 IV 行。",
+        "content.options.1.text": "首个错误出现在第 I 行。",
+        "content.options.2.text": "首个错误出现在第 II 行。",
+        "content.options.3.text": "首个错误出现在第 III 行。",
+        "content.options.4.text": "该证明正确。"
+      },
+      "en": {
+        "solution.examFocus": " Representations in modular arithmetic and reviewing a proof ",
+        "solution.reviewGuidance": " When reviewing “Representations in modular arithmetic and reviewing a proof”, first derive the result independently, writing out $(3a+2)(3b+2)$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, D. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: changing the object, relation, or operation specified in the question; recheck the derivation involving $4=3+1$, $(3a+2)(3b+2)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: changing the object, relation, or operation specified in the question; recheck the derivation involving $(3a+2)(3b+2)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: changing the object, relation, or operation specified in the question; recheck the derivation involving $n$, $(3a+2)(3b+2)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing D: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor; recheck the derivation involving $4$, $(3a+2)(3b+2)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- Consider this proof of the statement: if integers $m$ and $n$ each leave remainder 2 when divided by 3, then $mn$ leaves remainder 1 when divided by 3.\n- I Write $m=3a+2$ for some integer $a$.\n- II Write $n=3b+2$ for some integer $b$.\n- III Then $mn=9ab+6a+6b+4$.\n- IV Hence $mn=3(3ab+2a+2b+1)+1$.\n- V Therefore $mn$ leaves remainder 1 when divided by 3.\n- Which statement about the proof is correct?\n\nSolution steps:\n\n1. Lines I and II are exactly the definition of remainder 2 modulo 3.\n2. Therefore, expanding $(3a+2)(3b+2)$ gives line III.\n3. Therefore, factoring all multiples of 3 leaves remainder 1, as stated in line IV.\n4. The conclusion in line V follows for arbitrary integers a and b, so the proof is valid.\n5. Substitute The proof is correct. into the original relation and verify every stated restriction; this confirms option E.\n\nChecking the options:\n\n- A: The first error occurs in line IV.  —  fails to recognise that $4=3+1$.\n- B: The first error occurs in line I.  —  incorrectly rejects the standard representation of an integer congruent to 2 modulo 3.\n- C: The first error occurs in line II.  —  makes the same error for $n$.\n- D: The first error occurs in line III.  —  mis-expands the product and overlooks the $4$ term.\n- E: The proof is correct.  —  matches the final result established in step 4.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-006",
+      "sourceHash": "1e6e0010db39d6495b2af611823189817859a0fbf556d7d5c4b4411bd2465912",
+      "cn": {
+        "content.title": "计算",
+        "content.blocks.0.text": "计算",
+        "content.blocks.1.text": "$\\ln\\left(\\prod_{r=2}^{80} e^{\\frac{1}{r-1}-\\frac{1}{r}}\\right)$。",
+        "solution.correctSolution": "已知条件:\n\n- 计算\n-$\\ln\\left(\\prod_{r=2}^{80} e^{\\frac{1}{r-1}-\\frac{1}{r}}\\right)$。\n\n解题步骤:\n\n1. 乘积的对数等于指数之和。\n2. 因此所求值为 $\\sum_{r=2}^{80}(1/(r-1)-1/r)$。\n3. 所有中间项相消，剩下 $1-1/80=79/80$。\n\n选项核对:\n\n- A：$\\dfrac{79}{80}$——与第 3 步确定的最终结果一致。\n- B：$1$——忽略未相消的 $-1/80$。\n- C：$\\dfrac{80}{79}$——将裂项相消后的结果取倒数。\n- D：$\\dfrac{1}{80}$——只保留最后被减去的项。\n- E：$0$——假定包括两个端点在内的所有项均相消。\n\n结论:\n\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": " Turning a product into a sum with logarithms and telescoping ",
+        "solution.reviewGuidance": " When reviewing “Turning a product into a sum with logarithms and telescoping”, first derive the result independently, writing out $\\sum_{r=2}^{80}(1/(r-1)-1/r)$, $1-1/80=79/80$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options B, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing B: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $1$; recheck the derivation involving $-1/80$, $\\sum_{r=2}^{80}(1/(r-1)-1/r)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: changing the object, relation, or operation specified in the question and therefore obtaining $\\dfrac{80}{79}$; recheck the derivation involving $\\sum_{r=2}^{80}(1/(r-1)-1/r)$, $1-1/80=79/80$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $\\dfrac{1}{80}$; recheck the derivation involving $\\sum_{r=2}^{80}(1/(r-1)-1/r)$, $1-1/80=79/80$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $0$; recheck the derivation involving $\\sum_{r=2}^{80}(1/(r-1)-1/r)$, $1-1/80=79/80$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- Evaluate\n-$\\ln\\left(\\prod_{r=2}^{80} e^{\\frac{1}{r-1}-\\frac{1}{r}}\\right)$.\n\nSolution steps:\n\n1. The logarithm of the product is the sum of the exponents.\n2. Thus the value is $\\sum_{r=2}^{80}(1/(r-1)-1/r)$.\n3. All intermediate terms cancel, leaving $1-1/80=79/80$.\n\nChecking the options:\n\n- A:$\\dfrac{79}{80}$ —  matches the final result established in step 3.\n- B:$1$ —  ignores the uncancelled $-1/80$.\n- C:$\\dfrac{80}{79}$ —  inverts the telescoping result.\n- D:$\\dfrac{1}{80}$ —  keeps only the final subtracted term.\n- E:$0$ —  assumes complete cancellation including both endpoints.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-008",
+      "sourceHash": "44cfa8215f26509049d565c516ff0fe26d5d80418cf4f1c5364cf3301f4272f3",
+      "cn": {
+        "content.title": "与下列直线垂直的直线的斜率是多少？",
+        "content.blocks.0.text": "与下列直线垂直的直线的斜率是多少？",
+        "content.blocks.1.text": "$\\frac{2x}{5}+\\frac{y}{3}=1$？",
+        "solution.correctSolution": "已知条件:\n\n- 与下列直线垂直的直线的斜率是多少？\n-$\\frac{2x}{5}+\\frac{y}{3}=1$？\n\n解题步骤:\n\n1. 整理得 $y=3-(6/5)x$。\n2. 因此，已知直线的斜率为 $-6/5$。\n3. 与其垂直的非竖直直线的斜率为负倒数，即 $5/6$。\n\n选项核对:\n\n- A：$-\\dfrac{5}{6}$——取了倒数但未变号。\n- B：$\\dfrac{5}{6}$——与第 2 步确定的最终结果一致。\n- C：$\\dfrac{6}{5}$——变号但未取倒数。\n- D：$-\\dfrac{6}{5}$——使用原斜率。\n- E：$\\dfrac{3}{2}$——只使用了分母之比。\n\n结论:\n\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": " The gradient of a line and its negative reciprocal ",
+        "solution.reviewGuidance": " When reviewing “The gradient of a line and its negative reciprocal”, first derive the result independently, writing out $y=3-(6/5)x$, $-6/5$, $5/6$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $-\\dfrac{5}{6}$; recheck the derivation involving $y=3-(6/5)x$, $-6/5$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $\\dfrac{6}{5}$; recheck the derivation involving $y=3-(6/5)x$, $-6/5$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: changing the object, relation, or operation specified in the question and therefore obtaining $-\\dfrac{6}{5}$; recheck the derivation involving $y=3-(6/5)x$, $-6/5$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $\\dfrac{3}{2}$; recheck the derivation involving $y=3-(6/5)x$, $-6/5$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- What is the gradient of a line perpendicular to\n-$\\frac{2x}{5}+\\frac{y}{3}=1$?\n\nSolution steps:\n\n1. Rearranging gives $y=3-(6/5)x$.\n2. Therefore, the given gradient is $-6/5$.\n3. A perpendicular non-vertical line has gradient equal to the negative reciprocal, namely $5/6$.\n\nChecking the options:\n\n- A:$-\\dfrac{5}{6}$ —  takes the reciprocal but does not change the sign.\n- B:$\\dfrac{5}{6}$ —  matches the final result established in step 2.\n- C:$\\dfrac{6}{5}$ —  changes the sign but does not take the reciprocal.\n- D:$-\\dfrac{6}{5}$ —  uses the original gradient.\n- E:$\\dfrac{3}{2}$ —  uses the ratio of the denominators only.\n\nConclusion:\n\nTherefore the answer is B."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-009-V2",
+      "sourceHash": "d9103f74b2a71f9f80aa13992fffdbb36c68d9c0ab2011cd9c5fb2681f39efa8",
+      "cn": {
+        "content.title": "考虑下列定积分表达式。",
+        "content.blocks.0.text": "考虑下列定积分表达式。",
+        "content.blocks.1.text": "I  $\\displaystyle\\int_0^{2\\pi}\\cos^2x\\,dx-\\int_{\\pi/2}^{5\\pi/2}\\sin^2x\\,dx$",
+        "content.blocks.2.text": "II  $\\displaystyle\\int_{-2}^{4}(x-1)\\big((x-1)^2+2\\big)\\,dx$",
+        "content.blocks.3.text": "III  $\\displaystyle\\int_{-1}^{1}(x^4-x^3)\\,dx$",
+        "content.blocks.4.text": "IV  $\\displaystyle\\int_0^{2\\pi}(1-\\sin x)\\,dx$",
+        "content.blocks.5.text": "恰有两个表达式等于零。它们是哪两个？",
+        "solution.correctSolution": "已知条件:\n- 四个定积分表达式中恰有两个为零。\n\n解题步骤:\n1. 对于 I，将 $\\sin^2x$ 的图像向左平移 $\\pi/2$ 后得到 $\\cos^2x$ 的图像。两个给定区间长度相同，且覆盖对应的完整周期，因此两个面积相等，其差为零。\n2. 对于 II，区间 $[-2,4]$ 关于 $x=1$ 对称。因子 $x-1$ 在中心两侧变号，而 $((x-1)^2+2)$ 不变，因此相等的面积相消。所以 II 为零。\n3. 对于 III，奇函数部分 $-x^3$ 在 $[-1,1]$ 上相消，但 $x^4$ 非负且不恒为零。因此 III 为正而非零。\n4. 对于 IV，$1-\\sin x\\ge0$ 在整个 $[0,2\\pi]$ 上成立，且除一个孤立点外均为正，因此其面积为正。所以 IV 不为零。\n5. 恰好 I 和 II 为零，对应选项 A。\n\n验证:\n- 上述判断使用图像平移、对称性及有向面积；无需三角函数原函数或倍角恒等式。\n\n选项核对:\n- A：恰好包含两个为零的表达式 I 和 II。\n- B：错误地包含正的表达式 III，遗漏 II。\n- C：错误地包含正的表达式 IV，遗漏 II。\n- D：忽略了 III 中剩余的偶函数项 $x^4$，遗漏 I。\n- E：认为 IV 在一个周期内相消，遗漏 I。\n- F：选择了两个为正的表达式，遗漏两个为零的表达式。\n\n结论:\n因此答案为 A。",
+        "content.options.0.text": "I 和 II",
+        "content.options.1.text": "I 和 III",
+        "content.options.2.text": "I 和 IV",
+        "content.options.3.text": "II 和 III",
+        "content.options.4.text": "II 和 IV",
+        "content.options.5.text": "III 和 IV",
+        "solution.commonErrorCauses.0": "选项 B：将 III 中混合奇偶项的多项式整体视为奇函数。\n修正：$-x^3$ 抵消后仍有正的 $x^4$ 面积。",
+        "solution.commonErrorCauses.1": "选项 C：将 $1-\\sin x$ 误认为均值为零的正弦波。\n修正：先看整体函数非负，而不是只看其中的 $-\\sin x$。",
+        "solution.commonErrorCauses.2": "选项 D：发现了 II 平移后的奇函数结构，但遗漏 III 中的偶函数项。\n修正：以各区间中心为基准分别判断奇偶性。",
+        "solution.commonErrorCauses.3": "选项 E：对 IV 使用周期性时未保留常数项。\n修正：$1$ 在整个区间贡献正面积。",
+        "solution.commonErrorCauses.4": "选项 F：选择了两个非零表达式。\n修正：先写出 I–IV 的零/正结论，再匹配组合。"
+      },
+      "en": {
+        "solution.examFocus": " Judge multiple definite-integral expressions using graph shifts, central symmetry, odd–even decomposition, and signs.",
+        "solution.reviewGuidance": " When comparing integrals, first look for the same graph after translation, then check interval centres, odd–even structure, and the overall sign; no trigonometric antiderivatives need to be calculated.",
+        "solution.commonErrorCauses.0": " Option B: the mixed polynomial in III is treated as wholly odd.\nCorrection: after $-x^3$ cancels, a positive area from $x^4$ remains.",
+        "solution.commonErrorCauses.1": " Option C: $1-\\sin x$ is mistaken for a zero-mean sine wave.\nCorrection: first observe that the whole function is non-negative, rather than considering only its $-\\sin x$ term.",
+        "solution.commonErrorCauses.2": " Option D: the shifted odd structure of II is found, but the even term in III is missed.\nCorrection: judge oddness or evenness relative to the centre of each interval separately.",
+        "solution.commonErrorCauses.3": " Option E: periodicity is applied to IV without retaining the constant term.\nCorrection: $1$ contributes positive area throughout the interval.",
+        "solution.commonErrorCauses.4": " Option F: both non-zero expressions are selected.\nCorrection: first record whether each of I–IV is zero or positive, then match the pair.",
+        "solution.correctSolution": " Given:\n- Exactly two of the four definite-integral expressions are zero.\n\nSolution steps:\n1. For I, the graph of $\\sin^2x$ shifted left by $\\pi/2$ is the graph of $\\cos^2x$. The two displayed intervals cover the same length and corresponding complete periods, so the two areas are equal and their difference is zero.\n2. For II, the interval $[-2,4]$ is symmetric about $x=1$. The factor $x-1$ changes sign across the centre while $((x-1)^2+2)$ does not, so equal areas cancel. Thus II is zero.\n3. For III, the odd part $-x^3$ cancels on $[-1,1]$, but $x^4$ is non-negative and not identically zero. Hence III is positive, not zero.\n4. For IV, $1-\\sin x\\ge0$ throughout $[0,2\\pi]$ and is positive except at an isolated point, so its area is positive. Thus IV is not zero.\n5. Exactly I and II are zero, which is option A.\n\nVerification:\n- The decisions use graph shifts, symmetry and signed area; no trigonometric antiderivative or double-angle identity is needed.\n\nChecking the options:\n- A: contains both and only the zero expressions I and II.\n- B: wrongly includes the positive expression III and omits II.\n- C: wrongly includes the positive expression IV and omits II.\n- D: overlooks the surviving even term $x^4$ in III and omits I.\n- E: treats IV as cancelling over a period and omits I.\n- F: selects the two positive expressions and omits both zero expressions.\n\nConclusion:\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-010",
+      "sourceHash": "22fea24cc946602f3a9e5fee615f703174808b94d70721942563d5b35748ff24",
+      "cn": {
+        "content.title": "图中，$OA$ 和 $OB$ 是圆的半径，$OAPB$ 是菱形。角 $AOB$ 为 $90^\\circ$。",
+        "content.blocks.0.text": "图中，$OA$ 和 $OB$ 是圆的半径，$OAPB$ 是菱形。角 $AOB$ 为 $90^\\circ$。",
+        "content.blocks.1.text": "下列比值是多少？",
+        "content.blocks.2.text": "$\\dfrac{\\text{area of the rhombus}}{\\text{area of the major sector }AOB}$？",
+        "solution.correctSolution": "已知条件:\n\n- 图中，$OA$ 和 $OB$ 是圆的半径，$OAPB$ 是菱形。角 $AOB$ 为 $90^\\circ$。\n- 下列比值是多少？\n-$\\dfrac{\\text{area of the rhombus}}{\\text{area of the major sector }AOB}$？\n- 带标注的图是已知信息的一部分，必须结合文字阅读。\n\n解题步骤:\n\n1. 设圆的半径为 $r$，则它也是菱形各边的边长。\n2. 菱形面积为 $r^2\\sin90^\\circ=r^2$。\n3. 优弧扇形的角为 $270^\\circ$，面积为 $(270/360)\\pi r^2=3\\pi r^2/4$。\n4. 所求比值为 $r^2/(3\\pi r^2/4)=4/(3\\pi)$。\n\n选项核对:\n\n- A：$\\dfrac{3\\pi}{4}$——给出优弧扇形的面积系数，而非所求比值。\n- B：$\\dfrac{3}{4\\pi}$——在比值的分子中使用劣弧扇形系数。\n- C：$\\dfrac{4\\pi}{3}$——将所求比值取倒数。\n- D：$\\dfrac{4}{3\\pi}$——与第 4 步确定的最终结果一致。\n- E：$\\dfrac{2}{\\pi}$——使用半圆，而非 $270^\\circ$ 的优弧扇形。\n\n结论:\n\n因此答案为 D。",
+        "content.blocks.3.alt": "题目示意图"
+      },
+      "en": {
+        "solution.examFocus": " Rhombus area, a major sector, and an area ratio ",
+        "solution.reviewGuidance": " When reviewing “Rhombus area, a major sector, and an area ratio”, first derive the result independently, writing out $r^2\\sin90^\\circ=r^2$, $270^\\circ$, $(270/360)\\pi r^2=3\\pi r^2/4$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: misusing a length, area, volume, or similarity scale relation and therefore obtaining $\\dfrac{3\\pi}{4}$; recheck the derivation involving $r^2\\sin90^\\circ=r^2$, $270^\\circ$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $\\dfrac{3}{4\\pi}$; recheck the derivation involving $r^2\\sin90^\\circ=r^2$, $270^\\circ$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: changing the object, relation, or operation specified in the question and therefore obtaining $\\dfrac{4\\pi}{3}$; recheck the derivation involving $r^2\\sin90^\\circ=r^2$, $270^\\circ$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: changing the object, relation, or operation specified in the question and therefore obtaining $\\dfrac{2}{\\pi}$; recheck the derivation involving $r^2\\sin90^\\circ=r^2$, $270^\\circ$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- In the diagram,$OA$ and $OB$ are radii of a circle and $OAPB$ is a rhombus. The angle $AOB$ is $90^\\circ$.\n- What is the ratio\n-$\\dfrac{\\text{area of the rhombus}}{\\text{area of the major sector }AOB}$?\n- The labelled diagram is part of the given information and must be read together with the text.\n\nSolution steps:\n\n1. Let the circle radius, and hence each side of the rhombus, be $r$.\n2. The rhombus area is $r^2\\sin90^\\circ=r^2$.\n3. The major sector has angle $270^\\circ$ and area $(270/360)\\pi r^2=3\\pi r^2/4$.\n4. The required ratio is $r^2/(3\\pi r^2/4)=4/(3\\pi)$.\n\nChecking the options:\n\n- A:$\\dfrac{3\\pi}{4}$ —  reports the major-sector area factor rather than the ratio.\n- B:$\\dfrac{3}{4\\pi}$ —  uses a minor-sector factor in the numerator of the ratio.\n- C:$\\dfrac{4\\pi}{3}$ —  inverts the required ratio.\n- D:$\\dfrac{4}{3\\pi}$ —  matches the final result established in step 4.\n- E:$\\dfrac{2}{\\pi}$ —  uses a semicircle instead of the $270^\\circ$ major sector.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-012",
+      "sourceHash": "a2d3f9f77150af3626e253948561e848118c4c279679f756192a5c56fa90fa4c",
+      "cn": {
+        "content.title": "下列方程",
+        "content.blocks.0.text": "下列方程",
+        "content.blocks.1.text": "$3^x+3^{-x}=2$",
+        "content.blocks.2.text": "和",
+        "content.blocks.3.text": "$\\log_{10}y+\\log_{10}(7-y)=1$",
+        "content.blocks.4.text": "$x+y$ 是多少？其中 $y$ 取较小的可能值，且两个方程同时成立。",
+        "solution.correctSolution": "已知条件:\n\n- 下列方程\n-$3^x+3^{-x}=2$\n- 和\n-$\\log_{10}y+\\log_{10}(7-y)=1$\n- 同时成立。求 $x+y$，其中 $y$ 取较小的可能值。\n\n解题步骤:\n\n1. 因此，对于正数 $3^x$，不等式 $t+1/t\\ge2$ 仅在 $t=1$ 时取等号，所以 $x=0$。\n2. 对数方程给出 $y(7-y)=10$，从而 $y^2-7y+10=0$。\n3. 因此，可能的值为 $y=2$ 和 $y=5$，均在对数定义域内。\n4. 使用较小值，得 $x+y=0+2=2$。\n5. 将 $2$ 代入原关系并验证所有题设限制；这确认了选项 E。\n\n选项核对:\n\n- A：$7$——将 $y$ 的两个可能值相加，而非选取较小值。\n- B：$0$——求出 $x=0$，但遗漏 $y$。\n- C：$5$——为 $y$ 使用较大根。\n- D：$-2$——解二次方程时引入负根。\n- E：$2$——与第 4 步确定的最终结果一致。\n\n结论:\n\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": " Equality in an exponential relation, combining logarithms, and selecting a root ",
+        "solution.reviewGuidance": " When reviewing “Equality in an exponential relation, combining logarithms, and selecting a root”, first derive the result independently, writing out $3^x$, $t+1/t\\ge2$, $t=1$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, D. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $7$; recheck the derivation involving $y$, $3^x$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $0$; recheck the derivation involving $x=0$, $y$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $5$; recheck the derivation involving $y$, $3^x$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing D: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $-2$; recheck the derivation involving $3^x$, $t+1/t\\ge2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- The equations\n-$3^x+3^{-x}=2$\n- and\n-$\\log_{10}y+\\log_{10}(7-y)=1$\n- are both satisfied. What is $x+y$ if the smaller possible value of $y$ is used?\n\nSolution steps:\n\n1. Therefore, for positive $3^x$, the inequality $t+1/t\\ge2$ has equality only at $t=1$, so $x=0$.\n2. The logarithm equation gives $y(7-y)=10$, hence $y^2-7y+10=0$.\n3. Therefore, the possible values are $y=2$ and $y=5$, both within the logarithm domain.\n4. Using the smaller value gives $x+y=0+2=2$.\n5. Substitute $2$ into the original relation and verify every stated restriction; this confirms option E.\n\nChecking the options:\n\n- A:$7$ —  adds both possible $y$-values instead of selecting the smaller one.\n- B:$0$ —  finds $x=0$ but omits $y$.\n- C:$5$ —  uses the larger root for $y$.\n- D:$-2$ —  introduces a negative root when solving the quadratic.\n- E:$2$ —  matches the final result established in step 4.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-013",
+      "sourceHash": "12a2098db435207f92e4d06fc73981664c59379739fbec512596fd9e13eb52f9",
+      "cn": {
+        "content.title": "哪个函数是下列命题的反例？",
+        "content.blocks.0.text": "哪个函数是下列命题的反例？",
+        "content.blocks.1.text": "若 $f'(x)<0$ 对每个实数 $x$ 均成立，则 $f(x)<0$ 对每个实数 $x$ 均成立。",
+        "solution.correctSolution": "已知条件:\n\n- 哪个函数是下列命题的反例？\n- 若 $f'(x)<0$ 对每个实数 $x$ 成立，则 $f(x)<0$ 对每个实数 $x$ 成立。\n\n解题步骤:\n\n1. 因此，对于 $f(x)=5-e^x$，有 $f'(x)=-e^x<0$，对每个实数 $x$ 均成立。\n2. 然而，$f(x)>0$ 在 $x<\\ln5$ 时成立，因此命题的结论不成立。\n3. 其他选项的导数都不能对每个实数 $x$ 均为负。\n4. 将 $f(x)=5-e^x$ 代入原关系并验证所有题设限制；这确认了选项 A。\n\n选项核对:\n\n- A：$f(x)=5-e^x$——与第 3 步确定的最终结果一致。\n- B：$f(x)=x^2+1$——导数 $2x$ 会变号。\n- C：$f(x)=-x^2-1$——导数 $-2x$ 会变号。\n- D：$f(x)=e^x+2$——导数为正而非负。\n- E：$f(x)=x^3-4x$——导数 $3x^2-4$ 在 $x$ 的绝对值足够大时为正。\n\n结论:\n\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": " The logic of counterexamples and the global sign of a derivative ",
+        "solution.reviewGuidance": " When reviewing “The logic of counterexamples and the global sign of a derivative”, first derive the result independently, writing out $f(x)=5-e^x$, $f'(x)=-e^x<0$, $f(x)>0$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options B, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing B: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $f(x)=x^2+1$; recheck the derivation involving $2x$, $f(x)=5-e^x$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $f(x)=-x^2-1$; recheck the derivation involving $-2x$, $f(x)=5-e^x$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $f(x)=e^x+2$; recheck the derivation involving $f(x)=5-e^x$, $f'(x)=-e^x<0$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $f(x)=x^3-4x$; recheck the derivation involving $3x^2-4$, $x$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- Which function is a counterexample to the statement below?\n- If $f'(x)<0$ for every real $x$, then $f(x)<0$ for every real $x$.\n\nSolution steps:\n\n1. Therefore, for $f(x)=5-e^x$,$f'(x)=-e^x<0$ for every real $x$.\n2. Therefore, however,$f(x)>0$ whenever $x<\\ln5$, so the conclusion of the statement fails.\n3. Each other option has a derivative that is not negative for every real $x$.\n4. Substitute $f(x)=5-e^x$ into the original relation and verify every stated restriction; this confirms option A.\n\nChecking the options:\n\n- A:$f(x)=5-e^x$ —  matches the final result established in step 3.\n- B:$f(x)=x^2+1$ —  the derivative $2x$ changes sign.\n- C:$f(x)=-x^2-1$ —  the derivative $-2x$ changes sign.\n- D:$f(x)=e^x+2$ —  the derivative is positive, not negative.\n- E:$f(x)=x^3-4x$ —  the derivative $3x^2-4$ is positive for sufficiently large absolute $x$.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-016",
+      "sourceHash": "4ce93907b3543f3d94086f0f976017bfcb6009063c5e90a20345648d1f55145a",
+      "cn": {
+        "content.title": "从 $y=\\cos x$ 的图像出发，依次进行下列变换：",
+        "content.blocks.0.text": "从 $y=\\cos x$ 的图像出发，依次进行下列变换：",
+        "content.blocks.1.text": "I 向右平移 $\\frac{\\pi}{3}$；",
+        "content.blocks.2.text": "II 关于 y 轴反射；",
+        "content.blocks.3.text": "III 关于 x 轴反射。",
+        "content.blocks.4.text": "此时进行哪一个单独的变换能使图像回到 $y=\\cos x$？",
+        "solution.correctSolution": "已知条件:\n\n- 从 $y=\\cos x$ 的图像出发，依次进行下列变换：\n- I 向右平移 $\\frac{\\pi}{3}$；\n- II 关于 y 轴反射；\n- III 关于 x 轴反射。\n- 此时进行哪一个单独的变换能使图像回到 $y=\\cos x$？\n\n解题步骤:\n\n1. 第一次变换后的方程为 $y=\\cos(x-\\pi/3)$。\n2. 关于 $y$ 轴反射，得到 $y=\\cos(x+\\pi/3)$。\n3. 关于 $x$ 轴反射，得到 $y=-\\cos(x+\\pi/3)=\\cos(x-2\\pi/3)$。\n4. 这是原余弦图像向右平移 $2\\pi/3$ 的结果，因此向左平移同样的距离即可还原。\n\n选项核对:\n\n- A：关于 y 轴反射。——只撤销第二次操作。\n- B：向右平移 $\\frac{2\\pi}{3}$。——再次施加已有位移，而非将其撤销。\n- C：向左平移 $\\frac{2\\pi}{3}$。——与第 4 步确定的最终结果一致。\n- D：关于 x 轴反射。——只撤销第三次操作。\n- E：绕原点旋转 $180^\\circ$。——将图像的连续反射与平面旋转混淆。\n\n结论:\n\n因此答案为 C。",
+        "content.options.0.text": "关于 y 轴反射。",
+        "content.options.1.text": "向右平移 $\\frac{2\\pi}{3}$。",
+        "content.options.2.text": "向左平移 $\\frac{2\\pi}{3}$。",
+        "content.options.3.text": "关于 x 轴反射。",
+        "content.options.4.text": "绕原点旋转 $180^\\circ$。"
+      },
+      "en": {
+        "solution.examFocus": " Successive transformations of a function graph and cosine identities ",
+        "solution.reviewGuidance": " When reviewing “Successive transformations of a function graph and cosine identities”, first derive the result independently, writing out $y=\\cos(x-\\pi/3)$, $y=\\cos(x+\\pi/3)$, $y=-\\cos(x+\\pi/3)=\\cos(x-2\\pi/3)$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: omitting a stated condition, a necessary term, or another set of valid results; recheck the derivation involving $y=\\cos(x-\\pi/3)$, $y=\\cos(x+\\pi/3)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: changing the object, relation, or operation specified in the question; recheck the derivation involving $y=\\cos(x-\\pi/3)$, $y=\\cos(x+\\pi/3)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: omitting a stated condition, a necessary term, or another set of valid results; recheck the derivation involving $y=\\cos(x-\\pi/3)$, $y=\\cos(x+\\pi/3)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: misjudging a graph translation, reflection, boundary property, key point, or shaded region; recheck the derivation involving $y=\\cos(x-\\pi/3)$, $y=\\cos(x+\\pi/3)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- Starting with the graph of $y=\\cos x$, perform these transformations in order:\n- I translate it $\\frac{\\pi}{3}$ to the right;\n- II reflect it in the y-axis;\n- III reflect it in the x-axis.\n- Which single transformation now returns the graph to $y=\\cos x$?\n\nSolution steps:\n\n1. After the first transformation the equation is $y=\\cos(x-\\pi/3)$.\n2. Reflection in the $y$-axis gives $y=\\cos(x+\\pi/3)$.\n3. Reflection in the $x$-axis gives $y=-\\cos(x+\\pi/3)=\\cos(x-2\\pi/3)$.\n4. This is the original cosine graph translated $2\\pi/3$ to the right, so translating left by that amount restores it.\n\nChecking the options:\n\n- A: Reflect it in the y-axis.  —  undoes only the second operation.\n- B: Translate it $\\frac{2\\pi}{3}$ to the right.  —  applies the existing displacement a second time rather than undoing it.\n- C: Translate it $\\frac{2\\pi}{3}$ to the left.  —  matches the final result established in step 4.\n- D: Reflect it in the x-axis.  —  undoes only the third operation.\n- E: Rotate it through $180^\\circ$ about the origin.  —  confuses a graph reflection sequence with a plane rotation.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-017",
+      "sourceHash": "86e11db66a0523e9cca689a895e1b386510b05d28eb1634794182cde44a54c0e",
+      "cn": {
+        "content.title": "下列图像的一条竖直对称轴",
+        "content.blocks.0.text": "下列图像的一条竖直对称轴",
+        "content.blocks.1.text": "$y=\\cos\\left(4x-\\frac{\\pi}{3}\\right)$",
+        "content.blocks.2.text": "方程为 $x=\\alpha$。$\\alpha$ 的最小正值是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 下列图像的一条竖直对称轴\n-$y=\\cos\\left(4x-\\frac{\\pi}{3}\\right)$\n- 方程为 $x=\\alpha$。$\\alpha$ 的最小正值是多少？\n\n解题步骤:\n\n1. 余弦图像关于其自变量为 $\\pi$ 的整数倍处的点对称。\n2. 因此，$4\\alpha-\\pi/3=k\\pi$，得到 $\\alpha=\\pi/12+k\\pi/4$。\n3. 当 $k=0$ 时，它等于 $\\pi/12$；前一个值对应 $k=-1$，为负。因此这是最小正值。\n4. 将推导出的截距、符号和变换与各选项核对；只有选项 D 具有全部所需特征。\n\n选项核对:\n\n- A：$\\dfrac{\\pi}{3}$——直接使用相位常数。\n- B：$\\dfrac{\\pi}{6}$——将相位平移量减半，但忽略 $x$ 的系数 4。\n- C：$\\dfrac{\\pi}{4}$——使用周期间隔而非第一条对称轴。\n- D：$\\dfrac{\\pi}{12}$——与第 3 步确定的最终结果一致。\n- E：$\\dfrac{5\\pi}{12}$——选取下一条对称轴，而非最小的正值对应的对称轴。\n\n结论:\n\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": " Cosine symmetry axes and a phase equation ",
+        "solution.reviewGuidance": " When reviewing “Cosine symmetry axes and a phase equation”, first derive the result independently, writing out $\\pi$, $4\\alpha-\\pi/3=k\\pi$, $\\alpha=\\pi/12+k\\pi/4$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: changing the object, relation, or operation specified in the question and therefore obtaining $\\dfrac{\\pi}{3}$; recheck the derivation involving $\\pi$, $4\\alpha-\\pi/3=k\\pi$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: misjudging a graph translation, reflection, boundary property, key point, or shaded region and therefore obtaining $\\dfrac{\\pi}{6}$; recheck the derivation involving $x$, $\\pi$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: changing the object, relation, or operation specified in the question and therefore obtaining $\\dfrac{\\pi}{4}$; recheck the derivation involving $\\pi$, $4\\alpha-\\pi/3=k\\pi$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $\\dfrac{5\\pi}{12}$; recheck the derivation involving $\\pi$, $4\\alpha-\\pi/3=k\\pi$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- A vertical line of symmetry of the graph\n-$y=\\cos\\left(4x-\\frac{\\pi}{3}\\right)$\n- has equation $x=\\alpha$. What is the smallest positive value of $\\alpha$?\n\nSolution steps:\n\n1. A cosine graph is symmetric about points where its argument is an integer multiple of $\\pi$.\n2. Therefore,$4\\alpha-\\pi/3=k\\pi$, giving $\\alpha=\\pi/12+k\\pi/4$.\n3. For $k=0$ this is $\\pi/12$; the preceding value, from $k=-1$, is negative. Hence it is the smallest positive value.\n4. Check the derived intercepts, signs and transformation against each option; only option D has every required feature.\n\nChecking the options:\n\n- A:$\\dfrac{\\pi}{3}$ —  uses the phase constant directly.\n- B:$\\dfrac{\\pi}{6}$ —  halves the phase shift but ignores the factor 4 on $x$.\n- C:$\\dfrac{\\pi}{4}$ —  uses the period increment instead of the first symmetry line.\n- D:$\\dfrac{\\pi}{12}$ —  matches the final result established in step 3.\n- E:$\\dfrac{5\\pi}{12}$ —  takes the next symmetry line rather than the smallest positive one.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-018",
+      "sourceHash": "051620bd1615ff5feaef25b768c5b9357b3c009f157b8172ddcb55bf3f691a09",
+      "cn": {
+        "content.title": "某软件服务提供两种收费方案。",
+        "content.blocks.0.text": "某软件服务提供两种收费方案。",
+        "content.blocks.1.text": "方案 P 收费为 £8，加上每小时使用费 £7.50。",
+        "content.blocks.2.text": "方案 Q 收费为 £20，加上每小时使用费 £3.50。",
+        "content.blocks.3.text": "使用多少分钟后，两种方案的费用相同？",
+        "solution.correctSolution": "已知条件:\n\n- 某软件服务提供两种收费方案。\n- 方案 P 收费为 £8，加上每小时使用费 £7.50。\n- 方案 Q 收费为 £20，加上每小时使用费 £3.50。\n- 使用多少分钟后，两种方案的费用相同？\n\n解题步骤:\n\n1. 若 h 为小时数，费用相等给出 $8+7.5h=20+3.5h$。\n2. 因此，$4h=12$ 且 $h=3$。\n3. 三小时等于 180 分钟。\n4. 将 180 代入原关系并验证所有题设限制；这确认了选项 E。\n\n选项核对:\n\n- A：90——将固定费用之差除以每小时费率之和。\n- B：120——将每小时费率之差取为 6，而非 4。\n- C：150——将 3 小时按每小时 50 分钟换算。\n- D：240——只使用较大的每小时收费。\n- E：180——与第 3 步确定的最终结果一致。\n\n结论:\n\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": " Linear-equation modelling and unit conversion ",
+        "solution.reviewGuidance": " When reviewing “Linear-equation modelling and unit conversion”, first derive the result independently, writing out $8+7.5h=20+3.5h$, $4h=12$, $h=3$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, D. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining 90; recheck the derivation involving $8+7.5h=20+3.5h$, $4h=12$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: changing the object, relation, or operation specified in the question and therefore obtaining 120; recheck the derivation involving $8+7.5h=20+3.5h$, $4h=12$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: changing the object, relation, or operation specified in the question and therefore obtaining 150; recheck the derivation involving $8+7.5h=20+3.5h$, $4h=12$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing D: changing the object, relation, or operation specified in the question and therefore obtaining 240; recheck the derivation involving $8+7.5h=20+3.5h$, $4h=12$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- A software service offers two charging plans.\n- Plan P costs £8 plus £7.50 for each hour of use.\n- Plan Q costs £20 plus £3.50 for each hour of use.\n- After how many minutes of use do the two plans cost the same?\n\nSolution steps:\n\n1. If h is the number of hours, equality of cost gives $8+7.5h=20+3.5h$.\n2. Therefore,$4h=12$ and $h=3$.\n3. Three hours is 180 minutes.\n4. Substitute 180 into the original relation and verify every stated restriction; this confirms option E.\n\nChecking the options:\n\n- A: 90  —  divides the fee difference by the sum of hourly rates.\n- B: 120  —  uses an hourly-rate difference of 6 rather than 4.\n- C: 150  —  converts 3 hours using 50 minutes per hour.\n- D: 240  —  uses the larger hourly charge alone.\n- E: 180  —  matches the final result established in step 3.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-019",
+      "sourceHash": "dd96f0851583590a325c95ef7d482821a54c8560011449a1c99f26a10a99f439",
+      "cn": {
+        "content.title": "对于正整数 $n$，设 $g(n)=3^{n-1}$。",
+        "content.blocks.0.text": "对于正整数 $n$，设 $g(n)=3^{n-1}$。",
+        "content.blocks.1.text": "$g(1)+g(2)+\\cdots+g(8)$ 是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 对于正整数 $n$，设 $g(n)=3^{n-1}$。\n- $g(1)+g(2)+\\cdots+g(8)$ 是多少？\n\n解题步骤:\n\n1. 该和为 $1+3+3^2+\\cdots+3^7$。\n2. 使用有限等比级数求和公式，得 $(3^8-1)/(3-1)=(3^8-1)/2$。\n3. 将 $\\dfrac{3^8-1}{2}$ 代入原关系并验证所有题设限制；这确认了选项 A。\n\n选项核对:\n\n- A：$\\dfrac{3^8-1}{2}$——与第 2 步确定的最终结果一致。\n- B：$3^8-1$——遗漏除以 $r-1$。\n- C：$\\dfrac{3^9-1}{2}$——使用九项而非八项。\n- D：$\\dfrac{3^7-1}{2}$——将最后的指数当作项数。\n- E：$\\dfrac{3^8}{2}$——遗漏端点修正项 $-1$。\n\n结论:\n\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": " The sum of a finite geometric series ",
+        "solution.reviewGuidance": " When reviewing “The sum of a finite geometric series”, first derive the result independently, writing out $1+3+3^2+\\cdots+3^7$, $(3^8-1)/(3-1)=(3^8-1)/2$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options B, C, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing B: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $3^8-1$; recheck the derivation involving $r-1$, $1+3+3^2+\\cdots+3^7$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing C: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $\\dfrac{3^9-1}{2}$; recheck the derivation involving $1+3+3^2+\\cdots+3^7$, $(3^8-1)/(3-1)=(3^8-1)/2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $\\dfrac{3^7-1}{2}$; recheck the derivation involving $1+3+3^2+\\cdots+3^7$, $(3^8-1)/(3-1)=(3^8-1)/2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $\\dfrac{3^8}{2}$; recheck the derivation involving $-1$, $1+3+3^2+\\cdots+3^7$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- For positive integers $n$, let $g(n)=3^{n-1}$.\n- What is $g(1)+g(2)+\\cdots+g(8)$?\n\nSolution steps:\n\n1. The sum is $1+3+3^2+\\cdots+3^7$.\n2. Using the finite geometric-series formula gives $(3^8-1)/(3-1)=(3^8-1)/2$.\n3. Substitute $\\dfrac{3^8-1}{2}$ into the original relation and verify every stated restriction; this confirms option A.\n\nChecking the options:\n\n- A:$\\dfrac{3^8-1}{2}$ —  matches the final result established in step 2.\n- B:$3^8-1$ —  omits division by $r-1$.\n- C:$\\dfrac{3^9-1}{2}$ —  uses nine terms rather than eight.\n- D:$\\dfrac{3^7-1}{2}$ —  uses the final exponent as the number of terms.\n- E:$\\dfrac{3^8}{2}$ —  omits the $-1$ endpoint correction.\n\nConclusion:\n\nTherefore the answer is A."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-023",
+      "sourceHash": "8263e9a5d748c297e8accffce8973858d02e0113f9ad848db0173a8f7c268e0a",
+      "cn": {
+        "content.title": "正变量 $x$、$y$ 和 $z$ 满足 $z\\ne1$，且",
+        "content.blocks.0.text": "正变量 $x$、$y$ 和 $z$ 满足 $z\\ne1$，且",
+        "content.blocks.1.text": "$4\\log_zx+2=\\log_zy$。",
+        "content.blocks.2.text": "哪个表达式将 $y$ 用 $x$ 和 $z$ 表示？",
+        "solution.correctSolution": "已知条件:\n\n- 正变量 $x$、$y$ 和 $z$ 满足 $z\\ne1$，且\n-$4\\log_zx+2=\\log_zy$。\n- 哪个表达式将 $y$ 用 $x$ 和 $z$ 表示？\n\n解题步骤:\n\n1. 因此，使用 $2=\\log_z(z^2)$ 和 $4\\log_zx=\\log_z(x^4)$。\n2. 所以左边为 $\\log_z(z^2x^4)$。\n3. 底数相同且有效的对数相等，得到 $y=z^2x^4$。\n4. 将 $y=z^2x^4$ 代入原关系并验证所有题设限制；这确认了选项 C。\n\n选项核对:\n\n- A：$y=\\dfrac{x^4}{z^2}$——将对数相加当作相除。\n- B：$y=zx^4$——将 2 化为 $\\log_z z$ 而非 $\\log_z z^2$。\n- C：$y=z^2x^4$——与第 3 步确定的最终结果一致。\n- D：$y=x^{4z}$——将底数 $z$ 移入 $x$ 的指数。\n- E：$y=\\dfrac{z^2}{x^4}$——同时颠倒乘积关系及幂的作用。\n\n结论:\n\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": " The power and product rules of logarithms ",
+        "solution.reviewGuidance": " When reviewing “The power and product rules of logarithms”, first derive the result independently, writing out $2=\\log_z(z^2)$, $4\\log_zx=\\log_z(x^4)$, $\\log_z(z^2x^4)$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, D, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $y=\\dfrac{x^4}{z^2}$; recheck the derivation involving $2=\\log_z(z^2)$, $4\\log_zx=\\log_z(x^4)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $y=zx^4$; recheck the derivation involving $\\log_z z$, $\\log_z z^2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing D: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $y=x^{4z}$; recheck the derivation involving $z$, $x$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: mishandling a power, exponent, radical, or logarithmic relation and therefore obtaining $y=\\dfrac{z^2}{x^4}$; recheck the derivation involving $2=\\log_z(z^2)$, $4\\log_zx=\\log_z(x^4)$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- The positive variables $x$,$y$ and $z$ satisfy $z\\ne1$ and\n-$4\\log_zx+2=\\log_zy$.\n- Which expression gives $y$ in terms of $x$ and $z$?\n\nSolution steps:\n\n1. Therefore, use $2=\\log_z(z^2)$ and $4\\log_zx=\\log_z(x^4)$.\n2. The left-hand side is therefore $\\log_z(z^2x^4)$.\n3. Equality of logarithms to the same valid base gives $y=z^2x^4$.\n4. Substitute $y=z^2x^4$ into the original relation and verify every stated restriction; this confirms option C.\n\nChecking the options:\n\n- A:$y=\\dfrac{x^4}{z^2}$ —  treats addition of logarithms as division.\n- B:$y=zx^4$ —  converts 2 to $\\log_z z$ rather than $\\log_z z^2$.\n- C:$y=z^2x^4$ —  matches the final result established in step 3.\n- D:$y=x^{4z}$ —  moves the base $z$ into the exponent of $x$.\n- E:$y=\\dfrac{z^2}{x^4}$ —  both reverses the product and the role of the power.\n\nConclusion:\n\nTherefore the answer is C."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-025",
+      "sourceHash": "06b15a82d99f2c40e476b54ce2c1024e755ade7b43e197e9e6e2fcc66f22e5bb",
+      "cn": {
+        "content.title": "$x$ 取何值时，两个不等式同时成立？",
+        "content.blocks.0.text": "$x$ 取何值时，两个不等式同时成立？",
+        "content.blocks.1.text": "$3x-2\\ge4$",
+        "content.blocks.2.text": "和",
+        "content.blocks.3.text": "$25-x^2>9$。",
+        "solution.correctSolution": "已知条件:\n\n- $x$ 取何值时，两个不等式同时成立？\n-$3x-2\\ge4$\n- 和\n-$25-x^2>9$。\n\n解题步骤:\n\n1. 一次不等式给出 $x\\ge2$。\n2. 二次不等式给出 $x^2<16$，所以 $-4<x<4$。\n3. 两者的交集为 $2\\le x<4$。\n\n选项核对:\n\n- A：$-4<x\\le2$——与一次不等式的错误一侧取交集。\n- B：$2<x<4$——将本应包含的端点 2 排除。\n- C：$-4<x<4$——只使用二次不等式。\n- D：$2\\le x<4$——与第 3 步确定的最终结果一致。\n- E：$x\\ge2$——只使用一次不等式。\n\n结论:\n\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": " Intersections of inequality solution sets and endpoints ",
+        "solution.reviewGuidance": " When reviewing “Intersections of inequality solution sets and endpoints”, first derive the result independently, writing out $x\\ge2$, $x^2<16$, $-4<x<4$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, E. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: changing the object, relation, or operation specified in the question and therefore obtaining $-4<x\\le2$; recheck the derivation involving $x\\ge2$, $x^2<16$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: changing the object, relation, or operation specified in the question and therefore obtaining $2<x<4$; recheck the derivation involving $x\\ge2$, $x^2<16$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $-4<x<4$; recheck the derivation involving $x\\ge2$, $x^2<16$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing E: omitting a stated condition, a necessary term, or another set of valid results and therefore obtaining $x\\ge2$; recheck the derivation involving $x\\ge2$, $x^2<16$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- For which values of $x$ are both inequalities satisfied?\n-$3x-2\\ge4$\n- and\n-$25-x^2>9$.\n\nSolution steps:\n\n1. The linear inequality gives $x\\ge2$.\n2. The quadratic inequality gives $x^2<16$, so $-4<x<4$.\n3. Their intersection is $2\\le x<4$.\n\nChecking the options:\n\n- A:$-4<x\\le2$ —  intersects with the wrong side of the linear inequality.\n- B:$2<x<4$ —  makes the inclusive endpoint at 2 strict.\n- C:$-4<x<4$ —  uses only the quadratic inequality.\n- D:$2\\le x<4$ —  matches the final result established in step 3.\n- E:$x\\ge2$ —  uses only the linear inequality.\n\nConclusion:\n\nTherefore the answer is D."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E01-026",
+      "sourceHash": "6cfc2dd2029147096fc4639c5fb42d7bc99756aaf8c34cfec542f03f892f0eeb",
+      "cn": {
+        "content.title": "对于整数 $x$，整数 $x^2+4$ 能被 5 整除。",
+        "content.blocks.0.text": "对于整数 $x$，整数 $x^2+4$ 能被 5 整除。",
+        "content.blocks.1.text": "哪个表达式一定能被 25 整除？",
+        "solution.correctSolution": "已知条件:\n\n- 对于整数 $x$，整数 $x^2+4$ 能被 5 整除。\n- 哪个表达式一定能被 25 整除？\n\n解题步骤:\n\n1. 因此，写成 $x^2+4=5k$，其中 $k$ 为某个整数。\n2. 则 $(x^2+4)^2=25k^2$，它能被 25 整除。\n3. 其他表达式均不保证含有两个因子 5；例如 $x=1$ 满足前提，并能否定它们中的每一个。\n4. 将 $(x^2+4)^2$ 代入原关系并验证所有题设限制；这确认了选项 E。\n\n选项核对:\n\n- A：$5x^2+4$——将乘法作用于表达式中错误的部分。\n- B：$\\dfrac{(x^2+4)^2}{5}$——除去了两个保证存在的因子 5 中的一个。\n- C：$5(x^2+1)$——加了 1，而非使用已知可整除的表达式。\n- D：$x^2+20$——加上 20 保持了被 5 整除的性质，但不能保证被 25 整除。\n- E：$(x^2+4)^2$——与第 3 步确定的最终结果一致。\n\n结论:\n\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": " The definition of divisibility and increasing factors by squaring ",
+        "solution.reviewGuidance": " When reviewing “The definition of divisibility and increasing factors by squaring”, first derive the result independently, writing out $x^2+4=5k$, $(x^2+4)^2=25k^2$, $x=1$ in full, then work step by step to the final result. Afterward, explain which condition, sign, or operation is changed by each of options A, B, C, D. Move on to the next type of question when you can derive the result independently, check the answer against the original conditions, and explain precisely how each incorrect option arises.",
+        "solution.commonErrorCauses.0": " Choosing A: changing the object, relation, or operation specified in the question and therefore obtaining $5x^2+4$; recheck the derivation involving $x^2+4=5k$, $(x^2+4)^2=25k^2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.1": " Choosing B: mishandling an algebraic transformation, coefficient, substitution, or arithmetic factor and therefore obtaining $\\dfrac{(x^2+4)^2}{5}$; recheck the derivation involving $x^2+4=5k$, $(x^2+4)^2=25k^2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.2": " Choosing C: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $5(x^2+1)$; recheck the derivation involving $x^2+4=5k$, $(x^2+4)^2=25k^2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.commonErrorCauses.3": " Choosing D: mishandling a sign, the direction of addition or subtraction, or the order of operations and therefore obtaining $x^2+20$; recheck the derivation involving $x^2+4=5k$, $(x^2+4)^2=25k^2$  and confirm that the objects, signs, and applicable conditions remain unchanged.",
+        "solution.correctSolution": " Given:\n\n- For an integer $x$, the integer $x^2+4$ is divisible by 5.\n- Which expression must be divisible by 25?\n\nSolution steps:\n\n1. Therefore, write $x^2+4=5k$ for some integer $k$.\n2. Then $(x^2+4)^2=25k^2$, which is divisible by 25.\n3. None of the other expressions is forced to contain two factors of 5; for example $x=1$ satisfies the premise and disproves each of them.\n4. Substitute $(x^2+4)^2$ into the original relation and verify every stated restriction; this confirms option E.\n\nChecking the options:\n\n- A:$5x^2+4$ —  multiplication applies to the wrong part of the expression.\n- B:$\\dfrac{(x^2+4)^2}{5}$ —  divides away one of the two guaranteed factors of 5.\n- C:$5(x^2+1)$ —  adds 1 rather than using the given divisible expression.\n- D:$x^2+20$ —  adding 20 preserves divisibility by 5 but not by 25.\n- E:$(x^2+4)^2$ —  matches the final result established in step 3.\n\nConclusion:\n\nTherefore the answer is E."
+      }
+    }
+  ]
+}

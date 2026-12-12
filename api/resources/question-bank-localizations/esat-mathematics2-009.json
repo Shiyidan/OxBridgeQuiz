@@ -1,0 +1,631 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "120000",
+  "questions": [
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E05-015-V2",
+      "sourceHash": "7d8fbd29dd017c5e34d016487968bdb531f4ad77aa4f8f4d03b16bf3c73ba80c",
+      "cn": {
+        "content.blocks.0.text": "二十四个半径为 $r$ 的全等球，其球心在长方体内组成 $4\\times3\\times2$ 长方阵列。相邻球相切，最外层球与长方体各面相切。设 $x$ 为球所占长方体体积的比例。",
+        "content.title": "二十四个半径为 $r$ 的全等球，其球心在长方体内组成 $4\\times3\\times2$ 长方阵列。相邻球相切，最外层球与长方体各面相切。设 $x$ 为球所占长方体体积的比例。",
+        "solution.correctSolution": "已知条件:\n- 球心组成正交的 $4\\times3\\times2$ 长方阵列。\n- 相邻球以及相关长方体表面均相切，因此长方体三个方向分别跨越 4、3 和 2 个直径。\n- 给定的球体积公式为 $V=\\dfrac{4}{3}\\pi r^3$。\n\n解题步骤:\n1. 长方体三边为 $8r$、$6r$ 和 $4r$，因此体积为 $192r^3$。\n2. 24 个球的总体积为 $24\\left(\\dfrac{4}{3}\\pi r^3\\right)=32\\pi r^3$。因此 $x=\\dfrac{32\\pi r^3}{192r^3}=\\dfrac{\\pi}{6}$。\n3. 直接使用特殊角的精确值：\n   $2\\sin x\\cos x=2\\sin\\dfrac{\\pi}{6}\\cos\\dfrac{\\pi}{6}=2\\left(\\dfrac12\\right)\\left(\\dfrac{\\sqrt3}{2}\\right)=\\dfrac{\\sqrt3}{2}$。\n\n验证:\n- 长方阵列这一表述确定了长方体全部三边，且 $0<\\pi/6<1$ 是有效的体积占比。\n\n选项核对:\n- E：正确使用给定体积公式以及两个三角函数的精确值。\n- A：使用 $\\cos(\\pi/6)=1/2$ 代替 $\\sqrt3/2$。\n- B：停在中间的填充比例 $x=\\pi/6$。\n- C：假设 $2\\sin x\\cos x=1$ 对所有 $x$ 均成立。\n- D：计算 $\\sin x+\\cos x$，而非给定乘积。\n\n结论:\n因此答案为 E。",
+        "content.blocks.1.text": "半径为 $r$ 的球的体积为 $V=\\dfrac{4}{3}\\pi r^3$。",
+        "content.blocks.2.text": "$2\\sin x\\cos x$ 是多少？",
+        "solution.commonErrorCauses.0": "选项 A：将 $\\cos(\\pi/6)$ 与 $\\sin(\\pi/6)$ 混淆。\n修正：分别写出 $\\sin(\\pi/6)=1/2$ 与 $\\cos(\\pi/6)=\\sqrt3/2$。",
+        "solution.commonErrorCauses.1": "选项 B：把中间值 $x$ 当作答案，而非所求表达式。\n修正：求出 $x$ 后继续代入 $2\\sin x\\cos x$。",
+        "solution.commonErrorCauses.2": "选项 C：错误地将乘积视为常数。\n修正：把本题的具体角 $x=\\pi/6$ 代入。",
+        "solution.commonErrorCauses.3": "选项 D：用加法替代乘法。\n修正：逐字核对目标表达式中的系数与运算符。",
+        "solution.examFocus": "正交装球阵列的体积分数与 $\\pi/6$ 特殊角精确值；题面已排除错层堆积，不需要二倍角公式",
+        "solution.reviewGuidance": "先用题面明确的正交 $4\\times3\\times2$ 阵列确定三条边，再求体积分数；最后直接调用 $\\pi/6$ 的正弦、余弦精确值。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n- The sphere centres form an orthogonal $4\\times3\\times2$ rectangular array.\n- Adjacent spheres and the relevant cuboid faces are tangent, so the cuboid spans 4, 3 and 2 diameters.\n- The supplied sphere formula is $V=\\dfrac{4}{3}\\pi r^3$.\n\nSolution steps:\n1. The cuboid dimensions are $8r$, $6r$ and $4r$, so its volume is $192r^3$.\n2. The 24 spheres have total volume $24\\left(\\dfrac{4}{3}\\pi r^3\\right)=32\\pi r^3$. Hence $x=\\dfrac{32\\pi r^3}{192r^3}=\\dfrac{\\pi}{6}$.\n3. Use the exact special-angle values directly:\n   $2\\sin x\\cos x=2\\sin\\dfrac{\\pi}{6}\\cos\\dfrac{\\pi}{6}=2\\left(\\dfrac12\\right)\\left(\\dfrac{\\sqrt3}{2}\\right)=\\dfrac{\\sqrt3}{2}$.\n\nVerification:\n- The rectangular-array wording fixes all three cuboid dimensions, and $0<\\pi/6<1$ is a valid occupied-volume fraction.\n\nChecking the options:\n- E: uses the supplied volume formula and both exact trigonometric values correctly.\n- A: uses $\\cos(\\pi/6)=1/2$ instead of $\\sqrt3/2$.\n- B: stops at the intermediate packing fraction $x=\\pi/6$.\n- C: assumes $2\\sin x\\cos x=1$ for every $x$.\n- D: evaluates $\\sin x+\\cos x$ instead of the stated product.\n\nConclusion:\nTherefore, the answer is E.",
+        "solution.commonErrorCauses.0": "Option A: $\\cos(\\pi/6)$ is confused with $\\sin(\\pi/6)$.\nCorrection: write out $\\sin(\\pi/6)=1/2$ and $\\cos(\\pi/6)=\\sqrt3/2$ separately.",
+        "solution.commonErrorCauses.1": "Option B: the intermediate value $x$ is reported instead of the requested expression.\nCorrection: after finding $x$, continue by substituting into $2\\sin x\\cos x$.",
+        "solution.commonErrorCauses.2": "Option C: the product is incorrectly treated as a constant.\nCorrection: substitute the specific angle $x=\\pi/6$ in this question.",
+        "solution.commonErrorCauses.3": "Option D: addition replaces multiplication.\nCorrection: check every coefficient and operator in the target expression.",
+        "solution.examFocus": "Volume fraction in an orthogonal array of spheres and exact values at the special angle $\\pi/6$; the question excludes staggered packing, so no double-angle formula is needed",
+        "solution.reviewGuidance": "First use the explicitly stated orthogonal $4\\times3\\times2$ array to determine all three dimensions, then find the volume fraction. Finally, use the exact sine and cosine values of $\\pi/6$ directly."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E05-016",
+      "sourceHash": "3f633f56240a220e49d3d02c5ca473927b87a56c8cf071fed0341e0339f5c172",
+      "cn": {
+        "content.blocks.0.text": "一个数列的前两项为负整数 $u_1$ 和 $u_2$，且 $u_3=\\dfrac{u_1+u_2}{2}$。哪个值不可能是 $u_3$？",
+        "content.title": "一个数列的前两项为负整数 $u_1$ 和 $u_2$，且 $u_3=\\dfrac{u_1+u_2}{2}$。哪个值不可能是 $u_3$？",
+        "solution.correctSolution": "已知条件:\n\n- 一个数列的前两项为负整数 $u_1$ 和 $u_2$，且 $u_3=\\dfrac{u_1+u_2}{2}$。哪个值不可能是 $u_3$？\n\n解题步骤:\n\n1. 两个整数之和是整数。\n2. 因此，其平均数要么是整数，要么是半整数。\n3. $-9/4$ 两者皆不是，而其余每个选项都可由两个负整数的平均数得到。\n\n选项核对:\n\n- A：$-\\dfrac94$——与第 2 步的最终结果一致。\n- B：$-6$——假设不相等的起始项不可能有整数平均数。\n- C：$-\\dfrac52$——排除一个有效的负半整数。\n- D：$-7$——假设负奇数不可能是平均数。\n- E：$-\\dfrac{13}{2}$——因分子是奇数而排除有效的半整数。\n\n结论:\n\n因此答案为 A。",
+        "solution.examFocus": "整数平均值的离散结构和反例构造",
+        "solution.reviewGuidance": "复习“整数平均值的离散结构和反例构造”时，先独立完成推导，完整写出 $-9/4$，再逐步算到最终结果。完成后分别说明选项 B、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 B：代数变形、系数、代入或运算因子处理错误，因而得到 $-6$；应重新核对 $-9/4$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：正负号、加减方向或运算次序处理错误，因而得到 $-\\dfrac52$；应重新核对 $-9/4$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：正负号、加减方向或运算次序处理错误，因而得到 $-7$；应重新核对 $-9/4$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：改变了题干指定的对象、关系或运算步骤，因而得到 $-\\dfrac{13}{2}$；应重新核对 $-9/4$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- A sequence begins with two negative integers$u_1$and$u_2$, and$u_3=\\dfrac{u_1+u_2}{2}$. Which value cannot be$u_3$?\n\nSolution steps:\n\n1. The sum of two integers is an integer.\n2. Therefore, their average is either an integer or a half-integer.\n3. $-9/4$is neither, while every other option can be formed as the average of two negative integers.\n\nChecking the options:\n\n- A:$-\\dfrac94$— matches the final result established in step 2.\n- B:$-6$— assume unequal starting terms cannot have an integer average.\n- C:$-\\dfrac52$— reject a valid negative half-integer.\n- D:$-7$— assume an odd negative integer cannot be an average.\n- E:$-\\dfrac{13}{2}$— reject a valid half-integer because its numerator is odd.\n\nConclusion:\n\nTherefore, the answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B: an error was made in algebraic manipulation, coefficients, substitution, or calculation factors; this gives $-6$; recheck the derivation steps involving $-9/4$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing C: an error was made in signs, addition or subtraction, or the order of operations; this gives $-\\dfrac52$; recheck the derivation steps involving $-9/4$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: an error was made in signs, addition or subtraction, or the order of operations; this gives $-7$; recheck the derivation steps involving $-9/4$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: the object, relation, or calculation specified in the question was changed; this gives $-\\dfrac{13}{2}$; recheck the derivation steps involving $-9/4$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "The discrete structure of integer averages and constructing counterexamples",
+        "solution.reviewGuidance": "When reviewing “The discrete structure of integer averages and constructing counterexamples”, first derive the result independently, writing out $-9/4$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options B, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E05-017",
+      "sourceHash": "8fccd279617b1ce37b9cf1990728fdbf28331b7b0e3901eaa12bce5eaf367726",
+      "cn": {
+        "content.blocks.0.text": "求 $4^{x^2-5x+10}=16^x$ 的全部实数解。",
+        "content.title": "求 $4^{x^2-5x+10}=16^x$ 的全部实数解。",
+        "solution.correctSolution": "已知条件:\n\n- 求 $4^{x^2-5x+10}=16^x$ 的全部实数解。\n\n解题步骤:\n\n1. 由于 $16^x=4^{2x}$，且底数 4 为正并不等于 1，因此指数相等。\n2. 因此，$x^2-5x+10=2x$，所以 $x^2-7x+10=0=(x-2)(x-5)$。\n3. 根据已知条件，得 $x=2$ 或 $x=5$。\n4. 将 $x=2$ 或 $x=5$ 代回原关系式并验证所有已知限制；由此确认选项 B。\n\n选项核对:\n\n- A：仅 $x=2$——只保留因式给出的较小根。\n- B：$x=2$ 或 $x=5$——与第 3 步的最终结果一致。\n- C：仅 $x=5$——只保留因式给出的较大根。\n- D：$x=-2$ 或 $x=5$——颠倒较小根的符号。\n- E：$x=2$ 或 $x=10$——将常数项 10 用作根。\n\n结论:\n\n因此答案为 B。",
+        "content.options.0.text": "$x=2$（仅此值）",
+        "content.options.1.text": "$x=2$ 或 $x=5$",
+        "content.options.2.text": "$x=5$（仅此值）",
+        "content.options.3.text": "$x=-2$ 或 $x=5$",
+        "content.options.4.text": "$x=2$ 或 $x=10$",
+        "solution.examFocus": "同底指数方程和二次方程",
+        "solution.reviewGuidance": "复习“同底指数方程和二次方程”时，先独立完成推导，完整写出 $16^x=4^{2x}$、$x^2-5x+10=2x$、$x^2-7x+10=0=(x-2)(x-5)$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：幂、指数、根式或对数关系处理错误；应重新核对 $16^x=4^{2x}$、$x^2-5x+10=2x$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：幂、指数、根式或对数关系处理错误；应重新核对 $16^x=4^{2x}$、$x^2-5x+10=2x$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：幂、指数、根式或对数关系处理错误；应重新核对 $16^x=4^{2x}$、$x^2-5x+10=2x$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：幂、指数、根式或对数关系处理错误；应重新核对 $16^x=4^{2x}$、$x^2-5x+10=2x$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- Find all real solutions of$4^{x^2-5x+10}=16^x$.\n\nSolution steps:\n\n1. Since$16^x=4^{2x}$and the base 4 is positive and not 1, the exponents are equal.\n2. Therefore, $x^2-5x+10=2x$, so$x^2-7x+10=0=(x-2)(x-5)$.\n3. From the stated conditions, thus$x=2$or$x=5$.\n4. Substitute $x=2$ or $x=5$ into the original relation and verify every stated restriction; this confirms option B.\n\nChecking the options:\n\n- A:$x=2$only — keep only the smaller factor root.\n- B:$x=2$or$x=5$— matches the final result established in step 3.\n- C:$x=5$only — keep only the larger factor root.\n- D:$x=-2$or$x=5$— reverse the sign of the smaller root.\n- E:$x=2$or$x=10$— use the constant term 10 as a root.\n\nConclusion:\n\nTherefore, the answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A: an error was made in powers, exponents, radicals, or logarithmic relations; recheck the derivation steps involving $16^x=4^{2x}$, $x^2-5x+10=2x$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing C: an error was made in powers, exponents, radicals, or logarithmic relations; recheck the derivation steps involving $16^x=4^{2x}$, $x^2-5x+10=2x$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: an error was made in powers, exponents, radicals, or logarithmic relations; recheck the derivation steps involving $16^x=4^{2x}$, $x^2-5x+10=2x$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in powers, exponents, radicals, or logarithmic relations; recheck the derivation steps involving $16^x=4^{2x}$, $x^2-5x+10=2x$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Exponential equations with a common base and quadratic equations",
+        "solution.reviewGuidance": "When reviewing “Exponential equations with a common base and quadratic equations”, first derive the result independently, writing out $16^x=4^{2x}$, $x^2-5x+10=2x$, $x^2-7x+10=0=(x-2)(x-5)$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E05-018",
+      "sourceHash": "06aad40617a633f161aa963fdf3a50bc50310e58b8ec84bb8da41af035227ad2",
+      "cn": {
+        "content.blocks.0.text": "将 $3375$ 个相似的长方体熔化，重新铸成一个与原长方体相似的长方体。每个原长方体的尺寸为 $3x$、$2x$ 和 $x$。原长方体的总表面积与新长方体表面积之比是多少？",
+        "content.title": "将 $3375$ 个相似的长方体熔化，重新铸成一个与原长方体相似的长方体。每个原长方体的尺寸为 $3x$、$2x$ 和 $x$。原长方体的总表面积与新长方体表面积之比是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 将 $3375$ 个相似的长方体熔化，重新铸成一个与原长方体相似的长方体。每个原长方体的尺寸为 $3x$、$2x$ 和 $x$。原长方体的总表面积与新长方体表面积之比是多少？\n\n解题步骤:\n\n1. 总体积相等，意味着新长方体 $s$ 的线性放大倍数为 $\\sqrt[3]{3375}=15$。\n2. 因此，其表面积是单个原长方体表面积的 $15^2=225$ 倍。\n3. 因此，原长方体的总表面积是单个原长方体的 $3375$ 倍，得到比值 $3375:225=15:1$。\n4. 根据原图或给定尺寸，重新检查角度或长度关系及所需单位；由此确认选项 C。\n\n选项核对:\n\n- A：$3375:1$——将原总表面积与单个原长方体比较，而非新长方体。\n- B：$225:1$——将面积放大倍数当作所求总面积比。\n- C：$15:1$——与第 3 步的最终结果一致。\n- D：$1:15$——将所求比值取倒数。\n- E：$45:2$——混淆线性与面积的放大倍数。\n\n结论:\n\n因此答案为 C。",
+        "solution.examFocus": "相似立体的体积与表面积倍率",
+        "solution.reviewGuidance": "复习“相似立体的体积与表面积倍率”时，先独立完成推导，完整写出 $\\sqrt[3]{3375}=15$、$15^2=225$、$3375$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：长度、面积、体积或相似尺度关系使用错误，因而得到 $3375:1$；应重新核对 $\\sqrt[3]{3375}=15$、$15^2=225$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：长度、面积、体积或相似尺度关系使用错误，因而得到 $225:1$；应重新核对 $\\sqrt[3]{3375}=15$、$15^2=225$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：正负号、加减方向或运算次序处理错误，因而得到 $1:15$；应重新核对 $\\sqrt[3]{3375}=15$、$15^2=225$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：长度、面积、体积或相似尺度关系使用错误，因而得到 $45:2$；应重新核对 $\\sqrt[3]{3375}=15$、$15^2=225$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- A collection of$3375$similar cuboids, each with dimensions$3x$,$2x$and$x$, is melted and recast as one cuboid similar to the originals. What is the ratio of the total surface area of the original cuboids to the surface area of the new cuboid?\n\nSolution steps:\n\n1. Equal total volume means the new cuboid'$s$linear scale factor is$\\sqrt[3]{3375}=15$.\n2. Its surface area is therefore$15^2=225$times that of one original cuboid.\n3. Therefore, the originals have total surface area$3375$times one original, giving ratio$3375:225=15:1$.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option C.\n\nChecking the options:\n\n- A:$3375:1$— compare the total old area with one old cuboid rather than the new cuboid.\n- B:$225:1$— use the area scale factor as the requested total-area ratio.\n- C:$15:1$— matches the final result established in step 3.\n- D:$1:15$— reverse the required ratio.\n- E:$45:2$— mix the linear and area scale factors.\n\nConclusion:\n\nTherefore, the answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A: an incorrect relation was used for length, area, volume, or the scale factor of similar figures; this gives $3375:1$; recheck the derivation steps involving $\\sqrt[3]{3375}=15$, $15^2=225$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing B: an incorrect relation was used for length, area, volume, or the scale factor of similar figures; this gives $225:1$; recheck the derivation steps involving $\\sqrt[3]{3375}=15$, $15^2=225$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: an error was made in signs, addition or subtraction, or the order of operations; this gives $1:15$; recheck the derivation steps involving $\\sqrt[3]{3375}=15$, $15^2=225$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an incorrect relation was used for length, area, volume, or the scale factor of similar figures; this gives $45:2$; recheck the derivation steps involving $\\sqrt[3]{3375}=15$, $15^2=225$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Volume and surface-area scale factors for similar solids",
+        "solution.reviewGuidance": "When reviewing “Volume and surface-area scale factors for similar solids”, first derive the result independently, writing out $\\sqrt[3]{3375}=15$, $15^2=225$, $3375$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E05-019",
+      "sourceHash": "fc0e91f8da292465af944c6b7af84cf3fc0bf4158192517a81ee86c4067a7746",
+      "cn": {
+        "content.blocks.0.text": "如图，半径为 $3\\text{ cm}$ 的四分之一圆以等腰直角三角形的直角顶点为圆心，并与斜边相切。三角形内、四分之一圆外的面积是多少？",
+        "content.title": "如图，半径为 $3\\text{ cm}$ 的四分之一圆以等腰直角三角形的直角顶点为圆心，并与斜边相切。三角形内、四分之一圆外的面积是多少？",
+        "solution.correctSolution": "已知条件:\n\n- 如图，半径为 $3\\text{ cm}$ 的四分之一圆以等腰直角三角形的直角顶点为圆心，并与斜边相切。三角形内、四分之一圆外的面积是多少？\n- 带标注的图是已知信息的一部分，须结合文字阅读。\n\n解题步骤:\n\n1. 若每条等长直角边长为 $L$，则直角顶点到斜边的垂直距离为 $L/\\sqrt2$。\n2. 相切条件给出 $L/\\sqrt2=3$，所以 $L=3\\sqrt2$，三角形面积为 $L^2/2=9$。\n3. 四分之一圆面积为 $\\pi(3)^2/4=9\\pi/4$。\n4. 所求面积为 $9-9\\pi/4=9(1-\\pi/4)\\text{ cm}^2$。\n\n选项核对:\n\n- A：$9\\left(1-\\dfrac{\\pi}{2}\\right)\\text{ cm}^2$——使用半圆，而非四分之一圆。\n- B：$9\\left(\\sqrt2-\\dfrac{\\pi}{4}\\right)\\text{ cm}^2$——将 $3\\sqrt2$ 直接用作面积贡献。\n- C：$9\\left(\\dfrac{\\pi}{4}-1\\right)\\text{ cm}^2$——从扇形面积中减去三角形面积。\n- D：$9\\left(1-\\dfrac{\\pi}{4}\\right)\\text{ cm}^2$——与第 4 步的最终结果一致。\n- E：$9\\left(2-\\dfrac{\\pi}{4}\\right)\\text{ cm}^2$——使用以两条直角边围成的正方形，而非其一半的三角形。\n\n结论:\n\n因此答案为 D。",
+        "content.blocks.1.alt": "题目示意图",
+        "solution.examFocus": "等腰直角三角形高和扇形作差",
+        "solution.reviewGuidance": "复习“等腰直角三角形高和扇形作差”时，先独立完成推导，完整写出 $L/\\sqrt2$、$L/\\sqrt2=3$、$L=3\\sqrt2$，再逐步算到最终结果。完成后分别说明选项 A、B、C、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：改变了题干指定的对象、关系或运算步骤，因而得到 $9\\left(1-\\dfrac{\\pi}{2}\\right)\\text{ cm}^2$；应重新核对 $L/\\sqrt2$、$L/\\sqrt2=3$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：长度、面积、体积或相似尺度关系使用错误，因而得到 $9\\left(\\sqrt2-\\dfrac{\\pi}{4}\\right)\\text{ cm}^2$；应重新核对 $3\\sqrt2$、$L/\\sqrt2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 C：正负号、加减方向或运算次序处理错误，因而得到 $9\\left(\\dfrac{\\pi}{4}-1\\right)\\text{ cm}^2$；应重新核对 $L/\\sqrt2$、$L/\\sqrt2=3$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：幂、指数、根式或对数关系处理错误，因而得到 $9\\left(2-\\dfrac{\\pi}{4}\\right)\\text{ cm}^2$；应重新核对 $L/\\sqrt2$、$L/\\sqrt2=3$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- A quarter-circle of radius$3\\text{ cm}$is centred at the right-angle vertex of an isosceles right triangle and is tangent to the hypotenuse, as shown. What is the area inside the triangle but outside the quarter-circle?\n- The labelled diagram is part of the given information and must be read together with the text.\n\nSolution steps:\n\n1. If each equal leg has length$L$, the perpendicular distance from the right-angle vertex to the hypotenuse is$L/\\sqrt2$.\n2. Tangency gives$L/\\sqrt2=3$, so$L=3\\sqrt2$and the triangle area is$L^2/2=9$.\n3. The quarter-circle area is$\\pi(3)^2/4=9\\pi/4$.\n4. The required area is$9-9\\pi/4=9(1-\\pi/4)\\text{ cm}^2$.\n\nChecking the options:\n\n- A:$9\\left(1-\\dfrac{\\pi}{2}\\right)\\text{ cm}^2$— use a semicircle rather than a quarter-circle.\n- B:$9\\left(\\sqrt2-\\dfrac{\\pi}{4}\\right)\\text{ cm}^2$— use$3\\sqrt2$directly as an area contribution.\n- C:$9\\left(\\dfrac{\\pi}{4}-1\\right)\\text{ cm}^2$— subtract the triangle area from the sector area.\n- D:$9\\left(1-\\dfrac{\\pi}{4}\\right)\\text{ cm}^2$— matches the final result established in step 4.\n- E:$9\\left(2-\\dfrac{\\pi}{4}\\right)\\text{ cm}^2$— use the square on the two legs instead of the triangular half.\n\nConclusion:\n\nTherefore, the answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A: the object, relation, or calculation specified in the question was changed; this gives $9\\left(1-\\dfrac{\\pi}{2}\\right)\\text{ cm}^2$; recheck the derivation steps involving $L/\\sqrt2$, $L/\\sqrt2=3$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing B: an incorrect relation was used for length, area, volume, or the scale factor of similar figures; this gives $9\\left(\\sqrt2-\\dfrac{\\pi}{4}\\right)\\text{ cm}^2$; recheck the derivation steps involving $3\\sqrt2$, $L/\\sqrt2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing C: an error was made in signs, addition or subtraction, or the order of operations; this gives $9\\left(\\dfrac{\\pi}{4}-1\\right)\\text{ cm}^2$; recheck the derivation steps involving $L/\\sqrt2$, $L/\\sqrt2=3$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $9\\left(2-\\dfrac{\\pi}{4}\\right)\\text{ cm}^2$; recheck the derivation steps involving $L/\\sqrt2$, $L/\\sqrt2=3$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Altitude of an isosceles right triangle and subtracting a sector area",
+        "solution.reviewGuidance": "When reviewing “Altitude of an isosceles right triangle and subtracting a sector area”, first derive the result independently, writing out $L/\\sqrt2$, $L/\\sqrt2=3$, $L=3\\sqrt2$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, C, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E05-020",
+      "sourceHash": "47ef60291d85d7c2137efa74d6ad14d9bf78f92b90ce45ebdd3c116088f9cc52",
+      "cn": {
+        "content.blocks.0.text": "函数 $f:\\mathbb R\\to\\mathbb R$ 称为线性函数，是指 $f(\\alpha x+\\beta y)=\\alpha f(x)+\\beta f(y)$ 对所有实数 $x,y,\\alpha$ 和 $\\beta$ 均成立。",
+        "content.title": "函数 $f:\\mathbb R\\to\\mathbb R$ 称为线性函数，是指 $f(\\alpha x+\\beta y)=\\alpha f(x)+\\beta f(y)$ 对所有实数 $x,y,\\alpha$ 和 $\\beta$ 均成立。",
+        "solution.correctSolution": "已知条件:\n\n- 函数 $f:\\mathbb R\\to\\mathbb R$ 称为线性函数，是指 $f(\\alpha x+\\beta y)=\\alpha f(x)+\\beta f(y)$ 对所有实数 $x,y,\\alpha$ 和 $\\beta$ 均成立。\n- 哪个函数是线性函数？\n\n解题步骤:\n\n1. 因此，对于 $f(x)=-5x$，有 $f(\\alpha x+\\beta y)=-5\\alpha x-5\\beta y=\\alpha f(x)+\\beta f(y)$。\n2. 因此，其余函数不满足可加性或齐次性；尤其是 $-5x+2$ 中的常数项违反 $f(0)=0$。\n3. 将结果代回给定的通项或求和关系式，验证相邻项的差或比值；由此确认选项 E。\n\n选项核对:\n\n- A：$f(x)=x^3$——将多项式表达式与线性映射混淆。\n- B：$f(x)=2^x$——将指数函数与满足可加性的函数混淆。\n- C：$f(x)=-5x+2$——采用学校图像中直线的含义，忽略 $f(0)=0$。\n- D：$f(x)=|x|$——假设绝对值的齐次性可延伸至负标量。\n- E：$f(x)=-5x$——与第 2 步的最终结果一致。\n\n结论:\n\n因此答案为 E。",
+        "content.blocks.1.text": "哪个函数是线性函数？",
+        "solution.examFocus": "实向量空间线性映射定义",
+        "solution.reviewGuidance": "复习“实向量空间线性映射定义”时，先独立完成推导，完整写出 $f(x)=-5x$、$f(\\alpha x+\\beta y)=-5\\alpha x-5\\beta y=\\alpha f(x)+\\beta f(y)$、$-5x+2$，再逐步算到最终结果。完成后分别说明选项 A、B、C、D 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：改变了题干指定的对象、关系或运算步骤，因而得到 $f(x)=x^3$；应重新核对 $f(x)=-5x$、$f(\\alpha x+\\beta y)=-5\\alpha x-5\\beta y=\\alpha f(x)+\\beta f(y)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：幂、指数、根式或对数关系处理错误，因而得到 $f(x)=2^x$；应重新核对 $f(x)=-5x$、$f(\\alpha x+\\beta y)=-5\\alpha x-5\\beta y=\\alpha f(x)+\\beta f(y)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 C：图像的平移、反射、边界性质、关键点或阴影区域判断错误，因而得到 $f(x)=-5x+2$；应重新核对 $f(0)=0$、$f(x)=-5x$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 D：正负号、加减方向或运算次序处理错误，因而得到 $f(x)=|x|$；应重新核对 $f(x)=-5x$、$f(\\alpha x+\\beta y)=-5\\alpha x-5\\beta y=\\alpha f(x)+\\beta f(y)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- A function$f:\\mathbb R\\to\\mathbb R$is linear if$f(\\alpha x+\\beta y)=\\alpha f(x)+\\beta f(y)$for all real$x,y,\\alpha$and$\\beta$.\n- Which function is linear?\n\nSolution steps:\n\n1. Therefore, for$f(x)=-5x$,$f(\\alpha x+\\beta y)=-5\\alpha x-5\\beta y=\\alpha f(x)+\\beta f(y)$.\n2. Therefore, the other functions fail additivity or homogeneity; in particular, the constant term in$-5x+2$violates$f(0)=0$.\n3. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio; this confirms option E.\n\nChecking the options:\n\n- A:$f(x)=x^3$— confuse a polynomial expression with a linear map.\n- B:$f(x)=2^x$— confuse an exponential function with a function satisfying additivity.\n- C:$f(x)=-5x+2$— use the school-graph meaning of a straight line and overlook$f(0)=0$.\n- D:$f(x)=|x|$— assume absolute-value homogeneity extends to negative scalars.\n- E:$f(x)=-5x$— matches the final result established in step 2.\n\nConclusion:\n\nTherefore, the answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A: the object, relation, or calculation specified in the question was changed; this gives $f(x)=x^3$; recheck the derivation steps involving $f(x)=-5x$, $f(\\alpha x+\\beta y)=-5\\alpha x-5\\beta y=\\alpha f(x)+\\beta f(y)$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing B: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $f(x)=2^x$; recheck the derivation steps involving $f(x)=-5x$, $f(\\alpha x+\\beta y)=-5\\alpha x-5\\beta y=\\alpha f(x)+\\beta f(y)$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing C: an error was made in interpreting a graph translation, reflection, boundary property, key point, or shaded region; this gives $f(x)=-5x+2$; recheck the derivation steps involving $f(0)=0$, $f(x)=-5x$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing D: an error was made in signs, addition or subtraction, or the order of operations; this gives $f(x)=|x|$; recheck the derivation steps involving $f(x)=-5x$, $f(\\alpha x+\\beta y)=-5\\alpha x-5\\beta y=\\alpha f(x)+\\beta f(y)$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Definition of a linear map on a real vector space",
+        "solution.reviewGuidance": "When reviewing “Definition of a linear map on a real vector space”, first derive the result independently, writing out $f(x)=-5x$, $f(\\alpha x+\\beta y)=-5\\alpha x-5\\beta y=\\alpha f(x)+\\beta f(y)$, $-5x+2$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, C, D. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-E05-021",
+      "sourceHash": "2e431cfa3f17dfe1ed34f1a26a5158a7251bc0f5d4a580e0d1923f03f325e19d",
+      "cn": {
+        "content.blocks.0.text": "当 $0<t<1$ 时，哪个表达式的值最大？",
+        "content.title": "当 $0<t<1$ 时，哪个表达式的值最大？",
+        "solution.correctSolution": "已知条件:\n\n- 当 $0<t<1$ 时，哪个表达式的值最大？\n\n解题步骤:\n\n1. 因此，当 $0<t<1$ 时，增大正指数会使 $t^p$ 更小。\n2. 所以 $t^{3/2}<t<t^{1/2}<1$，取倒数得 $t^{-3/2}>t^{-1}>t^{-1/2}>1$。\n3. 因此，又有 $1/(1+t)<1$ 和 $t^2<1$，所以 $1/t^{3/2}$ 最大。\n4. 将 $\\dfrac{1}{t^{3/2}}$ 代回原关系式并验证所有已知限制；由此确认选项 A。\n\n选项核对:\n\n- A：$\\dfrac{1}{t^{3/2}}$——与第 3 步的最终结果一致。\n- B：$\\dfrac{1}{t}$——只比较整数次幂，忽略指数 $3/2$。\n- C：$\\dfrac{1}{1+t}$——假设分母加 1 会使倒数增大。\n- D：$\\dfrac{1}{\\sqrt t}$——颠倒了 $(0,1)$ 上分数指数的顺序。\n- E：$t^2$——使用底数大于 1 时的大小排序法则。\n\n结论:\n\n因此答案为 A。",
+        "solution.examFocus": "零到一之间底数的幂次比较",
+        "solution.reviewGuidance": "复习“零到一之间底数的幂次比较”时，先独立完成推导，完整写出 $0<t<1$、$t^{3/2}<t<t^{1/2}<1$、$t^{-3/2}>t^{-1}>t^{-1/2}>1$，再逐步算到最终结果。完成后分别说明选项 B、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 B：幂、指数、根式或对数关系处理错误，因而得到 $\\dfrac{1}{t}$；应重新核对 $3/2$、$0<t<1$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：正负号、加减方向或运算次序处理错误，因而得到 $\\dfrac{1}{1+t}$；应重新核对 $0<t<1$、$t^{3/2}<t<t^{1/2}<1$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：幂、指数、根式或对数关系处理错误，因而得到 $\\dfrac{1}{\\sqrt t}$；应重新核对 $(0,1)$、$0<t<1$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：幂、指数、根式或对数关系处理错误，因而得到 $t^2$；应重新核对 $0<t<1$、$t^{3/2}<t<t^{1/2}<1$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- For$0<t<1$, which expression has the greatest value?\n\nSolution steps:\n\n1. Therefore, for$0<t<1$, increasing a positive exponent makes$t^p$smaller.\n2. Hence$t^{3/2}<t<t^{1/2}<1$, so taking reciprocals gives$t^{-3/2}>t^{-1}>t^{-1/2}>1$.\n3. Therefore, also$1/(1+t)<1$and$t^2<1$, so$1/t^{3/2}$is greatest.\n4. Substitute $\\dfrac{1}{t^{3/2}}$ into the original relation and verify every stated restriction; this confirms option A.\n\nChecking the options:\n\n- A:$\\dfrac{1}{t^{3/2}}$— matches the final result established in step 3.\n- B:$\\dfrac{1}{t}$— compare only integer powers and overlook the exponent$3/2$.\n- C:$\\dfrac{1}{1+t}$— assume adding 1 to a denominator increases a reciprocal.\n- D:$\\dfrac{1}{\\sqrt t}$— reverse the order of the fractional exponents on$(0,1)$.\n- E:$t^2$— use the ordering rule for bases greater than 1.\n\nConclusion:\n\nTherefore, the answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $\\dfrac{1}{t}$; recheck the derivation steps involving $3/2$, $0<t<1$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing C: an error was made in signs, addition or subtraction, or the order of operations; this gives $\\dfrac{1}{1+t}$; recheck the derivation steps involving $0<t<1$, $t^{3/2}<t<t^{1/2}<1$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $\\dfrac{1}{\\sqrt t}$; recheck the derivation steps involving $(0,1)$, $0<t<1$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $t^2$; recheck the derivation steps involving $0<t<1$, $t^{3/2}<t<t^{1/2}<1$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Comparing powers with a base between zero and one",
+        "solution.reviewGuidance": "When reviewing “Comparing powers with a base between zero and one”, first derive the result independently, writing out $0<t<1$, $t^{3/2}<t<t^{1/2}<1$, $t^{-3/2}>t^{-1}>t^{-1/2}>1$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options B, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E01-015",
+      "sourceHash": "85b6e57defe0007fc5e1bef8ecc325a6f987e02bf2197ac1bfd4993190f27c55",
+      "cn": {
+        "content.blocks.0.text": "当 $x>0$ 时，$x^{1/2}+x^{-1/2}=\\dfrac52$。",
+        "content.title": "当 $x>0$ 时，$x^{1/2}+x^{-1/2}=\\dfrac52$。",
+        "solution.correctSolution": "已知条件:\n\n- 当 $x>0$ 时，$x^{1/2}+x^{-1/2}=\\frac{5}{2}$。\n- $x$ 的所有可能值之和是多少？\n\n解题步骤:\n\n1. 根据已知条件，设 $u=\\sqrt{x}>0$。\n2. 由 $u+1/u=5/2$ 得 $2u^2-5u+2=0$，所以 $u=2$ 或 $1/2$。\n3. 因此 $x=4$ 或 $1/4$，和为 $17/4$。\n\n选项核对:\n\n- A：$4$——只保留 $x=4$。\n- B：$17/4$——与第 3 步的最终结果一致。\n- C：$9/2$——先将 $u$ 的值相加再平方。\n- D：$5$——将 $u$ 的值相加。\n- E：$25/4$——将 $5/2$ 平方。\n\n结论:\n\n因此答案为 B。",
+        "content.blocks.1.text": "$x$ 的所有可能值之和是多少？",
+        "solution.examFocus": "根式代换后的一元二次方程与双解回代",
+        "solution.reviewGuidance": "复习“根式代换后的一元二次方程与双解回代”时，先独立完成推导，完整写出 $u=\\sqrt{x}>0$、$u+1/u=5/2$、$2u^2-5u+2=0$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：只保留 $t=2$ 对应的 $x=4$，漏掉另一解。",
+        "solution.commonErrorCauses.1": "选择 C：从 $t$ 回代到 $x=t^2$ 时运算错误。",
+        "solution.commonErrorCauses.2": "选择 D：把 $t$ 的结果直接组合，没有先平方得到 $x$。",
+        "solution.commonErrorCauses.3": "选择 E：把两个中间量先相加再平方。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- For$x>0$,$x^{1/2}+x^{-1/2}=\\frac{5}{2}$.\n- What is the sum of the possible values of$x$?\n\nSolution steps:\n\n1. From the stated conditions, let$u=\\sqrt{x}>0$.\n2. $u+1/u=5/2$gives$2u^2-5u+2=0$, so$u=2$or$1/2$.\n3. Thus$x=4$or$1/4$and the sum is$17/4$.\n\nChecking the options:\n\n- A:$4$— keeps only$x=4$.\n- B:$17/4$— matches the final result established in step 3.\n- C:$9/2$— adds the$u$values then squares.\n- D:$5$— adds$u$values.\n- E:$25/4$— squares$5/2$.\n\nConclusion:\n\nTherefore, the answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A: retaining the result corresponding to $t=2$, namely $x=4$, and omitting the other solution.",
+        "solution.commonErrorCauses.1": "Choosing C: making a calculation error when substituting back from $t$ to $x=t^2$.",
+        "solution.commonErrorCauses.2": "Choosing D: combining the $t$ results directly without first squaring to obtain $x$.",
+        "solution.commonErrorCauses.3": "Choosing E: adding the two intermediate quantities before squaring.",
+        "solution.examFocus": "A quadratic equation after a radical substitution and substituting back both solutions",
+        "solution.reviewGuidance": "When reviewing “A quadratic equation after a radical substitution and substituting back both solutions”, first derive the result independently, writing out $u=\\sqrt{x}>0$, $u+1/u=5/2$, $2u^2-5u+2=0$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E01-020",
+      "sourceHash": "d414503608cedb2af6595b079d9f962a6eb15f75ad24e4dbe75f7ef711dca982",
+      "cn": {
+        "content.blocks.0.text": "化简 $\\dfrac{3}{\\sqrt5-2}$。",
+        "content.title": "化简 $\\dfrac{3}{\\sqrt5-2}$。",
+        "solution.correctSolution": "已知条件:\n\n- 化简 $\\frac{3}{\\sqrt{5}-2}$。\n\n解题步骤:\n\n1. 分子和分母同乘 $\\sqrt5+2$。\n2. 分母为 $5-4=1$。\n3. 因此，原式为 $3\\sqrt5+6$。\n\n选项核对:\n\n- A：$3\\sqrt5-6$——分子中的共轭符号用错。\n- B：$3\\sqrt5+6$——与第 2 步的最终结果一致。\n- C：$\\sqrt5+2$——漏掉因子 3。\n- D：$3/(\\sqrt5+2)$——改变了分母，却未进行有理化。\n- E：$9\\sqrt5+18$——乘了两次 3。\n\n结论:\n\n因此答案为 B。",
+        "solution.examFocus": "共轭有理化与平方差",
+        "solution.reviewGuidance": "复习“共轭有理化与平方差”时，先独立完成推导，完整写出 $\\sqrt5+2$、$5-4=1$、$3\\sqrt5+6$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：有理化后仍保留了减号，未使用正确共轭结果。",
+        "solution.commonErrorCauses.1": "选择 C：漏乘原分子中的 $3$。",
+        "solution.commonErrorCauses.2": "选择 D：只是把分母改成共轭形式，没有完成相乘。",
+        "solution.commonErrorCauses.3": "选择 E：原系数 $3$ 被重复乘入。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- Simplify$\\frac{3}{\\sqrt{5}-2}$.\n\nSolution steps:\n\n1. Multiply numerator and denominator by$\\sqrt5+2$.\n2. The denominator is$5-4=1$.\n3. Therefore, the expression is$3\\sqrt5+6$.\n\nChecking the options:\n\n- A:$3\\sqrt5-6$— uses the wrong conjugate sign in the numerator.\n- B:$3\\sqrt5+6$— matches the final result established in step 2.\n- C:$\\sqrt5+2$— drops the factor 3.\n- D:$3/(\\sqrt5+2)$— changes the denominator without rationalising.\n- E:$9\\sqrt5+18$— multiplies by 3 twice.\n\nConclusion:\n\nTherefore, the answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A: retaining a minus sign after rationalisation rather than using the correct conjugate result.",
+        "solution.commonErrorCauses.1": "Choosing C: omitting the factor $3$ in the original numerator.",
+        "solution.commonErrorCauses.2": "Choosing D: only changing the denominator to its conjugate without completing the multiplication.",
+        "solution.commonErrorCauses.3": "Choosing E: multiplying the original coefficient $3$ twice.",
+        "solution.examFocus": "Rationalising with a conjugate and the difference of squares",
+        "solution.reviewGuidance": "When reviewing “Rationalising with a conjugate and the difference of squares”, first derive the result independently, writing out $\\sqrt5+2$, $5-4=1$, $3\\sqrt5+6$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E02-004",
+      "sourceHash": "3c5d92f2f0a4328a15a408a3bf13a1bafd4a396753ac102d9ea92051a20a89b4",
+      "cn": {
+        "content.blocks.0.text": "$x^2-(k+1)x+k-6=0$ 的两个根相差 5。",
+        "content.title": "$x^2-(k+1)x+k-6=0$ 的两个根相差 5。",
+        "solution.correctSolution": "已知条件:\n\n- $x^2-(k+1)x+k-6=0$ 的两个根相差 5。\n- $k$ 的所有可能值之和是多少？\n\n解题步骤:\n\n1. 对首项系数为 1 的二次方程，两根之差的平方等于判别式。\n2. 由 $(k+1)^2-4(k-6)=25$ 得 $(k-1)^2=1$。\n3. 所以 $k=0$ 或 2，其和为 2。\n\n选项核对:\n\n- A：$0$——只保留 $k=0$。\n- B：$1$——将 $k$ 取值的中点作为答案。\n- C：$2$——与第 3 步的最终结果一致。\n- D：$3$——加入一个增根。\n- E：$4$——将 $k$ 中的差平方。\n\n结论:\n\n因此答案为 C。",
+        "content.blocks.1.text": "$k$ 的所有可能值之和是多少？",
+        "solution.examFocus": "二次方程两根差与判别式的关系",
+        "solution.reviewGuidance": "复习“二次方程两根差与判别式的关系”时，先独立完成推导，完整写出 $(k+1)^2-4(k-6)=25$、$(k-1)^2=1$、$k=0$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：只保留了一个 $k$ 值。",
+        "solution.commonErrorCauses.1": "选择 B：求成了两个 $k$ 的平均数。",
+        "solution.commonErrorCauses.2": "选择 D：把判别式错误设成根差 $5$，而不是 $5^2$。",
+        "solution.commonErrorCauses.3": "选择 E：展开 $(k+1)^2-4(k-6)$ 时符号或常数错误。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- The roots of$x^2-(k+1)x+k-6=0$differ by 5.\n- What is the sum of the possible values of$k$?\n\nSolution steps:\n\n1. For a monic quadratic, the squared root difference is the discriminant.\n2.$(k+1)^2-4(k-6)=25$gives$(k-1)^2=1$.\n3. So$k=0$or2 and their sum is2.\n\nChecking the options:\n\n- A:$0$— keeps only$k=0$.\n- B:$1$— reports the midpoint of the$k$values.\n- C:$2$— matches the final result established in step 3.\n- D:$3$— adds an extraneous root.\n- E:$4$— squares the difference in$k$.\n\nConclusion:\n\nTherefore, the answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A: retaining only one value of $k$.",
+        "solution.commonErrorCauses.1": "Choosing B: finding the average of the two values of $k$ instead.",
+        "solution.commonErrorCauses.2": "Choosing D: incorrectly setting the discriminant equal to the root difference $5$ rather than $5^2$.",
+        "solution.commonErrorCauses.3": "Choosing E: making a sign or constant-term error when expanding $(k+1)^2-4(k-6)$.",
+        "solution.examFocus": "The relation between the difference of quadratic roots and the discriminant",
+        "solution.reviewGuidance": "When reviewing “The relation between the difference of quadratic roots and the discriminant”, first derive the result independently, writing out $(k+1)^2-4(k-6)=25$, $(k-1)^2=1$, $k=0$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E02-008",
+      "sourceHash": "1717f59b440e88f5688e02c49162878cc385835c065cfe0a6bbb4a7a6aae0fce",
+      "cn": {
+        "content.blocks.0.text": "曲线 $y=x^2-1$ 与 $y=3x+3$ 相交于两点。",
+        "content.title": "曲线 $y=x^2-1$ 与 $y=3x+3$ 相交于两点。",
+        "solution.correctSolution": "已知条件:\n\n- 两条曲线为 $y=x^2-1$ 和 $y=3x+3$。\n\n解题步骤:\n\n1. 因此，令 $y$ 值相等：$x^2-1=3x+3$。\n2. 接下来的关系式化简为 $x^2-3x-4=0=(x-4)(x+1)$。\n3. 根为 4 和 -1，和为 3。\n4. 展开因式，并将求出的根代回原方程；由此确认选项 D。\n\n选项核对:\n\n- A：$-4$——相加时根的符号用错。\n- B：$-1$——将负根作为答案。\n- C：$2$——使用常数项之差。\n- D：$3$——与第 3 步的最终结果一致。\n- E：$4$——将正根作为答案。\n\n结论:\n\n因此答案为 D。",
+        "content.blocks.1.text": "这两个交点的 x 坐标之和是多少？",
+        "solution.examFocus": "曲线交点方程与韦达定理",
+        "solution.reviewGuidance": "复习“曲线交点方程与韦达定理”时，先独立完成推导，完整写出 $x^2-1=3x+3$、$x^2-3x-4=0=(x-4)(x+1)$，再逐步算到最终结果。完成后分别说明选项 A、B、C、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：幂、指数、根式或对数关系处理错误，因而得到 $-4$；应重新核对 $x^2-1=3x+3$、$x^2-3x-4=0=(x-4)(x+1)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：幂、指数、根式或对数关系处理错误，因而得到 $-1$；应重新核对 $x^2-1=3x+3$、$x^2-3x-4=0=(x-4)(x+1)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 C：改变了题干指定的对象、关系或运算步骤，因而得到 $2$；应重新核对 $x^2-1=3x+3$、$x^2-3x-4=0=(x-4)(x+1)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：幂、指数、根式或对数关系处理错误，因而得到 $4$；应重新核对 $x^2-1=3x+3$、$x^2-3x-4=0=(x-4)(x+1)$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- The curves are$y=x^2-1$and$y=3x+3$.\n\nSolution steps:\n\n1. Therefore, equate the$y$-values:$x^2-1=3x+3$.\n2. The next relation simplifies to $x^2-3x-4=0=(x-4)(x+1)$.\n3. The roots are 4 and -1, with sum3.\n4. Expand the factors and substitute the resulting root values into the original equation; this confirms option D.\n\nChecking the options:\n\n- A:$-4$— adds roots with the wrong sign.\n- B:$-1$— reports the negative root.\n- C:$2$— uses the constant difference.\n- D:$3$— matches the final result established in step 3.\n- E:$4$— reports the positive root.\n\nConclusion:\n\nTherefore, the answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $-4$; recheck the derivation steps involving $x^2-1=3x+3$, $x^2-3x-4=0=(x-4)(x+1)$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing B: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $-1$; recheck the derivation steps involving $x^2-1=3x+3$, $x^2-3x-4=0=(x-4)(x+1)$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing C: the object, relation, or calculation specified in the question was changed; this gives $2$; recheck the derivation steps involving $x^2-1=3x+3$, $x^2-3x-4=0=(x-4)(x+1)$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $4$; recheck the derivation steps involving $x^2-1=3x+3$, $x^2-3x-4=0=(x-4)(x+1)$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Equations for curve intersections and Vieta’s formula",
+        "solution.reviewGuidance": "When reviewing “Equations for curve intersections and Vieta’s formula”, first derive the result independently, writing out $x^2-1=3x+3$, $x^2-3x-4=0=(x-4)(x+1)$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, C, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E02-011",
+      "sourceHash": "598ef91e6a996cafd11a4ad3519f741a3a102b5ea5f2591c2f59b2b7017f0c82",
+      "cn": {
+        "content.blocks.0.text": "解不等式 $(x-2)(x+3)>0$。",
+        "content.title": "解不等式 $(x-2)(x+3)>0$。",
+        "solution.correctSolution": "已知条件:\n\n- 解不等式 $(x-2)(x+3)>0$。\n\n解题步骤:\n\n1. 临界值为 -3 和 2。\n2. 乘积在区间外侧为正，端点不包含在内。\n3. 根据已知条件，得 $x<-3$ 或 $x>2$。\n4. 将 $x<-3$ 或 $x>2$ 代回原关系式并验证所有已知限制；由此确认选项 B。\n\n选项核对:\n\n- A：$-3<x<2$——选择乘积为负的区间。\n- B：$x<-3$ 或 $x>2$——与第 3 步的最终结果一致。\n- C：$x<2$——只使用一个因式。\n- D：$x>-3$——只使用另一个因式。\n- E：$x\\leq-3$ 或 $x\\geq2$——尽管是严格不等式，仍包含端点。\n\n结论:\n\n因此答案为 B。",
+        "content.options.1.text": "$x<-3$ 或 $x>2$",
+        "content.options.4.text": "$x\\leq-3$ 或 $x\\geq2$",
+        "solution.examFocus": "二次因式乘积不等式的符号区间",
+        "solution.reviewGuidance": "复习“二次因式乘积不等式的符号区间”时，先独立完成推导，完整写出 $x<-3$、$x>2$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：取了两根之间，此时两个因式异号，乘积为负。",
+        "solution.commonErrorCauses.1": "选择 C：没有在 $-3$ 处再次分区。",
+        "solution.commonErrorCauses.2": "选择 D：没有在 $2$ 处再次分区。",
+        "solution.commonErrorCauses.3": "选择 E：把使乘积为 $0$ 的端点也包含进来。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- Solve$(x-2)(x+3)>0$.\n\nSolution steps:\n\n1. The critical values are -3 and2.\n2. The product is positive outside the interval, with strict endpoints.\n3. From the stated conditions, hence$x<-3$or$x>2$.\n4. Substitute $x<-3$ or $x>2$ into the original relation and verify every stated restriction; this confirms option B.\n\nChecking the options:\n\n- A:$-3<x<2$— chooses the negative interval.\n- B:$x<-3$or$x>2$— matches the final result established in step 3.\n- C:$x<2$— uses only one factor.\n- D:$x>-3$— uses only the other factor.\n- E:$x\\leq-3$or$x\\geq2$— includes endpoints despite a strict inequality.\n\nConclusion:\n\nTherefore, the answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A: taking the interval between the two roots, where the factors have opposite signs and their product is negative.",
+        "solution.commonErrorCauses.1": "Choosing C: failing to split the interval again at $-3$.",
+        "solution.commonErrorCauses.2": "Choosing D: failing to split the interval again at $2$.",
+        "solution.commonErrorCauses.3": "Choosing E: including endpoints where the product is $0$.",
+        "solution.examFocus": "Sign intervals of an inequality involving a product of quadratic factors",
+        "solution.reviewGuidance": "When reviewing “Sign intervals of an inequality involving a product of quadratic factors”, first derive the result independently, writing out $x<-3$, $x>2$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E02-012",
+      "sourceHash": "f8383f01d6648d3de86a82f7ab4da3ac3894147597c083634dc07dab3ad1d7df",
+      "cn": {
+        "content.blocks.0.text": "$P(x)=x^3+ax^2-5x+6$ 能被 $x-2$ 整除。",
+        "content.title": "$P(x)=x^3+ax^2-5x+6$ 能被 $x-2$ 整除。",
+        "solution.correctSolution": "已知条件:\n\n- $P(x)=x^3+ax^2-5x+6$ 能被 $x-2$ 整除。\n- 求 $P(-1)$。\n\n解题步骤:\n\n1. 由 $P(2)=0$ 得 $8+4a-10+6=0$，所以 $a=-1$。\n2. 接下来的关系式化简为 $P(-1)=-1-1+5+6=9$。\n3. 将 $9$ 代回原关系式并验证所有已知限制；由此确认选项 D。\n\n选项核对:\n\n- A：$5$——漏掉常数项。\n- B：$7$——使用 $a=1$。\n- C：$8$——出现一次符号错误。\n- D：$9$——与第 2 步的最终结果一致。\n- E：$11$——未正确应用因式条件。\n\n结论:\n\n因此答案为 D。",
+        "content.blocks.1.text": "求 $P(-1)$。",
+        "solution.examFocus": "多项式根条件确定参数并求函数值",
+        "solution.reviewGuidance": "复习“多项式根条件确定参数并求函数值”时，先独立完成推导，完整写出 $P(2)=0$、$8+4a-10+6=0$、$a=-1$，再逐步算到最终结果。完成后分别说明选项 A、B、C、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：代入 $-1$ 时漏掉了多项式中的项。",
+        "solution.commonErrorCauses.1": "选择 B：奇次幂或系数项的符号处理错误。",
+        "solution.commonErrorCauses.2": "选择 C：由根条件求参数时算错。",
+        "solution.commonErrorCauses.3": "选择 E：代入 $-1$ 后线性项的符号判断错误。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n-$P(x)=x^3+ax^2-5x+6$is divisible by$x-2$.\n- Find$P(-1)$.\n\nSolution steps:\n\n1. $P(2)=0$gives$8+4a-10+6=0$, so$a=-1$.\n2. The next relation simplifies to $P(-1)=-1-1+5+6=9$.\n3. Substitute $9$ into the original relation and verify every stated restriction; this confirms option D.\n\nChecking the options:\n\n- A:$5$— omits the constant term.\n- B:$7$— uses$a=1$.\n- C:$8$— makes one sign error.\n- D:$9$— matches the final result established in step 2.\n- E:$11$— does not impose the factor condition correctly.\n\nConclusion:\n\nTherefore, the answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A: omitting terms of the polynomial when substituting $-1$.",
+        "solution.commonErrorCauses.1": "Choosing B: mishandling the sign of an odd power or a coefficient term.",
+        "solution.commonErrorCauses.2": "Choosing C: making a calculation error when finding the parameter from the root condition.",
+        "solution.commonErrorCauses.3": "Choosing E: misjudging the sign of the linear term after substituting $-1$.",
+        "solution.examFocus": "Determining a parameter from a polynomial root condition and evaluating the function",
+        "solution.reviewGuidance": "When reviewing “Determining a parameter from a polynomial root condition and evaluating the function”, first derive the result independently, writing out $P(2)=0$, $8+4a-10+6=0$, $a=-1$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, C, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E02-016",
+      "sourceHash": "25a1c8ce0f7d34de5853c736007e16e7c03faf3c6a8e4ea74fa50585d57897f9",
+      "cn": {
+        "content.blocks.0.text": "设 $f(x)=2x-3$ 和 $g(x)=x^2+1$。方程 $f(g(x))=15$ 有两个实数解。",
+        "content.title": "设 $f(x)=2x-3$ 和 $g(x)=x^2+1$。方程 $f(g(x))=15$ 有两个实数解。",
+        "solution.correctSolution": "已知条件:\n\n- $f(x)=2x-3$、$g(x)=x^2+1$，且 $f(g(x))=15$。\n\n解题步骤:\n\n1. 第一个关系式化简为 $f(g(x))=2(x^2+1)-3=2x^2-1$。\n2. 因此，由 $2x^2-1=15$ 得 $x^2=8$，根为 $\\pm2\\sqrt2$。\n3. 两根之积为 -8。\n4. 将 $-8$ 代回原关系式并验证所有已知限制；由此确认选项 B。\n\n选项核对:\n\n- A：$-16$——将乘积再次平方。\n- B：$-8$——与第 3 步的最终结果一致。\n- C：$0$——使用对称根之和。\n- D：$8$——漏掉乘积中的负号。\n- E：$16$——将 $x^2$ 的值用作根。\n\n结论:\n\n因此答案为 B。",
+        "content.blocks.1.text": "这两个解的乘积是多少？",
+        "solution.examFocus": "复合函数方程与两根乘积",
+        "solution.reviewGuidance": "复习“复合函数方程与两根乘积”时，先独立完成推导，完整写出 $f(g(x))=2(x^2+1)-3=2x^2-1$、$2x^2-1=15$、$x^2=8$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：幂、指数、根式或对数关系处理错误，因而得到 $-16$；应重新核对 $f(g(x))=2(x^2+1)-3=2x^2-1$、$2x^2-1=15$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 C：幂、指数、根式或对数关系处理错误，因而得到 $0$；应重新核对 $f(g(x))=2(x^2+1)-3=2x^2-1$、$2x^2-1=15$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：正负号、加减方向或运算次序处理错误，因而得到 $8$；应重新核对 $f(g(x))=2(x^2+1)-3=2x^2-1$、$2x^2-1=15$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：幂、指数、根式或对数关系处理错误，因而得到 $16$；应重新核对 $x^2$、$f(g(x))=2(x^2+1)-3=2x^2-1$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n-$f(x)=2x-3$,$g(x)=x^2+1$, and$f(g(x))=15$.\n\nSolution steps:\n\n1. The first relation simplifies to $f(g(x))=2(x^2+1)-3=2x^2-1$.\n2. Therefore, $2x^2-1=15$gives$x^2=8$and roots$\\pm2\\sqrt2$.\n3. Their product is -8.\n4. Substitute $-8$ into the original relation and verify every stated restriction; this confirms option B.\n\nChecking the options:\n\n- A:$-16$— squares the product again.\n- B:$-8$— matches the final result established in step 3.\n- C:$0$— uses the sum of symmetric roots.\n- D:$8$— drops the negative sign in the product.\n- E:$16$— uses$x^2$values as roots.\n\nConclusion:\n\nTherefore, the answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $-16$; recheck the derivation steps involving $f(g(x))=2(x^2+1)-3=2x^2-1$, $2x^2-1=15$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing C: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $0$; recheck the derivation steps involving $f(g(x))=2(x^2+1)-3=2x^2-1$, $2x^2-1=15$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: an error was made in signs, addition or subtraction, or the order of operations; this gives $8$; recheck the derivation steps involving $f(g(x))=2(x^2+1)-3=2x^2-1$, $2x^2-1=15$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $16$; recheck the derivation steps involving $x^2$, $f(g(x))=2(x^2+1)-3=2x^2-1$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "Composite-function equations and the product of two roots",
+        "solution.reviewGuidance": "When reviewing “Composite-function equations and the product of two roots”, first derive the result independently, writing out $f(g(x))=2(x^2+1)-3=2x^2-1$, $2x^2-1=15$, $x^2=8$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E02-025",
+      "sourceHash": "0df04c46332817dcb0606271061c6e41b41038069fc5ff1e97dba47ae0933892",
+      "cn": {
+        "content.blocks.0.text": "一个数列由 $u_1=2$ 和 $u_{n+1}=3u_n-2$ 定义。",
+        "content.title": "一个数列由 $u_1=2$ 和 $u_{n+1}=3u_n-2$ 定义。",
+        "solution.correctSolution": "已知条件:\n\n- 一个数列由 $u_1=2$ 和 $u_{n+1}=3u_n-2$ 定义。\n- 求 $u_5$。\n\n解题步骤:\n\n1. 减去不动点：设 $v_n=u_n-1$。\n2. 因此，$v_{n+1}=3v_n$ 且 $v1=1$，所以 $v_n=3^{n-1}$。\n3. 接下来的关系式化简为 $u_5=3^4+1=82$。\n4. 将结果代回给定的通项或求和关系式，验证相邻项的差或比值；由此确认选项 E。\n\n选项核对:\n\n- A：$41$——只进行了四次加倍。\n- B：$54$——采用等差模式。\n- C：$65$——漏掉每次递推中的减法。\n- D：$80$——忘记恢复不动点带来的平移量。\n- E：$82$——与第 3 步的最终结果一致。\n\n结论:\n\n因此答案为 E。",
+        "content.blocks.1.text": "求 $u_5$。",
+        "solution.examFocus": "递推数列的逐项计算",
+        "solution.reviewGuidance": "复习“递推数列的逐项计算”时，先独立完成推导，完整写出 $v_n=u_n-1$、$v_{n+1}=3v_n$、$v1=1$，再逐步算到最终结果。完成后分别说明选项 A、B、C、D 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：没有完整迭代到第 $5$ 项。",
+        "solution.commonErrorCauses.1": "选择 B：某一步没有执行完整的“乘 $3$ 再减 $2$”。",
+        "solution.commonErrorCauses.2": "选择 C：递推时跳项，未使用紧前一项。",
+        "solution.commonErrorCauses.3": "选择 D：最后一步只做 $3\\times28$ 的近似处理，漏掉减 $2$。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- A sequence is defined by$u_1=2$and$u_{n+1}=3u_n-2$.\n- Find$u_5$.\n\nSolution steps:\n\n1. Subtract the fixed point: let$v_n=u_n-1$.\n2. Therefore,$v_{n+1}=3v_n$and$v1=1$, so$v_n=3^{n-1}$.\n3. The next relation simplifies to $u_5=3^4+1=82$.\n4. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio; this confirms option E.\n\nChecking the options:\n\n- A:$41$— uses only four doublings.\n- B:$54$— uses an arithmetic pattern.\n- C:$65$— omits repeated subtraction.\n- D:$80$— forgets to restore the fixed-point shift.\n- E:$82$— matches the final result established in step 3.\n\nConclusion:\n\nTherefore, the answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A: failing to iterate all the way to term $5$.",
+        "solution.commonErrorCauses.1": "Choosing B: failing at one step to complete “multiply by $3$, then subtract $2$”.",
+        "solution.commonErrorCauses.2": "Choosing C: skipping a term in the recurrence rather than using the immediately preceding term.",
+        "solution.commonErrorCauses.3": "Choosing D: using only an approximation involving $3\\times28$ at the final step and omitting subtraction of $2$.",
+        "solution.examFocus": "Calculating successive terms of a recurrence",
+        "solution.reviewGuidance": "When reviewing “Calculating successive terms of a recurrence”, first derive the result independently, writing out $v_n=u_n-1$, $v_{n+1}=3v_n$, $v1=1$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, C, D. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E03-010",
+      "sourceHash": "0c85e3bac8ba69ca99d29c911ba6a2c6ace4d72829fad3361db3dcada9a7ef81",
+      "cn": {
+        "content.blocks.0.text": "一个等差数列的第五项为 18，第十七项为 54。",
+        "content.title": "一个等差数列的第五项为 18，第十七项为 54。",
+        "solution.correctSolution": "已知条件:\n\n- 一个等差数列的第五项为 18，第十七项为 54。\n- 求前 20 项和。\n\n解题步骤:\n\n1. 相隔 12 项的差为 36，所以 $d=3$。\n2. 由 $a+4d=18$ 得 $a=6$。\n3. 接下来的关系式化简为 $S_{20}=10(2a+19d)=10(12+57)=690$。\n4. 将结果代回给定的通项或求和关系式，验证相邻项的差或比值；由此确认选项 D。\n\n选项核对:\n\n- A：$630$——将 18 用作首项。\n- B：$660$——使用 18 个公差。\n- C：$680$——漏计一次首项。\n- D：$690$——与第 3 步的最终结果一致。\n- E：$720$——使用 20d 而非 19d。\n\n结论:\n\n因此答案为 D。",
+        "content.blocks.1.text": "求前 20 项和。",
+        "solution.examFocus": "等差数列由两项求公差、首项与前若干项和",
+        "solution.reviewGuidance": "复习“等差数列由两项求公差、首项与前若干项和”时，先独立完成推导，完整写出 $d=3$、$a+4d=18$、$a=6$，再逐步算到最终结果。完成后分别说明选项 A、B、C、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：由 $u_5$ 倒推首项时把项号偏移写错。",
+        "solution.commonErrorCauses.1": "选择 B：前 $20$ 项末项关系中把 $19d$ 写成 $20d$。",
+        "solution.commonErrorCauses.2": "选择 C：求和公式代入正确框架后发生算术错误。",
+        "solution.commonErrorCauses.3": "选择 E：直接把 $u_5=18$ 当成首项参与求和。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- In an arithmetic sequence, the fifth term is 18 and the seventeenth term is 54.\n- Find the sum of the first 20 terms.\n\nSolution steps:\n\n1. The 12-step difference is36, so$d=3$.\n2. $a+4d=18$gives$a=6$.\n3. The next relation simplifies to $S_{20}=10(2a+19d)=10(12+57)=690$.\n4. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio; this confirms option D.\n\nChecking the options:\n\n- A:$630$— uses 18 as the first term.\n- B:$660$— uses 18 differences.\n- C:$680$— omits the first term once.\n- D:$690$— matches the final result established in step 3.\n- E:$720$— uses 20d rather than19d.\n\nConclusion:\n\nTherefore, the answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A: using the wrong index offset when working back from $u_5$ to the first term.",
+        "solution.commonErrorCauses.1": "Choosing B: in the last-term relation for the first $20$ terms, writing $19d$ as $20d$.",
+        "solution.commonErrorCauses.2": "Choosing C: making an arithmetic error after correctly setting up the sum formula.",
+        "solution.commonErrorCauses.3": "Choosing E: using $u_5=18$ directly as the first term in the sum.",
+        "solution.examFocus": "Finding the common difference, first term, and partial sum of an arithmetic progression from two terms",
+        "solution.reviewGuidance": "When reviewing “Finding the common difference, first term, and partial sum of an arithmetic progression from two terms”, first derive the result independently, writing out $d=3$, $a+4d=18$, $a=6$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, C, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E03-014",
+      "sourceHash": "822b654d61604b131b792e0e4f2552f9da038a2096de878fb3a7c391961c004b",
+      "cn": {
+        "content.blocks.0.text": "一个等比数列的第三项为 12，第六项为 96，且公比为正。",
+        "content.title": "一个等比数列的第三项为 12，第六项为 96，且公比为正。",
+        "solution.correctSolution": "已知条件:\n\n- 一个等比数列的第三项为 12，第六项为 96，且公比为正。\n- 求前八项和。\n\n解题步骤:\n\n1. 因此，$ar^2=12$ 且 $ar^5=96$，所以 $r^3=8$ 且 $r=2$。\n2. 根据已知条件，得 $a=3$。\n3. 接下来的关系式化简为 $S_8=3(2^8-1)/(2-1)=765$。\n4. 将结果代回给定的通项或求和关系式，验证相邻项的差或比值；由此确认选项 C。\n\n选项核对:\n\n- A：$381$——只求七项的和。\n- B：$510$——使用首项为 2。\n- C：$765$——与第 3 步的最终结果一致。\n- D：$768$——使用 3 乘以 256。\n- E：$1020$——使用首项为 4。\n\n结论:\n\n因此答案为 C。",
+        "content.blocks.1.text": "求前八项和。",
+        "solution.examFocus": "等比数列由两项求公比与有限项和",
+        "solution.reviewGuidance": "复习“等比数列由两项求公比与有限项和”时，先独立完成推导，完整写出 $ar^2=12$、$ar^5=96$、$r^3=8$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：求和时指数或项数少取了一项。",
+        "solution.commonErrorCauses.1": "选择 B：由 $ar^2=12$ 求首项时出错。",
+        "solution.commonErrorCauses.2": "选择 D：把和错当成末端幂的简单乘积 $3\\times2^8$。",
+        "solution.commonErrorCauses.3": "选择 E：等比求和公式分母或倍数重复使用。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- In a geometric sequence, the third term is 12 and the sixth term is 96. The common ratio is positive.\n- Find the sum of the first eight terms.\n\nSolution steps:\n\n1. Therefore, $ar^2=12$and$ar^5=96$, so$r^3=8$and$r=2$.\n2. From the stated conditions, then$a=3$.\n3. The next relation simplifies to $S_8=3(2^8-1)/(2-1)=765$.\n4. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio; this confirms option C.\n\nChecking the options:\n\n- A:$381$— sums only seven terms.\n- B:$510$— uses first term2.\n- C:$765$— matches the final result established in step 3.\n- D:$768$— uses 3 times 256.\n- E:$1020$— uses first term4.\n\nConclusion:\n\nTherefore, the answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A: using an exponent or term count that is one too small in the sum.",
+        "solution.commonErrorCauses.1": "Choosing B: making an error when finding the first term from $ar^2=12$.",
+        "solution.commonErrorCauses.2": "Choosing D: mistaking the sum for the simple product $3\\times2^8$ involving the final power.",
+        "solution.commonErrorCauses.3": "Choosing E: using the denominator or multiplier in the geometric sum formula twice.",
+        "solution.examFocus": "Finding the common ratio and finite sum of a geometric progression from two terms",
+        "solution.reviewGuidance": "When reviewing “Finding the common ratio and finite sum of a geometric progression from two terms”, first derive the result independently, writing out $ar^2=12$, $ar^5=96$, $r^3=8$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E03-020",
+      "sourceHash": "2e7066b48c4e0cfd8829396aaf5f3a4c25906ddd37c1eb67942291b12c69d2aa",
+      "cn": {
+        "content.blocks.0.text": "求 $x^3$ 的系数，所给展开式为 $(1+2x)^7$。",
+        "content.title": "求 $x^3$ 的系数，所给展开式为 $(1+2x)^7$。",
+        "solution.correctSolution": "已知条件:\n\n- 求 $x^3$ 的系数，所给展开式为 $(1+2x)^7$。\n\n解题步骤:\n\n1. $x^3$ 项为 $\\binom73(2x)^3$。\n2. 其系数为 $35\\times8=280$。\n3. 将结果代回给定的通项或求和关系式，验证相邻项的差或比值；由此确认选项 D。\n\n选项核对:\n\n- A：$35$——漏掉 $2^3$。\n- B：$70$——只使用因子 2。\n- C：$140$——使用因子 4。\n- D：$280$——与第 2 步的最终结果一致。\n- E：$560$——使用因子 16。\n\n结论:\n\n因此答案为 D。",
+        "solution.examFocus": "二项式展开中特定幂次的组合系数",
+        "solution.reviewGuidance": "复习“二项式展开中特定幂次的组合系数”时，先独立完成推导，完整写出 $x^3$、$\\binom73(2x)^3$、$35\\times8=280$，再逐步算到最终结果。完成后分别说明选项 A、B、C、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：只算组合数 $35$，漏掉 $2^3$。",
+        "solution.commonErrorCauses.1": "选择 B：常数项只乘了一次 $2$。",
+        "solution.commonErrorCauses.2": "选择 C：三个常数因子只按 $2^2$ 计算。",
+        "solution.commonErrorCauses.3": "选择 E：把常数幂错写成 $2^4$。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- Find the coefficient of$x^3$in$(1+2x)^7$.\n\nSolution steps:\n\n1. The$x^3$term is$\\binom73(2x)^3$.\n2. Its coefficient is$35\\times8=280$.\n3. Substitute the result into the stated term or series relation and verify the neighbouring difference or ratio; this confirms option D.\n\nChecking the options:\n\n- A:$35$— omits$2^3$.\n- B:$70$— uses factor2 only.\n- C:$140$— uses factor4.\n- D:$280$— matches the final result established in step 2.\n- E:$560$— uses factor16.\n\nConclusion:\n\nTherefore, the answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A: calculating only the binomial coefficient $35$ and omitting $2^3$.",
+        "solution.commonErrorCauses.1": "Choosing B: multiplying by the constant $2$ only once.",
+        "solution.commonErrorCauses.2": "Choosing C: calculating the three constant factors as only $2^2$.",
+        "solution.commonErrorCauses.3": "Choosing E: writing the constant power incorrectly as $2^4$.",
+        "solution.examFocus": "Binomial coefficients for a specified power in a binomial expansion",
+        "solution.reviewGuidance": "When reviewing “Binomial coefficients for a specified power in a binomial expansion”, first derive the result independently, writing out $x^3$, $\\binom73(2x)^3$, $35\\times8=280$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, C, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E03-022",
+      "sourceHash": "652975b80ebd573c1d2f3537a41a68e56759c8e030b649a3a36168d4b34cd19f",
+      "cn": {
+        "content.blocks.0.text": "直线 $y=2x+1$ 和 $y=-x+7$ 相交于 P 点。它们与 y 轴围成一个三角形。",
+        "content.title": "直线 $y=2x+1$ 和 $y=-x+7$ 相交于 P 点。它们与 y 轴围成一个三角形。",
+        "solution.correctSolution": "已知条件:\n\n- 直线 $y=2x+1$ 和 $y=-x+7$ 相交于 P 点。它们与 y 轴围成一个三角形。\n- 其面积是多少？\n\n解题步骤:\n\n1. 因此，在交点处，$2x+1=-x+7$，所以 $P=(2$,5)。\n2. $y$ 轴截距为 1 和 7，因此竖直底边长为 6。\n3. 与底边垂直的水平高为 2，所以面积为 $=6\\times2/2=6$。\n4. 根据原图或给定尺寸，重新检查角度或长度关系及所需单位；由此确认选项 C。\n\n选项核对:\n\n- A：$4$——使用底边长为 4。\n- B：$5$——使用 P 的 $y$ 坐标。\n- C：$6$——与第 3 步的最终结果一致。\n- D：$8$——使用另一底边后，错误地漏掉因子 1/2。\n- E：$12$——漏掉三角形面积中的因子 1/2。\n\n结论:\n\n因此答案为 C。",
+        "content.blocks.1.text": "其面积是多少？",
+        "solution.examFocus": "两直线与坐标轴围成三角形的交点和面积",
+        "solution.reviewGuidance": "复习“两直线与坐标轴围成三角形的交点和面积”时，先独立完成推导，完整写出 $2x+1=-x+7$、$P=(2$、$=6\\times2/2=6$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：底边没有取两个纵截距之差。",
+        "solution.commonErrorCauses.1": "选择 B：把交点纵坐标 $5$ 直接当成面积。",
+        "solution.commonErrorCauses.2": "选择 D：三角形面积中的 $\\frac{1}{2}$ 或底边长度处理错误。",
+        "solution.commonErrorCauses.3": "选择 E：直接计算 $6\\times2=12$，漏掉 $\\frac{1}{2}$。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- The lines$y=2x+1$and$y=-x+7$meet at P. Together with the y-axis they enclose a triangle.\n- What is its area?\n\nSolution steps:\n\n1. Therefore, at the intersection,$2x+1=-x+7$, so$P=(2$,5).\n2. The$y$-intercepts are1 and7, giving vertical base6.\n3. The perpendicular horizontal height is2, so area$=6\\times2/2=6$.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option C.\n\nChecking the options:\n\n- A:$4$— uses base4.\n- B:$5$— uses the$y$-coordinate of P.\n- C:$6$— matches the final result established in step 3.\n- D:$8$— omits the factor1/2 incorrectly after a different base.\n- E:$12$— omits the triangle factor1/2.\n\nConclusion:\n\nTherefore, the answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A: failing to use the difference between the two vertical intercepts as the base.",
+        "solution.commonErrorCauses.1": "Choosing B: taking the intersection’s vertical coordinate $5$ directly as the area.",
+        "solution.commonErrorCauses.2": "Choosing D: mishandling $\\frac{1}{2}$ or the base length in the triangle-area calculation.",
+        "solution.commonErrorCauses.3": "Choosing E: calculating $6\\times2=12$ directly and omitting $\\frac{1}{2}$.",
+        "solution.examFocus": "Intersections and area of a triangle enclosed by two lines and a coordinate axis",
+        "solution.reviewGuidance": "When reviewing “Intersections and area of a triangle enclosed by two lines and a coordinate axis”, first derive the result independently, writing out $2x+1=-x+7$, $P=(2$, $=6\\times2/2=6$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E03-023",
+      "sourceHash": "8ba18b8026d4a87c858804e10ec1ec0db48576c8800e3f64fe2105c2f5d90f0e",
+      "cn": {
+        "content.blocks.0.text": "一个圆的方程为 $x^2+y^2-6x+4y-12=0$。",
+        "content.title": "一个圆的方程为 $x^2+y^2-6x+4y-12=0$。",
+        "solution.correctSolution": "已知条件:\n\n- 一个圆的方程为 $x^2+y^2-6x+4y-12=0$。\n- 其半径是多少？\n\n解题步骤:\n\n1. 因此，配方得 $(x-3)^2+(y+2)^2=25$。\n2. 根据已知条件，半径为 5。\n3. 根据原图或给定尺寸，重新检查角度或长度关系及所需单位；由此确认选项 C。\n\n选项核对:\n\n- A：$3$——使用圆心的 $x$ 坐标。\n- B：$4$——使用 $y$ 的系数的绝对值。\n- C：$5$——与第 2 步的最终结果一致。\n- D：$6$——使用 $x$ 的系数。\n- E：$7$——将圆心坐标相加。\n\n结论:\n\n因此答案为 C。",
+        "content.blocks.1.text": "其半径是多少？",
+        "solution.examFocus": "一般式圆方程配方与半径读取",
+        "solution.reviewGuidance": "复习“一般式圆方程配方与半径读取”时，先独立完成推导，完整写出 $(x-3)^2+(y+2)^2=25$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：把圆心横坐标 $3$ 误当成半径。",
+        "solution.commonErrorCauses.1": "选择 B：从原式系数直接取 $4$，没有完成配方。",
+        "solution.commonErrorCauses.2": "选择 D：配方时常数补偿错误。",
+        "solution.commonErrorCauses.3": "选择 E：没有从标准式右侧开平方求半径。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- A circle has equation$x^2+y^2-6x+4y-12=0$.\n- What is its radius?\n\nSolution steps:\n\n1. Therefore, complete squares:$(x-3)^2+(y+2)^2=25$.\n2. From the stated conditions, the radius is5.\n3. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option C.\n\nChecking the options:\n\n- A:$3$— uses the$x$-coordinate of the centre.\n- B:$4$— uses the magnitude of the$y$coefficient.\n- C:$5$— matches the final result established in step 2.\n- D:$6$— uses the$x$coefficient.\n- E:$7$— adds centre coordinates.\n\nConclusion:\n\nTherefore, the answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A: mistaking the centre’s horizontal coordinate $3$ for the radius.",
+        "solution.commonErrorCauses.1": "Choosing B: taking $4$ directly from the original coefficients without completing the square.",
+        "solution.commonErrorCauses.2": "Choosing D: adjusting the constants incorrectly when completing the square.",
+        "solution.commonErrorCauses.3": "Choosing E: failing to take the square root of the right-hand side of the standard equation to find the radius.",
+        "solution.examFocus": "Completing the square in a general circle equation and reading off the radius",
+        "solution.reviewGuidance": "When reviewing “Completing the square in a general circle equation and reading off the radius”, first derive the result independently, writing out $(x-3)^2+(y+2)^2=25$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E03-026",
+      "sourceHash": "2c3c5f7435c6ae56918bf4d4a0ca84d3dc63bdee39bc8e14f750c52af1d7db92",
+      "cn": {
+        "content.blocks.0.text": "圆 $x^2+y^2=25$ 在点 $(3,4)$ 处的切线方程为 $3x+4y=c$。",
+        "content.title": "圆 $x^2+y^2=25$ 在点 $(3,4)$ 处的切线方程为 $3x+4y=c$。",
+        "solution.correctSolution": "已知条件:\n\n- 圆 $x^2+y^2=25$ 在点 $(3,4)$ 处的切线方程为 $3x+4y=c$。\n- 求 $c$。\n\n解题步骤:\n\n1. 因此，通向 $(3,4)$ 的半径与切线垂直。\n2. 对圆心在原点的圆，切线为 $3x+4y=3^2+4^2=25$。\n3. 根据原图或给定尺寸，重新检查角度或长度关系及所需单位；由此确认选项 D。\n\n选项核对:\n\n- A：$5$——使用半径。\n- B：$12$——使用 3 乘以 4。\n- C：$20$——使用半径乘以 4。\n- D：$25$——与第 2 步的最终结果一致。\n- E：$50$——将半径的平方加倍。\n\n结论:\n\n因此答案为 D。",
+        "content.blocks.1.text": "求 $c$。",
+        "solution.examFocus": "圆上点的切线方程与法向量",
+        "solution.reviewGuidance": "复习“圆上点的切线方程与法向量”时，先独立完成推导，完整写出 $(3,4)$、$3x+4y=3^2+4^2=25$，再逐步算到最终结果。完成后分别说明选项 A、B、C、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：把半径长度 $5$ 当成 $c$。",
+        "solution.commonErrorCauses.1": "选择 B：只计算坐标乘积 $12$，没有代入线性式。",
+        "solution.commonErrorCauses.2": "选择 C：代入切点时漏掉或错算 $3x$ 项。",
+        "solution.commonErrorCauses.3": "选择 E：在正确的 $25$ 上额外乘了 $2$。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- The line tangent to the circle$x^2+y^2=25$at$(3,4)$has equation$3x+4y=c$.\n- Find$c$.\n\nSolution steps:\n\n1. Therefore, the radius to$(3,4)$is normal to the tangent.\n2. For the circle centred at the origin, the tangent is$3x+4y=3^2+4^2=25$.\n3. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option D.\n\nChecking the options:\n\n- A:$5$— uses the radius.\n- B:$12$— uses 3 times4.\n- C:$20$— uses radius times4.\n- D:$25$— matches the final result established in step 2.\n- E:$50$— doubles the squared radius.\n\nConclusion:\n\nTherefore, the answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A: taking the radius length $5$ as $c$.",
+        "solution.commonErrorCauses.1": "Choosing B: calculating only the coordinate product $12$ without substituting into the linear expression.",
+        "solution.commonErrorCauses.2": "Choosing C: omitting or miscalculating the $3x$ term when substituting the point of tangency.",
+        "solution.commonErrorCauses.3": "Choosing E: multiplying the correct value $25$ by an extra factor of $2$.",
+        "solution.examFocus": "The tangent equation at a point on a circle and normal vectors",
+        "solution.reviewGuidance": "When reviewing “The tangent equation at a point on a circle and normal vectors”, first derive the result independently, writing out $(3,4)$, $3x+4y=3^2+4^2=25$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, C, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E04-001",
+      "sourceHash": "68ea34dbfcb27342059d3037bb639bf80c57504f55be0b0ccc081ab3ea9e542e",
+      "cn": {
+        "content.blocks.0.text": "一个三角形的两条边长为 5 和 7，其夹角为 $60^\\circ$。",
+        "content.title": "一个三角形的两条边长为 5 和 7，其夹角为 $60^\\circ$。",
+        "solution.correctSolution": "已知条件:\n\n- 一个三角形的两条边长为 5 和 7，其夹角为 $60^\\circ$。\n- 第三边的精确长度是多少？\n\n解题步骤:\n\n1. 根据余弦定理，$c^2=5^2+7^2-2(5)(7)\\cos60^\\circ$。\n2. 接下来的关系式化简为 $c^2=25+49-35=39$。\n3. 因此，c=$\\sqrt{39}$。\n4. 根据原图或给定尺寸，重新检查角度或长度关系及所需单位；由此确认选项 C。\n\n选项核对:\n\n- A：$\\sqrt{29}$——减去 45。\n- B：$\\sqrt{35}$——将 cos60 作为 1/2 只使用一次。\n- C：$\\sqrt{39}$——与第 2 步的最终结果一致。\n- D：$\\sqrt{49}$——假设是直角三角形。\n- E：$\\sqrt{74}$——漏掉余弦项。\n\n结论:\n\n因此答案为 C。",
+        "content.blocks.1.text": "第三边的精确长度是多少？",
+        "solution.examFocus": "余弦定理求两边夹角对应的第三边",
+        "solution.reviewGuidance": "复习“余弦定理求两边夹角对应的第三边”时，先独立完成推导，完整写出 $c^2=5^2+7^2-2(5)(7)\\cos60^\\circ$、$c^2=25+49-35=39$、$\\sqrt{39}$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：余弦定理的 $2ab\\cos C$ 计算错误。",
+        "solution.commonErrorCauses.1": "选择 B：$\\cos60^\\circ=\\frac{1}{2}$ 的代入不正确。",
+        "solution.commonErrorCauses.2": "选择 D：没有由余弦定理得到第三边。",
+        "solution.commonErrorCauses.3": "选择 E：漏掉 $-2ab\\cos C$，直接得到 $\\sqrt{74}$。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- Two sides of a triangle have lengths 5 and 7, and their included angle is$60^\\circ$.\n- What is the exact length of the third side?\n\nSolution steps:\n\n1. By the cosine rule,$c^2=5^2+7^2-2(5)(7)\\cos60^\\circ$.\n2. The next relation simplifies to $c^2=25+49-35=39$.\n3. Therefore, c=$\\sqrt{39}$.\n4. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option C.\n\nChecking the options:\n\n- A:$\\sqrt{29}$— subtracts 45.\n- B:$\\sqrt{35}$— uses cos60 as1/2 only once.\n- C:$\\sqrt{39}$— matches the final result established in step 2.\n- D:$\\sqrt{49}$— assumes a right triangle.\n- E:$\\sqrt{74}$— omits the cosine term.\n\nConclusion:\n\nTherefore, the answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A: miscalculating $2ab\\cos C$ in the cosine rule.",
+        "solution.commonErrorCauses.1": "Choosing B: substituting $\\cos60^\\circ=\\frac{1}{2}$ incorrectly.",
+        "solution.commonErrorCauses.2": "Choosing D: failing to obtain the third side using the cosine rule.",
+        "solution.commonErrorCauses.3": "Choosing E: omitting $-2ab\\cos C$ and obtaining $\\sqrt{74}$ directly.",
+        "solution.examFocus": "Using the cosine rule to find the third side from two sides and the included angle",
+        "solution.reviewGuidance": "When reviewing “Using the cosine rule to find the third side from two sides and the included angle”, first derive the result independently, writing out $c^2=5^2+7^2-2(5)(7)\\cos60^\\circ$, $c^2=25+49-35=39$, $\\sqrt{39}$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E04-003",
+      "sourceHash": "8a2bdf3b9dda04a3a7c58146656de73b5927c16e86fd8099477cf65c660d7d25",
+      "cn": {
+        "content.blocks.0.text": "一个扇形的半径为 $6\\text{ cm}$，弧长为 $15\\text{ cm}$。",
+        "content.title": "一个扇形的半径为 $6\\text{ cm}$，弧长为 $15\\text{ cm}$。",
+        "solution.correctSolution": "已知条件:\n\n- 一个扇形的半径为 $r=6\\text{ cm}$，弧长为 $s=15\\text{ cm}$。\n\n解题步骤:\n\n1. 因此，角度为 $\\theta=s/r=15/6$ 弧度。\n2. 因此，面积为 $=\\tfrac12r^2\\theta=\\tfrac12rs=45\\text{ cm}^2$。\n3. 根据原图或给定尺寸，重新检查角度或长度关系及所需单位；由此确认选项 C。\n\n选项核对:\n\n- A：$30\\text{ cm}^2$——使用 $r$，并将角度乘入两次。\n- B：$36\\text{ cm}^2$——只使用 $r$ 的平方。\n- C：$45\\text{ cm}^2$——与第 2 步的最终结果一致。\n- D：$54\\text{ cm}^2$——错误使用二分之一因子。\n- E：$90\\text{ cm}^2$——漏掉因子 1/2。\n\n结论:\n\n因此答案为 C。",
+        "content.blocks.1.text": "其面积是多少？",
+        "solution.examFocus": "扇形弧长与面积关系",
+        "solution.reviewGuidance": "复习“扇形弧长与面积关系”时，先独立完成推导，完整写出 $\\theta=s/r=15/6$、$=\\tfrac12r^2\\theta=\\tfrac12rs=45\\text{ cm}^2$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：角关系、平行关系、象限或三角比判断错误，因而得到 $30\\text{ cm}^2$；应重新核对 $r$、$\\theta=s/r=15/6$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.1": "选择 B：幂、指数、根式或对数关系处理错误，因而得到 $36\\text{ cm}^2$；应重新核对 $r$、$\\theta=s/r=15/6$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.2": "选择 D：代数变形、系数、代入或运算因子处理错误，因而得到 $54\\text{ cm}^2$；应重新核对 $\\theta=s/r=15/6$、$=\\tfrac12r^2\\theta=\\tfrac12rs=45\\text{ cm}^2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。",
+        "solution.commonErrorCauses.3": "选择 E：漏掉题干条件、必要项或另一组有效结果，因而得到 $90\\text{ cm}^2$；应重新核对 $\\theta=s/r=15/6$、$=\\tfrac12r^2\\theta=\\tfrac12rs=45\\text{ cm}^2$ 所在的推导步骤，确认对象、符号和适用条件均未改变。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- A sector has radius$r=6\\text{ cm}$and arc length$s=15\\text{ cm}$.\n\nSolution steps:\n\n1. Therefore, the angle is$\\theta=s/r=15/6$radians.\n2. Therefore, area$=\\tfrac12r^2\\theta=\\tfrac12rs=45\\text{ cm}^2$.\n3. Recheck the angle or length relation and the required units against the original diagram or dimensions; this confirms option C.\n\nChecking the options:\n\n- A:$30\\text{ cm}^2$— uses$r$times angle twice.\n- B:$36\\text{ cm}^2$— uses$r$squared only.\n- C:$45\\text{ cm}^2$— matches the final result established in step 2.\n- D:$54\\text{ cm}^2$— uses an incorrect half factor.\n- E:$90\\text{ cm}^2$— omits the factor1/2.\n\nConclusion:\n\nTherefore, the answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A: an error was made in angle relations, parallel lines, quadrants, or trigonometric ratios; this gives $30\\text{ cm}^2$; recheck the derivation steps involving $r$, $\\theta=s/r=15/6$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.1": "Choosing B: an error was made in powers, exponents, radicals, or logarithmic relations; this gives $36\\text{ cm}^2$; recheck the derivation steps involving $r$, $\\theta=s/r=15/6$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.2": "Choosing D: an error was made in algebraic manipulation, coefficients, substitution, or calculation factors; this gives $54\\text{ cm}^2$; recheck the derivation steps involving $\\theta=s/r=15/6$, $=\\tfrac12r^2\\theta=\\tfrac12rs=45\\text{ cm}^2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.commonErrorCauses.3": "Choosing E: a stated condition, a necessary term, or another set of valid results was omitted; this gives $90\\text{ cm}^2$; recheck the derivation steps involving $\\theta=s/r=15/6$, $=\\tfrac12r^2\\theta=\\tfrac12rs=45\\text{ cm}^2$ and confirm that the objects, signs, and applicable conditions are unchanged.",
+        "solution.examFocus": "The relation between sector arc length and area",
+        "solution.reviewGuidance": "When reviewing “The relation between sector arc length and area”, first derive the result independently, writing out $\\theta=s/r=15/6$, $=\\tfrac12r^2\\theta=\\tfrac12rs=45\\text{ cm}^2$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E04-005",
+      "sourceHash": "10242727b0cfec544a40cc8ba01dfecf2607821077bfb48ce75746106b314cab",
+      "cn": {
+        "content.blocks.0.text": "$2\\sin^2x-3\\sin x+1=0$ 在 $0\\leq x<2\\pi$ 内有多少个解？",
+        "content.title": "$2\\sin^2x-3\\sin x+1=0$ 在 $0\\leq x<2\\pi$ 内有多少个解？",
+        "solution.correctSolution": "已知条件:\n\n- $2\\sin^2x-3\\sin x+1=0$ 在 $0\\leq x<2\\pi$ 内有多少个解？\n\n解题步骤:\n\n1. 分解因式：$(2\\sin x-1)(\\sin x-1)=0$。\n2. 因此，sin$x=1/2$ 给出两个解；sin$x=1$ 给出一个解。\n3. 共有 3 个解。\n4. 将 $3$ 代回原关系式并验证所有已知限制；由此确认选项 C。\n\n选项核对:\n\n- A：$1$——只计算 sin$x=1$。\n- B：$2$——只计算 sin$x=1/2$。\n- C：$3$——与第 3 步的最终结果一致。\n- D：$4$——将 sin$x=1$ 重复计算。\n- E：$5$——计入端点或多余分支。\n\n结论:\n\n因此答案为 C。",
+        "solution.examFocus": "三角函数二次方程的因式分解与区间解计数",
+        "solution.reviewGuidance": "复习“三角函数二次方程的因式分解与区间解计数”时，先独立完成推导，完整写出 $(2\\sin x-1)(\\sin x-1)=0$、$x=1/2$、$x=1$，再逐步算到最终结果。完成后分别说明选项 A、B、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：只处理了 $\\sin x=1$ 这一支。",
+        "solution.commonErrorCauses.1": "选择 B：漏掉 $x=\\frac{\\pi}{2}$。",
+        "solution.commonErrorCauses.2": "选择 D：在半开区间中重复计算了某个角。",
+        "solution.commonErrorCauses.3": "选择 E：没有按给定区间逐一核对角度，产生多计。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- How many solutions does$2\\sin^2x-3\\sin x+1=0$have for$0\\leq x<2\\pi$?\n\nSolution steps:\n\n1. Factor:$(2\\sin x-1)(\\sin x-1)=0$.\n2. Therefore, sin$x=1/2$gives two solutions; sin$x=1$gives one.\n3. There are3 solutions in total.\n4. Substitute $3$ into the original relation and verify every stated restriction; this confirms option C.\n\nChecking the options:\n\n- A:$1$— counts only sin$x=1$.\n- B:$2$— counts only sin$x=1/2$.\n- C:$3$— matches the final result established in step 3.\n- D:$4$— double-counts sin$x=1$.\n- E:$5$— counts endpoints or extraneous branches.\n\nConclusion:\n\nTherefore, the answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A: considering only the branch $\\sin x=1$.",
+        "solution.commonErrorCauses.1": "Choosing B: omitting $x=\\frac{\\pi}{2}$.",
+        "solution.commonErrorCauses.2": "Choosing D: counting an angle twice in the half-open interval.",
+        "solution.commonErrorCauses.3": "Choosing E: counting too many angles by failing to check each one against the given interval.",
+        "solution.examFocus": "Factorising a quadratic trigonometric equation and counting solutions in an interval",
+        "solution.reviewGuidance": "When reviewing “Factorising a quadratic trigonometric equation and counting solutions in an interval”, first derive the result independently, writing out $(2\\sin x-1)(\\sin x-1)=0$, $x=1/2$, $x=1$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, B, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    },
+    {
+      "code": "ESAT-M2-MOCK-ADAPT-R2-E04-011",
+      "sourceHash": "8c64a26b4ad83ce379220e847116552b90d3cd315c7ea2c53e74085740213cc6",
+      "cn": {
+        "content.blocks.0.text": "曲线 $y=2^{x+1}$ 与直线 $y=16$ 相交。",
+        "content.title": "曲线 $y=2^{x+1}$ 与直线 $y=16$ 相交。",
+        "solution.correctSolution": "已知条件:\n\n- 曲线 $y=2^{x+1}$ 与直线 $y=16$ 相交。\n- 交点的 x 坐标是多少？\n\n解题步骤:\n\n1. 根据已知条件，将 16 写成 $2^4$。\n2. 因此，$x+1=4$，所以 $x=3$。\n3. 将 $3$ 代回原关系式并验证所有已知限制；由此确认选项 B。\n\n选项核对:\n\n- A：$2$——从指数中减去二。\n- B：$3$——与第 2 步的最终结果一致。\n- C：$4$——忘记 +1 的平移量。\n- D：$5$——加一而非减一。\n- E：$8$——使用底数乘以指数。\n\n结论:\n\n因此答案为 B。",
+        "content.blocks.1.text": "交点的 x 坐标是多少？",
+        "solution.examFocus": "同底指数方程的指数比较",
+        "solution.reviewGuidance": "复习“同底指数方程的指数比较”时，先独立完成推导，完整写出 $2^4$、$x+1=4$、$x=3$，再逐步算到最终结果。完成后分别说明选项 A、C、D、E 改变了哪一个条件、符号或运算。当你能独立写出推导、用原条件复核答案，并准确解释每个错项的来源时，再进入下一类题。",
+        "solution.commonErrorCauses.0": "选择 A：由 $x+1=4$ 解 $x$ 时减法错误。",
+        "solution.commonErrorCauses.1": "选择 C：把右侧指数 $4$ 直接当成 $x$。",
+        "solution.commonErrorCauses.2": "选择 D：把 $x+1=4$ 错解成更大的值。",
+        "solution.commonErrorCauses.3": "选择 E：混淆了指数与幂的数值。"
+      },
+      "en": {
+        "solution.correctSolution": "Given:\n\n- The curve$y=2^{x+1}$meets the line$y=16$.\n- What is the x-coordinate of the intersection?\n\nSolution steps:\n\n1. From the stated conditions, write 16 as$2^4$.\n2. Therefore,$x+1=4$, so$x=3$.\n3. Substitute $3$ into the original relation and verify every stated restriction; this confirms option B.\n\nChecking the options:\n\n- A:$2$— subtracts two from the exponent.\n- B:$3$— matches the final result established in step 2.\n- C:$4$— forgets the +1 shift.\n- D:$5$— adds one instead of subtracting.\n- E:$8$— uses the base times exponent.\n\nConclusion:\n\nTherefore, the answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A: making a subtraction error when solving $x+1=4$ for $x$.",
+        "solution.commonErrorCauses.1": "Choosing C: taking the exponent $4$ on the right directly as $x$.",
+        "solution.commonErrorCauses.2": "Choosing D: incorrectly solving $x+1=4$ to obtain a larger value.",
+        "solution.commonErrorCauses.3": "Choosing E: confusing an exponent with the numerical value of a power.",
+        "solution.examFocus": "Comparing exponents in exponential equations with a common base",
+        "solution.reviewGuidance": "When reviewing “Comparing exponents in exponential equations with a common base”, first derive the result independently, writing out $2^4$, $x+1=4$, $x=3$, then work step by step to the final result. Afterwards, explain which condition, sign, or operation was changed in each of options A, C, D, E. Move to the next question type once you can derive the result independently, check the answer against the original conditions, and explain accurately how each incorrect option arises."
+      }
+    }
+  ]
+}

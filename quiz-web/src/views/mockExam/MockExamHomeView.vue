@@ -543,12 +543,11 @@
                     <div>
                       <div class="record-card__meta">
                         <span>{{ t(formatMockPaperSequenceNo(record.sequenceNo)) }}</span>
-                        <b :data-mode="record.mode">
-                          {{ t(record.mode === 'single' ? '单项模考' : '模拟套卷') }}
-                        </b>
+                        <b v-if="record.mode === 'single'" data-mode="single">{{ t('单项模考') }}</b>
                       </div>
                       <div class="record-card__title-line">
                         <h2>{{ t(record.paperTitle) }}</h2>
+                        <b v-if="record.mode === 'full'">{{ t('模拟套卷') }}</b>
                         <small v-if="record.mode === 'single'"
                           >{{ t('所属套卷：{p0}', { p0: t(record.sourcePaperTitle) }) }}
                         </small>
@@ -2573,7 +2572,7 @@ onMounted(async () => {
 }
 
 .record-card {
-  padding: 20px 22px 8px;
+  padding: 14px 22px 8px;
   border: 1px solid var(--color-line);
   border-radius: var(--radius-lg);
   background: var(--color-surface);
@@ -2599,19 +2598,17 @@ onMounted(async () => {
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  margin-bottom: 6px;
 }
 
 .record-card__meta > span {
   color: var(--color-ink-muted);
   font-size: 12px;
-  line-height: 1.5;
-  font-weight: var(--weight-bold);
   letter-spacing: 0.1em;
   overflow-wrap: anywhere;
 }
 
-.record-card__meta b {
+.record-card__meta b,
+.record-card__title-line b {
   display: inline-flex;
   align-items: center;
   min-height: 24px;
@@ -2645,6 +2642,10 @@ onMounted(async () => {
   gap: 6px 12px;
 }
 
+.record-card__title-line b {
+  align-self: center;
+}
+
 .record-card__title-line small {
   margin-top: 0;
 }
@@ -2670,7 +2671,7 @@ onMounted(async () => {
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
   gap: 20px;
-  margin-top: 18px;
+  margin-top: 12px;
   padding: 15px 0 0;
   border-top: 1px solid var(--color-line-soft);
 }

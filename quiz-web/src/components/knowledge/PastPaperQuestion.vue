@@ -7,28 +7,6 @@
       <AppButton type="secondary" size="small" @click="retryKey++">重新加载题目</AppButton>
     </div>
     <template v-else-if="data">
-      <p v-if="!hideSource" class="past-paper-source">
-        <template v-if="'collectionLabel' in data.source">
-          <span>来源 </span>
-          <template v-if="data.source.originLabel !== data.sourceCode">
-            <span>{{ data.source.originLabel }}</span>
-            <span class="past-paper-source__divider" aria-hidden="true"> · </span>
-          </template>
-          <span>收录于 {{ data.source.collectionLabel }}</span>
-        </template>
-        <template v-else>
-          <span
-            >来源 {{ data.source.year }} {{ data.source.exam }} · {{ data.source.paper }} · 第
-            {{ data.source.questionNumber }} 题</span
-          >
-          <span class="past-paper-source__divider" aria-hidden="true"> · </span>
-          <span
-            >收录于 {{ data.source.diagnosticTitle }} · 生物第
-            {{ data.source.diagnosticQuestionNumber }} 题</span
-          >
-        </template>
-      </p>
-      <p v-if="!hideReason" class="past-paper-reason"><strong>这道题练什么：</strong>{{ source.why }}</p>
       <QuestionCard
         :question="data.question"
         :index="0"
@@ -62,12 +40,8 @@ import { getApiErrorMessage } from '@/utils/request'
 const props = defineProps<{
   source: {
     questionCode: string
-    why: string
     subject?: 'biology' | 'chemistry' | 'mathematics1' | 'mathematics2' | 'physics' | 'tmua' | 'pattern'
-    kind?: 'annual' | 'bank'
   }
-  hideSource?: boolean
-  hideReason?: boolean
 }>()
 const emit = defineEmits<{
   ready: [sourceCode: string]
@@ -136,23 +110,6 @@ watch(
 .past-paper-question {
   min-width: 0;
   margin: 8px 0 20px;
-}
-/* 原卷出处与收录位置连成一条来源信息，长文本在窄屏自然换行。 */
-.past-paper-source {
-  margin: 0 0 12px;
-  color: var(--color-ink-soft);
-  font-size: 14px;
-  line-height: 1.8;
-  overflow-wrap: anywhere;
-}
-.past-paper-source__divider {
-  margin-inline: 8px;
-  color: var(--color-ink-muted);
-}
-.past-paper-reason {
-  margin: 0 0 18px;
-  color: var(--color-ink);
-  line-height: 1.8;
 }
 .past-paper-status {
   padding: 16px;

@@ -602,11 +602,17 @@ export interface RemoveMistakeQuestionsResult {
   removedCount: number
 }
 
-export type MistakeAttemptSourceType = 'diagnostic' | 'question-bank' | 'mock-exam' | 'unknown'
+export type MistakeAttemptSourceType = 'diagnostic' | 'question-bank' | 'mock-exam' | 'redo' | 'unknown'
+
+export interface MistakeRedoResult {
+  selectedAnswer: string
+  isCorrect: boolean
+}
 
 export type MistakeAttemptAnswerState = 'answered' | 'skipped' | 'unseen'
 
 export interface MistakeAttemptHistoryItem {
+  isCorrect: boolean
   id: string
   examRecordId: string
   submittedAt: string
@@ -769,6 +775,27 @@ export function getExamReviewAccess(examId: string) {
   })
 }
 
+// 错题重做只取作答正文，提交自测后再读取原答卷解析。
+export function getMistakeRedoQuestion(examId: string, questionId: string) {
+  return callApi<{ requestId: string; question: AttemptQuestion }>({
+    method: 'GET',
+    url: `/exams/${encodeURIComponent(examId)}/mistakes/${encodeURIComponent(questionId)}/redo`,
+  })
+}
+
+// 同一次重做重试时复用服务端发放的提交编号。
+export function submitMistakeRedo(
+  examId: string,
+  questionId: string,
+  body: { requestId: string; selectedAnswer: string; durationSeconds: number },
+) {
+  return callApi<MistakeRedoResult>({
+    method: 'POST',
+    url: `/exams/${encodeURIComponent(examId)}/mistakes/${encodeURIComponent(questionId)}/redo`,
+    body,
+  })
+}
+
 // 获取答卷详情
 export function getExamResultData(examId: string, view?: 'diagnostic-wrong-questions') {
   return callApi<ExamResult>({
@@ -849,7 +876,7 @@ export function recordMistakeQuestionView(questionId: string) {
   })
 }
 
-// 获取当前用户在单道错题上的历次错误作答，服务端按提交时间倒序返回。
+// 获取原错误作答与历次重做，服务端按提交时间倒序返回。
 export function getMistakeAttemptHistory(questionId: string) {
   return callApi<MistakeAttemptHistoryResult>({
     url: `/exams/error-book/${encodeURIComponent(questionId)}/attempts`,

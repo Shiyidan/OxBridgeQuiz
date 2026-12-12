@@ -1,0 +1,581 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "140000",
+  "questions": [
+    {
+      "code": "ESAT-CHEM-AI-20260809-3355781D9210-R4",
+      "sourceHash": "5806ad9ac5fc2182f09541448c9ec7bbb1bd3e90ccc67c01ed363ed10c8fee05",
+      "cn": {
+        "content.title": "对于反应$\\mathrm{H_2+Cl_2\\rightarrow2HCl}$，$\\Delta H=-184\\,\\mathrm{kJ\\,mol^{-1}}$。$\\mathrm{H-H}$和$\\mathrm{Cl-Cl}$的键能分别为$436\\,\\mathrm{kJ\\,mol^{-1}}$和$243\\,\\mathrm{kJ\\,mol^{-1}}$。",
+        "content.blocks.0.text": "对于反应$\\mathrm{H_2+Cl_2\\rightarrow2HCl}$，$\\Delta H=-184\\,\\mathrm{kJ\\,mol^{-1}}$。$\\mathrm{H-H}$和$\\mathrm{Cl-Cl}$的键能分别为$436\\,\\mathrm{kJ\\,mol^{-1}}$和$243\\,\\mathrm{kJ\\,mol^{-1}}$。",
+        "content.blocks.1.text": "$\\mathrm{H-Cl}$的键能是多少？",
+        "solution.correctSolution": "已知条件:\n- 对于反应$\\mathrm{H_2+Cl_2\\rightarrow2HCl}$，$\\Delta H=-184\\,\\mathrm{kJ\\,mol^{-1}}$。$\\mathrm{H-H}$和$\\mathrm{Cl-Cl}$的键能分别为$436\\,\\mathrm{kJ\\,mol^{-1}}$和$243\\,\\mathrm{kJ\\,mol^{-1}}$。$\\mathrm{H-Cl}$的键能是多少？\n\n解题步骤:\n1. 利用$\\Delta H=\\text{bonds broken}-\\text{bonds formed}$。\n2. 因此$-184=436+243-2E(\\mathrm{H-Cl})$。\n3. 得到$E(\\mathrm{H-Cl})=431.5\\,\\mathrm{kJ\\,mol^{-1}}$，约为$432\\,\\mathrm{kJ\\,mol^{-1}}$。\n\n选项核对:\n- A: 从断键总能量中减去反应焓，忘了形成两个$\\mathrm{H-Cl}$键。\n- B: 断键能量求和不完整，或把负反应焓的符号用反了。\n- C: 将已知键能的平均值与待求的成键能量混淆。\n- D: 与$432\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$相符。\n- E: 求得两个$\\mathrm{H-Cl}$键的总能量，却将其当成单个键的键能。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Bond energies, enthalpy changes and uncertainty calculations",
+        "solution.reviewGuidance": "List every bond broken and formed using the stoichiometric coefficients, then substitute into $\\Delta H=\\Sigma E_{broken}-\\Sigma E_{formed}$. Check the enthalpy sign, bond counts and uncertainty multipliers against the list.",
+        "solution.correctSolution": "Given:\n- For $\\mathrm{H_2+Cl_2\\rightarrow2HCl}$, $\\Delta H=-184\\,\\mathrm{kJ\\,mol^{-1}}$. The bond energies $\\mathrm{H-H}$ and $\\mathrm{Cl-Cl}$ are $436\\,\\mathrm{kJ\\,mol^{-1}}$ and $243\\,\\mathrm{kJ\\,mol^{-1}}$. What is the $\\mathrm{H-Cl}$ bond energy?\n\nSteps:\n1. Use $\\Delta H=\\text{bonds broken}-\\text{bonds formed}$.\n2. Therefore $-184=436+243-2E(\\mathrm{H-Cl})$.\n3. This gives $E(\\mathrm{H-Cl})=431.5\\,\\mathrm{kJ\\,mol^{-1}}$, approximately $432\\,\\mathrm{kJ\\,mol^{-1}}$.\n\nChecking the options:\n- A: subtracts the reaction enthalpy from the broken-bond total but forgets that two $\\mathrm{H-Cl}$ bonds are formed.\n- B: uses an incomplete broken-bond sum or applies the negative enthalpy with the wrong sign.\n- C: mixes the mean of the given bond energies with the required formed-bond energy.\n- D: matches $432\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$.\n- E: solves for the total energy of two $\\mathrm{H-Cl}$ bonds but reports it as the energy of one bond.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A ($247\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$): Subtracting the reaction enthalpy from the energy of bonds broken overlooks the two $\\mathrm{H-Cl}$ bonds formed.\nCorrection: The correct energy equation is $-184=436+243-2E(\\mathrm{H-Cl})$.",
+        "solution.commonErrorCauses.1": "Choosing B ($339\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$): An incomplete bond-breaking sum or the wrong sign for the negative reaction enthalpy.\nCorrection: The correct energy equation is $-184=436+243-2E(\\mathrm{H-Cl})$.",
+        "solution.commonErrorCauses.2": "Choosing C ($386\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$): Mixing the mean of the known bond energies with the energy of the bond formed.\nCorrection: The correct energy equation is $-184=436+243-2E(\\mathrm{H-Cl})$.",
+        "solution.commonErrorCauses.3": "Choosing E ($863\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$): Reporting the total energy of two $\\mathrm{H-Cl}$ bonds as the energy of one.\nCorrection: The correct energy equation is $-184=436+243-2E(\\mathrm{H-Cl})$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-3A24BF23E153-R4",
+      "sourceHash": "d973aa055f5f9f05f8bf91f9a07ac049bba38b8a3949960a5f0856efe22dccb4",
+      "cn": {
+        "content.title": "按通过的电荷量计算，电解可析出$2.00\\,\\mathrm{g}$铜，但溶液最初只含有$0.0200\\,\\mathrm{mol}\\,\\mathrm{Cu}^{2+}$。",
+        "content.blocks.0.text": "按通过的电荷量计算，电解可析出$2.00\\,\\mathrm{g}$铜，但溶液最初只含有$0.0200\\,\\mathrm{mol}\\,\\mathrm{Cu}^{2+}$。",
+        "content.blocks.1.text": "最多能析出多少质量的铜？取$A_r(\\mathrm{Cu})=63.5$。",
+        "solution.correctSolution": "已知条件:\n- 按通过的电荷量计算，电解可析出$2.00\\,\\mathrm{g}$铜，但溶液最初只含有$0.0200\\,\\mathrm{mol}\\,\\mathrm{Cu}^{2+}$。最多能析出多少质量的铜？取$A_r(\\mathrm{Cu})=63.5$。\n\n解题步骤:\n1. 即使电荷充足，产量仍受可还原的$\\mathrm{Cu}^{2+}$的量限制。\n2. 最多可析出$0.0200\\,\\mathrm{mol}$铜。\n3. 最大质量为$0.0200 \\times 63.5=1.27$ g。\n\n选项核对:\n- A: 将可用铜离子的物质的量再次减半才换算为质量。\n- B: 任意取部分沉积量，未采用全部$0.0200\\,\\mathrm{mol}$离子的上限。\n- C: 直接采用按电荷量计算的预测值，尽管$\\mathrm{Cu^{2+}}$不足。\n- D: 将受离子量限制的质量加倍，超过了可用铜量和按电荷量预测的上限。\n- E: 与$1.27\\,\\mathrm{g}$相符。\n\n结论:\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": "Electrode reactions, electron stoichiometry and electrolysis products",
+        "solution.reviewGuidance": "Write $Q=It$, convert charge to moles of electrons, use the half-equation to find the product and apply its molar mass. Keep charge, electron amount, electrode product and limiting ion consistent.",
+        "solution.correctSolution": "Given:\n- An electrolysis calculation predicts $2.00\\,\\mathrm{g}$ copper from the charge passed, but the solution initially contains only $0.0200\\,\\mathrm{mol}\\,\\mathrm{Cu}^{2+}$. What is the maximum possible copper mass? Use $A_r(\\mathrm{Cu})=63.5$.\n\nSteps:\n1. The amount of reducible $\\mathrm{Cu}^{2+}$ limits the product even if extra charge is available.\n2. At most $0.0200\\,\\mathrm{mol}$ Cu can be deposited.\n3. The maximum mass is $0.0200 \\times 63.5=1.27$ g.\n\nChecking the options:\n- A: halves the available copper-ion amount again before converting it to mass.\n- B: uses an arbitrary partial deposition rather than the full $0.0200\\,\\mathrm{mol}$ ion limit.\n- C: reports the charge-based prediction even though insufficient $\\mathrm{Cu^{2+}}$ is present.\n- D: doubles the ion-limited mass and exceeds both the available copper amount and the charge prediction.\n- E: matches $1.27\\,\\mathrm{g}$.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A ($0.635\\,\\mathrm{g}$): Halving the available moles of copper ions again before converting to mass.\nCorrection: At most $0.0200\\,\\mathrm{mol}$ of copper can be deposited.",
+        "solution.commonErrorCauses.1": "Choosing B ($1.00\\,\\mathrm{g}$): Choosing an arbitrary partial deposit instead of using the full $0.0200\\,\\mathrm{mol}$ copper-ion limit.\nCorrection: At most $0.0200\\,\\mathrm{mol}$ of copper can be deposited.",
+        "solution.commonErrorCauses.2": "Choosing C ($2.00\\,\\mathrm{g}$): Reporting the charge-based prediction despite insufficient $\\mathrm{Cu^{2+}}$.\nCorrection: At most $0.0200\\,\\mathrm{mol}$ of copper can be deposited.",
+        "solution.commonErrorCauses.3": "Choosing D ($2.54\\,\\mathrm{g}$): Doubling the ion-limited mass exceeds both the available copper and the charge-based limit.\nCorrection: At most $0.0200\\,\\mathrm{mol}$ of copper can be deposited."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-46B26DAB1A97-R4",
+      "sourceHash": "55b4698d7b7b860636362731f1bab9c92bc4877322d3dadc2e1462f35aca6681",
+      "cn": {
+        "content.title": "一种聚合物的重复单元摩尔质量为$100\\,\\mathrm{g}\\,\\mathrm{mol^{-1}}$，端基总质量为$18\\,\\mathrm{g}\\,\\mathrm{mol^{-1}}$，数均摩尔质量为$5018\\,\\mathrm{g}\\,\\mathrm{mol^{-1}}$。",
+        "content.blocks.0.text": "一种聚合物的重复单元摩尔质量为$100\\,\\mathrm{g}\\,\\mathrm{mol^{-1}}$，端基总质量为$18\\,\\mathrm{g}\\,\\mathrm{mol^{-1}}$，数均摩尔质量为$5018\\,\\mathrm{g}\\,\\mathrm{mol^{-1}}$。",
+        "content.blocks.1.text": "聚合度是多少？",
+        "solution.correctSolution": "已知条件:\n- 一种聚合物的重复单元摩尔质量为$100\\,\\mathrm{g}\\,\\mathrm{mol^{-1}}$，端基总质量为$18\\,\\mathrm{g}\\,\\mathrm{mol^{-1}}$，数均摩尔质量为$5018\\,\\mathrm{g}\\,\\mathrm{mol^{-1}}$。聚合度是多少？\n\n解题步骤:\n1. 先扣除端基质量，再除以重复单元质量。\n2. $(5018-18)/100=50$.\n3. 聚合度为整数 50。\n\n选项核对:\n- A: 减去了一个完整重复单元，而应减去题给的端基质量$18\\,\\mathrm{g\\,mol^{-1}}$。\n- B: 直接将总摩尔质量除以重复单元质量，未扣除端基，得到非整数。\n- C: 忽略端基贡献，又将未修正的结果向上取整。\n- D: 用修正后的链质量除以$100\\,\\mathrm{g\\,mol^{-1}}$时弄错了小数点位置。\n- E: 与$50$相符。\n\n结论:\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": "Polymer repeat units, end groups and condensation stoichiometry",
+        "solution.reviewGuidance": "Review task: count monomer residues, links and end groups separately. Aim to explain why a linear chain of $N$ residues has $N-1$ links and account for end groups when calculating the degree of polymerisation.",
+        "solution.correctSolution": "Given:\n- A polymer has repeat-unit molar mass $100\\,\\mathrm{g}\\,\\mathrm{mol^{-1}}$ and combined end-group mass $18\\,\\mathrm{g}\\,\\mathrm{mol^{-1}}$. Its number-average molar mass is $5018\\,\\mathrm{g}\\,\\mathrm{mol^{-1}}$. What is its degree of polymerisation?\n\nSteps:\n1. Subtract the end-group contribution before dividing by repeat-unit mass.\n2. $(5018-18)/100=50$.\n3. The degree of polymerisation is the integer 50.\n\nChecking the options:\n- A: subtracts one complete repeat unit instead of subtracting the stated $18\\,\\mathrm{g\\,mol^{-1}}$ end-group mass.\n- B: divides the full molar mass by repeat-unit mass and reports a non-integer without removing the end groups.\n- C: rounds the uncorrected value upward after ignoring the end-group contribution.\n- D: misplaces the decimal point when dividing the corrected chain mass by $100\\,\\mathrm{g\\,mol^{-1}}$.\n- E: matches $50$.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A ($49$): Subtracting a whole repeat unit instead of the specified end-group mass of $18\\,\\mathrm{g\\,mol^{-1}}$.\nCorrection: Calculate the degree of polymerisation using $(5018-18)/100=50$.",
+        "solution.commonErrorCauses.1": "Choosing B ($50.18$): Dividing the total molar mass by the repeat-unit mass without subtracting the end groups gives an unreasonable non-integer.\nCorrection: Calculate the degree of polymerisation using $(5018-18)/100=50$.",
+        "solution.commonErrorCauses.2": "Choosing C ($51$): Ignoring the end groups and rounding the uncorrected value up.\nCorrection: Calculate the degree of polymerisation using $(5018-18)/100=50$.",
+        "solution.commonErrorCauses.3": "Choosing D ($502$): Misplacing the decimal point when dividing the corrected chain mass by $100\\,\\mathrm{g\\,mol^{-1}}$.\nCorrection: Calculate the degree of polymerisation using $(5018-18)/100=50$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-47CD8061AE63-R4",
+      "sourceHash": "79614d5432a500d40e91990bca4fe4fa8fe6dd33d4d63ded1d4ca7a545b8e641",
+      "cn": {
+        "content.title": "将$0.88\\,\\mathrm{g}$仅含 C、H 和 O 的化合物完全燃烧，生成$1.76\\,\\mathrm{g}\\,\\mathrm{CO_2}$和$0.72\\,\\mathrm{g}\\,\\mathrm{H_2O}$。",
+        "content.blocks.0.text": "将$0.88\\,\\mathrm{g}$仅含 C、H 和 O 的化合物完全燃烧，生成$1.76\\,\\mathrm{g}\\,\\mathrm{CO_2}$和$0.72\\,\\mathrm{g}\\,\\mathrm{H_2O}$。",
+        "content.blocks.1.text": "它的最简式是什么？",
+        "solution.correctSolution": "已知条件:\n- 将$0.88\\,\\mathrm{g}$仅含 C、H 和 O 的化合物完全燃烧，生成$1.76\\,\\mathrm{g}\\,\\mathrm{CO_2}$和$0.72\\,\\mathrm{g}\\,\\mathrm{H_2O}$。它的最简式是什么？\n\n解题步骤:\n1. 由$\\mathrm{CO_2}$得碳原子的量为$0.040\\,\\mathrm{mol}$，由水得氢原子的量为$0.080\\,\\mathrm{mol}$。\n2. 碳和氢的质量分别为$0.48\\,\\mathrm{g}$和$0.08\\,\\mathrm{g}$，余下$0.32\\,\\mathrm{g}\\,O =0.020$ mol。\n3. $0.040:0.080:0.020$之比为$2:4:1$，因此最简式为$\\mathrm{C}_{2}\\mathrm{H}_{4}\\mathrm{O}$。\n\n选项核对:\n- A: 氢的物质的量有误，将比例化简成了$1:1:1$。\n- B: 直接采用常见的$\\mathrm{CH_2O}$比例，未使用本样品中剩余的氧质量。\n- C: 给出含两个氧原子的分子倍数式，而非最简比例$2:4:1$。\n- D: 与$\\mathrm{C_2H_4O}$相符。\n- E: 将最简式的每个下标加倍，没有给出最简整数比。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Element masses, amounts and empirical formulae",
+        "solution.reviewGuidance": "Convert each measured mass to moles of atoms, find the simplest integer ratio and check against the total sample mass. Explain why molecular form does not change the atom counts in the empirical formula.",
+        "solution.correctSolution": "Given:\n- Complete combustion of $0.88\\,\\mathrm{g}$ of a compound containing only C, H and O gives $1.76\\,\\mathrm{g}\\,\\mathrm{CO_2}$ and $0.72\\,\\mathrm{g}\\,\\mathrm{H_2O}$. What is its empirical formula?\n\nSteps:\n1. $\\mathrm{CO_2}$ gives $0.040\\,\\mathrm{mol}$ C and water gives $0.080\\,\\mathrm{mol}$ H atoms.\n2. The C and H masses are $0.48\\,\\mathrm{g}$ and $0.08\\,\\mathrm{g}$, leaving $0.32\\,\\mathrm{g}\\,O =0.020$ mol.\n3. The ratio $0.040:0.080:0.020$ is $2:4:1$, so the empirical formula is $\\mathrm{C}_{2}\\mathrm{H}_{4}\\mathrm{O}$.\n\nChecking the options:\n- A: uses an incorrect hydrogen amount and reduces the ratio to $1:1:1$.\n- B: reports the familiar $\\mathrm{CH_2O}$ ratio without using the residual oxygen mass from this sample.\n- C: gives a molecular multiple with two oxygen atoms rather than the simplest $2:4:1$ empirical ratio.\n- D: matches $\\mathrm{C_2H_4O}$.\n- E: doubles every subscript of the empirical formula instead of reporting the simplest whole-number ratio.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A ($\\mathrm{CHO}$): An incorrect hydrogen amount leads to the wrong reduced ratio $1:1:1$.\nCorrection: Carbon and hydrogen have masses $0.48\\,\\mathrm{g}$ and $0.08\\,\\mathrm{g}$. The remaining $0.32\\,\\mathrm{g}$ of oxygen gives $0.020\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.1": "Choosing B ($\\mathrm{CH_2O}$): Using the familiar $\\mathrm{CH_2O}$ ratio without finding oxygen from the remaining mass of this sample.\nCorrection: Carbon and hydrogen have masses $0.48\\,\\mathrm{g}$ and $0.08\\,\\mathrm{g}$. The remaining $0.32\\,\\mathrm{g}$ of oxygen gives $0.020\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.2": "Choosing C ($\\mathrm{C_2H_4O_2}$): Giving a multiple containing two oxygen atoms instead of the simplest empirical ratio $2:4:1$.\nCorrection: Carbon and hydrogen have masses $0.48\\,\\mathrm{g}$ and $0.08\\,\\mathrm{g}$. The remaining $0.32\\,\\mathrm{g}$ of oxygen gives $0.020\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.3": "Choosing E ($\\mathrm{C_4H_8O_2}$): Doubling all subscripts instead of giving the simplest integer ratio.\nCorrection: Carbon and hydrogen have masses $0.48\\,\\mathrm{g}$ and $0.08\\,\\mathrm{g}$. The remaining $0.32\\,\\mathrm{g}$ of oxygen gives $0.020\\,\\mathrm{mol}$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-56A4564A52AB-R4",
+      "sourceHash": "1da5bf516b25aefa10b1446e49dff2b77b759229ca42184cddde9c81e9631f59",
+      "cn": {
+        "content.title": "图中用两种方式表示端基相同的聚合物链。哪种说法正确？",
+        "content.blocks.0.text": "图中用两种方式表示端基相同的聚合物链。哪种说法正确？",
+        "content.blocks.1.alt": "显示题目所需装置、结构或数据的化学示意图。",
+        "content.options.0.text": "P 的单体残基数是 Q 的两倍",
+        "content.options.1.text": "Q 的单体残基数是 P 的两倍",
+        "content.options.2.text": "两者含有相同数量的单体残基",
+        "content.options.3.text": "两者的质量必定相差一倍",
+        "content.options.4.text": "由于存在端基，无法比较",
+        "solution.correctSolution": "已知条件:\n- 聚合物 P 以一个单体为重复单元，$n=100$；聚合物 Q 以两个单体为重复单元，$n=50$。两幅图的端基相同。哪种说法正确？\n\n解题步骤:\n1. P 有 100 个各含一个单体的重复单元。\n2. Q 有 50 个重复单元，每个含两个单体残基，也共计 100 个残基。\n3. 端基相同，两种表示方式对应的残基数相等。\n\n选项核对:\n- A: 只比较重复次数$100$和$50$，没有考虑 Q 的每个重复单元都含两个单体残基。\n- B: 重复计算 Q 中含两个残基的重复单元，使 Q 的残基数错误地翻倍。\n- C: 与两者含有相同数量的单体残基相符。\n- D: 仅凭写法就认为质量相差一倍，尽管两图都含 100 个残基且端基相同。\n- E: 认为端基相同会妨碍比较，实际上比较时它们的影响相互抵消。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A（P 的单体残基数是 Q 的两倍）：只比较重复次数 100 和 50，忽略 Q 的每个重复单元含两个单体残基。\n修正：Q 有 50 个重复单元，每个含两个单体残基，所以同样含 100 个残基。",
+        "solution.commonErrorCauses.1": "选择 B（Q 的单体残基数是 P 的两倍）：把 Q 的双残基重复单元重复计算，使 Q 的残基数被错误加倍。\n修正：Q 有 50 个重复单元，每个含两个单体残基，所以同样含 100 个残基。",
+        "solution.commonErrorCauses.2": "选择 D（两者的质量必定相差一倍）：仅凭结构式写法推断质量相差两倍；两种图示实际都含 100 个残基且端基相同。\n修正：Q 有 50 个重复单元，每个含两个单体残基，所以同样含 100 个残基。",
+        "solution.commonErrorCauses.3": "选择 E（由于存在端基，无法比较）：把相同端基当成无法比较的理由，但端基在相对比较中会抵消。\n修正：Q 有 50 个重复单元，每个含两个单体残基，所以同样含 100 个残基。"
+      },
+      "en": {
+        "solution.examFocus": "Polymer repeat units, end groups and condensation stoichiometry",
+        "solution.reviewGuidance": "Review task: count monomer residues, links and end groups separately. Aim to explain why a linear chain of $N$ residues has $N-1$ links and account for end groups when calculating the degree of polymerisation.",
+        "solution.correctSolution": "Given:\n- Polymer P is written with a one-monomer repeat unit and $n=100$. Polymer Q is written with a two-monomer repeat unit and $n=50$. Both drawings show the same end groups. Which statement is correct?\n\nSteps:\n1. P contains 100 one-monomer repeats.\n2. Q contains 50 repeats, each representing two monomer residues, also 100 residues.\n3. With the same end groups, the conventions describe equal residue counts.\n\nChecking the options:\n- A: compares the repeat indices $100$ and $50$ without accounting for two monomer residues in each Q repeat.\n- B: counts Q's two-residue repeat twice and incorrectly makes Q contain twice as many residues.\n- C: matches They contain the same number of monomer residues.\n- D: infers a factor-of-two mass difference from notation even though both drawings contain 100 residues and the same end groups.\n- E: treats identical end groups as an obstacle although they cancel in the comparison.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A (P contains twice as many monomer residues): Comparing only 100 and 50 repeats ignores the two monomer residues per Q repeat.\nCorrection: Q has 50 repeats with two monomer residues each, giving 100 residues as well.",
+        "solution.commonErrorCauses.1": "Choosing B (Q contains twice as many monomer residues): Counting the two-residue repeat in Q twice doubles its residue count in error.\nCorrection: Q has 50 repeats with two monomer residues each, giving 100 residues as well.",
+        "solution.commonErrorCauses.2": "Choosing D (Their masses must differ by a factor of two): Inferring a twofold mass difference from notation alone. Both diagrams show 100 residues and identical end groups.\nCorrection: Q has 50 repeats with two monomer residues each, giving 100 residues as well.",
+        "solution.commonErrorCauses.3": "Choosing E (The end groups make comparison impossible): Treating identical end groups as a barrier to comparison although their contributions cancel.\nCorrection: Q has 50 repeats with two monomer residues each, giving 100 residues as well."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-57631E16F2BF-R4",
+      "sourceHash": "a1d2e9c9e9714d6b950ebee49e345b0b3aecaf205c1a7d5d3d3869de9560a0fc",
+      "cn": {
+        "content.title": "比较等质量的$\\mathrm{NaCl}$和$\\mathrm{CO_2}$。",
+        "content.blocks.0.text": "比较等质量的$\\mathrm{NaCl}$和$\\mathrm{CO_2}$。",
+        "content.blocks.1.text": "$\\mathrm{CO_2}$样品中的氧原子数是$\\mathrm{NaCl}$样品中钠离子数的多少倍？取$M_r(\\mathrm{NaCl})=58.5$和$M_r(\\mathrm{CO_2})=44$。",
+        "solution.correctSolution": "已知条件:\n- 比较等质量的$\\mathrm{NaCl}$和$\\mathrm{CO_2}$。$\\mathrm{CO_2}$样品中的氧原子数是$\\mathrm{NaCl}$样品中钠离子数的多少倍？取$M_r(\\mathrm{NaCl})=58.5$和$M_r(\\mathrm{CO_2})=44$。\n\n解题步骤:\n1. 质量为$m$时，$\\mathrm{Na}^{+}$的物质的量为$m/58.5$ mol。\n2. $\\mathrm{CO_2}$中氧原子的物质的量为$2m/44\\,\\mathrm{mol}$。\n3. 比值为$(2/44)/(1/58.5)=2.66$。\n\n选项核对:\n- A: 将摩尔质量比颠倒，忽略每个二氧化碳分子含有两个氧原子。\n- B: 比较分子的物质的量时漏掉氧原子数的因子 2。\n- C: 与$2.66$相符。\n- D: 把氧原子系数用于错误的样品，或用错了氯化钠的摩尔质量比。\n- E: 虽计入两个氧原子，却认为等质量的样品含有等量的化学式单位。\n\n结论:\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Chemical equations, gas volumes and stoichiometry",
+        "solution.reviewGuidance": "Review task: balance the equation first, then compare gas volumes or particle counts under the stated conditions. Aim to account for all species remaining gaseous after heating, cooling and condensation in line with the coefficients.",
+        "solution.correctSolution": "Given:\n- Equal masses of $\\mathrm{NaCl}$ and $\\mathrm{CO_2}$ are compared. How many times as many oxygen atoms are present in the $\\mathrm{CO_2}$ sample as sodium ions in the $\\mathrm{NaCl}$ sample? Use $M_r(\\mathrm{NaCl})=58.5$ and $M_r(\\mathrm{CO_2})=44$.\n\nSteps:\n1. For mass $m$, $\\mathrm{Na}^{+}$ amount is $m/58.5$ mol.\n2. The amount of oxygen atoms in $\\mathrm{CO_2}$ is $2m/44\\,\\mathrm{mol}$.\n3. The ratio is $(2/44)/(1/58.5)=2.66$.\n\nChecking the options:\n- A: uses an inverted molar-mass ratio and ignores the two oxygen atoms in each carbon-dioxide molecule.\n- B: compares molecule amounts but forgets the factor of two for oxygen atoms.\n- C: matches $2.66$.\n- D: applies the oxygen-atom factor to the wrong sample or uses an incorrect sodium-chloride molar mass ratio.\n- E: counts two oxygen atoms but assumes equal masses contain equal numbers of formula units.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A ($0.75$): Inverting the molar mass ratio and ignoring the two oxygen atoms per carbon dioxide molecule.\nCorrection: The amount of oxygen atoms in $\\mathrm{CO_2}$ is $2m/44\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.1": "Choosing B ($1.33$): Missing the factor of 2 for oxygen atoms when comparing moles of molecules.\nCorrection: The amount of oxygen atoms in $\\mathrm{CO_2}$ is $2m/44\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.2": "Choosing D ($1.50$): Applying the oxygen factor to the wrong sample or using an incorrect molar mass ratio for sodium chloride.\nCorrection: The amount of oxygen atoms in $\\mathrm{CO_2}$ is $2m/44\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.3": "Choosing E ($2.00$): Counting two oxygen atoms but assuming equal masses contain equal numbers of formula units.\nCorrection: The amount of oxygen atoms in $\\mathrm{CO_2}$ is $2m/44\\,\\mathrm{mol}$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-57BDEC3C0410-R4",
+      "sourceHash": "4567d73d13c049726cbb57676b3b42fd4f0540743c366a1463298a354ff582dd",
+      "cn": {
+        "content.title": "估算两个反应的焓变时，都用到了有不确定度的$\\mathrm{C{=}C}$键的键能$E$。路径$P$净断裂一个$\\mathrm{C{=}C}$键，路径$Q$净断裂两个。若$E$的不确定度为$\\pm15\\,\\mathrm{kJ\\,mol^{-1}}$，哪种说法正确？",
+        "content.blocks.0.text": "估算两个反应的焓变时，都用到了有不确定度的$\\mathrm{C{=}C}$键的键能$E$。路径$P$净断裂一个$\\mathrm{C{=}C}$键，路径$Q$净断裂两个。若$E$的不确定度为$\\pm15\\,\\mathrm{kJ\\,mol^{-1}}$，哪种说法正确？",
+        "content.options.0.text": "$P$和$Q$的不确定度都为$\\pm15\\,\\mathrm{kJ\\,mol^{-1}}$",
+        "content.options.1.text": "$P$的不确定度为$\\pm30$，$Q$的不确定度为$\\pm15\\,\\mathrm{kJ\\,mol^{-1}}$",
+        "content.options.2.text": "$P$的不确定度为$\\pm15$，$Q$的不确定度为$\\pm30\\,\\mathrm{kJ\\,mol^{-1}}$",
+        "content.options.3.text": "由于$E$抵消，两者的不确定度均为零",
+        "content.options.4.text": "不确定度只取决于产物的产率",
+        "solution.correctSolution": "已知条件:\n- 估算两个反应的焓变时，都用到了有不确定度的$\\mathrm{C{=}C}$键的键能$E$。路径$P$净断裂一个$\\mathrm{C{=}C}$键，路径$Q$净断裂两个。若$E$的不确定度为$\\pm15\\,\\mathrm{kJ\\,mol^{-1}}$，哪种说法正确？\n\n解题步骤:\n1. 该键每出现一次且未被抵消，其键能的不确定度就计入一次。\n2. 路径$P$含一个这样的项，所以贡献为正负 15。\n3. 路径$Q$含两个这样的项，所以贡献为正负$30\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$。\n\n选项核对:\n- A: 对分别含一个和两个未抵消键能项的路径赋予了相同的不确定度。\n- B: 弄反了哪条路径的不确定度贡献加倍。\n- C: 与$P$的不确定度为$\\pm15$，$Q$的不确定度为$\\pm30\\,\\mathrm{kJ\\,mol^{-1}}$相符。\n- D: 认为不确定度会抵消，但两条路径的估算式中都保留了题给的净键能项。\n- E: 将键能不确定度与产率联系起来，而两个焓变表达式中都不含产率。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A（$P$和$Q$的不确定度都为$\\pm15\\,\\mathrm{kJ\\,mol^{-1}}$）：给含有一个和两个未抵消不确定键能项的路线分配相同不确定度。\n修正：路线 P 只含一个该不确定键能项，因此它对总结果贡献 $\\pm15$。",
+        "solution.commonErrorCauses.1": "选择 B（$P$的不确定度为$\\pm30$，$Q$的不确定度为$\\pm15\\,\\mathrm{kJ\\,mol^{-1}}$）：倒置了哪条路线含有加倍的不确定度贡献。\n修正：路线 P 只含一个该不确定键能项，因此它对总结果贡献 $\\pm15$。",
+        "solution.commonErrorCauses.2": "选择 D（由于$E$抵消，两者的不确定度均为零）：声称不确定度会抵消，但两条路线的净键能表达式中都仍保留该项。\n修正：路线 P 只含一个该不确定键能项，因此它对总结果贡献 $\\pm15$。",
+        "solution.commonErrorCauses.3": "选择 E（不确定度只取决于产物的产率）：把键能不确定度与产率相联系，而产率并未进入任一焓变表达式。\n修正：路线 P 只含一个该不确定键能项，因此它对总结果贡献 $\\pm15$。"
+      },
+      "en": {
+        "solution.examFocus": "Bond energies, enthalpy changes and uncertainty calculations",
+        "solution.reviewGuidance": "List every bond broken and formed using the stoichiometric coefficients, then substitute into $\\Delta H=\\Sigma E_{broken}-\\Sigma E_{formed}$. Check the enthalpy sign, bond counts and uncertainty multipliers against the list.",
+        "solution.correctSolution": "Given:\n- Two estimated reaction enthalpies both use an uncertain $\\mathrm{C{=}C}$ bond energy $E$. Route $P$ contains one net $\\mathrm{C{=}C}$ bond broken; route $Q$ contains two. If $E$ has uncertainty $\\pm15\\,\\mathrm{kJ\\,mol^{-1}}$, which statement is correct?\n\nSteps:\n1. A bond-energy uncertainty enters once for each uncancelled occurrence of that bond.\n2. Route $P$ contains one such term, so its contribution is plus or minus 15.\n3. Route $Q$ contains two, so its contribution is plus or minus $30\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$.\n\nChecking the options:\n- A: assigns the same uncertainty to routes containing one and two uncancelled occurrences of the uncertain bond energy.\n- B: reverses which route contains the doubled uncertainty contribution.\n- C: matches $P$ has $\\pm15$ and $Q$ has $\\pm30\\,\\mathrm{kJ\\,mol^{-1}}$.\n- D: claims cancellation even though the stated net bond-energy terms remain in both route estimates.\n- E: links bond-energy uncertainty to product yield, which is not part of either enthalpy expression.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A ($P$ and $Q$ each have uncertainty $\\pm15\\,\\mathrm{kJ\\,mol^{-1}}$): Assigning equal uncertainties to routes with one and two uncancelled terms for the uncertain bond energy.\nCorrection: Route P contains just one such term, contributing $\\pm15$ to the result.",
+        "solution.commonErrorCauses.1": "Choosing B ($P$ has $\\pm30$ and $Q$ has $\\pm15\\,\\mathrm{kJ\\,mol^{-1}}$): Reversing which route has twice the uncertainty contribution.\nCorrection: Route P contains just one such term, contributing $\\pm15$ to the result.",
+        "solution.commonErrorCauses.2": "Choosing D (Both have zero uncertainty because $E$ cancels): Claiming cancellation although the term remains in both net bond-energy expressions.\nCorrection: Route P contains just one such term, contributing $\\pm15$ to the result.",
+        "solution.commonErrorCauses.3": "Choosing E (The uncertainty depends only on product yield): Linking bond-energy uncertainty to yield, which appears in neither enthalpy expression.\nCorrection: Route P contains just one such term, contributing $\\pm15$ to the result."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-5BF0E6315061-R4",
+      "sourceHash": "bf82c02f159d6896775b14cf08460c1a669069ae992cbec9b93d047cd7b6e7a8",
+      "cn": {
+        "content.title": "按图中两条路线，使用$100\\,\\mathrm{mol}$起始原料时，哪条路线生成的产物更多？",
+        "content.blocks.0.text": "按图中两条路线，使用$100\\,\\mathrm{mol}$起始原料时，哪条路线生成的产物更多？",
+        "content.blocks.1.alt": "显示题目所需装置、结构或数据的化学示意图。",
+        "content.options.0.text": "B 多$6.2\\,\\mathrm{mol}$",
+        "content.options.1.text": "A 多$3.0\\,\\mathrm{mol}$",
+        "content.options.2.text": "A 多$6.2\\,\\mathrm{mol}$",
+        "content.options.3.text": "产量相同",
+        "content.options.4.text": "B 多$3.2\\,\\mathrm{mol}$",
+        "solution.correctSolution": "已知条件:\n- 使用$100\\,\\mathrm{mol}$起始原料，路线$A$两步的产率依次为$80\\%$和$75\\%$。路线$B$两步的产率依次为$70\\%$和$90\\%$；将路线 B 第二步未反应原料的一半回收，再进行一次第二步反应。哪条路线生成的产物更多？\n\n解题步骤:\n1. 路线$A$生成$100\\times0.80\\times0.75=60\\,\\mathrm{mol}$。\n2. 路线$B$第一步生成$70\\,\\mathrm{mol}$，第二步生成$63\\,\\mathrm{mol}$，剩余$7\\,\\mathrm{mol}$。\n3. 将剩余量的一半回收一次，额外得到$3.5 \\times 0.90=3.15$ mol，因此 B 共生成约$66.2\\,\\mathrm{mol}$，多出 6.2。\n\n选项核对:\n- A: 与B 多$6.2\\,\\mathrm{mol}$相符。\n- B: 只比较未回收时两条路线的产量，认为路线 A 略有优势。\n- C: 正确算出差值$6.2\\,\\mathrm{mol}$，却弄反了哪条路线产量更高。\n- D: 漏掉允许的一次回收，误以为两条路线的产量相同。\n- E: 将回收得到的$3.15\\,\\mathrm{mol}$当成全部优势，忽略 B 最初已多出$3\\,\\mathrm{mol}$。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.0": "选择 B（A 多$3.0\\,\\mathrm{mol}$）：只比较两条路线第一次循环的产量，因此错误判断路线 A 仅有很小优势。\n修正：路线 B 首轮生成 $70\\,\\mathrm{mol}$，第二步生成 $63\\,\\mathrm{mol}$ 并留下 $7\\,\\mathrm{mol}$。",
+        "solution.commonErrorCauses.1": "选择 C（A 多$6.2\\,\\mathrm{mol}$）：算出正确的 $6.2\\,\\mathrm{mol}$ 差值，却倒置了产量较高的路线。\n修正：路线 B 首轮生成 $70\\,\\mathrm{mol}$，第二步生成 $63\\,\\mathrm{mol}$ 并留下 $7\\,\\mathrm{mol}$。",
+        "solution.commonErrorCauses.2": "选择 D（产量相同）：漏掉允许的一次回收，错误认为两条路线产量相同。\n修正：路线 B 首轮生成 $70\\,\\mathrm{mol}$，第二步生成 $63\\,\\mathrm{mol}$ 并留下 $7\\,\\mathrm{mol}$。",
+        "solution.commonErrorCauses.3": "选择 E（B 多$3.2\\,\\mathrm{mol}$）：把回收得到的 $3.15\\,\\mathrm{mol}$ 当成全部优势，忽略路线 B 首轮本已多出 $3\\,\\mathrm{mol}$。\n修正：路线 B 首轮生成 $70\\,\\mathrm{mol}$，第二步生成 $63\\,\\mathrm{mol}$ 并留下 $7\\,\\mathrm{mol}$。"
+      },
+      "en": {
+        "solution.examFocus": "Industrial routes, yields, recycling and resource efficiency",
+        "solution.reviewGuidance": "Calculate each route separately, allowing for step yields or the single recycling pass permitted, then compare amounts of the same final product. Distinguish percentage yield, atom economy, recovery rate and economic value.",
+        "solution.correctSolution": "Given:\n- From $100\\,\\mathrm{mol}$ of starting material, route $A$ has step yields $80\\%$ then $75\\%$. Route $B$ has yields $70\\%$ then $90\\%$; half of the material unreacted in B's second step is recycled once through that step. Which route gives more product?\n\nSteps:\n1. Route $A$ gives $100\\times0.80\\times0.75=60\\,\\mathrm{mol}$.\n2. Route $B$ first gives $70\\,\\mathrm{mol}$; the second step gives $63\\,\\mathrm{mol}$ and leaves $7\\,\\mathrm{mol}$.\n3. Recycling half of that once gives another $3.5 \\times 0.90=3.15$ mol, so B gives about $66.2\\,\\mathrm{mol}$, 6.2 more.\n\nChecking the options:\n- A: matches B by $6.2\\,\\mathrm{mol}$.\n- B: compares only the two unrecycled route yields and assigns a small advantage to route A.\n- C: finds the correct $6.2\\,\\mathrm{mol}$ difference but reverses which route produces more.\n- D: omits the one permitted recycle and incorrectly treats the two route outputs as equal.\n- E: counts the $3.15\\,\\mathrm{mol}$ recycle contribution as the entire advantage and ignores B's initial $3\\,\\mathrm{mol}$ lead.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B (A by $3.0\\,\\mathrm{mol}$): Comparing first-pass outputs alone incorrectly gives route A a slight advantage.\nCorrection: Route B first gives $70\\,\\mathrm{mol}$, then the second step gives $63\\,\\mathrm{mol}$ and leaves $7\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.1": "Choosing C (A by $6.2\\,\\mathrm{mol}$): Finding the correct difference $6.2\\,\\mathrm{mol}$ but reversing which route produces more.\nCorrection: Route B first gives $70\\,\\mathrm{mol}$, then the second step gives $63\\,\\mathrm{mol}$ and leaves $7\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.2": "Choosing D (Equal amounts): Omitting the single permitted recycling pass and incorrectly treating the outputs as equal.\nCorrection: Route B first gives $70\\,\\mathrm{mol}$, then the second step gives $63\\,\\mathrm{mol}$ and leaves $7\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.3": "Choosing E (B by $3.2\\,\\mathrm{mol}$): Taking the recycled $3.15\\,\\mathrm{mol}$ as the entire advantage overlooks B's initial lead of $3\\,\\mathrm{mol}$.\nCorrection: Route B first gives $70\\,\\mathrm{mol}$, then the second step gives $63\\,\\mathrm{mol}$ and leaves $7\\,\\mathrm{mol}$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-5DD076BD883C-R4",
+      "sourceHash": "1a77be34e40b73d2b45bba85e1ff8e5cb6ca9251b3758a589c15404e074decf4",
+      "cn": {
+        "content.title": "将$25.0\\,\\mathrm{cm^{3}}$的$0.200\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{AgNO_3}$与$30.0\\,\\mathrm{cm^{3}}$的$0.100\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{NaCl}$混合。沉淀反应后，完全返滴定过量的$\\mathrm{Ag}^{+}$需要$10.0\\,\\mathrm{cm^{3}}$的$0.200\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{SCN^-}$。",
+        "content.blocks.0.text": "将$25.0\\,\\mathrm{cm^{3}}$的$0.200\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{AgNO_3}$与$30.0\\,\\mathrm{cm^{3}}$的$0.100\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{NaCl}$混合。沉淀反应后，完全返滴定过量的$\\mathrm{Ag}^{+}$需要$10.0\\,\\mathrm{cm^{3}}$的$0.200\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{SCN^-}$。",
+        "content.blocks.1.text": "沉淀反应中哪种反应物是限量试剂？",
+        "content.options.3.text": "都不是，恰好完全反应",
+        "content.options.4.text": "结果不一致",
+        "solution.correctSolution": "已知条件:\n- 将$25.0\\,\\mathrm{cm^{3}}$的$0.200\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{AgNO_3}$与$30.0\\,\\mathrm{cm^{3}}$的$0.100\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{NaCl}$混合。沉淀反应后，完全返滴定过量的$\\mathrm{Ag}^{+}$需要$10.0\\,\\mathrm{cm^{3}}$的$0.200\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{SCN^-}$。沉淀反应中哪种反应物是限量试剂？\n\n解题步骤:\n1. 初始时，$\\mathrm{Ag}^{+}$为 5.00 mmol，$\\mathrm{Cl}^{-}$为 3.00 mmol。\n2. 由返滴定得剩余$\\mathrm{Ag}^{+}$为 2.00 mmol。\n3. 因此 3.00 mmol 的$\\mathrm{Ag}^{+}$参与反应，恰好消耗全部$\\mathrm{Cl}^{-}$，所以$\\mathrm{NaCl}$是限量试剂。\n\n选项核对:\n- A: 沉淀后仍有$2.00\\,\\mathrm{mmol}$银离子，却认为硝酸银是限量试剂。\n- B: 与$\\mathrm{NaCl}$相符。\n- C: 把返滴定剂当成原沉淀反应的反应物，它实际用于测量过量银离子。\n- D: 认为恰好完全反应，但返滴定直接测出了剩余的$\\mathrm{Ag^+}$。\n- E: 未注意到反应消耗了$5.00-2.00=3.00\\,\\mathrm{mmol}$银离子，恰好等于氯离子的初始量。\n\n结论:\n因此答案为 B。",
+        "solution.commonErrorCauses.2": "选择 D（都不是，恰好完全反应）：声称恰好等量，但返滴定已经直接测出剩余 $\\mathrm{Ag^+}$。\n修正：返滴定测得剩余 $\\mathrm{Ag^+}$ 为 $2.00\\,\\mathrm{mmol}$。",
+        "solution.commonErrorCauses.3": "选择 E（结果不一致）：漏掉 $5.00-2.00=3.00\\,\\mathrm{mmol}$ 银离子发生反应，恰与初始氯离子相等。\n修正：返滴定测得剩余 $\\mathrm{Ag^+}$ 为 $2.00\\,\\mathrm{mmol}$。"
+      },
+      "en": {
+        "solution.examFocus": "Limiting reagents and mass calculations from equations",
+        "solution.reviewGuidance": "Use the balanced equation to identify the limiting reagent and calculate product or remainder. Check mass conservation and units. Distinguish the final product amount from the initial total, excess reagent amount and theoretical yield.",
+        "solution.correctSolution": "Given:\n- $25.0\\,\\mathrm{cm^{3}}$ of $0.200\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{AgNO_3}$ is mixed with $30.0\\,\\mathrm{cm^{3}}$ of $0.100\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{NaCl}$. After precipitation, the excess $\\mathrm{Ag}^{+}$ requires $10.0\\,\\mathrm{cm^{3}}$ of $0.200\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{SCN^-}$ for complete back-titration. Which reactant was limiting in the precipitation?\n\nSteps:\n1. Initial $\\mathrm{Ag}^{+}$ is 5.00 mmol and $\\mathrm{Cl}^{-}$ is 3.00 mmol.\n2. The remaining $\\mathrm{Ag}^{+}$ is 2.00 mmol from the back-titration.\n3. Thus 3.00 mmol $\\mathrm{Ag}^{+}$ reacted, exactly matching all $\\mathrm{Cl}^{-}$, so $\\mathrm{NaCl}$ was limiting.\n\nChecking the options:\n- A: calls silver nitrate limiting even though $2.00\\,\\mathrm{mmol}$ of silver ion remains after precipitation.\n- B: matches $\\mathrm{NaCl}$.\n- C: treats the back-titrant as a reactant in the original precipitation rather than as a measure of excess silver ion.\n- D: claims exact equivalence while the back-titration directly measures residual $\\mathrm{Ag^+}$.\n- E: misses that $5.00-2.00=3.00\\,\\mathrm{mmol}$ silver ion reacted, exactly the initial chloride amount.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A ($\\mathrm{AgNO_3}$): Calling silver nitrate limiting although $2.00\\,\\mathrm{mmol}$ of silver ions remains after precipitation.\nCorrection: Back titration shows that the remaining amount of $\\mathrm{Ag^+}$ is $2.00\\,\\mathrm{mmol}$.",
+        "solution.commonErrorCauses.1": "Choosing C ($\\mathrm{SCN^-}$): Treating the back titrant as an original precipitation reactant when it only measures excess silver ions.\nCorrection: Back titration shows that the remaining amount of $\\mathrm{Ag^+}$ is $2.00\\,\\mathrm{mmol}$.",
+        "solution.commonErrorCauses.2": "Choosing D (Neither; exact equivalence): Claiming exact equivalence despite the direct measurement of residual $\\mathrm{Ag^+}$ by back titration.\nCorrection: Back titration shows that the remaining amount of $\\mathrm{Ag^+}$ is $2.00\\,\\mathrm{mmol}$.",
+        "solution.commonErrorCauses.3": "Choosing E (The result is inconsistent): Overlooking that $5.00-2.00=3.00\\,\\mathrm{mmol}$ of silver ions reacted, matching the initial amount of chloride.\nCorrection: Back titration shows that the remaining amount of $\\mathrm{Ag^+}$ is $2.00\\,\\mathrm{mmol}$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-79ACA4B7E212-R4",
+      "sourceHash": "54460a93ce2077e79a75022b8db776b2e15a292a71b9bf762f7e7f83dd1f8177",
+      "cn": {
+        "content.title": "混合物含$\\mathrm{Na}_{2}\\mathrm{C}\\mathrm{O}_{3}$和$\\mathrm{Na}\\mathrm{H}\\mathrm{C}\\mathrm{O}_{3}$。加入过量强酸并收集释放的全部$\\mathrm{CO_2}$。一名学生认为这两种固体每摩尔生成等量的$\\mathrm{CO_2}$。",
+        "content.blocks.0.text": "混合物含$\\mathrm{Na}_{2}\\mathrm{C}\\mathrm{O}_{3}$和$\\mathrm{Na}\\mathrm{H}\\mathrm{C}\\mathrm{O}_{3}$。加入过量强酸并收集释放的全部$\\mathrm{CO_2}$。一名学生认为这两种固体每摩尔生成等量的$\\mathrm{CO_2}$。",
+        "content.blocks.1.text": "下列哪种分析正确？",
+        "content.options.0.text": "错误，$\\mathrm{Na}_{2}\\mathrm{C}\\mathrm{O}_{3}$生成两个$\\mathrm{CO_2}$",
+        "content.options.1.text": "错误，$\\mathrm{Na}\\mathrm{H}\\mathrm{C}\\mathrm{O}_{3}$不生成$\\mathrm{CO_2}$",
+        "content.options.2.text": "错误，因为$\\mathrm{CO_2}$不溶",
+        "content.options.3.text": "只有用弱酸才正确",
+        "content.options.4.text": "正确，酸过量时每个化学式单位生成一个$\\mathrm{CO_2}$",
+        "solution.correctSolution": "已知条件:\n- 混合物含$\\mathrm{Na}_{2}\\mathrm{C}\\mathrm{O}_{3}$和$\\mathrm{Na}\\mathrm{H}\\mathrm{C}\\mathrm{O}_{3}$。加入过量强酸并收集释放的全部$\\mathrm{CO_2}$。一名学生认为这两种固体每摩尔生成等量的$\\mathrm{CO_2}$。下列哪种分析正确？\n\n解题步骤:\n1. 酸过量时，$\\mathrm{CO_3^{2-}}$完全质子化，每个碳酸根离子生成一个$\\mathrm{CO_2}$。\n2. $\\mathrm{HCO_3^-}$也使每个碳酸氢根离子生成一个$\\mathrm{CO_2}$。\n3. 因此在题给的酸过量条件下，两种固体每摩尔化学式单位均生成一摩尔$\\mathrm{CO_2}$。\n\n选项核对:\n- A: 将$\\mathrm{Na_2CO_3}$中的两个钠离子误当作两个碳酸根离子，使二氧化碳产量加倍。\n- B: 认为碳酸氢根不生成二氧化碳，但酸会将$\\mathrm{HCO_3^-}$转化为$\\mathrm{CO_2}$和水。\n- C: 以二氧化碳的溶解性质疑题意，但题中已说明收集了全部释放的气体。\n- D: 认为每个碳原子生成一个二氧化碳分子需要弱酸，忽略题给的过量强酸。\n- E: 与正确，酸过量时每个化学式单位生成一个$\\mathrm{CO_2}$相符。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A（错误，$\\mathrm{Na}_{2}\\mathrm{C}\\mathrm{O}_{3}$生成两个$\\mathrm{CO_2}$）：把 $\\mathrm{Na_2CO_3}$ 中两个钠离子误当成两个碳酸根，使二氧化碳产量加倍。\n修正：每个 $\\mathrm{HCO_3^-}$ 也会生成一个 $\\mathrm{CO_2}$。",
+        "solution.commonErrorCauses.1": "选择 B（错误，$\\mathrm{Na}\\mathrm{H}\\mathrm{C}\\mathrm{O}_{3}$不生成$\\mathrm{CO_2}$）：认为碳酸氢根不生成二氧化碳，但酸会把 $\\mathrm{HCO_3^-}$ 转化为 $\\mathrm{CO_2}$ 和水。\n修正：每个 $\\mathrm{HCO_3^-}$ 也会生成一个 $\\mathrm{CO_2}$。",
+        "solution.commonErrorCauses.2": "选择 C（错误，因为$\\mathrm{CO_2}$不溶）：用二氧化碳溶解性反驳题干，但题干已说明释放的气体全部收集。\n修正：每个 $\\mathrm{HCO_3^-}$ 也会生成一个 $\\mathrm{CO_2}$。",
+        "solution.commonErrorCauses.3": "选择 D（只有用弱酸才正确）：让一碳生成一二氧化碳的计量关系取决于弱酸，忽略题干给出过量强酸。\n修正：每个 $\\mathrm{HCO_3^-}$ 也会生成一个 $\\mathrm{CO_2}$。"
+      },
+      "en": {
+        "solution.examFocus": "Titration, back titration and mole balance",
+        "solution.reviewGuidance": "Review task: find the unreacted amount by back titration, subtract it from the initial amount and compare with the precipitation stoichiometry. Aim to reconcile the initial, remaining and reacted amounts.",
+        "solution.correctSolution": "Given:\n- A mixture contains $\\mathrm{Na}_{2}\\mathrm{C}\\mathrm{O}_{3}$ and $\\mathrm{Na}\\mathrm{H}\\mathrm{C}\\mathrm{O}_{3}$. Excess strong acid is added and all released $\\mathrm{CO_2}$ is collected. A student assumes each mole of either solid produces the same amount of $\\mathrm{CO_2}$. Which diagnosis is correct?\n\nSteps:\n1. With excess acid, $\\mathrm{CO_3^{2-}}$ is fully protonated to one $\\mathrm{CO_2}$ per carbonate ion.\n2. $\\mathrm{HCO_3^-}$ also gives one $\\mathrm{CO_2}$ per hydrogencarbonate ion.\n3. Thus each mole of either formula unit produces one mole of $\\mathrm{CO_2}$ under the stated excess-acid condition.\n\nChecking the options:\n- A: counts the two sodium ions in $\\mathrm{Na_2CO_3}$ as two carbonate ions and doubles its carbon-dioxide yield.\n- B: claims hydrogencarbonate gives no carbon dioxide even though acid converts $\\mathrm{HCO_3^-}$ to $\\mathrm{CO_2}$ and water.\n- C: uses carbon-dioxide solubility to contradict a problem that states all released gas is collected.\n- D: makes the one-carbon-to-one-carbon-dioxide stoichiometry depend on weak acid despite the stated excess strong acid.\n- E: matches Correct: each formula unit gives one $\\mathrm{CO_2}$ with excess acid.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A (Incorrect: $\\mathrm{Na}_{2}\\mathrm{C}\\mathrm{O}_{3}$ gives two $\\mathrm{CO_2}$): Counting the two sodium ions in $\\mathrm{Na_2CO_3}$ as two carbonate ions doubles the carbon dioxide yield.\nCorrection: Each $\\mathrm{HCO_3^-}$ also gives one $\\mathrm{CO_2}$.",
+        "solution.commonErrorCauses.1": "Choosing B (Incorrect: $\\mathrm{Na}\\mathrm{H}\\mathrm{C}\\mathrm{O}_{3}$ gives no $\\mathrm{CO_2}$): Claiming hydrogencarbonate releases no carbon dioxide although acid converts $\\mathrm{HCO_3^-}$ into $\\mathrm{CO_2}$ and water.\nCorrection: Each $\\mathrm{HCO_3^-}$ also gives one $\\mathrm{CO_2}$.",
+        "solution.commonErrorCauses.2": "Choosing C (Incorrect because $\\mathrm{CO_2}$ is insoluble): Invoking carbon dioxide solubility despite the stated collection of all gas released.\nCorrection: Each $\\mathrm{HCO_3^-}$ also gives one $\\mathrm{CO_2}$.",
+        "solution.commonErrorCauses.3": "Choosing D (Correct only if the acid is weak): Making the one-carbon-to-one-carbon-dioxide ratio depend on weak acid overlooks the stated excess strong acid.\nCorrection: Each $\\mathrm{HCO_3^-}$ also gives one $\\mathrm{CO_2}$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-81058BED8D1E-R4",
+      "sourceHash": "382c070fa9ac987bd8d1abc5e6f0ce3abcc7defc3ab102a9239d526665052505",
+      "cn": {
+        "content.title": "向硫酸铜(II)水溶液先通入$5.0\\,\\mathrm{A}$的电流，持续$10.0\\,\\mathrm{min}$，再通入$8.0\\,\\mathrm{A}$的电流，持续$5.0\\,\\mathrm{min}$。铜由$\\mathrm{Cu}^{2+}$析出。",
+        "content.blocks.0.text": "向硫酸铜(II)水溶液先通入$5.0\\,\\mathrm{A}$的电流，持续$10.0\\,\\mathrm{min}$，再通入$8.0\\,\\mathrm{A}$的电流，持续$5.0\\,\\mathrm{min}$。铜由$\\mathrm{Cu}^{2+}$析出。",
+        "content.blocks.1.text": "析出的铜质量是多少？取$F=96500\\,\\mathrm{C\\,mol^{-1}}$和$A_r(\\mathrm{Cu})=63.5$。",
+        "solution.correctSolution": "已知条件:\n- 向硫酸铜(II)水溶液先通入$5.0\\,\\mathrm{A}$的电流，持续$10.0\\,\\mathrm{min}$，再通入$8.0\\,\\mathrm{A}$的电流，持续$5.0\\,\\mathrm{min}$。铜由$\\mathrm{Cu}^{2+}$析出。析出的铜质量是多少？取$F=96500\\,\\mathrm{C\\,mol^{-1}}$和$A_r(\\mathrm{Cu})=63.5$。\n\n解题步骤:\n1. 总电荷量为$Q=5.0\\times600+8.0\\times300=5400\\,\\mathrm{C}$。\n2. 电子的物质的量为$Q/F$，每析出一摩尔铜需要两摩尔电子。\n3. 因此$n(\\mathrm{Cu})=Q/(2F)$，质量为$n(\\mathrm{Cu})M_r(\\mathrm{Cu})=1.78\\,\\mathrm{g}$。\n\n选项核对:\n- A: 与$1.78\\,\\mathrm{g}$相符。\n- B: 将铜的物质的量连续除以 2 两次，相当于认为每个$\\mathrm{Cu}^{2+}$离子需要四个电子。\n- C: 采用$0.020\\,\\mathrm{mol}$的铜量，因而没有用完题给的$5400\\,\\mathrm{C}$电荷量。\n- D: 将铜的物质的量取为$0.040\\,\\mathrm{mol}$，与通过的总电荷量和涉及两个电子的半反应均不符。\n- E: 漏掉$\\mathrm{Cu}^{2+}+2e^-\\rightarrow Cu$中的因子 2，使析出质量加倍。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Electrode reactions, electron stoichiometry and electrolysis products",
+        "solution.reviewGuidance": "Write $Q=It$, convert charge to moles of electrons, use the half-equation to find the product and apply its molar mass. Keep charge, electron amount, electrode product and limiting ion consistent.",
+        "solution.correctSolution": "Given:\n- A current of $5.0\\,\\mathrm{A}$ passes through aqueous copper(II) sulfate for $10.0\\,\\mathrm{min}$, then $8.0\\,\\mathrm{A}$ passes for $5.0\\,\\mathrm{min}$. Copper is deposited from $\\mathrm{Cu}^{2+}$. What mass of copper is deposited? Use $F=96500\\,\\mathrm{C\\,mol^{-1}}$ and $A_r(\\mathrm{Cu})=63.5$.\n\nSteps:\n1. The total charge is $Q=5.0\\times600+8.0\\times300=5400\\,\\mathrm{C}$.\n2. The amount of electrons is $Q/F$, and depositing one mole of copper requires two moles of electrons.\n3. Therefore $n(\\mathrm{Cu})=Q/(2F)$ and the mass is $n(\\mathrm{Cu})M_r(\\mathrm{Cu})=1.78\\,\\mathrm{g}$.\n\nChecking the options:\n- A: matches $1.78\\,\\mathrm{g}$.\n- B: divides the copper amount by two twice, as if each $\\mathrm{Cu}^{2+}$ ion required four electrons.\n- C: uses $0.020\\,\\mathrm{mol}$ of copper and therefore discards part of the stated $5400\\,\\mathrm{C}$ charge.\n- D: uses a copper amount of $0.040\\,\\mathrm{mol}$, which is incompatible with both the delivered charge and the two-electron half-equation.\n- E: omits the factor of two in $\\mathrm{Cu}^{2+}+2e^-\\rightarrow Cu$ and so doubles the deposited mass.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B ($0.89\\,\\mathrm{g}$): Dividing the copper amount by 2 twice assumes each $\\mathrm{Cu}^{2+}$ needs 4 electrons.\nCorrection: Use $Q/F$ to find the amount of electrons. Depositing $1\\,\\mathrm{mol}$ of copper requires $2\\,\\mathrm{mol}$ of electrons.",
+        "solution.commonErrorCauses.1": "Choosing C ($1.27\\,\\mathrm{g}$): Using $0.020\\,\\mathrm{mol}$ of copper leaves part of the stated charge of $5400\\,\\mathrm{C}$ unaccounted for.\nCorrection: Use $Q/F$ to find the amount of electrons. Depositing $1\\,\\mathrm{mol}$ of copper requires $2\\,\\mathrm{mol}$ of electrons.",
+        "solution.commonErrorCauses.2": "Choosing D ($2.54\\,\\mathrm{g}$): Using $0.040\\,\\mathrm{mol}$ of copper conflicts with both the total charge and the half-equation requiring 2 electrons per copper ion.\nCorrection: Use $Q/F$ to find the amount of electrons. Depositing $1\\,\\mathrm{mol}$ of copper requires $2\\,\\mathrm{mol}$ of electrons.",
+        "solution.commonErrorCauses.3": "Choosing E ($3.56\\,\\mathrm{g}$): Omitting the electron coefficient 2 in $\\mathrm{Cu}^{2+}+2e^-\\rightarrow Cu$ doubles the deposited mass.\nCorrection: Use $Q/F$ to find the amount of electrons. Depositing $1\\,\\mathrm{mol}$ of copper requires $2\\,\\mathrm{mol}$ of electrons."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-8775DD5DDC8B-R4",
+      "sourceHash": "6e4e47734dc7f09d5a5502c42b0497b03fc0c80c99868d699082d7cc41834b09",
+      "cn": {
+        "content.title": "将$50.0\\,\\mathrm{cm^{3}}$的$0.100\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{Ca}\\mathrm{Cl}_{2}$与$50.0\\,\\mathrm{cm^{3}}$的$0.100\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{NaCl}$混合，再加入过量$\\mathrm{AgNO_3}$。",
+        "content.blocks.0.text": "将$50.0\\,\\mathrm{cm^{3}}$的$0.100\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{Ca}\\mathrm{Cl}_{2}$与$50.0\\,\\mathrm{cm^{3}}$的$0.100\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{NaCl}$混合，再加入过量$\\mathrm{AgNO_3}$。",
+        "content.blocks.1.text": "有多少摩尔$\\mathrm{Ag}\\mathrm{Cl}$沉淀析出？",
+        "solution.correctSolution": "已知条件:\n- 将$50.0\\,\\mathrm{cm^{3}}$的$0.100\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{Ca}\\mathrm{Cl}_{2}$与$50.0\\,\\mathrm{cm^{3}}$的$0.100\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{NaCl}$混合，再加入过量$\\mathrm{AgNO_3}$。有多少摩尔$\\mathrm{Ag}\\mathrm{Cl}$沉淀析出？\n\n解题步骤:\n1. $0.0050\\,\\mathrm{mol}$的$\\mathrm{CaCl_2}$提供$0.0100\\,\\mathrm{mol}$氯离子。\n2. $0.0050\\,\\mathrm{mol}$的$\\mathrm{NaCl}$另提供$0.0050\\,\\mathrm{mol}$氯离子。\n3. 共有$0.0150\\,\\mathrm{mol}$氯离子，可生成等物质的量的$\\mathrm{AgCl}$沉淀。\n\n选项核对:\n- A: 两份$0.0050\\,\\mathrm{mol}$的盐只计一份，忽略氯离子的化学计量数。\n- B: 将两份氯离子的量取平均而非相加。\n- C: 计入氯化钙中的两个氯离子，却漏掉氯化钠提供的氯离子。\n- D: 与$0.0150$相符。\n- E: 在实际存在的$0.0150\\,\\mathrm{mol}$氯离子之外又加了一个当量。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Electron transfer and product identification in redox reactions",
+        "solution.reviewGuidance": "Identify the electron count for oxidation or reduction of each species before assessing current efficiency or competing cathode reactions. Identify which half-reactions use the current and calculate the useful product fraction.",
+        "solution.correctSolution": "Given:\n- $50.0\\,\\mathrm{cm^{3}}$ of $0.100\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{Ca}\\mathrm{Cl}_{2}$ and $50.0\\,\\mathrm{cm^{3}}$ of $0.100\\,\\mathrm{mol}\\,dm^{-3}\\,\\mathrm{NaCl}$ are mixed, then excess $\\mathrm{AgNO_3}$ is added. How many moles of $\\mathrm{Ag}\\mathrm{Cl}$ precipitate?\n\nSteps:\n1. $0.0050\\,\\mathrm{mol}$ of $\\mathrm{CaCl_2}$ supplies $0.0100\\,\\mathrm{mol}$ of chloride ions.\n2. $0.0050\\,\\mathrm{mol}$ of $\\mathrm{NaCl}$ supplies another $0.0050\\,\\mathrm{mol}$ of chloride ions.\n3. The total is $0.0150\\,\\mathrm{mol}$ of chloride ions, which precipitates the same amount of $\\mathrm{AgCl}$.\n\nChecking the options:\n- A: counts only one of the two $0.0050\\,\\mathrm{mol}$ salt samples and ignores chloride stoichiometry.\n- B: averages the two chloride contributions instead of adding them.\n- C: counts the two chlorides from calcium chloride but omits the chloride from sodium chloride.\n- D: matches $0.0150$.\n- E: adds an extra chloride equivalent beyond the $0.0150\\,\\mathrm{mol}$ actually present.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A ($0.0050$): Counting only one of the two $0.0050\\,\\mathrm{mol}$ salt samples and ignoring chloride stoichiometry.\nCorrection: $0.0050\\,\\mathrm{mol}$ of $\\mathrm{NaCl}$ supplies a further $0.0050\\,\\mathrm{mol}$ of chloride ions.",
+        "solution.commonErrorCauses.1": "Choosing B ($0.0075$): Averaging the two chloride contributions instead of adding them.\nCorrection: $0.0050\\,\\mathrm{mol}$ of $\\mathrm{NaCl}$ supplies a further $0.0050\\,\\mathrm{mol}$ of chloride ions.",
+        "solution.commonErrorCauses.2": "Choosing C ($0.0100$): Counting both chlorides from calcium chloride but omitting that from sodium chloride.\nCorrection: $0.0050\\,\\mathrm{mol}$ of $\\mathrm{NaCl}$ supplies a further $0.0050\\,\\mathrm{mol}$ of chloride ions.",
+        "solution.commonErrorCauses.3": "Choosing E ($0.0200$): Adding an extra equivalent beyond the actual $0.0150\\,\\mathrm{mol}$ of chloride ions.\nCorrection: $0.0050\\,\\mathrm{mol}$ of $\\mathrm{NaCl}$ supplies a further $0.0050\\,\\mathrm{mol}$ of chloride ions."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-87922A38C422-R4",
+      "sourceHash": "5ff99b3ace4a6671618cea03b7b19ea7d4c0990b67bcd14ca2adac5e62497627",
+      "cn": {
+        "content.title": "将图示烯烃样品与氢气接触。转化率为$80\\%$，没有其他反应发生。共消耗多少摩尔$\\mathrm{H_2}$？",
+        "content.blocks.0.text": "将图示烯烃样品与氢气接触。转化率为$80\\%$，没有其他反应发生。共消耗多少摩尔$\\mathrm{H_2}$？",
+        "content.blocks.1.alt": "显示题目所需装置、结构或数据的化学示意图。",
+        "solution.correctSolution": "已知条件:\n- 将$0.50\\,\\mathrm{mol}$含有一个$\\mathrm{C{=}C}$键的烯烃与氢气接触。转化率为$80\\%$，没有其他反应发生。共消耗多少摩尔$\\mathrm{H}_{2}$？\n\n解题步骤:\n1. 每个发生反应的$\\mathrm{C{=}C}$键消耗一个$\\mathrm{H}_{2}$分子。\n2. 只有$0.50 \\times 0.80=0.40$ mol 烯烃参与反应。\n3. 因此消耗了$0.40\\,\\mathrm{mol}$的$\\mathrm{H}_{2}$。\n\n选项核对:\n- A: 使用了未转化的$20\\%$烯烃，而非实际反应的$80\\%$。\n- B: 与$0.40$相符。\n- C: 将反应的烯烃量减半，尽管一个双键消耗一个氢分子。\n- D: 假设完全转化，使用了全部$0.50\\,\\mathrm{mol}$烯烃。\n- E: 将百分数$80\\%$直接写成$0.80\\,\\mathrm{mol}$，没有乘以初始量。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Bond energies, enthalpy changes and uncertainty calculations",
+        "solution.reviewGuidance": "List every bond broken and formed using the stoichiometric coefficients, then substitute into $\\Delta H=\\Sigma E_{broken}-\\Sigma E_{formed}$. Check the enthalpy sign, bond counts and uncertainty multipliers against the list.",
+        "solution.correctSolution": "Given:\n- $0.50\\,\\mathrm{mol}$ of an alkene containing one $\\mathrm{C{=}C}$ bond is exposed to hydrogen. Conversion is $80\\%$ and no other reaction occurs. How many moles of $\\mathrm{H}_{2}$ are consumed?\n\nSteps:\n1. Each reacting $\\mathrm{C{=}C}$ bond consumes one $\\mathrm{H}_{2}$ molecule.\n2. Only $0.50 \\times 0.80=0.40$ mol of alkene reacts.\n3. Therefore $0.40\\,\\mathrm{mol}$ of $\\mathrm{H}_{2}$ is consumed.\n\nChecking the options:\n- A: uses the unconverted $20\\%$ of the alkene instead of the $80\\%$ that reacts.\n- B: matches $0.40$.\n- C: halves the reacting alkene amount even though one double bond consumes one molecule of hydrogen.\n- D: assumes complete conversion and uses all $0.50\\,\\mathrm{mol}$ of alkene.\n- E: copies the percentage $80\\%$ as $0.80\\,\\mathrm{mol}$ without multiplying by the initial amount.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A ($0.10$): Using the unreacted $20\\%$ of alkene instead of the $80\\%$ that reacts.\nCorrection: The amount of alkene that reacts is $0.50\\times0.80=0.40\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.1": "Choosing C ($0.20$): Halving the reacting alkene amount again ignores that each double bond consumes one hydrogen molecule.\nCorrection: The amount of alkene that reacts is $0.50\\times0.80=0.40\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.2": "Choosing D ($0.50$): Assuming full conversion and using all $0.50\\,\\mathrm{mol}$ of alkene.\nCorrection: The amount of alkene that reacts is $0.50\\times0.80=0.40\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.3": "Choosing E ($0.80$): Writing the percentage $80\\%$ directly as $0.80\\,\\mathrm{mol}$ without multiplying by the initial amount.\nCorrection: The amount of alkene that reacts is $0.50\\times0.80=0.40\\,\\mathrm{mol}$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-89FD195BB370-R4",
+      "sourceHash": "df37587d2c6f712a3743fbee8dd3260c769487d798f58ac97f7e09fe9fd9c834",
+      "cn": {
+        "content.title": "图中概括了两条生产路线。哪种说法一定成立？",
+        "content.blocks.0.text": "图中概括了两条生产路线。哪种说法一定成立？",
+        "content.blocks.1.alt": "显示题目所需装置、结构或数据的化学示意图。",
+        "content.options.0.text": "Q 的产率更高，所以原子经济性更高",
+        "content.options.1.text": "P 的百分产率更高",
+        "content.options.2.text": "缺少价格和加工成本，现有数据不足以比较总经济价值",
+        "content.options.3.text": "回收改变了 Q 的化学计量原子经济性",
+        "content.options.4.text": "无论如何定义废物，P 的废物一定更少",
+        "solution.correctSolution": "已知条件:\n- 路线$P$的产率为$80\\%$，每批原料可生成$20\\,\\mathrm{kg}$可出售的副产物，原料用量为$100\\,\\mathrm{kg}$。路线$Q$的产率为$90\\%$，但要使用$30\\,\\mathrm{kg}$过量试剂，其中$80\\%$可原样回收。哪种说法一定成立？\n\n解题步骤:\n1. 产率、原子经济性、回收率和经济价值衡量的是不同方面。\n2. 可出售的副产物和回收的试剂会影响成本和废物量，但比较经济价值还需要价格和回收成本。\n3. 仅凭题给的百分数无法得出普遍适用的排序。\n\n选项核对:\n- A: 将较高的实测产率等同于较高的原子经济性，而原子经济性由配平方程式决定。\n- B: 颠倒了题给的产率，百分产率较高的是路线 Q 而非 P。\n- C: 与缺少价格和加工成本，现有数据不足以比较总经济价值相符。\n- D: 认为回收会改变化学计量原子经济性，但回收影响的是工艺废物和成本，并不改变配平方程式。\n- E: 从一种可出售副产物的数据推断出适用于所有废物定义的结论。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A（Q 的产率更高，所以原子经济性更高）：把较高的实测产率等同于较高原子经济性；原子经济性应由配平方程计算。\n修正：可出售副产物和回收试剂只说明成本与废物可能变化，经济排序仍需要价格和回收成本。",
+        "solution.commonErrorCauses.1": "选择 B（P 的百分产率更高）：倒置了题干产率，实际是路线 Q 而不是 P 的百分产率更高。\n修正：可出售副产物和回收试剂只说明成本与废物可能变化，经济排序仍需要价格和回收成本。",
+        "solution.commonErrorCauses.2": "选择 D（回收改变了 Q 的化学计量原子经济性）：误认为回收会改变由化学计量决定的原子经济性；回收只影响过程废物和成本。\n修正：可出售副产物和回收试剂只说明成本与废物可能变化，经济排序仍需要价格和回收成本。",
+        "solution.commonErrorCauses.3": "选择 E（无论如何定义废物，P 的废物一定更少）：从一个可出售副产物的数据推出适用于所有废物定义的普遍结论。\n修正：可出售副产物和回收试剂只说明成本与废物可能变化，经济排序仍需要价格和回收成本。"
+      },
+      "en": {
+        "solution.examFocus": "Industrial routes, yields, recycling and resource efficiency",
+        "solution.reviewGuidance": "Calculate each route separately, allowing for step yields or the single recycling pass permitted, then compare amounts of the same final product. Distinguish percentage yield, atom economy, recovery rate and economic value.",
+        "solution.correctSolution": "Given:\n- Route $P$ has $80\\%$ yield and produces $20\\,\\mathrm{kg}$ of a saleable by-product per $100\\,\\mathrm{kg}$ feed. Route $Q$ has $90\\%$ yield but consumes $30\\,\\mathrm{kg}$ of excess reagent, of which $80\\%$ is recovered unchanged. Which statement is necessarily valid?\n\nSteps:\n1. Yield, atom economy, recovery and economic value measure different things.\n2. A saleable by-product and a recovered reagent affect costs and waste but need prices and recovery costs for an economic ranking.\n3. No universal ranking follows from the stated percentages alone.\n\nChecking the options:\n- A: equates a higher measured yield with higher atom economy, although atom economy comes from the balanced equation.\n- B: reverses the stated yields: route Q, not route P, has the higher percentage yield.\n- C: matches The data are insufficient to rank total economic value without prices and processing costs.\n- D: claims recovery changes stoichiometric atom economy even though it changes process waste and cost rather than the balanced equation.\n- E: turns one saleable by-product figure into a universal claim about every possible definition of waste.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A (Q has the higher atom economy because its yield is higher): Equating higher measured yield with higher atom economy, which is calculated from the balanced equation.\nCorrection: Saleable by-products and recovered reagents can affect costs and waste. Economic comparison still requires prices and recovery costs.",
+        "solution.commonErrorCauses.1": "Choosing B (P has the higher percentage yield): Reversing the stated yields. Route Q has the higher percentage yield.\nCorrection: Saleable by-products and recovered reagents can affect costs and waste. Economic comparison still requires prices and recovery costs.",
+        "solution.commonErrorCauses.2": "Choosing D (Recovery changes Q's stoichiometric atom economy): Assuming recovery changes stoichiometric atom economy. It affects process waste and costs only.\nCorrection: Saleable by-products and recovered reagents can affect costs and waste. Economic comparison still requires prices and recovery costs.",
+        "solution.commonErrorCauses.3": "Choosing E (P must produce less waste in every definition): Generalising one saleable by-product figure to every definition of waste.\nCorrection: Saleable by-products and recovered reagents can affect costs and waste. Economic comparison still requires prices and recovery costs."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-8C0F159CA1B5-R4",
+      "sourceHash": "7d88278e8db8aae0005978ba206f50669a16d2c3712200092aadd4adab2b82dd",
+      "cn": {
+        "content.title": "图中显示了反应$X$释放的热量如何驱动反应$Y$。所需的最低传热效率是多少？",
+        "content.blocks.0.text": "图中显示了反应$X$释放的热量如何驱动反应$Y$。所需的最低传热效率是多少？",
+        "content.blocks.1.alt": "显示题目所需装置、结构或数据的化学示意图。",
+        "solution.correctSolution": "已知条件:\n- 反应 X 每摩尔释放$500\\,\\mathrm{kJ}$热量，其中有效热量驱动反应 Y。反应 Y 每摩尔需要$300\\,\\mathrm{kJ}$热量。每摩尔 Y 使用一摩尔 X。所需的最低传热效率是多少？\n\n解题步骤:\n1. 效率为$\\eta$时，X 提供的有效热量为$500\\eta\\,\\mathrm{kJ}$。\n2. 这一数值至少应为$300\\,\\mathrm{kJ}$。\n3. 因此$\\eta\\ge 300/500=60\\%$。\n\n选项核对:\n- A: 采用未利用的比例$(500-300)/500$，而非向反应 Y 供能所需的有效比例。\n- B: 与$60\\%$相符。\n- C: 未与$300\\,\\mathrm{kJ}$比较就认为释放能量的一半已足够。\n- D: 用传热后的剩余能量作分母，而非释放的$500\\,\\mathrm{kJ}$。\n- E: 已求得准确的最低效率，却又加入不必要的安全余量。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Energy transfer, efficiency and calorimetry",
+        "solution.reviewGuidance": "Distinguish total energy released from useful energy absorbed. Retain units throughout $Q=mc\\Delta T$ or efficiency calculations. Match each percentage to the correct energy transfer.",
+        "solution.correctSolution": "Given:\n- Reaction X releases $500\\,\\mathrm{kJ}$ per mole. Its useful heat drives reaction Y, which requires $300\\,\\mathrm{kJ}$ per mole. One mole of X is used for each mole of Y. What minimum heat-transfer efficiency is required?\n\nSteps:\n1. At efficiency $\\eta$, useful heat from X is $500\\eta\\,\\mathrm{kJ}$.\n2. This must be at least $300\\,\\mathrm{kJ}$.\n3. Therefore $\\eta\\ge 300/500=60\\%$.\n\nChecking the options:\n- A: uses the unused fraction $(500-300)/500$ instead of the useful fraction needed to supply reaction Y.\n- B: matches $60\\%$.\n- C: assumes half the released energy is sufficient without comparing it with $300\\,\\mathrm{kJ}$.\n- D: divides by the post-transfer remainder rather than by the $500\\,\\mathrm{kJ}$ released.\n- E: adds an unnecessary safety margin after the exact minimum efficiency has already been found.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A ($40\\%$): Using the unused fraction $(500-300)/500$ instead of the useful fraction required by reaction Y.\nCorrection: The useful energy transferred to Y must be at least $300\\,\\mathrm{kJ}$.",
+        "solution.commonErrorCauses.1": "Choosing C ($50\\%$): Assuming half the energy suffices without comparing it with the required $300\\,\\mathrm{kJ}$.\nCorrection: The useful energy transferred to Y must be at least $300\\,\\mathrm{kJ}$.",
+        "solution.commonErrorCauses.2": "Choosing D ($67\\%$): Using the remainder after transfer as the denominator instead of the $500\\,\\mathrm{kJ}$ released.\nCorrection: The useful energy transferred to Y must be at least $300\\,\\mathrm{kJ}$.",
+        "solution.commonErrorCauses.3": "Choosing E ($80\\%$): Adding a safety margin to the theoretical minimum gives a value above the minimum.\nCorrection: The useful energy transferred to Y must be at least $300\\,\\mathrm{kJ}$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-8C46483AF1FA-R4",
+      "sourceHash": "f53deb977b49b7c6a44d844803b38fdb7943a2d0993dc9282d6c49cb561c816a",
+      "cn": {
+        "content.title": "有两摩尔支链分子，每个分子含三个$-\\mathrm{OH}$位点和一个$-\\mathrm{COOH}$位点。某试剂使三分之二的$-\\mathrm{OH}$位点和一半的$-\\mathrm{COOH}$位点封端，每摩尔被封端的位点消耗一摩尔试剂。",
+        "content.blocks.0.text": "有两摩尔支链分子，每个分子含三个$-\\mathrm{OH}$位点和一个$-\\mathrm{COOH}$位点。某试剂使三分之二的$-\\mathrm{OH}$位点和一半的$-\\mathrm{COOH}$位点封端，每摩尔被封端的位点消耗一摩尔试剂。",
+        "content.blocks.1.text": "消耗了多少摩尔试剂？",
+        "solution.correctSolution": "已知条件:\n- 有两摩尔支链分子，每个分子含三个$-\\mathrm{OH}$位点和一个$-\\mathrm{COOH}$位点。某试剂使三分之二的$-\\mathrm{OH}$位点和一半的$-\\mathrm{COOH}$位点封端，每摩尔被封端的位点消耗一摩尔试剂。消耗了多少摩尔试剂？\n\n解题步骤:\n1. 共有$6\\,\\mathrm{mol}$的$-\\mathrm{OH}$位点，其中三分之二被封端，即$4\\,\\mathrm{mol}$。\n2. 共有$2\\,\\mathrm{mol}$的$-\\mathrm{COOH}$位点，其中一半被封端，即$1\\,\\mathrm{mol}$。\n3. 试剂的总物质的量为$5\\,\\mathrm{mol}$。\n\n选项核对:\n- A: 与$5$相符。\n- B: 每个分子只计一个封端位点，忽略其他官能团的反应比例。\n- C: 计入四个封端的醇羟基，漏掉一个封端的羧基。\n- D: 把六个醇羟基都计为已封端，忽略三分之二的比例。\n- E: 将全部原始官能团位点相加，而非只计入被封端的部分。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Alkene reactions and functional group stoichiometry",
+        "solution.reviewGuidance": "Review task: count the functional groups that actually react, then apply stoichiometry only to the converted fraction. Aim to distinguish reaction sites, molecule counts and percentage conversion.",
+        "solution.correctSolution": "Given:\n- Two moles of a branched molecule each contain three $-\\mathrm{OH}$ sites and one $-\\mathrm{COOH}$ site. A reagent caps two-thirds of the $-\\mathrm{OH}$ sites and half of the $-\\mathrm{COOH}$ sites, using one mole of reagent per capped site. How many moles of reagent are used?\n\nSteps:\n1. There are $6\\,\\mathrm{mol}$ of $-\\mathrm{OH}$ sites, of which two-thirds gives $4\\,\\mathrm{mol}$ capped.\n2. There are $2\\,\\mathrm{mol}$ of $-\\mathrm{COOH}$ sites, of which half gives $1\\,\\mathrm{mol}$ capped.\n3. The total reagent amount is $5\\,\\mathrm{mol}$.\n\nChecking the options:\n- A: matches $5$.\n- B: caps only one site per molecule and ignores the stated fractions for the other functional groups.\n- C: counts the four capped alcohol sites but omits the one capped carboxyl site.\n- D: counts all six alcohol sites as capped and ignores the two-thirds fraction.\n- E: adds all original functional-group sites instead of only the capped fractions.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B ($3$): Counting only one capped site per molecule ignores the fractions specified for the other groups.\nCorrection: There are $2\\,\\mathrm{mol}$ of carboxyl sites. Half are capped, giving $1\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.1": "Choosing C ($4$): Counting four capped alcohol sites but omitting one capped carboxyl site.\nCorrection: There are $2\\,\\mathrm{mol}$ of carboxyl sites. Half are capped, giving $1\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.2": "Choosing D ($6$): Counting all six alcohol groups as capped overlooks the two-thirds fraction.\nCorrection: There are $2\\,\\mathrm{mol}$ of carboxyl sites. Half are capped, giving $1\\,\\mathrm{mol}$.",
+        "solution.commonErrorCauses.3": "Choosing E ($7$): Adding all original functional group sites instead of just the fractions capped.\nCorrection: There are $2\\,\\mathrm{mol}$ of carboxyl sites. Half are capped, giving $1\\,\\mathrm{mol}$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-8E17E1E23173-R4",
+      "sourceHash": "ac4d4f84925791a4f717891eed99173225e5da72ca2524932479c5cc97a0d72d",
+      "cn": {
+        "content.title": "图中比较了色谱板应有的旋转方式和学生的实际操作。按照正确的坐标约定，主要错误是什么？",
+        "content.blocks.0.text": "图中比较了色谱板应有的旋转方式和学生的实际操作。按照正确的坐标约定，主要错误是什么？",
+        "content.blocks.1.alt": "显示题目所需装置、结构或数据的化学示意图。",
+        "content.options.0.text": "第一次展开的所有位移都变为零",
+        "content.options.1.text": "斑点数一定翻倍",
+        "content.options.2.text": "第一和第二坐标必定互换",
+        "content.options.3.text": "所有 Rf 值都大于 1",
+        "content.options.4.text": "第二次展开方向发生镜像反转，重建的第二坐标方向错误",
+        "solution.correctSolution": "已知条件:\n- 两次色谱展开之间，色谱板本应逆时针旋转$90^{\\circ}$，但一名学生顺时针旋转了色谱板，未修正方向就画出了预期结果。按照正确的坐标约定，主要错误是什么？\n\n解题步骤:\n1. 第一次展开后，斑点在实际色谱板上的位置不变。\n2. 反向旋转会使第二种溶剂对应的坐标轴方向反转。\n3. 因此，按原定坐标轴绘图时应将第二次展开方向镜像反转，并非所有坐标都要互换。\n\n选项核对:\n- A: 认为第一次展开的位移消失，实际上斑点仍保留第一次展开后在板上的位置。\n- B: 改变了斑点数量，单靠旋转无法做到这一点。\n- C: 把反向旋转当作所有坐标互换，实际是第二次展开方向的镜像反转。\n- D: 认为所有$R_f$值都大于一，这与方向错误无关，实际上也不可能。\n- E: 与第二次展开方向发生镜像反转，重建的第二坐标方向错误相符。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A（第一次展开的所有位移都变为零）：认为第一次展开位移消失，但斑点在板上仍保留第一次展开的位置。\n修正：反向旋转会反转第二次展开坐标轴的方向。",
+        "solution.commonErrorCauses.1": "选择 B（斑点数一定翻倍）：改变斑点数量，而仅改变旋转方向不会产生或消除斑点。\n修正：反向旋转会反转第二次展开坐标轴的方向。",
+        "solution.commonErrorCauses.2": "选择 C（第一和第二坐标必定互换）：把反向旋转一概当成坐标互换；它实际改变的是第二次展开轴的方向。\n修正：反向旋转会反转第二次展开坐标轴的方向。",
+        "solution.commonErrorCauses.3": "选择 D（所有 Rf 值都大于 1）：声称所有 $R_f$ 都大于 1，这既与方向错误无关，也不符合 $R_f$ 的物理范围。\n修正：反向旋转会反转第二次展开坐标轴的方向。"
+      },
+      "en": {
+        "solution.examFocus": "Coordinates, co-migration and component identification in two-dimensional chromatography",
+        "solution.reviewGuidance": "Review task: treat the two solvent developments as independent coordinates and determine overlap or separation along each axis. Aim to distinguish co-migration, separation after decomposition and changes caused by reversing an axis.",
+        "solution.correctSolution": "Given:\n- A plate should be rotated $90^{\\circ}$ anticlockwise between two chromatography runs, but a student rotates it clockwise and then sketches the expected result without correcting the orientation. Relative to the correct coordinate convention, what is the principal error?\n\nSteps:\n1. The first-run positions remain fixed on the physical plate.\n2. Rotating in the opposite sense reverses the orientation chosen for the second-solvent axis.\n3. A sketch using the intended axes must therefore reflect the second-run direction; it is not a universal coordinate swap.\n\nChecking the options:\n- A: claims the first-run displacement vanishes even though the physical spots retain their first-run positions on the plate.\n- B: changes the number of spots, which rotation alone cannot do.\n- C: treats opposite rotation as a universal coordinate swap rather than a reflection of the second-run direction.\n- D: claims all $R_f$ values exceed one, which is unrelated to the orientation error and physically impossible.\n- E: matches The second-run direction is reflected, so the reconstructed second coordinates have the wrong orientation.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A (All first-solvent displacements become zero): Assuming the first displacement vanishes when the spots retain their first-run positions on the plate.\nCorrection: Opposite rotation reverses the direction of the second-run axis.",
+        "solution.commonErrorCauses.1": "Choosing B (The spot numbers must double): Changing the spot count when reversing rotation alone cannot create or remove spots.\nCorrection: Opposite rotation reverses the direction of the second-run axis.",
+        "solution.commonErrorCauses.2": "Choosing C (The first and second coordinates are always interchanged): Treating reverse rotation as a coordinate swap. It reverses the second-run axis.\nCorrection: Opposite rotation reverses the direction of the second-run axis.",
+        "solution.commonErrorCauses.3": "Choosing D (All Rf values become greater than 1): Claiming all $R_f$ exceed 1 is unrelated to orientation and outside the physical range of $R_f$.\nCorrection: Opposite rotation reverses the direction of the second-run axis."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-8F064B68100C-R4",
+      "sourceHash": "b0dad3cdcfc02d49771cb8e72af368f0c33b8f0300913611b7bc45a989be8f73",
+      "cn": {
+        "content.title": "第一次溶剂展开后，在旋转色谱板进行第二次展开前，一种化合物分解成两种产物。",
+        "content.blocks.0.text": "第一次溶剂展开后，在旋转色谱板进行第二次展开前，一种化合物分解成两种产物。",
+        "content.blocks.1.text": "哪种斑点分布最直接地支持这种解释？",
+        "content.options.0.text": "两个斑点位于过原点的对角线上",
+        "content.options.1.text": "原点处有一个斑点",
+        "content.options.2.text": "最终两个斑点在第一种溶剂中的位移相同，在第二种溶剂中的位移不同",
+        "content.options.3.text": "所有斑点的第一坐标都不同",
+        "content.options.4.text": "最终只有一个斑点",
+        "solution.correctSolution": "已知条件:\n- 第一次溶剂展开后，在旋转色谱板进行第二次展开前，一种化合物分解成两种产物。哪种斑点分布最直接地支持这种解释？\n\n解题步骤:\n1. 分解前，原化合物在第一种溶剂中迁移到同一个位置。\n2. 在该处生成的产物具有相同的第一次展开位移。\n3. 第二次展开时它们可以分离，因此第一坐标相同，第二坐标不同。\n\n选项核对:\n- A: 采用对角分布，两次展开的位移都会不同，未保持第一次位移相同。\n- B: 将物质置于原点，忽略已完成的第一次展开。\n- C: 与最终两个斑点在第一种溶剂中的位移相同，在第二种溶剂中的位移不同相符。\n- D: 两种产物的第一坐标不同，但分解发生在第一次展开后。\n- E: 只保留一个斑点，无法说明两种产物已经形成并分离。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A（两个斑点位于过原点的对角线上）：采用对角分布，使第一次和第二次展开位移都改变，而第一次位移本应保持。\n修正：第一次展开后形成的产物会继承相同的第一方向位移。",
+        "solution.commonErrorCauses.1": "选择 B（原点处有一个斑点）：把物质放回原点，忽略已经完成的第一次展开。\n修正：第一次展开后形成的产物会继承相同的第一方向位移。",
+        "solution.commonErrorCauses.2": "选择 D（所有斑点的第一坐标都不同）：两个产物第一坐标不同，但分解只发生在第一次展开之后，它们应继承相同第一位移。\n修正：第一次展开后形成的产物会继承相同的第一方向位移。",
+        "solution.commonErrorCauses.3": "选择 E（最终只有一个斑点）：仍只保留一个斑点，不能说明形成并分离出两个产物。\n修正：第一次展开后形成的产物会继承相同的第一方向位移。"
+      },
+      "en": {
+        "solution.examFocus": "Coordinates, co-migration and component identification in two-dimensional chromatography",
+        "solution.reviewGuidance": "Review task: treat the two solvent developments as independent coordinates and determine overlap or separation along each axis. Aim to distinguish co-migration, separation after decomposition and changes caused by reversing an axis.",
+        "solution.correctSolution": "Given:\n- After the first solvent run, a compound decomposes into two products before the plate is rotated for the second run. Which pattern most directly supports this interpretation?\n\nSteps:\n1. Before decomposition, the original compound travels to one first-solvent position.\n2. Products formed there inherit that same first displacement.\n3. They can then separate during the second run, producing equal first but different second coordinates.\n\nChecking the options:\n- A: uses a diagonal arrangement, which would change both first- and second-solvent displacements rather than preserve the first.\n- B: places the material at the origin and ignores the completed first-solvent movement.\n- C: matches Two final spots with the same first-solvent displacement but different second-solvent displacements.\n- D: gives the products different first coordinates even though decomposition occurs only after the first run.\n- E: keeps a single spot and therefore provides no evidence that two products formed and separated.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A (Two spots on a diagonal through the origin): A diagonal pattern changes both displacements although the first should stay the same.\nCorrection: Products formed after the first run inherit the same first displacement.",
+        "solution.commonErrorCauses.1": "Choosing B (One spot at the origin): Returning the material to the origin ignores the completed first run.\nCorrection: Products formed after the first run inherit the same first displacement.",
+        "solution.commonErrorCauses.2": "Choosing D (All spots with different first coordinates): Giving the products different first coordinates when both inherit the same displacement because decomposition occurs after the first run.\nCorrection: Products formed after the first run inherit the same first displacement.",
+        "solution.commonErrorCauses.3": "Choosing E (A single final spot): A single spot cannot demonstrate formation and separation of two products.\nCorrection: Products formed after the first run inherit the same first displacement."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-8F169E55FD83-R4",
+      "sourceHash": "28343473e0c0a72d02baa03782e13f20a967ea360222fe82ecc16f3cfe06b9e3",
+      "cn": {
+        "content.title": "对于反应$A + 2B \\rightarrow 3C$，初始时有$n(A)=2.0$ mol、$n(B)=3.0$ mol 和$n(C)=0$。反应进行完全。哪组最终物质的量正确？",
+        "content.blocks.0.text": "对于反应$A + 2B \\rightarrow 3C$，初始时有$n(A)=2.0$ mol、$n(B)=3.0$ mol 和$n(C)=0$。反应进行完全。哪组最终物质的量正确？",
+        "solution.correctSolution": "已知条件:\n- 对于反应$A + 2B \\rightarrow 3C$，初始时有$n(A)=2.0$ mol、$n(B)=3.0$ mol 和$n(C)=0$。反应进行完全。哪组最终物质的量正确？\n\n解题步骤:\n1. B 是限量试剂，$3.0\\,\\mathrm{mol}$的 B 对应反应进度$1.5\\,\\mathrm{mol}$。\n2. 这会消耗$1.5\\,\\mathrm{mol}$的 A，生成$4.5\\,\\mathrm{mol}$的 C。\n3. 最终物质的量分别为$A=0.5$、$B=0$和$C=4.5$ mol。\n\n选项核对:\n- A: 消耗全部$2.0\\,\\mathrm{mol}$的 A 和全部$3.0\\,\\mathrm{mol}$的 B，尽管它们的比例不是$1:2$。\n- B: 取反应进度为$1.0\\,\\mathrm{mol}$，在限量试剂 B 用尽前停止反应。\n- C: 将 A 耗尽却留下 B，弄反了限量试剂。\n- D: 与$A=0.5, B=0, C=4.5$相符。\n- E: 只生成$3.0\\,\\mathrm{mol}$的 C，且在反应完全后仍留下 B。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Limiting reagents and mass calculations from equations",
+        "solution.reviewGuidance": "Use the balanced equation to identify the limiting reagent and calculate product or remainder. Check mass conservation and units. Distinguish the final product amount from the initial total, excess reagent amount and theoretical yield.",
+        "solution.correctSolution": "Given:\n- For $A + 2B \\rightarrow 3C$, initially $n(A)=2.0$ mol, $n(B)=3.0$ mol and $n(C)=0$. The reaction goes to completion. Which final amounts are correct?\n\nSteps:\n1. B is limiting: $3.0\\,\\mathrm{mol}$ B supports reaction extent $1.5\\,\\mathrm{mol}$.\n2. This consumes $1.5\\,\\mathrm{mol}$ A and forms $4.5\\,\\mathrm{mol}$ C.\n3. Final amounts are $A=0.5$, $B=0$ and $C=4.5$ mol.\n\nChecking the options:\n- A: uses all $2.0\\,\\mathrm{mol}$ of A and all $3.0\\,\\mathrm{mol}$ of B even though their ratio is not $1:2$.\n- B: uses a reaction extent of $1.0\\,\\mathrm{mol}$ and stops before the limiting B is consumed.\n- C: consumes all A while leaving B, reversing which reactant is limiting.\n- D: matches $A=0.5, B=0, C=4.5$.\n- E: forms only $3.0\\,\\mathrm{mol}$ of C and also leaves B despite the completion condition.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A ($A=0, B=0, C=6.0$): Consuming all $2.0\\,\\mathrm{mol}$ of A and $3.0\\,\\mathrm{mol}$ of B overlooks that their ratio is not $1:2$.\nCorrection: The reaction consumes $1.5\\,\\mathrm{mol}$ of A and forms $4.5\\,\\mathrm{mol}$ of C.",
+        "solution.commonErrorCauses.1": "Choosing B ($A=1.0, B=1.0, C=3.0$): Stopping at an extent of $1.0\\,\\mathrm{mol}$ before limiting reactant B is exhausted.\nCorrection: The reaction consumes $1.5\\,\\mathrm{mol}$ of A and forms $4.5\\,\\mathrm{mol}$ of C.",
+        "solution.commonErrorCauses.2": "Choosing C ($A=0, B=1.0, C=6.0$): Consuming all of A and leaving B reverses the limiting reactant.\nCorrection: The reaction consumes $1.5\\,\\mathrm{mol}$ of A and forms $4.5\\,\\mathrm{mol}$ of C.",
+        "solution.commonErrorCauses.3": "Choosing E ($A=0.5, B=1.0, C=3.0$): Producing only $3.0\\,\\mathrm{mol}$ of C and leaving B despite complete reaction.\nCorrection: The reaction consumes $1.5\\,\\mathrm{mol}$ of A and forms $4.5\\,\\mathrm{mol}$ of C."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-8FC6CCAA1233-R4",
+      "sourceHash": "2ed2279d7181969f511359b90ddd02ece18238fb2cc9ae134b053e6347035d5c",
+      "cn": {
+        "content.title": "二维色谱图中，哪对标出的斑点在溶剂 2 中共同迁移，却被溶剂 1 分开？",
+        "content.blocks.0.text": "二维色谱图中，哪对标出的斑点在溶剂 2 中共同迁移，却被溶剂 1 分开？",
+        "content.blocks.1.alt": "显示题目所需装置、结构或数据的化学示意图。",
+        "content.options.4.text": "没有这样的斑点对",
+        "solution.correctSolution": "已知条件:\n- 二维色谱图上的斑点位于网格坐标 (1,2)、(3,2)、(1,4) 和 (4,5)。第一坐标表示在溶剂 1 中的位移，第二坐标表示在溶剂 2 中的位移。哪对斑点在溶剂 2 中共同迁移，却被溶剂 1 分开？\n\n解题步骤:\n1. 在溶剂 2 中共同迁移意味着第二坐标相同。\n2. 前两个斑点的第二坐标都是 2。\n3. 它们的第一坐标不同，所以溶剂 1 能分开它们。\n\n选项核对:\n- A: 与$(1,2) \\text{ and } (3,2)$相符。\n- B: 选了第一坐标相同的斑点，说明它们在溶剂 1 而非溶剂 2 中共同迁移。\n- C: 所选斑点的第二坐标不同，因此未在溶剂 2 中共同迁移。\n- D: 所选斑点的两组坐标均不同，因此在两种溶剂中都没有共同迁移。\n- E: 否认存在共同迁移，尽管有两个斑点第二坐标相同而第一坐标不同。\n\n结论:\n因此答案为 A。",
+        "solution.commonErrorCauses.3": "选择 E（没有这样的斑点对）：否认共同迁移，但有两个斑点第二坐标相同而第一坐标不同。\n修正：前两个斑点的第二坐标都等于 2。"
+      },
+      "en": {
+        "solution.examFocus": "Coordinates, co-migration and component identification in two-dimensional chromatography",
+        "solution.reviewGuidance": "Review task: treat the two solvent developments as independent coordinates and determine overlap or separation along each axis. Aim to distinguish co-migration, separation after decomposition and changes caused by reversing an axis.",
+        "solution.correctSolution": "Given:\n- A two-dimensional chromatogram has spots at grid positions (1,2), (3,2), (1,4) and (4,5), where the first coordinate is displacement in solvent 1 and the second in solvent 2. Which pair co-migrated in solvent 2 but was separated by solvent 1?\n\nSteps:\n1. Co-migration in solvent 2 means equal second coordinates.\n2. The first two spots both have second coordinate 2.\n3. Their first coordinates differ, so solvent 1 separates them.\n\nChecking the options:\n- A: matches $(1,2) \\text{ and } (3,2)$.\n- B: chooses equal first coordinates, which indicates co-migration in solvent 1 rather than solvent 2.\n- C: pairs spots with different second coordinates, so they did not co-migrate in solvent 2.\n- D: uses a pair whose first and second coordinates both differ, so the spots did not co-migrate in either solvent.\n- E: denies co-migration even though two spots have the same second coordinate and different first coordinates.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Choosing B ($(1,2) \\text{ and } (1,4)$): Equal first coordinates indicate co-migration in solvent 1, not solvent 2.\nCorrection: The first two spots both have second coordinate 2.",
+        "solution.commonErrorCauses.1": "Choosing C ($(3,2) \\text{ and } (4,5)$): Different second coordinates mean the pair did not co-migrate in solvent 2.\nCorrection: The first two spots both have second coordinate 2.",
+        "solution.commonErrorCauses.2": "Choosing D ($(1,4) \\text{ and } (4,5)$): The chosen spots differ in both solvent coordinates.\nCorrection: The first two spots both have second coordinate 2.",
+        "solution.commonErrorCauses.3": "Choosing E (No pair): Denying co-migration despite two spots having equal second and different first coordinates.\nCorrection: The first two spots both have second coordinate 2."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-957B25B706E1-R4",
+      "sourceHash": "52b8141d6e298e9320673f61e02e6f145ea92ccbefaac9f254c951c5ce6c3353",
+      "cn": {
+        "content.title": "在路线$X$中，$\\mathrm{A}+2\\mathrm{B}\\rightarrow\\text{product}$。原料含有$n(\\mathrm{A})=1.0\\,\\mathrm{mol}$和$n(\\mathrm{B})=2.0\\,\\mathrm{mol}$。",
+        "content.blocks.0.text": "在路线$X$中，$\\mathrm{A}+2\\mathrm{B}\\rightarrow\\text{product}$。原料含有$n(\\mathrm{A})=1.0\\,\\mathrm{mol}$和$n(\\mathrm{B})=2.0\\,\\mathrm{mol}$。",
+        "content.blocks.1.text": "在恰好达到限量试剂分界的条件下，哪种说法仍然成立？",
+        "content.options.0.text": "A 过量",
+        "content.options.1.text": "B 过量",
+        "content.options.2.text": "理论产量为零",
+        "content.options.3.text": "反应完全时两种反应物均被耗尽",
+        "content.options.4.text": "百分产率一定为$100\\%$",
+        "solution.correctSolution": "已知条件:\n- 在路线$X$中，$\\mathrm{A}+2\\mathrm{B}\\rightarrow\\text{product}$。原料含有$n(\\mathrm{A})=1.0\\,\\mathrm{mol}$和$n(\\mathrm{B})=2.0\\,\\mathrm{mol}$。在恰好达到限量试剂分界的条件下，哪种说法仍然成立？\n\n解题步骤:\n1. 进料比恰好等于化学计量比$1:2$。\n2. 反应完全时两种反应物都不过量，均被耗尽。\n3. 这决定了理论消耗量，却不能保证实际产率为$100\\%$。\n\n选项核对:\n- A: 认为 A 过量，尽管进料比$1:2$恰好符合方程式。\n- B: 恰好符合化学计量比，却认为 B 过量。\n- C: 两种反应物按所需比例供应，却认为理论产量为零。\n- D: 与反应完全时两种反应物均被耗尽相符。\n- E: 将理论上完全消耗与必定达到$100\\%$的分离产率混为一谈。\n\n结论:\n因此答案为 D。",
+        "solution.commonErrorCauses.0": "选择 A（A 过量）：把 A 判为过量，但进料比 $1:2$ 与方程的化学计量比完全一致。\n修正：反应完全时两种反应物都按化学计量比耗尽，没有过量试剂。",
+        "solution.commonErrorCauses.1": "选择 B（B 过量）：在恰好达到化学计量边界时仍把 B 判为过量。\n修正：反应完全时两种反应物都按化学计量比耗尽，没有过量试剂。",
+        "solution.commonErrorCauses.2": "选择 C（理论产量为零）：把理论产率判为零，但两种反应物正好按所需比例供给。\n修正：反应完全时两种反应物都按化学计量比耗尽，没有过量试剂。",
+        "solution.commonErrorCauses.3": "选择 E（百分产率一定为$100\\%$）：把理论上完全消耗与实际分离产率必为 $100\\%$ 混为一谈。\n修正：反应完全时两种反应物都按化学计量比耗尽，没有过量试剂。"
+      },
+      "en": {
+        "solution.examFocus": "Industrial routes, yields, recycling and resource efficiency",
+        "solution.reviewGuidance": "Calculate each route separately, allowing for step yields or the single recycling pass permitted, then compare amounts of the same final product. Distinguish percentage yield, atom economy, recovery rate and economic value.",
+        "solution.correctSolution": "Given:\n- In route $X$, $\\mathrm{A}+2\\mathrm{B}\\rightarrow\\text{product}$. The feed contains $n(\\mathrm{A})=1.0\\,\\mathrm{mol}$ and $n(\\mathrm{B})=2.0\\,\\mathrm{mol}$. Which statement remains valid at this limiting-reactant boundary?\n\nSteps:\n1. The feed ratio exactly matches the stoichiometric ratio $1:2$.\n2. If the reaction goes to completion, neither reactant is in excess and both are completely consumed.\n3. This determines theoretical consumption but does not guarantee a $100\\%$ actual yield.\n\nChecking the options:\n- A: labels A as excess even though the $1:2$ feed ratio exactly matches the equation.\n- B: labels B as excess despite the exact stoichiometric boundary.\n- C: sets theoretical yield to zero even though both reactants are supplied in the required ratio.\n- D: matches Both reactants are completely consumed if the reaction goes to completion.\n- E: confuses complete theoretical consumption with a guaranteed $100\\%$ isolated yield.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Choosing A (A is in excess): Calling A excess although the feed ratio $1:2$ exactly matches the equation.\nCorrection: At completion both reactants are exhausted in stoichiometric proportions with neither in excess.",
+        "solution.commonErrorCauses.1": "Choosing B (B is in excess): Calling B excess at the exact stoichiometric boundary.\nCorrection: At completion both reactants are exhausted in stoichiometric proportions with neither in excess.",
+        "solution.commonErrorCauses.2": "Choosing C (The theoretical yield is zero): Setting theoretical yield to zero despite supplying both reactants in the required ratio.\nCorrection: At completion both reactants are exhausted in stoichiometric proportions with neither in excess.",
+        "solution.commonErrorCauses.3": "Choosing E (The percentage yield must be $100\\%$): Confusing complete theoretical consumption with a guaranteed isolated yield of $100\\%$.\nCorrection: At completion both reactants are exhausted in stoichiometric proportions with neither in excess."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-991D52311914-R4",
+      "sourceHash": "8b24a9be051347c5bf68a28137dccb2dedb0b7df39a5e6a4340007b85be1766b",
+      "cn": {
+        "content.title": "路线$A$两步的产率分别为$85\\%$和$80\\%$。路线$B$三步的产率分别为$95\\%$、$x$和$90\\%$。",
+        "content.blocks.0.text": "路线$A$两步的产率分别为$85\\%$和$80\\%$。路线$B$三步的产率分别为$95\\%$、$x$和$90\\%$。",
+        "content.blocks.1.text": "整数百分数$x$至少为多少时，路线$B$的总产率会高于路线$A$？",
+        "solution.correctSolution": "已知条件:\n- 路线$A$两步的产率分别为$85\\%$和$80\\%$。路线$B$三步的产率分别为$95\\%$、$x$和$90\\%$。整数百分数$x$至少为多少时，路线$B$的总产率会高于路线$A$？\n\n解题步骤:\n1. 路线$A$的总产率为$0.85\\times0.80=0.68$。\n2. 路线$B$必须满足$0.95\\times0.90x>0.68$，因此$x>0.7953$。\n3. 所以最小的整数百分数为$80\\%$。\n\n选项核对:\n- A: 采用$76\\%$，低于算出的严格阈值$x>79.53\\%$，无法使路线 B 更优。\n- B: 与$80\\%$相符。\n- C: 将严格下限向下取整，而应选择下一个整数百分数。\n- D: 采用$79\\%$，路线 B 的总产率低于$68\\%$。\n- E: 满足不等式，但不是所求的最小整数百分数。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Industrial routes, yields, recycling and resource efficiency",
+        "solution.reviewGuidance": "Calculate each route separately, allowing for step yields or the single recycling pass permitted, then compare amounts of the same final product. Distinguish percentage yield, atom economy, recovery rate and economic value.",
+        "solution.correctSolution": "Given:\n- Route $A$ has two step yields of $85\\%$ and $80\\%$. Route $B$ has three step yields of $95\\%$, $x$ and $90\\%$. What minimum whole-number percentage $x$ makes route $B$'s overall yield greater than route $A$'s?\n\nSteps:\n1. Route $A$ has overall yield $0.85\\times0.80=0.68$.\n2. Route $B$ must satisfy $0.95\\times0.90x>0.68$, so $x>0.7953$.\n3. The least whole-number percentage is therefore $80\\%$.\n\nChecking the options:\n- A: uses $76\\%$, which is below the calculated strict threshold $x>79.53\\%$ and therefore cannot make route B superior.\n- B: matches $80\\%$.\n- C: rounds the strict lower bound down instead of choosing the next whole-number percentage.\n- D: uses $79\\%$, which gives route B an overall yield below $68\\%$.\n- E: satisfies the inequality but is not the minimum whole-number percentage requested.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Choosing A ($76\\%$): Rounding the strict threshold $x>79.53\\%$ down to $76\\%$ leaves the three-step yield below that of route A.\nCorrection: Route B must satisfy $0.95\\times0.90x>0.68$, so $x>0.7953$.",
+        "solution.commonErrorCauses.1": "Choosing C ($78\\%$): Rounding the strict lower bound down when the next whole percentage is required.\nCorrection: Route B must satisfy $0.95\\times0.90x>0.68$, so $x>0.7953$.",
+        "solution.commonErrorCauses.2": "Choosing D ($79\\%$): At $79\\%$, route B's overall three-step yield remains below route A's $68\\%$ and fails the comparison.\nCorrection: Route B must satisfy $0.95\\times0.90x>0.68$, so $x>0.7953$.",
+        "solution.commonErrorCauses.3": "Choosing E ($81\\%$): Satisfying the inequality without finding the smallest whole percentage.\nCorrection: Route B must satisfy $0.95\\times0.90x>0.68$, so $x>0.7953$."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-99F786E8ADC8-R4-V2",
+      "sourceHash": "1f7fba8dc2fcabb4aa04cb8363616f6baf603994627627b8631e1a8e652a36ec",
+      "cn": {
+        "content.title": "图中装置用银电极电解硝酸银水溶液。",
+        "content.blocks.0.text": "图中装置用银电极电解硝酸银水溶液。",
+        "content.blocks.1.text": "哪种说法正确描述了电极的变化？",
+        "content.blocks.2.alt": "装有硝酸银水溶液并使用银电极的电解池。",
+        "content.options.0.text": "阴极生成氢气，阳极生成氧气。",
+        "content.options.1.text": "两个电极上都有银析出。",
+        "content.options.2.text": "阴极质量减小，阳极质量增大。",
+        "content.options.3.text": "两极电流相同，所以两个电极的质量都不变。",
+        "content.options.4.text": "阴极析出银，银阳极质量减小。",
+        "solution.correctSolution": "已知条件:\n- 电解液是硝酸银水溶液。\n- 两极都是银电极，接在直流电源上。\n\n解题步骤:\n1. 银离子在阴极得到电子生成金属银。\n2. 在活性银阳极上，银原子失去电子，以银离子形式进入溶液。\n   ※ 银阴极得到电子并增重，银阳极失去电子并减重，两处变化方向不能互换。\n3. 因此阴极质量增大，阳极质量减小。\n\n验证：\n- 只有选项 E 与独立推导的结论一致，即阴极析出银，银阳极质量减小。\n\n选项核对:\n- E: 与阴极析出银，银阳极质量减小。相符。\n- A: 直接套用惰性电极的产物规律，未考虑银离子和银阳极。\n- B: 认为两个电极都发生还原反应。\n- C: 颠倒了阴极和阳极质量变化的方向。\n- D: 根据电流相等就错误地认为没有电极反应。\n\n结论:\n因此答案为 E。"
+      },
+      "en": {
+        "solution.examFocus": "Predicting electrode mass changes from cathodic reduction and active anode oxidation",
+        "solution.reviewGuidance": "Write the particle changes at each electrode before judging mass changes. For a salt solution with electrodes of the same metal, check whether cathode plating accompanies anode dissolution. An inert anode cannot replenish metal ions like silver, so this conclusion does not apply directly.",
+        "solution.correctSolution": "Given:\n- The electrolyte is aqueous silver nitrate.\n- Both electrodes are silver and are connected to a d.c. supply.\n\nSteps:\n1. At the cathode, silver ions gain electrons and form silver metal.\n2. At the active silver anode, silver atoms lose electrons and enter solution as silver ions.\n   ※ The silver cathode gains electrons and mass, while the silver anode loses electrons and mass. Keep these directions distinct.\n3. Therefore the cathode gains mass while the anode loses mass.\n\nVerification:\n- Only option E matches the independently derived conclusion Silver is deposited at the cathode and the silver anode loses mass..\n\nChecking the options:\n- E: matches Silver is deposited at the cathode and the silver anode loses mass..\n- A: Apply the inert-electrode products without considering silver ions and a silver anode.\n- B: Treat both electrodes as sites of reduction.\n- C: Reverse the directions of the cathode and anode mass changes.\n- D: Misuse equal current as evidence that no electrode reaction occurs.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Applying inert-electrode rules overlooks silver ions and the silver anode.",
+        "solution.commonErrorCauses.1": "Treating both electrodes as sites of reduction.",
+        "solution.commonErrorCauses.2": "Reversing the mass changes at the cathode and anode.",
+        "solution.commonErrorCauses.3": "Inferring from equal currents that no electrode reaction occurs."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-9E392F230FE3-R4",
+      "sourceHash": "44447e237af21ebabe93cfcef5829c0b5d04f30388d3e22f7cb3ea531cdfd4fd",
+      "cn": {
+        "content.title": "一名学生计算最简式时，因实验用$\\mathrm{N}_{2}$气体提供氮，将算出的氮原子数减半。",
+        "content.blocks.0.text": "一名学生计算最简式时，因实验用$\\mathrm{N}_{2}$气体提供氮，将算出的氮原子数减半。",
+        "content.blocks.1.text": "下列哪项分析正确？",
+        "content.options.0.text": "正确，因为每个$\\mathrm{N}_{2}$分子提供一个氮原子",
+        "content.options.1.text": "只有在室温下才正确",
+        "content.options.2.text": "错误，因为氮不能形成化合物",
+        "content.options.3.text": "应改为连续两次将该值加倍",
+        "content.options.4.text": "错误，最简式表示原子数之比，必须使用氮原子的物质的量",
+        "solution.correctSolution": "已知条件:\n- 一名学生计算最简式时，因实验用$\\mathrm{N}_{2}$气体提供氮，将算出的氮原子数减半。下列哪项分析正确？\n\n解题步骤:\n1. 实验所用的每个$\\mathrm{N}_{2}$分子含有两个氮原子。\n2. 计算最简式时，比较的是化合物中各元素原子的物质的量。\n3. 将已算出的原子物质的量再减半，会额外引入一个因子 2 的误差。\n\n选项核对:\n- A: 将每个$\\mathrm{N_2}$分子视为只提供一个氮原子。\n- B: 认为原子数取决于室温，而最简式比较的是原子的物质的量。\n- C: 否认氮能形成化合物，没有纠正分子数到原子数的换算。\n- D: 求出氮原子的物质的量后又额外引入两个因子 2。\n- E: 与错误，最简式表示原子数之比，必须使用氮原子的物质的量相符。\n\n结论:\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "选择 A（正确，因为每个$\\mathrm{N}_{2}$分子提供一个氮原子）：把每个 $\\mathrm{N_2}$ 分子当成只提供一个氮原子。\n修正：经验式比较的是化合物中各元素原子的物质的量。",
+        "solution.commonErrorCauses.1": "选择 B（只有在室温下才正确）：让原子数取决于室温，但经验式只比较化合物中各元素原子的物质的量。\n修正：经验式比较的是化合物中各元素原子的物质的量。",
+        "solution.commonErrorCauses.2": "选择 C（错误，因为氮不能形成化合物）：直接否认含氮化合物形成，没有纠正分子数到原子数的换算。\n修正：经验式比较的是化合物中各元素原子的物质的量。",
+        "solution.commonErrorCauses.3": "选择 D（应改为连续两次将该值加倍）：氮原子物质的量已求出后又额外引入两个系数 2。\n修正：经验式比较的是化合物中各元素原子的物质的量。"
+      },
+      "en": {
+        "solution.examFocus": "Element masses, amounts and empirical formulae",
+        "solution.reviewGuidance": "Convert each measured mass to moles of atoms, find the simplest integer ratio and check against the total sample mass. Explain why molecular form does not change the atom counts in the empirical formula.",
+        "solution.correctSolution": "Given:\n- A student halves the calculated number of nitrogen atoms when finding an empirical formula because nitrogen was supplied experimentally as $\\mathrm{N}_{2}$ gas. What is the correct diagnosis?\n\nSteps:\n1. Experimental $\\mathrm{N}_{2}$ molecules contain two nitrogen atoms each.\n2. Empirical formula calculations compare moles of atoms in the compound.\n3. Halving the already calculated atom amount introduces an extra factor-of-two error.\n\nChecking the options:\n- A: treats each $\\mathrm{N_2}$ molecule as though it supplied only one nitrogen atom.\n- B: makes the atom count depend on room temperature even though empirical formula ratios use amounts of atoms.\n- C: denies nitrogen compound formation rather than correcting the molecule-to-atom conversion.\n- D: introduces two extra factors of two after the nitrogen-atom amount has already been calculated.\n- E: matches Incorrect: empirical formula ratios count atoms, so moles of nitrogen atoms must be used.\n\nConclusion:\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Choosing A (Correct, because every $\\mathrm{N}_{2}$ molecule gives one N atom): Treating each $\\mathrm{N_2}$ molecule as supplying only one nitrogen atom.\nCorrection: Empirical formulae compare the amounts of atoms of each element in a compound.",
+        "solution.commonErrorCauses.1": "Choosing B (Correct only at room temperature): Making atom count depend on room temperature when empirical formulae compare only moles of atoms in the compound.\nCorrection: Empirical formulae compare the amounts of atoms of each element in a compound.",
+        "solution.commonErrorCauses.2": "Choosing C (Incorrect because nitrogen cannot form compounds): Denying the formation of nitrogen compounds instead of correcting the molecule-to-atom conversion.\nCorrection: Empirical formulae compare the amounts of atoms of each element in a compound.",
+        "solution.commonErrorCauses.3": "Choosing D (The value should instead be doubled twice): Introducing two extra factors of 2 after finding the amount of nitrogen atoms.\nCorrection: Empirical formulae compare the amounts of atoms of each element in a compound."
+      }
+    },
+    {
+      "code": "ESAT-CHEM-AI-20260809-9EA770A00402-R4",
+      "sourceHash": "93156989588f657070ba290b63c97c2d64024ea154299f47d397a8efc2c0cfbf",
+      "cn": {
+        "content.title": "路线$A$每生产一摩尔产物需要供应$250\\,\\mathrm{kJ}$热量。路线$B$需要$320\\,\\mathrm{kJ}$，但可回收其中的$30\\%$再利用，回收只计一次。",
+        "content.blocks.0.text": "路线$A$每生产一摩尔产物需要供应$250\\,\\mathrm{kJ}$热量。路线$B$需要$320\\,\\mathrm{kJ}$，但可回收其中的$30\\%$再利用，回收只计一次。",
+        "content.blocks.1.text": "哪条路线的净供热量较少？少多少？",
+        "content.options.0.text": "A 多$26\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$",
+        "content.options.1.text": "A 多$70\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$",
+        "content.options.2.text": "B 多$26\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$",
+        "content.options.3.text": "B 多$70\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$",
+        "content.options.4.text": "两者相等",
+        "solution.correctSolution": "已知条件:\n- 路线$A$每生产一摩尔产物需要供应$250\\,\\mathrm{kJ}$热量。路线$B$需要$320\\,\\mathrm{kJ}$，但可回收其中的$30\\%$再利用，回收只计一次。哪条路线的净供热量较少？少多少？\n\n解题步骤:\n1. 路线$B$的净需热量为$320(1-0.30)=224\\,\\mathrm{kJ\\,mol^{-1}}$。\n2. 路线$A$需要$250\\,\\mathrm{kJ\\,mol^{-1}}$。\n3. 因此路线$B$少需要$26\\,\\mathrm{kJ\\,mol^{-1}}$的热量。\n\n选项核对:\n- A: 算对了差值$26\\,\\mathrm{kJ\\,mol^{-1}}$，却认为路线 A 的需求较低。\n- B: 只比较总需求$320-250$，忽略路线 B 回收的$30\\%$。\n- C: 与B 多$26\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$相符。\n- D: 采用回收前的差值$70\\,\\mathrm{kJ\\,mol^{-1}}$，还弄反了哪条路线需求较低。\n- E: 认为回收热量无关紧要，但它使路线 B 的需求降至$224\\,\\mathrm{kJ\\,mol^{-1}}$。\n\n结论:\n因此答案为 C。",
+        "solution.commonErrorCauses.0": "选择 A（A 多$26\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$）：算对 $26\\,\\mathrm{kJ\\,mol^{-1}}$ 的差值，却把较低能耗错误归给路线 A。\n修正：计入回收后，路线 A 的净能耗为 $250\\,\\mathrm{kJ\\,mol^{-1}}$。",
+        "solution.commonErrorCauses.1": "选择 B（A 多$70\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$）：只比较总能耗 $320-250$，漏掉路线 B 回收的 $30\\%$ 能量。\n修正：计入回收后，路线 A 的净能耗为 $250\\,\\mathrm{kJ\\,mol^{-1}}$。",
+        "solution.commonErrorCauses.2": "选择 D（B 多$70\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$）：使用未回收前的 $70\\,\\mathrm{kJ\\,mol^{-1}}$ 差值，并倒置了能耗较低的路线。\n修正：计入回收后，路线 A 的净能耗为 $250\\,\\mathrm{kJ\\,mol^{-1}}$。",
+        "solution.commonErrorCauses.3": "选择 E（两者相等）：把回收热量视为无关信息，忽略它会把路线 B 的净能耗降到 $224\\,\\mathrm{kJ\\,mol^{-1}}$。\n修正：计入回收后，路线 A 的净能耗为 $250\\,\\mathrm{kJ\\,mol^{-1}}$。"
+      },
+      "en": {
+        "solution.examFocus": "Energy transfer, efficiency and calorimetry",
+        "solution.reviewGuidance": "Distinguish total energy released from useful energy absorbed. Retain units throughout $Q=mc\\Delta T$ or efficiency calculations. Match each percentage to the correct energy transfer.",
+        "solution.correctSolution": "Given:\n- Route $A$ needs $250\\,\\mathrm{kJ}$ of supplied heat per mole of product. Route $B$ needs $320\\,\\mathrm{kJ}$, but recovers $30\\%$ of that heat for reuse and the recovery is counted once. Which route needs less net supplied heat, and by how much?\n\nSteps:\n1. Route $B$ has net heat demand $320(1-0.30)=224\\,\\mathrm{kJ\\,mol^{-1}}$.\n2. Route $A$ needs $250\\,\\mathrm{kJ\\,mol^{-1}}$.\n3. Route $B$ therefore needs $26\\,\\mathrm{kJ\\,mol^{-1}}$ less.\n\nChecking the options:\n- A: finds the correct $26\\,\\mathrm{kJ\\,mol^{-1}}$ difference but assigns the lower demand to route A.\n- B: compares the gross demands $320-250$ and ignores the $30\\%$ recovery in route B.\n- C: matches B by $26\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$.\n- D: uses the gross $70\\,\\mathrm{kJ\\,mol^{-1}}$ difference and also reverses which route is lower.\n- E: treats recovered heat as irrelevant even though it reduces route B to $224\\,\\mathrm{kJ\\,mol^{-1}}$.\n\nConclusion:\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Choosing A (A by $26\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$): Finding the correct difference $26\\,\\mathrm{kJ\\,mol^{-1}}$ but attributing lower energy use to route A.\nCorrection: After accounting for recovery, route A's net energy demand is $250\\,\\mathrm{kJ\\,mol^{-1}}$.",
+        "solution.commonErrorCauses.1": "Choosing B (A by $70\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$): Comparing gross energy use $320-250$ alone ignores the $30\\%$ of energy recovered by route B.\nCorrection: After accounting for recovery, route A's net energy demand is $250\\,\\mathrm{kJ\\,mol^{-1}}$.",
+        "solution.commonErrorCauses.2": "Choosing D (B by $70\\,\\mathrm{kJ}\\,\\mathrm{mol^{-1}}$): Using the pre-recovery difference $70\\,\\mathrm{kJ\\,mol^{-1}}$ and reversing which route uses less energy.\nCorrection: After accounting for recovery, route A's net energy demand is $250\\,\\mathrm{kJ\\,mol^{-1}}$.",
+        "solution.commonErrorCauses.3": "Choosing E (They are equal): Treating recovered heat as irrelevant overlooks that it reduces route B's net demand to $224\\,\\mathrm{kJ\\,mol^{-1}}$.\nCorrection: After accounting for recovery, route A's net energy demand is $250\\,\\mathrm{kJ\\,mol^{-1}}$."
+      }
+    }
+  ]
+}

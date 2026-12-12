@@ -306,20 +306,44 @@
                   <div class="wrong-item__meta">
                     <div class="wrong-item__subject">
                       <QuestionFavoriteButton :question-id="item.questionId" />
-                      <span v-if="item.subject">{{ t(item.subject) }}</span>
+                      <span v-if="item.subject">{{ notebookLabel(item.subject) }}</span>
                     </div>
                     <QuestionDifficultyTag :difficulty="item.difficulty" />
                     <span v-if="knowledgeText(item)" class="wrong-item__knowledge"
                       >{{ t('知识点：{p0}', { p0: knowledgeText(item) }) }}
                     </span>
                     <span>{{ t('历史错题：{p0} 次', { p0: t(item.wrongCount) }) }}</span>
-                    <span v-if="selectedAnswersText(item)"
+                    <span v-if="redoId !== item.questionId && selectedAnswersText(item)"
                       >{{ t('历史错选：{p0}', { p0: t(selectedAnswersText(item)) }) }}
                     </span>
                   </div>
                 </div>
 
                 <div class="wrong-item__actions">
+                  <AppButton
+                    type="primary"
+                    size="small"
+                    :aria-expanded="redoId === item.questionId"
+                    :aria-controls="redoId === item.questionId ? 'wrong-analysis' : undefined"
+                    :disabled="!item.examRecord?.id || wrongLoading || wrongRemoving"
+                    @click="toggleAnalysis(item.questionId, 'redo')"
+                  >
+                    {{ t(redoId === item.questionId ? '收起' : '重做') }}
+                  </AppButton>
+                  <AppButton
+                    type="secondary"
+                    size="small"
+                    class="wrong-item__action"
+                    :icon="analysisId === item.questionId ? ArrowUp : ArrowDown"
+                    icon-position="right"
+                    :aria-expanded="analysisId === item.questionId"
+                    :aria-controls="analysisId === item.questionId ? 'wrong-analysis' : undefined"
+                    :aria-label="!item.examRecord?.id ? t('缺少答题记录，暂时无法查看解析') : undefined"
+                    :disabled="!item.examRecord?.id || wrongLoading || wrongRemoving"
+                    @click="toggleAnalysis(item.questionId, 'analysis')"
+                  >
+                    {{ t(analysisId === item.questionId ? '收起' : '查看解析') }}
+                  </AppButton>
                   <AppButton
                     type="text"
                     size="small"
@@ -330,25 +354,17 @@
                     :disabled="wrongLoading || wrongRemoving"
                     @click="requestWrongRemoval([item.questionId])"
                   />
-                  <AppButton
-                    v-if="item.examRecord?.id"
-                    type="secondary"
-                    size="small"
-                    class="wrong-item__action"
-                    :aria-label="t('查看试题解析')"
-                    :disabled="analysisChecking"
-                    @click="openAnalysis(item)"
-                    >{{ t('查看解析') }}</AppButton
-                  >
-                  <AppButton
-                    v-else
-                    class="wrong-item__action"
-                    type="secondary"
-                    size="small"
-                    disabled
-                    :aria-label="t('缺少答题记录，暂时无法查看解析')"
-                    >{{ t('查看解析') }}</AppButton
-                  >
+                </div>
+                <div
+                  v-if="expanded?.questionId === item.questionId && item.examRecord?.id"
+                  id="wrong-analysis"
+                  class="wrong-item__analysis"
+                >
+                  <ExamResultDetail
+                    :key="expanded.mode"
+                    :inline-mistake="{ ...expanded, recordId: item.examRecord.id }"
+                    @submit-redo="showRedoResult(item, $event)"
+                  />
                 </div>
               </article>
             </div>
@@ -365,11 +381,6 @@
         </section>
       </div>
     </main>
-    <AnalysisMembershipDialog
-      v-model="analysisMembershipOpen"
-      :exam-type="analysisExamType"
-      @renewed="resumeAnalysis"
-    />
     <AppDialog
       v-model="removeWrongOpen"
       :title="t(removeWrongIds.length > 1 ? '批量删除错题' : '删除错题')"
@@ -394,6 +405,7 @@ import { i18n, t, translateInterfaceError } from '@/locales'
 import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, watch } from 'vue'
 import { onBeforeRouteLeave } from 'vue-router'
 import FavoriteNotebookPanel from './FavoriteNotebookPanel.vue'
+import { notebookLabel } from './notebookLabel'
 import QuestionFavoriteButton from './QuestionFavoriteButton.vue'
 import QuestionDifficultyTag from './QuestionDifficultyTag.vue'
 import { getFavoriteSummary, type FavoriteSummary } from '@/api/favorites'
@@ -404,14 +416,14 @@ import LatexText from '@/components/LatexText.vue'
 import AppPagination from '@/components/AppPagination.vue'
 import AppButton from '@/components/AppButton.vue'
 import AppDialog from '@/components/AppDialog.vue'
-import AnalysisMembershipDialog from '@/components/AnalysisMembershipDialog.vue'
-import { Delete } from '@element-plus/icons-vue'
+import ExamResultDetail from '@/views/assessment/ExamResultDetail.vue'
+import { ArrowDown, ArrowUp, Delete } from '@element-plus/icons-vue'
 import { ElMessage } from 'element-plus'
 import {
   getMistakeNotebookData,
-  getExamReviewAccess,
   removeMistakeQuestions,
   type MistakeNotebookDifficulty,
+  type MistakeRedoResult,
   type WrongAnswer,
 } from '@/api/exam'
 import { getSyllabusData, type SyllabusNode } from '@/api/questionBank'
@@ -438,44 +450,32 @@ const router = useRouter()
 const auth = useAuthStore()
 const favorites = useFavoritesStore()
 const notebookReady = ref(false)
-const analysisMembershipOpen = ref(false)
-const analysisChecking = ref(false)
-const analysisExamType = ref<string>(auth.activeExamType)
-const pendingAnalysis = ref<WrongAnswer | null>(null)
-let notebookActive = true
-onBeforeUnmount(() => {
-  notebookActive = false
-})
+type MistakeMode = 'redo' | 'analysis'
+const expanded = ref<{ questionId: string; mode: MistakeMode; result?: MistakeRedoResult }>()
+// 同一行的重做与解析共用展开区域，只激活对应的操作按钮。
+const redoId = computed(() => expanded.value?.mode === 'redo' ? expanded.value.questionId : undefined)
+// 自测提交后进入解析状态，允许再次重做。
+const analysisId = computed(() => expanded.value?.mode === 'analysis' ? expanded.value.questionId : undefined)
 
-// 保留错题列表，只有点击解析时实时检查该答卷对应考试的会员资格。
-async function openAnalysis(item: WrongAnswer): Promise<void> {
-  if (analysisChecking.value || !item.examRecord?.id) return
-  analysisChecking.value = true
-  pendingAnalysis.value = item
-  const openedPath = route.fullPath
-  const openedExamType = auth.activeExamType
-  try {
-    const access = await getExamReviewAccess(item.examRecord.id)
-    if (!notebookActive || route.fullPath !== openedPath || auth.activeExamType !== openedExamType)
-      return
-    analysisExamType.value = access.examType
-    if (!access.allowed) {
-      analysisMembershipOpen.value = true
-      return
-    }
-    pendingAnalysis.value = null
-    await router.push(analysisLink(item))
-  } catch {
-    // 请求层提示真实错误，网络故障不能误显示为会员到期。
-  } finally {
-    analysisChecking.value = false
+// 仅答错时同步当前行的次数与错选项，保持筛选和展开位置。
+function showRedoResult(item: WrongAnswer, result: MistakeRedoResult) {
+  if (!result.isCorrect) {
+    item.wrongCount++
+    if (!item.selectedAnswers.includes(result.selectedAnswer)) item.selectedAnswers.push(result.selectedAnswer)
   }
+  void toggleAnalysis(item.questionId, 'analysis', result)
 }
 
-// 续费完成后仍检查原答卷，避免其他考试的购买解锁当前解析。
-async function resumeAnalysis(): Promise<void> {
-  if (pendingAnalysis.value) await openAnalysis(pendingAnalysis.value)
+// 切换到下方题目时，收起上一题后保持当前行在视口内。
+async function toggleAnalysis(questionId: string, mode: MistakeMode, result?: MistakeRedoResult): Promise<void> {
+  expanded.value = expanded.value?.questionId === questionId && expanded.value.mode === mode
+    ? undefined
+    : { questionId, mode, result }
+  await nextTick()
+  const row = document.getElementById('wrong-analysis')?.parentElement
+  if (row && row.getBoundingClientRect().top < 0) row.scrollIntoView({ block: 'start' })
 }
+
 const notebookContentRef = ref<HTMLElement | null>(null)
 const contentMinHeight = ref(0)
 const wrongBatchMode = ref(false)
@@ -657,6 +657,7 @@ watch(activeExamType, async () => {
 
 // 切换页签或工作区后清空批量选择，避免跨上下文误删。
 watch([activeTab, activeExamType], () => {
+  expanded.value = undefined
   wrongBatchMode.value = false
   selectedWrongIds.value = []
   removeWrongOpen.value = false
@@ -827,6 +828,7 @@ async function loadWrongAnswers(): Promise<boolean> {
     if (requestId !== wrongRequestSequence || requestedExamType !== activeExamType.value)
       return false
     if (activeTab.value === 'mistakes') reserveScrollSpace()
+    expanded.value = undefined
     wrongList.value = result.list || []
     if (!wrongList.value.length) wrongBatchMode.value = false
     void favorites
@@ -964,27 +966,6 @@ function clearFilters(filters: FilterState): void {
   copyFilters(createEmptyFilters(), filters)
 }
 
-// 错题解析显式记录“来自错题本”，同时保留题目业务来源和列表返回地址。
-function analysisLink(item: WrongAnswer) {
-  const paperType = item.examRecord?.paper?.paperType
-  const recordSource =
-    paperType === PAPER_TYPE.REAL_PAPER
-      ? 'diagnostic'
-      : paperType === PAPER_TYPE.MOCK_PAPER || paperType === PAPER_TYPE.AI_PAPER
-        ? 'question-bank'
-        : undefined
-  return {
-    name: 'exam-question-review',
-    params: { id: item.examRecord?.id },
-    query: {
-      questionId: item.questionId,
-      from: 'mistake-notebook',
-      recordSource,
-      returnTo: route.fullPath,
-    },
-  }
-}
-
 // 错题卡片优先展示正式题目标题，历史异常数据缺标题时回退到题目 ID。
 function questionTitle(item: WrongAnswer): string {
   return item.title || t('题目 {p0}', { p0: item.questionId })
@@ -992,13 +973,13 @@ function questionTitle(item: WrongAnswer): string {
 
 // 考纲筛选使用接口已有英文标签，节点编码与中文模式原有双语标签保持不变。
 function syllabusLabel(node: SyllabusNode): string {
-  return i18n.global.locale.value === 'en' ? node.en_label || t(node.label) : node.label
+  return i18n.global.locale.value === 'en' ? node.en_label || notebookLabel(node.label) : node.label
 }
 
 // 知识点摘要最多直接展示两个名称，其余数量以紧凑后缀提示。
 function knowledgeText(item: WrongAnswer): string {
   const labels = (item.knowledge_points || []).flatMap((point) =>
-    point.label ? [point.label] : [],
+    point.label ? [notebookLabel(point.label)] : [],
   )
   if (!labels.length) return ''
   const visible = labels.slice(0, 2).join(' · ')
@@ -1007,7 +988,9 @@ function knowledgeText(item: WrongAnswer): string {
 
 // 聚合错题展示全历史错误答案，并按首次出现顺序去重。
 function selectedAnswersText(item: WrongAnswer): string {
-  if (item.selectedAnswers?.length) return item.selectedAnswers.join('、')
+  if (item.selectedAnswers?.length) {
+    return item.selectedAnswers.join(i18n.global.locale.value === 'en' ? ', ' : '、')
+  }
   return item.selectedAnswer || ''
 }
 
@@ -1298,8 +1281,26 @@ function dateOnly(value?: string | null): string | null {
 
 .wrong-item__actions {
   display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
+}
+
+.wrong-item__actions > .app-button {
+  margin-left: 0;
+}
+
+.wrong-item__actions > .app-button.el-button:not(.wrong-item__delete) {
+  padding-inline: 10px;
+}
+
+.wrong-item__actions > .wrong-item__action.app-button.el-button {
+  padding-right: 6px;
+}
+
+.wrong-item__actions .wrong-item__action :deep(> span) {
+  gap: 3px;
 }
 
 .wrong-item__delete.app-button.el-button.app-button--text {
@@ -1326,7 +1327,8 @@ function dateOnly(value?: string | null): string | null {
 }
 
 .wrong-list {
-  overflow: hidden;
+  /* 裁剪圆角时不创建滚动容器，让答题轨迹随页面滚动吸顶。 */
+  overflow: clip;
   border: 1px solid var(--color-line);
   border-radius: var(--radius-md);
   background: var(--color-surface);
@@ -1334,7 +1336,7 @@ function dateOnly(value?: string | null): string | null {
 
 .wrong-item {
   display: grid;
-  cursor: pointer;
+  scroll-margin-top: calc(var(--nav-height) + 12px);
   grid-template-columns: 32px minmax(0, 1fr) auto;
   gap: 16px;
   align-items: center;
@@ -1348,8 +1350,15 @@ function dateOnly(value?: string | null): string | null {
   border-bottom: 0;
 }
 
-.wrong-item:hover {
+.wrong-item:hover:not(:has(.wrong-item__analysis)) {
   background: var(--color-hover);
+}
+
+.wrong-item__analysis {
+  grid-column: 1 / -1;
+  min-width: 0;
+  padding: 16px 0;
+  border-top: 1px solid var(--color-line-soft);
 }
 
 .wrong-item__document {
@@ -1517,8 +1526,13 @@ function dateOnly(value?: string | null): string | null {
   }
 
   .wrong-item > .wrong-item__actions {
-    grid-column: 2;
+    grid-column: 1 / -1;
     justify-self: end;
+    gap: 4px;
+  }
+
+  .wrong-item__actions > .app-button.el-button:not(.wrong-item__delete) {
+    padding-inline: 7px;
   }
 
   .wrong-results__header {

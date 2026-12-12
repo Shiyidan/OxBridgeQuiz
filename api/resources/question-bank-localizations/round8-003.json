@@ -1,0 +1,623 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "130000",
+  "questions": [
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q005",
+      "sourceHash": "f97cfbe24cd1ff3651bbfd74f8868d388e209a24ad8dd46763a1e0fc94ffc3da",
+      "cn": {
+        "content.blocks.0.text": "核素 ${}^{215}_{83}\\mathrm{Bi}$ 经放射性衰变转化为核素 ${}^{211}_{83}\\mathrm{Bi}$。哪种粒子发射组合可产生这种变化？",
+        "content.options.0.text": "3 个 α 粒子",
+        "content.options.1.text": "2 个 α 粒子和 1 个 β 粒子",
+        "content.options.2.text": "2 个 α 粒子和 2 个 β 粒子",
+        "content.options.3.text": "1 个 α 粒子和 2 个 β 粒子",
+        "content.options.4.text": "3 个 β 粒子",
+        "content.title": "核素 ${}^{215}_{83}\\mathrm{Bi}$ 经放射性衰变转化为核素 ${}^{211}_{83}\\mathrm{Bi}$。哪种粒子发射组合可产生这种变化？",
+        "solution.examFocus": "利用质量数与原子序数守恒确定 α 和 β⁻ 衰变组合",
+        "solution.reviewGuidance": "核衰变组合题先看质量数。每次 α 衰变使其减小 4，β⁻ 衰变使其不变，可直接确定 α 衰变次数。再看原子序数，每次 α 衰变使其减小 2，β⁻ 衰变使其增加 1。题中同时给出母核、子核和粒子组合时，分开计算这两个量可避免误用 β⁻ 衰变补偿质量数。若出现 β⁺ 衰变或电子俘获，质量数仍不变，但原子序数的变化方向与 β⁻ 衰变相反。",
+        "solution.correctSolution": "已知条件\n- 质量数从 215 变为 211。\n- 初、末质子数均为 83。\n- 每发射一个 α 粒子，质量数减小 4，质子数减小 2。\n- 每发射一个 β⁻ 粒子，质量数不变，质子数增加 1。\n\n解题步骤\n1. 质量数减小 $215 - 211 = 4$，故恰好发射一个 α 粒子。\n2. 发射一个 α 粒子后，质子数为 $83 - 2 = 81$。\n3. 发射两个 β⁻ 粒子使质子数从 81 增至 83，质量数不变。\n\n选项核对\n- D: 一次 α 衰变使质量数按要求减小，两次 β⁻ 衰变使质子数恢复为 83。\n- A: 三次 α 衰变会使质量数减小 12，质子数减小 6。\n- B: 两次 α 衰变会使质量数减小 8，一次 β⁻ 衰变无法修正质量数的偏差。\n- C: 即使两次 β⁻ 衰变能部分恢复质子数，两次 α 衰变仍使质量数减小 8。\n- E: 三次 β⁻ 衰变使质量数保持 215，质子数增至 86。\n\n结论\n因此答案为 D，即发射 1 个 α 粒子和 2 个 β⁻ 粒子。",
+        "solution.commonErrorCauses.0": "把质量数下降 4 误判为三次 α 衰变，得到过大的质量数与原子序数变化。",
+        "solution.commonErrorCauses.1": "两次 α 衰变导致质量数下降 8，而 β⁻ 衰变不能改变质量数。",
+        "solution.commonErrorCauses.2": "用两次 β⁻ 衰变补偿原子序数，却忽略两次 α 衰变已使质量数减少 8。",
+        "solution.commonErrorCauses.3": "只使用 β⁻ 衰变，既没有使质量数下降 4，又提高了原子序数。"
+      },
+      "en": {
+        "solution.examFocus": "Using conservation of mass number and atomic number to identify a combination of alpha and beta-minus decays.",
+        "solution.reviewGuidance": "Start with mass number. Each alpha decay reduces it by 4 and beta-minus decay leaves it unchanged, fixing the alpha count. Then track atomic number, with −2 per alpha and +1 per beta-minus decay. When parent, daughter and emission combinations are given, separate calculations prevent using beta-minus decay to offset mass number changes. Beta-plus decay and electron capture also preserve mass number but change atomic number in the opposite direction to beta-minus decay.",
+        "solution.correctSolution": "Given\n- The mass number changes from 215 to 211.\n- The proton number starts and ends at 83.\n- One alpha emission changes mass number by -4 and proton number by -2.\n- One beta-minus emission changes mass number by 0 and proton number by +1.\n\nWorking\n1. The mass number decreases by $215 - 211 = 4$, so exactly one alpha particle is emitted.\n2. After one alpha emission, the proton number is $83 - 2 = 81$.\n3. Two beta-minus emissions raise the proton number from 81 to 83 without changing the mass number.\n\nOption check\n- D: One alpha gives the required mass-number decrease and two beta-minus emissions restore the proton number to 83.\n- A: Three alpha emissions would reduce the mass number by 12 and the proton number by 6.\n- B: Two alpha emissions would reduce the mass number by 8; one beta-minus emission cannot correct that mass-number error.\n- C: Two alpha emissions still reduce the mass number by 8 even though two beta-minus emissions partly restore proton number.\n- E: Three beta-minus emissions leave the mass number at 215 and increase the proton number to 86.\n\nConclusion\nThe answer is D, one alpha and two beta-minus emissions.",
+        "solution.commonErrorCauses.0": "Mistaking a mass number decrease of 4 for three alpha decays, exaggerating both changes.",
+        "solution.commonErrorCauses.1": "Choosing two alpha decays decreases mass number by 8, which beta-minus decay cannot change.",
+        "solution.commonErrorCauses.2": "Using two beta-minus decays to compensate atomic number while ignoring the mass number decrease of 8 from two alpha decays.",
+        "solution.commonErrorCauses.3": "Using only beta-minus decay increases atomic number without reducing mass number by 4."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q006",
+      "sourceHash": "3eb62615c0a2d2aeb03f184b919975ef80dbedc4ab45dda242535d1aca720fe4",
+      "cn": {
+        "content.blocks.0.text": "图中三个电阻 R1、R2、R3 与恒压电池串联，各电阻的阻值如图所示。",
+        "content.blocks.1.alt": "电池、电流表与 R1 = 9.0 Ω、R2 = 15 Ω、R3 = 6.0 Ω 串联成闭合回路。",
+        "content.blocks.2.text": "电流为 $0.40\\,\\mathrm{A}$。现移去电阻 R3 并重新接通电路。新的电流是多少？",
+        "content.title": "图中三个电阻 R1、R2、R3 与恒压电池串联，各电阻的阻值如图所示。",
+        "solution.correctSolution": "已知条件\n- 原串联电阻分别为 9.0 欧姆、15 欧姆和 6.0 欧姆。\n- 原电流为 0.40 A，电池电压恒定。\n\n解题步骤\n1. 原串联电阻相加得 $R_{\\mathrm{old}} = 9.0 + 15 + 6.0 = 30$ 欧姆。\n2. 利用 $V=IR$ 求电池电压，得 $V = 0.40 \\times 30 = 12 V$。\n3. 移去 R3 后，$R_{\\mathrm{new}} = 9.0 + 15 = 24$ 欧姆。\n4. 新电流为 $I_{\\mathrm{new}} = 12 / 24 = 0.50 A$。\n\n选项核对\n- C: 电池电压仍为 12 V，加在剩下的 24 欧姆电阻上得到 0.50 A。\n- A: 移去 R3 后电压不变而总电阻减小，却仍沿用原电流。\n- B: 0.44 A 要求电阻约为 27 欧姆，相当于只减去 R3 的 6.0 欧姆的一半。\n- D: 12 V 下，0.60 A 对应 20 欧姆，而非实际剩余的 24 欧姆。\n- E: 12 V 下，0.75 A 对应的电阻仅为 16 欧姆，相当于漏掉部分仍在电路中的电阻。\n- F: 3.0 A 要求电阻为 4.0 欧姆，连任何一个剩余电阻都不符合，更不用说两者之和。\n- G: 把 R1 标注的 9.0 直接当作电流，而它是以欧姆为单位的阻值。\n\n结论\n因此答案为 C，对应结果为 0.50 A。"
+      },
+      "en": {
+        "solution.examFocus": "Total series resistance, Ohm’s law and the effect of removing a component at constant supply voltage.",
+        "solution.reviewGuidance": "Look for a fixed supply voltage with a series component removed or replaced. Recover voltage from the original current and total resistance, redraw the single loop and find the new resistance. Use $I=V/R$ to check the direction of change. A lower resistance should increase current.",
+        "solution.correctSolution": "Given\n- The original series resistances are 9.0 ohms, 15 ohms and 6.0 ohms.\n- The original current is 0.40 A and the battery voltage is constant.\n\nWorking\n1. Add the original series resistances: $R_{\\mathrm{old}} = 9.0 + 15 + 6.0 = 30$ ohms.\n2. Use $V=IR$ to find the battery voltage: $V = 0.40 \\times 30 = 12 V$.\n3. After R3 is removed, $R_{\\mathrm{new}} = 9.0 + 15 = 24$ ohms.\n4. The new current is $I_{\\mathrm{new}} = 12 / 24 = 0.50 A$.\n\nOption check\n- C: The unchanged 12 V battery across the remaining 24 ohms gives 0.50 A.\n- A: It keeps the original current even though removing R3 lowers the total series resistance while voltage stays fixed.\n- B: A current of 0.44 A would require about 27 ohms, so it removes only half of R3's 6.0 ohms instead of the whole resistor.\n- D: At 12 V, 0.60 A implies a 20 ohm circuit, not the actual 24 ohms remaining.\n- E: At 12 V, 0.75 A implies only 16 ohms, effectively discarding resistance that remains in the circuit.\n- F: A current of 3.0 A would require 4.0 ohms and is incompatible with either remaining resistor, let alone their series sum.\n- G: It copies the numerical value 9.0 from R1 as a current despite that label being a resistance in ohms.\n\nConclusion\nThe answer is C, corresponding to 0.50 A.",
+        "solution.commonErrorCauses.0": "Confusing constant voltage with constant current and overlooking reduced resistance.",
+        "solution.commonErrorCauses.1": "Subtracting only part of the 6.0 ohms.",
+        "solution.commonErrorCauses.2": "Adding the series resistances incorrectly to obtain 20 ohms.",
+        "solution.commonErrorCauses.3": "Removing some of R1 or R2 along with R3.",
+        "solution.commonErrorCauses.4": "Ignoring the sum of remaining series resistances and obtaining an excessively large current.",
+        "solution.commonErrorCauses.5": "Treating R1’s 9.0 ohms as 9.0 amperes."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q007",
+      "sourceHash": "01ef361e1d83e0865c7cb2881f46e3fdb1a7a367e640bb839116cc6101c04c92",
+      "cn": {
+        "content.blocks.0.text": "表 1 给出了电磁波谱各波段的大致频率范围。",
+        "content.blocks.1.alt": "频率范围以赫兹计。无线电波低于 3.0 × 10⁹，微波为 3.0 × 10⁹ 至 3.0 × 10¹²，红外线为 3.0 × 10¹² 至 4.3 × 10¹⁴，可见光为 4.3 × 10¹⁴ 至 7.5 × 10¹⁴，紫外线为 7.5 × 10¹⁴ 至 3.0 × 10¹⁷，X 射线为 3.0 × 10¹⁷ 至 3.0 × 10¹⁹，伽马射线高于 3.0 × 10¹⁹。",
+        "content.blocks.2.text": "表 2 给出了空气中六种波的信息。波 1 至 3 为物体振动产生的纵波，波 4 至 6 为电磁波。空气中的声速为 $340\\,\\mathrm{m\\,s^{-1}}$，光速为 $3.0 \\times 10^8\\,\\mathrm{m\\,s^{-1}}$。",
+        "content.blocks.3.alt": "波 1、2、3 为纵波，波长分别为 2.0 × 10⁻⁵ m、1.0 × 10⁻² m 和 2.0 × 10⁻¹ m。波 4、5、6 为电磁波，波长分别为 6.0 × 10⁻⁷ m、6.0 × 10⁻¹ m 和 2.0 × 10³ m。",
+        "content.blocks.4.text": "一个人不借助仪器，仅靠眼睛和耳朵就能感知其中两种波。是哪两种？",
+        "content.options.0.text": "波 1 和波 4",
+        "content.options.1.text": "波 1 和波 5",
+        "content.options.2.text": "波 2 和波 5",
+        "content.options.3.text": "波 2 和波 6",
+        "content.options.4.text": "波 3 和波 4",
+        "content.options.5.text": "波 3 和波 6",
+        "content.title": "表 1 给出了电磁波谱各波段的大致频率范围。",
+        "solution.correctSolution": "已知条件\n- 波 1 至 3 为纵波，传播速率为 340 m/s。\n- 波 4 至 6 为电磁波，传播速率为 $3.0 \\times 10^{8}$ m/s。\n- 只有人耳能听到的声波和人眼能看到的光波才能被直接感知。\n\n解题步骤\n1. 波 1 的频率为 $f = 340/(2.0 \\times 10^{-5}) = 1.7 \\times 10^{7}$ Hz，属于超声波。\n2. 波 2 的频率为 $f = 340/(1.0 \\times 10^{-2}) = 3.4 \\times 10^{4}$ Hz，也高于正常人耳的听觉范围。\n3. 波 3 的频率为 $f = 340/(2.0 \\times 10^{-1}) = 1.7 \\times 10^{3}$ Hz，可以听到。\n4. 波 4 的频率为 $f = (3.0 \\times 10^{8})/(6.0 \\times 10^{-7}) = 5.0 \\times 10^{14}$ Hz，在表 1 的可见光范围内。\n5. 波 5 和波 6 的频率分别为 $5.0 \\times 10^{8}$ Hz 和 $1.5 \\times 10^{5}$ Hz，均属于无线电波而非可见光。\n6. 因此人耳可听到波 3，人眼可看到波 4。\n\n选项核对\n- E: 波 3 的频率为 1.7 kHz，可以听到，波 4 的频率为 $5.0 \\times 10^{14}$ Hz，可以看到。\n- A: 波 4 可见，但波 1 频率为 17 MHz，无法听到。\n- B: 波 1 是超声波，波 5 属于无线电波，两者均无法靠眼耳直接感知。\n- C: 波 2 约为 34 kHz，高于听觉范围，波 5 为无线电波而非可见光。\n- D: 波 2 是超声波，波 6 也是无线电波，故两者既不含可听声，也不含可见光。\n- F: 波 3 可听，但波 6 频率为 $1.5 \\times 10^{5}$ Hz，属于无线电波而非可见光。\n\n结论\n因此答案为 E，即波 3 和波 4。",
+        "solution.commonErrorCauses.2": "把 34 千赫当作可听范围，并把 0.6 m 电磁波当成可见光。",
+        "solution.commonErrorCauses.4": "正确选出可听声波，却未把波 6 的频率与可见光区间比较。"
+      },
+      "en": {
+        "solution.examFocus": "Applying wave speed, frequency and wavelength across tables to identify audible sound and visible light.",
+        "solution.reviewGuidance": "When a table mixes sound and electromagnetic waves and asks about direct perception, choose the correct speed for each type and use $f=v/\\lambda$ for each wave. Check hearing and vision separately. The final pair must pass both tests.",
+        "solution.correctSolution": "Given\n- Waves 1 to 3 are longitudinal waves travelling at 340 m/s.\n- Waves 4 to 6 are electromagnetic waves travelling at $3.0 \\times 10^{8}$ m/s.\n- Only a wave audible to the ear and a wave visible to the eye can be detected unaided.\n\nWorking\n1. For wave 1, $f = 340/(2.0 \\times 10^{-5}) = 1.7 \\times 10^{7}$ Hz, which is ultrasonic.\n2. For wave 2, $f = 340/(1.0 \\times 10^{-2}) = 3.4 \\times 10^{4}$ Hz, also above normal human hearing.\n3. For wave 3, $f = 340/(2.0 \\times 10^{-1}) = 1.7 \\times 10^{3}$ Hz, which is audible.\n4. For wave 4, $f = (3.0 \\times 10^{8})/(6.0 \\times 10^{-7}) = 5.0 \\times 10^{14}$ Hz, within the visible-light range in Table 1.\n5. Waves 5 and 6 have frequencies $5.0 \\times 10^{8}$ Hz and $1.5 \\times 10^{5}$ Hz respectively, both in the radio-wave region rather than visible light.\n6. Therefore the two unaided detections are wave 3 by hearing and wave 4 by sight.\n\nOption check\n- E: Wave 3 is audible at 1.7 kHz and wave 4 is visible at $5.0 \\times 10^{14}$ Hz.\n- A: Wave 4 is visible, but wave 1 is at 17 MHz and cannot be heard.\n- B: Wave 1 is ultrasonic and wave 5 has a radio frequency, so neither is detected by eyes or ears unaided.\n- C: Wave 2 is about 34 kHz, above hearing, while wave 5 is a radio wave rather than visible light.\n- D: Wave 2 is ultrasonic and wave 6 is also a radio wave, so the pair supplies neither audible sound nor visible light.\n- F: Wave 3 is audible, but wave 6 has frequency $1.5 \\times 10^{5}$ Hz and lies in the radio range, not the visible range.\n\nConclusion\nThe answer is E, waves 3 and 4.",
+        "solution.commonErrorCauses.0": "Classifying a very short longitudinal wave as audible without finding its ultrasonic frequency.",
+        "solution.commonErrorCauses.1": "Ignoring both the upper hearing limit and electromagnetic spectrum classification.",
+        "solution.commonErrorCauses.2": "Treating 34 kHz as audible and a 0.6 m electromagnetic wave as visible.",
+        "solution.commonErrorCauses.3": "Assuming long wavelengths guarantee audibility or visibility without using the different speeds.",
+        "solution.commonErrorCauses.4": "Identifying the audible wave but failing to compare wave 6 with the visible range."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q008",
+      "sourceHash": "6ee31acab529602648159e42259e94ab7b3b90be15f32dfb7f408e94d171f8f0",
+      "cn": {
+        "content.blocks.0.text": "圆柱形铜棒 X 长 $l$，横截面积为 $A$。冷端温度保持为 $T_1$，热端温度保持为 $T_2$。",
+        "content.blocks.1.alt": "铜棒 X 长 l，两端温度分别保持为 T1 和 T2。",
+        "content.blocks.2.text": "铜棒侧面完全绝热，热量从热端传至冷端。改变 $l$、$A$、$T_1$ 和 $T_2$ 可能改变铜棒的导热速率。下列哪种情况下，侧面绝热的铜棒导热速率与棒 X 相同？",
+        "content.options.0.text": "横截面积加倍，长度、冷端温度和热端温度不变",
+        "content.options.1.text": "横截面积减半，长度、冷端温度和热端温度不变",
+        "content.options.2.text": "横截面积不变，长度加倍，冷端和热端温度不变",
+        "content.options.3.text": "横截面积不变，长度减半，冷端和热端温度不变",
+        "content.options.4.text": "横截面积和长度不变，冷端降温 15 °C，热端升温 15 °C",
+        "content.options.5.text": "横截面积和长度不变，冷端降温 15 °C，热端温度不变",
+        "content.options.6.text": "横截面积和长度不变，冷端升温 15 °C，热端降温 15 °C",
+        "content.options.7.text": "横截面积和长度不变，冷端和热端均升温 15 °C",
+        "content.title": "圆柱形铜棒 X 长 $l$，横截面积为 $A$。冷端温度保持为 $T_1$，热端温度保持为 $T_2$。",
+        "solution.correctSolution": "已知条件\n- 棒的材料不变，侧面绝热，热量沿棒的长度方向传递。\n- 导热速率与 A(T2 − T1)/l 成正比。\n\n解题步骤\n1. 同种铜的导热系数恒定，只需比较 A、l 和 $\\Delta T = T2 - T1$。\n2. 仅改变 A 或 l 都会改变 A/l，排除 A 至 D 行。\n3. H 行中 T1 与 T2 均升高 15 摄氏度，故新温差为 $(T2 + 15) - (T1 + 15) = T2 - T1$。\n4. E、F 和 G 行改变了温差，H 行保持温差不变。\n\n选项核对\n- H: 两端温度同时升高 15 摄氏度，T2 − T1 不变，A 和 l 也不变。\n- A: 温差与长度不变，A 加倍使导热速率加倍。\n- B: A 减半使导热速率减半，无法维持原值。\n- C: l 加倍使温度梯度减半，因而导热速率减半。\n- D: l 减半使导热速率加倍，无法维持原值。\n- E: 降低 T1 并升高 T2 使 T2 − T1 增大 30 摄氏度。\n- F: 仅降低 T1 使温差增大 15 摄氏度。\n- G: 升高 T1 并降低 T2 使温差减小 30 摄氏度。\n\n结论\n因此答案为 H，即两端温度均升高 15 摄氏度。"
+      },
+      "en": {
+        "solution.examFocus": "Dependence of steady conduction rate on cross-sectional area, length and temperature difference.",
+        "solution.reviewGuidance": "For uniform rods of the same material, write P∝AΔT/l and compare geometry and temperature difference separately. Shifting both temperatures equally changes their values but preserves the difference. Equal changes in opposite directions alter the difference by twice the individual change.",
+        "solution.correctSolution": "Given\n- The bar material is unchanged, its curved surface is insulated, and heat flows along its length.\n- The conduction rate is proportional to A(T2 - T1)/l.\n\nWorking\n1. For the same copper, the thermal conductivity is constant, so only A, l and $\\Delta T = T2 - T1$ need comparison.\n2. Changing A or l alone changes A/l, eliminating rows A to D.\n3. In row H, both T1 and T2 increase by 15 degrees Celsius, so the new difference is $(T2 + 15) - (T1 + 15) = T2 - T1$.\n4. Rows E, F and G change the temperature difference, whereas row H preserves it.\n\nOption check\n- H: Adding the same 15 degrees Celsius to both end temperatures leaves T2 - T1 unchanged, and A and l also remain unchanged.\n- A: Doubling A doubles the conduction rate because the temperature difference and length are unchanged.\n- B: Halving A halves the conduction rate rather than preserving it.\n- C: Doubling l halves the temperature gradient and therefore halves the conduction rate.\n- D: Halving l doubles the conduction rate rather than leaving it unchanged.\n- E: Lowering T1 and raising T2 increases T2 - T1 by 30 degrees Celsius.\n- F: Lowering only T1 increases the temperature difference by 15 degrees Celsius.\n- G: Raising T1 and lowering T2 reduces the temperature difference by 30 degrees Celsius.\n\nConclusion\nThe answer is H. Both end temperatures rise by 15 degrees Celsius.",
+        "solution.commonErrorCauses.0": "Ignoring that increasing area increases the number of parallel heat paths proportionally.",
+        "solution.commonErrorCauses.1": "Assuming smaller area has no effect on conduction.",
+        "solution.commonErrorCauses.2": "Assuming conduction rate is directly proportional to length.",
+        "solution.commonErrorCauses.3": "Missing the larger temperature gradient along a shorter path.",
+        "solution.commonErrorCauses.4": "Assuming the two 15-degree changes cancel.",
+        "solution.commonErrorCauses.5": "Focusing on the unchanged hot end and overlooking that cooling the other end increases the difference.",
+        "solution.commonErrorCauses.6": "Assuming the difference stays fixed as the temperatures move closer together."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q009",
+      "sourceHash": "4a7890e9c7f591c81543c894f4068eb768e3477e08bd6568828fa0475c26804e",
+      "cn": {
+        "content.blocks.0.text": "可见光在真空中传播时，波长在 500 nm 至 750 nm 之间。真空中的光速为 $3.0 \\times 10^8\\,\\mathrm{m\\,s^{-1}}$。由此可以得出关于紫外线的什么结论？",
+        "content.options.0.text": "其最高频率为 $2.7 \\times 10^{14}\\,\\mathrm{Hz}$",
+        "content.options.1.text": "其最高频率为 $4.0 \\times 10^{14}\\,\\mathrm{Hz}$",
+        "content.options.2.text": "其最高频率为 $6.0 \\times 10^{14}\\,\\mathrm{Hz}$",
+        "content.options.3.text": "其最高频率为 $8.0 \\times 10^{14}\\,\\mathrm{Hz}$",
+        "content.options.4.text": "其最低频率为 $2.7 \\times 10^{14}\\,\\mathrm{Hz}$",
+        "content.options.5.text": "其最低频率为 $4.0 \\times 10^{14}\\,\\mathrm{Hz}$",
+        "content.options.6.text": "其最低频率为 $6.0 \\times 10^{14}\\,\\mathrm{Hz}$",
+        "content.options.7.text": "其最低频率为 $8.0 \\times 10^{14}\\,\\mathrm{Hz}$",
+        "content.title": "可见光在真空中传播时，波长在 500 nm 至 750 nm 之间。真空中的光速为 $3.0 \\times 10^8\\,\\mathrm{m\\,s^{-1}}$。由此可以得出关于紫外线的什么结论？",
+        "solution.reviewGuidance": "题目若给出相邻波段的波长端点，要求推出另一波段的频率界限，应先判断取长波端还是短波端，再用 $f=c/$λ 计算。最后单独写出不等号方向，避免数值正确却把最小值和最大值选反。",
+        "solution.correctSolution": "已知条件\n- 真空中可见光的最短波长为 500 nm。\n- 紫外线的波长比可见光短。\n- 光速为 $3.0 \\times 10^{8}$ m/s。\n\n解题步骤\n1. 换算边界波长，得 $500\\,\\mathrm{nm}=5.0\\times10^{-7}\\,\\mathrm{m}$。\n2. 该边界对应的频率为 $f = (3.0 \\times 10^{8})/(5.0 \\times 10^{-7}) = 6.0 \\times 10^{14}$ Hz。\n3. 紫外线的波长短于 500 nm，故其频率高于该边界值。\n4. 因此，根据所给信息，$6.0 \\times 10^{14}$ Hz 为紫外线的最低频率。\n\n选项核对\n- G: 500 nm 的可见光边界对应 $6.0 \\times 10^{14}$ Hz，紫外线频率高于此值。\n- A: 边界数值和最大值的判断均错误，因为紫外线频率向可见光上限以上延伸。\n- B: $4.0 \\times 10^{14}$ Hz 来自 750 nm 的红光边界，并非紫外线最高频率。\n- C: 边界数值正确，但紫外线频率在其上方，故这是最小值而非最大值。\n- D: $8.0 \\times 10^{14}$ Hz 不是由所给的任一可见光端点算出的，题中也推不出紫外线最高频率。\n- E: $2.7 \\times 10^{14}$ Hz 既不对应任一端点，又低于可见光频率范围，并非紫外线边界。\n- F: $4.0 \\times 10^{14}$ Hz 对应 750 nm，即可见光的长波端，并非紫外线最低频率。\n- H: 虽识别出应求最小值，但 $8.0 \\times 10^{14}$ Hz 高于由 500 nm 算出的边界值。\n\n结论\n因此答案为 G，即最低频率 $6.0 \\times 10^{14}$ Hz。",
+        "solution.commonErrorCauses.2": "算对 6.$0×10^{14}$ Hz，却把不等号方向写反。"
+      },
+      "en": {
+        "solution.examFocus": "Inverse frequency–wavelength relation, nanometre conversion and identifying a maximum or minimum spectral boundary.",
+        "solution.reviewGuidance": "When given wavelength endpoints of an adjacent band, decide which endpoint sets the frequency limit, then use $f=c/$λ. Write the inequality separately to avoid swapping minimum and maximum despite getting the number right.",
+        "solution.correctSolution": "Given\n- Visible wavelengths extend down to 500 nm in vacuum.\n- Ultraviolet has wavelengths shorter than visible light.\n- The speed of light is $3.0 \\times 10^{8}$ m/s.\n\nWorking\n1. Convert the boundary wavelength: $500\\,\\mathrm{nm}=5.0\\times10^{-7}\\,\\mathrm{m}$.\n2. At this boundary, $f = (3.0 \\times 10^{8})/(5.0 \\times 10^{-7}) = 6.0 \\times 10^{14}$ Hz.\n3. Ultraviolet wavelengths are shorter than 500 nm, so their frequencies are greater than this boundary value.\n4. Therefore $6.0 \\times 10^{14}$ Hz is the minimum ultraviolet frequency supported by the given information.\n\nOption check\n- G: The 500 nm visible boundary corresponds to $6.0 \\times 10^{14}$ Hz, and ultraviolet lies above that frequency.\n- A: It both gives the wrong boundary value and calls it a maximum, although ultraviolet extends to frequencies above the visible boundary.\n- B: $4.0 \\times 10^{14}$ Hz comes from the 750 nm red boundary and is not an ultraviolet maximum.\n- C: The numerical boundary is correct, but ultraviolet frequencies are above it, so it is a minimum rather than a maximum.\n- D: $8.0 \\times 10^{14}$ Hz is not obtained from either given visible-light endpoint and no ultraviolet maximum is implied.\n- E: $2.7 \\times 10^{14}$ Hz is not the frequency of either endpoint and is below the visible range rather than at the ultraviolet boundary.\n- F: $4.0 \\times 10^{14}$ Hz is the frequency at 750 nm, the long-wavelength visible boundary, not the ultraviolet minimum.\n- H: Although it identifies a minimum, $8.0 \\times 10^{14}$ Hz is higher than the boundary calculated from 500 nm.\n\nConclusion\nThe answer is G, a minimum frequency of $6.0 \\times 10^{14}$ Hz.",
+        "solution.commonErrorCauses.0": "Getting both unit conversion and the type of limit wrong.",
+        "solution.commonErrorCauses.1": "Using the longest visible wavelength and calling the boundary a maximum.",
+        "solution.commonErrorCauses.2": "Calculating 6.$0×10^{14}$ Hz correctly but reversing the inequality.",
+        "solution.commonErrorCauses.3": "Introducing an unsupported value and setting a false upper bound.",
+        "solution.commonErrorCauses.4": "Making a nanometre conversion or power-of-ten division error.",
+        "solution.commonErrorCauses.5": "Selecting the red boundary of the visible spectrum by mistake.",
+        "solution.commonErrorCauses.6": "Choosing the correct type of bound but an unsupported value."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q010",
+      "sourceHash": "b394ee27d188d0c980462a675f3c3bb718f46f82df1caed6c06533c5933adf1a",
+      "cn": {
+        "content.blocks.0.text": "在某电学元件两端持续施加 12 V 的恒定电压 40 秒，通过的电荷量为 80 C。元件的电阻始终不变。该元件的电阻是多少？",
+        "content.title": "在某电学元件两端持续施加 12 V 的恒定电压 40 秒，通过的电荷量为 80 C。元件的电阻始终不变。该元件的电阻是多少？",
+        "solution.correctSolution": "已知条件\n- 通过的电荷量为 $Q=80\\,\\mathrm{C}$，用时 $t=40\\,\\mathrm{s}$。\n- 电压为 $V=12\\,\\mathrm{V}$，元件电阻恒定。\n\n解题步骤\n1. 用 $I=Q/t$ 将电荷流量换算为电流。\n2. 代入得 $I=80/40=2.0\\,\\mathrm{A}$。\n3. 将欧姆定律写成 $R=V/I$。\n4. 故 $R=12/2.0=6.0\\,\\Omega$。\n5. 用 $IR=(2.0)(6.0)=12\\,\\mathrm{V}$ 复核，得到题给电压。\n※ 电荷量必须先除以时间得到电流，不能直接代入欧姆定律。\n\n选项核对\n- E: $6.0\\,\\Omega$ 由核实后的电流 $2.0\\,\\mathrm{A}$ 得到。\n- A: $0.06\\,\\Omega$ 直接使用电荷量，漏了按时间换算的步骤。\n- B: $0.24\\,\\Omega$ 不等于所需的比值 $V/I$。\n- C: $0.6\\,\\Omega$ 仅为正确值的十分之一，小数点位置有误。\n- D: $2.4\\,\\Omega$ 要求电流为 $5.0\\,\\mathrm{A}$，与所给电荷量和时间不符。\n- F: $24\\,\\Omega$ 是将电压和电流数值相乘而非相除得到的。\n\n结论\n因此答案为 E，对应电阻为 $6.0\\,\\Omega$。"
+      },
+      "en": {
+        "solution.examFocus": "Combining charge, current and time with Ohm’s law in two steps.",
+        "solution.reviewGuidance": "When charge and elapsed time are given instead of current, use $I=Q/t$ to convert units first, then apply $R=V/I$. Keep units throughout to catch any direct substitution of coulombs into Ohm’s law.",
+        "solution.correctSolution": "Given\n- Charge $Q=80\\,\\mathrm{C}$ passes in time $t=40\\,\\mathrm{s}$.\n- The potential difference is $V=12\\,\\mathrm{V}$ and the component resistance is constant.\n\nWorking\n1. Convert charge flow into current using $I=Q/t$.\n2. Substitution gives $I=80/40=2.0\\,\\mathrm{A}$.\n3. Apply Ohm’s law in the form $R=V/I$.\n4. Hence $R=12/2.0=6.0\\,\\Omega$.\n5. The check $IR=(2.0)(6.0)=12\\,\\mathrm{V}$ reproduces the stated voltage.\n※ Divide charge by time to find current before applying Ohm’s law.\n\nOption check\n- E: $6.0\\,\\Omega$ follows from the verified current of $2.0\\,\\mathrm{A}$.\n- A: $0.06\\,\\Omega$ results from using the charge directly and omitting the time conversion.\n- B: $0.24\\,\\Omega$ does not equal the required ratio $V/I$.\n- C: $0.6\\,\\Omega$ is one tenth of the correct value and is a decimal-place error.\n- D: $2.4\\,\\Omega$ would require a current of $5.0\\,\\mathrm{A}$, inconsistent with the charge and time.\n- F: $24\\,\\Omega$ is obtained by multiplying the numerical voltage and current rather than dividing them.\n\nConclusion\nThe answer is E, corresponding to a resistance of $6.0\\,\\Omega$.",
+        "solution.commonErrorCauses.0": "Using charge as current in Ohm’s law.",
+        "solution.commonErrorCauses.1": "Replacing division in Ohm’s law with an unjustified multiplication factor.",
+        "solution.commonErrorCauses.2": "Misplacing the decimal point in a simple division.",
+        "solution.commonErrorCauses.3": "Failing to check the proposed current against charge and time.",
+        "solution.commonErrorCauses.4": "Confusing the power relation $VI$ with resistance."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q011",
+      "sourceHash": "a6923fe5562a4d0090bbf46201834d1c95d5d06ab5fcfaff6e059e505453053c",
+      "cn": {
+        "content.blocks.0.text": "图中物理量 $y$ 随物理量 $x$ 变化的图线描述了一个物体的运动。",
+        "content.blocks.1.alt": "y 随 x 变化的直线经过 (0, 0) 和 (3.0, 18)。",
+        "content.blocks.2.text": "两坐标轴均采用相应的国际单位制单位，重力场强度为 $10\\,\\mathrm{N\\,kg^{-1}}$。该图可能表示以下哪两种关系？",
+        "content.blocks.3.text": "1. 质量为 12 kg 的物体自由下落时，动能随速度的变化",
+        "content.blocks.4.text": "2. 质量为 30 kg 的物体在恒定外力作用下被提升时，势能随高度的变化",
+        "content.blocks.5.text": "3. 质量为 20 kg 的物体在 120 N 合力作用下加速时，速度随时间的变化",
+        "content.blocks.6.text": "4. 质量为 15 kg 的物体在 6.0 N 外力作用下沿该力方向匀速运动时，该外力做的功随路程的变化",
+        "content.options.0.text": "1 和 2",
+        "content.options.1.text": "1 和 3",
+        "content.options.2.text": "1 和 4",
+        "content.options.3.text": "2 和 3",
+        "content.options.4.text": "2 和 4",
+        "content.options.5.text": "3 和 4",
+        "content.title": "图中物理量 $y$ 随物理量 $x$ 变化的图线描述了一个物体的运动。",
+        "solution.correctSolution": "已知条件\n- 图线为经过 (0, 0) 和 (3.0, 18) 的直线。\n- 以相应的国际单位制单位表示，斜率为 $18/3.0 = 6$。\n\n解题步骤\n1. 说法 1 不可能，因为动能 $K = (1/2)mv^{2}$ 是速度的二次函数而非一次函数。\n2. 说法 2 对应直线，但重力势能 mgh 随 h 变化的斜率为 $mg = 30 \\times 10 = 300$，而非 6。\n3. 说法 3 中加速度为 $F/m = 120/20 = 6 m s^{-2}$，故速度随时间变化的图线为斜率为 6 的直线。\n4. 说法 4 中，功 $W=Fs$ 随路程变化的图线斜率为 $F = 6.0$ N，与图相符。\n\n选项核对\n- A: 说法 1 应为曲线，说法 2 的斜率为 300 而非 6。\n- B: 选了不可能的 1，漏了正确的 4。K 是 v 的二次函数，而 W 随 s 变化的斜率符合要求，为 6。\n- C: 选了不可能的 1，漏了正确的 3。说法 3 中加速度为 $120/20 = 6$，而 K 与 v 并非线性关系。\n- D: 选了斜率为 $mg = 300$ 而非 6 的说法 2，漏了斜率为 $F = 6$ 的正确说法 4。\n- E: 选了斜率为 300 的错误说法 2，漏了正确的 3，其加速度与图线斜率均为 $120/20 = 6$。\n- F: 说法 3 的速度–时间图线和说法 4 的功–路程图线都是斜率为 6 的直线。\n\n结论\n因此答案为 F，即说法 3 和 4。"
+      },
+      "en": {
+        "solution.examFocus": "Testing physical relationships using both graph shape and gradient for kinetic energy, potential energy, acceleration and work.",
+        "solution.reviewGuidance": "When the axes lack names but endpoint values and possible interpretations are given, use each formula to decide whether the graph is straight or curved. Then compare its coefficient with the plotted gradient. Reject a linear relationship if its slope is wrong.",
+        "solution.correctSolution": "Given\n- The graph is a straight line through (0, 0) and (3.0, 18).\n- Its gradient is $18/3.0 = 6$ in the relevant S.I. units.\n\nWorking\n1. Statement 1 is impossible because kinetic energy $K = (1/2)mv^{2}$ is quadratic in velocity, not linear.\n2. Statement 2 would be linear, but gravitational potential energy mgh against h has gradient $mg = 30 \\times 10 = 300$, not 6.\n3. For statement 3, acceleration is $F/m = 120/20 = 6 m s^{-2}$, so velocity against time is a straight line of gradient 6.\n4. For statement 4, work $W=Fs$ has gradient $F = 6.0$ N against distance, matching the graph.\n\nOption check\n- A: Statement 1 has the wrong curved form and statement 2 has gradient 300 rather than 6.\n- B: It includes impossible statement 1 and omits valid statement 4; K against v would be quadratic, whereas W against s has the required gradient 6.\n- C: It includes impossible statement 1 and omits valid statement 3; statement 3 has acceleration $120/20 = 6$ while K against v is not linear.\n- D: It includes statement 2, whose gradient is $mg = 300$ rather than 6, and omits valid statement 4 with gradient $F = 6$.\n- E: It includes statement 2 with the wrong gradient 300 and omits valid statement 3, whose acceleration and graph gradient are $120/20 = 6$.\n- F: Both velocity against time in statement 3 and work against distance in statement 4 are linear with gradient 6.\n\nConclusion\nThe answer is F, statements 3 and 4.",
+        "solution.commonErrorCauses.0": "Noticing only increasing energy without checking the power of the variable or the numerical gradient.",
+        "solution.commonErrorCauses.1": "Assuming kinetic energy is proportional to velocity.",
+        "solution.commonErrorCauses.2": "Recognising linear dependence of gravitational potential energy on height without checking the slope."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q012",
+      "sourceHash": "7e1feab335d467e65d53484f94e3c99727da28da350d29dafa2807522e4eb7ce",
+      "cn": {
+        "content.blocks.0.text": "图中是一辆公共汽车在两站之间沿直线行驶的速率–时间图像。",
+        "content.blocks.1.alt": "0–40 s 内，汽车速率由 0 线性增至 12 m s−1，40–80 s 内保持 12 m s−1，80–120 s 内线性减至 0。",
+        "content.blocks.2.text": "这段时间内公共汽车的平均速率是多少？",
+        "content.title": "图中是一辆公共汽车在两站之间沿直线行驶的速率–时间图像。",
+        "solution.correctSolution": "已知条件\n- 汽车在 40 s 内由 0 加速到 12 m/s，以 12 m/s 行驶 40 s，再用 40 s 减速至静止。\n- 速率–时间图线下的面积表示路程。\n\n解题步骤\n1. 第一个三角形的面积为 $(1/2) \\times 40 \\times 12 = 240 m$。\n2. 中间长方形的面积为 $40 \\times 12 = 480 m$。\n3. 最后一个三角形面积也为 240 m，故总路程为 960 m。\n4. 平均速率为 $= 960/120 = 8.0 m s^{-1}$。\n\n选项核对\n- D: 面积对应的 960 m 除以 120 s 得 $8.0 \\mathrm{m} \\mathrm{s}^{-1}$。\n- A: $3.0 \\mathrm{m} \\mathrm{s}^{-1}$ 仅对应 360 m，漏掉了图线下大部分面积。\n- B: $4.5 \\mathrm{m} \\mathrm{s}^{-1}$ 对应 540 m，与两个三角形和长方形完整相加所得结果不符。\n- C: $6.0 \\mathrm{m} \\mathrm{s}^{-1}$ 为 0 和 12 的平均值，忽略了以最高速率行驶的 40 s。\n- E: $9.0 \\mathrm{m} \\mathrm{s}^{-1}$ 要求路程为 1080 m，多计了某个斜线段下的面积。\n- F: $11 \\mathrm{m} \\mathrm{s}^{-1}$ 过于接近最高速率，对应 1320 m，大于图线下面积。\n- G: $12 \\mathrm{m} \\mathrm{s}^{-1}$ 为最高速率，并非时间平均值。\n\n结论\n因此答案为 D，对应结果为 $8.0 \\mathrm{m} \\mathrm{s}^{-1}$。"
+      },
+      "en": {
+        "solution.examFocus": "Finding distance from a speed–time graph and average speed from total distance and time.",
+        "solution.reviewGuidance": "For average speed on a piecewise linear speed–time graph, split the area into triangles, rectangles or trapezia. Divide the total distance by the full time on the horizontal axis. Neither peak speed nor the mean of endpoint speeds accounts for the entire area.",
+        "solution.correctSolution": "Given\n- The bus accelerates from 0 to 12 m/s over 40 s, travels at 12 m/s for 40 s, then decelerates to rest over 40 s.\n- Distance is the area under a speed-time graph.\n\nWorking\n1. The first triangle has area $(1/2) \\times 40 \\times 12 = 240 m$.\n2. The middle rectangle has area $40 \\times 12 = 480 m$.\n3. The final triangle also has area 240 m, giving total distance 960 m.\n4. Average speed $= 960/120 = 8.0 m s^{-1}$.\n\nOption check\n- D: The 960 m area divided by 120 s gives $8.0 \\mathrm{m} \\mathrm{s}^{-1}$.\n- A: $3.0 \\mathrm{m} \\mathrm{s}^{-1}$ corresponds to only 360 m and omits most of the graph area.\n- B: $4.5 \\mathrm{m} \\mathrm{s}^{-1}$ would give 540 m, which does not equal any complete sum of the two triangles and rectangle.\n- C: $6.0 \\mathrm{m} \\mathrm{s}^{-1}$ is the mean of 0 and 12 but ignores the 40 s interval at the maximum speed.\n- E: $9.0 \\mathrm{m} \\mathrm{s}^{-1}$ would require 1080 m, overcounting one of the sloping regions.\n- F: $11 \\mathrm{m} \\mathrm{s}^{-1}$ is too close to the maximum and implies 1320 m, larger than the graph area.\n- G: $12 \\mathrm{m} \\mathrm{s}^{-1}$ is the maximum speed, not the time average.\n\nConclusion\nThe answer is D, corresponding to $8.0 \\mathrm{m} \\mathrm{s}^{-1}$.",
+        "solution.commonErrorCauses.0": "Omitting much of the constant-speed section and a triangular section.",
+        "solution.commonErrorCauses.1": "Reading only part of the area or total time.",
+        "solution.commonErrorCauses.2": "Averaging initial and peak speeds while ignoring the plateau.",
+        "solution.commonErrorCauses.3": "Counting part of a triangle as a rectangle.",
+        "solution.commonErrorCauses.4": "Approximating most of the trip at 12 m/s and ignoring long acceleration and braking times.",
+        "solution.commonErrorCauses.5": "Using the peak vertical value as the average speed."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q013",
+      "sourceHash": "57008abf753b901e4ac2bb69df06ce4f87bb3beb34427d0b63a5bbf8efbfb332",
+      "cn": {
+        "content.blocks.0.text": "图示能量传递系统包括控制器、电动机和传动装置。每次校准提升时，控制器耗散 $4\\,\\mathrm{kJ}$，电动机效率为 $75\\%$。传动装置只符合以下两种模型之一，即每次提升耗散的能量相同，或每次提升效率相同。",
+        "content.blocks.1.text": "两次校准提升的数据如下。\n\n$\\begin{array}{|c|c|c|}\\hline \\textsf{calibration lift}&\\textsf{battery output / kJ}&\\textsf{energy gained by the car / kJ}\\\\\\hline \\mathsf{1}&\\mathsf{40}&\\mathsf{15}\\\\\\hline \\mathsf{2}&\\mathsf{60}&\\mathsf{30}\\\\\\hline \\end{array}$",
+        "content.blocks.2.alt": "一辆 1500 kg 的汽车被竖直提升 1.2 m",
+        "content.blocks.3.text": "图示测试提升中，控制器耗散 $6\\,\\mathrm{kJ}$，电动机效率为 $80\\%$。汽车的初速率为 $2.0\\,\\mathrm{m\\,s^{-1}}$，末速率为 $6.0\\,\\mathrm{m\\,s^{-1}}$。取 $g=10\\,\\mathrm{N\\,kg^{-1}}$，假设汽车其他形式的储能均不变。",
+        "content.blocks.4.text": "测试提升时，电池约需提供多少能量？",
+        "content.title": "图示能量传递系统包括控制器、电动机和传动装置。每次校准提升时，控制器耗散 $4\\,\\mathrm{kJ}$，电动机效率为 $75\\%$。传动装置只符合以下两种模型之一，即每次提升耗散的能量相同，或每次提升效率相同。",
+        "solution.correctSolution": "已知条件\n- 两次校准提升中，控制器均耗散 $4\\,\\mathrm{kJ}$，电动机效率均为 $75\\%$。\n- 各次提升的传动损失绝对值恒定或传动效率恒定。\n- 校准时电池分别输出 $40$ 和 $60\\,\\mathrm{kJ}$，汽车分别获得 $15$ 和 $30\\,\\mathrm{kJ}$。\n- 测试提升时控制器耗散 $6\\,\\mathrm{kJ}$，电动机效率为 $80\\%$。图中给出 $m=1500\\,\\mathrm{kg}$ 和 $h=1.2\\,\\mathrm{m}$，速率从 $2.0$ 变为 $6.0\\,\\mathrm{m\\,s^{-1}}$。\n\n解题步骤\n1. 第一次校准提升时，电动机输入 $40-4=36\\,\\mathrm{kJ}$，输出 $0.75\\times36=27\\,\\mathrm{kJ}$。因此传动损失为 $27-15=12\\,\\mathrm{kJ}$，效率为 $15/27=5/9$。\n2. 第二次校准提升时，电动机输入 $60-4=56\\,\\mathrm{kJ}$，输出 $0.75\\times56=42\\,\\mathrm{kJ}$。传动损失仍为 $42-30=12\\,\\mathrm{kJ}$，但效率为 $30/42=5/7$。\n   ※ 两次传动损失都为十二千焦，而效率不同，所以应选择“固定绝对损失”模型；不能只用一行校准数据假定效率恒定。\n3. 测试提升时，重力势能增加 $mgh=1500\\times10\\times1.2=18\\,\\mathrm{kJ}$，动能增加 $\\tfrac12m(v^2-u^2)=24\\,\\mathrm{kJ}$，故汽车获得 $42\\,\\mathrm{kJ}$。\n   ※ 测试工况同时改变高度和速度，必须把重力势能增量与动能增量相加。\n4. 传动装置必须从电动机获得 $42+12=54\\,\\mathrm{kJ}$。电动机效率为 $80\\%$，故其输入为 $54/0.80=67.5\\,\\mathrm{kJ}$。\n5. 再加上测试时的控制器损失，电池必须提供 $67.5+6=73.5\\,\\mathrm{kJ}$。\n   ※ 校准和测试的控制器损失、电机效率不同，不能把电池输出与车辆增益的校准直线直接外推。\n\n复核\n- 测试提升时，控制器损失 $6\\,\\mathrm{kJ}$，电动机损失 $67.5-54=13.5\\,\\mathrm{kJ}$，传动装置损失 $12\\,\\mathrm{kJ}$。各项损失与汽车获得的能量相加得 $6+13.5+12+42=73.5\\,\\mathrm{kJ}$。\n\n选项核对\n- A: 使用 $42/0.80=52.5\\,\\mathrm{kJ}$，漏掉传动损失和控制器损失。\n- B: 在 A 上加控制器损失得 $52.5+6=58.5\\,\\mathrm{kJ}$，仍漏掉传动损失。\n- C: 选择传动损失固定的模型，沿测试时的完整能量链反推得 $73.5\\,\\mathrm{kJ}$。\n- D: 正确得到电动机输入 $67.5\\,\\mathrm{kJ}$，却漏了测试时的控制器损失。\n- E: 直接相加得 $42+12+6=60.0\\,\\mathrm{kJ}$，未按电动机效率反推。\n- F: 只根据第二次校准假定传动效率恒为 $5/7$，得到 $42/(5/7)/0.80+6=79.5\\,\\mathrm{kJ}$。\n\n结论\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Using two calibrations to identify the transmission loss model and working backwards through the test system with its new controller loss and motor efficiency.",
+        "solution.reviewGuidance": "For both calibrations, subtract controller loss from battery output and multiply by motor efficiency to find the transmission input. Compare absolute losses and efficiencies to identify the constant quantity. Upstream parameters change in the test. Add the gains in gravitational potential and kinetic energy and work back from transmission output to battery, rather than extrapolating the calibration line.",
+        "solution.correctSolution": "Given\n- In both calibration lifts the controller dissipates $4\\,\\mathrm{kJ}$ and the motor is $75\\%$ efficient.\n- The transmission has either a constant absolute loss or a constant efficiency across lifts.\n- Calibration battery outputs of $40$ and $60\\,\\mathrm{kJ}$ produce car gains of $15$ and $30\\,\\mathrm{kJ}$.\n- In the test lift the controller dissipates $6\\,\\mathrm{kJ}$ and the motor is $80\\%$ efficient. The diagram gives $m=1500\\,\\mathrm{kg}$ and $h=1.2\\,\\mathrm{m}$, while the speed changes from $2.0$ to $6.0\\,\\mathrm{m\\,s^{-1}}$.\n\nWorking\n1. In calibration lift 1, the motor input is $40-4=36\\,\\mathrm{kJ}$ and its output is $0.75\\times36=27\\,\\mathrm{kJ}$. The transmission loss is therefore $27-15=12\\,\\mathrm{kJ}$ and its efficiency is $15/27=5/9$.\n2. In calibration lift 2, the motor input is $60-4=56\\,\\mathrm{kJ}$ and its output is $0.75\\times56=42\\,\\mathrm{kJ}$. The transmission loss is again $42-30=12\\,\\mathrm{kJ}$, but its efficiency is $30/42=5/7$.\n   ※ The transmission loses 12 kJ in both cases but efficiencies differ, so use fixed absolute loss. One row alone cannot establish constant efficiency.\n3. In the test lift, the gravitational potential energy gain is $mgh=1500\\times10\\times1.2=18\\,\\mathrm{kJ}$ and the kinetic energy gain is $\\tfrac12m(v^2-u^2)=24\\,\\mathrm{kJ}$. The car therefore gains $42\\,\\mathrm{kJ}$.\n   ※ Both height and speed change in the test. Add the gains in gravitational potential energy and kinetic energy.\n4. The transmission must receive $42+12=54\\,\\mathrm{kJ}$ from the motor. With an $80\\%$ efficient motor, its input is $54/0.80=67.5\\,\\mathrm{kJ}$.\n5. Adding the test controller loss, the battery must supply $67.5+6=73.5\\,\\mathrm{kJ}$.\n   ※ Controller losses and motor efficiencies differ between calibration and test, so do not extrapolate the line relating battery output to vehicle gain.\n\nVerification\n- In the test lift, the controller loses $6\\,\\mathrm{kJ}$, the motor loses $67.5-54=13.5\\,\\mathrm{kJ}$ and the transmission loses $12\\,\\mathrm{kJ}$. These losses plus the car gain give $6+13.5+12+42=73.5\\,\\mathrm{kJ}$.\n\nOption check\n- A: uses $42/0.80=52.5\\,\\mathrm{kJ}$ and omits both the transmission and controller losses.\n- B: adds the controller loss to A, giving $52.5+6=58.5\\,\\mathrm{kJ}$, but still omits the transmission loss.\n- C: selects the fixed-loss transmission model and reverses the complete test energy chain, giving $73.5\\,\\mathrm{kJ}$.\n- D: reaches the correct motor input $67.5\\,\\mathrm{kJ}$ but omits the test controller loss.\n- E: adds $42+12+6=60.0\\,\\mathrm{kJ}$ without undoing the motor efficiency.\n- F: uses only calibration lift 2 to assume a constant transmission efficiency $5/7$, giving $42/(5/7)/0.80+6=79.5\\,\\mathrm{kJ}$.\n\nConclusion\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Dividing the car’s 42 kJ gain by motor efficiency alone gives 52.5 kJ, omitting fixed transmission loss and controller loss.",
+        "solution.commonErrorCauses.1": "Adding only controller loss to 52.5 kJ still leaves the 12 kJ transmission loss out of the motor output.",
+        "solution.commonErrorCauses.2": "Finding the correct motor input of 67.5 kJ but reporting that value without the 6 kJ controller loss.",
+        "solution.commonErrorCauses.3": "Adding vehicle gain and both transmission and controller losses to obtain 60 kJ without working back through the 80% motor efficiency.",
+        "solution.commonErrorCauses.4": "Assuming constant transmission efficiency of seven fifths from the second calibration alone, without comparing both rows, giving 79.5 kJ."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q014",
+      "sourceHash": "b93e5f067ad1c0257c1aec9ac912200ecd01fc94b6aafe7720a31062c80d9685",
+      "cn": {
+        "content.blocks.0.text": "铀-235 原子核可裂变成两个较小的原子核并释放中子。下面给出三个假设的反应。",
+        "content.blocks.2.text": "II   ${}^{1}_{0}\\mathrm{n}+{}^{235}_{92}\\mathrm{U}\\rightarrow 2({}^{1}_{0}\\mathrm{n})+{}^{94}_{38}\\mathrm{Sr}+{}^{141}_{54}\\mathrm{Xe}$",
+        "content.blocks.3.text": "III   ${}^{1}_{0}\\mathrm{n}+{}^{235}_{92}\\mathrm{U}\\rightarrow 3({}^{1}_{0}\\mathrm{n})+{}^{146}_{57}\\mathrm{La}+{}^{87}_{36}\\mathrm{Br}$",
+        "content.blocks.4.text": "哪些反应可能表示真实的裂变过程，即质量数和质子数均守恒？也可能均不符合。",
+        "content.options.0.text": "均不符合",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "content.title": "铀-235 原子核可裂变成两个较小的原子核并释放中子。下面给出三个假设的反应。",
+        "solution.correctSolution": "已知条件\n- 初始中子与铀-235 的总质量数为 236，质子数为 92。\n- 有效的核反应须同时保持这两个总数不变。\n\n解题步骤\n1. 图 1 给出质量数 $3 + 91 + 142 = 236$、质子数 $36 + 56 = 92$，故符合要求。\n2. 图 2 给出质量数 $2 + 94 + 141 = 237$，故虽有 $38 + 54 = 92$，质量数却不守恒。\n3. 图 3 给出质量数 $3 + 146 + 87 = 236$，但质子数为 $57 + 36 = 93$，故质子数不守恒。\n\n选项核对\n- B: 只有图 1 同时保持质量数 236 和质子数 92。\n- A: 图 1 中产物的两项总数均与反应物一致，却被排除了。\n- C: 图 2 的质量数总和为 237，不可能是唯一符合要求的反应。\n- D: 图 3 的质子数总和为 93，不符合要求。\n- E: 正确选了图 1，却还选了质量数总和为 237 的图 2。\n- F: 正确选了图 1，却还选了质子数总和为 93 的图 3。\n- G: 图 2 和图 3 均有一项不守恒，而图 1 两项均守恒。\n- H: 图 2 和图 3 各有一项不满足守恒定律。\n\n结论\n因此答案为 B，即仅图 1。"
+      },
+      "en": {
+        "solution.examFocus": "Checking conservation of mass number and proton number in nuclear equations.",
+        "solution.reviewGuidance": "For several proposed nuclear reactions, sum mass numbers and proton numbers independently on each side. Satisfying just one conservation law is insufficient. Count emitted neutrons towards mass number but not proton number.",
+        "solution.correctSolution": "Given\n- The initial neutron plus uranium-235 has total mass number 236 and proton number 92.\n- A valid nuclear reaction conserves both totals.\n\nWorking\n1. Diagram 1 gives mass $3 + 91 + 142 = 236$ and proton number $36 + 56 = 92$, so it is valid.\n2. Diagram 2 gives mass $2 + 94 + 141 = 237$, so it fails mass-number conservation although $38 + 54 = 92$.\n3. Diagram 3 gives mass $3 + 146 + 87 = 236$, but proton number $57 + 36 = 93$, so it fails proton-number conservation.\n\nOption check\n- B: Only diagram 1 conserves both mass number 236 and proton number 92.\n- A: It rejects diagram 1 despite both of its product totals matching the reactants.\n- C: Diagram 2 has mass total 237 and therefore cannot be the only valid reaction.\n- D: Diagram 3 has proton total 93 and therefore is not valid.\n- E: It correctly includes diagram 1 but also includes diagram 2, whose mass total is 237.\n- F: It correctly includes diagram 1 but also includes diagram 3, whose proton total is 93.\n- G: Both diagrams 2 and 3 fail a conservation test, while diagram 1 passes both.\n- H: Diagrams 2 and 3 each fail one of the two required conservation laws.\n\nConclusion\nThe answer is B, diagram 1 only.",
+        "solution.commonErrorCauses.0": "Omitting the three emitted neutrons from the mass number or missing one product nucleus.",
+        "solution.commonErrorCauses.1": "Checking only proton number 92 and overlooking mass number.",
+        "solution.commonErrorCauses.2": "Checking only mass number 236 and overlooking atomic number.",
+        "solution.commonErrorCauses.3": "Missing a neutron in diagram 2 or reading 141 as 140.",
+        "solution.commonErrorCauses.4": "Adding proton numbers incorrectly in diagram 3.",
+        "solution.commonErrorCauses.5": "Noticing only the conservation law that each of diagrams 2 and 3 satisfies.",
+        "solution.commonErrorCauses.6": "Accepting all the near matches without summing exactly."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q015",
+      "sourceHash": "3ead7166052cacc1470a0c7f716edd3b6bcc25136469f78c3545e6b1bc0ffbcf",
+      "cn": {
+        "content.blocks.0.text": "一个灯丝灯泡在工作电压下以 125 W 的功率转换电能，效率为 4.0%。10 分钟内灯泡浪费了多少能量？",
+        "content.title": "一个灯丝灯泡在工作电压下以 125 W 的功率转换电能，效率为 4.0%。10 分钟内灯泡浪费了多少能量？",
+        "solution.reviewGuidance": "题目给出输入功率、工作时间和效率，却询问损失能量。先把时间换成秒，再求 Pt。效率对应有效输出，损失要乘 1−η。最后用“有效能量＋损失能量＝输入能量”复核。",
+        "solution.correctSolution": "已知条件\n- 灯泡以 125 J/s 的速率接收电能，持续 10 分钟。\n- 效率为 4.0%，即 4.0% 为有效能量，96.0% 被浪费。\n\n解题步骤\n1. 换算时间得 $10\\,\\mathrm{min}=10\\times60=600\\,\\mathrm{s}$。\n2. 输入电能为 $E=Pt=125\\times600=75{,}000\\,\\mathrm{J}$。\n3. 有效能量为 $0.040\\times75{,}000=3{,}000\\,\\mathrm{J}$，故损失比例为 $1-0.040=0.960$。\n4. 损失能量为 $0.960\\times75{,}000=72{,}000\\,\\mathrm{J}$，即 $75{,}000-3{,}000\\,\\mathrm{J}$。\n\n选项核对\n- D: 输入的 75,000 J 中有 96% 被浪费，即 72,000 J。\n- A: 3,000 J 为占 4.0% 的有效输出，题目求的是损失能量。\n- B: 4,500 J 为输入的 6%，误用 10 而非 100 减去了题给的百分数。\n- C: 60,000 J 为输入的 80%，误将 4.0% 的效率当成 20% 的有效比例。\n- E: 75,000 J 是尚未区分有效与损失部分的总输入电能。\n- F: 150,000 J 将总输入加倍，相当于把 10 分钟当成 1200 s。\n\n结论\n因此答案为 D，对应结果为 72,000 J。"
+      },
+      "en": {
+        "solution.examFocus": "Power, time and energy conversion, and the complementary fractions of useful and wasted energy.",
+        "solution.reviewGuidance": "For wasted energy given input power, duration and efficiency, convert time to seconds and calculate Pt. Efficiency is the useful fraction, so multiply by 1−η for the loss. Check that useful energy plus loss equals input.",
+        "solution.correctSolution": "Given\n- The lamp receives electrical energy at 125 J/s for 10 minutes.\n- Its efficiency is 4.0%, so 4.0% is useful and 96.0% is wasted.\n\nWorking\n1. Convert the time: $10\\,\\mathrm{min}=10\\times60=600\\,\\mathrm{s}$.\n2. The electrical input energy is $E=Pt=125\\times600=75{,}000\\,\\mathrm{J}$.\n3. The useful energy is $0.040\\times75{,}000=3{,}000\\,\\mathrm{J}$, so the wasted fraction is $1-0.040=0.960$.\n4. The wasted energy is $0.960\\times75{,}000=72{,}000\\,\\mathrm{J}$, equivalently $75{,}000-3{,}000\\,\\mathrm{J}$.\n\nOption check\n- D: Ninety-six per cent of the 75,000 J input is 72,000 J.\n- A: 3,000 J is the 4.0% useful output, whereas the question asks for the wasted energy.\n- B: 4,500 J is 6% of the input and comes from subtracting the stated percentage from 10 rather than from 100.\n- C: 60,000 J is 80% of the input and incorrectly replaces the 4.0% efficiency by 20% useful energy.\n- E: 75,000 J is the total electrical input before separating useful and wasted energy.\n- F: 150,000 J doubles the total input, equivalent to treating 10 minutes as 1200 s.\n\nConclusion\nThe answer is D, corresponding to 72,000 J.",
+        "solution.commonErrorCauses.0": "Reporting useful energy as wasted energy.",
+        "solution.commonErrorCauses.1": "Using 10−4 as the percentage wasted.",
+        "solution.commonErrorCauses.2": "Reading 4% efficiency as 20%.",
+        "solution.commonErrorCauses.3": "Ignoring efficiency.",
+        "solution.commonErrorCauses.4": "Introducing an extra factor of 2 in the time conversion."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q016",
+      "sourceHash": "88d950a810aa337270d8397d0277635637a1dd93798444c5a227b8e69949e4ec",
+      "cn": {
+        "content.blocks.0.text": "一种医用扫描仪将放射源置于患者体内。放射源使成对的伽马射线同时沿相反方向发出。患者两侧各有一个探测器用于探测伽马射线，两者间距为 4.0 m。放射源位于两探测器中点 Q 时，两条射线同时到达。某次扫描中，射线到达两个探测器的时间相差 $6.0\\times10^{-10}\\,\\mathrm{s}$。假设伽马射线在患者体内的传播速率为 $3.0\\times10^8\\,\\mathrm{m\\,s^{-1}}$。放射源离中点 Q 多远？",
+        "content.options.0.text": "4.5 毫米",
+        "content.options.1.text": "9.0 毫米",
+        "content.options.2.text": "18 毫米",
+        "content.options.3.text": "4.5 厘米",
+        "content.options.4.text": "9.0 厘米",
+        "content.options.5.text": "18 厘米",
+        "content.title": "一种医用扫描仪将放射源置于患者体内。放射源使成对的伽马射线同时沿相反方向发出。患者两侧各有一个探测器用于探测伽马射线，两者间距为 4.0 m。放射源位于两探测器中点 Q 时，两条射线同时到达。某次扫描中，射线到达两个探测器的时间相差 $6.0\\times10^{-10}\\,\\mathrm{s}$。假设伽马射线在患者体内的传播速率为 $3.0\\times10^8\\,\\mathrm{m\\,s^{-1}}$。放射源离中点 Q 多远？",
+        "solution.correctSolution": "已知条件\n- 探测器间距为 $4.0\\,\\mathrm{m}$，故各距中点 Q 的距离为 $2.0\\,\\mathrm{m}$。\n- 到达时间差为 $\\Delta t=6.0\\times10^{-10}\\,\\mathrm{s}$。\n- 伽马射线的传播速率为 $c=3.0\\times10^8\\,\\mathrm{m\\,s^{-1}}$。\n\n解题步骤\n1. 设放射源从 Q 向一个探测器偏移 $d$。\n2. 两条路径长度为 $2.0-d$ 和 $2.0+d$，故路径差为 $2d$，共同的 $2.0\\,\\mathrm{m}$ 部分抵消。\n3. 由实测时间差求路径差，得 $c\\Delta t=(3.0\\times10^8)(6.0\\times10^{-10})=0.18\\,\\mathrm{m}$。\n4. 令 $2d=0.18\\,\\mathrm{m}$，得 $d=0.090\\,\\mathrm{m}$。\n5. 换算单位得 $0.090\\,\\mathrm{m}=9.0\\,\\mathrm{cm}$。\n※ 到达时间差对应的是两条路程之差，而路程差是偏离中点距离的两倍。\n\n选项核对\n- E: $9.0\\,\\mathrm{cm}$ 为路径差 $0.18\\,\\mathrm{m}$ 的一半。\n- A: $4.5\\,\\mathrm{mm}$ 仅为正确值的二十分之一，既有指数错误又多除了一次。\n- B: $9.0\\,\\mathrm{mm}$ 的有效数字正确，但米换算为毫米时出错。\n- C: $18\\,\\mathrm{mm}$ 既不是正确单位下的路径差，也不是其一半。\n- D: $4.5\\,\\mathrm{cm}$ 将路径差除以四而非二。\n- F: $18\\,\\mathrm{cm}$ 是完整路径差，并非相对 Q 的位移大小。\n\n结论\n因此答案为 E，源点离 Q 的距离为 $9.0\\,\\mathrm{cm}$。",
+        "solution.commonErrorCauses.1": "把 0.090 m 误换成 9 毫米。",
+        "solution.commonErrorCauses.2": "把 0.18 m 直接读成 18 毫米，忽略路径差为偏移量的两倍。"
+      },
+      "en": {
+        "solution.examFocus": "Travel time difference, path difference, the factor of two for midpoint displacement and unit conversion in scientific notation.",
+        "solution.reviewGuidance": "When a source moves off centre, one path lengthens as the other shortens. Find their difference with vΔt and set it equal to 2d. Do not use the path difference as the displacement. Check conversions between metres, centimetres and millimetres separately.",
+        "solution.correctSolution": "Given\n- The detector separation is $4.0\\,\\mathrm{m}$, so each detector is $2.0\\,\\mathrm{m}$ from the midpoint Q.\n- The arrival-time difference is $\\Delta t=6.0\\times10^{-10}\\,\\mathrm{s}$.\n- Gamma-rays travel at $c=3.0\\times10^8\\,\\mathrm{m\\,s^{-1}}$.\n\nWorking\n1. Let the source displacement from Q be $d$ towards one detector.\n2. The two path lengths are $2.0-d$ and $2.0+d$, so their difference is $2d$; the common $2.0\\,\\mathrm{m}$ part cancels.\n3. Convert the measured delay to path difference: $c\\Delta t=(3.0\\times10^8)(6.0\\times10^{-10})=0.18\\,\\mathrm{m}$.\n4. Set $2d=0.18\\,\\mathrm{m}$, giving $d=0.090\\,\\mathrm{m}$.\n5. Convert units: $0.090\\,\\mathrm{m}=9.0\\,\\mathrm{cm}$.\n※ The arrival-time difference corresponds to the path difference, which is twice the distance from the midpoint.\n\nOption check\n- E: $9.0\\,\\mathrm{cm}$ is half of the $0.18\\,\\mathrm{m}$ path difference.\n- A: $4.5\\,\\mathrm{mm}$ is smaller by a factor of twenty and combines an exponent error with an extra division.\n- B: $9.0\\,\\mathrm{mm}$ has the correct leading digits but converts metres to millimetres incorrectly.\n- C: $18\\,\\mathrm{mm}$ is not either the path difference or half of it in the correct units.\n- D: $4.5\\,\\mathrm{cm}$ divides the path difference by four instead of two.\n- F: $18\\,\\mathrm{cm}$ is the full path-length difference rather than the displacement from Q.\n\nConclusion\nThe answer is E. The source is $9.0\\,\\mathrm{cm}$ from Q.",
+        "solution.commonErrorCauses.0": "Errors in both scientific notation and the factor of two in path difference.",
+        "solution.commonErrorCauses.1": "Converting 0.090 m to 9 mm.",
+        "solution.commonErrorCauses.2": "Reading 0.18 m as 18 mm and ignoring the factor of two.",
+        "solution.commonErrorCauses.3": "Dividing by 2 again after already accounting for the longer and shorter paths.",
+        "solution.commonErrorCauses.4": "Taking cΔt directly as the distance from the midpoint."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q017",
+      "sourceHash": "615ce485a9b27f918a7238a6c394b4340089763b231fda0d98b92fd3e862d80f",
+      "cn": {
+        "content.blocks.0.text": "一个 4.0 Ω 的电阻和一个可变电阻与电动势为 30 V 的电池串联。可变电阻的最小阻值为 2.0 Ω，最大阻值为 20 Ω。电池内阻和导线电阻均可忽略。4.0 Ω 电阻消耗的最大功率是多少？",
+        "content.title": "一个 4.0 Ω 的电阻和一个可变电阻与电动势为 30 V 的电池串联。可变电阻的最小阻值为 2.0 Ω，最大阻值为 20 Ω。电池内阻和导线电阻均可忽略。4.0 Ω 电阻消耗的最大功率是多少？",
+        "solution.correctSolution": "已知条件\n- 4.0 欧姆电阻与可变电阻串联接在 30 V 电源上。\n- 可变电阻的阻值范围为 2.0 欧姆至 20 欧姆。\n\n解题步骤\n1. 定值电阻的功率为 $I^2\\times4.0$，随电流增大而增大。\n2. 可变电阻为 2.0 欧姆时电流最大，此时总电阻为 6.0 欧姆。\n3. $I = 30/6.0 = 5.0 A$.\n4. $P = I^{2} R = 5.0^{2} \\times 4.0 = 100 W$.\n\n选项核对\n- D: 调至 2.0 欧姆时电流为 5.0 A，4.0 欧姆电阻消耗 100 W。\n- A: 16 W 是将 4.0 欧姆的阻值当作 $I^2R$ 中的电流得到的。\n- B: 40 W 是 10 与 4 的乘积，没有用实际电流 5.0 A 的平方。\n- C: 64 W 需要电流为 4.0 A，但最小总电阻下的电流为 5.0 A。\n- E: 120 W 超过最大电流 5.0 A 对应的 $I^2R$。\n- F: 150 W 是电源总功率 30 V × 5 A，并非单个 4.0 欧姆电阻的功率。\n\n结论\n因此答案为 D，对应结果为 100 W。"
+      },
+      "en": {
+        "solution.examFocus": "Choosing an extreme setting for a series variable resistor and calculating fixed-resistor power with I²R.",
+        "solution.reviewGuidance": "For maximum power in a fixed component in series with a variable resistor, note that power increases with current. Set the variable resistance to its minimum and find total current. Apply I²R only to the specified component rather than using total supply power.",
+        "solution.correctSolution": "Given\n- A 4.0 ohm resistor is in series with a variable resistor across 30 V.\n- The variable resistor ranges from 2.0 ohms to 20 ohms.\n\nWorking\n1. Power in the fixed resistor is $I^2\\times4.0$, so it increases as current increases.\n2. The current is largest when the variable resistor is 2.0 ohms, giving total resistance 6.0 ohms.\n3. $I = 30/6.0 = 5.0 A$.\n4. $P = I^{2} R = 5.0^{2} \\times 4.0 = 100 W$.\n\nOption check\n- D: At the 2.0 ohm setting the current is 5.0 A and the 4.0 ohm resistor dissipates 100 W.\n- A: 16 W treats the 4.0 ohm resistance value as if it were a current in $I^2R$.\n- B: 40 W is the product of 10 and 4 without using the actual 5.0 A current squared.\n- C: 64 W would require 4.0 A, but the minimum total resistance gives 5.0 A.\n- E: 120 W exceeds $I^2R$ for the maximum possible current of 5.0 A.\n- F: 150 W is the total supply power 30 V x 5 A, not the power in the 4.0 ohm resistor alone.\n\nConclusion\nThe answer is D, corresponding to 100 W.",
+        "solution.commonErrorCauses.0": "Squaring the numerical resistance of 4.0 ohms as if it were a current.",
+        "solution.commonErrorCauses.1": "Leaving the power or current calculation incomplete.",
+        "solution.commonErrorCauses.2": "Miscalculating the total series resistance as 7.5 ohms.",
+        "solution.commonErrorCauses.3": "Overestimating power without establishing the maximum current.",
+        "solution.commonErrorCauses.4": "Using total circuit input power as fixed-resistor power."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q018",
+      "sourceHash": "ce4c9d3cc8de19c8c5b70c8a8911a5f50a1893240116ad394ada424122f74df1",
+      "cn": {
+        "content.blocks.0.text": "一名学生研究热量沿均匀实心金属棒的传递。棒长 $l$，横截面积为 $A$，两端温度分别保持为 $T_1$ 和 $T_2$，其中 $T_1>T_2$。哪个关系式表示沿棒的传热速率 $P$？假设棒的侧面没有热量传递。",
+        "content.title": "一名学生研究热量沿均匀实心金属棒的传递。棒长 $l$，横截面积为 $A$，两端温度分别保持为 $T_1$ 和 $T_2$，其中 $T_1>T_2$。哪个关系式表示沿棒的传热速率 $P$？假设棒的侧面没有热量传递。",
+        "solution.correctSolution": "已知条件\n- 棒均匀，横截面积为 A，长为 l，两端温度保持为 T1 和 T2，且 T1 大于 T2。\n- 侧面无热损失。\n\n解题步骤\n1. 横截面积越大，并行导热路径越多，故传热速率与横截面积成正比。\n2. 传热速率与温差 T1 − T2 成正比，而非与绝对温度之和成正比。\n3. 温度梯度为 (T1 − T2)/l，故传热速率与长度成反比。\n4. 因此 P 与 A(T1 − T2)/l 成正比。\n\n选项核对\n- C: 与面积和温差成正比，与长度成反比。\n- A: 将面积放在分母，错误地预测棒越宽传热越少。\n- B: 使用温度之和，还将面积放在分母。\n- D: 虽然 A/l 正确，但若热流取决于 T1 + T2，则两端等温时仍会有非零热流，不符合实际。\n- E: 将长度和温差均放在分母，颠倒了驱动温差的作用。\n- F: 使用温度之和，导致两端温度同时改变时的预测错误。\n\n结论\n因此答案为 C，即 P 与 A(T1 − T2)/l 成正比。"
+      },
+      "en": {
+        "solution.examFocus": "Dependence of steady one-dimensional conduction rate on area, temperature difference and length.",
+        "solution.reviewGuidance": "Look for a uniform bar with fixed end temperatures and no side loss. Test three limits. Greater area gives more heat flow, greater length gives less, and equal end temperatures give zero. These identify A(T1−T2)/l.",
+        "solution.correctSolution": "Given\n- The bar is uniform, has cross-sectional area A and length l, and its ends are held at T1 and T2 with T1 greater than T2.\n- There is no side loss.\n\nWorking\n1. The rate is proportional to cross-sectional area because a larger area provides more parallel conduction paths.\n2. It is proportional to the temperature difference T1 - T2, not the sum of absolute temperatures.\n3. It is inversely proportional to length because the temperature gradient is (T1 - T2)/l.\n4. Therefore P is proportional to A(T1 - T2)/l.\n\nOption check\n- C: It has direct dependence on area and temperature difference and inverse dependence on length.\n- A: It puts area in the denominator, incorrectly predicting less heat flow through a wider bar.\n- B: It uses the temperature sum and also puts area in the denominator.\n- D: Although A/l is placed correctly, heat flow cannot depend on T1 + T2 because equal end temperatures would still predict non-zero flow.\n- E: It places both length and temperature difference in the denominator, reversing the effect of the driving temperature difference.\n- F: It uses a temperature sum and predicts the wrong response to changing either end together.\n\nConclusion\nThe answer is C. P is proportional to A(T1 − T2)/l.",
+        "solution.commonErrorCauses.0": "Reversing the direct dependence on area.",
+        "solution.commonErrorCauses.1": "Using both the temperature sum and inverse area dependence.",
+        "solution.commonErrorCauses.2": "Using the temperature sum as the driving force.",
+        "solution.commonErrorCauses.3": "Assuming larger temperature differences slow conduction.",
+        "solution.commonErrorCauses.4": "Ignoring that only the temperature difference drives conduction."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q019",
+      "sourceHash": "7b7f429c9b210ebeb7961b298f878f10b83664e538cf139184c19acfa285722d",
+      "cn": {
+        "content.blocks.0.text": "钚-239 原子核吸收一个中子后发生核裂变。某次裂变产生氙和锆两个子核。下面的核反应方程用字母代替了部分非零整数。",
+        "content.blocks.2.text": "以下关于 w、x、y 和 z 的等式哪一个正确？",
+        "content.title": "钚-239 原子核吸收一个中子后发生核裂变。某次裂变产生氙和锆两个子核。下面的核反应方程用字母代替了部分非零整数。",
+        "solution.correctSolution": "已知条件\n- 一个 ${}^{239}_{94}\\mathrm{Pu}$ 原子核在裂变前吸收一个中子，故初始质量数总和为 $239+1=240$。\n- 初始质子数总和为 $94$。\n- 在所示方程中，$w$ 和 $x$ 为子核质量数，$z$ 为锆的质子数，$y$ 为释放的中子数。\n\n解题步骤\n1. 由反应前后质量数守恒得 $240=w+x+y$。\n2. 解出锆的质量数得 $x=240-(w+y)$。\n3. 此关系式与选项 B 完全一致。\n4. 另由质子数守恒得 $94=54+z$，故 $z=40$，可见质量数与质子数的符号不能混用。\n※ 核反应题要分别守恒质量数和质子数，不能把中子数写入质子数方程。\n\n选项核对\n- B: 它是 $240=w+x+y$ 正确移项后的结果。\n- A: 求质量数总和时漏掉了锆的质量数 $x$。\n- C: 由于 $z=40$，表达式 $40-z$ 为零，但题设 $y$ 非零。\n- D: 误将质量数符号 $x$ 和 $y$ 放入质子数方程。\n- E: 将质量数总和 $240$ 与质子数 $54$ 和 $z$ 相等同。\n- F: 将总质子数 $94$ 与质量数 $w$、$x$ 以及释放的中子数 $y$ 混用。\n\n结论\n因此答案为 B，即 $x=240-(w+y)$。"
+      },
+      "en": {
+        "solution.examFocus": "Conservation of mass number and proton number with unknown nuclide superscripts, subscripts and neutron coefficients.",
+        "solution.reviewGuidance": "When letters replace superscripts, subscripts or particle coefficients, classify them by position. Superscripts and neutron counts enter the mass number equation, while subscripts enter the proton number equation. Write separate equations to prevent mixing them.",
+        "solution.correctSolution": "Given\n- A ${}^{239}_{94}\\mathrm{Pu}$ nucleus absorbs one neutron before fission, so the initial mass-number total is $239+1=240$.\n- The initial proton-number total is $94$.\n- In the displayed equation, $w$ and $x$ are daughter-nucleus mass numbers, $z$ is the zirconium proton number, and $y$ counts emitted neutrons.\n\nWorking\n1. Conserve mass number across the reaction: $240=w+x+y$.\n2. Isolate the zirconium mass number to obtain $x=240-(w+y)$.\n3. This relation matches option B exactly.\n4. Independently, proton-number conservation gives $94=54+z$, so $z=40$; this confirms that mass-number and proton-number symbols must not be mixed.\n※ Conserve mass and proton numbers separately. Neutron counts do not belong in the proton number equation.\n\nOption check\n- B: It is the correct rearrangement of $240=w+x+y$.\n- A: It omits the zirconium mass number $x$ from the mass-number total.\n- C: Since $z=40$, the expression $40-z$ is zero, but $y$ is stated to be non-zero.\n- D: It incorrectly puts the mass-number symbols $x$ and $y$ into a proton-number equation.\n- E: It equates the mass-number total $240$ with proton numbers $54$ and $z$.\n- F: It mixes the proton total $94$ with the mass numbers $w$ and $x$ and the emitted-neutron count $y$.\n\nConclusion\nThe answer is B, namely $x=240-(w+y)$.",
+        "solution.commonErrorCauses.0": "Omitting a product nucleus from mass number conservation.",
+        "solution.commonErrorCauses.1": "Including neutron count y in proton number conservation.",
+        "solution.commonErrorCauses.2": "Confusing nuclide superscripts with subscripts.",
+        "solution.commonErrorCauses.3": "Comparing the left-hand mass number with the sum of right-hand proton numbers.",
+        "solution.commonErrorCauses.4": "Mixing the two conserved quantities throughout the equation."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q020",
+      "sourceHash": "d84eaa94104b979f6f7f3907f470ab058a5eb80ef5784c5cdcefae7bb98cecf3",
+      "cn": {
+        "content.blocks.0.text": "图中有一个 12 V 电池、一个开关和三个阻值均为 20 Ω 的电阻。电流表测量从电池流出的电流。",
+        "content.blocks.1.alt": "电路中有 12 V 电源和电流表。R1 位于上方支路，R2 连接上下母线，右侧回线内的竖直支路上有一个断开的开关，位于 R3 上方。R1、R2 和 R3 均为 20 Ω。",
+        "content.blocks.2.text": "起初开关断开。闭合开关后，电流表示数如何变化？",
+        "content.options.0.text": "不变。",
+        "content.options.1.text": "减小 0.10 A。",
+        "content.options.2.text": "减小 0.15 A。",
+        "content.options.3.text": "减小 0.20 A。",
+        "content.options.4.text": "增大 0.05 A。",
+        "content.options.5.text": "增大 0.10 A。",
+        "content.options.6.text": "增大 0.15 A。",
+        "content.options.7.text": "增大 0.20 A。",
+        "content.title": "图中有一个 12 V 电池、一个开关和三个阻值均为 20 Ω 的电阻。电流表测量从电池流出的电流。",
+        "solution.correctSolution": "已知条件\n- R1 和 R2 均直接接在电池的上端节点与下方回路母线之间。\n- R1 右侧的导线将该处节点直接接到下方母线，R3 下端也接在同一母线上。\n\n解题步骤\n1. 开关断开时，R3 上端断路，没有电流。R1 与 R2 是两个并联在 12 V 电源上的 20 欧姆电阻。\n2. 开关断开时，两个 20 欧姆电阻并联，等效电阻为 10 欧姆，故电流表示数为 $12/10 = 1.2 A$。\n3. 闭合开关后，R3 上端接到 R1 右端的节点，该节点已经通过理想导线接到下方母线。\n4. 因此 R3 两端等势，电压和电流均为零。R1 和 R2 组成的电路不变，电流表仍显示 1.2 A。\n\n选项核对\n- A: 开关闭合后，R3 两端位于同一节点，故 R3 无电流，电池所接的仍是并联的 R1 与 R2。\n- B: 若电流减小 0.10 A，等效电阻须增大，但闭合理想开关既未串入电阻，也未改变原有两条通电支路。\n- C: 减小 0.15 A 是把开关支路看作额外阻碍，但理想导线不会给 R1 或 R2 所在支路增加电阻。\n- D: 减小 0.20 A 与 R1、R2 两端电压仍为 12 V 不符，二者电流仍各为 0.60 A。\n- E: 增大 0.05 A 假定 R3 成为电流较小的额外支路，但其电压恰为零，并非较小的非零值。\n- F: 增大 0.10 A 忽略了右侧直连导线，误认为 R3 有电流。\n- G: 闭合开关并没有在电池两端之间形成新通路，故不可能增大 0.15 A。\n- H: 增大 0.20 A 同样认为 R3 已有电流，忽略了闭合后它的两端都接在下方母线上。\n\n结论\n因此答案为 A，示数保持 1.2 A 不变。"
+      },
+      "en": {
+        "solution.examFocus": "Identifying equipotential nodes and shorted branches in complex diagrams and comparing equivalent resistance across switching.",
+        "solution.reviewGuidance": "Look for looping wires, switched branches and apparently separated components. Do not infer connections from position. Mark each continuous ideal conductor as one node. If both ends of a resistor share a node, its voltage and current are zero, so closing the switch may leave total current unchanged.",
+        "solution.correctSolution": "Given\n- R1 and R2 are each connected directly between the battery's top node and the bottom return rail.\n- The wire to the right of R1 directly joins that node to the bottom rail; R3 also has its lower end on the same rail.\n\nWorking\n1. With the switch open, R3 has a disconnected upper end and carries no current. R1 and R2 are two 20 ohm resistors in parallel across 12 V.\n2. The open-switch equivalent resistance is 20 ohms in parallel with 20 ohms, which is 10 ohms, so the ammeter reads $12/10 = 1.2 A$.\n3. Closing the switch connects the upper end of R3 to the node at the right of R1. That node is already joined by an ideal wire to the bottom rail.\n4. Both ends of R3 are therefore at the same potential, so its potential difference and current are zero. The R1-R2 network remains unchanged and the ammeter still reads 1.2 A.\n\nOption check\n- A: Closing the switch places both ends of R3 on the same node, so R3 carries no current and the battery still sees R1 and R2 in parallel.\n- B: A 0.10 A decrease would require the equivalent resistance to rise, but closing this ideal switch neither adds a series resistor nor changes the two active branches.\n- C: A 0.15 A decrease treats the switch branch as an added obstruction, although an ideal wire cannot insert resistance into either R1 or R2.\n- D: A 0.20 A decrease is incompatible with the unchanged 12 V across both R1 and R2; each continues to carry 0.60 A.\n- E: A 0.05 A increase assumes R3 becomes a weak additional branch, but its voltage is exactly zero rather than a reduced non-zero value.\n- F: A 0.10 A increase ignores the direct right-hand wire and incorrectly assigns current to R3.\n- G: A 0.15 A increase cannot arise because closing the switch creates no new path between the battery's two terminals.\n- H: A 0.20 A increase similarly treats R3 as active, despite both of its terminals being on the bottom rail after closure.\n\nConclusion\nThe answer is A. The reading stays at 1.2 A.",
+        "solution.commonErrorCauses.0": "Assuming closing the switch puts R3 in series.",
+        "solution.commonErrorCauses.1": "Mistaking the switched branch for an increase in total resistance.",
+        "solution.commonErrorCauses.2": "Overlooking that both original branches remain at 12 V.",
+        "solution.commonErrorCauses.3": "Assuming R3 gets part of the voltage after closure.",
+        "solution.commonErrorCauses.4": "Missing the direct wire from the right of R1 to the bottom rail.",
+        "solution.commonErrorCauses.5": "Treating every closed branch as a new parallel load.",
+        "solution.commonErrorCauses.6": "Counting resistors without checking their endpoint nodes."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q021",
+      "sourceHash": "5b9122c9b12960058f6b4b179eb0b1e5f87459679fd28c88a4779f0eb6f8f2eb",
+      "cn": {
+        "content.blocks.0.text": "一辆电动汽车的电动机两端电压为 350 V，通过的电流为 1000 A。汽车在水平路面上从静止开始加速 5.0 s，整个系统的效率为 40%。5.0 s 结束时汽车的动能是多少？（忽略空气阻力及轮胎与路面间摩擦造成的能量损失。）",
+        "content.title": "一辆电动汽车的电动机两端电压为 350 V，通过的电流为 1000 A。汽车在水平路面上从静止开始加速 5.0 s，整个系统的效率为 40%。5.0 s 结束时汽车的动能是多少？（忽略空气阻力及轮胎与路面间摩擦造成的能量损失。）",
+        "solution.reviewGuidance": "先画能量链，电功率 VI → 输入能量 VIt → 有用能量 ηVIt。题目问的是汽车动能，而非电源输入。计算后用“有用能量＋损失能量＝输入能量”复核。",
+        "solution.correctSolution": "已知条件\n- 电动机的工作电压和电流分别为 $V=350\\,\\mathrm{V}$ 和 $I=1000\\,\\mathrm{A}$。\n- 加速持续 $t=5.0\\,\\mathrm{s}$。\n- 总效率为 $40\\%=0.40$。\n\n解题步骤\n1. 计算输入电功率，得 $P_{\\mathrm{in}}=VI=(350)(1000)=3.50\\times10^5\\,\\mathrm{W}$。\n2. 由功率算出五秒内的输入能量，得 $E_{\\mathrm{in}}=P_{\\mathrm{in}}t=(3.50\\times10^5)(5.0)=1.75\\times10^6\\,\\mathrm{J}$。\n3. 只有效率所对应的部分转化为有用动能，故 $\\Delta E_k=0.40E_{\\mathrm{in}}$。\n4. 因此 $\\Delta E_k=0.40(1.75\\times10^6)=7.0\\times10^5\\,\\mathrm{J}$。\n5. 结果小于输入能量，符合效率低于 $100\\%$ 时的要求。\n※ 先求输入能量，再乘效率；不能把效率除到有用能量上。\n\n选项核对\n- C: $700\\,000\\,\\mathrm{J}$ 恰对应 $40\\%$ 的效率，输入能量为 $1.75\\,\\mathrm{MJ}$。\n- A: $175\\,000\\,\\mathrm{J}$ 所用的实际效率仅为 $10\\%$。\n- B: $437\\,500\\,\\mathrm{J}$ 为输入的四分之一，而非 $40\\%$。\n- D: $875\\,000\\,\\mathrm{J}$ 假定效率为 $50\\%$。\n- E: $1\\,750\\,000\\,\\mathrm{J}$ 是输入的总电能，忽略了题给的损失。\n\n结论\n因此答案为 C，对应动能为 $7.0\\times10^5\\,\\mathrm{J}$。"
+      },
+      "en": {
+        "solution.examFocus": "Finding electrical input power from voltage and current, then using time and efficiency to obtain useful kinetic energy.",
+        "solution.reviewGuidance": "Trace the energy chain from electrical power VI to input energy VIt to useful energy ηVIt. The question asks for car kinetic energy, not supply input. Check that useful energy plus losses equals input.",
+        "solution.correctSolution": "Given\n- The motor operates at $V=350\\,\\mathrm{V}$ and $I=1000\\,\\mathrm{A}$.\n- The acceleration lasts $t=5.0\\,\\mathrm{s}$.\n- The overall efficiency is $40\\%=0.40$.\n\nWorking\n1. Calculate electrical input power: $P_{\\mathrm{in}}=VI=(350)(1000)=3.50\\times10^5\\,\\mathrm{W}$.\n2. Convert power to input energy over five seconds: $E_{\\mathrm{in}}=P_{\\mathrm{in}}t=(3.50\\times10^5)(5.0)=1.75\\times10^6\\,\\mathrm{J}$.\n3. Only the efficient fraction becomes useful kinetic energy, so $\\Delta E_k=0.40E_{\\mathrm{in}}$.\n4. Therefore $\\Delta E_k=0.40(1.75\\times10^6)=7.0\\times10^5\\,\\mathrm{J}$.\n5. The result is below the input energy, as any efficiency below $100\\%$ requires.\n※ Find input energy first and multiply by efficiency. Do not divide useful energy by efficiency here.\n\nOption check\n- C: $700\\,000\\,\\mathrm{J}$ is exactly $40\\%$ of the $1.75\\,\\mathrm{MJ}$ input.\n- A: $175\\,000\\,\\mathrm{J}$ uses an effective efficiency of only $10\\%$.\n- B: $437\\,500\\,\\mathrm{J}$ is one quarter of the input, not $40\\%$.\n- D: $875\\,000\\,\\mathrm{J}$ assumes $50\\%$ efficiency.\n- E: $1\\,750\\,000\\,\\mathrm{J}$ is the total electrical input and ignores the stated losses.\n\nConclusion\nThe answer is C, corresponding to kinetic energy $7.0\\times10^5\\,\\mathrm{J}$.",
+        "solution.commonErrorCauses.0": "Reducing 40% to 10% in error.",
+        "solution.commonErrorCauses.1": "Treating 40% efficiency as division by four.",
+        "solution.commonErrorCauses.2": "Approximating efficiency as 50%.",
+        "solution.commonErrorCauses.3": "Using input energy directly as useful kinetic energy."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q022",
+      "sourceHash": "ea6069de48ff41e7f16c8eedcac10466adfb52065f67b553e01cfdc5d9e325a5",
+      "cn": {
+        "content.blocks.0.text": "一台电动机接在恒定的 12 V 直流电源上，通过绳子和滑轮提升质量为 16 kg 的物体。物体在 5.0 s 内被竖直提升 6.0 m。整个提升系统（电动机、绳子和滑轮）的效率为 80%。",
+        "content.blocks.1.alt": "电动机连接滑轮，将 16 kg 的物体竖直提升 6.0 m。",
+        "content.blocks.2.text": "电动机中的电流是多少？（重力场强度为 $10\\,\\mathrm{N\\,kg^{-1}}$）",
+        "content.title": "一台电动机接在恒定的 12 V 直流电源上，通过绳子和滑轮提升质量为 16 kg 的物体。物体在 5.0 s 内被竖直提升 6.0 m。整个提升系统（电动机、绳子和滑轮）的效率为 80%。",
+        "solution.correctSolution": "已知条件\n- 一个 16 kg 的物体在 5.0 s 内被竖直提升 6.0 m。\n- 重力场强度为 10 N/kg，电源电压为 12 V，整个系统的效率为 80%。\n\n解题步骤\n1. 有用的重力势能增量为 $mgh = 16 \\times 10 \\times 6.0 = 960$ J。\n2. 有用输出功率为 $960/5.0 = 192 W$。\n3. 因为 $\\text{efficiency}=\\text{useful output}/\\text{input}$，所以输入电功率为 $192/0.80 = 240 W$。\n4. 利用 $P=VI$ 得电流 $I = 240/12 = 20 A$。\n\n选项核对\n- E: 输出 192 W 需要输入 240 W，在 12 V 下对应 20 A。\n- A: 1.6 A 将质量 16 kg 当作电流的计算依据，漏掉了高度、时间和效率的换算。\n- B: 2.0 A 仅为正确值的十分之一，通常是计算 mgh 或使用 10 N/kg 的场强时漏了一个零。\n- C: 2.5 A 将效率换算方向弄反，能量计算也少了一个数量级。\n- D: 16 A 由 $192/12$ 得到，将有用机械功率当作输入电功率，忽略了 80% 的效率。\n- F: 25 A 对应输入 300 W，有用输出 240 W，相当于用 4.0 s 而非 5.0 s 完成 960 J 的提升。\n\n结论\n因此答案为 E，对应结果为 20 A。"
+      },
+      "en": {
+        "solution.examFocus": "Converting between gravitational potential energy, power, efficiency and electrical power in the correct direction.",
+        "solution.reviewGuidance": "For a motor lifting a load with efficiency, voltage and time given, first find the actual $mgh/t$ gained. Since efficiency is below $1$, divide by $\\eta$ for the larger input power, then use $I=P/V$. Check that input exceeds output.",
+        "solution.correctSolution": "Given\n- A 16 kg mass is lifted vertically by 6.0 m in 5.0 s.\n- The field strength is 10 N/kg, the supply is 12 V and the complete system is 80% efficient.\n\nWorking\n1. The useful gravitational potential-energy gain is $mgh = 16 \\times 10 \\times 6.0 = 960$ J.\n2. The useful output power is $960/5.0 = 192 W$.\n3. Because $\\text{efficiency}=\\text{useful output}/\\text{input}$, the electrical input power is $192/0.80 = 240 W$.\n4. Using $P=VI$, the current is $I = 240/12 = 20 A$.\n\nOption check\n- E: The required 192 W output needs 240 W input, which at 12 V corresponds to 20 A.\n- A: 1.6 A results from treating the 16 kg mass as a current scale and misses the height, time and efficiency chain.\n- B: 2.0 A is smaller by a factor of ten, commonly from dropping a zero in mgh or in the 10 N/kg field strength.\n- C: 2.5 A reverses the efficiency adjustment and also loses a power-of-ten in the energy calculation.\n- D: 16 A is obtained from $192/12$ and therefore treats useful mechanical power as the electrical input power, ignoring the 80% efficiency.\n- F: 25 A corresponds to 300 W input and 240 W useful output, as if the 960 J lift occurred in 4.0 s rather than 5.0 s.\n\nConclusion\nThe answer is E, corresponding to 20 A.",
+        "solution.commonErrorCauses.0": "Equating numerical mass with current.",
+        "solution.commonErrorCauses.1": "Missing the factor of ten for gravitational field strength in $mgh$.",
+        "solution.commonErrorCauses.2": "Getting both the efficiency direction and order of magnitude wrong.",
+        "solution.commonErrorCauses.3": "Dividing output power directly by voltage.",
+        "solution.commonErrorCauses.4": "Misreading time or overestimating power during conversion."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q023",
+      "sourceHash": "a049511eb949c98191b4c8655f608dd3bf882e0b12ef3b58ca13baf2a68584ea",
+      "cn": {
+        "content.blocks.0.text": "恒星的功率可用 $P=kR^2T^4$ 表示，其中 $k$ 为常量。",
+        "content.blocks.1.text": "阶段 B 中，恒星半径为 $2R_0$，表面温度均为 $T_B$，功率为 $P_0$。",
+        "content.blocks.2.text": "阶段 C 中，半径为 $3R_0$。表面有 $f$ 的区域温度为 $T_B$，其余区域温度为 $\\dfrac23T_B$。总功率仍为 $P_0$。各部分对总功率的贡献与自身面积及其温度的四次方成正比。",
+        "content.blocks.3.text": "阶段 C 中，温度为 $T_B$ 的区域发出的功率占总功率的几分之几？",
+        "content.title": "恒星的功率可用 $P=kR^2T^4$ 表示，其中 $k$ 为常量。",
+        "solution.correctSolution": "已知条件\n- 功率满足 $P=kR^2T^4$，常量 $k$ 不变。\n- 阶段 B 的半径为 $2R_0$，均匀温度为 $T_B$，功率为 $P_0$。\n- 阶段 C 的半径为 $3R_0$，占比为 $f$ 的区域温度为 $T_B$，其余区域温度为 $\\frac23T_B$，总功率也为 $P_0$。\n\n解题步骤\n1. 设 $K=kR_0^2T_B^4$。阶段 B 温度均匀，故 $P_0=k(2R_0)^2T_B^4=4K$。\n2. 阶段 C 中，将两部分按面积加权的功率贡献相加。\n   $P_C=9K\\left[f+(1-f)\\left(\\frac23\\right)^4\\right]$.\n   ※ 区域占比先乘面积贡献，温度倍率则取四次方；不能用线性平均温度替代平均四次方。\n3. 利用 $P_C=P_0$。\n   $9\\left[f+\\frac{16}{81}(1-f)\\right]=4$.\n因此 $65f+16=36$，故 $f=\\frac4{13}$。\n4. 题目求功率占比，而非面积占比。高温区发出的功率为\n$P_{hot}=9Kf=\\frac{36}{13}K$。因此\n   $\\dfrac{P_{hot}}{P_C}=\\dfrac{(36/13)K}{4K}=\\dfrac9{13}$.\n   ※ $4/13$ 是热区面积占比；由于热区单位面积辐射更强，它的功率占比应更大。\n\n复核\n- 低温区的贡献为 $9K(9/13)(16/81)=16K/13$，与 $36K/13$ 相加得 $4K=P_0$。\n- 两区域的功率占比分别为 $9/13$ 和 $4/13$，和为 $1$。\n\n选项核对\n- A: 给出的是高温区面积占比 $f=4/13$，而非功率占比。\n- B: 只给出了低温区的温度因子 $(2/3)^4$。\n- C: 给出的是阶段 B 与阶段 C 的面积比 $4/9$，并非某一区域的功率占比。\n- D: 正确地将求出的面积占比换算为高温区功率占比。\n- E: 给出的是展开混合表达式后出现的系数 $65/81$，未解出未知占比。\n- F: 给出的是高温区和低温区的功率比 $9/4$，并非高温区占总功率的比例。\n\n结论\n因此答案为 D。",
+        "solution.commonErrorCauses.2": "计算区域功率时漏掉阶段 C 的整体半径平方因子，导致总功率约束错误。"
+      },
+      "en": {
+        "solution.examFocus": "Area-weighted radiation from a non-uniform surface, fourth-power dependence and finding area and power fractions from a total constraint.",
+        "solution.reviewGuidance": "For a non-uniform surface, sum the products of area fraction and effect per unit area. Find the unknown area fraction from total power, then calculate the target region’s power and divide by the total. Check that the regional shares sum to one.",
+        "solution.correctSolution": "Given\n- Power follows $P=kR^2T^4$ with the same constant $k$.\n- Stage B has radius $2R_0$, uniform temperature $T_B$ and power $P_0$.\n- Stage C has radius $3R_0$; fraction $f$ is at $T_B$, and the rest is at $\\frac23T_B$; its total power is also $P_0$.\n\nWorking\n1. Let $K=kR_0^2T_B^4$. Stage B is uniform, so $P_0=k(2R_0)^2T_B^4=4K$.\n2. At stage C, add the two area-weighted contributions:\n   $P_C=9K\\left[f+(1-f)\\left(\\frac23\\right)^4\\right]$.\n   ※ Weight each contribution by its area fraction and raise temperature ratios to the fourth power. An arithmetic mean temperature cannot replace the mean fourth power.\n3. Use $P_C=P_0$:\n   $9\\left[f+\\frac{16}{81}(1-f)\\right]=4$.\n   Hence $65f+16=36$, so $f=\\frac4{13}$.\n4. The question asks for a power fraction, not the area fraction. The hot region emits\n   $P_{hot}=9Kf=\\frac{36}{13}K$. Therefore\n   $\\dfrac{P_{hot}}{P_C}=\\dfrac{(36/13)K}{4K}=\\dfrac9{13}$.\n   ※ $4/13$ is the hot area fraction. Its power share should be larger because it radiates more per unit area.\n\nVerification\n- The cool region contributes $9K(9/13)(16/81)=16K/13$. Together with $36K/13$, this gives $4K=P_0$.\n- The two regional power fractions are $9/13$ and $4/13$, which sum to $1$.\n\nOption check\n- A: reports the hot area fraction $f=4/13$ instead of its power fraction.\n- B: reports only the cooler temperature factor $(2/3)^4$.\n- C: is the stage-B to stage-C area ratio $4/9$, not a regional power share.\n- D: correctly converts the inferred area fraction into the hot region's power share.\n- E: reports the coefficient $65/81$ that appears after expanding the mixture expression, without solving for the unknown fraction.\n- F: reports the hot-to-cool component power ratio $9/4$, not the hot fraction of total power.\n\nConclusion\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Reporting $f=4/13$ directly and confusing area fraction with power fraction.",
+        "solution.commonErrorCauses.1": "Averaging the two temperatures linearly and ignoring proportionality of radiated power to $T^4$.",
+        "solution.commonErrorCauses.2": "Omitting the overall radius-squared factor for stage C when forming regional powers, giving an incorrect total power constraint."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q024",
+      "sourceHash": "2a2630fd9c36b85e61460622f8a8161a2771255210407b024fda70624dc926bd",
+      "cn": {
+        "content.blocks.0.text": "一个沿直线运动的小物体动量为 $40\\,\\mathrm{kg\\,m\\,s^{-1}}$，动能为 100 J。物体的质量是多少？",
+        "content.options.0.text": "2.0 千克",
+        "content.options.1.text": "4.0 千克",
+        "content.options.2.text": "6.0 千克",
+        "content.options.3.text": "8.0 千克",
+        "content.options.4.text": "16 千克",
+        "content.title": "一个沿直线运动的小物体动量为 $40\\,\\mathrm{kg\\,m\\,s^{-1}}$，动能为 100 J。物体的质量是多少？",
+        "solution.correctSolution": "已知条件\n- 动量为 $p=40\\,\\mathrm{kg\\,m\\,s^{-1}}$。\n- 动能为 $K=100\\,\\mathrm{J}$。\n\n解题步骤\n1. 由 $p=mv$ 得 $v=p/m$。\n2. 将其代入 $K=\\tfrac12mv^2$ 以消去速度。\n3. 得到 $K=p^2/(2m)$，因此 $m=p^2/(2K)$。\n4. 代入数据得 $m=40^2/(2\\times100)=1600/200=8.0\\,\\mathrm{kg}$。\n5. 复核时，对应的速率为 $v=p/m=5.0\\,\\mathrm{m\\,s^{-1}}$，且 $\\tfrac12(8.0)(5.0)^2=100\\,\\mathrm{J}$。\n※ 动量与动能联立时，先消去速度可避免把 $p$ 与 $K$ 直接相除。\n\n选项核对\n- D: $8.0\\,\\mathrm{kg}$ 同时满足所给动量与动能。\n- A: $2.0\\,\\mathrm{kg}$ 是多引入两个因子 2 得到的。\n- B: $4.0\\,\\mathrm{kg}$ 误用分母 $4K$。\n- C: $6.0\\,\\mathrm{kg}$ 会得到约为 $6.67\\,\\mathrm{m\\,s^{-1}}$ 的速率和约为 $133\\,\\mathrm{J}$ 的动能。\n- E: $16\\,\\mathrm{kg}$ 是因漏掉分母中的因子 2 得到的。\n\n结论\n因此答案为 D，对应质量为 $8.0\\,\\mathrm{kg}$。"
+      },
+      "en": {
+        "solution.examFocus": "Eliminating velocity between momentum and kinetic energy to derive $K=p²/(2m)$ and checking by substitution.",
+        "solution.reviewGuidance": "When $p$ and $K$ are given and $m$ is required, eliminate velocity. Write $v=p/m$ and substitute into $K=mv^2/2$. Avoid relying on memory alone. Use the mass to recover speed and check both momentum and kinetic energy.",
+        "solution.correctSolution": "Given\n- Momentum is $p=40\\,\\mathrm{kg\\,m\\,s^{-1}}$.\n- Kinetic energy is $K=100\\,\\mathrm{J}$.\n\nWorking\n1. Start from $p=mv$, so $v=p/m$.\n2. Substitute this into $K=\\tfrac12mv^2$ to eliminate velocity.\n3. This gives $K=p^2/(2m)$ and therefore $m=p^2/(2K)$.\n4. Substitute the data: $m=40^2/(2\\times100)=1600/200=8.0\\,\\mathrm{kg}$.\n5. Check: the corresponding speed is $v=p/m=5.0\\,\\mathrm{m\\,s^{-1}}$, and $\\tfrac12(8.0)(5.0)^2=100\\,\\mathrm{J}$.\n※ Eliminating velocity first avoids directly dividing $p$ by $K$.\n\nOption check\n- D: $8.0\\,\\mathrm{kg}$ satisfies both the momentum and kinetic-energy data.\n- A: $2.0\\,\\mathrm{kg}$ results from introducing two extra factors of two.\n- B: $4.0\\,\\mathrm{kg}$ uses an incorrect denominator of $4K$.\n- C: $6.0\\,\\mathrm{kg}$ would give a speed of about $6.67\\,\\mathrm{m\\,s^{-1}}$ and kinetic energy about $133\\,\\mathrm{J}$.\n- E: $16\\,\\mathrm{kg}$ comes from omitting the factor of two in the denominator.\n\nConclusion\nThe answer is D, corresponding to a mass of $8.0\\,\\mathrm{kg}$.",
+        "solution.commonErrorCauses.0": "Dividing twice too many by $2$ during elimination.",
+        "solution.commonErrorCauses.1": "Incorrectly squaring $1/2$ in the kinetic energy formula.",
+        "solution.commonErrorCauses.2": "Using a linear estimate instead of exact elimination.",
+        "solution.commonErrorCauses.3": "Rearranging $K=p^2/(2m)$ and dropping the factor $2$."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q025",
+      "sourceHash": "fd13df840b2d431d5d4bd36031b95486f4ceccc90f0a98d10aacca7d2a82f368",
+      "cn": {
+        "content.blocks.0.text": "核素 ${}^{P}_{Q}\\mathrm{X}$ 衰变为稳定核素 $Y$。过程中共发射五个粒子，即一个 $\\alpha$ 粒子和四个 $\\beta^-$ 粒子。以下哪种核素在此过程的任何阶段都不可能形成？",
+        "content.options.0.text": "原子质量 $P$，原子序数 $Q-1$",
+        "content.options.1.text": "原子质量 $P$，原子序数 $Q+1$",
+        "content.options.2.text": "原子质量 $P$，原子序数 $Q+2$",
+        "content.options.3.text": "原子质量 $P$，原子序数 $Q+4$",
+        "content.options.4.text": "原子质量 $P-4$，原子序数 $Q-2$",
+        "content.options.5.text": "原子质量 $P-4$，原子序数 $Q-1$",
+        "content.options.6.text": "原子质量 $P-4$，原子序数 $Q$",
+        "content.options.7.text": "原子质量 $P-4$，原子序数 $Q+2$",
+        "content.title": "核素 ${}^{P}_{Q}\\mathrm{X}$ 衰变为稳定核素 $Y$。过程中共发射五个粒子，即一个 $\\alpha$ 粒子和四个 $\\beta^-$ 粒子。以下哪种核素在此过程的任何阶段都不可能形成？",
+        "solution.reviewGuidance": "题目问“任何阶段”，因此必须枚举中间态而非只算终态。以 α 衰变为分界，之前质量数为 P，原子序数只能从 Q 向上增加；之后质量数为 P−4，原子序数从 Q−2 随 β⁻ 衰变逐步增加。写出两组可达状态即可逐项定位。",
+        "solution.correctSolution": "已知条件\n- 发射一个 β⁻ 粒子，质量数不变，原子序数增加 1。\n- 发射一个 α 粒子，质量数减小 4，原子序数减小 2。五次发射的顺序可以不同。\n\n解题步骤\n1. 发射 α 粒子前，质量数为 P。发射 k 个 β⁻ 粒子后，k 从 0 到 4，原子序数可为 Q、Q+1、Q+2、Q+3 或 Q+4。\n2. 发射 α 粒子后，质量数为 P−4。发射的 β⁻ 粒子数相同时，原子序数比发射 α 粒子前减小 2。\n3. 因此 α 衰变后可能的原子序数为 Q−2、Q−1、Q、Q+1 和 Q+2。\n4. 质量数 P、原子序数 Q−1 不属于上述任一集合，故 A 不可能出现。\n\n选项核对\n- A: 质量数仍为 P 表明尚未发射 α 粒子，β⁻ 衰变只能使原子序数从 Q 增大，不能降至 Q−1。\n- B: 发射一个 β⁻ 粒子且尚未发射 α 粒子时，质量数为 P，原子序数为 Q+1。\n- C: 先发射两个 β⁻ 粒子且尚未发射 α 粒子时，质量数为 P，原子序数为 Q+2。\n- D: 若四个 β⁻ 粒子全部先于 α 粒子发射，则质量数为 P，原子序数为 Q+4。\n- E: 若尚未发射 β⁻ 粒子，则刚发射 α 粒子后质量数为 P−4，原子序数为 Q−2。\n- F: 发射一个 α 粒子和一个 β⁻ 粒子后，质量数为 P−4，原子序数为 Q−1。\n- G: 发射一个 α 粒子和两个 β⁻ 粒子后，质量数为 P−4，原子序数为 Q。\n- H: 发射一个 α 粒子和全部四个 β⁻ 粒子后，终态质量数为 P−4，原子序数为 Q+2。\n\n结论\n因此答案为 A，即原子质量 P，原子序数 Q−1。"
+      },
+      "en": {
+        "solution.examFocus": "Effects of α and β⁻ decay on mass and atomic numbers and possible intermediate nuclides for different emission orders.",
+        "solution.reviewGuidance": "“At any stage” requires intermediate states as well as the final one. Before α emission the mass number is P and the atomic number can only rise from Q. After α emission the mass number is P−4 and β⁻ emissions raise the atomic number from Q−2. List both sequences and compare each option.",
+        "solution.correctSolution": "Given\n- A beta-minus emission leaves mass number unchanged and increases atomic number by 1.\n- An alpha emission decreases mass number by 4 and atomic number by 2; the five emissions may occur in different orders.\n\nWorking\n1. Before the alpha particle is emitted, the mass number is P. After k beta-minus emissions, with k from 0 to 4, the atomic number can be Q, Q+1, Q+2, Q+3 or Q+4.\n2. After the alpha particle is emitted, the mass number is P-4 and the atomic number is reduced by 2 relative to the same beta count.\n3. Therefore the reachable post-alpha atomic numbers are Q-2, Q-1, Q, Q+1 and Q+2.\n4. Mass P with atomic number Q-1 is in neither reachable set, so option A cannot occur.\n\nOption check\n- A: With mass number still P the alpha emission has not happened, and beta-minus emissions can only increase the atomic number from Q, never reduce it to Q-1.\n- B: Mass P and atomic number Q+1 occurs after one beta-minus emission and before the alpha emission.\n- C: Mass P and atomic number Q+2 occurs after two beta-minus emissions before alpha.\n- D: Mass P and atomic number Q+4 occurs if all four beta-minus particles are emitted before alpha.\n- E: Mass P-4 and atomic number Q-2 occurs immediately after alpha if no beta-minus emission has yet occurred.\n- F: Mass P-4 and atomic number Q-1 occurs after alpha plus one beta-minus emission.\n- G: Mass P-4 and atomic number Q occurs after alpha plus two beta-minus emissions.\n- H: Mass P-4 and atomic number Q+2 is the final state after alpha and all four beta-minus emissions.\n\nConclusion\nThe answer is A, atomic mass P and atomic number Q−1.",
+        "solution.commonErrorCauses.0": "Forgetting that β⁻ decay raises atomic number by 1.",
+        "solution.commonErrorCauses.1": "Assuming two β⁻ decays change mass number.",
+        "solution.commonErrorCauses.2": "Assuming α decay must occur first.",
+        "solution.commonErrorCauses.3": "Forgetting that α decay reduces mass number by 4 and atomic number by 2.",
+        "solution.commonErrorCauses.4": "Considering only the final change and missing intermediate states.",
+        "solution.commonErrorCauses.5": "Assuming a return to Q is impossible.",
+        "solution.commonErrorCauses.6": "Failing to calculate the full net change $-2+4=+2$."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q026",
+      "sourceHash": "32643b71c96888f7b1e3a434f33074a52af491ae97b7d43524e880750dc4b849",
+      "cn": {
+        "content.blocks.0.text": "一列横波在介质中传播，频率为 8.0 Hz，波长为 5.0 cm，振幅为 2.5 cm。介质中一个质点在一分钟内经过的总路程是多少？",
+        "content.options.0.text": "800 厘米",
+        "content.options.1.text": "1200 厘米",
+        "content.options.2.text": "2400 厘米",
+        "content.options.3.text": "3600 厘米",
+        "content.options.4.text": "4800 厘米",
+        "content.options.5.text": "9600 厘米",
+        "content.title": "一列横波在介质中传播，频率为 8.0 Hz，波长为 5.0 cm，振幅为 2.5 cm。介质中一个质点在一分钟内经过的总路程是多少？",
+        "solution.reviewGuidance": "题目问的是“介质中的质点”经过的路程，而非波传播的距离。先用 $ft$ 求周期数，再按每周期 $4A$ 计算。波长常是干扰信息。若题目改问波前传播距离，才使用 $v=f\\lambda$。",
+        "solution.correctSolution": "已知条件\n- 质点以 8.0 Hz 的频率振动 60 s。\n- 振幅为 2.5 cm，波长表示波峰间的空间距离，并非质点运动的路程。\n\n解题步骤\n1. 一次完整振动中，质点从一端极限位置运动至另一端再返回，总路程为 $4A = 4 \\times 2.5 = 10$ cm。\n2. 一分钟内振动次数为 ft $= 8.0 \\times 60 = 480$。\n3. 质点总路程为 $480 \\times 10 = 4800$ cm。\n4. 波长决定波的空间分布，并不决定单个介质质点运动的路程，故与本题无关。\n\n选项核对\n- E: 共 480 个周期，每周期路程为 $4A = 10$ cm，共 4800 cm。\n- A: 800 cm 仅为所求路程的六分之一，相当于只计 80 个周期，把一分钟当成 10 s。\n- B: 1200 cm 等于 Aft，每次振动只计一个振幅，而完整路程为四个振幅。\n- C: 2400 cm 等于 2Aft，只计从一端到另一端的路程，漏了返回过程。\n- D: 3600 cm 等于 3Aft，所计的振动路程不完整。\n- F: 9600 cm 按每周期 8A 计算，将完整往返重复计算了一次。\n\n结论\n因此答案为 E，即 4800 厘米。"
+      },
+      "en": {
+        "solution.examFocus": "Distinguishing the oscillatory path of a medium particle from wave propagation in a transverse wave, with 4A travelled per cycle.",
+        "solution.reviewGuidance": "The key phrase is “particle of the medium”, whose path differs from the distance travelled by the wave. Use $ft$ to find the cycle count, then allow $4A$ per cycle. Wavelength is often a distraction. Only use $v=f\\lambda$ if asked how far the wavefront travels.",
+        "solution.correctSolution": "Given\n- The particle oscillates with frequency 8.0 Hz for 60 s.\n- Its amplitude is 2.5 cm; the wavelength describes spatial separation of wave crests and is not the particle's travel distance.\n\nWorking\n1. In one complete oscillation a particle moves from one extreme to the other and back, a total distance of $4A = 4 \\times 2.5 = 10$ cm.\n2. The number of oscillations in one minute is ft $= 8.0 \\times 60 = 480$.\n3. The total particle distance is $480 \\times 10 = 4800$ cm.\n4. The wavelength is irrelevant because it determines the wave's spatial pattern, not the path length of one medium particle.\n\nOption check\n- E: There are 480 cycles and each contributes $4A = 10$ cm, giving 4800 cm.\n- A: 800 cm is one sixth of the required distance and corresponds to counting only 80 cycles, as if one minute were 10 s.\n- B: 1200 cm equals Aft and counts only one amplitude per oscillation instead of the full four-amplitude path.\n- C: 2400 cm equals 2Aft and counts travel from one extreme to the other but omits the return journey.\n- D: 3600 cm equals 3Aft and represents an incomplete oscillation path.\n- F: 9600 cm uses 8A per cycle and therefore double-counts the full outward-and-return motion.\n\nConclusion\nThe answer is E, corresponding to 4800 cm.",
+        "solution.commonErrorCauses.0": "Converting one minute incorrectly to $10\\,\\mathrm{s}$.",
+        "solution.commonErrorCauses.1": "Counting only $A$ per cycle.",
+        "solution.commonErrorCauses.2": "Counting only $2A$ per cycle.",
+        "solution.commonErrorCauses.3": "Taking the distance per cycle as $3A$ in error.",
+        "solution.commonErrorCauses.4": "Counting the full $4A$ path twice."
+      }
+    },
+    {
+      "code": "ESAT-2026-PHYSICS-MOCK-01-Q027",
+      "sourceHash": "04b069d2279ede75c5f4ca1b08ede913b7328355990a5581a079f63bcae7a80b",
+      "cn": {
+        "content.blocks.0.text": "某放射性同位素经一次衰变成为稳定同位素。实验室中将辐射探测器放在非常靠近该放射性同位素样品的位置。探测器的计数率随时间变化，图中给出了实测计数率随时间的变化。",
+        "content.blocks.1.alt": "实测计数率起初为每分钟 120 次，80 分钟时约为每分钟 70 次，至 400 分钟时接近每分钟 20 次的水平本底线。",
+        "content.blocks.2.text": "本底计数率和该同位素的半衰期分别是多少？",
+        "content.options.0.text": "本底每分钟 20 次，半衰期 60 分钟",
+        "content.options.1.text": "本底每分钟 20 次，半衰期 70 分钟",
+        "content.options.2.text": "本底每分钟 20 次，半衰期 80 分钟",
+        "content.options.3.text": "本底每分钟 20 次，半衰期 90 分钟",
+        "content.options.4.text": "本底每分钟 120 次，半衰期 60 分钟",
+        "content.options.5.text": "本底每分钟 120 次，半衰期 70 分钟",
+        "content.options.6.text": "本底每分钟 120 次，半衰期 80 分钟",
+        "content.options.7.text": "本底每分钟 120 次，半衰期 90 分钟",
+        "content.title": "某放射性同位素经一次衰变成为稳定同位素。实验室中将辐射探测器放在非常靠近该放射性同位素样品的位置。探测器的计数率随时间变化，图中给出了实测计数率随时间的变化。",
+        "solution.correctSolution": "已知条件\n- 实测计数率从每分钟 120 次逐渐趋近每分钟 20 次的水平线。\n- 实测计数率等于放射源计数率与本底计数率之和。\n\n解题步骤\n1. 衰变曲线趋近每分钟 20 次，故本底计数率为每分钟 20 次。\n2. 初始时仅放射源贡献的计数率为每分钟 $120 - 20 = 100$ 次。\n3. 经过一个半衰期后，放射源贡献每分钟 50 次，故探测器应显示每分钟 $50 + 20 = 70$ 次。\n4. 由图读出每分钟 70 次对应约 80 分钟。\n\n选项核对\n- C: 渐近值为 20，扣除本底后计数率从 100 降至 50，此时实测值为 70，对应 80 分钟。\n- A: 本底正确，但 60 分钟对应实测值约为 80，而考虑本底后所需的半衰期读数为 70。\n- B: 本底正确，但 70 分钟混淆了所需的计数率 70 与时间坐标。\n- D: 本底正确，但目测的 90 分钟偏晚，与曲线经过每分钟 70 次时的时间不符。\n- E: 将 120 当成本底，且所取的 60 分钟时实测计数率尚未降至 70。\n- F: 将 120 当成本底，还将计数率 70 与 70 分钟混淆。\n- G: 半衰期 80 分钟正确，但本底应为渐近线对应的每分钟 20 次。\n- H: 将 120 当成本底，并取了偏晚的 90 分钟，而非约 80 分钟。\n\n结论\n因此答案为 C，本底每分钟 20 次，半衰期 80 分钟。"
+      },
+      "en": {
+        "solution.examFocus": "Reading background from a decay curve’s asymptote and finding half-life after background correction.",
+        "solution.reviewGuidance": "A measured count rate decaying to a non-zero plateau indicates background. Subtract the plateau from the initial value, halve the net source rate, add the background back and read the time from the curve. Do not simply halve 120 to 60.",
+        "solution.correctSolution": "Given\n- The measured count rate starts at 120 counts per minute and approaches a horizontal level of 20 counts per minute.\n- Measured count rate equals source count rate plus background count rate.\n\nWorking\n1. The decay curve tends towards 20 counts per minute, so the background count rate is 20 counts per minute.\n2. Initially the source alone contributes $120 - 20 = 100$ counts per minute.\n3. After one half-life the source contribution is 50 counts per minute, so the detector must read $50 + 20 = 70$ counts per minute.\n4. Reading the graph at 70 counts per minute gives a time of about 80 minutes.\n\nOption check\n- C: The asymptote is 20 and the background-corrected count falls from 100 to 50 at a measured rate of 70, reached at 80 minutes.\n- A: The background is correct, but 60 minutes is read near a measured rate of 80 rather than the required background-corrected half level of 70.\n- B: The background is correct, but 70 minutes confuses the required count-rate level of 70 with the time coordinate.\n- D: The background is correct, but 90 minutes is a late visual estimate and does not match the curve's crossing of 70 counts per minute.\n- E: It uses 120 as the background and reads 60 minutes before the measured rate reaches 70.\n- F: It uses 120 as the background and confuses the 70-count level with 70 minutes.\n- G: The 80-minute half-life is correct, but the background should be the 20-count asymptote.\n- H: It uses 120 as the background and takes the late estimate of 90 minutes rather than about 80 minutes.\n\nConclusion\nThe answer is C, with background 20 counts per minute and half-life 80 minutes.",
+        "solution.commonErrorCauses.0": "Taking about 80 counts per minute as the halfway reading.",
+        "solution.commonErrorCauses.1": "Confusing 70 on the vertical axis with 70 minutes on the horizontal axis.",
+        "solution.commonErrorCauses.2": "Rounding by eye instead of projecting horizontally and vertically.",
+        "solution.commonErrorCauses.3": "Taking the initial total count rate as background."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-PHY-Q001-20260824-V9",
+      "sourceHash": "5de0deabdafba49d5f967309e3604b821db9d6e6a231767ad90e51568cecb6b3",
+      "cn": {
+        "content.blocks.0.text": "图中给出了骑车人的速度–时间图像。骑车人在减速过程中经过的路程是多少？",
+        "content.blocks.1.alt": "速度–时间图中，骑车人加速至 24 m/s，保持 24 m/s 至 80 s，随后匀减速，在 140 s 时停下。",
+        "content.title": "图中给出了骑车人的速度–时间图像。骑车人在减速过程中经过的路程是多少？",
+        "solution.correctSolution": "已知条件\n- 骑车人从约为 $24\\,\\mathrm{m\\,s^{-1}}$ 的水平平台段末端，即 $80\\,\\mathrm{s}$ 时开始匀减速，在 $140\\,\\mathrm{s}$ 时静止。\n- 只求减速区间内的路程。\n\n解题步骤\n1. 由横轴读出减速时长 $140-80=60\\,\\mathrm{s}$。\n2. 速度–时间图线下的面积表示路程。减速区域为三角形，底边为 $60\\,\\mathrm{s}$，从平台读出高度约为 $24\\,\\mathrm{m\\,s^{-1}}$。\n3. 估算面积得 $\\dfrac12\\times60\\times24\\approx720\\,\\mathrm{m}$。\n\n复核\n- 若平台读数约在 $23$ 和 $25\\,\\mathrm{m\\,s^{-1}}$ 之间，则三角形面积约在 $690$ 和 $750\\,\\mathrm{m}$ 之间，只有 F 落在这一读数范围内。\n- 面积单位为 $\\mathrm{s}\\times\\mathrm{m\\,s^{-1}}=\\mathrm{m}$。\n\n选项核对\n- A: $240\\,\\mathrm{m}$ 对应的平均速率仅为 $4\\,\\mathrm{m\\,s^{-1}}$，与图示 $60\\,\\mathrm{s}$ 内从约 $24\\,\\mathrm{m\\,s^{-1}}$ 线性减速的情况不符。\n- B: $360\\,\\mathrm{m}$ 对应平均速率 $6\\,\\mathrm{m\\,s^{-1}}$，约为从三角形读出的平均速率的一半。\n- C: $480\\,\\mathrm{m}$ 对应平均速率 $8\\,\\mathrm{m\\,s^{-1}}$，仍远低于初始平台速率的一半。\n- D: $600\\,\\mathrm{m}$ 对应平均速率 $10\\,\\mathrm{m\\,s^{-1}}$，低于从图示平台匀减速至零时约为 $12\\,\\mathrm{m\\,s^{-1}}$ 的平均速率。\n- E: $660\\,\\mathrm{m}$ 对应平均速率 $11\\,\\mathrm{m\\,s^{-1}}$，低于合理读数范围。\n- F: $720\\,\\mathrm{m}$ 是根据图示时长和约为 $24\\,\\mathrm{m\\,s^{-1}}$ 的平台速率计算出的三角形面积。\n- G: $960\\,\\mathrm{m}$ 大于减速三角形面积，可能是将较短时间乘以完整初速率，按长方形计算所得。\n- H: $1440\\,\\mathrm{m}$ 使用了正确的底边 $60\\,\\mathrm{s}$ 和完整的平台速率，却按长方形计算，漏掉系数 $1/2$。\n\n结论\n因此答案为 F。"
+      },
+      "en": {
+        "solution.examFocus": "Estimating values from a velocity–time graph and using the triangular area during braking to find distance.",
+        "solution.reviewGuidance": "Identify the required time interval and calculate the area according to its shape. Where the vertical value is not explicitly marked, report an estimate and check the choices against a reasonable reading range. Do not present an estimate as an exact given constant.",
+        "solution.correctSolution": "Given\n- The cyclist decelerates uniformly from the horizontal plateau at about $24\\,\\mathrm{m\\,s^{-1}}$ at $80\\,\\mathrm{s}$ to rest at $140\\,\\mathrm{s}$.\n- The required distance is the distance travelled only during the deceleration interval.\n\nWorking\n1. Read the deceleration duration from the horizontal axis: $140-80=60\\,\\mathrm{s}$.\n2. Distance is the area under a velocity-time graph. The deceleration region is a triangle with base $60\\,\\mathrm{s}$ and height read from the plateau as approximately $24\\,\\mathrm{m\\,s^{-1}}$.\n3. Estimate the area: $\\dfrac12\\times60\\times24\\approx720\\,\\mathrm{m}$.\n\nVerification\n- Reading the plateau between about $23$ and $25\\,\\mathrm{m\\,s^{-1}}$ gives a triangular area between about $690$ and $750\\,\\mathrm{m}$; only option F lies in this graph-reading range.\n- The area unit is $\\mathrm{s}\\times\\mathrm{m\\,s^{-1}}=\\mathrm{m}$.\n\nOption check\n- A: $240\\,\\mathrm{m}$ would require an average speed of only $4\\,\\mathrm{m\\,s^{-1}}$ over the visible $60\\,\\mathrm{s}$ interval, inconsistent with a linear fall from about $24\\,\\mathrm{m\\,s^{-1}}$.\n- B: $360\\,\\mathrm{m}$ implies an average speed of $6\\,\\mathrm{m\\,s^{-1}}$, about half the triangular region's graph-based average.\n- C: $480\\,\\mathrm{m}$ implies an average speed of $8\\,\\mathrm{m\\,s^{-1}}$, still well below half the initial plateau speed.\n- D: $600\\,\\mathrm{m}$ implies an average speed of $10\\,\\mathrm{m\\,s^{-1}}$, below the approximately $12\\,\\mathrm{m\\,s^{-1}}$ average for uniform deceleration from the plotted plateau to zero.\n- E: $660\\,\\mathrm{m}$ implies an average speed of $11\\,\\mathrm{m\\,s^{-1}}$ and lies below the reasonable graph-reading interval.\n- F: $720\\,\\mathrm{m}$ is the triangular area obtained from the displayed duration and the plateau read as about $24\\,\\mathrm{m\\,s^{-1}}$.\n- G: $960\\,\\mathrm{m}$ is too large for the triangular deceleration area and can arise from multiplying a shorter interval by the full initial speed as a rectangle.\n- H: $1440\\,\\mathrm{m}$ uses the correct $60\\,\\mathrm{s}$ base and full plateau speed but treats the region as a rectangle, omitting the factor $1/2$.\n\nConclusion\nThe answer is F.",
+        "solution.commonErrorCauses.0": "Taking endpoint $80\\,\\mathrm{s}$ as the duration rather than calculating $140-80$.",
+        "solution.commonErrorCauses.1": "Using a rectangle for uniform deceleration to zero and omitting the factor $1/2$.",
+        "solution.commonErrorCauses.2": "Treating the plateau speed as an exact given value rather than checking the estimated reading against option spacing."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-PHY-Q002-20260824-V9",
+      "sourceHash": "38332b5a15f87571a8b64a0d2bf10a173e51ad10b93a7b4aec45a4bc80709187",
+      "cn": {
+        "content.blocks.0.text": "一个波源产生频率为 $5.0\\,\\mathrm{Hz}$ 的波，在介质 X 中波长为 $0.60\\,\\mathrm{m}$。波进入介质 Y 后，波速为在 X 中的 $80\\%$。",
+        "content.blocks.1.text": "介质 Y 中的频率和波长分别是多少？",
+        "content.options.0.text": "$4.0\\,\\mathrm{Hz}$ 和 $0.60\\,\\mathrm{m}$",
+        "content.options.1.text": "$5.0\\,\\mathrm{Hz}$ 和 $0.75\\,\\mathrm{m}$",
+        "content.options.2.text": "$5.0\\,\\mathrm{Hz}$ 和 $0.48\\,\\mathrm{m}$",
+        "content.options.3.text": "$6.25\\,\\mathrm{Hz}$ 和 $0.48\\,\\mathrm{m}$",
+        "content.options.4.text": "$4.0\\,\\mathrm{Hz}$ 和 $0.48\\,\\mathrm{m}$",
+        "content.options.5.text": "$6.25\\,\\mathrm{Hz}$ 和 $0.60\\,\\mathrm{m}$",
+        "content.title": "一个波源产生频率为 $5.0\\,\\mathrm{Hz}$ 的波，在介质 X 中波长为 $0.60\\,\\mathrm{m}$。波进入介质 Y 后，波速为在 X 中的 $80\\%$。",
+        "solution.correctSolution": "已知条件\n- 波源在介质 X 中产生频率为 $5.0\\,\\mathrm{Hz}$、波长为 $0.60\\,\\mathrm{m}$ 的波。\n- 介质 Y 中的波速为介质 X 中的 80%，波源不变。\n\n解题步骤\n1. 在 X 中，$v_X=f\\lambda_X=5.0\\times0.60=3.0\\,\\mathrm{m\\,s^{-1}}$。\n2. Y 中的波速为 $v_Y=0.80v_X=0.80\\times3.0=2.4\\,\\mathrm{m\\,s^{-1}}$。\n3. 透射波由同一波源驱动，故通过界面时频率保持为 $f_Y=5.0\\,\\mathrm{Hz}$。\n   ※ 介质可以改变波速和波长，但同一振源连续驱动时，边界两侧频率不能突变。\n4. 故 $\\lambda_Y=v_Y/f_Y=2.4/5.0=0.48\\,\\mathrm{m}$。\n   ※ 频率不变意味着波长与波速同倍变化；速度降为百分之八十，波长也降为百分之八十。\n\n复核\n- 频率不变，故 $\\lambda_Y/\\lambda_X=v_Y/v_X=0.80$，且 $0.48/0.60=0.80$。\n\n选项核对\n- C: 与 $0.48\\,\\mathrm{m}$ 一致。\n- A: 采用 $f_Y=4.0\\,\\mathrm{Hz}$ 并保持 $\\lambda=0.60\\,\\mathrm{m}$，得到 $2.4\\,\\mathrm{m\\,s^{-1}}$，但波长不符合要求。\n- B: 误用倒数比 $0.60/0.80=0.75\\,\\mathrm{m}$，而应按比例缩短波长。\n- D: 将 $0.48\\,\\mathrm{m}$ 与 $6.25\\,\\mathrm{Hz}$ 配对，使波速仍为原值 $3.0\\,\\mathrm{m\\,s^{-1}}$。\n- E: 将频率和波长都乘以 $0.80$，得到 $v=4.0\\times0.48=1.92\\,\\mathrm{m\\,s^{-1}}$。\n- F: 将 $6.25\\,\\mathrm{Hz}$ 与 $0.60\\,\\mathrm{m}$ 配对，得到 $3.75\\,\\mathrm{m\\,s^{-1}}$，与题给的波速减小矛盾。\n\n结论\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Keeping source frequency fixed across media and scaling wavelength with wave speed.",
+        "solution.reviewGuidance": "Identify the frequency fixed by the source, then adjust wavelength to the change in speed. For the same source across two media, state that frequency is unchanged and use the speed ratio as the wavelength ratio. This does not apply directly if the source changes or different driving frequencies are specified.",
+        "solution.correctSolution": "Given\n- The source produces waves of frequency $5.0\\,\\mathrm{Hz}$ and wavelength $0.60\\,\\mathrm{m}$ in medium X.\n- The speed in medium Y is 80% of the speed in medium X, while the source remains unchanged.\n\nWorking\n1. In X, $v_X=f\\lambda_X=5.0\\times0.60=3.0\\,\\mathrm{m\\,s^{-1}}$.\n2. The speed in Y is $v_Y=0.80v_X=0.80\\times3.0=2.4\\,\\mathrm{m\\,s^{-1}}$.\n3. The same source drives the transmitted wave, so its frequency remains $f_Y=5.0\\,\\mathrm{Hz}$ at the boundary.\n   ※ The medium can change speed and wavelength, but with continuous driving by one source, frequency cannot jump across the boundary.\n4. Hence $\\lambda_Y=v_Y/f_Y=2.4/5.0=0.48\\,\\mathrm{m}$.\n   ※ At constant frequency, wavelength scales with speed. Both fall to 80% of their original values.\n\nVerification\n- Since frequency is unchanged, $\\lambda_Y/\\lambda_X=v_Y/v_X=0.80$, and $0.48/0.60=0.80$.\n\nOption check\n- C: matches $0.48\\,\\mathrm{m}$.\n- A: uses $f_Y=4.0\\,\\mathrm{Hz}$ and keeps $\\lambda=0.60\\,\\mathrm{m}$, producing $2.4\\,\\mathrm{m\\,s^{-1}}$ but not the required wavelength.\n- B: applies the inverse ratio $0.60/0.80=0.75\\,\\mathrm{m}$ instead of scaling the wavelength down.\n- D: pairs $0.48\\,\\mathrm{m}$ with $6.25\\,\\mathrm{Hz}$, which retains the old speed $3.0\\,\\mathrm{m\\,s^{-1}}$.\n- E: scales both frequency and wavelength by $0.80$, giving $v=4.0\\times0.48=1.92\\,\\mathrm{m\\,s^{-1}}$.\n- F: uses $6.25\\,\\mathrm{Hz}$ with $0.60\\,\\mathrm{m}$, giving $3.75\\,\\mathrm{m\\,s^{-1}}$, contrary to the stated speed reduction.\n\nConclusion\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Reducing frequency to 80%, or 4 Hz, while incorrectly keeping the original 0.6 m wavelength.",
+        "solution.commonErrorCauses.1": "Keeping frequency fixed but using the inverse speed ratio to increase wavelength to 0.75 m.",
+        "solution.commonErrorCauses.2": "Choosing 0.48 m while changing frequency to 6.25 Hz, leaving the product at the old speed of 3 m/s.",
+        "solution.commonErrorCauses.3": "Multiplying frequency and wavelength by 0.8, scaling speed twice to 64% of its original value.",
+        "solution.commonErrorCauses.4": "Increasing frequency to 6.25 Hz while retaining the old wavelength, giving a higher speed than in the original medium."
+      }
+    }
+  ]
+}

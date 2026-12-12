@@ -1,0 +1,706 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "140000",
+  "questions": [
+    {
+      "code": "CHEM-MOCK-ADAPT-E02-024-R8-FINAL-20260818",
+      "sourceHash": "6ca1ffde36208206cb6d7a161917adf2a95b66c0f64c6244d2e231b0e27998f0",
+      "cn": {
+        "content.title": "金刚石非常坚硬且不导电。",
+        "content.blocks.0.text": "金刚石非常坚硬且不导电。",
+        "content.blocks.1.text": "哪一行正确解释了这两种性质？",
+        "content.options.0.text": "三维网络中有强共价键；没有可移动的带电粒子",
+        "content.options.1.text": "强离子吸引力；没有离域电子",
+        "content.options.2.text": "分子间作用力弱；电子固定在离子中",
+        "content.options.3.text": "每个碳原子形成三个共价键；有可移动的离域电子",
+        "content.options.4.text": "金属键；没有可移动的离子",
+        "solution.examFocus": "考查重点：将金刚石的巨型共价结构和局域电子与其硬度和绝缘性联系起来",
+        "solution.correctSolution": "已知条件：\n- 金刚石非常坚硬且不导电。\n- 哪一行正确解释了这两种性质？\n\n推理过程：\n1. 金刚石中每个碳原子形成四个共价键，构成三维巨型网络。\n2. 使结构变形需要断开大量强共价键，因此金刚石很硬。\n3. 四个最外层电子都局域在化学键中，既没有可移动的离子，也没有能传递电荷的离域电子。\n\n逐项核对：\n选项 A：三维网络中有强共价键；没有可移动的带电粒子 —— 正确。只有 A 行正确地用网络中的成键方式解释硬度，并指出缺乏可移动的载流子。\n选项 B：强离子吸引力；没有离域电子 —— 用离子晶格解释碳单质的性质，误选了离子吸引力。\n选项 C：分子间作用力弱；电子固定在离子中 —— 将金刚石视为简单分子物质，引入不存在的离子，误选了微弱的分子间作用力。\n选项 D：每个碳原子形成三个共价键；有可移动的离域电子 —— 把石墨烯的三个键和$bond/delocalised$电子模型套用于金刚石，选了三个键和可移动的电子。\n选项 E：金属键；没有可移动的离子 —— 认为存在金属键，却否认金属导电所需的电子，误选了金属键。\n\n结论：\n正确答案为 A：三维网络中有强共价键；没有可移动的带电粒子。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：用离子晶格解释碳单质的性质，误选了离子吸引力。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：将金刚石视为简单分子物质，引入不存在的离子，误选了微弱的分子间作用力。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：把石墨烯的三个键和$bond/delocalised$电子模型套用于金刚石，选了三个键和可移动的电子。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：认为存在金属键，却否认金属导电所需的电子，误选了金属键。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Relating diamond's giant covalent structure and localised electrons to hardness and electrical insulation.",
+        "solution.reviewGuidance": "Explain separately why the structure resists deformation and which charged particles can move. Each carbon in diamond forms four covalent bonds in a giant three-dimensional network. Breaking many strong bonds requires considerable energy, making diamond hard. All four outer electrons are localised in bonds, so there are no mobile charged particles and diamond does not conduct.",
+        "solution.correctSolution": "Given information:\n- Diamond is very hard and does not conduct electricity.\n- Which row correctly explains both properties?\n\nReasoning:\n1. Each carbon atom in diamond forms four covalent bonds in a three-dimensional giant network.\n2. Deforming the structure requires breaking many strong covalent bonds, accounting for hardness.\n3. All four outer electrons are localised in bonds, so there are no mobile ions or delocalised electrons to carry charge.\n\nChecking each option:\nOption A: strong covalent bonds in a three-dimensional network | no mobile charged particles — Correct. Only row A gives both the correct network-bonding cause of hardness and the correct absence of charge carriers.\nOption B: strong ionic attractions | no delocalised electrons — Uses an ionic-lattice explanation for elemental carbon. ionic attractions.\nOption C: weak forces between molecules | electrons fixed in ions — Treats diamond as simple molecular and introduces ions that are not present. weak intermolecular forces.\nOption D: three covalent bonds per carbon | mobile delocalised electrons — Uses graphene's three-$bond/delocalised$-electron model for diamond. three bonds | mobile electrons.\nOption E: metallic bonding | no mobile ions — Assigns metallic bonding while denying the electrons that metallic conduction requires. metallic bonding.\n\nConclusion:\nThe correct answer is A: strong covalent bonds in a three-dimensional network | no mobile charged particles.",
+        "solution.commonErrorCauses.0": "Error in option B: Uses an ionic-lattice explanation for elemental carbon. ionic attractions.",
+        "solution.commonErrorCauses.1": "Error in option C: Treats diamond as simple molecular and introduces ions that are not present. weak intermolecular forces.",
+        "solution.commonErrorCauses.2": "Error in option D: Uses graphene's three-$bond/delocalised$-electron model for diamond. three bonds | mobile electrons.",
+        "solution.commonErrorCauses.3": "Error in option E: Assigns metallic bonding while denying the electrons that metallic conduction requires. metallic bonding."
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E02-025-R8-FINAL-20260818",
+      "sourceHash": "1a7a933612e7b53af6450a99d2416edf708974e8474de50105ea42a8d45baa64",
+      "cn": {
+        "content.title": "图中给出了折叠蛋白质中的三种相互作用。$P$标示$\\mathrm{S-S}$键，$Q$标示$\\mathrm{NH_{3}^{+}}$和$\\mathrm{COO^{-}}$基团间的吸引力，$R$标示虚线所示的$\\mathrm{O-H\\cdots O}$相互作用。",
+        "content.blocks.0.text": "图中给出了折叠蛋白质中的三种相互作用。$P$标示$\\mathrm{S-S}$键，$Q$标示$\\mathrm{NH_{3}^{+}}$和$\\mathrm{COO^{-}}$基团间的吸引力，$R$标示虚线所示的$\\mathrm{O-H\\cdots O}$相互作用。",
+        "content.blocks.1.text": "标出的哪种相互作用属于共价键？",
+        "content.blocks.2.alt": "题图",
+        "content.options.0.text": "仅$P$",
+        "content.options.1.text": "仅$Q$",
+        "content.options.2.text": "仅$R$",
+        "content.options.3.text": "仅$P$和$Q$",
+        "content.options.4.text": "$P$、$Q$和$R$",
+        "solution.examFocus": "考查重点：按成键类型区分折叠蛋白质中的二硫键、离子作用和氢键",
+        "solution.correctSolution": "已知条件：\n- 图中给出了折叠蛋白质中的三种相互作用。$P$标示$\\mathrm{S-S}$键，$Q$标示$\\mathrm{NH_{3}^{+}}$和$\\mathrm{COO^{-}}$基团间的吸引力，$R$标示虚线所示的$\\mathrm{O-H\\cdots O}$相互作用。\n- 标出的哪种相互作用属于共价键？\n\n推理过程：\n1. $P$是两个硫原子通过共价键形成的二硫键。\n2. $Q$是带相反电荷的侧链之间的静电吸引，不是共价键。\n3. $R$是氢键，也属于非共价作用。\n4. 因此只有$P$是共价键。\n\n逐项核对：\n选项 A：仅$P$ —— 正确。只有选项 A 选中了二硫键并排除了两种非共价作用。\n选项 B：仅$Q$ —— 把侧链间的静电吸引当成共用电子对，只选了$Q$。\n选项 C：仅$R$ —— 将虚线表示的类似分子间吸引的作用归为 O–H 共价键，只选了$R$。\n选项 D：仅$P$和$Q$ —— 正确选出了二硫键，但也选了离子吸引，选了$P$和$Q$。\n选项 E：$P$、$Q$和$R$ —— 把所有稳定三级结构的作用力都当成共价键，选了$P,Q,R$。\n\n结论：\n正确答案为 A：仅$P$。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：把侧链间的静电吸引当成共用电子对，只选了$Q$。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：将虚线表示的类似分子间吸引的作用归为 O–H 共价键，只选了$R$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：正确选出了二硫键，但也选了离子吸引，选了$P$和$Q$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：把所有稳定三级结构的作用力都当成共价键，选了$P,Q,R$。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Classifying disulfide, ionic, and hydrogen-bond interactions in a folded protein by bonding type.",
+        "solution.reviewGuidance": "Classify protein interactions by whether electrons are shared. A disulfide bond between sulfur atoms is covalent. Oppositely charged groups attract electrostatically. A dashed line between an O–H group and another oxygen represents a hydrogen bond. Stabilising the structure does not make an interaction covalent. Classify it by its bonding mechanism.",
+        "solution.correctSolution": "Given information:\n- The diagram shows three interactions in a folded protein. $P$ labels an $\\mathrm{S-S}$ link, $Q$ labels attraction between $\\mathrm{NH_{3}^{+}}$ and $\\mathrm{COO^{-}}$ groups, and $R$ labels a dashed $\\mathrm{O-H\\cdots O}$ interaction.\n- Which labelled interaction is covalent?\n\nReasoning:\n1. $P$ is a disulfide bond formed by covalently joining two sulfur atoms.\n2. $Q$ is an electrostatic attraction between oppositely charged side chains, not a covalent bond.\n3. $R$ is a hydrogen bond, also non-covalent.\n4. Therefore only $P$ is covalent.\n\nChecking each option:\nOption A: $P$ only — Correct. Only option A includes the disulfide link and excludes both non-covalent interactions.\nOption B: $Q$ only — Treats side-chain electrostatic attraction as electron-pair sharing. $Q$ only.\nOption C: $R$ only — Classifies the dashed intermolecular-style attraction as a covalent O-H bond. $R$ only.\nOption D: $P$ and $Q$ only — Correctly includes the disulfide link but also includes the ionic attraction. $P$ and $Q$.\nOption E: $P$, $Q$ and $R$ — Treats every force stabilising tertiary structure as covalent. $P,Q,R$.\n\nConclusion:\nThe correct answer is A: $P$ only.",
+        "solution.commonErrorCauses.0": "Error in option B: Treats side-chain electrostatic attraction as electron-pair sharing. $Q$ only.",
+        "solution.commonErrorCauses.1": "Error in option C: Classifies the dashed intermolecular-style attraction as a covalent O-H bond. $R$ only.",
+        "solution.commonErrorCauses.2": "Error in option D: Correctly includes the disulfide link but also includes the ionic attraction. $P$ and $Q$.",
+        "solution.commonErrorCauses.3": "Error in option E: Treats every force stabilising tertiary structure as covalent. $P,Q,R$."
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E02-026-R8-FINAL-20260818",
+      "sourceHash": "eb2d46fe16903d34cb65bfbc623f7dfcf42052057b775eee6f904af771b648ea",
+      "cn": {
+        "content.title": "将$1.68\\,\\mathrm{g}$的铁完全氧化，生成$2.32\\,\\mathrm{g}$的单一氧化物。",
+        "content.blocks.0.text": "将$1.68\\,\\mathrm{g}$的铁完全氧化，生成$2.32\\,\\mathrm{g}$的单一氧化物。",
+        "content.blocks.1.text": "已知$A_\\mathrm{r}(\\mathrm{Fe})=56.0$和$A_\\mathrm{r}(\\mathrm{O})=16.0$，该氧化物的最简式是什么？",
+        "solution.examFocus": "考查重点：用质量差求氧的质量，再将各元素质量换算成最简物质的量之比",
+        "solution.correctSolution": "已知条件：\n- 将$1.68\\,\\mathrm{g}$的铁完全氧化，生成$2.32\\,\\mathrm{g}$的单一氧化物。\n- 已知$A_\\mathrm{r}(\\mathrm{Fe})=56.0$和$A_\\mathrm{r}(\\mathrm{O})=16.0$，该氧化物的最简式是什么？\n\n推理过程：\n1. 氧的质量为$2.32-1.68=0.64\\,\\mathrm{g}$。\n2. $n(\\mathrm{Fe})=1.68/56.0=0.0300\\,\\mathrm{mol}$.\n3. $n(\\mathrm{O})=0.64/16.0=0.0400\\,\\mathrm{mol}$.\n4. $0.0300:0.0400$之比为$3:4$，得到$\\mathrm{Fe_{3}O_{4}}$。\n\n逐项核对：\n选项 A：$\\mathrm{FeO}$ —— 将$0.03$和$0.04$近似取成相等的$1:1$比例。$\\mathrm{FeO}$。\n选项 B：$\\mathrm{Fe_{2}O_{3}}$ —— 没有使用实测增重，直接选择熟悉的化学式$\\mathrm{Fe_{2}O_{3}}$。$\\mathrm{Fe_{2}O_{3}}$。\n选项 C：$\\mathrm{Fe_{3}O_{4}}$ —— 正确。只有选项 C 符合独立算出的铁与氧之比$3:4$。\n选项 D：$\\mathrm{FeO_{2}}$ —— 将氧的质量除以铁的相对原子质量，导致氧的下标偏大。$\\mathrm{FeO_{2}}$。\n选项 E：$\\mathrm{Fe_{2}O}$ —— 没有换算成物质的量，仅凭铁质量较大就认为铁原子数应为两倍。$\\mathrm{Fe_{2}O}$。\n\n结论：\n正确答案为 C：$\\mathrm{Fe_{3}O_{4}}$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：将$0.03$和$0.04$近似取成相等的$1:1$比例。$\\mathrm{FeO}$。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：没有使用实测增重，直接选择熟悉的化学式$\\mathrm{Fe_{2}O_{3}}$。$\\mathrm{Fe_{2}O_{3}}$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：将氧的质量除以铁的相对原子质量，导致氧的下标偏大。$\\mathrm{FeO_{2}}$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：没有换算成物质的量，仅凭铁质量较大就认为铁原子数应为两倍。$\\mathrm{Fe_{2}O}$。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Finding oxygen mass by difference and converting component masses into the simplest empirical mole ratio.",
+        "solution.reviewGuidance": "Subtract the metal mass from the product mass to obtain the mass of oxygen, then divide each mass by its relative atomic mass. The amounts 0.030 and 0.040 give the simplest ratio 3:4. Compare each option’s atom ratio with the measured ratio rather than guessing a familiar oxide.",
+        "solution.correctSolution": "Given information:\n- $1.68\\,\\mathrm{g}$ of iron is completely oxidised to form $2.32\\,\\mathrm{g}$ of a single oxide.\n- Using $A_\\mathrm{r}(\\mathrm{Fe})=56.0$ and $A_\\mathrm{r}(\\mathrm{O})=16.0$, what is the empirical formula of the oxide?\n\nReasoning:\n1. The oxygen mass is $2.32-1.68=0.64\\,\\mathrm{g}$.\n2. $n(\\mathrm{Fe})=1.68/56.0=0.0300\\,\\mathrm{mol}$.\n3. $n(\\mathrm{O})=0.64/16.0=0.0400\\,\\mathrm{mol}$.\n4. The ratio $0.0300:0.0400$ is $3:4$, giving $\\mathrm{Fe_{3}O_{4}}$.\n\nChecking each option:\nOption A: $\\mathrm{FeO}$ — Rounds $0.03$ and $0.04$ to an equal $1:1$ ratio. $\\mathrm{FeO}$.\nOption B: $\\mathrm{Fe_{2}O_{3}}$ — Selects the familiar $\\mathrm{Fe_{2}O_{3}}$ formula without using the measured mass gain. $\\mathrm{Fe_{2}O_{3}}$.\nOption C: $\\mathrm{Fe_{3}O_{4}}$ — Correct. Only option C has the independently calculated Fe:O ratio $3:4$.\nOption D: $\\mathrm{FeO_{2}}$ — Divides the oxygen mass by the iron relative atomic mass, inflating the oxygen subscript. $\\mathrm{FeO_{2}}$.\nOption E: $\\mathrm{Fe_{2}O}$ — Treats the larger iron mass as requiring twice as many iron atoms without converting to moles. $\\mathrm{Fe_{2}O}$.\n\nConclusion:\nThe correct answer is C: $\\mathrm{Fe_{3}O_{4}}$.",
+        "solution.commonErrorCauses.0": "Error in option A: Rounds $0.03$ and $0.04$ to an equal $1:1$ ratio. $\\mathrm{FeO}$.",
+        "solution.commonErrorCauses.1": "Error in option B: Selects the familiar $\\mathrm{Fe_{2}O_{3}}$ formula without using the measured mass gain. $\\mathrm{Fe_{2}O_{3}}$.",
+        "solution.commonErrorCauses.2": "Error in option D: Divides the oxygen mass by the iron relative atomic mass, inflating the oxygen subscript. $\\mathrm{FeO_{2}}$.",
+        "solution.commonErrorCauses.3": "Error in option E: Treats the larger iron mass as requiring twice as many iron atoms without converting to moles. $\\mathrm{Fe_{2}O}$."
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E02-027-R8-FINAL-20260818",
+      "sourceHash": "c129a9667ebd99afa79f37ddb98627b19642e1ce7224246bdc5ea35db5736f8a",
+      "cn": {
+        "content.title": "金属$P$、$Q$、$R$和$S$形成的离子带有相同的电荷。观察到以下现象：",
+        "content.blocks.0.text": "金属$P$、$Q$、$R$和$S$形成的离子带有相同的电荷。观察到以下现象：",
+        "content.blocks.1.text": "$P$能置换出$Q$，所用溶液是$Q$的盐溶液。",
+        "content.blocks.2.text": "$R$能置换出$P$，所用溶液是$P$的盐溶液。",
+        "content.blocks.3.text": "$Q$能置换出$S$，所用溶液是$S$的盐溶液。",
+        "content.blocks.4.text": "考虑以下预测的反应，其中$X$始终表示同一种阴离子。",
+        "content.blocks.6.text": "II $P+SX\\rightarrow PX+S$",
+        "content.blocks.7.text": "III $S+PX\\rightarrow SX+P$",
+        "content.blocks.8.text": "预测的反应中，哪些会发生？",
+        "content.options.0.text": "I、II 和 III 均不正确",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.examFocus": "考查重点：综合置换实验现象排出完整的金属活动性顺序，并应用于新的反应",
+        "solution.correctSolution": "已知条件：\n- 金属$P$、$Q$、$R$和$S$形成的离子带有相同的电荷。观察到以下现象：\n- $P$能置换出$Q$，所用溶液是$Q$的盐溶液。\n- $R$能置换出$P$，所用溶液是$P$的盐溶液。\n- $Q$能置换出$S$，所用溶液是$S$的盐溶液。\n- 考虑以下预测的反应，其中$X$始终表示同一种阴离子。\n- I $R+QX\\rightarrow RX+Q$\n- II $P+SX\\rightarrow PX+S$\n- III $S+PX\\rightarrow SX+P$\n- 预测的反应中，哪些会发生？\n\n推理过程：\n1. 根据观察结果，活动性关系为$P>Q$、$R>P$和$Q>S$。\n2. 综合可得$R>P>Q>S$。\n3. $R$排在$Q$之前，所以 I 发生；$P$排在$S$之前，所以 II 发生。\n4. $S$排在$P$之后，所以 III 不发生。\n\n逐项核对：\n选项 A：均不正确 —— 否定了三条观察结果通过传递关系得到的所有结论，认为均不发生。\n选项 B：仅 I —— 使用了$R>Q$，却未结合$P>Q>S$，只选了 I。\n选项 C：仅 II —— 使用了$P>S$，却未结合$R>P>Q$，只选了 II。\n选项 D：仅 III —— 颠倒置换规则，认为最不活泼的金属能置换$P$，只选了 III。\n选项 E：仅 I 和 II —— 正确。三条预测依次为正确、正确、错误，所有选项中只有 E 符合。\n选项 F：仅 I 和 III —— 接受了$R>Q$，却弄反了$S<P$，漏掉了$P>S$，只选了 I 和 III。\n选项 G：仅 II 和 III —— 接受了$P>S$，却弄反了$S<P$，漏掉了$R>Q$，只选了 II 和 III。\n选项 H：I、II 和 III —— 正确判断了两种向下置换，却认为$S$还能置换更活泼的$P$，选了 I、II 和 III。\n\n结论：\n正确答案为 E：仅 I 和 II。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：否定了三条观察结果通过传递关系得到的所有结论，认为均不发生。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：使用了$R>Q$，却未结合$P>Q>S$，只选了 I。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：使用了$P>S$，却未结合$R>P>Q$，只选了 II。",
+        "solution.commonErrorCauses.3": "选项 D 的错误原因：颠倒置换规则，认为最不活泼的金属能置换$P$，只选了 III。",
+        "solution.commonErrorCauses.4": "选项 F 的错误原因：接受了$R>Q$，却弄反了$S<P$，漏掉了$P>S$，只选了 I 和 III。",
+        "solution.commonErrorCauses.5": "选项 G 的错误原因：接受了$P>S$，却弄反了$S<P$，漏掉了$R>Q$，只选了 II 和 III。",
+        "solution.commonErrorCauses.6": "选项 H 的错误原因：正确判断了两种向下置换，却认为$S$还能置换更活泼的$P$，选了 I、II 和 III。"
+      },
+      "en": {
+        "solution.examFocus": "Focus: Combining displacement observations into a complete reactivity order and applying it to new reactions.",
+        "solution.reviewGuidance": "Turn each displacement observation into an inequality and combine them. The decreasing order of reactivity is R, P, Q, S. Compare the free metal with the metal in the salt. Displacement occurs only if the free metal is more reactive. Considering each observation in isolation can hide transitive relationships.",
+        "solution.correctSolution": "Given information:\n- Metals $P$, $Q$, $R$ and $S$ form ions with the same charge. The following observations are made:\n- $P$ displaces $Q$ from a solution of a salt of $Q$.\n- $R$ displaces $P$ from a solution of a salt of $P$.\n- $Q$ displaces $S$ from a solution of a salt of $S$.\n- Consider these predicted reactions, where $X$ is the same anion throughout.\n- I $R+QX\\rightarrow RX+Q$\n- II $P+SX\\rightarrow PX+S$\n- III $S+PX\\rightarrow SX+P$\n- Which predicted reactions occur?\n\nReasoning:\n1. The observations give $P>Q$, $R>P$ and $Q>S$ in reactivity.\n2. Combining them gives $R>P>Q>S$.\n3. $R$ is above $Q$, so I occurs; $P$ is above $S$, so II occurs.\n4. $S$ is below $P$, so III does not occur.\n\nChecking each option:\nOption A: none — Rejects every transitive consequence of the three observations. none.\nOption B: I only — Uses $R>Q$ but fails to combine $P>Q>S$. I only.\nOption C: II only — Uses $P>S$ but fails to combine $R>P>Q$. II only.\nOption D: III only — Reverses the rule and lets the least reactive metal displace $P$. III only.\nOption E: I and II only — Correct. The truth pattern is true, true, false, represented only by option E in the complete response space.\nOption F: I and III only — Accepts $R>Q$ but reverses $S<P$ and misses $P>S$. I and III only.\nOption G: II and III only — Accepts $P>S$ but reverses $S<P$ while missing $R>Q$. II and III only.\nOption H: I, II and III — Gets both downward displacements but also lets $S$ displace the more reactive $P$. I, II and III.\n\nConclusion:\nThe correct answer is E: I and II only.",
+        "solution.commonErrorCauses.0": "Error in option A: Rejects every transitive consequence of the three observations. none.",
+        "solution.commonErrorCauses.1": "Error in option B: Uses $R>Q$ but fails to combine $P>Q>S$. I only.",
+        "solution.commonErrorCauses.2": "Error in option C: Uses $P>S$ but fails to combine $R>P>Q$. II only.",
+        "solution.commonErrorCauses.3": "Error in option D: Reverses the rule and lets the least reactive metal displace $P$. III only.",
+        "solution.commonErrorCauses.4": "Error in option F: Accepts $R>Q$ but reverses $S<P$ and misses $P>S$. I and III only.",
+        "solution.commonErrorCauses.5": "Error in option G: Accepts $P>S$ but reverses $S<P$ while missing $R>Q$. II and III only.",
+        "solution.commonErrorCauses.6": "Error in option H: Gets both downward displacements but also lets $S$ displace the more reactive $P$. I, II and III."
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-001-R8-FINAL-20260818",
+      "sourceHash": "c66938cc152453c28bb2761557fecc8ca97582b58a5592e5efc5cf0534b7a15e",
+      "cn": {
+        "content.title": "某放射性同位素的初始质量为$160\\,\\mathrm{mg}$。经过$27\\,\\mathrm{days}$后，剩余$20\\,\\mathrm{mg}$。",
+        "content.blocks.0.text": "某放射性同位素的初始质量为$160\\,\\mathrm{mg}$。经过$27\\,\\mathrm{days}$后，剩余$20\\,\\mathrm{mg}$。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "假设没有其他过程添加或移走这种同位素，它的半衰期是多少？",
+        "solution.reviewGuidance": "复习半衰期时把 160 mg、80 mg、40 mg、20 mg 写成连续三次减半，并把“末量是初量的 $1/8$”识别为 $2^{-3}$；若末量改成 10 mg，就应多出一次减半而不是沿用 9 天的总历时，自检时用所选半衰期反推 27 天后的质量必须恰好回到 20 mg。",
+        "solution.correctSolution": "已知条件：\n- 某放射性同位素的初始质量为$160\\,\\mathrm{mg}$。经过$27\\,\\mathrm{days}$后，剩余$20\\,\\mathrm{mg}$。\n- 假设没有其他过程添加或移走这种同位素，它的半衰期是多少？\n\n推理过程：\n1. 剩余比例为$20/160=1/8$。\n2. $1/8=(1/2)^3$，因此经过了三个半衰期。\n3. 所以半衰期为$27/3=9\\,\\mathrm{days}$。\n\n逐项核对：\n选项 A：$3\\,\\mathrm{days}$ —— 半衰期次数错误：用经过的时间除以分母 8，而非减半次数 3。结果为$3\\,\\mathrm{days}$。\n选项 B：$6\\,\\mathrm{days}$ —— 将初始状态也计入：把四个质量值$160,80,40,20$当成经过了四个半衰期。结果为$27/4\\approx6\\,\\mathrm{days}$。\n选项 C：$9\\,\\mathrm{days}$ —— 正确。只有选项 C 对应 27 天内恰好连续减半三次。\n选项 D：$13.5\\,\\mathrm{days}$ —— 分数转幂次错误：将减少至八分之一当成仅经过两个半衰期。结果为$27/2=13.5\\,\\mathrm{days}$。\n选项 E：$81\\,\\mathrm{days}$ —— 计算时间时将总时间乘以半衰期次数 3，而不是除以 3。结果为$81\\,\\mathrm{days}$。\n\n结论：\n正确答案为 C：$9\\,\\mathrm{days}$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：半衰期次数错误：用经过的时间除以分母 8，而非减半次数 3。结果为$3\\,\\mathrm{days}$。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：将初始状态也计入：把四个质量值$160,80,40,20$当成经过了四个半衰期。结果为$27/4\\approx6\\,\\mathrm{days}$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：分数转幂次错误：将减少至八分之一当成仅经过两个半衰期。结果为$27/2=13.5\\,\\mathrm{days}$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：计算时间时将总时间乘以半衰期次数 3，而不是除以 3。结果为$81\\,\\mathrm{days}$。"
+      },
+      "en": {
+        "solution.examFocus": "Use the exact ratio of initial to remaining mass to count the half-lives, then divide the total time to find one half-life.",
+        "solution.reviewGuidance": "Write 160 mg, 80 mg, 40 mg and 20 mg as three successive halvings. Recognise a final fraction of $1/8$ as $2^{-3}$. A final mass of 10 mg would require another halving rather than reusing the 9-day duration. Check that the chosen half-life gives exactly 20 mg after 27 days.",
+        "solution.correctSolution": "Given information:\n- A radioactive isotope has an initial mass of $160\\,\\mathrm{mg}$. After $27\\,\\mathrm{days}$, $20\\,\\mathrm{mg}$ remains.\n- Assuming no isotope was added or removed by any other process, what is the half-life of the isotope?\n\nReasoning:\n1. The remaining fraction is $20/160=1/8$.\n2. $1/8=(1/2)^3$, so three half-lives have elapsed.\n3. The half-life is therefore $27/3=9\\,\\mathrm{days}$.\n\nChecking each option:\nOption A: $3\\,\\mathrm{days}$ — count half-lives: Divides the elapsed time by the numerical denominator 8 rather than by three halvings. Result: $3\\,\\mathrm{days}$\nOption B: $6\\,\\mathrm{days}$ — include the initial state: Counts four mass values, $160,80,40,20$, as four elapsed half-lives. Result: $27/4\\approx6\\,\\mathrm{days}$\nOption C: $9\\,\\mathrm{days}$ — Correct. Only option C gives exactly three successive halvings in 27 days.\nOption D: $13.5\\,\\mathrm{days}$ — fraction-to-power conversion: Treats a fall to one eighth as only two half-lives. Result: $27/2=13.5\\,\\mathrm{days}$\nOption E: $81\\,\\mathrm{days}$ — divide elapsed time: Multiplies the elapsed time by the three half-lives instead of dividing. Result: $81\\,\\mathrm{days}$\n\nConclusion:\nThe correct answer is C: $9\\,\\mathrm{days}$.",
+        "solution.commonErrorCauses.0": "Error in option A: count half-lives: Divides the elapsed time by the numerical denominator 8 rather than by three halvings. Result: $3\\,\\mathrm{days}$",
+        "solution.commonErrorCauses.1": "Error in option B: include the initial state: Counts four mass values, $160,80,40,20$, as four elapsed half-lives. Result: $27/4\\approx6\\,\\mathrm{days}$",
+        "solution.commonErrorCauses.2": "Error in option D: fraction-to-power conversion: Treats a fall to one eighth as only two half-lives. Result: $27/2=13.5\\,\\mathrm{days}$",
+        "solution.commonErrorCauses.3": "Error in option E: divide elapsed time: Multiplies the elapsed time by the three half-lives instead of dividing. Result: $81\\,\\mathrm{days}$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-002-R8-FINAL-20260818",
+      "sourceHash": "69e026e4ded5d14da97d3cc36c1e1746e97aa72929b8fa620ba4843ccde06e00",
+      "cn": {
+        "content.title": "一名学生需要每隔$5\\,\\mathrm{s}$记录一次颜色很深的反应混合物的 pH，分辨率要求为$0.01$个 pH 单位。",
+        "content.blocks.0.text": "一名学生需要每隔$5\\,\\mathrm{s}$记录一次颜色很深的反应混合物的 pH，分辨率要求为$0.01$个 pH 单位。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪种方法最合适？",
+        "content.options.0.text": "连接数据记录器并经过校准的 pH 电极",
+        "content.options.1.text": "通用指示剂和印刷比色卡",
+        "content.options.2.text": "交替使用蓝色和红色石蕊试纸",
+        "content.options.3.text": "目视观察酚酞的颜色",
+        "content.options.4.text": "用滴定管测量混合物的体积",
+        "solution.examFocus": "根据有色体系、时间分辨率和 pH 精度三个约束选择能直接连续输出数值的测量装置。",
+        "solution.reviewGuidance": "复习仪器选择时把信号类型、采样频率和分辨率分别核对：本题的识别信号是“强烈着色 + 每 5 $s + 0$.01 pH”，三者共同指向电极与数据记录器；若题目只问终点且溶液无色，指示剂才可能进入候选，自检时逐项写出所选方法能否直接给出 pH 数值、能否自动定时、能否避开颜色干扰。",
+        "solution.correctSolution": "已知条件：\n- 一名学生需要每隔$5\\,\\mathrm{s}$记录一次颜色很深的反应混合物的 pH，分辨率要求为$0.01$个 pH 单位。\n- 哪种方法最合适？\n\n推理过程：\n1. pH 电极能给出具体的 pH 数值，而非宽泛的颜色区间。\n2. 校准和电子记录能满足$0.01$的分辨率要求，并支持重复测量。\n3. 样品自身的深色会干扰目视指示剂的观察，但不会影响电极电势。\n\n逐项核对：\n选项 A：连接数据记录器并经过校准的 pH 电极 —— 正确。只有选项 A 同时满足准确度、时间分辨率和不受颜色干扰的要求。\n选项 B：通用指示剂和印刷比色卡 —— 样品颜色和分辨率：混合物自身的颜色会遮盖指示剂的颜色，却仍采用粗略的比色法。结果为通用指示剂和比色卡。\n选项 C：交替使用蓝色和红色石蕊试纸 —— 定量测量：石蕊只能区分酸性和碱性，无法将 pH 测量至$0.01$的精度。结果为石蕊试纸。\n选项 D：目视观察酚酞的颜色 —— 指示剂范围：把只有一个变色范围的指示剂当成能连续测量 pH 的工具。结果为酚酞。\n选项 E：用滴定管测量混合物的体积 —— 测量变量：测的是体积，而非氢离子活度。结果为滴定管。\n\n结论：\n正确答案为 A：连接数据记录器并经过校准的 pH 电极。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：样品颜色和分辨率：混合物自身的颜色会遮盖指示剂的颜色，却仍采用粗略的比色法。结果为通用指示剂和比色卡。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：定量测量：石蕊只能区分酸性和碱性，无法将 pH 测量至$0.01$的精度。结果为石蕊试纸。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：指示剂范围：把只有一个变色范围的指示剂当成能连续测量 pH 的工具。结果为酚酞。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：测量变量：测的是体积，而非氢离子活度。结果为滴定管。"
+      },
+      "en": {
+        "solution.examFocus": "Choosing an instrument with continuous direct numerical output that meets the requirements for sample colour, time resolution and pH precision.",
+        "solution.reviewGuidance": "Check signal type, sampling frequency and resolution separately. The combination of strong colour, readings every 5 $s + 0$.01 pH points to an electrode with a data logger. An indicator may be suitable if only the endpoint is needed and the solution is colourless. Check whether each method gives pH directly, takes timed readings automatically and avoids colour interference.",
+        "solution.correctSolution": "Given information:\n- A student must record the pH of a strongly coloured reaction mixture every $5\\,\\mathrm{s}$ to a resolution of $0.01$ pH unit.\n- Which method is most suitable?\n\nReasoning:\n1. A pH electrode gives a numerical pH rather than a broad colour interval.\n2. Calibration and electronic logging support the required $0.01$ resolution and repeated measurements.\n3. The strong sample colour interferes with visual indicators but not with electrode potential.\n\nChecking each option:\nOption A: a calibrated pH electrode connected to a data logger — Correct. Only option A meets the accuracy, temporal resolution and colour-independence requirements simultaneously.\nOption B: universal indicator and a printed colour chart — sample colour and resolution: Uses a broad colour comparison in a mixture whose own colour masks the indicator. Result: universal indicator and chart\nOption C: blue and red litmus papers used alternately — quantitative measurement: Uses litmus, which distinguishes acidic from alkaline conditions but does not measure pH to $0.01$. Result: litmus papers\nOption D: phenolphthalein observed by eye — indicator range: Uses a single transition indicator as if it measured continuous pH. Result: phenolphthalein\nOption E: a burette used to measure the volume of the mixture — measured variable: Measures volume instead of hydrogen-ion activity. Result: burette\n\nConclusion:\nThe correct answer is A: a calibrated pH electrode connected to a data logger.",
+        "solution.commonErrorCauses.0": "Error in option B: sample colour and resolution: Uses a broad colour comparison in a mixture whose own colour masks the indicator. Result: universal indicator and chart",
+        "solution.commonErrorCauses.1": "Error in option C: quantitative measurement: Uses litmus, which distinguishes acidic from alkaline conditions but does not measure pH to $0.01$. Result: litmus papers",
+        "solution.commonErrorCauses.2": "Error in option D: indicator range: Uses a single transition indicator as if it measured continuous pH. Result: phenolphthalein",
+        "solution.commonErrorCauses.3": "Error in option E: measured variable: Measures volume instead of hydrogen-ion activity. Result: burette"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-003-R8-FINAL-20260818",
+      "sourceHash": "d025e10f1b119e277b5330d634340992be156be123d2ff52f85fac5b3ea606ae",
+      "cn": {
+        "content.title": "按图示基线展开色谱。斑点$P$的中心在基线上方$5.2\\,\\mathrm{cm}$处，溶剂前沿在基线上方$8.0\\,\\mathrm{cm}$处。",
+        "content.blocks.0.text": "按图示基线展开色谱。斑点$P$的中心在基线上方$5.2\\,\\mathrm{cm}$处，溶剂前沿在基线上方$8.0\\,\\mathrm{cm}$处。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "$R_f$值是多少？所考查的斑点为$P$。",
+        "solution.reviewGuidance": "复习薄层色谱时固定从基线量两段距离，看到 $R_f$ 就写“斑点路程/溶剂前沿路程”；若两者都改用毫米，比例不变，但若量的是斑点到前沿的间距就不能直接代入，自检时确认答案无单位且在 0 与 1 之间，并把 $0.65×8.0$ 反算为 5.2 cm。",
+        "solution.correctSolution": "已知条件：\n- 按图示基线展开色谱。斑点$P$的中心在基线上方$5.2\\,\\mathrm{cm}$处，溶剂前沿在基线上方$8.0\\,\\mathrm{cm}$处。\n- $R_f$值是多少？所考查的斑点为$P$。\n\n推理过程：\n1. 两个距离必须从同一条基线量起。\n2. $R_f=\\text{distance moved by spot}/\\text{distance moved by solvent front}$.\n3. $R_f=5.2/8.0=0.65$.\n\n逐项核对：\n选项 A：$0.35$ —— 距离计算：将斑点上方至溶剂前沿的剩余距离除以溶剂前沿移动的距离。结果为$(8.0-5.2)/8.0=0.35$。\n选项 B：$0.60$ —— 斑点坐标读数：先将斑点移动的距离取整为$4.8\\,\\mathrm{cm}$再相除。结果为$4.8/8.0=0.60$。\n选项 C：$0.65$ —— 正确。只有选项 C 既无量纲又小于一，并等于从基线量起的两个距离之比。\n选项 D：$1.54$ —— 比值方向：用溶剂前沿移动的距离除以斑点移动的距离。结果为$8.0/5.2=1.54$。\n选项 E：$2.8$ —— 比值与差值混淆：给出了斑点到溶剂前沿的剩余距离。结果为$8.0-5.2=2.8$。\n\n结论：\n正确答案为 C：$0.65$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：距离计算：将斑点上方至溶剂前沿的剩余距离除以溶剂前沿移动的距离。结果为$(8.0-5.2)/8.0=0.35$。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：斑点坐标读数：先将斑点移动的距离取整为$4.8\\,\\mathrm{cm}$再相除。结果为$4.8/8.0=0.60$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：比值方向：用溶剂前沿移动的距离除以斑点移动的距离。结果为$8.0/5.2=1.54$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：比值与差值混淆：给出了斑点到溶剂前沿的剩余距离。结果为$8.0-5.2=2.8$。"
+      },
+      "en": {
+        "solution.examFocus": "Measuring the solute spot and solvent front from the same baseline and putting the distances in the correct order to calculate dimensionless $R_f$.",
+        "solution.reviewGuidance": "In thin-layer chromatography, measure both distances from the baseline. For $R_f$ use spot distance divided by solvent-front distance. Switching both to millimetres leaves the ratio unchanged. The gap between spot and front cannot be substituted directly. Check that the answer is unitless and between 0 and 1, then use $0.65×8.0$ to recover 5.2 cm.",
+        "solution.correctSolution": "Given information:\n- A chromatogram is developed from the baseline shown. The centre of spot $P$ is $5.2\\,\\mathrm{cm}$ above the baseline and the solvent front is $8.0\\,\\mathrm{cm}$ above the baseline.\n- What is the $R_f$ value of spot $P$?\n\nReasoning:\n1. Both distances must be measured from the same baseline.\n2. $R_f=\\text{distance moved by spot}/\\text{distance moved by solvent front}$.\n3. $R_f=5.2/8.0=0.65$.\n\nChecking each option:\nOption A: $0.35$ — distance operation: Uses the unused solvent distance above the spot and divides by the solvent-front distance. Result: $(8.0-5.2)/8.0=0.35$\nOption B: $0.60$ — read spot coordinate: Rounds the spot distance to $4.8\\,\\mathrm{cm}$ before dividing. Result: $4.8/8.0=0.60$\nOption C: $0.65$ — Correct. Only option C is dimensionless, below one and equal to the baseline-referenced distance ratio.\nOption D: $1.54$ — ratio direction: Divides solvent-front distance by spot distance. Result: $8.0/5.2=1.54$\nOption E: $2.8$ — ratio versus difference: Reports the distance remaining between the spot and solvent front. Result: $8.0-5.2=2.8$\n\nConclusion:\nThe correct answer is C: $0.65$.",
+        "solution.commonErrorCauses.0": "Error in option A: distance operation: Uses the unused solvent distance above the spot and divides by the solvent-front distance. Result: $(8.0-5.2)/8.0=0.35$",
+        "solution.commonErrorCauses.1": "Error in option B: read spot coordinate: Rounds the spot distance to $4.8\\,\\mathrm{cm}$ before dividing. Result: $4.8/8.0=0.60$",
+        "solution.commonErrorCauses.2": "Error in option D: ratio direction: Divides solvent-front distance by spot distance. Result: $8.0/5.2=1.54$",
+        "solution.commonErrorCauses.3": "Error in option E: ratio versus difference: Reports the distance remaining between the spot and solvent front. Result: $8.0-5.2=2.8$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-004-R8-FINAL-20260818",
+      "sourceHash": "df8f913e1c7a99067fff893f4816e7ca94c7ad76af25abe357ca903fbeac722d",
+      "cn": {
+        "content.title": "某化合物中碳、氢、氧的质量分数分别为$40.0\\%$、$6.67\\%$和$53.3\\%$。其分子离子的$m/z$值为 180。",
+        "content.blocks.0.text": "某化合物中碳、氢、氧的质量分数分别为$40.0\\%$、$6.67\\%$和$53.3\\%$。其分子离子的$m/z$值为 180。",
+        "content.blocks.1.text": "该化合物的分子式是什么？",
+        "content.blocks.2.text": "取相对原子质量：C 12.0，H 1.00，O 16.0。",
+        "solution.correctSolution": "已知条件：\n- 某化合物中碳、氢、氧的质量分数分别为$40.0\\%$、$6.67\\%$和$53.3\\%$。其分子离子的$m/z$值为 180。\n- 该化合物的分子式是什么？\n- 取相对原子质量：C 12.0，H 1.00，O 16.0。\n\n推理过程：\n1. 取$100\\,\\mathrm{g}$的样品，各元素的物质的量分别为$40.0/12.0=3.33$、$6.67/1.00=6.67$和$53.3/16.0=3.33$。\n2. 除以$3.33$得到最简比$\\mathrm{C:H:O}=1:2:1$，所以最简式为$\\mathrm{CH_{2}O}$。\n3. 最简式的式量为$30.0$。\n4. $180/30.0=6$，因此分子式为$\\mathrm{C_{6}H_{12}O_{6}}$。\n\n逐项核对：\n选项 A：$\\mathrm{CH_{2}O}$ —— 分子式换算：求出最简式就停止了，忽略分子离子的质量。结果为$\\mathrm{CH_{2}O}$。\n选项 B：$\\mathrm{C_{2}H_{4}O_{2}}$ —— 倍数计算：没有用 180 除以最简式的式量，就直接取倍数为二。结果为$\\mathrm{C_{2}H_{4}O_{2}}$。\n选项 C：$\\mathrm{C_{3}H_{6}O_{3}}$ —— 分子离子解读：将所需倍数减半，得到相对质量 90。结果为$\\mathrm{C_{3}H_{6}O_{3}}$。\n选项 D：$\\mathrm{C_{5}H_{10}O_{5}}$ —— 整数倍数：将正确倍数六向下取为五。结果为$\\mathrm{C_{5}H_{10}O_{5}}$。\n选项 E：$\\mathrm{C_{6}H_{12}O_{6}}$ —— 正确。只有选项 E 既是最简式的整数倍，又满足相对分子质量为 180。\n\n结论：\n正确答案为 E：$\\mathrm{C_{6}H_{12}O_{6}}$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：分子式换算：求出最简式就停止了，忽略分子离子的质量。结果为$\\mathrm{CH_{2}O}$。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：倍数计算：没有用 180 除以最简式的式量，就直接取倍数为二。结果为$\\mathrm{C_{2}H_{4}O_{2}}$。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：分子离子解读：将所需倍数减半，得到相对质量 90。结果为$\\mathrm{C_{3}H_{6}O_{3}}$。",
+        "solution.commonErrorCauses.3": "选项 D 的错误原因：整数倍数：将正确倍数六向下取为五。结果为$\\mathrm{C_{5}H_{10}O_{5}}$。"
+      },
+      "en": {
+        "solution.examFocus": "Finding the empirical formula from mass percentages and using the relative mass of the molecular ion to find the integer multiplier and molecular formula.",
+        "solution.reviewGuidance": "Assume 100 g to find the mole ratio, then divide the molecular mass by the empirical formula mass to obtain the integer multiplier. Here the percentages give 1:2:1 and $m/z=180$ is supplied. Without a molecular ion peak, an empirical formula mass alone does not justify scaling. Check that C6H12O6 has relative molecular mass 180 and mass percentages $40.0\\%$, $6.67\\%$ and $53.3\\%$.",
+        "solution.correctSolution": "Given information:\n- A compound contains $40.0\\%$ carbon, $6.67\\%$ hydrogen and $53.3\\%$ oxygen by mass. Its molecular ion has an $m/z$ value of 180.\n- What is the molecular formula of the compound?\n- Use relative atomic masses C 12.0, H 1.00 and O 16.0.\n\nReasoning:\n1. For a $100\\,\\mathrm{g}$ sample, the mole amounts are $40.0/12.0=3.33$, $6.67/1.00=6.67$ and $53.3/16.0=3.33$.\n2. Dividing by $3.33$ gives the empirical ratio $\\mathrm{C:H:O}=1:2:1$, so the empirical formula is $\\mathrm{CH_{2}O}$.\n3. The empirical formula mass is $30.0$.\n4. $180/30.0=6$, so the molecular formula is $\\mathrm{C_{6}H_{12}O_{6}}$.\n\nChecking each option:\nOption A: $\\mathrm{CH_{2}O}$ — molecular scaling: Stops after finding the empirical formula and ignores the molecular-ion mass. Result: $\\mathrm{CH_{2}O}$\nOption B: $\\mathrm{C_{2}H_{4}O_{2}}$ — multiplier calculation: Uses a multiplier of two without dividing 180 by the empirical formula mass. Result: $\\mathrm{C_{2}H_{4}O_{2}}$\nOption C: $\\mathrm{C_{3}H_{6}O_{3}}$ — molecular-ion interpretation: Halves the required multiplier and obtains relative mass 90. Result: $\\mathrm{C_{3}H_{6}O_{3}}$\nOption D: $\\mathrm{C_{5}H_{10}O_{5}}$ — integer multiplier: Rounds the correct multiplier six down to five. Result: $\\mathrm{C_{5}H_{10}O_{5}}$\nOption E: $\\mathrm{C_{6}H_{12}O_{6}}$ — Correct. Only option E is an integer multiple of the empirical formula with relative molecular mass 180.\n\nConclusion:\nThe correct answer is E: $\\mathrm{C_{6}H_{12}O_{6}}$.",
+        "solution.commonErrorCauses.0": "Error in option A: molecular scaling: Stops after finding the empirical formula and ignores the molecular-ion mass. Result: $\\mathrm{CH_{2}O}$",
+        "solution.commonErrorCauses.1": "Error in option B: multiplier calculation: Uses a multiplier of two without dividing 180 by the empirical formula mass. Result: $\\mathrm{C_{2}H_{4}O_{2}}$",
+        "solution.commonErrorCauses.2": "Error in option C: molecular-ion interpretation: Halves the required multiplier and obtains relative mass 90. Result: $\\mathrm{C_{3}H_{6}O_{3}}$",
+        "solution.commonErrorCauses.3": "Error in option D: integer multiplier: Rounds the correct multiplier six down to five. Result: $\\mathrm{C_{5}H_{10}O_{5}}$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-005-R8-FINAL-20260818",
+      "sourceHash": "d457195805b62c7dd85c906774eda15f54ab2e2a9a49eccf3dffff6b977c2db2",
+      "cn": {
+        "content.title": "氨按下式发生氧化：",
+        "content.blocks.0.text": "氨按下式发生氧化：",
+        "content.blocks.2.text": "哪组按顺序排列的$(a,b,c,d)$是最小整数系数？",
+        "solution.examFocus": "在同时生成 NO 和 H2O 的氨氧化反应中逐元素配平，并约分到最小整数系数。",
+        "solution.correctSolution": "已知条件：\n- 氨按下式发生氧化：\n- $a\\mathrm{NH_{3}}+b\\mathrm{O_{2}}\\rightarrow c\\mathrm{NO}+d\\mathrm{H_{2}O}$.\n- 哪组按顺序排列的$(a,b,c,d)$是最小整数系数？\n\n推理过程：\n1. 由氮原子守恒得$a=c$。\n2. 由氢原子守恒得$3a=2d$；取$a=4$，得到$d=6$。\n3. 此时产物共含$4+6=10$个氧原子，因此需要$b=5$。\n4. 最小整数系数组合为$(4,5,4,6)$。\n\n逐项核对：\n选项 A：$(2,3,2,3)$ —— 氧原子配平：氮和氢配平了，却把水中的三个氧原子和一氧化氮中的两个氧原子合计为六个而非五个。结果为$(2,3,2,3)$。\n选项 B：$(4,5,4,6)$ —— 正确。只有选项 B 同时配平了 N、H 和 O，且系数为最简整数比。\n选项 C：$(4,3,4,6)$ —— 反应物中的氧：氮和氢配平了，但需要十个氧原子，却只提供了六个。结果为$(4,3,4,6)$。\n选项 D：$(2,5,2,3)$ —— 氧气系数与原子数的关系：采用了氮原子数加倍时对应的氧气系数，却让氨、NO 和水的系数仍为一半。结果为$(2,5,2,3)$。\n选项 E：$(8,10,8,12)$ —— 最简整数比：方程式已配平，但未将全部系数同时除以二。结果为$(8,10,8,12)$。\n\n结论：\n正确答案为 B：$(4,5,4,6)$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：氧原子配平：氮和氢配平了，却把水中的三个氧原子和一氧化氮中的两个氧原子合计为六个而非五个。结果为$(2,3,2,3)$。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：反应物中的氧：氮和氢配平了，但需要十个氧原子，却只提供了六个。结果为$(4,3,4,6)$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：氧气系数与原子数的关系：采用了氮原子数加倍时对应的氧气系数，却让氨、NO 和水的系数仍为一半。结果为$(2,5,2,3)$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：最简整数比：方程式已配平，但未将全部系数同时除以二。结果为$(8,10,8,12)$。"
+      },
+      "en": {
+        "solution.examFocus": "Balancing the oxidation of ammonia to NO and H2O element by element and reducing the coefficients to the smallest whole numbers.",
+        "solution.reviewGuidance": "Balance N first, use H to determine H2O and count all product oxygen atoms to find O2. Check for a common factor. If the product were N2, the nitrogen coefficients would change and the 4:4 ratio would no longer apply. Count N, H and O on each side and verify that the four coefficients have greatest common divisor 1.",
+        "solution.correctSolution": "Given information:\n- Ammonia is oxidised according to\n- $a\\mathrm{NH_{3}}+b\\mathrm{O_{2}}\\rightarrow c\\mathrm{NO}+d\\mathrm{H_{2}O}$.\n- Which ordered set $(a,b,c,d)$ gives the smallest whole-number coefficients?\n\nReasoning:\n1. Nitrogen conservation gives $a=c$.\n2. Hydrogen conservation gives $3a=2d$; choosing $a=4$ gives $d=6$.\n3. The products then contain $4+6=10$ oxygen atoms, requiring $b=5$.\n4. The smallest whole-number tuple is $(4,5,4,6)$.\n\nChecking each option:\nOption A: $(2,3,2,3)$ — oxygen balance: Balances nitrogen and hydrogen but counts three water oxygens and two nitrogen-monoxide oxygens as six rather than five. Result: $(2,3,2,3)$\nOption B: $(4,5,4,6)$ — Correct. Only option B balances N, H and O and is reduced to lowest whole numbers.\nOption C: $(4,3,4,6)$ — reactant oxygen: Balances nitrogen and hydrogen but supplies only six of the ten required oxygen atoms. Result: $(4,3,4,6)$\nOption D: $(2,5,2,3)$ — oxygen coefficient without atom factor: Uses the correct oxygen coefficient for the doubled nitrogen scale while leaving ammonia, NO and water halved. Result: $(2,5,2,3)$\nOption E: $(8,10,8,12)$ — lowest whole numbers: Balances the equation but fails to divide all coefficients by two. Result: $(8,10,8,12)$\n\nConclusion:\nThe correct answer is B: $(4,5,4,6)$.",
+        "solution.commonErrorCauses.0": "Error in option A: oxygen balance: Balances nitrogen and hydrogen but counts three water oxygens and two nitrogen-monoxide oxygens as six rather than five. Result: $(2,3,2,3)$",
+        "solution.commonErrorCauses.1": "Error in option C: reactant oxygen: Balances nitrogen and hydrogen but supplies only six of the ten required oxygen atoms. Result: $(4,3,4,6)$",
+        "solution.commonErrorCauses.2": "Error in option D: oxygen coefficient without atom factor: Uses the correct oxygen coefficient for the doubled nitrogen scale while leaving ammonia, NO and water halved. Result: $(2,5,2,3)$",
+        "solution.commonErrorCauses.3": "Error in option E: lowest whole numbers: Balances the equation but fails to divide all coefficients by two. Result: $(8,10,8,12)$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-006-R8-FINAL-20260818",
+      "sourceHash": "dc6b289942b35aa34831b79433afa0118dfa5bd6a7ccd6f83ef63fad40bed93a",
+      "cn": {
+        "content.title": "氮化钙与过量水反应，生成氢氧化钙和氨。",
+        "content.blocks.0.text": "氮化钙与过量水反应，生成氢氧化钙和氨。",
+        "content.blocks.1.text": "哪个方程式配平正确？",
+        "solution.examFocus": "依据反应物 Ca3N2 与指定水解产物 Ca(OH)2、NH3 同时守恒 Ca、N、O、H。",
+        "solution.reviewGuidance": "复习离子化合物水解方程式时先保留题目给定物质式与指定产物，再用 3 个 Ca 锁定 3Ca(OH)2、用 2 个 N 锁定 2NH3，最后用水补 $H/O$；若水不足或产物改名，配平关系会随之改变，自检时做 Ca 3、N 2、O 6、H 12 的左右逐项清点。",
+        "solution.correctSolution": "已知条件：\n- 氮化钙与过量水反应，生成氢氧化钙和氨。\n- 哪个方程式配平正确？\n\n推理过程：\n1. 为使钙原子守恒，每个$\\mathrm{Ca_{3}N_{2}}$化学式单位需要三个$\\mathrm{Ca(OH)_{2}}$化学式单位。\n2. 两个氮原子对应两个$\\mathrm{NH_{3}}$分子。\n3. 产物含六个氧原子，因此需要六个水分子。\n4. 这些水分子提供 12 个氢原子，恰好等于氢氧化钙中的六个加上氨中的六个。\n\n逐项核对：\n选项 A：$\\mathrm{Ca_{3}N_{2} + 3H_{2}O \\rightarrow 3CaO + 2NH_{3}}$ —— 指定的氢氧化物产物：用氧化钙代替氢氧化钙，改变了反应条件和产物种类。结果为$\\mathrm{Ca_{3}N_{2} + 3H_{2}O \\rightarrow 3CaO + 2NH_{3}}$。\n选项 B：$\\mathrm{Ca_{3}N_{2} + 6H_{2}O \\rightarrow 3Ca(OH)_{2} + 2NH_{3}}$ —— 正确。只有选项 B 使用了指定的产物，同时保证 Ca、N、O、H 原子数守恒。\n选项 C：$\\mathrm{Ca_{3}N_{2} + 2H_{2}O \\rightarrow 3Ca(OH)_{2} + N_{2}}$ —— 含氮产物：生成氮气而非氨，氧和氢也未配平。结果为$\\mathrm{Ca_{3}N_{2} + 2H_{2}O \\rightarrow 3Ca(OH)_{2} + N_{2}}$。\n选项 D：$\\mathrm{CaN_{2} + 4H_{2}O \\rightarrow Ca(OH)_{2} + 2NH_{3}}$ —— 反应物化学式：用了$\\mathrm{CaN_{2}}$，而非符合电荷平衡的氮化物$\\mathrm{Ca_{3}N_{2}}$。结果为$\\mathrm{CaN_{2} + 4H_{2}O \\rightarrow Ca(OH)_{2} + 2NH_{3}}$。\n选项 E：$\\mathrm{2Ca_{3}N_{2} + 6H_{2}O \\rightarrow 6Ca(OH)_{2} + 2NH_{3}}$ —— 系数整体缩放：只将氮化钙和氢氧化钙的系数加倍，水和氨的系数未加倍。结果为$\\mathrm{2Ca_{3}N_{2} + 6H_{2}O \\rightarrow 6Ca(OH)_{2} + 2NH_{3}}$。\n\n结论：\n正确答案为 B：$\\mathrm{Ca_{3}N_{2} + 6H_{2}O \\rightarrow 3Ca(OH)_{2} + 2NH_{3}}$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：指定的氢氧化物产物：用氧化钙代替氢氧化钙，改变了反应条件和产物种类。结果为$\\mathrm{Ca_{3}N_{2} + 3H_{2}O \\rightarrow 3CaO + 2NH_{3}}$。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：含氮产物：生成氮气而非氨，氧和氢也未配平。结果为$\\mathrm{Ca_{3}N_{2} + 2H_{2}O \\rightarrow 3Ca(OH)_{2} + N_{2}}$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：反应物化学式：用了$\\mathrm{CaN_{2}}$，而非符合电荷平衡的氮化物$\\mathrm{Ca_{3}N_{2}}$。结果为$\\mathrm{CaN_{2} + 4H_{2}O \\rightarrow Ca(OH)_{2} + 2NH_{3}}$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：系数整体缩放：只将氮化钙和氢氧化钙的系数加倍，水和氨的系数未加倍。结果为$\\mathrm{2Ca_{3}N_{2} + 6H_{2}O \\rightarrow 6Ca(OH)_{2} + 2NH_{3}}$。"
+      },
+      "en": {
+        "solution.examFocus": "Balancing Ca, N, O and H together for hydrolysis of Ca3N2 to the specified products Ca(OH)2 and NH3.",
+        "solution.reviewGuidance": "Keep the given reactant formula and specified products. Three Ca atoms require 3Ca(OH)2 and two N atoms require 2NH3. Use water to supply $H/O$. Insufficient water or different products would change the balance. Check both sides for 3 Ca, 2 N, 6 O and 12 H atoms.",
+        "solution.correctSolution": "Given information:\n- Calcium nitride reacts with excess water to form calcium hydroxide and ammonia.\n- Which equation is correctly balanced?\n\nReasoning:\n1. One formula unit of $\\mathrm{Ca_{3}N_{2}}$ requires three $\\mathrm{Ca(OH)_{2}}$ units to conserve calcium.\n2. Two nitrogen atoms require two $\\mathrm{NH_{3}}$ molecules.\n3. The products contain six oxygen atoms, requiring six water molecules.\n4. Those waters provide 12 hydrogen atoms, equal to six in calcium hydroxide plus six in ammonia.\n\nChecking each option:\nOption A: $\\mathrm{Ca_{3}N_{2} + 3H_{2}O \\rightarrow 3CaO + 2NH_{3}}$ — specified hydroxide product: Replaces calcium hydroxide with calcium oxide and thereby changes the reaction conditions and product identity. Result: $\\mathrm{Ca_{3}N_{2} + 3H_{2}O \\rightarrow 3CaO + 2NH_{3}}$\nOption B: $\\mathrm{Ca_{3}N_{2} + 6H_{2}O \\rightarrow 3Ca(OH)_{2} + 2NH_{3}}$ — Correct. Only option B conserves Ca, N, O and H while using the stated products.\nOption C: $\\mathrm{Ca_{3}N_{2} + 2H_{2}O \\rightarrow 3Ca(OH)_{2} + N_{2}}$ — nitrogen product: Forms nitrogen gas instead of ammonia and leaves oxygen and hydrogen unbalanced. Result: $\\mathrm{Ca_{3}N_{2} + 2H_{2}O \\rightarrow 3Ca(OH)_{2} + N_{2}}$\nOption D: $\\mathrm{CaN_{2} + 4H_{2}O \\rightarrow Ca(OH)_{2} + 2NH_{3}}$ — reactant formula: Uses $\\mathrm{CaN_{2}}$ rather than the charge-balanced nitride $\\mathrm{Ca_{3}N_{2}}$. Result: $\\mathrm{CaN_{2} + 4H_{2}O \\rightarrow Ca(OH)_{2} + 2NH_{3}}$\nOption E: $\\mathrm{2Ca_{3}N_{2} + 6H_{2}O \\rightarrow 6Ca(OH)_{2} + 2NH_{3}}$ — scale all coefficients: Doubles calcium nitride and calcium hydroxide but not water and ammonia. Result: $\\mathrm{2Ca_{3}N_{2} + 6H_{2}O \\rightarrow 6Ca(OH)_{2} + 2NH_{3}}$\n\nConclusion:\nThe correct answer is B: $\\mathrm{Ca_{3}N_{2} + 6H_{2}O \\rightarrow 3Ca(OH)_{2} + 2NH_{3}}$.",
+        "solution.commonErrorCauses.0": "Error in option A: specified hydroxide product: Replaces calcium hydroxide with calcium oxide and thereby changes the reaction conditions and product identity. Result: $\\mathrm{Ca_{3}N_{2} + 3H_{2}O \\rightarrow 3CaO + 2NH_{3}}$",
+        "solution.commonErrorCauses.1": "Error in option C: nitrogen product: Forms nitrogen gas instead of ammonia and leaves oxygen and hydrogen unbalanced. Result: $\\mathrm{Ca_{3}N_{2} + 2H_{2}O \\rightarrow 3Ca(OH)_{2} + N_{2}}$",
+        "solution.commonErrorCauses.2": "Error in option D: reactant formula: Uses $\\mathrm{CaN_{2}}$ rather than the charge-balanced nitride $\\mathrm{Ca_{3}N_{2}}$. Result: $\\mathrm{CaN_{2} + 4H_{2}O \\rightarrow Ca(OH)_{2} + 2NH_{3}}$",
+        "solution.commonErrorCauses.3": "Error in option E: scale all coefficients: Doubles calcium nitride and calcium hydroxide but not water and ammonia. Result: $\\mathrm{2Ca_{3}N_{2} + 6H_{2}O \\rightarrow 6Ca(OH)_{2} + 2NH_{3}}$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-007-R8-FINAL-20260818",
+      "sourceHash": "d55e202eab72672cccba50c837999061297ef527e9f26780c8992e195c66b82c",
+      "cn": {
+        "content.title": "图中表示在固体催化剂表面发生的反应。",
+        "content.blocks.0.text": "图中表示在固体催化剂表面发生的反应。",
+        "content.blocks.1.text": "I 反应物吸附能使反应粒子靠近并削弱化学键。",
+        "content.blocks.2.text": "II 产物需要解吸，以腾出活性位点供后续反应使用。",
+        "content.blocks.3.text": "III 催化剂改变可逆反应的平衡常数。",
+        "content.blocks.4.alt": "题图",
+        "content.blocks.5.text": "哪些说法正确？",
+        "content.options.0.text": "I、II 和 III 均不正确",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.reviewGuidance": "复习异相催化时沿图中的吸附、表面反应、解吸三阶段说明各自功能，并把“降低活化能/加快达平衡”与“不改变 K、平衡组成”分开；若催化剂被毒化而活性位减少，速率会降但 K 仍不变，自检时给 I、II、III 各写一个判据并形成 T、T、F 后再匹配组合。",
+        "solution.correctSolution": "已知条件：\n- 图中表示在固体催化剂表面发生的反应。\n- I 反应物吸附能使反应粒子靠近并削弱化学键。\n- II 产物需要解吸，以腾出活性位点供后续反应使用。\n- III 催化剂改变可逆反应的平衡常数。\n- 哪些说法正确？\n\n推理过程：\n1. 在活性位点吸附能使反应粒子更接近并削弱反应物的化学键，因此 I 正确。\n2. 产物必须离开活性位点，催化循环才能继续，因此 II 正确。\n3. 催化剂能加快正逆反应，但不改变平衡常数，因此 III 错误。\n\n逐项核对：\n选项 A：均不正确 —— 表面循环：否定了吸附和解吸两者的有效作用。结果为均不正确。\n选项 B：仅 I —— 活性位点再生：认识到吸附的作用，却忽略了从活性位点移走产物的必要性。结果为仅 I。\n选项 C：仅 II —— 吸附的作用：认识到位点需要再生，却否认吸附对催化的作用。结果为仅 II。\n选项 D：仅 III —— 催化剂与热力学：否定两个表面步骤，并认为催化剂改变平衡。结果为仅 III。\n选项 E：仅 I 和 II —— 正确。只有选项 E 对应正确、正确、错误的组合。\n选项 F：仅 I 和 III —— 解吸与平衡：承认吸附，却漏掉产物释放，并认为平衡常数会改变。结果为仅 I 和 III。\n选项 G：仅 II 和 III —— 吸附与平衡：承认解吸，却否定吸附，并认为平衡常数会改变。结果为仅 II 和 III。\n选项 H：I、II 和 III —— 平衡常数：正确识别了表面循环，却错误地附加了热力学效应。结果为I、II 和 III。\n\n结论：\n正确答案为 E：仅 I 和 II。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：表面循环：否定了吸附和解吸两者的有效作用。结果为均不正确。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：活性位点再生：认识到吸附的作用，却忽略了从活性位点移走产物的必要性。结果为仅 I。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：吸附的作用：认识到位点需要再生，却否认吸附对催化的作用。结果为仅 II。",
+        "solution.commonErrorCauses.3": "选项 D 的错误原因：催化剂与热力学：否定两个表面步骤，并认为催化剂改变平衡。结果为仅 III。",
+        "solution.commonErrorCauses.4": "选项 F 的错误原因：解吸与平衡：承认吸附，却漏掉产物释放，并认为平衡常数会改变。结果为仅 I 和 III。",
+        "solution.commonErrorCauses.5": "选项 G 的错误原因：吸附与平衡：承认解吸，却否定吸附，并认为平衡常数会改变。结果为仅 II 和 III。",
+        "solution.commonErrorCauses.6": "选项 H 的错误原因：平衡常数：正确识别了表面循环，却错误地附加了热力学效应。结果为I、II 和 III。"
+      },
+      "en": {
+        "solution.examFocus": "Distinguishing the adsorption–reaction–desorption cycle in heterogeneous catalysis from the thermodynamic principle that a catalyst does not change the equilibrium constant.",
+        "solution.reviewGuidance": "Explain the roles of adsorption, surface reaction and desorption in the diagram. Keep lower activation energy and faster equilibration separate from unchanged K and equilibrium composition. Catalyst poisoning reduces active sites and slows the reaction but still leaves K unchanged. Give one criterion for each of I, II and III and match T, T, F to the options.",
+        "solution.correctSolution": "Given information:\n- The diagram represents a reaction on the surface of a solid catalyst.\n- I Reactant adsorption can bring reacting particles together and weaken bonds.\n- II Product desorption is needed to free active sites for further reaction.\n- III The catalyst changes the equilibrium constant of a reversible reaction.\n- Which statements are correct?\n\nReasoning:\n1. Adsorption at active sites can increase effective proximity and weaken reactant bonds, so I is true.\n2. Products must leave the active sites for catalytic turnover to continue, so II is true.\n3. A catalyst accelerates forward and reverse reactions but does not change the equilibrium constant, so III is false.\n\nChecking each option:\nOption A: none — surface cycle: Rejects both valid adsorption and desorption roles. Result: none\nOption B: I only — active-site regeneration: Recognises adsorption but ignores the need to remove products from active sites. Result: I only\nOption C: II only — adsorption function: Recognises site regeneration but denies the catalytic role of adsorption. Result: II only\nOption D: III only — catalyst thermodynamics: Rejects both surface steps and claims a catalyst changes equilibrium. Result: III only\nOption E: I and II only — Correct. The truth pattern true, true, false appears only as option E.\nOption F: I and III only — desorption and equilibrium: Accepts adsorption but omits product release and changes the equilibrium constant. Result: I and III only\nOption G: II and III only — adsorption and equilibrium: Accepts desorption but denies adsorption and changes the equilibrium constant. Result: II and III only\nOption H: I, II and III — equilibrium constant: Correctly identifies the surface cycle but incorrectly adds a thermodynamic effect. Result: I, II and III\n\nConclusion:\nThe correct answer is E: I and II only.",
+        "solution.commonErrorCauses.0": "Error in option A: surface cycle: Rejects both valid adsorption and desorption roles. Result: none",
+        "solution.commonErrorCauses.1": "Error in option B: active-site regeneration: Recognises adsorption but ignores the need to remove products from active sites. Result: I only",
+        "solution.commonErrorCauses.2": "Error in option C: adsorption function: Recognises site regeneration but denies the catalytic role of adsorption. Result: II only",
+        "solution.commonErrorCauses.3": "Error in option D: catalyst thermodynamics: Rejects both surface steps and claims a catalyst changes equilibrium. Result: III only",
+        "solution.commonErrorCauses.4": "Error in option F: desorption and equilibrium: Accepts adsorption but omits product release and changes the equilibrium constant. Result: I and III only",
+        "solution.commonErrorCauses.5": "Error in option G: adsorption and equilibrium: Accepts desorption but denies adsorption and changes the equilibrium constant. Result: II and III only",
+        "solution.commonErrorCauses.6": "Error in option H: equilibrium constant: Correctly identifies the surface cycle but incorrectly adds a thermodynamic effect. Result: I, II and III"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-008-R8-FINAL-20260818",
+      "sourceHash": "534b184e9cddbcb948a1998ad6f64907afe0886155aa763e71cb0dc97ea69ba7",
+      "cn": {
+        "content.title": "将一种化合物与酸化的重铬酸钾一起加热回流，有机产物是丙酮。",
+        "content.blocks.0.text": "将一种化合物与酸化的重铬酸钾一起加热回流，有机产物是丙酮。",
+        "content.blocks.1.text": "哪种结构表示起始化合物？",
+        "solution.reviewGuidance": "复习有机氧化时先看产物官能团：酮的直接前体是羟基碳连两个碳基的仲醇，本题识别信号是 丙酮 与 回流；若产物换成 丙酸，$propan-1$-醇 或 丙醛 才可能成立，自检时在所选结构的含 OH 碳上数碳邻居，必须恰为两个且保留三碳骨架。",
+        "solution.correctSolution": "已知条件：\n- 将一种化合物与酸化的重铬酸钾一起加热回流，有机产物是丙酮。\n- 哪种结构表示起始化合物？\n\n推理过程：\n1. 氧化生成酮需要使用仲醇。\n2. 丙酮含有三个碳原子，因此必须保留三碳骨架。\n3. 在所给结构中，只有 B 是仲醇$propan-2$-醇。\n\n逐项核对：\n选项 A：醇的类别：误以为伯醇氧化生成酮，而不是先生成醛再生成酸。结果为$propan-1$-醇。\n选项 B：正确。只有结构 B 同时具有仲醇的官能团和所需的三碳骨架。\n选项 C：起始官能团：选择了醛，它会进一步氧化为丙酸。结果为丙醛。\n选项 D：氧化反应类别：将烯烃误当作重铬酸盐氧化的仲醇底物。结果为丙烯。\n选项 E：官能团转化：假设酸化的重铬酸盐能直接用羰基替换溴。结果为2-溴丙烷。\n\n结论：\n正确答案为 B。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：醇的类别：误以为伯醇氧化生成酮，而不是先生成醛再生成酸。结果为$propan-1$-醇。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：起始官能团：选择了醛，它会进一步氧化为丙酸。结果为丙醛。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：氧化反应类别：将烯烃误当作重铬酸盐氧化的仲醇底物。结果为丙烯。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：官能团转化：假设酸化的重铬酸盐能直接用羰基替换溴。结果为2-溴丙烷。"
+      },
+      "en": {
+        "solution.examFocus": "Identifying the secondary alcohol with the same carbon skeleton from the oxidation product propanone and using reflux conditions to exclude primary alcohols, aldehydes, alkenes and halogenoalkanes.",
+        "solution.reviewGuidance": "Identify the product functional group first. The immediate precursor of a ketone is a secondary alcohol whose OH-bearing carbon is bonded to two carbon groups. The clues here are propanone and reflux. If the product were propanoic acid, $propan-1$-ol or propanal could be possible. Check that the OH-bearing carbon has exactly two carbon neighbours and that the three-carbon skeleton is retained.",
+        "solution.correctSolution": "Given information:\n- A compound is heated under reflux with acidified potassium dichromate(VI). The organic product is propanone.\n- Which structure represents the starting compound?\n\nReasoning:\n1. Oxidation to a ketone requires a secondary alcohol.\n2. The ketone propanone has three carbon atoms, so the carbon skeleton must be retained.\n3. Among the structures, only B is the secondary alcohol $propan-2$-ol.\n\nChecking each option:\nOption A:  — alcohol class: Oxidises a primary alcohol as if it formed a ketone rather than an aldehyde and then an acid. Result: $propan-1$-ol\nOption B:  — Correct. Only structure B has the secondary alcohol group and the required three-carbon skeleton.\nOption C:  — starting functional group: Selects an aldehyde, which oxidises further to propanoic acid. Result: propanal\nOption D:  — oxidation reaction family: Treats an alkene as the secondary alcohol substrate for dichromate oxidation. Result: propene\nOption E:  — functional-group conversion: Assumes acidified dichromate directly replaces bromine with a carbonyl group. Result: 2-bromopropane\n\nConclusion:\nThe correct answer is B: .",
+        "solution.commonErrorCauses.0": "Error in option A: alcohol class: Oxidises a primary alcohol as if it formed a ketone rather than an aldehyde and then an acid. Result: $propan-1$-ol",
+        "solution.commonErrorCauses.1": "Error in option C: starting functional group: Selects an aldehyde, which oxidises further to propanoic acid. Result: propanal",
+        "solution.commonErrorCauses.2": "Error in option D: oxidation reaction family: Treats an alkene as the secondary alcohol substrate for dichromate oxidation. Result: propene",
+        "solution.commonErrorCauses.3": "Error in option E: functional-group conversion: Assumes acidified dichromate directly replaces bromine with a carbonyl group. Result: 2-bromopropane"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-009-R8-FINAL-20260818",
+      "sourceHash": "d52fac5e29383d47c2468727e7cafb65e118788e1d446f7ce5c7ec501e666e6d",
+      "cn": {
+        "content.title": "铝、锌和金在金属活动性顺序中的位置不同，因此需要采用不同的提取方法。",
+        "content.blocks.0.text": "铝、锌和金在金属活动性顺序中的位置不同，因此需要采用不同的提取方法。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪一行给出了获取这三种金属各自适用的主要方法？",
+        "content.options.0.text": "铝：碳还原；锌：电解；金：碳还原",
+        "content.options.1.text": "铝：电解；锌：碳还原；金：以单质存在或物理分离",
+        "content.options.2.text": "铝：以单质存在；锌：碳还原；金：电解",
+        "content.options.3.text": "铝：碳还原；锌：以单质存在；金：电解",
+        "content.options.4.text": "铝：电解；锌：电解；金：碳还原",
+        "solution.reviewGuidance": "复习金属提取时先画出“高于碳→电解、低于碳且较活泼→碳还原、极不活泼→自然态/物理分离”的三区间，再分别放入 Al、Zn、Au；若题目加入铜，它通常落在可还原或自然态边界而不能机械照搬金，自检时逐个说明为什么所选路线在热力学上可行且比另一高成本路线更合适。",
+        "solution.correctSolution": "已知条件：\n- 铝、锌和金在金属活动性顺序中的位置不同，因此需要采用不同的提取方法。\n- 哪一行给出了获取这三种金属各自适用的主要方法？\n\n推理过程：\n1. 铝在活动性顺序中排在碳之前，因此要通过电解其化合物提取铝，不能用碳还原。\n2. 锌排在碳之后，氧化锌可被碳或一氧化碳还原。\n3. 金很不活泼，可以单质形式存在，因此分离金无须通过化学反应还原稳定的氧化物。\n\n逐项核对：\n选项 A：铝：碳还原；锌：电解；金：碳还原 —— 铝和碳的相对位置：误用碳还原铝的化合物，又对锌采用了不必要的电解法。结果为碳还原；电解；碳还原。\n选项 B：铝：电解；锌：碳还原；金：以单质存在或物理分离 —— 正确。只有 B 行对三种金属都给出了化学上可行的主要提取方法。\n选项 C：铝：以单质存在；锌：碳还原；金：电解 —— 金属的存在形式和活性：认为活泼的铝以单质存在，而不活泼的金需要电解。结果为以单质存在；碳还原；电解。\n选项 D：铝：碳还原；锌：以单质存在；金：电解 —— 三种金属的排列：将铝、锌、金的提取方法弄反了。结果为碳还原；以单质存在；电解。\n选项 E：铝：电解；锌：电解；金：碳还原 —— 锌和金的提取：对锌使用高耗能的电解法，对金使用碳还原法。结果为电解；电解；碳还原。\n\n结论：\n正确答案为 B：铝：电解；锌：碳还原；金：以单质存在或物理分离。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：铝和碳的相对位置：误用碳还原铝的化合物，又对锌采用了不必要的电解法。结果为碳还原；电解；碳还原。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：金属的存在形式和活性：认为活泼的铝以单质存在，而不活泼的金需要电解。结果为以单质存在；碳还原；电解。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：三种金属的排列：将铝、锌、金的提取方法弄反了。结果为碳还原；以单质存在；电解。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：锌和金的提取：对锌使用高耗能的电解法，对金使用碳还原法。结果为电解；电解；碳还原。"
+      },
+      "en": {
+        "solution.examFocus": "Relating metals’ reactivity relative to carbon and the low reactivity of noble metals to electrolysis, carbon reduction and separation of native metals.",
+        "solution.reviewGuidance": "Mark three regions: above carbon → electrolysis, below carbon but still reactive → carbon reduction, and very unreactive → native occurrence or physical separation. Place Al, Zn and Au accordingly. Copper is often near the boundary between reduction and native occurrence, so do not simply treat it like gold. Explain why each chosen route is thermodynamically feasible and preferable to a costlier alternative.",
+        "solution.correctSolution": "Given information:\n- Aluminium, zinc and gold require different extraction approaches because of their positions in the reactivity series.\n- Which row gives the appropriate principal route for obtaining each metal?\n\nReasoning:\n1. Aluminium is above carbon in the reactivity series, so its compound is extracted by electrolysis rather than carbon reduction.\n2. Zinc is below carbon and zinc oxide can be reduced by carbon or carbon monoxide.\n3. Gold is very unreactive and can occur native, so separation does not require chemical reduction of a stable oxide.\n\nChecking each option:\nOption A: aluminium: carbon reduction | zinc: electrolysis | gold: carbon reduction — relative position of aluminium and carbon: Lets carbon reduce aluminium compounds and unnecessarily electrolyses zinc. Result: carbon reduction | electrolysis | carbon reduction\nOption B: aluminium: electrolysis | zinc: carbon reduction | gold: found native or separated physically — Correct. Only row B assigns a chemically feasible principal route to all three metals.\nOption C: aluminium: found native | zinc: carbon reduction | gold: electrolysis — metal occurrence and reactivity: Treats reactive aluminium as native and unreactive gold as requiring electrolysis. Result: native | carbon reduction | electrolysis\nOption D: aluminium: carbon reduction | zinc: found native | gold: electrolysis — three-metal ordering: Reverses the methods for aluminium, zinc and gold. Result: carbon reduction | native | electrolysis\nOption E: aluminium: electrolysis | zinc: electrolysis | gold: carbon reduction — zinc and gold routes: Uses energy-intensive electrolysis for zinc and carbon reduction for gold. Result: electrolysis | electrolysis | carbon reduction\n\nConclusion:\nThe correct answer is B: aluminium: electrolysis | zinc: carbon reduction | gold: found native or separated physically.",
+        "solution.commonErrorCauses.0": "Error in option A: relative position of aluminium and carbon: Lets carbon reduce aluminium compounds and unnecessarily electrolyses zinc. Result: carbon reduction | electrolysis | carbon reduction",
+        "solution.commonErrorCauses.1": "Error in option C: metal occurrence and reactivity: Treats reactive aluminium as native and unreactive gold as requiring electrolysis. Result: native | carbon reduction | electrolysis",
+        "solution.commonErrorCauses.2": "Error in option D: three-metal ordering: Reverses the methods for aluminium, zinc and gold. Result: carbon reduction | native | electrolysis",
+        "solution.commonErrorCauses.3": "Error in option E: zinc and gold routes: Uses energy-intensive electrolysis for zinc and carbon reduction for gold. Result: electrolysis | electrolysis | carbon reduction"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-010-R8-FINAL-20260818",
+      "sourceHash": "955c4161fdfc183b591214493458a7ede427ee174cc337f92db053454af00236",
+      "cn": {
+        "content.title": "元素$P$的原子电子排布为$2,8,3$，元素$Q$的原子电子排布为$2,6$。",
+        "content.blocks.0.text": "元素$P$的原子电子排布为$2,8,3$，元素$Q$的原子电子排布为$2,6$。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "两种元素形成由简单离子构成的化合物。其化学式是什么？",
+        "solution.correctSolution": "已知条件：\n- 元素$P$的原子电子排布为$2,8,3$，元素$Q$的原子电子排布为$2,6$。\n- 两种元素形成由简单离子构成的化合物。其化学式是什么？\n\n推理过程：\n1. $P$失去三个最外层电子形成$P^{3+}$。\n2. $Q$得到两个电子形成$Q^{2-}$。\n3. 最小的电中性组合是$2P^{3+}$与$3Q^{2-}$结合，因此化学式为$\\mathrm{P_{2}Q_{3}}$。\n\n逐项核对：\n选项 A：$\\mathrm{PQ}$ —— 电荷平衡：离子带有$3+$和$2-$的电荷，却使用了 1:1 的比例。结果为净电荷不为零。\n选项 B：$\\mathrm{P_{2}Q_{3}}$ —— 正确。只有选项 B 将阳离子写在前面，总电荷为零，且采用了最简整数比。\n选项 C：$\\mathrm{P_{3}Q_{2}}$ —— 电荷交叉：把各离子自身的电荷数写成其下标，而没有用另一种离子的电荷数绝对值。结果为$\\mathrm{P_{3}Q_{2}}$。\n选项 D：$\\mathrm{P_{6}Q_{6}}$ —— 最简比：试图用两种离子各六个配平电荷，但正负电荷量仍不等，也不是最简比。结果为$\\mathrm{P_{6}Q_{6}}$。\n选项 E：$\\mathrm{Q_{2}P_{3}}$ —— 化学式顺序：得到了数值比$2:3$，却把阴离子写在阳离子之前。结果为$\\mathrm{Q_{2}P_{3}}$。\n\n结论：\n正确答案为 B：$\\mathrm{P_{2}Q_{3}}$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：电荷平衡：离子带有$3+$和$2-$的电荷，却使用了 1:1 的比例。结果为净电荷不为零。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：电荷交叉：把各离子自身的电荷数写成其下标，而没有用另一种离子的电荷数绝对值。结果为$\\mathrm{P_{3}Q_{2}}$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：最简比：试图用两种离子各六个配平电荷，但正负电荷量仍不等，也不是最简比。结果为$\\mathrm{P_{6}Q_{6}}$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：化学式顺序：得到了数值比$2:3$，却把阴离子写在阳离子之前。结果为$\\mathrm{Q_{2}P_{3}}$。"
+      },
+      "en": {
+        "solution.examFocus": "Inferring P3+ and Q2− from electron arrangements and using the least common multiple to obtain the simplest neutral ion ratio.",
+        "solution.reviewGuidance": "Use the outer electron counts to write P3+ and Q2−, then use the least common multiple of the charges, 6, to find 2:3. Do not copy each charge as its own subscript. If Q had arrangement 2,7, the anion charge would be −1 and the ratio would change. Check that the total positive and negative charges per formula unit each have magnitude 6.",
+        "solution.correctSolution": "Given information:\n- An atom of element $P$ has the electron arrangement $2,8,3$. An atom of element $Q$ has the electron arrangement $2,6$.\n- The two elements form a compound consisting of simple ions. What is the formula of the compound?\n\nReasoning:\n1. $P$ loses three outer-shell electrons to form $P^{3+}$.\n2. $Q$ gains two electrons to form $Q^{2-}$.\n3. The smallest neutral combination is $2P^{3+}$ with $3Q^{2-}$, so the formula is $\\mathrm{P_{2}Q_{3}}$.\n\nChecking each option:\nOption A: $\\mathrm{PQ}$ — charge balance: Uses a one-to-one ratio although the ions carry charges of $3+$ and $2-$. Result: Net charge is not zero.\nOption B: $\\mathrm{P_{2}Q_{3}}$ — Correct. Only option B is in cation-first order, has total charge zero and uses the lowest whole-number ratio.\nOption C: $\\mathrm{P_{3}Q_{2}}$ — cross charges: Uses each ion's own charge as its subscript instead of the magnitude of the other ion's charge. Result: $\\mathrm{P_{3}Q_{2}}$\nOption D: $\\mathrm{P_{6}Q_{6}}$ — simplest ratio: Balances charge using six of each ion, which still gives unequal positive and negative charge and is not the lowest ratio. Result: $\\mathrm{P_{6}Q_{6}}$\nOption E: $\\mathrm{Q_{2}P_{3}}$ — formula order: Finds the numerical ratio $2:3$ but writes the anion before the cation. Result: $\\mathrm{Q_{2}P_{3}}$\n\nConclusion:\nThe correct answer is B: $\\mathrm{P_{2}Q_{3}}$.",
+        "solution.commonErrorCauses.0": "Error in option A: charge balance: Uses a one-to-one ratio although the ions carry charges of $3+$ and $2-$. Result: Net charge is not zero.",
+        "solution.commonErrorCauses.1": "Error in option C: cross charges: Uses each ion's own charge as its subscript instead of the magnitude of the other ion's charge. Result: $\\mathrm{P_{3}Q_{2}}$",
+        "solution.commonErrorCauses.2": "Error in option D: simplest ratio: Balances charge using six of each ion, which still gives unequal positive and negative charge and is not the lowest ratio. Result: $\\mathrm{P_{6}Q_{6}}$",
+        "solution.commonErrorCauses.3": "Error in option E: formula order: Finds the numerical ratio $2:3$ but writes the anion before the cation. Result: $\\mathrm{Q_{2}P_{3}}$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-011-R8-FINAL-20260818",
+      "sourceHash": "c0a237f76ad94ce576c3113b37ad799b97097e463acca7aaa06b6faac3a7f7cc",
+      "cn": {
+        "content.title": "乙烯经一步反应转化为溴乙烷。",
+        "content.blocks.0.text": "乙烯经一步反应转化为溴乙烷。",
+        "content.blocks.1.text": "哪一行正确指出了试剂、反应类型和有机产物？",
+        "solution.examFocus": "识别烯烃双键与 HBr 的加成反应，并同时核对试剂、反应类型及产物中溴原子数。",
+        "solution.reviewGuidance": "复习烯烃反应时把 $C=C$ 看成两端各接收一个新增原子：HBr 给 H 与 Br，Br2 给两个 Br，H2 给两个 H；若目标改成 1,2-二溴乙烷，应改选 Br2 加成，自检时数产物新增原子的来源并确认反应前后 Br 原子守恒。",
+        "solution.correctSolution": "已知条件：\n- 乙烯经一步反应转化为溴乙烷。\n- 哪一行正确指出了试剂、反应类型和有机产物？\n\n推理过程：\n1. 乙烯中的$\\mathrm{C=C}$键可在双键两端分别加上一个氢原子和一个溴原子。\n2. $\\mathrm{HBr}$提供所需的$\\mathrm{H}$和$\\mathrm{Br}$原子。\n3. 没有原子被取代，因此属于加成反应，产物为$\\mathrm{CH_{3}CH_{2}Br}$。\n\n逐项核对：\n选项 A：反应分类：把碳碳双键上的反应当作取代反应，使用溴却未说明第二个溴原子的去向。结果为试剂和反应类型错误。\n选项 B：正确。只有选项 B 具备所需原子，将反应归为加成反应，并给出了含两个碳的单溴代产物。\n选项 C：原子计数：使用一个$\\mathrm{HBr}$分子，却画出了含两个溴原子的产物。结果为$\\mathrm{CH_{2}BrCH_{2}Br}$。\n选项 D：产物判断：正确识别了加成反应，却将$\\mathrm{Br_{2}}$产生的二溴代产物换成了溴乙烷。结果为$\\mathrm{CH_{3}CH_{2}Br}$，来源为$\\mathrm{Br_{2}}$。\n选项 E：试剂组成：对双键进行加氢，却在试剂不含溴的情况下引入了溴。结果为只用$\\mathrm{H_{2}}$无法生成溴乙烷。\n\n结论：\n正确答案为 B。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：反应分类：把碳碳双键上的反应当作取代反应，使用溴却未说明第二个溴原子的去向。结果为试剂和反应类型错误。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：原子计数：使用一个$\\mathrm{HBr}$分子，却画出了含两个溴原子的产物。结果为$\\mathrm{CH_{2}BrCH_{2}Br}$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：产物判断：正确识别了加成反应，却将$\\mathrm{Br_{2}}$产生的二溴代产物换成了溴乙烷。结果为$\\mathrm{CH_{3}CH_{2}Br}$，来源为$\\mathrm{Br_{2}}$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：试剂组成：对双键进行加氢，却在试剂不含溴的情况下引入了溴。结果为只用$\\mathrm{H_{2}}$无法生成溴乙烷。"
+      },
+      "en": {
+        "solution.examFocus": "Recognising addition of HBr across an alkene double bond and checking the reagent, reaction type and bromine atom count in the product.",
+        "solution.reviewGuidance": "Treat $C=C$ as accepting one new atom at each end. HBr supplies H and Br, Br2 supplies two Br atoms and H2 supplies two H atoms. For 1,2-dibromoethane, choose addition of Br2. Trace each added atom to its source and check conservation of bromine atoms.",
+        "solution.correctSolution": "Given information:\n- Ethene is converted into bromoethane in a single reaction.\n- Which row correctly identifies the reagent, the type of reaction and the organic product?\n\nReasoning:\n1. The $\\mathrm{C=C}$ bond in ethene can add one hydrogen atom and one bromine atom across the double bond.\n2. $\\mathrm{HBr}$ supplies the required $\\mathrm{H}$ and $\\mathrm{Br}$ atoms.\n3. No atom is replaced, so the reaction is addition and the product is $\\mathrm{CH_{3}CH_{2}Br}$.\n\nChecking each option:\nOption A:  — reaction classification: Treats reaction at a carbon-carbon double bond as substitution and uses bromine without accounting for the second bromine atom. Result: Incorrect reagent and reaction type.\nOption B:  — Correct. Only option B has the necessary atoms, classifies the reaction as addition and gives a two-carbon monobromo product.\nOption C:  — atom inventory: Uses one molecule of $\\mathrm{HBr}$ but draws a product containing two bromine atoms. Result: $\\mathrm{CH_{2}BrCH_{2}Br}$\nOption D:  — product identity: Correctly recognises addition but replaces the dibromo product of $\\mathrm{Br_{2}}$ with bromoethane. Result: $\\mathrm{CH_{3}CH_{2}Br}$ from $\\mathrm{Br_{2}}$\nOption E:  — reagent composition: Hydrogenates the double bond but introduces bromine even though the reagent contains no bromine. Result: Bromoethane cannot form from $\\mathrm{H_{2}}$ alone.\n\nConclusion:\nThe correct answer is B: .",
+        "solution.commonErrorCauses.0": "Error in option A: reaction classification: Treats reaction at a carbon-carbon double bond as substitution and uses bromine without accounting for the second bromine atom. Result: Incorrect reagent and reaction type.",
+        "solution.commonErrorCauses.1": "Error in option C: atom inventory: Uses one molecule of $\\mathrm{HBr}$ but draws a product containing two bromine atoms. Result: $\\mathrm{CH_{2}BrCH_{2}Br}$",
+        "solution.commonErrorCauses.2": "Error in option D: product identity: Correctly recognises addition but replaces the dibromo product of $\\mathrm{Br_{2}}$ with bromoethane. Result: $\\mathrm{CH_{3}CH_{2}Br}$ from $\\mathrm{Br_{2}}$",
+        "solution.commonErrorCauses.3": "Error in option E: reagent composition: Hydrogenates the double bond but introduces bromine even though the reagent contains no bromine. Result: Bromoethane cannot form from $\\mathrm{H_{2}}$ alone."
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-012-R8-FINAL-20260818",
+      "sourceHash": "3713642d48f2e01168ddbbb674ebada222b17cb433f0d0e922410696bd348983",
+      "cn": {
+        "content.title": "发生如下反应。",
+        "content.blocks.0.text": "发生如下反应。",
+        "content.blocks.2.text": "H–H、Cl–Cl 和 H–Cl 的键能分别为$436$、$243$和$431\\,\\mathrm{kJ\\,mol^{-1}}$。",
+        "content.blocks.3.text": "按所写方程式，该反应的焓变是多少？",
+        "solution.reviewGuidance": "复习键能法时在方程式上标出左侧 1 个 H–H、1 个 Cl–Cl 和右侧 2 个 H–Cl，再执行“断键总和−成键总和”；若 HCl 系数改为 1，原子守恒本身就先失败，自检时分别得到 679 与 862，并用成键释放更大判断结果必须为负。",
+        "solution.correctSolution": "已知条件：\n- 发生如下反应。\n- $$\\mathrm{H_{2}(g) + Cl_{2}(g) \\rightarrow 2HCl(g)}$$\n- H–H、Cl–Cl 和 H–Cl 的键能分别为$436$、$243$和$431\\,\\mathrm{kJ\\,mol^{-1}}$。\n- 按所写方程式，该反应的焓变是多少？\n\n推理过程：\n1. 断键：断开一个$\\mathrm{H-H}$键和一个$\\mathrm{Cl-Cl}$键，需要吸收$436+243=679\\,\\mathrm{kJ\\,mol^{-1}}$。\n2. 成键：形成两个$\\mathrm{H-Cl}$键，释放$2(431)=862\\,\\mathrm{kJ\\,mol^{-1}}$。\n3. $\\Delta H=\\Sigma E_{broken}-\\Sigma E_{formed}=679-862=-183\\,\\mathrm{kJ\\,mol^{-1}}$.\n\n逐项核对：\n选项 A：$-183\\,\\mathrm{kJ\\,mol^{-1}}$ —— 正确。只有 A 同时正确应用了化学计量系数和断键能量减去成键能量的符号约定。\n选项 B：$+183\\,\\mathrm{kJ\\,mol^{-1}}$ —— 焓变符号：从成键释放的能量中减去了断键吸收的能量。结果为$862-679=+183$。\n选项 C：$+248\\,\\mathrm{kJ\\,mol^{-1}}$ —— 产物系数：只计算了产物中的一个$\\mathrm{H-Cl}$键。结果为$679-431=+248$。\n选项 D：$-619\\,\\mathrm{kJ\\,mol^{-1}}$ —— 反应物计数：只计算了断开$\\mathrm{Cl-Cl}$键吸收的能量，随后形成两个$\\mathrm{H-Cl}$键。结果为$243-862=-619\\,\\mathrm{kJ\\,mol^{-1}}$。\n选项 E：$-431\\,\\mathrm{kJ\\,mol^{-1}}$ —— 净变化量计算：将形成一个$\\mathrm{H-Cl}$键的能量当成反应焓变。结果为$-431\\,\\mathrm{kJ\\,mol^{-1}}$。\n\n结论：\n正确答案为 A：$-183\\,\\mathrm{kJ\\,mol^{-1}}$。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：焓变符号：从成键释放的能量中减去了断键吸收的能量。结果为$862-679=+183$。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：产物系数：只计算了产物中的一个$\\mathrm{H-Cl}$键。结果为$679-431=+248$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：反应物计数：只计算了断开$\\mathrm{Cl-Cl}$键吸收的能量，随后形成两个$\\mathrm{H-Cl}$键。结果为$243-862=-619\\,\\mathrm{kJ\\,mol^{-1}}$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：净变化量计算：将形成一个$\\mathrm{H-Cl}$键的能量当成反应焓变。结果为$-431\\,\\mathrm{kJ\\,mol^{-1}}$。"
+      },
+      "en": {
+        "solution.examFocus": "Counting bonds broken and formed using stoichiometry, then subtracting energy released on bond formation from energy absorbed on bond breaking to find the signed enthalpy change.",
+        "solution.reviewGuidance": "Mark one H–H and one Cl–Cl on the left and two H–Cl bonds on the right. Subtract the total for bonds formed from the total for bonds broken. A coefficient of 1 for HCl would already violate atom conservation. Check the totals 679 and 862. More energy is released on bond formation, so the result must be negative.",
+        "solution.correctSolution": "Given information:\n- The following reaction occurs.\n- $$\\mathrm{H_{2}(g) + Cl_{2}(g) \\rightarrow 2HCl(g)}$$\n- The bond energies for H–H, Cl–Cl and H–Cl are respectively $436$, $243$ and $431\\,\\mathrm{kJ\\,mol^{-1}}$.\n- What is the enthalpy change for the reaction as written?\n\nReasoning:\n1. Bonds broken: one $\\mathrm{H-H}$ and one $\\mathrm{Cl-Cl}$, requiring $436+243=679\\,\\mathrm{kJ\\,mol^{-1}}$.\n2. Bonds formed: two $\\mathrm{H-Cl}$ bonds, releasing $2(431)=862\\,\\mathrm{kJ\\,mol^{-1}}$.\n3. $\\Delta H=\\Sigma E_{broken}-\\Sigma E_{formed}=679-862=-183\\,\\mathrm{kJ\\,mol^{-1}}$.\n\nChecking each option:\nOption A: $-183\\,\\mathrm{kJ\\,mol^{-1}}$ — Correct. Only A applies both stoichiometric coefficients and the broken-minus-formed sign convention.\nOption B: $+183\\,\\mathrm{kJ\\,mol^{-1}}$ — enthalpy sign: Subtracts bond-breaking energy from bond-forming energy. Result: $862-679=+183$\nOption C: $+248\\,\\mathrm{kJ\\,mol^{-1}}$ — product coefficient: Counts only one $\\mathrm{H-Cl}$ bond in the products. Result: $679-431=+248$\nOption D: $-619\\,\\mathrm{kJ\\,mol^{-1}}$ — reactant inventory: Uses only the $\\mathrm{Cl-Cl}$ bond as energy absorbed before forming two $\\mathrm{H-Cl}$ bonds. Result: $243-862=-619\\,\\mathrm{kJ\\,mol^{-1}}$\nOption E: $-431\\,\\mathrm{kJ\\,mol^{-1}}$ — net-change calculation: Reports the energy of one formed $\\mathrm{H-Cl}$ bond as the reaction enthalpy. Result: $-431\\,\\mathrm{kJ\\,mol^{-1}}$\n\nConclusion:\nThe correct answer is A: $-183\\,\\mathrm{kJ\\,mol^{-1}}$.",
+        "solution.commonErrorCauses.0": "Error in option B: enthalpy sign: Subtracts bond-breaking energy from bond-forming energy. Result: $862-679=+183$",
+        "solution.commonErrorCauses.1": "Error in option C: product coefficient: Counts only one $\\mathrm{H-Cl}$ bond in the products. Result: $679-431=+248$",
+        "solution.commonErrorCauses.2": "Error in option D: reactant inventory: Uses only the $\\mathrm{Cl-Cl}$ bond as energy absorbed before forming two $\\mathrm{H-Cl}$ bonds. Result: $243-862=-619\\,\\mathrm{kJ\\,mol^{-1}}$",
+        "solution.commonErrorCauses.3": "Error in option E: net-change calculation: Reports the energy of one formed $\\mathrm{H-Cl}$ bond as the reaction enthalpy. Result: $-431\\,\\mathrm{kJ\\,mol^{-1}}$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-013-R8-FINAL-20260818",
+      "sourceHash": "ae63ae1fe5436b09b5600185d5ce401c2897afd3a446396b4709afb0fd7cd6f8",
+      "cn": {
+        "content.title": "图中表示固态金属。标记$P$指向规则晶格中的一个大粒子，标记$Q$指向晶格位置之间的一个小粒子。",
+        "content.blocks.0.text": "图中表示固态金属。标记$P$指向规则晶格中的一个大粒子，标记$Q$指向晶格位置之间的一个小粒子。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪一行正确指出了$P$和$Q$分别是什么，以及金属导电时哪个标记粒子会在固体中移动？",
+        "content.options.0.text": "$P$：正离子；$Q$：离域电子；移动粒子：$Q$",
+        "content.options.1.text": "$P$：中性原子；$Q$：质子；移动粒子：$P$",
+        "content.options.2.text": "$P$：负离子；$Q$：离域电子；移动粒子：$P$",
+        "content.options.3.text": "$P$：正离子；$Q$：局域电子；移动粒子：$P$",
+        "content.options.4.text": "$P$：分子；$Q$：正离子；移动粒子：$Q$",
+        "solution.correctSolution": "已知条件：\n- 图中表示固态金属。标记$P$指向规则晶格中的一个大粒子，标记$Q$指向晶格位置之间的一个小粒子。\n- 哪一行正确指出了$P$和$Q$分别是什么，以及金属导电时哪个标记粒子会在固体中移动？\n\n推理过程：\n1. 金属原子贡献最外层电子形成离域电子体系，在晶格位置上留下正离子。\n2. 规则排列的大粒子$P$是正离子。\n3. 小粒子$Q$是离域电子，它们在固体中移动并传递电荷。\n\n逐项核对：\n选项 A：$P$：正离子；$Q$：离域电子；移动粒子：$Q$ —— 正确。只有 A 正确识别了两种粒子，并指出离域电子可以移动。\n选项 B：$P$：中性原子；$Q$：质子；移动粒子：$P$ —— 金属键模型：把晶格视为中性原子与可移动的质子。结果为粒子标记和载流子都判断错误。\n选项 C：$P$：负离子；$Q$：离域电子；移动粒子：$P$ —— 离子电荷和移动性：认为晶格离子带负电，且由它们导电。结果为可移动的带负电晶格离子。\n选项 D：$P$：正离子；$Q$：局域电子；移动粒子：$P$ —— 电子离域：识别了正离子，却将电子局域化，并让固定的离子移动。结果为没有合理的可移动载流子。\n选项 E：$P$：分子；$Q$：正离子；移动粒子：$Q$ —— 粒子种类：将分子模型套用于金属晶格，把间隙中的粒子标为正离子。结果为分子和可移动的阳离子。\n\n结论：\n正确答案为 A：$P$：正离子；$Q$：离域电子；移动粒子：$Q$。",
+        "solution.commonErrorCauses.0": "选项 B 的错误原因：金属键模型：把晶格视为中性原子与可移动的质子。结果为粒子标记和载流子都判断错误。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：离子电荷和移动性：认为晶格离子带负电，且由它们导电。结果为可移动的带负电晶格离子。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：电子离域：识别了正离子，却将电子局域化，并让固定的离子移动。结果为没有合理的可移动载流子。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：粒子种类：将分子模型套用于金属晶格，把间隙中的粒子标为正离子。结果为分子和可移动的阳离子。"
+      },
+      "en": {
+        "solution.examFocus": "Distinguishing fixed positive ions from mobile delocalised electrons in a metallic lattice to explain electrical conduction in the solid.",
+        "solution.reviewGuidance": "Identify the large, regularly arranged particles as a lattice of positive ions and the small particles between them as delocalised electrons. When molten, the ions can also move through the material, but the metallic electrons remain. Trace a continuous path for Q on the diagram and explain why P only vibrates at its lattice site without travelling through the solid.",
+        "solution.correctSolution": "Given information:\n- The diagram represents a solid metal. Label $P$ points to a large particle in the regular lattice and label $Q$ points to a small particle between lattice sites.\n- Which row identifies $P$, identifies $Q$, and states which labelled particle moves through the solid when the metal conducts electricity?\n\nReasoning:\n1. Metal atoms contribute outer electrons to a delocalised electron system, leaving positive ions at lattice sites.\n2. The large regularly arranged particles $P$ are the positive ions.\n3. The small particles $Q$ are delocalised electrons and these move through the solid to carry charge.\n\nChecking each option:\nOption A: $P$: positive ion; $Q$: delocalised electron; moving particle: $Q$ — Correct. Only A identifies both species correctly and assigns mobility to the delocalised electrons.\nOption B: $P$: neutral atom; $Q$: proton; moving particle: $P$ — metallic-bond model: Treats the lattice as neutral atoms with mobile protons. Result: Neither label nor carrier is correct.\nOption C: $P$: negative ion; $Q$: delocalised electron; moving particle: $P$ — ion charge and mobility: Assigns negative charge to the lattice ions and makes them the conducting species. Result: Negative mobile lattice ions.\nOption D: $P$: positive ion; $Q$: localised electron; moving particle: $P$ — electron delocalisation: Recognises positive ions but localises the electrons and moves the fixed ions. Result: No valid mobile charge carrier.\nOption E: $P$: molecule; $Q$: positive ion; moving particle: $Q$ — particle identity: Applies a molecular model to a metallic lattice and labels the interstitial particles as positive ions. Result: Molecules plus mobile cations.\n\nConclusion:\nThe correct answer is A: $P$: positive ion; $Q$: delocalised electron; moving particle: $Q$.",
+        "solution.commonErrorCauses.0": "Error in option B: metallic-bond model: Treats the lattice as neutral atoms with mobile protons. Result: Neither label nor carrier is correct.",
+        "solution.commonErrorCauses.1": "Error in option C: ion charge and mobility: Assigns negative charge to the lattice ions and makes them the conducting species. Result: Negative mobile lattice ions.",
+        "solution.commonErrorCauses.2": "Error in option D: electron delocalisation: Recognises positive ions but localises the electrons and moves the fixed ions. Result: No valid mobile charge carrier.",
+        "solution.commonErrorCauses.3": "Error in option E: particle identity: Applies a molecular model to a metallic lattice and labels the interstitial particles as positive ions. Result: Molecules plus mobile cations."
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-014-R8-FINAL-20260818",
+      "sourceHash": "b1e576d8f787e61d643a40a5923807ccad8d87821d49931d88b30f4060ffef5b",
+      "cn": {
+        "content.title": "加热$7.50\\,\\mathrm{g}$的纯碳酸钙，直至完全分解。",
+        "content.blocks.0.text": "加热$7.50\\,\\mathrm{g}$的纯碳酸钙，直至完全分解。",
+        "content.blocks.2.text": "在题给条件下，一摩尔气体的体积为$22.4\\,\\mathrm{dm^3}$。取碳酸钙的相对式量为 100。",
+        "content.blocks.3.alt": "题图",
+        "content.blocks.4.text": "收集到的二氧化碳体积是多少？",
+        "solution.examFocus": "把碳酸钙质量换算为物质的量，应用 1:1 分解计量关系并用给定摩尔气体体积求 CO2 体积。",
+        "solution.reviewGuidance": "复习固体制气计算时沿质量→摩尔→方程式摩尔比→气体体积四步传递，本题的锚点是 $7.50/100$ 与 1:1；若纯度不足或分解不完全，要先修正有效 CaCO3 量，自检时确认 0.075 mol 小于 1 mol，因此体积必须小于 22.4 dm3，且反算 $1.68/22.4$ 回到 0.0750 mol。",
+        "solution.correctSolution": "已知条件：\n- 加热$7.50\\,\\mathrm{g}$的纯碳酸钙，直至完全分解。\n- $$\\mathrm{CaCO_{3}(s) \\rightarrow CaO(s) + CO_{2}(g)}$$\n- 在题给条件下，一摩尔气体的体积为$22.4\\,\\mathrm{dm^3}$。取碳酸钙的相对式量为 100。\n- 收集到的二氧化碳体积是多少？\n\n推理过程：\n1. $n(\\mathrm{CaCO_{3}})=7.50/100=0.0750\\,\\mathrm{mol}$.\n2. 方程式给出的物质的量之比为$1:1$，因此$n(\\mathrm{CO_{2}})=0.0750\\,\\mathrm{mol}$。\n3. $V=0.0750(22.4)=1.68\\,\\mathrm{dm^3}$.\n\n逐项核对：\n选项 A：$0.336\\,\\mathrm{dm^3}$ —— 摩尔质量：已将质量换算为物质的量，又额外除以五。结果为$0.015(22.4)=0.336\\,\\mathrm{dm^3}$。\n选项 B：$1.68\\,\\mathrm{dm^3}$ —— 正确。只有 B 依次使用了质量到物质的量的换算、方程式中的 1:1 比例和给定的摩尔体积。\n选项 C：$3.36\\,\\mathrm{dm^3}$ —— 方程式系数：凭空假定生成二氧化碳的比例为二比一。结果为$2(0.075)(22.4)=3.36\\,\\mathrm{dm^3}$。\n选项 D：$168\\,\\mathrm{dm^3}$ —— 质量换算为物质的量：未除以摩尔质量，直接将质量乘以摩尔体积。结果为$7.50(22.4)=168$。\n选项 E：$1680\\,\\mathrm{dm^3}$ —— 体积单位：正确算出$1680\\,\\mathrm{cm^3}$，却将这个数值的单位写成$\\mathrm{dm^3}$。结果为$1680\\,\\mathrm{dm^3}$。\n\n结论：\n正确答案为 B：$1.68\\,\\mathrm{dm^3}$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：摩尔质量：已将质量换算为物质的量，又额外除以五。结果为$0.015(22.4)=0.336\\,\\mathrm{dm^3}$。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：方程式系数：凭空假定生成二氧化碳的比例为二比一。结果为$2(0.075)(22.4)=3.36\\,\\mathrm{dm^3}$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：质量换算为物质的量：未除以摩尔质量，直接将质量乘以摩尔体积。结果为$7.50(22.4)=168$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：体积单位：正确算出$1680\\,\\mathrm{cm^3}$，却将这个数值的单位写成$\\mathrm{dm^3}$。结果为$1680\\,\\mathrm{dm^3}$。"
+      },
+      "en": {
+        "solution.examFocus": "Converting the mass of calcium carbonate to moles, applying the 1:1 decomposition ratio and using the stated molar gas volume to find the volume of CO2.",
+        "solution.reviewGuidance": "For gas production from a solid, use mass → moles → equation mole ratio → gas volume. The key values here are $7.50/100$ and 1:1. Correct the effective amount of CaCO3 first for impurities or incomplete decomposition. Since 0.075 mol is less than 1 mol, the volume must be below 22.4 dm³. Check that $1.68/22.4$ gives 0.0750 mol.",
+        "solution.correctSolution": "Given information:\n- $7.50\\,\\mathrm{g}$ of pure calcium carbonate is heated until it decomposes completely.\n- $$\\mathrm{CaCO_{3}(s) \\rightarrow CaO(s) + CO_{2}(g)}$$\n- At the stated conditions, one mole of gas occupies $22.4\\,\\mathrm{dm^3}$. Use relative formula mass 100 for calcium carbonate.\n- What volume of carbon dioxide is collected?\n\nReasoning:\n1. $n(\\mathrm{CaCO_{3}})=7.50/100=0.0750\\,\\mathrm{mol}$.\n2. The equation gives a $1:1$ mole ratio, so $n(\\mathrm{CO_{2}})=0.0750\\,\\mathrm{mol}$.\n3. $V=0.0750(22.4)=1.68\\,\\mathrm{dm^3}$.\n\nChecking each option:\nOption A: $0.336\\,\\mathrm{dm^3}$ — molar mass: Divides the amount by an additional factor of five after converting mass to moles. Result: $0.015(22.4)=0.336\\,\\mathrm{dm^3}$\nOption B: $1.68\\,\\mathrm{dm^3}$ — Correct. Only B follows the mass-to-moles conversion, the 1:1 equation ratio and the stated molar volume.\nOption C: $3.36\\,\\mathrm{dm^3}$ — equation coefficient: Invents a two-to-one production ratio for carbon dioxide. Result: $2(0.075)(22.4)=3.36\\,\\mathrm{dm^3}$\nOption D: $168\\,\\mathrm{dm^3}$ — mass-to-moles conversion: Multiplies the mass directly by molar volume without dividing by molar mass. Result: $7.50(22.4)=168$\nOption E: $1680\\,\\mathrm{dm^3}$ — volume units: Calculates $1680\\,\\mathrm{cm^3}$ correctly but reports the numerical value in $\\mathrm{dm^3}$. Result: $1680\\,\\mathrm{dm^3}$\n\nConclusion:\nThe correct answer is B: $1.68\\,\\mathrm{dm^3}$.",
+        "solution.commonErrorCauses.0": "Error in option A: molar mass: Divides the amount by an additional factor of five after converting mass to moles. Result: $0.015(22.4)=0.336\\,\\mathrm{dm^3}$",
+        "solution.commonErrorCauses.1": "Error in option C: equation coefficient: Invents a two-to-one production ratio for carbon dioxide. Result: $2(0.075)(22.4)=3.36\\,\\mathrm{dm^3}$",
+        "solution.commonErrorCauses.2": "Error in option D: mass-to-moles conversion: Multiplies the mass directly by molar volume without dividing by molar mass. Result: $7.50(22.4)=168$",
+        "solution.commonErrorCauses.3": "Error in option E: volume units: Calculates $1680\\,\\mathrm{cm^3}$ correctly but reports the numerical value in $\\mathrm{dm^3}$. Result: $1680\\,\\mathrm{dm^3}$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-015-R8-FINAL-20260818",
+      "sourceHash": "a5b6d820a1f72fbd21c18638c50d8937edd43709e246252418a91d5346b42d32",
+      "cn": {
+        "content.title": "考虑下列反应。",
+        "content.blocks.0.text": "考虑下列反应。",
+        "content.blocks.2.text": "II：$\\mathrm{2H_{2}O_{2} \\rightarrow 2H_{2}O + O_{2}}$",
+        "content.blocks.3.text": "III：$\\mathrm{2Fe^{3+} + Fe \\rightarrow 3Fe^{2+}}$",
+        "content.blocks.4.text": "哪些反应属于歧化反应？",
+        "content.options.0.text": "I、II 和 III 均不正确",
+        "content.options.1.text": "仅 I",
+        "content.options.2.text": "仅 II",
+        "content.options.3.text": "仅 III",
+        "content.options.4.text": "仅 I 和 II",
+        "content.options.5.text": "仅 I 和 III",
+        "content.options.6.text": "仅 II 和 III",
+        "content.options.7.text": "I、II 和 III",
+        "solution.reviewGuidance": "复习歧化时先给反应前同一元素标一个共同氧化态，再看产物是否一升一降：I 是 +1→$+2/0$，II 是 −1→−$2/0$，III 则是 +3 与 0 汇合到 +2；若两个不同初态汇成中间态，应判归中，自检时为每个反应画氧化态箭头并确认箭头是从一个点分叉还是向一个点汇合。",
+        "solution.correctSolution": "已知条件：\n- 考虑下列反应。\nI：$\\mathrm{2Cu^{+} \\rightarrow Cu^{2+} + Cu}$\nII：$\\mathrm{2H_{2}O_{2} \\rightarrow 2H_{2}O + O_{2}}$\nIII：$\\mathrm{2Fe^{3+} + Fe \\rightarrow 3Fe^{2+}}$\n- 哪些反应属于歧化反应？\n\n推理过程：\n1. 在 I 中，铜的初始氧化数为$+1$，反应后分别为$0$和$+2$，所以同一种物质既被还原又被氧化。\n2. 在 II 中，过氧化物中氧的初始氧化数为$-1$，反应后在水中为$-2$，在另一产物中为$0$（该产物为$\\mathrm{O_{2}}$），所以发生了歧化。\n3. 在 III 中，$\\mathrm{Fe^{3+}}$被还原，另一种物质$\\mathrm{Fe}$被氧化；这是归中反应，而非歧化反应。\n4. 因此只有 I 和 II 是歧化反应。\n\n逐项核对：\n选项 A：均不正确 —— 定义：误认为氧化和还原必须发生在不同反应物上，因此排除了两个真正的歧化反应。结果为均不正确。\n选项 B：仅 I —— 过氧化物中的氧化数：识别了铜(I)的歧化，却忽略氧的氧化数由$-1$分别变为$-2$和$0$。结果为仅 I。\n选项 C：仅 II —— 铜的氧化数：识别了过氧化物歧化，却把$\\mathrm{Cu^{+}}$生成$\\mathrm{Cu}$和$\\mathrm{Cu^{2+}}$视为简单的氧化还原对。结果为仅 II。\n选项 D：仅 III —— 同一物质的要求：反应 III 中被氧化和被还原的铁具有不同的初始氧化态，却被判为歧化。结果为仅 III。\n选项 E：仅 I 和 II —— 正确。三条说法依次为正确、正确、错误，只有选项 E 符合。\n选项 F：仅 I 和 III —— 判断 II 和 III：忽略过氧化物中氧的两种最终氧化态，将归中反应误判为歧化。结果为仅 I 和 III。\n选项 G：仅 II 和 III —— 判断 I 和 III：忽略铜(I)氧化数同时升降的情况，却选入了铁来自两种物质的反应。结果为仅 II 和 III。\n选项 H：I、II 和 III —— 区分氧化还原类型：把所有同时发生氧化和还原的反应都当成歧化反应。结果为I、II 和 III。\n\n结论：\n正确答案为 E：仅 I 和 II。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：定义：误认为氧化和还原必须发生在不同反应物上，因此排除了两个真正的歧化反应。结果为均不正确。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：过氧化物中的氧化数：识别了铜(I)的歧化，却忽略氧的氧化数由$-1$分别变为$-2$和$0$。结果为仅 I。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：铜的氧化数：识别了过氧化物歧化，却把$\\mathrm{Cu^{+}}$生成$\\mathrm{Cu}$和$\\mathrm{Cu^{2+}}$视为简单的氧化还原对。结果为仅 II。",
+        "solution.commonErrorCauses.3": "选项 D 的错误原因：同一物质的要求：反应 III 中被氧化和被还原的铁具有不同的初始氧化态，却被判为歧化。结果为仅 III。",
+        "solution.commonErrorCauses.4": "选项 F 的错误原因：判断 II 和 III：忽略过氧化物中氧的两种最终氧化态，将归中反应误判为歧化。结果为仅 I 和 III。",
+        "solution.commonErrorCauses.5": "选项 G 的错误原因：判断 I 和 III：忽略铜(I)氧化数同时升降的情况，却选入了铁来自两种物质的反应。结果为仅 II 和 III。",
+        "solution.commonErrorCauses.6": "选项 H 的错误原因：区分氧化还原类型：把所有同时发生氧化和还原的反应都当成歧化反应。结果为I、II 和 III。"
+      },
+      "en": {
+        "solution.examFocus": "Distinguishing disproportionation from comproportionation by checking whether one initial oxidation state of an element both rises and falls.",
+        "solution.reviewGuidance": "Mark the common initial oxidation state, then look for both an increase and a decrease in the products. I gives +1 → $+2/0$ and II gives −1 → −$2/0$. In III, +3 and 0 converge to +2. Two initial states converging to an intermediate state indicate comproportionation. Draw arrows for each reaction and check whether they branch from or converge on a single point.",
+        "solution.correctSolution": "Given information:\n- Consider the following reactions.\n- I  $\\mathrm{2Cu^{+} \\rightarrow Cu^{2+} + Cu}$\n- II  $\\mathrm{2H_{2}O_{2} \\rightarrow 2H_{2}O + O_{2}}$\n- III  $\\mathrm{2Fe^{3+} + Fe \\rightarrow 3Fe^{2+}}$\n- Which reactions are disproportionation reactions?\n\nReasoning:\n1. In I, copper starts at $+1$ and forms both $0$ and $+2$, so the same species is reduced and oxidised.\n2. In II, oxygen starts at $-1$ in peroxide and forms oxygen at $-2$ in water and $0$ in $\\mathrm{O_{2}}$, so it disproportionates.\n3. In III, $\\mathrm{Fe^{3+}}$ is reduced while a separate $\\mathrm{Fe}$ species is oxidised; this is comproportionation, not disproportionation.\n4. Therefore I and II only are disproportionation reactions.\n\nChecking each option:\nOption A: none — definition: Requires different reactants for oxidation and reduction and therefore rejects both genuine disproportionations. Result: none\nOption B: I only — peroxide oxidation states: Recognises copper(I) disproportionation but overlooks oxygen changing from $-1$ to both $-2$ and $0$. Result: I only\nOption C: II only — copper oxidation states: Recognises peroxide disproportionation but treats $\\mathrm{Cu^{+}}$ forming $\\mathrm{Cu}$ and $\\mathrm{Cu^{2+}}$ as a simple redox pair. Result: II only\nOption D: III only — same-species requirement: Calls reaction III disproportionation even though the oxidised and reduced iron start in different oxidation states. Result: III only\nOption E: I and II only — Correct. The truth pattern is true, true, false, represented only by option E.\nOption F: I and III only — classify II and III: Misses the two oxidation-state outcomes of peroxide and mislabels comproportionation as disproportionation. Result: I and III only\nOption G: II and III only — classify I and III: Misses copper(I) changing in both directions and includes the two-source iron reaction. Result: II and III only\nOption H: I, II and III — distinguish redox families: Treats every reaction containing simultaneous oxidation and reduction as disproportionation. Result: I, II and III\n\nConclusion:\nThe correct answer is E: I and II only.",
+        "solution.commonErrorCauses.0": "Error in option A: definition: Requires different reactants for oxidation and reduction and therefore rejects both genuine disproportionations. Result: none",
+        "solution.commonErrorCauses.1": "Error in option B: peroxide oxidation states: Recognises copper(I) disproportionation but overlooks oxygen changing from $-1$ to both $-2$ and $0$. Result: I only",
+        "solution.commonErrorCauses.2": "Error in option C: copper oxidation states: Recognises peroxide disproportionation but treats $\\mathrm{Cu^{+}}$ forming $\\mathrm{Cu}$ and $\\mathrm{Cu^{2+}}$ as a simple redox pair. Result: II only",
+        "solution.commonErrorCauses.3": "Error in option D: same-species requirement: Calls reaction III disproportionation even though the oxidised and reduced iron start in different oxidation states. Result: III only",
+        "solution.commonErrorCauses.4": "Error in option F: classify II and III: Misses the two oxidation-state outcomes of peroxide and mislabels comproportionation as disproportionation. Result: I and III only",
+        "solution.commonErrorCauses.5": "Error in option G: classify I and III: Misses copper(I) changing in both directions and includes the two-source iron reaction. Result: II and III only",
+        "solution.commonErrorCauses.6": "Error in option H: distinguish redox families: Treats every reaction containing simultaneous oxidation and reduction as disproportionation. Result: I, II and III"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-016-R8-FINAL-20260818",
+      "sourceHash": "a8331c484afa78122adc9e748af11b04d6801f67b6c1962a88ff3385eab5fc4c",
+      "cn": {
+        "content.title": "氮气与过量氢气按下列方程式反应。",
+        "content.blocks.0.text": "氮气与过量氢气按下列方程式反应。",
+        "content.blocks.2.text": "$14.0\\,\\mathrm{g}$的氮气生成$12.75\\,\\mathrm{g}$的氨。取氮气和氨的相对分子质量分别为 28.0 和 17.0。",
+        "content.blocks.3.text": "氨的百分产率是多少？",
+        "solution.examFocus": "由限制试剂 N2 的质量求 NH3 理论产量，再用实际产量与理论产量之比计算百分产率。",
+        "solution.reviewGuidance": "复习产率题时先把 14.0 g N2 转成 0.500 mol，再用 1:2 得到 1.00 mol NH3 和 17.0 g 理论值，最后才引入 12.75 g 实际值；若 H2 不再过量，必须先重新判断限制试剂，自检时先比较实际值小于理论值，答案应低于 $100\\%$，并反算 $17.0×0.75=12.75$ g。",
+        "solution.correctSolution": "已知条件：\n- 氮气与过量氢气按下列方程式反应。\n- $$\\mathrm{N_{2} + 3H_{2} \\rightarrow 2NH_{3}}$$\n- $14.0\\,\\mathrm{g}$的氮气生成$12.75\\,\\mathrm{g}$的氨。取氮气和氨的相对分子质量分别为 28.0 和 17.0。\n- 氨的百分产率是多少？\n\n推理过程：\n1. $n(\\mathrm{N_{2}})=14.0/28.0=0.500\\,\\mathrm{mol}$.\n2. 根据方程式可生成$1.00\\,\\mathrm{mol}$的$\\mathrm{NH_{3}}$，其理论质量为$17.0\\,\\mathrm{g}$。\n3. 百分产率为$=(12.75/17.0)(100)=75.0\\%$。\n\n逐项核对：\n选项 A：$37.5\\%$ —— 化学计量系数：将氨的量取为$0.500\\,\\mathrm{mol}$，没有按方程式加倍。结果为正确百分比的一半，即$37.5\\%$。\n选项 B：$50.0\\%$ —— 产率定义：未计算氨的理论质量，直接把氮气的摩尔数写成百分比。结果为$50.0\\%$。\n选项 C：$75.0\\%$ —— 正确。只有 C 使用了 1:2 的物质的量之比，并将实际产量除以理论产量。\n选项 D：$91.1\\%$ —— 理论质量：用氨的实际质量直接与氮气的起始质量比较。结果为$(12.75/14.0)(100)=91.1\\%$。\n选项 E：$133\\%$ —— 比值方向：用理论产量除以实际产量。结果为$(17.0/12.75)(100)=133\\%$。\n\n结论：\n正确答案为 C：$75.0\\%$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：化学计量系数：将氨的量取为$0.500\\,\\mathrm{mol}$，没有按方程式加倍。结果为正确百分比的一半，即$37.5\\%$。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：产率定义：未计算氨的理论质量，直接把氮气的摩尔数写成百分比。结果为$50.0\\%$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：理论质量：用氨的实际质量直接与氮气的起始质量比较。结果为$(12.75/14.0)(100)=91.1\\%$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：比值方向：用理论产量除以实际产量。结果为$(17.0/12.75)(100)=133\\%$。"
+      },
+      "en": {
+        "solution.examFocus": "Using the mass of limiting N2 to find the theoretical yield of NH3 and dividing actual by theoretical yield to calculate percentage yield.",
+        "solution.reviewGuidance": "Convert 14.0 g of N2 to 0.500 mol. The 1:2 ratio gives 1.00 mol of NH3 and a theoretical mass of 17.0 g. Then use the actual yield of 12.75 g. If H2 is no longer in excess, identify the limiting reactant again. The actual yield is lower, so check that the answer is below $100\\%$ and work back to $17.0×0.75=12.75$ g.",
+        "solution.correctSolution": "Given information:\n- Nitrogen reacts with excess hydrogen according to the following equation.\n- $$\\mathrm{N_{2} + 3H_{2} \\rightarrow 2NH_{3}}$$\n- $14.0\\,\\mathrm{g}$ of nitrogen produces $12.75\\,\\mathrm{g}$ of ammonia. Use relative formula masses 28.0 for nitrogen and 17.0 for ammonia.\n- What is the percentage yield of ammonia?\n\nReasoning:\n1. $n(\\mathrm{N_{2}})=14.0/28.0=0.500\\,\\mathrm{mol}$.\n2. The equation gives $1.00\\,\\mathrm{mol}$ of $\\mathrm{NH_{3}}$, whose theoretical mass is $17.0\\,\\mathrm{g}$.\n3. Percentage yield $=(12.75/17.0)(100)=75.0\\%$.\n\nChecking each option:\nOption A: $37.5\\%$ — stoichiometric coefficient: Uses $0.500\\,\\mathrm{mol}$ ammonia instead of doubling according to the equation. Result: Half of the correct percentage, $37.5\\%$\nOption B: $50.0\\%$ — yield definition: Reports the nitrogen amount in moles as a percentage without calculating theoretical ammonia mass. Result: $50.0\\%$\nOption C: $75.0\\%$ — Correct. Only C uses the 1:2 mole ratio and divides actual yield by theoretical yield.\nOption D: $91.1\\%$ — theoretical mass: Compares actual ammonia mass directly with the starting nitrogen mass. Result: $(12.75/14.0)(100)=91.1\\%$\nOption E: $133\\%$ — ratio direction: Divides theoretical yield by actual yield. Result: $(17.0/12.75)(100)=133\\%$\n\nConclusion:\nThe correct answer is C: $75.0\\%$.",
+        "solution.commonErrorCauses.0": "Error in option A: stoichiometric coefficient: Uses $0.500\\,\\mathrm{mol}$ ammonia instead of doubling according to the equation. Result: Half of the correct percentage, $37.5\\%$",
+        "solution.commonErrorCauses.1": "Error in option B: yield definition: Reports the nitrogen amount in moles as a percentage without calculating theoretical ammonia mass. Result: $50.0\\%$",
+        "solution.commonErrorCauses.2": "Error in option D: theoretical mass: Compares actual ammonia mass directly with the starting nitrogen mass. Result: $(12.75/14.0)(100)=91.1\\%$",
+        "solution.commonErrorCauses.3": "Error in option E: ratio direction: Divides theoretical yield by actual yield. Result: $(17.0/12.75)(100)=133\\%$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-017-R8-FINAL-20260818",
+      "sourceHash": "713cbd4a214ab1e27ea9961997dae99657e44c79ca07b8ac5998da7ec3da2f42",
+      "cn": {
+        "content.title": "某烃中碳和氢的质量分数分别为$81.8\\%$和$18.2\\%$。",
+        "content.blocks.0.text": "某烃中碳和氢的质量分数分别为$81.8\\%$和$18.2\\%$。",
+        "content.blocks.1.text": "其最简式是什么？取相对原子质量 C 12、H 1。",
+        "solution.correctSolution": "已知条件：\n- 某烃中碳和氢的质量分数分别为$81.8\\%$和$18.2\\%$。\n- 其最简式是什么？取相对原子质量 C 12、H 1。\n\n推理过程：\n1. 在$100\\,\\mathrm{g}$的样品中，$n(\\mathrm{C})=81.8/12=6.8167$，$n(\\mathrm{H})=18.2/1=18.2$。\n2. 除以$6.8167$，得到约$1:2.67$。\n3. 乘以三得到最简整数比$3:8$，所以最简式为$\\mathrm{C_{3}H_{8}}$。\n\n逐项核对：\n选项 A：$\\mathrm{CH_{2}}$ —— 分数比例：把氢与碳的物质的量之比$2.67$向下取为 2，没有将整个比例化成整数比。结果为$\\mathrm{CH_{2}}$。\n选项 B：$\\mathrm{CH_{3}}$ —— 分数比例：直接将$2.67$近似取为 3，没有把整个比例乘以三。结果为$\\mathrm{CH_{3}}$。\n选项 C：$\\mathrm{C_{2}H_{5}}$ —— 百分比换算为物质的量：用近似质量比生搬硬套常见烃的比例$2:5$。结果为$\\mathrm{C_{2}H_{5}}$。\n选项 D：$\\mathrm{C_{3}H_{8}}$ —— 正确。只有 D 的原子数比为$3:8$且不能再约分。\n选项 E：$\\mathrm{C_{6}H_{16}}$ —— 最简式化简：把正确比例$3:8$加倍，却没有化为最简整数比。结果为$\\mathrm{C_{6}H_{16}}$。\n\n结论：\n正确答案为 D：$\\mathrm{C_{3}H_{8}}$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：分数比例：把氢与碳的物质的量之比$2.67$向下取为 2，没有将整个比例化成整数比。结果为$\\mathrm{CH_{2}}$。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：分数比例：直接将$2.67$近似取为 3，没有把整个比例乘以三。结果为$\\mathrm{CH_{3}}$。",
+        "solution.commonErrorCauses.2": "选项 C 的错误原因：百分比换算为物质的量：用近似质量比生搬硬套常见烃的比例$2:5$。结果为$\\mathrm{C_{2}H_{5}}$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：最简式化简：把正确比例$3:8$加倍，却没有化为最简整数比。结果为$\\mathrm{C_{6}H_{16}}$。"
+      },
+      "en": {
+        "solution.examFocus": "Converting mass percentages in a hydrocarbon to a C:H mole ratio, recognising 2.67 as $8/3$ and finding the simplest whole-number ratio.",
+        "solution.reviewGuidance": "Do not round 2.67 to 2 or 3. Recognise that it is close to $8/3$ and multiply the entire ratio by 3 to get 3:8. Use a whole-number multiple of C3H8 only if asked for a molecular formula and given the relative molecular mass. Check that the carbon mass fraction $36/44$ in C3H8 is approximately $81.8\\%$.",
+        "solution.correctSolution": "Given information:\n- A hydrocarbon contains $81.8\\%$ carbon and $18.2\\%$ hydrogen by mass.\n- What is its empirical formula? Use relative atomic masses C 12 and H 1.\n\nReasoning:\n1. In a $100\\,\\mathrm{g}$ sample, $n(\\mathrm{C})=81.8/12=6.8167$ and $n(\\mathrm{H})=18.2/1=18.2$.\n2. Divide by $6.8167$ to obtain approximately $1:2.67$.\n3. Multiplying by three gives the lowest whole-number ratio $3:8$, so the empirical formula is $\\mathrm{C_{3}H_{8}}$.\n\nChecking each option:\nOption A: $\\mathrm{CH_{2}}$ — fractional mole ratio: Rounds the hydrogen-to-carbon ratio $2.67$ down to 2 instead of scaling to whole numbers. Result: $\\mathrm{CH_{2}}$\nOption B: $\\mathrm{CH_{3}}$ — fractional mole ratio: Rounds $2.67$ directly to 3 rather than multiplying the full ratio by three. Result: $\\mathrm{CH_{3}}$\nOption C: $\\mathrm{C_{2}H_{5}}$ — percentage-to-moles conversion: Uses an approximate mass ratio and forces a familiar $2:5$ hydrocarbon ratio. Result: $\\mathrm{C_{2}H_{5}}$\nOption D: $\\mathrm{C_{3}H_{8}}$ — Correct. Only D has the atom ratio $3:8$ and cannot be reduced further.\nOption E: $\\mathrm{C_{6}H_{16}}$ — empirical simplification: Doubles the correct $3:8$ ratio and does not reduce it to the simplest whole numbers. Result: $\\mathrm{C_{6}H_{16}}$\n\nConclusion:\nThe correct answer is D: $\\mathrm{C_{3}H_{8}}$.",
+        "solution.commonErrorCauses.0": "Error in option A: fractional mole ratio: Rounds the hydrogen-to-carbon ratio $2.67$ down to 2 instead of scaling to whole numbers. Result: $\\mathrm{CH_{2}}$",
+        "solution.commonErrorCauses.1": "Error in option B: fractional mole ratio: Rounds $2.67$ directly to 3 rather than multiplying the full ratio by three. Result: $\\mathrm{CH_{3}}$",
+        "solution.commonErrorCauses.2": "Error in option C: percentage-to-moles conversion: Uses an approximate mass ratio and forces a familiar $2:5$ hydrocarbon ratio. Result: $\\mathrm{C_{2}H_{5}}$",
+        "solution.commonErrorCauses.3": "Error in option E: empirical simplification: Doubles the correct $3:8$ ratio and does not reduce it to the simplest whole numbers. Result: $\\mathrm{C_{6}H_{16}}$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-018-R8-FINAL-20260818",
+      "sourceHash": "613aa8a5c0ae55cb428d9cdd6ec2f49658f0178ae25c4590da1ace252515191d",
+      "cn": {
+        "content.title": "五个反应在同一温度下进行，反应物浓度和碰撞频率都相同，均未使用催化剂。",
+        "content.blocks.0.text": "五个反应在同一温度下进行，反应物浓度和碰撞频率都相同，均未使用催化剂。",
+        "content.blocks.1.text": "各图采用相同的能量刻度表示反应能量变化。",
+        "content.blocks.2.text": "哪个反应的初始速率最大？",
+        "solution.correctSolution": "已知条件：\n- 五个反应在同一温度下进行，反应物浓度和碰撞频率都相同，均未使用催化剂。\n- 各图采用相同的能量刻度表示反应能量变化。\n- 哪个反应的初始速率最大？\n\n推理过程：\n1. 温度和碰撞频率固定时，能量足够的碰撞所占比例由活化能决定。\n2. 各反应的活化能等于反应物能级与峰顶之间的竖直高度差。\n3. 反应 C 的活化能垒最低，所以初始速率最大。\n\n逐项核对：\n选项 A：读取活化能：没有比较反应物能级到峰顶的能垒，就选了中等程度放热的曲线。结果为反应 A。\n选项 B：速率与焓变：选择了产物能量低的曲线，而非活化能最低的曲线。结果为反应 B。\n选项 C：正确。给定曲线中，只有 C 的能垒最低；不能根据产物能量排列速率。\n选项 D：能垒与速率的关系：选择了最高的活化能垒，以为能量变化越大反应就越快。结果为反应 D。\n选项 E：产物能级：按产物稳定性排列速率，忽略反应 E 的峰比 C 高。结果为反应 E。\n\n结论：\n正确答案为 C。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：读取活化能：没有比较反应物能级到峰顶的能垒，就选了中等程度放热的曲线。结果为反应 A。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：速率与焓变：选择了产物能量低的曲线，而非活化能最低的曲线。结果为反应 B。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：能垒与速率的关系：选择了最高的活化能垒，以为能量变化越大反应就越快。结果为反应 D。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：产物能级：按产物稳定性排列速率，忽略反应 E 的峰比 C 高。结果为反应 E。"
+      },
+      "en": {
+        "solution.examFocus": "Comparing activation energies on profiles with the same scale to rank initial rates at equal temperature, concentration, collision frequency and catalytic conditions.",
+        "solution.reviewGuidance": "Measure activation energy from the reactant level to the peak. Neither absolute peak height nor reaction enthalpy gives this barrier. All other conditions are fixed here, so compare 45, 30, 20, 55 and 35. At different temperatures the barrier alone would not determine the ranking. Check that increasing activation energy gives C, B, E, A, D, with the fastest first.",
+        "solution.correctSolution": "Given information:\n- Five reactions are carried out at the same temperature. The reactant concentrations and collision frequencies are the same, and none of the reactions is catalysed.\n- The diagrams show the energy profiles on the same energy scale.\n- Which reaction has the greatest initial rate?\n\nReasoning:\n1. With temperature and collision frequency fixed, the fraction of collisions with sufficient energy is controlled by activation energy.\n2. Read each activation energy as the vertical difference between the reactant level and the peak.\n3. Reaction C has the smallest activation-energy barrier, so it has the greatest initial rate.\n\nChecking each option:\nOption A:  — read activation energy: Selects a moderately exothermic profile without comparing the reactant-to-peak barrier. Result: reaction A\nOption B:  — rate versus enthalpy: Chooses the profile with a low product energy rather than the lowest activation energy. Result: reaction B\nOption C:  — Correct. The programmed profile gives C a uniquely smallest barrier; product energy is not used to rank the rates.\nOption D:  — barrier direction: Selects the largest activation-energy barrier as though a larger energy change made reaction faster. Result: reaction D\nOption E:  — product-level cue: Ranks rate from product stability while ignoring that reaction E has a higher peak than C. Result: reaction E\n\nConclusion:\nThe correct answer is C: .",
+        "solution.commonErrorCauses.0": "Error in option A: read activation energy: Selects a moderately exothermic profile without comparing the reactant-to-peak barrier. Result: reaction A",
+        "solution.commonErrorCauses.1": "Error in option B: rate versus enthalpy: Chooses the profile with a low product energy rather than the lowest activation energy. Result: reaction B",
+        "solution.commonErrorCauses.2": "Error in option D: barrier direction: Selects the largest activation-energy barrier as though a larger energy change made reaction faster. Result: reaction D",
+        "solution.commonErrorCauses.3": "Error in option E: product-level cue: Ranks rate from product stability while ignoring that reaction E has a higher peak than C. Result: reaction E"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-019-R8-FINAL-20260818",
+      "sourceHash": "4f99a7d3b40939f701b77bd22c423ec7f481a6941c25e6b9d64918f06e14436f",
+      "cn": {
+        "content.title": "物质$X$是氧化钾（$\\mathrm{K_{2}O}$），物质$Y$是二氧化碳（$\\mathrm{CO_{2}}$）。",
+        "content.blocks.0.text": "物质$X$是氧化钾（$\\mathrm{K_{2}O}$），物质$Y$是二氧化碳（$\\mathrm{CO_{2}}$）。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "哪一行正确描述了它们在室温下的结构和性质？",
+        "content.options.0.text": "$X$：简单分子结构，固态导电；$Y$：离子结构，熔点高",
+        "content.options.1.text": "$X$：离子结构，熔融时导电；$Y$：简单分子结构，熔点低",
+        "content.options.2.text": "$X$：巨型共价结构，熔融时不导电；$Y$：金属结构，气态导电",
+        "content.options.3.text": "$X$：离子结构，固态导电；$Y$：巨型共价结构，熔点高",
+        "content.options.4.text": "$X$：金属结构，固态导电；$Y$：简单分子结构，熔点高",
+        "solution.examFocus": "由 K2O 的离子晶格与 CO2 的简单分子结构分别推导熔融导电性和熔点特征。",
+        "solution.reviewGuidance": "复习结构—性质时先判粒子类型：金属+非金属的 K2O 是离子晶格，非金属分子 CO2 是简单分子，再分别问载流子是否可动与克服的是何种作用力；若 K2O 改为熔融或水溶液就可导电，自检时用“固态离子固定、熔融离子移动”和“CO2 分子间力弱”各写一条因果链。",
+        "solution.correctSolution": "已知条件：\n- 物质$X$是氧化钾（$\\mathrm{K_{2}O}$），物质$Y$是二氧化碳（$\\mathrm{CO_{2}}$）。\n- 哪一行正确描述了它们在室温下的结构和性质？\n\n推理过程：\n1. $\\mathrm{K_{2}O}$中的$\\mathrm{K^{+}}$和$\\mathrm{O^{2-}}$离子构成巨型离子晶格。\n2. 离子在固态时位置固定，熔融时能自由移动，所以熔融物可以导电。\n3. $\\mathrm{CO_{2}}$由独立的小分子组成，分子间作用力弱，因此熔点低。\n4. 只有 B 行同时包含这两种描述。\n\n逐项核对：\n选项 A：$X$：简单分子结构，固态导电；$Y$：离子结构，熔点高 —— 化合物分类：将金属氧化物视为分子物质，把非金属氧化物视为离子化合物。结果为两种成键类型都弄反了。\n选项 B：$X$：离子结构，熔融时导电；$Y$：简单分子结构，熔点低 —— 正确。只有 B 对两种物质均给出了正确的结构及相应性质。\n选项 C：$X$：巨型共价结构，熔融时不导电；$Y$：金属结构，气态导电 —— 结构与性质的对应：两种物质既不含碳原子网络，也不含金属单质晶格，却分别套用了巨型共价结构和金属结构模型。结果为X 和 Y 的结构均错误。\n选项 D：$X$：离子结构，固态导电；$Y$：巨型共价结构，熔点高 —— 电荷移动性和二氧化碳的结构：认为固态$\\mathrm{K_{2}O}$中位置固定的离子能导电，并将分子物质$\\mathrm{CO_{2}}$当成共价网络。结果为两项相关的性质判断均错误。\n选项 E：$X$：金属结构，固态导电；$Y$：简单分子结构，熔点高 —— 金属晶格与离子晶格：把钾和氧的化合物当作金属单质，又认为由分子构成的二氧化碳熔点高。结果为认为 X 是金属，Y 熔点高。\n\n结论：\n正确答案为 B：$X$：离子结构，熔融时导电；$Y$：简单分子结构，熔点低。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：化合物分类：将金属氧化物视为分子物质，把非金属氧化物视为离子化合物。结果为两种成键类型都弄反了。",
+        "solution.commonErrorCauses.1": "选项 C 的错误原因：结构与性质的对应：两种物质既不含碳原子网络，也不含金属单质晶格，却分别套用了巨型共价结构和金属结构模型。结果为X 和 Y 的结构均错误。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：电荷移动性和二氧化碳的结构：认为固态$\\mathrm{K_{2}O}$中位置固定的离子能导电，并将分子物质$\\mathrm{CO_{2}}$当成共价网络。结果为两项相关的性质判断均错误。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：金属晶格与离子晶格：把钾和氧的化合物当作金属单质，又认为由分子构成的二氧化碳熔点高。结果为认为 X 是金属，Y 熔点高。"
+      },
+      "en": {
+        "solution.examFocus": "Using the ionic lattice of K2O and the simple molecular structure of CO2 to infer molten conductivity and melting point respectively.",
+        "solution.reviewGuidance": "Identify the particles first. K2O, formed from a metal and a non-metal, has an ionic lattice. CO2 consists of simple non-metal molecules. Ask whether charge carriers are mobile and what forces must be overcome. K2O conducts when molten or in aqueous solution. Explain the effects of fixed ions in solids, mobile ions in melts and weak intermolecular forces in CO2.",
+        "solution.correctSolution": "Given information:\n- Substance $X$ is potassium oxide, $\\mathrm{K_{2}O}$. Substance $Y$ is carbon dioxide, $\\mathrm{CO_{2}}$.\n- Which row correctly describes their structures and properties at room temperature?\n\nReasoning:\n1. $\\mathrm{K_{2}O}$ contains $\\mathrm{K^{+}}$ and $\\mathrm{O^{2-}}$ ions in a giant ionic lattice.\n2. Its ions are fixed in the solid but mobile when molten, so the melt conducts electricity.\n3. $\\mathrm{CO_{2}}$ consists of small discrete molecules; weak intermolecular forces give it a low melting point.\n4. These descriptions occur together only in row B.\n\nChecking each option:\nOption A: $X$: simple molecular, conducts as a solid; $Y$: ionic, high melting point — classify compounds: Uses molecular bonding for a metal oxide and ionic bonding for a non-metal oxide. Result: Both bonding types are reversed.\nOption B: $X$: ionic, conducts when molten; $Y$: simple molecular, low melting point — Correct. Only B assigns the correct structure and corresponding property to both substances.\nOption C: $X$: giant covalent, does not conduct when molten; $Y$: metallic, conducts as a gas — structure-property mapping: Assigns giant covalent and metallic models to substances that contain neither network carbon nor metal atoms in an elemental lattice. Result: Incorrect structures for X and Y.\nOption D: $X$: ionic, conducts as a solid; $Y$: giant covalent, high melting point — charge mobility and carbon dioxide structure: Lets fixed ions conduct in solid $\\mathrm{K_{2}O}$ and treats molecular $\\mathrm{CO_{2}}$ as a covalent network. Result: Two linked property errors.\nOption E: $X$: metallic, conducts as a solid; $Y$: simple molecular, high melting point — metal versus ionic lattice: Treats a compound of potassium and oxygen as a metallic element and assigns a high melting point to molecular carbon dioxide. Result: Metallic X and high-melting Y.\n\nConclusion:\nThe correct answer is B: $X$: ionic, conducts when molten; $Y$: simple molecular, low melting point.",
+        "solution.commonErrorCauses.0": "Error in option A: classify compounds: Uses molecular bonding for a metal oxide and ionic bonding for a non-metal oxide. Result: Both bonding types are reversed.",
+        "solution.commonErrorCauses.1": "Error in option C: structure-property mapping: Assigns giant covalent and metallic models to substances that contain neither network carbon nor metal atoms in an elemental lattice. Result: Incorrect structures for X and Y.",
+        "solution.commonErrorCauses.2": "Error in option D: charge mobility and carbon dioxide structure: Lets fixed ions conduct in solid $\\mathrm{K_{2}O}$ and treats molecular $\\mathrm{CO_{2}}$ as a covalent network. Result: Two linked property errors.",
+        "solution.commonErrorCauses.3": "Error in option E: metal versus ionic lattice: Treats a compound of potassium and oxygen as a metallic element and assigns a high melting point to molecular carbon dioxide. Result: Metallic X and high-melting Y."
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-020-R8-FINAL-20260818",
+      "sourceHash": "56ddbca9f5b01964a22d74a30a73b74176bfa0f0b129c476018af124f47d6d6a",
+      "cn": {
+        "content.title": "一份镁样品含有$79.0\\%$的$^{24}\\mathrm{Mg}$、$10.0\\%$的$^{25}\\mathrm{Mg}$和$11.0\\%$的$^{26}\\mathrm{Mg}$。",
+        "content.blocks.0.text": "一份镁样品含有$79.0\\%$的$^{24}\\mathrm{Mg}$、$10.0\\%$的$^{25}\\mathrm{Mg}$和$11.0\\%$的$^{26}\\mathrm{Mg}$。",
+        "content.blocks.1.alt": "题图",
+        "content.blocks.2.text": "该样品中镁的相对原子质量是多少？",
+        "solution.correctSolution": "已知条件：\n- 一份镁样品含有$79.0\\%$的$^{24}\\mathrm{Mg}$、$10.0\\%$的$^{25}\\mathrm{Mg}$和$11.0\\%$的$^{26}\\mathrm{Mg}$。\n- 该样品中镁的相对原子质量是多少？\n\n推理过程：\n1. 以各同位素的质量数为数值，以百分丰度为权重。\n2. $A_r=[24(79.0)+25(10.0)+26(11.0)]/100$.\n3. 分子为$2432$，所以$A_r=24.32$。\n\n逐项核对：\n选项 A：$24.22$ —— 计入所有同位素：只加上$^{26}\\mathrm{Mg}$相对于 24 多出的部分，漏掉了$^{25}\\mathrm{Mg}$的贡献。结果为$24+2(0.11)=24.22$。\n选项 B：$24.21$ —— 质量差：认为两种较重的同位素都只重一个质量单位。结果为$24+0.10+0.11=24.21$。\n选项 C：$24.32$ —— 正确。只有 C 接近 24，且按题给比例计入了两种较重同位素的正贡献。\n选项 D：$25.00$ —— 加权平均：直接取三个质量数的算术平均值，没有加权。结果为$(24+25+26)/3=25.00$。\n选项 E：$25.68$ —— 分配权重：将最大丰度赋给最重的同位素，使平均值偏向 26。结果为$25.68$。\n\n结论：\n正确答案为 C：$24.32$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：计入所有同位素：只加上$^{26}\\mathrm{Mg}$相对于 24 多出的部分，漏掉了$^{25}\\mathrm{Mg}$的贡献。结果为$24+2(0.11)=24.22$。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：质量差：认为两种较重的同位素都只重一个质量单位。结果为$24+0.10+0.11=24.21$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：加权平均：直接取三个质量数的算术平均值，没有加权。结果为$(24+25+26)/3=25.00$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：分配权重：将最大丰度赋给最重的同位素，使平均值偏向 26。结果为$25.68$。"
+      },
+      "en": {
+        "solution.examFocus": "Calculating the weighted mean of three isotopes using percentage abundances and predicting from the distribution that the mean should be close to $Mg-24$.",
+        "solution.reviewGuidance": "Make a three-row table of mass number times fractional abundance. Use $79\\%$ and its $Mg-24$ to predict a result just above 24 and well below 25. Swapping abundances shifts the mean towards the more abundant isotope. Check that the abundances sum to 1, the contributions sum to 24.32 and the result lies between 24 and 26.",
+        "solution.correctSolution": "Given information:\n- A sample of magnesium contains $79.0\\%$ $^{24}\\mathrm{Mg}$, $10.0\\%$ $^{25}\\mathrm{Mg}$ and $11.0\\%$ $^{26}\\mathrm{Mg}$.\n- What is the relative atomic mass of magnesium in this sample?\n\nReasoning:\n1. Use the isotope mass numbers as values and percentage abundances as weights.\n2. $A_r=[24(79.0)+25(10.0)+26(11.0)]/100$.\n3. The numerator is $2432$, so $A_r=24.32$.\n\nChecking each option:\nOption A: $24.22$ — include all isotopes: Adds only the $^{26}\\mathrm{Mg}$ excess above 24 and omits the $^{25}\\mathrm{Mg}$ contribution. Result: $24+2(0.11)=24.22$\nOption B: $24.21$ — mass difference: Uses one mass-unit excess for both heavier isotopes. Result: $24+0.10+0.11=24.21$\nOption C: $24.32$ — Correct. Only C lies near 24 and includes the positive contributions from both heavier isotopes in the stated proportions.\nOption D: $25.00$ — weighted mean: Takes the unweighted mean of the three mass numbers. Result: $(24+25+26)/3=25.00$\nOption E: $25.68$ — assign weights: Assigns the largest abundance to the heaviest isotope, shifting the mean towards 26. Result: $25.68$\n\nConclusion:\nThe correct answer is C: $24.32$.",
+        "solution.commonErrorCauses.0": "Error in option A: include all isotopes: Adds only the $^{26}\\mathrm{Mg}$ excess above 24 and omits the $^{25}\\mathrm{Mg}$ contribution. Result: $24+2(0.11)=24.22$",
+        "solution.commonErrorCauses.1": "Error in option B: mass difference: Uses one mass-unit excess for both heavier isotopes. Result: $24+0.10+0.11=24.21$",
+        "solution.commonErrorCauses.2": "Error in option D: weighted mean: Takes the unweighted mean of the three mass numbers. Result: $(24+25+26)/3=25.00$",
+        "solution.commonErrorCauses.3": "Error in option E: assign weights: Assigns the largest abundance to the heaviest isotope, shifting the mean towards 26. Result: $25.68$"
+      }
+    },
+    {
+      "code": "CHEM-MOCK-ADAPT-E03-021-R8-FINAL-20260818",
+      "sourceHash": "ba538ed0b7e8cffa8c13ac5f2ffd27f330354ef451551eb36dd246322f9d152f",
+      "cn": {
+        "content.title": "取$20.0\\,\\mathrm{cm^3}$浓度为$0.150\\,\\mathrm{mol\\,dm^{-3}}$的碳酸钠溶液，恰好用$25.0\\,\\mathrm{cm^3}$的盐酸完全中和。",
+        "content.blocks.0.text": "取$20.0\\,\\mathrm{cm^3}$浓度为$0.150\\,\\mathrm{mol\\,dm^{-3}}$的碳酸钠溶液，恰好用$25.0\\,\\mathrm{cm^3}$的盐酸完全中和。",
+        "content.blocks.2.text": "盐酸的浓度是多少？",
+        "solution.examFocus": "在酸碱滴定中完成体积换算、Na2CO3:HCl 的 1:2 计量转换，并用酸自身的体积求浓度。",
+        "solution.reviewGuidance": "复习滴定计算时把每个体积贴在对应溶液名旁：20.0 cm3 属于 Na2CO3、25.0 cm3 属于 HCl，先求 0.00300 mol 碳酸根再乘 2；若酸换成 H2SO4，计量关系必须重建，自检时用 $0.240×0.0250$ 得 0.00600 mol，并确认正好是碳酸钠摩尔数的两倍。",
+        "solution.correctSolution": "已知条件：\n- 取$20.0\\,\\mathrm{cm^3}$浓度为$0.150\\,\\mathrm{mol\\,dm^{-3}}$的碳酸钠溶液，恰好用$25.0\\,\\mathrm{cm^3}$的盐酸完全中和。\n- $$\\mathrm{Na_{2}CO_{3} + 2HCl \\rightarrow 2NaCl + H_{2}O + CO_{2}}$$\n- 盐酸的浓度是多少？\n\n推理过程：\n1. $n(\\mathrm{Na_{2}CO_{3}})=0.150(20.0/1000)=0.00300\\,\\mathrm{mol}$.\n2. 根据方程式，需要$0.00600\\,\\mathrm{mol}$的$\\mathrm{HCl}$。\n3. $c(\\mathrm{HCl})=0.00600/(25.0/1000)=0.240\\,\\mathrm{mol\\,dm^{-3}}$.\n\n逐项核对：\n选项 A：$0.0600\\,\\mathrm{mol\\,dm^{-3}}$ —— 化学计量比：计算酸的物质的量时将碳酸盐的物质的量减半，而应加倍。结果为$0.0600\\,\\mathrm{mol\\,dm^{-3}}$。\n选项 B：$0.120\\,\\mathrm{mol\\,dm^{-3}}$ —— 化学计量比：假设碳酸盐与盐酸的物质的量之比为$1:1$。结果为$0.00300/0.0250=0.120$。\n选项 C：$0.240\\,\\mathrm{mol\\,dm^{-3}}$ —— 正确。只有 C 将两个体积都换算成立方分米，并将酸与碳酸盐的计量比$2:1$使用了一次。\n选项 D：$0.300\\,\\mathrm{mol\\,dm^{-3}}$ —— 选择体积：将碳酸盐浓度加倍，忽略了两种溶液体积不同。结果为$2(0.150)=0.300$。\n选项 E：$2.40\\,\\mathrm{mol\\,dm^{-3}}$ —— 立方厘米换算：换算$25.0\\,\\mathrm{cm^3}$时使用了$0.00250\\,\\mathrm{dm^3}$而非$0.0250\\,\\mathrm{dm^3}$。结果为$2.40\\,\\mathrm{mol\\,dm^{-3}}$。\n\n结论：\n正确答案为 C：$0.240\\,\\mathrm{mol\\,dm^{-3}}$。",
+        "solution.commonErrorCauses.0": "选项 A 的错误原因：化学计量比：计算酸的物质的量时将碳酸盐的物质的量减半，而应加倍。结果为$0.0600\\,\\mathrm{mol\\,dm^{-3}}$。",
+        "solution.commonErrorCauses.1": "选项 B 的错误原因：化学计量比：假设碳酸盐与盐酸的物质的量之比为$1:1$。结果为$0.00300/0.0250=0.120$。",
+        "solution.commonErrorCauses.2": "选项 D 的错误原因：选择体积：将碳酸盐浓度加倍，忽略了两种溶液体积不同。结果为$2(0.150)=0.300$。",
+        "solution.commonErrorCauses.3": "选项 E 的错误原因：立方厘米换算：换算$25.0\\,\\mathrm{cm^3}$时使用了$0.00250\\,\\mathrm{dm^3}$而非$0.0250\\,\\mathrm{dm^3}$。结果为$2.40\\,\\mathrm{mol\\,dm^{-3}}$。"
+      },
+      "en": {
+        "solution.examFocus": "Converting volumes in an acid–base titration, applying the 1:2 Na2CO3:HCl mole ratio and using the acid volume to calculate its concentration.",
+        "solution.reviewGuidance": "Label each volume with its solution: 20.0 cm³ for Na2CO3 and 25.0 cm³ for HCl. Find 0.00300 mol of carbonate first, then double it. For H2SO4, establish a new ratio. Use $0.240×0.0250$ to obtain 0.00600 mol and check that this is exactly twice the amount of sodium carbonate.",
+        "solution.correctSolution": "Given information:\n- $20.0\\,\\mathrm{cm^3}$ of $0.150\\,\\mathrm{mol\\,dm^{-3}}$ sodium carbonate is exactly neutralised by $25.0\\,\\mathrm{cm^3}$ of hydrochloric acid.\n- $$\\mathrm{Na_{2}CO_{3} + 2HCl \\rightarrow 2NaCl + H_{2}O + CO_{2}}$$\n- What is the concentration of the hydrochloric acid?\n\nReasoning:\n1. $n(\\mathrm{Na_{2}CO_{3}})=0.150(20.0/1000)=0.00300\\,\\mathrm{mol}$.\n2. The equation requires $0.00600\\,\\mathrm{mol}$ of $\\mathrm{HCl}$.\n3. $c(\\mathrm{HCl})=0.00600/(25.0/1000)=0.240\\,\\mathrm{mol\\,dm^{-3}}$.\n\nChecking each option:\nOption A: $0.0600\\,\\mathrm{mol\\,dm^{-3}}$ — stoichiometric ratio: Halves the carbonate moles instead of doubling them to find acid moles. Result: $0.0600\\,\\mathrm{mol\\,dm^{-3}}$\nOption B: $0.120\\,\\mathrm{mol\\,dm^{-3}}$ — stoichiometric ratio: Assumes a $1:1$ mole ratio between carbonate and hydrochloric acid. Result: $0.00300/0.0250=0.120$\nOption C: $0.240\\,\\mathrm{mol\\,dm^{-3}}$ — Correct. Only C converts both volumes to cubic decimetres and applies the $2:1$ acid-to-carbonate ratio once.\nOption D: $0.300\\,\\mathrm{mol\\,dm^{-3}}$ — volume selection: Uses the carbonate concentration and doubles it, ignoring the unequal solution volumes. Result: $2(0.150)=0.300$\nOption E: $2.40\\,\\mathrm{mol\\,dm^{-3}}$ — cubic-centimetre conversion: Converts $25.0\\,\\mathrm{cm^3}$ using $0.00250\\,\\mathrm{dm^3}$ instead of $0.0250\\,\\mathrm{dm^3}$. Result: $2.40\\,\\mathrm{mol\\,dm^{-3}}$\n\nConclusion:\nThe correct answer is C: $0.240\\,\\mathrm{mol\\,dm^{-3}}$.",
+        "solution.commonErrorCauses.0": "Error in option A: stoichiometric ratio: Halves the carbonate moles instead of doubling them to find acid moles. Result: $0.0600\\,\\mathrm{mol\\,dm^{-3}}$",
+        "solution.commonErrorCauses.1": "Error in option B: stoichiometric ratio: Assumes a $1:1$ mole ratio between carbonate and hydrochloric acid. Result: $0.00300/0.0250=0.120$",
+        "solution.commonErrorCauses.2": "Error in option D: volume selection: Uses the carbonate concentration and doubles it, ignoring the unequal solution volumes. Result: $2(0.150)=0.300$",
+        "solution.commonErrorCauses.3": "Error in option E: cubic-centimetre conversion: Converts $25.0\\,\\mathrm{cm^3}$ using $0.00250\\,\\mathrm{dm^3}$ instead of $0.0250\\,\\mathrm{dm^3}$. Result: $2.40\\,\\mathrm{mol\\,dm^{-3}}$"
+      }
+    }
+  ]
+}

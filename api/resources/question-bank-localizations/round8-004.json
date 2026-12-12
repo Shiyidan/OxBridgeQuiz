@@ -1,0 +1,662 @@
+{
+  "examType": "ESAT",
+  "subjectCode": "130000",
+  "questions": [
+    {
+      "code": "ESAT-DIR-0824-PHY-Q003-20260824-V9",
+      "sourceHash": "49806a0ef55944c0662b6838129053c91e65d421631f6e7b754630400882104a",
+      "cn": {
+        "content.blocks.0.text": "某不稳定原子核发射 6 个 α 粒子和 5 个 β⁻ 粒子。最终的原子核少了几个质子？",
+        "content.options.0.text": "少 7 个质子",
+        "content.options.1.text": "少 5 个质子",
+        "content.options.2.text": "少 9 个质子",
+        "content.options.3.text": "少 11 个质子",
+        "content.options.4.text": "少 12 个质子",
+        "content.options.5.text": "少 17 个质子",
+        "content.options.6.text": "少 18 个质子",
+        "content.options.7.text": "少 22 个质子",
+        "content.title": "某不稳定原子核发射 6 个 α 粒子和 5 个 β⁻ 粒子。最终的原子核少了几个质子？",
+        "solution.correctSolution": "已知条件\n- 原子核发射 $6$ 个 α 粒子和 $5$ 个 β⁻ 粒子，要求质子数的净减少量。\n\n解题步骤\n1. 每次 α 衰变使质子数减少 $2$，故 $6$ 次 α 衰变共减少 $12$。\n2. 每次 β⁻ 衰变使质子数增加 $1$，故 $5$ 次 β⁻ 衰变的总变化为 $+5$。\n   ※ $\\alpha$ 与 $\\beta^-$ 对原子序数的作用方向相反，必须带符号累计。\n3. 因此最终的原子核少了 $7$ 个质子。\n\n复核\n- 将这些变化直接应用于初始质子数 $Z$，得 $Z-6(2)+5=Z-7$。\n\n选项核对\n- A: 与少 7 个质子相符。\n- B: 选项 B 给出的是 β⁻ 衰变次数，而非质子数净减少量。\n- C: 选项 C 在 α 衰变后只补回 $3$ 个质子，得出减少 $9$ 个。\n- D: 选项 D 在五次 β⁻ 衰变中只计入一次，得出减少 $11$ 个。\n- E: 选项 E 为 β⁻ 衰变前仅由 α 衰变造成的减少量 $12$。\n- F: 选项 F 将 $12$ 和 $5$ 的绝对值相加，尽管两类衰变的作用方向相反。\n- G: 选项 G 把每次 α 衰变的质子数变化计为 $-3$，忽略 β⁻ 衰变的影响。\n- H: 选项 H 从 α 衰变的质量数损失 $24$ 出发，进行无依据的修正得到 $22$。\n\n结论\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Combining the opposite effects of $\\alpha$ and $\\beta^-$ decay on proton number.",
+        "solution.reviewGuidance": "Track atomic number. Each $\\alpha$ reduces $Z$ by $2$, and each $\\beta^-$ increases $Z$ by $1$. For proton changes in successive decays, add the signed $\\Delta Z$ for each particle. A shortcut is to calculate the net loss of $6\\times2-5=7$ protons directly. If mass number is requested, separately include the change from $\\alpha$, namely $\\Delta A=-4$. $\\beta^-$ leaves mass number unchanged.",
+        "solution.correctSolution": "Given\n- The nucleus emits $6$ alpha particles and $5$ beta-minus particles, and the net decrease in proton number is required.\n\nWorking\n1. Each alpha emission lowers proton number by $2$, so $6$ alpha emissions lower it by $12$.\n2. Each beta-minus emission raises proton number by $1$, so $5$ beta-minus emissions produce a change of $+5$.\n   ※ $\\alpha$ and $\\beta^-$ change atomic number in opposite directions, so retain the signs when adding.\n3. The final nucleus therefore contains $7$ fewer protons.\n\nVerification\n- Applying the changes directly to an initial proton number $Z$ gives $Z-6(2)+5=Z-7$.\n\nOption check\n- A: matches 7 fewer protons.\n- B: Option B reports the beta-minus count rather than the net proton-number decrease.\n- C: Option C restores only $3$ protons after the alpha emissions, giving $9$ fewer.\n- D: Option D includes only one of the five beta-minus emissions, giving $11$ fewer.\n- E: Option E is the alpha-only decrease of $12$ before beta-minus emissions.\n- F: Option F adds the magnitudes $12$ and $5$ although the two decay types act in opposite directions.\n- G: Option G assigns a proton-number change of $-3$ to each alpha emission and omits beta-minus changes.\n- H: Option H starts from the alpha mass-number loss $24$ and applies an unsupported correction to obtain $22$.\n\nConclusion\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Reporting only the $5$ occurrences of $\\beta^-$ and omitting the $6$ occurrences of $\\alpha$ that remove $12$ protons.",
+        "solution.commonErrorCauses.1": "Starting with a loss of $12$ protons and restoring only $3$ gives $9$ despite the stated $5$ occurrences of $\\beta^-$.",
+        "solution.commonErrorCauses.2": "Counting only one $\\beta^-$ and using $12-1=11$.",
+        "solution.commonErrorCauses.3": "Stopping after $6$ occurrences of $\\alpha$ give $12$ and ignoring all subsequent $\\beta^-$.",
+        "solution.commonErrorCauses.4": "Adding magnitudes of opposing changes to obtain $12+5=17$.",
+        "solution.commonErrorCauses.5": "Counting each $\\alpha$ as a loss of $3$ protons and ignoring $\\beta^-$, giving $18$.",
+        "solution.commonErrorCauses.6": "Mixing up mass number and proton number, starting with $6\\times4=24$ and incorrectly restoring $2$ to obtain $22$."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-PHY-Q004-20260824-V9",
+      "sourceHash": "869dbaec9b895009e1b84059ccd9fcc64f81b20d511e09e698c4462399c3d470",
+      "cn": {
+        "content.blocks.0.text": "从下方加热油。",
+        "content.blocks.1.text": "考虑以下说法。1. 固定体积的油质量减小。2. 固定质量的油密度减小。3. 固定质量的油体积减小。",
+        "content.blocks.2.text": "哪些说法有助于解释对流？",
+        "content.options.0.text": "均不符合",
+        "content.options.1.text": "仅 1",
+        "content.options.2.text": "仅 2",
+        "content.options.3.text": "仅 3",
+        "content.options.4.text": "仅 1 和 2",
+        "content.options.5.text": "仅 1 和 3",
+        "content.options.6.text": "仅 2 和 3",
+        "content.options.7.text": "1、2 和 3",
+        "content.title": "从下方加热油。",
+        "solution.correctSolution": "已知条件\n- 从下方加热油。\n- 说法 1 指出，固定体积的油质量减小。\n- 说法 2 指出，固定质量的油密度减小。\n- 说法 3 指出，固定质量的油体积减小。\n\n解题步骤\n1. 固定质量的油受热会膨胀，因此说法 3 所称的体积减小是错误的。\n2. 由于 $\\rho=m/V$，固定质量的油膨胀使密度降低，故固定体积的暖油质量也减小。说法 1 和 2 正确。\n   ※ 固定质量的密度下降与固定体积所含质量下降是同一热膨胀结果的两种表述。\n3. 只有说法 1 和 2 有助于解释对流。\n\n复核\n- 对于同样的暖油，$m=\\rho V$。较低的 $\\rho$ 对应较小的 $m$，此时 $V$ 固定。若固定 $m$，则 $V$ 必须更大。\n\n选项核对\n- E: 与仅选 1 和 2 相符。\n- A: 选项 A 一项也不选，与 1、2 正确而 3 错误不符。\n- B: 选项 B 仅选 1，与 1、2 正确而 3 错误不符。\n- C: 选项 C 仅选 2，与 1、2 正确而 3 错误不符。\n- D: 选项 D 仅选 3，与 1、2 正确而 3 错误不符。\n- F: 选项 F 仅选 1 和 3，与 1、2 正确而 3 错误不符。\n- G: 选项 G 仅选 2 和 3，与 1、2 正确而 3 错误不符。\n- H: 选项 H 选 1、2 和 3，与 1、2 正确而 3 错误不符。\n\n结论\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "把三条陈述都判为假，因此选择了“均不符合”。",
+        "solution.commonErrorCauses.1": "只保留陈述 1，漏掉密度下降，因此选择了“仅 1”。",
+        "solution.commonErrorCauses.2": "只保留陈述 2，漏掉固定体积所含质量下降，因此选择了“仅 2”。",
+        "solution.commonErrorCauses.3": "只选择与热膨胀相反的陈述 3，因此选择了“仅 3”。",
+        "solution.commonErrorCauses.4": "保留陈述 1，却错误加入陈述 3 并漏掉陈述 2，因此选择了“仅 1 和 3”。",
+        "solution.commonErrorCauses.5": "保留陈述 2，却错误加入陈述 3 并漏掉陈述 1，因此选择了“仅 2 和 3”。",
+        "solution.commonErrorCauses.6": "把错误的陈述 3 与陈述 1、2 一并保留，因此选择了“1、2 和 3”。"
+      },
+      "en": {
+        "solution.examFocus": "Testing each convection statement using thermal expansion and $\\rho=m/V$.",
+        "solution.reviewGuidance": "Heating a fixed mass expands it, increasing volume and decreasing density. The less dense warm oil rises, forming a convection current. Distinguish fixed mass from fixed volume and apply $\\rho=m/V$ to each statement. This assumes expansion with no significant mass loss. A phase change or escape of material requires additional information.",
+        "solution.correctSolution": "Given\n- Oil is heated from below.\n- Statement 1 says that the mass of a fixed volume of oil decreases.\n- Statement 2 says that the density of a fixed mass of oil decreases.\n- Statement 3 says that the volume of a fixed mass of oil decreases.\n\nWorking\n1. Heating a fixed mass of oil makes it expand, so statement 3, which says that its volume decreases, is false.\n2. Because $\\rho=m/V$, expansion lowers the density of a fixed mass; a fixed volume of the warmer oil therefore also has less mass. Statements 1 and 2 are true.\n   ※ Lower density at fixed mass and lower mass at fixed volume describe the same effect of thermal expansion.\n3. Exactly statements 1 and 2 help explain convection.\n\nVerification\n- For the same warm oil, $m=\\rho V$: lower $\\rho$ gives lower $m$ when $V$ is fixed, while fixed $m$ requires larger $V$.\n\nOption check\n- E: matches 1 and 2 only.\n- A: Option A selects none, which does not match the truth pattern 1 true, 2 true, 3 false.\n- B: Option B selects 1 only, which does not match the truth pattern 1 true, 2 true, 3 false.\n- C: Option C selects 2 only, which does not match the truth pattern 1 true, 2 true, 3 false.\n- D: Option D selects 3 only, which does not match the truth pattern 1 true, 2 true, 3 false.\n- F: Option F selects 1 and 3 only, which does not match the truth pattern 1 true, 2 true, 3 false.\n- G: Option G selects 2 and 3 only, which does not match the truth pattern 1 true, 2 true, 3 false.\n- H: Option H selects 1, 2 and 3, which does not match the truth pattern 1 true, 2 true, 3 false.\n\nConclusion\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Rejecting all three statements and selecting “none”.",
+        "solution.commonErrorCauses.1": "Keeping just statement 1 and missing the density decrease, choosing “1 only”.",
+        "solution.commonErrorCauses.2": "Keeping just statement 2 and missing the mass decrease at fixed volume, choosing “2 only”.",
+        "solution.commonErrorCauses.3": "Selecting the statement contrary to thermal expansion, choosing “3 only”.",
+        "solution.commonErrorCauses.4": "Keeping 1, wrongly adding 3 and omitting 2, choosing “1 and 3 only”.",
+        "solution.commonErrorCauses.5": "Keeping 2, wrongly adding 3 and omitting 1, choosing “2 and 3 only”.",
+        "solution.commonErrorCauses.6": "Keeping false statement 3 alongside 1 and 2, choosing “1, 2 and 3”."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-PHY-Q005-20260824-V9",
+      "sourceHash": "bdc4472a6358a12c1fb784d1a2fd85fb3c65031b1fce4aaff9d8f5df95a8a5ed",
+      "cn": {
+        "content.blocks.0.text": "核素 $^{227}_{89}\\mathrm{Ac}$ 转变为 $^{219}_{87}\\mathrm{Fr}$。发射哪些粒子会产生这一变化？",
+        "content.options.0.text": "3 个 α 粒子",
+        "content.options.1.text": "1 个 α 粒子和 1 个 β⁻ 粒子",
+        "content.options.2.text": "2 个 α 粒子和 1 个 β⁻ 粒子",
+        "content.options.3.text": "2 个 α 粒子和 2 个 β⁻ 粒子",
+        "content.options.4.text": "3 个 β⁻ 粒子",
+        "content.title": "核素 $^{227}_{89}\\mathrm{Ac}$ 转变为 $^{219}_{87}\\mathrm{Fr}$。发射哪些粒子会产生这一变化？",
+        "solution.correctSolution": "已知条件\n- 核素由 $^{227}_{89}\\mathrm{Ac}$ 变为 $^{219}_{87}\\mathrm{Fr}$，发射粒子产生的两种数值变化均须与此相符。\n\n解题步骤\n1. 质量数从 $227$ 降至 $219$，故需两次 α 衰变。这还会使原子序数从 $89$ 降至 $85$。\n   ※ 先用质量数差确定 $\\alpha$ 次数，再处理原子序数，能避免两类变化混算。\n2. 每次 β⁻ 衰变使原子序数增加 $1$ 而不改变质量数，故两次 β⁻ 衰变使 $Z$ 从 $85$ 增至 $87$。\n3. 总变化 $2\\alpha+2\\beta^-$ 得到 $(A,Z)=(219,87)$。\n\n复核\n- 从 $(227,89)$ 出发，经过两次 α 衰变得 $(219,85)$，再经两次 β⁻ 衰变得 $(219,87)$。\n\n选项核对\n- D: 符合发射 2 个 α 粒子和 2 个 β⁻ 粒子的情况。\n- A: 选项 A 经三次 α 衰变得到 $(A,Z)=(215,83)$。\n- B: 选项 B 经一次 α 衰变和一次 β⁻ 衰变得到 $(A,Z)=(223,86)$。\n- C: 选项 C 质量数正确，但得到 $(A,Z)=(219,86)$。\n- E: 选项 E 保持 $A=227$，将原子序数增至 $92$。\n\n结论\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Conserving both mass number and atomic number in nuclide transformations.",
+        "solution.reviewGuidance": "Use the mass number difference to fix the $\\alpha$ count and the atomic number difference for the $\\beta^-$ count. Track $A$ and $Z$ separately and balance both. Only $\\alpha$ and $\\beta^-$ occur here. For $\\beta^+$ or neutron emission the rules for $A,Z$ differ.",
+        "solution.correctSolution": "Given\n- The nuclide changes from $^{227}_{89}\\mathrm{Ac}$ to $^{219}_{87}\\mathrm{Fr}$, and the required emissions must reproduce both number changes.\n\nWorking\n1. The mass number decreases from $227$ to $219$, so two alpha emissions are required. They also lower atomic number from $89$ to $85$.\n   ※ Determine the number of $\\alpha$ decays from mass number before handling atomic number to avoid mixing the two changes.\n2. Each beta-minus emission raises atomic number by $1$ without changing mass number, so two beta-minus emissions raise $Z$ from $85$ to $87$.\n3. The combined change $2\\alpha+2\\beta^-$ gives $(A,Z)=(219,87)$.\n\nVerification\n- Starting from $(227,89)$, two alpha emissions give $(219,85)$ and two beta-minus emissions give $(219,87)$.\n\nOption check\n- D: matches 2 alpha and 2 beta-minus.\n- A: Option A produces $(A,Z)=(215,83)$ after three alpha emissions.\n- B: Option B produces $(A,Z)=(223,86)$ after one alpha and one beta-minus emission.\n- C: Option C reaches the correct mass number but gives $(A,Z)=(219,86)$.\n- E: Option E leaves $A=227$ and raises the atomic number to $92$.\n\nConclusion\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Three $\\alpha$ emissions change $(227,89)$ to $(215,83)$.",
+        "solution.commonErrorCauses.1": "One $\\alpha$ and one $\\beta^-$ give $(223,86)$.",
+        "solution.commonErrorCauses.2": "Two $\\alpha$ and one $\\beta^-$ give $(219,86)$.",
+        "solution.commonErrorCauses.3": "Three $\\beta^-$ emissions leave mass number $227$ unchanged and raise atomic number to $92$."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-PHY-Q006-20260824-V9",
+      "sourceHash": "87fc0be65f3d18d7c583b682dbfba821e782427b0194a4c27d477829c982cece",
+      "cn": {
+        "content.blocks.0.text": "阻值分别为 $8\\,\\Omega$、$12\\,\\Omega$ 和 $4\\,\\Omega$ 的三个电阻串联在恒压电池上，电流为 $0.50\\,\\mathrm{A}$。",
+        "content.blocks.1.text": "移去阻值为 $12\\,\\Omega$ 的电阻后重新接通电路。",
+        "content.blocks.2.text": "新的电流是多少？",
+        "content.blocks.3.alt": "恒压电源与标为 8 欧姆、12 欧姆和 4 欧姆的三个串联电阻相连",
+        "content.title": "阻值分别为 $8\\,\\Omega$、$12\\,\\Omega$ 和 $4\\,\\Omega$ 的三个电阻串联在恒压电池上，电流为 $0.50\\,\\mathrm{A}$。",
+        "solution.correctSolution": "已知条件\n- 图中 $8\\,\\Omega$、$12\\,\\Omega$ 和 $4\\,\\Omega$ 的三个电阻串联，电流为 $0.50\\,\\mathrm{A}$。\n- 电池电压恒定。\n- 移除 $12\\,\\Omega$ 的电阻，重新接通电路，求新的电流。\n\n解题步骤\n1. 初始串联总电阻为 $8+12+4=24\\,\\Omega$，电流为 $0.50\\,\\mathrm{A}$。\n2. 用 $V=IR$ 求恒定的电池电压，得 $V=0.50\\times24=12\\,\\mathrm{V}$。\n   ※ 重接后保持不变的是电源电压；原电流只用于反求这个电压。\n3. 移去 $12\\,\\Omega$ 的电阻后，$R=8+4=12\\,\\Omega$，故 $I=V/R=12/12=1.00\\,\\mathrm{A}$。\n\n复核\n- 当 $I=1.00\\,\\mathrm{A}$、$R=12\\,\\Omega$ 时，$IR=12\\,\\mathrm{V}$，与原电池电压相等。\n- 商 $V/R$ 的单位为 $\\mathrm{V}/\\Omega=\\mathrm{A}$。\n\n选项核对\n- C: 与 $1.00\\,\\mathrm{A}$ 一致。\n- A: 选项 A 在串联电阻减半后仍保留原电流 $0.50\\,\\mathrm{A}$。\n- B: 选项 B 得到 $0.75\\,\\mathrm{A}$，因为移去的是 $8\\,\\Omega$ 的电阻，而非 $12\\,\\Omega$ 的电阻。\n- D: 选项 D 采用了错误的新电阻 $10\\,\\Omega$，得到 $1.20\\,\\mathrm{A}$。\n- E: 选项 E 漏掉了仍在电路中的 $4\\,\\Omega$ 电阻，得到 $12/8=1.50\\,\\mathrm{A}$。\n- F: 选项 F 使用无依据的总电阻 $6\\,\\Omega$，得到 $2.00\\,\\mathrm{A}$。\n- G: 选项 G 使用不存在的 $2\\,\\Omega$ 电阻，得到 $6.00\\,\\mathrm{A}$。\n\n结论\n因此答案为 C。"
+      },
+      "en": {
+        "solution.examFocus": "Recovering constant supply voltage from the original series circuit before finding the new current.",
+        "solution.reviewGuidance": "Find the fixed voltage from initial total resistance and current. Apply Ohm’s law to the new total resistance after reconnection. When components change under constant voltage, keep voltage fixed rather than current. A shortcut is to note that halving resistance from $24\\,\\Omega$ to $12\\,\\Omega$ doubles current. Use the inverse ratio directly only if voltage is approximately constant and the remaining resistors stay in series.",
+        "solution.correctSolution": "Given\n- The diagram shows $8\\,\\Omega$, $12\\,\\Omega$ and $4\\,\\Omega$ resistors in series carrying $0.50\\,\\mathrm{A}$.\n- The battery voltage is constant.\n- The $12\\,\\Omega$ resistor is removed, the circuit is reconnected and the new current is required.\n\nWorking\n1. The initial series resistance is $8+12+4=24\\,\\Omega$, and the current is $0.50\\,\\mathrm{A}$.\n2. Use $V=IR$ to find the constant battery voltage: $V=0.50\\times24=12\\,\\mathrm{V}$.\n   ※ Supply voltage stays fixed after reconnection. The original current is used only to recover that voltage.\n3. After removing the $12\\,\\Omega$ resistor, $R=8+4=12\\,\\Omega$, so $I=V/R=12/12=1.00\\,\\mathrm{A}$.\n\nVerification\n- With $I=1.00\\,\\mathrm{A}$ and $R=12\\,\\Omega$, $IR=12\\,\\mathrm{V}$, equal to the original battery voltage.\n- The quotient $V/R$ has units $\\mathrm{V}/\\Omega=\\mathrm{A}$.\n\nOption check\n- C: matches $1.00\\,\\mathrm{A}$.\n- A: Option A keeps the old current $0.50\\,\\mathrm{A}$ even though the series resistance halves.\n- B: Option B gives $0.75\\,\\mathrm{A}$ by removing the $8\\,\\Omega$ resistor instead of the $12\\,\\Omega$ resistor.\n- D: Option D requires an incorrect new resistance of $10\\,\\Omega$, giving $1.20\\,\\mathrm{A}$.\n- E: Option E omits the remaining $4\\,\\Omega$ resistor and gives $12/8=1.50\\,\\mathrm{A}$.\n- F: Option F uses an unsupported total resistance of $6\\,\\Omega$, giving $2.00\\,\\mathrm{A}$.\n- G: Option G uses a nonexistent $2\\,\\Omega$ resistance, giving $6.00\\,\\mathrm{A}$.\n\nConclusion\nThe answer is C.",
+        "solution.commonErrorCauses.0": "Keeping the old current $0.50\\,\\mathrm{A}$ fixed when voltage is the stated constant.",
+        "solution.commonErrorCauses.1": "Assuming $8\\,\\Omega$ is removed, calculating $R=16\\,\\Omega$ and obtaining $12/16=0.75\\,\\mathrm{A}$, when the removed resistor is $12\\,\\Omega$.",
+        "solution.commonErrorCauses.2": "Combining the remaining $8\\,\\Omega$ and $4\\,\\Omega$ incorrectly as $10\\,\\Omega$, giving $1.20\\,\\mathrm{A}$.",
+        "solution.commonErrorCauses.3": "Retaining only $8\\,\\Omega$ and omitting $4\\,\\Omega$ still in series, giving $1.50\\,\\mathrm{A}$.",
+        "solution.commonErrorCauses.4": "Using an incorrect new total resistance of $6\\,\\Omega$, giving $2.00\\,\\mathrm{A}$.",
+        "solution.commonErrorCauses.5": "Using the resistance difference $8-4=4\\,\\Omega$ and wrongly halving it again to $2\\,\\Omega$, giving $6.00\\,\\mathrm{A}$."
+      }
+    },
+    {
+      "code": "ESAT-DIR-0824-PHY-Q007-20260824-V9",
+      "sourceHash": "f3d4a1df2e5da330069e1013986be247fc86e42a14f0e6e126aebbf239105c1e",
+      "cn": {
+        "content.blocks.0.text": "表中给出了空气中的三种声波和三种电磁波。",
+        "content.blocks.1.text": "人耳和人眼不借助仪器能感知哪一组波？",
+        "content.blocks.2.alt": "声波表中波 1、2、3 的速率均为 340 m s−1，波长依次为 0.34 m、34 m 和 0.000034 m。在 340 m s−1 时，可直接听到的波长范围为 0.017 m 至 17 m。",
+        "content.blocks.3.alt": "电磁波表中波 4、5、6 的速率均为 3.0 × 10⁸ m s−1，波长依次为 6.0 × 10⁻⁷ m、3.0 × 10⁻³ m 和 3.0 × 10⁻¹⁰ m。人眼直接可见的波长范围为 4 × 10⁻⁷ m 至 7 × 10⁻⁷ m。",
+        "content.options.0.text": "波 2 和波 4",
+        "content.options.1.text": "波 2 和波 5",
+        "content.options.2.text": "波 3 和波 5",
+        "content.options.3.text": "波 3 和波 6",
+        "content.options.4.text": "波 1 和波 4",
+        "content.options.5.text": "波 1 和波 6",
+        "content.title": "表中给出了空气中的三种声波和三种电磁波。",
+        "solution.correctSolution": "已知条件\n- 声波表给出了波 1、2、3 在空气中的速率、波长及人耳直接可听的波长范围。\n- 电磁波表给出了波 4、5、6 及人眼直接可见的波长范围。\n- 所选两种波须可分别被人耳和人眼直接感知。\n\n解题步骤\n1. 从每张表读取三个候选波长及参考范围。\n2. 声波中，$0.34\\,\\mathrm{m}$ 在参考范围内，$34\\,\\mathrm{m}$ 过长，$3.4\\times10^{-5}\\,\\mathrm{m}$ 过短。\n   ※ 声波表可直接比较波长范围，也可用 $f=v/\\lambda$ 换成频率复核；两种方法应得到同一结论。\n3. 电磁波中，$6.0\\times10^{-7}\\,\\mathrm{m}$ 在可见参考范围内，$3.0\\times10^{-3}\\,\\mathrm{m}$ 和 $3.0\\times10^{-10}\\,\\mathrm{m}$ 均不在。\n\n复核\n- 声波中只有波 1 在 $0.017$ 至 $17\\,\\mathrm{m}$ 之间，电磁波中只有波 4 在 $4$ 至 $7\\times10^{-7}\\,\\mathrm{m}$ 之间。\n- 用 $f=v/\\lambda$ 得三个声波频率分别为 $10^3$、$10$ 和 $10^7\\,\\mathrm{Hz}$，故只有波 1 可听。\n\n选项核对\n- E: 与波 1 和波 4 相符。\n- A: 选项 A 将可见的波 4 与声波 2 配对，后者频率为 $10\\,\\mathrm{Hz}$，低于可听范围。\n- B: 选项 B 既无可听声波，也无可见电磁波。\n- C: 选项 C 将超声波 3 与不可见的毫米波 5 配对。\n- D: 选项 D 将超声波 3 与波 6 配对，后者波长为 $0.3\\,\\mathrm{nm}$，在可见范围外。\n- F: 选项 F 中的声波可听，但选了不可见的波 6 而非可见的波 4。\n\n结论\n因此答案为 E。",
+        "solution.commonErrorCauses.0": "波 4 可见，但把频率为 $10\\,\\mathrm{Hz}$ 的声波 2 当成可听声。",
+        "solution.commonErrorCauses.1": "同时选入 $10\\,\\mathrm{Hz}$ 的不可听波 2 和 $3\\,\\mathrm{mm}$ 的不可见波 5。",
+        "solution.commonErrorCauses.2": "波 3 为 $10^7\\,\\mathrm{Hz}$，波 5 为 $3\\,\\mathrm{mm}$，两者都不在相应的人体感知范围内。",
+        "solution.commonErrorCauses.3": "波 3 为超声波，波 6 的 $0.3\\,\\mathrm{nm}$ 又远短于可见光波长。",
+        "solution.commonErrorCauses.4": "声波 1 可听，但把 $0.3\\,\\mathrm{nm}$ 的波 6 误当成可见光。"
+      },
+      "en": {
+        "solution.examFocus": "Filtering the two tables using audible frequencies and visible wavelengths separately.",
+        "solution.reviewGuidance": "Compare the three wavelengths in each table against its audible or visible range. For sound, independently check using $f=v/\\lambda$. Identify the criterion and units for each wave type before combining the selections. As a shortcut, $0.34\\,\\mathrm{m}$ and $600\\,\\mathrm{nm}$ lie directly within the respective ranges. These ranges are approximate. Changing the medium also changes sound speed and the corresponding wavelength range.",
+        "solution.correctSolution": "Given\n- The sound-wave table gives the speed and wavelength of waves 1, 2 and 3 in air, together with the unaided audible wavelength range.\n- The electromagnetic-wave table gives waves 4, 5 and 6 together with the unaided visible wavelength range.\n- The required pair must be detectable without assistance by human ears and eyes.\n\nWorking\n1. Read the three candidate wavelengths and the reference range from each table.\n2. For sound, $0.34\\,\\mathrm{m}$ lies in the reference range, while $34\\,\\mathrm{m}$ is too long and $3.4\\times10^{-5}\\,\\mathrm{m}$ is too short.\n   ※ Compare sound wavelengths directly or convert them to frequency using $f=v/\\lambda$. Both methods should agree.\n3. For electromagnetic waves, $6.0\\times10^{-7}\\,\\mathrm{m}$ lies in the visible reference range, while $3.0\\times10^{-3}\\,\\mathrm{m}$ and $3.0\\times10^{-10}\\,\\mathrm{m}$ do not.\n\nVerification\n- The sound wavelengths leave only wave 1 inside $0.017$ to $17\\,\\mathrm{m}$, and the electromagnetic wavelengths leave only wave 4 inside $4$ to $7\\times10^{-7}\\,\\mathrm{m}$.\n- Using $f=v/\\lambda$ gives sound frequencies $10^3$, $10$ and $10^7\\,\\mathrm{Hz}$, so only wave 1 is audible.\n\nOption check\n- E: matches wave 1 and wave 4.\n- A: Option A pairs visible wave 4 with sound wave 2 at $10\\,\\mathrm{Hz}$, which is below the audible range.\n- B: Option B contains neither an audible sound nor a visible electromagnetic wave.\n- C: Option C pairs ultrasonic wave 3 with non-visible millimetre wave 5.\n- D: Option D pairs ultrasonic wave 3 with wave 6 at $0.3\\,\\mathrm{nm}$, outside the visible range.\n- F: Option F has the audible sound wave but selects non-visible wave 6 instead of visible wave 4.\n\nConclusion\nThe answer is E.",
+        "solution.commonErrorCauses.0": "Wave 4 is visible, but sound wave 2 at $10\\,\\mathrm{Hz}$ is incorrectly treated as audible.",
+        "solution.commonErrorCauses.1": "Selecting both inaudible wave 2 at $10\\,\\mathrm{Hz}$ and invisible wave 5 at $3\\,\\mathrm{mm}$.",
+        "solution.commonErrorCauses.2": "Wave 3 at $10^7\\,\\mathrm{Hz}$ and wave 5 at $3\\,\\mathrm{mm}$ both fall outside the respective human detection ranges.",
+        "solution.commonErrorCauses.3": "Wave 3 is ultrasonic and wave 6 at $0.3\\,\\mathrm{nm}$ is far shorter than visible light.",
+        "solution.commonErrorCauses.4": "Sound wave 1 is audible, but wave 6 at $0.3\\,\\mathrm{nm}$ is incorrectly treated as visible."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-08491A9E93A1-R4",
+      "sourceHash": "fccb1069fa5e473011021df13c48f1cfda10feb6c5fda24d32907c0a1230fa96",
+      "cn": {
+        "content.blocks.0.text": "核素 ${}^{238}_{92}\\mathrm{X}$ 先发生 α 衰变，再发生 β⁻ 衰变。",
+        "content.blocks.1.text": "最终原子核的核子数和质子数分别是多少？",
+        "content.title": "核素 ${}^{238}_{92}\\mathrm{X}$ 先发生 α 衰变，再发生 β⁻ 衰变。",
+        "solution.correctSolution": "【题目解析】\n已知条件\n- 核素 ${}^{238}_{92}\\mathrm{X}$ 先发生 α 衰变，再发生 β⁻ 衰变。最终原子核的核子数和质子数分别是多少？\n\n解题步骤\n1. α 衰变使 $A$ 的变化量为 $-4$，$Z$ 的变化量为 $-2$，得到 ${}^{234}_{90}\\mathrm{Y}$。\n2. β⁻ 衰变使 $A$ 不变，使 $Z$ 增加 $1$。\n3. 最终数值为 $A=234$ 和 $Z=91$。\n4. 根据原有单位、符号约定和物理变化趋势复核推导结果。符合要求的结果为 $234 \\text{ and } 91$，对应选项 C。\n\n选项核对\n- A（$234 \\text{ and } 89$）：将 β⁻ 衰变引起的质子数变化方向弄反了。\n- B（$234 \\text{ and } 90$）：这是刚发生 α 衰变后的子核，漏了 β⁻ 衰变。\n- C（$234 \\text{ and } 91$）：正确。与独立推导结果一致，满足所有题设条件。\n- D（$238 \\text{ and } 91$）：没有在 α 衰变时将质量数减去四。\n- E（$242 \\text{ and } 93$）：质量数和质子数的变化方向均与先 α 后 β⁻ 衰变的要求相反。\n\n结论\n因此答案为 C（$234 \\text{ and } 91$）。",
+        "solution.commonErrorCauses.0": "选项 A（$234 \\text{ and } 89$）：将 β⁻ 衰变引起的质子数变化方向弄反了。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.1": "选项 B（$234 \\text{ and } 90$）：这是刚发生 α 衰变后的子核，漏了 β⁻ 衰变。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.2": "选项 D（$238 \\text{ and } 91$）：没有在 α 衰变时将质量数减去四。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.3": "选项 E（$242 \\text{ and } 93$）：质量数和质子数的变化方向均与先 α 后 β⁻ 衰变的要求相反。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。"
+      },
+      "en": {
+        "solution.examFocus": "Radioactive decay",
+        "solution.reviewGuidance": "Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity, retain the initial number of nuclei and decay constant. Check conservation and order of magnitude.",
+        "solution.correctSolution": "Solution\nGiven\n- A nuclide ${}^{238}_{92}\\mathrm{X}$ undergoes alpha decay followed by beta-minus decay. What are the nucleon number and proton number of the final nucleus?\n\nWorking\n1. Alpha decay changes $A$ by $-4$ and $Z$ by $-2$, giving ${}^{234}_{90}\\mathrm{Y}$.\n2. Beta-minus decay leaves $A$ unchanged and increases $Z$ by $1$.\n3. The final values are $A=234$ and $Z=91$.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is $234 \\text{ and } 91$, which corresponds to option C.\n\nOption check\n- A ($234 \\text{ and } 89$): It changes the proton number in the wrong direction for beta-minus decay.\n- B ($234 \\text{ and } 90$): This is the daughter immediately after alpha decay and omits the beta-minus step.\n- C ($234 \\text{ and } 91$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($238 \\text{ and } 91$): It fails to reduce the mass number by four in alpha decay.\n- E ($242 \\text{ and } 93$): Both mass and proton numbers move opposite to the required alpha-then-beta-minus changes.\n\nConclusion\nTherefore the answer is C ($234 \\text{ and } 91$).",
+        "solution.commonErrorCauses.0": "Option A ($234 \\text{ and } 89$): It changes the proton number in the wrong direction for beta-minus decay.\nCorrection: Set a positive direction or sign convention, write each signed relation, then check the result against the diagram.",
+        "solution.commonErrorCauses.1": "Option B ($234 \\text{ and } 90$): This is the daughter immediately after alpha decay and omits the beta-minus step.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity, retain the initial number of nuclei and decay constant. Check conservation and order of magnitude.",
+        "solution.commonErrorCauses.2": "Option D ($238 \\text{ and } 91$): It fails to reduce the mass number by four in alpha decay.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity, retain the initial number of nuclei and decay constant. Check conservation and order of magnitude.",
+        "solution.commonErrorCauses.3": "Option E ($242 \\text{ and } 93$): Both mass and proton numbers move opposite to the required alpha-then-beta-minus changes.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity, retain the initial number of nuclei and decay constant. Check conservation and order of magnitude."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-12A74F9F5D96-R4",
+      "sourceHash": "bd41cc69087ab0e0cae49dc668bc15ea7cc9e85f69138ec082c298af8455dedc",
+      "cn": {
+        "content.blocks.0.text": "将一块热金属放入绝热容器中温度为 $0^\\circ\\mathrm{C}$ 的冰水混合物里。某次计算没有检查冰是否全部熔化，就得出了高于 $0^\\circ\\mathrm{C}$ 的平衡温度。",
+        "content.blocks.1.text": "首先需要检查什么？",
+        "content.options.0.text": "金属能否达到 $100^\\circ\\mathrm{C}$",
+        "content.options.1.text": "水是否沸腾",
+        "content.options.2.text": "容器是否膨胀",
+        "content.options.3.text": "比热容是否相等",
+        "content.options.4.text": "金属能否提供足够的能量使冰全部熔化",
+        "content.title": "将一块热金属放入绝热容器中温度为 $0^\\circ\\mathrm{C}$ 的冰水混合物里。某次计算没有检查冰是否全部熔化，就得出了高于 $0^\\circ\\mathrm{C}$ 的平衡温度。",
+        "solution.correctSolution": "【题目解析】\n已知条件\n- 将一块热金属放入绝热容器中温度为 $0^\\circ\\mathrm{C}$ 的冰水混合物里。某次计算没有检查冰是否全部熔化，就得出了高于 $0^\\circ\\mathrm{C}$ 的平衡温度。首先需要检查什么？\n\n解题步骤\n1. 平衡时若冰水共存，温度保持为 $0^\\circ\\mathrm{C}$。\n2. 只有冰全部熔化，最终温度才可能高于零摄氏度。\n3. 因此首先要将金属可提供的能量与熔化所需的潜热比较。\n4. 根据原有单位、符号约定和物理变化趋势复核推导结果。应检查金属能否提供足够的能量使冰全部熔化，对应选项 E。\n\n选项核对\n- A（金属能否达到 $100^\\circ\\mathrm{C}$）：金属是否达到 100 °C 与冰是否全部熔化无关。\n- B（水是否沸腾）：必须先确定冰已全部熔化且温度能升至 0 °C 以上，才能考虑沸腾。\n- C（容器是否膨胀）：在题设绝热模型中，容器膨胀并非能量平衡的判据。\n- D（比热容是否相等）：两者的比热容不必相等，应将各自的实际值代入能量平衡方程。\n- E（金属能否提供足够的能量使冰全部熔化）：正确。与独立推导结果一致，满足所有题设条件。\n\n结论\n因此答案为 E（金属能否提供足够的能量使冰全部熔化）。",
+        "solution.commonErrorCauses.0": "选项 A（金属能否达到 $100^\\circ\\mathrm{C}$）：金属是否达到 100 °C 与冰是否全部熔化无关。\n修正：先按升温、相变、再升温分段列能量，分别选择 $Q=mc\\Delta T$ 或 $Q=mL$。每一段都核对质量、温差和单位，再把各段能量合并。",
+        "solution.commonErrorCauses.1": "选项 B（水是否沸腾）：必须先确定冰已全部熔化且温度能升至 0 °C 以上，才能考虑沸腾。\n修正：先按升温、相变、再升温分段列能量，分别选择 $Q=mc\\Delta T$ 或 $Q=mL$。每一段都核对质量、温差和单位，再把各段能量合并。",
+        "solution.commonErrorCauses.2": "选项 C（容器是否膨胀）：在题设绝热模型中，容器膨胀并非能量平衡的判据。\n修正：先按升温、相变、再升温分段列能量，分别选择 $Q=mc\\Delta T$ 或 $Q=mL$。每一段都核对质量、温差和单位，再把各段能量合并。",
+        "solution.commonErrorCauses.3": "选项 D（比热容是否相等）：两者的比热容不必相等，应将各自的实际值代入能量平衡方程。\n修正：先按升温、相变、再升温分段列能量，分别选择 $Q=mc\\Delta T$ 或 $Q=mL$。每一段都核对质量、温差和单位，再把各段能量合并。"
+      },
+      "en": {
+        "solution.examFocus": "Heat capacity",
+        "solution.reviewGuidance": "Separate heating, phase change and further heating, choosing $Q=mc\\Delta T$ or $Q=mL$ for each stage. Check mass, temperature change and units before adding the energies.",
+        "solution.correctSolution": "Solution\nGiven\n- A hot metal block is placed in a mixture of ice and water at $0^\\circ\\mathrm{C}$ in an insulated container. A calculation predicts an equilibrium temperature above $0^\\circ\\mathrm{C}$ without checking whether all the ice melts. What is the first required check?\n\nWorking\n1. While ice and water coexist at equilibrium, the temperature remains $0^\\circ\\mathrm{C}$.\n2. A positive final temperature is possible only if all ice has melted.\n3. The energy available from the metal must therefore first be compared with the latent heat needed.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is Whether the metal can supply enough energy to melt all the ice, which corresponds to option E.\n\nOption check\n- A (Whether the metal reaches $100^\\circ\\mathrm{C}$): Whether the metal reaches 100 °C is unrelated to whether the ice has fully melted.\n- B (Whether the water boils): Boiling cannot be considered before establishing that all ice has melted and the temperature can rise above 0 °C.\n- C (Whether the container expands): Container expansion is not the energy-closure condition in the stated insulated model.\n- D (Whether the specific heat capacities are equal): The two specific heat capacities need not be equal; their actual values enter the energy balance.\n- E (Whether the metal can supply enough energy to melt all the ice): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion\nTherefore the answer is E (Whether the metal can supply enough energy to melt all the ice).",
+        "solution.commonErrorCauses.0": "Option A (Whether the metal reaches $100^\\circ\\mathrm{C}$): Whether the metal reaches 100 °C is unrelated to whether the ice has fully melted.\nCorrection: Separate heating, phase change and further heating, choosing $Q=mc\\Delta T$ or $Q=mL$ for each stage. Check mass, temperature change and units before adding the energies.",
+        "solution.commonErrorCauses.1": "Option B (Whether the water boils): Boiling cannot be considered before establishing that all ice has melted and the temperature can rise above 0 °C.\nCorrection: Separate heating, phase change and further heating, choosing $Q=mc\\Delta T$ or $Q=mL$ for each stage. Check mass, temperature change and units before adding the energies.",
+        "solution.commonErrorCauses.2": "Option C (Whether the container expands): Container expansion is not the energy-closure condition in the stated insulated model.\nCorrection: Separate heating, phase change and further heating, choosing $Q=mc\\Delta T$ or $Q=mL$ for each stage. Check mass, temperature change and units before adding the energies.",
+        "solution.commonErrorCauses.3": "Option D (Whether the specific heat capacities are equal): The two specific heat capacities need not be equal; their actual values enter the energy balance.\nCorrection: Separate heating, phase change and further heating, choosing $Q=mc\\Delta T$ or $Q=mL$ for each stage. Check mass, temperature change and units before adding the energies."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-1894F2008534-R4-V2",
+      "sourceHash": "0bbe102207abc3bc415a297547481b0dc15fa12d5cc4bff4b95da1f10327bb3d",
+      "cn": {
+        "content.blocks.0.text": "两个包裹从同一静止平台由静止释放。",
+        "content.blocks.1.text": "先释放包裹 P，经过 \\(T\\) 后再释放包裹 Q。此后两者在同一均匀重力场中自由下落。空气阻力可忽略，P 尚未落地。",
+        "content.blocks.2.text": "从释放 P 开始计时，哪一项描述了两包裹间距 \\(s\\) 随时间 \\(t\\) 的变化？",
+        "content.options.0.text": "当 \\(t<T\\) 时，\\(s\\) 从零开始向上弯曲。当 \\(t>T\\) 时，\\(s\\) 沿一条直线延伸，该直线在 \\(T\\) 处与前段曲线相切。",
+        "content.options.1.text": "\\(s\\) 在所有 \\(t\\) 范围内均向上弯曲，斜率不断增大。",
+        "content.options.2.text": "\\(s\\) 在 \\(T\\) 两侧均为直线，且在 \\(T\\) 之后斜率较大。",
+        "content.options.3.text": "\\(s\\) 向上弯曲至 \\(T\\)，随后保持不变。",
+        "content.options.4.text": "\\(s\\) 在 \\(T\\) 前为零，随后向上弯曲。",
+        "content.options.5.text": "\\(s\\) 向上弯曲至 \\(T\\)，随后向下弯曲。",
+        "content.options.6.text": "\\(s\\) 线性增大至 \\(T\\)，随后保持不变。",
+        "content.options.7.text": "\\(s\\) 向下弯曲至 \\(T\\)，随后线性增大。",
+        "content.title": "两个包裹从同一静止平台由静止释放。",
+        "solution.correctSolution": "已知条件\n- 包裹 P 从静止释放，包裹 Q 在 $T$ 后从同一静止平台由静止释放。\n- 两个包裹在同一均匀重力场中下落，空气阻力可忽略，P 尚未落地。\n\n解题步骤\n1. 当 $t<T$ 时，只有 P 下落，故间距为 $s=\\tfrac12gt^2$。\n   ※ 第二个物体释放前，分离距离就是第一个物体的下落距离。\n2. 第一段从零开始向上弯曲，斜率逐渐增大。\n3. 在 $t=T$ 时，P 的速率为 $gT$，Q 刚从静止开始运动。此后两者的加速度均为 $g$，故相对加速度为零。\n   ※ 两物体释放后加速度相同，因此相对加速度为零。\n4. 在 $T$ 之后，相对速率保持为 $gT$，故间距沿与前段曲线相切的直线变化。\n   ※ 边界处的分离距离和相对速度都连续，所以直线段与前段相切。\n5. 只有选项 A 符合先二次变化再线性变化的连续图像。\n\n复核\n- 间距及其斜率在 $T$ 处连续，而二阶导数由 $g$ 变为零。\n\n选项核对\n- A: 符合在 $T$ 前向上弯曲、随后沿切线延伸的要求。\n- B: 在 $T$ 后仍加剧弯曲，未考虑相同的加速度会相互抵消。\n- C: 在 $T$ 前使用直线，未体现自由落体间距的二次关系。\n- D: 在 $T$ 后令间距不变，忽略了释放时的非零相对速率。\n- E: 在释放 Q 前一直令间距为零。\n- F: 在 $T$ 后向下弯曲，未体现相对加速度为零。\n- G: 在 $T$ 前线性增加，随后错误地令间距不变。\n- H: 在 $T$ 前向下弯曲，后段直线斜率与分界处的斜率不符。\n\n结论\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Relative motion and the piecewise separation curve for bodies released at different times.",
+        "solution.reviewGuidance": "Two sets of conditions apply. The key is cancellation of the common acceleration after release. For a piecewise graph check the value, gradient and curvature at the boundary. This reasoning applies while both objects share a uniform gravitational field and air resistance is negligible.",
+        "solution.correctSolution": "Given\n- Package P is released from rest, and package Q is released from rest a time $T$ later from the same stationary platform.\n- Both packages fall in the same uniform gravitational field with negligible air resistance, and P has not reached the ground.\n\nWorking\n1. For $t<T$, only P falls, so the separation is $s=\\tfrac12gt^2$.\n   ※ Before the second object is released, separation equals the distance fallen by the first.\n2. This first relation starts at zero and curves upward with increasing gradient.\n3. At $t=T$, P has speed $gT$ while Q starts from rest; afterwards both have acceleration $g$, so relative acceleration is zero.\n   ※ Once both are released they share the same acceleration, so relative acceleration is zero.\n4. After $T$ the relative speed remains $gT$, so separation continues as a straight line tangent to the earlier curve.\n   ※ Separation and relative velocity are continuous at the boundary, so the straight section is tangent to the preceding curve.\n5. Only option A gives the required continuous quadratic-to-linear profile.\n\nVerification\n- The separation and its gradient are continuous at $T$, while the second derivative changes from $g$ to zero.\n\nOption check\n- A: matches upward-curving before $T$, then a tangent straight line.\n- B: Keeps increasing curvature after $T$ and ignores cancellation of the equal accelerations.\n- C: Uses a straight line before $T$ instead of the quadratic free-fall separation.\n- D: Makes separation constant after $T$ despite the nonzero relative speed at release.\n- E: Holds separation at zero until Q is released.\n- F: Introduces downward curvature after $T$ instead of zero relative acceleration.\n- G: Uses linear growth before $T$ and then incorrectly makes separation constant.\n- H: Uses downward curvature before $T$ and a later line inconsistent with the boundary gradient.\n\nConclusion\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Assuming quadratic growth continues after the second release.",
+        "solution.commonErrorCauses.1": "Drawing a straight line for the first object’s free fall alone.",
+        "solution.commonErrorCauses.2": "Assuming separation becomes fixed immediately after the second release.",
+        "solution.commonErrorCauses.3": "Assuming no separation before the second release.",
+        "solution.commonErrorCauses.4": "Mistaking common downward acceleration for downward curvature of the separation graph.",
+        "solution.commonErrorCauses.5": "Taking free-fall displacement as linear before release and freezing the separation afterwards.",
+        "solution.commonErrorCauses.6": "Reversing curvature before release and failing to preserve the boundary slope."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-190A5B5E2AC3-R4-V2",
+      "sourceHash": "93278699835fe2fede75ef68c2870830b6b854f49e04909c935712e74a129455",
+      "cn": {
+        "content.blocks.0.text": "某样品最初只含放射性母核素 X。X 直接衰变成放射性子核素 Y，Y 的半衰期比 X 长。",
+        "content.blocks.1.text": "哪幅图可能表示 X 和 Y 的原子核数目随时间的变化？",
+        "content.title": "某样品最初只含放射性母核素 X。X 直接衰变成放射性子核素 Y，Y 的半衰期比 X 长。",
+        "solution.correctSolution": "已知条件\n- 样品最初只含放射性母核 X。\n- X 直接衰变为放射性子核 Y，且 Y 的半衰期较长。\n\n解题步骤\n1. 初始时 X 的数量非零，Y 的数量为零。X 衰变产生 Y，母核数量必然单调减少。\n2. 子核起初逐渐积累，但 Y 也具有放射性。其产生速率逐渐降低，最终低于自身衰变速率，故 Y 的数量达到峰值后下降。\n   ※ 子核曲线由持续产生和自身衰变共同决定，必须出现竞争转折。\n3. Y 的半衰期较长，后期衰减较慢，数量可能超过迅速减少的母核。只有图 B 满足这些特征。\n\n复核\n- 所选图的初始值正确，母核数量单调减少，子核数量先增后减，后期曲线的相对位置也与半衰期关系相符。\n\n选项核对\n- B: X 减少，Y 从零增至峰值后以较慢的速率衰减。\n- A: 初始时子核数量非零。\n- C: 母核数量增加，而非单调衰减。\n- D: 没有体现放射性子核在产生速率降低后数量由增转减。\n- E: 后期曲线的相对位置与子核衰减较慢不符。\n\n结论\n因此答案为 B。",
+        "solution.commonErrorCauses.0": "让子核 Y 在初始时刻已有非零数量，违反了最初只有母核 X 的条件。"
+      },
+      "en": {
+        "solution.examFocus": "Population curves for a radioactive parent and daughter.",
+        "solution.reviewGuidance": "Check that only the parent is present initially, then identify when daughter production and decay lead to a peak. Use half-lives to compare late-time rates of decline. Examine the start, the region near the peak and the late stage separately.",
+        "solution.correctSolution": "Given\n- The sample initially contains only radioactive parent X.\n- X decays directly into radioactive daughter Y, and Y has the longer half-life.\n\nWorking\n1. At time zero X is non-zero and Y is zero; as X decays, the parent population must decrease monotonically while producing Y.\n2. The daughter initially builds up, but because Y is also radioactive its loss eventually exceeds its declining production, so Y reaches a maximum and then falls.\n   ※ The daughter curve reflects continual production and its own decay. Their competition must produce a turning point.\n3. Because Y has the longer half-life, it decays more slowly at late times and can lie above the rapidly depleted parent; only graph B satisfies all these features.\n\nVerification\n- The selected graph has the required initial values, a monotonic parent, a daughter turnover and the correct late-time half-life ordering.\n\nOption check\n- B: X decreases; Y starts at zero, rises to a maximum, then decays more slowly.\n- A: shows a non-zero daughter population at the initial time.\n- C: shows the parent population increasing rather than decaying monotonically.\n- D: does not show the radioactive daughter turning over after its production rate falls.\n- E: has a late-time ordering inconsistent with the daughter's slower decay.\n\nConclusion\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Showing nonzero Y initially despite the sample containing only parent X.",
+        "solution.commonErrorCauses.1": "Showing the parent population increasing rather than decreasing monotonically.",
+        "solution.commonErrorCauses.2": "Considering daughter production alone and ignoring its radioactivity.",
+        "solution.commonErrorCauses.3": "Ordering the late-time curves inconsistently with Y’s longer half-life."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-19763BE19FE4-R4",
+      "sourceHash": "8e8f05472a10ebe6aacf8fc91dc33cf1b7ec5eaa4cd9b34d69609eaf953a7c5c",
+      "cn": {
+        "content.blocks.0.text": "图中给出了质点 $A$ 和 $B$ 的速度–时间图像。下列哪种说法正确？",
+        "content.blocks.1.alt": "包含解题所需观测信息的物理示意图或图像。",
+        "content.options.0.text": "A 经过的路程更长",
+        "content.options.1.text": "B 经过的路程更长",
+        "content.options.2.text": "两者路程相同，A 的最大加速度更大",
+        "content.options.3.text": "两者路程相同，B 的最大速率更大",
+        "content.options.4.text": "无法比较两者的路程",
+        "content.title": "图中给出了质点 $A$ 和 $B$ 的速度–时间图像。下列哪种说法正确？",
+        "solution.correctSolution": "【题目解析】\n已知条件\n- 质点 A 和 B 的速度–时间图像为三角形。A 的速度达到 $6\\,\\mathrm{m\\,s^{-1}}$，经过 $8\\,\\mathrm{s}$ 后恢复静止。B 的速度达到 $8\\,\\mathrm{m\\,s^{-1}}$，经过 $6\\,\\mathrm{s}$ 后恢复静止。下列哪种说法正确？\n\n解题步骤\n1. 速度–时间图线下的面积表示路程。\n2. 两个三角形的面积均为 $\\tfrac12\\times8\\times6=24\\,\\mathrm{m}$。\n3. B 的峰值速率较大，为 $8\\,\\mathrm{m\\,s^{-1}}$。\n4. 根据原有单位、符号约定和物理变化趋势复核推导结果。两者路程相同，B 的最大速率更大，对应选项 D。\n\n选项核对\n- A（A 经过的路程更长）：只根据 A 较低的峰值速率选了 A，未比较图线下的面积。\n- B（B 经过的路程更长）：只根据 B 较高的峰值速率选了 B，未比较面积。\n- C（两者路程相同，A 的最大加速度更大）：面积相等，但图中并未显示 A 的最大加速度更大。\n- D（两者路程相同，B 的最大速率更大）：正确。与独立推导结果一致，满足所有题设条件。\n- E（无法比较两者的路程）：可根据两条速度–时间图线下的面积直接比较路程。\n\n结论\n因此答案为 D（两者路程相同，B 的最大速率更大）。",
+        "solution.commonErrorCauses.0": "选项 A（A 经过的路程更长）：只根据 A 较低的峰值速率选了 A，未比较图线下的面积。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.1": "选项 B（B 经过的路程更长）：只根据 B 较高的峰值速率选了 B，未比较面积。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.2": "选项 C（两者路程相同，A 的最大加速度更大）：面积相等，但图中并未显示 A 的最大加速度更大。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。",
+        "solution.commonErrorCauses.3": "选项 E（无法比较两者的路程）：可根据两条速度–时间图线下的面积直接比较路程。\n修正：把题图中的量逐一对应到方程或几何关系，并用截距、方向、边界或角度作第二次核对。"
+      },
+      "en": {
+        "solution.examFocus": "Kinematics",
+        "solution.reviewGuidance": "Set the positive direction and divide the motion into stages. Apply force, kinematics, energy or momentum relations to each stage. Check continuity of velocity, time and constraints at boundaries rather than applying one stage’s conditions throughout.",
+        "solution.correctSolution": "Solution\nGiven\n- The velocity-time graphs of particles A and B are triangles. A reaches $6\\,\\mathrm{m\\,s^{-1}}$ and returns to rest after $8\\,\\mathrm{s}$. B reaches $8\\,\\mathrm{m\\,s^{-1}}$ and returns to rest after $6\\,\\mathrm{s}$. Which statement is correct?\n\nWorking\n1. Distance is the area under a velocity-time graph.\n2. Both triangular areas are $\\tfrac12\\times8\\times6=24\\,\\mathrm{m}$.\n3. B has the larger peak speed, $8\\,\\mathrm{m\\,s^{-1}}$.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is They travel equal distances, and B has the greater maximum speed, which corresponds to option D.\n\nOption check\n- A (A travels farther): This chooses A from its lower peak speed without comparing the areas under the graphs.\n- B (B travels farther): This chooses B from its higher peak speed without comparing the areas.\n- C (They travel equal distances, and A has the greater maximum acceleration): The areas are equal, but the graph does not give A the greater maximum acceleration.\n- D (They travel equal distances, and B has the greater maximum speed): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- E (Their distances cannot be compared): The distances are comparable directly from the areas under the two velocity-time graphs.\n\nConclusion\nTherefore the answer is D (They travel equal distances, and B has the greater maximum speed).",
+        "solution.commonErrorCauses.0": "Option A (A travels farther): This chooses A from its lower peak speed without comparing the areas under the graphs.\nCorrection: Match each quantity in the diagram to an equation or geometric relationship, then check using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.1": "Option B (B travels farther): This chooses B from its higher peak speed without comparing the areas.\nCorrection: Match each quantity in the diagram to an equation or geometric relationship, then check using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.2": "Option C (They travel equal distances, and A has the greater maximum acceleration): The areas are equal, but the graph does not give A the greater maximum acceleration.\nCorrection: Match each quantity in the diagram to an equation or geometric relationship, then check using intercepts, directions, boundaries or angles.",
+        "solution.commonErrorCauses.3": "Option E (Their distances cannot be compared): The distances are comparable directly from the areas under the two velocity-time graphs.\nCorrection: Match each quantity in the diagram to an equation or geometric relationship, then check using intercepts, directions, boundaries or angles."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-213BE05F9659-R4",
+      "sourceHash": "01926a59a222bf5a96fadd676dd405191eefd85570c665fe950569c14cf62e81",
+      "cn": {
+        "content.title": "图中比较了一个静止原子核的两条衰变路径。在路径$A$和$B$中，子核的动量大小分别是多少？",
+        "content.blocks.0.text": "图中比较了一个静止原子核的两条衰变路径。在路径$A$和$B$中，子核的动量大小分别是多少？",
+        "content.blocks.1.alt": "包含解题所需观测信息的物理示意图或图像。",
+        "content.options.3.text": "$p$和$p$",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个静止的原子核有两条衰变路径。在路径$A$中，它沿相反方向发射两个动量大小均为$p$的粒子。在路径$B$中，它沿同一方向发射这两个粒子。路径 A 和 B 中子核的动量大小分别是多少？\n\n解题步骤:\n1. 路径$A$中，两个发射粒子的动量相互抵消，所以子核动量为零。\n2. 路径$B$中，发射粒子的总动量沿同一方向，大小为 2p。\n3. 因此子核的动量大小为 2p，方向相反。\n4. 根据原题的单位、正负号约定和物理变化趋势核对结果。符合要求的是“$0 \\text{ and } 2p$”，对应选项 C。\n\n选项核对:\n- A（$0 \\text{ and } 0$）：路径 B 中两个动量同向，合动量不可能为零。\n- B（$0 \\text{ and } p$）：只计入了路径 B 中两个同向动量中的一个。\n- C（$0 \\text{ and } 2p$）：正确。与独立推导的结果一致，且满足所有已知条件。\n- D（$p$和$p$）：路径 A 中动量相互抵消得到零而非 p，路径 B 中动量相加得到 2p。\n- E（$2p \\text{ and } 2p$）：路径 A 中两个动量方向相反，因此合动量大小不可能是 2p。\n\n结论:\n因此答案为 C（$0 \\text{ and } 2p$）。",
+        "solution.commonErrorCauses.0": "选项 A（$0 \\text{ and } 0$）：路径 B 中两个动量同向，合动量不可能为零。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.1": "选项 B（$0 \\text{ and } p$）：只计入了路径 B 中两个同向动量中的一个。\n修正：先按实际节点重画串并联关系，再分别核对电流、电压与等效电阻，不能只凭元件位置判断。",
+        "solution.commonErrorCauses.2": "选项 D（$p$和$p$）：路径 A 中动量相互抵消得到零而非 p，路径 B 中动量相加得到 2p。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.3": "选项 E（$2p \\text{ and } 2p$）：路径 A 中两个动量方向相反，因此合动量大小不可能是 2p。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。"
+      },
+      "en": {
+        "solution.examFocus": "Momentum",
+        "solution.reviewGuidance": "Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A nucleus at rest can decay by two routes. In route $A$ it emits two particles of momentum $p$ in opposite directions. In route $B$ it emits the same two particles in the same direction. What are the daughter-nucleus momentum magnitudes in routes A and B?\n\nSteps:\n1. In route $A$ the two emitted momenta cancel, so the daughter has zero momentum.\n2. In route $B$ the emitted momentum is 2p in one direction.\n3. The daughter therefore has momentum 2p in the opposite direction.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is $0 \\text{ and } 2p$, which corresponds to option C.\n\nChecking the options:\n- A ($0 \\text{ and } 0$): Route B has two momenta in the same direction, so its resultant cannot be zero.\n- B ($0 \\text{ and } p$): This counts only one of the two parallel momenta in route B.\n- C ($0 \\text{ and } 2p$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($p$ and $p$): Route A cancels to zero, not to p, and route B adds to 2p.\n- E ($2p \\text{ and } 2p$): Route A contains opposite momenta and therefore cannot have magnitude 2p.\n\nConclusion:\nTherefore the answer is C ($0 \\text{ and } 2p$).",
+        "solution.commonErrorCauses.0": "Option A ($0 \\text{ and } 0$): Route B has two momenta in the same direction, so its resultant cannot be zero.\nCorrection: Choose a positive direction or sign convention, write each relationship with signs, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.1": "Option B ($0 \\text{ and } p$): This counts only one of the two parallel momenta in route B.\nCorrection: Redraw the series and parallel connections using the actual junctions. Check current, voltage and equivalent resistance separately. Component positions alone are insufficient.",
+        "solution.commonErrorCauses.2": "Option D ($p$ and $p$): Route A cancels to zero, not to p, and route B adds to 2p.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.commonErrorCauses.3": "Option E ($2p \\text{ and } 2p$): Route A contains opposite momenta and therefore cannot have magnitude 2p.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-21D113F61A7E-R4",
+      "sourceHash": "0870c2275c75fbae8aae4a7da659b7921aebdf597625df0dbecec6327adf7abc",
+      "cn": {
+        "content.title": "从图中正在上升的气球上释放一块石头。取向上为正方向，忽略空气阻力，以下哪一项正确描述了石头刚释放后的速度—时间图像？",
+        "content.blocks.0.text": "从图中正在上升的气球上释放一块石头。取向上为正方向，忽略空气阻力，以下哪一项正确描述了石头刚释放后的速度—时间图像？",
+        "content.blocks.1.alt": "包含解题所需观测信息的物理示意图或图像。",
+        "content.options.0.text": "初速度为 0，斜率为 -g",
+        "content.options.1.text": "初速度为 -8.0 $\\mathrm{m\\,s^{-1}}$，斜率为 +g",
+        "content.options.2.text": "速度保持在 +8.0 $\\mathrm{m\\,s^{-1}}$",
+        "content.options.3.text": "初速度为 +8.0 $\\mathrm{m\\,s^{-1}}$，斜率为 -g",
+        "content.options.4.text": "初速度为 +8.0 $\\mathrm{m\\,s^{-1}}$，到达最高点前斜率一直为零",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 气球以 8.0 $\\mathrm{m\\,s^{-1}}$ 的速度竖直上升。从气球上释放一块石头。取向上为正方向，忽略空气阻力，哪一项正确描述了石头刚释放后的速度—时间图像？\n\n解题步骤:\n1. 释放瞬间，石头仍具有气球向上的速度。\n2. 随后重力使石头产生恒定的向下加速度。\n3. 图像的初始速度为 +8.0 $\\mathrm{m\\,s^{-1}}$，斜率为$-g$。\n4. 根据原题的单位、正负号约定和物理变化趋势核对结果。符合要求的是“初速度为 +8.0 $\\mathrm{m\\,s^{-1}}$，斜率为$-g$”，对应选项 D。\n\n选项核对:\n- A（初速度为 0，斜率为$-g$）：释放不会使石头的速度立即变为零，它仍具有气球向上的速度。\n- B（初速度为 -8.0 $\\mathrm{m\\,s^{-1}}$，斜率为$+g$）：初速度和重力加速度的方向都写反了。\n- C（速度保持在 +8.0 $\\mathrm{m\\,s^{-1}}$）：释放后重力会改变石头的速度，速度不可能保持在 8.0 m/s。\n- D（初速度为 +8.0 $\\mathrm{m\\,s^{-1}}$，斜率为$-g$）：正确。与独立推导的结果一致，且满足所有已知条件。\n- E（初速度为 +8.0 $\\mathrm{m\\,s^{-1}}$，到达最高点前斜率一直为零）：到达最高点之前加速度就已经是$-g$，不会一直为零。\n\n结论:\n因此答案为 D（初速度为 +8.0 $\\mathrm{m\\,s^{-1}}$，斜率为$-g$）。",
+        "solution.commonErrorCauses.0": "选项 A（初速度为 0，斜率为$-g$）：释放不会使石头的速度立即变为零，它仍具有气球向上的速度。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.1": "选项 B（初速度为 -8.0 $\\mathrm{m\\,s^{-1}}$，斜率为$+g$）：初速度和重力加速度的方向都写反了。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.2": "选项 C（速度保持在 +8.0 $\\mathrm{m\\,s^{-1}}$）：释放后重力会改变石头的速度，速度不可能保持在 8.0 m/s。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.3": "选项 E（初速度为 +8.0 $\\mathrm{m\\,s^{-1}}$，到达最高点前斜率一直为零）：到达最高点之前加速度就已经是$-g$，不会一直为零。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。"
+      },
+      "en": {
+        "solution.examFocus": "Kinematics",
+        "solution.reviewGuidance": "Choose a positive direction and divide the motion into stages. Apply the appropriate force, kinematic, energy or momentum relation to each stage. Check continuity of velocity, time and constraints at each transition. Do not apply one stage's conditions to the entire motion.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A balloon rises vertically at 8.0 $\\mathrm{m\\,s^{-1}}$. A stone is released from it. Which velocity-time description is correct immediately after release, taking upward as positive and neglecting air resistance?\n\nSteps:\n1. At release the stone retains the balloon's upward velocity.\n2. Gravity then gives constant downward acceleration.\n3. Its graph starts at +8.0 $\\mathrm{m\\,s^{-1}}$ with gradient $-g$.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is It starts at +8.0 $\\mathrm{m\\,s^{-1}}$ and has gradient $-g$, which corresponds to option D.\n\nChecking the options:\n- A (It starts at 0 and has gradient $-g$): Release does not reset the stone's velocity to zero; it retains the balloon's upward velocity.\n- B (It starts at -8.0 $\\mathrm{m\\,s^{-1}}$ and has gradient $+g$): Both the inherited velocity and gravitational acceleration directions are reversed.\n- C (It remains at +8.0 $\\mathrm{m\\,s^{-1}}$): After release gravity changes the velocity; it cannot remain constant at 8.0 m/s.\n- D (It starts at +8.0 $\\mathrm{m\\,s^{-1}}$ and has gradient $-g$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- E (It starts at +8.0 $\\mathrm{m\\,s^{-1}}$ and has zero gradient until its highest point): Acceleration is already $-g$ before the highest point, not zero until that point.\n\nConclusion:\nTherefore the answer is D (It starts at +8.0 $\\mathrm{m\\,s^{-1}}$ and has gradient $-g$).",
+        "solution.commonErrorCauses.0": "Option A (It starts at 0 and has gradient $-g$): Release does not reset the stone's velocity to zero; it retains the balloon's upward velocity.\nCorrection: Choose a positive direction and divide the motion into stages. Apply the appropriate force, kinematic, energy or momentum relation to each stage. Check continuity of velocity, time and constraints at each transition. Do not apply one stage's conditions to the entire motion.",
+        "solution.commonErrorCauses.1": "Option B (It starts at -8.0 $\\mathrm{m\\,s^{-1}}$ and has gradient $+g$): Both the inherited velocity and gravitational acceleration directions are reversed.\nCorrection: Choose a positive direction or sign convention, write each relationship with signs, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.2": "Option C (It remains at +8.0 $\\mathrm{m\\,s^{-1}}$): After release gravity changes the velocity; it cannot remain constant at 8.0 m/s.\nCorrection: Choose a positive direction and divide the motion into stages. Apply the appropriate force, kinematic, energy or momentum relation to each stage. Check continuity of velocity, time and constraints at each transition. Do not apply one stage's conditions to the entire motion.",
+        "solution.commonErrorCauses.3": "Option E (It starts at +8.0 $\\mathrm{m\\,s^{-1}}$ and has zero gradient until its highest point): Acceleration is already $-g$ before the highest point, not zero until that point.\nCorrection: Choose a positive direction and divide the motion into stages. Apply the appropriate force, kinematic, energy or momentum relation to each stage. Check continuity of velocity, time and constraints at each transition. Do not apply one stage's conditions to the entire motion."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-256BB6EAE8BC-R4",
+      "sourceHash": "35a930603579e23e90676385124aaf2cf10f7ae03cbaf3eb10f02a340cadda34",
+      "cn": {
+        "content.title": "图示的衰变序列中，哪个箭头所表示的过程不可能发生？",
+        "content.blocks.0.text": "图示的衰变序列中，哪个箭头所表示的过程不可能发生？",
+        "content.blocks.1.alt": "包含解题所需观测信息的物理示意图或图像。",
+        "content.options.0.text": "仅 α 衰变箭头",
+        "content.options.1.text": "两个箭头都不可能",
+        "content.options.2.text": "两个箭头都可能",
+        "content.options.3.text": "答案取决于半衰期",
+        "content.options.4.text": "仅 β⁻ 衰变箭头",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 某衰变示意图显示，$226/88$ R 发射一个 α 粒子形成$222/86$ S，随后经 β⁻ 衰变形成$222/85$ T。图中哪个箭头所表示的过程不可能发生？\n\n解题步骤:\n1. α 衰变使 A 减少 4、Z 减少 2，图示正确。\n2. β⁻ 衰变应使 Z 从 86 增至 87，而非减至 85。\n3. 只有 β⁻ 衰变箭头表示的过程不可能发生。\n4. 根据原题的单位、正负号约定和物理变化趋势核对结果。符合要求的是“仅 β⁻ 衰变箭头”，对应选项 E。\n\n选项核对:\n- A（仅 α 衰变箭头）：α 衰变箭头符合质量数变化 4、质子数变化 2 的规律。\n- B（两个箭头都不可能）：在排除错误的 β⁻ 衰变箭头时，也误排除了正确的 α 衰变箭头。\n- C（两个箭头都可能）：接受了不符合质量数不变、质子数增加一这一规律的 β⁻ 衰变箭头。\n- D（答案取决于半衰期）：半衰期影响衰变的时间，不决定核子数和电荷数的变化是否可能。\n- E（仅 β⁻ 衰变箭头）：正确。与独立推导的结果一致，且满足所有已知条件。\n\n结论:\n因此答案为 E（仅 β⁻ 衰变箭头）。",
+        "solution.commonErrorCauses.0": "选项 A（仅 α 衰变箭头）：α 衰变箭头符合质量数变化 4、质子数变化 2 的规律。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.1": "选项 B（两个箭头都不可能）：在排除错误的 β⁻ 衰变箭头时，也误排除了正确的 α 衰变箭头。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.2": "选项 C（两个箭头都可能）：接受了不符合质量数不变、质子数增加一这一规律的 β⁻ 衰变箭头。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.3": "选项 D（答案取决于半衰期）：半衰期影响衰变的时间，不决定核子数和电荷数的变化是否可能。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。"
+      },
+      "en": {
+        "solution.examFocus": "Radioactive decay",
+        "solution.reviewGuidance": "Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A proposed decay diagram shows $226/88$ R emitting an alpha particle to form $222/86$ S, followed by beta-minus emission to form $222/85$ T. Which arrow is impossible as drawn?\n\nSteps:\n1. Alpha decay correctly changes A by -4 and Z by -2.\n2. Beta-minus decay should increase Z from 86 to 87, not decrease it to 85.\n3. Only the beta-minus arrow is impossible.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is Only the beta-minus arrow, which corresponds to option E.\n\nChecking the options:\n- A (Only the alpha arrow): The alpha arrow is consistent with a change of four in mass number and two in proton number.\n- B (Both arrows): This incorrectly rejects the valid alpha arrow as well as the invalid beta-minus arrow.\n- C (Neither arrow): This accepts a beta-minus arrow that fails to keep mass number fixed and raise proton number by one.\n- D (The answer depends on half-life): Half-life affects timing, not whether the nucleon and charge changes are possible.\n- E (Only the beta-minus arrow): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion:\nTherefore the answer is E (Only the beta-minus arrow).",
+        "solution.commonErrorCauses.0": "Option A (Only the alpha arrow): The alpha arrow is consistent with a change of four in mass number and two in proton number.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.commonErrorCauses.1": "Option B (Both arrows): This incorrectly rejects the valid alpha arrow as well as the invalid beta-minus arrow.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.commonErrorCauses.2": "Option C (Neither arrow): This accepts a beta-minus arrow that fails to keep mass number fixed and raise proton number by one.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.commonErrorCauses.3": "Option D (The answer depends on half-life): Half-life affects timing, not whether the nucleon and charge changes are possible.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-4024F77655B6-R4-V2",
+      "sourceHash": "3495deebf87e4839ef54ce252e19c2817214578ff193d03172c402e3fd83929e",
+      "cn": {
+        "content.title": "γ 射线探测器 A 和 B 位于同一直线上，分居中点两侧且距中点相等。两者之间靠近 A 的一侧发生了一次爆发。信号到达 A 比到达 B 早\\(0.80\\,\\mathrm{ns}\\)。",
+        "content.blocks.0.text": "γ 射线探测器 A 和 B 位于同一直线上，分居中点两侧且距中点相等。两者之间靠近 A 的一侧发生了一次爆发。信号到达 A 比到达 B 早\\(0.80\\,\\mathrm{ns}\\)。",
+        "content.blocks.1.text": "取 γ 射线的传播速度为\\(3.0\\times10^8\\,\\mathrm{m\\,s^{-1}}\\)。爆发点距中点多远？",
+        "solution.correctSolution": "已知条件:\n- 两个探测器到中点的距离相等，爆发点位于两者之间靠近 A 的一侧。\n- γ 射线信号到达探测器 A 比到达探测器 B 早$0.80\\,\\mathrm{ns}$。\n- γ 射线的传播速度为$3.0\\times10^8\\,\\mathrm{m\\,s^{-1}}$。\n\n解题步骤:\n1. 将时间差换算成秒，再换算成路程差，得到$\\Delta \\ell=c\\Delta t=(3.0\\times10^8)(0.80\\times10^{-9})=0.24\\,\\mathrm{m}$。\n   ※ 纳秒要先换成秒，算出的量是两条路径之差。\n2. 设每个探测器到中点的距离为$L$，爆发点从中点向 A 偏移$x$。两段路程分别为$L-x$和$L+x$，所以$(L+x)-(L-x)=2x=0.24\\,\\mathrm{m}$。\n   ※ 源向一侧移动 $x$ 时，一条路缩短 $x$、另一条路增长 $x$，总差为 $2x$。\n3. 将路程差减半并换算单位，得到$x=0.12\\,\\mathrm{m}=12\\,\\mathrm{cm}$。\n4. 向 A 偏移会缩短到 A 的路程并延长到 B 的路程，所以信号先到达 A 与计算结果相符。\n\n验证：\n- 代入$x=0.12\\,\\mathrm{m}$，得到路程差$2x=0.24\\,\\mathrm{m}$，因此时间差为$0.24/(3.0\\times10^8)=0.80\\times10^{-9}\\,\\mathrm{s}$。\n- 算出的距离$12\\,\\mathrm{cm}$只出现在选项 D 中。\n\n选项核对:\n- D: 与向探测器 A 偏移$x=12\\,\\mathrm{cm}$相符。\n- A: 认为同时发射就一定同时到达，将路程差取为零，因此得到$x=0\\,\\mathrm{cm}$。\n- B: 保留正确数值$0.12$，却直接把米改写成厘米，得到$0.12\\,\\mathrm{cm}$。\n- C: 将一纳秒写成$10^{-10}\\,\\mathrm{s}$而非$10^{-9}\\,\\mathrm{s}$，得到$\\Delta \\ell=0.024\\,\\mathrm{m}$和$x=1.2\\,\\mathrm{cm}$。\n- E: 把全部路程差$c\\Delta t=0.24\\,\\mathrm{m}$当作偏移距离，因此得到$24\\,\\mathrm{cm}$。\n- F: 把路程差$0.24\\,\\mathrm{m}$加倍而非减半，得到$0.48\\,\\mathrm{m}=48\\,\\mathrm{cm}$。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Electromagnetic wave arrival delays, symmetric path differences and nanosecond conversions",
+        "solution.reviewGuidance": "The delay gives the path difference, not the source displacement from the midpoint. Symmetry makes the path difference twice the displacement. For symmetric receivers, calculate $c\\Delta t$ first and account for the changes in both paths to obtain the factor of two. Use $x=c\\Delta t/2$ directly only after confirming the delay is between the two arrivals. This requires symmetric receivers and a single emission event. For an asymmetric layout write each path separately.",
+        "solution.correctSolution": "Given:\n- The detectors are equidistant from their midpoint, and the burst lies between them on the side towards detector A.\n- The gamma-ray signal reaches detector A $0.80\\,\\mathrm{ns}$ before it reaches detector B.\n- The gamma-ray speed is $3.0\\times10^8\\,\\mathrm{m\\,s^{-1}}$.\n\nSteps:\n1. Convert the delay to seconds and then to a path-length difference: $\\Delta \\ell=c\\Delta t=(3.0\\times10^8)(0.80\\times10^{-9})=0.24\\,\\mathrm{m}$.\n   ※ Convert nanoseconds to seconds first. The result of the calculation is the difference between the two paths.\n2. Let each detector be distance $L$ from the midpoint and let the burst displacement towards A be $x$. The two path lengths are $L-x$ and $L+x$, so $(L+x)-(L-x)=2x=0.24\\,\\mathrm{m}$.\n   ※ When the source moves $x$ towards one side, one path shortens by $x$ and the other lengthens by $x$, giving a total difference of $2x$.\n3. Halve the path difference and convert the unit: $x=0.12\\,\\mathrm{m}=12\\,\\mathrm{cm}$.\n4. A positive displacement towards A shortens the path to A and lengthens the path to B, so the earlier arrival at A is consistent with the calculated magnitude.\n\nVerification:\n- Substituting $x=0.12\\,\\mathrm{m}$ gives a path difference $2x=0.24\\,\\mathrm{m}$ and hence a delay $0.24/(3.0\\times10^8)=0.80\\times10^{-9}\\,\\mathrm{s}$.\n- The calculated distance $12\\,\\mathrm{cm}$ appears only in option D.\n\nChecking the options:\n- D: matches $x=12\\,\\mathrm{cm}$ towards detector A.\n- A: assumes that simultaneous emission forces simultaneous arrival, sets the path difference to zero and therefore gives $x=0\\,\\mathrm{cm}$.\n- B: keeps the correct numerical value $0.12$ but relabels metres as centimetres, producing $0.12\\,\\mathrm{cm}$.\n- C: uses $10^{-10}\\,\\mathrm{s}$ instead of $10^{-9}\\,\\mathrm{s}$ for a nanosecond, giving $\\Delta \\ell=0.024\\,\\mathrm{m}$ and $x=1.2\\,\\mathrm{cm}$.\n- E: uses the full path difference $c\\Delta t=0.24\\,\\mathrm{m}$ as the displacement and therefore reports $24\\,\\mathrm{cm}$.\n- F: doubles the $0.24\\,\\mathrm{m}$ path difference instead of halving it, producing $0.48\\,\\mathrm{m}=48\\,\\mathrm{cm}$.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Confusing simultaneous emission with simultaneous arrival ignores the given non-zero delay and sets the displacement to zero.",
+        "solution.commonErrorCauses.1": "After obtaining the correct value $0.12$, metres were relabelled as centimetres without multiplying by $100$.",
+        "solution.commonErrorCauses.2": "Taking a nanosecond as $10^{-10}\\,\\mathrm{s}$ reduces both the path difference and the displacement by a factor of ten.",
+        "solution.commonErrorCauses.3": "Using the full path difference $c\\Delta t$ as the displacement from the midpoint misses the factor of two due to symmetry.",
+        "solution.commonErrorCauses.4": "Multiplying the path difference by two instead of dividing by two overestimates the displacement from the midpoint."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-432482543A35-R4",
+      "sourceHash": "898871f6e1a88217c1a8ed30c7fed1e30e22e81f6440aafed966ebc67834058a",
+      "cn": {
+        "content.title": "某粒子的加速度为$a=-2x$（当$x<1\\,\\mathrm{m}$时）和$a=-2\\,\\mathrm{m\\,s^{-2}}$（当$x\\ge1\\,\\mathrm{m}$时）。",
+        "content.blocks.0.text": "某粒子的加速度为$a=-2x$（当$x<1\\,\\mathrm{m}$时）和$a=-2\\,\\mathrm{m\\,s^{-2}}$（当$x\\ge1\\,\\mathrm{m}$时）。",
+        "content.blocks.1.text": "在$x=1\\,\\mathrm{m}$处，下列哪种说法正确？",
+        "content.options.0.text": "加速度不连续",
+        "content.options.1.text": "速度一定为零",
+        "content.options.2.text": "粒子一定改变运动方向",
+        "content.options.3.text": "加速度连续，但它相对于$x$的斜率发生变化",
+        "content.options.4.text": "力为零",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 某粒子的加速度为$a=-2x$（当$x<1\\,\\mathrm{m}$时）和$a=-2\\,\\mathrm{m\\,s^{-2}}$（当$x\\ge1\\,\\mathrm{m}$时）。在$x=1\\,\\mathrm{m}$处，下列哪种说法正确？\n\n解题步骤:\n1. 从左侧看，$a\\rightarrow-2\\,\\mathrm{m\\,s^{-2}}$（当$x\\rightarrow1$时）。\n2. 从右侧看，$a=-2\\,\\mathrm{m\\,s^{-2}}$，因此加速度连续。\n3. 它相对于$x$的斜率从$-2$变为$0$。\n4. 根据原题的单位、正负号约定和物理变化趋势核对结果。符合要求的是“加速度连续，但它相对于$x$的斜率发生变化”，对应选项 D。\n\n选项核对:\n- A（加速度不连续）：在$x=1$处，左极限为$-2$，与右侧的值完全相同。\n- B（速度一定为零）：知道某一位置的加速度，并不能断定该处的速度为零。\n- C（粒子一定改变运动方向）：仅凭加速度为负，不能证明运动方向会立即反转。\n- D（加速度连续，但它相对于$x$的斜率发生变化）：正确。与独立推导的结果一致，且满足所有已知条件。\n- E（力为零）：质量非零时，加速度$-2$对应的力不为零。\n\n结论:\n因此答案为 D（加速度连续，但它相对于$x$的斜率发生变化）。",
+        "solution.commonErrorCauses.0": "选项 A（加速度不连续）：在$x=1$处，左极限为$-2$，与右侧的值完全相同。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.1": "选项 B（速度一定为零）：知道某一位置的加速度，并不能断定该处的速度为零。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.2": "选项 C（粒子一定改变运动方向）：仅凭加速度为负，不能证明运动方向会立即反转。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.3": "选项 E（力为零）：质量非零时，加速度$-2$对应的力不为零。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。"
+      },
+      "en": {
+        "solution.examFocus": "Newton’s laws",
+        "solution.reviewGuidance": "Choose a positive direction and divide the motion into stages. Apply the appropriate force, kinematic, energy or momentum relation to each stage. Check continuity of velocity, time and constraints at each transition. Do not apply one stage's conditions to the entire motion.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A particle has acceleration $a=-2x$ for $x<1\\,\\mathrm{m}$ and $a=-2\\,\\mathrm{m\\,s^{-2}}$ for $x\\ge1\\,\\mathrm{m}$. Which statement is correct at $x=1\\,\\mathrm{m}$?\n\nSteps:\n1. From the left, $a\\rightarrow-2\\,\\mathrm{m\\,s^{-2}}$ as $x\\rightarrow1$.\n2. From the right, $a=-2\\,\\mathrm{m\\,s^{-2}}$, so the acceleration is continuous.\n3. Its gradient with respect to $x$ changes from $-2$ to $0$.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is Acceleration is continuous but its gradient with respect to $x$ changes, which corresponds to option D.\n\nChecking the options:\n- A (Acceleration is discontinuous): The left-hand limit at $x=1$ is $-2$, exactly matching the right-hand value.\n- B (Velocity must be zero): Knowing acceleration at one position does not force the velocity there to be zero.\n- C (The particle must reverse direction): Negative acceleration alone does not prove an immediate reversal of direction.\n- D (Acceleration is continuous but its gradient with respect to $x$ changes): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- E (The force is zero): With non-zero mass, acceleration $-2$ corresponds to a non-zero force.\n\nConclusion:\nTherefore the answer is D (Acceleration is continuous but its gradient with respect to $x$ changes).",
+        "solution.commonErrorCauses.0": "Option A (Acceleration is discontinuous): The left-hand limit at $x=1$ is $-2$, exactly matching the right-hand value.\nCorrection: Choose a positive direction and divide the motion into stages. Apply the appropriate force, kinematic, energy or momentum relation to each stage. Check continuity of velocity, time and constraints at each transition. Do not apply one stage's conditions to the entire motion.",
+        "solution.commonErrorCauses.1": "Option B (Velocity must be zero): Knowing acceleration at one position does not force the velocity there to be zero.\nCorrection: Choose a positive direction and divide the motion into stages. Apply the appropriate force, kinematic, energy or momentum relation to each stage. Check continuity of velocity, time and constraints at each transition. Do not apply one stage's conditions to the entire motion.",
+        "solution.commonErrorCauses.2": "Option C (The particle must reverse direction): Negative acceleration alone does not prove an immediate reversal of direction.\nCorrection: Choose a positive direction or sign convention, write each relationship with signs, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.3": "Option E (The force is zero): With non-zero mass, acceleration $-2$ corresponds to a non-zero force.\nCorrection: Choose a positive direction and divide the motion into stages. Apply the appropriate force, kinematic, energy or momentum relation to each stage. Check continuity of velocity, time and constraints at each transition. Do not apply one stage's conditions to the entire motion."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-46340DB46CC9-R4",
+      "sourceHash": "0d9a4c6ff16fc6c16cca22fd516168ae2f9f9920782e0dba74c4b08929346a02",
+      "cn": {
+        "content.title": "探测器记录的本底计数率为$20\\,\\mathrm{counts\\,min^{-1}}$。更换放射源后，测得计数率为$180\\,\\mathrm{counts\\,min^{-1}}$，经过$6\\,\\mathrm{min}$后降至$40\\,\\mathrm{counts\\,min^{-1}}$。",
+        "content.blocks.0.text": "探测器记录的本底计数率为$20\\,\\mathrm{counts\\,min^{-1}}$。更换放射源后，测得计数率为$180\\,\\mathrm{counts\\,min^{-1}}$，经过$6\\,\\mathrm{min}$后降至$40\\,\\mathrm{counts\\,min^{-1}}$。",
+        "content.blocks.1.text": "新放射源的半衰期是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 探测器记录的本底计数率为$20\\,\\mathrm{counts\\,min^{-1}}$。更换放射源后，测得计数率为$180\\,\\mathrm{counts\\,min^{-1}}$，经过$6\\,\\mathrm{min}$后降至$40\\,\\mathrm{counts\\,min^{-1}}$。新放射源的半衰期是多少？\n\n解题步骤:\n1. 扣除本底后，修正的计数率分别为每分钟 160 次和 20 次。\n2. 活度降至原来的 1/8，对应三个半衰期。\n3. 三个半衰期共 6 分钟，因此一个半衰期为 2 分钟。\n4. 根据原题的单位、正负号约定和物理变化趋势核对结果。符合要求的是“$2\\,\\mathrm{min}$”，对应选项 A。\n\n选项核对:\n- A（$2\\,\\mathrm{min}$）：正确。与独立推导的结果一致，且满足所有已知条件。\n- B（$1\\,\\mathrm{min}$）：若半衰期为 1 分钟，计数率会减半六次，远低于修正后的末计数率 20。\n- C（$3\\,\\mathrm{min}$）：若半衰期为 3 分钟，计数率只减半两次，最终为 40 而非 20。\n- D（$4\\,\\mathrm{min}$）：半衰期为 4 分钟时，6 分钟内不会恰好减半三次。\n- E（$6\\,\\mathrm{min}$）：若半衰期为 6 分钟，计数率只减半一次，最终为 80 而非 20。\n\n结论:\n因此答案为 A（$2\\,\\mathrm{min}$）。",
+        "solution.commonErrorCauses.0": "选项 B（$1\\,\\mathrm{min}$）：若半衰期为 1 分钟，计数率会减半六次，远低于修正后的末计数率 20。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.1": "选项 C（$3\\,\\mathrm{min}$）：若半衰期为 3 分钟，计数率只减半两次，最终为 40 而非 20。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.2": "选项 D（$4\\,\\mathrm{min}$）：半衰期为 4 分钟时，6 分钟内不会恰好减半三次。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.3": "选项 E（$6\\,\\mathrm{min}$）：若半衰期为 6 分钟，计数率只减半一次，最终为 80 而非 20。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。"
+      },
+      "en": {
+        "solution.examFocus": "Half-life",
+        "solution.reviewGuidance": "Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A detector records a background count rate of $20\\,\\mathrm{counts\\,min^{-1}}$. After a source is replaced, the measured rate is $180\\,\\mathrm{counts\\,min^{-1}}$; $6\\,\\mathrm{min}$ later it is $40\\,\\mathrm{counts\\,min^{-1}}$. What is the half-life of the new source?\n\nSteps:\n1. Subtract background: the corrected rates are 160 and 20 counts/min.\n2. The activity has fallen by a factor of 8, which is three half-lives.\n3. Three half-lives take 6 minutes, so one half-life is 2 minutes.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is $2\\,\\mathrm{min}$, which corresponds to option A.\n\nChecking the options:\n- A ($2\\,\\mathrm{min}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- B ($1\\,\\mathrm{min}$): A one-minute half-life would produce six halvings, far below the corrected final rate of 20.\n- C ($3\\,\\mathrm{min}$): A three-minute half-life gives only two halvings, ending at 40 rather than 20.\n- D ($4\\,\\mathrm{min}$): A four-minute half-life does not produce an integer three-halving fall over six minutes.\n- E ($6\\,\\mathrm{min}$): A six-minute half-life gives one halving, ending at 80 rather than 20.\n\nConclusion:\nTherefore the answer is A ($2\\,\\mathrm{min}$).",
+        "solution.commonErrorCauses.0": "Option B ($1\\,\\mathrm{min}$): A one-minute half-life would produce six halvings, far below the corrected final rate of 20.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.commonErrorCauses.1": "Option C ($3\\,\\mathrm{min}$): A three-minute half-life gives only two halvings, ending at 40 rather than 20.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.commonErrorCauses.2": "Option D ($4\\,\\mathrm{min}$): A four-minute half-life does not produce an integer three-halving fall over six minutes.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.commonErrorCauses.3": "Option E ($6\\,\\mathrm{min}$): A six-minute half-life gives one halving, ending at 80 rather than 20.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-494308B27FFB-R4",
+      "sourceHash": "fe612674175743c32ccb77d3d2e622bcc5e1f6b7e2bb5e9c35a06832d9664ece",
+      "cn": {
+        "content.title": "电梯以$v$的速率上升，随后以大小为 a 的加速度匀减速至停止。刚开始减速时，从距电梯地板高度为 h 的天花板上释放一个物体。",
+        "content.blocks.0.text": "电梯以$v$的速率上升，随后以大小为 a 的加速度匀减速至停止。刚开始减速时，从距电梯地板高度为 h 的天花板上释放一个物体。",
+        "content.blocks.1.text": "满足哪个条件能确保物体在电梯停止前落到地板上？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 电梯以$v$的速率上升，随后以大小为 a 的加速度匀减速至停止。刚开始减速时，从距电梯地板高度为 h 的天花板上释放一个物体。满足哪个条件能确保物体在电梯停止前落到地板上？\n\n解题步骤:\n1. 相对于电梯，释放的物体以$g-a$的加速度向下运动。\n2. 电梯经过$t=v/a$后停止。\n3. 届时相对下落距离为$\\tfrac12(g-a)(v/a)^2$，因此当$h<\\tfrac12(g-a)(v/a)^2$时，物体会先落到地板上。\n4. 根据原题的单位、正负号约定和物理变化趋势核对结果。符合要求的是“$h < (g-a)v^{2}/(2a^{2})$”，对应选项 B。\n\n选项核对:\n- A（$h < gv^{2}/(2a^{2})$）：用了 g，正确的相对加速度为 g-a。\n- B（$h < (g-a)v^{2}/(2a^{2})$）：正确。与独立推导的结果一致，且满足所有已知条件。\n- C（$h < (g+a)v^{2}/(2a^{2})$）：在电梯参考系中比较物体和地板的运动时，误加了电梯的加速度。\n- D（$h < av^{2}/(2g^{2})$）：用无关的时间尺度 v/g 替代了电梯的停止时间 v/a。\n- E（$h < v^{2}/(2g)$）：这是自由粒子的停止距离，忽略了电梯的停止时间和地板的运动。\n\n结论:\n因此答案为 B（$h < (g-a)v^{2}/(2a^{2})$）。",
+        "solution.commonErrorCauses.0": "选项 A（$h < gv^{2}/(2a^{2})$）：用了 g，正确的相对加速度为 g-a。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.1": "选项 C（$h < (g+a)v^{2}/(2a^{2})$）：在电梯参考系中比较物体和地板的运动时，误加了电梯的加速度。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.2": "选项 D（$h < av^{2}/(2g^{2})$）：用无关的时间尺度 v/g 替代了电梯的停止时间 v/a。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。",
+        "solution.commonErrorCauses.3": "选项 E（$h < v^{2}/(2g)$）：这是自由粒子的停止距离，忽略了电梯的停止时间和地板的运动。\n修正：先选定正方向并把运动分段，再对每一段使用受力、运动学、能量或动量关系。阶段交界处检查速度、时间和约束是否连续，不能把一个阶段的条件带到全部过程。"
+      },
+      "en": {
+        "solution.examFocus": "Kinematics",
+        "solution.reviewGuidance": "Choose a positive direction and divide the motion into stages. Apply the appropriate force, kinematic, energy or momentum relation to each stage. Check continuity of velocity, time and constraints at each transition. Do not apply one stage's conditions to the entire motion.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A lift moves upward at speed $v$ and then decelerates uniformly at magnitude a until it stops. At the start of deceleration an object is released from the ceiling, height h above the floor. Which condition ensures that it reaches the floor before the lift stops?\n\nSteps:\n1. Relative to the lift, the released object accelerates downward at $g-a$.\n2. The lift stops after $t=v/a$.\n3. By then the relative fall is $\\tfrac12(g-a)(v/a)^2$, so the object reaches the floor first when $h<\\tfrac12(g-a)(v/a)^2$.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is $h < (g-a)v^{2}/(2a^{2})$, which corresponds to option B.\n\nChecking the options:\n- A ($h < gv^{2}/(2a^{2})$): This uses g rather than the relative acceleration g-a.\n- B ($h < (g-a)v^{2}/(2a^{2})$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- C ($h < (g+a)v^{2}/(2a^{2})$): This adds the lift acceleration although both object and floor are being compared in the lift frame.\n- D ($h < av^{2}/(2g^{2})$): This replaces the lift stopping time v/a with an unrelated time scale v/g.\n- E ($h < v^{2}/(2g)$): This is a free-particle stopping distance and ignores the lift's stopping time and moving floor.\n\nConclusion:\nTherefore the answer is B ($h < (g-a)v^{2}/(2a^{2})$).",
+        "solution.commonErrorCauses.0": "Option A ($h < gv^{2}/(2a^{2})$): This uses g rather than the relative acceleration g-a.\nCorrection: Choose a positive direction and divide the motion into stages. Apply the appropriate force, kinematic, energy or momentum relation to each stage. Check continuity of velocity, time and constraints at each transition. Do not apply one stage's conditions to the entire motion.",
+        "solution.commonErrorCauses.1": "Option C ($h < (g+a)v^{2}/(2a^{2})$): This adds the lift acceleration although both object and floor are being compared in the lift frame.\nCorrection: Choose a positive direction and divide the motion into stages. Apply the appropriate force, kinematic, energy or momentum relation to each stage. Check continuity of velocity, time and constraints at each transition. Do not apply one stage's conditions to the entire motion.",
+        "solution.commonErrorCauses.2": "Option D ($h < av^{2}/(2g^{2})$): This replaces the lift stopping time v/a with an unrelated time scale v/g.\nCorrection: Choose a positive direction and divide the motion into stages. Apply the appropriate force, kinematic, energy or momentum relation to each stage. Check continuity of velocity, time and constraints at each transition. Do not apply one stage's conditions to the entire motion.",
+        "solution.commonErrorCauses.3": "Option E ($h < v^{2}/(2g)$): This is a free-particle stopping distance and ignores the lift's stopping time and moving floor.\nCorrection: Choose a positive direction and divide the motion into stages. Apply the appropriate force, kinematic, energy or momentum relation to each stage. Check continuity of velocity, time and constraints at each transition. Do not apply one stage's conditions to the entire motion."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-4B9254F8226B-R4-V2",
+      "sourceHash": "f9a1a50901e3e737419111ba363fe01da08ec3208b529e9d4019b7a8c4acccbd",
+      "cn": {
+        "content.title": "某球形试验物体的热辐射功率可表示为\\(P=cR^2T^4\\)，其中\\(c\\)是常量，\\(R\\)是半径，\\(T\\)是表面的绝对温度。",
+        "content.blocks.0.text": "某球形试验物体的热辐射功率可表示为\\(P=cR^2T^4\\)，其中\\(c\\)是常量，\\(R\\)是半径，\\(T\\)是表面的绝对温度。",
+        "content.blocks.1.text": "物体最初的辐射功率为\\(1.44\\times10^2\\,\\mathrm{W}\\)。随后半径变为原来的三倍，表面绝对温度降为原来的一半。",
+        "content.blocks.2.text": "新的辐射功率是多少？",
+        "solution.correctSolution": "已知条件:\n- 题给关系式为$P=cR^2T^4$，变化前后常量$c$相同。\n- 初始功率为$1.44\\times10^2\\,\\mathrm{W}$，半径变为三倍，绝对温度减半。\n\n解题步骤:\n1. 写出比值$P_2/P_1=(R_2/R_1)^2(T_2/T_1)^4=3^2(1/2)^4$。\n   ※ 半径配平方、绝对温度配四次方，两个指数不能互换。\n2. 半径对应的倍数为$3^2=9$。\n3. 温度对应的倍数为$(1/2)^4=1/16$。\n   ※ 温度减半后应写成 $(1/2)^4$，结果必须小于 1。\n4. 将初始功率乘以总倍数，得到$P_2=(1.44\\times10^2)(9/16)=8.10\\times10^1\\,\\mathrm{W}$，对应选项 F。\n\n验证：\n- 总倍数为$9/16$，且$(9/16)(144)=81$，与所列功率相符。\n- 只有选项 F 等于$8.10\\times10^1\\,\\mathrm{W}$。\n\n选项核对:\n- F: 与$8.10\\times10^1\\,\\mathrm{W}$一致。\n- A: 按一次方计算半径的影响，并漏掉温度的四次方因子，得到$4.32\\times10^2\\,\\mathrm{W}$。\n- B: 将温度比取平方而非四次方，得到$3.24\\times10^2\\,\\mathrm{W}$。\n- C: 保留温度因子，却将半径因子取了倒数，得到$1.00\\,\\mathrm{W}$。\n- D: 半径比已经平方，却又重复计入半径增大的影响，得到$7.29\\times10^2\\,\\mathrm{W}$。\n- E: 把温度减半对应的因子取了倒数，得到$2.0736\\times10^4\\,\\mathrm{W}$。\n- G: 交换了两个指数，计算$3^4(1/2)^2$，得到$2.916\\times10^3\\,\\mathrm{W}$。\n- H: 把题给幂次用在科学计数法的指数上，得到$1.44\\times10^8\\,\\mathrm{W}$。\n\n结论:\n因此答案为 F。"
+      },
+      "en": {
+        "solution.examFocus": "Scaling two variables in a given power law for thermal radiation",
+        "solution.reviewGuidance": "Form the ratio of new to original power, then evaluate the radius squared and temperature to the fourth power separately. For a given power law, divide each new value by the old one and multiply the resulting factors. Use each exponent exactly once.",
+        "solution.correctSolution": "Given:\n- The supplied relation is $P=cR^2T^4$, with the same constant $c$ before and after the changes.\n- The initial power is $1.44\\times10^2\\,\\mathrm{W}$, the radius is tripled and the absolute temperature is halved.\n\nSteps:\n1. Form the ratio $P_2/P_1=(R_2/R_1)^2(T_2/T_1)^4=3^2(1/2)^4$.\n   ※ Square the radius ratio and raise the absolute temperature ratio to the fourth power. Do not interchange the exponents.\n2. The radius factor is $3^2=9$.\n3. The temperature factor is $(1/2)^4=1/16$.\n   ※ When temperature halves, write the factor as $(1/2)^4$. It must be less than 1.\n4. Apply the combined factor to the baseline: $P_2=(1.44\\times10^2)(9/16)=8.10\\times10^1\\,\\mathrm{W}$, which is option F.\n\nVerification:\n- The combined multiplier is $9/16$, and $(9/16)(144)=81$, confirming the displayed power.\n- Only option F equals $8.10\\times10^1\\,\\mathrm{W}$.\n\nChecking the options:\n- F: matches $8.10\\times10^1\\,\\mathrm{W}$.\n- A: uses the radius factor linearly and omits the fourth-power temperature factor, giving $4.32\\times10^2\\,\\mathrm{W}$.\n- B: squares the temperature ratio instead of taking its fourth power, giving $3.24\\times10^2\\,\\mathrm{W}$.\n- C: inverts the radius factor while keeping the temperature factor, producing $1.00\\,\\mathrm{W}$.\n- D: applies the radius increase again after it has already been squared, producing $7.29\\times10^2\\,\\mathrm{W}$.\n- E: inverts the halved-temperature factor and obtains $2.0736\\times10^4\\,\\mathrm{W}$.\n- G: interchanges the exponents and evaluates $3^4(1/2)^2$, giving $2.916\\times10^3\\,\\mathrm{W}$.\n- H: applies the displayed powers to the scientific-notation exponent and obtains $1.44\\times10^8\\,\\mathrm{W}$.\n\nConclusion:\nThe answer is F.",
+        "solution.commonErrorCauses.0": "Using only a factor of 3 for the radius and completely ignoring the fourth power of the temperature ratio.",
+        "solution.commonErrorCauses.1": "Incorrectly squaring the temperature ratio to obtain $(1/2)^2$.",
+        "solution.commonErrorCauses.2": "Using the reciprocal of the radius factor even though the radius increases.",
+        "solution.commonErrorCauses.3": "Multiplying by the squared radius factor again after already accounting for it.",
+        "solution.commonErrorCauses.4": "Inverting the factor to $2^4$ even though the temperature decreases.",
+        "solution.commonErrorCauses.5": "Swapping the square of the radius ratio and the fourth power of the temperature ratio.",
+        "solution.commonErrorCauses.6": "Applying the powers to the exponent in scientific notation instead of the ratios of physical quantities."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-4F3DF21406A0-R4",
+      "sourceHash": "87b2765b4acd390bf8feb524e6c74b1b85f307a707e9b2c4bda24c955bb7c9b4",
+      "cn": {
+        "content.title": "一辆车被沿图示斜坡匀速向上牵引。一名学生将车的全部重力与阻力相加。",
+        "content.blocks.0.text": "一辆车被沿图示斜坡匀速向上牵引。一名学生将车的全部重力与阻力相加。",
+        "content.blocks.1.text": "这名学生的第一处错误是什么？正确的牵引力是多少？",
+        "content.blocks.2.alt": "包含解题所需观测信息的物理示意图或图像。",
+        "content.options.0.text": "用了重力而非质量；$1120\\,\\mathrm{N}$",
+        "content.options.1.text": "忽略了法向支持力；$500\\,\\mathrm{N}$",
+        "content.options.2.text": "忽略了动能；$380\\,\\mathrm{N}$",
+        "content.options.3.text": "假设速率恒定；$120\\,\\mathrm{N}$",
+        "content.options.4.text": "用了全部重力而非沿斜坡向下的分力；$620\\,\\mathrm{N}$",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一辆重为$1000\\,\\mathrm{N}$的车被沿倾角为$30^{\\circ}$的斜坡匀速向上牵引，受到的阻力为$120\\,\\mathrm{N}$。一名学生将车的全部重力与阻力相加。第一处错误是什么？正确的牵引力是多少？\n\n解题步骤:\n1. 重力中只有平行于斜坡的分力阻碍运动。\n2. 这个分力为$1000\\sin30^{\\circ}=500\\,\\mathrm{N}$。\n3. 匀速运动时，牵引力为$500+120=620\\,\\mathrm{N}$。\n4. 根据原题的单位、正负号约定和物理变化趋势核对结果。符合要求的是“用了全部重力而非沿斜坡向下的分力；$620\\,\\mathrm{N}$”，对应选项 E。\n\n选项核对:\n- A（用了重力而非质量；$1120\\,\\mathrm{N}$）：不能将全部重力与阻力相加，只有重力沿斜坡向下的分力起作用。\n- B（忽略了法向支持力；$500\\,\\mathrm{N}$）：只计入了重力沿斜坡向下的分力，遗漏了 120 N 的阻力。\n- C（忽略了动能；$380\\,\\mathrm{N}$）：从重力沿斜坡向下的分力中减去了阻力，而应将两者相加。\n- D（假设速率恒定；$120\\,\\mathrm{N}$）：只给出了阻力，遗漏了重力沿斜坡向下的分力。\n- E（用了全部重力而非沿斜坡向下的分力；$620\\,\\mathrm{N}$）：正确。与独立推导的结果一致，且满足所有已知条件。\n\n结论:\n因此答案为 E（用了全部重力而非沿斜坡向下的分力；$620\\,\\mathrm{N}$）。",
+        "solution.commonErrorCauses.0": "选项 A（用了重力而非质量；$1120\\,\\mathrm{N}$）：不能将全部重力与阻力相加，只有重力沿斜坡向下的分力起作用。\n修正：先按实际节点重画串并联关系，再分别核对电流、电压与等效电阻，不能只凭元件位置判断。",
+        "solution.commonErrorCauses.1": "选项 B（忽略了法向支持力；$500\\,\\mathrm{N}$）：只计入了重力沿斜坡向下的分力，遗漏了 120 N 的阻力。\n修正：先按实际节点重画串并联关系，再分别核对电流、电压与等效电阻，不能只凭元件位置判断。",
+        "solution.commonErrorCauses.2": "选项 C（忽略了动能；$380\\,\\mathrm{N}$）：从重力沿斜坡向下的分力中减去了阻力，而应将两者相加。\n修正：先按实际节点重画串并联关系，再分别核对电流、电压与等效电阻，不能只凭元件位置判断。",
+        "solution.commonErrorCauses.3": "选项 D（假设速率恒定；$120\\,\\mathrm{N}$）：只给出了阻力，遗漏了重力沿斜坡向下的分力。\n修正：先按实际节点重画串并联关系，再分别核对电流、电压与等效电阻，不能只凭元件位置判断。"
+      },
+      "en": {
+        "solution.examFocus": "Energy",
+        "solution.reviewGuidance": "Choose a positive direction and divide the motion into stages. Apply the appropriate force, kinematic, energy or momentum relation to each stage. Check continuity of velocity, time and constraints at each transition. Do not apply one stage's conditions to the entire motion.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A vehicle of weight $1000\\,\\mathrm{N}$ is towed at constant speed up a $30^{\\circ}$ slope against a resistance of $120\\,\\mathrm{N}$. A student adds the full weight to the resistance. What is the first error, and what is the correct towing force?\n\nSteps:\n1. Only the component of weight parallel to the slope opposes the motion.\n2. That component is $1000\\sin30^{\\circ}=500\\,\\mathrm{N}$.\n3. At constant speed, the towing force is $500+120=620\\,\\mathrm{N}$.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is Using the full weight instead of its downslope component; $620\\,\\mathrm{N}$, which corresponds to option E.\n\nChecking the options:\n- A (Using weight instead of mass; $1120\\,\\mathrm{N}$): The full weight must not be added to the resistance; only its downslope component contributes.\n- B (Ignoring the normal reaction; $500\\,\\mathrm{N}$): This includes only the downslope weight component and omits the 120 N resistance.\n- C (Ignoring kinetic energy; $380\\,\\mathrm{N}$): This subtracts the resistance from the downslope weight component instead of adding it.\n- D (Assuming constant speed; $120\\,\\mathrm{N}$): This reports the resistance alone and omits the downslope component of weight.\n- E (Using the full weight instead of its downslope component; $620\\,\\mathrm{N}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion:\nTherefore the answer is E (Using the full weight instead of its downslope component; $620\\,\\mathrm{N}$).",
+        "solution.commonErrorCauses.0": "Option A (Using weight instead of mass; $1120\\,\\mathrm{N}$): The full weight must not be added to the resistance; only its downslope component contributes.\nCorrection: Redraw the series and parallel connections using the actual junctions. Check current, voltage and equivalent resistance separately. Component positions alone are insufficient.",
+        "solution.commonErrorCauses.1": "Option B (Ignoring the normal reaction; $500\\,\\mathrm{N}$): This includes only the downslope weight component and omits the 120 N resistance.\nCorrection: Redraw the series and parallel connections using the actual junctions. Check current, voltage and equivalent resistance separately. Component positions alone are insufficient.",
+        "solution.commonErrorCauses.2": "Option C (Ignoring kinetic energy; $380\\,\\mathrm{N}$): This subtracts the resistance from the downslope weight component instead of adding it.\nCorrection: Redraw the series and parallel connections using the actual junctions. Check current, voltage and equivalent resistance separately. Component positions alone are insufficient.",
+        "solution.commonErrorCauses.3": "Option D (Assuming constant speed; $120\\,\\mathrm{N}$): This reports the resistance alone and omits the downslope component of weight.\nCorrection: Redraw the series and parallel connections using the actual junctions. Check current, voltage and equivalent resistance separately. Component positions alone are insufficient."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-50A111472683-R4",
+      "sourceHash": "cc0c51564586fda76721e814b9b02868afa6906d43b071692179ad87205b73c9",
+      "cn": {
+        "content.title": "声源$A$发出频率为$500\\,\\mathrm{Hz}$的声音，以$20\\,\\mathrm{m\\,s^{-1}}$的速度靠近静止的观察者，空气中的声速为$340\\,\\mathrm{m\\,s^{-1}}$。声源$B$发出频率为$500\\,\\mathrm{Hz}$的声音，以$20\\,\\mathrm{m\\,s^{-1}}$的速度靠近观察者，空气中的声速为$320\\,\\mathrm{m\\,s^{-1}}$。",
+        "content.blocks.0.text": "声源$A$发出频率为$500\\,\\mathrm{Hz}$的声音，以$20\\,\\mathrm{m\\,s^{-1}}$的速度靠近静止的观察者，空气中的声速为$340\\,\\mathrm{m\\,s^{-1}}$。声源$B$发出频率为$500\\,\\mathrm{Hz}$的声音，以$20\\,\\mathrm{m\\,s^{-1}}$的速度靠近观察者，空气中的声速为$320\\,\\mathrm{m\\,s^{-1}}$。",
+        "content.blocks.1.text": "观察者听到哪个声源的频率更高？大约高多少？",
+        "content.options.0.text": "A 高$2.1\\,\\mathrm{Hz}$",
+        "content.options.1.text": "A 高$16.7\\,\\mathrm{Hz}$",
+        "content.options.2.text": "B 高$2.1\\,\\mathrm{Hz}$",
+        "content.options.3.text": "频率相同",
+        "content.options.4.text": "B 高$16.7\\,\\mathrm{Hz}$",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 声源$A$发出频率为$500\\,\\mathrm{Hz}$的声音，以$20\\,\\mathrm{m\\,s^{-1}}$的速度靠近静止的观察者，空气中的声速为$340\\,\\mathrm{m\\,s^{-1}}$。声源$B$发出频率为$500\\,\\mathrm{Hz}$的声音，以$20\\,\\mathrm{m\\,s^{-1}}$的速度靠近观察者，空气中的声速为$320\\,\\mathrm{m\\,s^{-1}}$。观察者听到哪个声源的频率更高？大约高多少？\n\n解题步骤:\n1. 声源靠近静止的观察者时，$f_{\\mathrm{obs}}=f\\,c/(c-v_s)$。\n2. 分别用$c=340\\,\\mathrm{m\\,s^{-1}}$和$c=320\\,\\mathrm{m\\,s^{-1}}$代入公式。\n3. 两个频率分别为$500\\times340/320=531.25\\,\\mathrm{Hz}$和$500\\times320/300=533.33\\,\\mathrm{Hz}$。声源 B 的频率约高$2.1\\,\\mathrm{Hz}$。\n4. 根据原题的单位、正负号约定和物理变化趋势核对结果。符合要求的是“B 高$2.1\\,\\mathrm{Hz}$”，对应选项 C。\n\n选项核对:\n- A（A 高$2.1\\,\\mathrm{Hz}$）：频率差 2.1 Hz 的大小正确，但把频率较高的声源选反了。\n- B（A 高$16.7\\,\\mathrm{Hz}$）：给出的是大得多的单个声源的频移，而非听到的两个频率之差。\n- C（B 高$2.1\\,\\mathrm{Hz}$）：正确。与独立推导的结果一致，且满足所有已知条件。\n- D（频率相同）：声速不同时，即使声源速度相同，观测频率也不相同。\n- E（B 高$16.7\\,\\mathrm{Hz}$）：声源 B 的频率较高，但 16.7 Hz 并不是 533.33-531.25 的差。\n\n结论:\n因此答案为 C（B 高$2.1\\,\\mathrm{Hz}$）。",
+        "solution.commonErrorCauses.0": "选项 A（A 高$2.1\\,\\mathrm{Hz}$）：频率差 2.1 Hz 的大小正确，但把频率较高的声源选反了。\n修正：先固定正方向或符号约定，逐项写出带符号关系，再用题图方向检查结果。",
+        "solution.commonErrorCauses.1": "选项 B（A 高$16.7\\,\\mathrm{Hz}$）：给出的是大得多的单个声源的频移，而非听到的两个频率之差。\n修正：先判断题目对应传播波、驻波、衍射还是多普勒效应，再选关系式。画出端点或运动方向，最后用 $v=f\\lambda$、级次范围和单位检查结果。",
+        "solution.commonErrorCauses.2": "选项 D（频率相同）：声速不同时，即使声源速度相同，观测频率也不相同。\n修正：先判断题目对应传播波、驻波、衍射还是多普勒效应，再选关系式。画出端点或运动方向，最后用 $v=f\\lambda$、级次范围和单位检查结果。",
+        "solution.commonErrorCauses.3": "选项 E（B 高$16.7\\,\\mathrm{Hz}$）：声源 B 的频率较高，但 16.7 Hz 并不是 533.33-531.25 的差。\n修正：先判断题目对应传播波、驻波、衍射还是多普勒效应，再选关系式。画出端点或运动方向，最后用 $v=f\\lambda$、级次范围和单位检查结果。"
+      },
+      "en": {
+        "solution.examFocus": "Wave properties",
+        "solution.reviewGuidance": "Decide whether the problem concerns travelling waves, standing waves, diffraction or the Doppler effect before selecting an equation. Mark the endpoints or directions of motion, then check the result using $v=f\\lambda$, the range of orders and the units.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- Source $A$ emits $500\\,\\mathrm{Hz}$ sound while approaching a stationary observer at $20\\,\\mathrm{m\\,s^{-1}}$ in air where sound travels at $340\\,\\mathrm{m\\,s^{-1}}$. Source $B$ emits $500\\,\\mathrm{Hz}$ while approaching at $20\\,\\mathrm{m\\,s^{-1}}$ in air where sound travels at $320\\,\\mathrm{m\\,s^{-1}}$. Which is heard at the higher frequency, and by approximately how much?\n\nSteps:\n1. For a source approaching a stationary observer, $f_{\\mathrm{obs}}=f\\,c/(c-v_s)$.\n2. Apply the formula separately with $c=340\\,\\mathrm{m\\,s^{-1}}$ and $c=320\\,\\mathrm{m\\,s^{-1}}$.\n3. The frequencies are $500\\times340/320=531.25\\,\\mathrm{Hz}$ and $500\\times320/300=533.33\\,\\mathrm{Hz}$. Source B is higher by about $2.1\\,\\mathrm{Hz}$.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is B by $2.1\\,\\mathrm{Hz}$, which corresponds to option C.\n\nChecking the options:\n- A (A by $2.1\\,\\mathrm{Hz}$): The 2.1 Hz difference is correct in magnitude but assigned to the wrong source.\n- B (A by $16.7\\,\\mathrm{Hz}$): This reports a much larger single-source shift rather than the difference between the two heard frequencies.\n- C (B by $2.1\\,\\mathrm{Hz}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D (Equal frequencies): Equal source speeds do not give equal observed frequencies when the sound speeds differ.\n- E (B by $16.7\\,\\mathrm{Hz}$): Source B is higher, but 16.7 Hz is not the difference 533.33-531.25.\n\nConclusion:\nTherefore the answer is C (B by $2.1\\,\\mathrm{Hz}$).",
+        "solution.commonErrorCauses.0": "Option A (A by $2.1\\,\\mathrm{Hz}$): The 2.1 Hz difference is correct in magnitude but assigned to the wrong source.\nCorrection: Choose a positive direction or sign convention, write each relationship with signs, then check the result against the directions in the diagram.",
+        "solution.commonErrorCauses.1": "Option B (A by $16.7\\,\\mathrm{Hz}$): This reports a much larger single-source shift rather than the difference between the two heard frequencies.\nCorrection: Decide whether the problem concerns travelling waves, standing waves, diffraction or the Doppler effect before selecting an equation. Mark the endpoints or directions of motion, then check the result using $v=f\\lambda$, the range of orders and the units.",
+        "solution.commonErrorCauses.2": "Option D (Equal frequencies): Equal source speeds do not give equal observed frequencies when the sound speeds differ.\nCorrection: Decide whether the problem concerns travelling waves, standing waves, diffraction or the Doppler effect before selecting an equation. Mark the endpoints or directions of motion, then check the result using $v=f\\lambda$, the range of orders and the units.",
+        "solution.commonErrorCauses.3": "Option E (B by $16.7\\,\\mathrm{Hz}$): Source B is higher, but 16.7 Hz is not the difference 533.33-531.25.\nCorrection: Decide whether the problem concerns travelling waves, standing waves, diffraction or the Doppler effect before selecting an equation. Mark the endpoints or directions of motion, then check the result using $v=f\\lambda$, the range of orders and the units."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-52A0D2C940E8-R4",
+      "sourceHash": "07b144bf615863bbea6afc07d28d893359246a5c34f2154c19be45fa1c2561ae",
+      "cn": {
+        "content.title": "在$t=4$ h 时，用化学方法将一种放射性子核素与母核素分离。此时子核素的活度为$80\\,\\mathrm{Bq}$，半衰期为$3\\,\\mathrm{h}$，此后不再产生新的子核素。",
+        "content.blocks.0.text": "在$t=4$ h 时，用化学方法将一种放射性子核素与母核素分离。此时子核素的活度为$80\\,\\mathrm{Bq}$，半衰期为$3\\,\\mathrm{h}$，此后不再产生新的子核素。",
+        "content.blocks.1.text": "在$t=10$ h 时，它的活度是多少？",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 在$t=4$ h 时，用化学方法将一种放射性子核素与母核素分离。此时子核素的活度为$80\\,\\mathrm{Bq}$，半衰期为$3\\,\\mathrm{h}$，此后不再产生新的子核素。在$t=10$ h 时，它的活度是多少？\n\n解题步骤:\n1. 从$t=4$ h 到$t=10$ h 共经过$6\\,\\mathrm{h}$，相当于两个半衰期。\n2. 活度降至原来的四分之一。\n3. 活度变为$80/4 = 20$ Bq。\n4. 根据原题的单位、正负号约定和物理变化趋势核对结果。符合要求的是“$20\\,\\mathrm{Bq}$”，对应选项 C。\n\n选项核对:\n- A（$10\\,\\mathrm{Bq}$）：需要在分离后经过三个半衰期，但实际只经过了两个。\n- B（$30\\,\\mathrm{Bq}$）：把放射性衰变当成线性递减，而非反复减半。\n- C（$20\\,\\mathrm{Bq}$）：正确。与独立推导的结果一致，且满足所有已知条件。\n- D（$40\\,\\mathrm{Bq}$）：这是经过一个半衰期后的值，对应$t=7\\,\\mathrm{h}$，而非$t=10\\,\\mathrm{h}$。\n- E（$60\\,\\mathrm{Bq}$）：线性减去$20\\,\\mathrm{Bq}$忽略了指数衰变规律。\n\n结论:\n因此答案为 C（$20\\,\\mathrm{Bq}$）。",
+        "solution.commonErrorCauses.0": "选项 A（$10\\,\\mathrm{Bq}$）：需要在分离后经过三个半衰期，但实际只经过了两个。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.1": "选项 B（$30\\,\\mathrm{Bq}$）：把放射性衰变当成线性递减，而非反复减半。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.2": "选项 D（$40\\,\\mathrm{Bq}$）：这是经过一个半衰期后的值，对应$t=7\\,\\mathrm{h}$，而非$t=10\\,\\mathrm{h}$。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.3": "选项 E（$60\\,\\mathrm{Bq}$）：线性减去$20\\,\\mathrm{Bq}$忽略了指数衰变规律。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。"
+      },
+      "en": {
+        "solution.examFocus": "Radioactive decay",
+        "solution.reviewGuidance": "Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A radioactive daughter nuclide is chemically separated from its parent at $t=4$ h, when its activity is $80\\,\\mathrm{Bq}$. Its half-life is $3\\,\\mathrm{h}$ and no new daughter is then produced. What is its activity at $t=10$ h?\n\nSteps:\n1. From $t=4$ h to $t=10$ h is $6\\,\\mathrm{h}$, equal to two half-lives.\n2. The activity falls by a factor of four.\n3. It becomes $80/4 = 20$ Bq.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is $20\\,\\mathrm{Bq}$, which corresponds to option C.\n\nChecking the options:\n- A ($10\\,\\mathrm{Bq}$): would require three half-lives after separation, but only two have elapsed.\n- B ($30\\,\\mathrm{Bq}$): This treats radioactive decay as a linear subtraction rather than repeated halving.\n- C ($20\\,\\mathrm{Bq}$): Correct. It agrees with the independently derived result and satisfies every stated condition.\n- D ($40\\,\\mathrm{Bq}$): is the value after one half-life, at $t=7\\,\\mathrm{h}$, not at $t=10\\,\\mathrm{h}$.\n- E ($60\\,\\mathrm{Bq}$): Subtracting $20\\,\\mathrm{Bq}$ linearly ignores exponential decay.\n\nConclusion:\nTherefore the answer is C ($20\\,\\mathrm{Bq}$).",
+        "solution.commonErrorCauses.0": "Option A ($10\\,\\mathrm{Bq}$): would require three half-lives after separation, but only two have elapsed.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.commonErrorCauses.1": "Option B ($30\\,\\mathrm{Bq}$): This treats radioactive decay as a linear subtraction rather than repeated halving.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.commonErrorCauses.2": "Option D ($40\\,\\mathrm{Bq}$): is the value after one half-life, at $t=7\\,\\mathrm{h}$, not at $t=10\\,\\mathrm{h}$.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.commonErrorCauses.3": "Option E ($60\\,\\mathrm{Bq}$): Subtracting $20\\,\\mathrm{Bq}$ linearly ignores exponential decay.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-532893B7B5C1-R4",
+      "sourceHash": "4908e35526dca4ef0edcf1a6cdfe49934f6c9026c18284822e60beb3d57f4eee",
+      "cn": {
+        "content.title": "图中显示了含有两种放射性核素的样品的总活度。一名学生根据初期的下降情况，认为样品只有一个半衰期，数值为$2\\,\\mathrm{h}$。",
+        "content.blocks.0.text": "图中显示了含有两种放射性核素的样品的总活度。一名学生根据初期的下降情况，认为样品只有一个半衰期，数值为$2\\,\\mathrm{h}$。",
+        "content.blocks.1.text": "下列哪项分析正确？",
+        "content.blocks.2.alt": "包含解题所需观测信息的物理示意图或图像。",
+        "content.options.0.text": "这一结果在任何时刻都精确成立",
+        "content.options.1.text": "这一结果错误，因为活度不能相加",
+        "content.options.2.text": "曲线尾段对应的半衰期趋近于$4\\,\\mathrm{h}$",
+        "content.options.3.text": "总活度必须保持不变",
+        "content.options.4.text": "初期下降主要由$2\\,\\mathrm{h}$的组分决定，但尾段对应的半衰期趋近于$8\\,\\mathrm{h}$",
+        "solution.correctSolution": "【题目解析】\n已知条件:\n- 一个样品含有两种放射性核素，总活度为$A(t)=80\\,(1/2)^{t/2}+20(1/2)^{t/8}$，其中$t$以小时为单位。一名学生根据初期下降情况，认为样品只有一个半衰期，数值为$2\\,\\mathrm{h}$。下列哪项分析正确？\n\n解题步骤:\n1. 初期的变化主要由$80\\,\\mathrm{Bq}$的短寿命组分决定。\n2. 它很快衰变，随后$8\\,\\mathrm{h}$的组分成为主要贡献者。\n3. 混合物没有单一固定的半衰期，因此表观半衰期会从接近$2\\,\\mathrm{h}$逐渐趋向$8\\,\\mathrm{h}$。\n4. 根据原题的单位、正负号约定和物理变化趋势核对结果。符合要求的是“初期下降主要由$2\\,\\mathrm{h}$的组分决定，但尾段对应的半衰期趋近于$8\\,\\mathrm{h}$”，对应选项 E。\n\n选项核对:\n- A（这一结果在任何时刻都精确成立）：短寿命组分大部分衰变后，半衰期为 2 h 的规律就不再精确成立。\n- B（这一结果错误，因为活度不能相加）：相互独立的放射性核素的活度可以相加，问题在于它们的和不是单一的指数函数。\n- C（曲线尾段对应的半衰期趋近于$4\\,\\mathrm{h}$）：两种组分的半衰期都不是 4 h，因此尾段对应的半衰期不可能趋近于 4 h。\n- D（总活度必须保持不变）：两种核素的活度都随时间减小，因此总活度不会保持不变。\n- E（初期下降主要由$2\\,\\mathrm{h}$的组分决定，但尾段对应的半衰期趋近于$8\\,\\mathrm{h}$）：正确。与独立推导的结果一致，且满足所有已知条件。\n\n结论:\n因此答案为 E（初期下降主要由$2\\,\\mathrm{h}$的组分决定，但尾段对应的半衰期趋近于$8\\,\\mathrm{h}$）。",
+        "solution.commonErrorCauses.0": "选项 A（这一结果在任何时刻都精确成立）：短寿命组分大部分衰变后，半衰期为 2 h 的规律就不再精确成立。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.1": "选项 B（这一结果错误，因为活度不能相加）：相互独立的放射性核素的活度可以相加，问题在于它们的和不是单一的指数函数。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.2": "选项 C（曲线尾段对应的半衰期趋近于$4\\,\\mathrm{h}$）：两种组分的半衰期都不是 4 h，因此尾段对应的半衰期不可能趋近于 4 h。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。",
+        "solution.commonErrorCauses.3": "选项 D（总活度必须保持不变）：两种核素的活度都随时间减小，因此总活度不会保持不变。\n修正：先列核子数、电荷数或动量守恒，再写衰变或反冲关系。活度题还要保留初始核数和衰变常量；最后用守恒与数量级同时复核。"
+      },
+      "en": {
+        "solution.examFocus": "Half-life",
+        "solution.reviewGuidance": "Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.correctSolution": "【Solution】\nGiven:\n- A sample contains two radionuclides with total activity $A(t)=80\\,(1/2)^{t/2}+20(1/2)^{t/8}$, where $t$ is in hours. A student uses the early fall to report a single half-life of $2\\,\\mathrm{h}$ for the sample. Which diagnosis is correct?\n\nSteps:\n1. At early times the $80\\,\\mathrm{Bq}$ short-lived component dominates the change.\n2. It decays away quickly, leaving the $8\\,\\mathrm{h}$ component as the main contribution.\n3. A mixture has no single fixed half-life, so the apparent half-life changes from near $2\\,\\mathrm{h}$ toward $8\\,\\mathrm{h}$.\n4. Check the derived result against the original units, sign convention and physical trend. The consistent result is The early fall is dominated by the $2\\,\\mathrm{h}$ component, but the late tail approaches an $8\\,\\mathrm{h}$ half-life, which corresponds to option E.\n\nChecking the options:\n- A (The result is exact for all times): The 2 h behaviour cannot remain exact after the short-lived component has largely decayed.\n- B (The result is wrong because activities cannot be added): Activities of independent radionuclides do add; the issue is that their sum is not a single exponential.\n- C (The late tail approaches a $4\\,\\mathrm{h}$ half-life): Neither component has a 4 h half-life, so the late tail cannot approach 4 h.\n- D (The total activity must be constant): Both radionuclide activities decrease with time, so their total is not constant.\n- E (The early fall is dominated by the $2\\,\\mathrm{h}$ component, but the late tail approaches an $8\\,\\mathrm{h}$ half-life): Correct. It agrees with the independently derived result and satisfies every stated condition.\n\nConclusion:\nTherefore the answer is E (The early fall is dominated by the $2\\,\\mathrm{h}$ component, but the late tail approaches an $8\\,\\mathrm{h}$ half-life).",
+        "solution.commonErrorCauses.0": "Option A (The result is exact for all times): The 2 h behaviour cannot remain exact after the short-lived component has largely decayed.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.commonErrorCauses.1": "Option B (The result is wrong because activities cannot be added): Activities of independent radionuclides do add; the issue is that their sum is not a single exponential.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.commonErrorCauses.2": "Option C (The late tail approaches a $4\\,\\mathrm{h}$ half-life): Neither component has a 4 h half-life, so the late tail cannot approach 4 h.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end.",
+        "solution.commonErrorCauses.3": "Option D (The total activity must be constant): Both radionuclide activities decrease with time, so their total is not constant.\nCorrection: Start with conservation of nucleon number, charge or momentum, then write the decay or recoil relation. For activity problems, keep the initial number of nuclei and decay constant. Check conservation and the order of magnitude at the end."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-5AA73B3ED9DF-R4-V2",
+      "sourceHash": "6fbb8fc0bbcff6428792a7dd9842cb9cb0db178b8f8d04ce66773f9a30e1ef78",
+      "cn": {
+        "content.title": "一个食品保温箱的平直箱壁由紧密粘合的两层材料组成。",
+        "content.blocks.0.text": "一个食品保温箱的平直箱壁由紧密粘合的两层材料组成。",
+        "content.blocks.1.text": "从外向内依次是厚度为 3d 的泡沫隔热层和厚度为 d 的铝内衬。",
+        "content.blocks.2.text": "外表面保持在 5 ℃，内表面保持在 65 ℃。箱壁已达到稳态。",
+        "content.blocks.3.alt": "保温箱壁由厚 3d 的泡沫层和厚 d 的铝内衬组成，外侧温度为 5 ℃，内侧温度为 65 ℃。",
+        "content.blocks.4.text": "哪幅图表示温度随到外表面的距离变化的关系？",
+        "solution.correctSolution": "已知条件:\n- 距离从外表面向内测量，箱壁依次为厚度 3d 的泡沫层和厚度 d 的铝层。\n- 外侧保持在 5 ℃，内侧保持在 65 ℃，粘合的箱壁处于稳态。\n- 泡沫是隔热材料，铝是热的良导体。\n\n解题步骤:\n1. 沿图像向右表示从 5 ℃ 的外侧移向 65 ℃ 的内侧，因此温度必须升高，两种材料的界面位于距离$3d$处。\n2. 粘合的箱壁处于稳态，因此界面处温度连续。泡沫的导热性较差，温度梯度较大，铝层内的温度梯度较小。\n   ※ 绝热体不是温度不变；在同一稳态热流下，它对应更大的温度梯度。\n3. 只有图 A 连续上升，从 0 到$3d$较陡，从$3d$到$4d$变缓。\n\n验证：\n- 所选图线在$3d$处没有突变，从温度较低的一侧开始，到温度较高的一侧结束。\n- 泡沫层虽然占据较宽的$3d$区域，温度梯度却更大，铝层的图线明显更平缓。\n\n选项核对:\n- A: 符合温度在泡沫层内连续快速升高、随后在铝层内缓慢升高的规律。\n- B: 显示温度在泡沫层内缓慢升高，在铝层内快速升高。\n- C: 两种材料中采用了相同的恒定斜率。\n- D: 整个泡沫层内温度不变，只有铝层内温度变化。\n- E: 在粘合界面处出现了温度突变。\n\n结论:\n因此答案为 A。"
+      },
+      "en": {
+        "solution.examFocus": "Temperature continuity and relative gradients across a composite wall in steady state",
+        "solution.reviewGuidance": "Identify the direction of the distance axis and the location of the interface. Check temperature continuity there and the slopes in both layers. For a conductor and an insulator in series, consider four constraints: end temperatures, interface continuity, heat flow direction and the two temperature gradients.",
+        "solution.correctSolution": "Given:\n- Distance is measured from the outside surface towards the inside: the wall contains foam of thickness 3d followed by aluminium of thickness d.\n- The outside is maintained at 5 degrees Celsius, the inside at 65 degrees Celsius, and the bonded wall is in a steady state.\n- Foam is a thermal insulator and aluminium is a thermal conductor.\n\nSteps:\n1. Moving right on the graph means moving from the 5 degree Celsius exterior to the 65 degree Celsius interior. Temperature must therefore increase, and the material interface is at distance $3d$.\n2. Because the bonded wall is in steady state, temperature is continuous at the interface. Foam is the poorer conductor, so the temperature gradient is larger through foam; aluminium has the smaller gradient.\n   ※ An insulator need not be at a uniform temperature. For the same steady heat flow it has the larger temperature gradient.\n3. Only graph A rises continuously, is steeper from 0 to $3d$, and becomes less steep from $3d$ to $4d$.\n\nVerification:\n- The selected graph has no jump at $3d$, starts at the colder side and ends at the hotter side.\n- The foam segment has the larger gradient even though it occupies the wider $3d$ region; the aluminium segment is visibly shallower.\n\nChecking the options:\n- A: matches continuous steep rise through foam followed by a gentle rise through aluminium.\n- B: shows a shallow rise in foam followed by a steep rise in aluminium.\n- C: uses one constant gradient across both materials.\n- D: keeps temperature constant throughout the foam and changes it only in aluminium.\n- E: introduces a temperature discontinuity at the bonded interface.\n\nConclusion:\nThe answer is A.",
+        "solution.commonErrorCauses.0": "Assigning the larger temperature gradient to the aluminium lining.",
+        "solution.commonErrorCauses.1": "Treating both materials as having the same thermal conductivity.",
+        "solution.commonErrorCauses.2": "Assuming the temperature is uniform throughout an insulator in steady state.",
+        "solution.commonErrorCauses.3": "Drawing a temperature jump at the interface between tightly bonded layers."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-5EC1DF7018CF-R4-V2",
+      "sourceHash": "279d97874d830c2f9ff8096188e1f852276ba9390242e026eb214be95529b06d",
+      "cn": {
+        "content.title": "一根长直空气柱的左端有一个扬声器，发出向右传播的稳定声波。",
+        "content.blocks.0.text": "一根长直空气柱的左端有一个扬声器，发出向右传播的稳定声波。",
+        "content.blocks.1.text": "图中显示了某一瞬间一些有代表性的空气粒子的位置。",
+        "content.blocks.2.alt": "纵波中粒子在某一时刻的位置图，标出了粒子 P 和 37.5 cm 的长度。",
+        "content.blocks.3.text": "声速为 360 m s⁻¹。",
+        "content.blocks.4.text": "哪一行给出了声波的频率以及此刻标记粒子 P 位于其平衡位置的哪一侧？",
+        "content.options.0.text": "A 行",
+        "content.options.1.text": "B 行",
+        "content.options.2.text": "C 行",
+        "content.options.3.text": "D 行",
+        "content.options.4.text": "E 行",
+        "content.options.5.text": "F 行",
+        "solution.correctSolution": "已知条件:\n- 图中标出的$37.5\\,\\mathrm{cm}$范围内有 51 个连续的代表性粒子，因此共有 50 个平衡间距。\n- 图中的粒子密度和位移分布每隔 20 个粒子间距重复一次。P 是从左数第 35 个粒子，所以左侧参考粒子与 P 之间有 34 个平衡间距。\n- 声速为$360\\,\\mathrm{m\\,s^{-1}}$。\n\n解题步骤:\n1. 将标出的长度除以 50 个平衡间距，得到每个平衡间距$37.5\\,\\mathrm{cm}/50=0.75\\,\\mathrm{cm}$。\n2. 一个波长是密度分布以相同相位重复出现的距离，因此$\\lambda=20(0.75\\,\\mathrm{cm})=15.0\\,\\mathrm{cm}=0.150\\,\\mathrm{m}$。\n   ※ 密部到相邻疏部不是一个完整波长；要比较同类密度区域。\n3. 利用波速关系式$v=f\\lambda$，得到$f=v/\\lambda$。\n4. 计算$f=360/0.150=2400\\,\\mathrm{Hz}$。\n5. P 是从左数第 35 个粒子，与左侧参考粒子相隔 34 个平衡间距。因此它的平衡位置距参考粒子$34(0.75\\,\\mathrm{cm})=25.5\\,\\mathrm{cm}$。图中该粒子的实际位置在此位置左侧。\n   ※ 判断左右时必须保持 P 的粒子序号不变。\n6. 将$2400\\,\\mathrm{Hz}$与向左的位移配对的是 D 行。\n\n验证：\n- 将$0.150\\,\\mathrm{m}$与$360\\,\\mathrm{m\\,s^{-1}}$结合，得到频率单位$\\mathrm{s^{-1}}=\\mathrm{Hz}$。\n- 只有 D 行同时满足频率为$2400\\,\\mathrm{Hz}$且 P 位于自身平衡位置左侧。\n\n选项核对:\n- D: 与频率为$2400\\,\\mathrm{Hz}$且 P 位于平衡位置左侧相符。\n- A: 将整段$37.5\\,\\mathrm{cm}$当作一个波长，得到$360/0.375=960\\,\\mathrm{Hz}$，但向左的位移判断正确。\n- B: 把每对相邻的不同类型密度极值之间的距离当成一个波长，得到$4800\\,\\mathrm{Hz}$，还将 P 的位置由左侧误判为右侧。\n- C: 频率$2400\\,\\mathrm{Hz}$正确，但把 P 的平衡位置判到了其当前位置的另一侧。\n- E: 把整段当成一个波长得到$960\\,\\mathrm{Hz}$，还将方向判反，认为 P 在右侧。\n- F: 将每个密部到相邻疏部的距离当作一个完整波长，得到$4800\\,\\mathrm{Hz}$，但向左的位移判断正确。\n\n结论:\n因此答案为 D。"
+      },
+      "en": {
+        "solution.examFocus": "Reading wavelength, sound speed and individual equilibrium positions from a longitudinal wave diagram",
+        "solution.reviewGuidance": "Read two features independently. The repeated density pattern at equal phase gives wavelength. The marked particle's index tells you which side of its own equilibrium position it occupies. Determine the pattern repeat and the equilibrium coordinate separately before choosing the row. Compare successive density extrema of the same type for a full wavelength. Always compare a particle with its own equilibrium position, never a neighbour's.",
+        "solution.correctSolution": "Given:\n- The diagram shows 51 consecutive representative particles across a labelled span of $37.5\\,\\mathrm{cm}$, so the span contains 50 equilibrium intervals.\n- The particle-density and displacement pattern in the diagram repeats after 20 particle intervals, and P is the 35th particle from the left, so 34 equilibrium intervals lie between the left reference particle and P.\n- The sound speed is $360\\,\\mathrm{m\\,s^{-1}}$.\n\nSteps:\n1. Divide the labelled span by the 50 equilibrium intervals to obtain the equilibrium spacing: $37.5\\,\\mathrm{cm}/50=0.75\\,\\mathrm{cm}$.\n2. One wavelength is the recurrence distance between equal-phase density states, so $\\lambda=20(0.75\\,\\mathrm{cm})=15.0\\,\\mathrm{cm}=0.150\\,\\mathrm{m}$.\n   ※ A compression and the adjacent rarefaction are less than a full wavelength apart. Compare regions of the same density type.\n3. Use the wave-speed relation $v=f\\lambda$, so $f=v/\\lambda$.\n4. Calculate $f=360/0.150=2400\\,\\mathrm{Hz}$.\n5. P is the 35th particle from the left, so it is 34 equilibrium intervals from the left reference particle. Its equilibrium location is therefore $34(0.75\\,\\mathrm{cm})=25.5\\,\\mathrm{cm}$ from that reference particle. The plotted position of the same particle is to the left of this location.\n   ※ Keep P's particle index fixed when deciding left or right.\n6. The row pairing $2400\\,\\mathrm{Hz}$ with a displacement to the left is row D.\n\nVerification:\n- Using $0.150\\,\\mathrm{m}$ with $360\\,\\mathrm{m\\,s^{-1}}$ gives the frequency unit $\\mathrm{s^{-1}}=\\mathrm{Hz}$.\n- Only row D combines $2400\\,\\mathrm{Hz}$ with P on the left of its equilibrium position.\n\nChecking the options:\n- D: matches $2400\\,\\mathrm{Hz}$ and P is to the left of equilibrium.\n- A: treats the whole $37.5\\,\\mathrm{cm}$ span as one wavelength, giving $360/0.375=960\\,\\mathrm{Hz}$ while retaining the correct left displacement.\n- B: counts each adjacent unlike density extremum as a full wavelength, producing $4800\\,\\mathrm{Hz}$, and independently places P to the right instead of the left.\n- C: keeps the correct $2400\\,\\mathrm{Hz}$ frequency but associates P with an equilibrium site on the opposite side of its current position.\n- E: combines the whole-span-as-one-wavelength reading, which gives $960\\,\\mathrm{Hz}$, with an independent reversal that places P to the right.\n- F: treats every compression-to-rarefaction interval as a complete wavelength, giving $4800\\,\\mathrm{Hz}$ while retaining the correct left displacement.\n\nConclusion:\nThe answer is D.",
+        "solution.commonErrorCauses.0": "Treating the full span $37.5\\,\\mathrm{cm}$ as one wavelength gives the correct side for P, left of equilibrium, but an incorrect frequency of $960\\,\\mathrm{Hz}$.",
+        "solution.commonErrorCauses.1": "Treating adjacent compressions and rarefactions as points in phase doubles the repeat count. P is also placed on the wrong side of its equilibrium position.",
+        "solution.commonErrorCauses.2": "The frequency $2400\\,\\mathrm{Hz}$ is correct, but comparing P with a neighbouring particle's equilibrium position reverses left and right.",
+        "solution.commonErrorCauses.3": "Treating the whole span as one wavelength and placing P's equilibrium position on the opposite side gives $960\\,\\mathrm{Hz}$ paired with the right side.",
+        "solution.commonErrorCauses.4": "Counting each compression-to-rarefaction interval as a full wavelength doubles the frequency to $4800\\,\\mathrm{Hz}$, while correctly locating P on the left."
+      }
+    },
+    {
+      "code": "ESAT-PHY-AI-20260809-5F559ADA9CD0-R4-V2",
+      "sourceHash": "896210644c201ebd6b08c83301186becbd4d6458698c66b8453715dd0ce78359",
+      "cn": {
+        "content.title": "两幅图描述的是同一列行波。",
+        "content.blocks.0.text": "两幅图描述的是同一列行波。",
+        "content.blocks.1.text": "上图表示波上某一点的位移随时间的变化，下图表示某一瞬间位移随距离的变化。标出的时刻为$t_1$和$t_2$，标出的位置为$x_1$和$x_2$。",
+        "content.blocks.2.alt": "同一列行波的两幅位移图，分别以时间和距离为横坐标，图中标出了相应的时刻和位置。",
+        "content.blocks.3.text": "设$\\Delta t=t_2-t_1$，$\\Delta x=x_2-x_1$。下列哪个表达式给出了波速？",
+        "solution.correctSolution": "已知条件:\n- 在位移—时间图上，$t_1$处向上穿过零点，$t_2$处是随后第一个波谷再过一个完整周期后的波谷，$\\Delta t=t_2-t_1$。\n- 在位移—距离图上，$x_1$处是波峰，$x_2$处是下一个波峰之后向下穿过零点的位置，$\\Delta x=x_2-x_1$。\n- 两幅图描述同一列行波。\n- 对行波有$v=f\\lambda$和$f=1/T$，因此$v=\\lambda/T$。\n\n解题步骤:\n1. 从$t_1$处向上穿过零点到随后的第一个波谷，时间为$3T/4$。标记的$t_2$对应再过一个周期后的下一个波谷，因此$\\Delta t=3T/4+T=7T/4$，得到$T=4\\Delta t/7$。\n   ※ 先数完整周期，再按两个端点的相位补上余量；不能只取最短的同相位间隔。\n2. 从$x_1$处的波峰到下一个波峰相隔一个波长。标记的$x_2$是随后向下穿过零点的位置，又相隔$\\lambda/4$，所以$\\Delta x=\\lambda+\\lambda/4=5\\lambda/4$，得到$\\lambda=4\\Delta x/5$。\n   ※ 空间图要独立判读，余下部分由波峰到向下穿过平衡位置决定。\n3. 两幅图描述同一列波，将空间图读出的波长和时间图读出的周期结合，利用$v=f\\lambda$和$f=1/T$得到$v=\\lambda/T$。\n4. 代入$\\lambda=4\\Delta x/5$和$T=4\\Delta t/7$，得到$v=(4\\Delta x/5)/(4\\Delta t/7)=7\\Delta x/(5\\Delta t)$。对应选项 B。\n   ※ 由分数关系反解 $T$ 和 $\\lambda$ 时要取倒数系数，分子分母中的 $4$ 随后约去。\n\n验证：\n- 选项 B 恰好为$7\\Delta x/(5\\Delta t)$，即同时使用两幅图所得换算因子后得到的表达式。\n\n选项核对:\n- B: 与波速表达式$v=7\\Delta x/(5\\Delta t)$相符。\n- A: 直接使用分数倍数而未取倒数，误取$T=7\\Delta t/4$和$\\lambda=5\\Delta x/4$，得到$v=5\\Delta x/(7\\Delta t)$。\n- C: 把时间间隔近似为一个完整周期，因此$T=\\Delta t$，再保留$\\lambda=4\\Delta x/5$得到$v=4\\Delta x/(5\\Delta t)$。\n- D: 把空间间隔近似为一个波长，因此$\\lambda=\\Delta x$，再保留$T=4\\Delta t/7$得到$v=7\\Delta x/(4\\Delta t)$。\n- E: 只保留波峰到向下穿过零点的剩余距离，漏掉一个完整波长，读成$\\Delta x=\\lambda/4$。结合正确的时间关系得到$v=7\\Delta x/\\Delta t$。\n- F: 只保留向上穿过零点到波谷的剩余时间，漏掉一个完整周期，读成$\\Delta t=3T/4$。结合正确的空间关系得到$v=3\\Delta x/(5\\Delta t)$。\n- G: 直接把标记间隔作为$\\lambda=\\Delta x$和$T=\\Delta t$，跳过两幅图的相位判断，得到$v=\\Delta x/\\Delta t$。\n\n结论:\n因此答案为 B。"
+      },
+      "en": {
+        "solution.examFocus": "Reading periods and wavelengths across multiple repeats on two displacement graphs and eliminating variables using the wave speed equation",
+        "solution.reviewGuidance": "Split each marked interval into full repeats and the remaining phase difference between endpoints. Obtain $\\Delta t=7T/4$ and $\\Delta x=5\\lambda/4$, rearrange and substitute into $v=\\lambda/T$. When time and distance graphs describe the same wave over more than a full repeat, count periods and wavelengths separately using phase markers. Combine the readings only afterwards. Do not take coordinate differences directly as $T$ or $\\lambda$.",
+        "solution.correctSolution": "Given:\n- On the displacement-time graph, $t_1$ is an upward zero crossing and $t_2$ is the trough one full cycle after the first following trough; $\\Delta t=t_2-t_1$.\n- On the displacement-distance graph, $x_1$ is a crest and $x_2$ is the downward zero crossing after the next crest; $\\Delta x=x_2-x_1$.\n- The two graphs describe the same progressive wave.\n- For a progressive wave, $v=f\\lambda$ and $f=1/T$, so $v=\\lambda/T$.\n\nSteps:\n1. From the upward zero crossing at $t_1$ to the first following trough is $3T/4$. The marked $t_2$ is the next trough, one further period later, so $\\Delta t=3T/4+T=7T/4$ and hence $T=4\\Delta t/7$.\n   ※ Count full cycles first, then add the fraction determined by the endpoint phases. Do not use only the shortest interval between points in phase.\n2. From the crest at $x_1$ to the next crest is one wavelength. The marked $x_2$ is the following downward zero crossing, another $\\lambda/4$ later, so $\\Delta x=\\lambda+\\lambda/4=5\\lambda/4$ and hence $\\lambda=4\\Delta x/5$.\n   ※ Read the spatial graph independently. The remaining distance runs from the crest to the downward crossing of equilibrium.\n3. Because both graphs describe the same wave, combine the wavelength from the spatial graph with the period from the time graph in $v=f\\lambda$ and $f=1/T$, giving $v=\\lambda/T$.\n4. Substitute $\\lambda=4\\Delta x/5$ and $T=4\\Delta t/7$: $v=(4\\Delta x/5)/(4\\Delta t/7)=7\\Delta x/(5\\Delta t)$. This is option B.\n   ※ Use reciprocal factors when solving for $T$ and $\\lambda$. Then cancel $4$ from numerator and denominator.\n\nVerification:\n- Option B is exactly $7\\Delta x/(5\\Delta t)$, the expression obtained after both graph-derived conversion factors are applied.\n\nChecking the options:\n- B: matches the wave-speed expression $v=7\\Delta x/(5\\Delta t)$.\n- A: uses the fractional multipliers without taking reciprocals, treating $T=7\\Delta t/4$ and $\\lambda=5\\Delta x/4$, which gives $v=5\\Delta x/(7\\Delta t)$.\n- C: rounds the temporal separation to one full period, so $T=\\Delta t$; retaining $\\lambda=4\\Delta x/5$ then gives $v=4\\Delta x/(5\\Delta t)$.\n- D: rounds the spatial separation to one wavelength, so $\\lambda=\\Delta x$; retaining $T=4\\Delta t/7$ then gives $v=7\\Delta x/(4\\Delta t)$.\n- E: keeps only the crest-to-downward-zero residual and omits the complete wavelength, reading $\\Delta x=\\lambda/4$; with the correct time relation this gives $v=7\\Delta x/\\Delta t$.\n- F: keeps only the upward-zero-to-trough residual and omits the additional full period, reading $\\Delta t=3T/4$; with the correct spatial relation this gives $v=3\\Delta x/(5\\Delta t)$.\n- G: substitutes the marked intervals directly as $\\lambda=\\Delta x$ and $T=\\Delta t$, bypassing both phase readings and producing $v=\\Delta x/\\Delta t$.\n\nConclusion:\nThe answer is B.",
+        "solution.commonErrorCauses.0": "Failing to take reciprocals when isolating the wave quantities leads to $T=7\\Delta t/4$ and $\\lambda=5\\Delta x/4$, giving $v=5\\Delta x/(7\\Delta t)$.",
+        "solution.commonErrorCauses.1": "Approximating the upper marked interval as exactly one period gives $T=\\Delta t$. Combining this with the correct $\\lambda=4\\Delta x/5$ gives $v=4\\Delta x/(5\\Delta t)$.",
+        "solution.commonErrorCauses.2": "Approximating the lower marked interval as exactly one wavelength gives $\\lambda=\\Delta x$. Combining this with the correct $T=4\\Delta t/7$ gives $v=7\\Delta x/(4\\Delta t)$.",
+        "solution.commonErrorCauses.3": "Keeping only the distance from the crest to the downward equilibrium crossing on the lower graph omits a full wavelength. The incorrect reading $\\Delta x=\\lambda/4$ gives $v=7\\Delta x/\\Delta t$.",
+        "solution.commonErrorCauses.4": "Keeping only the time from the upward zero crossing to the trough on the upper graph omits the next full cycle. The incorrect reading $\\Delta t=3T/4$ gives $v=3\\Delta x/(5\\Delta t)$.",
+        "solution.commonErrorCauses.5": "Treating the coordinate differences directly as a wavelength and a period gives $\\lambda=\\Delta x$ and $T=\\Delta t$. Skipping both phase conversions then gives $v=\\Delta x/\\Delta t$."
+      }
+    }
+  ]
+}

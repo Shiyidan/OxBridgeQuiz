@@ -1,11 +1,10 @@
 <!-- 桌面首页模考介绍：按指定套数展示试卷概览，循环滚动并承接模考中心入口。 -->
 <script setup lang="ts">
-import { t, subjectCopy, useSiteLocale } from '@/locales'
+import { t, useSiteLocale } from '@/locales'
 
-import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { Clock, Document, Reading, Right, TopRight, CircleCheck } from '@element-plus/icons-vue'
 import AppButton from '@/components/AppButton.vue'
-import { getMockExamCatalogData, type MockExamPaperItem } from '@/api/mockExams'
 import { useAuthStore, type ActiveExamType } from '@/stores/auth'
 
 const emit = defineEmits<{ navigate: [path: string] }>()
@@ -16,45 +15,37 @@ const scrollArea = ref<HTMLElement | null>(null)
 const firstList = ref<HTMLElement | null>(null)
 const exam = ref<ActiveExamType>('ESAT')
 const exams: ActiveExamType[] = ['ESAT', 'TMUA']
-const papers = ref<MockExamPaperItem[]>([])
-const total = ref(0)
-const loading = ref(true)
-const failed = ref(false)
 const visible = ref(false)
-const cache = new Map<ActiveExamType, { list: MockExamPaperItem[]; total: number }>()
-const displayCounts: Record<ActiveExamType, number> = { ESAT: 6, TMUA: 11 }
+// 首页独立展示固定试卷概览；数量、题量与时长不依赖模考中心目录。
+const displayProfiles = {
+  ESAT: { count: 6, totalQuestions: 81, durationSeconds: 7200 },
+  TMUA: { count: 11, totalQuestions: 40, durationSeconds: 9000 },
+} satisfies Record<ActiveExamType, { count: number; totalQuestions: number; durationSeconds: number }>
+// 切换考试时直接生成对应展示列表，展示编号不作为开考试卷 ID。
+const papers = computed(() => {
+  const profile = displayProfiles[exam.value]
+  return Array.from({ length: profile.count }, (_, index) => ({
+    id: 'home-' + exam.value + '-' + (index + 1),
+    sequenceNo: String(index + 1).padStart(3, '0'),
+    totalQuestions: profile.totalQuestions,
+    durationSeconds: profile.durationSeconds,
+  }))
+})
 let observer: IntersectionObserver | null = null
-let requestVersion = 0
 let frame: number | null = null
 let lastTime: number | null = null
 let offset = 0
 let lastWritten = 0
 let hovered = false
 let focused = false
-let hasLoaded = false
 let motionPreference: MediaQueryList | null = null
 
-// 首页按指定套数排布展示卡，补充卡沿用该考试已有结构，不写入后台或作为开考目标。
-function buildDisplayPapers(items: MockExamPaperItem[], selectedExam: ActiveExamType) {
-  if (!items.length) return []
-  return Array.from({ length: displayCounts[selectedExam] }, (_, index) => {
-    if (items[index]) return items[index]!
-    const source = items[index % items.length]!
-    return {
-      ...source,
-      id: `home-${selectedExam}-${index + 1}`,
-      title: `${selectedExam} 模拟卷 No.${String(index + 1).padStart(3, '0')}`,
-    }
-  })
+// 固定编号随全局语言展示对应卷名。
+function paperTitle(paper: (typeof papers.value)[number]) {
+  return isEnglish.value
+    ? exam.value + ' Mock Paper No.' + paper.sequenceNo
+    : exam.value + ' 模拟卷 No.' + paper.sequenceNo
 }
-
-// 使用目录编号展示英文卷名，缓存保留原文以便随语言重新渲染。
-function paperTitle(paper: MockExamPaperItem) {
-  if (!isEnglish.value || !/[\u4e00-\u9fff]/.test(paper.title)) return paper.title
-  const number = paper.sequenceNo || paper.title.match(/No\.\s*(\d+)/i)?.[1]
-  return number ? `${paper.examType} Mock Paper No.${number}` : `${paper.examType} Mock Paper`
-}
-
 // 副本衔接列表尾部，以每秒 14px 匀速向上滚动；保留小数位移避免低速舍入停滞。
 function advanceFrame(time: number) {
   const area = scrollArea.value
@@ -77,7 +68,6 @@ function syncPlayback() {
   lastTime = null
   if (
     !scrollArea.value ||
-    loading.value ||
     hovered ||
     focused ||
     !visible.value ||
@@ -119,17 +109,7 @@ watch(
   },
   { flush: 'post' },
 )
-// 每套试卷展示实际组成模块，沿用目录顺序，避免将多套试卷重复成占位内容。
-function moduleSummary(paper: MockExamPaperItem) {
-  const names = [...paper.modules]
-    .sort((a, b) => a.order - b.order)
-    .map((module) => subjectCopy(module.subject.replace(/^Paper(\d)/, 'Paper $1')))
-    .join(' · ')
-  // 游客尚未选择 ESAT 选考科目时，公开目录不返回固定组合，展示真实选科规则。
-  return names || (paper.examType === 'ESAT' ? '数学1 + 两门选考科目' : 'Paper 1 · Paper 2')
-}
-
-// 目录时长以秒返回，首页与模考中心一致换算为小时和分钟。
+// 展示时长以秒配置，统一换算为小时和分钟。
 function formatDuration(seconds: number) {
   const minutes = Math.max(0, Math.round(seconds / 60))
   if (minutes < 60) return t('{p0} 分钟', { p0: t(minutes) })
@@ -140,52 +120,12 @@ function formatDuration(seconds: number) {
     : t('{p0} 小时', { p0: t(hours) })
 }
 
-// 进入视口才读取公开试卷目录；请求版本阻止快速切换时旧结果覆盖当前考试。
-async function loadPaper() {
-  const version = ++requestVersion
-  const selectedExam = exam.value
-  papers.value = []
-  total.value = 0
-  failed.value = false
-  loading.value = true
-  try {
-    let result = cache.get(selectedExam)
-    if (!result) {
-      const firstPage = await getMockExamCatalogData({ examType: selectedExam, pageSize: 50 })
-      if (version !== requestVersion) return
-      const list = [...firstPage.list]
-      // 首页展示完整公开目录，按接口分页补齐，不以单次请求条数截断可浏览试卷。
-      for (let page = 2; page <= firstPage.pagination.totalPages; page++) {
-        const nextPage = await getMockExamCatalogData({
-          examType: selectedExam,
-          pageSize: 50,
-          page,
-        })
-        if (version !== requestVersion) return
-        list.push(...nextPage.list)
-      }
-      result = { list, total: firstPage.pagination.total }
-    }
-    if (version !== requestVersion) return
-    cache.set(selectedExam, result)
-    papers.value = buildDisplayPapers(result.list, selectedExam)
-    total.value = papers.value.length
-  } catch {
-    if (version === requestVersion) failed.value = true
-  } finally {
-    if (version === requestVersion) loading.value = false
-  }
-}
-
 // 只进入对应考试目录，开始答卷与扣减权益仍由模考中心确认。
 function enterMockExam() {
   auth.setActiveExamType(exam.value)
   emit('navigate', '/mock-exams')
 }
 
-watch(exam, () => {
-  if (visible.value) void loadPaper()
-})
 onMounted(() => {
   motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)')
   motionPreference.addEventListener('change', syncPlayback)
@@ -193,10 +133,6 @@ onMounted(() => {
   observer = new IntersectionObserver(
     ([entry]) => {
       visible.value = Boolean(entry?.isIntersecting)
-      if (visible.value && !hasLoaded) {
-        hasLoaded = true
-        void loadPaper()
-      }
       syncPlayback()
     },
     { threshold: 0 },
@@ -208,7 +144,6 @@ onBeforeUnmount(() => {
   motionPreference?.removeEventListener('change', syncPlayback)
   document.removeEventListener('visibilitychange', syncPlayback)
   observer?.disconnect()
-  requestVersion++
 })
 </script>
 
@@ -225,7 +160,7 @@ onBeforeUnmount(() => {
           ><Right /><span><CircleCheck />{{ t('复盘') }}</span>
         </div>
       </div>
-      <div class="mock-paper" :aria-busy="loading">
+      <div class="mock-paper">
         <div class="catalog-heading">
           <div class="exam-tabs" role="group" :aria-label="t('切换模考考试')">
             <AppButton
@@ -239,33 +174,11 @@ onBeforeUnmount(() => {
               >{{ t(item) }}</AppButton
             >
           </div>
-          <span v-if="!loading && !failed && total" class="catalog-count"
-            >{{ t('共') }}{{ t(total) }}{{ t('套试卷') }}</span
+          <span class="catalog-count"
+            >{{ t('共') }}{{ t(papers.length) }}{{ t('套试卷') }}</span
           >
         </div>
-        <div v-if="loading" class="paper-status" role="status">
-          <span class="loading-line"></span>
-          <p>{{ t('正在获取') }}{{ t(exam) }}{{ t('模拟试卷…') }}</p>
-        </div>
-        <div v-else-if="!papers.length" class="paper-status" role="status">
-          <h3>
-            {{ t(failed ? '试卷暂未加载' : t('{p0} 试卷持续更新中', { p0: t(exam) })) }}
-          </h3>
-          <p>
-            {{
-              t(
-                failed
-                  ? '可以重新加载，或前往模考中心查看。'
-                  : '前往模考中心查看可用试卷与单项模考。',
-              )
-            }}
-          </p>
-          <AppButton v-if="failed" type="text" size="small" @click="loadPaper">{{
-            t('重新加载')
-          }}</AppButton>
-        </div>
         <div
-          v-else
           :key="exam"
           ref="scrollArea"
           class="paper-content"
@@ -305,7 +218,7 @@ onBeforeUnmount(() => {
                     }}</span
                   >
                   <span class="paper-subjects"
-                    ><Reading aria-hidden="true" />{{ t(moduleSummary(paper)) }}</span
+                    ><Reading aria-hidden="true" />{{ t(exam === 'ESAT' ? '数学1 + 两门选考科目' : 'Paper 1 · Paper 2') }}</span
                   >
                 </div>
               </div>
@@ -508,25 +421,6 @@ onBeforeUnmount(() => {
   outline: 2px solid #75a7dd;
   outline-offset: 4px;
   border-radius: 10px;
-}
-.paper-status {
-  box-sizing: border-box;
-  height: var(--paper-list-height);
-  margin: 22px 0;
-  padding: 25px 0 18px;
-  color: #748ba1;
-  font-size: 13px;
-}
-.paper-status h3 {
-  font-size: 18px;
-  color: #31485c;
-}
-.loading-line {
-  display: block;
-  height: 20px;
-  width: 65%;
-  background: #edf3fa;
-  border-radius: 5px;
 }
 @keyframes paper-in {
   from {

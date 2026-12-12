@@ -9,13 +9,16 @@
     <template v-else-if="data">
       <p v-if="!hideSource" class="past-paper-source">
         <template v-if="'collectionLabel' in data.source">
-          <span>题目来源：{{ data.source.originLabel }}</span>
-          <span class="past-paper-source__divider" aria-hidden="true"> · </span>
+          <span>来源 </span>
+          <template v-if="data.source.originLabel !== data.sourceCode">
+            <span>{{ data.source.originLabel }}</span>
+            <span class="past-paper-source__divider" aria-hidden="true"> · </span>
+          </template>
           <span>收录于 {{ data.source.collectionLabel }}</span>
         </template>
         <template v-else>
           <span
-            >题目来源：{{ data.source.year }} {{ data.source.exam }} · {{ data.source.paper }} · 第
+            >来源 {{ data.source.year }} {{ data.source.exam }} · {{ data.source.paper }} · 第
             {{ data.source.questionNumber }} 题</span
           >
           <span class="past-paper-source__divider" aria-hidden="true"> · </span>

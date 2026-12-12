@@ -190,8 +190,12 @@ const wrongOnlyMode = computed(() => route.query.wrongOnly === '1')
 // 普通练习标题优先使用试卷标题，缺失时回退到题目科目。
 const examTitle = computed(() => paper.value?.title || questions.value[0]?.subject || '题库练习')
 
+// 旧版模考回顾链接误标为诊断记录，按模考入口识别这些链接。
+const cameFromMockExam = computed(() => route.query.from === 'mock-exam')
+
 // 题目业务来源和页面来路分开解析，错题本返回不能被诊断/题库分类覆盖。
-const analysisSource = computed<'diagnostic' | 'question-bank'>(() => {
+const analysisSource = computed<'diagnostic' | 'question-bank' | 'mock-exam'>(() => {
+  if (cameFromMockExam.value || route.query.recordSource === 'mock-exam') return 'mock-exam'
   if (route.query.recordSource === 'diagnostic') return 'diagnostic'
   if (route.query.recordSource === 'question-bank') return 'question-bank'
   if (route.query.from === 'diagnostic') return 'diagnostic'
@@ -201,8 +205,6 @@ const analysisSource = computed<'diagnostic' | 'question-bank'>(() => {
 
 // 错题本入口单独决定返回行为，并允许携带已校验的列表筛选地址。
 const cameFromMistakeNotebook = computed(() => route.query.from === 'mistake-notebook')
-// 保留模考记录入口语义，用于错题回顾标题和返回导航。
-const cameFromMockExam = computed(() => route.query.from === 'mock-exam')
 // 诊断历史的错题入口返回年份列表，不依赖报告是否已生成。
 const cameFromAssessmentHistory = computed(() => route.query.from === 'assessment-history')
 // 识别练习本来路，解析结束后回到原练习本流程。
@@ -318,10 +320,10 @@ async function loadAnalysis(): Promise<void> {
       analysisMembershipOpen.value = true
       return
     }
-    // 诊断错题使用独立读取入口，和报告、普通解析及错题本的查看日志分开。
+    // 仅诊断历史的错题回顾需要独立记录查看日志，模考和报告均读取普通答卷。
     const data = await getExamResultData(
       examId.value,
-      isQuestionReview.value && wrongOnlyMode.value && route.query.recordSource === 'diagnostic'
+      isQuestionReview.value && wrongOnlyMode.value && cameFromAssessmentHistory.value
         ? 'diagnostic-wrong-questions'
         : undefined,
     )

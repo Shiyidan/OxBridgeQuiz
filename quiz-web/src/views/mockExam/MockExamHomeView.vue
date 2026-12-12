@@ -1828,7 +1828,7 @@ async function openWrongReview(record: MockExamRecordItem): Promise<void> {
       params: { id: record.examRecordId },
       query: {
         from: 'mock-exam',
-        recordSource: 'diagnostic',
+        recordSource: 'mock-exam',
         report: access.examType.toLowerCase(),
         wrongOnly: '1',
         returnTo: `/mock-exams?tab=records&status=completed&mode=${record.mode}`,

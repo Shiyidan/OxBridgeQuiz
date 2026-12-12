@@ -312,17 +312,15 @@
               <dd v-if="entry.description || entry.pattern">
                 <p v-if="entry.description"><KnowledgeText :text="entry.description" /></p>
                 <div v-if="entry.pattern" class="exam-patterns__source">
-                  <span class="exam-patterns__source-label">题目来源</span>
-                  <div class="exam-patterns__source-items">
-                    <span v-for="item in getPatternSourceLabels(entry.pattern)" :key="item.key" class="exam-patterns__source-item">
-                      <RouterLink
-                        v-if="item.source?.year && item.source.paperTitle"
-                        class="exam-patterns__link"
-                        :to="{ name: 'assessment', query: { year: String(item.source.year), examType } }"
-                        @click.stop
-                      >{{ item.text }}</RouterLink>
-                      <template v-else>{{ item.text }}</template>
-                    </span>
+                  <div v-for="item in getPatternSourceLabels(entry.pattern)" :key="item.text">
+                    <span class="exam-patterns__source-label">来源 </span>
+                    <RouterLink
+                      v-if="item.source?.year && item.source.paperTitle"
+                      class="exam-patterns__link"
+                      :to="{ name: 'assessment', query: { year: String(item.source.year), examType } }"
+                      @click.stop
+                    >{{ item.text }}</RouterLink>
+                    <template v-else>{{ item.text }}</template>
                   </div>
                 </div>
               </dd>
@@ -756,30 +754,32 @@ watch(
   { immediate: true },
 )
 
-// 来源链接明确指向年度诊断测试，原考试名称放在括号中补充说明。
-function formatPatternSourceLabel(source: LearningPatternSource): string {
-  if (!source.year || !source.paperTitle) return source.origin
-  const originExam = source.origin.replace(/^\d{4}\s*/, '')
-  return `${source.year}年诊断测试（${originExam}）`
-}
-
-// 同年同卷来源合并为短标签，近年优先；未匹配完整时保留原有来源归纳。
-function getPatternSourceLabels(pattern: { reference: string; sourceCodes?: string[] }): Array<{ key: string; source?: LearningPatternSource; text: string }> {
+// 按 PDF 的完整出处去重，同一年保留讲义顺序，只展示最近两条。
+function getPatternSourceLabels(pattern: { reference: string; sourceCodes?: string[] }): Array<{ source?: LearningPatternSource; text: string }> {
   const codes = pattern.sourceCodes || []
   const matches = patternSources.value.filter((source) => codes.includes(source.code))
   if (exampleSourceInfo.value && codes.includes(exampleSourceInfo.value.code) && !matches.some((source) => source.code === exampleSourceInfo.value?.code)) {
     matches.push(exampleSourceInfo.value)
   }
-  const labels = [...new Map(matches.map((source) => [source.origin, { key: source.origin, text: formatPatternSourceLabel(source), source }])).values()]
-    .sort((a, b) =>
-      Number(b.source.origin.match(/\b\d{4}\b/)?.[0] ?? b.source.year ?? 0) -
-      Number(a.source.origin.match(/\b\d{4}\b/)?.[0] ?? a.source.year ?? 0),
-    )
-  if (!labels.length || codes.some((code) => !matches.some((source) => source.code === code))) {
-    const text = formatPastPaperReference(pattern.reference)
-    return [...labels, { key: `fallback:${text}`, text }]
+  if (!matches.length) {
+    if (!pattern.reference || codes.includes(pattern.reference)) return []
+    return [{ text: formatPastPaperReference(pattern.reference) }]
   }
-  return labels
+  const labels = new Map<string, LearningPatternSource>()
+  for (const code of codes) {
+    const source = matches.find((item) => item.code === code)
+    if (!source) continue
+    const text = `${source.origin} · 收录于 ${source.collection}`
+    labels.set(text, source)
+  }
+  return [...labels]
+    .map(([text, source]) => ({
+      text,
+      source,
+      year: Number(source.origin.match(/\b\d{4}\b/)?.[0] ?? source.year ?? 0),
+    }))
+    .sort((a, b) => b.year - a.year)
+    .slice(0, 2)
 }
 // 仅在来源编号与考法明确对应时上移，避免把例题归到不相关的考法。
 const sourceInPattern = computed(() =>
@@ -909,29 +909,13 @@ function toggleExample(): void {
   color: var(--color-learning-teal);
 }
 .exam-patterns__source {
-  display: flex;
-  align-items: baseline;
-  gap: 8px;
   margin-top: 5px;
   color: var(--color-ink-soft);
   font-size: 13px;
+  overflow-wrap: anywhere;
+  line-height: 1.7;
 }
 .exam-patterns__source-label {
-  flex: none;
-  color: var(--color-ink-muted);
-}
-.exam-patterns__source-items {
-  flex: 1;
-  min-width: 0;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
-}
-.exam-patterns__source-item {
-  display: inline;
-}
-.exam-patterns__source-item + .exam-patterns__source-item::before {
-  content: ' · ';
   color: var(--color-ink-muted);
 }
 .exam-patterns__link {

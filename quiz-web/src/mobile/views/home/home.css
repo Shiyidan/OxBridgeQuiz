@@ -1,0 +1,254 @@
+/* 移动端首页，宽屏手机和小平板保持单栏阅读。 */
+.mobile-home {
+  counter-reset: section;
+  max-width: 620px;
+  margin-inline: auto;
+  padding-inline: var(--mobile-inset);
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.mobile-home h1,
+.mobile-home h2,
+.mobile-home strong {
+  font-weight: 700;
+}
+
+.mobile-home h2 {
+  font-size: clamp(23px, 6.2vw, 30px);
+  line-height: 1.35;
+  text-wrap: pretty;
+}
+
+.intro,
+.pricing {
+  scroll-margin-top: var(--mobile-header);
+}
+
+.intro {
+  padding: clamp(38px, 10vw, 60px) 0 36px;
+  text-align: center;
+}
+
+.eyebrow,
+.subject,
+.subtitle {
+  color: var(--mobile-muted);
+  font-size: 13px;
+}
+
+.intro .eyebrow {
+  margin-bottom: 16px;
+  color: #36649c;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.intro h1 {
+  font-size: clamp(38px, 11vw, 56px);
+  line-height: 1.18;
+  letter-spacing: 0.02em;
+  text-wrap: balance;
+}
+
+.subtitle {
+  margin: 16px auto 0;
+  font-size: clamp(13px, 3.6vw, 16px);
+  text-wrap: balance;
+}
+
+/* 复用桌面轨迹原图，裁掉四周留白，标注始终跟随图中节点。 */
+.journey {
+  position: relative;
+  margin: 16px calc(-1 * var(--mobile-inset)) 14px;
+  aspect-ratio: 2.65;
+  overflow: hidden;
+}
+
+.wave {
+  position: absolute;
+  width: 120%;
+  height: 150%;
+  left: -10%;
+  top: -26%;
+}
+
+.wave img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  filter: saturate(1.35);
+}
+
+.wave li {
+  position: absolute;
+  list-style: none;
+  transform: translate(-50%, -100%);
+  padding-bottom: 12px;
+  font-size: clamp(12px, 3.5vw, 17px);
+  font-weight: 650;
+}
+
+.wave li::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translate(-50%, 50%);
+  width: 10px;
+  height: 10px;
+  background: #167eff;
+  border: 1.5px solid white;
+  border-radius: 50%;
+  box-shadow: 0 0 6px #6ab6ff;
+}
+
+.wave li:last-child::after {
+  background: #b3ef29;
+  box-shadow: 0 0 8px #b8f134;
+}
+
+.wave li:nth-child(1) {
+  left: 19.38%;
+  top: 54.42%;
+}
+.wave li:nth-child(2) {
+  left: 39.78%;
+  top: 61.33%;
+}
+.wave li:nth-child(3) {
+  left: 59.81%;
+  top: 55.52%;
+}
+.wave li:nth-child(4) {
+  left: 79.1%;
+  top: 40.61%;
+}
+
+.intro .start.app-button {
+  --app-button-bg: #14252c;
+  --app-button-border: #14252c;
+  --app-button-hover-bg: #243840;
+  --app-button-hover-border: #243840;
+  --app-button-height: 50px;
+  min-width: 0;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.intro .start :deep(.el-icon) {
+  color: #d1f55b;
+  font-size: 21px !important;
+}
+
+.explore,
+.exams a,
+.pricing summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  color: var(--mobile-muted);
+  min-height: 44px;
+  font-size: 13px;
+}
+
+.explore {
+  width: fit-content;
+  font-size: 14px;
+  min-height: 48px;
+  color: var(--mobile-ink);
+  font-weight: 600;
+}
+
+.feature,
+.pricing {
+  border-top: 1px solid var(--mobile-line);
+}
+
+.feature {
+  padding: 36px 0 40px;
+  counter-increment: section;
+}
+
+.feature .eyebrow {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #315e9c;
+  font-weight: 600;
+}
+
+.subject {
+  margin: 12px 0 0;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.exams {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 22px 0;
+  border-top: 1px solid var(--mobile-line);
+}
+
+.exams a {
+  gap: 0;
+  flex-direction: column;
+  font-size: 12px;
+  text-align: center;
+}
+
+.exams a + a {
+  border-left: 1px solid var(--mobile-line);
+}
+
+.exams strong {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--mobile-ink);
+  font-size: 14px;
+}
+
+.pricing summary {
+  min-height: 52px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.pricing summary::-webkit-details-marker {
+  display: none;
+}
+
+.pricing[open] {
+  padding-bottom: 20px;
+}
+
+details[open] summary .el-icon {
+  transform: rotate(180deg);
+}
+
+.intro h1 span {
+  color: #217afa;
+}
+.intro h1:lang(en) {
+  font-size: clamp(25px, 7.4vw, 39px);
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 22px;
+}
+.feature .eyebrow::before {
+  content: counter(section, decimal-leading-zero);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  border-right: 1px solid #becfe3;
+  padding-right: 10px;
+}

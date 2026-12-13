@@ -28,7 +28,7 @@ function lazyRoute<T>(loader: () => Promise<T>): () => Promise<T> {
 }
 
 const learningWorkspaceRoute = lazyRoute(
-  () => import('../views/questionBank/LearningWorkspaceView.vue'),
+  () => import('../views/questionBank/LearningEntry.vue'),
 )
 
 const router = createRouter({
@@ -138,7 +138,7 @@ const router = createRouter({
     {
       path: '/mistake-notebook',
       name: 'mistake-notebook',
-      component: lazyRoute(() => import('../views/mistakeNotebook/MistakeNotebookView.vue')),
+      component: lazyRoute(() => import('../views/mistakeNotebook/MistakeNotebookEntry.vue')),
     },
     // 收藏题目
     {
@@ -361,27 +361,29 @@ watch(i18n.global.locale, () => {
     applyRouteSeo(router.currentRoute.value)
 })
 
-// 首页与考试介绍允许游客查看；核心学习模块、个人数据和管理页面统一要求登录并保留回跳地址。
+// 目录和学习内容允许游客浏览，答题、个人数据详情与练习册编辑仍需登录。
+const accountRoutes = new Set([
+  'profile',
+  'diagnostic-exam',
+  'mock-exam-session',
+  'practice',
+  'practice-notebook-new',
+  'practice-notebook-edit',
+  'favorite-question',
+  'exam-result',
+  'exam-result-detail',
+  'exam-question-review',
+  'esat-diagnostic-report',
+  'tmua-diagnostic-report',
+])
+
 router.beforeEach((to, _from) => {
   const auth = useAuthStore()
   const isLoggedIn = auth.isLoggedIn
 
-  const requiresAuth =
-    to.path.startsWith('/profile') ||
-    to.path.startsWith('/assessment') ||
-    to.path.startsWith('/question-bank') ||
-    to.path.startsWith('/knowledge-graph') ||
-    to.path.startsWith('/mock-exams') ||
-    to.path.startsWith('/mistake-notebook') ||
-    to.path.startsWith('/practice-notebook') ||
-    to.path.startsWith('/practice-records') ||
-    to.path.startsWith('/practice/') ||
-    to.path === '/practice' ||
-    to.path.startsWith('/exam-result')
-
   const requiresAdmin = to.path.startsWith('/admin')
 
-  if (requiresAuth && !isLoggedIn) {
+  if (!isLoggedIn && accountRoutes.has(String(to.name))) {
     return createLoginRequiredRouteLocation(to.fullPath)
   }
 

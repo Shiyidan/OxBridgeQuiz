@@ -1,13 +1,17 @@
 <!-- 官网首页容器：登录态首屏承接真实学习状态，后续产品叙事由访客与学生共同复用。 -->
 <template>
-  <div class="home-shell">
-    <!--
-      THESIS: 以可追溯的真题诊断为起点，让学生先看清水平，再进入有依据的训练。
-      OWN-WORLD: 编辑式大标题、编号叙事、数据台账和深色报告面板共同构成产品世界。
-      STORY: 访客沿产品证据完成理解与转化；登录学生沿当前目标和真实待办继续学习。
-      FIRST VIEWPORT: 固定页头下优先呈现一句主张、一个主任务，以及足够解释行动原因的上下文。
-      FORM: 严格采用参考 HTML 的纵向分屏与克制工程感，交互状态以 PRD 和真实接口为准。
-    -->
+  <MobileHome
+    v-if="isMobile"
+    :current-exam="currentExam"
+    @home="scrollToHome"
+    @navigate="handleNavigation"
+    @open-payment="openPayment"
+  >
+    <template v-if="auth.isLoggedIn" #overview>
+      <MobileStudentOverview v-bind="studentOverview" />
+    </template>
+  </MobileHome>
+  <div v-else class="home-shell">
     <NavBar
       :delegate-navigation="true"
       :delegate-exam-selection="true"
@@ -18,78 +22,62 @@
     />
 
     <main class="home-main" :aria-label="t('AceMock 首页内容')">
-      <StudentHome
-        v-if="auth.isLoggedIn"
-        :loading="loading"
-        :error="error"
-        :username="auth.user?.username || '同学'"
-        :current-exam="currentExam"
-        :current-goal="currentGoal"
-        :state="state"
-        :paper="paper"
-        :progress="progress"
-        :completed-attempt-count="completedAttemptCount"
-        :trend-scores="trendScores"
-        :mistake-total="mistakeTotal"
-        :practice="practice"
-        :report-signal="reportSignal"
-        @navigate="handleNavigation"
-        @select-exam="handleExamSelection"
-        @retry="reload"
-        @manage-goals="handleNavigation('/profile')"
-      />
+      <StudentHome v-if="auth.isLoggedIn" v-bind="studentOverview" />
 
       <MarketingHome
         :include-hero="!auth.isLoggedIn"
-        :authenticated="auth.isLoggedIn"
-        @register="(targetPath) => openAuthPage('register', targetPath)"
-        @login="(targetPath) => openAuthPage('login', targetPath)"
         @navigate="handleNavigation"
         @open-payment="openPayment"
-        @scroll-top="scrollToHome"
       />
     </main>
-
-    <HomeGoalDialog
-      v-model="goalDialogOpen"
-      :exam-type="pendingGoalExam"
-      :saving="goalSaving"
-      @save="saveGoal"
-    />
-    <PaymentModal
-      v-if="auth.isLoggedIn"
-      v-model="paymentOpen"
-      :default-exam-type="paymentDefaultExam || currentExam || auth.activeExamType"
-      :default-plan-id="paymentDefaultPlan"
-      @paid="handlePaymentPaid"
-    />
   </div>
+  <HomeFooter @scroll-top="scrollToHome" />
+  <HomeGoalDialog
+    v-model="goalDialogOpen"
+    :exam-type="pendingGoalExam"
+    :saving="goalSaving"
+    @save="saveGoal"
+  />
+  <PaymentModal
+    v-if="auth.isLoggedIn"
+    v-model="paymentOpen"
+    :default-exam-type="paymentDefaultExam || currentExam || auth.activeExamType"
+    :default-plan-id="paymentDefaultPlan"
+    @paid="handlePaymentPaid"
+  />
 </template>
 
 <script setup lang="ts">
 import { t, useSiteLocale } from '@/locales'
 
 import type { AnnualPlan } from '@/constants/annualMembership'
-import { onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { computed, defineAsyncComponent, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { useMobileViewport } from '@/composables/useMobileViewport'
 import { useRoute, useRouter } from 'vue-router'
 import { ElMessage } from 'element-plus'
 import NavBar from '@/components/NavBar.vue'
 import PaymentModal from '@/components/PaymentModal.vue'
 import { getMember, updateStudyPreferences, type StudyPreferencesUpdate } from '@/api/member'
 import { useAuthStore, type ActiveExamType } from '@/stores/auth'
-import { createAuthRouteLocation, createLoginRequiredRouteLocation } from '@/utils/authRedirect'
+import { createLoginRequiredRouteLocation } from '@/utils/authRedirect'
 import {
   MEMBERSHIP_PURCHASE_ENABLED,
   MEMBERSHIP_PURCHASE_PENDING_MESSAGE,
 } from '@/constants/membershipPurchase'
 import HomeGoalDialog from './HomeGoalDialog.vue'
-import MarketingHome from './MarketingHome.vue'
-import StudentHome from './StudentHome.vue'
+import HomeFooter from './HomeFooter.vue'
 import { useHomeDashboard } from './useHomeDashboard'
 
-type AuthPage = 'login' | 'register'
 type PaymentPlanId = AnnualPlan
 
+// 首页只在这里判断屏幕宽度，两端按需加载各自的布局。
+const MarketingHome = defineAsyncComponent(() => import('./MarketingHome.vue'))
+const MobileHome = defineAsyncComponent(() => import('@/mobile/views/home/MobileHome.vue'))
+const StudentHome = defineAsyncComponent(() => import('./StudentHome.vue'))
+const MobileStudentOverview = defineAsyncComponent(
+  () => import('@/mobile/views/home/MobileStudentOverview.vue'),
+)
+const isMobile = useMobileViewport()
 const auth = useAuthStore()
 const { homePath } = useSiteLocale()
 const route = useRoute()
@@ -118,6 +106,27 @@ const {
   reload,
 } = useHomeDashboard()
 
+// 桌面和移动首屏共用同一份用户进度、目标设置及导航操作。
+const studentOverview = computed(() => ({
+  loading: loading.value,
+  error: error.value,
+  username: auth.user?.username || '同学',
+  currentExam: currentExam.value,
+  currentGoal: currentGoal.value,
+  state: state.value,
+  paper: paper.value,
+  progress: progress.value,
+  completedAttemptCount: completedAttemptCount.value,
+  trendScores: trendScores.value,
+  mistakeTotal: mistakeTotal.value,
+  practice: practice.value,
+  reportSignal: reportSignal.value,
+  onNavigate: handleNavigation,
+  onSelectExam: handleExamSelection,
+  onRetry: reload,
+  onManageGoals: () => handleNavigation('/profile'),
+}))
+
 // 管理员独立记录首页最后查看的工作区；学生默认考试由个人中心保存。
 function getRememberedExamKey(): string | null {
   return auth.user?.id ? `quiz-home-active-exam:${auth.user.id}` : null
@@ -129,16 +138,6 @@ function rememberExam(examType: ActiveExamType): void {
   if (key) window.localStorage.setItem(key, examType)
 }
 
-// 登录或注册入口携带站内回跳地址，保证营销页主行动能够继续原任务。
-function openAuthPage(page: AuthPage, targetPath: string): void {
-  const redirect = targetPath && targetPath !== '/' ? targetPath : homePath.value
-  void router.push(
-    page === 'login'
-      ? createLoginRequiredRouteLocation(redirect)
-      : createAuthRouteLocation('register', redirect),
-  )
-}
-
 // 页面访问权限统一交给全局路由守卫，首页不再根据备考目标阻断功能入口。
 function handleNavigation(path: string): void {
   void router.push(path)
@@ -146,10 +145,7 @@ function handleNavigation(path: string): void {
 
 // 品牌与首页导航统一回到当前形态的第一屏，而不是重新加载页面。
 function scrollToHome(): void {
-  const firstScreen = document.querySelector<HTMLElement>(
-    auth.isLoggedIn ? '#home-overview' : '#home-marketing-hero',
-  )
-  firstScreen?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  window.scrollTo({ top: 0, behavior: 'smooth' })
 }
 
 // 管理员直接切换考试工作上下文；学生首次选择时仍需完成必要科目配置。
@@ -217,9 +213,10 @@ function openPayment(planId: PaymentPlanId = 'annual_practice', examType?: Activ
     return
   }
   if (!auth.isLoggedIn) {
-    openAuthPage(
-      'login',
-      `${homePath.value}?purchase=1&plan=${planId}${examType ? `&exam=${examType}` : ''}`,
+    void router.push(
+      createLoginRequiredRouteLocation(
+        `${homePath.value}?purchase=1&plan=${planId}${examType ? `&exam=${examType}` : ''}`,
+      ),
     )
     return
   }

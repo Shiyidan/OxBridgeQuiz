@@ -11,51 +11,49 @@
               ·
               {{
                 selected
-                  ? '完整局部关联'
+                  ? '直接关联'
                   : chapterCode
                     ? chapterName(chapterCode)
                     : graphDetailLabels[displayStats?.level ?? 0]
-              }}</template
+              }}
+              · 视野内 {{ displayStats?.nodes ?? 0 }} 个知识点</template
             >
           </p>
         </div>
-        <div class="kg-map-controls">
-          <AppButton v-if="graphReady && !overview" type="text" size="mini" @click="openOverview"
+        <div v-if="graphReady" class="kg-map-controls">
+          <span v-if="overview" class="kg-hint">点击知识点查看关联，拖动或缩放探索图谱</span>
+          <AppButton v-else type="secondary" size="small" :icon="Back" @click="openOverview"
             >科目总览</AppButton
           >
-          <AppButton
-            v-if="graphReady"
-            type="text"
-            size="mini"
-            :icon="RefreshRight"
-            icon-only
-            aria-label="重置图谱视图"
-            @click="resetKey++"
-          />
         </div>
       </header>
-      <template v-if="graphReady">
-        <KnowledgeGraphCanvas
-          :nodes="visualNodes"
-          :edges="visualEdges"
-          :overview="overview"
-          :progressive="!selected"
-          :reset-key="resetKey"
-          :description="canvasDescription"
-          @select="selectKnowledge"
-          @display="displayStats = $event"
-        />
-        <footer class="kg-map-footer">
-          <span><i class="kg-dot" />未点亮 <i class="kg-dot is-lit" />已点亮</span
-          ><span
-            >{{ selected ? '点击节点查看关联' : '放大当前区域展开细节' }} · 拖动查看其他区域</span
-          ><span>视野内 {{ displayStats?.nodes ?? 0 }} 个知识点</span>
-        </footer>
-      </template>
+      <KnowledgeGraphCanvas
+        v-if="graphReady"
+        :nodes="visualNodes"
+        :edges="visualEdges"
+        :overview="overview"
+        :progressive="!selected"
+        :description="canvasDescription"
+        @select="selectKnowledge"
+        @display="displayStats = $event"
+      >
+        <span v-if="!workspace.completionLoading && !workspace.completionError" class="kg-legend"
+          ><i class="kg-dot" />未点亮 <i class="kg-dot is-lit" />已点亮</span
+        >
+      </KnowledgeGraphCanvas>
+      <div v-else-if="workspace.syllabusLoading" class="kg-placeholder" role="status">
+        正在加载知识图谱…
+      </div>
+      <div v-else-if="workspace.syllabusError" class="kg-placeholder" role="alert">
+        <p>考纲暂时无法加载</p>
+        <AppButton type="secondary" size="small" @click="workspace.retrySyllabus"
+          >重新加载</AppButton
+        >
+      </div>
       <div v-else class="kg-placeholder" role="status">
         <Share aria-hidden="true" />
         <h3>{{ workspace.subject?.cn_label || auth.activeExamType }}知识图谱待开放</h3>
-        <p>可从左侧考纲选择知识点，继续学习或练习。</p>
+        <p>可从考纲选择知识点，继续学习或练习。</p>
         <AppButton
           type="secondary"
           size="small"
@@ -77,13 +75,8 @@
       </div>
     </section>
     <aside v-if="selectedTopic" class="kg-detail" :aria-label="detailLabel">
-      <p class="kg-eyebrow">{{ detailLabel }}</p>
-      <h2>{{ isEnglish ? selectedTopic.en_label : selectedTopic.cn_label }}</h2>
       <div class="kg-topic-meta">
-        <p class="kg-path">
-          {{ workspace.subject?.cn_label
-          }}<template v-if="parentTitle"> / {{ parentTitle }}</template>
-        </p>
+        <span>{{ detailLabel }}</span>
         <LearningLightButton
           :label="selectedTopic.cn_label"
           :active="workspace.completionState(selectedTopic.code).active"
@@ -95,6 +88,11 @@
           @toggle="workspace.toggleCompletion(selectedTopic.code)"
         />
       </div>
+      <h2>{{ isEnglish ? selectedTopic.en_label : selectedTopic.cn_label }}</h2>
+      <p class="kg-path">
+        {{ workspace.subject?.cn_label
+        }}<template v-if="parentTitle"> / {{ parentTitle }}</template>
+      </p>
       <p class="kg-count">{{ selectedQuestionCount }}</p>
       <div class="kg-actions">
         <AppButton
@@ -127,23 +125,36 @@
             :key="book.id"
             class="kg-notebook"
           >
-            <strong><Reading aria-hidden="true" /><span>{{ book.name }}</span></strong>
+            <strong
+              ><Reading aria-hidden="true" /><span>{{ book.name }}</span></strong
+            >
             <p class="kg-notebook-meta">
               <span>{{ book.knowledgePointCodes.length }} 个知识点</span>
               <span>每次 {{ book.questionCount }} 题</span>
             </p>
-            <AppButton class="kg-notebook-open" type="text" size="small" :icon="ArrowRight" icon-position="right" @click="openNotebook(book.id)"
+            <AppButton
+              class="kg-notebook-open"
+              type="text"
+              size="small"
+              :icon="ArrowRight"
+              icon-position="right"
+              @click="openNotebook(book.id)"
               >{{
-                workspace.activePractice?.practiceNotebookId === book.id
-                  ? '继续练习'
-                  : '查看练习册'
-              }}</AppButton>
+                workspace.activePractice?.practiceNotebookId === book.id ? '继续练习' : '查看练习册'
+              }}</AppButton
+            >
           </article>
-          <AppButton class="kg-notebooks-all" type="text" size="mini" :icon="ArrowRight" icon-position="right" @click="viewRelatedNotebooks"
+          <AppButton
+            class="kg-notebooks-all"
+            type="text"
+            size="mini"
+            :icon="ArrowRight"
+            icon-position="right"
+            @click="viewRelatedNotebooks"
             >查看全部</AppButton
           >
         </template>
-        <p v-else class="kg-muted">还没有包含这个知识点的练习册</p>
+        <p v-else class="kg-muted">暂无相关练习册</p>
         <AppButton
           type="secondary"
           size="small"
@@ -170,7 +181,7 @@
 <script setup lang="ts">
 import { computed, onActivated, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { ArrowRight, Plus, Reading, RefreshRight, Share } from '@element-plus/icons-vue'
+import { ArrowRight, Back, Plus, Reading, Share } from '@element-plus/icons-vue'
 import AppButton from '@/components/AppButton.vue'
 import LearningLightButton from '@/components/knowledge/LearningLightButton.vue'
 import KnowledgeGraphCanvas, {
@@ -205,7 +216,6 @@ function setLabelLanguage(language: KnowledgeLabelLanguage): void {
   labelLanguage.value = language
 }
 defineExpose({ setLabelLanguage })
-const resetKey = ref(0)
 const displayStats = ref<GraphDisplayStats>()
 // 只展示当前考试和科目已发布的关系，科目切换不会混用另一科的节点或层级。
 const graphDefinition = computed(() =>
@@ -218,8 +228,11 @@ const graphReady = computed(() => Boolean(graph.value))
 // 局部图只从人工确认的关系中取邻接网络。
 const selected = computed(() => graph.value?.nodes.find((node) => node.code === selectedCode.value))
 // 详情承接章节或小节选择；图谱自身仍用末级节点控制局部关联。
-const detailCode = computed(() => selectedCode.value ||
-  (workspace.selectedCode !== workspace.subjectCode ? workspace.selectedCode : ''))
+const detailCode = computed(
+  () =>
+    selectedCode.value ||
+    (workspace.selectedCode !== workspace.subjectCode ? workspace.selectedCode : ''),
+)
 // 详情读取考纲原节点，章节保留子节点信息以提供整章入口。
 const selectedTopic = computed(() => {
   return workspace.index.get(detailCode.value)?.node
@@ -227,7 +240,7 @@ const selectedTopic = computed(() => {
 // 含子节点的范围显示章节语义，末级节点保持原有知识点文案。
 const isChapter = computed(() => Boolean(selectedTopic.value?.children?.length))
 // 标题与可访问名称使用一致的当前范围。
-const detailLabel = computed(() => isChapter.value ? '当前章节' : '当前知识点')
+const detailLabel = computed(() => (isChapter.value ? '当前章节' : '当前知识点'))
 const selectedQuestionTotal = ref<number | null>(null)
 const questionTotalLoading = ref(false)
 const questionTotalError = ref(false)
@@ -236,7 +249,9 @@ watch(
   () => [selectedTopic.value?.code, auth.activeExamType, auth.isLoggedIn] as const,
   async ([code, examType, loggedIn], _previous, onCleanup) => {
     let active = true
-    onCleanup(() => { active = false })
+    onCleanup(() => {
+      active = false
+    })
     selectedQuestionTotal.value = null
     questionTotalError.value = false
     questionTotalLoading.value = false
@@ -314,14 +329,13 @@ const visualNodes = computed<GraphVisualNode[]>(() =>
     alternateName: labelLanguage.value === 'zh' ? node.titleEn : node.title,
     selected: node.code === selectedCode.value,
     lit: workspace.completedCodes.includes(node.code),
-    learningStatusText: nodeLearningStatus(node.code),
-    questionCountText: nodeQuestionCount(node.code),
+    tooltip: [nodeLearningStatus(node.code), nodeQuestionCount(node.code)].join('\n'),
   })),
 )
 // 提供不依赖画布颜色的可访问说明。
 const canvasDescription = computed(() =>
   selected.value
-    ? `${nodeTitle(selected.value)}的完整局部关联，可从考纲或右侧列表继续选择。`
+    ? `${nodeTitle(selected.value)}的完整局部关联，可从考纲或推荐列表继续选择。`
     : `${workspace.subject?.cn_label || '当前科目'}${chapterCode.value ? chapterName(chapterCode.value) : ''}知识图谱，${graphDetailLabels[displayStats.value?.level ?? 0]}，放大当前区域展开细节，拖动查看其他区域。`,
 )
 // 图谱标签与邻居列表保持语言一致。
@@ -445,7 +459,7 @@ onActivated(() => {
   align-items: stretch;
 }
 .kg-workspace.has-selection {
-  grid-template-columns: minmax(0, 1fr) 278px;
+  grid-template-columns: minmax(0, 1fr) 244px;
 }
 .kg-map {
   display: flex;
@@ -453,186 +467,167 @@ onActivated(() => {
   min-height: 0;
   min-width: 0;
 }
-.kg-map-heading {
-  display: flex;
-  flex-shrink: 0;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 16px;
-  min-height: 64px;
-  padding: 0 16px 12px 0;
-}
-.kg-map-heading h2 {
-  margin: 0 0 6px;
-  font-size: 19px;
-}
-.kg-map-heading p {
-  margin: 0;
-  font-size: 13px;
-  color: var(--color-ink-muted);
-}
-.kg-map-controls {
+.kg-map-heading,
+.kg-legend,
+.kg-topic-meta,
+.kg-notebook strong {
   display: flex;
   align-items: center;
   gap: 8px;
 }
-.kg-map :deep(.graph-canvas-shell) {
-  flex: 1;
-  min-height: 0;
-}
-.kg-map :deep(.graph-canvas),
-.kg-map :deep(.graph-canvas.is-overview),
-.kg-map :deep(.graph-canvas.is-dense) {
-  height: 100%;
-}
-.kg-map-footer {
-  display: flex;
-  flex-shrink: 0;
-  align-items: center;
+.kg-map-heading {
   justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: auto;
-  padding: 6px 18px 0 0;
-  font-size: 12px;
+  flex-shrink: 0;
+  padding: 17px 22px;
+  border-bottom: 1px solid var(--color-line);
+}
+.kg-map-heading h2 {
+  margin: 0 0 4px;
+  font-size: 19px;
+  line-height: 1.4;
+}
+.kg-map-heading p,
+.kg-path,
+.kg-muted,
+.kg-notebook-meta {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
   color: var(--color-ink-muted);
 }
-.kg-map-footer > span:first-child {
-  display: flex;
-  align-items: center;
-  gap: 7px;
+.kg-map-controls {
+  flex: none;
+}
+.kg-hint {
+  color: var(--color-ink-muted);
+  font-size: 13px;
+}
+.kg-legend {
+  font-size: 12px;
+  color: var(--color-ink-soft);
 }
 .kg-dot {
-  display: inline-block;
-  width: 8px;
-  height: 8px;
+  width: 9px;
+  height: 9px;
   border-radius: 50%;
-  background: #5574e8;
+  background: #3767e8;
+  box-shadow: 0 0 0 2px #dce7ff;
 }
 .kg-dot.is-lit {
-  background: #e5a800;
-  margin-left: 6px;
+  background: #de960e;
+  box-shadow: 0 0 0 2px #fceac2;
+  margin-left: 10px;
 }
 .kg-detail {
   border-left: 1px solid var(--color-line);
-  padding: 12px 0 20px 24px;
+  padding: 18px 20px 22px;
   min-width: 0;
   min-height: 0;
   overflow-y: auto;
+  overflow-wrap: anywhere;
   overscroll-behavior: contain;
-}
-.kg-eyebrow,
-.kg-path {
-  color: var(--color-ink-muted);
-  font-size: 13px;
-  margin: 0 0 12px;
-}
-.kg-detail h2 {
-  margin: 0 0 8px;
-  font-size: 23px;
-  line-height: 1.45;
+  scrollbar-width: thin;
 }
 .kg-topic-meta {
-  display: flex;
-  align-items: center;
-  gap: 4px;
+  justify-content: space-between;
+  color: var(--color-learning-blue);
+  font-size: 13px;
+  font-weight: 600;
 }
-.kg-topic-meta .kg-path {
-  min-width: 0;
-  margin: 0;
-  font-size: 12px;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+.kg-topic-meta :deep(.learning-light .app-button) {
+  padding-inline: 4px;
 }
-.kg-topic-meta :deep(.learning-light) {
-  margin-left: auto;
-}
-.kg-topic-meta :deep(.learning-light .app-button.el-button) {
-  min-width: 0;
-  min-height: 28px;
-  padding: 0;
-  font-size: 12px;
-}
-.kg-topic-meta :deep(.learning-light .app-button > span) {
-  gap: 2px;
-}
-.kg-topic-meta :deep(.learning-light .app-button__label) {
-  white-space: nowrap;
-}
-.kg-topic-meta :deep(.learning-light .el-icon) {
-  width: 16px;
-  height: 16px;
-  font-size: 16px;
+.kg-detail h2 {
+  margin: 8px 0 6px;
+  font-size: 21px;
+  line-height: 1.4;
+  text-wrap: balance;
 }
 .kg-count {
+  color: var(--color-ink-soft);
   font-size: 14px;
-  margin: 12px 0 20px;
+  margin: 16px 0;
+  font-variant-numeric: tabular-nums;
 }
 .kg-actions {
   display: grid;
   gap: 10px;
 }
 .kg-actions :deep(.app-button),
-.kg-create {
+.kg-create.app-button.el-button {
   width: 100%;
   margin-left: 0;
 }
-.kg-notebooks {
+.kg-notebooks,
+.kg-neighbours {
   border-top: 1px solid var(--color-line);
-  margin-top: 26px;
-  padding-top: 22px;
+  margin-top: 22px;
+  padding-top: 18px;
 }
-.kg-notebooks h3 {
-  margin: 0 0 18px;
-  font-size: 16px;
+.kg-notebooks h3,
+.kg-neighbours summary {
+  margin: 0 0 12px;
+  font-size: 15px;
+  font-weight: 600;
 }
-.kg-notebook {
-  margin-bottom: 16px;
+.kg-notebook + .kg-notebook {
+  border-top: 1px solid var(--color-line-soft);
+  padding-top: 12px;
+  margin-top: 8px;
 }
 .kg-notebook strong {
-  display: flex;
-  align-items: center;
-  gap: 8px;
   font-size: 14px;
-  overflow-wrap: anywhere;
 }
 .kg-notebook svg {
-  width: 17px;
-  height: 17px;
-  flex-shrink: 0;
-  color: #2854d9;
+  width: 16px;
+  height: 16px;
+  flex: none;
+  color: var(--color-learning-blue);
 }
-.kg-notebook p,
-.kg-muted {
-  font-size: 13px;
-  color: var(--color-ink-muted);
-  line-height: 1.7;
+.kg-notebook-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin-top: 5px;
+  font-size: 12px;
 }
-.kg-neighbours {
-  margin-top: 24px;
-  border-top: 1px solid var(--color-line);
-  padding-top: 16px;
-  font-size: 13px;
+.kg-notebooks .kg-notebook-open,
+.kg-notebooks .kg-notebooks-all {
+  --app-button-color: var(--color-learning-blue);
+  padding-inline: 0;
+}
+.kg-create.app-button.el-button {
+  margin-top: 12px;
 }
 .kg-neighbours summary {
-  color: var(--color-ink-soft);
   cursor: pointer;
 }
-.kg-neighbours :deep(.app-button) {
+.kg-neighbours :deep(.app-button.el-button) {
   display: flex;
-  margin: 6px 0 0;
-  white-space: normal;
+  width: 100%;
+  height: auto;
+  min-height: 34px;
+  margin: 0;
+  padding: 6px 8px;
   text-align: left;
+  justify-content: flex-start;
+  white-space: normal;
+  line-height: 1.55;
+  --app-button-color: var(--color-ink-soft);
+}
+.kg-neighbours :deep(.app-button > span) {
+  min-width: 0;
 }
 .kg-placeholder {
   flex: 1;
-  min-height: 0;
+  min-height: 300px;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   color: var(--color-ink-muted);
+  padding: 20px;
+  text-align: center;
 }
 .kg-placeholder > svg {
   width: 32px;
@@ -649,190 +644,39 @@ onActivated(() => {
   margin-bottom: 24px;
 }
 .kg-progress-status {
-  flex-shrink: 0;
-  margin: 12px 0;
+  padding: 0 20px 10px;
   font-size: 13px;
   color: var(--color-ink-muted);
 }
-.kg-map-heading h2,
-.kg-detail h2,
-.kg-notebooks h3 {
-  font-weight: 650;
-}
-.kg-create.app-button.el-button {
-  width: 100%;
-  margin-top: 12px;
-}
-.kg-detail .kg-create :deep(.app-button__label) {
-  white-space: nowrap;
-}
-@media (max-width: 1400px) {
+@media (max-width: 860px) {
+  .kg-workspace,
   .kg-workspace.has-selection {
-    grid-template-columns: minmax(0, 1fr) 245px;
+    display: block;
+    height: auto;
+  }
+  .kg-map-heading {
+    padding: 14px;
+    flex-wrap: wrap;
+  }
+  .kg-map-heading h2 {
+    font-size: 17px;
+  }
+  .kg-map-heading p {
+    font-size: 12px;
+  }
+  .kg-hint {
+    font-size: 12px;
   }
   .kg-detail {
-    padding-left: 18px;
-  }
-  .kg-map-controls {
-    gap: 4px;
-  }
-}
-/* 桌面端详情栏缩为原宽度一半，腾出的空间用于知识图谱。 */
-@media (min-width: 861px) {
-  .kg-workspace.has-selection {
-    grid-template-columns: minmax(0, 1fr) 139px;
-  }
-  .kg-detail {
-    padding-top: 0;
-    padding-left: 12px;
-    overflow-wrap: anywhere;
-    scrollbar-width: none;
-  }
-  /* 隐藏窄栏内的滚动条，仍保留滚轮、触控板和键盘聚焦时的滚动。 */
-  .kg-detail::-webkit-scrollbar {
-    display: none;
-  }
-  /* 与图谱工具栏共用首行高度，让范围标签和“科目总览”垂直居中对齐。 */
-  .kg-eyebrow {
-    display: flex;
-    align-items: center;
-    min-height: var(--height-button-mini);
-    margin-bottom: 8px;
-    font-size: 12px;
-    line-height: 1.5;
-  }
-  .kg-detail h2 {
-    margin-bottom: 10px;
-    font-size: 20px;
-    line-height: 1.4;
-    text-wrap: balance;
-  }
-  .kg-count {
-    margin: 8px 0 16px;
-    color: var(--color-ink-soft);
-    font-size: 12px;
-    line-height: 1.6;
-    font-variant-numeric: tabular-nums;
+    border-left: 0;
+    border-top: 1px solid var(--color-line);
+    padding: 16px;
   }
   .kg-actions {
-    gap: 8px;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .kg-notebooks {
-    margin-top: 20px;
-    padding-top: 16px;
-  }
-  .kg-notebooks h3 {
-    margin-bottom: 10px;
-    font-size: 14px;
-    line-height: 1.5;
-  }
-  .kg-notebook {
-    margin-bottom: 12px;
-  }
-  .kg-notebook + .kg-notebook {
-    border-top: 1px solid var(--color-line);
-    padding-top: 12px;
-  }
-  .kg-notebook strong {
-    align-items: flex-start;
-    gap: 6px;
-    font-size: 13px;
-    font-weight: 600;
-    line-height: 1.5;
-  }
-  .kg-notebook strong > span {
-    min-width: 0;
-  }
-  .kg-notebook strong > svg {
-    width: 15px;
-    height: 15px;
-    margin-top: 2px;
-  }
-  .kg-notebook-meta {
-    display: grid;
-    gap: 2px;
-    margin: 6px 0 4px;
-    font-size: 12px;
-    line-height: 1.6;
-  }
-  .kg-muted {
-    margin: 0;
-    font-size: 12px;
-    line-height: 1.65;
-  }
-  .kg-neighbours {
-    margin-top: 20px;
-    padding-top: 14px;
-    font-size: 12px;
-    line-height: 1.6;
-  }
-  .kg-detail :deep(.app-button) {
-    height: auto;
-    min-height: 32px;
-    padding-block: 6px;
-  }
-  .kg-detail :deep(.app-button > span) {
-    max-width: 100%;
-  }
-  .kg-detail :deep(.app-button__label) {
-    white-space: normal;
-  }
-  .kg-actions :deep(.app-button),
-  .kg-create.app-button.el-button {
+  .kg-actions :deep(.app-button) {
     padding-inline: 6px;
-    font-size: 13px;
-  }
-  .kg-notebooks .kg-notebook-open.app-button.el-button,
-  .kg-notebooks .kg-notebooks-all.app-button.el-button {
-    width: 100%;
-    min-width: 0;
-    min-height: 28px;
-    margin-left: 0;
-    padding: 4px 0;
-    justify-content: flex-start;
-    font-size: 12px;
-    font-weight: 500;
-    line-height: 1.5;
-  }
-  .kg-notebooks .kg-notebook-open.app-button.el-button {
-    --app-button-color: #2854d9;
-  }
-  .kg-notebooks .kg-notebooks-all.app-button.el-button {
-    --app-button-color: var(--color-ink-soft);
-  }
-  .kg-notebooks :deep(.app-button--text > span) {
-    min-width: 0;
-    justify-content: flex-start;
-    gap: 4px;
-  }
-  /* 推荐条目受窄栏宽度约束，完整名称自然换行，不使用按钮默认的内容宽度。 */
-  .kg-neighbours :deep(.app-button.el-button) {
-    width: 100%;
-    max-width: 100%;
-    min-width: 0;
-    justify-content: flex-start;
-    min-height: 28px;
-    margin-top: 2px;
-    padding: 4px 6px;
-    font-size: 12px;
-    font-weight: 500;
-    line-height: 1.6;
-  }
-  .kg-neighbours :deep(.app-button > span) {
-    min-width: 0;
-    width: 100%;
-    justify-content: flex-start;
-  }
-  .kg-neighbours :deep(.app-button__label) {
-    min-width: 0;
-    white-space: normal;
-    overflow-wrap: anywhere;
-    text-align: left;
-  }
-}
-@media (min-width: 861px) and (max-width: 1400px) {
-  .kg-workspace.has-selection {
-    grid-template-columns: minmax(0, 1fr) 122.5px;
   }
 }
 </style>

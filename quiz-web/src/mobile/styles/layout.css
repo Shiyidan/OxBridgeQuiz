@@ -1,0 +1,11 @@
+/* 仅用于新移动端布局的排版和配色。 */
+.mobile-layout {
+  --mobile-ink: #101c26;
+  --mobile-muted: #566980;
+  --mobile-line: #dce8f5;
+  --mobile-inset: clamp(16px, 4.5vw, 28px);
+  --mobile-header: 44px;
+  color: var(--mobile-ink);
+  background: #fff;
+  min-height: 100svh;
+}

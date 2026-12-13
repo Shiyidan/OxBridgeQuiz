@@ -7,7 +7,10 @@
       <img :src="mockBackgroundUrl" class="mock-exam-background" alt="" aria-hidden="true" />
       <header class="mock-hero">
         <div class="mock-hero__copy">
-          <h1>{{ t('模考中心') }}</h1>
+          <div class="mock-hero__title">
+            <h1>{{ t('模考中心') }}</h1>
+            <GuestExamSwitcher />
+          </div>
           <p>{{ t('按正式考试结构完成整卷训练，熟悉节奏，追踪每一次进步。') }}</p>
         </div>
         <div class="mock-hero__structure" :aria-label="t('当前考试结构')">
@@ -965,6 +968,7 @@ import {
   WarningFilled,
 } from '@element-plus/icons-vue'
 import NavBar from '@/components/NavBar.vue'
+import GuestExamSwitcher from '@/components/GuestExamSwitcher.vue'
 import AppPagination from '@/components/AppPagination.vue'
 import AppButton from '@/components/AppButton.vue'
 import AppDialog from '@/components/AppDialog.vue'
@@ -2051,6 +2055,13 @@ onMounted(async () => {
   font-size: 11px;
   font-weight: var(--weight-bold);
   letter-spacing: 0.2em;
+}
+
+.mock-hero__title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px 24px;
 }
 
 .mock-hero h1 {

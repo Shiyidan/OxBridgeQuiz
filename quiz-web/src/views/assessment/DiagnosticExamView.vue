@@ -104,26 +104,13 @@
           </section>
 
           <aside class="module-nav" :aria-label="t(`${sectionNoun}进度`)">
-            <ol class="module-progress">
-              <li
-                v-for="(module, index) in session.modules || []"
-                :key="module.code"
-                :class="{
-                  'module-progress__item--active': index === session.currentModuleIndex,
-                  'module-progress__item--completed': module.status === 'completed',
-                }"
-              >
-                <span>{{ t(displayModuleLabel(module.code, module.label)) }}</span>
-                <small>
-                  {{
-                    t('{p0} 题 · {p1} 分钟', {
-                      p0: t(module.totalQuestions),
-                      p1: t(formatModuleMinutes(module.durationSeconds)),
-                    })
-                  }}</small
-                >
-              </li>
-            </ol>
+            <ExamModuleProgress
+              v-slot="{ module }"
+              :modules="session.modules || []"
+              :current-index="session.currentModuleIndex"
+            >
+              {{ t(displayModuleLabel(module.code, module.label)) }}
+            </ExamModuleProgress>
           </aside>
         </div>
 
@@ -200,6 +187,7 @@ import { onBeforeRouteLeave, useRoute, useRouter } from 'vue-router'
 import { ElMessage } from 'element-plus'
 import { WarningFilled } from '@element-plus/icons-vue'
 import ExamVue from '@/components/ExamVue.vue'
+import ExamModuleProgress from '@/components/ExamModuleProgress.vue'
 import ExamWatermark from '@/components/ExamWatermark.vue'
 import AppDialog from '@/components/AppDialog.vue'
 import ExamBreakDialog from '@/components/ExamBreakDialog.vue'
@@ -424,11 +412,6 @@ function displayModuleLabel(code?: string, fallbackLabel?: string): string {
   if (normalizedCode === 'paper1' || /paper\s*1/.test(normalizedLabel)) return 'Paper 1'
   if (normalizedCode === 'paper2' || /paper\s*2/.test(normalizedLabel)) return 'Paper 2'
   return fallbackLabel || '当前分段'
-}
-
-// 每个分段使用自身配置的时长，避免 ESAT 不同科目的信息相互覆盖。
-function formatModuleMinutes(durationSeconds: number): number {
-  return Math.round(Math.max(0, durationSeconds) / 60)
 }
 
 // 诊断流程的确认操作统一进入项目弹窗组件，并以 Promise 保持原有业务调用顺序。
@@ -1040,37 +1023,6 @@ onBeforeRouteLeave(async () => confirmAndPauseBeforeLeaving())
   padding: 0 72px;
 }
 
-.module-progress {
-  display: grid;
-  gap: 8px;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-
-.module-progress li {
-  display: flex;
-  min-width: 0;
-  align-items: flex-start;
-  flex-direction: column;
-  gap: 3px;
-  padding: 10px 12px;
-  border: 1px solid var(--color-line);
-  border-radius: 5px;
-  color: var(--color-ink-muted);
-  font-size: var(--text-xs);
-}
-
-.module-progress li small {
-  color: var(--color-ink-muted);
-  font-size: inherit;
-}
-
-.module-progress__item--active {
-  border-color: var(--color-ink) !important;
-  color: var(--color-ink) !important;
-}
-
 .exam-layout {
   display: grid;
   grid-template-areas: 'questions content modules';
@@ -1191,15 +1143,6 @@ onBeforeRouteLeave(async () => confirmAndPauseBeforeLeaving())
 }
 
 @media (max-width: 900px) {
-  .module-progress {
-    display: flex;
-    flex-wrap: wrap;
-  }
-
-  .module-progress li {
-    min-width: 112px;
-  }
-
   .exam-layout {
     grid-template-areas:
       'modules'

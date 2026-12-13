@@ -1,6 +1,7 @@
 // 学习与题库页面共用的考纲上下文：复用工作区数据，仅在当前任务可见时同步范围。
 import { computed, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
+import { isFreeLearningScope } from '@/constants/freeLearningAccess'
 import { useAuthStore } from '@/stores/auth'
 import { useLearningWorkspaceStore } from '@/stores/learningWorkspace'
 import { resolveLearningWorkspaceTask } from '@/utils/learningWorkspaceRoute'
@@ -57,9 +58,16 @@ export function useLearningScope(task: 'learning' | 'practice') {
     () => {
       if (!isActive.value) return
       const requested = typeof route.query.code === 'string' ? route.query.code.trim() : ''
-      const code = [requested, workspace.selectedCode, workspace.subjectCode].find((candidate) =>
+      let code = [requested, workspace.selectedCode, workspace.subjectCode].find((candidate) =>
         workspace.index.has(candidate),
       )
+      // 游客从科目进入学习时直接打开该科的首个免费知识点，具体章节仍按原范围校验。
+      if (code && task === 'learning' && !auth.isLoggedIn && code === workspace.subjectCode) {
+        const firstFree = workspace.subjectLeaves.find((leaf) =>
+          isFreeLearningScope(auth.activeExamType, leaf),
+        )
+        if (firstFree) code = firstFree
+      }
       selectedCode.value = code || ''
       if (code) workspace.select(code)
     },

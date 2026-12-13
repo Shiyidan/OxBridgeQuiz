@@ -11,11 +11,11 @@
       @saved="handleEditorSaved"
       @invalidated="leaveInvalidEditor"
     />
-    <main v-else class="notebook-container">
+    <section v-else class="notebook-container" aria-labelledby="practice-notebook-title">
       <header class="notebook-header">
         <div>
-          <h1>我的练习册</h1>
-          <p>保存常用组卷规则，集中查看每次练习和历史结果。</p>
+          <h2 id="practice-notebook-title">我的练习册</h2>
+          <p>按常用规则组卷，展开练习册查看历次成绩。</p>
         </div>
         <AppButton :icon="Plus" @click="handleCreateNotebook">新建练习册</AppButton>
       </header>
@@ -23,14 +23,6 @@
         <span>当前筛选：{{ relatedLabel }}相关练习册</span
         ><AppButton type="text" size="small" @click="clearRelatedScope">查看全部练习册</AppButton>
       </div>
-      <p v-if="!listLoading && !listError && !displayRows.length" class="notebook-state">
-        {{
-          relatedCode
-            ? '暂无包含这个知识点的练习册，可新建专题练习册。'
-            : '还没有练习册，先创建一套常用练习规则。'
-        }}
-      </p>
-
       <section v-if="unlistedActivePractice" class="notebook-active-other">
         <div>
           <strong>你有一份 {{ unlistedActivePractice.examType }} 练习尚未交卷</strong>
@@ -46,12 +38,29 @@
         </AppButton>
       </section>
 
-      <section v-if="listLoading" class="notebook-state">正在加载练习册...</section>
+      <section v-if="!auth.isLoggedIn" class="notebook-state notebook-empty">
+        <Notebook aria-hidden="true" />
+        <strong>登录后查看我的练习册</strong>
+        <p>保存常练的考点、题量和难度，下次就能直接开始练习。</p>
+        <AppButton @click="router.push(createAuthRouteLocation('login', route.fullPath))">登录查看</AppButton>
+      </section>
+      <section v-else-if="listLoading" class="notebook-state">正在加载练习册...</section>
       <section v-else-if="listError" class="notebook-state notebook-state--error">
         <p>{{ listError }}</p>
         <AppButton type="secondary" size="small" @click="loadNotebookList">重新加载</AppButton>
       </section>
-      <section v-else-if="displayRows.length" class="notebook-list" aria-label="练习册列表">
+      <section v-else-if="!displayRows.length" class="notebook-state notebook-empty">
+        <Notebook aria-hidden="true" />
+        <strong>{{ relatedCode ? '暂无相关练习册' : '还没有练习册' }}</strong>
+        <p>
+          {{
+            relatedCode
+              ? '新建练习册时会带入当前考点。'
+              : '选好考点、题量和难度，下次就能直接开始练习。'
+          }}
+        </p>
+      </section>
+      <section v-else class="notebook-list" aria-label="练习册列表">
         <div class="notebook-list__header" aria-hidden="true">
           <span>练习册</span>
           <span>当前设置</span>
@@ -169,7 +178,7 @@
           </Transition>
         </template>
       </section>
-    </main>
+    </section>
 
     <DailyCardAccessDialog
       v-model="upgradeDialogVisible"
@@ -202,14 +211,14 @@ import { computed, nextTick, onBeforeUnmount, onMounted, reactive, ref, watch } 
 import { useRoute, useRouter } from 'vue-router'
 import { useLearningWorkspaceStore } from '@/stores/learningWorkspace'
 import { ElMessage } from 'element-plus'
-import { Plus } from '@element-plus/icons-vue'
+import { Notebook, Plus } from '@element-plus/icons-vue'
 import AppPagination from '@/components/AppPagination.vue'
 import DailyCardAccessDialog from '@/components/DailyCardAccessDialog.vue'
 import PaymentModal from '@/components/PaymentModal.vue'
 import PracticeNotebookEditor from '@/components/practiceNotebook/PracticeNotebookEditor.vue'
 import { useAuthStore, type ActiveExamType } from '@/stores/auth'
 import { checkMemberAccess, getMember } from '@/api/member'
-import { createLoginRequiredRouteLocation } from '@/utils/authRedirect'
+import { createAuthRouteLocation, createLoginRequiredRouteLocation } from '@/utils/authRedirect'
 import {
   getPracticeNotebookHistory,
   getPracticeNotebooks,
@@ -350,9 +359,13 @@ const relatedLabel = computed(
 // 章节相关入口按其全部小节匹配，单个知识点沿用原有筛选范围。
 const displayRows = computed<DisplayRow[]>(() =>
   notebooks.value
-    .filter((book) => !relatedCode.value || book.knowledgePointCodes.some((code) =>
-      (workspace.index.get(relatedCode.value)?.leaves || [relatedCode.value]).includes(code),
-    ))
+    .filter(
+      (book) =>
+        !relatedCode.value ||
+        book.knowledgePointCodes.some((code) =>
+          (workspace.index.get(relatedCode.value)?.leaves || [relatedCode.value]).includes(code),
+        ),
+    )
     .map(formatNotebookRow),
 )
 // 清除范围后恢复所有练习册，保留真实历史与进行中的练习。
@@ -763,19 +776,19 @@ onMounted(async () => {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  margin-bottom: 16px;
+  margin-bottom: 24px;
 }
 
-.notebook-header h1 {
+.notebook-header h2 {
   margin: 0;
-  font-size: 22px;
+  font-size: 24px;
   line-height: 1.4;
   font-weight: var(--weight-bold);
 }
 
 .notebook-header p {
   margin: 6px 0 0;
-  color: var(--color-ink-soft);
+  color: var(--color-ink-muted);
   font-size: var(--text-sm);
   line-height: 1.5;
 }
@@ -804,7 +817,7 @@ onMounted(async () => {
 }
 
 .notebook-state {
-  min-height: 120px;
+  min-height: 260px;
   padding: 24px;
   display: flex;
   align-items: center;
@@ -812,10 +825,20 @@ onMounted(async () => {
   flex-direction: column;
   gap: 8px;
   border-top: 1px solid var(--color-line);
-  border-bottom: 1px solid var(--color-line);
   background: var(--color-surface);
   color: var(--color-ink-muted);
   text-align: center;
+  font-size: 14px;
+}
+.notebook-empty svg {
+  width: 36px;
+  height: 36px;
+  color: var(--color-learning-blue);
+  margin-bottom: 6px;
+}
+.notebook-empty strong {
+  font-size: 17px;
+  color: var(--color-ink);
 }
 
 .notebook-state p {
@@ -827,8 +850,9 @@ onMounted(async () => {
 }
 
 .notebook-list {
-  border-top: 1px solid var(--color-line);
-  border-bottom: 1px solid var(--color-line);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
 }
 
 .notebook-list__header,
@@ -840,8 +864,9 @@ onMounted(async () => {
 }
 
 .notebook-list__header {
-  min-height: 40px;
-  padding: 0 12px;
+  min-height: 46px;
+  padding: 0 18px;
+  background: var(--color-surface-alt);
   border-bottom: 1px solid var(--color-line);
   color: var(--color-ink-muted);
   font-size: var(--text-xs);
@@ -850,8 +875,8 @@ onMounted(async () => {
 .notebook-row {
   position: relative;
   min-height: 108px;
-  padding: 16px 12px;
-  border-bottom: 1px solid var(--color-line);
+  padding: 16px 18px;
+  border-bottom: 1px solid var(--color-line-soft);
   background: var(--color-surface);
   cursor: pointer;
   outline: none;
@@ -861,6 +886,10 @@ onMounted(async () => {
 .notebook-row:focus-visible,
 .notebook-row--expanded {
   background: var(--color-hover);
+}
+.notebook-row:focus-visible {
+  outline: 2px solid var(--color-learning-blue);
+  outline-offset: -2px;
 }
 
 .notebook-row--active::before {
@@ -1031,6 +1060,9 @@ onMounted(async () => {
   .notebook-list {
     min-width: 0;
     overflow: visible;
+    border: 0;
+    border-top: 1px solid var(--color-line);
+    border-radius: 0;
   }
 
   .notebook-list__header {

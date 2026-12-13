@@ -61,6 +61,9 @@ async function setup() {
       if (name === '@/stores/learningWorkspace')
         return { useLearningWorkspaceStore: () => workspace }
       if (name === '@/composables/useLearningScope') return { useLearningScope: () => learning }
+      if (name === '@/composables/useMobileViewport')
+        return { useMobileViewport: () => vue.ref(false) }
+      if (name === '@/locales') return { t: (key) => key }
       if (name === '@/api/questionBank')
         return {
           getQuestionSummaryData: async () => ({

@@ -14,34 +14,55 @@
                 String(sectionIndex + 1).padStart(2, '0')
               }}</span>
               <div>
-                <h4 id="knowledge-panel-title" ref="sectionHeadingRef" tabindex="-1">{{ section.title }}</h4>
+                <h2 id="knowledge-panel-title" ref="sectionHeadingRef" tabindex="-1">
+                  {{ section.title }}
+                </h2>
                 <p class="knowledge-summary"><KnowledgeText :text="section.summary" /></p>
               </div>
             </div>
             <div class="knowledge-actions">
               <LearningLightButton
                 :active="completedCodes?.includes(section.code) ?? false"
-                :disabled="completionDisabled || completionLockedCodes?.includes(section.code)" :busy="completionBusy"
-                :label="section.title" @toggle="emit('light', section.code)"
+                :disabled="completionDisabled || completionLockedCodes?.includes(section.code)"
+                :busy="completionBusy"
+                :label="section.title"
+                @toggle="emit('light', section.code)"
               />
-              <details v-if="!lesson.partial || lesson.sections.length > 1" ref="outlineRef" class="knowledge-outline">
+              <details
+                v-if="!lesson.partial || lesson.sections.length > 1"
+                ref="outlineRef"
+                class="knowledge-outline"
+                @keydown.esc.stop="closeOutline(true)"
+              >
                 <summary ref="outlineToggleRef" class="knowledge-outline__toggle">
                   <List aria-hidden="true" /><span>本节目录</span>
                 </summary>
-                <nav class="knowledge-navigation" aria-label="本节知识点" @keydown.esc.stop="closeOutline(true)">
+                <nav class="knowledge-navigation" aria-label="本节知识点">
                   <header class="knowledge-navigation__header">
-                    <strong>本节知识点</strong><span>{{ sectionIndex + 1 }} / {{ lesson.sections.length }}</span>
+                    <strong>本节知识点</strong
+                    ><span>{{ sectionIndex + 1 }} / {{ lesson.sections.length }}</span>
                   </header>
-                  <button v-if="!lesson.partial" type="button" class="knowledge-navigation__chapter"
+                  <button
+                    v-if="!lesson.partial"
+                    type="button"
+                    class="knowledge-navigation__chapter"
                     :class="{ 'is-active': selectedCode === lesson.code }"
                     :aria-current="selectedCode === lesson.code ? 'location' : undefined"
-                    @click="selectSection(lesson.code)">整章阅读</button>
+                    @click="selectSection(lesson.code)"
+                  >
+                    整章阅读
+                  </button>
                   <ol class="knowledge-navigation__list">
                     <li v-for="(item, index) in lesson.sections" :key="item.code">
-                      <button type="button" :class="{ 'is-active': selectedCode === item.code }"
+                      <button
+                        type="button"
+                        :class="{ 'is-active': selectedCode === item.code }"
                         :aria-current="selectedCode === item.code ? 'location' : undefined"
-                        @click="selectSection(item.code)">
-                        <span class="knowledge-navigation__number">{{ String(index + 1).padStart(2, '0') }}</span>
+                        @click="selectSection(item.code)"
+                      >
+                        <span class="knowledge-navigation__number">{{
+                          String(index + 1).padStart(2, '0')
+                        }}</span>
                         <span>{{ item.title }}</span>
                       </button>
                     </li>
@@ -51,8 +72,14 @@
                   </p>
                 </nav>
               </details>
-              <AppButton class="knowledge-primary" size="small" :icon="Right" icon-position="right"
-                @click="emit('practise')">去练习</AppButton>
+              <AppButton
+                class="knowledge-primary"
+                size="small"
+                :icon="Right"
+                icon-position="right"
+                @click="emit('practise')"
+                >去练习</AppButton
+              >
             </div>
           </div>
 
@@ -180,17 +207,17 @@
           </ul>
         </div>
         <footer v-if="isCheckStage" class="knowledge-footer">
-            <AppButton
-              v-if="sectionIndex < lesson.sections.length - 1"
-              class="knowledge-secondary"
-              type="secondary"
-              size="small"
-              @click="moveSection(1)"
-              >下一个知识点</AppButton
-            >
-            <AppButton v-else class="knowledge-primary" size="small" @click="emit('practise')"
-              >开始巩固练习</AppButton
-            >
+          <AppButton
+            v-if="sectionIndex < lesson.sections.length - 1"
+            class="knowledge-secondary"
+            type="secondary"
+            size="small"
+            @click="moveSection(1)"
+            >下一个知识点</AppButton
+          >
+          <AppButton v-else class="knowledge-primary" size="small" @click="emit('practise')"
+            >开始巩固练习</AppButton
+          >
         </footer>
       </div>
     </div>
@@ -374,15 +401,15 @@ function moveSection(offset: number): void {
   font-size: var(--text-lg);
   font-weight: var(--weight-semi);
 }
-.knowledge-article h4 {
+.knowledge-section-heading h2 {
   margin: 0 0 8px;
   color: var(--color-ink);
-  font-size: var(--text-2xl);
-  font-weight: var(--weight-semi);
+  font-size: 24px;
+  font-weight: var(--weight-bold);
   line-height: var(--leading-snug);
   scroll-margin-top: calc(var(--nav-height) + 24px);
 }
-.knowledge-article h4:focus-visible {
+.knowledge-section-heading h2:focus-visible {
   outline: 2px solid var(--color-learning-blue);
   outline-offset: 4px;
   border-radius: var(--radius-sm);
@@ -757,7 +784,7 @@ function moveSection(offset: number): void {
   .knowledge-article {
     margin-top: 24px;
   }
-  .knowledge-article h4 {
+  .knowledge-section-heading h2 {
     font-size: var(--text-xl);
   }
   .knowledge-section-heading {
@@ -801,7 +828,7 @@ function moveSection(offset: number): void {
 }
 
 #knowledge-panel-body {
-  padding: 0 8px 20px;
+  padding: 0;
 }
 
 /* 目录默认收起，展开时覆盖在正文上方，不再预留右侧列宽。 */
@@ -961,18 +988,16 @@ function moveSection(offset: number): void {
 }
 
 .knowledge-section-heading {
-  margin-bottom: 8px;
-  margin-top: 8px;
+  margin-bottom: 16px;
 }
 
 .knowledge-section-number {
   width: 36px;
-  height: 36px;
+  height: 40px;
+  border: 0;
+  border-left: 3px solid #b6cbff;
+  border-radius: 3px 8px 8px 3px;
   font-size: 15px;
-}
-
-.knowledge-article h4 {
-  font-size: 20px;
 }
 
 .knowledge-tabs :deep(.el-tabs__header) {
@@ -1034,8 +1059,29 @@ function moveSection(offset: number): void {
 }
 
 @media (max-width: 780px) {
-  #knowledge-panel-body {
-    padding: 0 14px 16px;
+  .knowledge-section-heading {
+    margin-bottom: 0;
+  }
+  .knowledge-section-bar {
+    margin-bottom: 12px;
+  }
+  .knowledge-actions {
+    position: relative;
+    width: 100%;
+    gap: 6px;
+    justify-content: space-between;
+  }
+  .knowledge-actions :deep(.app-button.el-button),
+  .knowledge-outline__toggle {
+    min-height: 40px;
+    padding-inline: 8px;
+  }
+  .knowledge-outline {
+    position: static;
+  }
+  .knowledge-navigation {
+    left: 0;
+    width: 100%;
   }
 
   .knowledge-rules {

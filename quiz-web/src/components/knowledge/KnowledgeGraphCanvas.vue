@@ -1,31 +1,40 @@
 <!-- 知识图谱画布：章节总览与知识点关系共用，选中节点另有可键盘访问的文字列表。 -->
 <template>
   <div class="graph-canvas-shell">
-    <div
-      ref="host"
-      class="graph-canvas"
-      :class="{ 'is-overview': overview, 'is-dense': nodes.length > 20 }"
-      role="img"
-      :aria-label="description"
-    />
-    <div class="graph-zoom-controls" aria-label="图谱缩放">
-      <AppButton
-        type="secondary"
-        size="mini"
-        :icon="Minus"
-        :disabled="cameraZoom <= 0.65"
-        aria-label="缩小图谱"
-        @click="zoomBy(1 / 1.25)"
-      />
-      <AppButton
-        type="secondary"
-        size="mini"
-        :icon="Plus"
-        :disabled="cameraZoom >= 4"
-        aria-label="放大图谱"
-        @click="zoomBy(1.25)"
-      />
-    </div>
+    <div ref="host" class="graph-canvas" role="img" :aria-label="description" />
+    <footer v-if="!embedded" class="graph-toolbar">
+      <slot />
+      <div class="graph-zoom-controls" role="group" aria-label="图谱缩放">
+        <AppButton
+          type="text"
+          size="small"
+          :icon="Minus"
+          icon-only
+          :disabled="cameraZoom <= 0.65"
+          aria-label="缩小图谱"
+          @click="zoomBy(1 / 1.25)"
+        />
+        <span>{{ Math.round(cameraZoom * 100) }}%</span>
+        <AppButton
+          type="text"
+          size="small"
+          :icon="Plus"
+          icon-only
+          :disabled="cameraZoom >= 4"
+          aria-label="放大图谱"
+          @click="zoomBy(1.25)"
+        />
+        <AppButton
+          type="text"
+          size="small"
+          :icon="RefreshRight"
+          icon-only
+          aria-label="重置图谱视图"
+          title="重置图谱视图"
+          @click="resetView"
+        />
+      </div>
+    </footer>
   </div>
 </template>
 
@@ -35,7 +44,7 @@ import { graphic, init, use, type EChartsCoreOption, type EChartsType } from 'ec
 import { GraphChart } from 'echarts/charts'
 import { TooltipComponent } from 'echarts/components'
 import { CanvasRenderer } from 'echarts/renderers'
-import { Minus, Plus } from '@element-plus/icons-vue'
+import { Minus, Plus, RefreshRight } from '@element-plus/icons-vue'
 import AppButton from '@/components/AppButton.vue'
 import type { KnowledgeRelationType } from '@/content/knowledgeGraph/types'
 import { layoutKnowledgeGraph } from '@/content/knowledgeGraph/layout'
@@ -47,8 +56,7 @@ export interface GraphVisualNode {
   id: string
   name: string
   alternateName: string
-  learningStatusText: string
-  questionCountText: string
+  tooltip: string
   detailLevel?: GraphDetailLevel
   lit?: boolean
   selected?: boolean
@@ -70,8 +78,8 @@ const props = defineProps<{
   edges: GraphVisualEdge[]
   overview: boolean
   progressive: boolean
+  embedded?: boolean
   description: string
-  resetKey: number
 }>()
 const emit = defineEmits<{ select: [code: string]; display: [stats: GraphDisplayStats] }>()
 const host = ref<HTMLDivElement>()
@@ -82,7 +90,6 @@ let frame: number | undefined
 let visibilityFrame: number | undefined
 let visibilitySignature = ''
 let scopeKey = ''
-let renderedResetKey = -1
 let detailLevel: GraphDetailLevel = 0
 let positions = new Map<string, { x: number; y: number }>()
 let labelMetrics = new Map<string, { width: number; height: number }>()
@@ -94,10 +101,10 @@ const edgeColors = { prerequisite: '#9aaddb', application: '#9cc9c5', connection
 const LABEL_MAX_WIDTH = 156
 
 // 绘制和占位测量共用字号与行高，放大文字后仍为完整名称预留空间。
-function labelTextStyle(node: GraphVisualNode) {
+function labelTextStyle(selected = false) {
   return {
-    fontSize: node.selected ? 14 : 13,
-    fontWeight: node.selected ? 600 : 400,
+    fontSize: selected ? 14 : 13,
+    fontWeight: selected ? 600 : 400,
     fontFamily: 'sans-serif',
     lineHeight: 18,
   }
@@ -124,6 +131,12 @@ function zoomBy(factor: number): void {
     originY: host.value.clientHeight / 2,
   })
   chart.setOption({ series: [{ id: 'knowledge-network', ...viewport() }] })
+}
+
+// 用户主动复位时，按当前画布大小重新居中并回到核心层。
+function resetView(): void {
+  scopeKey = ''
+  scheduleRender()
 }
 
 // 合并连续滚轮与尺寸变化，避免在一个浏览器帧内重复提交图谱配置。
@@ -154,24 +167,31 @@ function nodeData(node: GraphVisualNode, visible: boolean) {
     x: positions.get(node.id)?.x,
     y: positions.get(node.id)?.y,
     symbol: visible ? 'circle' : 'none',
-    symbolSize: node.selected ? 11 : coreOverview ? 6 : props.overview ? 5 : 6,
+    symbolSize: node.selected ? 15 : coreOverview ? 10 : props.overview ? 8 : 9,
     draggable: false,
     tooltip: {
       show: visible,
-      formatter: [node.learningStatusText, node.questionCountText].join('\n'),
+      formatter: node.tooltip,
     },
     emphasis: { disabled: !visible, label: { show: visible } },
-    itemStyle: { color: node.lit ? '#e5a800' : '#5574e8', borderWidth: 0 },
+    itemStyle: {
+      color: node.lit ? '#de960e' : '#3767e8',
+      borderColor: node.lit ? '#fceac2' : '#dce7ff',
+      borderWidth: node.selected ? 5 : 2,
+    },
     label: {
-      ...labelTextStyle(node),
+      ...labelTextStyle(node.selected),
       show: visible,
       position: 'bottom',
-      color: node.selected ? '#294a9b' : '#4b5a73',
+      color: node.selected ? '#fff' : '#344965',
+      backgroundColor: node.selected ? '#2854d9' : 'transparent',
+      borderRadius: 4,
       distance: 5,
       formatter: node.name,
       width: labelMetrics.get(node.id)?.width ?? LABEL_MAX_WIDTH,
       overflow: 'break',
-      textBorderWidth: 0,
+      textBorderColor: '#fafcff',
+      textBorderWidth: node.selected ? 0 : 3,
       padding: [2, 4],
     },
   }
@@ -188,8 +208,8 @@ function edgeData(edge: GraphVisualEdge) {
     symbol: ['none', focused && edge.type && edge.type !== 'connection' ? 'arrow' : 'none'],
     symbolSize: 3,
     lineStyle: {
-      color: focused && edge.type ? edgeColors[edge.type] : coreOverview ? '#aeb9cb' : '#c5cbd8',
-      width: focused ? 0.7 : coreOverview ? 0.6 : 0.45,
+      color: focused && edge.type ? edgeColors[edge.type] : coreOverview ? '#90a8d2' : '#acbbd5',
+      width: focused ? 1.3 : coreOverview ? 1.1 : 0.8,
       opacity: focused ? 0.8 : coreOverview ? 0.78 : 0.65,
       type: focused && edge.type === 'connection' ? 'dashed' : 'solid',
       curveness: 0,
@@ -237,12 +257,12 @@ function updateVisibleRegion(): void {
   emit('display', { level: detailLevel, nodes: region.visibleIds.size, edges: region.visibleEdges })
 }
 
-// 复用绘图库的实际换行测量，并同时预留中英文尺寸，切换语言无需重排节点。
+// 内嵌图按当前语言预留选中后的尺寸，点选时保持位置。工作区继续同时预留中英文尺寸。
 function measureLabel(node: GraphVisualNode): { width: number; height: number } {
-  const style = labelTextStyle(node)
-  const names = [node.name, node.alternateName]
+  const style = labelTextStyle(props.embedded || node.selected)
+  const names = props.embedded ? [node.name] : [node.name, node.alternateName]
   const width = Math.min(
-    LABEL_MAX_WIDTH,
+    props.embedded ? 126 : LABEL_MAX_WIDTH,
     Math.ceil(
       Math.max(
         ...names.map(
@@ -265,16 +285,30 @@ function measureLabel(node: GraphVisualNode): { width: number; height: number } 
 // 全范围只布局一次；以布局的原始比例映射屏幕，隐藏节点不再撑拉核心网络。
 function render(): void {
   if (!chart || !host.value || !host.value.clientWidth) return
-  const nextScope = `${props.progressive}:${props.nodes.map((node) => `${node.id}:${!!node.selected}:${node.detailLevel}`).join(',')}:${props.edges.map((edge) => `${edge.id}:${edge.detailLevel}`).join(',')}`
-  const reset = scopeKey !== nextScope || renderedResetKey !== props.resetKey
-  const camera = reset ? { zoom: 1, center: undefined } : viewport()
+  // 内嵌图点选后保留平移位置，仅在换科、切换语言或尺寸变化时重排。
+  const scope = props.embedded
+    ? `${host.value.clientWidth}x${host.value.clientHeight}`
+    : props.progressive
+  const nodeScope = props.nodes.map(
+    (node) => `${node.id}:${props.embedded ? node.name : !!node.selected}:${node.detailLevel}`,
+  )
+  const nextScope = `${scope}:${nodeScope.join(',')}:${props.edges.map((edge) => `${edge.id}:${edge.detailLevel}`).join(',')}`
+  const reset = scopeKey !== nextScope
+  const camera = reset ? { zoom: props.embedded ? 1.25 : 1, center: undefined } : viewport()
   cameraZoom.value = camera.zoom
   if (reset) {
     scopeKey = nextScope
-    renderedResetKey = props.resetKey
     detailLevel = props.progressive ? 0 : 2
     visibleNodeIds = new Set()
-    layoutWidth = Math.max(props.overview ? 1000 : 800, host.value.clientWidth)
+    // 窄屏内嵌图可利用布局两侧各 20px 的留白，保留文字的实际间距。
+    const minWidth = props.embedded
+      ? Math.min(360, host.value.clientWidth + 40)
+      : props.overview
+        ? 1000
+        : props.progressive
+          ? 800
+          : 440
+    layoutWidth = Math.max(minWidth, host.value.clientWidth)
     layoutHeight = Math.max(props.nodes.length > 20 ? 500 : 400, host.value.clientHeight)
     labelMetrics = new Map(props.nodes.map((node) => [node.id, measureLabel(node)]))
     positions = new Map(
@@ -307,11 +341,15 @@ function render(): void {
       height: maxY === minY ? 2 : maxY - minY,
     }
   }
-  // 侧栏或窗口变窄时仅缩放已有坐标映射，避免节点被裁切；滚轮缩放仍保留相机和布局。
-  const fitScale = Math.min(
-    1,
-    Math.max(1, host.value.clientWidth - 24) / layoutWidth,
-    Math.max(1, host.value.clientHeight - 32) / layoutHeight,
+  // 竖版内嵌图在固定放大后仍需为边缘标签留白，工作区继续按原视口浏览。
+  const sidePadding = props.embedded && layoutWidth < layoutHeight ? 28 : 12
+  const fitScale = Math.max(
+    0.78,
+    Math.min(
+      1,
+      Math.max(1, host.value.clientWidth - sidePadding * 2) / layoutWidth,
+      Math.max(1, host.value.clientHeight - 32) / layoutHeight,
+    ),
   )
   const option: EChartsCoreOption = {
     animation: false,
@@ -321,7 +359,7 @@ function render(): void {
         id: 'knowledge-network',
         type: 'graph',
         layout: 'none',
-        roam: true,
+        roam: props.embedded ? 'move' : true,
         zoom: camera.zoom,
         center: camera.center,
         nodeScaleRatio: 0,
@@ -337,7 +375,7 @@ function render(): void {
           focus: 'adjacency',
           scale: 1.5,
           label: { show: true },
-          lineStyle: { width: 0.8, opacity: 0.9 },
+          lineStyle: { width: 1.6, opacity: 1 },
         },
         labelLayout: { hideOverlap: false },
       },
@@ -384,13 +422,9 @@ onActivated(() => {
   chart?.resize()
   scheduleRender()
 })
-watch(
-  () => [props.nodes, props.edges, props.overview, props.progressive, props.resetKey],
-  scheduleRender,
-  {
-    deep: true,
-  },
-)
+watch(() => [props.nodes, props.edges, props.overview, props.progressive], scheduleRender, {
+  deep: true,
+})
 onBeforeUnmount(() => {
   observer?.disconnect()
   if (frame !== undefined) cancelAnimationFrame(frame)
@@ -401,30 +435,62 @@ onBeforeUnmount(() => {
 
 <style scoped>
 .graph-canvas-shell {
-  position: relative;
+  flex: 1;
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  min-height: 0;
   min-width: 0;
-}
-.graph-zoom-controls {
-  position: absolute;
-  right: 16px;
-  bottom: 14px;
-  display: flex;
-  gap: 6px;
 }
 .graph-canvas {
-  width: 100%;
-  height: clamp(360px, 50vh, 540px);
   min-width: 0;
+  min-height: 0;
+  background-color: #fafcff;
+  background-image: radial-gradient(#dce5f4 0.9px, transparent 1px);
+  background-size: 20px 20px;
+  background-position: center;
 }
-.graph-canvas.is-overview,
-.graph-canvas.is-dense {
-  height: clamp(480px, 65vh, 720px);
+.graph-toolbar,
+.graph-zoom-controls {
+  display: flex;
+  align-items: center;
 }
-@media (max-width: 680px) {
-  .graph-canvas,
-  .graph-canvas.is-overview,
-  .graph-canvas.is-dense {
-    height: 380px;
+.graph-toolbar {
+  padding: 10px 18px 10px 22px;
+  border-top: 1px solid var(--color-line);
+  gap: 14px;
+  color: var(--color-ink-muted);
+  font-size: 13px;
+}
+.graph-zoom-controls {
+  margin-left: auto;
+  flex: none;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  color: var(--color-ink-soft);
+  font-variant-numeric: tabular-nums;
+}
+.graph-zoom-controls > span {
+  width: 50px;
+  text-align: center;
+}
+.graph-zoom-controls :deep(.app-button:last-child) {
+  margin: 0;
+  border-left: 1px solid var(--color-line);
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+@media (max-width: 860px) {
+  .graph-canvas-shell {
+    grid-template-rows: clamp(330px, 43dvh, 500px) auto;
+  }
+  .graph-toolbar {
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 10px 14px;
+    font-size: 12px;
+  }
+  .graph-zoom-controls :deep(.app-button.el-button) {
+    --app-button-height: 42px;
   }
 }
 </style>

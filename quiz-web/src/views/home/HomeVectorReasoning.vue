@@ -1,4 +1,4 @@
-<!-- 首页数学1静态讲义：用双路径交点推导呈现学习平台向量与几何论证的方法。 -->
+<!-- 学习平台数学 1 图解：用双路径交点推导呈现向量与几何论证的方法。 -->
 <script setup lang="ts">
 import { t } from '@/locales'
 
@@ -34,9 +34,7 @@ const paths = [
         <svg
           viewBox="0 0 580 330"
           role="img"
-          :aria-label="
-            t('三角形ABC中，D将BC按2比1分割，E是AC中点，AD与BE相交于P；AP比PD为3比2。')
-          "
+          :aria-label="t('三角形ABC中，D将BC按2比1分割，E是AC中点，AD与BE相交于P；AP比PD为3比2。')"
         >
           <path d="M120 40 L40 280 H520 Z" class="triangle" />
           <path d="M120 40 L264 184 L40 280 Z" class="region" />
@@ -286,6 +284,33 @@ header p {
   }
   .path-equations {
     font-size: 12px;
+  }
+}
+@media (max-width: 760px) {
+  .reasoning-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .derivation {
+    padding: 16px 0 0;
+    border-left: 0;
+    border-top: 1px solid #e5edf4;
+  }
+  h3 {
+    font-size: 19px;
+  }
+  .path-row {
+    display: grid;
+  }
+  .path-row,
+  .coefficient-step,
+  .path-equations {
+    grid-template-columns: minmax(0, 1fr);
+    font-size: 14px;
+  }
+  .path-row :deep(.knowledge-text),
+  .coefficient-step :deep(.knowledge-text),
+  .conclusion {
+    overflow-x: auto;
   }
 }
 </style>

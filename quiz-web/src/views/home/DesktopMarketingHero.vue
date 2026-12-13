@@ -8,7 +8,6 @@ import AppButton from '@/components/AppButton.vue'
 import waveUrl from '@/assets/home/hero-learning-wave.webp'
 
 const emit = defineEmits<{
-  register: [targetPath: string]
   navigate: [targetPath: string]
 }>()
 
@@ -86,7 +85,7 @@ onBeforeUnmount(() => {
         size="large"
         :icon="Position"
         icon-position="right"
-        @click="emit('register', '/assessment')"
+        @click="emit('navigate', '/assessment')"
         >{{ t('开始免费诊断') }}</AppButton
       >
       <AppButton
@@ -360,13 +359,6 @@ onBeforeUnmount(() => {
   }
   .desktop-hero__exam {
     padding-inline: 22px;
-  }
-}
-
-@media (max-width: 860px) {
-  .desktop-hero,
-  .desktop-exam-section {
-    display: none;
   }
 }
 

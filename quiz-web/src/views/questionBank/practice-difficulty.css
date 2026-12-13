@@ -1,0 +1,219 @@
+/* 正式题库与访客专项练习共用的难度卡片样式。 */
+.qb-difficulty-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  scroll-margin-top: calc(var(--nav-height) + 24px);
+}
+
+.qb-difficulty-card {
+  --difficulty-accent: #3483f7;
+  --difficulty-accent-dark: #2368d1;
+  --difficulty-gradient-start: #86b8ff;
+  --difficulty-gradient-end: #e9f3ff;
+  --difficulty-glow: rgb(255 255 255 / 68%);
+
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-line);
+  border-radius: 10px;
+  background: var(--color-surface);
+  box-shadow: 0 10px 26px rgb(15 23 42 / 7%);
+  transition:
+    border-color var(--duration-base) ease,
+    box-shadow var(--duration-base) ease,
+    transform var(--duration-base) ease;
+}
+
+.qb-difficulty-card[data-theme='medium'] {
+  --difficulty-accent: #7068eb;
+  --difficulty-accent-dark: #5148cb;
+  --difficulty-gradient-start: #b2abff;
+  --difficulty-gradient-end: #eeedff;
+  --difficulty-glow: rgb(255 255 255 / 62%);
+}
+
+.qb-difficulty-card[data-theme='hard'] {
+  --difficulty-accent: #e25f62;
+  --difficulty-accent-dark: #c34449;
+  --difficulty-gradient-start: #f1a09e;
+  --difficulty-gradient-end: #fff0eb;
+  --difficulty-glow: rgb(255 255 255 / 60%);
+}
+
+.qb-difficulty-card:hover {
+  border-color: color-mix(in srgb, var(--difficulty-accent) 48%, var(--color-line));
+  box-shadow: 0 16px 34px rgb(15 23 42 / 12%);
+  transform: translateY(-3px);
+}
+
+.qb-difficulty-card:focus-within,
+.qb-difficulty-card--target {
+  border-color: var(--difficulty-accent);
+  box-shadow:
+    0 0 0 2px color-mix(in srgb, var(--difficulty-accent) 24%, transparent),
+    0 14px 32px rgb(15 23 42 / 11%);
+}
+
+.qb-difficulty-card__visual {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-height: 178px;
+  padding: 24px 22px 18px;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 84% 25%, var(--difficulty-glow) 0 12%, transparent 36%),
+    linear-gradient(118deg, var(--difficulty-gradient-start), var(--difficulty-gradient-end));
+  isolation: isolate;
+}
+
+.qb-difficulty-card__visual::before,
+.qb-difficulty-card__visual::after {
+  position: absolute;
+  z-index: -1;
+  border: 1px solid rgb(255 255 255 / 46%);
+  border-radius: 28px;
+  background: rgb(255 255 255 / 14%);
+  content: '';
+  transform: rotate(24deg);
+}
+
+.qb-difficulty-card__visual::before {
+  width: 128px;
+  height: 128px;
+  top: -56px;
+  right: -36px;
+}
+
+.qb-difficulty-card__visual::after {
+  width: 80px;
+  height: 80px;
+  right: 34px;
+  bottom: -52px;
+}
+
+.qb-difficulty-card__english {
+  display: block;
+  margin-bottom: 7px;
+  color: color-mix(in srgb, var(--difficulty-accent-dark) 76%, var(--color-ink));
+  font-size: 11px;
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.qb-difficulty-card__title {
+  margin: 0 0 12px;
+  color: #fff;
+  font-size: clamp(25px, 2.2vw, 34px);
+  font-weight: var(--weight-bold);
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  text-shadow: 0 2px 5px rgb(41 68 120 / 28%);
+}
+
+.qb-difficulty-card__body {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr);
+  gap: 12px;
+  min-height: 128px;
+  padding: 22px;
+  background: var(--color-surface);
+}
+
+.qb-difficulty-card__icon {
+  display: inline-grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border-radius: 7px;
+  background: var(--difficulty-accent);
+  color: #fff;
+}
+
+.qb-difficulty-card__icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+.qb-difficulty-card__heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  margin: 3px 0 7px;
+}
+
+.qb-difficulty-count {
+  color: var(--difficulty-accent-dark);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.qb-difficulty-card__body strong {
+  color: var(--color-ink);
+  font-size: var(--text-base);
+}
+
+.qb-difficulty-card__desc {
+  margin: 0;
+  color: var(--color-ink-soft);
+  font-size: var(--text-sm);
+  line-height: var(--leading-relaxed);
+}
+
+/* 难度入口沿用卡片主题色，按钮尺寸、加载和禁用交互仍由 AppButton 提供。 */
+.qb-difficulty-card .qb-difficulty-card__cta.app-button.el-button {
+  align-self: flex-end;
+  margin-top: auto;
+  --app-button-bg: var(--difficulty-accent);
+  --app-button-border: var(--difficulty-accent);
+  --app-button-hover-bg: var(--difficulty-accent-dark);
+  --app-button-hover-border: var(--difficulty-accent-dark);
+  --app-button-active-bg: var(--difficulty-accent-dark);
+  --app-button-active-border: var(--difficulty-accent-dark);
+}
+
+@media (max-width: 860px) {
+  .qb-difficulty-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .qb-difficulty-card__visual {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 4px 8px;
+    min-height: 0;
+    padding: 18px 16px;
+  }
+  .qb-difficulty-card__english,
+  .qb-difficulty-card__title {
+    margin: 0;
+  }
+  .qb-difficulty-card__title {
+    font-size: 22px;
+  }
+  .qb-difficulty-card__title:lang(en) {
+    font-size: clamp(16px, 5vw, 22px);
+  }
+  .qb-difficulty-card .qb-difficulty-card__cta.app-button.el-button {
+    grid-area: 1 / 2 / 3;
+    align-self: center;
+    margin: 0;
+    height: 38px;
+  }
+  .qb-difficulty-card__body {
+    grid-template-columns: 30px minmax(0, 1fr);
+    min-height: 0;
+    gap: 10px;
+    padding: 14px 16px;
+  }
+  .qb-difficulty-card__heading {
+    margin: 3px 0 4px;
+  }
+}

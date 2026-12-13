@@ -1,7 +1,7 @@
-<!-- 全站移动端导航：以顶部折叠栏和全屏菜单承载前台主要业务入口。 -->
+<!-- 全站移动端导航：共用顶部下拉菜单和账户入口。 -->
 <template>
   <div class="home-mobile-nav">
-    <div class="home-mobile-nav__bar">
+    <header class="home-mobile-nav__bar">
       <button
         class="home-mobile-nav__brand-button"
         type="button"
@@ -14,72 +14,65 @@
       <button
         class="home-mobile-nav__trigger"
         type="button"
+        :aria-label="t(menuOpen ? '收起' : '导航')"
         :aria-expanded="menuOpen"
         aria-controls="global-mobile-menu"
-        @click="openMenu"
+        @click="menuOpen ? closeMenu() : openMenu()"
       >
-        <span class="home-mobile-nav__hamburger" aria-hidden="true"><i></i><i></i><i></i></span>
-        <strong>{{ t('导航') }}</strong>
+        <span class="home-mobile-nav__hamburger" aria-hidden="true"></span>
       </button>
-      <button
-        v-if="!auth.isLoggedIn"
-        class="home-mobile-nav__login"
-        type="button"
-        @click="navigate('/login')"
-      >
-        {{ t('登录') }}
-      </button>
-      <div v-else ref="accountRef" class="home-mobile-nav__account">
+      <div class="home-mobile-nav__tools">
         <button
-          class="home-mobile-nav__account-trigger"
+          v-if="!auth.isLoggedIn"
+          class="home-mobile-nav__login"
           type="button"
-          :aria-expanded="accountMenuOpen"
-          aria-controls="mobile-account-menu"
-          @click.stop="toggleAccountMenu"
+          @click="navigate('/login')"
         >
-          <strong>{{ auth.user?.username }}</strong>
-          <span
-            :class="{
-              'is-highlighted': accountMetaHighlighted,
-              'is-pending': accountMetaPending,
-            }"
-            >{{ t(accountMetaLabel) }}</span
-          >
+          {{ t('登录') }}
         </button>
-        <Transition name="mobile-account-menu">
-          <div
-            v-if="accountMenuOpen"
-            id="mobile-account-menu"
-            class="home-mobile-nav__account-menu"
-            @click.stop
+        <div v-else ref="accountRef" class="home-mobile-nav__account">
+          <button
+            class="home-mobile-nav__account-trigger"
+            type="button"
+            :aria-expanded="accountMenuOpen"
+            aria-controls="mobile-account-menu"
+            @click.stop="toggleAccountMenu"
           >
-            <button class="is-danger" type="button" @click="requestLogout">
-              {{ t('退出登录') }}
-            </button>
-          </div>
-        </Transition>
+            <strong>{{ auth.user?.username }}</strong>
+            <span
+              :class="{
+                'is-highlighted': accountMetaHighlighted,
+                'is-pending': accountMetaPending,
+              }"
+              >{{ t(accountMetaLabel) }}</span
+            >
+          </button>
+          <Transition name="mobile-account-menu">
+            <div
+              v-if="accountMenuOpen"
+              id="mobile-account-menu"
+              class="home-mobile-nav__account-menu"
+              @click.stop
+            >
+              <button class="is-danger" type="button" @click="requestLogout">
+                {{ t('退出登录') }}
+              </button>
+            </div>
+          </Transition>
+        </div>
+        <LanguageSwitcher @click="closeMenu" />
       </div>
-      <LanguageSwitcher />
-    </div>
+    </header>
 
+    <div v-if="menuOpen" class="menu-backdrop" aria-hidden="true" @click="closeMenu"></div>
     <Transition name="home-mobile-menu">
-      <section
+      <div
         v-if="menuOpen"
         id="global-mobile-menu"
         ref="overlayRef"
         class="home-mobile-nav__overlay"
-        role="dialog"
-        aria-modal="true"
-        :aria-label="t('移动端导航')"
         tabindex="-1"
       >
-        <header class="home-mobile-nav__overlay-header">
-          <button type="button" class="home-mobile-nav__overlay-brand" @click="goHome">
-            <img :src="brandIconUrl" alt="" />
-            <span>AceMock</span>
-          </button>
-        </header>
-
         <nav class="home-mobile-nav__menu" :aria-label="t('主要导航')">
           <button
             v-for="item in menuItems"
@@ -87,25 +80,20 @@
             type="button"
             @click="selectMenuItem(item)"
           >
-            {{ t(item.label).replaceAll(' ', '') }}
+            {{ t(item.label) }}
+          </button>
+          <button class="home-mobile-nav__collapse" type="button" @click="closeMenu">
+            <el-icon><ArrowUp /></el-icon>{{ t('收起') }}
           </button>
         </nav>
-
-        <footer class="home-mobile-nav__footer">
-          <button class="home-mobile-nav__collapse" type="button" @click="closeMenu">
-            <svg viewBox="0 0 16 16" aria-hidden="true">
-              <path d="M3.5 10.5 8 6l4.5 4.5" />
-            </svg>
-            <span>{{ t('收起') }}</span>
-          </button>
-        </footer>
-      </section>
+      </div>
     </Transition>
   </div>
 </template>
 
 <script setup lang="ts">
 import { t, useSiteLocale } from '@/locales'
+import { ArrowUp } from '@element-plus/icons-vue'
 import LanguageSwitcher from '@/components/LanguageSwitcher.vue'
 
 import { computed, nextTick, onBeforeUnmount, ref, watch } from 'vue'
@@ -163,7 +151,7 @@ const menuItems = computed<MobileMenuItem[]>(() => [
       : '/mistake-notebook',
   },
   { key: 'exam-intro', label: '考试介绍', path: examIntroPath.value },
-  { key: 'profile', label: '个人中心', path: '/profile' },
+  ...(auth.isLoggedIn ? [{ key: 'profile', label: '个人中心', path: '/profile' }] : []),
 ])
 
 // 展开菜单后把焦点放到第一个入口，便于键盘和读屏用户继续操作。
@@ -178,7 +166,7 @@ function closeMenu(): void {
   menuOpen.value = false
 }
 
-// 首页入口先关闭全屏层，再由公共导航决定滚动定位或返回首页。
+// 首页入口先关闭菜单，再由公共导航决定滚动定位或返回首页。
 function goHome(): void {
   closeMenu()
   emit('home')
@@ -196,6 +184,7 @@ function navigate(path: string): void {
 
 // 已登录用户点击右上角账户摘要时切换个人菜单。
 function toggleAccountMenu(): void {
+  closeMenu()
   accountMenuOpen.value = !accountMenuOpen.value
 }
 
@@ -216,27 +205,19 @@ function selectMenuItem(item: MobileMenuItem): void {
   else goHome()
 }
 
-// 全屏菜单打开时锁定页面滚动，并允许 Escape 快速收起。
+// 菜单打开时允许 Escape 快速收起。
 function handleEscape(event: KeyboardEvent): void {
   if (event.key !== 'Escape') return
   closeMenu()
   accountMenuOpen.value = false
 }
 
-watch(menuOpen, (open) => {
-  document.body.classList.toggle('home-mobile-nav-open', open)
-  if (open) document.addEventListener('keydown', handleEscape)
+watch([menuOpen, accountMenuOpen], ([menu, account]) => {
+  document.body.classList.toggle('home-mobile-nav-open', menu)
+  if (menu || account) document.addEventListener('keydown', handleEscape)
   else document.removeEventListener('keydown', handleEscape)
-})
-
-watch(accountMenuOpen, (open) => {
-  if (open) {
-    document.addEventListener('pointerdown', handleDocumentPointerDown)
-    document.addEventListener('keydown', handleEscape)
-  } else {
-    document.removeEventListener('pointerdown', handleDocumentPointerDown)
-    if (!menuOpen.value) document.removeEventListener('keydown', handleEscape)
-  }
+  if (account) document.addEventListener('pointerdown', handleDocumentPointerDown)
+  else document.removeEventListener('pointerdown', handleDocumentPointerDown)
 })
 
 onBeforeUnmount(() => {
@@ -257,7 +238,11 @@ onBeforeUnmount(() => {
 
 @media (max-width: 860px) {
   .home-mobile-nav {
-    --home-mobile-nav-color: #0f5e55;
+    --mobile-header: 44px;
+    --mobile-inset: clamp(16px, 4.5vw, 28px);
+    --mobile-line: #dce8f5;
+    --language-hover-text: #14252c;
+    color: #101c26;
 
     position: sticky;
     top: 0;
@@ -271,32 +256,19 @@ onBeforeUnmount(() => {
   }
 
   .home-mobile-nav__bar {
-    --language-text: rgb(255 255 255 / 80%);
-    --language-hover: rgb(255 255 255 / 12%);
-    --language-hover-text: #fff;
     position: relative;
-    box-sizing: border-box;
-    width: 100%;
-    min-width: 0;
-    height: 64px;
+    z-index: 231;
     display: grid;
-    grid-template-columns: minmax(104px, 1fr) 58px minmax(48px, 100px) 44px;
-    gap: 6px;
+    grid-template-columns: minmax(0, 1fr) 44px minmax(0, 1fr);
     align-items: center;
-    padding: 0 8px;
-    background: var(--home-mobile-nav-color);
-    box-shadow: 0 8px 22px rgb(73 10 12 / 16%);
-    color: #fff;
+    height: var(--mobile-header);
+    padding-inline: var(--mobile-inset);
+    border-bottom: 1px solid var(--mobile-line);
+    background: #fff;
   }
 
-  .home-mobile-nav__brand-button,
-  .home-mobile-nav__trigger,
-  .home-mobile-nav__login,
-  .home-mobile-nav__account-trigger,
-  .home-mobile-nav__account-menu button,
-  .home-mobile-nav__overlay-brand,
-  .home-mobile-nav__menu button,
-  .home-mobile-nav__collapse {
+  .home-mobile-nav :where(button:not(.language-switcher)) {
+    padding: 0;
     border: 0;
     background: transparent;
     color: inherit;
@@ -304,78 +276,62 @@ onBeforeUnmount(() => {
     cursor: pointer;
   }
 
-  .home-mobile-nav__brand-button {
-    width: max-content;
-    min-height: 44px;
+  .home-mobile-nav__bar > button,
+  .home-mobile-nav__tools > .home-mobile-nav__login {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
     font-size: 14px;
-    font-weight: 700;
+    font-weight: 600;
+  }
+
+  .home-mobile-nav .home-mobile-nav__brand-button {
+    justify-self: start;
+    gap: 7px;
+    color: #0c1c3d;
+    font-size: 17px;
     white-space: nowrap;
   }
 
-  .home-mobile-nav__brand-button img,
-  .home-mobile-nav__overlay-brand img {
-    object-fit: contain;
-    transform: scale(1.42);
+  .home-mobile-nav__brand-button span {
+    font-weight: 700;
   }
 
   .home-mobile-nav__brand-button img {
-    width: 34px;
-    height: 34px;
-    flex: 0 0 auto;
-    overflow: hidden;
-    border-radius: 8px;
-  }
-
-  .home-mobile-nav__trigger {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
-    min-height: 44px;
-    padding: 0;
-    font-size: 13px;
-    font-weight: 700;
-    justify-content: center;
-    white-space: nowrap;
+    width: 28px;
+    height: 28px;
+    transform: scale(1.5);
   }
 
   .home-mobile-nav__hamburger {
-    width: 18px;
-    display: grid;
-    gap: 3px;
+    width: 17px;
+    height: 9px;
+    border-block: 2px solid currentColor;
   }
 
-  .home-mobile-nav__hamburger i {
-    height: 2px;
-    display: block;
-    border-radius: 2px;
-    background: currentcolor;
+  .home-mobile-nav__tools {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-right: -10px;
+    min-width: 0;
   }
 
-  .home-mobile-nav__login {
-    grid-column: 3;
-    justify-self: end;
-    min-width: 48px;
-    min-height: 44px;
-    padding: 0 4px;
-    font-size: 14px;
-    font-weight: 700;
+  .home-mobile-nav__tools .language-switcher {
+    height: var(--mobile-header);
   }
 
   .home-mobile-nav__account {
     position: relative;
-    grid-column: 3;
-    justify-self: end;
-    width: 100%;
     min-width: 0;
   }
 
   .home-mobile-nav__account-trigger {
+    grid-template-columns: minmax(0, 1fr);
     width: 100%;
-    min-height: 48px;
+    min-height: 44px;
     display: grid;
     align-content: center;
     justify-items: end;
@@ -398,17 +354,13 @@ onBeforeUnmount(() => {
   }
 
   .home-mobile-nav__account-trigger span {
-    color: rgb(255 255 255 / 78%);
-    font-size: 9px;
+    color: #566980;
+    font-size: 11px;
   }
 
   .home-mobile-nav__account-trigger span.is-highlighted {
-    color: #ffd47d;
+    color: #955400;
     font-weight: 700;
-  }
-
-  .home-mobile-nav__balance {
-    grid-column: 3;
   }
 
   .home-mobile-nav__account-menu {
@@ -442,96 +394,68 @@ onBeforeUnmount(() => {
     color: #dd4f4f;
   }
 
+  .menu-backdrop {
+    position: fixed;
+    inset: var(--mobile-header) 0 0;
+    z-index: 229;
+    background: rgb(12 28 54 / 14%);
+  }
+
   .home-mobile-nav__overlay {
     position: fixed;
     z-index: 230;
-    inset: 0 0 auto;
-    height: calc(66.666dvh - 30px);
+    inset: var(--mobile-header) 0 auto;
     display: grid;
-    grid-template-rows: 64px minmax(0, 1fr) auto;
     overflow-y: auto;
-    background: var(--home-mobile-nav-color);
-    box-shadow: 0 16px 36px rgb(15 52 48 / 26%);
-    color: #fff;
+    background: #fff;
+    height: calc(100dvh / 3 - var(--mobile-header));
+    border-radius: 0 0 16px 16px;
+    box-shadow: 0 8px 28px rgb(19 40 68 / 10%);
+    overscroll-behavior: contain;
+  }
+
+  .home-mobile-nav__menu {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-auto-rows: minmax(34px, 1fr);
+    align-items: stretch;
+    gap: 0;
+    padding: 4px var(--mobile-inset);
+  }
+
+  .home-mobile-nav__menu button {
+    min-height: 0;
+    padding: 0 4px;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: normal;
+    border-radius: 8px;
+  }
+
+  .home-mobile-nav__menu button:active {
+    background: #eff5fc;
+  }
+
+  .home-mobile-nav__menu .home-mobile-nav__collapse {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #566980;
+    gap: 4px;
   }
 
   .home-mobile-nav__overlay:focus {
     outline: none;
   }
 
-  .home-mobile-nav__overlay-header {
-    display: flex;
-    align-items: center;
-    padding: 0 20px;
-    border-bottom: 1px solid rgb(255 255 255 / 22%);
-  }
-
-  .home-mobile-nav__overlay-brand {
-    display: inline-flex;
-    align-items: center;
-    gap: 12px;
-    font-weight: 700;
-  }
-
-  .home-mobile-nav__overlay-brand img {
-    width: 38px;
-    height: 38px;
-    overflow: hidden;
-    border-radius: 9px;
-  }
-
-  .home-mobile-nav__menu {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-direction: column;
-    gap: clamp(10px, 2vh, 16px);
-    padding: 16px 24px;
-  }
-
-  .home-mobile-nav__menu button {
-    padding: 4px 18px;
-    font-size: clamp(17px, 4.6vw, 21px);
-    font-weight: 700;
-    letter-spacing: 0.04em;
-  }
-
   .home-mobile-nav__menu button:focus-visible,
-  .home-mobile-nav__collapse:focus-visible,
   .home-mobile-nav__trigger:focus-visible,
   .home-mobile-nav__login:focus-visible,
   .home-mobile-nav__account-trigger:focus-visible,
   .home-mobile-nav__account-menu button:focus-visible,
-  .home-mobile-nav__brand-button:focus-visible,
-  .home-mobile-nav__overlay-brand:focus-visible {
-    outline: 2px solid #fff;
+  .home-mobile-nav__brand-button:focus-visible {
+    outline: 2px solid #2876df;
     outline-offset: 4px;
-  }
-
-  .home-mobile-nav__footer {
-    border-top: 1px solid rgb(255 255 255 / 14%);
-  }
-
-  .home-mobile-nav__collapse {
-    width: 100%;
-    min-height: 48px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    border-top: 1px solid rgb(255 255 255 / 18%);
-    font-size: 13px;
-    font-weight: 700;
-  }
-
-  .home-mobile-nav__collapse svg {
-    width: 14px;
-    height: 14px;
-    fill: none;
-    stroke: currentcolor;
-    stroke-linecap: round;
-    stroke-linejoin: round;
-    stroke-width: 1.8;
   }
 
   .home-mobile-menu-enter-active,
@@ -558,6 +482,12 @@ onBeforeUnmount(() => {
   .mobile-account-menu-leave-to {
     opacity: 0;
     transform: translateY(-5px);
+  }
+}
+
+@media (min-width: 520px) and (max-width: 860px) and (max-height: 600px) {
+  .home-mobile-nav__menu {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
 

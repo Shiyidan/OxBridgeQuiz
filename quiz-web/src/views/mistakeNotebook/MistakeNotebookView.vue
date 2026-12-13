@@ -283,67 +283,33 @@
             </div>
 
             <div class="wrong-list">
-              <article v-for="item in wrongList" :key="item.questionId" class="wrong-item">
-                <el-checkbox
-                  v-if="wrongBatchMode"
-                  class="wrong-item__checkbox"
-                  :model-value="selectedWrongIds.includes(item.questionId)"
-                  :disabled="wrongLoading || wrongRemoving"
-                  :aria-label="t('选择错题：{p0}', { p0: questionTitle(item) })"
-                  @change="selectWrongItem(item.questionId, Boolean($event))"
-                />
-                <span v-else class="wrong-item__document" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" fill="none">
-                    <path d="M6.5 3.5h7l4 4v13h-11z" />
-                    <path d="M13.5 3.5v4h4M9 12h6M9 15.5h4.5" />
-                  </svg>
-                </span>
-
-                <div class="wrong-item__body">
-                  <h3 class="wrong-item__title">
-                    <LatexText :text="questionTitle(item)" />
-                  </h3>
-                  <div class="wrong-item__meta">
-                    <div class="wrong-item__subject">
-                      <QuestionFavoriteButton :question-id="item.questionId" />
-                      <span v-if="item.subject">{{ notebookLabel(item.subject) }}</span>
-                    </div>
-                    <QuestionDifficultyTag :difficulty="item.difficulty" />
-                    <span v-if="knowledgeText(item)" class="wrong-item__knowledge"
-                      >{{ t('知识点：{p0}', { p0: knowledgeText(item) }) }}
-                    </span>
-                    <span>{{ t('历史错题：{p0} 次', { p0: t(item.wrongCount) }) }}</span>
-                    <span v-if="redoId !== item.questionId && selectedAnswersText(item)"
-                      >{{ t('历史错选：{p0}', { p0: t(selectedAnswersText(item)) }) }}
-                    </span>
-                  </div>
-                </div>
-
-                <div class="wrong-item__actions">
-                  <AppButton
-                    type="primary"
-                    size="small"
-                    :aria-expanded="redoId === item.questionId"
-                    :aria-controls="redoId === item.questionId ? 'wrong-analysis' : undefined"
-                    :disabled="!item.examRecord?.id || wrongLoading || wrongRemoving"
-                    @click="toggleAnalysis(item.questionId, 'redo')"
-                  >
-                    {{ t(redoId === item.questionId ? '收起' : '重做') }}
-                  </AppButton>
-                  <AppButton
-                    type="secondary"
-                    size="small"
-                    class="wrong-item__action"
-                    :icon="analysisId === item.questionId ? ArrowUp : ArrowDown"
-                    icon-position="right"
-                    :aria-expanded="analysisId === item.questionId"
-                    :aria-controls="analysisId === item.questionId ? 'wrong-analysis' : undefined"
-                    :aria-label="!item.examRecord?.id ? t('缺少答题记录，暂时无法查看解析') : undefined"
-                    :disabled="!item.examRecord?.id || wrongLoading || wrongRemoving"
-                    @click="toggleAnalysis(item.questionId, 'analysis')"
-                  >
-                    {{ t(analysisId === item.questionId ? '收起' : '查看解析') }}
-                  </AppButton>
+              <MistakeListItem
+                v-for="item in wrongList"
+                :key="item.questionId"
+                :title="questionTitle(item)"
+                :subject="item.subject"
+                :difficulty="item.difficulty"
+                :knowledge="knowledgeText(item)"
+                :wrong-count="item.wrongCount"
+                :selected-answers="selectedAnswersText(item)"
+                :mode="expanded?.questionId === item.questionId ? expanded.mode : undefined"
+                :missing-record="!item.examRecord?.id"
+                :busy="wrongLoading || wrongRemoving"
+                @open="toggleAnalysis(item.questionId, $event)"
+              >
+                <template v-if="wrongBatchMode" #selection>
+                  <el-checkbox
+                    class="wrong-item__checkbox"
+                    :model-value="selectedWrongIds.includes(item.questionId)"
+                    :disabled="wrongLoading || wrongRemoving"
+                    :aria-label="t('选择错题：{p0}', { p0: questionTitle(item) })"
+                    @change="selectWrongItem(item.questionId, Boolean($event))"
+                  />
+                </template>
+                <template #favorite>
+                  <QuestionFavoriteButton :question-id="item.questionId" />
+                </template>
+                <template #remove>
                   <AppButton
                     type="text"
                     size="small"
@@ -354,7 +320,7 @@
                     :disabled="wrongLoading || wrongRemoving"
                     @click="requestWrongRemoval([item.questionId])"
                   />
-                </div>
+                </template>
                 <div
                   v-if="expanded?.questionId === item.questionId && item.examRecord?.id"
                   id="wrong-analysis"
@@ -366,7 +332,7 @@
                     @submit-redo="showRedoResult(item, $event)"
                   />
                 </div>
-              </article>
+              </MistakeListItem>
             </div>
           </div>
 
@@ -407,17 +373,16 @@ import { onBeforeRouteLeave } from 'vue-router'
 import FavoriteNotebookPanel from './FavoriteNotebookPanel.vue'
 import { notebookLabel } from './notebookLabel'
 import QuestionFavoriteButton from './QuestionFavoriteButton.vue'
-import QuestionDifficultyTag from './QuestionDifficultyTag.vue'
+import MistakeListItem from './MistakeListItem.vue'
 import { getFavoriteSummary, type FavoriteSummary } from '@/api/favorites'
 import { useFavoritesStore } from '@/stores/favorites'
 import { useRoute, useRouter } from 'vue-router'
 import NavBar from '@/components/NavBar.vue'
-import LatexText from '@/components/LatexText.vue'
 import AppPagination from '@/components/AppPagination.vue'
 import AppButton from '@/components/AppButton.vue'
 import AppDialog from '@/components/AppDialog.vue'
 import ExamResultDetail from '@/views/assessment/ExamResultDetail.vue'
-import { ArrowDown, ArrowUp, Delete } from '@element-plus/icons-vue'
+import { Delete } from '@element-plus/icons-vue'
 import { ElMessage } from 'element-plus'
 import {
   getMistakeNotebookData,
@@ -452,11 +417,6 @@ const favorites = useFavoritesStore()
 const notebookReady = ref(false)
 type MistakeMode = 'redo' | 'analysis'
 const expanded = ref<{ questionId: string; mode: MistakeMode; result?: MistakeRedoResult }>()
-// 同一行的重做与解析共用展开区域，只激活对应的操作按钮。
-const redoId = computed(() => expanded.value?.mode === 'redo' ? expanded.value.questionId : undefined)
-// 自测提交后进入解析状态，允许再次重做。
-const analysisId = computed(() => expanded.value?.mode === 'analysis' ? expanded.value.questionId : undefined)
-
 // 仅答错时同步当前行的次数与错选项，保持筛选和展开位置。
 function showRedoResult(item: WrongAnswer, result: MistakeRedoResult) {
   if (!result.isCorrect) {
@@ -1279,30 +1239,6 @@ function dateOnly(value?: string | null): string | null {
   justify-self: center;
 }
 
-.wrong-item__actions {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-end;
-  align-items: center;
-  gap: 6px;
-}
-
-.wrong-item__actions > .app-button {
-  margin-left: 0;
-}
-
-.wrong-item__actions > .app-button.el-button:not(.wrong-item__delete) {
-  padding-inline: 10px;
-}
-
-.wrong-item__actions > .wrong-item__action.app-button.el-button {
-  padding-right: 6px;
-}
-
-.wrong-item__actions .wrong-item__action :deep(> span) {
-  gap: 3px;
-}
-
 .wrong-item__delete.app-button.el-button.app-button--text {
   --app-button-color: var(--color-danger);
 }
@@ -1334,93 +1270,11 @@ function dateOnly(value?: string | null): string | null {
   background: var(--color-surface);
 }
 
-.wrong-item {
-  display: grid;
-  scroll-margin-top: calc(var(--nav-height) + 12px);
-  grid-template-columns: 32px minmax(0, 1fr) auto;
-  gap: 16px;
-  align-items: center;
-  min-height: 82px;
-  padding: 14px 16px 4px;
-  border-bottom: 1px solid var(--color-line-soft);
-  transition: background-color var(--duration-fast) ease;
-}
-
-.wrong-item:last-child {
-  border-bottom: 0;
-}
-
-.wrong-item:hover:not(:has(.wrong-item__analysis)) {
-  background: var(--color-hover);
-}
-
 .wrong-item__analysis {
   grid-column: 1 / -1;
   min-width: 0;
   padding: 16px 0;
   border-top: 1px solid var(--color-line-soft);
-}
-
-.wrong-item__document {
-  display: grid;
-  width: 30px;
-  height: 30px;
-  place-items: center;
-  color: var(--color-ink-muted);
-}
-
-.wrong-item__document svg {
-  width: 24px;
-  height: 24px;
-  stroke: currentColor;
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 1.5;
-}
-
-.wrong-item__body {
-  min-width: 0;
-}
-
-.wrong-item__title {
-  margin: 0;
-  color: var(--color-ink);
-  font-size: var(--text-sm);
-  font-weight: var(--weight-semi);
-  line-height: var(--leading-relaxed);
-  overflow-wrap: anywhere;
-}
-
-.wrong-item__meta {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 26px;
-  align-items: center;
-  margin-top: 7px;
-  color: var(--color-ink-muted);
-  font-size: var(--text-xs);
-  line-height: var(--leading-normal);
-}
-
-.wrong-item__subject {
-  display: flex;
-  gap: 8px;
-  align-items: center;
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-
-.wrong-item__subject :deep(.favorite-button) {
-  margin-left: 0;
-}
-
-.wrong-item__knowledge {
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-
-.wrong-item > .wrong-item__actions {
-  justify-self: end;
 }
 
 @media (max-width: 780px), (max-device-width: 780px) {
@@ -1517,22 +1371,6 @@ function dateOnly(value?: string | null): string | null {
       font-size: 24px;
       line-height: 1.35;
     }
-  }
-
-  .wrong-item {
-    grid-template-columns: 30px minmax(0, 1fr);
-    gap: 12px;
-    padding: 14px;
-  }
-
-  .wrong-item > .wrong-item__actions {
-    grid-column: 1 / -1;
-    justify-self: end;
-    gap: 4px;
-  }
-
-  .wrong-item__actions > .app-button.el-button:not(.wrong-item__delete) {
-    padding-inline: 7px;
   }
 
   .wrong-results__header {

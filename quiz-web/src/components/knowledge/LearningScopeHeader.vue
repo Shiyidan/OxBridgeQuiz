@@ -1,7 +1,11 @@
 <!-- 学习和题库共用的范围标题：呈现考纲路径与双语名称，不负责页面导航。 -->
 <template>
   <header class="learning-scope-header" :class="`is-${variant}`">
-    <nav v-if="breadcrumbs.length" class="scope-breadcrumb" aria-label="考纲路径">
+    <nav
+      v-if="breadcrumbs.length && (breadcrumbs.length > 1 || !showTitle)"
+      class="scope-breadcrumb"
+      aria-label="考纲路径"
+    >
       <template v-for="(item, index) in breadcrumbs" :key="item.code">
         <ArrowRight v-if="index" aria-hidden="true" />
         <button
@@ -17,7 +21,7 @@
         }}</span>
       </template>
     </nav>
-    <div v-if="showTitle">
+    <div v-if="showTitle" class="scope-heading">
       <h2 class="scope-title">{{ title }}</h2>
       <p v-if="titleEn !== title" class="scope-english">{{ titleEn }}</p>
     </div>
@@ -43,29 +47,30 @@ defineEmits<{ select: [code: string] }>()
 <style scoped>
 .learning-scope-header {
   min-width: 0;
-  margin-bottom: 18px;
+  margin-bottom: 24px;
 }
-.learning-scope-header.is-index {
-  margin-bottom: 20px;
+.scope-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
 }
 .learning-scope-header.is-lesson {
-  margin-bottom: 8px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--color-line-soft);
+  margin-bottom: 14px;
 }
 .scope-breadcrumb {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 8px;
-  margin-bottom: 16px;
+  margin-bottom: 12px;
   color: var(--color-ink-muted);
   font-size: 14px;
 }
-.is-index .scope-breadcrumb,
 .is-lesson .scope-breadcrumb {
-  margin-bottom: 8px;
-}
-.is-index .scope-breadcrumb:has(.scope-current:only-child) {
-  display: none;
+  margin-bottom: 0;
 }
 .scope-breadcrumb button {
   max-width: 240px;
@@ -99,24 +104,25 @@ defineEmits<{ select: [code: string] }>()
 }
 .scope-title {
   margin: 0;
-  font-size: 28px;
-  line-height: 1.45;
+  font-size: 24px;
+  line-height: 1.4;
   font-weight: 700;
   overflow-wrap: anywhere;
 }
 .scope-english {
-  margin: 6px 0 0;
+  margin: 0;
   color: var(--color-ink-muted);
-  font-size: 17px;
+  font-size: 15px;
   line-height: 1.5;
   overflow-wrap: anywhere;
 }
-.is-index .scope-title {
-  font-size: 24px;
-  line-height: 1.3;
-}
-.is-index .scope-english {
-  margin-top: 3px;
-  font-size: 14px;
+@media (max-width: 860px) {
+  .scope-title {
+    font-size: 21px;
+  }
+  .scope-breadcrumb {
+    gap: 5px;
+    font-size: 13px;
+  }
 }
 </style>

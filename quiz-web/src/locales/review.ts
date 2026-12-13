@@ -88,6 +88,67 @@ export const reviewEnglish: Record<string, string> = {
   '登录后查看完成次数、最佳成绩和近五次趋势。':
     'Sign in to see completed attempts, your best score and the latest five results.',
   登录查看: 'Sign in to view',
+  登录查看我的错题: 'Sign in to review my mistakes',
+  '上次做错，这次能做对吗？': 'Can you solve it this time?',
+  '把做错的题按考点找回来，独立重做，对照解析和历次作答，把值得再看的题分组收藏。':
+    'Find a question by topic, try it again and compare your attempts. Sort the questions worth revisiting into favourites.',
+  探索错题本: 'Explore mistake review',
+  '上次做错，': 'Missed it once?',
+  '这次能做对吗？': 'Try it again.',
+  '把诊断、模考和练习中做错的题收在一起。遮住答案再做一遍，对比每次的选择和用时，找出反复出错的那一步。':
+    'Revisit questions you missed in diagnostics, mocks and practice. Try again with answers hidden, then compare your choices and timing to spot where you went wrong.',
+  重做一道题: 'Retry a question',
+  重做与解析: 'Retry and review',
+  对照函数图像的平移方向: 'Compare the two graph translations',
+  '向左移 3，再向上移 2': 'Left 3, up 2',
+  '向右移 3，再向上移 2': 'Right 3, up 2',
+  切换答案对照: 'Compare answers',
+  上次作答: 'Previous answer',
+  '记得考点，': 'Find a question ',
+  '就能找回原题。': 'by its topic.',
+  '错题自动收录，原题和错选一起保留。按来源、科目、难度或知识点筛选，先练那些反复出错的题。':
+    'Questions you get wrong are saved with your original answers. Filter by source, subject, difficulty or topic to revisit recurring mistakes first.',
+  '求梯形 PQRS 的底边 PS': 'Find the length of PS in trapezium PQRS',
+  '根据两只电流表的读数求电阻 R': 'Find the resistance R from the two ammeter readings',
+  计算子代患隐性遗传病的概率: 'Find the probability of a child inheriting a recessive condition',
+  '元素 X 的相对原子质量是多少？': 'What is the relative atomic mass of element X?',
+  相对原子质量: 'Relative atomic mass',
+  '较重的同位素占 80%，所以平均值应更接近 11。若算出 10.2，检查是否把两种丰度对调了。':
+    'The heavier isotope accounts for 80%, so the mean should be closer to 11. If you got 10.2, check whether you swapped the two abundances.',
+  并联电路: 'Parallel circuits',
+  '收藏题目：{p0}': 'Save question: {p0}',
+  '本页的重做和收藏仅在本次浏览中保留。':
+    'Retries and favourites on this page only last for this visit.',
+  '先独立做一遍，': 'Try it on your own. ',
+  '再看错在哪。': 'Then check your reasoning.',
+  '重做时先隐藏历史答案。提交后，对照正确解法和历次作答，看看这次的思路有没有变化。':
+    'Previous answers stay hidden until you submit. Compare your new answer with the worked solution and your earlier attempts.',
+  选择复习题目: 'Choose a question to review',
+  错题重做: 'Retry',
+  退出重做: 'Cancel retry',
+  下一道错题: 'Next question',
+  历史答案已隐藏: 'Previous answers hidden',
+  '选好答案再提交，就能查看解析和本次用时。':
+    'Choose an answer and submit to see the solution and your time.',
+  '值得再看的题，': 'Save questions ',
+  '按自己的方式整理。': 'your way.',
+  '做对了也可以收藏。给容易混淆的公式、容易漏掉的条件各建一个分类，考前就能集中回看。':
+    'Save useful questions even when you get them right. Group them by tricky formulas or details you tend to miss for a focused review before the exam.',
+  登录查看我的收藏: 'Sign in to see favourites',
+  易错公式: 'Tricky formulas',
+  审题细节: 'Key details',
+  '这里还没有题目。试试给错题加星标，或在全部收藏中调整分类。':
+    'No questions here yet. Star a question or move one from All favourites.',
+  回到错题列表: 'Back to my mistakes',
+  搜索题目或知识点: 'Search titles or topics',
+  '没有匹配的错题，试试其他关键词或科目。': 'No matches. Try another keyword or subject.',
+  再看这一步: 'Check this step',
+  '斜边不是要求的底边。过 Q 作垂线后，先找出 30° 的对边和邻边，再决定是乘还是除。':
+    'Drop a perpendicular from Q. Identify the opposite and adjacent sides of the 30° angle before choosing whether to multiply or divide.',
+  '并联支路两端的电压相同，电流不一定相同。先用总电流减去另一支路的电流。':
+    'Parallel branches share a voltage, not necessarily a current. Subtract the current in the other branch from the total first.',
+  '女儿没有患病，要先排除患病的组合，再从剩余的三种组合里计算携带者的比例。':
+    'The daughter is unaffected. Exclude the affected outcome before counting carriers among the three remaining outcomes.',
   次模考: 'mock attempts',
   '· 目标 {p0}': '· Target {p0}',
   '目标 {p0}': 'Target {p0}',

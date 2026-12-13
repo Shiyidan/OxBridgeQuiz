@@ -1,119 +1,5 @@
 // 首页及共享导航的英文文案；中文原文作为稳定键，业务编码与用户输入不参与翻译。
 export const homeEnglish: Record<string, string> = {
-  '奇偶性质，判断必然结论': 'Use parity to identify what must be true',
-  '从定义出发，区分函数性质与个别函数的特例。':
-    'Use the definitions to distinguish general properties from special cases.',
-  '限制输出，再比较最值': 'Restrict the output, then find the extrema',
-  '将已知值域转成新表达式的取值范围。': 'Use the given range to constrain the new expression.',
-  '从定义限制，推到值域': 'From domain restrictions to the range',
-  '配方并换元，分段检查分式函数的输出范围。':
-    'Complete the square, substitute and examine the rational function on each interval.',
-  '实数范围，先看能否成立': 'Check what is possible over the reals',
-  '从平方的非负性判断允许的输入范围。':
-    'Use the non-negativity of squares to identify allowed inputs.',
-  '合并对数，保留原条件': 'Combine logarithms, retain the conditions',
-  '分别检查每个真数，避免变形后扩大定义域。':
-    'Check each argument separately so that rewriting does not enlarge the domain.',
-  '多层对数，逐一检查限制': 'Check every logarithmic restriction',
-  '联立对数关系时，同时保留底数与真数的定义条件。':
-    'Retain the restrictions on bases and arguments when combining logarithmic equations.',
-  读懂平移的方向: 'Understand the direction of translation',
-  '区分自变量内部的平移与函数值的平移。':
-    'Distinguish changes inside the input from changes to the output.',
-  '交点数量与位置，一起判断': 'Count intersections and locate them',
-  '比较水平线、顶点和纵轴截距，判断两个正交点。':
-    'Compare the horizontal line, vertex and vertical intercept to find two positive intersections.',
-  '看交点，也看根的位置': 'Locate the roots as well as the intersections',
-  '用转折点判断交点数量，再结合纵轴截距判断正根个数。':
-    'Use turning points to count intersections and the vertical intercept to count positive roots.',
-  '方程变形，要保持等价': 'Keep equation transformations equivalent',
-  '检查每一步变形是否改变原方程的实数解集。':
-    'Check whether each transformation changes the original real solution set.',
-  '两个正根，需要哪些条件': 'What ensures two positive roots?',
-  '把判别式、根的和与积放在一起判断。':
-    'Consider the discriminant, sum and product of the roots together.',
-  '参数变化，别漏掉降次': 'Do not miss a reduction in degree',
-  '分别检查一次方程与二次方程的单根条件。':
-    'Check the conditions for a single root in both the linear and quadratic cases.',
-  '函数复合，先后有别': 'Composition: order matters',
-  '逐层代入，比较不同运算顺序的结果。': 'Substitute step by step and compare the two orders.',
-  '整体性质，能推出哪一层': 'What does the composite tell us?',
-  '分析复合函数的单射、满射与各层函数之间的关系。':
-    'Relate injectivity and surjectivity of the composite to its component functions.',
-  '由外到内，数清原变量的根': 'Count the roots of the original variable',
-  '把根式看作内外两层函数，换元后逐层检查取值与原像。':
-    'Treat the radical as a composition; check substituted values and their preimages.',
-  '判断分母，再移项': 'Check the denominator before rearranging',
-  '确认分母符号，把分式不等式转化为平方关系。':
-    'Establish the sign of the denominator and reduce the inequality to a square.',
-  '比较条件，判断蕴含关系': 'Compare conditions to establish implication',
-  '将函数不等式转为指数限制，再比较两个条件的范围。':
-    'Convert the inequalities into restrictions on the exponent, then compare their ranges.',
-  '比较函数，转成符号区间': 'Compare functions using sign intervals',
-  '识别平移后的幂式，通过因式符号确定解集。':
-    'Recognise shifted powers and use the signs of the factors to find the solution set.',
-  '01 · 命题模型': '01 · Question design',
-  '不只整理真题，': 'More than a past-paper collection.',
-  我们把命题规律做成了模型: 'Practice built around how exams work.',
-  '从历年真题中提炼命题规律，通过自研模型生成贴合 ESAT 考纲的专项新题。':
-    'We analyse past papers to create original, targeted questions aligned with the ESAT syllabus.',
-  '从真题中提炼命题规律，不是简单改写题面':
-    'Built around exam patterns, beyond rewording questions',
-  '按科目、知识点与难度精准生成专项练习': 'Targeted practice by subject, topic and difficulty',
-  保留真实考试所要求的推理路径与能力结构: 'Develop the reasoning skills tested in the real exam',
-  从真题到专项练习: 'From past papers to targeted practice',
-  真题拆解: 'Analyse past papers',
-  '提取考点、题型与推理路径': 'Identify topics, question types and reasoning steps',
-  '知识点 · 题型 · 推理链路 · 难度': 'Topics · Question types · Reasoning · Difficulty',
-  命题建模: 'Model question design',
-  '沉淀难度、干扰项与能力结构': 'Map difficulty, distractors and assessed skills',
-  '考点权重 · 任务类型 · 干扰项 · 难度梯度': 'Topic weight · Task type · Distractors · Difficulty',
-  同构生成: 'Create aligned practice',
-  '生成同考纲、同能力要求的新题': 'New questions targeting the same syllabus and skills',
-  '按科目 · 知识点 · 能力结构 · 难度': 'By subject · Topic · Skill · Difficulty',
-  '02 · 完整学习闭环': '02 · A complete study journey',
-  做完一套题: 'Finish a paper.',
-  下一步练什么就清楚了: 'Know what to practise next.',
-  '每一步都承接上一阶段的真实作答记录，从定位问题到验证是否掌握，形成可回看的备考闭环。':
-    'Use your actual answers to identify gaps, practise and check your understanding, with progress you can revisit.',
-  '诊断、练习和错题流程': 'Diagnostics, practice and mistake review',
-  '用历年真题看清当前成绩、知识点和用时':
-    'Assess your level, topic knowledge and timing with past papers',
-  围绕薄弱知识点练习同路数新题: 'Practise new questions targeting weaker topics',
-  '保存真实错题、解析与知识点': 'Keep mistakes, solutions and related topics together',
-  '03 · 真题诊断': '03 · Past-paper diagnostics',
-  从任意一套真实试卷开始: 'Start with a past paper.',
-  '选择考试、年份与试卷，按照正式机考方式完成测试。系统自动保存进度并生成专属报告。':
-    'Choose an exam, year and paper. Take a computer-based test with saved progress and a personalised report.',
-  'ESAT 按学生选择的三个科目分别诊断': 'Separate ESAT diagnostics for your three chosen subjects',
-  'TMUA 保留 Paper 1 与 Paper 2 的考试结构': 'TMUA retains the Paper 1 and Paper 2 structure',
-  中途退出自动保存已完成的进度: 'Your progress is saved if you leave the test',
-  选择一套真题: 'Choose a past paper',
-  'TMUA Paper 1 第 3 题、第 5 题和第 7 题真实作答界面轮播演示':
-    'Preview of TMUA Paper 1 questions 3, 5 and 7',
-  '04 · 专属诊断报告': '04 · Your diagnostic report',
-  不只告诉你得了多少分: 'Go beyond your score.',
-  还进行诊断分析: 'Understand your performance.',
-  '每一道题都与知识点和能力要求关联，帮助你发现持续失分的原因。':
-    'Each question connects to topics and assessed skills, helping you understand recurring mistakes.',
-  'ESAT 专属诊断报告长图演示': 'ESAT diagnostic report preview',
-  'ESAT 诊断报告演示，包含等效评估分、水平定位、知识点掌握度与学习路径':
-    'ESAT report with estimated scores, topic performance and a study plan',
-  '05 · 专项练习': '05 · Targeted practice',
-  '诊断以后，只练真正薄弱的部分': 'After diagnosis, focus your practice.',
-  '按考试、学科、知识点、任务类型和难度组合训练，也可以直接完成系统根据诊断结果推荐的练习。':
-    'Choose practice by exam, subject, topic, task and difficulty, or follow recommendations from your diagnostic.',
-  试题库与练习本页面自动轮换演示: 'Question bank and practice notebook preview',
-  '06 · 个人错题库': '06 · Your mistake collection',
-  每一道错题: 'Every mistake',
-  都成为下一次提分的依据: 'can guide your next improvement.',
-  '保留原题、作答答案、正确答案、知识点和详细中文解析，支持重新练习并记录掌握状态。':
-    'Keep the original question, your answer, the correct answer, topics and detailed Chinese explanations. Retry questions and track mastery.',
-  '个人错题库中的原题、答案对照、考察点与历次作答轨迹':
-    'Mistake review with original questions, answer comparisons, topics and attempt history',
-  注册与会员: 'Registration and membership',
-  '升级套餐，专心备考': 'Choose your plan. Focus on preparation.',
-  会员权益以实际产品说明为准: 'Membership benefits follow the current product terms',
   '抛物线y等于9减x平方与直线y等于5相交于横坐标负2和2，阴影表示两曲线之间的面积。':
     'The parabola y = 9 − x² meets y = 5 at x = −2 and 2. Shading shows the enclosed area.',
   积分区域: 'Integration region',
@@ -236,6 +122,241 @@ export const homeEnglish: Record<string, string> = {
   首页: 'Home',
   诊断测试: 'Diagnostics',
   学习平台: 'Study Centre',
+  '把 2∶1 看成三等份。先确定整条 BC 有三份，才能把两段的长度写成分数。':
+    'A ratio of 2 to 1 splits BC into three equal parts. Count the whole before writing each length as a fraction.',
+  'D 离 B 两份、离 C 一份，所以从 B 出发走完全程的 2/3 就到 D。':
+    'D is two parts from B and one from C. Starting at B, travel two thirds of the way to C.',
+  'E 是 AC 的中点。从 A 到 E 和从 A 到 C 方向相同，位移只有一半。':
+    'E is halfway along AC. From A, the displacement to E has the same direction as the displacement to C and half its magnitude.',
+  '用 t 表示 AP 占 AD 的比例，用 s 表示 BP 占 BE 的比例。两个未知数就能描述两条路径上的同一个点。':
+    'Let t be the fraction of AD covered by AP and s the fraction of BE covered by BP. Both describe the same intersection.',
+  '选取两个不平行的基向量。把交点沿两条路径写出来，每个方向上的系数都必须相等。':
+    'Choose two non-parallel basis vectors. Express the intersection along each path and equate the coefficients in each direction.',
+  '从一条方程用 t 表示 s，再代入另一条。解出参数后，检查它们是否都在 0 和 1 之间。':
+    'Express s in terms of t and substitute into the other equation. Check that both parameters lie between 0 and 1.',
+  '把 A 设为原点，分别记录 B 和 C 的坐标。用 C 的坐标减去 B 的坐标，就得到从 B 到 C 的位移。':
+    'Set A at the origin and record the coordinates of B and C. Subtract the coordinates of B from those of C to find the displacement from B to C.',
+  '从 B 的坐标出发，分别加上横向和纵向位移的 2/3，就能定位分点 D。':
+    'Start at B and add two thirds of each component of the displacement to C to locate D.',
+  '若从 A 到 P 的位移恰好是从 A 到 D 位移的一个倍数，就能验证 A、P、D 共线。':
+    'If the displacement from A to P is a multiple of the displacement from A to D, then A, P and D are collinear.',
+  '先给每段位移标上方向。沿不同路径从 A 走到 P，合位移相同，这正是列方程的依据。':
+    'Mark the direction of each displacement. Taking different paths from A to P gives the same net displacement, which lets you set up equations.',
+  '写向量时先读起点，再读终点。把 AB 换成 BA，长度不变，符号要反过来。':
+    'Read a vector from its start to its end. Reversing AB to BA preserves the length and changes the sign.',
+  '从 A 先到 B，再到 P。把两段位移相加，结果等于直接从 A 到 P 的位移。':
+    'Travel from A to B and then to P. Adding these displacements gives the direct displacement from A to P.',
+  '把向量乘以一个正数，方向保持不变。用这个性质可以把短线段的位移写成长线段位移的分数倍。':
+    'A positive multiplier preserves direction. This lets you express the displacement along a shorter segment as a fraction of the longer one.',
+  '令 9 − x² = 5，移项后把 x² − 4 写成 (x − 2)(x + 2)。两个因式分别给出积分区间的一端。':
+    'Set 9 − x² = 5 and factor x² − 4 as (x − 2)(x + 2). Each factor gives one endpoint of the integration interval.',
+  '抛物线和直线相交时，横坐标和纵坐标都相同。把两个解代回直线，就得到交点 (−2, 5) 和 (2, 5)。':
+    'The curves share both coordinates at each intersection. Substitute the two roots into the line to get (−2, 5) and (2, 5).',
+  '先看判别式能预判交点个数。若抛物线与直线只有一个切点，两者就无法单独围出一块封闭区域。':
+    'Use the discriminant to count intersections. A line tangent to a parabola at just one point cannot enclose a region with it on its own.',
+  '在两交点之间取 x = 0，抛物线的高度是 9，直线的高度是 5，因此这一段要用抛物线减直线。':
+    'At x = 0 between the intersections, the parabola has height 9 and the line has height 5. Subtract the line from the parabola on this interval.',
+  '在 −2 到 2 之间，4 − x² 非负。它正好表示每条竖直切片的高度，可以直接积分。':
+    'Between −2 and 2, the difference 4 − x² is non-negative. It gives the height of each vertical strip and can be integrated directly.',
+  '若两条曲线在区间内交换上下位置，就从该交点切开，每段分别用上方函数减去下方函数。':
+    'When the curves swap order inside an interval, split at the crossing. Integrate the upper curve minus the lower curve on each piece.',
+  '4 − x² 的一个原函数是 4x − x³/3。对它求导，能立即检查幂次和系数有没有写错。':
+    'One antiderivative of 4 − x² is 4x − x³/3. Differentiate it to check the power and coefficient.',
+  '把 2 和 −2 分别代入原函数，得到 16/3 和 −16/3。上限值减下限值，面积就是 32/3。':
+    'Evaluating the antiderivative at 2 and −2 gives 16/3 and −16/3. Subtract the lower value from the upper one to get 32/3.',
+  '原函数可以加任意常数。上下限代入后相减，同一个常数会抵消，所以定积分的值不受影响。':
+    'You can add any constant to an antiderivative. The same constant cancels when you subtract the endpoint values.',
+  '把两交点之间的区域近似分成几个梯形，先估算面积。再和积分结果对照，能检查答案的数量级。':
+    'Approximate the region between the two intersections with trapezia. Compare this estimate with the integral to check the scale of the answer.',
+  '把 −2 到 2 分成四个等长区间，每个区间宽 1。别把五个采样点误当成五段。':
+    'Split the interval from −2 to 2 into four equal pieces of width 1. Five sample points make four intervals.',
+  '相邻两条切片的高度取平均，再乘区间宽度，就得到这一个小梯形的面积。':
+    'Average the heights of two neighbouring strips and multiply by their separation to get the area of one trapezium.',
+  '这条抛物线开口向下，连接相邻点的弦在曲线下方。用梯形估算，得到的面积会偏小。':
+    'The parabola curves downwards, so each chord lies below the curve. The trapezium rule underestimates the area.',
+  '电流为 2 A 时，每秒有 2 C 的电荷通过导线截面。用通过的电荷量除以时间，就能反求平均电流。':
+    'A current of 2 A carries 2 C past a cross-section each second. Divide the charge transferred by the elapsed time to find the average current.',
+  '金属导线中，移动的电荷来自自由电子。标注约定电流时，箭头要和电子漂移方向相反。':
+    'In a metal wire the charge carriers are electrons. Draw the conventional current arrow in the direction opposite to their drift.',
+  '在稳态电路的分叉点，流入的电流之和等于流出的电流之和。知道总电流和一条支路的电流，就能求另一条。':
+    'At a junction in a steady circuit, the incoming currents sum to the outgoing currents. Subtract a known branch current from the total to find the other.',
+  '电势差为 4 V，表示每库仑电荷转移 4 J 能量。用这个含义可以把电压读数换成能量。':
+    'A potential difference of 4 V means 4 J of energy transferred per coulomb. Use this to convert a voltage reading into energy.',
+  '同一元件两端的电压乘以通过它的电流，就是该元件的功率。先确认两个读数属于同一元件。':
+    'Multiply the voltage across a component by the current through it to find its power. Check that both readings refer to that component.',
+  '两电阻串联时电流相同，电压按电阻之比分配。2 kΩ 和 4 kΩ 串联接在 6 V 电源上，后者分得 4 V。':
+    'Series resistors share a current, so the voltage divides in proportion to resistance. With 2 kΩ and 4 kΩ across 6 V, the second receives 4 V.',
+  '恒定功率为 100 W 的电热器工作 30 秒，输入能量为 3000 J。计算前先把时间换成秒。':
+    'A 100 W heater running for 30 seconds supplies 3000 J. Convert the time to seconds before multiplying.',
+  '热容计算用的是末温减初温。例如从 20°C 升到 35°C，代入的温度变化是 15 K。':
+    'Use the final temperature minus the initial temperature. A rise from 20°C to 35°C is a change of 15 K.',
+  '若把散失的热量也算成物体吸收的能量，就会高估热容。应先从电源输入的能量中扣去损失。':
+    'Counting lost heat as energy absorbed by the object overestimates heat capacity. Subtract losses from the electrical input first.',
+  '理想变压器的输入功率与输出功率相等。知道两端电压和一侧电流，就能求另一侧电流。':
+    'An ideal transformer has equal input and output powers. Use the two voltages and one current to find the other current.',
+  '理想变压器的电压比等于匝数比。若副线圈匝数是原线圈的两倍，副线圈电压也会加倍。':
+    'For an ideal transformer, the voltage ratio equals the turns ratio. Twice as many secondary turns gives twice the voltage.',
+  '变压器靠变化的磁通量在副线圈中感应电压。稳恒直流电无法维持这个过程。':
+    'A changing magnetic flux induces a voltage in the secondary coil. Steady direct current cannot sustain this process.',
+  '传输相同功率时，提高输电电压能减小电流。线路发热功率与电流的平方成正比，损耗随之减小。':
+    'At a fixed transmitted power, increasing the voltage reduces the current. Line heating falls with the square of the current.',
+  '其他条件相同时，增大溶液中反应物的浓度，单位体积内的反应粒子增多，碰撞更频繁。':
+    'With other conditions fixed, increasing the concentration puts more reacting particles in each unit of volume and makes collisions more frequent.',
+  '即使粒子碰到了彼此，碰撞能量低于活化能时也无法沿这条路径发生反应。':
+    'Even when particles meet, they cannot react along this pathway if their collision energy is below the activation energy.',
+  '有些反应要求分子以合适的方向接近。能量足够时，也要考虑反应部位是否接触。':
+    'Some reactions require molecules to approach with a suitable orientation. Even with enough energy, the reactive sites need to meet.',
+  '在能量图上比较两条路径。起点相同、峰顶更低的那一条，对应更小的正向活化能。':
+    'Compare two paths on the energy diagram. When they start together, the path with the lower peak has the lower forward activation energy.',
+  '温度相同时，降低活化能会使更多碰撞达到反应所需的能量，反应速率随之增大。':
+    'At the same temperature, a lower activation energy lets more collisions meet the energy requirement and increases the rate.',
+  '催化剂能同时加快正、逆反应。体系会更快到达平衡，但在同一温度下平衡组成不变。':
+    'A catalyst speeds up both directions. Equilibrium is reached sooner, with the same equilibrium composition at a fixed temperature.',
+  '用产物能级减去反应物能级。若终点比起点低 100 kJ/mol，焓变就是 −100 kJ/mol。':
+    'Subtract the reactant energy level from the product level. If the finish is 100 kJ/mol lower, the enthalpy change is −100 kJ/mol.',
+  '在单步反应的能级图上，曲线最高点对应过渡态。峰顶与起点之间的高度差给出正向活化能。':
+    'In a single-step energy diagram, the peak represents the transition state. Its height above the starting level gives the forward activation energy.',
+  '正向活化能为 150 kJ/mol，产物比反应物低 100 kJ/mol。从产物到同一峰顶需要 250 kJ/mol。':
+    'The forward barrier is 150 kJ/mol and the products are 100 kJ/mol lower. The reverse barrier to the same peak is 250 kJ/mol.',
+  '升温和加入催化剂都能加快速率。前者改变粒子的能量分布，后者改变反应路径，读图时要分清。':
+    'Heating and catalysis can both speed up a reaction. Heating changes the energy distribution, while a catalyst changes the pathway.',
+  '升高温度，具有足够能量越过活化能门槛的粒子比例增大。原反应路径的活化能保持不变。':
+    'Heating increases the fraction of particles above the energy barrier. The activation energy for the original pathway stays the same.',
+  '在固定体积内增加反应物粒子，通常会提高碰撞频率。分析时把碰撞次数和单次碰撞能量分开。':
+    'Adding more reactant particles in a fixed volume usually raises collision frequency. Distinguish the number of collisions from the energy of each one.',
+  '把同质量的固体分成更小的颗粒，暴露在外的总表面积增大，能同时发生碰撞的位置也更多。':
+    'Dividing the same mass of solid into smaller pieces exposes a larger total surface and provides more sites for collisions.',
+  '在一个位点上，AA、Aa、aa 表示三种等位基因组合。列概率时先把组合写全。':
+    'At one locus, AA, Aa and aa represent three allele combinations. List the possibilities before assigning probabilities.',
+  '在完全显性的模型中，AA 与 Aa 的表现型相同。只知道表现型时，仍要保留两种可能的基因型。':
+    'With complete dominance, AA and Aa have the same phenotype. Knowing the phenotype alone leaves both genotypes possible.',
+  'Aa 与 aA 都表示杂合子。遗传方格中它们来自两条不同路径，所以合并时要把两格的概率相加。':
+    'Aa and aA represent the same heterozygous genotype. They arise by two routes in the square, so add the probabilities of both cells.',
+  '一对等位基因在形成配子时分离。用两个不同字母形式表示它们，便于追踪每个亲本的贡献。':
+    'The two alleles separate during gamete formation. Use upper and lower case letters to track which allele comes from each parent.',
+  '在简单的孟德尔模型下，Aa 亲本提供 A 或 a 的概率各为一半。把这两种可能写在方格的边上。':
+    'In the simple Mendelian model, an Aa parent contributes A or a with equal probability. Put both possibilities along one side of the square.',
+  '两个 Aa 亲本各提供一种等位基因。配子随机结合时，遗传方格的四个格子各占四分之一。':
+    'Each Aa parent contributes one allele. With random union of gametes, the four cells of the square each have probability one quarter.',
+  '先确定要保留的性状，再根据亲本可能的基因型预测后代。相同的外表可能对应不同的遗传组合。':
+    'Choose a trait to retain, then use the possible parental genotypes to predict offspring. Similar appearances can conceal different allele combinations.',
+  '在完全显性模型中，两个杂合亲本杂交，显性与隐性表现型的预期比例为 3∶1。样本很小时，实际比例可能偏离。':
+    'With complete dominance, two heterozygous parents give an expected dominant to recessive phenotype ratio of 3 to 1. Small samples may differ.',
+  '选择育种依赖可以遗传的性状差异。若差异只来自环境，选择亲本未必能让后代保留这种差异。':
+    'Selective breeding relies on heritable differences. A difference caused entirely by the environment may not persist in the offspring.',
+  '把遗传方格里的字母对应到染色体上的同一位置，就能理解为什么每个亲本各贡献一个等位基因。':
+    'Relate the letters in a genetic cross to matching positions on chromosomes. This explains why each parent contributes one allele.',
+  '真核细胞核中的染色体携带许多基因。做单基因遗传题时，先把注意力集中到题目指定的那个基因。':
+    'Nuclear chromosomes carry many genes. In a single-gene cross, focus on the particular gene named in the question.',
+  '在二倍体细胞中，一对同源染色体分别来自两个亲本。它们在对应位置上可以有不同的等位基因。':
+    'In a diploid cell one chromosome of each homologous pair comes from each parent. They can carry different alleles at matching positions.',
+  '基因座是基因在染色体上的位置。比较 A 和 a 时，讨论的是同一位置上的两种不同版本。':
+    'A locus is a position on a chromosome. A and a denote two versions at the same locus.',
+  '看懂一道题，': 'Solve one problem.',
+  '学会一类题。': 'Learn the method.',
+  '换个问法就没思路？从一道错题追到背后的知识点，跟着图解看懂关键一步，再换一道同类题试试。':
+    'Stuck when a question changes? Trace a mistake back to the concept, see the key step in a diagram and try it on a new problem.',
+  进入学习平台: 'Start learning',
+  查看专项练习: 'Explore practice',
+  学习流程: 'Study steps',
+  知识图谱: 'Topic map',
+  图解精讲: 'Visual lessons',
+  练习册: 'Workbooks',
+  '卡在这道题，': 'Stuck on a problem? ',
+  '先补哪一步？': 'Find the missing step.',
+  '一道题常常用到好几个章节。选一门 ESAT 科目，点开图中的关联考点，看它在解题时能帮上什么忙。':
+    'One problem can draw on several chapters. Choose an ESAT subject and select a related topic to see where it fits in the solution.',
+  选择图谱科目: 'Choose a subject for the topic map',
+  '从 A 沿两条路径走到交点 P，把同一个位移写成两种形式。比较向量系数，就能求出 P 在每条线段上的位置。':
+    'Trace two paths from A to the intersection P. Write the same displacement in two ways, then compare the vector coefficients to locate P on each segment.',
+  '抛物线和直线围出的面积怎么求？先用交点确定积分上下限，再用上方曲线减去下方直线，得到每一条竖直切片的高度。':
+    'How do you find the area between a parabola and a line? Use their intersections to set the limits of integration. Subtract the lower line from the upper curve to find the height of each vertical strip.',
+  '热敏电阻升温后，输出电压会怎样变化？先找到测量电压的两个接点，再根据串联电路的分压关系判断。':
+    'What happens to the output voltage as the thermistor warms up? Identify the two points where the voltage is measured, then work out how the supply voltage is shared in series.',
+  '读能量图时，先找反应的起点和路径上的最高点。两者的能量差就是活化能。换成逆反应，起点也要跟着换。':
+    'On an energy diagram, find the starting level and the peak. Their difference gives the activation energy. For the reverse reaction, start from the other end.',
+  '父母都是携带者，未患病的孩子有多大概率也是携带者？先列出四种等可能的组合，再排除与已知条件不符的那一格。':
+    'Both parents are carriers. How likely is an unaffected child to be a carrier too? List the four equally likely combinations, then cross out the one that conflicts with what you know.',
+  解题时怎么用: 'How it helps',
+  看本节图解: 'See the lesson',
+  '公式里的每一步，': 'See the reasoning ',
+  '在图上找得到。': 'behind the formula.',
+  '先看图里的条件，再对照推导。最后检查解法在什么条件下成立，下次题目变了也知道从哪里入手。':
+    'Read the diagram alongside the working. Check the conditions that make the method valid so you know when to use it again.',
+  选择图解内容: 'Choose a visual lesson',
+  查看完整讲义: 'Full lesson',
+  练习这个考点: 'Practise this topic',
+  '从会用公式，': 'From formulas ',
+  '到独立推理。': 'to reasoning.',
+  '先练角度和面积计算，再用全等与相似推理。每次最多 5 题，交卷后对照解析，找到卡住的那一步。':
+    'Start with angles and areas, then reason with congruence and similarity. Practise up to five questions at a time and check your steps against the worked solutions.',
+  '共 {p0} 题': '{p0} questions',
+  考纲知识树: 'Syllabus',
+  选择练习难度: 'Choose a difficulty',
+  简单难度: 'Foundations',
+  中等难度: 'Multi-step',
+  困难难度: 'Challenge',
+  简单练习: 'Easy practice',
+  中等练习: 'Medium practice',
+  困难练习: 'Hard practice',
+  '从基本概念和公式的直接应用开始。': 'Apply basic concepts and formulas directly.',
+  '练习多步推导，串联不同知识点。': 'Connect ideas across several steps.',
+  '在复杂情境中辨别条件，检验推理。':
+    'Identify key conditions and check your reasoning in complex problems.',
+  '{p0}难度：立即练习': 'Start {p0} practice',
+  '{p0} 题可练习': '{p0} questions',
+  立即练习: 'Practise',
+  正在生成: 'Preparing',
+  加载中: 'Loading',
+  题量未加载: 'Unavailable',
+  暂无题目: 'No questions',
+  我的练习册: 'My workbooks',
+  '把薄弱点，练成拿手题。': 'Turn weak spots into strengths.',
+  '把常练的考点存进练习册，自己安排题量、难度和限时。下次直接开练，还能对比历次成绩。':
+    'Save topics in a workbook and set the question count, difficulty and time limit. Come back for another round and compare results across attempts.',
+  登录后创建练习册: 'Sign in to create a workbook',
+  函数图像平移: 'Translate a graph',
+  平移后的顶点: 'Translated vertex',
+  顶点: 'Vertex',
+  '拖动滑块，观察图像': 'Move the graph',
+  回到原点: 'Reset',
+  水平平移: 'Horizontal',
+  竖直平移: 'Vertical',
+  '看懂一道题，学会一类题。': 'Solve one problem. Learn the method.',
+  '从诊断中发现的薄弱点出发，跟着图解理清思路，再用不同难度的同类题检验自己。':
+    'Revisit a weak spot from your diagnostic test, follow a visual explanation and try related questions at different levels.',
+  探索学习平台: 'Explore the Study Centre',
+  '点 D 把 BC 分成 2∶1 的两段。写出向量 BD 前，先想它占整条 BC 的几分之几。':
+    'D divides BC in the ratio 2 to 1. Before writing the vector BD, work out what fraction of the whole segment BC it covers.',
+  '沿两条路径都能到达同一个交点。比较两个独立方向上的系数，就能列出两个方程。':
+    'Two paths lead to the same intersection. Equating coefficients in two independent directions gives two equations.',
+  '用终点坐标减去起点坐标，就得到位移向量的分量。用坐标再算一遍，可以检查方向是否写反。':
+    'Subtract the starting coordinates from the end coordinates to find the displacement vector. Check the signs to confirm the direction.',
+  '积分上下限从哪里来？让抛物线与直线的函数值相等，解出的两个横坐标就是这块区域的左右边界。':
+    'Where do the limits of integration come from? Equate the parabola and the line. The two x-coordinates mark the left and right edges of the region.',
+  '每条竖直切片的高度等于上方函数值减去下方函数值。先判断差的正负，才能知道在哪些区间需要交换顺序。':
+    'The height of each vertical strip is the upper value minus the lower one. Check the sign of the difference to see where the curves change order.',
+  '找出原函数后，用右端点的值减去左端点的值。若曲线穿过横轴，还要分段检查面积的符号。':
+    'Evaluate the antiderivative at the right endpoint and subtract its value at the left. If the curve crosses the axis, check the sign on each interval.',
+  '电流描述电荷通过的快慢。在串联电路中，电荷没有分流，所以同一时间内流过两个电阻的电荷量相同。':
+    'Current measures the rate of flow of charge. In a series circuit there is only one path, so the same charge passes through both resistors in a given time.',
+  '电压表示单位电荷转移的能量。串联时流过的电荷量相同，电压更高的元件转移的能量就更多。':
+    'Voltage measures energy transferred per unit charge. In series the same charge passes through each component, so a larger voltage drop transfers more energy.',
+  '电热器的功率乘以通电时间，得到输入的能量。扣除散失的部分，再用温升计算热容。':
+    'Multiply heater power by time to get the energy supplied. Subtract the energy lost, then use the temperature rise to calculate heat capacity.',
+  '粒子相遇就会反应吗？碰撞时能量至少要达到活化能，取向也要合适。':
+    'Will every collision lead to a reaction? The particles need at least the activation energy and the right orientation.',
+  '催化剂提供了一条活化能更低的路径。反应更快，但反应物和产物的能量没有改变。':
+    'A catalyst offers a pathway with lower activation energy. The reaction speeds up while the energy levels of the reactants and products stay the same.',
+  '读活化能时，从反应物的能级量到峰顶。换成逆反应，起点也要换到原来产物的能级。':
+    'Measure from the reactants to the peak to read the activation energy. For the reverse reaction start at the original products instead.',
+  '表现正常的人也可能携带隐性等位基因。先区分表现型和基因型，再确定哪些组合仍有可能。':
+    'An unaffected person may still carry a recessive allele. Distinguish phenotype from genotype before listing the possible combinations.',
+  '杂合子形成配子时，成对的等位基因分离。列出双方可能产生的配子，就能画出遗传方格。':
+    'Alleles separate when a heterozygote forms gametes. List the gametes each parent can produce to build a Punnett square.',
+  '亲本外表相同，遗传组成也可能不同。结合后代的性状比例，可以缩小亲本基因型的范围。':
+    'Parents with the same visible traits may have different genotypes. Trait ratios in the offspring help narrow down the possible parental genotypes.',
+  查看完整解析: 'Full solution',
   模考中心: 'Mock Exams',
   错题本: 'Mistake Review',
   考试介绍: 'Exam Guides',
@@ -273,6 +394,13 @@ export const homeEnglish: Record<string, string> = {
   '当前考试工作区：{p0}，点击切换': 'Current workspace: {p0}. Select to switch',
   'AceMock 首页内容': 'AceMock home page',
   备考目标已保存: 'Study goals saved',
+  'ESAT / TMUA 备考平台': 'ESAT / TMUA exam preparation',
+  预估分: 'Estimated score',
+  '答对 {p0} / {p1} 题': '{p0} / {p1} correct',
+  建议先复盘中等难度错题: 'Review mistakes on medium questions first',
+  全真模考: 'Full mock exams',
+  '提前进入考试节奏。': 'Get into the rhythm of the exam.',
+  错题复盘: 'Mistake review',
   '看清潜力，精准进阶。': 'Know your potential. Make progress.',
   '先诊断，再学懂，让每一次练习更有方向。':
     'Find your starting point. Build understanding. Practise with purpose.',
@@ -289,16 +417,7 @@ export const homeEnglish: Record<string, string> = {
   '数学 · 科学': 'Mathematics · Science',
   'Mathematics 1 必选，再选两科': 'Mathematics 1, plus two other subjects',
   '数学 · 推理': 'Mathematics · Reasoning',
-  'ESAT · TMUA 真题诊断与智能训练': 'ESAT · TMUA diagnostics and focused practice',
-  '真题诊断，练得更准': 'Find your level. Focus your practice.',
-  免费开始诊断: 'Start a free diagnostic',
-  '诊断报告中的数学 2 平台估分分布与提升建议':
-    'Mathematics 2 estimated score distribution and study recommendations',
-  'ESAT · TMUA 全真模考与成绩追踪': 'ESAT · TMUA mock exams and progress tracking',
-  '全真模考，考得更稳': 'Build confidence under exam conditions.',
   进入模考中心: 'Explore mock exams',
-  '模考中心中的试卷搜索、状态筛选与 TMUA 模拟卷列表':
-    'Mock exam catalogue with search, status filters and TMUA papers',
   为什么选择AceMock: 'Why AceMock',
   '从诊断到模考，每一道题都有解答': 'From diagnostics to mock exams, every question explained.',
   套: 'papers',
@@ -307,49 +426,20 @@ export const homeEnglish: Record<string, string> = {
   原生练习题: 'Original practice questions',
   题目与模拟题解答覆盖: 'Questions with solutions',
   内容数量仍在持续更新中: 'Our content library continues to grow',
-  '用真题，找到起点。': 'Find your starting point with past papers.',
-  '在真实题目中检验知识与推理，留下可回看的作答记录。':
-    'Test your knowledge and reasoning with real questions, and keep a record to revisit.',
   真题诊断: 'Past-paper diagnostic',
-  'TMUA Paper 1 第 3 题的真实作答页面，包含题号导航、题干与选项':
-    'TMUA Paper 1 question 3, with question navigation and answer options',
-  '不止看分数，更看原因。': 'Understand the reasons behind your score.',
-  '结合估分区间、知识点表现和题目分析，理解这次作答。':
-    'Explore your estimated score range, topic performance and question analysis.',
   诊断报告: 'Diagnostic report',
-  '诊断报告的数学 2 估分分布、证据范围与下一步建议':
-    'Mathematics 2 score estimates, supporting evidence and suggested next steps',
-  '让下一步，有据可循。': 'Give your next step a clear direction.',
-  '从报告中的提升建议出发，找到接下来要学、要练的内容。':
-    'Use your report to decide what to learn and practise next.',
   提升路径: 'Study plan',
-  '真实诊断报告中的三阶段学习路径、备考信息与模块时间效率':
-    'A three-stage study plan, exam information and timing analysis from a diagnostic report',
   '一次诊断，看清下一步。': 'One diagnostic. A clearer next step.',
-  '从真实作答，到读懂报告，再找到适合自己的提升方向。':
-    'Answer real questions, understand your report and find your own path forward.',
-  '诊断流程卡片，聚焦后暂停，可使用左右方向键浏览':
-    'Diagnostic stages. Focus to pause; use the arrow keys to browse',
-  诊断的三个阶段: 'Three diagnostic stages',
-  '学习平台 · 不仅是 Knowledge，更是 Know-how。': 'Build knowledge. Develop know-how.',
-  '从概念与图解，到真题推理与即时自测。':
-    'From concepts and diagrams to exam reasoning and instant self-checks.',
+  总用时: 'Total time',
+  平均用时: 'Average time',
+  优先复习: 'Review first',
+  '第 7、10 题用时最长且都答错了。先复习图像平移，再限时练习。':
+    'Q7 and Q10 took the longest. Both were wrong. Review graph translations, then try a timed set.',
   进入学习: 'Start learning',
-  选择学习预览科目: 'Choose a subject to preview',
-  '预览{p0}': 'Preview {p0}',
-  预览TMUA: 'Preview TMUA',
-  '预览TMUA{p0}': 'Preview TMUA {p0}',
   试题库: 'Question Bank',
   做题: 'Practise',
-  '{p0}考纲展示': '{p0} syllabus preview',
   考纲节选: 'Syllabus extract',
-  '{p0}图解展示': '{p0} illustrated preview',
-  '把理解，转化成解题能力。': 'Turn understanding into problem-solving.',
-  知识关系示意: 'Explore connections between topics',
-  '选择知识点，试一道概念题': 'Choose a topic and try a question',
-  函数相关知识点: 'Topics connected to functions',
   当前知识点: 'Selected topic',
-  选择专项练习难度: 'Choose practice difficulty',
   难度: 'Difficulty',
   简单: 'Easy',
   中等: 'Medium',
@@ -411,16 +501,8 @@ export const homeEnglish: Record<string, string> = {
   命题否定: 'Negation',
   数学证明: 'Mathematical proof',
   证明错误识别: 'Identifying errors in proofs',
-  '从知识，到应用': 'From knowledge to application',
-  先学这个知识点: 'Learn this topic',
-  进入完整练习: 'Open full practice',
-  '选一个答案，立即查看解析。切换上方知识点或难度，可以体验另一道题。':
-    'Choose an answer for instant feedback. Change the topic or difficulty to try another question.',
-  选择练习答案: 'Choose an answer',
   正确答案: 'Correct answer',
   你的选择: 'Your answer',
-  '答对了，思路很清楚。': 'Correct. Well reasoned.',
-  '正确答案是 {p0}，看看关键一步。': 'The correct answer is {p0}. Review the key step below.',
   重新作答: 'Try again',
   '提前进入，': 'Get into',
   '考试的节奏。': 'the rhythm of the exam.',
@@ -429,16 +511,8 @@ export const homeEnglish: Record<string, string> = {
   模考流程: 'Mock exam process',
   选卷: 'Choose a paper',
   限时作答: 'Timed practice',
-  切换模考考试: 'Choose mock exam type',
   共: 'Total: ',
   套试卷: 'papers',
-  正在获取: 'Loading ',
-  '模拟试卷…': ' mock papers…',
-  试卷暂未加载: 'Papers could not be loaded',
-  '{p0} 试卷持续更新中': 'More {p0} papers are being added',
-  '可以重新加载，或前往模考中心查看。': 'Try again or visit the mock exam centre.',
-  '前往模考中心查看可用试卷与单项模考。':
-    'Visit the mock exam centre for available papers and subject tests.',
   重新加载: 'Try again',
   '{p0}全部模拟试卷，可上下滚动查看': 'All {p0} mock papers. Scroll to browse',
   '{p0}模拟试卷列表': '{p0} mock paper list',
@@ -448,42 +522,11 @@ export const homeEnglish: Record<string, string> = {
   '{p0} 分钟': '{p0} min',
   '{p0} 小时 {p1} 分钟': '{p0} hr {p1} min',
   '{p0} 小时': '{p0} hr',
-  原题与选择: 'Question & answer',
   考察点: 'Key concepts',
-  作答轨迹: 'Attempt history',
   最近一次: 'Latest attempt',
-  '1分36秒': '1 min 36 sec',
-  '第 2 次': 'Attempt 2',
-  '2秒': '2 sec',
-  '第 1 次': 'Attempt 1',
-  '一道错题，不止一个答案。': 'Learn more from every mistake.',
-  '从知识点出发，理解错误原因，举一反三。':
-    'Revisit the concepts, understand what went wrong and apply what you learn.',
-  切换错题介绍: 'Choose mistake review preview',
-  原题与答案对照: 'Compare your answer with the original question',
-  '错题本真实页面节选：原选择 A none of them，正确答案 F 1 and 3 only':
-    'Mistake review: selected A, none of them; correct answer F, 1 and 3 only',
-  '保留原题与作答，让每次复习都有依据。':
-    'Keep the question and your answer together for informed review.',
-  找到知识上的连接: 'Connect the concepts',
-  避难所策略与: 'Refuge strategies and',
-  隐性抗性进化: 'recessive resistance',
-  '从这道题的考察点重新梳理概念，把一次错误，转化为下一次解题的依据。':
-    'Rebuild your understanding of the concepts behind the question, ready for your next attempt.',
   遗传变异: 'Genetic variation',
   自然选择: 'Natural selection',
-  抗性进化: 'Resistance evolution',
-  回看原题: 'Revisit',
-  理解考察点: 'Understand',
   再次练习: 'Practise again',
-  把选择和答案放在一起: 'Compare your reasoning',
-  '不只记住 F，': 'Go beyond remembering F.',
-  '更要回看为什么选了 A。': 'Understand why you chose A.',
-  原选择: 'Your answer',
-  '对照原题的三个判断，逐项核实条件，再查看完整解析。':
-    'Check each of the three statements against the conditions, then read the full solution.',
-  '每一次作答，都可以回看': 'Revisit every attempt',
-  '看见反复出错的地方。': 'Spot recurring mistakes.',
   '回答：{p0}': 'Answer: {p0}',
   本次未作答: 'Not answered',
   'MEMBERSHIP / 会员方案': 'MEMBERSHIP',
@@ -525,14 +568,15 @@ export const homeEnglish: Record<string, string> = {
   网站页脚: 'Site footer',
   '返回 AceMock 首页顶部': 'Back to the top of AceMock home',
   'AceMock 云舟备考': 'AceMock',
-  '基于真题诊断与考纲知识点的智能备考系统。':
-    'Exam preparation built around past-paper diagnostics and syllabus-based learning.',
+  '真题诊断，学练一体，让备考更有方向。':
+    'Find your focus with past-paper diagnostics, lessons and practice in one place.',
   联系我们: 'Contact us',
   'AceMock 微信联系二维码': 'AceMock WeChat contact QR code',
   微信: 'WeChat',
   'AceMock 小红书二维码': 'AceMock RedNote QR code',
   小红书: 'RedNote',
-  页脚公开链接: 'Footer links',
+  页脚链接: 'Footer links',
+  产品支持: 'Product Support',
   'ESAT 考试': 'ESAT',
   'TMUA 考试': 'TMUA',
   协议: 'Legal',
@@ -639,6 +683,7 @@ export const homeEnglish: Record<string, string> = {
   查看说明: 'View guide',
   调整科目: 'Edit subjects',
   专项练习: 'Topic Practice',
+  'Mathematics 1 (数学1)专项练习': 'Mathematics 1 topic practice',
   模考卷: 'Mock Papers',
   先选择备考目标: 'Choose a study goal first',
   选择目标后可用: 'Choose a goal to begin',

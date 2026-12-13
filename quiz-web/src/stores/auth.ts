@@ -60,7 +60,8 @@ export const useAuthStore = defineStore('auth', () => {
   const loading = ref(false)
   const memberContext = ref<MemberContext | null>(null)
   const sessionRestored = ref(false)
-  const activeExamType = ref<ActiveExamType>('TMUA')
+  // 游客默认浏览含知识图谱和免费讲义的 ESAT，登录后按账号目标恢复考试。
+  const activeExamType = ref<ActiveExamType>('ESAT')
   const examTypeSelectedManually = ref(false)
   let memberContextRequest: Promise<MemberContext> | null = null
 
@@ -120,7 +121,7 @@ export const useAuthStore = defineStore('auth', () => {
     setAccessToken(null)
     memberContext.value = null
     memberContextRequest = null
-    activeExamType.value = 'TMUA'
+    activeExamType.value = 'ESAT'
     examTypeSelectedManually.value = false
   }
 

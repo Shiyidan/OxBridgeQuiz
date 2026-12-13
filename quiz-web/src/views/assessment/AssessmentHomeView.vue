@@ -1,14 +1,42 @@
 <!-- 诊断测试首页：按试卷交付方式进入连续作答或分段诊断流程。 -->
 <template>
+  <MobileAssessment
+    v-if="isMobile"
+    :exam="activeExamType"
+    :target-year="targetYear"
+    :locked="isYearLocked"
+    :status="yearStatusLabel"
+    :has-daily-card="hasPendingDailyCard"
+    @update:exam="auth.setActiveExamType"
+    @history="openYearHistory"
+    @select="handleYearSelection"
+    @upgrade="handleUpgradeForYear"
+    @purchase="handlePurchaseForYear"
+    :years="assessmentYears"
+    :loading="yearLoading"
+    :error="yearError"
+    @retry="loadAssessmentYears"
+  />
   <div
-    class="assessment-page assessment-page--year-overview"
-    :class="{
+    v-if="!isMobile || auth.isLoggedIn"
+    :class="!isMobile && {
+      'assessment-page assessment-page--year-overview': true,
       'assessment-page--esat': activeExamType === 'ESAT',
       'assessment-page--tmua': activeExamType === 'TMUA',
     }"
   >
-    <NavBar />
-    <main class="assessment-shell">
+    <NavBar v-if="!isMobile" />
+    <main v-if="!isMobile && !auth.isLoggedIn">
+      <GuestDiagnosticIntro
+        :years="assessmentYears"
+        :loading="yearLoading"
+        :error="yearError"
+        :target-year="targetYear"
+        @retry="loadAssessmentYears"
+        @select="handleYearSelection($event.year)"
+      />
+    </main>
+    <main v-else-if="!isMobile" class="assessment-shell">
       <img :src="headerWaveUrl" class="assessment-background-wave" alt="" aria-hidden="true" />
       <header class="page-header">
         <div class="page-header__lead">
@@ -120,7 +148,7 @@
                     }}</strong>
                     <span class="assessment-year-card__summary">
                       <b>{{ t(yearCardConfigurationLabel) }}</b>
-                      <em :data-state="yearStatusTone(item)">
+                      <em v-if="auth.isLoggedIn" :data-state="yearStatusTone(item)">
                         {{ t(yearStatusLabel(item)) }}
                       </em>
                     </span>
@@ -455,11 +483,13 @@
 import { t, translateDiagnosticError } from '@/locales'
 
 // 诊断测试中心：按年份进入 ESAT 目标科目确认或 TMUA 双 Paper 诊断流程。
-import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { computed, defineAsyncComponent, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { ElMessage } from 'element-plus'
 import { Lock, Right, Document, Clock } from '@element-plus/icons-vue'
 import NavBar from '@/components/NavBar.vue'
+import GuestDiagnosticIntro from './GuestDiagnosticIntro.vue'
+import { useMobileViewport } from '@/composables/useMobileViewport'
 import headerWaveUrl from '@/assets/home/hero-learning-wave.webp'
 import AppDialog from '@/components/AppDialog.vue'
 import AppButton from '@/components/AppButton.vue'
@@ -486,6 +516,8 @@ import { createLoginRequiredRouteLocation } from '@/utils/authRedirect'
 const route = useRoute()
 const router = useRouter()
 const auth = useAuthStore()
+const isMobile = useMobileViewport()
+const MobileAssessment = defineAsyncComponent(() => import('@/mobile/views/assessment/MobileAssessment.vue'))
 const startingPaperId = ref('')
 const assessmentYears = ref<AssessmentYearSummary[]>([])
 const yearGridRef = ref<HTMLElement | null>(null)
@@ -574,10 +606,14 @@ function requireDesktopForDiagnosticAction(): boolean {
   return true
 }
 
-// 游客可以浏览诊断年份与科目，但真正开始或重测前必须先完成登录。
-function requireLoginForDiagnosticAction(): boolean {
+// 游客选卷后登录，返回时定位原考试和年份，避免切换到账号默认的另一项考试。
+function requireLoginForDiagnosticAction(year?: number): boolean {
   if (auth.isLoggedIn) return false
-  void router.push(createLoginRequiredRouteLocation('/assessment'))
+  const redirect = router.resolve({
+    path: '/assessment',
+    query: { examType: activeExamType.value, year },
+  }).fullPath
+  void router.push(createLoginRequiredRouteLocation(redirect))
   return true
 }
 
@@ -593,7 +629,7 @@ async function refreshCachedMembership(examType?: string): Promise<boolean> {
   }
 }
 
-// 诊断中心统一读取导航栏的全局考试类型，不再维护页面级考试选择。
+// 年份列表跟随当前浏览的考试，游客切换不写入账号偏好。
 const activeExamType = computed<ActiveExamType>(() => auth.activeExamType)
 
 // 待启用日卡决定锁定态是否需要同时展示免费与付费两种解锁入口。
@@ -783,7 +819,7 @@ async function loadSubjectSelectionPapers(): Promise<boolean> {
 // 若任一年份存在未完成测试，优先定位该 attempt 并询问是否继续，不打开目标确认弹窗。
 async function handleYearSelection(year: number): Promise<void> {
   if (requireDesktopForDiagnosticAction()) return
-  if (requireLoginForDiagnosticAction()) return
+  if (requireLoginForDiagnosticAction(year)) return
   if (openingYear.value !== null) return
   const inProgressYear = assessmentYears.value.find((item) => item.inProgressPaperCount > 0)
   if (inProgressYear) {
@@ -886,6 +922,16 @@ function clearPendingResumePaper(): void {
 
 // 进入页面时先确定用户默认考试类型，再查询该类型的诊断试卷。
 onMounted(async () => {
+  if (!auth.isLoggedIn) {
+    // 首页预览位于首屏下方，进入介绍时从页首开始，指定年份待列表加载后再定位。
+    window.scrollTo({ top: 0, behavior: 'instant' })
+    const requestedExam = route.query.examType
+    if (requestedExam === 'ESAT' || requestedExam === 'TMUA') auth.setActiveExamType(requestedExam)
+    await nextTick()
+    assessmentInitialized = true
+    await loadAssessmentYears()
+    return
+  }
   try {
     await auth.ensureMemberContext()
   } catch {
@@ -932,6 +978,10 @@ onMounted(async () => {
 // 导航栏切换考试类型时关闭旧上下文，并重新查询对应诊断卷和成绩趋势。
 watch(activeExamType, () => {
   if (!assessmentInitialized) return
+  if (!auth.isLoggedIn) {
+    void loadAssessmentYears()
+    return
+  }
   startingPaperId.value = ''
   openingYear.value = null
   resumeDialogVisible.value = false
@@ -1033,7 +1083,7 @@ function openMembershipPayment(
   examType: string | undefined,
   action: PendingMembershipAction,
 ): void {
-  if (requireLoginForDiagnosticAction()) return
+  if (requireLoginForDiagnosticAction(action.kind === 'select-year' ? action.year : undefined)) return
   paymentExamType.value =
     examType === 'ESAT' || examType === 'TMUA' ? examType : activeExamType.value
   pendingMembershipAction.value = action
@@ -1507,6 +1557,9 @@ function isPaperLocked(item: AssessmentPaperItem): boolean {
 }
 
 .page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
   margin: 0 0 24px;
 }
 
@@ -2735,22 +2788,27 @@ function isPaperLocked(item: AssessmentPaperItem): boolean {
 
   .diagnostic-history__body {
     grid-template-columns: 76px minmax(0, 1fr);
-    gap: 16px;
+    gap: 12px 16px;
   }
 
   .diagnostic-history__metrics {
     grid-template-columns: 1fr;
-    gap: 8px;
+    gap: 4px;
 
     div {
       display: flex;
+      align-items: center;
       flex-wrap: wrap;
       justify-content: space-between;
-      gap: 4px 10px;
+      gap: 2px 10px;
     }
 
     dt {
       margin: 0;
+    }
+
+    dd {
+      line-height: 1.4;
     }
   }
 

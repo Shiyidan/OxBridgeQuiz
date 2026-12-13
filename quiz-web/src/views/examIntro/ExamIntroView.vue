@@ -5,11 +5,77 @@
 
     <main>
       <section class="exam-hero">
-        <div class="exam-hero__grid" aria-hidden="true"></div>
+        <svg
+          class="exam-hero__waves"
+          viewBox="0 0 1440 300"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <path
+            v-for="i in 24"
+            :key="i"
+            :d="'M-40 ' + (140 + i * 7) + ' Q 710 ' + (405 - i * 3) + ' 1480 ' + (-80 + i * 11)"
+          />
+        </svg>
         <div class="exam-shell exam-hero__content">
           <div class="exam-kicker">{{ t('AceMock 云舟备考 · Exam Intro') }}</div>
-          <h1>{{ currentExam.title }}</h1>
+          <h1>
+            <em>{{ currentExam.code }}</em
+            >{{ currentExam.title.slice(currentExam.code.length) }}
+          </h1>
           <p>{{ currentExam.subtitle }}</p>
+          <svg class="exam-hero__book" viewBox="0 0 320 210" aria-hidden="true">
+            <defs>
+              <linearGradient id="guide-cover" x2="0.8" y2="1">
+                <stop stop-color="#6396ff" />
+                <stop offset="1" stop-color="#214be1" />
+              </linearGradient>
+              <linearGradient id="guide-pages">
+                <stop stop-color="#f8fbff" />
+                <stop offset=".34" stop-color="#fff" />
+                <stop offset=".5" stop-color="#d6e4ff" />
+                <stop offset=".65" stop-color="#fff" />
+                <stop offset="1" stop-color="#f5f9ff" />
+              </linearGradient>
+              <path
+                id="guide-spread"
+                d="M34 23Q103 5 160 36Q217 5 286 23L296 164Q221 149 160 179Q99 149 24 164Z"
+              />
+            </defs>
+            <path
+              d="M24 33Q103 15 160 47Q217 15 296 33L309 179Q224 165 174 192Q160 201 146 192Q96 165 11 179Z"
+              fill="url(#guide-cover)"
+              stroke="#315de3"
+              stroke-width="5"
+              stroke-linejoin="round"
+            />
+            <use href="#guide-spread" y="10" fill="#bed2ff" />
+            <use href="#guide-spread" y="6" fill="#eef5ff" stroke="#9ab9fc" />
+            <use
+              href="#guide-spread"
+              fill="url(#guide-pages)"
+              stroke="#fff"
+              stroke-linejoin="round"
+              stroke-width="2"
+            />
+            <path d="M160 37V179" stroke="#b9d0fd" />
+            <g fill="none" stroke="#b2caf5" stroke-width="4" stroke-linecap="round">
+              <path d="M55 45Q80 40 103 45" stroke="#497af2" stroke-width="7" />
+              <path
+                d="M54 63Q94 56 135 72M53 77Q93 70 135 86M51 91Q81 86 107 92M50 122Q90 115 134 131M49 135Q72 131 91 135"
+              />
+              <path d="M186 129Q228 113 270 121M187 143Q211 134 235 133" />
+            </g>
+            <path
+              d="M187 106L263 97L220 48Z"
+              fill="#e9f1ff"
+              stroke="#497af2"
+              stroke-width="3"
+              stroke-linejoin="round"
+            />
+            <path d="M220 49L226 101" stroke="#7a9cec" stroke-width="2" stroke-dasharray="4 4" />
+            <path d="M248 17Q258 16 269 19L272 69L260 60L251 68Z" fill="url(#guide-cover)" />
+          </svg>
         </div>
       </section>
 
@@ -179,50 +245,66 @@ const SectionTitle = defineComponent({
 .exam-hero {
   position: relative;
   overflow: hidden;
-  background: #17201e;
-  color: #fff;
+  background:
+    radial-gradient(ellipse 52% 95% at 42% 90%, #fff 5%, transparent 95%),
+    radial-gradient(ellipse 42% 85% at 93% 96%, #a2e6fb, transparent),
+    linear-gradient(118deg, #e6efff, #f3f8ff 39%, #c1d5ff 88%);
+  color: #101d38;
 }
 
-.exam-hero__grid {
+.exam-hero__waves {
   position: absolute;
-  inset: 0;
-  opacity: 0.12;
-  background-image:
-    linear-gradient(rgba(255, 255, 255, 0.22) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255, 255, 255, 0.22) 1px, transparent 1px);
-  background-size: 42px 42px;
-  mask-image: linear-gradient(90deg, transparent, #000 32%, #000 68%, transparent);
+  bottom: -8%;
+  width: 100%;
+  height: 82%;
+  fill: none;
+  stroke: #ffffff80;
+  stroke-width: 1.2;
 }
 
 .exam-hero__content {
   position: relative;
-  z-index: 1;
-  padding: clamp(54px, 6vw, 88px) 0;
+  padding: clamp(54px, 5.6vw, 82px) 0;
+}
+
+.exam-hero__book {
+  position: absolute;
+  top: 50%;
+  right: 5%;
+  width: min(26%, 300px);
+  transform: translateY(-50%) rotate(-7deg);
+  filter: drop-shadow(0 16px 16px #1c4eb333);
 }
 
 .exam-kicker {
-  color: #b8c6c1;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  color: #2855e8;
+  font-size: 18px;
+  font-weight: 650;
 }
 
 .exam-hero h1 {
-  max-width: 840px;
-  margin: 16px 0 14px;
-  color: #fff;
-  font-size: clamp(34px, 4vw, 54px);
-  font-weight: var(--weight-bold);
-  line-height: 1.08;
+  margin: 18px 0;
+  color: inherit;
+  font-size: clamp(40px, 3.2vw, 48px);
+  font-weight: 800;
+  letter-spacing: -0.048em;
+  line-height: 1.23;
+}
+
+.exam-hero h1 em {
+  font-style: normal;
+  font-weight: inherit;
+  background: linear-gradient(108deg, #213cd2, #2d66ff 70%, #4186fe);
+  background-clip: text;
+  color: transparent;
 }
 
 .exam-hero p {
-  max-width: 720px;
+  max-width: min(65%, 720px);
   margin: 0;
-  color: #d8e0dd;
-  font-size: 16px;
-  line-height: 1.8;
+  color: #475b78;
+  font-size: 15px;
+  line-height: 1.9;
 }
 
 .exam-content {
@@ -777,22 +859,25 @@ tr:last-child td {
   }
 
   .exam-kicker {
-    font-size: 10px;
+    font-size: 14px;
     line-height: 1.6;
   }
 
+  .exam-hero__book {
+    display: none;
+  }
+
   .exam-hero h1 {
-    max-width: 100%;
-    margin: 14px 0 12px;
-    font-size: clamp(30px, 9vw, 40px);
-    line-height: 1.16;
-    overflow-wrap: anywhere;
+    margin: 16px 0;
+    font-size: clamp(30px, 4.3vw, 36px);
+    text-wrap: balance;
   }
 
   .exam-hero p {
     max-width: 100%;
     font-size: 14px;
-    line-height: 1.7;
+    line-height: 1.8;
+    text-wrap: balance;
   }
 
   .exam-content {

@@ -1,11 +1,11 @@
-/** 登录后首页数据组合：按当前备考目标聚合真实诊断、练习、错题与会员状态。 */
+/** 登录后首页数据组合：按当前备考目标聚合诊断、练习和错题记录。 */
 import { computed, onMounted, onScopeDispose, ref, watch, type ComputedRef, type Ref } from 'vue'
 import {
   getActiveQuestionBankPractice,
   getMistakeNotebookData,
   type ActiveQuestionBankPractice,
 } from '@/api/exam'
-import type { ExamPreference, ExamQuota, MemberContext } from '@/api/member'
+import type { ExamPreference } from '@/api/member'
 import {
   getAssessmentPapersData,
   getAssessmentScoreTrend,
@@ -57,17 +57,6 @@ export interface HomeTrendScore {
   paperTitle: string
 }
 
-export interface HomeMemberStatus {
-  examType: ActiveExamType | null
-  role: string
-  label: '管理员' | '会员用户' | '免费用户'
-  isAdmin: boolean
-  isMember: boolean
-  plan: string | null
-  endsAt: number | null
-  remainingDays: number | null
-}
-
 /** 后端提供真实未读信号后，可由此字段接入 report 状态，当前不会主动构造。 */
 export interface HomeDashboardReportSignal {
   examType: ActiveExamType
@@ -81,22 +70,17 @@ export interface UseHomeDashboardReturn {
   goals: ComputedRef<HomeDashboardGoal[]>
   currentGoal: ComputedRef<HomeDashboardGoal | null>
   state: ComputedRef<HomeDashboardState>
-  papers: ComputedRef<AssessmentPaperItem[]>
   paper: ComputedRef<AssessmentPaperItem | null>
   progress: ComputedRef<HomeDiagnosticProgress | null>
   completedAttemptCount: ComputedRef<number>
-  scoreTrend: Ref<AssessmentScoreTrendResult | null>
   trendScores: ComputedRef<HomeTrendScore[]>
   mistakeTotal: Ref<number | null>
   practice: Ref<ActiveQuestionBankPractice | null>
-  memberStatus: ComputedRef<HomeMemberStatus | null>
   reportSignal: Ref<HomeDashboardReportSignal | null>
   loading: Ref<boolean>
   error: Ref<string>
   reload: () => Promise<void>
 }
-
-type AssessmentPapersByExam = Partial<Record<ActiveExamType, AssessmentPaperItem[]>>
 
 interface OptionalDashboardData {
   scoreTrend: AssessmentScoreTrendResult | null
@@ -214,35 +198,6 @@ function buildLatestTrendScores(trend: AssessmentScoreTrendResult | null): HomeT
   })
 }
 
-// 配额键按考试类型大小写兼容读取，但会员身份仍以服务端 isMember 为准。
-function findExamQuota(
-  context: MemberContext,
-  examType: ActiveExamType | null,
-): ExamQuota | undefined {
-  if (!examType) return Object.values(context.quotas).find((quota) => quota.isMember)
-  return Object.entries(context.quotas).find(([key]) => normalizeExamType(key) === examType)?.[1]
-}
-
-// 账户标签优先表达管理员身份，其余用户按当前考试的真实会员配额展示。
-function buildMemberStatus(
-  context: MemberContext | null,
-  examType: ActiveExamType | null,
-): HomeMemberStatus | null {
-  if (!context) return null
-  const quota = findExamQuota(context, examType)
-  const isMember = Boolean(quota?.isMember)
-  return {
-    examType,
-    role: context.role,
-    label: context.isAdmin ? '管理员' : isMember ? '会员用户' : '免费用户',
-    isAdmin: context.isAdmin,
-    isMember,
-    plan: quota?.plan || null,
-    endsAt: quota?.endsAt ?? null,
-    remainingDays: quota?.remainingDays ?? null,
-  }
-}
-
 // 趋势、练习和错题是补充信息，单项失败时隐藏该项而不伪造首页状态。
 async function loadOptionalDashboardData(examType: ActiveExamType): Promise<OptionalDashboardData> {
   const [trendResult, practiceResult, mistakesResult] = await Promise.allSettled([
@@ -272,11 +227,12 @@ async function loadOptionalDashboardData(examType: ActiveExamType): Promise<Opti
   }
 }
 
+// 由首页容器统一加载当前考试，切换桌面和移动布局时沿用同一份进度。
 export function useHomeDashboard(): UseHomeDashboardReturn {
   const auth = useAuthStore()
   const loading = ref(true)
   const error = ref('')
-  const assessmentPapersByExam = ref<AssessmentPapersByExam>({})
+  const papers = ref<AssessmentPaperItem[]>([])
   const scoreTrend = ref<AssessmentScoreTrendResult | null>(null)
   const mistakeTotal = ref<number | null>(null)
   const practice = ref<ActiveQuestionBankPractice | null>(null)
@@ -297,15 +253,6 @@ export function useHomeDashboard(): UseHomeDashboardReturn {
     () => goals.value.find((goal) => goal.examType === currentExam.value) || null,
   )
 
-  // 当前试卷集合按请求考试再次过滤，防止异常响应污染另一考试首页。
-  const papers = computed(() => {
-    const examType = currentExam.value
-    if (!examType) return []
-    return (assessmentPapersByExam.value[examType] || []).filter(
-      (item) => normalizeExamType(item.examType) === examType,
-    )
-  })
-
   // 首屏只承接当前考试最近开始且尚未完成的一套诊断卷。
   const paper = computed(() => findLatestInProgressPaper(papers.value))
 
@@ -320,9 +267,6 @@ export function useHomeDashboard(): UseHomeDashboardReturn {
   // 成绩区只展示最新日期的真实评分，并在存在同项历史时提供差值。
   const trendScores = computed(() => buildLatestTrendScores(scoreTrend.value))
 
-  // 会员标签跟随当前考试配额；未选目标时只概括是否拥有任一有效会员。
-  const memberStatus = computed(() => buildMemberStatus(auth.memberContext, currentExam.value))
-
   // 状态严格遵循诊断进度、未来未读报告信号、进行中练习、首次诊断的优先级。
   const state = computed<HomeDashboardState>(() => {
     if (!currentExam.value) return 'no-goal'
@@ -335,7 +279,7 @@ export function useHomeDashboard(): UseHomeDashboardReturn {
 
   // 切换考试或重试时先清空可选字段，避免旧考试数据在加载期间短暂串入。
   function resetLoadedData(): void {
-    assessmentPapersByExam.value = {}
+    papers.value = []
     scoreTrend.value = null
     mistakeTotal.value = null
     practice.value = null
@@ -349,7 +293,7 @@ export function useHomeDashboard(): UseHomeDashboardReturn {
     error.value = ''
     resetLoadedData()
 
-    // 访客首页只展示公开演示，不发起登录态数据请求，也不把未登录误报为加载失败。
+    // 访客首页只展示公开内容，不请求个人学习记录。
     if (!auth.isLoggedIn) {
       loading.value = false
       return
@@ -360,44 +304,18 @@ export function useHomeDashboard(): UseHomeDashboardReturn {
       if (requestSequence !== loadSequence) return
       if (!memberContext) throw new Error('无法读取登录用户的备考信息，请重新登录后再试。')
 
-      const requestedGoals = normalizeGoals(memberContext.examPreferences || [])
-      const requestedExam = memberContext.isAdmin
-        ? auth.activeExamType
-        : resolveCurrentExam(requestedGoals, auth.activeExamType)
+      const requestedExam = currentExam.value
       if (!requestedExam) return
 
       const currentAssessmentResult = await getAssessmentPapersData(requestedExam)
       if (requestSequence !== loadSequence) return
-      const nextPapersByExam: AssessmentPapersByExam = {
-        [requestedExam]: (currentAssessmentResult.list || []).filter(
-          (item) => normalizeExamType(item.examType) === requestedExam,
-        ),
-      }
 
-      // 当前考试是首页核心请求；另一目标只为提示条补充摘要，失败时不拖垮当前首页。
-      const otherGoals = requestedGoals.filter((goal) => goal.examType !== requestedExam)
-      const [optionalData, otherAssessmentResults] = await Promise.all([
-        loadOptionalDashboardData(requestedExam),
-        Promise.allSettled(
-          otherGoals.map(async (goal) => {
-            const result = await getAssessmentPapersData(goal.examType)
-            return [
-              goal.examType,
-              (result.list || []).filter(
-                (item) => normalizeExamType(item.examType) === goal.examType,
-              ),
-            ] as const
-          }),
-        ),
-      ])
+      const optionalData = await loadOptionalDashboardData(requestedExam)
       if (requestSequence !== loadSequence) return
-      for (const result of otherAssessmentResults) {
-        if (result.status === 'fulfilled') {
-          const [examType, isolatedPapers] = result.value
-          nextPapersByExam[examType] = isolatedPapers
-        }
-      }
-      assessmentPapersByExam.value = nextPapersByExam
+
+      papers.value = (currentAssessmentResult.list || []).filter(
+        (item) => normalizeExamType(item.examType) === requestedExam,
+      )
       scoreTrend.value = optionalData.scoreTrend
       practice.value = optionalData.practice
       mistakeTotal.value = optionalData.mistakeTotal
@@ -435,15 +353,12 @@ export function useHomeDashboard(): UseHomeDashboardReturn {
     goals,
     currentGoal,
     state,
-    papers,
     paper,
     progress,
     completedAttemptCount,
-    scoreTrend,
     trendScores,
     mistakeTotal,
     practice,
-    memberStatus,
     reportSignal,
     loading,
     error,

@@ -76,7 +76,7 @@ const privatePageTitles: Array<{ prefix: string; title: string }> = [
 
 // 已完成界面翻译的私有页面共用 URL，标题和文档语言跟随当前偏好。
 export function isLocalizedPrivatePage(path: string): boolean {
-  return /^\/(login|register|assessment|exam-result|practice|mock-exams|mistake-notebook|profile)(\/|$)/.test(
+  return /^\/(login|register|assessment|question-bank|exam-result|practice|mock-exams|mistake-notebook|profile)(\/|$)/.test(
     path,
   )
 }
@@ -157,6 +157,8 @@ function applyPrivateSeo(path: string): void {
   document.title = matchedTitle?.title || SITE_NAME
   if (path === '/login' || path === '/register') {
     document.title = `${t(path === '/login' ? '登录' : '注册')} | AceMock`
+  } else if (path === '/question-bank') {
+    document.title = `${t('学习平台')} | AceMock`
   } else if (isLocalizedPrivatePage(path)) {
     const label = path.startsWith('/profile')
       ? '个人中心'

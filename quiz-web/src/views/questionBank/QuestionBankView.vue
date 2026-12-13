@@ -21,7 +21,23 @@
         >
       </div>
 
-      <div class="qb-difficulty-grid" aria-label="选择练习难度">
+      <div class="qb-practice-heading">
+        <h3>选择练习难度</h3>
+        <p class="qb-practice-summary" aria-live="polite">
+          <template v-if="summaryLoading">正在读取题量…</template>
+          <template v-else-if="summaryFailed">题量暂时无法加载，请重试。</template>
+          <template v-else-if="!hasPracticeQuestions"
+            >当前范围暂无可练习题目，请选择其他考点。</template
+          >
+          <template v-else
+            >每次最多 {{ DIRECT_PRACTICE_QUESTION_COUNT }} 题 · 交卷后查看成绩与解析</template
+          >
+        </p>
+        <AppButton v-if="summaryFailed" type="secondary" size="small" @click="retryQuestionSummary"
+          >重新加载</AppButton
+        >
+      </div>
+      <div class="qb-difficulty-grid" :aria-label="t('选择练习难度')">
         <article
           v-for="diff in difficulties"
           :key="diff.id"
@@ -31,10 +47,10 @@
         >
           <div class="qb-difficulty-card__visual">
             <span class="qb-difficulty-card__english">{{ diff.englishLabel }}</span>
-            <h3 class="qb-difficulty-card__title">{{ diff.label }}难度</h3>
+            <h4 class="qb-difficulty-card__title">{{ t(diff.label + '难度') }}</h4>
             <AppButton
               class="qb-difficulty-card__cta"
-              :aria-label="diff.label + '难度：立即练习'"
+              :aria-label="t('{p0}难度：立即练习', { p0: t(diff.label) })"
               :size="compactViewport ? 'mini' : 'medium'"
               :disabled="
                 summaryLoading ||
@@ -45,10 +61,11 @@
               :loading="startingDifficultyId === diff.id"
               @click="handleStartPractice(diff)"
             >
-              <span v-if="startingDifficultyId === diff.id">正在生成</span>
-              <span v-else-if="summaryLoading">加载中</span>
-              <span v-else-if="diff.count === 0">暂无题目</span>
-              <span v-else>立即练习</span>
+              <span v-if="startingDifficultyId === diff.id">{{ t('正在生成') }}</span>
+              <span v-else-if="summaryLoading">{{ t('加载中') }}</span>
+              <span v-else-if="summaryFailed">{{ t('题量未加载') }}</span>
+              <span v-else-if="diff.count === 0">{{ t('暂无题目') }}</span>
+              <span v-else>{{ t('立即练习') }}</span>
             </AppButton>
           </div>
           <div class="qb-difficulty-card__body">
@@ -63,29 +80,19 @@
               </svg>
             </span>
             <div>
-              <strong>{{ diff.label }}练习</strong>
-              <p class="qb-difficulty-card__desc">{{ diff.description }}</p>
+              <div class="qb-difficulty-card__heading">
+                <strong>{{ t(diff.label + '练习') }}</strong>
+                <span class="qb-difficulty-count">
+                  {{
+                    t('{p0} 题可练习', { p0: summaryLoading || summaryFailed ? '—' : diff.count })
+                  }}
+                </span>
+              </div>
+              <p class="qb-difficulty-card__desc">{{ t(diff.description) }}</p>
             </div>
           </div>
         </article>
       </div>
-      <p class="qb-practice-summary" aria-live="polite">
-        <template v-if="summaryLoading">正在读取题量…</template>
-        <template v-else-if="summaryFailed">题量暂时无法加载，请重试。</template>
-        <template v-else-if="!hasPracticeQuestions"
-          >当前范围暂无可练习题目，请选择其他考点。</template
-        >
-        <template v-else
-          >每次最多 {{ DIRECT_PRACTICE_QUESTION_COUNT }} 题 · 完成后查看成绩与解析</template
-        >
-      </p>
-      <AppButton
-        v-if="summaryFailed"
-        class="qb-secondary"
-        type="secondary"
-        @click="retryQuestionSummary"
-        >重新加载</AppButton
-      >
     </div>
 
     <AppDialog
@@ -119,7 +126,7 @@
 </template>
 
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { ElMessage } from 'element-plus'
 import AppButton from '@/components/AppButton.vue'
@@ -127,6 +134,8 @@ import AppDialog from '@/components/AppDialog.vue'
 import DailyCardAccessDialog from '@/components/DailyCardAccessDialog.vue'
 import PaymentModal from '@/components/PaymentModal.vue'
 import LearningScopeHeader from '@/components/knowledge/LearningScopeHeader.vue'
+import { useMobileViewport } from '@/composables/useMobileViewport'
+import { t } from '@/locales'
 import { useLearningScope } from '@/composables/useLearningScope'
 import { useLearningWorkspaceStore } from '@/stores/learningWorkspace'
 import { useAuthStore, type ActiveExamType } from '@/stores/auth'
@@ -187,27 +196,28 @@ let practiceContextVersion = 0
 const activeExamType = computed(() => auth.activeExamType)
 // 开始确认弹窗沿用考纲提供的双语范围名。
 const selectedNodeLabel = computed(() => selectedNode.value?.label || currentScopeCnLabel.value)
+const compactViewport = useMobileViewport()
 const difficulties = ref<DifficultyOption[]>([
   {
     id: 'easy',
     label: '简单',
     englishLabel: 'Easy',
     count: 0,
-    description: '适合巩固基础知识，掌握基本公式的直接应用。',
+    description: '从基本概念和公式的直接应用开始。',
   },
   {
     id: 'medium',
     label: '中等',
     englishLabel: 'Medium',
     count: 0,
-    description: '要求多步推导与综合理解，贴近真实考试标准难度。',
+    description: '练习多步推导，串联不同知识点。',
   },
   {
     id: 'hard',
     label: '困难',
     englishLabel: 'Hard',
     count: 0,
-    description: '包含复杂场景变换与严谨证明，适合冲刺高分段。',
+    description: '在复杂情境中辨别条件，检验推理。',
   },
 ])
 
@@ -328,23 +338,10 @@ function requireLoginForPracticeAction(): boolean {
   void router.push(createLoginRequiredRouteLocation(returnTo))
   return true
 }
-// 窄屏卡片继续使用公共按钮的紧凑尺寸。
-const compactViewport = ref(false)
-let compactViewportQuery: MediaQueryList | undefined
-// 仅调整按钮大小，不创建第二套练习行为。
-function syncCompactViewport(): void {
-  compactViewport.value = compactViewportQuery?.matches ?? false
-}
-onMounted(() => {
-  compactViewportQuery = window.matchMedia('(max-width: 860px)')
-  syncCompactViewport()
-  compactViewportQuery.addEventListener('change', syncCompactViewport)
-})
 onBeforeUnmount(() => {
   summaryLoadSequence += 1
   practiceLoadSequence += 1
   practiceContextVersion += 1
-  compactViewportQuery?.removeEventListener('change', syncCompactViewport)
 })
 // 移动端仅开放题库与考纲浏览，正式练习统一提示切换到电脑端。
 function requireDesktopForQuestionBankPractice(): boolean {
@@ -499,8 +496,6 @@ async function handlePaymentSuccess(): Promise<void> {
 <style scoped>
 .question-bank {
   min-width: 0;
-  min-height: calc(100vh - var(--nav-height));
-  padding-bottom: 40px;
   color: var(--color-ink);
 }
 .qb-practice {
@@ -508,203 +503,24 @@ async function handlePaymentSuccess(): Promise<void> {
   outline: none;
   scroll-margin-top: calc(var(--nav-height) + 20px);
 }
-/* 做题模式沿用原试题库三色难度卡片，每张卡片独立发起该难度的练习。 */
-.qb-difficulty-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px;
-  scroll-margin-top: calc(var(--nav-height) + 24px);
+.qb-practice-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 12px 0 18px;
+  padding-top: 22px;
+  border-top: 1px solid var(--color-line);
 }
-
-.qb-difficulty-card {
-  --difficulty-accent: #3483f7;
-  --difficulty-accent-dark: #2368d1;
-  --difficulty-gradient-start: #86b8ff;
-  --difficulty-gradient-end: #e9f3ff;
-  --difficulty-glow: rgb(255 255 255 / 68%);
-
-  position: relative;
-  min-width: 0;
-  overflow: hidden;
-  border: 1px solid var(--color-line);
-  border-radius: 10px;
-  background: var(--color-surface);
-  box-shadow: 0 10px 26px rgb(15 23 42 / 7%);
-  transition:
-    border-color var(--duration-base) ease,
-    box-shadow var(--duration-base) ease,
-    transform var(--duration-base) ease;
-}
-
-.qb-difficulty-card[data-theme='medium'] {
-  --difficulty-accent: #7068eb;
-  --difficulty-accent-dark: #5148cb;
-  --difficulty-gradient-start: #b2abff;
-  --difficulty-gradient-end: #eeedff;
-  --difficulty-glow: rgb(255 255 255 / 62%);
-}
-
-.qb-difficulty-card[data-theme='hard'] {
-  --difficulty-accent: #e25f62;
-  --difficulty-accent-dark: #c34449;
-  --difficulty-gradient-start: #f1a09e;
-  --difficulty-gradient-end: #fff0eb;
-  --difficulty-glow: rgb(255 255 255 / 60%);
-}
-
-.qb-difficulty-card:hover {
-  border-color: color-mix(in srgb, var(--difficulty-accent) 48%, var(--color-line));
-  box-shadow: 0 16px 34px rgb(15 23 42 / 12%);
-  transform: translateY(-3px);
-}
-
-.qb-difficulty-card--target {
-  border-color: var(--difficulty-accent);
-  box-shadow:
-    0 0 0 2px color-mix(in srgb, var(--difficulty-accent) 24%, transparent),
-    0 14px 32px rgb(15 23 42 / 11%);
-}
-
-.qb-difficulty-card__visual {
-  position: relative;
-  min-height: 178px;
-  padding: 24px 22px;
-  overflow: hidden;
-  background:
-    radial-gradient(circle at 84% 25%, var(--difficulty-glow) 0 12%, transparent 36%),
-    linear-gradient(118deg, var(--difficulty-gradient-start), var(--difficulty-gradient-end));
-  isolation: isolate;
-}
-
-.qb-difficulty-card__visual::before,
-.qb-difficulty-card__visual::after {
-  position: absolute;
-  z-index: -1;
-  border: 1px solid rgb(255 255 255 / 46%);
-  border-radius: 28px;
-  background: rgb(255 255 255 / 14%);
-  content: '';
-  transform: rotate(24deg);
-}
-
-.qb-difficulty-card__visual::before {
-  width: 128px;
-  height: 128px;
-  top: -56px;
-  right: -36px;
-}
-
-.qb-difficulty-card__visual::after {
-  width: 80px;
-  height: 80px;
-  right: 34px;
-  bottom: -52px;
-}
-
-.qb-difficulty-card__english {
-  display: block;
-  margin-bottom: 7px;
-  color: color-mix(in srgb, var(--difficulty-accent-dark) 76%, var(--color-ink));
-  font-size: 11px;
-  font-weight: var(--weight-bold);
-  letter-spacing: 0.15em;
-  text-transform: uppercase;
-}
-
-.qb-difficulty-card__title {
+.qb-practice-heading h3 {
   margin: 0;
-  color: #fff;
-  font-size: clamp(25px, 2.2vw, 34px);
-  font-weight: var(--weight-bold);
-  letter-spacing: 0.02em;
-  line-height: 1.2;
-  text-shadow: 0 2px 5px rgb(41 68 120 / 28%);
+  font-size: 16px;
 }
-
-.qb-difficulty-card__body {
-  display: grid;
-  grid-template-columns: 34px minmax(0, 1fr);
-  gap: 12px;
-  min-height: 128px;
-  padding: 22px;
-  background: var(--color-surface);
-}
-
-.qb-difficulty-card__icon {
-  display: inline-grid;
-  width: 30px;
-  height: 30px;
-  place-items: center;
-  border-radius: 7px;
-  background: var(--difficulty-accent);
-  color: #fff;
-}
-
-.qb-difficulty-card__icon svg {
-  width: 18px;
-  height: 18px;
-}
-
-.qb-difficulty-card__body strong {
-  display: block;
-  margin: 3px 0 7px;
-  color: var(--color-ink);
-  font-size: var(--text-base);
-}
-
-.qb-difficulty-card__desc {
-  margin: 0;
-  color: var(--color-ink-soft);
-  font-size: var(--text-sm);
-  line-height: var(--leading-relaxed);
-}
-
-/* 难度入口沿用卡片主题色，按钮尺寸、加载和禁用交互仍由 AppButton 提供。 */
-.qb-difficulty-card__cta.app-button.el-button {
-  --app-button-bg: var(--difficulty-accent);
-  --app-button-border: var(--difficulty-accent);
-  --app-button-hover-bg: var(--difficulty-accent-dark);
-  --app-button-hover-border: var(--difficulty-accent-dark);
-  --app-button-active-bg: var(--difficulty-accent-dark);
-  --app-button-active-border: var(--difficulty-accent-dark);
-}
-
-.qb-difficulty-card__cta {
-  position: absolute;
-  right: 18px;
-  bottom: 18px;
-}
-@media (max-width: 860px) {
-  .qb-difficulty-card__cta {
-    position: static;
-  }
-  .qb-difficulty-card__visual {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-  }
-  .qb-difficulty-grid {
-    grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
-  }
-}
-
 .qb-practice-summary {
-  margin: 22px 0 0;
+  margin: 0;
+  font-size: 13px;
   color: var(--color-ink-muted);
-  font-size: 14px;
-  line-height: 1.6;
-}
-.qb-practice-summary + .app-button {
-  margin-top: 12px;
-}
-.qb-primary.app-button.el-button {
-  --app-button-bg: var(--color-learning-blue);
-  --app-button-border: var(--color-learning-blue);
-  --app-button-hover-bg: #1945ab;
-  --app-button-hover-border: #1945ab;
-  --app-button-active-bg: #173e99;
-  --app-button-active-border: #173e99;
 }
 .qb-secondary.app-button.el-button {
   --app-button-bg: var(--color-surface);
@@ -736,3 +552,5 @@ async function handlePaymentSuccess(): Promise<void> {
   font-size: 13px;
 }
 </style>
+
+<style scoped src="./practice-difficulty.css"></style>

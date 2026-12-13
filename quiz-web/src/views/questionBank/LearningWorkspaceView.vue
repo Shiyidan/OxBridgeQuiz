@@ -3,30 +3,20 @@
   <div class="learning-workspace">
     <NavBar />
     <main class="learning-shell">
-      <img :src="learningBackgroundUrl" class="learning-background" alt="" aria-hidden="true" />
       <header class="learning-header">
-        <div class="learning-header-copy">
-          <h1>学习平台</h1>
-          <p>
-            {{
-              auth.activeExamType === 'ESAT'
-                ? '从知识关联出发，按考点学习，按需练习。'
-                : '按考点选择试题，使用练习册安排专项训练。'
-            }}
-          </p>
-        </div>
-      </header>
-      <nav class="learning-tabs" aria-label="学习平台导航">
-        <RouterLink
-          v-for="tab in tabs"
-          :key="tab.key"
-          :to="tabLocation(tab.key)"
-          :class="{ 'is-active': activeTab === tab.key }"
-          :aria-current="activeTab === tab.key ? 'page' : undefined"
-          >{{ tab.label }}</RouterLink
-        >
+        <h1>学习平台</h1>
+        <nav class="learning-tabs" aria-label="学习平台导航">
+          <RouterLink
+            v-for="tab in tabs"
+            :key="tab.key"
+            :to="tabLocation(tab.key)"
+            :aria-current="activeTab === tab.key ? 'page' : undefined"
+            ><component :is="tab.icon" aria-hidden="true" />{{ tab.label }}</RouterLink
+          >
+        </nav>
         <div class="learning-tabs-actions">
-          <span
+          <GuestExamSwitcher />
+          <div
             v-if="
               auth.activeExamType === 'ESAT' &&
               auth.isLoggedIn &&
@@ -35,40 +25,53 @@
               workspace.subjectLeaves.length
             "
             class="learning-progress"
-            ><Opportunity aria-hidden="true" /> {{ workspace.subject?.cn_label }} · 已点亮
-            {{ workspace.completedTotal }} / {{ workspace.subjectLeaves.length }}</span
           >
+            <Opportunity aria-hidden="true" />
+            <div>
+              {{ workspace.subject?.cn_label }} · 已点亮
+              <strong>{{ workspace.completedTotal }} / {{ workspace.subjectLeaves.length }}</strong>
+              <el-progress
+                :percentage="(workspace.completedTotal / workspace.subjectLeaves.length) * 100"
+                :show-text="false"
+                :stroke-width="4"
+                color="#e6a325"
+                aria-label="当前科目已点亮比例"
+              />
+            </div>
+          </div>
           <RouterLink
             class="learning-records"
-            :class="{ 'is-active': activeViewKey === 'practice-records' }"
+            :aria-current="activeViewKey === 'practice-records' ? 'page' : undefined"
             to="/practice-records"
             ><Clock aria-hidden="true" />练习记录</RouterLink
           >
         </div>
-      </nav>
+      </header>
       <div
         class="learning-body"
         :class="{
           'has-tree': showTree,
-          'tree-collapsed': workspace.collapsed,
-          'is-notebook': activeViewKey === 'practice-notebook',
+          'tree-collapsed': treeCollapsed,
           'is-graph': activeViewKey === 'knowledge-graph',
         }"
       >
         <aside v-if="showTree" class="learning-tree" aria-label="考纲知识树">
           <div class="learning-tree-heading">
-            <h2 v-if="!workspace.collapsed">考纲知识树</h2>
+            <h2 v-if="!treeCollapsed || isMobile"><List aria-hidden="true" />考纲知识树</h2>
+            <span v-if="isMobile && treeCollapsed" class="learning-tree-selection">{{
+              workspace.selected?.cn_label
+            }}</span>
             <AppButton
               type="text"
-              size="mini"
-              :icon="workspace.collapsed ? ArrowRight : ArrowLeft"
+              size="small"
+              :icon="treeCollapsed ? Expand : Fold"
               icon-only
-              :aria-label="workspace.collapsed ? '展开考纲知识树' : '收起考纲知识树'"
-              :aria-expanded="!workspace.collapsed"
-              @click="workspace.collapsed = !workspace.collapsed"
+              :aria-label="treeCollapsed ? '展开考纲知识树' : '收起考纲知识树'"
+              :aria-expanded="!treeCollapsed"
+              @click="toggleTree"
             />
           </div>
-          <div v-show="!workspace.collapsed" class="learning-tree-subject">
+          <div v-show="!treeCollapsed" class="learning-tree-subject">
             <el-select
               v-model="workspace.subjectCode"
               class="learning-subject"
@@ -86,16 +89,19 @@
               />
             </el-select>
           </div>
-          <div v-show="!workspace.collapsed" class="learning-tree-scroll">
+          <div v-show="!treeCollapsed" ref="treeScroll" class="learning-tree-scroll">
             <div v-if="workspace.syllabusLoading" class="learning-tree-state" role="status">
               正在加载考纲…
             </div>
             <div v-else-if="workspace.syllabusError" class="learning-tree-state" role="alert">
               <p>考纲暂时无法加载</p>
-              <AppButton type="text" size="mini" @click="retrySyllabus">重新加载</AppButton>
+              <AppButton type="text" size="mini" @click="workspace.retrySyllabus"
+                >重新加载</AppButton
+              >
             </div>
             <template v-else>
               <el-tree
+                v-if="workspace.subject?.children?.length"
                 ref="treeRef"
                 :key="`${auth.activeExamType}:${workspace.subjectCode}`"
                 :data="workspace.subject?.children || []"
@@ -108,7 +114,7 @@
                 @node-click="chooseTreeNode"
               >
                 <template #default="{ data }">
-                  <div class="learning-tree-item">
+                  <div class="learning-tree-item" :class="{ 'is-chapter': data.children?.length }">
                     <span :title="`${data.cn_label} / ${data.en_label}`">{{ data.cn_label }}</span>
                     <LearningLightButton
                       v-if="auth.activeExamType === 'ESAT'"
@@ -125,13 +131,11 @@
                   </div>
                 </template>
               </el-tree>
-              <p v-if="!workspace.subject?.children?.length" class="learning-tree-state">
-                当前科目暂无考纲
-              </p>
+              <p v-else class="learning-tree-state">当前科目暂无考纲</p>
             </template>
           </div>
-          <p v-if="!workspace.collapsed" class="learning-tree-hint">
-            {{ auth.activeExamType === 'ESAT' ? '按章节定位，也可在图谱中选择' : '按章节选择练习范围' }}
+          <p v-if="!treeCollapsed && auth.activeExamType === 'ESAT'" class="learning-tree-hint">
+            <Opportunity aria-hidden="true" /> 点亮灯泡，标记为已学完
           </p>
         </aside>
         <section class="learning-content" aria-label="学习平台内容">
@@ -148,9 +152,20 @@
 import { computed, defineAsyncComponent, nextTick, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import type { TreeInstance } from 'element-plus'
-import { ArrowLeft, ArrowRight, Clock, Opportunity } from '@element-plus/icons-vue'
+import {
+  Clock,
+  EditPen,
+  Expand,
+  Fold,
+  List,
+  Notebook,
+  Opportunity,
+  Reading,
+  Share,
+} from '@element-plus/icons-vue'
 import NavBar from '@/components/NavBar.vue'
-import learningBackgroundUrl from '@/assets/home/hero-learning-wave.webp'
+import GuestExamSwitcher from '@/components/GuestExamSwitcher.vue'
+import { useMobileViewport } from '@/composables/useMobileViewport'
 import AppButton from '@/components/AppButton.vue'
 import LearningLightButton from '@/components/knowledge/LearningLightButton.vue'
 import { useAuthStore } from '@/stores/auth'
@@ -167,6 +182,16 @@ const router = useRouter()
 const auth = useAuthStore()
 const workspace = useLearningWorkspaceStore()
 const treeRef = ref<TreeInstance>()
+const treeScroll = ref<HTMLElement>()
+const isMobile = useMobileViewport()
+const mobileTreeOpen = ref(false)
+// 小屏目录按需展开，切换窗口大小时不覆盖桌面的收起偏好。
+const treeCollapsed = computed(() => (isMobile.value ? !mobileTreeOpen.value : workspace.collapsed))
+// 桌面把空间留给正文，手机则在当前内容上方展开目录。
+function toggleTree(): void {
+  if (isMobile.value) mobileTreeOpen.value = !mobileTreeOpen.value
+  else workspace.collapsed = !workspace.collapsed
+}
 const treeProps = { children: 'children', label: 'cn_label' }
 type WorkspaceTab = 'overview' | 'learning' | 'practice' | 'notebooks'
 // ESAT 默认展示图谱，TMUA 的旧图谱链接在转入题库期间也不挂载图谱页面。
@@ -202,12 +227,12 @@ const defaultExpandedKeys = computed(() => {
 const tabs = computed(() => [
   ...(auth.activeExamType === 'ESAT'
     ? [
-        { key: 'overview' as const, label: '学习总览' },
-        { key: 'learning' as const, label: '知识点学习' },
+        { key: 'overview' as const, label: '学习总览', icon: Share },
+        { key: 'learning' as const, label: '知识点学习', icon: Reading },
       ]
     : []),
-  { key: 'practice' as const, label: '题库练习' },
-  { key: 'notebooks' as const, label: '我的练习册' },
+  { key: 'practice' as const, label: '题库练习', icon: EditPen },
+  { key: 'notebooks' as const, label: '我的练习册', icon: Notebook },
 ])
 // 页签由路由派生，前进后退与页内切换一致。
 const activeTab = computed<WorkspaceTab | ''>(() => {
@@ -233,16 +258,13 @@ function chooseKnowledge(code: string): void {
 // 章节单击即展开，箭头仍能单独控制分支。
 function chooseTreeNode(node: SyllabusNode): void {
   treeRef.value?.getNode(node.code)?.expand()
+  mobileTreeOpen.value = false
   chooseKnowledge(node.code)
 }
 // 改变科目不隐式过滤个人练习册。
 function changeSubject(code: string): void {
   workspace.selectSubject(code)
   if (showTree.value) chooseKnowledge(code)
-}
-// 只重试考纲读取，不刷新整页。
-function retrySyllabus(): void {
-  void workspace.loadSyllabus(true).catch(() => undefined)
 }
 // 等待考试偏好确认后处理旧入口，避免在 ESAT 偏好恢复前按初始 TMUA 值跳转。
 watch(
@@ -253,7 +275,8 @@ watch(
     if (auth.activeExamType !== 'TMUA' || route.fullPath !== path) return
     if (
       route.name === 'knowledge-graph' ||
-      (route.name === 'question-bank' && ['learning', 'overview'].includes(String(route.query.mode)))
+      (route.name === 'question-bank' &&
+        ['learning', 'overview'].includes(String(route.query.mode)))
     ) {
       await router.replace({
         path: '/question-bank',
@@ -276,12 +299,25 @@ watch(
 )
 // 跨章节跳转展开祖先，保留其他分支的展开状态。
 watch(
-  () => [workspace.selectedCode, workspace.subjectCode, workspace.syllabus, treeRef.value],
+  () => [
+    workspace.selectedCode,
+    workspace.subjectCode,
+    workspace.syllabus,
+    treeRef.value,
+    treeCollapsed.value,
+  ],
   async () => {
     await nextTick()
     const item = workspace.index.get(workspace.selectedCode)
     item?.parents.forEach((code) => treeRef.value?.getNode(code)?.expand())
     treeRef.value?.setCurrentKey(workspace.selectedCode)
+    await nextTick()
+    const scroll = treeScroll.value
+    const row = scroll?.querySelector('.is-current > .el-tree-node__content')
+    if (!scroll || !row || treeCollapsed.value) return
+    const offset = row.getBoundingClientRect().top - scroll.getBoundingClientRect().top
+    if (offset < 0 || offset + row.clientHeight > scroll.clientHeight)
+      scroll.scrollTop += offset - (scroll.clientHeight - row.clientHeight) / 2
   },
   { immediate: true, flush: 'post' },
 )
@@ -293,176 +329,176 @@ onMounted(async () => {
 
 <style scoped>
 .learning-workspace {
-  min-height: 100vh;
+  min-height: 100dvh;
   min-width: var(--fluid-page-min-width);
-  background: var(--color-surface);
-  color: var(--color-ink);
+  background: #f4f7fc;
 }
 .learning-shell {
-  position: relative;
-  isolation: isolate;
-  max-width: 1840px;
-  margin: 0 auto;
-  padding: 44px clamp(24px, 2vw, 32px) 72px;
+  --color-ink: #172842;
+  --color-ink-soft: #41536e;
+  --color-ink-muted: #60718a;
+  --color-line: #dfe6f1;
+  --color-line-soft: #ebeff6;
+  --color-surface-alt: #f6f8fc;
+  --color-hover: #f3f7ff;
+  --color-learning-blue: #2854d9;
+  --workspace-height: clamp(540px, calc(100dvh - var(--nav-height) - 108px), 900px);
+  width: var(--fluid-shell-width);
+  margin-inline: auto;
+  padding-bottom: 24px;
+  color: var(--color-ink);
 }
-/* 与诊断、模考共用背景素材，固定装饰层不参与滚动和点击。 */
-.learning-shell::before {
-  content: '';
-  position: fixed;
-  inset: var(--nav-height) 0 0;
-  z-index: -2;
-  background: var(--module-background-glow);
-  pointer-events: none;
-}
-.learning-background {
-  position: fixed;
-  inset: var(--nav-height) 0 0;
-  z-index: -1;
-  width: 100%;
-  height: calc(100dvh - var(--nav-height));
-  object-fit: cover;
-  object-position: 62% center;
-  opacity: 0.22;
-  mix-blend-mode: multiply;
-  mask-image: linear-gradient(to bottom, transparent, #000 18%, #000 82%, transparent);
-  pointer-events: none;
-}
-.learning-header {
+.learning-header,
+.learning-tabs,
+.learning-tabs-actions,
+.learning-header a,
+.learning-progress,
+.learning-tree-heading,
+.learning-tree-heading h2,
+.learning-tree-hint {
   display: flex;
   align-items: center;
-  gap: 24px;
-  width: var(--fluid-shell-width);
-  margin: 0 auto 28px;
 }
-.learning-header-copy {
-  min-width: 0;
+.learning-header {
+  min-height: 84px;
+  gap: 22px;
 }
 .learning-header h1 {
   margin: 0;
-  color: var(--color-module-heading);
-  font-size: 38px;
-  line-height: 1.3;
-  font-weight: 750;
-  letter-spacing: -0.035em;
-}
-.learning-header-copy > p {
-  margin: 14px 0 0;
-  color: var(--color-module-muted);
-  font-size: 17px;
-  line-height: 1.5;
-}
-.learning-subject {
-  width: 100%;
-}
-.learning-tree-subject {
-  padding: 0 8px 12px;
-  flex-shrink: 0;
-}
-.learning-progress {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 14px;
-  color: var(--color-module-muted);
-  padding-bottom: 6px;
-  white-space: nowrap;
-}
-.learning-progress svg {
-  width: 20px;
-  color: #e5a800;
+  padding-right: 22px;
+  border-right: 1px solid #ced8e8;
+  font-size: 24px;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
 }
 .learning-tabs {
-  display: flex;
-  align-items: center;
-  gap: 38px;
-  width: var(--fluid-shell-width);
-  border-bottom: 1px solid var(--color-module-line);
-  margin: 0 auto 24px;
+  gap: 4px;
 }
-.learning-tabs a {
-  display: inline-flex;
-  align-items: center;
-  gap: 7px;
-  padding: 14px 2px 17px;
-  border-bottom: 3px solid transparent;
+.learning-header a {
+  gap: 8px;
+  padding: 0 15px;
+  min-height: 40px;
+  border-radius: var(--radius-md);
   text-decoration: none;
-  color: var(--color-ink);
-  font-size: 17px;
-  font-weight: 600;
+  color: var(--color-ink-soft);
+  font-size: 15px;
+  font-weight: 550;
+  white-space: nowrap;
 }
-.learning-tabs a.is-active {
-  border-color: #2854d9;
-  color: #2854d9;
-}
-.learning-tabs a:hover {
-  color: #2854d9;
-}
-.learning-tabs a:focus-visible {
-  outline: 2px solid var(--color-module-focus);
-  outline-offset: 4px;
-  border-radius: var(--radius-sm);
-}
-.learning-tabs-actions {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  margin-left: auto;
-}
-.learning-tabs .learning-records {
-  color: #2854d9;
-  font-size: 14px;
-  font-weight: 400;
-}
-.learning-records svg {
+.learning-header svg,
+.learning-tree-heading h2 svg,
+.learning-tree-hint svg {
   width: 18px;
   height: 18px;
+  flex: none;
+}
+.learning-header a:hover {
+  color: var(--color-learning-blue);
+  background: #e9effb;
+}
+.learning-header a[aria-current] {
+  color: #fff;
+  background: var(--color-learning-blue);
+  box-shadow: 0 3px 8px rgb(40 84 217 / 16%);
+}
+.learning-header a:focus-visible {
+  outline: 2px solid var(--color-learning-blue);
+  outline-offset: 3px;
+}
+.learning-tabs-actions {
+  gap: 20px;
+  margin-left: auto;
+}
+.learning-header .learning-records {
+  padding-inline: 12px;
+  font-size: 14px;
+  border: 1px solid var(--color-line);
+  background: var(--color-surface);
+}
+.learning-progress {
+  gap: 8px;
+  font-size: 13px;
+  color: var(--color-ink-soft);
+}
+.learning-progress strong {
+  margin-left: 6px;
+  color: var(--color-ink);
+  font-variant-numeric: tabular-nums;
+}
+.learning-progress svg,
+.learning-tree-hint svg {
+  color: #b97904;
+}
+.learning-progress :deep(.el-progress) {
+  margin-top: 5px;
+  --el-border-color-lighter: #dce4f1;
+}
+@media (prefers-reduced-motion: reduce) {
+  .learning-shell :deep(.el-progress-bar__inner) {
+    transition: none;
+  }
 }
 .learning-body {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   align-items: start;
-  gap: clamp(20px, 1.5vw, 24px);
-}
-.learning-body.is-notebook {
-  width: var(--fluid-shell-width);
-  margin-inline: auto;
+  gap: 16px;
 }
 .learning-body.has-tree {
-  grid-template-columns: clamp(218px, 15.25vw, 244px) minmax(0, 1fr);
-}
-/* 桌面端学习总览、知识学习与题库练习的整体边界对齐顶部导航和平台标签栏。 */
-@media (min-width: 861px) {
-  .learning-body.has-tree {
-    width: var(--fluid-shell-width);
-    margin-inline: auto;
-  }
+  grid-template-columns: clamp(238px, 17vw, 264px) minmax(0, 1fr);
 }
 .learning-body.tree-collapsed.has-tree {
-  grid-template-columns: 42px minmax(0, 1fr);
+  grid-template-columns: 48px minmax(0, 1fr);
+}
+.learning-tree,
+.learning-content {
+  min-width: 0;
+  background: var(--color-surface);
+  border: 1px solid var(--color-line);
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgb(27 52 93 / 4%);
 }
 .learning-tree {
   position: sticky;
-  top: calc(var(--nav-height) + 16px);
+  top: calc(var(--nav-height) + 12px);
   display: flex;
   flex-direction: column;
-  height: 740px;
-  background: var(--color-module-control);
-  border: 1px solid var(--color-module-line);
-  border-radius: var(--radius-xl);
-  box-shadow: var(--shadow-sm);
-  padding: 14px 10px;
-  min-width: 0;
+  align-self: stretch;
+  max-height: var(--workspace-height);
+  min-height: 0;
+  padding: 0 10px;
 }
 .learning-tree-heading {
-  display: flex;
-  align-items: center;
   justify-content: space-between;
-  padding: 0 8px 14px;
+  gap: 10px;
+  padding: 14px 4px 10px 10px;
   flex-shrink: 0;
 }
 .learning-tree-heading h2 {
-  font-size: 16px;
+  flex: none;
+  gap: 8px;
   margin: 0;
+  font-size: 16px;
+  font-weight: 650;
+}
+.learning-tree-heading h2 svg {
+  color: var(--color-learning-blue);
+}
+.learning-tree-heading :deep(.app-button) {
+  --app-button-color: var(--color-ink-muted);
+}
+.learning-tree-subject {
+  margin: 0 6px 10px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--color-line-soft);
+}
+.learning-subject :deep(.el-select__wrapper) {
+  min-height: 40px;
+  background: var(--color-surface-alt);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  --el-border-color: var(--color-line);
+  --el-text-color-regular: var(--color-ink);
 }
 .learning-tree-scroll {
   min-height: 0;
@@ -470,62 +506,57 @@ onMounted(async () => {
   overflow: auto;
   overscroll-behavior: contain;
   scrollbar-width: thin;
+  scrollbar-color: #cad4e5 transparent;
 }
 .learning-tree-scroll :deep(.el-tree) {
-  background: transparent;
+  --el-tree-node-hover-bg-color: var(--color-hover);
+  --el-tree-expand-icon-color: #7789a4;
+  color: var(--color-ink-soft);
 }
 .learning-tree-scroll :deep(.el-tree-node__content) {
-  height: 39px;
-  padding-right: 3px;
-  border-radius: 4px;
+  min-height: 42px;
+  height: auto;
+  padding-right: 4px;
+  border-radius: var(--radius-md);
 }
 .learning-tree-scroll :deep(.el-tree-node.is-current > .el-tree-node__content) {
-  background: #edf3ff;
-  color: #2854d9;
-  box-shadow: inset 3px 0 #2854d9;
+  background: var(--color-learning-blue-soft);
+  color: var(--color-learning-blue);
+  font-weight: 600;
+}
+.learning-tree-scroll :deep(.el-tree-node:focus-visible > .el-tree-node__content) {
+  box-shadow: inset 0 0 0 2px var(--color-learning-blue);
 }
 .learning-tree-item {
   display: flex;
   align-items: center;
+  gap: 4px;
   flex: 1;
   min-width: 0;
   font-size: 14px;
+  line-height: 1.5;
+}
+.learning-tree-item.is-chapter {
+  font-weight: 600;
 }
 .learning-tree-item > span:first-child {
   flex: 1;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+  min-width: 0;
+  padding-block: 8px;
+  white-space: normal;
+  overflow-wrap: anywhere;
 }
-.learning-tree-item :deep(.learning-light) {
-  flex: 0 0 32px;
-}
-/* 桌面目录减少右侧留白，滚动条靠近边框，灯泡按钮紧邻滚动区域。 */
-@media (min-width: 861px) {
-  .learning-tree-scroll {
-    margin-right: -6px;
-  }
-  .learning-tree-scroll :deep(.el-tree-node__content) {
-    padding-right: 0;
-  }
-  .learning-tree-item :deep(.learning-light) {
-    flex-basis: 28px;
-  }
-  .learning-tree-item :deep(.learning-light .app-button--mini) {
-    min-width: 28px;
-    padding-inline: 4px;
-  }
-}
-.learning-tree-scroll :deep(.el-tree-node.is-current > .el-tree-node__content .learning-tree-item) {
-  font-weight: 600;
+.learning-tree-item :deep(.learning-light .el-icon) {
+  font-size: 17px;
 }
 .learning-tree-hint {
+  gap: 7px;
   flex-shrink: 0;
   font-size: 12px;
   color: var(--color-ink-muted);
-  line-height: 1.6;
-  padding: 20px 8px 0;
-  margin: 0;
+  border-top: 1px solid var(--color-line-soft);
+  padding: 15px 4px;
+  margin: 8px 6px 0;
 }
 .learning-tree-state {
   padding: 16px 8px;
@@ -533,32 +564,125 @@ onMounted(async () => {
   font-size: 13px;
 }
 .tree-collapsed .learning-tree {
-  padding: 8px 4px;
-  height: 50px;
+  padding: 7px;
+  align-self: start;
+  border-radius: var(--radius-lg);
 }
 .tree-collapsed .learning-tree-heading {
   padding: 0;
   justify-content: center;
 }
 .learning-content {
-  min-width: 0;
-  padding: 24px;
-  border: 1px solid var(--color-module-line);
-  border-radius: var(--radius-xl);
-  background: var(--color-surface);
-  box-shadow: var(--shadow-sm);
+  padding: 26px 28px;
 }
-.is-notebook > .learning-content {
-  padding: 20px;
+.has-tree > .learning-content {
+  align-self: stretch;
+  min-height: 0;
 }
 .is-graph > .learning-content {
-  position: sticky;
-  top: calc(var(--nav-height) + 16px);
-  height: 740px;
-  min-height: 0;
-  padding-bottom: 10px;
+  height: var(--workspace-height);
+  padding: 0;
 }
-.learning-workspace :deep(.app-button.el-button.app-button--primary) {
+@media (max-width: 860px) {
+  .learning-workspace {
+    min-width: 0;
+  }
+  .learning-shell {
+    width: 100%;
+    padding: 0 12px 20px;
+    --workspace-height: auto;
+  }
+  .learning-header {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-block: 14px;
+  }
+  .learning-header h1 {
+    padding: 0;
+    border: 0;
+    font-size: 19px;
+  }
+  .learning-tabs {
+    order: 1;
+    width: 100%;
+  }
+  .learning-tabs a {
+    flex: 1;
+    justify-content: center;
+    padding-inline: 4px;
+    min-height: 44px;
+    font-size: 14px;
+  }
+  .learning-tabs-actions {
+    gap: 8px;
+  }
+  .learning-header .learning-records {
+    font-size: 13px;
+    padding-inline: 8px;
+    gap: 4px;
+  }
+  .learning-progress {
+    font-size: 12px;
+  }
+  .learning-body.has-tree,
+  .learning-body.tree-collapsed.has-tree {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  .learning-tree {
+    position: static;
+    height: min(480px, 65dvh);
+    max-height: none;
+  }
+  .learning-tree-heading,
+  .tree-collapsed .learning-tree-heading {
+    padding: 4px 0 4px 6px;
+    justify-content: space-between;
+  }
+  .learning-tree-heading :deep(.app-button.el-button),
+  .learning-tree-item :deep(.learning-light .app-button) {
+    --app-button-height: 44px;
+  }
+  .tree-collapsed .learning-tree {
+    padding: 0 10px;
+    height: auto;
+  }
+  .learning-tree-selection {
+    margin-left: auto;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    color: var(--color-learning-blue);
+    font-size: 14px;
+  }
+  .learning-content {
+    padding: 18px 16px;
+  }
+}
+@media (max-width: 560px) {
+  .learning-tabs svg,
+  .learning-progress svg {
+    display: none;
+  }
+  .learning-tabs a {
+    font-size: 13px;
+    white-space: normal;
+    text-align: center;
+  }
+}
+@media (max-width: 360px) {
+  .learning-header:has(.guest-exams) h1 {
+    font-size: 17px;
+  }
+  .learning-header:has(.guest-exams) .learning-records svg {
+    display: none;
+  }
+  .learning-header:has(.guest-exams) .learning-tabs a {
+    padding-inline: 2px;
+    font-size: 12px;
+  }
+}
+.learning-shell :deep(.app-button.el-button:where(.app-button--primary)) {
   --app-button-bg: #2854d9;
   --app-button-border: #2854d9;
   --app-button-hover-bg: #2149c1;
@@ -566,7 +690,7 @@ onMounted(async () => {
   --app-button-active-bg: #1b3fae;
   --app-button-active-border: #1b3fae;
 }
-.learning-workspace :deep(.app-button.el-button.app-button--secondary:not(.app-button--icon-only)) {
+.learning-shell :deep(.app-button.el-button.app-button--secondary:not(.app-button--icon-only)) {
   --app-button-border: #cedaff;
   --app-button-color: #2854d9;
   --app-button-hover-bg: #f3f6ff;

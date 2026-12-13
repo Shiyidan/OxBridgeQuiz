@@ -117,6 +117,8 @@ export const useLearningWorkspaceStore = defineStore('learning-workspace', () =>
     const leaves = index.value.get(code)?.leaves || [code]
     const count = leaves.filter((leaf) => completedCodes.value.includes(leaf)).length
     return {
+      count,
+      total: leaves.length,
       active: leaves.length > 0 && count === leaves.length,
       partial: count > 0 && count < leaves.length,
     }
@@ -149,6 +151,10 @@ export const useLearningWorkspaceStore = defineStore('learning-workspace', () =>
         pendingSyllabus = undefined
       }
     }
+  }
+  // 各视图通过共享考纲状态呈现重试结果，保留当前页面和所选范围。
+  function retrySyllabus(): void {
+    void loadSyllabus(true).catch(() => undefined)
   }
   // 每次身份变化先清空所有个人数据，并独立呈现各接口失败，防止账号串态。
   async function loadPersonal(): Promise<void> {
@@ -271,6 +277,7 @@ export const useLearningWorkspaceStore = defineStore('learning-workspace', () =>
     selectSubject,
     completionState,
     loadSyllabus,
+    retrySyllabus,
     loadPersonal,
     toggleCompletion,
   }

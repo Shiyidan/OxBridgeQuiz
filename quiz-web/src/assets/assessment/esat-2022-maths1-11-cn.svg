@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="400" viewBox="0 0 760 400" role="img" aria-label="Trapezium PQRS with right angles at R and S, angle QPS equal to 30 degrees, and RS equal to 40 metres">
+  <rect width="760" height="400" fill="white"/>
+  <g fill="none" stroke="#222" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 300 L350 160 H620 V300 Z" stroke-width="3"/>
+    <path d="M600 160 V180 H620" stroke-width="2.5"/>
+    <path d="M600 300 V280 H620" stroke-width="2.5"/>
+    <path d="M170 300 A50 50 0 0 0 162.7 274.0" stroke-width="2"/>
+  </g>
+  <g fill="#222" font-family="Arial, Helvetica, sans-serif" font-size="25">
+    <text x="96" y="329" font-style="italic">P</text>
+    <text x="333" y="149" font-style="italic">Q</text>
+    <text x="631" y="157" font-style="italic">R</text>
+    <text x="631" y="312" font-style="italic">S</text>
+    <text x="169" y="283">30°</text>
+    <text x="636" y="238">40 m</text>
+    <text x="370" y="362" text-anchor="middle" font-size="22">[图形未按比例绘制]</text>
+  </g>
+</svg>

@@ -1,203 +1,470 @@
-// 首页各科的单节学习预览：复用学习平台讲义，目录仅用于展示章节位置。
-import type { KnowledgeSection } from '@/content/knowledge/types'
-import type { ActiveExamType } from '@/stores/auth'
-import { esatGeometry } from '@/content/knowledge/esatGeometry'
-import { esatMath2Integration } from '@/content/knowledge/esatMath2Integration'
-import { esatInheritance } from '@/content/knowledge/esatInheritance'
-import { esatReactionRates } from '@/content/knowledge/esatReactionRates'
-import { esatElectricity } from '@/content/knowledge/esatElectricity'
-import { tmuaFunctions } from '@/content/knowledge/tmuaFunctions'
+// 访客学习页：从五科已发布的知识图谱选择与图解讲义对应的考点及关联考点。
+import { maths1GraphNodes } from '@/content/knowledgeGraph/maths1Nodes'
+import { maths2GraphNodes } from '@/content/knowledgeGraph/maths2Nodes'
+import { physicsGraphNodes } from '@/content/knowledgeGraph/physicsNodes'
+import { chemistryGraphNodes } from '@/content/knowledgeGraph/chemistryNodes'
+import { biologyGraphNodes } from '@/content/knowledgeGraph/biologyNodes'
+import type { KnowledgeGraphNode } from '@/content/knowledgeGraph/types'
 
-export interface HomeSyllabusChapter {
-  label: string
-  code: string
-  children?: Array<{ label: string; code: string }>
+// 保留正式考点编号用于跳转，末级概念和解题提示只用于访客浏览。
+type Detail = [title: string, titleEn: string, reason: string]
+type Branch = [code: string, reason: string, details: Detail[]]
+type Topic = Pick<KnowledgeGraphNode, 'code' | 'title' | 'titleEn'>
+type Point = Topic & { parent?: Topic; reason: string }
+
+// 选中本节主题时，串起下方图解将用到的几个步骤。
+const topicReasons = {
+  '110519':
+    '从 A 沿两条路径走到交点 P，把同一个位移写成两种形式。比较向量系数，就能求出 P 在每条线段上的位置。',
+  '120701':
+    '抛物线和直线围出的面积怎么求？先用交点确定积分上下限，再用上方曲线减去下方直线，得到每一条竖直切片的高度。',
+  '130102':
+    '热敏电阻升温后，输出电压会怎样变化？先找到测量电压的两个接点，再根据串联电路的分压关系判断。',
+  '141005':
+    '读能量图时，先找反应的起点和路径上的最高点。两者的能量差就是活化能。换成逆反应，起点也要跟着换。',
+  '150403':
+    '父母都是携带者，未患病的孩子有多大概率也是携带者？先列出四种等可能的组合，再排除与已知条件不符的那一格。',
 }
 
-export interface HomeLearningSubject {
-  id: string
-  label: string
-  exam: ActiveExamType
-  lesson: { sections: Array<Pick<KnowledgeSection, 'code' | 'title'>> }
-  previewSectionCode?: string
-  chapters: HomeSyllabusChapter[]
+// 主干采用正式图谱的双语标题，细节按讲义中用到的解题步骤分组。
+function subject(
+  id: string,
+  label: string,
+  nodes: readonly KnowledgeGraphNode[],
+  code: keyof typeof topicReasons,
+  connections: Branch[],
+) {
+  const topic = nodes.find((node) => node.code === code)!
+  const points: Point[] = [{ ...topic, reason: topicReasons[code] }]
+  for (const [related, reason, details] of connections) {
+    const node = nodes.find((item) => item.code === related)!
+    points.push({ ...node, parent: topic, reason })
+    details.forEach(([title, titleEn, reason], index) => {
+      points.push({ code: `${related}-${index}`, title, titleEn, parent: node, reason })
+    })
+  }
+  return { id, label, topic, points }
 }
 
-// 从已启用考纲摘取二级章节；仅演示章节保留少量三级节点，不加载完整考纲。
-export const homeLearningSubjects: HomeLearningSubject[] = [
-  {
-    id: 'mathematics1',
-    label: '数学 1',
-    exam: 'ESAT',
-    lesson: esatGeometry,
-    previewSectionCode: '110519',
-    chapters: [
-      {
-        label: '几何',
-        code: '110500',
-        children: [
-          { label: '勾股定理', code: '110507' },
-          { label: '圆定理', code: '110509' },
-          { label: '坐标几何问题', code: '110510' },
-          { label: '全等、相似与比例关系', code: '110517' },
-          { label: '直角三角形三角比', code: '110518' },
-          { label: '向量与几何论证', code: '110519' },
+export type LearningSubject = ReturnType<typeof subject>
+
+export const homeLearningSubjects = [
+  subject('mathematics1', '数学 1', maths1GraphNodes, '110519', [
+    [
+      '110303',
+      '点 D 把 BC 分成 2∶1 的两段。写出向量 BD 前，先想它占整条 BC 的几分之几。',
+      [
+        [
+          '总份数',
+          'Total parts',
+          '把 2∶1 看成三等份。先确定整条 BC 有三份，才能把两段的长度写成分数。',
         ],
-      },
-      { label: '统计', code: '110600' },
-      { label: '概率', code: '110700' },
+        ['分点比', 'Division', 'D 离 B 两份、离 C 一份，所以从 B 出发走完全程的 2/3 就到 D。'],
+        ['中点', 'Midpoint', 'E 是 AC 的中点。从 A 到 E 和从 A 到 C 方向相同，位移只有一半。'],
+      ],
     ],
-  },
-  {
-    id: 'mathematics2',
-    label: '数学 2',
-    exam: 'ESAT',
-    lesson: esatMath2Integration,
-    previewSectionCode: '120701',
-    chapters: [
-      { label: '微分', code: '120600' },
-      {
-        label: '积分',
-        code: '120700',
-        children: esatMath2Integration.sections.map((section) => ({
-          label: section.title,
-          code: section.code,
-        })),
-      },
-      { label: '坐标几何', code: '120300' },
-    ],
-  },
-  {
-    id: 'biology',
-    label: '生物',
-    exam: 'ESAT',
-    lesson: esatInheritance,
-    previewSectionCode: '150403',
-    chapters: [
-      { label: '细胞', code: '150100' },
-      { label: '跨膜运输', code: '150200' },
-      { label: '细胞分裂与性别决定', code: '150300' },
-      {
-        label: '遗传',
-        code: '150400',
-        children: esatInheritance.sections.map((section) => ({
-          label: section.title,
-          code: section.code,
-        })),
-      },
-    ],
-  },
-  {
-    id: 'chemistry',
-    label: '化学',
-    exam: 'ESAT',
-    lesson: esatReactionRates,
-    previewSectionCode: '141005',
-    chapters: [
-      { label: '反应、式与方程', code: '140300' },
-      {
-        label: '反应速率',
-        code: '141000',
-        children: esatReactionRates.sections.map((section) => ({
-          label: section.title,
-          code: section.code,
-        })),
-      },
-      { label: '定量化学', code: '140400' },
-    ],
-  },
-  {
-    id: 'physics',
-    label: '物理',
-    exam: 'ESAT',
-    lesson: esatElectricity,
-    previewSectionCode: '130102',
-    chapters: [
-      {
-        label: '电学',
-        code: '130100',
-        children: [
-          { label: '静电', code: '130101' },
-          { label: '电路', code: '130102' },
+    [
+      '110415',
+      '沿两条路径都能到达同一个交点。比较两个独立方向上的系数，就能列出两个方程。',
+      [
+        [
+          '设参数',
+          'Parameters',
+          '用 t 表示 AP 占 AD 的比例，用 s 表示 BP 占 BE 的比例。两个未知数就能描述两条路径上的同一个点。',
         ],
-      },
-      { label: '磁学', code: '130200' },
-      { label: '力学', code: '130300' },
-      { label: '热学', code: '130400' },
-      { label: '波', code: '130600' },
-    ],
-  },
-  {
-    id: 'tmua-math1',
-    label: '数学 1',
-    exam: 'TMUA',
-    lesson: {
-      sections: esatGeometry.sections.map((section) => ({
-        code: `2150${section.code.slice(-2)}`,
-        title: section.title,
-      })),
-    },
-    previewSectionCode: '215019',
-    chapters: [
-      {
-        label: '几何',
-        code: '215000',
-        children: [
-          { label: '勾股定理', code: '215007' },
-          { label: '圆定理', code: '215009' },
-          { label: '坐标几何问题', code: '215010' },
-          { label: '全等、相似与比例关系', code: '215017' },
-          { label: '直角三角形三角比', code: '215018' },
-          { label: '向量与几何论证', code: '215019' },
+        [
+          '比较系数',
+          'Coefficients',
+          '选取两个不平行的基向量。把交点沿两条路径写出来，每个方向上的系数都必须相等。',
         ],
-      },
-      { label: '统计', code: '216000' },
-      { label: '概率', code: '217000' },
-    ],
-  },
-  {
-    id: 'tmua-math2',
-    label: '数学 2',
-    exam: 'TMUA',
-    lesson: tmuaFunctions,
-    previewSectionCode: '221007',
-    chapters: [
-      {
-        label: '代数与函数',
-        code: '221000',
-        children: [
-          { label: '根式', code: '221002' },
-          { label: '二次函数与方程', code: '221003' },
-          { label: '代入法解联立方程', code: '221004' },
-          { label: '一次与二次不等式', code: '221005' },
-          { label: '多项式操作与定理', code: '221006' },
-          { label: '函数与常见函数性质', code: '221007' },
+        [
+          '消元',
+          'Elimination',
+          '从一条方程用 t 表示 s，再代入另一条。解出参数后，检查它们是否都在 0 和 1 之间。',
         ],
-      },
-      { label: '数列与级数', code: '222000' },
-      { label: '坐标几何', code: '223000' },
-      { label: '三角', code: '224000' },
+      ],
     ],
-  },
-  {
-    id: 'tmua-logic',
-    label: '逻辑证明',
-    exam: 'TMUA',
-    lesson: { sections: [{ code: '231002', title: '必要条件与充分条件' }] },
-    previewSectionCode: '231002',
-    chapters: [
-      {
-        label: '论证逻辑',
-        code: '231000',
-        children: [
-          { label: '数学逻辑基础', code: '231001' },
-          { label: '必要条件与充分条件', code: '231002' },
-          { label: '量词', code: '231003' },
-          { label: '命题否定', code: '231004' },
+    [
+      '110510',
+      '用终点坐标减去起点坐标，就得到位移向量的分量。用坐标再算一遍，可以检查方向是否写反。',
+      [
+        [
+          '坐标差',
+          'Components',
+          '把 A 设为原点，分别记录 B 和 C 的坐标。用 C 的坐标减去 B 的坐标，就得到从 B 到 C 的位移。',
         ],
-      },
-      { label: '数学证明', code: '232000' },
-      { label: '证明错误识别', code: '233000' },
+        ['分点坐标', 'Ratios', '从 B 的坐标出发，分别加上横向和纵向位移的 2/3，就能定位分点 D。'],
+        [
+          '共线',
+          'Collinearity',
+          '若从 A 到 P 的位移恰好是从 A 到 D 位移的一个倍数，就能验证 A、P、D 共线。',
+        ],
+      ],
     ],
-  },
+    [
+      '110506',
+      '先给每段位移标上方向。沿不同路径从 A 走到 P，合位移相同，这正是列方程的依据。',
+      [
+        [
+          '方向',
+          'Direction',
+          '写向量时先读起点，再读终点。把 AB 换成 BA，长度不变，符号要反过来。',
+        ],
+        [
+          '首尾相接',
+          'Addition',
+          '从 A 先到 B，再到 P。把两段位移相加，结果等于直接从 A 到 P 的位移。',
+        ],
+        [
+          '数乘',
+          'Scaling',
+          '把向量乘以一个正数，方向保持不变。用这个性质可以把短线段的位移写成长线段位移的分数倍。',
+        ],
+      ],
+    ],
+  ]),
+  subject('mathematics2', '数学 2', maths2GraphNodes, '120701', [
+    [
+      '120103',
+      '积分上下限从哪里来？让抛物线与直线的函数值相等，解出的两个横坐标就是这块区域的左右边界。',
+      [
+        [
+          '因式分解',
+          'Factoring',
+          '令 9 − x² = 5，移项后把 x² − 4 写成 (x − 2)(x + 2)。两个因式分别给出积分区间的一端。',
+        ],
+        [
+          '曲线交点',
+          'Intersections',
+          '抛物线和直线相交时，横坐标和纵坐标都相同。把两个解代回直线，就得到交点 (−2, 5) 和 (2, 5)。',
+        ],
+        [
+          '判别式',
+          'Discriminant',
+          '先看判别式能预判交点个数。若抛物线与直线只有一个切点，两者就无法单独围出一块封闭区域。',
+        ],
+      ],
+    ],
+    [
+      '120105',
+      '每条竖直切片的高度等于上方函数值减去下方函数值。先判断差的正负，才能知道在哪些区间需要交换顺序。',
+      [
+        [
+          '比较大小',
+          'Order',
+          '在两交点之间取 x = 0，抛物线的高度是 9，直线的高度是 5，因此这一段要用抛物线减直线。',
+        ],
+        [
+          '符号区间',
+          'Sign chart',
+          '在 −2 到 2 之间，4 − x² 非负。它正好表示每条竖直切片的高度，可以直接积分。',
+        ],
+        [
+          '分段讨论',
+          'Intervals',
+          '若两条曲线在区间内交换上下位置，就从该交点切开，每段分别用上方函数减去下方函数。',
+        ],
+      ],
+    ],
+    [
+      '120703',
+      '找出原函数后，用右端点的值减去左端点的值。若曲线穿过横轴，还要分段检查面积的符号。',
+      [
+        [
+          '原函数',
+          'Primitive',
+          '4 − x² 的一个原函数是 4x − x³/3。对它求导，能立即检查幂次和系数有没有写错。',
+        ],
+        [
+          '端点求值',
+          'Endpoints',
+          '把 2 和 −2 分别代入原函数，得到 16/3 和 −16/3。上限值减下限值，面积就是 32/3。',
+        ],
+        [
+          '积分常数',
+          'Constant',
+          '原函数可以加任意常数。上下限代入后相减，同一个常数会抵消，所以定积分的值不受影响。',
+        ],
+      ],
+    ],
+    [
+      '120705',
+      '把两交点之间的区域近似分成几个梯形，先估算面积。再和积分结果对照，能检查答案的数量级。',
+      [
+        [
+          '等距分割',
+          'Step size',
+          '把 −2 到 2 分成四个等长区间，每个区间宽 1。别把五个采样点误当成五段。',
+        ],
+        [
+          '梯形面积',
+          'Trapezia',
+          '相邻两条切片的高度取平均，再乘区间宽度，就得到这一个小梯形的面积。',
+        ],
+        [
+          '估算误差',
+          'Error',
+          '这条抛物线开口向下，连接相邻点的弦在曲线下方。用梯形估算，得到的面积会偏小。',
+        ],
+      ],
+    ],
+  ]),
+  subject('physics', '物理', physicsGraphNodes, '130102', [
+    [
+      '130101',
+      '电流描述电荷通过的快慢。在串联电路中，电荷没有分流，所以同一时间内流过两个电阻的电荷量相同。',
+      [
+        [
+          '电荷量',
+          'Charge',
+          '电流为 2 A 时，每秒有 2 C 的电荷通过导线截面。用通过的电荷量除以时间，就能反求平均电流。',
+        ],
+        [
+          '电子移动',
+          'Electrons',
+          '金属导线中，移动的电荷来自自由电子。标注约定电流时，箭头要和电子漂移方向相反。',
+        ],
+        [
+          '电荷守恒',
+          'Balance',
+          '在稳态电路的分叉点，流入的电流之和等于流出的电流之和。知道总电流和一条支路的电流，就能求另一条。',
+        ],
+      ],
+    ],
+    [
+      '130307',
+      '电压表示单位电荷转移的能量。串联时流过的电荷量相同，电压更高的元件转移的能量就更多。',
+      [
+        [
+          '电势差',
+          'Voltage',
+          '电势差为 4 V，表示每库仑电荷转移 4 J 能量。用这个含义可以把电压读数换成能量。',
+        ],
+        [
+          '电功率',
+          'Power',
+          '同一元件两端的电压乘以通过它的电流，就是该元件的功率。先确认两个读数属于同一元件。',
+        ],
+        [
+          '串联分压',
+          'Divider',
+          '两电阻串联时电流相同，电压按电阻之比分配。2 kΩ 和 4 kΩ 串联接在 6 V 电源上，后者分得 4 V。',
+        ],
+      ],
+    ],
+    [
+      '130404',
+      '电热器的功率乘以通电时间，得到输入的能量。扣除散失的部分，再用温升计算热容。',
+      [
+        [
+          '输入能量',
+          'Input',
+          '恒定功率为 100 W 的电热器工作 30 秒，输入能量为 3000 J。计算前先把时间换成秒。',
+        ],
+        [
+          '温度变化',
+          'Rise',
+          '热容计算用的是末温减初温。例如从 20°C 升到 35°C，代入的温度变化是 15 K。',
+        ],
+        [
+          '热量散失',
+          'Heat loss',
+          '若把散失的热量也算成物体吸收的能量，就会高估热容。应先从电源输入的能量中扣去损失。',
+        ],
+      ],
+    ],
+    [
+      '130205',
+      '理想变压器的输入功率与输出功率相等。知道两端电压和一侧电流，就能求另一侧电流。',
+      [
+        [
+          '匝数比',
+          'Turns ratio',
+          '理想变压器的电压比等于匝数比。若副线圈匝数是原线圈的两倍，副线圈电压也会加倍。',
+        ],
+        [
+          '交流电',
+          'AC supply',
+          '变压器靠变化的磁通量在副线圈中感应电压。稳恒直流电无法维持这个过程。',
+        ],
+        [
+          '输电损耗',
+          'Line loss',
+          '传输相同功率时，提高输电电压能减小电流。线路发热功率与电流的平方成正比，损耗随之减小。',
+        ],
+      ],
+    ],
+  ]),
+  subject('chemistry', '化学', chemistryGraphNodes, '141005', [
+    [
+      '141004',
+      '粒子相遇就会反应吗？碰撞时能量至少要达到活化能，取向也要合适。',
+      [
+        [
+          '碰撞频率',
+          'Frequency',
+          '其他条件相同时，增大溶液中反应物的浓度，单位体积内的反应粒子增多，碰撞更频繁。',
+        ],
+        [
+          '能量门槛',
+          'Threshold',
+          '即使粒子碰到了彼此，碰撞能量低于活化能时也无法沿这条路径发生反应。',
+        ],
+        [
+          '有效碰撞',
+          'Orientation',
+          '有些反应要求分子以合适的方向接近。能量足够时，也要考虑反应部位是否接触。',
+        ],
+      ],
+    ],
+    [
+      '141006',
+      '催化剂提供了一条活化能更低的路径。反应更快，但反应物和产物的能量没有改变。',
+      [
+        [
+          '反应路径',
+          'Pathway',
+          '在能量图上比较两条路径。起点相同、峰顶更低的那一条，对应更小的正向活化能。',
+        ],
+        [
+          '反应速率',
+          'Rate',
+          '温度相同时，降低活化能会使更多碰撞达到反应所需的能量，反应速率随之增大。',
+        ],
+        [
+          '化学平衡',
+          'Equilibrium',
+          '催化剂能同时加快正、逆反应。体系会更快到达平衡，但在同一温度下平衡组成不变。',
+        ],
+      ],
+    ],
+    [
+      '141103',
+      '读活化能时，从反应物的能级量到峰顶。换成逆反应，起点也要换到原来产物的能级。',
+      [
+        [
+          '焓变',
+          'Enthalpy',
+          '用产物能级减去反应物能级。若终点比起点低 100 kJ/mol，焓变就是 −100 kJ/mol。',
+        ],
+        [
+          '过渡态',
+          'Peak',
+          '在单步反应的能级图上，曲线最高点对应过渡态。峰顶与起点之间的高度差给出正向活化能。',
+        ],
+        [
+          '逆反应',
+          'Reverse',
+          '正向活化能为 150 kJ/mol，产物比反应物低 100 kJ/mol。从产物到同一峰顶需要 250 kJ/mol。',
+        ],
+      ],
+    ],
+    [
+      '141001',
+      '升温和加入催化剂都能加快速率。前者改变粒子的能量分布，后者改变反应路径，读图时要分清。',
+      [
+        [
+          '温度',
+          'Temperature',
+          '升高温度，具有足够能量越过活化能门槛的粒子比例增大。原反应路径的活化能保持不变。',
+        ],
+        [
+          '浓度',
+          'Concentration',
+          '在固定体积内增加反应物粒子，通常会提高碰撞频率。分析时把碰撞次数和单次碰撞能量分开。',
+        ],
+        [
+          '接触面积',
+          'Surface',
+          '把同质量的固体分成更小的颗粒，暴露在外的总表面积增大，能同时发生碰撞的位置也更多。',
+        ],
+      ],
+    ],
+  ]),
+  subject('biology', '生物', biologyGraphNodes, '150403', [
+    [
+      '150402',
+      '表现正常的人也可能携带隐性等位基因。先区分表现型和基因型，再确定哪些组合仍有可能。',
+      [
+        [
+          '基因型',
+          'Genotype',
+          '在一个位点上，AA、Aa、aa 表示三种等位基因组合。列概率时先把组合写全。',
+        ],
+        [
+          '表现型',
+          'Phenotype',
+          '在完全显性的模型中，AA 与 Aa 的表现型相同。只知道表现型时，仍要保留两种可能的基因型。',
+        ],
+        [
+          '杂合子',
+          'Heterozygote',
+          'Aa 与 aA 都表示杂合子。遗传方格中它们来自两条不同路径，所以合并时要把两格的概率相加。',
+        ],
+      ],
+    ],
+    [
+      '150302',
+      '杂合子形成配子时，成对的等位基因分离。列出双方可能产生的配子，就能画出遗传方格。',
+      [
+        [
+          '等位基因',
+          'Alleles',
+          '一对等位基因在形成配子时分离。用两个不同字母形式表示它们，便于追踪每个亲本的贡献。',
+        ],
+        [
+          '配子',
+          'Gametes',
+          '在简单的孟德尔模型下，Aa 亲本提供 A 或 a 的概率各为一半。把这两种可能写在方格的边上。',
+        ],
+        [
+          '随机结合',
+          'Pairing',
+          '两个 Aa 亲本各提供一种等位基因。配子随机结合时，遗传方格的四个格子各占四分之一。',
+        ],
+      ],
+    ],
+    [
+      '150603',
+      '亲本外表相同，遗传组成也可能不同。结合后代的性状比例，可以缩小亲本基因型的范围。',
+      [
+        [
+          '亲本选择',
+          'Parents',
+          '先确定要保留的性状，再根据亲本可能的基因型预测后代。相同的外表可能对应不同的遗传组合。',
+        ],
+        [
+          '后代比例',
+          'Offspring',
+          '在完全显性模型中，两个杂合亲本杂交，显性与隐性表现型的预期比例为 3∶1。样本很小时，实际比例可能偏离。',
+        ],
+        [
+          '遗传变异',
+          'Variation',
+          '选择育种依赖可以遗传的性状差异。若差异只来自环境，选择亲本未必能让后代保留这种差异。',
+        ],
+      ],
+    ],
+    [
+      '150401',
+      '把遗传方格里的字母对应到染色体上的同一位置，就能理解为什么每个亲本各贡献一个等位基因。',
+      [
+        [
+          '细胞核',
+          'Nucleus',
+          '真核细胞核中的染色体携带许多基因。做单基因遗传题时，先把注意力集中到题目指定的那个基因。',
+        ],
+        [
+          '染色体',
+          'Chromosomes',
+          '在二倍体细胞中，一对同源染色体分别来自两个亲本。它们在对应位置上可以有不同的等位基因。',
+        ],
+        [
+          '基因座',
+          'Locus',
+          '基因座是基因在染色体上的位置。比较 A 和 a 时，讨论的是同一位置上的两种不同版本。',
+        ],
+      ],
+    ],
+  ]),
 ]

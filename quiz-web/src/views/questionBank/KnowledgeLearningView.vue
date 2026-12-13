@@ -25,7 +25,7 @@
     </div>
     <div v-else-if="syllabusError" class="qb-learning-error" role="alert">
       <p>考纲暂时无法加载，请重试。</p>
-      <AppButton type="secondary" size="small" @click="retrySyllabus">重新加载</AppButton>
+      <AppButton type="secondary" size="small" @click="workspace.retrySyllabus">重新加载</AppButton>
     </div>
     <div v-else-if="!selectedNode" class="qb-learning-index" role="status">
       <h3>当前范围暂无知识讲解</h3>
@@ -97,7 +97,9 @@
     </KeepAlive>
     <div v-if="learningAllowed && !activeKnowledgeLesson" class="qb-learning-index">
       <template v-if="availableLearningChapters.length">
-        <h3>选择章节开始学习</h3>
+        <h3>
+          章节目录 <small>{{ availableLearningChapters.length }} 章</small>
+        </h3>
         <div class="qb-chapter-list">
           <button
             v-for="(chapter, index) in availableLearningChapters"
@@ -109,6 +111,20 @@
             <span class="qb-chapter-list__name"
               >{{ chapter.cn_label }}<small>{{ chapter.en_label }}</small></span
             >
+            <span
+              v-if="!workspace.completionLoading && !completionError"
+              class="qb-chapter-progress"
+              :class="{ 'is-complete': chapter.progress.active }"
+            >
+              已点亮 {{ chapter.progress.count }} / {{ chapter.progress.total }}
+              <el-progress
+                :percentage="(chapter.progress.count / chapter.progress.total) * 100"
+                :show-text="false"
+                :stroke-width="4"
+                color="#e6a325"
+                :aria-label="chapter.cn_label + '已点亮比例'"
+              />
+            </span>
             <ArrowRight aria-hidden="true" />
           </button>
         </div>
@@ -147,7 +163,8 @@ import {
   shallowRef,
   watch,
 } from 'vue'
-import { useRouter } from 'vue-router'
+import { useRoute, useRouter } from 'vue-router'
+import { createLoginRequiredRouteLocation } from '@/utils/authRedirect'
 import { storeToRefs } from 'pinia'
 import { ArrowRight, CircleCheck, EditPen, Lock, Reading } from '@element-plus/icons-vue'
 import AppButton from '@/components/AppButton.vue'
@@ -169,6 +186,7 @@ const LockedLearningPreview = defineAsyncComponent(
   () => import('@/components/knowledge/LockedLearningPreview.vue'),
 )
 const auth = useAuthStore()
+const route = useRoute()
 const router = useRouter()
 const workspace = useLearningWorkspaceStore()
 const {
@@ -248,10 +266,6 @@ function retryLearningAccess(): void {
   if (learningResourceError.value) window.location.reload()
   else void refreshLearningAccess()
 }
-// 考纲失败与会员门槛分开呈现，避免读取失败时误导用户购买。
-function retrySyllabus(): void {
-  void workspace.loadSyllabus(true).catch(() => undefined)
-}
 // 图示按需加载失败同样回到学习资源恢复入口。
 onErrorCaptured((error) => {
   if (
@@ -305,6 +319,10 @@ onBeforeUnmount(() => {
 
 // 学习购买固定进入学习年卡，练习套餐由题库页单独管理。
 function openLearningPayment(): void {
+  if (!auth.isLoggedIn) {
+    void router.push(createLoginRequiredRouteLocation(route.fullPath))
+    return
+  }
   paymentExamType.value = activeExamType.value
   paymentVisible.value = true
 }
@@ -347,7 +365,10 @@ const availableLearningChapters = computed(() => {
     }
   }
   visit(selectedNode.value?.children || [])
-  return chapters
+  return chapters.map((chapter) => ({
+    ...chapter,
+    progress: workspace.completionState(chapter.code),
+  }))
 })
 // 学完进入同一考点的练习设置；这里只导航，不创建答卷。
 function openPracticeMode(): void {
@@ -361,17 +382,14 @@ function openPracticeMode(): void {
 <style scoped>
 .knowledge-learning {
   min-width: 0;
-  min-height: calc(100vh - var(--nav-height));
-  padding-bottom: 40px;
   color: var(--color-ink);
   --el-color-primary: var(--color-learning-blue);
   scroll-margin-top: calc(var(--nav-height) + 20px);
 }
-/* 保留原学习子页签的字号和间距，不再依赖外层隐藏页签的样式穿透。 */
 .knowledge-learning :deep(.knowledge-tabs .el-tabs__item) {
-  height: 54px;
-  padding: 0 24px;
-  font-size: 18px;
+  height: 46px;
+  padding: 0 18px;
+  font-size: 15px;
   font-weight: 600;
 }
 .qb-completion-notice {
@@ -524,12 +542,17 @@ function openPracticeMode(): void {
   }
 }
 .qb-learning-index {
-  padding: 0 0 24px;
+  padding-top: 4px;
 }
 .qb-learning-index h3 {
-  margin: 0 0 10px;
+  margin: 0 0 12px;
   font-size: 16px;
   font-weight: 600;
+}
+.qb-learning-index h3 small {
+  color: var(--color-ink-muted);
+  margin-left: 6px;
+  font-weight: 400;
 }
 .qb-learning-index p {
   color: var(--color-ink-muted);
@@ -538,18 +561,17 @@ function openPracticeMode(): void {
 .qb-chapter-list {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 24px;
-  border-top: 1px solid var(--color-line);
+  gap: 0 26px;
 }
 .qb-chapter-list button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
   min-width: 0;
-  padding: 12px 10px;
+  padding: 18px 6px;
   border: 0;
-  border-bottom: 1px solid var(--color-line);
+  border-top: 1px solid var(--color-line);
   background: none;
   color: var(--color-ink);
   text-align: left;
@@ -561,15 +583,23 @@ function openPracticeMode(): void {
   background: var(--color-learning-blue-soft);
 }
 .qb-chapter-list__number {
-  align-self: flex-start;
-  padding-top: 2px;
-  color: var(--color-ink-muted);
-  font-size: 12px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 38px;
+  border-radius: 3px 8px 8px 3px;
+  border-left: 3px solid #b6cbff;
+  background: var(--color-learning-blue-soft);
+  color: var(--color-learning-blue);
+  font-size: 14px;
+  font-weight: 600;
   font-variant-numeric: tabular-nums;
 }
 .qb-chapter-list__name {
   flex: 1;
   min-width: 0;
+  font-size: 15px;
   font-weight: 600;
   overflow-wrap: anywhere;
 }
@@ -584,9 +614,35 @@ function openPracticeMode(): void {
   width: 16px;
   height: 16px;
   flex-shrink: 0;
+  color: var(--color-ink-muted);
+}
+.qb-chapter-progress {
+  flex: none;
+  min-width: 78px;
+  color: var(--color-ink-muted);
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+}
+.qb-chapter-progress.is-complete {
+  color: #976002;
+}
+.qb-chapter-progress :deep(.el-progress) {
+  margin-top: 5px;
 }
 .qb-chapter-list button:focus-visible {
   outline: 2px solid var(--color-learning-blue);
   outline-offset: 3px;
+}
+@media (max-width: 860px) {
+  .qb-chapter-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .qb-chapter-list button {
+    padding-inline: 0;
+  }
+  .knowledge-learning :deep(.knowledge-tabs .el-tabs__item) {
+    font-size: 14px;
+    padding-inline: 10px;
+  }
 }
 </style>

@@ -10,7 +10,7 @@ import AppButton from '@/components/AppButton.vue'
 import type { ActiveExamType } from '@/stores/auth'
 
 const emit = defineEmits<{
-  register: [path: string]
+  navigate: [path: string]
   payment: [plan: AnnualPlan, exam: ActiveExamType]
 }>()
 const exam = ref<ActiveExamType>('ESAT')
@@ -63,7 +63,7 @@ function showMembershipPlans() {
   <section class="closing-intro" aria-labelledby="closing-intro-title">
     <h2 id="closing-intro-title">{{ t('下一步，从看清自己开始。') }}</h2>
     <div>
-      <AppButton :icon="TopRight" icon-position="right" @click="emit('register', '/assessment')">{{
+      <AppButton :icon="TopRight" icon-position="right" @click="emit('navigate', '/assessment')">{{
         t('开始免费诊断')
       }}</AppButton
       ><AppButton

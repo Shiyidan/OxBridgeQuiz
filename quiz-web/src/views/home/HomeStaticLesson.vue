@@ -1,4 +1,4 @@
-<!-- 首页各科静态讲义：用学科图解和完整推理链展示课程深度，不包含参数或作答控件。 -->
+<!-- 学习平台各科图解讲义：把题目条件、推理和解法适用范围放在一起。 -->
 <script setup lang="ts">
 import { t } from '@/locales'
 
@@ -413,6 +413,36 @@ svg .muted {
   .given,
   .caption {
     font-size: 12px;
+  }
+}
+@media (max-width: 760px) {
+  .lesson-spread {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .reasoning-column {
+    padding: 16px 0 0;
+    border-left: 0;
+    border-top: 1px solid #e5edf4;
+  }
+  svg {
+    height: auto;
+    max-height: 280px;
+    margin-block: 14px;
+  }
+  h3 {
+    font-size: 19px;
+  }
+  .given,
+  .caption,
+  .reasoning-step {
+    font-size: 14px;
+  }
+  .reasoning-step > :deep(.knowledge-text),
+  .conclusion {
+    overflow-x: auto;
+  }
+  .reasoning-step {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 </style>

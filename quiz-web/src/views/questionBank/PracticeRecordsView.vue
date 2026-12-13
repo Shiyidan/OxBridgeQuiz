@@ -1,12 +1,11 @@
 <!-- 练习记录页：集中展示试题库产生的临时练习与进行中答卷。 -->
 <template>
   <div class="practice-records">
-    <main class="records-container">
+    <section aria-labelledby="practice-records-title">
       <header class="records-header">
         <div>
-          <span class="records-eyebrow">Practice Records</span>
-          <h1>练习记录</h1>
-          <p>存放从试题库直接开始、且未保存为练习册的临时练习。</p>
+          <h2 id="practice-records-title">练习记录</h2>
+          <p>这里记录从题库直接开始的练习。练习册的成绩请在「我的练习册」中查看。</p>
         </div>
         <AppButton type="text" :icon="Back" @click="handleBackToQuestionBank">
           <span>{{ auth.activeExamType === 'ESAT' ? '返回学习总览' : '返回题库练习' }}</span>
@@ -27,7 +26,13 @@
         <AppButton @click="continuePractice">继续练习</AppButton>
       </section>
 
-      <section v-if="loading" class="records-state">正在加载练习记录...</section>
+      <section v-if="!auth.isLoggedIn" class="records-state records-state--empty">
+        <Clock aria-hidden="true" />
+        <strong>登录后查看练习记录</strong>
+        <p>每次交卷后，可以在这里回顾成绩、用时和逐题解析。</p>
+        <AppButton @click="router.push(createAuthRouteLocation('login', route.fullPath))">登录查看</AppButton>
+      </section>
+      <section v-else-if="loading" class="records-state">正在加载练习记录...</section>
       <section v-else-if="loadError" class="records-state records-state--error">
         <p>{{ loadError }}</p>
         <AppButton type="secondary" size="small" @click="loadRecords">重新加载</AppButton>
@@ -101,11 +106,12 @@
         />
       </section>
       <section v-else class="records-state records-state--empty">
+        <Clock aria-hidden="true" />
         <strong>暂无临时练习记录</strong>
-        <p>从试题库选择考点和难度开始练习，交卷后会保存在这里。</p>
-        <AppButton @click="handleBackToQuestionBank"> 前往试题库 </AppButton>
+        <p>从题库选择考点和难度，交卷后就能在这里回顾成绩和解析。</p>
+        <AppButton @click="openPractice">前往题库练习</AppButton>
       </section>
-    </main>
+    </section>
     <AnalysisMembershipDialog
       v-model="analysisMembershipOpen"
       :exam-type="analysisExamType"
@@ -116,7 +122,7 @@
 
 <script setup lang="ts">
 import AppButton from '@/components/AppButton.vue'
-import { Back, Right } from '@element-plus/icons-vue'
+import { Back, Clock, Right } from '@element-plus/icons-vue'
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import AppPagination from '@/components/AppPagination.vue'
@@ -130,6 +136,7 @@ import {
   type TemporaryPracticeHistoryRecord,
 } from '@/api/practiceNotebook'
 import { getApiErrorMessage } from '@/utils/request'
+import { createAuthRouteLocation } from '@/utils/authRedirect'
 
 const router = useRouter()
 const route = useRoute()
@@ -319,19 +326,25 @@ function handleBackToQuestionBank(): void {
   void router.push('/question-bank')
 }
 
+// 从空记录开始第一次练习时直接显示难度选择，不绕回 ESAT 图谱。
+function openPractice(): void {
+  void router.push({ path: '/question-bank', query: { mode: 'practice' } })
+}
+
 // 顶部考试类型切换后从第一页读取对应记录，避免混入上一考试的数据。
 watch(activeExamType, () => {
   analysisMembershipOpen.value = false
   pendingAnalysisId.value = null
-  if (!initialized) return
+  if (!initialized || !auth.isLoggedIn) return
   page.value = 1
   records.value = []
   activePractice.value = null
   void loadRecords()
 })
 
-// 登录守卫确保用户身份存在，再初始化会员考试偏好与记录列表。
+// 游客可查看记录页说明，个人答卷只在登录后读取。
 onMounted(async () => {
+  if (!auth.isLoggedIn) return
   try {
     await auth.ensureMemberContext()
   } catch {
@@ -343,62 +356,31 @@ onMounted(async () => {
 </script>
 
 <style scoped>
-.practice-records .records-container {
-  width: 100%;
-  padding: 0 0 48px;
-}
 .practice-records {
-  min-height: calc(100vh - var(--nav-height));
-  background: linear-gradient(180deg, rgb(255 255 255 / 52%) 0, transparent 220px), var(--color-bg);
   color: var(--color-ink);
-}
-
-.records-container {
-  width: var(--fluid-shell-width);
-  margin: 0 auto;
-  padding: 44px 0 96px;
 }
 
 .records-header {
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: space-between;
   gap: 24px;
-  margin-bottom: 30px;
+  margin-bottom: 24px;
 }
 
-.records-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  margin-bottom: 12px;
-  color: var(--color-ink-muted);
-  font-size: var(--text-xs);
-  font-weight: var(--weight-semi);
-  letter-spacing: var(--tracking-wide);
-  text-transform: uppercase;
-}
-
-.records-eyebrow::before {
-  width: 24px;
-  height: 1px;
-  background: var(--color-ink);
-  content: '';
-}
-
-.records-header h1 {
+.records-header h2 {
   margin: 0;
-  font-size: var(--text-4xl);
+  font-size: 24px;
   font-weight: var(--weight-bold);
-  letter-spacing: var(--tracking-tight);
-  line-height: var(--leading-tight);
+  line-height: 1.4;
 }
 
 .records-header p {
   max-width: 680px;
-  margin: 12px 0 0;
-  color: var(--color-ink-soft);
-  line-height: var(--leading-relaxed);
+  margin: 6px 0 0;
+  color: var(--color-ink-muted);
+  font-size: var(--text-sm);
+  line-height: 1.5;
 }
 
 .active-record {
@@ -438,17 +420,16 @@ onMounted(async () => {
 }
 
 .records-state {
-  min-height: 220px;
-  padding: 40px;
+  min-height: 260px;
+  padding: 24px;
   display: flex;
   align-items: center;
   justify-content: center;
   flex-direction: column;
   gap: 12px;
-  border: 1px solid var(--color-line);
-  border-radius: var(--radius-lg);
+  border-top: 1px solid var(--color-line);
+  font-size: 14px;
   background: var(--color-surface);
-  box-shadow: var(--shadow-sm);
   color: var(--color-ink-muted);
   text-align: center;
 }
@@ -463,7 +444,12 @@ onMounted(async () => {
 
 .records-state--empty strong {
   color: var(--color-ink);
-  font-size: var(--text-lg);
+  font-size: 17px;
+}
+.records-state--empty svg {
+  width: 36px;
+  height: 36px;
+  color: var(--color-learning-blue);
 }
 
 .records-list {
@@ -471,7 +457,6 @@ onMounted(async () => {
   border: 1px solid var(--color-line);
   border-radius: var(--radius-lg);
   background: var(--color-surface);
-  box-shadow: var(--shadow-md);
 }
 
 .records-list__toolbar {
@@ -513,17 +498,15 @@ onMounted(async () => {
 .records-list__header,
 .record-row {
   display: grid;
-  grid-template-columns:
-    minmax(240px, 2fr) minmax(190px, 1.35fr) 88px 100px 90px minmax(150px, 1.1fr)
-    108px;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1.35fr) 80px 90px 86px minmax(145px, 1.1fr) 108px;
   align-items: center;
-  gap: 18px;
-  padding: 0 24px 0 14px;
+  gap: 12px;
+  padding: 0 18px;
   text-align: center;
 }
 
 .records-list__header {
-  min-height: 50px;
+  min-height: 46px;
   border-bottom: 1px solid var(--color-line);
   background: var(--color-surface-alt);
   color: var(--color-ink-muted);
@@ -576,6 +559,7 @@ onMounted(async () => {
 
 .record-row__scope strong,
 .record-row__scope small {
+  max-width: 100%;
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
@@ -658,10 +642,6 @@ onMounted(async () => {
 }
 
 @media (max-width: 900px) {
-  .records-container {
-    padding: 28px 0 64px;
-  }
-
   .records-header {
     align-items: flex-start;
     flex-direction: column;
@@ -730,6 +710,11 @@ onMounted(async () => {
     gap: 7px;
     padding-bottom: 4px;
   }
+  .record-row__scope strong,
+  .record-row__scope small {
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
 
   .record-row__settings {
     padding-bottom: 4px;
@@ -779,14 +764,6 @@ onMounted(async () => {
 }
 
 @media (max-width: 560px) {
-  .records-header h1 {
-    font-size: var(--text-3xl);
-  }
-
-  .records-header p {
-    font-size: var(--text-sm);
-  }
-
   .records-list__total {
     padding: 4px 8px;
   }

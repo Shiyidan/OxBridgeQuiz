@@ -4,14 +4,14 @@
     <div ref="host" class="graph-canvas" role="img" :aria-label="description" />
     <footer v-if="!embedded" class="graph-toolbar">
       <slot />
-      <div class="graph-zoom-controls" role="group" aria-label="图谱缩放">
+      <div class="graph-zoom-controls" role="group" :aria-label="t('图谱缩放')">
         <AppButton
           type="text"
           size="small"
           :icon="Minus"
           icon-only
           :disabled="cameraZoom <= 0.65"
-          aria-label="缩小图谱"
+          :aria-label="t('缩小图谱')"
           @click="zoomBy(1 / 1.25)"
         />
         <span>{{ Math.round(cameraZoom * 100) }}%</span>
@@ -21,7 +21,7 @@
           :icon="Plus"
           icon-only
           :disabled="cameraZoom >= 4"
-          aria-label="放大图谱"
+          :aria-label="t('放大图谱')"
           @click="zoomBy(1.25)"
         />
         <AppButton
@@ -29,8 +29,8 @@
           size="small"
           :icon="RefreshRight"
           icon-only
-          aria-label="重置图谱视图"
-          title="重置图谱视图"
+          :aria-label="t('重置图谱视图')"
+          :title="t('重置图谱视图')"
           @click="resetView"
         />
       </div>
@@ -39,6 +39,7 @@
 </template>
 
 <script setup lang="ts">
+import { t } from '@/locales'
 import { onActivated, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { graphic, init, use, type EChartsCoreOption, type EChartsType } from 'echarts/core'
 import { GraphChart } from 'echarts/charts'

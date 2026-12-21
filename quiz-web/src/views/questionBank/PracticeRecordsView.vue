@@ -4,54 +4,51 @@
     <section aria-labelledby="practice-records-title">
       <header class="records-header">
         <div>
-          <h2 id="practice-records-title">练习记录</h2>
-          <p>这里记录从题库直接开始的练习。练习册的成绩请在「我的练习册」中查看。</p>
+          <h2 id="practice-records-title">{{ t('练习记录') }}</h2>
+          <p>{{ t('这里记录从题库直接开始的练习。练习册的成绩请在「我的练习册」中查看。') }}</p>
         </div>
         <AppButton type="text" :icon="Back" @click="handleBackToQuestionBank">
-          <span>{{ auth.activeExamType === 'ESAT' ? '返回学习总览' : '返回题库练习' }}</span>
+          <span>{{ t(auth.activeExamType === 'ESAT' ? '返回学习总览' : '返回题库练习') }}</span>
         </AppButton>
       </header>
 
-      <section v-if="activeTemporaryPractice" class="active-record" aria-label="进行中练习">
+      <section v-if="activeTemporaryPractice" class="active-record" :aria-label="t('进行中练习')">
         <div>
-          <span class="active-record__status">进行中</span>
-          <strong>{{ activeTemporaryPractice.examType }} 临时练习</strong>
+          <span class="active-record__status">{{ t('进行中') }}</span>
+          <strong>{{ t('{p0} 临时练习', { p0: activeTemporaryPractice.examType }) }}</strong>
           <small>
-            已答 {{ activeTemporaryPractice.answeredCount }}/{{
-              activeTemporaryPractice.totalQuestions
-            }}
-            题 · 开始于 {{ formatDateTime(activeTemporaryPractice.startedAt) }}
+            {{ t('已答 {p0}/{p1} 题 · 开始于 {p2}', { p0: activeTemporaryPractice.answeredCount, p1: activeTemporaryPractice.totalQuestions, p2: formatDateTime(activeTemporaryPractice.startedAt) }) }}
           </small>
         </div>
-        <AppButton @click="continuePractice">继续练习</AppButton>
+        <AppButton @click="continuePractice">{{ t('继续练习') }}</AppButton>
       </section>
 
       <section v-if="!auth.isLoggedIn" class="records-state records-state--empty">
         <Clock aria-hidden="true" />
-        <strong>登录后查看练习记录</strong>
-        <p>每次交卷后，可以在这里回顾成绩、用时和逐题解析。</p>
-        <AppButton @click="router.push(createAuthRouteLocation('login', route.fullPath))">登录查看</AppButton>
+        <strong>{{ t('登录后查看练习记录') }}</strong>
+        <p>{{ t('每次交卷后，可以在这里回顾成绩、用时和逐题解析。') }}</p>
+        <AppButton @click="router.push(createAuthRouteLocation('login', route.fullPath))">{{ t('登录查看') }}</AppButton>
       </section>
-      <section v-else-if="loading" class="records-state">正在加载练习记录...</section>
+      <section v-else-if="loading" class="records-state">{{ t('正在加载练习记录...') }}</section>
       <section v-else-if="loadError" class="records-state records-state--error">
-        <p>{{ loadError }}</p>
-        <AppButton type="secondary" size="small" @click="loadRecords">重新加载</AppButton>
+        <p>{{ translateInterfaceError(loadError) }}</p>
+        <AppButton type="secondary" size="small" @click="loadRecords">{{ t('重新加载') }}</AppButton>
       </section>
-      <section v-else-if="records.length" class="records-list" aria-label="已完成练习记录">
+      <section v-else-if="records.length" class="records-list" :aria-label="t('已完成练习记录')">
         <div class="records-list__toolbar">
           <div>
-            <strong>已完成练习</strong>
-            <span>回顾每次作答表现与题目解析</span>
+            <strong>{{ t('已完成练习') }}</strong>
+            <span>{{ t('回顾每次作答表现与题目解析') }}</span>
           </div>
-          <span class="records-list__total">共 {{ total }} 条记录</span>
+          <span class="records-list__total">{{ t('共 {p0} 条记录', { p0: total }) }}</span>
         </div>
         <div class="records-list__header" aria-hidden="true">
-          <span>练习内容</span>
-          <span>练习设置</span>
-          <span>成绩</span>
-          <span>正确率</span>
-          <span>用时</span>
-          <span>交卷时间</span>
+          <span>{{ t('练习内容') }}</span>
+          <span>{{ t('练习设置') }}</span>
+          <span>{{ t('成绩') }}</span>
+          <span>{{ t('正确率') }}</span>
+          <span>{{ t('用时') }}</span>
+          <span>{{ t('交卷时间') }}</span>
           <span></span>
         </div>
         <article v-for="record in records" :key="record.id" class="record-row">
@@ -60,28 +57,28 @@
             <small :title="formatScopePath(record)">{{ formatScopePath(record) }}</small>
           </div>
           <div class="record-row__settings">
-            <span class="record-tag">专项练习</span>
+            <span class="record-tag">{{ t('专项练习') }}</span>
             <span v-if="record.snapshot.difficulty" class="record-tag">
               {{ formatDifficulty(record.snapshot.difficulty) }}
             </span>
-            <span class="record-tag">{{ record.totalQuestions }}题</span>
+            <span class="record-tag">{{ t('{p0}题', { p0: record.totalQuestions }) }}</span>
             <small v-if="formatPlannedCount(record)">{{ formatPlannedCount(record) }}</small>
           </div>
-          <strong class="record-row__score" data-label="成绩">
+          <strong class="record-row__score" :data-label="t('成绩')">
             {{ record.correctCount }} / {{ record.totalQuestions }}
           </strong>
           <div
             class="record-row__accuracy"
-            data-label="正确率"
+            :data-label="t('正确率')"
             :data-level="masteryLevel(record.accuracy)"
           >
             <strong>{{ record.accuracy }}%</strong>
             <small>{{ masteryLabel(record.accuracy) }}</small>
           </div>
-          <span class="record-row__duration" data-label="用时">
+          <span class="record-row__duration" :data-label="t('用时')">
             {{ formatDuration(record.durationSeconds) }}
           </span>
-          <span class="record-row__submitted" data-label="交卷时间">
+          <span class="record-row__submitted" :data-label="t('交卷时间')">
             {{ formatDateTime(record.submittedAt) }}
           </span>
           <AppButton
@@ -92,7 +89,7 @@
             class="record-row__detail"
             :disabled="analysisChecking"
             @click="openRecord(record.id)"
-            >查看解析</AppButton
+            >{{ t('查看解析') }}</AppButton
           >
         </article>
         <AppPagination
@@ -107,9 +104,9 @@
       </section>
       <section v-else class="records-state records-state--empty">
         <Clock aria-hidden="true" />
-        <strong>暂无临时练习记录</strong>
-        <p>从题库选择考点和难度，交卷后就能在这里回顾成绩和解析。</p>
-        <AppButton @click="openPractice">前往题库练习</AppButton>
+        <strong>{{ t('暂无临时练习记录') }}</strong>
+        <p>{{ t('从题库选择考点和难度，交卷后就能在这里回顾成绩和解析。') }}</p>
+        <AppButton @click="openPractice">{{ t('前往题库练习') }}</AppButton>
       </section>
     </section>
     <AnalysisMembershipDialog
@@ -121,6 +118,8 @@
 </template>
 
 <script setup lang="ts">
+import { i18n, t, translateInterfaceError } from '@/locales'
+import { syllabusDisplayLabel } from '@/utils/syllabusDisplay'
 import AppButton from '@/components/AppButton.vue'
 import { Back, Clock, Right } from '@element-plus/icons-vue'
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
@@ -260,12 +259,12 @@ async function resumeAnalysis(): Promise<void> {
 
 // 练习内容使用提交时快照中的最深考纲节点，不再降级展示缺失范围的旧记录。
 function formatScopeTitle(record: TemporaryPracticeHistoryRecord): string {
-  return record.snapshot.knowledgePoint.label
+  return syllabusDisplayLabel(record.snapshot.knowledgePoint.label)
 }
 
 // 路径只展示标题之前的层级，避免主标题和辅助路径重复。
 function formatScopePath(record: TemporaryPracticeHistoryRecord): string {
-  const parentLabels = record.snapshot.knowledgePoint.path.slice(0, -1).map((node) => node.label)
+  const parentLabels = record.snapshot.knowledgePoint.path.slice(0, -1).map((node) => syllabusDisplayLabel(node.label))
   return parentLabels.length ? `${record.examType} · ${parentLabels.join(' / ')}` : record.examType
 }
 
@@ -276,14 +275,14 @@ function formatDifficulty(value: TemporaryPracticeHistoryRecord['snapshot']['dif
     medium: '中等',
     hard: '困难',
   }
-  return labels[value]
+  return t(labels[value])
 }
 
 // 额度缩量时同时展示原计划题量和实际题量，题量相同时不重复提示。
 function formatPlannedCount(record: TemporaryPracticeHistoryRecord): string {
   const planned = record.snapshot.plannedQuestionCount
   if (planned === record.totalQuestions) return ''
-  return `原计划${planned}题`
+  return t('原计划{p0}题', { p0: planned })
 }
 
 // 正确率映射为三档掌握状态，颜色只作为文案之外的辅助提示。
@@ -295,7 +294,7 @@ function masteryLevel(accuracy: number): 'good' | 'focus' | 'review' {
 // 掌握状态文案帮助学生快速判断下一步复习优先级。
 function masteryLabel(accuracy: number): string {
   const labels = { good: '掌握良好', focus: '继续巩固', review: '建议复习' }
-  return labels[masteryLevel(accuracy)]
+  return t(labels[masteryLevel(accuracy)])
 }
 
 // 时间使用本地化展示；无效或缺失值不伪造成当前时间。
@@ -303,7 +302,7 @@ function formatDateTime(value: string | null): string {
   if (!value) return '—'
   const date = new Date(value)
   if (Number.isNaN(date.getTime())) return '—'
-  return new Intl.DateTimeFormat('zh-CN', {
+  return new Intl.DateTimeFormat(i18n.global.locale.value === 'en' ? 'en-GB' : 'zh-CN', {
     year: 'numeric',
     month: '2-digit',
     day: '2-digit',
@@ -318,7 +317,7 @@ function formatDuration(seconds: number): string {
   const safeSeconds = Math.max(0, Math.round(seconds || 0))
   const minutes = Math.floor(safeSeconds / 60)
   const rest = safeSeconds % 60
-  return minutes ? `${minutes}分${rest}秒` : `${rest}秒`
+  return t(minutes ? `${minutes}分${rest}秒` : `${rest}秒`)
 }
 
 // 返回同一工作区的试题库首页。

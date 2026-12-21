@@ -81,25 +81,51 @@ p { margin: 7px 0 0; font-size: 14px; line-height: 1.85; color: var(--color-ink-
 .method-section { padding: 24px 0; border-bottom: 1px solid var(--color-line); }
 .section-heading { display: flex; align-items: baseline; gap: 10px; margin-bottom: 16px; }
 .section-heading h5, .method-checks h5 { margin: 0; font-size: 18px; line-height: 1.5; font-weight: 700; color: #142033; }
-.illustrated { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(340px, .8fr); align-items: start; gap: 24px; }
-/* 图框按内容自然增高；不再把 SVG 挤进左栏文字留下的高度，避免按钮越多图形越小。 */
-.illustrated > figure {
-  min-height: 0;
-  padding: 14px 16px;
+.illustrated {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 36%);
+  align-items: start;
+  gap: 22px;
 }
-.illustrated > .method-list { align-self: start; }
-.illustrated > figure > :deep(svg) {
+.illustrated > figure {
+  min-width: 0;
+  margin: 0;
+  padding: 10px 0 10px 16px;
+  background: transparent;
+  border: 0;
+  border-left: 1px solid #dce6f5;
+  border-radius: 0;
+}
+.illustrated > figure :deep(svg[role="img"]) {
   display: block;
   width: 100%;
-  max-width: 360px;
-  max-height: none;
+  max-width: 264px;
   height: auto;
-  margin: 10px auto;
+  margin: 6px auto;
 }
-.illustrated > figure :deep(p) { margin-top: 0; }
-/* 按正文实际宽度切换，左侧考纲展开后也不会把图文两栏继续压窄。 */
-@container (max-width: 880px) {
-  .illustrated { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+.illustrated > figure :deep(p) {
+  margin: 0;
+  padding-top: 6px;
+  line-height: 1.65;
+}
+/* 中等宽度下，图与题设并排，窄屏再按阅读顺序纵排。 */
+@container (max-width: 759px) {
+  .illustrated { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .illustrated > figure { padding: 12px 0 0; border: 0; border-top: 1px solid #dce6f5; }
+}
+@container (min-width: 520px) and (max-width: 759px) {
+  .illustrated > figure {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 43%;
+    align-content: center;
+    column-gap: 14px;
+  }
+  .illustrated > figure :deep(svg[role="img"]) {
+    grid-area: 1 / 2 / 4 / 3;
+    align-self: center;
+    margin-block: 0;
+  }
+  .illustrated > figure :deep(p) { border: 0; }
 }
 .method-list { display: grid; gap: 18px; min-width: 0; }
 /* 简短定义按实际条目排布，避免两条内容仍预留第三列空位。 */
@@ -111,9 +137,8 @@ h6 { margin: 0; color: var(--color-ink); font-size: 15px; line-height: 1.6; font
 .method-checks { margin-top: 24px; padding: 18px; border-radius: 8px; background: #f2f8f7; }
 .method-checks ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 28px; padding-left: 20px; margin: 14px 0 0; font-size: 14px; line-height: 1.8; }
 .method-checks li::marker { color: #11786f; }
-@media (max-width: 1000px) {
-  .illustrated, .method-list--columns { grid-template-columns: minmax(0, 1fr); }
-  .illustrated { gap: 16px; }
+@container (max-width: 759px) {
+  .method-list--columns { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 600px) {
   .method-checks ul { grid-template-columns: minmax(0, 1fr); }

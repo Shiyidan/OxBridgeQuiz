@@ -1,4 +1,5 @@
 // 学习平台共享上下文：考纲选择、账号进度及相关练习册供总览和任务页面共同使用。
+import { t, translateInterfaceError } from '@/locales'
 import { computed, ref, watch } from 'vue'
 import { defineStore } from 'pinia'
 import { ElMessage } from 'element-plus'
@@ -219,11 +220,11 @@ export const useLearningWorkspaceStore = defineStore('learning-workspace', () =>
       const result = await setLearningCompletion(auth.activeExamType, code, completed)
       if (epoch !== personalEpoch) return
       completedCodes.value = result.items.map((item) => item.code)
-      ElMessage.success(completed ? '已点亮，学习进度已保存' : '已取消点亮')
+      ElMessage.success(t(completed ? '已点亮，学习进度已保存' : '已取消点亮'))
     } catch (error) {
       if (epoch !== personalEpoch) return
       if (hasApiErrorCode(error, 'LEARNING_MEMBERSHIP_REQUIRED')) memberAllowed.value = false
-      else ElMessage.error(getApiErrorMessage(error, '保存失败，请重试'))
+      else ElMessage.error(translateInterfaceError(getApiErrorMessage(error, '保存失败，请重试')))
     } finally {
       if (epoch === personalEpoch) completionSavingCode.value = ''
     }

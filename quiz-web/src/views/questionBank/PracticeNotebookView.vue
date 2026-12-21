@@ -14,58 +14,55 @@
     <section v-else class="notebook-container" aria-labelledby="practice-notebook-title">
       <header class="notebook-header">
         <div>
-          <h2 id="practice-notebook-title">我的练习册</h2>
-          <p>按常用规则组卷，展开练习册查看历次成绩。</p>
+          <h2 id="practice-notebook-title">{{ t('我的练习册') }}</h2>
+          <p>{{ t('按常用规则组卷，展开练习册查看历次成绩。') }}</p>
         </div>
-        <AppButton :icon="Plus" @click="handleCreateNotebook">新建练习册</AppButton>
+        <AppButton :icon="Plus" @click="handleCreateNotebook">{{ t('新建练习册') }}</AppButton>
       </header>
       <div v-if="relatedCode" class="notebook-scope" role="status">
-        <span>当前筛选：{{ relatedLabel }}相关练习册</span
-        ><AppButton type="text" size="small" @click="clearRelatedScope">查看全部练习册</AppButton>
+        <span>{{ t('当前筛选：{p0}相关练习册', { p0: relatedLabel }) }}</span
+        ><AppButton type="text" size="small" @click="clearRelatedScope">{{ t('查看全部练习册') }}</AppButton>
       </div>
       <section v-if="unlistedActivePractice" class="notebook-active-other">
         <div>
-          <strong>你有一份 {{ unlistedActivePractice.examType }} 练习尚未交卷</strong>
+          <strong>{{ t('你有一份 {p0} 练习尚未交卷', { p0: unlistedActivePractice.examType }) }}</strong>
           <span
-            >已答 {{ unlistedActivePractice.answeredCount }}/{{
-              unlistedActivePractice.totalQuestions
-            }}
-            题</span
+            >{{ t('已答 {p0}/{p1} 题', { p0: unlistedActivePractice.answeredCount, p1: unlistedActivePractice.totalQuestions }) }}</span
           >
         </div>
         <AppButton @click="continuePractice(unlistedActivePractice.examRecordId)">
-          继续练习
+          {{ t('继续练习') }}
         </AppButton>
       </section>
 
       <section v-if="!auth.isLoggedIn" class="notebook-state notebook-empty">
         <Notebook aria-hidden="true" />
-        <strong>登录后查看我的练习册</strong>
-        <p>保存常练的考点、题量和难度，下次就能直接开始练习。</p>
-        <AppButton @click="router.push(createAuthRouteLocation('login', route.fullPath))">登录查看</AppButton>
+        <strong>{{ t('登录后查看我的练习册') }}</strong>
+        <p>{{ t('保存常练的考点、题量和难度，下次就能直接开始练习。') }}</p>
+        <AppButton @click="router.push(createAuthRouteLocation('login', route.fullPath))">{{ t('登录查看') }}</AppButton>
       </section>
-      <section v-else-if="listLoading" class="notebook-state">正在加载练习册...</section>
+      <section v-else-if="listLoading" class="notebook-state">{{ t('正在加载练习册...') }}</section>
       <section v-else-if="listError" class="notebook-state notebook-state--error">
-        <p>{{ listError }}</p>
-        <AppButton type="secondary" size="small" @click="loadNotebookList">重新加载</AppButton>
+        <p>{{ translateInterfaceError(listError) }}</p>
+        <AppButton type="secondary" size="small" @click="loadNotebookList">{{ t('重新加载') }}</AppButton>
       </section>
       <section v-else-if="!displayRows.length" class="notebook-state notebook-empty">
         <Notebook aria-hidden="true" />
-        <strong>{{ relatedCode ? '暂无相关练习册' : '还没有练习册' }}</strong>
+        <strong>{{ t(relatedCode ? '暂无相关练习册' : '还没有练习册') }}</strong>
         <p>
           {{
-            relatedCode
+            t(relatedCode
               ? '新建练习册时会带入当前考点。'
-              : '选好考点、题量和难度，下次就能直接开始练习。'
+              : '选好考点、题量和难度，下次就能直接开始练习。')
           }}
         </p>
       </section>
-      <section v-else class="notebook-list" aria-label="练习册列表">
+      <section v-else class="notebook-list" :aria-label="t('练习册列表')">
         <div class="notebook-list__header" aria-hidden="true">
-          <span>练习册</span>
-          <span>当前设置</span>
-          <span>最近一次</span>
-          <span>累计</span>
+          <span>{{ t('练习册') }}</span>
+          <span>{{ t('当前设置') }}</span>
+          <span>{{ t('最近一次') }}</span>
+          <span>{{ t('累计') }}</span>
           <span></span>
         </div>
         <template v-for="row in displayRows" :key="row.id">
@@ -86,7 +83,7 @@
               <h2 :title="row.title">{{ row.title }}</h2>
               <p>{{ row.scope }}</p>
               <span class="notebook-row__expand">
-                {{ expandedRowId === row.id ? '收起历史' : '展开历史' }}
+                {{ t(expandedRowId === row.id ? '收起历史' : '展开历史') }}
                 <span aria-hidden="true">{{ expandedRowId === row.id ? '↑' : '↓' }}</span>
               </span>
             </div>
@@ -96,22 +93,22 @@
             </div>
             <div class="notebook-row__metric">
               <strong>{{ row.latestScore }}</strong>
-              <small>{{ row.latestLabel }}</small>
+              <small>{{ t(row.latestLabel) }}</small>
             </div>
             <div class="notebook-row__metric">
-              <strong>{{ row.completedGroups }}组</strong>
-              <small>累计{{ row.completedQuestions }}题</small>
+              <strong>{{ t('{p0}组', { p0: row.completedGroups }) }}</strong>
+              <small>{{ t('累计{p0}题', { p0: row.completedQuestions }) }}</small>
             </div>
             <div class="notebook-row__actions" @click.stop @keydown.stop>
               <AppButton type="secondary" size="small" @click="handleEditNotebook(row.id)">
-                编辑
+                {{ t('编辑') }}
               </AppButton>
               <AppButton
                 size="small"
                 :loading="startingNotebookId === row.id"
                 @click="handlePrimaryAction(row)"
               >
-                {{ getPrimaryActionLabel(row) }}
+                {{ t(getPrimaryActionLabel(row)) }}
               </AppButton>
             </div>
           </article>
@@ -120,34 +117,34 @@
             <section
               v-if="expandedRowId === row.id"
               class="notebook-history"
-              :aria-label="`${row.title}历史记录`"
+              :aria-label="t('{p0}历史记录', { p0: row.title })"
             >
               <div v-if="historyState(row.id).loading" class="history-state">
-                正在加载历史记录...
+                {{ t('正在加载历史记录...') }}
               </div>
               <div
                 v-else-if="historyState(row.id).error"
                 class="history-state history-state--error"
               >
-                <span>{{ historyState(row.id).error }}</span>
+                <span>{{ translateInterfaceError(historyState(row.id).error) }}</span>
                 <AppButton
                   type="link"
                   size="small"
                   @click="loadHistory(row, historyState(row.id).page)"
                 >
-                  重试
+                  {{ t('重试') }}
                 </AppButton>
               </div>
               <div v-else-if="!historyState(row.id).records.length" class="history-state">
-                暂无已交卷练习，完成第一组后会显示在这里。
+                {{ t('暂无已交卷练习，完成第一组后会显示在这里。') }}
               </div>
               <template v-else>
                 <div class="history-table">
                   <div class="history-table__header" aria-hidden="true">
-                    <span>交卷时间</span>
-                    <span>成绩</span>
-                    <span>正确率</span>
-                    <span>用时</span>
+                    <span>{{ t('交卷时间') }}</span>
+                    <span>{{ t('成绩') }}</span>
+                    <span>{{ t('正确率') }}</span>
+                    <span>{{ t('用时') }}</span>
                     <span></span>
                   </div>
                   <article
@@ -155,12 +152,12 @@
                     :key="record.id"
                     class="history-record"
                   >
-                    <span>{{ formatDateTime(record.submittedAt) }}</span>
-                    <strong>{{ record.correctCount }} / {{ record.totalQuestions }}</strong>
-                    <span>{{ record.accuracy }}%</span>
-                    <span>{{ formatDuration(record.durationSeconds) }}</span>
+                    <span :data-label="t('交卷时间')">{{ formatDateTime(record.submittedAt) }}</span>
+                    <strong :data-label="t('成绩')">{{ record.correctCount }} / {{ record.totalQuestions }}</strong>
+                    <span :data-label="t('正确率')">{{ record.accuracy }}%</span>
+                    <span :data-label="t('用时')">{{ formatDuration(record.durationSeconds) }}</span>
                     <AppButton type="link" size="small" @click="handleOpenHistory(record.id)"
-                      >查看详情</AppButton
+                      >{{ t('查看详情') }}</AppButton
                     >
                   </article>
                 </div>
@@ -183,7 +180,7 @@
     <DailyCardAccessDialog
       v-model="upgradeDialogVisible"
       :exam-type="paymentExamType"
-      upgrade-message="试题库为会员专享，开通当前考试类型的会员后即可不限题量练习。"
+      :upgrade-message="t('试题库为会员专享，开通当前考试类型的会员后即可不限题量练习。')"
       @activated="handleDailyCardActivated"
       @upgrade="handleOpenPayment"
       @cancel="handleCancelMembershipAccess"
@@ -204,6 +201,8 @@
 </template>
 
 <script setup lang="ts">
+import { i18n, t, translateInterfaceError } from '@/locales'
+import { syllabusDisplayLabel, syllabusTitle } from '@/utils/syllabusDisplay'
 import AnalysisMembershipDialog from '@/components/AnalysisMembershipDialog.vue'
 import { useAnalysisMembershipAccess } from '@/composables/useAnalysisMembershipAccess'
 import AppButton from '@/components/AppButton.vue'
@@ -350,11 +349,11 @@ const relatedCode = computed(() =>
 // 只有显式的相关入口启用过滤，不继承顶部科目选择造成隐形限制。
 const relatedLabel = computed(
   () =>
-    workspace.index.get(relatedCode.value)?.node.cn_label ||
-    notebooks.value
+    syllabusTitle(workspace.index.get(relatedCode.value)?.node) ||
+    syllabusDisplayLabel(notebooks.value
       .flatMap((book) => book.knowledgePoints)
       .find((item) => item.code === relatedCode.value)?.label ||
-    '所选知识点',
+    '所选知识点'),
 )
 // 章节相关入口按其全部小节匹配，单个知识点沿用原有筛选范围。
 const displayRows = computed<DisplayRow[]>(() =>
@@ -384,18 +383,22 @@ const unlistedActivePractice = computed(() => {
 
 // 练习册知识点快照用于稳定显示学科和规则摘要，不依赖考纲后续改名。
 function formatNotebookRow(notebook: PracticeNotebookSummary): DisplayRow {
-  const subjects = [...new Set(notebook.knowledgePoints.map((item) => item.subjectLabel))]
-  const knowledge = notebook.knowledgePoints.map((item) => item.label).join('、') || '已选知识点'
+  const subjects = [...new Set(notebook.knowledgePoints.map((item) => syllabusDisplayLabel(item.subjectLabel)))]
+  const knowledge = notebook.knowledgePoints.map((item) => syllabusDisplayLabel(item.label)).join(i18n.global.locale.value === 'en' ? ', ' : '、') || t('已选知识点')
   const duration =
-    notebook.durationMinutes === null ? '不限时' : `总时间${notebook.durationMinutes}分钟`
+    notebook.durationMinutes === null ? t('不限时') : t('总时间{p0}分钟', { p0: notebook.durationMinutes })
   return {
     id: notebook.id,
     examType: notebook.examType,
     questionCount: notebook.questionCount,
     title: notebook.name,
-    scope: `${notebook.examType} · ${subjects.join(' + ') || '综合知识点'}`,
+    scope: `${notebook.examType} · ${subjects.join(' + ') || t('综合知识点')}`,
     knowledge,
-    settings: `每次${notebook.questionCount}题 · ${DIFFICULTY_LABELS[notebook.difficultyMode] || notebook.difficultyMode} · ${duration}`,
+    settings: t('每次{p0}题 · {p1} · {p2}', {
+      p0: notebook.questionCount,
+      p1: t(DIFFICULTY_LABELS[notebook.difficultyMode] || notebook.difficultyMode),
+      p2: duration,
+    }),
     latestScore: notebook.latestRecord
       ? `${notebook.latestRecord.correctCount} / ${notebook.latestRecord.totalQuestions}`
       : '—',
@@ -524,7 +527,7 @@ async function handlePrimaryAction(row: DisplayRow): Promise<void> {
     return
   }
   if (activePractice.value) {
-    ElMessage.info(`已有一份 ${activePractice.value.examType} 练习尚未交卷，请先继续完成`)
+    ElMessage.info(t('已有一份 {p0} 练习尚未交卷，请先继续完成', { p0: activePractice.value.examType }))
     return
   }
 
@@ -561,14 +564,14 @@ async function handleDailyCardActivated(): Promise<void> {
   await loadNotebookList()
   if (request !== listContextVersion) return
   if (activePractice.value) {
-    ElMessage.info(`已有一份 ${activePractice.value.examType} 练习尚未交卷，请先继续完成`)
+    ElMessage.info(t('已有一份 {p0} 练习尚未交卷，请先继续完成', { p0: activePractice.value.examType }))
     return
   }
   const notebook = displayRows.value.find(
     (item) => item.id === pending.notebookId && item.examType === pending.examType,
   )
   if (!notebook) {
-    ElMessage.info('练习册状态已更新，请重新选择。')
+    ElMessage.info(t('练习册状态已更新，请重新选择。'))
     return
   }
   await startNotebookPractice(pending.notebookId)
@@ -648,7 +651,7 @@ function formatDateTime(value: string | null): string {
   if (!value) return '—'
   const date = new Date(value)
   if (Number.isNaN(date.getTime())) return '—'
-  return new Intl.DateTimeFormat('zh-CN', {
+  return new Intl.DateTimeFormat(i18n.global.locale.value === 'en' ? 'en-GB' : 'zh-CN', {
     year: 'numeric',
     month: '2-digit',
     day: '2-digit',
@@ -663,7 +666,7 @@ function formatDuration(seconds: number): string {
   const safeSeconds = Math.max(0, Math.round(seconds || 0))
   const minutes = Math.floor(safeSeconds / 60)
   const rest = safeSeconds % 60
-  return minutes ? `${minutes}分${rest}秒` : `${rest}秒`
+  return t(minutes ? `${minutes}分${rest}秒` : `${rest}秒`)
 }
 
 // 新建入口进入空白配置页。
@@ -677,7 +680,7 @@ function handleCreateNotebook(): void {
       ...(relatedCode.value
         ? {
             knowledgePointCodes: relatedCode.value,
-            name: relatedLabel.value + '专项练习',
+            name: t('{p0}专项练习', { p0: relatedLabel.value }),
           }
         : {}),
     },
@@ -1140,19 +1143,19 @@ onMounted(async () => {
   }
 
   .history-record > span:nth-child(1)::before {
-    content: '交卷时间';
+    content: attr(data-label);
   }
 
   .history-record > strong:nth-child(2)::before {
-    content: '成绩';
+    content: attr(data-label);
   }
 
   .history-record > span:nth-child(3)::before {
-    content: '正确率';
+    content: attr(data-label);
   }
 
   .history-record > span:nth-child(4)::before {
-    content: '用时';
+    content: attr(data-label);
   }
 
   .history-record button {

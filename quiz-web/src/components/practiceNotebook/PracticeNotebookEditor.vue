@@ -4,24 +4,24 @@
     <main class="notebook-create-container">
       <header class="create-page-header">
         <div>
-          <h1>{{ isEditing ? '编辑练习册' : '新建练习册' }}</h1>
+          <h1>{{ t(isEditing ? '编辑练习册' : '新建练习册') }}</h1>
           <p>
             {{
-              isEditing
+              t(isEditing
                 ? '修改只影响以后生成的练习，历史记录保持不变。'
-                : '选择知识点并设置每次练习的题量、难度和时间。'
+                : '选择知识点并设置每次练习的题量、难度和时间。')
             }}
           </p>
         </div>
         <AppButton type="text" size="small" :icon="Back" @click="handleCancel">
-          <span>{{ returnButtonLabel }}</span>
+          <span>{{ t(returnButtonLabel) }}</span>
         </AppButton>
       </header>
 
       <form v-loading="pageLoading" class="notebook-form" @submit.prevent="handleSubmit">
         <section class="form-section form-section--name" aria-labelledby="notebook-name-title">
           <header class="form-section__header">
-            <h2 id="notebook-name-title">练习册名称</h2>
+            <h2 id="notebook-name-title">{{ t('练习册名称') }}</h2>
           </header>
           <div class="notebook-name-grid">
             <label class="field-block">
@@ -29,7 +29,7 @@
                 v-model="notebookName"
                 aria-labelledby="notebook-name-title"
                 :maxlength="PRACTICE_NOTEBOOK_NAME_MAX_LENGTH"
-                placeholder="例如：代数与函数强化练习"
+                :placeholder="t('例如：代数与函数强化练习')"
                 show-word-limit
               />
             </label>
@@ -38,24 +38,24 @@
 
         <section class="form-section" aria-labelledby="knowledge-selection-title">
           <header class="form-section__header">
-            <h2 id="knowledge-selection-title">选择学科与知识点</h2>
-            <p>从真实考纲树中选择。勾选学科或章节会同时选中它下面的全部叶子知识点。</p>
+            <h2 id="knowledge-selection-title">{{ t('选择学科与知识点') }}</h2>
+            <p>{{ t('从真实考纲树中选择。勾选学科或章节会同时选中它下面的全部叶子知识点。') }}</p>
           </header>
 
           <div class="knowledge-picker">
-            <section class="knowledge-pane knowledge-pane--tree" aria-label="考纲知识树">
+            <section class="knowledge-pane knowledge-pane--tree" :aria-label="t('考纲知识树')">
               <header class="knowledge-pane__header">
-                <strong>{{ activeExamType }} 考纲知识树</strong>
-                <span>学科 → 章节 → 叶子知识点</span>
+                <strong>{{ t('{p0} 考纲知识树', { p0: activeExamType }) }}</strong>
+                <span>{{ t('学科 → 章节 → 叶子知识点') }}</span>
               </header>
               <div class="knowledge-tree-tip">
                 <span aria-hidden="true">ⓘ</span>
-                <span>父子级联：选中父级会选中全部后代；父级出现“—”表示只选中了其中一部分。</span>
+                <span>{{ t('父子级联：选中父级会选中全部后代；父级出现“—”表示只选中了其中一部分。') }}</span>
               </div>
               <div class="knowledge-tree-scroll">
-                <div v-if="syllabusLoading" class="knowledge-status">正在加载考纲...</div>
+                <div v-if="syllabusLoading" class="knowledge-status">{{ t('正在加载考纲...') }}</div>
                 <div v-else-if="!syllabusTree.length" class="knowledge-status">
-                  当前考试暂无可选择的考纲知识点
+                  {{ t('当前考试暂无可选择的考纲知识点') }}
                 </div>
                 <el-tree
                   v-else
@@ -72,7 +72,7 @@
                   <template #default="{ data }">
                     <div class="syllabus-node">
                       <span class="syllabus-node__copy">
-                        <strong>{{ data.label }}</strong>
+                        <strong>{{ syllabusDisplayLabel(data.label) }}</strong>
                         <small>{{ getNodeDescription(data) }}</small>
                       </span>
                       <code>{{ data.code }}</code>
@@ -82,16 +82,15 @@
               </div>
             </section>
 
-            <section class="knowledge-pane knowledge-pane--selected" aria-label="已选知识点">
+            <section class="knowledge-pane knowledge-pane--selected" :aria-label="t('已选知识点')">
               <header class="knowledge-pane__header">
-                <strong>已选择的叶子知识点</strong>
+                <strong>{{ t('已选择的叶子知识点') }}</strong>
                 <span>
-                  {{ selectedKnowledgePoints.length }} 项 · {{ selectedSubjectCount }} 个学科 ·
-                  {{ selectedQuestionTotal === null ? '统计中' : `${selectedQuestionTotal} 道题` }}
+                  {{ t('{p0} 项 · {p1} 个学科 · {p2}', { p0: selectedKnowledgePoints.length, p1: selectedSubjectCount, p2: selectedQuestionTotal === null ? t('统计中') : t('{p0} 道题', { p0: selectedQuestionTotal }) }) }}
                 </span>
               </header>
               <div v-if="selectedKnowledgePoints.length" class="selected-groups">
-                <div class="selected-subject-tabs" role="tablist" aria-label="已选科目">
+                <div class="selected-subject-tabs" role="tablist" :aria-label="t('已选科目')">
                   <button
                     v-for="group in selectedGroups"
                     :key="group.subjectLabel"
@@ -101,8 +100,8 @@
                     :aria-selected="activeSelectedSubject === group.subjectLabel"
                     @click="activeSelectedSubject = group.subjectLabel"
                   >
-                    <strong>{{ group.subjectLabel }}</strong>
-                    <span>{{ group.items.length }} 项</span>
+                    <strong>{{ syllabusDisplayLabel(group.subjectLabel) }}</strong>
+                    <span>{{ t('{p0} 项', { p0: group.items.length }) }}</span>
                   </button>
                 </div>
                 <section
@@ -117,18 +116,18 @@
                     class="selected-knowledge-item"
                   >
                     <div>
-                      <strong>{{ item.label }}</strong>
-                      <small>{{ item.parentLabel }} · {{ item.code }}</small>
+                      <strong>{{ syllabusDisplayLabel(item.label) }}</strong>
+                      <small>{{ syllabusDisplayLabel(item.parentLabel) }} · {{ item.code }}</small>
                     </div>
                     <span class="selected-knowledge-item__tag">
-                      {{ item.questionCount === null ? '统计中' : `${item.questionCount} 道题` }}
+                      {{ item.questionCount === null ? t('统计中') : t('{p0} 道题', { p0: item.questionCount }) }}
                     </span>
                     <AppButton
                       type="text"
                       size="mini"
                       :icon="Close"
                       icon-only
-                      :aria-label="`取消选择 ${item.label}`"
+                      :aria-label="t('取消选择 {p0}', { p0: syllabusDisplayLabel(item.label) })"
                       @click="handleRemoveKnowledgePoint(item.code)"
                     ></AppButton>
                   </article>
@@ -136,12 +135,12 @@
               </div>
               <div v-else class="selected-empty">
                 <span aria-hidden="true">＋</span>
-                <strong>尚未选择知识点</strong>
-                <p>请在左侧考纲树中勾选学科、章节或叶子知识点。</p>
+                <strong>{{ t('尚未选择知识点') }}</strong>
+                <p>{{ t('请在左侧考纲树中勾选学科、章节或叶子知识点。') }}</p>
               </div>
               <div v-if="selectedKnowledgePoints.length" class="selected-clear-actions">
                 <AppButton type="text" size="small" @click="handleClearSelected">
-                  清空当前科目
+                  {{ t('清空当前科目') }}
                 </AppButton>
               </div>
             </section>
@@ -150,16 +149,16 @@
 
         <section class="form-section" aria-labelledby="practice-settings-title">
           <header class="form-section__header">
-            <h2 id="practice-settings-title">每次怎么练</h2>
-            <p>这里设置每次生成的一组题，练习册本身没有固定总题数。</p>
+            <h2 id="practice-settings-title">{{ t('每次怎么练') }}</h2>
+            <p>{{ t('这里设置每次生成的一组题，练习册本身没有固定总题数。') }}</p>
           </header>
 
           <div class="practice-setting-row">
             <div class="practice-setting-row__label">
-              <strong>每次题量</strong>
-              <small>题目会在已选学科与知识点之间组合。</small>
+              <strong>{{ t('每次题量') }}</strong>
+              <small>{{ t('题目会在已选学科与知识点之间组合。') }}</small>
             </div>
-            <div class="choice-group" aria-label="每次题量">
+            <div class="choice-group" :aria-label="t('每次题量')">
               <AppButton
                 size="small"
                 :type="questionCount === count ? 'primary' : 'secondary'"
@@ -168,17 +167,17 @@
                 :aria-pressed="questionCount === count"
                 @click="questionCount = count"
               >
-                {{ count }}题
+                {{ t('{p0}题', { p0: count }) }}
               </AppButton>
             </div>
           </div>
 
           <div class="practice-setting-row">
             <div class="practice-setting-row__label">
-              <strong>难度</strong>
-              <small>用常用组合减少复杂设置。</small>
+              <strong>{{ t('难度') }}</strong>
+              <small>{{ t('用常用组合减少复杂设置。') }}</small>
             </div>
-            <div class="choice-group" aria-label="练习难度">
+            <div class="choice-group" :aria-label="t('练习难度')">
               <AppButton
                 size="small"
                 :type="difficultyMode === option.value ? 'primary' : 'secondary'"
@@ -187,17 +186,17 @@
                 :aria-pressed="difficultyMode === option.value"
                 @click="difficultyMode = option.value"
               >
-                {{ option.label }}
+                {{ t(option.label) }}
               </AppButton>
             </div>
           </div>
 
           <div class="practice-setting-row">
             <div class="practice-setting-row__label">
-              <strong>时间</strong>
-              <small>限时只影响本组练习。</small>
+              <strong>{{ t('时间') }}</strong>
+              <small>{{ t('限时只影响本组练习。') }}</small>
             </div>
-            <div class="choice-group choice-group--time" aria-label="练习时间">
+            <div class="choice-group choice-group--time" :aria-label="t('练习时间')">
               <AppButton
                 size="small"
                 :type="durationMode === option.value ? 'primary' : 'secondary'"
@@ -206,7 +205,7 @@
                 :aria-pressed="durationMode === option.value"
                 @click="durationMode = option.value"
               >
-                {{ option.label }}
+                {{ t(option.label) }}
               </AppButton>
               <el-input-number
                 v-if="durationMode === 'custom'"
@@ -215,24 +214,24 @@
                 :max="180"
                 :step="5"
                 controls-position="right"
-                aria-label="自定义练习分钟数"
+                :aria-label="t('自定义练习分钟数')"
               />
             </div>
           </div>
 
           <div class="practice-setting-row">
             <div class="practice-setting-row__label">
-              <strong>题目选择</strong>
-              <small>关闭后允许出现以前做过的题。</small>
+              <strong>{{ t('题目选择') }}</strong>
+              <small>{{ t('关闭后允许出现以前做过的题。') }}</small>
             </div>
-            <el-checkbox v-model="unseenFirst">未做过的新题优先</el-checkbox>
+            <el-checkbox v-model="unseenFirst">{{ t('未做过的新题优先') }}</el-checkbox>
           </div>
         </section>
 
         <footer class="notebook-form__actions">
-          <AppButton type="secondary" @click="handleCancel">取消</AppButton>
+          <AppButton type="secondary" @click="handleCancel">{{ t('取消') }}</AppButton>
           <AppButton native-type="submit" :loading="saving" :disabled="pageLoading">
-            {{ saving ? '保存中...' : isEditing ? '保存修改' : '创建练习册' }}
+            {{ t(saving ? '保存中...' : isEditing ? '保存修改' : '创建练习册') }}
           </AppButton>
         </footer>
       </form>
@@ -241,6 +240,8 @@
 </template>
 
 <script setup lang="ts">
+import { t } from '@/locales'
+import { syllabusDisplayLabel } from '@/utils/syllabusDisplay'
 import AppButton from '@/components/AppButton.vue'
 import { Back, Close } from '@element-plus/icons-vue'
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
@@ -410,13 +411,13 @@ function resolveLeafKnowledgePointCodes(codes: string[]): string[] {
 function getNodeDescription(node: SyllabusNode): string {
   if (!node.children?.length) {
     const parent = syllabusIndex.get(node.code)?.ancestors.at(-1)
-    return `${parent?.label || '当前章节'} · 叶子知识点`
+    return t('{p0} · 叶子知识点', { p0: syllabusDisplayLabel(parent?.label || '当前章节') })
   }
   const leafCount = countLeafNodes(node)
   const containsChapter = node.children.some((child) => Boolean(child.children?.length))
   return containsChapter
-    ? `${node.children.length}个章节 · ${leafCount}个叶子知识点`
-    : `${leafCount}个叶子知识点`
+    ? t('{p0}个章节 · {p1}个叶子知识点', { p0: node.children.length, p1: leafCount })
+    : t('{p0}个叶子知识点', { p0: leafCount })
 }
 
 // Element Plus 树的勾选结果只提取叶子节点，父级和半选节点不写入右侧清单。
@@ -623,15 +624,15 @@ function applyCreatePrefill(): void {
 async function handleSubmit(): Promise<void> {
   if (saving.value || pageLoading.value || syllabusLoading.value || disposed) return
   if (!notebookName.value.trim()) {
-    ElMessage.warning('请输入练习册名称')
+    ElMessage.warning(t('请输入练习册名称'))
     return
   }
   if (!selectedKnowledgePoints.value.length) {
-    ElMessage.warning('请至少选择一个叶子知识点')
+    ElMessage.warning(t('请至少选择一个叶子知识点'))
     return
   }
   if (selectedQuestionTotal.value !== null && selectedQuestionTotal.value < questionCount.value) {
-    ElMessage.warning(`当前范围只有 ${selectedQuestionTotal.value} 道题，请减少题量或增加知识点`)
+    ElMessage.warning(t('当前范围只有 {p0} 道题，请减少题量或增加知识点', { p0: selectedQuestionTotal.value }))
     return
   }
   const durationMinutes =
@@ -654,7 +655,7 @@ async function handleSubmit(): Promise<void> {
     if (isEditing.value) await updatePracticeNotebook(notebookId.value, payload)
     else await createPracticeNotebook(payload)
     if (disposed) return
-    ElMessage.success(isEditing.value ? '练习册已更新' : '练习册已创建')
+    ElMessage.success(t(isEditing.value ? '练习册已更新' : '练习册已创建'))
     emit('saved')
   } catch {
     // 公共请求层展示后端业务提示；表单内容保留供用户修改或重试。
@@ -667,7 +668,7 @@ async function handleSubmit(): Promise<void> {
 watch(activeExamType, () => {
   if (!pageInitialized) return
   if (isEditing.value && editingExamType.value && activeExamType.value !== editingExamType.value) {
-    ElMessage.info('练习册考试类型不可修改，已返回新的考试类型列表')
+    ElMessage.info(t('练习册考试类型不可修改，已返回新的考试类型列表'))
     emit('invalidated')
     return
   }

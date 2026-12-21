@@ -2,6 +2,7 @@
 import { computed } from 'vue'
 import { createI18n } from 'vue-i18n'
 import { homeEnglish } from './home'
+import { learningEnglish } from './learning'
 import { paymentEnglish } from './payment'
 import { authEnglish, authErrorSources } from './auth'
 import { diagnosticEnglish } from './diagnostic'
@@ -11,6 +12,7 @@ import { profileEnglish } from './profile'
 
 const interfaceEnglish = { ...diagnosticEnglish, ...reviewEnglish, ...profileEnglish }
 const englishMessages = {
+  ...learningEnglish,
   ...homeEnglish,
   ...paymentEnglish,
   ...authEnglish,

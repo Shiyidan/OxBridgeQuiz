@@ -15,7 +15,7 @@
     <div v-if="kind === 'sector'" class="measurement-controls" aria-label="扇形圆心角">
       <AppButton v-for="value in [60,120,240]" :key="value" type="secondary" size="small" :aria-pressed="angle === value" @click="angle = value">{{ value }}°</AppButton>
     </div>
-    <svg class="geometry-plot" viewBox="0 0 320 250" role="img" :aria-label="captions[kind]">
+    <svg class="geometry-plot" :viewBox="kind === 'scale' ? '0 15 320 200' : '0 0 320 250'" role="img" :aria-label="captions[kind]">
       <g v-if="kind === 'scale'">
         <text x="104" y="45">比例尺 1 : 25000</text>
         <rect x="50" y="85" width="110" height="18" class="blue-fill" /><rect x="160" y="85" width="110" height="18" class="teal-fill" />
@@ -30,7 +30,7 @@
         <circle cx="70" cy="170" r="4" class="dot" /><circle cx="225.88" cy="80" r="4" class="dot" />
         <path v-if="observer === 'A'" d="M70 140 A30 30 0 0 1 95.98 155" class="angle" />
         <path v-else d="M225.88 50 A30 30 0 1 1 199.90 95" class="angle" />
-        <text x="59" y="207">A</text><text x="235" y="84">B</text><text x="64" y="28">N</text><text x="220" y="19">N</text>
+        <text x="59" y="207">A</text><text x="235" y="85">B</text><text x="64" y="28">N</text><text x="220" y="19">N</text>
         <text v-if="observer === 'A'" x="88" y="132" class="accent">060°</text><text v-else x="265" y="70" class="accent">240°</text>
       </g>
       <g v-else-if="kind === 'height'">
@@ -45,20 +45,20 @@
         <path d="M60 105 L160 50 H240 L140 105 M140 105 L240 50 L260 120 L160 175" class="teal-fill" />
         <path d="M40 175 L140 120 H260 M140 120 L160 50" class="guide dashed" />
         <path d="M60 105 V175 h12 v-12 H60" class="guide" />
-        <text x="25" y="144">h</text><text x="88" y="194">底 b</text><text x="259" y="148">L</text><text x="83" y="139">截面</text>
+        <text x="91" y="121">a</text><text x="65" y="133">h</text><text x="88" y="194">底 b</text><text x="259" y="148">L</text><text x="83" y="154">截面</text>
       </g>
       <g v-else-if="kind === 'cylinder'">
         <rect x="70" y="100" width="180" height="70" class="blue-fill" />
         <circle v-if="ends === 2" cx="160" cy="60" r="28" class="teal-fill" />
         <circle v-if="ends >= 1" cx="160" cy="210" r="28" class="teal-fill" />
-        <text x="103" y="90">圆周 C = 2πr</text><text x="262" y="140">h</text><text x="124" y="140">展开侧面</text>
+        <text x="105" y="121">圆周 C = 2πr</text><text x="262" y="140">h</text><text x="124" y="148">展开侧面</text>
         <text v-if="ends === 2" x="146" y="64">πr²</text><text v-if="ends >= 1" x="146" y="214">πr²</text>
       </g>
       <g v-else-if="kind === 'hollow'">
         <circle cx="160" cy="120" r="85" class="teal-fill" /><circle cx="160" cy="120" r="45" class="hole" />
         <path d="M160 120 H245 M160 120 V75" class="outline" />
         <circle cx="160" cy="120" r="3" class="dot" /><text x="207" y="112">R</text><text x="169" y="95">r</text>
-        <text x="118" y="183">材料截面</text><text x="109" y="232">内圆为空洞，非材料</text>
+        <text x="118" y="183">材料截面</text>
       </g>
       <g v-else-if="kind === 'sector'">
         <circle cx="150" cy="125" r="85" class="guide dashed" />
@@ -72,7 +72,7 @@
         <path d="M160 130 V45 L245 130 Z" class="teal-fill" />
         <path d="M160 118 H172 V130" class="guide" />
         <text x="144" y="147">O</text><text x="153" y="35">A</text><text x="253" y="135">B</text><text x="175" y="118">90°</text>
-        <text x="75" y="229">弓形 = 扇形 − 三角形</text>
+        <text x="83" y="236">弓形 = 扇形 − 三角形</text>
       </g>
     </svg>
     <p aria-live="polite"><KnowledgeText :text="explanation" /></p>
@@ -91,19 +91,19 @@ const outside = ref(false)
 const ends = ref(2)
 const angle = ref(60)
 const titles: Record<Kind, string> = {
-  scale: '同一个尺度，先把单位接起来', bearing: '换观察点，反向角增加半周',
-  height: '底与高不变，移动顶点面积不变', prism: '截面的高与棱柱的长度分开标',
-  cylinder: '相同侧面，不同端面清单', hollow: '壁厚不是空心管的等效半径',
-  sector: '半径不变，只改变角度份额', segment: '弦切出的是弓形，辅助半径不是边界',
+  scale: '复印缩放后，比例尺还有效吗？', bearing: '反向方位与东西位移',
+  height: '给定面积，顶点 P 的轨迹有几支？', prism: '已知体积，如何反求梯形截面的两底？',
+  cylinder: '改变卷绕方向，体积与用料怎样变化？', hollow: '壁厚加倍，用料是否也加倍？',
+  sector: '已知扇形的面积和弧长，能否确定半径？', segment: '弦切出的是弓形，辅助半径不是边界',
 }
 const captions: Record<Kind, string> = {
-  scale: '图上 4 cm 对应实际 1 km。示意条会随屏幕缩放，不可直接用屏幕长度测量。',
-  bearing: 'A 到 B 的方位为 060°，B 到 A 为 240°。两地北线平行，弧线均从各自北线顺时针起算。',
-  height: '顶点 P 沿平行于 AB 的直线移动，垂直高度保持不变；切换查看垂足落在延长线的情况。',
-  prism: '梯形截面沿垂直方向延伸为直棱柱；h 在截面内，L 是棱柱长度。透视图仅示意结构。',
-  cylinder: '矩形表示圆柱侧面展开。圆面单独列出，图形仅表示面数与公式，不作为精确裁剪图。',
-  hollow: '俯视圆环：外半径 R、内半径 r，浅绿色为材料。体积还需要乘管长 h。',
-  sector: '用同一个圆比较 60°、120° 和 240° 扇形；蓝色区域随角度占比变化。',
+  scale: '原图上 4 cm 对应 1 km。若复印后这段变为 5 cm，沿用原比例尺会把面积高估多少？',
+  bearing: '从 A 沿 060° 走 8 km 到 B。往返两段在东西方向上的位移各是多少？',
+  height: '固定 AB = b，要求三角形 PAB 面积为 S。图中只画出 AB 上方的一支。',
+  prism: '直棱柱体积为 120，长度 L = 5。梯形截面高 h = 4，且下底 b 比上底 a 长 2。求两底。',
+  cylinder: '把长宽比 2∶1 的矩形分别沿两种方向卷成圆柱。比较长边作圆周与短边作圆周的结果。',
+  hollow: '固定外半径 R 和管长，向内增厚。原壁厚 t = R − r，且 2t < R。',
+  sector: '设面积为 S，弧长为 L。比较不同圆心角下的 S/L，检查优扇形是否也满足同一关系。',
   segment: '圆心角为 90°，OA、OB 均为 r；蓝色弓形由弧 AB 和弦 AB 围成，绿色为三角形。',
 }
 // SVG 的圆弧端点与大弧标记共用角度，优扇形不会误画成劣扇形。
@@ -114,13 +114,13 @@ const sectorPath = computed(() => {
 // 切换只改变当前图示条件；文字结论和图形参数同步派生。
 const explanation = computed(() => {
   switch (props.kind) {
-    case 'scale': return '$4\\times25000=100000\\,\\mathrm{cm}=1\\,\\mathrm{km}$；面积的倍率则为 $25000^2$。'
-    case 'bearing': return observer.value === 'A' ? '从 A 看 B：从 A 的北线顺时针量 $060^\\circ$。' : '从 B 看 A：$060^\\circ+180^\\circ=240^\\circ$，不是 $360^\\circ-60^\\circ$。'
-    case 'height': return outside.value ? '垂足落在 AB 延长线上，垂直距离仍为 h，所以 $S=bh/2$ 不变。' : '顶点与底边所在直线的垂直距离为 h，$S=bh/2$。'
-    case 'prism': return '$S_{\\rm cross}=(a+b)h/2$，再用 $V=S_{\\rm cross}L$；a 是截面的另一条平行边。'
-    case 'cylinder': return ['$S=2\\pi rh$：只计侧面。', '$S=2\\pi rh+\\pi r^2$：侧面加一个底。', '$S=2\\pi rh+2\\pi r^2$：侧面加两个圆面。'][ends.value]!
-    case 'hollow': return '$S_{\\rm material}=\\pi(R^2-r^2)$；壁厚相同时，R 越大，用料仍会增加。'
-    case 'sector': return `$\\theta=${angle.value}^\\circ$，占整圆 $${angle.value === 60 ? '1/6' : angle.value === 120 ? '1/3' : '2/3'}$；弧长与面积使用同一份额。`
+    case 'scale': return '新比例尺为 $5:100000=1:20000$。沿用原标注，长度算成实际的 $5/4$，面积算成 $25/16$，高估 $56.25\\%$。'
+    case 'bearing': return observer.value === 'A' ? '方位角从正北起算。向东分量为 $8\\sin60^\\circ=4\\sqrt3$ km，向北分量为 $8\\cos60^\\circ=4$ km。' : '返程方位为 $240^\\circ$，向东分量为 $8\\sin240^\\circ=-4\\sqrt3$ km。若误取 $300^\\circ$，向北分量就没有反向。'
+    case 'height': return outside.value ? '即使垂足越过 B，P 到直线 AB 的距离仍为 $2S/b$。因此轨迹是两条完整的平行线，不能截成两条线段。' : '由 $bh/2=S$ 得 $h=2S/b$。距离没有正负，AB 两侧各有一条满足条件的平行线。'
+    case 'prism': return '截面积为 $120/5=24$。由 $(a+b)h/2=24$ 得 $a+b=12$。结合 $b-a=2$，解得 $a=5$、$b=7$。'
+    case 'cylinder': return ['长边作圆周时，半径变为 2 倍，高减半。侧面积不变，体积比为 $2^2/2=2$。', '设较小半径为 r。两者侧面积相同，加一个底后，较粗的圆柱多用 $\\pi(2r)^2-\\pi r^2=3\\pi r^2$。', '两端封闭时，端面用料差为 $6\\pi r^2$。体积仍是 2 倍，表面积之比却取决于端面和侧面各占多少。'][ends.value]!
+    case 'hollow': return '材料截面积为 $\\pi t(2R-t)$。壁厚加倍后，用料比为 $2(2R-2t)/(2R-t)<2$，因为新增的一圈周长更小。'
+    case 'sector': return `占整圆的份额为 $f=${angle.value === 60 ? '1/6' : angle.value === 120 ? '1/3' : '2/3'}$。用 $S=f\\pi r^2$ 除以 $L=2f\\pi r$，消去 f 得 $r=2S/L$。这里 L 不含两条半径。`
     case 'segment': return '$S_{\\rm segment}=\\pi r^2/4-r^2/2$；其周长为 $\\pi r/2+\\sqrt2r$，不是加上 $2r$。'
     default: return ''
   }
@@ -128,18 +128,18 @@ const explanation = computed(() => {
 </script>
 
 <style scoped>
-.measurement-figure { margin: 0; padding: 18px; border: 1px solid #dce6f5; border-radius: 10px; background: #f5f8fd; min-width: 0; }
+
 figcaption { display: grid; gap: 7px; color: #182b49; font-size: 14px; line-height: 1.7; }
 figcaption span { color: #65748a; font-size: 12px; }
-.geometry-plot { display: block; width: 100%; max-width: 360px; height: auto; margin: 10px auto; }
-.geometry-plot text { fill: #34455e; font-size: 12px; }
-.blue-fill { fill: #dce8fd; stroke: #2451c5; stroke-width: 2; stroke-linejoin: round; }
-.teal-fill { fill: #e2f2ed; stroke: #11786f; stroke-width: 2; stroke-linejoin: round; }
-.hole { fill: #f5f8fd; stroke: #11786f; stroke-width: 2; }
-.guide { fill: none; stroke: #8193ab; stroke-width: 1.4; }
+.geometry-plot { display: block; width: 100%; max-width: 264px; height: auto; margin: 10px auto; }
+.geometry-plot text { fill: #34455e; font-size: 14px; }
+.blue-fill { fill: #eff5fd; stroke: #2451c5; stroke-width: 1.35; stroke-linejoin: round; }
+.teal-fill { fill: #eef8f6; stroke: #11786f; stroke-width: 1.35; stroke-linejoin: round; }
+.hole { fill: #f5f8fd; stroke: #11786f; stroke-width: 1.35; }
+.guide { fill: none; stroke: #8193ab; stroke-width: 1; }
 .dashed { stroke-dasharray: 4 4; }
-.outline { fill: none; stroke: #2451c5; stroke-width: 2; }
-.angle { fill: none; stroke: #11786f; stroke-width: 2; }
+.outline { fill: none; stroke: #2451c5; stroke-width: 1.35; }
+.angle { fill: none; stroke: #11786f; stroke-width: 1.35; }
 .dot { fill: #2451c5; }
 .accent { fill: #11786f; font-weight: 700; }
 p { margin: 0; padding-top: 10px; border-top: 1px solid #dce6f5; color: #405776; font-size: 13px; line-height: 1.8; overflow-wrap: anywhere; }

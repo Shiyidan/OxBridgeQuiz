@@ -3,7 +3,7 @@ import type { GeometryMethodLesson } from './coordinateTransformMethods'
 
 export const geometryInferenceMethods: GeometryMethodLesson = {
   title: '从角度关系到对应边',
-  introduction: '先找到足够的条件，再用全等求相等量、用相似求比例。',
+  introduction: '若 DE ∥ BC 且 DE 将三角形 ABC 的面积平分，D 会是 AB 的中点吗？先证明相似，再把面积条件转成长度条件。',
   route: [],
   sections: [
     { title: '按所求选择方法', items: [
@@ -12,8 +12,8 @@ export const geometryInferenceMethods: GeometryMethodLesson = {
       { title: '求边长比：考虑相似', text: '三角形两角分别相等即可判相似；也可用三边对应成比例，或两边成比例且夹角相等。只有一个相等角不够。' },
     ], note: '==不能先假设全等或相似，算出结果后再反过来证明这个假设==。' },
     { title: '平行截线：从等角得到比例', reasoningDiagram: 'area-cut', items: [
-      { title: '先证明两个三角形相似', text: 'D、E 分别在 AB、AC 上，且 DE∥BC。△ADE 与 △ABC 共用顶角 A，再由平行线得到一对相等角，满足 AA。' },
-      { title: '小三角形对应整个大三角形', formula: '$AD/AB=AE/AC=DE/BC$', text: '先按 A↔A、D↔B、E↔C 配对。图形重叠时，可把两个三角形单独描出来，避免对应到剩余梯形的边。' },
+      { title: '用平行条件建立相似', text: 'D、E 分别在 AB、AC 上，且 DE∥BC。△ADE 与 △ABC 共用顶角 A，再由平行线得到一对相等角，满足 AA。' },
+      { title: '小三角形对应整个大三角形', formula: '$AD/AB=AE/AC=DE/BC$', text: '先按 A↔A、D↔B、E↔C 配对。若平分面积，则 $(AD/AB)^2=1/2$，从而 $AD/AB=1/\\sqrt2$。中点截线只会截出总面积的四分之一。' },
       { title: '分段比先换成整段占比', formula: '$AD:DB=m:n\\Rightarrow AD/AB=m/(m+n)$', text: 'AD 与 DB 的比是两小段之比；列相似比例需要 AD 与整段 AB 的比，分母应加上两段。' },
     ], note: '==小边比整边，不是小段比剩余段==。若要求面积比，再将对应边比平方。' },
     { title: '列方程后，还要回到图形', items: [
@@ -27,13 +27,13 @@ export const geometryInferenceMethods: GeometryMethodLesson = {
 
 export const circleVocabularyMethods: GeometryMethodLesson = {
   title: '圆中的线、弧与区域',
-  introduction: '先认清题目指的是哪条线、哪块区域，再选择长度或面积关系。',
+  introduction: '固定圆的半径，平移一条直线。交点数、弦长和分割出的面积都受圆心到直线的距离约束。',
   route: [],
   sections: [
     { title: '半径、直径、弦与切线', readingDiagram: 'circle-lines', items: [
-      { title: '半径与直径', formula: '$d=2r,\\qquad C=2\\pi r=\\pi d$', text: '半径连接圆心与圆上一点；直径经过圆心，两端在圆上。C 是整条圆周的长度，不是直径。' },
-      { title: '弦', text: '连接圆上两点的线段。直径是经过圆心的特殊弦，普通弦不一定经过圆心。' },
-      { title: '切线', text: '与圆只有一个公共点，这一点称为切点。==切线垂直于经过切点的半径==。' },
+      { title: '直径给出弦长上界', formula: '$AB\\le 2r$', text: '由三角不等式，AB 不超过 AO + OB。等号要求 O 在线段 AB 上，此时 AB 才是直径。' },
+      { title: '等弦对应等距', text: '从 O 向弦作垂线。由两侧直角三角形全等，垂足平分弦。在同一个圆内，若两弦等长，它们到圆心的距离也相等。' },
+      { title: '切线', text: '从圆外一点 P 作切线 PT。由 $OT\\perp PT$ 得 $PT^2=OP^2-r^2$。同一个 P 引出的两条切线段因此等长。' },
     ], note: '' },
     { title: '扇形与弓形：看直边是什么', readingDiagram: 'circle-regions', items: [
       { title: '弧', text: '圆周的一部分。同一对端点分出的较短弧叫劣弧，较长弧叫优弧；直径两端分出两个半圆弧。' },
@@ -51,17 +51,17 @@ export const circleVocabularyMethods: GeometryMethodLesson = {
 
 export const solidVocabularyMethods: GeometryMethodLesson = {
   title: '立体名称与关键尺寸',
-  introduction: '名称简单记，做题时重点分清截面、垂直高和对角线。',
+  introduction: '将空间中的目标线段放进合适的平面。比较距离时先比较平方，遇到沿表面的最短路则先展开相邻面。',
   route: [],
   sections: [
     { title: '常见立体', items: [
-      { title: '长方体、正方体', text: '长方体有 6 个矩形面、12 条棱、8 个顶点；正方体的 6 个面都是正方形。棱是平面面相交形成的线段，顶点是棱相交的点。' },
+      { title: '从面数反推棱数', text: '封闭多面体的每条棱恰由两个面共用。若有 2 个三角形面和 3 个四边形面，则棱数为 $(2×3+3×4)/2=9$。' },
       { title: '棱柱与棱锥', text: '棱柱的两底面全等且平行；棱锥有一个多边形底面，三角形侧面汇聚于一个顶点。底面不一定画在最下方。' },
-      { title: '圆柱、圆锥与球', text: '圆柱有两个圆形底面和一个曲面；圆锥有一个圆形底面、一个曲面和一个尖顶；球只有曲面，半球还多一个圆形底面。' },
+      { title: '圆柱、圆锥与球', text: '同底等高的圆锥与圆柱体积比是 1∶3。若高等于直径，圆柱内切球的体积是圆柱的 2/3，恰好等于圆柱与圆锥的体积差。' },
     ], note: '' },
     { title: '面对角线与体对角线', readingDiagram: 'solid-diagonal', items: [
       { title: '面对角线：在一个面内', formula: '$e^2=l^2+w^2$', text: '图中 e 是长、宽构成的底面对角线。若换到另一个面，应使用那个面的两条边。' },
-      { title: '体对角线：穿过内部', formula: '$d^2=e^2+h^2=l^2+w^2+h^2$', text: '先求底面对角线，再与高组成直角三角形；本质是连续两次勾股。' },
+      { title: '体对角线：穿过内部', formula: '$d^2=e^2+h^2=l^2+w^2+h^2$', text: '若路径限制在相邻两个面上，展开后的一种路线长为 $\\sqrt{(l+w)^2+h^2}$。改变展开方向还会得到另外两种候选长度，需取最小值。' },
       { title: '投影相交，不一定真的相交', text: '立体画在纸上，两条线看似交叉，空间中可能并不相交。直角、平行或共面应以题设和立体性质为依据。' },
     ], note: '==面对角线在一个面内，体对角线连接不在同一面上的两个顶点==。' },
     { title: '公式里用的是哪种尺寸', items: [

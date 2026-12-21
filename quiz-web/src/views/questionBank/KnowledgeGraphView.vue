@@ -1,29 +1,30 @@
 <!-- 学习总览：真实知识关系与考纲联动，选中节点后承接学习、练习及相关练习册。 -->
 <template>
   <div class="kg-workspace" :class="{ 'has-selection': Boolean(selectedTopic) }">
-    <section class="kg-map" aria-label="知识关系图">
+    <section class="kg-map" :aria-label="t('知识关系图')">
       <header class="kg-map-heading">
         <div>
-          <h2>知识关联总览</h2>
+          <h2>{{ t('知识关联总览') }}</h2>
           <p>
-            {{ workspace.subject?.cn_label || '学习平台'
-            }}<template v-if="graphReady">
-              ·
+            {{ syllabusTitle(workspace.subject) || t('学习平台') }}
+            <template v-if="graphReady">
               {{
-                selected
-                  ? '直接关联'
-                  : chapterCode
-                    ? chapterName(chapterCode)
-                    : graphDetailLabels[displayStats?.level ?? 0]
+                t('· {p0} · 视野内 {p1} 个知识点', {
+                  p0: selected
+                    ? t('直接关联')
+                    : chapterCode
+                      ? chapterName(chapterCode)
+                      : t(graphDetailLabels[displayStats?.level ?? 0]),
+                  p1: displayStats?.nodes ?? 0,
+                })
               }}
-              · 视野内 {{ displayStats?.nodes ?? 0 }} 个知识点</template
-            >
+            </template>
           </p>
         </div>
         <div v-if="graphReady" class="kg-map-controls">
-          <span v-if="overview" class="kg-hint">点击知识点查看关联，拖动或缩放探索图谱</span>
+          <span v-if="overview" class="kg-hint">{{ t('点击知识点查看关联，拖动或缩放探索图谱') }}</span>
           <AppButton v-else type="secondary" size="small" :icon="Back" @click="openOverview"
-            >科目总览</AppButton
+            >{{ t('科目总览') }}</AppButton
           >
         </div>
       </header>
@@ -38,27 +39,27 @@
         @display="displayStats = $event"
       >
         <span v-if="!workspace.completionLoading && !workspace.completionError" class="kg-legend"
-          ><i class="kg-dot" />未点亮 <i class="kg-dot is-lit" />已点亮</span
+          ><i class="kg-dot" />{{ t('未点亮') }} <i class="kg-dot is-lit" />{{ t('已点亮') }}</span
         >
       </KnowledgeGraphCanvas>
       <div v-else-if="workspace.syllabusLoading" class="kg-placeholder" role="status">
-        正在加载知识图谱…
+        {{ t('正在加载知识图谱…') }}
       </div>
       <div v-else-if="workspace.syllabusError" class="kg-placeholder" role="alert">
-        <p>考纲暂时无法加载</p>
+        <p>{{ t('考纲暂时无法加载') }}</p>
         <AppButton type="secondary" size="small" @click="workspace.retrySyllabus"
-          >重新加载</AppButton
+          >{{ t('重新加载') }}</AppButton
         >
       </div>
       <div v-else class="kg-placeholder" role="status">
         <Share aria-hidden="true" />
-        <h3>{{ workspace.subject?.cn_label || auth.activeExamType }}知识图谱待开放</h3>
-        <p>可从考纲选择知识点，继续学习或练习。</p>
+        <h3>{{ t('{p0}知识图谱待开放', { p0: syllabusTitle(workspace.subject) || auth.activeExamType }) }}</h3>
+        <p>{{ t('可从考纲选择知识点，继续学习或练习。') }}</p>
         <AppButton
           type="secondary"
           size="small"
           @click="openKnowledge(auth.activeExamType === 'ESAT' ? 'learning' : 'practice')"
-          >{{ auth.activeExamType === 'ESAT' ? '进入知识点学习' : '进入题库练习' }}</AppButton
+          >{{ t(auth.activeExamType === 'ESAT' ? '进入知识点学习' : '进入题库练习') }}</AppButton
         >
       </div>
       <div
@@ -66,19 +67,19 @@
         class="kg-progress-status"
         role="status"
       >
-        部分学习进度暂未加载，图谱仍可浏览。<AppButton
+        {{ t('部分学习进度暂未加载，图谱仍可浏览。') }}<AppButton
           type="text"
           size="mini"
           @click="workspace.loadPersonal"
-          >重试</AppButton
+          >{{ t('重试') }}</AppButton
         >
       </div>
     </section>
-    <aside v-if="selectedTopic" class="kg-detail" :aria-label="detailLabel">
+    <aside v-if="selectedTopic" class="kg-detail" :aria-label="t(detailLabel)">
       <div class="kg-topic-meta">
-        <span>{{ detailLabel }}</span>
+        <span>{{ t(detailLabel) }}</span>
         <LearningLightButton
-          :label="selectedTopic.cn_label"
+          :label="syllabusTitle(selectedTopic)"
           :active="workspace.completionState(selectedTopic.code).active"
           :partial="workspace.completionState(selectedTopic.code).partial"
           :disabled="
@@ -88,35 +89,35 @@
           @toggle="workspace.toggleCompletion(selectedTopic.code)"
         />
       </div>
-      <h2>{{ isEnglish ? selectedTopic.en_label : selectedTopic.cn_label }}</h2>
+      <h2>{{ syllabusTitle(selectedTopic) }}</h2>
       <p class="kg-path">
-        {{ workspace.subject?.cn_label
+        {{ syllabusTitle(workspace.subject)
         }}<template v-if="parentTitle"> / {{ parentTitle }}</template>
       </p>
-      <p class="kg-count">{{ selectedQuestionCount }}</p>
+      <p class="kg-count">{{ t(selectedQuestionCount) }}</p>
       <div class="kg-actions">
         <AppButton
           v-if="auth.activeExamType === 'ESAT'"
           :icon="ArrowRight"
           icon-position="right"
           @click="openKnowledge('learning')"
-          >{{ isChapter ? '学习本章' : '学习知识点' }}</AppButton
+          >{{ t(isChapter ? '学习本章' : '学习知识点') }}</AppButton
         >
         <AppButton
           type="secondary"
           :icon="ArrowRight"
           icon-position="right"
           @click="openKnowledge('practice')"
-          >做相关试题</AppButton
+          >{{ t('做相关试题') }}</AppButton
         >
       </div>
-      <section class="kg-notebooks" aria-label="相关练习册">
-        <h3>相关练习册</h3>
-        <p v-if="!auth.isLoggedIn" class="kg-muted">登录后查看你的练习册</p>
-        <p v-else-if="workspace.notebooksLoading" class="kg-muted" role="status">正在加载…</p>
+      <section class="kg-notebooks" :aria-label="t('相关练习册')">
+        <h3>{{ t('相关练习册') }}</h3>
+        <p v-if="!auth.isLoggedIn" class="kg-muted">{{ t('登录后查看你的练习册') }}</p>
+        <p v-else-if="workspace.notebooksLoading" class="kg-muted" role="status">{{ t('正在加载…') }}</p>
         <div v-else-if="workspace.notebooksError" class="kg-muted">
-          练习册暂未加载<AppButton type="text" size="mini" @click="workspace.loadPersonal"
-            >重试</AppButton
+          {{ t('练习册暂未加载') }}<AppButton type="text" size="mini" @click="workspace.loadPersonal"
+            >{{ t('重试') }}</AppButton
           >
         </div>
         <template v-else-if="workspace.relatedNotebooks.length">
@@ -129,8 +130,10 @@
               ><Reading aria-hidden="true" /><span>{{ book.name }}</span></strong
             >
             <p class="kg-notebook-meta">
-              <span>{{ book.knowledgePointCodes.length }} 个知识点</span>
-              <span>每次 {{ book.questionCount }} 题</span>
+              <span>{{ book.knowledgePointCodes.length === 1
+                ? t('1 个知识点')
+                : t('{p0} 个知识点', { p0: book.knowledgePointCodes.length }) }}</span>
+              <span>{{ t('每次 {p0} 题', { p0: book.questionCount }) }}</span>
             </p>
             <AppButton
               class="kg-notebook-open"
@@ -140,7 +143,7 @@
               icon-position="right"
               @click="openNotebook(book.id)"
               >{{
-                workspace.activePractice?.practiceNotebookId === book.id ? '继续练习' : '查看练习册'
+                t(workspace.activePractice?.practiceNotebookId === book.id ? '继续练习' : '查看练习册')
               }}</AppButton
             >
           </article>
@@ -151,21 +154,21 @@
             :icon="ArrowRight"
             icon-position="right"
             @click="viewRelatedNotebooks"
-            >查看全部</AppButton
+            >{{ t('查看全部') }}</AppButton
           >
         </template>
-        <p v-else class="kg-muted">暂无相关练习册</p>
+        <p v-else class="kg-muted">{{ t('暂无相关练习册') }}</p>
         <AppButton
           type="secondary"
           size="small"
           :icon="Plus"
           class="kg-create"
           @click="createNotebook"
-          >创建练习册</AppButton
+          >{{ t('创建练习册') }}</AppButton
         >
       </section>
       <details v-if="neighbours.length" :key="detailCode" class="kg-neighbours" open>
-        <summary>推荐学习知识点 · {{ neighbours.length }}</summary>
+        <summary>{{ t('推荐学习知识点 · {p0}', { p0: neighbours.length }) }}</summary>
         <AppButton
           v-for="item in neighbours"
           :key="item.node.code"
@@ -201,8 +204,9 @@ import type { KnowledgeGraphNode, KnowledgeLabelLanguage } from '@/content/knowl
 import { knowledgeLabel } from '@/content/knowledgeGraph/labels'
 import { createLoginRequiredRouteLocation } from '@/utils/authRedirect'
 import { getQuestionSummaryData } from '@/api/questionBank'
+import { syllabusTitle } from '@/utils/syllabusDisplay'
 import { useSiteLocale } from '@/locales'
-const { isEnglish } = useSiteLocale()
+const { t, isEnglish } = useSiteLocale()
 const auth = useAuthStore()
 const workspace = useLearningWorkspaceStore()
 const router = useRouter()
@@ -210,12 +214,8 @@ const route = useRoute()
 const chapterCode = ref('')
 const selectedCode = ref('')
 const subjectCode = ref('')
-const labelLanguage = ref<KnowledgeLabelLanguage>('zh')
-// 暂不显示语言入口，保留切换接口供后续统一语言设置调用。
-function setLabelLanguage(language: KnowledgeLabelLanguage): void {
-  labelLanguage.value = language
-}
-defineExpose({ setLabelLanguage })
+// 画布节点、推荐项和详情路径跟随全局界面语言。
+const labelLanguage = computed<KnowledgeLabelLanguage>(() => isEnglish.value ? 'en' : 'zh')
 const displayStats = ref<GraphDisplayStats>()
 // 只展示当前考试和科目已发布的关系，科目切换不会混用另一科的节点或层级。
 const graphDefinition = computed(() =>
@@ -274,13 +274,13 @@ const selectedQuestionCount = computed(() => {
   if (workspace.countsLoading || questionTotalLoading.value) return '题库已完成：加载中…'
   if (workspace.countsError || questionTotalError.value || selectedQuestionTotal.value === null)
     return '题库已完成：暂未加载'
-  return `题库已完成：${workspace.counts[selectedTopic.value!.code] ?? 0}/${selectedQuestionTotal.value} 题`
+  return t('题库已完成：{p0}/{p1} 题', { p0: workspace.counts[selectedTopic.value!.code] ?? 0, p1: selectedQuestionTotal.value })
 })
 // 路径只展示当前科目下的直接上级，避免重复科目名。
 const parentTitle = computed(() => {
   const parent = workspace.index.get(detailCode.value)?.parents.at(-1)
   return parent && parent !== workspace.subjectCode
-    ? workspace.index.get(parent)?.node.cn_label
+    ? syllabusTitle(workspace.index.get(parent)?.node)
     : ''
 })
 // 全科与章节都按视野逐级展开；选中单个知识点时保留完整直接关联。
@@ -329,14 +329,17 @@ const visualNodes = computed<GraphVisualNode[]>(() =>
     alternateName: labelLanguage.value === 'zh' ? node.titleEn : node.title,
     selected: node.code === selectedCode.value,
     lit: workspace.completedCodes.includes(node.code),
-    tooltip: [nodeLearningStatus(node.code), nodeQuestionCount(node.code)].join('\n'),
+    tooltip: [t(nodeLearningStatus(node.code)), t(nodeQuestionCount(node.code))].join('\n'),
   })),
 )
 // 提供不依赖画布颜色的可访问说明。
 const canvasDescription = computed(() =>
   selected.value
-    ? `${nodeTitle(selected.value)}的完整局部关联，可从考纲或推荐列表继续选择。`
-    : `${workspace.subject?.cn_label || '当前科目'}${chapterCode.value ? chapterName(chapterCode.value) : ''}知识图谱，${graphDetailLabels[displayStats.value?.level ?? 0]}，放大当前区域展开细节，拖动查看其他区域。`,
+    ? t('{p0}的完整局部关联，可从考纲或推荐列表继续选择。', { p0: nodeTitle(selected.value) })
+    : t('{p0}知识图谱，{p1}，放大当前区域展开细节，拖动查看其他区域。', {
+        p0: [syllabusTitle(workspace.subject) || t('当前科目'), chapterCode.value && chapterName(chapterCode.value)].filter(Boolean).join(isEnglish.value ? ' · ' : ''),
+        p1: t(graphDetailLabels[displayStats.value?.level ?? 0]),
+      }),
 )
 // 图谱标签与邻居列表保持语言一致。
 function nodeTitle(node: Pick<KnowledgeGraphNode, 'title' | 'titleEn'>): string {
@@ -359,7 +362,7 @@ function nodeQuestionCount(code: string): string {
   if (!auth.isLoggedIn) return '登录后查看完成题数'
   if (workspace.countsLoading) return '题库已完成：加载中…'
   if (workspace.countsError) return '题库已完成：暂未加载'
-  return `题库已完成：${workspace.counts[code] ?? 0} 题`
+  return t('题库已完成：{p0} 题', { p0: workspace.counts[code] ?? 0 })
 }
 // 选中图谱节点同步地址和考纲，允许浏览器回退到上一个范围。
 function selectKnowledge(code: string): void {
@@ -403,7 +406,7 @@ function createNotebook(): void {
     query: {
       source: 'knowledge-graph',
       examType: auth.activeExamType,
-      name: `${selectedTopic.value.cn_label}专项练习`,
+      name: t('{p0}专项练习', { p0: syllabusTitle(selectedTopic.value) }),
       knowledgePointCodes: workspace.index.get(selectedTopic.value.code)!.leaves.join(','),
       returnTo: router.resolve({
         path: '/knowledge-graph',

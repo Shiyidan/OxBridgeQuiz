@@ -1,6 +1,6 @@
 <!-- 知识点学习页面：负责讲义、学习权益与点亮入口，考纲和个人进度复用公共工作区。 -->
 <template>
-  <section ref="workspaceRef" class="knowledge-learning" aria-label="知识点学习">
+  <section ref="workspaceRef" class="knowledge-learning" :aria-label="t('知识点学习')">
     <LearningScopeHeader
       :breadcrumbs="selectedBreadcrumb"
       :title="currentScopeCnLabel"
@@ -11,70 +11,70 @@
     />
 
     <div v-if="completionError" class="qb-completion-notice" role="status">
-      点亮状态暂时无法读取，学习内容仍可正常查看。
-      <AppButton size="mini" type="secondary" @click="loadLearningCompletions">重试</AppButton>
+      {{ t('点亮状态暂时无法读取，学习内容仍可正常查看。') }}
+      <AppButton size="mini" type="secondary" @click="loadLearningCompletions">{{ t('重试') }}</AppButton>
     </div>
     <div
       v-if="learningChecking || scopeLoading"
       class="qb-learning-loading"
       role="status"
-      aria-label="正在加载学习内容"
+      :aria-label="t('正在加载学习内容')"
       aria-busy="true"
     >
       <el-skeleton :rows="6" />
     </div>
     <div v-else-if="syllabusError" class="qb-learning-error" role="alert">
-      <p>考纲暂时无法加载，请重试。</p>
-      <AppButton type="secondary" size="small" @click="workspace.retrySyllabus">重新加载</AppButton>
+      <p>{{ t('考纲暂时无法加载，请重试。') }}</p>
+      <AppButton type="secondary" size="small" @click="workspace.retrySyllabus">{{ t('重新加载') }}</AppButton>
     </div>
     <div v-else-if="!selectedNode" class="qb-learning-index" role="status">
-      <h3>当前范围暂无知识讲解</h3>
-      <p>可以在考纲中选择其他科目或知识点。</p>
+      <h3>{{ t('当前范围暂无知识讲解') }}</h3>
+      <p>{{ t('可以在考纲中选择其他科目或知识点。') }}</p>
     </div>
     <div v-else-if="learningError" class="qb-learning-error" role="alert">
       <p>
         {{
-          learningResourceError
+          t(learningResourceError
             ? '学习资源加载失败，请刷新页面。若仍失败，可尝试强制刷新（Ctrl＋Shift＋R）。'
-            : '学习访问状态暂时获取失败，请重试。'
+            : '学习访问状态暂时获取失败，请重试。')
         }}
       </p>
       <AppButton type="secondary" size="small" @click="retryLearningAccess">{{
-        learningResourceError ? '刷新页面' : '重新加载'
+        t(learningResourceError ? '刷新页面' : '重新加载')
       }}</AppButton>
     </div>
     <div v-else-if="!learningAllowed" class="qb-locked-learning">
       <LockedLearningPreview class="qb-locked-learning__preview" />
       <div class="qb-locked-learning__veil" aria-hidden="true"></div>
-      <section class="qb-learning-gate" aria-label="学习平台权益">
+      <section class="qb-learning-gate" :aria-label="t('学习平台权益')">
         <div class="qb-learning-gate__heading">
           <span class="qb-learning-gate__lock" aria-hidden="true"><Lock /></span>
-          <span class="qb-learning-gate__badge">{{ activeExamType }} · 学习年卡</span>
+          <span class="qb-learning-gate__badge">{{ t('{p0} · 学习年卡', { p0: activeExamType }) }}</span>
         </div>
-        <h3>解锁知识背后的方法</h3>
+        <h3>{{ t('解锁知识背后的方法') }}</h3>
         <p class="qb-learning-gate__intro">
-          知识点讲解、精选例题与即时自测，串起从理解到应用的完整学习过程。
+          {{ t('知识点讲解、精选例题与即时自测，串起从理解到应用的完整学习过程。') }}
         </p>
         <div class="qb-learning-gate__features">
           <div>
             <Reading aria-hidden="true" />
-            <strong>知识点讲解</strong>
-            <p>理清概念与方法，建立知识联系</p>
+            <strong>{{ t('知识点讲解') }}</strong>
+            <p>{{ t('理清概念与方法，建立知识联系') }}</p>
           </div>
           <div>
             <EditPen aria-hidden="true" />
-            <strong>精选例题</strong>
-            <p>跟随解题思路，理解关键步骤</p>
+            <strong>{{ t('精选例题') }}</strong>
+            <p>{{ t('跟随解题思路，理解关键步骤') }}</p>
           </div>
           <div>
             <CircleCheck aria-hidden="true" />
-            <strong>即时自测</strong>
-            <p>学完及时检验，找到薄弱环节</p>
+            <strong>{{ t('即时自测') }}</strong>
+            <p>{{ t('学完及时检验，找到薄弱环节') }}</p>
           </div>
         </div>
         <div class="qb-learning-gate__footer">
           <AppButton :icon="ArrowRight" icon-position="right" @click="openLearningPayment">
-            开通学习平台年卡
+            {{ t('开通学习平台年卡') }}
           </AppButton>
         </div>
       </section>
@@ -98,7 +98,7 @@
     <div v-if="learningAllowed && !activeKnowledgeLesson" class="qb-learning-index">
       <template v-if="availableLearningChapters.length">
         <h3>
-          章节目录 <small>{{ availableLearningChapters.length }} 章</small>
+          {{ t('章节目录') }} <small>{{ t('{p0} 章', { p0: availableLearningChapters.length }) }}</small>
         </h3>
         <div class="qb-chapter-list">
           <button
@@ -109,20 +109,20 @@
           >
             <span class="qb-chapter-list__number">{{ String(index + 1).padStart(2, '0') }}</span>
             <span class="qb-chapter-list__name"
-              >{{ chapter.cn_label }}<small>{{ chapter.en_label }}</small></span
+              >{{ syllabusTitle(chapter) }}<small v-if="!isEnglish">{{ chapter.en_label }}</small></span
             >
             <span
               v-if="!workspace.completionLoading && !completionError"
               class="qb-chapter-progress"
               :class="{ 'is-complete': chapter.progress.active }"
             >
-              已点亮 {{ chapter.progress.count }} / {{ chapter.progress.total }}
+              {{ t('已点亮 {p0} / {p1}', { p0: chapter.progress.count, p1: chapter.progress.total }) }}
               <el-progress
                 :percentage="(chapter.progress.count / chapter.progress.total) * 100"
                 :show-text="false"
                 :stroke-width="4"
                 color="#e6a325"
-                :aria-label="chapter.cn_label + '已点亮比例'"
+                :aria-label="t('{p0}已点亮比例', { p0: syllabusTitle(chapter) })"
               />
             </span>
             <ArrowRight aria-hidden="true" />
@@ -130,15 +130,15 @@
         </div>
       </template>
       <template v-else>
-        <h3>{{ syllabusLoading ? '正在读取考纲…' : '当前范围暂无知识讲解' }}</h3>
-        <p>可以选择其他章节学习，或直接练习当前考点。</p>
+        <h3>{{ t(syllabusLoading ? '正在读取考纲…' : '当前范围暂无知识讲解') }}</h3>
+        <p>{{ t('可以选择其他章节学习，或直接练习当前考点。') }}</p>
         <AppButton
           class="qb-secondary"
           type="secondary"
           :icon="ArrowRight"
           icon-position="right"
           @click="openPracticeMode"
-          >去做题</AppButton
+          >{{ t('去做题') }}</AppButton
         >
       </template>
     </div>
@@ -153,6 +153,8 @@
 </template>
 
 <script setup lang="ts">
+import { syllabusTitle } from '@/utils/syllabusDisplay'
+import { useSiteLocale } from '@/locales'
 import {
   computed,
   defineAsyncComponent,
@@ -176,6 +178,8 @@ import { useAuthStore, type ActiveExamType } from '@/stores/auth'
 import { isFreeLearningScope } from '@/constants/freeLearningAccess'
 import { getMember } from '@/api/member'
 import type { SyllabusNode } from '@/api/questionBank'
+
+const { t, isEnglish } = useSiteLocale()
 
 // 授权后同时等待讲义及其样式资源，加载失败使用页面内的恢复入口。
 function loadKnowledgeLessonPanel() {

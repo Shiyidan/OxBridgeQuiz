@@ -5,7 +5,7 @@
       <div>
         <span class="circle-intro__label">考点梳理</span>
         <h5>圆题先找弦，再判断角看向哪段弧</h5>
-        <p>定理是解题的工具。先确认点、线和角之间的关系，再选择能连接已知条件与目标的那一步。</p>
+        <p>固定弦 AB，让圆周角的顶点在圆上移动。顶点在哪些位置时角度不变，什么时候会变成原角的补角？</p>
       </div>
       <div class="circle-route" aria-label="圆定理解题思路">
         <div><strong>01</strong><span>确定弦与弧</span></div>
@@ -37,7 +37,7 @@
           </article>
         </div>
         <figure class="circle-figure">
-          <figcaption><strong>同一段弧，两个观察位置</strong><span>蓝色弧 AB 不包含圆周角顶点 C</span></figcaption>
+          <figcaption><strong>顶点换到弦的另一侧</strong><span>若把 C 移至蓝色弧 AB 内，∠ACB 仍为 60° 吗？</span></figcaption>
           <svg viewBox="0 0 240 210" role="img" aria-label="A、B、C 在圆周上，O 是圆心；圆周角 ACB 截取不包含 C 的弧 AB，圆心角 AOB 为120度，圆周角 ACB 为60度">
             <circle cx="120" cy="100" r="75" class="figure-circle" />
             <path d="M 55.05 62.5 A 75 75 0 0 1 184.95 62.5" class="figure-arc" />
@@ -71,7 +71,7 @@
             <h6>{{ item.title }}</h6><p><KnowledgeText :text="item.text" /></p>
           </article>
         </div>
-        <figure class="circle-figure circle-figure--teal">
+        <figure class="circle-figure">
           <figcaption><strong>切线与弦的角如何转移</strong><span>标出切点 A、弦 AB 和另一弓形上的 C</span></figcaption>
           <svg viewBox="0 0 240 215" role="img" aria-label="圆心 O，切线在 A 与半径 OA 垂直；切线向上射线 AT 与弦 AB 的夹角等于另一弓形内圆周角 ACB">
             <circle cx="120" cy="100" r="80" class="figure-circle" />
@@ -114,7 +114,7 @@
 import KnowledgeText from './KnowledgeText.vue'
 import { circleTheoremMethods } from '@/content/knowledge/circleTheoremMethods'
 
-const arcCaption = '固定端点 A、B；角 $\\angle ACB$ 对着的是不包含 C 的那段弧。'
+const arcCaption = '原角对应 $120^\\circ$ 的劣弧。移到另一侧后，所对优弧为 $360^\\circ-120^\\circ=240^\\circ$，所以新角为 $120^\\circ$。'
 const tangentCaption = '$\\angle TAB=\\angle ACB$；若切线射线反向，需要重新判断对应的角。'
 </script>
 
@@ -145,20 +145,19 @@ const tangentCaption = '$\\angle TAB=\\angle ACB$；若切线射线反向，需�
 .relation:first-child { padding-top: 0; border-top: 0; }
 .relation__formula { color: #2451c5 !important; font-weight: 600; }
 .relation__caution { padding-left: 10px; border-left: 2px solid #d9ad64; }
-.circle-figure { min-width: 0; margin: 0; padding: 17px; border: 1px solid #dce6f5; border-radius: 10px; background: #f5f8fd; }
-.circle-figure--teal { border-color: #d5e9e3; background: #f2f9f7; }
+.circle-figure { min-width: 0; margin: 0; padding: 8px 0 8px 16px; border-left: 1px solid #dce6f5; }
 .circle-figure figcaption { display: grid; gap: 4px; color: #182b49; font-size: 14px; line-height: 1.5; }
 .circle-figure figcaption span { color: #65748a; font-size: 12px; }
-.circle-figure > svg { display: block; width: 100%; max-width: 300px; height: auto; margin: 12px auto; }
+.circle-figure > svg { display: block; width: 100%; max-width: 224px; height: auto; margin: 6px auto; }
 .circle-figure > svg text { fill: #34455e; font-size: 13px; font-weight: 600; }
 .circle-figure > svg .figure-blue { fill: #2451c5; }
 .circle-figure > svg .figure-teal { fill: #11786f; }
-.figure-circle { fill: white; stroke: #9db4d1; stroke-width: 1.8; }
-.figure-arc { fill: none; stroke: #2451c5; stroke-width: 4; stroke-linecap: round; }
-.figure-radius { fill: none; stroke: #2451c5; stroke-width: 1.8; }
-.figure-chords { fill: none; stroke: #168477; stroke-width: 2; stroke-linejoin: round; }
-.figure-tangent { fill: none; stroke: #168477; stroke-width: 2; }
-.figure-right { fill: none; stroke: #34455e; stroke-width: 1.5; }
+.figure-circle { fill: white; stroke: #9db4d1; stroke-width: 1.1; }
+.figure-arc { fill: none; stroke: #2451c5; stroke-width: 1.7; stroke-linecap: round; }
+.figure-radius { fill: none; stroke: #2451c5; stroke-width: 1.1; }
+.figure-chords { fill: none; stroke: #168477; stroke-width: 1.1; stroke-linejoin: round; }
+.figure-tangent { fill: none; stroke: #168477; stroke-width: 1.1; }
+.figure-right { fill: none; stroke: #34455e; stroke-width: 1.1; }
 .figure-point { fill: #34455e; }
 .circle-three-column article { min-width: 0; padding-top: 12px; border-top: 2px solid #dce6f5; }
 .circle-check { margin-top: 24px; padding: 18px; border-radius: 8px; background: #f2f8f7; }
@@ -167,11 +166,13 @@ const tangentCaption = '$\\angle TAB=\\angle ACB$；若切线射线反向，需�
 .circle-check article > span { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: #d9eeea; color: #11786f; font-size: 12px; font-weight: 700; }
 .circle-check article strong { font-size: 14px; }
 /* 圆周角和切线图按正文宽度重排，让角标、弧线和切点保持清晰。 */
-@container (max-width: 820px) {
-  .circle-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-}
-@media (max-width: 900px) {
+@container (max-width: 759px) {
   .circle-intro, .circle-layout, .recognition-list, .circle-three-column, .circle-check > div { grid-template-columns: minmax(0, 1fr); }
   .circle-intro, .circle-layout { gap: 16px; }
+  .circle-figure { border: 0; padding: 0; }
+}
+@container (min-width: 520px) and (max-width: 759px) {
+  .circle-figure { display: grid; grid-template-columns: minmax(0, 1fr) 42%; column-gap: 14px; align-content: center; }
+  .circle-figure > svg { grid-area: 1 / 2 / 3 / 3; align-self: center; }
 }
 </style>

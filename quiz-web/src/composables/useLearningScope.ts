@@ -1,4 +1,6 @@
 // 学习与题库页面共用的考纲上下文：复用工作区数据，仅在当前任务可见时同步范围。
+import { t } from '@/locales'
+import { syllabusTitle } from '@/utils/syllabusDisplay'
 import { computed, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { isFreeLearningScope } from '@/constants/freeLearningAccess'
@@ -26,7 +28,7 @@ export function useLearningScope(task: 'learning' | 'practice') {
   // 讲义筛选和练习标题使用同一个正式考纲节点。
   const selectedNode = computed(() => selectedEntry.value?.node)
   // 无有效范围时提供稳定标题，不回退到另一个考试的旧名称。
-  const title = computed(() => selectedNode.value?.cn_label || '综合考点')
+  const title = computed(() => syllabusTitle(selectedNode.value) || t('综合考点'))
   // 英文名称独立使用考纲字段，不从拼接标签拆分。
   const titleEn = computed(() => selectedNode.value?.en_label || title.value)
   // 空考纲也是加载完成，不能将没有节点误报成持续加载。
@@ -39,7 +41,7 @@ export function useLearningScope(task: 'learning' | 'practice') {
     if (!entry) return []
     return [...entry.parents, selectedCode.value].flatMap((code) => {
       const node = workspace.index.get(code)?.node
-      return node ? [{ code, label: node.cn_label || node.label }] : []
+      return node ? [{ code, label: syllabusTitle(node) }] : []
     })
   })
 

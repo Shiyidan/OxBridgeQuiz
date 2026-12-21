@@ -23,7 +23,7 @@ export const esatGeometry: KnowledgeLesson = {
     {
       code: '110501',
       title: '几何术语与记号',
-      summary: '认清常用记号，重点检查夹角、点的位置与对称条件。',
+      summary: '用点的位置、夹角和对称条件判断解的个数，构造反例检验推断。',
       memory: geometryNotationMethods.memory,
       paragraphs: [
         '点表示位置，线段有两个端点，直线向两侧无限延伸；射线有一个端点。三维图形的边界线称棱，平的表面位于平面内。不要把图上画出的线段长度当作实际长度。',
@@ -101,7 +101,7 @@ export const esatGeometry: KnowledgeLesson = {
     {
       code: '110502',
       title: '角度性质',
-      summary: '基本角和直接用；重点掌握平行线、外角和动态夹角。',
+      summary: '用外角反推正多边形边数，结合整数条件与角度范围筛选解。',
       memory: anglePropertiesMethods.memory,
       paragraphs: [
         '一点周角为 360°，直线上相邻角之和为 180°，垂直相交形成 90°，对顶角相等。平行线被截时，同位角、内错角相等，同旁内角互补；这些关系必须先有平行条件。',
@@ -575,7 +575,7 @@ export const esatGeometry: KnowledgeLesson = {
     {
       code: '110508',
       title: '圆的术语',
-      summary: '认清半径、直径与弦，区分扇形、弓形和完整边界。',
+      summary: '由圆心到直线的距离判断交点数与弦长，比较同弧扇形和弓形的边界。',
       memory: circleVocabularyMethods.memory,
       paragraphs: [
         '圆心到圆上一点的线段是半径，过圆心且两端在圆上的弦是直径。弦只要求两端在圆上，不必过圆心。切线只在切点与圆相切，并与该点半径垂直。',
@@ -804,7 +804,7 @@ export const esatGeometry: KnowledgeLesson = {
     {
       code: '110511',
       title: '三维图形术语',
-      summary: '名称简单记，重点分清面对角线、体对角线和垂直高。',
+      summary: '由面对角线反推空间距离，区分穿过内部和沿表面的最短路径。',
       memory: solidVocabularyMethods.memory,
       paragraphs: [
         '长方体有 6 个矩形面、12 条棱、8 个顶点；正方体是六个面全为正方形的长方体。面内对角线连接同一个面上的不相邻顶点，体对角线连接不在同一面内的一对顶点。',
@@ -881,7 +881,7 @@ export const esatGeometry: KnowledgeLesson = {
     {
       code: '110512',
       title: '平面图与立面图',
-      summary: '俯视定占地，立面看轮廓；方块总数要看各位置的柱高。',
+      summary: '用俯视图和两个立面图限制柱高，求方块总数的上下界。',
       memory: plansElevationsMethods.memory,
       paragraphs: [
         '平面图通常从正上方看，表示哪些位置被占据；正面立面图从指定箭头方向水平看，表示每个横向位置的最高轮廓；侧面立面图则从垂直的另一方向看。',

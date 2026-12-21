@@ -1,17 +1,17 @@
 <!-- 学习讲义固定自测：复用题卡展示原题，在原位用例题拆解风格展开判分与解析。 -->
 <template>
-  <section class="knowledge-self-check" aria-label="知识点自测" :aria-busy="loading || submitting">
-    <p v-if="loading" role="status">正在加载自测题…</p>
+  <section class="knowledge-self-check" :aria-label="t('知识点自测')" :aria-busy="loading || submitting">
+    <p v-if="loading" role="status">{{ t('正在加载自测题…') }}</p>
     <div v-else-if="loadError" role="alert">
-      <p>{{ loadError }}</p>
-      <AppButton type="secondary" size="small" @click="retryKey++">重新加载</AppButton>
+      <p>{{ translateInterfaceError(loadError) }}</p>
+      <AppButton type="secondary" size="small" @click="retryKey++">{{ t('重新加载') }}</AppButton>
     </div>
     <template v-else-if="data?.question">
       <div class="knowledge-self-check__question">
         <header class="knowledge-self-check__header">
-          <h5>知识点自测</h5>
-          <span>{{ data.sourceLabel || '精选试题库题目' }}</span>
-          <span class="knowledge-self-check__difficulty">{{ difficultyLabel }}</span>
+          <h5>{{ t('知识点自测') }}</h5>
+          <span>{{ t(data.sourceLabel || '精选试题库题目') }}</span>
+          <span class="knowledge-self-check__difficulty">{{ t(difficultyLabel) }}</span>
         </header>
         <QuestionCard
           :question="result?.question || data.question"
@@ -24,7 +24,7 @@
           :disabled="submitting || Boolean(result)"
           @select="selectedAnswer = $event"
         />
-        <p v-if="submitError" role="alert">{{ submitError }}</p>
+        <p v-if="submitError" role="alert">{{ translateInterfaceError(submitError) }}</p>
         <AppButton
           v-if="!result"
           class="knowledge-self-check__submit"
@@ -32,7 +32,7 @@
           :disabled="!selectedAnswer || submitting"
           @click="submitAnswer"
         >
-          {{ submitting ? '正在核对…' : '检查答案' }}
+          {{ t(submitting ? '正在核对…' : '检查答案') }}
         </AppButton>
         <div v-else class="knowledge-self-check__actions">
           <AppButton
@@ -41,23 +41,22 @@
             :aria-expanded="explanationOpen"
             @click="explanationOpen = !explanationOpen"
           >
-            {{ explanationOpen ? '收起解析' : '查看推理与选项分析' }}
+            {{ t(explanationOpen ? '收起解析' : '查看推理与选项分析') }}
           </AppButton>
-          <AppButton type="secondary" size="small" @click="resetAnswer">重新作答</AppButton>
+          <AppButton type="secondary" size="small" @click="resetAnswer">{{ t('重新作答') }}</AppButton>
         </div>
       </div>
       <div v-if="result" class="knowledge-self-check__solution">
         <div class="knowledge-self-check__answer" role="status">
           <strong :class="{ 'is-incorrect': !result.isCorrect }">{{
-            result.isCorrect ? '回答正确' : '回答不正确'
+            t(result.isCorrect ? '回答正确' : '回答不正确')
           }}</strong>
-          <span>你的答案：{{ selectedAnswer }}</span>
+          <span>{{ t('你的答案：{p0}', { p0: selectedAnswer }) }}</span>
           <span
-            >正确答案：<strong>{{ result.question.answer.join('、') }}</strong></span
+            >{{ t('正确答案：') }}<strong>{{ result.question.answer.join('、') }}</strong></span
           >
         </div>
         <template v-if="explanationOpen">
-          <h6>把知识用到这道题里</h6>
           <p v-if="correctSolution" class="knowledge-self-check__prose">
             <KnowledgeText :text="correctSolution" />
           </p>
@@ -75,20 +74,20 @@
               v-if="analysis?.solution_trace?.distractors?.length"
               class="knowledge-self-check__notes"
             >
-              <h6>每个选项为什么错</h6>
+              <h6>{{ t('每个选项为什么错') }}</h6>
               <ul>
                 <li v-for="(note, index) in analysis.solution_trace.distractors" :key="index">
                   <KnowledgeText :text="`${note.option}：${note.reason}`" />
                 </li>
               </ul>
             </div>
-            <p v-if="!hasSolution" class="knowledge-self-check__prose">当前题目暂无推理解析。</p>
+            <p v-if="!hasSolution" class="knowledge-self-check__prose">{{ t('当前题目暂无推理解析。') }}</p>
           </template>
           <p
             v-if="analysis?.review_guidance || result.reason"
             class="knowledge-self-check__takeaway"
           >
-            <strong>下次遇到类似题，记住这一点</strong>
+            <strong>{{ t('下次遇到类似题，记住这一点') }}</strong>
             <KnowledgeText :text="analysis?.review_guidance || result.reason" />
           </p>
         </template>
@@ -99,6 +98,7 @@
 </template>
 
 <script setup lang="ts">
+import { t, translateInterfaceError } from '@/locales'
 import { computed, onActivated, onDeactivated, ref, watch } from 'vue'
 import AppButton from '@/components/AppButton.vue'
 import QuestionCard from '@/components/QuestionCard.vue'

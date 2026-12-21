@@ -12,7 +12,7 @@
       :initial-elapsed-seconds="initialElapsedSeconds"
       :current-index="currentIndex"
       :total-count="totalCount"
-      :header-title="t(practiceHeaderTitle)"
+      :header-title="cameFromPracticeNotebook ? practiceHeaderTitle : syllabusDisplayLabel(practiceHeaderTitle)"
       :back-label-override="t(practiceBackLabel)"
       @back="handleBackToQuestionBank"
       @answering-paused="handleAnsweringPaused"
@@ -172,6 +172,7 @@ import { ref, computed, shallowRef, onMounted, onBeforeUnmount } from 'vue'
 import { onBeforeRouteLeave, useRoute, useRouter } from 'vue-router'
 import { ElMessage } from 'element-plus'
 import { CircleCheckFilled, WarningFilled } from '@element-plus/icons-vue'
+import { syllabusDisplayLabel } from '@/utils/syllabusDisplay'
 import QuestionCard from '@/components/QuestionCard.vue'
 import { useQuestionLanguage } from '@/composables/useQuestionLanguage'
 import ExamVue from '@/components/ExamVue.vue'
@@ -365,8 +366,8 @@ const currentKnowledgeTags = computed(() => {
     | undefined
   if (!question) return []
   const tags = normalizePointTags(question.knowledge_points || question.knowledgePoints)
-  if (tags.length) return tags
-  return topicTitle.value ? [topicTitle.value] : ['综合考点']
+  if (tags.length) return tags.map(syllabusDisplayLabel)
+  return [syllabusDisplayLabel(topicTitle.value || '综合考点')]
 })
 
 // 根据路由来源切换数据源：paperId 为真题套卷，否则按考点和难度从题库取题。

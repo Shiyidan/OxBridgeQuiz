@@ -4,7 +4,7 @@
     <div v-if="section" id="knowledge-panel-body" class="knowledge-body-layout">
       <div class="knowledge-reading">
         <div v-if="!section.examFocus" class="knowledge-intro">
-          <span class="knowledge-label">本节导读</span>
+          <span class="knowledge-label">{{ t('本节导读') }}</span>
           <p><KnowledgeText :text="lesson.intro" /></p>
         </div>
         <article :key="section.code" class="knowledge-article">
@@ -35,11 +35,11 @@
                 @keydown.esc.stop="closeOutline(true)"
               >
                 <summary ref="outlineToggleRef" class="knowledge-outline__toggle">
-                  <List aria-hidden="true" /><span>本节目录</span>
+                  <List aria-hidden="true" /><span>{{ t('本节目录') }}</span>
                 </summary>
-                <nav class="knowledge-navigation" aria-label="本节知识点">
+                <nav class="knowledge-navigation" :aria-label="t('本节知识点')">
                   <header class="knowledge-navigation__header">
-                    <strong>本节知识点</strong
+                    <strong>{{ t('本节知识点') }}</strong
                     ><span>{{ sectionIndex + 1 }} / {{ lesson.sections.length }}</span>
                   </header>
                   <button
@@ -50,7 +50,7 @@
                     :aria-current="selectedCode === lesson.code ? 'location' : undefined"
                     @click="selectSection(lesson.code)"
                   >
-                    整章阅读
+                    {{ t('整章阅读') }}
                   </button>
                   <ol class="knowledge-navigation__list">
                     <li v-for="(item, index) in lesson.sections" :key="item.code">
@@ -68,7 +68,7 @@
                     </li>
                   </ol>
                   <p v-if="selectedCode === lesson.code" class="knowledge-range-note">
-                    当前练习范围为整节；选择具体知识点后，练习范围会同步切换。
+                    {{ t('当前练习范围为整节；选择具体知识点后，练习范围会同步切换。') }}
                   </p>
                 </nav>
               </details>
@@ -78,7 +78,7 @@
                 :icon="Right"
                 icon-position="right"
                 @click="emit('practise')"
-                >去练习</AppButton
+                >{{ t('去练习') }}</AppButton
               >
             </div>
           </div>
@@ -94,8 +94,8 @@
             <template #memory>
               <div class="knowledge-memory">
                 <div class="knowledge-card-heading">
-                  <CollectionTag aria-hidden="true" /><strong>考前速记</strong>
-                  <span>记住这些关键要点</span>
+                  <CollectionTag aria-hidden="true" /><strong>{{ t('考前速记') }}</strong>
+                  <span>{{ t('记住这些关键要点') }}</span>
                 </div>
                 <ul>
                   <li v-for="(tip, index) in section.memory || lesson.memory" :key="index">
@@ -110,11 +110,11 @@
             v-model="activeTab"
             class="knowledge-tabs"
             :class="`knowledge-tabs--${activeTab}`"
-            aria-label="讲解内容"
+            :aria-label="t('讲解内容')"
           >
-            <el-tab-pane label="概念与方法" name="concept">
-              <template #label><Reading aria-hidden="true" /><span>概念与方法</span></template>
-              <h5 class="knowledge-subheading"><span>先理解</span><small>把概念说清楚</small></h5>
+            <el-tab-pane :label="t('概念与方法')" name="concept">
+              <template #label><Reading aria-hidden="true" /><span>{{ t('概念与方法') }}</span></template>
+              <h5 class="knowledge-subheading"><span>{{ t('先理解') }}</span><small>{{ t('把概念说清楚') }}</small></h5>
               <div
                 class="knowledge-story"
                 :class="{ 'knowledge-story--illustrated': section.visual }"
@@ -133,7 +133,7 @@
                 </div>
               </div>
               <h5 class="knowledge-subheading knowledge-subheading--rules">
-                <span>核心规则</span><small>{{ section.rules.length }} 条要点，逐一掌握</small>
+                <span>{{ t('核心规则') }}</span><small>{{ t('{p0} 条要点，逐一掌握', { p0: section.rules.length }) }}</small>
               </h5>
               <div class="knowledge-rules">
                 <div v-for="(rule, index) in section.rules" :key="index" class="knowledge-rule">
@@ -147,12 +147,12 @@
                 </div>
               </div>
             </el-tab-pane>
-            <el-tab-pane v-if="section.example" label="例题拆解" name="example">
-              <template #label><EditPen aria-hidden="true" /><span>例题拆解</span></template>
+            <el-tab-pane v-if="section.example" :label="t('例题拆解')" name="example">
+              <template #label><EditPen aria-hidden="true" /><span>{{ t('例题拆解') }}</span></template>
               <div class="knowledge-example-prompt">
                 <div class="knowledge-card-heading">
-                  <EditPen aria-hidden="true" /><strong>原创例题</strong
-                  ><span>先独立尝试，再看步骤</span>
+                  <EditPen aria-hidden="true" /><strong>{{ t('原创例题') }}</strong
+                  ><span>{{ t('先独立尝试，再看步骤') }}</span>
                 </div>
                 <p class="knowledge-question"><KnowledgeText :text="section.example.question" /></p>
               </div>
@@ -162,11 +162,11 @@
                 type="secondary"
                 size="small"
                 @click="exampleRevealed = true"
-                >查看解题步骤</AppButton
+                >{{ t('查看解题步骤') }}</AppButton
               >
               <div v-else class="knowledge-example-solution">
                 <h5 class="knowledge-subheading">
-                  <span>一步步解题</span><small>理解每一步的理由</small>
+                  <span>{{ t('一步步解题') }}</span><small>{{ t('理解每一步的理由') }}</small>
                 </h5>
                 <ol class="knowledge-steps">
                   <li v-for="(step, index) in section.example.steps" :key="index">
@@ -174,15 +174,15 @@
                   </li>
                 </ol>
                 <div class="knowledge-answer">
-                  <strong>答案</strong><KnowledgeText :text="section.example.answer" />
+                  <strong>{{ t('答案') }}</strong><KnowledgeText :text="section.example.answer" />
                 </div>
               </div>
             </el-tab-pane>
-            <el-tab-pane label="易错与自测" name="check" lazy>
-              <template #label><CircleCheck aria-hidden="true" /><span>易错与自测</span></template>
+            <el-tab-pane :label="t('易错与自测')" name="check" lazy>
+              <template #label><CircleCheck aria-hidden="true" /><span>{{ t('易错与自测') }}</span></template>
               <div class="knowledge-pitfall-card">
                 <div class="knowledge-card-heading">
-                  <Warning aria-hidden="true" /><strong>这些地方容易出错</strong>
+                  <Warning aria-hidden="true" /><strong>{{ t('这些地方容易出错') }}</strong>
                 </div>
                 <ul class="knowledge-pitfalls">
                   <li v-for="(pitfall, index) in section.pitfalls" :key="index">
@@ -197,8 +197,8 @@
 
         <div v-if="showMemory && !section.examFocus" class="knowledge-memory">
           <div class="knowledge-card-heading">
-            <CollectionTag aria-hidden="true" /><strong>整节记忆卡</strong
-            ><span>记住这些关键要点</span>
+            <CollectionTag aria-hidden="true" /><strong>{{ t('整节记忆卡') }}</strong
+            ><span>{{ t('记住这些关键要点') }}</span>
           </div>
           <ul>
             <li v-for="(tip, index) in lesson.memory" :key="index">
@@ -213,10 +213,10 @@
             type="secondary"
             size="small"
             @click="moveSection(1)"
-            >下一个知识点</AppButton
+            >{{ t('下一个知识点') }}</AppButton
           >
           <AppButton v-else class="knowledge-primary" size="small" @click="emit('practise')"
-            >开始巩固练习</AppButton
+            >{{ t('开始巩固练习') }}</AppButton
           >
         </footer>
       </div>
@@ -225,6 +225,7 @@
 </template>
 
 <script setup lang="ts">
+import { t } from '@/locales'
 import { computed, nextTick, onDeactivated, ref, watch } from 'vue'
 import {
   CircleCheck,

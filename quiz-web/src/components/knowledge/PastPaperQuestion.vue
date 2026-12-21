@@ -1,10 +1,10 @@
 <!-- 备考讲义精选题：保留真实来源，复用通用题卡加载完整题干、图表与选项。 -->
 <template>
   <div class="past-paper-question" :aria-busy="loading">
-    <p v-if="loading" class="past-paper-status" role="status">正在加载题目…</p>
+    <p v-if="loading" class="past-paper-status" role="status">{{ t('正在加载题目…') }}</p>
     <div v-else-if="error" class="past-paper-status" role="alert">
-      <p>{{ error }}</p>
-      <AppButton type="secondary" size="small" @click="retryKey++">重新加载题目</AppButton>
+      <p>{{ translateInterfaceError(error) }}</p>
+      <AppButton type="secondary" size="small" @click="retryKey++">{{ t('重新加载题目') }}</AppButton>
     </div>
     <template v-else-if="data">
       <QuestionCard
@@ -21,6 +21,7 @@
 </template>
 
 <script setup lang="ts">
+import { t, translateInterfaceError } from '@/locales'
 import { ref, watch } from 'vue'
 import AppButton from '@/components/AppButton.vue'
 import QuestionCard from '@/components/QuestionCard.vue'

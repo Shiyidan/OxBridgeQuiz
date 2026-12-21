@@ -4,7 +4,7 @@
     <nav
       v-if="breadcrumbs.length && (breadcrumbs.length > 1 || !showTitle)"
       class="scope-breadcrumb"
-      aria-label="考纲路径"
+      :aria-label="t('考纲路径')"
     >
       <template v-for="(item, index) in breadcrumbs" :key="item.code">
         <ArrowRight v-if="index" aria-hidden="true" />
@@ -29,6 +29,7 @@
 </template>
 
 <script setup lang="ts">
+import { t } from '@/locales'
 import { ArrowRight } from '@element-plus/icons-vue'
 
 withDefaults(

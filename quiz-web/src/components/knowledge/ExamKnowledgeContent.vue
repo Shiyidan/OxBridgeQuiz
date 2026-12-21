@@ -1,8 +1,8 @@
 <!-- 学科备考讲义：图文结合梳理知识，复用真题与题库题讲清推理及易错原因。 -->
 <template>
   <div class="exam-knowledge" :class="{ 'exam-knowledge--compact': usesCompactLayout }">
-    <el-tabs v-model="activeTab" class="exam-tabs" aria-label="备考讲解内容">
-      <el-tab-pane label="概念与方法" name="summary">
+    <el-tabs v-model="activeTab" class="exam-tabs" :aria-label="t('备考讲解内容')">
+      <el-tab-pane :label="t('概念与方法')" name="summary">
         <PythagorasMethods v-if="section.code === '110507'" />
         <CircleTheoremMethods v-else-if="section.code === '110509'" />
         <ScaleFactorsMethods v-else-if="section.code === '110301'" />
@@ -198,7 +198,7 @@
             <div class="exam-overview">
               <div class="exam-section-label">
                 <Reading aria-hidden="true" />
-                <h5>先把知识串起来</h5>
+                <h5>{{ t('先把知识串起来') }}</h5>
               </div>
               <p><KnowledgeText :text="focus.goal" /></p>
             </div>
@@ -211,11 +211,11 @@
           <div v-if="section.visual" class="exam-story__visual">
             <KnowledgeVisual :kind="section.visual" :topic="section.code" />
           </div>
-        <section class="exam-concepts" aria-label="核心知识要点">
+        <section class="exam-concepts" :aria-label="t('核心知识要点')">
           <div class="exam-section-label">
             <CollectionTag aria-hidden="true" />
-            <h5>核心知识</h5>
-            <span class="exam-concept-count">{{ section.rules.length }} 个要点</span>
+            <h5>{{ t('核心知识') }}</h5>
+            <span class="exam-concept-count">{{ t('{p0} 个要点', { p0: section.rules.length }) }}</span>
           </div>
           <div class="exam-concept-grid">
             <section v-for="(rule, index) in section.rules" :key="index" class="exam-concept-card">
@@ -261,7 +261,7 @@
         </div>
         <slot name="memory" />
         <div class="exam-next-step">
-          <p>知识理清楚后，跟着例题学习怎样判断条件、排除选项。</p>
+          <p>{{ t('知识理清楚后，跟着例题学习怎样判断条件、排除选项。') }}</p>
           <AppButton
             class="exam-button"
             type="secondary"
@@ -269,20 +269,20 @@
             :icon="Right"
             icon-position="right"
             @click="goToTab('examples')"
-            >{{ usesCompactLayout ? '进入例题拆解' : '进入例题与变式' }}</AppButton
+            >{{ t(usesCompactLayout ? '进入例题拆解' : '进入例题与变式') }}</AppButton
           >
         </div>
       </el-tab-pane>
 
-      <el-tab-pane label="例题拆解" name="examples" lazy>
+      <el-tab-pane :label="t('例题拆解')" name="examples" lazy>
         <div class="exam-section-label exam-example-intro">
           <EditPen aria-hidden="true" />
-          <h5 ref="examplesHeadingRef" tabindex="-1">{{ patternHeading }}</h5>
+          <h5 ref="examplesHeadingRef" tabindex="-1">{{ t(patternHeading) }}</h5>
         </div>
         <section
           v-if="exampleEntries.length"
           class="exam-patterns"
-          aria-label="本知识点考法与例题"
+          :aria-label="t('本知识点考法与例题')"
         >
           <dl class="exam-patterns__list">
             <div
@@ -303,9 +303,9 @@
                   @click.stop="selectExample(entry.exampleIndex)"
                 >
                   <span class="exam-patterns__name">{{ entry.title }}</span>
-                  <span class="exam-patterns__kind">{{ entry.kind }}</span>
+                  <span class="exam-patterns__kind">{{ t(entry.kind) }}</span>
                   <span v-if="entry.exampleIndex >= 0" class="exam-patterns__action" :class="{ 'is-selected': entry.exampleIndex === exampleIndex }">
-                    {{ entry.exampleIndex === exampleIndex ? '当前例题' : '查看例题' }}
+                    {{ t(entry.exampleIndex === exampleIndex ? '当前例题' : '查看例题') }}
                   </span>
                 </button>
               </dt>
@@ -313,7 +313,7 @@
                 <p v-if="entry.description"><KnowledgeText :text="entry.description" /></p>
                 <div v-if="entry.pattern" class="exam-patterns__source">
                   <div v-for="item in getPatternSourceLabels(entry.pattern)" :key="item.text">
-                    <span class="exam-patterns__source-label">来源 </span>
+                    <span class="exam-patterns__source-label">{{ t('来源') }} </span>
                     <RouterLink
                       v-if="item.source?.year && item.source.paperTitle"
                       class="exam-patterns__link"
@@ -327,12 +327,12 @@
             </div>
           </dl>
         </section>
-        <p v-if="patternSourcesError" role="status">部分考法对应的真题暂时无法加载，请稍后重试。</p>
+        <p v-if="patternSourcesError" role="status">{{ t('部分考法对应的真题暂时无法加载，请稍后重试。') }}</p>
         <article v-if="example && !patternSourcesLoading" id="exam-worked-example" :key="exampleIndex" class="exam-worked-example">
           <div ref="exampleCardRef" class="exam-question-card" :class="{ 'exam-question-card--paper': example.source }" :style="{ minHeight: reservedExampleHeight ? `${reservedExampleHeight}px` : undefined }">
             <div class="exam-card-title exam-card-title--inline">
               <span
-                >{{ getExampleKind(example) }} {{ exampleNumber }}</span
+                >{{ t(getExampleKind(example)) }} {{ exampleNumber }}</span
               >
               <h6>{{ getExampleTitle(example) }}</h6>
             </div>
@@ -346,7 +346,7 @@
             <ol
               v-if="!example.source && example.options"
               class="exam-options"
-              aria-label="例题选项"
+              :aria-label="t('例题选项')"
             >
               <li v-for="(option, index) in example.options" :key="index">
                 <span>{{ String.fromCharCode(65 + index) }}</span
@@ -362,25 +362,18 @@
                 :disabled="!exampleReady"
                 @click="toggleExample"
                 >{{
-                  revealedExamples.includes(exampleIndex) ? '收起解析' : '查看推理与选项分析'
+                  t(revealedExamples.includes(exampleIndex) ? '收起解析' : '查看推理与选项分析')
                 }}</AppButton
               >
               <div v-if="exampleReady && revealedExamples.includes(exampleIndex) && (example.answer || originalAnswer)" class="exam-answer">
-                <span>正确答案</span><strong><KnowledgeText :text="example.answer || originalAnswer" /></strong>
+                <span>{{ t('正确答案') }}</span><strong><KnowledgeText :text="example.answer || originalAnswer" /></strong>
               </div>
             </div>
           </div>
           <div v-if="exampleReady && revealedExamples.includes(exampleIndex)" class="exam-solution">
             <OriginalQuestionAnalysis v-if="example.source" :subject="example.source.subject || 'biology'" :source-code="example.source.questionCode" @answer="originalAnswer = $event" />
-            <h6 v-if="example.steps.length" class="exam-reasoning-title">把知识用到这道题里</h6>
-            <ol v-if="example.steps.length" class="exam-reasoning">
-              <li v-for="(step, index) in example.steps" :key="index">
-                <span>{{ index + 1 }}</span
-                ><KnowledgeText :text="step" />
-              </li>
-            </ol>
             <div v-if="example.optionNotes?.length" class="exam-option-review">
-              <h6>每个选项为什么对，为什么错</h6>
+              <h6>{{ t('每个选项为什么对，为什么错') }}</h6>
               <ul>
                 <li v-for="(note, index) in example.optionNotes" :key="index">
                   <KnowledgeText :text="note" />
@@ -388,12 +381,12 @@
               </ul>
             </div>
             <p v-if="example.takeaway" class="exam-takeaway">
-              <strong>下次遇到类似题，记住这一点</strong><KnowledgeText :text="example.takeaway" />
+              <strong>{{ t('下次遇到类似题，记住这一点') }}</strong><KnowledgeText :text="example.takeaway" />
             </p>
           </div>
         </article>
         <div class="exam-next-step">
-          <p>解释清楚“为什么错”，再做一次独立判断。</p>
+          <p>{{ t('解释清楚“为什么错”，再做一次独立判断。') }}</p>
           <AppButton
             class="exam-button"
             type="secondary"
@@ -401,16 +394,16 @@
             :icon="Right"
             icon-position="right"
             @click="goToTab('check')"
-            >进入易错与自测</AppButton
+            >{{ t('进入易错与自测') }}</AppButton
           >
         </div>
       </el-tab-pane>
 
-      <el-tab-pane label="易错与自测" name="check" lazy>
+      <el-tab-pane :label="t('易错与自测')" name="check" lazy>
         <div class="exam-pitfalls">
           <div class="exam-section-label">
             <Warning aria-hidden="true" />
-            <h5 ref="checkHeadingRef" tabindex="-1">这几处容易想错，做题时多看一眼</h5>
+            <h5 ref="checkHeadingRef" tabindex="-1">{{ t('这几处容易想错，做题时多看一眼') }}</h5>
           </div>
           <ul>
             <li v-for="(pitfall, index) in section.pitfalls" :key="index">
@@ -422,7 +415,7 @@
         <div class="exam-checklist">
           <div class="exam-section-label">
             <CircleCheck aria-hidden="true" />
-            <h5>进入练习前，确认自己能做到</h5>
+            <h5>{{ t('进入练习前，确认自己能做到') }}</h5>
           </div>
           <ul>
             <li v-for="(item, index) in focus.checklist" :key="index">
@@ -436,6 +429,7 @@
 </template>
 
 <script setup lang="ts">
+import { t } from '@/locales'
 import { computed, nextTick, onDeactivated, ref, watch } from 'vue'
 import {
   CircleCheck,
@@ -762,7 +756,7 @@ function getPatternSourceLabels(pattern: { reference: string; sourceCodes?: stri
   for (const code of codes) {
     const source = matches.find((item) => item.code === code)
     if (!source) continue
-    const text = `${source.origin} · 收录于 ${source.collection}`
+    const text = `${source.origin} · 收录于 AceMock ${source.collection}`
     labels.set(text, source)
   }
   return [...labels]
@@ -1111,12 +1105,6 @@ function toggleExample(): void {
   font-size: var(--text-sm);
   line-height: 1.8;
 }
-.exam-reasoning-title {
-  margin: 20px 0 12px;
-  color: var(--color-learning-teal);
-  font-size: var(--text-sm);
-  font-weight: var(--weight-semi);
-}
 .exam-table-scroll {
   overflow-x: auto;
   border: 1px solid var(--color-learning-blue-line);
@@ -1276,33 +1264,6 @@ function toggleExample(): void {
 }
 .exam-answer strong {
   color: var(--color-ink);
-  font-weight: var(--weight-semi);
-}
-.exam-reasoning {
-  display: grid;
-  gap: 16px;
-  padding: 18px 0;
-  margin: 0;
-  list-style: none;
-}
-.exam-reasoning li {
-  display: flex;
-  align-items: flex-start;
-  gap: 12px;
-  line-height: 1.9;
-}
-.exam-reasoning li > span:first-child {
-  display: grid;
-  place-items: center;
-  flex: none;
-  width: 27px;
-  height: 27px;
-  margin-top: 2px;
-  border: 1px solid var(--color-learning-teal-line);
-  border-radius: 50%;
-  color: var(--color-learning-teal);
-  font-size: var(--text-sm);
-  font-family: var(--font-mono);
   font-weight: var(--weight-semi);
 }
 .exam-option-review {

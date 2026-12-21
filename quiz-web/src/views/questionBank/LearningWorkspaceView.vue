@@ -4,14 +4,14 @@
     <NavBar />
     <main class="learning-shell">
       <header class="learning-header">
-        <h1>学习平台</h1>
-        <nav class="learning-tabs" aria-label="学习平台导航">
+        <h1>{{ t('学习平台') }}</h1>
+        <nav class="learning-tabs" :aria-label="t('学习平台导航')">
           <RouterLink
             v-for="tab in tabs"
             :key="tab.key"
             :to="tabLocation(tab.key)"
             :aria-current="activeTab === tab.key ? 'page' : undefined"
-            ><component :is="tab.icon" aria-hidden="true" />{{ tab.label }}</RouterLink
+            ><component :is="tab.icon" aria-hidden="true" />{{ t(tab.label) }}</RouterLink
           >
         </nav>
         <div class="learning-tabs-actions">
@@ -28,14 +28,14 @@
           >
             <Opportunity aria-hidden="true" />
             <div>
-              {{ workspace.subject?.cn_label }} · 已点亮
+              {{ t('{p0} · 已点亮', { p0: syllabusTitle(workspace.subject) }) }}
               <strong>{{ workspace.completedTotal }} / {{ workspace.subjectLeaves.length }}</strong>
               <el-progress
                 :percentage="(workspace.completedTotal / workspace.subjectLeaves.length) * 100"
                 :show-text="false"
                 :stroke-width="4"
                 color="#e6a325"
-                aria-label="当前科目已点亮比例"
+                :aria-label="t('当前科目已点亮比例')"
               />
             </div>
           </div>
@@ -43,7 +43,7 @@
             class="learning-records"
             :aria-current="activeViewKey === 'practice-records' ? 'page' : undefined"
             to="/practice-records"
-            ><Clock aria-hidden="true" />练习记录</RouterLink
+            ><Clock aria-hidden="true" />{{ t('练习记录') }}</RouterLink
           >
         </div>
       </header>
@@ -55,18 +55,18 @@
           'is-graph': activeViewKey === 'knowledge-graph',
         }"
       >
-        <aside v-if="showTree" class="learning-tree" aria-label="考纲知识树">
+        <aside v-if="showTree" class="learning-tree" :aria-label="t('考纲知识树')">
           <div class="learning-tree-heading">
-            <h2 v-if="!treeCollapsed || isMobile"><List aria-hidden="true" />考纲知识树</h2>
+            <h2 v-if="!treeCollapsed || isMobile"><List aria-hidden="true" />{{ t('考纲知识树') }}</h2>
             <span v-if="isMobile && treeCollapsed" class="learning-tree-selection">{{
-              workspace.selected?.cn_label
+              syllabusTitle(workspace.selected)
             }}</span>
             <AppButton
               type="text"
               size="small"
               :icon="treeCollapsed ? Expand : Fold"
               icon-only
-              :aria-label="treeCollapsed ? '展开考纲知识树' : '收起考纲知识树'"
+              :aria-label="t(treeCollapsed ? '展开考纲知识树' : '收起考纲知识树')"
               :aria-expanded="!treeCollapsed"
               @click="toggleTree"
             />
@@ -75,8 +75,8 @@
             <el-select
               v-model="workspace.subjectCode"
               class="learning-subject"
-              aria-label="选择学习科目"
-              placeholder="选择科目"
+              :aria-label="t('选择学习科目')"
+              :placeholder="t('选择科目')"
               :loading="workspace.syllabusLoading"
               :disabled="workspace.syllabusLoading || workspace.syllabusError"
               @change="changeSubject"
@@ -84,19 +84,19 @@
               <el-option
                 v-for="subject in workspace.subjects"
                 :key="subject.code"
-                :label="subject.cn_label"
+                :label="syllabusTitle(subject)"
                 :value="subject.code"
               />
             </el-select>
           </div>
           <div v-show="!treeCollapsed" ref="treeScroll" class="learning-tree-scroll">
             <div v-if="workspace.syllabusLoading" class="learning-tree-state" role="status">
-              正在加载考纲…
+              {{ t('正在加载考纲…') }}
             </div>
             <div v-else-if="workspace.syllabusError" class="learning-tree-state" role="alert">
-              <p>考纲暂时无法加载</p>
+              <p>{{ t('考纲暂时无法加载') }}</p>
               <AppButton type="text" size="mini" @click="workspace.retrySyllabus"
-                >重新加载</AppButton
+                >{{ t('重新加载') }}</AppButton
               >
             </div>
             <template v-else>
@@ -115,11 +115,11 @@
               >
                 <template #default="{ data }">
                   <div class="learning-tree-item" :class="{ 'is-chapter': data.children?.length }">
-                    <span :title="`${data.cn_label} / ${data.en_label}`">{{ data.cn_label }}</span>
+                    <span :title="syllabusTitle(data)">{{ syllabusTitle(data) }}</span>
                     <LearningLightButton
                       v-if="auth.activeExamType === 'ESAT'"
                       compact
-                      :label="data.cn_label"
+                      :label="syllabusTitle(data)"
                       :active="workspace.completionState(data.code).active"
                       :partial="workspace.completionState(data.code).partial"
                       :disabled="
@@ -131,14 +131,14 @@
                   </div>
                 </template>
               </el-tree>
-              <p v-else class="learning-tree-state">当前科目暂无考纲</p>
+              <p v-else class="learning-tree-state">{{ t('当前科目暂无考纲') }}</p>
             </template>
           </div>
           <p v-if="!treeCollapsed && auth.activeExamType === 'ESAT'" class="learning-tree-hint">
-            <Opportunity aria-hidden="true" /> 点亮灯泡，标记为已学完
+            <Opportunity aria-hidden="true" /> {{ t('点亮灯泡，标记为已学完') }}
           </p>
         </aside>
-        <section class="learning-content" aria-label="学习平台内容">
+        <section class="learning-content" :aria-label="t('学习平台内容')">
           <KeepAlive :include="['KnowledgeLearningView', 'QuestionBankView', 'KnowledgeGraphView']"
             ><component :is="activeView" :key="activeViewKey"
           /></KeepAlive>
@@ -149,6 +149,8 @@
 </template>
 
 <script setup lang="ts">
+import { t } from '@/locales'
+import { syllabusTitle } from '@/utils/syllabusDisplay'
 import { computed, defineAsyncComponent, nextTick, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import type { TreeInstance } from 'element-plus'
@@ -192,7 +194,7 @@ function toggleTree(): void {
   if (isMobile.value) mobileTreeOpen.value = !mobileTreeOpen.value
   else workspace.collapsed = !workspace.collapsed
 }
-const treeProps = { children: 'children', label: 'cn_label' }
+const treeProps = { children: 'children', label: syllabusTitle }
 type WorkspaceTab = 'overview' | 'learning' | 'practice' | 'notebooks'
 // ESAT 默认展示图谱，TMUA 的旧图谱链接在转入题库期间也不挂载图谱页面。
 const activeViewKey = computed(() => {

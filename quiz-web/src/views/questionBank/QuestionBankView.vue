@@ -1,6 +1,6 @@
 <!-- 题库练习页面：管理题量、难度、续答与做题权益，考纲范围来自学习平台公共上下文。 -->
 <template>
-  <section class="question-bank" aria-label="题库练习">
+  <section class="question-bank" :aria-label="t('题库练习')">
     <LearningScopeHeader
       :breadcrumbs="selectedBreadcrumb"
       :title="currentScopeCnLabel"
@@ -8,33 +8,33 @@
       @select="handleKnowledgeSelect"
       variant="practice"
     />
-    <div class="qb-practice" tabindex="-1" aria-label="练习设置">
+    <div class="qb-practice" tabindex="-1" :aria-label="t('练习设置')">
       <div v-if="activePractice" class="qb-active-practice" role="status">
         <div>
-          <strong>你有一份 {{ activePractice.examType }} 练习尚未交卷</strong>
+          <strong>{{ t('你有一份 {p0} 练习尚未交卷', { p0: activePractice.examType }) }}</strong>
           <span
-            >已答 {{ activePractice.answeredCount }}/{{ activePractice.totalQuestions }} 题</span
+            >{{ t('已答 {p0}/{p1} 题', { p0: activePractice.answeredCount, p1: activePractice.totalQuestions }) }}</span
           >
         </div>
         <AppButton class="qb-secondary" type="secondary" @click="handleContinuePractice"
-          >继续练习</AppButton
+          >{{ t('继续练习') }}</AppButton
         >
       </div>
 
       <div class="qb-practice-heading">
-        <h3>选择练习难度</h3>
+        <h3>{{ t('选择练习难度') }}</h3>
         <p class="qb-practice-summary" aria-live="polite">
-          <template v-if="summaryLoading">正在读取题量…</template>
-          <template v-else-if="summaryFailed">题量暂时无法加载，请重试。</template>
+          <template v-if="summaryLoading">{{ t('正在读取题量…') }}</template>
+          <template v-else-if="summaryFailed">{{ t('题量暂时无法加载，请重试。') }}</template>
           <template v-else-if="!hasPracticeQuestions"
-            >当前范围暂无可练习题目，请选择其他考点。</template
+            >{{ t('当前范围暂无可练习题目，请选择其他考点。') }}</template
           >
           <template v-else
-            >每次最多 {{ DIRECT_PRACTICE_QUESTION_COUNT }} 题 · 交卷后查看成绩与解析</template
+            >{{ t('每次最多 {p0} 题 · 交卷后查看成绩与解析', { p0: DIRECT_PRACTICE_QUESTION_COUNT }) }}</template
           >
         </p>
         <AppButton v-if="summaryFailed" type="secondary" size="small" @click="retryQuestionSummary"
-          >重新加载</AppButton
+          >{{ t('重新加载') }}</AppButton
         >
       </div>
       <div class="qb-difficulty-grid" :aria-label="t('选择练习难度')">
@@ -97,9 +97,9 @@
 
     <AppDialog
       v-model="selectionDialogVisible"
-      title="确认开始练习"
-      confirm-text="开始练习"
-      cancel-text="取消"
+      :title="t('确认开始练习')"
+      :confirm-text="t('开始练习')"
+      :cancel-text="t('取消')"
       @confirm="handleConfirmSelectedPractice"
       @cancel="handleCancelSelectedPractice"
     >
@@ -109,7 +109,7 @@
     <DailyCardAccessDialog
       v-model="upgradeDialogVisible"
       :exam-type="paymentExamType"
-      upgrade-message="当前练习范围需开通对应考试的做题会员，也可以选择标有免费的知识点练习。"
+      :upgrade-message="t('当前练习范围需开通对应考试的做题会员，也可以选择标有免费的知识点练习。')"
       @activated="handleDailyCardActivated"
       @upgrade="handleOpenPayment"
       @cancel="handleCancelMembershipAccess"
@@ -136,6 +136,7 @@ import PaymentModal from '@/components/PaymentModal.vue'
 import LearningScopeHeader from '@/components/knowledge/LearningScopeHeader.vue'
 import { useMobileViewport } from '@/composables/useMobileViewport'
 import { t } from '@/locales'
+import { syllabusDisplayLabel } from '@/utils/syllabusDisplay'
 import { useLearningScope } from '@/composables/useLearningScope'
 import { useLearningWorkspaceStore } from '@/stores/learningWorkspace'
 import { useAuthStore, type ActiveExamType } from '@/stores/auth'
@@ -171,7 +172,7 @@ interface DifficultyOption {
 }
 interface PendingDirectPractice {
   code: string
-  label: string
+  availableCount: number
   difficulty: DifficultyId
   questionCount: number
   examType: ActiveExamType
@@ -183,7 +184,6 @@ const summaryFailed = ref(false)
 const activePractice = ref<ActiveQuestionBankPractice | null>(null)
 const startingDifficultyId = ref<DifficultyId | null>(null)
 const selectionDialogVisible = ref(false)
-const selectionDialogMessage = ref('')
 const upgradeDialogVisible = ref(false)
 const paymentVisible = ref(false)
 const paymentExamType = ref<ActiveExamType>(auth.activeExamType)
@@ -195,7 +195,17 @@ let practiceContextVersion = 0
 // 练习参数始终绑定导航栏当前考试。
 const activeExamType = computed(() => auth.activeExamType)
 // 开始确认弹窗沿用考纲提供的双语范围名。
-const selectedNodeLabel = computed(() => selectedNode.value?.label || currentScopeCnLabel.value)
+const selectionDialogMessage = computed(() => {
+  const pending = pendingDirectPractice.value
+  if (!pending) return ''
+  const count = pending.availableCount > pending.questionCount
+    ? t('题库共{p0}题，本次随机练习{p1}题', { p0: pending.availableCount, p1: pending.questionCount })
+    : t('本次练习全部{p0}题', { p0: pending.questionCount })
+  return t('您已选择{p0}，{p1}，开始练习？', {
+    p0: syllabusDisplayLabel(selectedNode.value?.label || currentScopeCnLabel.value),
+    p1: count,
+  })
+})
 const compactViewport = useMobileViewport()
 const difficulties = ref<DifficultyOption[]>([
   {
@@ -348,7 +358,7 @@ function requireDesktopForQuestionBankPractice(): boolean {
   const isMobileViewport =
     window.matchMedia('(max-width: 780px)').matches || window.screen.width <= 780
   if (!isMobileViewport) return false
-  ElMessage.info('试题练习需使用电脑端答题，请在电脑端打开后开始练习。')
+  ElMessage.info(t('试题练习需使用电脑端答题，请在电脑端打开后开始练习。'))
   return true
 }
 
@@ -382,23 +392,18 @@ function handleStartPractice(diff: DifficultyOption): void {
   if (requireDesktopForQuestionBankPractice()) return
   if (requireLoginForPracticeAction()) return
   if (activePractice.value) {
-    ElMessage.info('请先继续并完成当前练习')
+    ElMessage.info(t('请先继续并完成当前练习'))
     return
   }
 
   const plannedQuestionCount = Math.min(diff.count, DIRECT_PRACTICE_QUESTION_COUNT)
   pendingDirectPractice.value = {
     code: selectedNodeCode.value,
-    label: selectedNodeLabel.value,
+    availableCount: diff.count,
     difficulty: diff.id,
     questionCount: plannedQuestionCount,
     examType: activeExamType.value,
   }
-  const practiceCountMessage =
-    diff.count > plannedQuestionCount
-      ? `题库共${diff.count}题，本次随机练习${plannedQuestionCount}题`
-      : `本次练习全部${plannedQuestionCount}题`
-  selectionDialogMessage.value = `您已选择${pendingDirectPractice.value.label}，${practiceCountMessage}，开始练习？`
   selectionDialogVisible.value = true
 }
 

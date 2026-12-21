@@ -16,7 +16,8 @@
           </g>
           <g v-else-if="selection === 1">
             <path d="M103.43 68.43 H216.57" class="outline" />
-            <text x="86" y="61">A</text><text x="220" y="61">B</text><text x="115" y="227">弦不一定过圆心</text>
+            <text x="86" y="61">A</text><text x="220" y="61">B</text><path d="M160 125 V68.43 H171 V79.43 H160 M160 125 L216.57 68.43" class="guide" />
+            <text x="143" y="99">d</text><text x="195" y="113">r</text><text x="154" y="58">M</text>
           </g>
           <g v-else>
             <path d="M240 25 V225" class="accent-line" /><path d="M160 125 H240" class="outline" />
@@ -76,18 +77,18 @@ import type { GeometryMethodSection } from '@/content/knowledge/coordinateTransf
 const props = defineProps<{ kind: NonNullable<GeometryMethodSection['readingDiagram']> }>()
 const selection = ref(0)
 const titles = {
-  'circle-lines': '同一个圆，不同的线', 'circle-regions': '弧相同，直边与区域不同',
-  'solid-diagonal': '先认对角线经过哪里', views: '轮廓相同，总数不同',
+  'circle-lines': '从垂距判断直线与圆的位置', 'circle-regions': '弧相同，直边与区域不同',
+  'solid-diagonal': '由三个面对角线反求体对角线', views: '三视图能限定的方块数范围',
 }
 const descriptions = {
-  'circle-lines': 'O 是圆心。切换记号，对照端点和圆心的位置。',
-  'circle-regions': '蓝绿填色是所选区域，实线标出它的边界。',
-  'solid-diagonal': 'l、w、h 是长方体三条互相垂直的棱长。',
+  'circle-lines': '圆的半径为 r，圆心到直线的距离为 d。交点数与截得的弦长怎样随 d 改变？',
+  'circle-regions': '半径为 r，∠AOB = 90°。同一条劣弧围出的两块阴影，面积与周长分别相差多少？',
+  'solid-diagonal': '长方体三个相邻面的对角线长分别是 5、√153、√160。能否不求棱长直接算出体对角线？',
   views: '每格从地面连续堆起；数字是额外标出的柱高，不是俯视图本身能读出的数据。',
 }
 const choices = {
   'circle-lines': ['半径与直径', '弦', '切线'], 'circle-regions': ['扇形', '弓形'],
-  'solid-diagonal': ['面对角线', '体对角线'], views: ['原搭法', '加高两柱'],
+  'solid-diagonal': ['面对角线', '体对角线'], views: ['最少', '最多'],
 }
 // 两种连续堆叠有相同占地、行最大值与列最大值，用于解释视图不唯一。
 const heights = computed(() => selection.value === 0 ? [[3, 1], [1, 2]] : [[3, 2], [2, 2]])
@@ -100,29 +101,29 @@ const total = computed(() => heights.value.flat().reduce((sum, height) => sum + 
 // 说明跟随当前图形状态，避免切换图示后仍展示另一种边界或尺寸。
 const explanation = computed(() => {
   switch (props.kind) {
-    case 'circle-lines': return ['OA、OB 都是半径；AB 经过圆心，是直径。', 'AB 两端在圆上，是弦；没有经过圆心，不是直径。', '$OT\\perp\\text{切线}$：必须连接圆心与切点 T。'][selection.value]!
-    case 'circle-regions': return selection.value === 0 ? '扇形 OAB 的边界是 OA、OB 与弧 AB。' : '弓形的边界是弦 AB 与弧 AB；圆心不一定在区域内。'
-    case 'solid-diagonal': return selection.value === 0 ? '$e^2=l^2+w^2$，只使用底面的长与宽。' : '$d^2=e^2+h^2=l^2+w^2+h^2$，底面对角线再与高作一次勾股。'
-    case 'views': return `总数为 ${total.value} 块。俯视仍占 4 格，正视和侧视的轮廓仍各为 3、2；给定这三幅视图，方块数不唯一。`
+    case 'circle-lines': return ['当 $d=0$ 时，直线过圆心，弦长取最大值 $2r$。若只知道弦长为 $2r$，也能反推直线过 O。', '当 $0<d<r$ 时，垂足 M 平分弦，故 $AB=2\\sqrt{r^2-d^2}$。若 $AB=r$，可反求 $d=\\sqrt3r/2$。', '当 $d=r$ 时，两交点合为切点 T，$OT$ 垂直于切线。若 $d>r$，直线与圆没有公共点。'][selection.value]!
+    case 'circle-regions': return selection.value === 0 ? '扇形面积为 $\\pi r^2/4$。改用弦 AB 封闭区域时，恰好去掉直角三角形 OAB，面积减少 $r^2/2$。' : '弧长不变。弓形以 $AB=\\sqrt2r$ 代替两条半径，周长减少 $(2-\\sqrt2)r$。'
+    case 'solid-diagonal': return selection.value === 0 ? '底面有 $e^2=l^2+w^2$。其余两面分别给出 $l^2+h^2$ 和 $w^2+h^2$。三式相加，每条棱长的平方出现两次。' : '体对角线满足 $2d^2=2(l^2+w^2+h^2)=25+153+160=338$，所以 $d=13$。'
+    case 'views': return selection.value === 0 ? '左后柱必须高 3。其余三格各至少 1，且至少一格高 2。把 2 放在右前方，同时满足两个方向的要求，最少 7 块。' : '每格上限是所在行与列的最大高度中较小的一个。四格同时取到上限，最多 9 块。只加高一格也可得到 8 块。'
     default: return ''
   }
 })
 </script>
 
 <style scoped>
-.reading-figure { min-width: 0; margin: 0; padding: 16px; border: 1px solid #d7e4fa; border-radius: 12px; background: #f5f8ff; }
+
 figcaption strong { display: block; color: #203a62; font-size: 15px; line-height: 1.65; }
 figcaption span { display: block; margin-top: 6px; color: #657994; font-size: 13px; line-height: 1.8; }
 .reading-controls { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
 .reading-controls [aria-pressed="true"] { color: #2352cf; background: #e4edff; border-color: #8caaff; }
-.geometry-plot { display: block; width: 100%; max-width: 360px; height: auto; margin: 10px auto; }
+.geometry-plot { display: block; width: 100%; max-width: 264px; height: auto; margin: 10px auto; }
 .geometry-plot text { fill: #405674; font-family: inherit; font-size: 14px; }
-.outline, .blue-fill, .pale-fill { fill: none; stroke: #2452cb; stroke-width: 2; stroke-linejoin: round; }
-.blue-fill { fill: #e1eaff; }
+.outline, .blue-fill, .pale-fill { fill: none; stroke: #2452cb; stroke-width: 1.35; stroke-linejoin: round; }
+.blue-fill { fill: #f1f5fc; }
 .pale-fill { fill: #edf2fb; }
-.teal-fill { fill: #dff3ee; stroke: #0c827b; stroke-width: 2; }
-.accent-line { fill: none; stroke: #0c827b; stroke-width: 3; }
-.guide { fill: none; stroke: #879ab5; stroke-width: 1.5; }
+.teal-fill { fill: #eef8f6; stroke: #0c827b; stroke-width: 1.35; }
+.accent-line { fill: none; stroke: #0c827b; stroke-width: 1.35; }
+.guide { fill: none; stroke: #879ab5; stroke-width: 1; }
 .muted { stroke: #9eafc9; }
 .dashed { stroke-dasharray: 5 4; }
 .dot { fill: #2452cb; }

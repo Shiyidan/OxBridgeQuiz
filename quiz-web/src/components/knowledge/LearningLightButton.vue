@@ -13,11 +13,12 @@
       :aria-label="description"
       :title="disabled ? undefined : description"
       @click="emit('toggle')"
-      >{{ active ? '已点亮' : '点亮' }}</AppButton
+      >{{ t(active ? '已点亮' : '点亮') }}</AppButton
     >
   </span>
 </template>
 <script setup lang="ts">
+import { t } from '@/locales'
 import { computed } from 'vue'
 import AppButton from '@/components/AppButton.vue'
 import LearningBulbIcon from './LearningBulbIcon.vue'
@@ -33,10 +34,10 @@ const emit = defineEmits<{ toggle: [] }>()
 // 可访问名称同时说明对象和下一次动作，不仅靠颜色区别状态。
 const description = computed(() =>
   props.active
-    ? props.label + '已点亮，点击取消'
+    ? t('{p0}已点亮，点击取消', { p0: props.label })
     : props.partial
-      ? props.label + '部分已点亮，点击点亮全部'
-      : '点亮' + props.label + '，标记为已学完',
+      ? t('{p0}部分已点亮，点击点亮全部', { p0: props.label })
+      : t('点亮{p0}，标记为已学完', { p0: props.label }),
 )
 </script>
 <style scoped lang="scss">

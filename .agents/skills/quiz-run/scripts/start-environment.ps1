@@ -218,7 +218,7 @@ function Assert-HealthEndpoint {
 $resolvedRepoRoot = Resolve-RepositoryRoot
 $webRoot = Join-Path $resolvedRepoRoot 'quiz-web'
 $apiRoot = Join-Path $resolvedRepoRoot 'api'
-$localMysqlStartScript = Join-Path $resolvedRepoRoot 'scripts\start-mysql-local.ps1'
+$localMysqlStartScript = Join-Path $resolvedRepoRoot 'api\scripts\start-mysql-local.ps1'
 $logDirectory = Join-Path $resolvedRepoRoot '.tmp\environment-runner'
 
 Assert-PathExists -LiteralPath (Join-Path $resolvedRepoRoot 'AGENTS.md') -Description 'QuizTestDemo repository marker'

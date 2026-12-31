@@ -395,13 +395,14 @@ async function loadAnalysis(): Promise<void> {
       redoStartedAt = performance.now()
       return
     }
-    // 仅诊断历史的错题回顾需要独立记录查看日志，模考和报告均读取普通答卷。
-    const data = await getExamResultData(
-      examId.value,
-      isQuestionReview.value && wrongOnlyMode.value && cameFromAssessmentHistory.value
+    // 只有历史记录中的错题入口独立计入审计，报告解析和普通答卷仍读取结果接口。
+    const wrongReview = isQuestionReview.value && wrongOnlyMode.value
+    const view = wrongReview && cameFromMockExam.value
+      ? 'mock-wrong-questions'
+      : wrongReview && cameFromAssessmentHistory.value
         ? 'diagnostic-wrong-questions'
-        : undefined,
-    )
+        : undefined
+    const data = await getExamResultData(examId.value, view)
     if (!detailActive || route.fullPath !== openedPath) return
     const isDiagnostic =
       normalizePaperType(data.examRecord.paper?.paperType) === PAPER_TYPE.REAL_PAPER

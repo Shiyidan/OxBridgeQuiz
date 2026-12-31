@@ -22,6 +22,6 @@ if not errorlevel 1 (
   exit /b 1
 )
 
-cd /d "%~dp0..\api"
+cd /d "%~dp0.."
 npm.cmd run dev
 pause

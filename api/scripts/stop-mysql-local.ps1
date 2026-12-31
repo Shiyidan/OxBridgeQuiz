@@ -1,7 +1,7 @@
 # Stops the local MySQL 8.4 instance used by QuizTestDemo development.
 $ErrorActionPreference = 'Stop'
 
-$repoRoot = Split-Path -Parent $PSScriptRoot
+$repoRoot = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)
 $pidFile = Join-Path $repoRoot '.mysql\mysql.pid'
 $port = 3307
 

@@ -797,7 +797,7 @@ export function submitMistakeRedo(
 }
 
 // 获取答卷详情
-export function getExamResultData(examId: string, view?: 'diagnostic-wrong-questions') {
+export function getExamResultData(examId: string, view?: 'diagnostic-wrong-questions' | 'mock-wrong-questions') {
   return callApi<ExamResult>({
     url: `/exams/${examId}/${view || 'result'}`,
     method: 'GET',

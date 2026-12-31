@@ -51,6 +51,7 @@ npm-debug.log*
 
 # Local deployment scratch data and tool-specific configuration
 .tmp/
+.codex-tmp/
 .claude/
 /MySkillHub/
 文档/5. 部署方案/5.6 上线报告/*.html

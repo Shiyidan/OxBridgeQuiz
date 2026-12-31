@@ -4,6 +4,7 @@ import type { Prisma, User } from '@prisma/client'
 import { prisma } from '../services/prisma.js'
 import {
   OPERATION_AUDIT_MODULE,
+  REPORT_VIEW_ACTION,
   effectiveOperationAuditResult,
   type OperationAuditModule,
 } from '../constants/operationAudit.js'
@@ -25,6 +26,7 @@ interface OperationAuditActor {
 }
 
 interface OperationAuditContext {
+  action?: string
   actor?: OperationAuditActor
   summary?: string
   resourceType?: string
@@ -63,7 +65,8 @@ const OPERATION_DEFINITIONS: OperationDefinition[] = [
   { method: 'POST', pattern: /^\/api\/exams\/start$/, module: OPERATION_AUDIT_MODULE.EXAM, action: 'exam.start', summary: '开始考试', resourceType: 'ExamRecord' },
   { method: 'POST', pattern: /^\/api\/question-library\/practice$/, module: OPERATION_AUDIT_MODULE.EXAM, action: 'exam.start', summary: '开始题库练习', resourceType: 'ExamRecord' },
   { method: 'POST', pattern: /^\/api\/exams\/([^/]+)\/submit$/, module: OPERATION_AUDIT_MODULE.EXAM, action: 'exam.submit', summary: '提交考试', resourceType: 'ExamRecord', resourceIdGroup: 1 },
-  { method: 'GET', pattern: /^\/api\/exams\/([^/]+)\/diagnostic-report\/summary$/, module: OPERATION_AUDIT_MODULE.EXAM, action: 'diagnostic_report.view', summary: '查看诊断分析报告', resourceType: 'ExamRecord', resourceIdGroup: 1 },
+  { method: 'GET', pattern: /^\/api\/exams\/([^/]+)\/diagnostic-report\/summary$/, module: OPERATION_AUDIT_MODULE.EXAM, action: REPORT_VIEW_ACTION.DIAGNOSTIC, summary: '查看诊断分析报告', resourceType: 'ExamRecord', resourceIdGroup: 1 },
+  { method: 'GET', pattern: /^\/api\/exams\/([^/]+)\/mock-wrong-questions$/, module: OPERATION_AUDIT_MODULE.EXAM, action: 'mock_wrong_questions.view', summary: '查看模考错题记录', resourceType: 'ExamRecord', resourceIdGroup: 1 },
   { method: 'GET', pattern: /^\/api\/exams\/([^/]+)\/diagnostic-wrong-questions$/, module: OPERATION_AUDIT_MODULE.EXAM, action: 'diagnostic_wrong_questions.view', summary: '查看诊断错题记录', resourceType: 'ExamRecord', resourceIdGroup: 1 },
   { method: 'POST', pattern: /^\/api\/exams\/error-book\/([^/]+)\/view$/, module: OPERATION_AUDIT_MODULE.EXAM, action: 'mistake_notebook.view', summary: '查看错题本', resourceType: 'Question', resourceIdGroup: 1 },
   { method: 'POST', pattern: /^\/api\/favorites\/([^/]+)\/view$/, module: OPERATION_AUDIT_MODULE.EXAM, action: 'favorite_notebook.question_view', summary: '查看收藏夹题目', resourceType: 'Question', resourceIdGroup: 1 },
@@ -209,7 +212,7 @@ async function persistOperationAudit(req: Request, res: Response, occurredAt: Da
       actorEmailSnapshot: actor.email.slice(0, 191),
       actorRoleSnapshot: actor.role.slice(0, 32),
       module: definition.module,
-      action: definition.action,
+      action: context?.action ?? definition.action,
       summary: (context?.summary || definition.summary).slice(0, 500),
       result: effectiveOperationAuditResult({ statusCode: res.statusCode, errorCode }),
       resourceType: (context?.resourceType || definition.resourceType)?.slice(0, 64),

@@ -239,8 +239,9 @@ function normalizeProjectQuestion(question: any, metadata: any): any {
     topic_code: classification?.topicCode == null ? rest.topic_code : String(classification.topicCode),
     knowledge_points: Array.isArray(classification?.knowledgePoints)
       ? classification.knowledgePoints.map((point: any) => ({
-          ...point,
           code: String(point?.code ?? ''),
+          label: point?.label,
+          role: point?.role,
         }))
       : rest.knowledge_points,
     examType: metadata?.examType,

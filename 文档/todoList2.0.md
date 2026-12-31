@@ -1,6 +1,6 @@
 # API 项目待优化清单（todoList 2.0）
 
-> 基于 2026-06-20 对 `api/` 项目的全面代码审计，并持续补充诊断测试链路审查结果，共发现问题 31 项，按优先级排列。
+> 以当前总览的 28 个独立编号为准。已完成 23 项，因结构变更关闭 3 项，部分完成 1 项，待处理 1 项。
 
 ---
 
@@ -11,12 +11,12 @@ P0 安全漏洞
 - [x] P0-1 诊断测试答案密钥暴露给客户端
 - [x] P0-2 诊断提交接口信任客户端提供的答案
 - [ ] P0-3 /papers/:id/pdf 存在开放重定向漏洞
-- [ ] P0-4 正式试卷详情接口向答题端下发正确答案
+- [x] P0-4 正式试卷详情按角色隔离答案和解析 **【已完成】**
 
 P1 业务逻辑 Bug
 
 - [x] P1-1 诊断完整报告中 isCorrect 被硬编码为 true
-- [ ] P1-4 答题结果中无匹配题目时静默降级
+- [x] P1-4 答题结果中未匹配题目显示为空白题卡 **【结构变更 · 原问题已消失】**
 - [x] P1-5 “重新测试”曾绕过诊断额度
 - [x] P1-6 诊断真题错题本未直达逐题解析
 
@@ -25,7 +25,7 @@ P2 代码重复 & 规范不一致
 - [x] P2-1 诊断 session 链接逻辑在 register 和 login 中重复
 - [x] P2-2 大纲后代编码收集逻辑重复
 - [x] P2-3 requireAdmin 中间件响应格式不统一
-- [x] P2-4 多处 JSON.parse(paper.questions) 未做异常防护
+- [x] P2-4 多处 JSON.parse(paper.questions) 未做异常防护 **【结构变更 · 原问题已消失】**
 
 P3 性能 & 可扩展性
 
@@ -36,12 +36,12 @@ P3 性能 & 可扩展性
 P4 架构性债务
 
 - [x] P4-1 Paper.questions 作为 JSON blob 存储
-- [x] P4-2 AnswerRecord.questionId 格式不统一
+- [x] P4-2 AnswerRecord.questionId 格式不统一 **【结构变更 · 原问题已消失】**
 - [x] P4-3 JWT 登出是空操作
 - [x] P4-4 无全局错误处理中间件
 - [x] P4-5 JWT 密钥有硬编码回退值
-- [ ] P4-6 PracticeView 同时承载诊断测试与题库练习，页面职责过重
-- [ ] P4-7 清理历史 ParseTask 数据模型与数据库表
+- [ ] P4-6 PracticeView 同时承载诊断测试与题库练习，页面职责过重 **【部分完成】**
+- [x] P4-7 清理历史 ParseTask 数据模型与数据库表 **【已完成 · 本地已迁移】**
 
 P5 代码整洁
 
@@ -72,15 +72,15 @@ P5 代码整洁
 
 ### P0-3 /papers/:id/pdf 存在开放重定向漏洞
 
-- **位置**：[`api/src/routes/papers.ts`](api/src/routes/papers.ts) `GET /:id/pdf`
+- **待处理**　接口已移至 [papers-crud.ts](../api/src/routes/papers-crud.ts)，仍按 `startsWith("http")` 判断并重定向。路由拆分未消除原问题。
+
+- **位置**　`GET /api/papers/:id/pdf`
 - **问题**：直接 `res.redirect(paper.pdfUrl)` 跳转到外部 URL，攻击者可通过修改 `pdfUrl` 实施钓鱼攻击
 - **方案**：校验 `pdfUrl` 是否为可信域名白名单，或改为服务端代理下载而非 302 重定向
 
-### P0-4 正式试卷详情接口向答题端下发正确答案
+### P0-4 正式试卷详情按角色隔离答案和解析
 
-- **位置**：[`api/src/routes/papers.ts`](api/src/routes/papers.ts) `GET /:id`、[`api/src/utils/questionSync.ts`](api/src/utils/questionSync.ts) `formatQuestionRow()`、[`quiz-web/src/views/questionBank/PracticeView.vue`](quiz-web/src/views/questionBank/PracticeView.vue) 诊断试卷加载逻辑
-- **问题**：诊断答题页通过通用试卷详情接口读取题目，该接口未区分管理预览与学生作答场景，并返回包含 `answer` 的完整题目。用户可在浏览器 Network 或控制台中直接查看正式试卷正确答案
-- **方案**：管理端保留受管理员权限保护的完整试卷详情；学生答题改用 `POST /api/exams/start` 返回的脱敏题目，或新增按 `examRecordId` 校验归属的考试题目接口，响应中移除 `answer`、解析和其他可能泄题的字段
+- **已完成**　[试卷详情](../api/src/routes/papers-crud.ts) 对学生使用 `attemptQuestionSelect` 排除解析，再通过 `formatQuestionForAttempt` 输出作答字段。分段卷返回空题目列表，完整题目仅供管理员预览。
 
 ---
 
@@ -93,11 +93,10 @@ P5 代码整洁
 - **方案**：从 `session.answers` 解析每道题的实际批改结果，正确设置 `isCorrect`
 - **处理结果**：2026-07-12 已删除旧 `DiagnosticSession` 报告生成服务；历史会话仅保留作额度与统计兼容，不再生成新报告
 
-### P1-4 答题结果中无匹配题目时静默降级
+### P1-4 答题结果中未匹配题目显示为空白题卡
 
-- **位置**：[`api/src/routes/exam.ts`](api/src/routes/exam.ts) `/result` 接口
-- **问题**：当 `questionMap` 匹配不到题目时返回空壳对象（空标题、空选项），前端展示空白，用户完全不知道出了什么问题
-- **方案**：匹配失败时记录 warning 日志，并在返回数据中标记 `_unmatched: true`，前端据此展示降级提示
+- **结构变更 · 原问题已消失**　[答题记录](../api/prisma/schema.prisma) 通过必填外键关联题目，限制删除被引用的题目。[结果接口](../api/src/routes/exam-results.ts) 按答题记录中的题目 ID 查询，不再构造空标题、空选项的题目。
+- **边界**　若出现异常缺失，当前分支仍会跳过该记录。原方案的告警和前端缺失提示未实现。
 
 ### P1-5 “重新测试”曾绕过诊断额度
 
@@ -137,9 +136,7 @@ P5 代码整洁
 
 ### P2-4 多处 JSON.parse(paper.questions) 未做异常防护
 
-- **位置**：[`api/src/routes/papers.ts`](api/src/routes/papers.ts) 多处
-- **问题**：如果某次解析写入了损坏的 JSON，后续所有读取该试卷的接口都会抛异常导致 500
-- **方案**：封装 `safeParseQuestions(paper)` 工具函数，统一加 try-catch
+- **结构变更 · 原问题已消失**　作答和结果查询统一读取 `Question` 表，不再从 `Paper.questions` 解析整卷。旧字段仅供历史兼容。
 
 ---
 
@@ -172,15 +169,11 @@ P5 代码整洁
 
 ### P4-1 Paper.questions 作为 JSON blob 存储
 
-- **位置**：[`api/prisma/schema.prisma`](api/prisma/schema.prisma) Paper 模型
-- **问题**：题目数据以 JSON 字符串存在 `questions` 字段中，导致无法对单道题建索引、无法建立题目标与大纲的外键关联、更新一道题需要读写整张试卷
-- **方案**：拆分为独立的 `Question` 表（`paperId` / `number` / `title` / `options` / `answer` / `knowledgePoints` 等字段），`AnswerRecord.questionId` 改为外键指向 `Question.id`
+- **已完成**　[题目模型](../api/prisma/schema.prisma) 以 `Question` 为数据源，正文、解析及扩展信息分别存入 `content`、`solution` 和 `meta`。
 
 ### P4-2 AnswerRecord.questionId 格式不统一
 
-- **位置**：[`api/src/routes/exam.ts`](api/src/routes/exam.ts) `/result` 接口
-- **问题**：`questionId` 使用了 5 种不同的 key 格式去匹配题目（`q.id` / `String(q.number)` / `q-${number}` / `${paperId}-${number}` 等）
-- **方案**：P4-1 完成后统一使用 `Question.id` 作为外键，消除多格式兼容
+- **结构变更 · 原问题已消失**　答题记录使用 `Question.id` 外键，[结果查询](../api/src/routes/exam-results.ts) 直接按该 ID 关联题目。
 
 ### P4-3 JWT 登出是空操作
 
@@ -204,32 +197,17 @@ P5 代码整洁
 
 ### P4-6 PracticeView 同时承载诊断测试与题库练习，页面职责过重
 
-- **位置**：[`quiz-web/src/views/questionBank/PracticeView.vue`](quiz-web/src/views/questionBank/PracticeView.vue)
-- **问题**：当前页面同时负责诊断真题和题库练习的数据加载、考试创建与恢复、题目导航、答案状态、逐题耗时、增量保存、交卷以及诊断分析弹窗。两种模式虽然共享答题交互，但数据源、计时规则、额度规则、保存策略和交卷后去向不同，继续扩展会增加条件分支和修改影响范围
-- **方案**：拆分为 `AssessmentPracticeView` 和 `QuestionBankPracticeView` 两个业务入口；抽取共用的 `QuestionAnswerPanel`、题号导航以及答题状态/增量保存 composable。诊断页面只负责真题倒计时、恢复考试和分析弹窗，题库页面只负责筛题练习与普通结果页
-- **暂缓原因**：当前两种答题链路已经稳定共用同一页面，本期优先保证诊断提交与报告闭环；待题库练习或仿真考试继续扩展时再执行页面拆分
+- **部分完成**　分段卷已由 [DiagnosticExamView](../quiz-web/src/views/assessment/DiagnosticExamView.vue) 承接，[PracticeView](../quiz-web/src/views/questionBank/PracticeView.vue) 仍处理连续计时卷、试题库和练习本。
+- **剩余工作**　分离连续计时卷的加载、倒计时、恢复和交卷后分析流程。
 
 ### P4-7 清理历史 ParseTask 数据模型与数据库表
 
-- **位置**：[`api/prisma/schema.prisma`](../api/prisma/schema.prisma) 的 `ParseTask` 模型和 `Paper.parseTasks` 关系，以及数据审计、开发清理和测试环境重置脚本中的历史引用。
-- **现状**：真题导入已经统一为标准 JSON，运行代码不再创建或读取解析任务；数据库表与维护脚本暂时用于兼容既有历史记录。
-- **执行前置条件**：分别统计本地、测试和生产环境的历史记录数量，确认无业务或审计保留需求，并完成生产数据库备份。
-- **实施方案**：通过 Prisma migration 删除 `ParseTask` 表与 `Paper.parseTasks` 关系；同步移除审计和数据清理脚本中的引用，更新数据库与项目架构文档。
-- **验收标准**：仓库中不存在运行时或维护脚本对 `ParseTask` 的引用；迁移状态正常；前后端构建、JSON 真题导入及试卷删除回归通过；生产执行记录包含备份位置和迁移结果。
+- **已完成**　已移除正式和分阶段模型、试卷关联、JSON 审计及数据清理脚本中的旧任务引用。本地开发库迁移前记录为 0，已应用[删表迁移](../api/prisma/migrations/20261231163000_drop_parse_task/migration.sql)。
+- **部署范围**　测试和生产库尚未执行。部署前分别核对旧数据和留存要求，生产先备份，部署后核验迁移并记录结果。
 
 ---
 
 ## P5 — 代码整洁（低优先级）
-
-### P5-1 scoreAnswers() 函数未被使用
-
-- **位置**：[`api/src/services/diagnostic.ts`](api/src/services/diagnostic.ts)
-- **方案**：删除或在实际调用处使用
-
-### P5-2 config.ts 中 __dirname 计算后未使用
-
-- **位置**：[`api/src/config.ts`](api/src/config.ts)
-- **方案**：删除无用代码
 
 ### P5-1 数据库迁移与 Schema 不一致
 
@@ -263,6 +241,6 @@ P5 代码整洁
 
 ### P5-6 真题导入仅保留标准 JSON
 
-- **处理结果**：2026-09-13 已将真题导入统一为标准 JSON 文件，相关前后端入口与依赖已经收敛；历史 `ParseTask` 数据模型暂作数据兼容保留。
+- **处理结果**：2026-09-13 已将真题导入统一为标准 JSON 文件，相关前后端入口与依赖已经收敛。旧解析任务表清理见 P4-7。
 
 ---

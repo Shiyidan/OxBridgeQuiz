@@ -1,7 +1,7 @@
 # Starts the local MySQL 8.4 instance used by QuizTestDemo development.
 $ErrorActionPreference = 'Stop'
 
-$repoRoot = Split-Path -Parent $PSScriptRoot
+$repoRoot = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)
 $mysqld = 'C:\Program Files\MySQL\MySQL Server 8.4\bin\mysqld.exe'
 $config = Join-Path $repoRoot '.mysql\my.ini'
 $logDirectory = Join-Path $repoRoot '.mysql\logs'

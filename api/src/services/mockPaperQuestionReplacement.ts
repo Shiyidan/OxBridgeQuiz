@@ -149,17 +149,15 @@ async function findLatestCanonicalModules(tx: Prisma.TransactionClient, seriesId
   return latest
 }
 
-// 先确定真正变题的单项，再反向纳入使用该系列的当前完整卷；定向补修也必须维持组卷引用完整。
+// 先确定真正变题的单项，再反向纳入使用该系列的当前完整卷。
 export async function findMockPaperReplacementPlan(
   tx: Prisma.TransactionClient,
   replacements: Map<string, MockPaperQuestionReplacement>,
-  setIds?: string[],
 ): Promise<MockPaperReplacementPlan> {
   const oldQuestionIds = [...replacements.keys()]
-  if (!oldQuestionIds.length || setIds?.length === 0) return { canonicalChanges: [], fullChanges: [] }
+  if (!oldQuestionIds.length) return { canonicalChanges: [], fullChanges: [] }
   const matchingSets = await tx.mockPaperSet.findMany({
     where: {
-      ...(setIds ? { id: { in: setIds } } : {}),
       modules: { some: { questions: { some: { questionId: { in: oldQuestionIds } } } } },
     },
     include: replacementSetInclude,

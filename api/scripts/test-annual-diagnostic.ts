@@ -331,6 +331,23 @@ try {
     assert.equal((await request(admin.token, '/papers/diagnostic/import', invalid)).status, 422)
   }
   const tmuaDocument = (await request(admin.token, `/papers/${tmua.id}/document`)).body.data
+  // 新旧字段混用也必须在预检和实际导入时拒绝，防止导出后再次污染题库。
+  const point = { code: 'TMUA-K1', label: 'Algebra', role: 'primary' }
+  for (const invalidPoint of [
+    { code: point.code, name: point.label, is_primary: true },
+    { ...point, name: 'Old label' },
+    { ...point, is_primary: false },
+    { ...point, role: 'invalid' },
+  ]) {
+    const invalid = structuredClone(tmuaDocument)
+    invalid.questions[0].content.knowledgePoints = [invalidPoint]
+    for (const action of ['validate', 'import']) {
+      const rejected = await request(admin.token, `/papers/diagnostic/${action}`, invalid)
+      assert.equal(rejected.status, 422)
+      assert.match(rejected.body.errMsg, /知识点/)
+    }
+  }
+  tmuaDocument.questions[0].content.knowledgePoints = [point]
   const incompleteTmua = structuredClone(tmuaDocument)
   incompleteTmua.paper.moduleConfig = incompleteTmua.paper.moduleConfig.slice(0, 1)
   assert.equal((await request(admin.token, '/papers/diagnostic/import', incompleteTmua)).status, 422)
@@ -342,6 +359,8 @@ try {
   const flexibleTmua = await request(admin.token, '/papers/diagnostic/import', tmuaDocument)
   assert.equal(flexibleTmua.status, 201, JSON.stringify(flexibleTmua.body))
   paperIds.push(flexibleTmua.body.data.id)
+  const savedTmua = await request(admin.token, `/papers/${flexibleTmua.body.data.id}/document`)
+  assert.deepEqual(savedTmua.body.data.questions[0].content.knowledgePoints, [point])
   const flexiblePublished = await request(admin.token, `/papers/${flexibleTmua.body.data.id}/publish`, {}, 'PUT')
   assert.equal(flexiblePublished.status, 200, JSON.stringify(flexiblePublished.body))
   const flexibleUser = await account()

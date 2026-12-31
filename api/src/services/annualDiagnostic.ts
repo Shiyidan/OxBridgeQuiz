@@ -2,7 +2,7 @@
 import { Prisma } from '@prisma/client'
 import { prisma } from './prisma.js'
 import { DIAGNOSTIC_ASSEMBLY, EXAM_TYPE, ESAT_MODULES, TMUA_PAPERS, PAPER_TYPE, PAPER_DELIVERY_MODE, PAPER_ACCESS_TIER } from '../constants/domain.js'
-import { canonicalQuestionToInput, formatQuestionDocument, buildQuestionStorage, questionObject, type QuestionDocument } from '../utils/questionDocument.js'
+import { canonicalQuestionToInput, formatQuestionDocument, buildQuestionStorage, isCanonicalKnowledgePoint, questionObject, type QuestionDocument } from '../utils/questionDocument.js'
 import { syncPaperQuestions } from '../utils/questionSync.js'
 import { createNumericId } from '../utils/id.js'
 
@@ -40,7 +40,9 @@ function validateQuestion(document: QuestionDocument, examType: string, index: n
   }
   for (const block of q.content_blocks) if (block.type === 'image_ref' && !imageIds.has(block.image_id)) throw new Error(`${prefix} 题干引用的图片不存在`)
   if (q.answer.length !== 1 || !labels.has(q.answer[0])) throw new Error(`${prefix} 正确答案必须对应一个选项`)
-  for (const point of q.knowledge_points) if (!point || typeof point.code !== 'string' || typeof point.label !== 'string') throw new Error(`${prefix} 知识点必须有 code 和 label`)
+  if (!q.knowledge_points.every(isCanonicalKnowledgePoint)) {
+    throw new Error(`${prefix} 知识点须使用非空 code、label 和 role（primary 或 secondary），不能包含 name 或 is_primary`)
+  }
   for (const key of ['correctSolution', 'examFocus', 'reviewGuidance']) {
     if (document.solution[key] !== undefined && typeof document.solution[key] !== 'string') throw new Error(`${prefix} ${key} 必须是文本`)
   }

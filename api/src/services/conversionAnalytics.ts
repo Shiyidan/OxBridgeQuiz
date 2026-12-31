@@ -5,7 +5,7 @@ import {
   EXAM_RECORD_STATUS,
   USER_ROLE,
 } from "../constants/domain.js";
-import { OPERATION_AUDIT_RESULT } from "../constants/operationAudit.js";
+import { OPERATION_AUDIT_RESULT, REPORT_VIEW_ACTIONS } from "../constants/operationAudit.js";
 import {
   REAL_PAYMENT_PRICE_TYPES,
   REAL_PAYMENT_STATUSES,
@@ -18,7 +18,7 @@ const DAY = 86400000;
 const CHINA_OFFSET = 8 * 3600000;
 export const CONVERSION_WINDOW_DAYS = [7, 14, 30] as const;
 export const CONVERSION_REVIEW_ACTIONS = [
-  "diagnostic_report.view",
+  ...REPORT_VIEW_ACTIONS,
   "mistake_notebook.view",
   "favorite_notebook.question_view",
 ];

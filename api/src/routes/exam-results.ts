@@ -14,7 +14,8 @@ import { orderQuestionsForResult } from '../utils/questionOrder.js'
 import { hasPracticeRecordAccess } from '../services/freePracticeAccess.js'
 import { attemptQuestionSelect, formatQuestionForAttempt } from './papers-shared.js'
 import { createAsyncRouter } from '../utils/asyncRouter.js'
-import { buildMockPaperNumber } from '../utils/mockPaperNumber.js'
+import { buildMockPaperNumber, formatMockPaperSequenceNo } from '../utils/mockPaperNumber.js'
+import { REPORT_VIEW_ACTION } from '../constants/operationAudit.js'
 import { computeScores } from '../services/scoring.js'
 import type { QuestionResult } from '../services/scoring.js'
 import { logRuntimeError } from '../utils/runtimeLogger.js'
@@ -220,7 +221,7 @@ examResultRouter.post('/:id/mistakes/:questionId/redo', requireAuth, requireAvai
 })
 
 // 答卷解析与错题重做
-examResultRouter.get(['/:id/result', '/:id/diagnostic-wrong-questions', '/:id/mistakes/:questionId/redo'], requireAuth, requireAvailableDiagnosticHistory, async (req, res) => {
+examResultRouter.get(['/:id/result', '/:id/diagnostic-wrong-questions', '/:id/mock-wrong-questions', '/:id/mistakes/:questionId/redo'], requireAuth, requireAvailableDiagnosticHistory, async (req, res) => {
   try {
     const examRecord = await prisma.examRecord.findFirst({
       where: { id: req.params.id, userId: req.user!.userId },
@@ -322,6 +323,11 @@ examResultRouter.get(['/:id/result', '/:id/diagnostic-wrong-questions', '/:id/mi
       || paper?.assemblyType === DIAGNOSTIC_ASSEMBLY.RETIRED
     const historicalPaper = parseDiagnosticHistorySnapshot(examRecord.structureSnapshot)?.sourcePaper
     const viewingDiagnosticWrongQuestions = req.path.endsWith('/diagnostic-wrong-questions')
+    const viewingMockWrongQuestions = req.path.endsWith('/mock-wrong-questions')
+    if (viewingMockWrongQuestions && !isMockPaperType(paper?.paperType)) {
+      res.status(400).json(fail('该记录不是模考', 'MOCK_RECORD_REQUIRED'))
+      return
+    }
     if (viewingDiagnosticWrongQuestions && normalizePaperType(paper?.paperType) !== PAPER_TYPE.REAL_PAPER) {
       res.status(400).json(fail('该记录不是诊断测试', 'DIAGNOSTIC_RECORD_REQUIRED'))
       return
@@ -405,7 +411,13 @@ examResultRouter.get(['/:id/result', '/:id/diagnostic-wrong-questions', '/:id/mi
       : singleModule?.title || historicalPaper?.title || paper?.title || ''
 
     // 专用错题入口在权限校验及题目读取成功后记录，普通解析和错题本入口不计入此行为。
-    if (viewingDiagnosticWrongQuestions) {
+    if (viewingMockWrongQuestions) {
+      // 单项卷按原始系列编号展示，不能借用所属完整卷的编号。
+      const sequenceNo = singleModule ? canonicalModule?.series?.sequenceNo : paper?.mockPaperSet?.series?.sequenceNo
+      const moduleLabel = singleModule?.subject.replace(/^Paper([12])$/, 'Paper $1')
+      const title = [examRecord.examType, moduleLabel, sequenceNo && formatMockPaperSequenceNo(sequenceNo)].filter(Boolean).join(' ')
+      setOperationAuditContext(req, { summary: `查看 ${title} 模考错题记录` })
+    } else if (viewingDiagnosticWrongQuestions) {
       setOperationAuditContext(req, {
         summary: diagnosticViewSummary(examRecord.examType, paper?.year, examRecord.structureSnapshot, 'wrong-questions'),
         resourceType: 'ExamRecord',
@@ -571,13 +583,26 @@ examResultRouter.get('/:id/diagnostic-report/summary', requireAuth, requireAvail
     const examRecord = await prisma.examRecord.findFirst({
       where: { id: req.params.id, userId: req.user!.userId },
       include: {
-        paper: { select: { paperType: true, year: true } },
+        paper: { select: {
+          paperType: true, year: true,
+          mockPaperSet: { select: { series: { select: { sequenceNo: true } } } },
+        } },
         diagnosticReportTask: true,
       },
     })
     if (!examRecord) {
       res.status(404).json(fail('Exam record not found'))
       return
+    }
+    // 两类报告共用接口，按本人答卷的真实来源记录，避免模考失败请求归入诊断。
+    const mockReport = isMockPaperType(examRecord.paper.paperType)
+    if (mockReport) {
+      const sequenceNo = examRecord.paper.mockPaperSet?.series?.sequenceNo
+      const number = sequenceNo ? ` ${formatMockPaperSequenceNo(sequenceNo)}` : ''
+      setOperationAuditContext(req, {
+        action: REPORT_VIEW_ACTION.MOCK,
+        summary: `查看 ${examRecord.examType}${number} 模考报告`,
+      })
     }
     if (!supportsAttemptDiagnosticReport(
       examRecord.paper.paperType,
@@ -611,13 +636,11 @@ examResultRouter.get('/:id/diagnostic-report/summary', requireAuth, requireAvail
     }
 
     // 报告正文成功读取才计为一次查看，状态轮询与尚未生成的请求不会进入成功统计。
-    setOperationAuditContext(req, {
-      summary: normalizePaperType(examRecord.paper.paperType) === PAPER_TYPE.REAL_PAPER
-        ? diagnosticViewSummary(examRecord.examType, examRecord.paper.year, examRecord.structureSnapshot, 'report')
-        : `查看 ${examRecord.examType} 诊断分析报告`,
-      resourceType: 'ExamRecord',
-      resourceId: report.examRecordId,
-    })
+    if (!mockReport) {
+      setOperationAuditContext(req, {
+        summary: diagnosticViewSummary(examRecord.examType, examRecord.paper.year, examRecord.structureSnapshot, 'report'),
+      })
+    }
     res.json(success({
       report: report.result,
       meta: {

@@ -29,7 +29,6 @@ npm run build                            # TypeScript compile
 .\node_modules\.bin\prisma.cmd migrate dev --name <desc> --schema prisma/schema.prisma
 .\node_modules\.bin\prisma.cmd migrate status --schema prisma/schema.prisma
 .\node_modules\.bin\prisma.cmd studio --schema prisma/schema.prisma
-npm run backfill:questions -- --dry-run  # Paper.questions 回填校验
 
 # Frontend (quiz-web/)
 cd quiz-web
@@ -90,8 +89,8 @@ Windows 下若 PowerShell 拦截 `npm.ps1` / `npx.ps1`，改用 `npm.cmd` / `npx
 
 - 长驻服务通过工具调用可能被 timeout 回收。需要稳定检查页面时，优先在真实终端运行：
   ```bash
-  scripts/start-mysql-local.cmd
-  scripts/start-api-dev.cmd
+  api/scripts/start-mysql-local.cmd
+  api/scripts/start-api-dev.cmd
   cd quiz-web
   npm.cmd run dev
   ```
@@ -178,7 +177,7 @@ API 模块结构：先写类型（`interface`），再写函数，函数体统�
 当前 Prisma 模型：
 
 ```text
-Paper, Question, ParseTask,
+Paper, Question,
 User, DiagnosticSession, ExamRecord, AnswerRecord,
 SyllabusNode, Syllabus,
 RevenueCost,
@@ -191,7 +190,6 @@ MembershipPlan, UserMembership, EntitlementConfig
 
 - **`Question` 是唯一正式数据源**：业务查询、答题、诊断报告、错题本都从 `Question` 读；`Paper.questions` 只作历史兼容和回填输入，新功能不得读写。
 - JSON 导入、试卷编辑创建/更新题目必须通过 `syncPaperQuestions` 写入 `Question`。
-- 历史 `Paper.questions` 回填用 `npm run backfill:questions`；先 `-- --dry-run`，确认无问题再正式跑；确认旧 JSON 不再需要后才追加 `-- --clear-legacy`。
 - 所有 DB 读写必须走 Prisma Client（[api/src/services/prisma.ts](api/src/services/prisma.ts)），**禁止** raw SQL。
 - 排序优先用数据库 `orderBy`，前端只做兜底。
 - MySQL JSON 字段（`options` / `answer` / `knowledgePoints` / `syllabusPoints` / `meta` / `examPreferences` / `answers` / `sourceJson` / `result`）：通过 Prisma 写入数组或对象，不再写入 JSON 字符串。读取历史字符串 JSON 时使用 [api/src/utils/jsonField.ts](api/src/utils/jsonField.ts) 做兼容解析。

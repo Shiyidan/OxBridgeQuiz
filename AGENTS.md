@@ -4,7 +4,12 @@
 
 ## 临时文件规则
 
+- 项目根目录及 `.tmp/`、`.codex-tmp/`、`.claude/`、`.private/` 均不得用作一次性分析、脚本、截图和中间结果的留存目录。Git 忽略规则仅用于防止误提交。优先在内存中检查，复用项目工具已有的日志和缓存机制。
+- 清理本地目录时，先核实文件用途、运行中的进程和目录联接。仅移除不再使用的联接本身，禁止递归清理联接目标。不得删除正在使用的浏览器配置、服务日志、技能和工具配置、`.mysql/` 数据、有效备份及部署记录。
 - 不保存临时文件。检索资料、解析结果、调试输出、检查截图和一次性验证脚本应在内存、标准输入或工具输出中处理，不另存到项目目录、`.tmp` 或系统临时目录。
+- 不保留仅用于本次问题修复、临时测试、调试验证、批量替换、历史数据回填或一次性迁移的脚本文件。通过内存或标准输入执行，不为这些操作新增常驻 npm 命令或操作文档。
+- 任务结束前检查并清理本次产生的一次性脚本、对应的 npm 命令和失效文档说明。保留当前构建和部署依赖的脚本及 Prisma 迁移历史文件。
+- 功能开发默认不新增或保留独立测试脚本和对应的 npm 命令。仅保留需要持续验证的核心回归测试，重点覆盖登录鉴权与权限隔离、支付及权益、作答防泄题与判分、答卷恢复和历史数据保护。优先复用现有核心测试，避免为单个页面、内容批次、历史修复或一次性验收单独建脚本。清理过时或重复的测试时，同步移除相关命令和失效文档说明。
 - 只写入本次任务需要交付的正式代码、正式资源和需求文档；不另存临时下载、日志、备份副本或核查报告。工具必需的运行缓存和项目正常构建产物沿用现有机制，不额外复制留档。
 - 如本次任务误生成临时文件，结束前仅清理可确认由本次任务创建的临时文件。不得删除或覆盖正式代码、需求文档、用户已有文件或其他任务的文件。
 - 本规则同样适用于所有子 agent。只有用户明确要求保留某项临时产物时，才按其指定范围和位置保存。
@@ -42,7 +47,7 @@ api/
 ├─ prisma/
 │  ├─ schema.prisma       # 数据模型
 │  └─ migrations/         # Prisma 迁移
-├─ scripts/               # 数据迁移和维护脚本
+├─ scripts/               # 本地开发、数据迁移和维护脚本
 └─ src/
    ├─ constants/          # 业务常量与枚举
    ├─ middleware/         # Express 中间件
@@ -100,7 +105,7 @@ npm run format       # Prettier
 - 如果环境不支持交互操作，导致 `prisma migrate dev` 拒绝运行，请使用非交互式 Prisma 迁移流程：通过 `prisma migrate diff` 创建迁移 SQL，将其放入 `api/prisma/migrations/<timestamp_name>/migration.sql`，然后使用 `prisma migrate deploy` 应用迁移。
 - MySQL 迁移 SQL 文件必须使用不带 BOM 的 UTF-8 编码。`migration.sql` 开头的 BOM 可能导致 MySQL 在影子数据库中于 `-- CreateTable` 附近报语法错误。
 - 遇到 MySQL 影子数据库错误时，本地开发环境可能需要向本地开发用户授予创建/删除影子数据库的权限。该要求仅适用于本地 MySQL；生产环境 RDS 应使用最小权限的部署凭据。
-- 通过工具调用启动的长时间运行开发服务器可能会因命令超时而被终止。优先从普通用户终端启动：`scripts/start-mysql-local.cmd`、`scripts/start-api-dev.cmd`，以及 `cd quiz-web && npm.cmd run dev`。
+- 通过工具调用启动的长时间运行开发服务器可能会因命令超时而被终止。优先从普通用户终端启动：`api/scripts/start-mysql-local.cmd`、`api/scripts/start-api-dev.cmd`，以及 `cd quiz-web && npm.cmd run dev`。
 - 通过端口和健康检查验证服务：`netstat -ano | findstr ":3001 :5173 :3307"` 和 `Invoke-WebRequest -UseBasicParsing http://localhost:3001/api/health`。
 - 在 PowerShell 单行命令中，将 Prisma 的 `$disconnect()` 转义为 ``prisma.`$disconnect()``，或将脚本放入文件中。否则 `$disconnect` 会被当作 PowerShell 变量处理。
 
@@ -152,7 +157,6 @@ API 模块应先定义类型，再定义 API 函数。使用 `src/utils/request.
 ```text
 Paper
 Question
-ParseTask
 User
 AuthSession
 EmailVerificationChallenge
@@ -177,7 +181,6 @@ EntitlementConfig
 - 诊断试卷与独立试题库共用 `Question` 结构：`content` 保存 `blocks/options/images`，`solution` 保存 `answer` 与学习解析，`meta` 仅保存来源及扩展。检索、关联和管理标量列保留；统一文档由 `formatQuestionDocument` 聚合为 `id/code/content/solution/meta`，`title` 和分类进入文档 `content`，题号/模块/管理信息进入文档 `meta`。不得恢复 `attemptPayload`、旧 `Question.options/answer/syllabusPoints` 列或在 `meta` 重复保存正文解析；作答接口必须经 `formatQuestionForAttempt` 的嵌套白名单过滤且不得查询 `solution`。
 - `Paper.questions` 仅用于旧版兼容和数据回填输入。新业务不得从中读取题目，也不得向其中保存或更新题目内容；兼容和回填流程可以清空该字段。
 - 创建或更新题目的 JSON 导入流程和题目编辑流程必须通过 `syncPaperQuestions` 写入。
-- 历史 `Paper.questions` 数据回填使用 `api` 中的脚本 `npm run backfill:questions`；应先使用 `-- --dry-run` 运行，仅在确认不再需要旧版 JSON 后才使用 `-- --clear-legacy`。
 - 所有数据库访问必须通过 `api/src/services/prisma.ts` 中的 Prisma Client 完成；不要使用原始 SQL。
 - 用户明确授权的一次性数据维护可直接通过上述 Prisma Client 执行，不必为此扩展 `syncPaperQuestions`；JSON 导入和题目编辑流程仍遵循统一写入入口。
 - 排序查询结果时优先使用数据库的 `orderBy`；前端排序仅作为兜底方案。

@@ -1,6 +1,6 @@
 # 待实现方案
 
-> 讨论中确定的技术方案，按模块分组。已完成项用 √ 标记。
+> 总览共 4 项，已完成 3 项，待处理 1 项。按当前实现核对，原设计有调整的事项在下方说明。
 
 ---
 
@@ -8,26 +8,24 @@
 
 数据库
 
-- [√] 数据库重构：JSON 列拆分为 Question / PaperQuestion 关联表
+- [x] 题目从整卷 JSON 拆分至 Question 表 **【已完成 · 结构调整】**
 
 功能开发
 
-- [ ] 错题本功能（ExamRecord + AnswerRecord 表 + 前端页面）
+- [x] 错题本功能（ExamRecord + AnswerRecord 表 + 前端页面） **【已完成】**
 - [ ] 完善 ESAT / TMUA 预估分逻辑并恢复个人中心展示
 
 题库内容
 
-- [√] 原暂缓清单中的 31 道题已按原文补齐 cn/en 双语，保留原图、选项和判分答案
+- [x] 原暂缓清单中的 31 道题已按原文补齐 cn/en 双语，保留原图、选项和判分答案
 
 ---
 
 ## 数据库
 
-### JSON 列拆分为 Question / PaperQuestion 关联表
+### 题目独立存储
 
-- **位置**：[`api/prisma/schema.prisma`](api/prisma/schema.prisma) `Paper.questions`
-- **问题**：题目以 JSON blob 存储，无法对单题建索引、无法与大纲节点建外键、更新一题需读写整卷
-- **方案**：新建 `Question` 表（paperId / number / title / options / answer / subject 等）和 `PaperQuestion` 关联表（paperId / questionId / order）；`AnswerRecord.questionId` 改为外键指向 `Question.id`
+- **已完成**　[Prisma 模型](../api/prisma/schema.prisma) 通过 `Question.paperId` 和 `number` 维护试卷归属及题序，`AnswerRecord.questionId` 外键关联题目。原方案中的独立 `PaperQuestion` 表已无须引入。
 
 ---
 
@@ -35,9 +33,8 @@
 
 ### 错题本功能
 
-- **位置**：前端 [`quiz-web/src/views/mistakeNotebook/`](quiz-web/src/views/mistakeNotebook/) + 后端 [`api/src/routes/exam.ts`](api/src/routes/exam.ts)
-- **问题**：现有错题本仅展示错题列表和练习记录，缺少逐题重做、错题举一反三、知识点关联等功能
-- **方案**：基于 `AnswerRecord.isCorrect === false` 查询，前端补全逐题解析视图、按知识点分组、错题重做入口
+- **已完成**　[错题本](../quiz-web/src/views/mistakeNotebook/MistakeNotebookView.vue) 已支持按知识点筛选、逐题解析和重做，[答题轨迹](../quiz-web/src/views/mistakeNotebook/MistakeAttemptTimeline.vue) 展示原始错误和历次重做结果。
+- **实现范围**　交卷时按答题记录写入错题摘要和事件，[错题接口](../api/src/routes/errorBook.ts) 按用户查询。原设想中的知识点分组以筛选方式实现，未将自动推荐同类题计入已完成功能。
 
 ### ESAT / TMUA 预估分逻辑
 

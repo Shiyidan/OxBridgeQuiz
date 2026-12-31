@@ -3,14 +3,14 @@ import { createHash } from 'node:crypto'
 import type { Prisma } from '@prisma/client'
 import { prisma } from './prisma.js'
 import { EXAM_RECORD_STATUS } from '../constants/domain.js'
-import { OPERATION_AUDIT_RESULT } from '../constants/operationAudit.js'
+import { OPERATION_AUDIT_RESULT, REPORT_VIEW_ACTIONS } from '../constants/operationAudit.js'
 
 const HOUR_MS = 3_600_000
 const DAY_MS = 24 * HOUR_MS
 const VIEW_ACTIONS = [
   'mistake_notebook.view',
   'favorite_notebook.question_view',
-  'diagnostic_report.view',
+  ...REPORT_VIEW_ACTIONS,
 ]
 type ActivityKind = 'answers' | 'reviews' | 'reports'
 type Activity = { kind: ActivityKind; resourceKey: string; occurredAt: Date }
@@ -181,7 +181,7 @@ export async function getLearningFootprint(userId: string, now = new Date()) {
       })
   }
   for (const item of views) {
-    const report = item.action === 'diagnostic_report.view'
+    const report = REPORT_VIEW_ACTIONS.includes(item.action)
     if (!item.resourceId || item.resourceType !== (report ? 'ExamRecord' : 'Question')) continue
     activities.push({
       kind: report ? 'reports' : 'reviews',

@@ -115,7 +115,7 @@ ESAT 模块卷必须满足：
 
 ### 2.2 TMUA 两卷诊断卷
 
-TMUA 的 `sections` 表示两份 Paper。Paper 1 与 Paper 2 均为 20 道单项选择题、75 分钟；卷间不设置休息，Paper 1 锁定后立即开始 Paper 2。
+TMUA 的 `sections` 表示两份 Paper。Paper 1 与 Paper 2 各含至少 1 道单项选择题，题数可不同，每卷独立计时 75 分钟。卷间不设置休息，Paper 1 锁定后立即开始 Paper 2。
 
 ```json
 {
@@ -135,13 +135,13 @@ TMUA 的 `sections` 表示两份 Paper。Paper 1 与 Paper 2 均为 20 道单项
       "code": "paper1",
       "sectionType": "paper",
       "order": 1,
-      "questions": ["... 20 道完整题目 ..."]
+      "questions": ["... Paper 1 的全部题目 ..."]
     },
     {
       "code": "paper2",
       "sectionType": "paper",
       "order": 2,
-      "questions": ["... 20 道完整题目 ..."]
+      "questions": ["... Paper 2 的全部题目 ..."]
     }
   ]
 }
@@ -150,7 +150,7 @@ TMUA 的 `sections` 表示两份 Paper。Paper 1 与 Paper 2 均为 20 道单项
 TMUA 分卷必须满足：
 
 - `sections[].code` 依次且仅为 `paper1`、`paper2`，`sectionType` 固定为 `paper`，`order` 固定为 1、2。
-- 每个 Paper 恰好 20 题；两卷题号均从 1 开始。
+- 每个 Paper 按实际导入题量计数，两卷题号均从 1 开始并连续编号。
 - 每题 `questionType = single_choice`，并保留来源稳定题号 `code`。
 - 每题 `source.examType/year/sectionCode/questionNumber` 必须与所属试卷和分卷一致。
 - 分卷名称、`TMUA-P1/TMUA-P2` 内部分组码、75 分钟时长和直接切换策略均由服务端生成；不得在 section 中填写 `name`、`duration`、`durationSeconds` 或 `transitionAfter`。
@@ -752,7 +752,7 @@ SVG 还原效果不好时，必须保持选项中的 `image_id` 不变，只替�
 - `metadata.paperType` 必须为 `realPaper`、`mockPaper`、`aiPaper` 之一。
 - `metadata.accessTier` 如填写，只能为 `free` 或 `member`；未填写时按 `member` 入库。
 - `metadata.deliveryMode` 必须为 `section_sequence`，且不得上传 `duration`、`totalQuestions`、`breakPolicy`。
-- TMUA 必须依次包含 `paper1`、`paper2`，各 20 题，`sectionType = paper`。
+- TMUA 必须依次包含 `paper1`、`paper2`，每卷至少 1 题，`sectionType = paper`。
 - ESAT 必须包含三个不重复科目且包含 `maths1`，`sectionType = subject`。
 - section 只允许业务内容字段；不得包含名称、时长或跳转规则。
 - section `code` 必须稳定，`order` 和 section 内 `number` 必须为不重复的正整数。

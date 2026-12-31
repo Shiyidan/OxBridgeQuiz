@@ -22,6 +22,22 @@
         >
           {{ option.label }}
         </button>
+        <el-select
+          v-model="draftFilters.action"
+          class="action-filter"
+          clearable
+          filterable
+          aria-label="操作行为"
+          placeholder="全部行为"
+          @change="applyFilters"
+        >
+          <el-option
+            v-for="(label, action) in OPERATION_AUDIT_ACTION_LABELS"
+            :key="action"
+            :label="label"
+            :value="action"
+          />
+        </el-select>
       </div>
 
       <div v-if="draftFilters.action" class="precision-filter">
@@ -278,6 +294,7 @@ import {
   type OperationLogItem,
 } from '@/api/admin'
 import {
+  OPERATION_AUDIT_ACTION_LABELS,
   OPERATION_AUDIT_MODULE_OPTIONS,
   operationActionLabel,
   operationModuleLabel,
@@ -481,6 +498,8 @@ function operationDisplayLabel(
 ): string {
   const displayName = resourcePrimaryLabel(log)
   // 新日志已保存考试和原卷年份，优先保留快照摘要，避免迁移后的试卷名覆盖它。
+  // 模考摘要已按答卷来源带上完整卷或单项编号，不再追加运行试卷标题。
+  if (log.action === 'mock_report.view' || log.action === 'mock_wrong_questions.view') return log.summary
   if ((log.action === 'diagnostic_report.view' || log.action === 'diagnostic_wrong_questions.view')
     && /^查看 (ESAT|TMUA) \d{4} (诊断报告|错题记录)$/.test(log.summary)) return log.summary
   if (displayName === '-' || displayName === resourceTypeLabel(log.resourceType)) return log.summary
@@ -720,10 +739,17 @@ onMounted(() => {
 
 .role-filter {
   display: flex;
+  align-items: center;
+  flex-wrap: wrap;
   gap: 6px;
   margin-bottom: 16px;
   padding-bottom: 14px;
   border-bottom: 1px solid #f1f5f9;
+}
+
+.role-filter .action-filter {
+  width: 200px;
+  margin-left: auto;
 }
 
 .role-filter__item {
@@ -1018,6 +1044,10 @@ onMounted(() => {
 
   .role-filter {
     overflow-x: auto;
+  }
+
+  .role-filter .action-filter {
+    width: 100%;
   }
 
   .role-filter__item {

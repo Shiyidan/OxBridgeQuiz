@@ -8,11 +8,10 @@ import {
   USER_ROLE,
   normalizePaperType,
 } from '../constants/domain.js'
-import { OPERATION_AUDIT_RESULT } from '../constants/operationAudit.js'
+import { OPERATION_AUDIT_RESULT, REPORT_VIEW_ACTIONS } from '../constants/operationAudit.js'
 
 const DAY_MS = 24 * 60 * 60 * 1000
 const CHINA_TIMEZONE_OFFSET_MS = 8 * 60 * 60 * 1000
-const DIAGNOSTIC_REPORT_VIEW_ACTION = 'diagnostic_report.view'
 const MISTAKE_NOTEBOOK_VIEW_ACTION = 'mistake_notebook.view'
 const FAVORITE_NOTEBOOK_VIEW_ACTION = 'favorite_notebook.question_view'
 
@@ -415,7 +414,7 @@ export async function getStudentBehaviorAnalytics(filters: BehaviorAnalyticsFilt
       where: {
         AND: [visibleOperationActorWhere],
         actorRoleSnapshot: USER_ROLE.STUDENT,
-        action: { in: [DIAGNOSTIC_REPORT_VIEW_ACTION, MISTAKE_NOTEBOOK_VIEW_ACTION, FAVORITE_NOTEBOOK_VIEW_ACTION] },
+        action: { in: [...REPORT_VIEW_ACTIONS, MISTAKE_NOTEBOOK_VIEW_ACTION, FAVORITE_NOTEBOOK_VIEW_ACTION] },
         result: OPERATION_AUDIT_RESULT.SUCCESS,
         occurredAt: { gte: previousStartAt, lt: filters.endAt },
       },
@@ -451,7 +450,7 @@ export async function getStudentBehaviorAnalytics(filters: BehaviorAnalyticsFilt
       : [],
   )
   const reportViewEvents: DiagnosticReportViewEvent[] = productViewLogs.flatMap((log) =>
-    log.actorUserId && log.action === DIAGNOSTIC_REPORT_VIEW_ACTION
+    log.actorUserId && REPORT_VIEW_ACTIONS.includes(log.action)
       ? [
           {
             occurredAt: log.occurredAt,

@@ -5,6 +5,13 @@ export const OPERATION_AUDIT_RESULT = {
   FAILURE: 'failure',
 } as const
 
+// 查看报告沿用同一统计口径，操作日志按答卷来源区分。
+export const REPORT_VIEW_ACTION = {
+  DIAGNOSTIC: 'diagnostic_report.view',
+  MOCK: 'mock_report.view',
+} as const
+export const REPORT_VIEW_ACTIONS: string[] = Object.values(REPORT_VIEW_ACTION)
+
 export const OPERATION_AUDIT_BLOCKED_ERROR_CODES = [
   'DIAGNOSTIC_IN_PROGRESS',
   'QUESTION_BANK_IN_PROGRESS',

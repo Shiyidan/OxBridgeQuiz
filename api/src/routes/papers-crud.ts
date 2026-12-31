@@ -9,6 +9,7 @@ import {
   getPaperQuestions,
   formatQuestionRow,
 } from "../utils/questionSync.js";
+import { isCanonicalKnowledgePoint } from "../utils/questionDocument.js";
 import { parseJsonArray, parseJsonField } from "../utils/jsonField.js";
 import { createNumericId } from "../utils/id.js";
 import { checkMemberAccess } from "../services/member.js";
@@ -459,6 +460,12 @@ paperCrudRouter.put("/:id", requireAuth, requireAdmin, async (req, res) => {
       res.status(422).json(fail(publishIssue, "PAPER_STRUCTURE_INVALID"));
       return;
     }
+  }
+  if (Array.isArray(questions) && questions.some((question) =>
+    Array.isArray(question.knowledge_points) && !question.knowledge_points.every(isCanonicalKnowledgePoint)
+  )) {
+    res.status(422).json(fail("知识点须使用非空 code、label 和 role（primary 或 secondary），不能包含 name 或 is_primary"));
+    return;
   }
   const updateResult = await prisma.$transaction(async (tx) => {
     const currentPaper = await tx.paper.findUnique({

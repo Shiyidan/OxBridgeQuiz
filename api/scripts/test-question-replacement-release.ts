@@ -10,8 +10,7 @@ import {
   PAPER_DELIVERY_MODE, PAPER_TYPE, QUESTION_STATUS,
 } from '../src/constants/domain.js'
 import { prisma } from '../src/services/prisma.js'
-import { QuestionReplacementReleaseError, releaseQuestionReplacementBatch } from '../src/services/questionReplacementRelease.js'
-import { repairMockPaperQuestionReplacements } from '../src/services/mockPaperReplacementRepair.js'
+import { releaseQuestionReplacementBatch } from '../src/services/questionReplacementRelease.js'
 
 config({ path: process.env.API_ENV_FILE || '.env' })
 
@@ -79,18 +78,17 @@ async function createQuestions(moduleCode: string, examType: string = EXAM_TYPE.
   return questions
 }
 
-// 替换题逐版本建立真实关系，供正式发布和历史补修共用。
-async function createReplacement(original: FixtureQuestion, revisionVersion = 2, status: string = QUESTION_STATUS.DRAFT) {
+// 为正式发布创建关联原题的第二版草稿。
+async function createReplacement(original: FixtureQuestion) {
   const batch = await prisma.questionImportBatch.create({
     data: { title: fixturePrefix, declaredQuestionCount: 1, actualQuestionCount: 1 },
   })
   const question = await prisma.question.create({ data: {
-    uniqueCode: `${original.uniqueCode}-V${revisionVersion}`,
-    importBatchId: batch.id, replacesQuestionId: original.id, revisionVersion,
+    uniqueCode: `${original.uniqueCode}-V2`,
+    importBatchId: batch.id, replacesQuestionId: original.id, revisionVersion: 2,
     examType: original.examType, moduleCode: original.moduleCode,
     title: 'Choose the value of 2 + 2.', content: { blocks: [], images: [], options: ['A. 4', 'B. 5'] }, solution: { answer: ['A'] },
-    questionType: 'single_choice', knowledgePoints: [], meta: {}, status,
-    publishedAt: status === QUESTION_STATUS.PUBLISHED ? fixtureTime : null,
+    questionType: 'single_choice', knowledgePoints: [], meta: {}, status: QUESTION_STATUS.DRAFT,
   } })
   return { batch, question: { ...question, moduleCode: original.moduleCode } }
 }
@@ -391,41 +389,6 @@ async function testSourceHistoryThroughComposition(): Promise<void> {
   assert.equal((await latestFull(full.seriesId!)).paper?.status, 'published')
 }
 
-// 定向补修反向纳入正式组合卷，沿替换链补到已发布末端且不重新上线旧题。
-async function testHistoricalRepair(): Promise<void> {
-  const codes = [ESAT_MODULE.MATHS_1, ESAT_MODULE.MATHS_2, ESAT_MODULE.PHYSICS]
-  const questions = await Promise.all(codes.map((code) => createQuestions(code)))
-  const middle = await createReplacement(questions[1][0], 2, QUESTION_STATUS.ARCHIVED)
-  const latest = await createReplacement(middle.question, 3, QUESTION_STATUS.PUBLISHED)
-  await prisma.question.update({ where: { id: questions[1][0].id }, data: { status: QUESTION_STATUS.ARCHIVED, archivedAt: fixtureTime } })
-  const sources: FixtureSet[] = []
-  for (const [index, code] of codes.entries()) sources.push(await createSet(`repair-source-${index}`, [{ code, questions: questions[index],
-    publicationStatus: MOCK_PAPER_MODULE_STATUS.PUBLISHED }], { hidden: true, runtime: true }))
-  const full = await createSet('repair-full', codes.map((code, index) => ({ code, questions: questions[index], sourceModuleId: sources[index].modules[0].id })), { status: MOCK_PAPER_STATUS.PUBLISHED, runtime: true })
-  const repairOptions = { examType: EXAM_TYPE.ESAT, setIds: [sources[1].id], apply: false } as const
-  const before = await prisma.mockPaperSet.findUniqueOrThrow({ where: { id: full.id }, include: setInclude })
-  const chainIds = [questions[1][0].id, middle.question.id, latest.question.id]
-  const chainBefore = await prisma.question.findMany({ where: { id: { in: chainIds } }, orderBy: { id: 'asc' } })
-  const preview = await repairMockPaperQuestionReplacements({ ...repairOptions, setIds: [...repairOptions.setIds] })
-  assert.equal(preview.plans.length, 2)
-  assert.equal(preview.versionedMockPapers.length, 0)
-  assert.equal(preview.plans.find((item) => item.kind === 'single')?.sequenceNo,
-    `ESAT-MOCK-M2-${sources[1].modules[0].series!.sequenceNo}-V1`)
-  assert.equal(preview.plans.find((item) => item.kind === 'full')?.sequenceNo,
-    `ESAT-MOCK-${full.series!.sequenceNo}-V1`)
-  assert.ok(preview.plans.every((item) => item.sequenceNo && !('code' in item)))
-  assert.deepEqual(await prisma.mockPaperSet.findUniqueOrThrow({ where: { id: full.id }, include: setInclude }), before)
-  const applied = await repairMockPaperQuestionReplacements({ ...repairOptions, setIds: [...repairOptions.setIds], apply: true })
-  assert.equal(applied.versionedMockPapers.length, 2)
-  const nextSource = await latestSingle(sources[1].modules[0].seriesId!)
-  assertValidReplacement(nextSource, latest.question)
-  const nextFull = await latestFull(full.seriesId!)
-  assert.equal(nextFull.modules[1].sourceModuleId, nextSource.id)
-  assert.deepEqual(await prisma.question.findMany({ where: { id: { in: chainIds } }, orderBy: { id: 'asc' } }), chainBefore)
-  assert.equal((await repairMockPaperQuestionReplacements({ ...repairOptions, setIds: [...repairOptions.setIds] })).plans.length, 0)
-  await assert.rejects(() => releaseQuestionReplacementBatch(middle.batch.id), QuestionReplacementReleaseError)
-}
-
 // 真正独立发布的来源缺运行 Paper 仍须整体拒绝，不能借编号迁移掩盖异常数据。
 async function testMissingOriginalRuntime(): Promise<void> {
   const questions = await createQuestions(ESAT_MODULE.MATHS_2)
@@ -460,7 +423,7 @@ async function cleanup(): Promise<void> {
   assert.equal(await prisma.question.count({ where: { uniqueCode: { startsWith: fixturePrefix } } }), 0)
 }
 
-// 全部场景通过同一正式事务服务执行，覆盖独立版本、组卷引用、共享 Paper 和补修幂等。
+// 全部场景通过同一正式事务服务执行，覆盖独立版本、组卷引用和共享 Paper。
 async function main(): Promise<void> {
   const args = process.argv.slice(2)
   if (args.length) {
@@ -476,7 +439,6 @@ async function main(): Promise<void> {
     await testSourcesInDraft(examType, true)
   }
   await testSourceHistoryThroughComposition()
-  await testHistoricalRepair()
   await testMissingOriginalRuntime()
   console.log('Question replacement integration checks passed for independent numbering and versions.')
 }

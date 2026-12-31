@@ -10,6 +10,16 @@ export type QuestionDocument = {
   meta: Record<string, any>
 }
 
+// 试卷导入和编辑共用知识点写入约束，避免旧字段与现行名称、主次角色并存。
+export function isCanonicalKnowledgePoint(value: unknown): boolean {
+  if (!value || typeof value !== 'object') return false
+  const point = value as Record<string, unknown>
+  return typeof point.code === 'string' && !!point.code.trim()
+    && typeof point.label === 'string' && !!point.label.trim()
+    && (point.role === 'primary' || point.role === 'secondary')
+    && !('name' in point) && !('is_primary' in point)
+}
+
 // 新格式只接受结构化对象，避免继续隐式兼容字符串 JSON 或旧字段。
 export function questionObject(value: unknown, field: string): Record<string, any> {
   if (!value || typeof value !== 'object' || Array.isArray(value)) throw new Error(`${field} 必须是对象`)

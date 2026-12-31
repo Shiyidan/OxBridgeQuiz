@@ -33,7 +33,7 @@ The script performs prerequisite validation before changing processes. Use `-Val
 
 Allow the bundled script to stop the exact processes listening on local ports `5173`, `3001`, and `3307`. It then starts:
 
-1. Project-local MySQL through `scripts/start-mysql-local.ps1`.
+1. Project-local MySQL through `api/scripts/start-mysql-local.ps1`.
 2. Express API with `api/.env` and `npm.cmd run dev`.
 3. Vue frontend with `npm.cmd run dev`.
 

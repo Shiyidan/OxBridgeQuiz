@@ -35,7 +35,8 @@ Object.assign(prisma.questionFavorite, { findUnique: async ({ where, include }: 
 
 // 调用真实业务 handler；认证中间件已由已有认证回归覆盖，此处显式传入会话归属。
 async function invoke(path: string, userId = 'owner', router = examResultRouter): Promise<{ status: number; body: any }> {
-  const route = (router as any).stack.find((layer: any) => layer.route?.path === path).route
+  // 结果、诊断错题与重做共用一个路由处理器，按实际注册的路径定位。
+  const route = (router as any).stack.find((layer: any) => [layer.route?.path].flat().includes(path)).route
   return new Promise((resolve, reject) => {
     let status = 200
     const response = {

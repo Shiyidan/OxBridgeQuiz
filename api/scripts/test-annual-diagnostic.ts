@@ -12,7 +12,7 @@ import { globalErrorHandler } from '../src/middleware/error.js'
 import { syncPaperQuestions } from '../src/utils/questionSync.js'
 import { formatQuestionDocument } from '../src/utils/questionDocument.js'
 import { validateAnnualDocument } from '../src/services/annualDiagnostic.js'
-import { USER_ROLE, EXAM_TYPE, PAPER_TYPE, PAPER_DELIVERY_MODE, EXAM_RECORD_STATUS, DIAGNOSTIC_ASSEMBLY } from '../src/constants/domain.js'
+import { USER_ROLE, EXAM_TYPE, PAPER_TYPE, PAPER_DELIVERY_MODE, EXAM_RECORD_STATUS, DIAGNOSTIC_ASSEMBLY, MEMBERSHIP_PLAN, MEMBERSHIP_STATUS } from '../src/constants/domain.js'
 
 if (config.runtimeEnv !== 'local' || !['localhost', '127.0.0.1'].includes(new URL(process.env.DATABASE_URL!).hostname)) {
   throw new Error('Annual diagnostic regression requires the local development database')
@@ -37,11 +37,12 @@ assert.ok(address && typeof address !== 'string')
 const base = `http://127.0.0.1:${address.port}/api`
 
 // 认证凭据全部来自本测试新建的用户与会话，不读取任何已有用户身份。
-async function account(admin = false) {
+async function account(admin = false, subjects?: string[]) {
   const username = `annualqa${crypto.randomBytes(8).toString('hex')}`
   const user = await prisma.user.create({ data: {
     username, email: `${username}@example.invalid`, password: 'not-a-login-password',
     role: admin ? USER_ROLE.ADMIN : USER_ROLE.STUDENT,
+    examPreferences: subjects ? [{ examType: EXAM_TYPE.ESAT, subjects }] : [],
   } })
   userIds.push(user.id)
   const session = await prisma.authSession.create({ data: {
@@ -49,6 +50,14 @@ async function account(admin = false) {
     expiresAt: new Date(Date.now() + 3600000),
   } })
   return { id: user.id, token: signAccessToken(user, session.id) }
+}
+
+// 仅为需要读取 ESAT 解析的测试账号提供有效权益，保留无权限账号的拦截断言。
+async function enableAnalysis(userId: string) {
+  await prisma.userMembership.create({ data: {
+    userId, examType: EXAM_TYPE.ESAT, plan: MEMBERSHIP_PLAN.MONTHLY, status: MEMBERSHIP_STATUS.ACTIVE,
+    startsAt: new Date(Date.now() - 60_000), endsAt: new Date(Date.now() + 600_000),
+  } })
 }
 
 // HTTP helper 不输出认证凭据，失败信息只包含响应包。
@@ -105,8 +114,10 @@ try {
   const optional = modules.slice(1).map((module) => module.code)
   for (let first = 0; first < optional.length; first++) {
     for (let second = first + 1; second < optional.length; second++) {
-      const user = await account()
       const moduleCodes = ['maths1', optional[first]!, optional[second]!]
+      // 新开考以个人中心保存的三科为准，续答仍校验已有答卷的科目快照。
+      const subjects = ['数学2', '物理', '化学', '生物']
+      const user = await account(false, ['数学1', subjects[first]!, subjects[second]!])
       const started = await request(user.token, '/exams/start', { paperId: annual.id, moduleCodes })
       assert.equal(started.status, 200, JSON.stringify(started.body))
       const data = started.body.data
@@ -142,6 +153,7 @@ try {
       await prisma.examRecord.update({ where: { id: data.examRecordId }, data: {
         status: EXAM_RECORD_STATUS.SUBMITTED, submittedAt: new Date(), activeDiagnosticKey: null,
       } })
+      await enableAnalysis(user.id)
       const result = await request(user.token, `/exams/${data.examRecordId}/result`)
       assert.equal(result.status, 200, JSON.stringify(result.body))
       assert.deepEqual(result.body.data.questions.map((question: any) => question.number), [1, 2, 3, 4, 5, 6])
@@ -160,6 +172,10 @@ try {
   const hidden = await fixture(true)
   await prisma.paper.update({ where: { id: hidden.id }, data: { status: 'draft' } })
   const selection = { paperId: hidden.id, moduleCodes: ['maths1', 'physics', 'chemistry'] }
+  // 选科有效但没有会员权益，确保校验的是试卷可见性和权限。
+  await prisma.user.update({ where: { id: invalidUser.id }, data: {
+    examPreferences: [{ examType: EXAM_TYPE.ESAT, subjects: ['数学1', '物理', '化学'] }],
+  } })
   assert.equal((await request(invalidUser.token, '/exams/start', selection)).status, 404)
   await prisma.paper.update({ where: { id: hidden.id }, data: { status: 'published', accessTier: 'member' } })
   assert.equal((await request(invalidUser.token, '/exams/start', selection)).status, 403)
@@ -180,6 +196,7 @@ try {
 
   const legacy = await fixture(false, modules.slice(0, 3))
   const legacyUser = await account()
+  await enableAnalysis(legacyUser.id)
   assert.equal((await request(legacyUser.token, '/exams/start', { paperId: legacy.id })).status, 410)
   const legacyQuestions = await prisma.question.findMany({ where: { paperId: legacy.id }, orderBy: { number: 'asc' } })
   const originalContent = legacyQuestions.map(formatQuestionDocument)
@@ -256,7 +273,7 @@ try {
   const exported = await request(admin.token, `/papers/${annual.id}/document`)
   assert.equal(exported.status, 200, JSON.stringify(exported.body))
   const document = exported.body.data
-  const versionUser = await account()
+  const versionUser = await account(false, ['数学1', '物理', '生物'])
   const oldVersionSession = await request(versionUser.token, '/exams/start', {
     paperId: annual.id, moduleCodes: ['maths1', 'physics', 'biology'],
   })
@@ -331,7 +348,24 @@ try {
   const flexibleStarted = await request(flexibleUser.token, '/exams/start', { paperId: flexibleTmua.body.data.id, moduleCodes: ['paper1', 'paper2'] })
   assert.equal(flexibleStarted.status, 200, JSON.stringify(flexibleStarted.body))
   assert.equal(flexibleStarted.body.data.totalQuestions, 8)
-  assert.deepEqual(flexibleStarted.body.data.modules.map((module: any) => module.questionCount), [3, 5])
+  assert.deepEqual(flexibleStarted.body.data.modules.map((module: any) => module.totalQuestions), [3, 5])
+  // 两卷题量不同时，切卷和恢复都应沿用开考快照，不能按总题数均分。
+  const firstPaper = flexibleStarted.body.data
+  assert.equal(firstPaper.currentModule.code, 'paper1')
+  assert.equal(firstPaper.questions.length, 3)
+  const completePath = `/exams/${firstPaper.examRecordId}/module/complete`
+  const secondPaper = await request(flexibleUser.token, completePath, { responses: [] })
+  assert.equal(secondPaper.status, 200, JSON.stringify(secondPaper.body))
+  assert.equal(secondPaper.body.data.currentModule.code, 'paper2')
+  assert.equal(secondPaper.body.data.questions.length, 5)
+  const resumedTmua = await request(flexibleUser.token, '/exams/start', { paperId: flexibleTmua.body.data.id })
+  assert.equal(resumedTmua.status, 200, JSON.stringify(resumedTmua.body))
+  assert.equal(resumedTmua.body.data.examRecordId, firstPaper.examRecordId)
+  assert.equal(resumedTmua.body.data.currentModule.code, 'paper2')
+  assert.deepEqual(resumedTmua.body.data.questions.map((q: any) => q.id), secondPaper.body.data.questions.map((q: any) => q.id))
+  const finishedTmua = await request(flexibleUser.token, completePath, { responses: [] })
+  assert.equal(finishedTmua.status, 200, JSON.stringify(finishedTmua.body))
+  assert.equal(finishedTmua.body.data.phase, 'ready_to_submit')
   console.log('PASS three-subject ESAT publication, unavailable subject rejection and flexible TMUA question counts')
   const imported = await request(admin.token, '/papers/diagnostic/import', document)
   assert.ok([200, 201].includes(imported.status), JSON.stringify(imported.body))
@@ -358,6 +392,7 @@ try {
 } finally {
   await new Promise<void>((resolve, reject) => server.close((error) => error ? reject(error) : resolve()))
   await prisma.examRecord.deleteMany({ where: { userId: { in: userIds } } })
+  await prisma.userMembership.deleteMany({ where: { userId: { in: userIds } } })
   await prisma.user.deleteMany({ where: { id: { in: userIds } } })
   await prisma.paper.deleteMany({ where: { id: { in: paperIds } } })
   await prisma.$disconnect()

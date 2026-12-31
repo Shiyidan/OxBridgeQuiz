@@ -92,7 +92,7 @@ function assertDenied(result: Awaited<ReturnType<typeof request>>) {
 }
 
 try {
-  await prisma.syllabusNode.create({ data: { id: scopeId, code: scopeCode, label: 'Membership test scope', examType: EXAM_TYPE.TMUA } })
+  await prisma.syllabusNode.create({ data: { id: scopeId, code: scopeCode, enLabel: 'Membership test scope', cnLabel: '会员测试范围', examType: EXAM_TYPE.TMUA } })
   await prisma.paper.create({ data: { id: paperId, title: 'Membership test paper', examType: EXAM_TYPE.TMUA,
     year: 2026, duration: 60, paperType: PAPER_TYPE.AI_PAPER, status: QUESTION_STATUS.PUBLISHED } })
   await prisma.question.create({ data: { id: questionId, uniqueCode: questionId, examType: EXAM_TYPE.TMUA,

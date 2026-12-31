@@ -20,7 +20,7 @@
 
 ## 代码验证
 
-- `npm run test:diagnostic-weakness`：15 个行为场景通过。
+- 诊断短板画像历史验证：15 个行为场景通过。
 - 后端 `npm run build`：通过。
 - 前端 `npm run type-check`：通过。
 - 前端生产构建：在最终代码修改后已通过；仅存在既有大分包提示。

@@ -117,7 +117,7 @@ function noQuestions(value: unknown) {
 
 try {
   await prisma.syllabusNode.create({
-    data: { id: scopeId, examType: EXAM_TYPE.TMUA, code: prefix, label: 'Atomic selection test' },
+    data: { id: scopeId, examType: EXAM_TYPE.TMUA, code: prefix, enLabel: 'Atomic selection test', cnLabel: '选题事务测试' },
   })
   for (const [index, id] of questionIds.entries()) {
     await prisma.question.create({

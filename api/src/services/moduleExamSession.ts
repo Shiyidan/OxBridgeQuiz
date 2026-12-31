@@ -43,7 +43,6 @@ type ModulePaper = {
 
 const ESAT_MODULE_BREAK_SECONDS = 180
 const TMUA_PAPER_DURATION_SECONDS = 75 * 60
-const TMUA_PAPER_QUESTION_COUNT = 20
 const SINGLE_MODULE_DISPLAY_LABELS: Record<string, string> = {
   maths1: 'Math1',
   maths2: 'Math2',
@@ -118,6 +117,7 @@ export function buildModuleExamSnapshot(
     || !modules.some((module) => module.code === 'maths1')
     || modules.some((module) => !ESAT_MODULES.some((code) => code === module.code))
   )
+  // 诊断两卷按实际题目冻结题量，模考在组卷入口另行校验规定题量。
   const tmuaStructureInvalid = paper.examType === EXAM_TYPE.TMUA && (
     paper.breakDurationSeconds !== 0
     || modules.length !== 2
@@ -126,7 +126,6 @@ export function buildModuleExamSnapshot(
     || modules[1]?.code !== TMUA_PAPER.PAPER_2
     || modules[1]?.order !== 2
     || modules.some((module) => module.durationSeconds !== TMUA_PAPER_DURATION_SECONDS)
-    || modules.some((module) => module.questionCount !== TMUA_PAPER_QUESTION_COUNT)
   )
   if (
     commonStructureInvalid

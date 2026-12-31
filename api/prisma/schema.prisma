@@ -35,7 +35,6 @@ model Paper {
   createdAt            DateTime @default(now())
   updatedAt            DateTime @updatedAt
 
-  parseTasks            ParseTask[]
   examRecords           ExamRecord[]
   questionsRel          Question[]
   diagnosticReportTasks DiagnosticReportTask[]
@@ -252,19 +251,6 @@ model QuestionKnowledgePoint {
 
   @@id([questionId, syllabusNodeId])
   @@index([syllabusNodeId, questionId])
-}
-
-model ParseTask {
-  id        String   @id @default(uuid()) @db.VarChar(191)
-  paperId   String   @db.VarChar(191)
-  status    String   @default("pending") @db.VarChar(32)
-  progress  Int      @default(0)
-  error     String?  @db.Text
-  result    Json?
-  createdAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
-
-  paper Paper @relation(fields: [paperId], references: [id], onDelete: Cascade)
 }
 
 model StudyResource {

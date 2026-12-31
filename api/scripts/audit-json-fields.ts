@@ -54,7 +54,6 @@ const EXPECTATIONS: Record<string, Expected> = {
   'MockPaperSet.issues': 'array',
   'MockPaperModule.issues': 'array',
   'MockPaperQuestion.issues': 'array',
-  'ParseTask.result': 'object',
   'User.examPreferences': 'array',
   'OperationLog.changes': 'object',
   'DiagnosticSession.answers': 'unknown',

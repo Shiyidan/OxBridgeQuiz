@@ -25,7 +25,6 @@ async function collectDataCounts(userId: string): Promise<DataCounts> {
     questions,
     questionImportBatches,
     questionKnowledgePoints,
-    parseTasks,
     diagnosticSessions,
     practiceNotebooks,
     examRecords,
@@ -50,7 +49,6 @@ async function collectDataCounts(userId: string): Promise<DataCounts> {
     prisma.question.count(),
     prisma.questionImportBatch.count(),
     prisma.questionKnowledgePoint.count(),
-    prisma.parseTask.count(),
     prisma.diagnosticSession.count(),
     prisma.practiceNotebook.count(),
     prisma.examRecord.count(),
@@ -77,7 +75,6 @@ async function collectDataCounts(userId: string): Promise<DataCounts> {
     questions,
     questionImportBatches,
     questionKnowledgePoints,
-    parseTasks,
     diagnosticSessions,
     practiceNotebooks,
     examRecords,
@@ -147,7 +144,6 @@ async function clearData(userId: string): Promise<DataCounts> {
     const questionKnowledgePoints = await tx.questionKnowledgePoint.deleteMany()
     const questions = await tx.question.deleteMany()
     const questionImportBatches = await tx.questionImportBatch.deleteMany()
-    const parseTasks = await tx.parseTask.deleteMany()
     const papers = await tx.paper.deleteMany()
 
     const memberships = await tx.userMembership.deleteMany({ where: { userId } })
@@ -185,7 +181,6 @@ async function clearData(userId: string): Promise<DataCounts> {
       questions: questions.count,
       questionImportBatches: questionImportBatches.count,
       questionKnowledgePoints: questionKnowledgePoints.count,
-      parseTasks: parseTasks.count,
     }
   }, { maxWait: 10_000, timeout: 60_000 })
 }

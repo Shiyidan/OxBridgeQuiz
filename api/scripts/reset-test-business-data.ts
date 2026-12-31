@@ -27,7 +27,6 @@ async function collectDataCounts(): Promise<DataCounts> {
     questions,
     questionImportBatches,
     questionKnowledgePoints,
-    parseTasks,
     syllabusNodes,
     syllabuses,
     revenueCosts,
@@ -56,7 +55,6 @@ async function collectDataCounts(): Promise<DataCounts> {
     prisma.question.count(),
     prisma.questionImportBatch.count(),
     prisma.questionKnowledgePoint.count(),
-    prisma.parseTask.count(),
     prisma.syllabusNode.count(),
     prisma.syllabus.count(),
     prisma.revenueCost.count(),
@@ -87,7 +85,6 @@ async function collectDataCounts(): Promise<DataCounts> {
     questions,
     questionImportBatches,
     questionKnowledgePoints,
-    parseTasks,
     syllabusNodes,
     syllabuses,
     revenueCosts,
@@ -122,7 +119,6 @@ async function clearBusinessData(): Promise<DataCounts> {
     const questionKnowledgePoints = await tx.questionKnowledgePoint.deleteMany()
     const questions = await tx.question.deleteMany()
     const questionImportBatches = await tx.questionImportBatch.deleteMany()
-    const parseTasks = await tx.parseTask.deleteMany()
     const papers = await tx.paper.deleteMany()
     const syllabusNodes = await tx.syllabusNode.deleteMany()
     const syllabuses = await tx.syllabus.deleteMany()
@@ -159,7 +155,6 @@ async function clearBusinessData(): Promise<DataCounts> {
       questions: questions.count,
       questionImportBatches: questionImportBatches.count,
       questionKnowledgePoints: questionKnowledgePoints.count,
-      parseTasks: parseTasks.count,
       syllabusNodes: syllabusNodes.count,
       syllabuses: syllabuses.count,
       revenueCosts: revenueCosts.count,

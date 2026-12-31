@@ -261,12 +261,31 @@ function layoutCost(
   return overlaps * 10000 + crossings * 45 + lengths + variance * 8
 }
 
+// 窄屏上将力导向结果按纵横顺序放入错开的行，预留双语标签宽度，避免把长名称都挤在中央。
+function fitNarrowBackbone(points: LayoutPoint[], width: number, height: number, columns: number) {
+  const ordered = [...points].sort((a, b) => a.y - b.y)
+  const rows = Math.ceil(ordered.length / columns)
+  const stepY = height / rows
+  for (let row = 0; row < rows; row++) {
+    const count = Math.ceil(ordered.length / (rows - row))
+    const line = ordered.splice(0, count).sort((a, b) => a.x - b.x)
+    const stepX = width / count
+    const slack = Math.max(0, stepY - Math.max(...line.map((point) => point.boxHeight)))
+    line.forEach((point, col) => {
+      const offset = Math.sin(row * 2 + col * 3)
+      point.x = (col + 0.5) * stepX + offset * Math.max(0, stepX - point.boxWidth) * 0.35
+      point.y = (row + 0.5) * stepY + Math.cos(col * 3 + row) * slack * 0.32
+    })
+  }
+}
+
 // 名称在任一语言下使用相同的预留尺寸；排序和固定种子使重置及数据重排可复现。
 export function layoutKnowledgeGraph(
   nodes: LayoutNode[],
   edges: LayoutEdge[],
   width: number,
   height: number,
+  compactColumns = 0,
 ) {
   const ordered = [...nodes].sort((a, b) => a.id.localeCompare(b.id))
   const orderedEdges = [...edges].sort((a, b) =>
@@ -322,8 +341,11 @@ export function layoutKnowledgeGraph(
           }
         })
         relax(candidate, visibleEdges, level, width, height, true)
-        fitBackbone(candidate, width, height)
-        settleLabels(candidate, level, width, height, true)
+        if (compactColumns) fitNarrowBackbone(candidate, width, height, compactColumns)
+        else {
+          fitBackbone(candidate, width, height)
+          settleLabels(candidate, level, width, height, true)
+        }
         const cost = layoutCost(candidate, visibleEdges, width, height)
         if (cost < bestCost) {
           bestCost = cost

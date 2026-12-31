@@ -22,7 +22,7 @@ export const tmuaPolynomials: KnowledgeLesson = {
         eyebrow: '从恒等式到推理',
         title: '余数、因式与根，为什么能互相转换？',
         lead: String.raw`多项式可以表示为“除式 × 商 + 余式”。==选择让除式为零的数代入，余式就直接显现==；余式为零时，这个数也是根。`,
-        visualPrompt: String.raw`图中切换 $a$，比较 $P(a)$、图像中的点与除以 $x-a$ 的余数；特别观察 $a=-2$ 和 $a=1$。`,
+        visualPrompt: String.raw`对照表中余数为零的两列。曲线在 $x=-2$ 和 $x=1$ 处都碰到横轴，哪一处穿过了它？`,
         observations: [
           {
             title: '代入得到余数',

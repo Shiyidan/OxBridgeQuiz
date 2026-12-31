@@ -1,145 +1,131 @@
 <!-- TMUA 二次函数与方程互动图解：通过参数和反例连接图像、实根与等价变形。 -->
 <template>
   <figure
-    class="tmua-quadratic"
+    class="tmua-quadratic tmua-figure tmua-spread"
     :class="{ 'tmua-quadratic--compact': compact }"
     aria-labelledby="tmua-quadratic-title"
   >
     <figcaption>
-      <span>TMUA · QUADRATIC THINKING</span>
       <h5 id="tmua-quadratic-title">
         {{ mode === 'roots' ? '移动抛物线，观察实根' : '平方以后，候选解都成立吗？' }}
       </h5>
-      <p>
-        {{
-          mode === 'roots'
-            ? '改变开口、顶点位置和高度，比较图像与判别式。'
-            : '先观察两条原函数的交点，再逐一检验平方后得到的候选解。'
-        }}
-      </p>
     </figcaption>
+    <div class="parameters">
+      <div v-if="!compact" class="controls modes" role="group" aria-label="选择观察方式">
+        <AppButton
+          size="small"
+          :type="mode === 'roots' ? 'primary' : 'secondary'"
+          :aria-pressed="mode === 'roots'"
+          @click="mode = 'roots'"
+          >图像与实根</AppButton
+        >
+        <AppButton
+          size="small"
+          :type="mode === 'equivalence' ? 'primary' : 'secondary'"
+          :aria-pressed="mode === 'equivalence'"
+          @click="mode = 'equivalence'"
+          >平方与验根</AppButton
+        >
+      </div>
 
-    <div v-if="!compact" class="controls modes" role="group" aria-label="选择观察方式">
-      <AppButton
-        size="small"
-        :type="mode === 'roots' ? 'primary' : 'secondary'"
-        :aria-pressed="mode === 'roots'"
-        @click="mode = 'roots'"
-        >图像与实根</AppButton
-      >
-      <AppButton
-        size="small"
-        :type="mode === 'equivalence' ? 'primary' : 'secondary'"
-        :aria-pressed="mode === 'equivalence'"
-        @click="mode = 'equivalence'"
-        >平方与验根</AppButton
-      >
+      <template v-if="mode === 'roots'">
+        <p class="formula"><LatexText :text="quadraticFormula" /></p>
+        <div class="controls" role="group" aria-label="调整二次项系数 a">
+          <span class="control-label">开口 a</span>
+          <AppButton
+            v-for="value in [-2, -1, 1, 2]"
+            :key="value"
+            size="small"
+            :type="a === value ? 'primary' : 'secondary'"
+            :aria-pressed="a === value"
+            @click="a = value"
+            >{{ value }}</AppButton
+          >
+        </div>
+        <div class="controls" role="group" aria-label="调整顶点横坐标 h">
+          <span class="control-label">位置 h</span>
+          <AppButton
+            v-for="value in [-1, 0, 1]"
+            :key="value"
+            size="small"
+            :type="h === value ? 'primary' : 'secondary'"
+            :aria-pressed="h === value"
+            @click="h = value"
+            >{{ value }}</AppButton
+          >
+        </div>
+        <div class="controls" role="group" aria-label="调整顶点纵坐标 k">
+          <span class="control-label">高度 k</span>
+          <AppButton
+            v-for="value in [-2, -1, 0, 1, 2]"
+            :key="value"
+            size="small"
+            :type="k === value ? 'primary' : 'secondary'"
+            :aria-pressed="k === value"
+            @click="k = value"
+            >{{ value }}</AppButton
+          >
+        </div>
+      </template>
+      <template v-else>
+        <p class="formula">
+          <LatexText text="$\sqrt{x+2}=x$" />
+          <LatexText text="$\Rightarrow x^2-x-2=0$" />
+          <LatexText text="$\Rightarrow x=2\text{ 或 }x=-1$" />
+        </p>
+        <p>
+          原方程要求 <LatexText :text="String.raw`$x+2\ge 0$`" />，而平方前还要注意右侧
+          <LatexText :text="String.raw`$x\ge 0$`" />。点击候选解，比较两边的值。
+        </p>
+        <div class="controls" role="group" aria-label="选择平方后候选解并验根">
+          <AppButton
+            v-for="value in [-1, 2]"
+            :key="value"
+            size="small"
+            :type="candidate === value ? 'primary' : 'secondary'"
+            :aria-pressed="candidate === value"
+            @click="candidate = value"
+            >检验 x = {{ value }}</AppButton
+          >
+        </div>
+      </template>
     </div>
-
-    <template v-if="mode === 'roots'">
-      <p class="formula"><LatexText :text="quadraticFormula" /></p>
-      <div class="controls" role="group" aria-label="调整二次项系数 a">
-        <span class="control-label">开口 a</span>
-        <AppButton
-          v-for="value in [-2, -1, 1, 2]"
-          :key="value"
-          size="small"
-          :type="a === value ? 'primary' : 'secondary'"
-          :aria-pressed="a === value"
-          @click="a = value"
-          >{{ value }}</AppButton
-        >
-      </div>
-      <div class="controls" role="group" aria-label="调整顶点横坐标 h">
-        <span class="control-label">位置 h</span>
-        <AppButton
-          v-for="value in [-1, 0, 1]"
-          :key="value"
-          size="small"
-          :type="h === value ? 'primary' : 'secondary'"
-          :aria-pressed="h === value"
-          @click="h = value"
-          >{{ value }}</AppButton
-        >
-      </div>
-      <div class="controls" role="group" aria-label="调整顶点纵坐标 k">
-        <span class="control-label">高度 k</span>
-        <AppButton
-          v-for="value in [-2, -1, 0, 1, 2]"
-          :key="value"
-          size="small"
-          :type="k === value ? 'primary' : 'secondary'"
-          :aria-pressed="k === value"
-          @click="k = value"
-          >{{ value }}</AppButton
-        >
-      </div>
-    </template>
-    <template v-else>
-      <p class="formula">
-        <LatexText
-          :text="
-            String.raw`$\sqrt{x+2}=x\;\Longrightarrow\;x^2-x-2=0\;\Longrightarrow\;x=2\text{ 或 }x=-1$`
-          "
-        />
-      </p>
-      <p>
-        原方程要求 <LatexText :text="String.raw`$x+2\ge 0$`" />，而平方前还要注意右侧
-        <LatexText :text="String.raw`$x\ge 0$`" />。点击候选解，比较两边的值。
-      </p>
-      <div class="controls" role="group" aria-label="选择平方后候选解并验根">
-        <AppButton
-          v-for="value in [-1, 2]"
-          :key="value"
-          size="small"
-          :type="candidate === value ? 'primary' : 'secondary'"
-          :aria-pressed="candidate === value"
-          @click="candidate = value"
-          >检验 x = {{ value }}</AppButton
-        >
-      </div>
-    </template>
-
-    <svg viewBox="0 0 420 370" role="img" :aria-label="graphLabel">
-      <title>{{ graphLabel }}</title>
-      <defs>
-        <clipPath id="tmua-quadratic-plot">
-          <rect x="60" y="30" width="300" height="300" />
-        </clipPath>
-      </defs>
-      <g v-for="tick in ticks" :key="tick">
-        <path :d="`M60 ${gy(tick)}H360 M${gx(tick)} 30V330`" class="grid" />
-        <text v-if="tick !== 0" :x="gx(tick)" :y="gy(0) + 17" text-anchor="middle">{{ tick }}</text>
-        <text v-if="tick !== 0" :x="gx(0) - 9" :y="gy(tick) + 5" text-anchor="end">{{ tick }}</text>
-      </g>
-      <path :d="`M52 ${gy(0)}H370 M${gx(0)} 338V20`" class="axis" />
-      <text :x="gx(0) - 9" :y="gy(0) + 17" text-anchor="end">0</text>
-      <text x="375" :y="gy(0) + 5">x</text>
-      <text :x="gx(0) + 8" y="18">y</text>
-      <g clip-path="url(#tmua-quadratic-plot)">
+    <div class="plot">
+      <TmuaCoordinatePlane plot-id="tmua-quadratic-plot" :label="graphLabel">
         <path v-if="mode === 'roots'" :d="quadraticPath" class="curve" />
         <template v-else>
           <path :d="sqrtPath" class="curve" />
           <path :d="linePath" class="comparison" />
-          <path v-if="candidate !== null" :d="`M${gx(candidate)} 30V330`" class="candidate-guide" />
+          <path v-if="candidate !== null" :d="`M${gx(candidate)} 30V330`" class="guide" />
         </template>
         <template v-if="mode === 'roots'">
-          <circle :cx="gx(h)" :cy="gy(k)" r="5" class="vertex" />
-          <circle v-for="x in roots" :key="x" :cx="gx(x)" :cy="gy(0)" r="6" class="root" />
+          <path :d="`M${gx(h)} 30V330`" class="guide" />
+          <circle :cx="gx(h)" :cy="gy(k)" :r="k === 0 ? 8 : 5" class="vertex" />
+          <circle v-for="x in roots" :key="x" :cx="gx(x)" :cy="gy(0)" r="5" class="root" />
         </template>
         <template v-else-if="candidate !== null">
-          <circle :cx="gx(candidate)" :cy="gy(Math.sqrt(candidate + 2))" r="6" class="root" />
+          <circle :cx="gx(candidate)" :cy="gy(Math.sqrt(candidate + 2))" r="5" class="root" />
           <circle
             v-if="candidate === -1"
             :cx="gx(candidate)"
             :cy="gy(candidate)"
-            r="6"
+            r="5"
             class="different-point"
           />
         </template>
-      </g>
-    </svg>
-
+      </TmuaCoordinatePlane>
+      <div v-if="!compact" class="legend" aria-label="图例">
+        <template v-if="mode === 'roots'">
+          <span class="curve-key">二次函数</span>
+          <span class="root-key">与 x 轴的交点</span>
+          <span class="vertex-key">顶点</span>
+        </template>
+        <template v-else>
+          <span class="curve-key"><LatexText text="$y=\sqrt{x+2}$" /></span>
+          <span class="line-key"><LatexText text="$y=x$" /></span>
+        </template>
+      </div>
+    </div>
     <aside v-if="compact" class="home-observations" aria-live="polite">
       <h6>把图像和结论连起来</h6>
       <div>
@@ -156,17 +142,6 @@
         ><span>Δ = {{ discriminant }}，与 x 轴有 {{ roots.length }} 个交点。</span>
       </div>
     </aside>
-    <div v-if="!compact" class="legend" aria-label="图例">
-      <template v-if="mode === 'roots'"
-        ><span class="curve-key">二次函数</span><span class="root-key">与 x 轴的交点</span
-        ><span class="vertex-key">顶点</span></template
-      >
-      <template v-else
-        ><span class="curve-key"><LatexText :text="String.raw`$y=\sqrt{x+2}$`" /></span
-        ><span class="line-key"><LatexText :text="String.raw`$y=x$`" /></span
-      ></template>
-    </div>
-
     <p v-if="!compact && mode === 'roots'" class="result" aria-live="polite">
       <LatexText :text="rootConclusion" />
     </p>
@@ -190,6 +165,8 @@
 import { computed, ref } from 'vue'
 import AppButton from '../AppButton.vue'
 import LatexText from '../LatexText.vue'
+import TmuaCoordinatePlane from './TmuaCoordinatePlane.vue'
+import './tmuaAlgebraDiagram.scss'
 
 defineProps<{ topic?: string; compact?: boolean }>()
 
@@ -198,7 +175,6 @@ const a = ref(1)
 const h = ref(0)
 const k = ref(-1)
 const candidate = ref<number | null>(null)
-const ticks = [-3, -2, -1, 0, 1, 2, 3]
 
 // 同一坐标单位在横纵方向都使用 50 像素，避免图像形状被非等比例拉伸。
 function gx(x: number): number {
@@ -287,159 +263,9 @@ const graphLabel = computed(() =>
 </script>
 
 <style scoped>
-.tmua-quadratic {
-  margin: 0;
-  padding: 20px;
-  min-width: 0;
-  color: #193c58;
-  border: 1px solid #d0e0ed;
-  border-radius: 14px;
-  background: linear-gradient(120deg, #f0f7ff, #f4fbfa);
-}
-figcaption > span {
-  color: #256b8c;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 1.2px;
-}
-h5 {
-  margin: 12px 0;
-  font-size: 21px;
-  line-height: 1.4;
-}
-p {
-  margin: 10px 0;
-  font-size: 14px;
-  line-height: 1.8;
-  overflow-wrap: anywhere;
-}
-.controls {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  margin: 10px 0;
-}
-.control-label {
-  min-width: 55px;
-  font-size: 13px;
-  color: #59747c;
-}
-.controls :deep(.app-button.el-button) {
-  --app-button-bg: #fff;
-  --app-button-color: #2167a6;
-  --app-button-border: #bfd8ec;
-  --app-button-hover-bg: #e7f1fb;
-  --app-button-hover-border: #2167a6;
-  --app-button-active-bg: #e7f1fb;
-  --app-button-active-border: #2167a6;
-}
-.controls :deep(.app-button.el-button.app-button--primary) {
-  --app-button-bg: #2167a6;
-  --app-button-color: #fff;
-  --app-button-border: #2167a6;
-  --app-button-hover-bg: #19558c;
-  --app-button-hover-border: #19558c;
-  --app-button-active-bg: #19558c;
-  --app-button-active-border: #19558c;
-}
-.formula {
-  overflow-x: auto;
-  padding: 8px 12px;
-  background: #fff;
-  border: 1px solid #d0e0ed;
-  border-radius: 8px;
-}
-svg {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 340px;
-  margin: 12px 0 4px;
-}
-svg text {
-  font-family: inherit;
-  font-size: 15px;
-  fill: #536d7b;
-}
-.grid {
-  stroke: #dce8ed;
-  stroke-width: 1;
-  fill: none;
-}
-.axis {
-  stroke: #8a9da8;
-  stroke-width: 1.4;
-  fill: none;
-}
-.curve {
-  stroke: #286aba;
-  stroke-width: 3;
-  fill: none;
-}
-.comparison {
-  stroke: #138679;
-  stroke-width: 2.5;
-  stroke-dasharray: 7 5;
-  fill: none;
-}
-.candidate-guide {
-  stroke: #bd934b;
-  stroke-width: 1.5;
-  stroke-dasharray: 3 4;
-  fill: none;
-}
-.root {
-  fill: #138679;
-  stroke: white;
-  stroke-width: 2;
-}
-.vertex {
-  fill: #a5702b;
-  stroke: white;
-  stroke-width: 2;
-}
-.different-point {
-  fill: #b25b54;
-  stroke: white;
-  stroke-width: 2;
-}
-.legend {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px 16px;
-  font-size: 12px;
-}
-.legend span::before {
-  display: inline-block;
-  content: '';
-  width: 18px;
-  margin-right: 5px;
-  vertical-align: middle;
-  border-top: 3px solid;
-}
-.curve-key {
-  color: #286aba;
-}
-.root-key,
-.line-key {
-  color: #138679;
-}
-.vertex-key {
-  color: #a5702b;
-}
-.line-key::before {
-  border-top-style: dashed !important;
-}
-.result {
-  padding: 12px 14px;
-  border-left: 3px solid #168b84;
-  border-radius: 0 8px 8px 0;
-  background: #e5f4f1;
-}
-.note {
-  color: #4c6876;
+.tmua-quadratic--compact .parameters,
+.tmua-quadratic--compact .plot {
+  display: contents;
 }
 /* 首页复用同一组参数与绘图，将操作、图像和结论并排呈现。 */
 .tmua-quadratic--compact {
@@ -449,18 +275,11 @@ svg text {
   align-content: center;
   column-gap: 24px;
   padding: 18px 24px;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
   color: #17252e;
 }
 .tmua-quadratic--compact figcaption {
   grid-column: 1;
   grid-row: 1;
-}
-.tmua-quadratic--compact figcaption > span,
-.tmua-quadratic--compact figcaption > p {
-  display: none;
 }
 .tmua-quadratic--compact h5 {
   margin: 0 0 10px;
@@ -488,7 +307,6 @@ svg text {
   min-width: 28px;
   height: 27px;
   padding: 0 7px;
-  border-radius: 5px;
   font-size: 12px;
 }
 .tmua-quadratic--compact svg {
@@ -497,18 +315,6 @@ svg text {
   align-self: center;
   height: 230px;
   margin: 0;
-}
-.tmua-quadratic--compact .grid {
-  stroke: #edf2f7;
-}
-.tmua-quadratic--compact .curve {
-  stroke: #428eff;
-}
-.tmua-quadratic--compact .root {
-  fill: #c5f232;
-}
-.tmua-quadratic--compact .vertex {
-  fill: #17252e;
 }
 .home-observations {
   grid-column: 3;
@@ -547,20 +353,6 @@ svg text {
   }
   .home-observations {
     padding-left: 12px;
-  }
-}
-@media (max-width: 600px) {
-  .tmua-quadratic {
-    padding: 14px;
-  }
-  h5 {
-    font-size: 18px;
-  }
-  .controls {
-    gap: 6px;
-  }
-  svg text {
-    font-size: 17px;
   }
 }
 </style>

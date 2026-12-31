@@ -1319,5 +1319,160 @@ export const learningPatternExamples: Record<string, { examType: 'ESAT' | 'TMUA'
     "examType": "TMUA",
     "moduleCode": "paper2",
     "year": 2020
+  },
+  "TMUA-2017-P1-Q002": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2017
+  },
+  "TMUA-2018-P1-Q009": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2018
+  },
+  "TMUA-2018-P1-Q011": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2018
+  },
+  "TMUA-2018-P2-Q007": {
+    "examType": "TMUA",
+    "moduleCode": "paper2",
+    "year": 2018
+  },
+  "TMUA-2018-P2-Q018": {
+    "examType": "TMUA",
+    "moduleCode": "paper2",
+    "year": 2018
+  },
+  "TMUA-2019-P1-Q014": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2019
+  },
+  "TMUA-2019-P1-Q017": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2019
+  },
+  "TMUA-2019-P1-Q020": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2019
+  },
+  "TMUA-2020-P1-Q007": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2020
+  },
+  "TMUA-2020-P1-Q013": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2020
+  },
+  "TMUA_2021_P1_Q07": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2021
+  },
+  "TMUA_2021_P1_Q14": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2021
+  },
+  "TMUA_2021_P1_Q17": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2021
+  },
+  "TMUA_2021_P1_Q18": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2021
+  },
+  "TMUA_2021_P2_Q05": {
+    "examType": "TMUA",
+    "moduleCode": "paper2",
+    "year": 2021
+  },
+  "TMUA_2022_P1_Q06": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2022
+  },
+  "TMUA_2022_P1_Q11": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2022
+  },
+  "TMUA_2022_P1_Q12": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2022
+  },
+  "TMUA_2022_P1_Q14": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2022
+  },
+  "TMUA_2022_P1_Q19": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2022
+  },
+  "TMUA_2022_P2_Q08": {
+    "examType": "TMUA",
+    "moduleCode": "paper2",
+    "year": 2022
+  },
+  "TMUA_2022_P2_Q20": {
+    "examType": "TMUA",
+    "moduleCode": "paper2",
+    "year": 2022
+  },
+  "TMUA_2023_P1_Q01": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2023
+  },
+  "TMUA_2023_P1_Q06": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2023
+  },
+  "TMUA_2023_P1_Q10": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2023
+  },
+  "TMUA_2023_P1_Q13": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2023
+  },
+  "TMUA_2023_P1_Q17": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2023
+  },
+  "TMUA_2023_P1_Q19": {
+    "examType": "TMUA",
+    "moduleCode": "paper1",
+    "year": 2023
+  },
+  "TMUA_2023_P2_Q02": {
+    "examType": "TMUA",
+    "moduleCode": "paper2",
+    "year": 2023
+  },
+  "TMUA_2023_P2_Q06": {
+    "examType": "TMUA",
+    "moduleCode": "paper2",
+    "year": 2023
+  },
+  "TMUA_2023_P2_Q14": {
+    "examType": "TMUA",
+    "moduleCode": "paper2",
+    "year": 2023
   }
 }

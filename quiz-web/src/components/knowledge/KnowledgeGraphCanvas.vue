@@ -1,7 +1,20 @@
 <!-- 知识图谱画布：章节总览与知识点关系共用，选中节点另有可键盘访问的文字列表。 -->
 <template>
-  <div class="graph-canvas-shell">
-    <div ref="host" class="graph-canvas" role="img" :aria-label="description" />
+  <div
+    class="graph-canvas-shell"
+    :class="{
+      'has-compact-core': compactCoreCodes,
+      'is-dense': compactCoreCodes && !progressive && nodes.length > 10,
+    }"
+  >
+    <div
+      ref="host"
+      class="graph-canvas"
+      role="img"
+      :aria-label="description"
+      :tabindex="embedded ? undefined : 0"
+      @keydown="panWithKeys"
+    />
     <footer v-if="!embedded" class="graph-toolbar">
       <slot />
       <div class="graph-zoom-controls" role="group" :aria-label="t('图谱缩放')">
@@ -79,6 +92,7 @@ const props = defineProps<{
   edges: GraphVisualEdge[]
   overview: boolean
   progressive: boolean
+  compactCoreCodes?: string[]
   embedded?: boolean
   description: string
 }>()
@@ -92,6 +106,7 @@ let visibilityFrame: number | undefined
 let visibilitySignature = ''
 let scopeKey = ''
 let detailLevel: GraphDetailLevel = 0
+let compactCore: Set<string> | undefined
 let positions = new Map<string, { x: number; y: number }>()
 let labelMetrics = new Map<string, { width: number; height: number }>()
 let layoutWidth = 1000
@@ -121,17 +136,36 @@ function viewport(): { zoom: number; center?: [number | string, number | string]
   return { zoom: series?.zoom ?? 1, center: series?.center }
 }
 
-// graphRoam 只更新相机状态；按钮还需显式重绘，节点集合未变化时也必须产生缩放效果。
-function zoomBy(factor: number): void {
+// 键盘和缩放按钮共用 ECharts 相机，节点集合不变时也要主动重绘。
+function roam(motion: { dx: number; dy: number } | { zoom: number }): void {
   if (!chart || !host.value || !host.value.clientWidth) return
   chart.dispatchAction({
     type: 'graphRoam',
     seriesId: 'knowledge-network',
-    zoom: factor,
+    ...motion,
     originX: host.value.clientWidth / 2,
     originY: host.value.clientHeight / 2,
   })
   chart.setOption({ series: [{ id: 'knowledge-network', ...viewport() }] })
+}
+
+// 缩放按钮以画布中心为基准，滚轮和双指仍由图表按指针位置处理。
+function zoomBy(factor: number): void {
+  roam({ zoom: factor })
+}
+
+// 聚焦画布时，方向键平移当前视野。
+function panWithKeys(event: KeyboardEvent): void {
+  const directions: Record<string, [number, number]> = {
+    ArrowLeft: [55, 0],
+    ArrowRight: [-55, 0],
+    ArrowUp: [0, 55],
+    ArrowDown: [0, -55],
+  }
+  const shift = directions[event.key]
+  if (!shift) return
+  event.preventDefault()
+  roam({ dx: shift[0], dy: shift[1] })
 }
 
 // 用户主动复位时，按当前画布大小重新居中并回到核心层。
@@ -221,6 +255,13 @@ function edgeData(edge: GraphVisualEdge) {
   }
 }
 
+// 窄屏只延后部分核心点，预排坐标与视野筛选必须使用相同层级。
+function nodeLevel(node: GraphVisualNode) {
+  if (!props.progressive) return 0
+  if (compactCore && node.detailLevel === 0 && !compactCore.has(node.id)) return 1
+  return node.detailLevel
+}
+
 // 用绘图库实际相机转换筛选可视区域，平移同样会展开新区域并收起离开的细节。
 function updateVisibleRegion(): void {
   if (!chart || !host.value?.clientWidth || !positions.size) return
@@ -232,7 +273,12 @@ function updateVisibleRegion(): void {
         position.x,
         position.y,
       ])
-      return { ...node, x: pixel[0] ?? Number.NaN, y: pixel[1] ?? Number.NaN }
+      return {
+        id: node.id,
+        detailLevel: nodeLevel(node),
+        x: pixel[0] ?? Number.NaN,
+        y: pixel[1] ?? Number.NaN,
+      }
     }),
     props.edges,
     { width: host.value.clientWidth, height: host.value.clientHeight },
@@ -259,11 +305,11 @@ function updateVisibleRegion(): void {
 }
 
 // 内嵌图按当前语言预留选中后的尺寸，点选时保持位置。工作区继续同时预留中英文尺寸。
-function measureLabel(node: GraphVisualNode): { width: number; height: number } {
+function measureLabel(node: GraphVisualNode, maxWidth: number): { width: number; height: number } {
   const style = labelTextStyle(props.embedded || node.selected)
   const names = props.embedded ? [node.name] : [node.name, node.alternateName]
   const width = Math.min(
-    props.embedded ? 126 : LABEL_MAX_WIDTH,
+    maxWidth,
     Math.ceil(
       Math.max(
         ...names.map(
@@ -287,9 +333,11 @@ function measureLabel(node: GraphVisualNode): { width: number; height: number } 
 function render(): void {
   if (!chart || !host.value || !host.value.clientWidth) return
   // 内嵌图点选后保留平移位置，仅在换科、切换语言或尺寸变化时重排。
-  const scope = props.embedded
-    ? `${host.value.clientWidth}x${host.value.clientHeight}`
-    : props.progressive
+  const compact = props.compactCoreCodes && host.value.clientWidth < (props.overview ? 680 : 560)
+  const scope =
+    props.embedded || props.compactCoreCodes
+      ? `${host.value.clientWidth}x${host.value.clientHeight}`
+      : props.progressive
   const nodeScope = props.nodes.map(
     (node) => `${node.id}:${props.embedded ? node.name : !!node.selected}:${node.detailLevel}`,
   )
@@ -299,6 +347,13 @@ function render(): void {
   cameraZoom.value = camera.zoom
   if (reset) {
     scopeKey = nextScope
+    // 低矮的桌面画布同样可能放不下全科目首层，给每个双语标签和相邻连线留出空间。
+    const coreCount = props.nodes.filter((node) => node.detailLevel === 0).length
+    const crowded = host.value.clientWidth * host.value.clientHeight < coreCount * 200 * 105
+    compactCore =
+      props.compactCoreCodes && props.overview && (compact || crowded)
+        ? new Set(props.compactCoreCodes)
+        : undefined
     detailLevel = props.progressive ? 0 : 2
     visibleNodeIds = new Set()
     // 窄屏内嵌图可利用布局两侧各 20px 的留白，保留文字的实际间距。
@@ -309,16 +364,33 @@ function render(): void {
         : props.progressive
           ? 800
           : 440
-    layoutWidth = Math.max(minWidth, host.value.clientWidth)
-    layoutHeight = Math.max(props.nodes.length > 20 ? 500 : 400, host.value.clientHeight)
-    labelMetrics = new Map(props.nodes.map((node) => [node.id, measureLabel(node)]))
+    // 支持精简总览时按画布实际尺寸布点，避免缩放布局时双语标签间距被压缩。
+    layoutWidth = props.compactCoreCodes
+      ? host.value.clientWidth
+      : Math.max(minWidth, host.value.clientWidth)
+    layoutHeight = props.compactCoreCodes
+      ? host.value.clientHeight
+      : Math.max(props.nodes.length > 20 ? 500 : 400, host.value.clientHeight)
+    // 仅窄屏首层按可用行宽限列，其余层仍在相同坐标系里绕开已有节点。
+    const columns = compact
+      ? Math.max(
+          !props.progressive && props.nodes.length > 10 ? 3 : 2,
+          Math.floor(layoutWidth / 150),
+        )
+      : 0
+    const maxWidth = columns
+      ? Math.min(LABEL_MAX_WIDTH, Math.floor(layoutWidth / columns) - 22)
+      : props.embedded
+        ? 126
+        : LABEL_MAX_WIDTH
+    labelMetrics = new Map(props.nodes.map((node) => [node.id, measureLabel(node, maxWidth)]))
     positions = new Map(
       layoutKnowledgeGraph(
         props.nodes.map((node) => ({
           id: node.id,
           labelWidth: labelMetrics.get(node.id)!.width,
           labelHeight: labelMetrics.get(node.id)!.height,
-          detailLevel: props.progressive ? node.detailLevel : 0,
+          detailLevel: nodeLevel(node),
         })),
         props.edges.map((edge) => ({
           ...edge,
@@ -326,6 +398,7 @@ function render(): void {
         })),
         layoutWidth,
         layoutHeight,
+        columns,
       ).map((point) => [point.id, point]),
     )
     const xs = [...positions.values()].map((point) => point.x)
@@ -483,6 +556,12 @@ onBeforeUnmount(() => {
 @media (max-width: 860px) {
   .graph-canvas-shell {
     grid-template-rows: clamp(330px, 43dvh, 500px) auto;
+  }
+  .graph-canvas-shell.has-compact-core {
+    grid-template-rows: clamp(480px, 58dvh, 570px) auto;
+  }
+  .graph-canvas-shell.is-dense {
+    grid-template-rows: 660px auto;
   }
   .graph-toolbar {
     flex-wrap: wrap;

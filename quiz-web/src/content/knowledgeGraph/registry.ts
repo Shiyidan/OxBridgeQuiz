@@ -1,4 +1,5 @@
-// 已发布图谱注册表：ESAT 五科各取自己的关系与分层规则，其他考试不复用这些数据。
+// 图谱按考试与考纲范围匹配，TMUA 还有跨科总览。
+import { tmuaDefinitions } from './tmua'
 import { maths1KnowledgeGraph } from './maths1'
 import { maths1Overview } from './maths1Overview'
 import { maths2KnowledgeGraph } from './maths2'
@@ -11,6 +12,7 @@ import { biologyKnowledgeGraph } from './biology'
 import { biologyOverview } from './biologyOverview'
 
 const graphDefinitions = [
+  ...tmuaDefinitions,
   { graph: maths1KnowledgeGraph, overview: maths1Overview },
   { graph: maths2KnowledgeGraph, overview: maths2Overview },
   { graph: physicsKnowledgeGraph, overview: physicsOverview },

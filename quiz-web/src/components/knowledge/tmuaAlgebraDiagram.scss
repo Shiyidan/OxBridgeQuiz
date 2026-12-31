@@ -1,0 +1,335 @@
+/* TMUA 代数与函数、数列与级数共用的图解样式，绘图区规则避开公式内的 SVG。 */
+.tmua-figure {
+  --tm-ink: #25394a;
+  --tm-muted: #516779;
+  --tm-rule: #d8e0e5;
+  --tm-tint: #edf3f5;
+  --tm-curve: #396384;
+  --tm-accent: #2f706b;
+  --tm-point: #ac6129;
+  min-width: 0;
+  margin: 0;
+  padding: 16px 18px;
+  background: #f5f8fb;
+  border-radius: 3px;
+  color: var(--tm-ink);
+  font-size: 14px;
+  line-height: 1.7;
+  font-variant-numeric: tabular-nums;
+
+  h5 {
+    margin: 0;
+    color: var(--tm-ink);
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.5;
+  }
+  p {
+    margin: 6px 0 0;
+    overflow-wrap: anywhere;
+  }
+  .note,
+  figcaption p {
+    color: var(--tm-muted);
+    font-size: 13px;
+  }
+  .note {
+    margin-top: 10px;
+  }
+
+  table {
+    width: 100%;
+    margin-top: 12px;
+    text-align: center;
+    border-collapse: collapse;
+  }
+  th,
+  td {
+    padding: 9px 4px;
+    border-block: 1px solid var(--tm-rule);
+    font-weight: 400;
+  }
+  th {
+    font-size: 13px;
+    color: var(--tm-muted);
+  }
+  th[scope='col'] {
+    background: #f6f8fa;
+  }
+  .comparison-pair {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin: 12px 0;
+    padding-block: 10px;
+    border-block: 1px solid var(--tm-rule);
+    text-align: center;
+    > div {
+      display: grid;
+      gap: 6px;
+      align-content: start;
+    }
+    > div + div {
+      border-left: 1px solid var(--tm-rule);
+    }
+    > div > span:first-child {
+      font-size: 13px;
+      color: var(--tm-muted);
+    }
+  }
+
+  .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+    margin-top: 9px;
+  }
+  .controls > span,
+  .control-label,
+  .reasoning > div > span {
+    min-width: 48px;
+    color: var(--tm-muted);
+    font-size: 13px;
+  }
+  .controls .app-button.el-button.app-button--small[aria-pressed] {
+    --app-button-height: 29px;
+    --app-button-bg: #fff;
+    --app-button-border: #cbd6dd;
+    --app-button-color: #405766;
+    --app-button-hover-bg: #f3f6f8;
+    --app-button-hover-border: #8098a8;
+    --app-button-active-bg: #e5edf1;
+    --app-button-active-border: #6e899a;
+    min-width: 33px;
+    margin: 0;
+    padding: 0 9px;
+    border-radius: 2px;
+    font-weight: 400;
+    font-size: 13px;
+    &[aria-pressed='true'] {
+      --app-button-bg: var(--tm-tint);
+      --app-button-border: #7a95a6;
+      --app-button-color: #254a61;
+      --app-button-hover-bg: #e2ecf1;
+      font-weight: 600;
+    }
+    &:focus-visible {
+      outline: 2px solid var(--tm-curve);
+      outline-offset: 2px;
+    }
+  }
+  .controls.modes {
+    gap: 16px;
+    margin: 8px 0 14px;
+    border-bottom: 1px solid var(--tm-rule);
+    .app-button.el-button.app-button--small[aria-pressed] {
+      --app-button-height: 32px;
+      --app-button-bg: transparent;
+      border: 0;
+      border-radius: 0;
+      margin-bottom: -1px;
+      padding-inline: 2px;
+      &[aria-pressed='true'] {
+        box-shadow: inset 0 -2px var(--tm-curve);
+      }
+    }
+  }
+  .formula {
+    margin: 10px 0;
+    font-size: 15px;
+  }
+  .reasoning,
+  .result {
+    margin: 14px 0 0;
+    padding-top: 10px;
+    border-top: 1px solid var(--tm-rule);
+  }
+  .reasoning > div {
+    display: flex;
+    align-items: baseline;
+    gap: 6px;
+    p {
+      margin: 3px 0;
+    }
+  }
+  .result .control-label {
+    margin-right: 10px;
+  }
+
+  > svg,
+  .plot > svg {
+    display: block;
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    margin: 8px auto 0;
+
+    text {
+      font:
+        16px 'Times New Roman',
+        serif;
+      fill: #455b69;
+    }
+    .variable {
+      font-style: italic;
+      font-size: 19px;
+    }
+    .annotation {
+      font: 15px var(--font-family, sans-serif);
+      fill: var(--tm-accent);
+    }
+    path,
+    circle {
+      fill: none;
+      vector-effect: non-scaling-stroke;
+      stroke-linejoin: round;
+    }
+    .grid {
+      stroke: #dde4e8;
+      stroke-width: 0.7;
+    }
+    .axis {
+      stroke: #677c89;
+      stroke-width: 1;
+    }
+    .curve {
+      stroke: var(--tm-curve);
+      stroke-width: 1.7;
+    }
+    .line,
+    .comparison {
+      stroke: var(--tm-accent);
+      stroke-dasharray: 6 4;
+      stroke-width: 1.6;
+    }
+    .guide {
+      stroke: #8a9daa;
+      stroke-dasharray: 3 3;
+      stroke-width: 0.95;
+    }
+    .distance,
+    .selected {
+      stroke: var(--tm-accent);
+      stroke-width: 1.5;
+    }
+    .selected {
+      stroke-width: 2.5;
+    }
+    .open,
+    .closed {
+      stroke-width: 1.6;
+      stroke: var(--tm-accent);
+      fill: #fff;
+    }
+    .closed {
+      fill: var(--tm-accent);
+    }
+    .point,
+    .root,
+    .vertex,
+    .different-point {
+      stroke: #fff;
+      stroke-width: 1.2;
+      fill: var(--tm-point);
+    }
+    .root {
+      fill: var(--tm-accent);
+    }
+    .different-point {
+      fill: #994d49;
+    }
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 16px;
+    margin-top: 8px;
+    color: var(--tm-muted);
+    font-size: 13px;
+    > span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      &::before {
+        content: '';
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: var(--tm-point);
+      }
+    }
+    .root-key::before {
+      background: var(--tm-accent);
+    }
+    .curve-key::before,
+    .line-key::before {
+      width: 20px;
+      height: 0;
+      border-radius: 0;
+      border-top: 2px solid var(--tm-curve);
+    }
+    .line-key::before {
+      border-top: 2px dashed var(--tm-accent);
+    }
+  }
+}
+
+.tmua-spread:not(.tmua-quadratic--compact) {
+  display: grid;
+  align-items: start;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  grid-template-areas: 'title plot' 'inputs plot' 'answer plot' 'note note';
+  grid-template-rows: auto auto 1fr auto;
+  column-gap: 28px;
+  figcaption {
+    grid-area: title;
+  }
+  .parameters {
+    grid-area: inputs;
+  }
+  .plot {
+    grid-area: plot;
+    align-self: center;
+    > svg {
+      max-height: 270px;
+      margin-top: 0;
+    }
+  }
+  .reasoning,
+  .result {
+    grid-area: answer;
+  }
+  .note {
+    grid-area: note;
+    margin-top: 12px;
+  }
+}
+
+@media (max-width: 900px) {
+  .tmua-spread:not(.tmua-quadratic--compact) {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: 'title' 'inputs' 'plot' 'answer' 'note';
+    grid-template-rows: auto;
+    .plot {
+      margin-top: 14px;
+    }
+  }
+}
+@media (max-width: 600px) {
+  .tmua-figure {
+    padding: 12px;
+    font-size: 13px;
+    .controls .app-button.el-button.app-button--small[aria-pressed] {
+      min-width: 30px;
+      padding-inline: 6px;
+    }
+    .controls.modes {
+      gap: 10px;
+    }
+    th,
+    td {
+      padding-inline: 2px;
+    }
+  }
+}

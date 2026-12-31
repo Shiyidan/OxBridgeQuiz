@@ -31,6 +31,7 @@
     "test:learning-progress": "tsx scripts/test-learning-progress.ts",
     "test:maths1-knowledge-graph": "tsx scripts/test-maths1-knowledge-graph.ts",
     "test:maths2-knowledge-graph": "tsx scripts/test-maths2-knowledge-graph.ts",
+    "test:tmua-knowledge-graph": "tsx scripts/test-tmua-knowledge-graph.ts",
     "test:physics-knowledge-graph": "tsx scripts/test-physics-knowledge-graph.ts",
     "test:chemistry-biology-knowledge-graph": "tsx scripts/test-chemistry-biology-knowledge-graph.ts",
     "test:learning-example-analysis": "tsx scripts/test-learning-example-analysis.ts",

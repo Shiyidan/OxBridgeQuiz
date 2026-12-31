@@ -19,6 +19,23 @@ import { tmuaSurds } from './tmuaSurds'
 import { tmuaInequalities } from './tmuaInequalities'
 import { tmuaPolynomials } from './tmuaPolynomials'
 import { tmuaFunctions } from './tmuaFunctions'
+import { tmuaSequences } from './tmuaSequences'
+import { tmuaCoordinates } from './tmuaCoordinates'
+import { tmuaTrigonometry } from './tmuaTrigonometry'
+import { tmuaLogarithms } from './tmuaLogarithms'
+import { tmuaDifferentiation } from './tmuaDifferentiation'
+import { tmuaIntegration } from './tmuaIntegration'
+import { tmuaGraphs } from './tmuaGraphs'
+import { tmuaUnits } from './tmuaUnits'
+import { tmuaNumber } from './tmuaNumber'
+import { tmuaRatio } from './tmuaRatio'
+import { tmuaBasicAlgebra } from './tmuaBasicAlgebra'
+import { tmuaGeometry } from './tmuaGeometry'
+import { tmuaStatistics } from './tmuaStatistics'
+import { tmuaProbability } from './tmuaProbability'
+import { tmuaLogic } from './tmuaLogic'
+import { tmuaProof } from './tmuaProof'
+import { tmuaErrors } from './tmuaErrors'
 import { esatStatistics } from './esatStatistics'
 import { esatProbability } from './esatProbability'
 import { esatElectricity } from './esatElectricity'
@@ -127,6 +144,29 @@ const tmuaAlgebraSections = tmuaAlgebraLessons.flatMap((lesson) => lesson.sectio
 export function findKnowledgeLesson(examType: string, code: string): KnowledgeLesson | null {
   // 第一章全部完成后开放整章目录；各叶子沿用自己的讲解与速记。
   if (examType === 'TMUA') {
+    // 整章讲义按父节点或小节代码定位，保留同章目录。
+    const chapter = [
+      tmuaUnits,
+      tmuaNumber,
+      tmuaRatio,
+      tmuaBasicAlgebra,
+      tmuaGeometry,
+      tmuaStatistics,
+      tmuaProbability,
+      tmuaLogic,
+      tmuaProof,
+      tmuaErrors,
+      tmuaSequences,
+      tmuaCoordinates,
+      tmuaTrigonometry,
+      tmuaLogarithms,
+      tmuaDifferentiation,
+      tmuaIntegration,
+      tmuaGraphs,
+    ].find(
+      (item) => item.code === code || item.sections.some((section) => section.code === code),
+    )
+    if (chapter) return chapter
     const lesson = tmuaAlgebraLessons.find((item) =>
       item.sections.some((section) => section.code === code),
     )

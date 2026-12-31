@@ -22,7 +22,7 @@ export const tmuaIndices: KnowledgeLesson = {
         eyebrow: '从定义出发',
         title: '把指数当作运算结构',
         lead: String.raw`指数不是装饰：它记录乘方、开方与取倒数的关系。==统一底数之前，先确认底数和原式的取值条件。==`,
-        visualPrompt: String.raw`图中选择底数 $4$、指数 $\frac32$，把“先开方，再立方”的结果与 $4^{3/2}$ 对照；再切换负指数观察倒数。`,
+        visualPrompt: String.raw`先对照 $4^{1/2}$ 和 $4^{-1/2}$，再看指数的分子从 $1$ 变成 $3$ 时，多了哪一步。`,
         observations: [
           {
             title: '指数的分母',
@@ -39,7 +39,7 @@ export const tmuaIndices: KnowledgeLesson = {
             title: '为什么分数指数对应根式？',
             paragraphs: [
               String.raw`设 $a>0$、$n$ 是正整数。为了保持 $(a^{1/n})^n=a$，定义 $a^{1/n}=\sqrt[n]{a}$；再由幂的乘方法则得到 $a^{m/n}=(\sqrt[n]{a})^m$。`,
-              String.raw`例如 $4^{3/2}=(\sqrt4)^3=2^3=8$。图中选择底数 $4$ 和指数 $\frac32$，查看根式和结果如何对应。`,
+              String.raw`例如 $4^{3/2}=(\sqrt4)^3=2^3=8$。同样的指数作用在 $8$ 上，开平方后要保留根式。`,
             ],
             takeaway: '==分母是根的次数，分子是乘方次数；这里先在正底数范围内使用。==',
           },

@@ -1,64 +1,46 @@
 <!-- TMUA 代入法互动图解：用直线、抛物线和圆的交点解释消元与回代。 -->
 <template>
-  <figure class="tmua-simultaneous" aria-labelledby="tmua-simultaneous-title">
+  <figure
+    class="tmua-simultaneous tmua-figure tmua-spread"
+    aria-labelledby="tmua-simultaneous-title"
+  >
     <figcaption>
-      <span>TMUA · SIMULTANEOUS EQUATIONS</span>
       <h5 id="tmua-simultaneous-title">移动直线，观察联立的解</h5>
-      <p>选择图形并改变截距，比较代入后的方程与交点数量。</p>
     </figcaption>
+    <div class="parameters">
+      <div class="controls modes" role="group" aria-label="选择联立方程模型">
+        <AppButton
+          size="small"
+          :type="model === 'parabola' ? 'primary' : 'secondary'"
+          :aria-pressed="model === 'parabola'"
+          @click="selectModel('parabola')"
+          >直线与抛物线</AppButton
+        >
+        <AppButton
+          size="small"
+          :type="model === 'circle' ? 'primary' : 'secondary'"
+          :aria-pressed="model === 'circle'"
+          @click="selectModel('circle')"
+          >直线与圆</AppButton
+        >
+      </div>
 
-    <div class="controls" role="group" aria-label="选择联立方程模型">
-      <AppButton
-        size="small"
-        :type="model === 'parabola' ? 'primary' : 'secondary'"
-        :aria-pressed="model === 'parabola'"
-        @click="selectModel('parabola')"
-        >直线与抛物线</AppButton
-      >
-      <AppButton
-        size="small"
-        :type="model === 'circle' ? 'primary' : 'secondary'"
-        :aria-pressed="model === 'circle'"
-        @click="selectModel('circle')"
-        >直线与圆</AppButton
-      >
+      <div class="controls" role="group" aria-label="调整直线截距 c">
+        <span class="control-label">截距 c</span>
+        <AppButton
+          v-for="choice in choices"
+          :key="choice.value"
+          size="small"
+          :type="intercept === choice.value ? 'primary' : 'secondary'"
+          :aria-pressed="intercept === choice.value"
+          @click="intercept = choice.value"
+        >
+          {{ choice.label }}
+        </AppButton>
+      </div>
     </div>
-
-    <div class="equations">
-      <span>联立</span>
-      <div><LatexText :text="systemFormula" /></div>
-    </div>
-    <div class="controls" role="group" aria-label="调整直线截距 c">
-      <span class="control-label">截距 c</span>
-      <AppButton
-        v-for="choice in choices"
-        :key="choice.value"
-        size="small"
-        :type="intercept === choice.value ? 'primary' : 'secondary'"
-        :aria-pressed="intercept === choice.value"
-        @click="intercept = choice.value"
-      >
-        {{ choice.label }}
-      </AppButton>
-    </div>
-
-    <svg viewBox="0 0 420 370" role="img" :aria-label="graphLabel">
-      <title>{{ graphLabel }}</title>
-      <defs>
-        <clipPath id="tmua-simultaneous-plot">
-          <rect x="60" y="30" width="300" height="300" />
-        </clipPath>
-      </defs>
-      <g v-for="tick in ticks" :key="tick">
-        <path :d="`M60 ${gy(tick)}H360 M${gx(tick)} 30V330`" class="grid" />
-        <text v-if="tick !== 0" :x="gx(tick)" :y="gy(0) + 17" text-anchor="middle">{{ tick }}</text>
-        <text v-if="tick !== 0" :x="gx(0) - 9" :y="gy(tick) + 5" text-anchor="end">{{ tick }}</text>
-      </g>
-      <path :d="`M52 ${gy(0)}H370 M${gx(0)} 338V20`" class="axis" />
-      <text :x="gx(0) - 9" :y="gy(0) + 17" text-anchor="end">0</text>
-      <text x="375" :y="gy(0) + 5">x</text>
-      <text :x="gx(0) + 8" y="18">y</text>
-      <g clip-path="url(#tmua-simultaneous-plot)">
+    <div class="plot">
+      <TmuaCoordinatePlane plot-id="tmua-simultaneous-plot" :label="graphLabel">
         <path v-if="model === 'parabola'" :d="parabolaPath" class="curve" />
         <circle v-else :cx="gx(0)" :cy="gy(0)" :r="50 * Math.SQRT2" class="curve" />
         <path :d="linePath" class="line" />
@@ -67,15 +49,20 @@
           :key="index"
           :cx="gx(point.x)"
           :cy="gy(point.y)"
-          r="6"
+          r="5"
           class="point"
         />
-      </g>
-    </svg>
+      </TmuaCoordinatePlane>
 
-    <div class="legend" aria-label="图例">
-      <span class="curve-key">{{ model === 'parabola' ? '抛物线' : '圆' }}</span>
-      <span class="line-key">直线</span><span class="point-key">交点</span>
+      <div class="legend" aria-label="图例">
+        <span class="curve-key"
+          ><LatexText :text="model === 'parabola' ? '$y=x^2-1$' : '$x^2+y^2=2$'"
+        /></span>
+        <span class="line-key"><LatexText :text="lineFormula" /></span>
+        <span v-if="intersections.length" class="point-key">{{
+          discriminant === 0 ? '切点' : '交点'
+        }}</span>
+      </div>
     </div>
     <div class="reasoning" aria-live="polite">
       <div>
@@ -103,13 +90,14 @@
 import { computed, ref } from 'vue'
 import AppButton from '../AppButton.vue'
 import LatexText from '../LatexText.vue'
+import TmuaCoordinatePlane from './TmuaCoordinatePlane.vue'
+import './tmuaAlgebraDiagram.scss'
 
 defineProps<{ topic?: string }>()
 
 type Model = 'parabola' | 'circle'
 const model = ref<Model>('parabola')
 const intercept = ref(0)
-const ticks = [-3, -2, -1, 0, 1, 2, 3]
 const parabolaChoices = [
   { value: -2, label: '−2' },
   { value: -1.25, label: '−5/4' },
@@ -172,11 +160,8 @@ function signedTerm(value: number, variable = ''): string {
   const magnitude = Math.abs(value)
   return sign + (variable && magnitude === 1 ? '' : numberTex(magnitude)) + variable
 }
-// 两个等式及后续演算都使用所选截距；圆方程始终为 x²+y²=2。
-const systemFormula = computed(() => {
-  const line = `y=x${signedTerm(intercept.value)}`
-  return model.value === 'parabola' ? `$y=x^2-1$；$${line}$` : `$x^2+y^2=2$；$${line}$`
-})
+// 直线图例与代入式共用当前截距。
+const lineFormula = computed(() => `$y=x${signedTerm(intercept.value)}$`)
 // 先写出 y 的表达式代入曲线，保留括号以免平方时遗漏交叉项。
 const substitutionFormula = computed(() => {
   const line = `x${signedTerm(intercept.value)}`
@@ -223,182 +208,3 @@ const parabolaPath = computed(() => pathFor((x) => x * x - 1))
 // 直线图形与代入方程共用当前截距，随按钮切换同步移动。
 const linePath = computed(() => pathFor((x) => x + intercept.value))
 </script>
-
-<style scoped>
-.tmua-simultaneous {
-  margin: 0;
-  padding: 20px;
-  min-width: 0;
-  color: #193c58;
-  border: 1px solid #d0e0ed;
-  border-radius: 14px;
-  background: linear-gradient(120deg, #f0f7ff, #f4fbfa);
-}
-figcaption > span {
-  color: #256b8c;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 1.2px;
-}
-h5 {
-  margin: 12px 0;
-  font-size: 21px;
-  line-height: 1.4;
-}
-p {
-  margin: 10px 0;
-  font-size: 14px;
-  line-height: 1.8;
-  overflow-wrap: anywhere;
-}
-.controls {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
-  margin: 10px 0;
-}
-.control-label {
-  min-width: 55px;
-  font-size: 13px;
-  color: #59747c;
-}
-.controls :deep(.app-button.el-button) {
-  --app-button-bg: #fff;
-  --app-button-color: #2167a6;
-  --app-button-border: #bfd8ec;
-  --app-button-hover-bg: #e7f1fb;
-  --app-button-hover-border: #2167a6;
-  --app-button-active-bg: #e7f1fb;
-  --app-button-active-border: #2167a6;
-}
-.controls :deep(.app-button.el-button.app-button--primary) {
-  --app-button-bg: #2167a6;
-  --app-button-color: #fff;
-  --app-button-border: #2167a6;
-  --app-button-hover-bg: #19558c;
-  --app-button-hover-border: #19558c;
-  --app-button-active-bg: #19558c;
-  --app-button-active-border: #19558c;
-}
-.equations {
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 8px 12px;
-  padding: 8px 12px;
-  border: 1px solid #d0e0ed;
-  border-radius: 8px;
-  background: #fff;
-  font-size: 14px;
-  line-height: 1.8;
-}
-.equations > span {
-  color: #59747c;
-  font-size: 12px;
-  flex: none;
-}
-svg {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 340px;
-  margin: 12px 0 4px;
-}
-svg text {
-  font-family: inherit;
-  font-size: 15px;
-  fill: #536d7b;
-}
-.grid {
-  stroke: #dce8ed;
-  stroke-width: 1;
-  fill: none;
-}
-.axis {
-  stroke: #8a9da8;
-  stroke-width: 1.4;
-  fill: none;
-}
-.curve {
-  stroke: #286aba;
-  stroke-width: 3;
-  fill: none;
-}
-.line {
-  stroke: #138679;
-  stroke-width: 2.5;
-  stroke-dasharray: 7 5;
-  fill: none;
-}
-.point {
-  fill: #a5702b;
-  stroke: white;
-  stroke-width: 2;
-}
-.legend {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px 16px;
-  font-size: 12px;
-}
-.legend span::before {
-  display: inline-block;
-  content: '';
-  width: 18px;
-  margin-right: 5px;
-  vertical-align: middle;
-  border-top: 3px solid;
-}
-.curve-key {
-  color: #286aba;
-}
-.line-key {
-  color: #138679;
-}
-.point-key {
-  color: #a5702b;
-}
-.line-key::before {
-  border-top-style: dashed !important;
-}
-.reasoning {
-  margin-top: 14px;
-  padding: 5px 14px;
-  border-left: 3px solid #168b84;
-  border-radius: 0 8px 8px 0;
-  background: #e5f4f1;
-}
-.reasoning > div {
-  display: grid;
-  grid-template-columns: 38px minmax(0, 1fr);
-  gap: 10px;
-  align-items: baseline;
-}
-.reasoning > div > span {
-  color: #0f766e;
-  font-size: 12px;
-  font-weight: 600;
-}
-.reasoning p {
-  margin: 6px 0;
-}
-.note {
-  color: #4c6876;
-}
-@media (max-width: 600px) {
-  .tmua-simultaneous {
-    padding: 14px;
-  }
-  h5 {
-    font-size: 18px;
-  }
-  .controls {
-    gap: 6px;
-  }
-  svg text {
-    font-size: 17px;
-  }
-}
-</style>

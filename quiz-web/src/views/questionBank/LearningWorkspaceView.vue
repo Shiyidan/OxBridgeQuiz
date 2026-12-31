@@ -18,7 +18,6 @@
           <GuestExamSwitcher />
           <div
             v-if="
-              auth.activeExamType === 'ESAT' &&
               auth.isLoggedIn &&
               !workspace.completionLoading &&
               !workspace.completionError &&
@@ -107,7 +106,7 @@
                 :data="workspace.subject?.children || []"
                 :props="treeProps"
                 node-key="code"
-                :current-node-key="workspace.selectedCode"
+                :current-node-key="selectedTreeKey"
                 :default-expanded-keys="defaultExpandedKeys"
                 highlight-current
                 :expand-on-click-node="false"
@@ -117,7 +116,6 @@
                   <div class="learning-tree-item" :class="{ 'is-chapter': data.children?.length }">
                     <span :title="syllabusTitle(data)">{{ syllabusTitle(data) }}</span>
                     <LearningLightButton
-                      v-if="auth.activeExamType === 'ESAT'"
                       compact
                       :label="syllabusTitle(data)"
                       :active="workspace.completionState(data.code).active"
@@ -134,7 +132,7 @@
               <p v-else class="learning-tree-state">{{ t('当前科目暂无考纲') }}</p>
             </template>
           </div>
-          <p v-if="!treeCollapsed && auth.activeExamType === 'ESAT'" class="learning-tree-hint">
+          <p v-if="!treeCollapsed" class="learning-tree-hint">
             <Opportunity aria-hidden="true" /> {{ t('点亮灯泡，标记为已学完') }}
           </p>
         </aside>
@@ -195,12 +193,15 @@ function toggleTree(): void {
   else workspace.collapsed = !workspace.collapsed
 }
 const treeProps = { children: 'children', label: syllabusTitle }
+// 科目由下拉框呈现。返回总览时清除上一知识点的树内高亮。
+const selectedTreeKey = computed(() =>
+  workspace.selectedCode === workspace.subjectCode ? undefined : workspace.selectedCode,
+)
 type WorkspaceTab = 'overview' | 'learning' | 'practice' | 'notebooks'
-// ESAT 默认展示图谱，TMUA 的旧图谱链接在转入题库期间也不挂载图谱页面。
+// 图谱直达链接与学习平台的模式链接使用同一页面。
 const activeViewKey = computed(() => {
   if (String(route.name).startsWith('practice-notebook')) return 'practice-notebook'
-  if (route.name === 'knowledge-graph')
-    return auth.activeExamType === 'ESAT' ? 'knowledge-graph' : 'question-bank'
+  if (route.name === 'knowledge-graph') return 'knowledge-graph'
   if (route.name === 'question-bank') {
     const task = resolveLearningWorkspaceTask(auth.activeExamType, route.query)
     if (task === 'overview') return 'knowledge-graph'
@@ -225,17 +226,12 @@ const defaultExpandedKeys = computed(() => {
   const firstChapter = workspace.subject?.children?.[0]
   return firstChapter ? [firstChapter.code] : []
 })
-// TMUA 仅展示题库与练习册，ESAT 保留完整学习导航。
-const tabs = computed(() => [
-  ...(auth.activeExamType === 'ESAT'
-    ? [
-        { key: 'overview' as const, label: '学习总览', icon: Share },
-        { key: 'learning' as const, label: '知识点学习', icon: Reading },
-      ]
-    : []),
+const tabs = [
+  { key: 'overview' as const, label: '学习总览', icon: Share },
+  { key: 'learning' as const, label: '知识点学习', icon: Reading },
   { key: 'practice' as const, label: '题库练习', icon: EditPen },
   { key: 'notebooks' as const, label: '我的练习册', icon: Notebook },
-])
+]
 // 页签由路由派生，前进后退与页内切换一致。
 const activeTab = computed<WorkspaceTab | ''>(() => {
   if (activeViewKey.value === 'knowledge-graph') return 'overview'
@@ -247,7 +243,11 @@ const activeTab = computed<WorkspaceTab | ''>(() => {
 function tabLocation(tab: WorkspaceTab) {
   const code = workspace.selectedCode || workspace.subjectCode
   if (tab === 'notebooks') return { path: '/practice-notebook' }
-  if (tab === 'overview') return { path: '/knowledge-graph', query: code ? { code } : {} }
+  if (tab === 'overview') {
+    // TMUA 总览从跨科网络开始，具体知识点仍可从学习和练习原位返回。
+    const scope = auth.activeExamType === 'TMUA' && code === workspace.subjectCode ? '' : code
+    return { path: '/knowledge-graph', query: scope ? { code: scope } : {} }
+  }
   return { path: '/question-bank', query: { mode: tab, ...(code ? { code } : {}) } }
 }
 // 考纲选择同步地址，子页面据此刷新正文和题量。
@@ -268,27 +268,6 @@ function changeSubject(code: string): void {
   workspace.selectSubject(code)
   if (showTree.value) chooseKnowledge(code)
 }
-// 等待考试偏好确认后处理旧入口，避免在 ESAT 偏好恢复前按初始 TMUA 值跳转。
-watch(
-  () => [auth.activeExamType, route.fullPath] as const,
-  async () => {
-    const path = route.fullPath
-    await auth.ensureMemberContext().catch(() => undefined)
-    if (auth.activeExamType !== 'TMUA' || route.fullPath !== path) return
-    if (
-      route.name === 'knowledge-graph' ||
-      (route.name === 'question-bank' &&
-        ['learning', 'overview'].includes(String(route.query.mode)))
-    ) {
-      await router.replace({
-        path: '/question-bank',
-        query: { ...route.query, mode: 'practice' },
-        hash: route.hash,
-      })
-    }
-  },
-  { immediate: true },
-)
 // 异步考纲就绪后恢复深链接和历史导航的选中范围。
 watch(
   () => [route.name, route.query.code, workspace.syllabus] as const,
@@ -296,6 +275,8 @@ watch(
     if (!showTree.value) return
     const code = typeof route.query.code === 'string' ? route.query.code : ''
     if (code) workspace.select(code)
+    else if (auth.activeExamType === 'TMUA' && activeViewKey.value === 'knowledge-graph')
+      workspace.selectSubject(workspace.subjectCode)
   },
   { immediate: true },
 )
@@ -312,7 +293,7 @@ watch(
     await nextTick()
     const item = workspace.index.get(workspace.selectedCode)
     item?.parents.forEach((code) => treeRef.value?.getNode(code)?.expand())
-    treeRef.value?.setCurrentKey(workspace.selectedCode)
+    treeRef.value?.setCurrentKey(selectedTreeKey.value)
     await nextTick()
     const scroll = treeScroll.value
     const row = scroll?.querySelector('.is-current > .el-tree-node__content')

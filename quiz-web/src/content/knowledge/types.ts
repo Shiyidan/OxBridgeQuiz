@@ -26,7 +26,13 @@ export interface KnowledgeSection {
     lead: string
     visualPrompt: string
     observations: Array<{ title: string; text: string }>
-    steps: Array<{ label: string; title: string; paragraphs: string[]; takeaway: string }>
+    steps: Array<{
+      label: string
+      title: string
+      paragraphs: string[]
+      takeaway: string
+      visual?: KnowledgeSection['visual']
+    }>
   }
   visual?:
     | 'unit-scale'
@@ -55,6 +61,25 @@ export interface KnowledgeSection {
     | 'tmua-inequalities'
     | 'tmua-polynomials'
     | 'tmua-functions'
+    | 'tmua-sequences'
+    | 'tmua-coordinates'
+    | 'tmua-trigonometry'
+    | 'tmua-logarithms'
+    | 'tmua-differentiation'
+    | 'tmua-integration'
+    | 'tmua-graphs'
+    | 'tmua-units'
+    | 'tmua-number'
+    | 'tmua-ratio'
+    | 'tmua-basic-algebra'
+    | 'tmua-geometry'
+    | 'tmua-statistics'
+    | 'tmua-probability'
+    | 'tmua-logic'
+    | 'tmua-proof'
+    | 'tmua-errors'
+    | 'tmua-proof-practice'
+    | 'tmua-logic-practice'
     | 'physics-electricity'
     | 'physics-magnetism'
     | 'physics-mechanics'

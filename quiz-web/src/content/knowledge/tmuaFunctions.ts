@@ -22,7 +22,7 @@ export const tmuaFunctions: KnowledgeLesson = {
         eyebrow: '从输入到输出',
         title: '把函数当作一条运算路径',
         lead: '函数给每个允许的输入指定唯一输出。==复合时先走内层，再走外层；每一层的输入都必须有定义。==',
-        visualPrompt: String.raw`在图中比较 $f\circ g$ 与 $g\circ f$，以 $x=1$ 观察结果；再切到 $x\ge0$ 的平方函数，观察反函数如何还原输入。`,
+        visualPrompt: String.raw`比较两种顺序在 $x=1$ 时的结果，再试 $x=0$。一次输入的结果相同，能说明两个函数相等吗？`,
         observations: [
           {
             title: '顺序会改变结果',
@@ -38,7 +38,7 @@ export const tmuaFunctions: KnowledgeLesson = {
             label: '路径 01',
             title: '由内向外，逐层检查输入',
             paragraphs: [
-              String.raw`图中 $f(x)=x^2$，$g(x)=x+1$。先算 $g(x)$ 再送入 $f$，得到 $(f\circ g)(x)=(x+1)^2$；倒过来则是 $(g\circ f)(x)=x^2+1$。`,
+              String.raw`示例中 $f(x)=x^2$，$g(x)=x+1$。先算 $g(x)$ 再送入 $f$，得到 $(f\circ g)(x)=(x+1)^2$；倒过来则是 $(g\circ f)(x)=x^2+1$。`,
               String.raw`定义域也要按路径检查：若 $f(x)=\sqrt{x}$、$g(x)=x-1$，则 $f(g(x))=\sqrt{x-1}$ 要求 $x\ge1$，而 $g(f(x))=\sqrt{x}-1$ 要求 $x\ge0$。`,
             ],
             takeaway: '==内层输出必须属于外层定义域；不能只检查最后化简后的式子。==',
@@ -47,7 +47,7 @@ export const tmuaFunctions: KnowledgeLesson = {
             label: '反向 02',
             title: '反函数是把输出送回原输入',
             paragraphs: [
-              String.raw`在 $x\ge0$ 时，$f(x)=x^2$ 严格递增且值域为 $[0,\infty)$；对该值域中的 $y$，原输入唯一为 $x=\sqrt y$。图中试 $x=2$，先得到 $4$，再反向返回 $2$。`,
+              String.raw`在 $x\ge0$ 时，$f(x)=x^2$ 严格递增且值域为 $[0,\infty)$；对该值域中的 $y$，原输入唯一为 $x=\sqrt y$。选取 $x=2$，先得到 $4$，再反向返回 $2$。`,
               String.raw`如果原定义域为全体实数，$f(1)=f(-1)=1$，就不能把 $x^2$ 在该定义域上当作一一对应的可逆函数；选取 $x\le0$ 时反函数应是 $-\sqrt{x}$。`,
             ],
             takeaway: '==先看是否一一对应，再写反函数的定义域；平方根的符号由所选分支决定。==',

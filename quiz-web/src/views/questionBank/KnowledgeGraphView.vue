@@ -6,7 +6,7 @@
         <div>
           <h2>{{ t('知识关联总览') }}</h2>
           <p>
-            {{ syllabusTitle(workspace.subject) || t('学习平台') }}
+            {{ scopeTitle }}
             <template v-if="graphReady">
               {{
                 t('· {p0} · 视野内 {p1} 个知识点', {
@@ -22,7 +22,20 @@
           </p>
         </div>
         <div v-if="graphReady" class="kg-map-controls">
-          <span v-if="overview" class="kg-hint">{{ t('点击知识点查看关联，拖动或缩放探索图谱') }}</span>
+          <el-radio-group
+            v-if="isTmua"
+            class="kg-scope"
+            size="small"
+            :model-value="overview ? subjectCode : ''"
+            :aria-label="t('图谱范围')"
+            @change="changeScope"
+          >
+            <el-radio-button value="200000">{{ t('全科') }}</el-radio-button>
+            <el-radio-button v-for="item in tmuaSubjects" :key="item.code" :value="item.code">
+              {{ isEnglish ? item.shortTitleEn : item.title }}
+            </el-radio-button>
+          </el-radio-group>
+          <span v-else-if="overview" class="kg-hint">{{ t('点击知识点查看关联，拖动或缩放探索图谱') }}</span>
           <AppButton v-else type="secondary" size="small" :icon="Back" @click="openOverview"
             >{{ t('科目总览') }}</AppButton
           >
@@ -32,6 +45,7 @@
         v-if="graphReady"
         :nodes="visualNodes"
         :edges="visualEdges"
+        :compact-core-codes="isTmua ? tmuaCompactCore[subjectCode] : undefined"
         :overview="overview"
         :progressive="!selected"
         :description="canvasDescription"
@@ -58,8 +72,8 @@
         <AppButton
           type="secondary"
           size="small"
-          @click="openKnowledge(auth.activeExamType === 'ESAT' ? 'learning' : 'practice')"
-          >{{ t(auth.activeExamType === 'ESAT' ? '进入知识点学习' : '进入题库练习') }}</AppButton
+          @click="openKnowledge('learning')"
+          >{{ t('进入知识点学习') }}</AppButton
         >
       </div>
       <div
@@ -97,7 +111,6 @@
       <p class="kg-count">{{ t(selectedQuestionCount) }}</p>
       <div class="kg-actions">
         <AppButton
-          v-if="auth.activeExamType === 'ESAT'"
           :icon="ArrowRight"
           icon-position="right"
           @click="openKnowledge('learning')"
@@ -111,6 +124,17 @@
           >{{ t('做相关试题') }}</AppButton
         >
       </div>
+      <section v-if="isTmua && neighbours.length" :key="detailCode" class="kg-connections">
+        <h3>{{ t('直接关联') }} · {{ neighbours.length }}</h3>
+        <details v-for="(item, index) in neighbours" :key="item.node.code" :open="index === 0">
+          <summary>
+            <span>{{ t(relationLabel(item)) }}</span>{{ nodeTitle(item.node) }}
+          </summary>
+          <p>{{ item.relation.explanation }}</p>
+          <AppButton type="text" size="small" :icon="ArrowRight" icon-position="right"
+            @click="selectKnowledge(item.node.code)">{{ t('查看关联图') }}</AppButton>
+        </details>
+      </section>
       <section class="kg-notebooks" :aria-label="t('相关练习册')">
         <h3>{{ t('相关练习册') }}</h3>
         <p v-if="!auth.isLoggedIn" class="kg-muted">{{ t('登录后查看你的练习册') }}</p>
@@ -167,7 +191,7 @@
           >{{ t('创建练习册') }}</AppButton
         >
       </section>
-      <details v-if="neighbours.length" :key="detailCode" class="kg-neighbours" open>
+      <details v-if="!isTmua && neighbours.length" :key="detailCode" class="kg-neighbours" open>
         <summary>{{ t('推荐学习知识点 · {p0}', { p0: neighbours.length }) }}</summary>
         <AppButton
           v-for="item in neighbours"
@@ -195,10 +219,12 @@ import KnowledgeGraphCanvas, {
 import { useAuthStore } from '@/stores/auth'
 import { useLearningWorkspaceStore } from '@/stores/learningWorkspace'
 import { getSubjectKnowledgeGraph } from '@/content/knowledgeGraph/registry'
+import { tmuaCompactCore, tmuaSubjects } from '@/content/knowledgeGraph/tmua'
 import { graphDetailLabels, type GraphDetailLevel } from '@/content/knowledgeGraph/overview'
 import {
   getKnowledgeGraphNeighbours,
   getKnowledgeGraphView,
+  type KnowledgeGraphNeighbour,
 } from '@/content/knowledgeGraph/navigation'
 import type { KnowledgeGraphNode, KnowledgeLabelLanguage } from '@/content/knowledgeGraph/types'
 import { knowledgeLabel } from '@/content/knowledgeGraph/labels'
@@ -206,6 +232,7 @@ import { createLoginRequiredRouteLocation } from '@/utils/authRedirect'
 import { getQuestionSummaryData } from '@/api/questionBank'
 import { syllabusTitle } from '@/utils/syllabusDisplay'
 import { useSiteLocale } from '@/locales'
+import { resolveLearningWorkspaceTask } from '@/utils/learningWorkspaceRoute'
 const { t, isEnglish } = useSiteLocale()
 const auth = useAuthStore()
 const workspace = useLearningWorkspaceStore()
@@ -214,6 +241,8 @@ const route = useRoute()
 const chapterCode = ref('')
 const selectedCode = ref('')
 const subjectCode = ref('')
+// TMUA 的全科网络允许从任一科目直接追溯到另两科。
+const isTmua = computed(() => auth.activeExamType === 'TMUA')
 // 画布节点、推荐项和详情路径跟随全局界面语言。
 const labelLanguage = computed<KnowledgeLabelLanguage>(() => isEnglish.value ? 'en' : 'zh')
 const displayStats = ref<GraphDisplayStats>()
@@ -228,11 +257,7 @@ const graphReady = computed(() => Boolean(graph.value))
 // 局部图只从人工确认的关系中取邻接网络。
 const selected = computed(() => graph.value?.nodes.find((node) => node.code === selectedCode.value))
 // 详情承接章节或小节选择；图谱自身仍用末级节点控制局部关联。
-const detailCode = computed(
-  () =>
-    selectedCode.value ||
-    (workspace.selectedCode !== workspace.subjectCode ? workspace.selectedCode : ''),
-)
+const detailCode = computed(() => selectedCode.value || chapterCode.value)
 // 详情读取考纲原节点，章节保留子节点信息以提供整章入口。
 const selectedTopic = computed(() => {
   return workspace.index.get(detailCode.value)?.node
@@ -285,12 +310,26 @@ const parentTitle = computed(() => {
 })
 // 全科与章节都按视野逐级展开；选中单个知识点时保留完整直接关联。
 const overview = computed(() => !chapterCode.value && !selected.value)
-// 邻居列表和画布共用原始知识关系。
-const neighbours = computed(() =>
-  graph.value && selected.value
-    ? getKnowledgeGraphNeighbours(graph.value, selected.value.code)
-    : [],
+// 全科图不受左侧目录当前科目限制，局部图显示实际选中知识点所在科目。
+const scopeTitle = computed(() =>
+  isTmua.value && overview.value && subjectCode.value === '200000'
+    ? `TMUA · ${t('全科')}`
+    : syllabusTitle(workspace.subject) || t('学习平台'),
 )
+// 邻居列表和画布共用原始知识关系。
+const neighbours = computed(() => {
+  if (!graph.value || !selected.value) return []
+  const items = getKnowledgeGraphNeighbours(graph.value, selected.value.code)
+  if (!isTmua.value) return items
+  const prefix = selected.value.code.slice(0, 2)
+  return items.sort((a, b) => Number(a.node.code.startsWith(prefix)) - Number(b.node.code.startsWith(prefix)))
+})
+// 对照当前点解释有向边，避免把方法应用误读为强制学习顺序。
+function relationLabel(item: KnowledgeGraphNeighbour) {
+  if (item.direction === 'undirected') return '对照理解'
+  if (item.relation.type === 'application') return item.direction === 'incoming' ? '用到的方法' : '可以用于'
+  return item.direction === 'incoming' ? '前置基础' : '后续知识'
+}
 // 章节范围允许展示真实跨章联系，局部网络保留邻居间已有关系。
 const graphView = computed(() =>
   graph.value
@@ -337,7 +376,7 @@ const canvasDescription = computed(() =>
   selected.value
     ? t('{p0}的完整局部关联，可从考纲或推荐列表继续选择。', { p0: nodeTitle(selected.value) })
     : t('{p0}知识图谱，{p1}，放大当前区域展开细节，拖动查看其他区域。', {
-        p0: [syllabusTitle(workspace.subject) || t('当前科目'), chapterCode.value && chapterName(chapterCode.value)].filter(Boolean).join(isEnglish.value ? ' · ' : ''),
+        p0: [scopeTitle.value, chapterCode.value && chapterName(chapterCode.value)].filter(Boolean).join(isEnglish.value ? ' · ' : ''),
         p1: t(graphDetailLabels[displayStats.value?.level ?? 0]),
       }),
 )
@@ -372,6 +411,12 @@ function selectKnowledge(code: string): void {
 // 清除局部范围恢复该科目总览。
 function openOverview(): void {
   selectKnowledge(workspace.subjectCode)
+}
+// 全科入口保留最近查看的目录，切换单科时同步考纲和路由。
+function changeScope(value: string | number | boolean): void {
+  if (value !== '200000') return selectKnowledge(String(value))
+  workspace.selectSubject(workspace.subjectCode)
+  void router.push({ path: '/knowledge-graph' })
 }
 // 进入已有课程或做题页，继续使用原登录与权益校验。
 function openKnowledge(mode: 'learning' | 'practice'): void {
@@ -424,16 +469,19 @@ function syncScope(): void {
     route.name !== 'knowledge-graph' &&
     !(
       route.name === 'question-bank' &&
-      !route.query.mode &&
-      !route.query.code &&
-      !route.query.difficulty
+      resolveLearningWorkspaceTask(auth.activeExamType, route.query) === 'overview'
     )
   )
     return
-  subjectCode.value = workspace.subjectCode
-  const code = workspace.selectedCode
+  const requested = typeof route.query.code === 'string' ? route.query.code : ''
+  const code = isTmua.value ? (workspace.index.has(requested) ? requested : '') : workspace.selectedCode
+  const entry = workspace.index.get(code)
+  // 选中末级考点时取完整考试图，保证后续的跨科邻居不会被科目筛选截断。
+  subjectCode.value = isTmua.value && workspace.subjectCode
+    ? (entry?.node.children?.length ? entry.subject : '200000')
+    : workspace.subjectCode
   const node = graph.value?.nodes.find((item) => item.code === code)
-  selectedCode.value = workspace.index.get(code)?.node.children?.length ? '' : code
+  selectedCode.value = node?.code || ''
   chapterCode.value = graphReady.value
     ? node?.chapterCode || graph.value?.chapters.find((item) => item.code === code)?.code || ''
     : ''
@@ -464,6 +512,36 @@ onActivated(() => {
 .kg-workspace.has-selection {
   grid-template-columns: minmax(0, 1fr) 244px;
 }
+.kg-connections {
+  margin-top: 20px;
+}
+.kg-connections h3 {
+  margin: 0 0 10px;
+  font-size: 15px;
+}
+.kg-connections details {
+  border-top: 1px solid var(--color-line-soft);
+  font-size: 14px;
+}
+.kg-connections summary {
+  padding-block: 10px;
+  line-height: 1.6;
+  cursor: pointer;
+}
+.kg-connections summary span {
+  color: var(--color-learning-blue);
+  font-size: 12px;
+  margin-right: 8px;
+}
+.kg-connections p {
+  margin: 0;
+  color: var(--color-ink-soft);
+  line-height: 1.75;
+}
+.kg-connections .app-button {
+  margin: 2px 0 8px;
+  padding: 0;
+}
 .kg-map {
   display: flex;
   flex-direction: column;
@@ -480,6 +558,7 @@ onActivated(() => {
 }
 .kg-map-heading {
   justify-content: space-between;
+  flex-wrap: wrap;
   flex-shrink: 0;
   padding: 17px 22px;
   border-bottom: 1px solid var(--color-line);
@@ -500,6 +579,19 @@ onActivated(() => {
 }
 .kg-map-controls {
   flex: none;
+  max-width: 100%;
+}
+.kg-scope {
+  --el-color-primary: var(--color-learning-blue);
+  row-gap: 4px;
+}
+.kg-scope :deep(.el-radio-button__inner) {
+  padding: 7px 10px;
+}
+@media (max-width: 450px) {
+  .kg-scope :deep(.el-radio-button__inner) {
+    padding-inline: 6px;
+  }
 }
 .kg-hint {
   color: var(--color-ink-muted);

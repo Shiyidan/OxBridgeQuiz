@@ -372,6 +372,15 @@
           </div>
           <div v-if="exampleReady && revealedExamples.includes(exampleIndex)" class="exam-solution">
             <OriginalQuestionAnalysis v-if="example.source" :subject="example.source.subject || 'biology'" :source-code="example.source.questionCode" @answer="originalAnswer = $event" />
+            <!-- 讲义内置例题没有题库来源，推理步骤就是这类题的原解析。 -->
+            <div v-else-if="example.steps.length" class="exam-option-review">
+              <h6>{{ t('题目解析') }}</h6>
+              <ol>
+                <li v-for="(step, index) in example.steps" :key="index">
+                  <KnowledgeText :text="step" />
+                </li>
+              </ol>
+            </div>
             <div v-if="example.optionNotes?.length" class="exam-option-review">
               <h6>{{ t('每个选项为什么对，为什么错') }}</h6>
               <ul>
@@ -573,6 +582,23 @@ const usesCompactLayout = computed(
       'tmua-inequalities',
       'tmua-polynomials',
       'tmua-functions',
+      'tmua-sequences',
+      'tmua-coordinates',
+      'tmua-trigonometry',
+      'tmua-logarithms',
+      'tmua-differentiation',
+      'tmua-integration',
+      'tmua-graphs',
+      'tmua-units',
+      'tmua-number',
+      'tmua-ratio',
+      'tmua-basic-algebra',
+      'tmua-geometry',
+      'tmua-statistics',
+      'tmua-probability',
+      'tmua-logic',
+      'tmua-proof',
+      'tmua-errors',
       'physics-electricity',
       'physics-magnetism',
       'physics-mechanics',
@@ -1276,7 +1302,8 @@ function toggleExample(): void {
   color: var(--color-ink);
   font-size: var(--text-sm);
 }
-.exam-option-review ul {
+.exam-option-review ul,
+.exam-option-review ol {
   display: grid;
   gap: 10px;
   margin: 0;

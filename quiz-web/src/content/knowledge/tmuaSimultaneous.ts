@@ -22,8 +22,7 @@ export const tmuaSimultaneous: KnowledgeLesson = {
         eyebrow: '从交点看联立',
         title: '一条代入路径，两种交点问题',
         lead: '联立方程的解是同时满足两条关系的数对。==代入将两个未知量的问题，转化为一个未知量的问题；回代才能得到完整数对。==',
-        visualPrompt:
-          '切换抛物线与圆，改变直线的位置，观察代入后方程、判别式和交点数怎样一起变化。',
+        visualPrompt: '改变直线的截距，观察判别式从负变到零、再变为正时，交点数怎样变化。',
         observations: [
           { title: '图像中的解', text: '同一交点的坐标满足两条方程；==相切时只有一个不同交点==。' },
           {

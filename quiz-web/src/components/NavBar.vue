@@ -149,7 +149,7 @@
               class="user-chip"
               @mouseenter="showDropdown = true"
               @mouseleave="showDropdown = false"
-              @click="showDropdown = !showDropdown"
+              @click="showDropdown = true"
             >
               <div class="user-info">
                 <span class="user-name" :title="t(auth.user.username)">
